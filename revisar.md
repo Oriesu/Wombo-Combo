@@ -97,6 +97,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -3356,11 +3362,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 247,
       "original": "لەسەر زەوی ڕاکشە. ---- لە بەرزی ####0 cm خواردنەوە بڕژێنێتە دەمت",
       "propuesta": "لەسەر زەوی ڕاکشە. ---- دەبێت هەوڵ بدات شتێکی نەرم لە بەرزی ####0 cm ـەوە بخاتە ناو قاپێکی بەتاڵ"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "هەر تیمێک نوێنەرێک بۆ پێشبڕکێی پاڵنانی جەستە بە دەست (push-up) هەڵبژێرێت. ئەوەی کەمترین جار ئەنجامی بدات وا دەکات تیمەکەی ئەم خولە بدۆڕێنێت.",
+      "propuesta": "هەر تیمێک نوێنەرێک بۆ پێشبڕکێی پاڵپێوەنان بە دەست هەڵبژێرێت. ئەوەی کەمترین جار ئەنجامی بدات وا دەکات تیمەکەی ئەم خولە بدۆڕێنێت."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "ئەو تیمەی کۆی piercing ـەکانی زۆرترە دەباتەوە.",
+      "propuesta": "ئەو تیمەی کۆی کونەکانی جوانکاریی جەستەی ئەندامەکانی زۆرترە دەباتەوە."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "ئەو تیمەی کەسێکی تێدایە کە زۆرترین پارەی cash لەگەڵە دەباتەوە.",
+      "propuesta": "ئەو تیمەی کەسێکی تێدایە کە زۆرترین پارەی نەختی لەگەڵە دەباتەوە."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "یەکەم تیم کە group selfie ـێک دەگرێت و هەموو کەس هەمان gesture دەکات دەباتەوە.",
+      "propuesta": "یەکەم تیم کە سێڵفییەکی بەکۆمەڵ دەگرێت و هەموو کەس هەمان جووڵە دەکات دەباتەوە."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "ئەو تیمەی «Happy Birthday» هێواشتر و دراماتیکتر دەڵێت دەباتەوە.",
+      "propuesta": "ئەو تیمەی گۆرانیی «لەدایکبوونت پیرۆز بێت» هێواشتر و بە شێوازێکی دراماتیکی زیاتر دەڵێت دەباتەوە."
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "ئەو تیمەی کەسێکی تێدایە کە گرانترین outfit ـی لەبەرە دەباتەوە.",
+      "propuesta": "ئەو تیمەی کەسێکی تێدایە کە گرانترین جل و بەرگی لەبەرە دەباتەوە."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
