@@ -85,6 +85,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -579,11 +585,109 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Viure en un món sense porno o en un món on una vegada l'any hi hagi una purga?",
       "propuesta": "Viure en un món sense porno o en un món on una vegada l'any hi hagi una purga com la de la pel·lícula The Purge?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "A qui acostumes a stalkejar?",
+      "propuesta": "A qui espies habitualment per les xarxes socials?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Alguna vegada has enviat fotos teves despullat?",
+      "propuesta": "Has enviat mai fotos teves en boles?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Amb qui vas tenir el millor polvo? Explica-ho!",
+      "propuesta": "Amb qui has fet el millor clau? Explica-ho!"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Quant és el màxim de temps que has estat sense dutxar-te?",
+      "propuesta": "Quin és el màxim de temps que has estat sense dutxar-te?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Quina és la cosa més guarra que has fet al llit?",
+      "propuesta": "Quina és la cosa més bruta que has fet al llit?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Quant és el màxim de temps que has estat sense tenir relacions sexuals després de perdre la virginitat?",
+      "propuesta": "Quin és el màxim de temps que has estat sense tenir sexe després de perdre la virginitat?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Digues amb quin jugador follaries, amb quin et casaries i quin mataries",
+      "propuesta": "Digues amb quin jugador follaries, amb quin et casaries i a quin mataries"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Què faries si enviessis una nude per error al grup de classe o de feina i no la poguessis esborrar?",
+      "propuesta": "Què faries si enviessis una foto teva en boles per error al grup de classe o de feina i no la poguessis esborrar?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Què faries si et fessin xantatge amb explicar el teu secret més gran si no els dones 10.000 €?",
+      "propuesta": "Què faries si et fessin xantatge amb explicar el teu secret més gran si no els donessis 10.000 €?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Què faries si t'oferissin 5.000 € per fer un striptease davant de 100 persones?",
+      "propuesta": "Què faries si t'oferissin 5.000 € per fer un estriptís davant de 100 persones?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Qui és la persona intel·ligent, la guapa i la graciosa del grup?",
+      "propuesta": "Qui és la persona intel·ligent, l'atractiva i la graciosa del grup?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Et menjaries una panerola per 300 €? Per quant ho faries?",
+      "propuesta": "Et menjaries una panerola per 300 €? Per quants diners ho faries?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "T'has masturbat amb una foto del teu ex?",
+      "propuesta": "T'has masturbat algun cop amb una foto del teu ex?"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Et posa tenir relacions sexuals en públic?",
+      "propuesta": "T'excita tenir relacions sexuals en públic?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
