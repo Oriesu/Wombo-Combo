@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -1527,12 +1527,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 533,
       "original": "Nikdy jsem nenosil/a už použité spodní prádlo",
       "propuesta": "Nikdy jsem nenosil/a spodní prádlo z druhé ruky"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "Troubu jsem nikdy nepoužíval jako sklad.",
+      "propuesta": "Nikdy jsem nepoužíval/a troubu jako úložný prostor."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Nikdy jsem nepoužil slovo, jehož význam nebyl zcela jasný, ve snaze vypadat inteligentněji.",
+      "propuesta": "Nikdy jsem nepoužil/a slovo, jehož význam jsem úplně neznal/a, jen abych vypadal/a chytřeji."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Nikdy jsem neviděl shrnutí filmu, protože jsem byl líný se na něj podívat celý.",
+      "propuesta": "Nikdy jsem se nedíval/a na shrnutí filmu jen proto, že se mi nechtělo koukat na celý."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Nikdy jsem nezadržoval/a prd při orálním sexu",
+      "propuesta": "Nikdy jsem nezadržoval/a prd, když mi někdo dělal orální sex"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Nikdy jsem nevrazil/a přímo do skleněných dveří",
+      "propuesta": "Nikdy jsem nevrazil/a do skleněných dveří"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Nikdy jsem nekouřil/a penis s kondomem",
+      "propuesta": "Nikdy jsem nikomu nekouřil/a penis s nasazeným kondomem"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Nikdy jsem nekouřil/a penis s ochuceným kondomem",
+      "propuesta": "Nikdy jsem nikomu nekouřil/a penis s nasazeným ochuceným kondomem"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Nikdy jsem se nepokusil/a orálně uspokojit sám/sama sebe",
+      "propuesta": "Nikdy jsem se nepokusil/a vykouřit vlastní penis"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Nikdy jsem se nezapletl/a s někým, mezi kým a mnou byl věkový rozdíl větší než 10 let",
+      "propuesta": "Nikdy jsem se nezapletl/a s někým o víc než 10 let starším nebo mladším"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Nikdy jsem se nezapletl/a s někým, mezi kým a mnou byl věkový rozdíl větší než 5 let",
+      "propuesta": "Nikdy jsem se nezapletl/a s někým o víc než 5 let starším nebo mladším"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Nikdy jsem se neodstěhoval/a od rodičů ani nezměnil/a bydliště",
+      "propuesta": "Nikdy jsem se nestěhoval/a"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Nikdy jsem neuvízl ve výtahu.",
+      "propuesta": "Nikdy jsem neuvízl/a ve výtahu."
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Od začátku hry jsem si nikdy neříhl/a ani neprdl/a",
+      "propuesta": "Od začátku hry jsem si ani jednou neříhl/a ani neprdl/a"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
