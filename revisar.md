@@ -71,7 +71,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          219
         ]
       ]
     },
@@ -147,12 +147,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Digues 3 frases que et facin tan feliç com sentir 'està to' pagao'",
       "propuesta": "Digues 3 frases que et facin tan feliç com sentir «Està tot pagat!»"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Digues 3 moments oportuns per fer-te una foto despullat",
+      "propuesta": "Digues 3 moments oportuns per fer-te una foto en boles"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Digues 3 motius per fer una volta buscant algú amb qui enrotllar-te",
+      "propuesta": "Digues 3 motius per fer una volta buscant amb qui lligar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Digues 3 objectes que puguis ficar a la guardiola del lampista",
+      "propuesta": "Digues 3 objectes que puguis ficar a la ratlla del cul del lampista"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Digues 3 plats que cuines sovint però que farien escopir Alberto Chicote",
+      "propuesta": "Digues 3 plats que cuines sovint però que farien que Alberto Chicote els escopís"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Digues 3 motius per ocultar les teves històries d'Instagram a algú",
+      "propuesta": "Digues 3 motius per amagar les teves històries d'Instagram a algú"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Digues 3 motius pels quals l'OnlyFans del jugador de la teva esquerra tindria molt potencial",
+      "propuesta": "Digues 3 motius pels quals el compte d'OnlyFans del jugador de la teva esquerra tindria molt potencial"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Digues 3 motius pels quals t'han deixat en vist",
+      "propuesta": "Digues 3 motius pels quals t'han llegit el missatge però no t'han contestat"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Digues 3 motius pels quals canviaries de vorera",
+      "propuesta": "Digues 3 motius pels quals sortiries amb algú del teu mateix sexe"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Digues 3 tècniques per no tenir agulletes després de follar",
+      "propuesta": "Digues 3 tècniques per no tenir cruiximents després de follar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "Digues 3 avantatges de tenir les tetes petites",
+      "propuesta": "Digues 3 avantatges de tenir els pits petits"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Dona 3 arguments que la Verge Maria no era tan puritana",
+      "propuesta": "Dona 3 arguments per defensar que la Verge Maria no era tan puritana"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "Dona 3 excuses vàlides per rebutjar un 'l'última i marxem'",
+      "propuesta": "Dona 3 excuses vàlides per rebutjar un «L'última i marxem»"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Dona 3 motius per fer un polvo ràpid aquí mateix",
+      "propuesta": "Dona 3 motius per fer un clau ràpid aquí mateix"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Dona 3 raons per enviar una foto despullat",
+      "propuesta": "Dona 3 raons per enviar una foto teva en boles"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Dona 3 raons per tenir un àlbum de fotos despullat",
+      "propuesta": "Dona 3 raons per tenir un àlbum de fotos teves en boles"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    220
   ]
 }
 <!-- AUDIT-END -->
