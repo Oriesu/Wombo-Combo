@@ -85,6 +85,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -3708,11 +3714,970 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Ni na thé konni fo mun: ni ga baa a ma kaŋ ni ordinateur taaga ga wala ni organes génitaux ga?",
       "propuesta": "Ni na sayi konni fo mun: ni ga baa a ma kaŋ ni ordinater taaga ga wala ni ganda hayyaŋ jinayey ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Personnage de dessin animé foo no ni ga ba ka sex te a banda?",
+      "propuesta": "Sawari ciyaŋ bi ra boro foo no ni ga baa ka margu nd'a?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Jiiri mee no ni na virginité daray, nda may?",
+      "propuesta": "Jiiri mee no ni gonda waati kaŋ ni margu nda boro cee jina, nda may?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Parti politique foo no ni vote élections kokorante ra?",
+      "propuesta": "Laabu laamay kuru foo no ni na suuban suubay kokorantaa ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "May no ni ga surveiller social media ga boobo?",
+      "propuesta": "May no ni ga guna tugante internet ga waati boobo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Ni mana hã ni boŋ ni sexualité ga za doŋ?",
+      "propuesta": "Ni mana hã ni boŋ kaŋ alboro wala wayboro no ni ga ba za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Ni mana nude foto samba za doŋ?",
+      "propuesta": "Ni mana ni boŋ bi koonante samba za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Ni mana plan à trois te za doŋ?",
+      "propuesta": "Ni mana margu nda boro hinka waati folloku ra za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Ni mana rêve érotique te za doŋ? A ci iri se",
+      "propuesta": "Ni mana daari ra marguyaŋ foomo te za doŋ? A ci iri se."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "Ni mana restaurant naŋ bila bana za doŋ?",
+      "propuesta": "Ni mana ŋwaari ŋwa i neereyaŋ nango ra ka fatta bila bana za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "Ni ga donni doon douche cire?",
+      "propuesta": "Ni ga donni doon nyumyaŋ waate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Mate no ni ga ni organes génitaux maa daŋ?",
+      "propuesta": "Mate no ni ga ni ganda hayyaŋ jinayey maa daŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Ni sex teyaŋ kokorantey mate no i te?",
+      "propuesta": "Ni marguyaŋ kokorantey mate no i te?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Jiiri mee no ni na sex te cee jina?",
+      "propuesta": "Jiiri mee no ni gonda waati kaŋ ni margu nda boro cee jina?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Dɔnante foo no ni ga ba ka sex te a banda?",
+      "propuesta": "Dɔnante foo no ni ga baa ka margu nd'a?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "May banda no ni na sex boorantaa te? Iri se ci!",
+      "propuesta": "May banda no ni na marguyaŋ boorantaa te? Iri se ci!"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Da araŋ ga marathon zuru: may no ga kaa jina, may no ga ban gumo, may no ga tricher?",
+      "propuesta": "Da araŋ ga zuru moorukulu: may no ga kaa jina, may no ga farga gumo, may no ga zanba te?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Ni ga tammaha esprits go?",
+      "propuesta": "Ni ga tammaha aljiney go?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "Nango dambaranta foo no ni na sex te?",
+      "propuesta": "Nango dambaranta foo no ni na margu nda boro ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Zaari folloku ra, ni masturbation record mee no?",
+      "propuesta": "Zaari folloku ra, cee mee no ni na ni boŋ moo daari ka bisa kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Nango futu foo no ni na masturbation te?",
+      "propuesta": "Nango futu foo no ni na ni boŋ moo daari?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Porno video dambaranta foo no ni di?",
+      "propuesta": "Marguyaŋ bi-dirante dambaranta foo no ni di?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Sex position dambaranta foo no ni te?",
+      "propuesta": "Marguyaŋ gaham gorandiyan dambaranta foo no ni te?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Ni cocktail alcoolisé kaŋ ni ga ba ka bisa kulu foo no?",
+      "propuesta": "Baji margante foo no ni ga ba ka bisa kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Ni sexual fantasy foo no?",
+      "propuesta": "Ni marguyaŋ baakasin miile beeroo foo no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Heure mee no ni gay bila kani ka bisa?",
+      "propuesta": "Guuru mee no ni gay bila kani ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Ni qualité boorantaa foo no?",
+      "propuesta": "Ni alhaali boorantaa foo no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Ni masturbation record zaari folloku ra mee no?",
+      "propuesta": "Cee mee no ni na ni boŋ moo daari zaari folloku ra ka bisa kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Nango sandante foo no ni na sex te?",
+      "propuesta": "Nango sandante foo no ni na margu nda boro?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Ni rendez-vous amoureux futu beeroo foo no? Ifo se?",
+      "propuesta": "Ni bako kubayyaŋ futu beeroo foo no? Ifo se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Da ni tun jiiri 100 congelé banda, hãayan jina foo no ni ga hã?",
+      "propuesta": "Da ni tun jiiri 100 yeeno ra banda, hãayan jina foo no ni ga hã?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "App hinza boorante kaŋ go ni téléphone ra man no?",
+      "propuesta": "Jinay goyante hinza boorante kaŋ go ni sisiri ra man no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Waati kokorante kaŋ ni na masturbation te no?",
+      "propuesta": "Waati kokorantaa kaŋ ni na ni boŋ moo daari no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Waati kokorante kaŋ ni na sex te no?",
+      "propuesta": "Waati kokorantaa kaŋ ni margu nda boro no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Verre mee no ni ga hima ka haŋ ka ni naŋ ni ma ---- deenoo maayaŋ?",
+      "propuesta": "Koppize mee no ni ga hima ka haŋ jina ni ma ---- sunsum nda deenoo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Ni salaire mee no?",
+      "propuesta": "Ni goy bana mee no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Virginité daray banda, waati mee no ni gay bila sex ka bisa?",
+      "propuesta": "Ni marguyaŋ jina banda, waati mee no ni gay bila margu nda boro ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Waati mee no ni mana ni ex social media guna?",
+      "propuesta": "Waati mee no ni mana ni bako zeeno bi nda sanni guna internet ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Histoire fo ci; a ga hin ka ciya cimi wala taari. Joueurey ma tammaha.",
+      "propuesta": "Taariki fo ci kaŋ ni te wala ni mana te. Ciyakey ma tammaha wala taari no."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Sex kokorantaa mate no a te? Iri se ci",
+      "propuesta": "Ni marguyaŋ kokorantaa mate no a te? Iri se ci."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Joueur foo XXX video no ni ga guna?",
+      "propuesta": "Ciyako foo marguyaŋ bi-dirante no ni ga guna?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "1 hala 10 ra, note mee no ni ga ni boŋ no sex ga?",
+      "propuesta": "1 hala 10 ra, hinna mee no ni ga ni boŋ no marguyaŋ ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Ci joueur kaŋ ni ga sex te a banda, kaŋ ni ga hiijay, nda kaŋ ni ga wi",
+      "propuesta": "Ci ciyako kaŋ ni ga margu nd'a, kaŋ ni ga hiijay, nda kaŋ ni ga wi."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Man no ni na sex te cee jina?",
+      "propuesta": "Man no ni margu nda boro cee jina?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Groupe ga hãayan fo hã ni se; cimi tu",
+      "propuesta": "Jama ga hãayan fo hã ni se; cimi tu."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Beeray ga nafaa cimi sex ra? Ifo se?",
+      "propuesta": "Gaham beeray ga nafaa cimi marguyaŋ ra? Ifo se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Drogue kulu kaŋ ni namsi ci.",
+      "propuesta": "Safar futu kulu kaŋ ni namsi ci."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Jiiri 2040 no: may no noorukoni, may no ga voiture kaŋ ga beene zuru conduire, may no ga goro pont cire?",
+      "propuesta": "Jiiri 2040 no: may no noorukoni, may no ga moota kaŋ ga beene zuru dirandi, may no ga goro hara sarra cire?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Ni go danger ra de ni ce joueur hinka: may no ga tu sohoŋ, may no ga tu week fo banda?",
+      "propuesta": "Ni go masiiba ra de ni ce ciyako hinka: may no ga tu sohoŋ, may no ga tu jirbi iyye banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Ni ga plan à trois te nda boro hinka kaŋ go ne?",
+      "propuesta": "Ni ga margu nda boro hinka kaŋ go ne waati folloku ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Ni mana boro kaŋ ti ni sex folloku sumbay za doŋ?",
+      "propuesta": "Ni mana alboro sunsum da ni alboro no wala wayboro da ni wayboro no za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Ni mana wa nango kaŋ manti toilette ra za doŋ? Man?",
+      "propuesta": "Ni mana wa nango kaŋ manti salanga ra za doŋ? Man?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Ni mana jouet sexuel day za doŋ? Ifoo?",
+      "propuesta": "Ni mana marguyaŋ jinay day za doŋ? Ifoo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Ni mana tricher examen ra za doŋ?",
+      "propuesta": "Ni mana zanba te yoonay ra za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Ni mana ni hayrey sex maa wala di za doŋ?",
+      "propuesta": "Ni mana ni hayrey marguyaŋ maa wala di za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Ni mana hay fo te kaŋ ni nimsi waati kaŋ ni bugu za doŋ?",
+      "propuesta": "Ni mana hay fo te kaŋ ni nimsi waati kaŋ ni su za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Ni mana orgie ra furo za doŋ? Ni ga te?",
+      "propuesta": "Ni mana marguyaŋ jama beeri ra furo za doŋ? Ni ga te?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Ni mana ni partner zanba za doŋ? May banda?",
+      "propuesta": "Ni mana ni bako zanba za doŋ? May banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Ni mana sexe au téléphone te za doŋ? Da oho, a ci.",
+      "propuesta": "Ni mana marguyaŋ sanni te sisiri ga za doŋ? Da oho, a ci."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Ni mana sex te nda boro kaŋ ti ni sex folloku za doŋ?",
+      "propuesta": "Ni mana margu nda alboro da ni alboro no wala wayboro da ni wayboro no za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Ni mana sex te nda boro kaŋ go ne za doŋ?",
+      "propuesta": "Ni mana margu nda boro kaŋ go ne za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Ni mana sex te ni hayrey daari ga za doŋ?",
+      "propuesta": "Ni mana margu nda boro ni hayrey daari ga za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Ni mana sex te ni beaux-parents daari ga za doŋ?",
+      "propuesta": "Ni mana margu nda boro ni burdey daari ga za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Ni mana sex te cee hinka ka bisa week kokorante ra?",
+      "propuesta": "Ni mana margu nda boro cee hinka ka bisa jirbi iyye kokorante ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Ni mana sex te public nango ra za doŋ?",
+      "propuesta": "Ni mana margu nda boro jama nango ra za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Ni mana rêve érotique te nda boro kaŋ go ne za doŋ?",
+      "propuesta": "Ni mana marguyaŋ foomo te nda boro kaŋ go ne za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Boro fo go ne kaŋ ni ga sex te a banda?",
+      "propuesta": "Boro fo go ne kaŋ ni ga baa ka margu nd'a?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Ni mana boro ce sucer za doŋ?",
+      "propuesta": "Ni mana boro cey sunsum za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Zombie kaa: may no gonda bunker, may no ga bu jina, may no ga sex te nda zombie?",
+      "propuesta": "Bukoy kaŋ ga dira kaa: may no gonda tuguyaŋ fu ganda cire, may no ga bu jina, may no ga margu nda buko fo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Ni ga ni partner pardon da a na ni zanba ni cere beeroo banda?",
+      "propuesta": "Ni ga ni bako yaafa da a na ni zanba ni cere beeroo banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Activité sexuelle foo no ni tammaha ni si te abada?",
+      "propuesta": "Marguyaŋ dabari foo no ni tammaha ni si te abada?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Star du porno maa foo no ni ga ba ni ma gonda?",
+      "propuesta": "Marguyaŋ bi-dirante dɔnante maa foo no ni ga baa ni ma gonda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Hay darante beeroo foo no ni te fête ra?",
+      "propuesta": "Hay darante beeroo foo no ni te farha ciyaŋ ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Hay ziibi beeroo foo no ni te public nango ra?",
+      "propuesta": "Hay ziibi beeroo foo no ni te jama nango ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Hay haawi beeroo foo no ni te ni bugu?",
+      "propuesta": "Hay haawi beeroo foo no ni te ni su?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Hay haawi beeroo foo no iri ga hin ka du ni historique de navigation ra?",
+      "propuesta": "Hay haawi beeroo foo no iri ga hin ka du ni internet ceeciyaŋey ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Hay haawi beeroo foo no te ni se sex waate?",
+      "propuesta": "Hay haawi beeroo foo no te ni se marguyaŋ waate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Ifo no ni ga te jina da ni du loterie?",
+      "propuesta": "Ifo no ni ga te jina da ni du nooru beeri kaarayaŋ foyray ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Ifo no ga ni sex baayaŋ tunandi ka bisa?",
+      "propuesta": "Ifo no ga ni marguyaŋ baayaŋ tunandi ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Ifo no ni ceeci ni téléphone ra kokorantaa?",
+      "propuesta": "Ifo no ni ceeci ni sisiri ra kokorantaa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Ifo no ni ga te da ni bay ni chef ga ni ba?",
+      "propuesta": "Ifo no ni ga te da ni bay ni goy jine bora ga ni ba?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Ifo no ni ga te da ni bay ni voisin ga ni guna cin kulu?",
+      "propuesta": "Ifo no ni ga te da ni bay ni gorokasin kaŋ go jine ga ni guna tugante cin kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Ifo no ni ga te da ni du vibromasseur ni ɲaa table de chevet ga?",
+      "propuesta": "Ifo no ni ga te da ni du marguyaŋ jijiriyaŋ jinay ni ɲaa daari jeroo teebur ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Ifo no ni ga te da ni du ni ɲaa discothèque ra?",
+      "propuesta": "Ifo no ni ga te da ni du ni ɲaa gaana nango ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Ifo no ni ga te da ni nude samba ni classe/goy groupe ra accident de ni si hin ka supprimer?",
+      "propuesta": "Ifo no ni ga te da ni bi koonante samba ni cawkooray wala goyterey jama ra bila anniya de ni si hin ka a kaa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Ifo no ni ga te da ni maa zaykaw go ni fu ra cin?",
+      "propuesta": "Ifo no ni ga te da ni go ni daari ga cin de ni maa zaykaw go ni fu ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Ifo no ni ga te da ni ciya sex folloku tana zaari fo?",
+      "propuesta": "Ifo no ni ga te da ni ciya wayboro da ni alboro no wala alboro da ni wayboro no zaari fo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Ifo no ni ga te da ni arme wala wayme partner na ni draguer?",
+      "propuesta": "Ifo no ni ga te da ni armee wala waymee bako na ceeci ka ba ni?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Ifo no ni ga te da i chantage ni nda ni secret beeroo ka euro 10,000 hã?",
+      "propuesta": "Ifo no ni ga te da i ci i ga ni gundo beeroo feeri da ni si no i se CFA miliyon 6?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Ifo no ni ga te da i ci ni ga triplés du?",
+      "propuesta": "Ifo no ni ga te da i ci ni ga ize hinza hay cee folloku ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Ifo no ni ga te da ni bay banda kaŋ ni kani ni cousin issu de germain nda bila bay?",
+      "propuesta": "Ifo no ni ga te da ni bay banda kaŋ ni margu nda ni kaayi kaayi ize bila bay?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Ifo no ni ga te da i hã ni ma striptease te boro 100 jine euro 5,000 se?",
+      "propuesta": "Ifo no ni ga te da i hã ni ma ni bankarey kaa gaana ra boro 100 jine CFA miliyon 3 se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Ifo no ni ga te da ni partner hã ni ma nga maa tattoo te?",
+      "propuesta": "Ifo no ni ga te da ni bako hã ni ma nga maa ceeri ni gaham ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Ifo no ni ga te da ni koy ni beaux-parents fu cee jina de toilette bouche?",
+      "propuesta": "Ifo no ni ga te da ni koy ni burdey fu cee jina de ni na salanga fondo daabu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Joueur foo no ni ga ba a ma dangay waati kayna?",
+      "propuesta": "Ciyako foo no ni ga baa a ma dangay waati kayna?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Joueur foo no ga hima ka daabandi zoo ra?",
+      "propuesta": "Ciyako foo no ga hima ka daabandi ganji almaney diiyaŋ nango ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Ni gaham jare foo no ga ni sexual desire tunandi ka bisa?",
+      "propuesta": "Ni gaham jare foo no ga ni marguyaŋ baayaŋ tunandi ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Boro foo no ni ga sacrifice ne ka borey tana faaba?",
+      "propuesta": "Boro foo no ni ga no buuyaŋ se ne ka borey tana faaba?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Ni ga fongu ifo threesome ga?",
+      "propuesta": "Ni ga fongu ifo boro hinza marguyaŋ ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Ni ga tammaha ifo no ---- ga suuban: sanni kulu ma ban nda sanni futu wala sanni kulu ra a ma roter?",
+      "propuesta": "Ni ga tammaha ifo no ---- ga suuban: sanni kulu ma ban nda sanni futu wala sanni kulu ra a ma gunde haw fattandi?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Hãayan foo no ni humburu a ma kaa ni ga game wo ra?",
+      "propuesta": "Hãayan foo no ni humburu a ma kaa ni ga foyray wo ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Super-pouvoir foo no ni ga baa?",
+      "propuesta": "Gaabi dambarante foo no ni ga baa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Porno dumi foo no ni ga ba?",
+      "propuesta": "Marguyaŋ bi-dirante dumi foo no ni ga ba?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Joueurey ra, may no ni tammaha nga pénis beeri, may kayna, may futu?",
+      "propuesta": "Ciyakey ra, may no ni tammaha nga hanjo beeri ka bisa, may kayna ka bisa, may futu ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "May no groupe ra lakkalkoy, boorikoy nda haarukom?",
+      "propuesta": "May no jama ra lakkalkoy, boorikoy nda haarukoy?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "May no ga hima ka bu jina, nda mate?",
+      "propuesta": "May no ga hin ka bu jina ka bisa, nda mate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Ni ga ni partner naŋ euro million fo se?",
+      "propuesta": "Ni ga ni bako naŋ CFA miliyon 600 se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Joueur kaŋ ni tammaha gonda gaham boori ka bisa cabe",
+      "propuesta": "Ciyako kaŋ ni tammaha gonda gaham boori ka bisa cabe."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Da ni ga hin ka voiture kulu day, ifoo no ni ga day?",
+      "propuesta": "Da ni ga hin ka moota kulu day, ifoo no ni ga day?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Da ni ga hin ka ni chef se hay kulu ci bila conséquence, ifo no ni ga ci?",
+      "propuesta": "Da ni ga hin ka ni goy jine bora se hay kulu ci bila masiiba, ifo no ni ga ci?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Da ni ga hin ka ciya joueur fo zaari fo, may no ni ga ciya?",
+      "propuesta": "Da ni ga hin ka ciya ciyako tana fo zaari fo, may no ni ga ciya?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Da ni ga hin ka hamu kulu gonda ni animal domestique, ifoo no nda ifo se?",
+      "propuesta": "Da ni ga hin ka alman kulu gonda ka kuru fu ra, ifoo no nda ifo se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Da ni ga hin ka sex te nda dɔnante kulu, may no?",
+      "propuesta": "Da ni ga hin ka margu nda dɔnante kulu, may no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Da ni ga gungu ra goro jirbi hinza, joueur foo no ni ga konda?",
+      "propuesta": "Da ni ga gungu ra goro jirbi hinza, ciyako foo no ni ga konda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Da ni ex go ga porno te, ni ga guna?",
+      "propuesta": "Da ni bako zeeno go ga marguyaŋ bi-dirante te, ni ga guna?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Da ni ga hin ka rendez-vous amoureux te nda joueur fo, may no?",
+      "propuesta": "Da ni ga hin ka kubay nda ciyako fo bakasiney se, may no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Da ni ga boutique fo feeri, ifo boutique no?",
+      "propuesta": "Da ni ga kayna fo feeri, ifo no ni ga neere?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Da ni ga hima ka nooru du nda illégal dabari, mate no ni ga te?",
+      "propuesta": "Da ni ga hima ka nooru du nda dabari kaŋ si hima alhaku ga, mate no ni ga te?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Da ni ga hima ka joueur fo mamelon loogu, may no?",
+      "propuesta": "Da ni ga hima ka ciyako fo fafe boŋ loogu, may no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Da ni ga hima ka sex te nda joueur fo, may no ni ga suuban nda ifo se?",
+      "propuesta": "Da ni ga hima ka margu nda ciyako fo, may no ni ga suuban nda ifo se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Da ni ga euro fo du boro kulu kaŋ ni sunsum se, ifo no ni ga hin ka day sohoŋ?",
+      "propuesta": "Da ni ga CFA 600 du boro kulu kaŋ ni sunsum se, ifo no ni ga hin ka day sohoŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Da ni gonda Guinness record, ifo ga?",
+      "propuesta": "Da ni gonda Guinness hinna kaŋ ga bisa duniya kulu, ifo ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Ni ga cafard ŋwa euro 300 se? Mee no ni ga hã?",
+      "propuesta": "Ni ga dondon ŋwa CFA 200 000 se? Mee no ni ga hã?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Ni ga ba anal sex i ma te ni se?",
+      "propuesta": "Ni ga ba i ma margu nda ni dubura ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "I mana tufay ni ga wala ni mana tufay boro ga sex waate?",
+      "propuesta": "I mana tufay ni ga wala ni mana tufay boro ga marguyaŋ waate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "I mana ni école ra fattandi za doŋ?",
+      "propuesta": "I mana ni cawyaŋ fu ra fattandi za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "I mana ni di ni go ga porno guna za doŋ?",
+      "propuesta": "I mana ni di ni go ga marguyaŋ bi-dirante guna za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Ni mana masturbation te ni ex foto ga za doŋ?",
+      "propuesta": "Ni mana ni boŋ moo daari ni bako zeeno bi ga za doŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "A ga ni futandi da ni partner ti acteur wala actrice porno?",
+      "propuesta": "A ga ni futandi da ni bako ga ciya marguyaŋ bi-dirante ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Ni ga ni kambe hanse waati kulu toilette banda?",
+      "propuesta": "Ni ga ni kambe hanse waati kulu salanga banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Ni ga uriner douche cire?",
+      "propuesta": "Ni ga harimun te nyumyaŋ waate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Public sex ga ni excite?",
+      "propuesta": "Marguyaŋ jama nango ra ga ni baayaŋ tunandi?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Ni ga ---- moyduma tattoo te euro 50,000 se?",
+      "propuesta": "Ni ga ---- moyduma ceeri ni gaham ga CFA miliyon 30 se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Ni ga sex te ni cere fo partner banda?",
+      "propuesta": "Ni ga margu nda ni cere fo bako?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Ni ga sex te nda boro kaŋ ti ni sex folloku?",
+      "propuesta": "Ni ga margu nda alboro da ni alboro no wala wayboro da ni wayboro no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Ni gonda secret fo kaŋ boro kulu mana bay?",
+      "propuesta": "Ni gonda gundo fo kaŋ boro kulu mana bay?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Fête ra: may no ga kani jina, may no ga coma éthylique du, may no ga kani fête organisateur banda?",
+      "propuesta": "Farha ciyaŋ ra: may no ga kani jina, may no ga su ka lakkal daray, may no ga margu nda farha ciyaŋ kaabuko?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Ni ga porno guna?",
+      "propuesta": "Ni ga marguyaŋ bi-dirante guna?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
