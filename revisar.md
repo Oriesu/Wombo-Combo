@@ -61,13 +61,230 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Nenne 3 Gründe, warum Single sein besser ist",
+      "propuesta": "Nenne 3 Gründe, warum es besser ist, Single zu sein"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Nenne 3 Dinge, die du sagst, wenn du runtergehst und es nach Fisch riecht",
+      "propuesta": "Nenne 3 Dinge, die du sagst, wenn du beim Oralsex nach unten gehst und es nach Fisch riecht"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Nenne 3 Dinge, die man sowohl in einem Uber als auch im Bett sagen kann",
+      "propuesta": "Nenne 3 Dinge, die man sowohl im Taxi als auch im Bett sagen kann"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Nenne 3 Dinge, die du gerne nass machst",
+      "propuesta": "Nenne 3 Dinge, die du gerne eintunkst"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Nenne 3 Wege, auf einer Party gratis Drinks zu bekommen",
+      "propuesta": "Nenne 3 Wege, beim Feiern gratis an Getränke zu kommen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Nenne 3 Wege, jemandem zu sagen, dass der Reißverschluss offen ist",
+      "propuesta": "Nenne 3 Wege, jemandem zu sagen, dass sein Hosenstall offen ist"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Nenne 3 Wege, einen Rechten zu erkennen",
+      "propuesta": "Nenne 3 Wege, einen Rechtsradikalen zu erkennen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nenne 3 Wege, einen Fuckboy oder Aufreißer zu erkennen",
+      "propuesta": "Nenne 3 Wege, einen Typen zu erkennen, der nur auf Sex aus ist, oder einen Aufreißer"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nenne 3 typische Sprüche eines Barkeepers beim Bierzapfen",
+      "propuesta": "Nenne 3 typische Sprüche eines Aufreißers"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Nenne 3 Survival-Challenges, die du gewinnen würdest",
+      "propuesta": "Nenne 3 Überlebensprüfungen, bei denen du gewinnen würdest"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nenne 3 Gründe, Fotos mit deinem Ex zu löschen",
+      "propuesta": "Nenne 3 Gründe, Fotos mit deinem Ex nicht zu löschen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nenne 3 Gründe, ans andere Ufer zu wechseln",
+      "propuesta": "Nenne 3 Gründe, warum du mit jemandem deines Geschlechts ausgehen würdest"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nenne 3 Red Flags, wenn du jemanden kennenlernst",
+      "propuesta": "Nenne 3 Warnsignale, wenn du jemanden kennenlernst"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Nenne 3 Wege, ohne Eintritt in einen Club zu kommen",
+      "propuesta": "Nenne 3 Wege, in einen Club zu kommen, ohne Eintritt zu bezahlen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Beichte 3 Situationen, in die du dich reingeritten und später bereut hast",
+      "propuesta": "Beichte 3 blöde Sachen, in die du dich reingeritten hast und die du später bereut hast"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Nenne 3 Gründe, deinen Freund oder deine Freundin zu küssen",
+      "propuesta": "Nenne 3 Gründe, einen guten Freund oder eine gute Freundin zu küssen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Nenne 3 Gründe, zu verzeihen oder zu erklären, dass du keinen hochbekommen hast",
+      "propuesta": "Nenne 3 Gründe, eine Erektionspanne zu verzeihen oder zu entschuldigen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Nenne 3 Gründe, dich auf der Toilette einer S-Bahn oder eines Zuges zu verstecken",
+      "propuesta": "Nenne 3 Gründe, dich auf der Toilette eines Regionalzugs zu verstecken"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nenne 3 Gründe, nackt in der Öffentlichkeit herumzulaufen",
+      "propuesta": "Nenne 3 Gründe, FKK zu machen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Nenne 3 Gründe, einen Barkeeper mit nach Hause zu nehmen",
+      "propuesta": "Nenne 3 Gründe, die Kellnerin oder den Kellner mit nach Hause zu nehmen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Nenne 3 Gründe, sowohl mit dem Vater als auch mit dem Sohn zu schlafen – aber nicht mit dem Heiligen Geist",
+      "propuesta": "Nenne 3 Gründe, sowohl mit einem Vater als auch mit seinem erwachsenen Sohn zu schlafen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nenne 3 Dinge, die echter sind als die Liebe in einer Dating-Realityshow",
+      "propuesta": "Nenne 3 Dinge, die echter sind als die Titten bei Temptation Island"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Nenne 3 Voraussetzungen, um Pornodarsteller zu werden",
+      "propuesta": "Nenne 3 Voraussetzungen, um Pornodarsteller oder Pornodarstellerin zu werden"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Nenne die 3 Vorteile einer Fernbeziehung",
+      "propuesta": "Nenne die 3 größten Vorteile einer Fernbeziehung"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Nenne 3 Vorteile einer Golden Shower",
+      "propuesta": "Nenne 3 Vorteile von Natursekt beim Sex"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Nenne 3 Dinge, die du gleichzeitig mit Sex machen kannst",
+      "propuesta": "Nenne 3 Dinge, die du gleichzeitig beim Sex machen kannst"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Nenne 3 Dinge, die du tust, wenn du merkst, dass du betrogen wurdest",
+      "propuesta": "Nenne 3 Dinge, die du tust, wenn du merkst, dass dein Partner dir fremdgegangen ist"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Nenne 3 Gründe, warum du freiwillig Covid-19 bekommen würdest",
+      "propuesta": "Nenne 3 Gründe, warum du dich mit Covid-19 anstecken könntest"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nenne 3 deutschsprachige Realityshows, die du als 'kein Trash-TV' verteidigen würdest",
+      "propuesta": "Nenne 3 Sendungen auf RTL, die kein Schrottfernsehen sind"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "quienMasProbableFrases",
     0
   ]
 }
