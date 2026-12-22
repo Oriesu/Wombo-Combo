@@ -18671,6 +18671,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 714,
       "original": "من هەرگیز بۆ job interview بە ئەنقەست جلێکی sexy ـم لەبەر نەکردووە",
       "propuesta": "من هەرگیز بۆ چاوپێکەوتنی کار بە ئەنقەست جلێکی سێکسیم لەبەر نەکردووە"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "racist بیت یان homophobic؟",
+      "propuesta": "نەژادپەرست بیت یان دژ بە هاوڕەگەزخوازان بیت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ckb.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "racist بیت یان homophobic؟",
+      "propuesta": "نەژادپەرست بیت یان دژ بە هاوڕەگەزخوازان بیت؟"
     }
   ],
   "siguiente": null
