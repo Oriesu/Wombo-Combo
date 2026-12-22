@@ -175,7 +175,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          144
+          283
         ]
       ]
     }
@@ -3715,12 +3715,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "Vælg en spiller, som må tage et af dine stykker tøj af, eller drik 3 slurke",
       "propuesta": "Vælg en spiller, der skal tage et stykke af dit tøj af, eller drik 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Fake en orgasme eller drik 3 slurke",
+      "propuesta": "Lad, som om du får en orgasme, eller drik 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Dan par med en spiller, du selv vælger. Hver gang den ene drikker, gør den anden det også",
+      "propuesta": "Dan hold med en spiller, du selv vælger. Hver gang den ene drikker, gør den anden det også"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Hav en freestyle-battle med ----",
+      "propuesta": "Dyst mod ---- i improviseret rap"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Giv det første objekt, du finder, et handjob i 10 sekunder",
+      "propuesta": "Tag den første genstand, du finder, og lad, som om du spiller den af i 10 sekunder"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Lav en squat med en genstand balanceret på hovedet. Taber du den, drikker du 2 slurke",
+      "propuesta": "Lav en knæbøjning med en genstand balanceret på hovedet. Lykkes det ikke, drikker du 2 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Tag et billede med dobbelthage og send det til dit crush eller drik 3 slurke",
+      "propuesta": "Tag et billede af din dobbelthage, og send det til den person, du er vild med, eller drik 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Freestyle-rap i 10 sekunder",
+      "propuesta": "Improvisér et rapvers i 10 sekunder"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Spil din yndlingsstilling i sengen med ---- eller drik 3 slurke",
+      "propuesta": "Vis din yndlingsstilling i sengen sammen med ----, eller drik 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Send en WhatsApp-talebesked til nogen, hvor du faker din bedste orgasme",
+      "propuesta": "Send en WhatsApp-talebesked til nogen, hvor du lader, som om du får dit livs bedste orgasme"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Se ---- i øjnene og skiftes til at fyre jeres mest cheesy scorereplikker af. Den, der griner eller løber tør for idéer først, drikker",
+      "propuesta": "Se ---- i øjnene, og skiftes til at fyre jeres mest kiksede scorereplikker af. Den, der griner eller løber tør for idéer først, drikker"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Kig op, læg et spillekort på panden, og få det ned til munden uden hænder. Falder det ned, drikker du",
+      "propuesta": "Kig op, læg et spillekort på panden, og få det helt ind i munden uden hænder. Falder det ned, drikker du"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Gnid dig op ad spilleren til højre eller drik 3 slurke",
+      "propuesta": "Dans tæt og frækt op ad spilleren til højre, eller drik 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Strit med røven i 30 sekunder, mens gruppen stemmer om, hvorvidt du har en stor røv. Hvis nej, drikker du 2 slurke; hvis ja, drikker du 3",
+      "propuesta": "Strit med røven i 30 sekunder, mens gruppen stemmer om, hvorvidt du har en lækker røv. Hvis ikke, drikker du 2 slurke; hvis ja, drikker du 3"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Tag din trøje af i én runde eller drik 3 slurke",
+      "propuesta": "Tag din trøje af, indtil det bliver din tur igen, eller drik 3 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Vælg en tilfældig Instagram-story og læg din egen op, hvor du efterligner den så godt som muligt. Mon nogen opdager det?",
+      "propuesta": "Vælg en tilfældig historie på Instagram, og læg din egen op, hvor du efterligner den så godt som muligt. Mon nogen opdager det?"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Slut hver sætning med 'pik' i én runde. Glemmer du det, drikker du!",
+      "propuesta": "Slut hver sætning med 'for fanden' i én runde. Glemmer du det, drikker du!"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Du har én runde til at tage billeder af en spiller uden at blive opdaget. Lykkes det, drikker personen 2 slurke. Bliver du opdaget, drikker du",
+      "propuesta": "Du har én runde til at tage billeder af en spiller, uden at personen opdager det. Lykkes det, drikker personen 2 slurke. Bliver du opdaget, drikker du selv de 2 slurke"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "Gå på toilettet, tag et udfordrende billede og send det til ----",
+      "propuesta": "Gå på toilettet, tag et frækt billede af dig selv, og send det til ----"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    145
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
