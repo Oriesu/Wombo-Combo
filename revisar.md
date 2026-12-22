@@ -109,9 +109,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1240,11 +1265,305 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 688,
       "original": "Jo mai m'he pegat de hòsties amb algú",
       "propuesta": "Jo mai m'he fotut d'hòsties amb algú"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Infusió",
+      "propuesta": "Til·la"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Cafetera italiana",
+      "propuesta": "Cafè moca"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Ós",
+      "propuesta": "Ós negre"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Pantalla",
+      "propuesta": "Televisor"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Pantalons",
+      "propuesta": "Pantalons de vestir"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "Aiguamoll",
+      "propuesta": "Pantà"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "Encaminador",
+      "propuesta": "Rúter"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Percussió",
+      "propuesta": "Tambor"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Pila",
+      "propuesta": "Pila alcalina"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "Coixí de llit",
+      "propuesta": "Coixinera"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Calaixera",
+      "propuesta": "Tauleta de nit"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Gruta",
+      "propuesta": "Túnel"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Apotecaria",
+      "propuesta": "Herbolari"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Tarongina",
+      "propuesta": "Taronjada"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Bromera",
+      "propuesta": "Núvol"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "Os polar",
+      "propuesta": "Ós polar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Monitor d'ordinador"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Zona humida",
+      "propuesta": "Aiguamoll"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "Portal",
+      "propuesta": "Pany"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Descans",
+      "propuesta": "Menjador escolar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Vehicle amb conductor",
+      "propuesta": "VTC"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Infusió",
+      "propuesta": "Til·la"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Cafetera italiana",
+      "propuesta": "Cafè moca"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Ós",
+      "propuesta": "Ós negre"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Pantalla",
+      "propuesta": "Televisor"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Pantalons",
+      "propuesta": "Pantalons de vestir"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "Aiguamoll",
+      "propuesta": "Pantà"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "Encaminador",
+      "propuesta": "Rúter"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Percussió",
+      "propuesta": "Tambor"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Pila",
+      "propuesta": "Pila alcalina"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "Coixí de llit",
+      "propuesta": "Coixinera"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Calaixera",
+      "propuesta": "Tauleta de nit"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Gruta",
+      "propuesta": "Túnel"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Apotecaria",
+      "propuesta": "Herbolari"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Tarongina",
+      "propuesta": "Taronjada"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Bromera",
+      "propuesta": "Núvol"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "Os polar",
+      "propuesta": "Ós polar"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Monitor d'ordinador"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Zona humida",
+      "propuesta": "Aiguamoll"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "Portal",
+      "propuesta": "Pany"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Descans",
+      "propuesta": "Menjador escolar"
+    },
+    {
+      "ruta": "non_ios/game_data_ca.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Vehicle amb conductor",
+      "propuesta": "VTC"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
