@@ -764,7 +764,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 148,
       "original": "Dalil hinza ci kaŋ ni ga Instagram story-izey tugu boro fo se",
-      "propuesta": "Dalil hinza ci kaŋ ni ga ni Instagram ra labaaru kaŋ ni daŋ tugu boro fo se"
+      "propuesta": "Dalil hinza ci kaŋ ni ga ni Facebook ra labaaru kaŋ ni daŋ tugu boro fo se"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -1058,7 +1058,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 204,
       "original": "Dalil hinza no ka navigation privée/incognito goy ni téléphone ra",
-      "propuesta": "Dalil hinza no ka ni sisiri ra Internet guna tuguyaŋ ra, bila ka ni guney naŋ borey se"
+      "propuesta": "Dalil hinza no ka ni talfon ra Internet guna tuguyaŋ ra, bila ka ni guney naŋ borey se"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -1394,7 +1394,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 280,
       "original": "Dalil hinza ci kaŋ ni si partner nda izey foto daŋ ni téléphone fond d'écran",
-      "propuesta": "Dalil hinza ci kaŋ ni si ni bako nda izey foto daŋ ni sisiri jine"
+      "propuesta": "Dalil hinza ci kaŋ ni si ni bako nda izey foto daŋ ni talfon jine"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -1562,7 +1562,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 324,
       "original": "Boro hinza ci kaŋ ni ga ngey appel ta baa ni go ga sex te",
-      "propuesta": "Boro hinza ci kaŋ ni ga ngey sisiri ta baa ni go ga margu nda boro"
+      "propuesta": "Boro hinza ci kaŋ ni ga ngey talfon ta baa ni go ga margu nda boro"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -1807,7 +1807,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 379,
       "original": "Dalil hinza ci kaŋ ni ga téléphone numero laala no boro",
-      "propuesta": "Dalil hinza ci kaŋ ni ga sisiri lamba laala no boro"
+      "propuesta": "Dalil hinza ci kaŋ ni ga talfon lamba laala no boro"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -2437,7 +2437,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 65,
       "original": "May no ga hima ka téléphone daray?",
-      "propuesta": "May no araŋ ga tammaha kaŋ ga nga sisiri daray?"
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga talfon daray?"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -4033,7 +4033,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 48,
       "original": "App hinza boorante kaŋ go ni téléphone ra man no?",
-      "propuesta": "Jinay goyante hinza boorante kaŋ go ni sisiri ra man no?"
+      "propuesta": "Jinay goyante hinza boorante kaŋ go ni talfon ra man no?"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -4222,7 +4222,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 81,
       "original": "Ni mana sexe au téléphone te za doŋ? Da oho, a ci.",
-      "propuesta": "Ni mana marguyaŋ sanni te sisiri ga za doŋ? Da oho, a ci."
+      "propuesta": "Ni mana marguyaŋ sanni te talfon ga za doŋ? Da oho, a ci."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -4369,7 +4369,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 111,
       "original": "Ifo no ni ceeci ni téléphone ra kokorantaa?",
-      "propuesta": "Ifo no ni ceeci ni sisiri ra kokorantaa?"
+      "propuesta": "Ifo no ni ceeci ni talfon ra kokorantaa?"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -4803,7 +4803,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 3,
       "original": "---- nda ni ma care banda ce de phone-sex simulate. Da groupe mana yadda, araŋ ma gorgée hinza haŋ",
-      "propuesta": "---- nda ni ma cere noo banda ka danga araŋ go ga marguyaŋ sanni te sisiri ga. Jama ma araŋ goyo guna ka ci mate a te."
+      "propuesta": "---- nda ni ma cere noo banda ka danga araŋ go ga marguyaŋ sanni te talfon ga. Jama ma araŋ goyo guna ka ci mate a te."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5034,7 +5034,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 37,
       "original": "Instagram feeri; foto jina kaŋ ni di cire comment: «Uff, HOT gumo»",
-      "propuesta": "Instagram feeri; bi jina kaŋ ni di cire hantum: «Uff, ni kaanu gumo»."
+      "propuesta": "Facebook feeri; bi jina kaŋ ni di cire hantum: «Uff, ni kaanu gumo»."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5062,7 +5062,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 41,
       "original": "Story random fo tu nda hay kaŋ groupe ci",
-      "propuesta": "Instagram taariki bi fo suuban bila suubayyaŋ de a tu nda hay kaŋ jama ci."
+      "propuesta": "Facebook taariki bi fo suuban bila suubayyaŋ de a tu nda hay kaŋ jama ci."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5174,7 +5174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 59,
       "original": "Instagram ra boro jina kaŋ manti dɔnante se like gu no",
-      "propuesta": "Instagram ra boro jina kaŋ manti dɔnante se bi gu suuji."
+      "propuesta": "Facebook ra boro jina kaŋ manti dɔnante se bi gu suuji."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5216,7 +5216,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 67,
       "original": "Naŋ ---- ma story fo post ni Instagram compte ga. Naŋ a hala game ma ban",
-      "propuesta": "Naŋ ---- ma taariki bi fo daŋ ni Instagram ra. Naŋ a hala foyray ma ban."
+      "propuesta": "Naŋ ---- ma taariki bi fo daŋ ni Facebook ra. Naŋ a hala foyray ma ban."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5251,7 +5251,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 74,
       "original": "Ni téléphone no ---- se second 30 a ma te hay kaŋ a ga baa, wala gorgée taaci haŋ",
-      "propuesta": "Ni sisiri no ---- se segon 30 a ma te hay kaŋ a ga baa."
+      "propuesta": "Ni talfon no ---- se segon 30 a ma te hay kaŋ a ga baa."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5342,7 +5342,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 88,
       "original": "Kyrgyzstan capitale ci wala gorgée hinka haŋ. O ga ni se!",
-      "propuesta": "Kyrgyzstan laabu boŋ kwaara maa ci bila sisiri guna."
+      "propuesta": "Kyrgyzstan laabu boŋ kwaara maa ci bila talfon guna."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5489,7 +5489,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 109,
       "original": "Joueur kaŋ go ni kambe ŋwaari ma number fo suuban, kambe wowa bora ma harfu fo suuban. Ni contacts ra harfu din ceeci, zumbu number din hala contact, de message samba: «Ay hinne go fu. Ni ga kaa?»",
-      "propuesta": "Ciyako kaŋ go ni kambe ŋwaari ma hinna fo suuban, kambe wowa bora ma hantumize fo suuban. Ni sisiri maa tira ra hantumizo din ceeci, zumbu hinna din hala boro maa, de bataga samba a se: «Ay hinne go fu. Ni ga kaa?»"
+      "propuesta": "Ciyako kaŋ go ni kambe ŋwaari ma hinna fo suuban, kambe wowa bora ma hantumize fo suuban. Ni talfon maa tira ra hantumizo din ceeci, zumbu hinna din hala boro maa, de bataga samba a se: «Ay hinne go fu. Ni ga kaa?»"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5545,7 +5545,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 118,
       "original": "Ni gallery foto kokorante hinza cabe",
-      "propuesta": "Ni sisiri bi kokorante hinza cabe."
+      "propuesta": "Ni talfon bi kokorante hinza cabe."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5573,7 +5573,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 122,
       "original": "Private Instagram compte kaŋ joueurey suuban se request samba. Da a accept game waate, gorgée hinza no",
-      "propuesta": "Instagram maa tira tugante kaŋ ciyakey suuban se gana fondo hã. Da a yadda foyray waate, boro fo suuban a ma sawari te."
+      "propuesta": "Facebook ra boro kaŋ maa tira tugante gonda suuban mate kaŋ ciyakey ci de cereyaŋ fundo hã a se. Da a yadda foyray waate, boro fo suuban a ma sawari te."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5958,7 +5958,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 181,
       "original": "Boro random fo ce de boro beeri kaŋ go ga orgasm imitate, wala gorgée gu haŋ",
-      "propuesta": "Boro fo kaŋ ni mana suuban ce sisiri ga de boro zeeno marguyaŋ benantaa jinde sawari te."
+      "propuesta": "Boro fo kaŋ ni mana suuban ce talfon ga de boro zeeno marguyaŋ benantaa jinde sawari te."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5972,14 +5972,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 183,
       "original": "Boro kaŋ ni mana bay fo ce nda seriousness: «Iri na a wi. Ifo no iri ga te cadavre ga?»",
-      "propuesta": "Boro kaŋ ni mana bay fo ce sisiri ga nda sanni cimi: «Iri na a wi. Ifo no iri ga te buko ga?»"
+      "propuesta": "Boro kaŋ ni mana bay fo ce talfon ga nda sanni cimi: «Iri na a wi. Ifo no iri ga te buko ga?»"
     },
     {
       "ruta": "ios/game_data_dje.json",
       "lista": "retos",
       "indice": 184,
       "original": "Family boro fo ce ka a cimandi ni te gunde wala ni na boro fo te gunde, wala gorgée gu haŋ",
-      "propuesta": "Almayaalo boro fo ce sisiri ga ka a cimandi ni gonda gunde wala ni na boro fo te gunde."
+      "propuesta": "Almayaalo boro fo ce talfon ga ka a cimandi ni gonda gunde wala ni na boro fo te gunde."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -5993,7 +5993,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 186,
       "original": "Contact jina kaŋ a maa sintin nda M ce (ɲaa si kabu) de «Joyeux anniversaire» doon a se. Da ni te, joueur fo suuban a ma nga verre ban",
-      "propuesta": "Boro maa jina kaŋ sintin nda M ce sisiri ga (ɲaa si kabu) de «Hayyaŋ zaari kaanu» doon a se. Da ni te, ciyako fo suuban a ma donni tana doon."
+      "propuesta": "Boro maa jina kaŋ sintin nda M ce talfon ga (ɲaa si kabu) de «Hayyaŋ zaari kaanu» doon a se. Da ni te, ciyako fo suuban a ma donni tana doon."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6042,7 +6042,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 193,
       "original": "Ni gallery foto kokorante hinza cabe",
-      "propuesta": "Ni sisiri bi kokorante hinza cabe."
+      "propuesta": "Ni talfon bi kokorante hinza cabe."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6168,7 +6168,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 211,
       "original": "Ni gallery foto kokorantaa post Instagram ga",
-      "propuesta": "Ni sisiri bi kokorantaa daŋ Instagram ga."
+      "propuesta": "Ni talfon bi kokorantaa daŋ Facebook ga."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6231,7 +6231,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 222,
       "original": "Instagram story random fo suuban de story fo post kaŋ ga a imitate mate kaŋ ga hin. I ga bay?",
-      "propuesta": "Instagram taariki bi fo suuban bila ceeciyaŋ de taariki bi tana daŋ kaŋ ga hima a mate kaŋ ga hin. I ga bay?"
+      "propuesta": "Facebook taariki bi fo suuban bila ceeciyaŋ de taariki bi tana daŋ kaŋ ga hima a mate kaŋ ga hin. I ga bay?"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6679,14 +6679,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 60,
       "original": "Ekip kulu ma boro kaŋ ga hanga nga foorukoy bande Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama.",
-      "propuesta": "Ekip kulu ma borey kaŋ ga hanga nga ciyakey banda Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama."
-    },
-    {
-      "ruta": "ios/game_data_dje.json",
-      "lista": "equipos",
-      "indice": 64,
-      "original": "Ekip kaŋ gonda boro boobo kaŋ na goyjinay kaŋ ga baakoy ceeci daŋ ngey talfon ra si zaama.",
-      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ na goyjinay kaŋ ga baakoy ceeci daŋ ngey sisiri ra si zaama."
+      "propuesta": "Ekip kulu ma borey kaŋ ga hanga nga ciyakey banda Facebook ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6707,7 +6700,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 76,
       "original": "Boro kaŋ na giga boobo goyandi nga talfon ra ka bisa ga nga ekip zaamandi.",
-      "propuesta": "Boro kaŋ na gigabyte boobo goyandi nga sisiri ra ka bisa ga nga ekip zaamandi."
+      "propuesta": "Boro kaŋ na gigabyte boobo goyandi nga talfon ra ka bisa ga nga ekip zaamandi."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6728,7 +6721,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 87,
       "original": "Boro jina kaŋ salaŋ nda boro kaŋ si ne talfon ra, i go ga di care, ga nga ekip zaamandi.",
-      "propuesta": "Boro jina kaŋ salaŋ nda boro kaŋ si ne sisiri ra, i go ga di cere, ga nga ekip zaamandi."
+      "propuesta": "Boro jina kaŋ salaŋ nda boro kaŋ si ne talfon ra, i go ga di cere, ga nga ekip zaamandi."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6770,7 +6763,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 4,
       "original": "Ay téléphone mana kaŋ toilette ra abada",
-      "propuesta": "Ay sisiri mana kaŋ salanga ra abada."
+      "propuesta": "Ay talfon mana kaŋ salanga ra abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6931,7 +6924,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 37,
       "original": "Ay mana ay téléphone ceeci waati kaŋ a go ay kambe ra abada",
-      "propuesta": "Ay mana ay sisiri ceeci waati kaŋ a go ay kambe ra abada."
+      "propuesta": "Ay mana ay talfon ceeci waati kaŋ a go ay kambe ra abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -6987,7 +6980,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 46,
       "original": "Ay mana contact maa barmay zama boro ma si bay may no abada",
-      "propuesta": "Ay mana sisiri maa tira ra boro fo maa barmay zama boro ma si bay may no abada."
+      "propuesta": "Ay mana talfon maa tira ra boro fo maa barmay zama boro ma si bay may no abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -7197,7 +7190,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 90,
       "original": "Ay mana note fo no nda ay téléphone number abada",
-      "propuesta": "Ay mana tira kayna fo no nda ay sisiri hinna abada."
+      "propuesta": "Ay mana tira kayna fo no nda ay talfon hinna abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -7337,7 +7330,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 118,
       "original": "Ay mana «téléphone ziibi wo!» ci waati kaŋ taali ay wane no abada",
-      "propuesta": "Ay mana «sisiri ziibi wo!» ci waati kaŋ taali ay wane no abada"
+      "propuesta": "Ay mana «talfon ziibi wo!» ci waati kaŋ taali ay wane no abada"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -7610,7 +7603,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 171,
       "original": "Ay mana téléphone ga ay laakal daŋ danga ay go ga a guna ka ganji boro fo se salamu ci abada",
-      "propuesta": "Ay mana sisiri ga ay laakal daŋ danga ay go ga a guna ka ganji boro fo se salamu ci abada"
+      "propuesta": "Ay mana talfon ga ay laakal daŋ danga ay go ga a guna ka ganji boro fo se salamu ci abada"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -7988,7 +7981,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 234,
       "original": "Ay mana Twitch live te abada",
-      "propuesta": "Ay mana bi-dirante te nda Twitch borey ga di a waato din ra abada."
+      "propuesta": "Ay mana bi-dirante te Facebook Live ga borey ga di a waato din ra abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -8219,7 +8212,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 277,
       "original": "Ay mana boro téléphone caw tugu ra abada",
-      "propuesta": "Ay mana boro sisiri caw tugu ra abada"
+      "propuesta": "Ay mana boro talfon caw tugu ra abada"
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -8233,7 +8226,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 279,
       "original": "Ay mana ay téléphone sambu beene gumo réseau ceeci se abada",
-      "propuesta": "Ay mana ay sisiri sambu beene gumo ka sisiri fondo ceeci abada."
+      "propuesta": "Ay mana ay talfon sambu beene gumo ka talfon fondo ceeci abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -8275,7 +8268,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 285,
       "original": "Ay mana numéro érotique fo ce abada",
-      "propuesta": "Ay mana sisiri hinna fo ce marguyaŋ sanni se abada."
+      "propuesta": "Ay mana talfon hinna fo ce marguyaŋ sanni se abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -9276,7 +9269,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 460,
       "original": "Ay mana ay drink foto post Instagram ga abada",
-      "propuesta": "Ay mana haŋyaŋ kaŋ ay go ga haŋ bi daŋ Instagram ga abada."
+      "propuesta": "Ay mana haŋyaŋ kaŋ ay go ga haŋ bi daŋ Facebook ga abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -9290,7 +9283,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 462,
       "original": "Ay mana Instagram story fo post, de ay na a guna cee boobo ka di borey kaŋ na a di abada",
-      "propuesta": "Ay mana Instagram taariki bi fo daŋ, de ay na a guna cee boobo ka di borey kaŋ na a di abada."
+      "propuesta": "Ay mana Facebook taariki bi fo daŋ, de ay na a guna cee boobo ka di borey kaŋ na a di abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -9325,7 +9318,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 468,
       "original": "Ay mana fantasy te téléphone wo koy boŋ abada",
-      "propuesta": "Ay mana baakasin miila te sisiri wo koy boŋ abada."
+      "propuesta": "Ay mana baakasin miila te talfon wo koy boŋ abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -9493,14 +9486,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 492,
       "original": "Ay mana sexual activity te video-call ra abada",
-      "propuesta": "Ay mana marguyaŋ sawari te sisiri ga nda bi-dirante abada."
+      "propuesta": "Ay mana marguyaŋ sawari te talfon ga nda bi-dirante abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
       "lista": "yoNuncaFrases",
       "indice": 493,
       "original": "Ay mana phone sex te abada",
-      "propuesta": "Ay mana marguyaŋ sanni te sisiri ga abada."
+      "propuesta": "Ay mana marguyaŋ sanni te talfon ga abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -9710,7 +9703,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 527,
       "original": "Ay mana dating app goy abada",
-      "propuesta": "Ay mana bako ceeciyaŋ goyjinay sisiri ra goy abada."
+      "propuesta": "Ay mana bako ceeciyaŋ goyjinay talfon ra goy abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -9941,7 +9934,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 568,
       "original": "Ay mana fake téléphone number no boro se abada",
-      "propuesta": "Ay mana sisiri hinna taari no boro se abada."
+      "propuesta": "Ay mana talfon hinna taari no boro se abada."
     },
     {
       "ruta": "ios/game_data_dje.json",
@@ -10886,7 +10879,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "rules",
       "indice": 19,
       "original": "Boro kulu ma si nga konca hamna kala Wombo Combo se wala challenge te. Boro jina kaŋ na sariya wo ceeri ma haŋyaŋ kayna hinza haŋ",
-      "propuesta": "Boro kulu ma si nga sisiri hamna kala Wombo Combo foyray se wala ciyaŋ te. Boro jina kaŋ na sariya wo ceeri ma haŋyaŋ kayna hinza haŋ."
+      "propuesta": "Boro kulu ma si nga talfon hamna kala Wombo Combo foyray se wala ciyaŋ te. Boro jina kaŋ na sariya wo ceeri ma haŋyaŋ kayna hinza haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -11488,7 +11481,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 148,
       "original": "Dalil hinza ci kaŋ ni ga Instagram story-izey tugu boro fo se",
-      "propuesta": "Dalil hinza ci kaŋ ni ga ni Instagram ra labaaru kaŋ ni daŋ tugu boro fo se"
+      "propuesta": "Dalil hinza ci kaŋ ni ga ni Facebook ra labaaru kaŋ ni daŋ tugu boro fo se"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -11782,7 +11775,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 204,
       "original": "Dalil hinza no ka navigation privée/incognito goy ni téléphone ra",
-      "propuesta": "Dalil hinza no ka ni sisiri ra Internet guna tuguyaŋ ra, bila ka ni guney naŋ borey se"
+      "propuesta": "Dalil hinza no ka ni talfon ra Internet guna tuguyaŋ ra, bila ka ni guney naŋ borey se"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -12118,7 +12111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 280,
       "original": "Dalil hinza ci kaŋ ni si partner nda izey foto daŋ ni téléphone fond d'écran",
-      "propuesta": "Dalil hinza ci kaŋ ni si ni bako nda izey foto daŋ ni sisiri jine"
+      "propuesta": "Dalil hinza ci kaŋ ni si ni bako nda izey foto daŋ ni talfon jine"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -12286,7 +12279,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 324,
       "original": "Boro hinza ci kaŋ ni ga ngey appel ta baa ni go ga sex te",
-      "propuesta": "Boro hinza ci kaŋ ni ga ngey sisiri ta baa ni go ga margu nda boro"
+      "propuesta": "Boro hinza ci kaŋ ni ga ngey talfon ta baa ni go ga margu nda boro"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -12531,7 +12524,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 379,
       "original": "Dalil hinza ci kaŋ ni ga téléphone numero laala no boro",
-      "propuesta": "Dalil hinza ci kaŋ ni ga sisiri lamba laala no boro"
+      "propuesta": "Dalil hinza ci kaŋ ni ga talfon lamba laala no boro"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -13161,7 +13154,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 65,
       "original": "May no ga hima ka téléphone daray?",
-      "propuesta": "May no araŋ ga tammaha kaŋ ga nga sisiri daray?"
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga talfon daray?"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -14827,7 +14820,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 49,
       "original": "App hinza boorante kaŋ go ni téléphone ra man no?",
-      "propuesta": "Jinay goyante hinza boorante kaŋ go ni sisiri ra man no?"
+      "propuesta": "Jinay goyante hinza boorante kaŋ go ni talfon ra man no?"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -15023,7 +15016,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 82,
       "original": "Ni mana sexe au téléphone te za doŋ? Da oho, a ci; da kala, haŋ!",
-      "propuesta": "Ni mana marguyaŋ sanni te sisiri ga za doŋ? Da oho, a ci; da kala, haŋ!"
+      "propuesta": "Ni mana marguyaŋ sanni te talfon ga za doŋ? Da oho, a ci; da kala, haŋ!"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -15184,7 +15177,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 113,
       "original": "Ifo no ni ceeci ni téléphone ra kokorantaa?",
-      "propuesta": "Ifo no ni ceeci ni sisiri ra kokorantaa?"
+      "propuesta": "Ifo no ni ceeci ni talfon ra kokorantaa?"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -15618,7 +15611,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 4,
       "original": "Ay téléphone mana kaŋ toilette ra abada",
-      "propuesta": "Ay sisiri mana kaŋ salanga ra abada."
+      "propuesta": "Ay talfon mana kaŋ salanga ra abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -15779,7 +15772,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 37,
       "original": "Ay mana ay téléphone ceeci waati kaŋ a go ay kambe ra abada",
-      "propuesta": "Ay mana ay sisiri ceeci waati kaŋ a go ay kambe ra abada."
+      "propuesta": "Ay mana ay talfon ceeci waati kaŋ a go ay kambe ra abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -15835,7 +15828,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 46,
       "original": "Ay mana contact maa barmay zama boro ma si bay may no abada",
-      "propuesta": "Ay mana sisiri maa tira ra boro fo maa barmay zama boro ma si bay may no abada."
+      "propuesta": "Ay mana talfon maa tira ra boro fo maa barmay zama boro ma si bay may no abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -16045,7 +16038,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 90,
       "original": "Ay mana note fo no nda ay téléphone number abada",
-      "propuesta": "Ay mana tira kayna fo no nda ay sisiri hinna abada."
+      "propuesta": "Ay mana tira kayna fo no nda ay talfon hinna abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -16185,7 +16178,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 118,
       "original": "Ay mana «téléphone ziibi wo!» ci waati kaŋ taali ay wane no abada",
-      "propuesta": "Ay mana «sisiri ziibi wo!» ci waati kaŋ taali ay wane no abada"
+      "propuesta": "Ay mana «talfon ziibi wo!» ci waati kaŋ taali ay wane no abada"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -16458,7 +16451,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 171,
       "original": "Ay mana téléphone ga ay laakal daŋ danga ay go ga a guna ka ganji boro fo se salamu ci abada",
-      "propuesta": "Ay mana sisiri ga ay laakal daŋ danga ay go ga a guna ka ganji boro fo se salamu ci abada"
+      "propuesta": "Ay mana talfon ga ay laakal daŋ danga ay go ga a guna ka ganji boro fo se salamu ci abada"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -16836,7 +16829,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 234,
       "original": "Ay mana Twitch live te abada",
-      "propuesta": "Ay mana bi-dirante te nda Twitch borey ga di a waato din ra abada."
+      "propuesta": "Ay mana bi-dirante te Facebook Live ga borey ga di a waato din ra abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -17067,7 +17060,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 277,
       "original": "Ay mana boro téléphone caw tugu ra abada",
-      "propuesta": "Ay mana boro sisiri caw tugu ra abada"
+      "propuesta": "Ay mana boro talfon caw tugu ra abada"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -17081,7 +17074,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 279,
       "original": "Ay mana ay téléphone sambu beene gumo réseau ceeci se abada",
-      "propuesta": "Ay mana ay sisiri sambu beene gumo ka sisiri fondo ceeci abada."
+      "propuesta": "Ay mana ay talfon sambu beene gumo ka talfon fondo ceeci abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -17123,7 +17116,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 285,
       "original": "Ay mana numéro érotique fo ce abada",
-      "propuesta": "Ay mana sisiri hinna fo ce marguyaŋ sanni se abada."
+      "propuesta": "Ay mana talfon hinna fo ce marguyaŋ sanni se abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -18124,7 +18117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 460,
       "original": "Ay mana ay drink foto post Instagram ga abada",
-      "propuesta": "Ay mana haŋyaŋ kaŋ ay go ga haŋ bi daŋ Instagram ga abada."
+      "propuesta": "Ay mana haŋyaŋ kaŋ ay go ga haŋ bi daŋ Facebook ga abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -18138,7 +18131,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 462,
       "original": "Ay mana Instagram story fo post, de ay na a guna cee boobo ka di borey kaŋ na a di abada",
-      "propuesta": "Ay mana Instagram taariki bi fo daŋ, de ay na a guna cee boobo ka di borey kaŋ na a di abada."
+      "propuesta": "Ay mana Facebook taariki bi fo daŋ, de ay na a guna cee boobo ka di borey kaŋ na a di abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -18173,7 +18166,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 468,
       "original": "Ay mana fantasy te téléphone wo koy boŋ abada",
-      "propuesta": "Ay mana baakasin miila te sisiri wo koy boŋ abada."
+      "propuesta": "Ay mana baakasin miila te talfon wo koy boŋ abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -18341,14 +18334,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 492,
       "original": "Ay mana sexual activity te video-call ra abada",
-      "propuesta": "Ay mana marguyaŋ sawari te sisiri ga nda bi-dirante abada."
+      "propuesta": "Ay mana marguyaŋ sawari te talfon ga nda bi-dirante abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
       "lista": "yoNuncaFrases",
       "indice": 493,
       "original": "Ay mana phone sex te abada",
-      "propuesta": "Ay mana marguyaŋ sanni te sisiri ga abada."
+      "propuesta": "Ay mana marguyaŋ sanni te talfon ga abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -18558,7 +18551,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 527,
       "original": "Ay mana dating app goy abada",
-      "propuesta": "Ay mana bako ceeciyaŋ goyjinay sisiri ra goy abada."
+      "propuesta": "Ay mana bako ceeciyaŋ goyjinay talfon ra goy abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -18789,7 +18782,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 568,
       "original": "Ay mana fake téléphone number no boro se abada",
-      "propuesta": "Ay mana sisiri hinna taari no boro se abada."
+      "propuesta": "Ay mana talfon hinna taari no boro se abada."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -19713,7 +19706,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 4,
       "original": "---- nda ni ma care banda ce de phone-sex simulate. Da groupe mana yadda, araŋ ma gorgée hinza haŋ",
-      "propuesta": "---- nda ni ma cere noo banda ka danga araŋ go ga marguyaŋ sanni te sisiri ga. Da jama mana yadda, araŋ ma haŋyaŋ kayna hinza haŋ."
+      "propuesta": "---- nda ni ma cere noo banda ka danga araŋ go ga marguyaŋ sanni te talfon ga. Da jama mana yadda, araŋ ma haŋyaŋ kayna hinza haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20007,7 +20000,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 48,
       "original": "Instagram feeri; foto jina kaŋ ni di cire comment: «Uff, HOT gumo»",
-      "propuesta": "Instagram feeri; bi jina kaŋ ni di cire hantum: «Uff, ni kaanu gumo»."
+      "propuesta": "Facebook feeri; bi jina kaŋ ni di cire hantum: «Uff, ni kaanu gumo»."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20035,7 +20028,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 52,
       "original": "Story random fo tu nda hay kaŋ groupe ci, wala gorgée hinza haŋ",
-      "propuesta": "Instagram taariki bi fo suuban bila ceeciyaŋ de a tu nda hay kaŋ jama ci, wala haŋyaŋ kayna hinza haŋ."
+      "propuesta": "Facebook taariki bi fo suuban bila ceeciyaŋ de a tu nda hay kaŋ jama ci, wala haŋyaŋ kayna hinza haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20154,7 +20147,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 71,
       "original": "Instagram ra boro jina kaŋ manti dɔnante se like gu no, wala gorgée hinza haŋ",
-      "propuesta": "Instagram ra boro jina kaŋ manti dɔnante se bi gu suuji, wala haŋyaŋ kayna hinza haŋ."
+      "propuesta": "Facebook ra boro jina kaŋ manti dɔnante se bi gu suuji, wala haŋyaŋ kayna hinza haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20210,7 +20203,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 79,
       "original": "Naŋ ---- ma story fo post ni Instagram compte ga. Naŋ a hala game ma ban",
-      "propuesta": "Naŋ ---- ma taariki bi fo daŋ ni Instagram ra. Naŋ a hala foyray ma ban."
+      "propuesta": "Naŋ ---- ma taariki bi fo daŋ ni Facebook ra. Naŋ a hala foyray ma ban."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20266,7 +20259,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 87,
       "original": "Ni téléphone no ---- se second 30 a ma te hay kaŋ a ga baa, wala gorgée taaci haŋ",
-      "propuesta": "Ni sisiri no ---- se segon 30 a ma te hay kaŋ a ga baa, wala haŋyaŋ kayna taaci haŋ."
+      "propuesta": "Ni talfon no ---- se segon 30 a ma te hay kaŋ a ga baa, wala haŋyaŋ kayna taaci haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20511,7 +20504,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 123,
       "original": "Joueur kaŋ go ni kambe ŋwaari ma number fo suuban, kambe wowa bora ma harfu fo suuban. Ni contacts ra harfu din ceeci, zumbu number din hala contact, de message samba: «Ay hinne go fu. Ni ga kaa?»",
-      "propuesta": "Ciyako kaŋ go ni kambe ŋwaari ma hinna fo suuban, kambe wowa bora ma hantumize fo suuban. Ni sisiri maa tira ra hantumizo din ceeci, zumbu hinna din hala boro maa, de bataga samba a se: «Ay hinne go fu. Ni ga kaa?»"
+      "propuesta": "Ciyako kaŋ go ni kambe ŋwaari ma hinna fo suuban, kambe wowa bora ma hantumize fo suuban. Ni talfon maa tira ra hantumizo din ceeci, zumbu hinna din hala boro maa, de bataga samba a se: «Ay hinne go fu. Ni ga kaa?»"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20567,7 +20560,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 132,
       "original": "Ni gallery foto kokorante hinza cabe wala gorgée hinza haŋ",
-      "propuesta": "Ni sisiri bi kokorante hinza cabe wala haŋyaŋ kayna hinza haŋ."
+      "propuesta": "Ni talfon bi kokorante hinza cabe wala haŋyaŋ kayna hinza haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -20595,7 +20588,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 136,
       "original": "Private Instagram compte kaŋ joueurey suuban se request samba. Da a accept game waate, gorgée hinza no",
-      "propuesta": "Instagram maa tira tugante kaŋ ciyakey suuban se gana fondo hã. Da a yadda foyray waate, haŋyaŋ kayna hinza no."
+      "propuesta": "Facebook ra boro kaŋ maa tira tugante gonda suuban mate kaŋ ciyakey ci de cereyaŋ fundo hã a se. Da a yadda foyray waate, haŋyaŋ kayna hinza no."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -29443,7 +29436,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 201,
       "original": "Boro random fo ce de boro beeri kaŋ go ga orgasm imitate, wala gorgée gu haŋ",
-      "propuesta": "Boro fo kaŋ ni mana suuban ce sisiri ga de boro zeeno marguyaŋ benantaa jinde sawari te, wala haŋyaŋ kayna gu haŋ."
+      "propuesta": "Boro fo kaŋ ni mana suuban ce talfon ga de boro zeeno marguyaŋ benantaa jinde sawari te, wala haŋyaŋ kayna gu haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -29457,14 +29450,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 203,
       "original": "Boro kaŋ ni mana bay fo ce nda seriousness: «Iri na a wi. Ifo no iri ga te cadavre ga?» wala gorgée hinza haŋ",
-      "propuesta": "Boro kaŋ ni mana bay fo ce sisiri ga nda sanni cimi: «Iri na a wi. Ifo no iri ga te buko ga?» wala haŋyaŋ kayna hinza haŋ."
+      "propuesta": "Boro kaŋ ni mana bay fo ce talfon ga nda sanni cimi: «Iri na a wi. Ifo no iri ga te buko ga?» wala haŋyaŋ kayna hinza haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
       "lista": "retos",
       "indice": 204,
       "original": "Family boro fo ce ka a cimandi ni te gunde wala ni na boro fo te gunde, wala gorgée gu haŋ",
-      "propuesta": "Almayaalo boro fo ce sisiri ga ka a cimandi ni gonda gunde wala ni na boro fo te gunde, wala haŋyaŋ kayna gu haŋ."
+      "propuesta": "Almayaalo boro fo ce talfon ga ka a cimandi ni gonda gunde wala ni na boro fo te gunde, wala haŋyaŋ kayna gu haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -29478,7 +29471,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 206,
       "original": "Contact jina kaŋ a maa sintin nda M ce (ɲaa si kabu) de «Joyeux anniversaire» doon a se. Da ni te, joueur fo suuban a ma nga verre ban",
-      "propuesta": "Boro maa jina kaŋ sintin nda M ce sisiri ga (ɲaa si kabu) de «Hayyaŋ zaari kaanu» doon a se. Da ni te, ciyako fo suuban a ma nga koppize haŋ ka ban."
+      "propuesta": "Boro maa jina kaŋ sintin nda M ce talfon ga (ɲaa si kabu) de «Hayyaŋ zaari kaanu» doon a se. Da ni te, ciyako fo suuban a ma nga koppize haŋ ka ban."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -29562,7 +29555,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 218,
       "original": "Ni gallery foto kokorante hinza cabe",
-      "propuesta": "Ni sisiri bi kokorante hinza cabe."
+      "propuesta": "Ni talfon bi kokorante hinza cabe."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -29695,7 +29688,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 237,
       "original": "Ni gallery foto kokorantaa post Instagram ga",
-      "propuesta": "Ni sisiri bi kokorantaa daŋ Instagram ga."
+      "propuesta": "Ni talfon bi kokorantaa daŋ Facebook ga."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -29793,7 +29786,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 251,
       "original": "Instagram story random fo suuban de story fo post kaŋ ga a imitate mate kaŋ ga hin. I ga bay?",
-      "propuesta": "Instagram taariki bi fo suuban bila ceeciyaŋ de taariki bi tana daŋ kaŋ ga hima a mate kaŋ ga hin. I ga bay?"
+      "propuesta": "Facebook taariki bi fo suuban bila ceeciyaŋ de taariki bi tana daŋ kaŋ ga hima a mate kaŋ ga hin. I ga bay?"
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30031,7 +30024,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 2,
       "original": "----, ni team ga ni ga: gorgée fo haŋ telephone écran kulu kaŋ ceeri wala rayure gonda se",
-      "propuesta": "----, ni ekip ga ni ga: haŋyaŋ kayna fo haŋ sisiri moydiji kulu kaŋ ceeri wala cinna gonda ni ekip ra se."
+      "propuesta": "----, ni ekip ga ni ga: haŋyaŋ kayna fo haŋ talfon moydiji kulu kaŋ ceeri wala cinna gonda ni ekip ra se."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30367,7 +30360,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 67,
       "original": "Ekip kulu ma boro kaŋ ga hanga nga foorukoy bande Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama.",
-      "propuesta": "Ekip kulu ma borey kaŋ ga hanga nga ciyakey banda Instagram ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama."
+      "propuesta": "Ekip kulu ma borey kaŋ ga hanga nga ciyakey banda Facebook ra kabu ka margu. Ekip kaŋ gonda boro boobo ka bisa ga zaama."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30388,7 +30381,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 73,
       "original": "Team kaŋ gonda boro boobo kaŋ gonda appli de rencontre ngey téléphone ra ma toast te de haŋ amour se",
-      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ na bako ceeciyaŋ goyjinay daŋ ngey sisiri ra ma koppize tunandi ka haŋ baakasinay se."
+      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ na bako ceeciyaŋ goyjinay daŋ ngey talfon ra ma koppize tunandi ka haŋ baakasinay se."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30430,14 +30423,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 85,
       "original": "Team kaŋ gonda joueur boobo kaŋ ga ngey ex follow Instagram ga win.",
-      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ ga hanga ngey bako zeeno banda Instagram ra ga zaama."
+      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ ga hanga ngey bako zeeno banda Facebook ra ga zaama."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
       "lista": "equipos",
       "indice": 86,
       "original": "Joueur kaŋ téléphone storage gonda gigabyte boobo ga nga team winandi.",
-      "propuesta": "Boro kaŋ na gigabyte boobo goyandi nga sisiri ra ka bisa ga nga ekip zaamandi."
+      "propuesta": "Boro kaŋ na gigabyte boobo goyandi nga talfon ra ka bisa ga nga ekip zaamandi."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30514,7 +30507,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 99,
       "original": "Boro jina kaŋ salaŋ nda boro kaŋ si ne talfon ra, i go ga di care, ga nga ekip zaamandi.",
-      "propuesta": "Boro jina kaŋ salaŋ nda boro kaŋ si ne sisiri ra, i go ga di cere, ga nga ekip zaamandi."
+      "propuesta": "Boro jina kaŋ salaŋ nda boro kaŋ si ne talfon ra, i go ga di cere, ga nga ekip zaamandi."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30696,7 +30689,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "beber",
       "indice": 6,
       "original": "Boro kaŋ ti accro au téléphone ka bisa ma haŋ",
-      "propuesta": "Boro kaŋ ga sisiri goyandi ka bisa ma haŋ."
+      "propuesta": "Boro kaŋ ga talfon goyandi ka bisa ma haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30808,7 +30801,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "beber",
       "indice": 31,
       "original": "Ni téléphone notification kulu kaŋ ni mana caw se gorgée fo haŋ",
-      "propuesta": "Ni sisiri bangayyaŋ kulu kaŋ ni mana caw se haŋyaŋ kayna fo haŋ."
+      "propuesta": "Ni talfon bangayyaŋ kulu kaŋ ni mana caw se haŋyaŋ kayna fo haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -30934,7 +30927,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "beber",
       "indice": 59,
       "original": "Anyone with a cracked or scratched phone screen drinks",
-      "propuesta": "Borey kaŋ ngey sisiri moydiji ceeri wala cinna gonda ma haŋ."
+      "propuesta": "Borey kaŋ ngey talfon moydiji ceeri wala cinna gonda ma haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -31053,7 +31046,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "beber",
       "indice": 86,
       "original": "Da ni téléphone go beene ka diyandi, haŋ",
-      "propuesta": "Da ni sisiri go beene ka diyandi, haŋ."
+      "propuesta": "Da ni talfon go beene ka diyandi, haŋ."
     },
     {
       "ruta": "non_ios/game_data_dje.json",
@@ -31061,6 +31054,41 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 87,
       "original": "Joueur kulu ma haŋyaŋ kaŋ a na haŋ tour kaŋ bisa ra haŋ koyne",
       "propuesta": "Ciyako kulu ma haŋyaŋ kaŋ a na haŋ ciyaŋ kaŋ bisa ra haŋ koyne."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Hay hinza ci kaŋ i taari ga bisa Instagram konca nooyaŋ taarey",
+      "propuesta": "Hay hinza ci kaŋ i taari ga bisa Facebook konca nooyaŋ taarey"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ekip kaŋ gonda boro boobo kaŋ ga hanga ngey baakoy zena bande Instagram ra ga zaama.",
+      "propuesta": "Ekip kaŋ gonda boro boobo kaŋ ga hanga ngey baakoy zena bande Facebook ra ga zaama."
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Boro kaŋ na hay fo feeri jama se Instagram ra kokor, nga ekip si zaama.",
+      "propuesta": "Boro kaŋ na hay fo feeri jama se Facebook ra kokor, nga ekip si zaama."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Hay hinza ci kaŋ i taari ga bisa Instagram konca nooyaŋ taarey",
+      "propuesta": "Hay hinza ci kaŋ i taari ga bisa Facebook konca nooyaŋ taarey"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Boro kaŋ na hay fo feeri jama se Instagram ra kokor, nga ekip si zaama.",
+      "propuesta": "Boro kaŋ na hay fo feeri jama se Facebook ra kokor, nga ekip si zaama."
     }
   ],
   "siguiente": null
