@@ -3425,3 +3425,15 @@ Se sustituyen las parejas mecánicas por asociaciones léxicas distintas, con vo
 ## V1 · game_data_ak.json · cierre
 
 Cobertura acumulada: 2583 entradas iOS y 2764 non_ios, 5347 en total. 4810 cambios acumulados (2306 iOS y 2504 non_ios), de los cuales los 880 últimos proceden de las 220 parejas revisadas en los tramos 80–299. Se preservan las notas y dudas anteriores. Validación: estructura, tipos, orden, longitudes, marcadores literales, 33 plantillas de equipos por plataforma, 300 parejas y 600 términos distintos con paridad entre plataformas; no hay nuevos grupos de duplicados normalizados y se conservan los grupos existentes. Se mantiene «Twerk!» como préstamo internacional. Las correcciones reflejan la mejor estimación disponible, no una certificación nativa.
+
+## V1 · game_data_am.json · iOS · frikiQuestions [0–14]
+
+Público: am, en_ET, gez_ET, sid_ET, wal_ET (amárico comprensible en Etiopía). Se conservan las adaptaciones de capitales de África, comida y futbolistas etíopes y la comedia local «ቤቶች»; esta última está confirmada por [su productor](https://www.youtube.com/watch?v=0kGtQbqKcZE) y [Aethiopica](https://journals.sub.uni-hamburg.de/aethiopica/article/download/2265/2161/6898#page=16). Índice 3: concordancia sintáctica; 4: se expresa explícitamente el malestar del día siguiente de beber, sin asumir que siga ebrio ([Abyssinica](https://dictionary.abyssinica.com/%E1%88%B5%E1%8A%AB%E1%88%AD), [Mirkuzz](https://www.mirkuzz.com/); duda de uso coloquial de አደር-ስካር); 12: marcas de bebidas alcohólicas, no alcohol genérico. Resto revisado frente a ambas referencias y conservado.
+
+## Progreso activo
+
+<!-- AUDIT-START -->
+```json
+{"vuelta":1,"archivo":"game_data_am.json","base":"14ca5785154c12eb16ccdf9d4bfb92fe7cb338ba","blobs":{"ios/game_data_am.json":"0a84e8deb5ab5f833c3ea6ce236d0f84931af5ff","ios/game_data_es_ES.json":"bb50c04eaee87fe305e6e5406fa424c1d8dc225d","ios/game_data_en_world.json":"a780f3e3761bd46ef36cfe8458d691a9e41f1957","non_ios/game_data_am.json":"c97f9356952979b41fdd758bede8ffcb0fc3d96e","non_ios/game_data_es_ES.json":"cdfb054ae4030f75c3f7f132b46818d7e0148bd8","non_ios/game_data_en_world.json":"9fb9f463cecb5b7bd7c01c3c004d005b666f8883"},"revisado":{"ios":{"frikiQuestions":[[0,14]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_am.json","lista":"frikiQuestions","indice":3,"original":"በተራ አምባገነኖችን ስሞች ተናገሩ","propuesta":"በተራ የአምባገነኖችን ስሞች ተናገሩ"},{"ruta":"ios/game_data_am.json","lista":"frikiQuestions","indice":4,"original":"በተራ የስካር ወይም የማግስት ስካር ምልክቶችን ተናገሩ","propuesta":"በተራ ሲሰክሩ ወይም ከጠጡ በኋላ በማግስቱ የሚታዩ ምልክቶችን ተናገሩ"},{"ruta":"ios/game_data_am.json","lista":"frikiQuestions","indice":12,"original":"በተራ የአልኮል ብራንዶችን ተናገሩ","propuesta":"በተራ የአልኮል መጠጦች ብራንድ ስሞችን ተናገሩ"}],"siguiente":["ios","frikiQuestions",15]}
+```
+<!-- AUDIT-END -->
