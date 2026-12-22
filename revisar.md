@@ -67,14 +67,161 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          39
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "बारी-बारी anime दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी ऐनिमे दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी डुग्गर ते जम्मू दे मशहूर पकवानें दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी भारत दे मशहूर पकवानें दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "बारी-बारी भारत दे क्रिकेट खिलाड़ी दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी भारत दे क्रिकेट खिलाड़ियें दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "बारी-बारी बिस्तरे च इस्तेमाल होई सकने आलियां चीजां दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी बिस्तरे च इस्तेमाल होई सकने आह्लियां चीजां दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी The Simpsons दे characters दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी «द सिम्पसन्स» दे किरदारें दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "बारी-बारी «पीना» दे समानार्थी लफ्ज़ जां मुहावरे दस्सो",
+      "propuesta": "बारी-बारी «पीना» दे होर लफ्ज़ जां मुहावरे दस्सो"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "बारी-बारी superheroes दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी सुपरहीरो दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "3 शैहर दस्स जित्थें तूं sex करी चुकेआ ऐं",
+      "propuesta": "3 शैहर दस्स जित्थें तूं हमबिस्तर होई चुकेआ ऐं"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "3 चीजां दस्स जिनें बारे sex करदे बेल्लै सोचणा नेईं चाहिदा",
+      "propuesta": "3 चीजां दस्स जिनें बारे हमबिस्तर होंदे बेल्लै सोचना नेईं चाहिदा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "beauty salon च तेरे कन्नै होई सकदियां 3 मजेदार चीजां दस्स",
+      "propuesta": "सजने-संवरने आह्ली दुकान च तेरे कन्नै होई सकदियां 3 मजेदार चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "sex shop थमां खरीदने आलियां 3 चीजां दस्स",
+      "propuesta": "सैक्स दे समाने दी दुकान थमां खरीदने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "size दिक्खियै disappointment होवै तां आखने आलियां 3 गल्लां दस्स",
+      "propuesta": "नाप दिक्खियै निराशा होवै तां आखने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "जे गलती कन्नै गलत छेद च चली जाए तां आखने आलियां 3 गल्लां दस्स",
+      "propuesta": "जे ओह् गलती कन्नै गलत छेद च चली जाए तां आखने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "बहुत Viagra खाई लैते ते date cancel होई जाए तां करने आलियां 3 चीजां दस्स",
+      "propuesta": "बहुत वियाग्रा खाई लैती ते मिलना रद्द होई जाए तां करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "प्रार्थना दे अलावा गिरजे च करने आलियां 3 चीजां दस्स",
+      "propuesta": "प्रार्थना दे अलावा मंदर च करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "अपनी porn film च करने आलियां 3 चीजां दस्स",
+      "propuesta": "अपनी अश्लील फिल्म च करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "sex करदे बेल्लै तोड़ चुकी दियां 3 चीजां दस्स",
+      "propuesta": "हमबिस्तर होंदे बेल्लै तोड़ी चुकी दियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "तेरी बिल्ली तुगी masturbate करदे दिक्खी लै तां उसी आखने आलियां 3 गल्लां दस्स",
+      "propuesta": "तेरी बिल्ली तुगी अपने आप गी काम-सुख दिंदे दिक्खी लै तां उसी आखने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "threesome करदे बेल्लै नेईं आखनियां चाहिदियां 3 गल्लां दस्स",
+      "propuesta": "त्रिकड़ी च हमबिस्तर होंदे बेल्लै नेईं आखनियां चाहिदियां 3 गल्लां दस्स"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    40
   ]
 }
 <!-- AUDIT-END -->
