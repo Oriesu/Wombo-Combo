@@ -61,14 +61,266 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          64
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Araŋ ma Europe capitale-izey ci ka care banda",
+      "propuesta": "Araŋ ma Erop laabey birni beerey maa ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Araŋ ma dictateur maa-izey ci ka care banda",
+      "propuesta": "Araŋ ma laabukoyey kaŋ ga may nda tilas maa ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Araŋ ma publicité slogan-izey ci ka care banda",
+      "propuesta": "Araŋ ma daymi jinayey bayrandiyaŋ sanni-izey ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Araŋ ma curo dumi-izey ci ka care banda",
+      "propuesta": "Araŋ ma curo dumey maa ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Araŋ ma Niger footballeur dɔnantey maa ci ka care banda",
+      "propuesta": "Araŋ ma Nijar balon foorikoy dɔnantey maa ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Araŋ ma musique jinay-izey ci ka care banda",
+      "propuesta": "Araŋ ma donni jinayey maa ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Araŋ ma baji marque-izey ci ka care banda",
+      "propuesta": "Araŋ ma baji dumey maa ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Araŋ ma laabu-izey ci alphabet dabari ra, ka care banda",
+      "propuesta": "Araŋ ma laabey maa ci hantumizey kayri ra ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Araŋ ma Kamasutra position-izey ci ka care banda",
+      "propuesta": "Araŋ ma Kamasutra ra daari marguyaŋ takarey ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Araŋ ma super-héros maa-izey ci ka care banda",
+      "propuesta": "Araŋ ma filmey ra gaabi beeri gonda faabakoyey maa ci ka care banda"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Tour hinza kaŋ bisa ra hãayan, sanni wala challenge-izey fongu",
+      "propuesta": "Fooray cee hinza kaŋ bisa ra hãayaney, sanney wala goyey fongu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Birni hinza ci kaŋ ni na sex te i ra",
+      "propuesta": "Birni hinza ci kaŋ ni margu nda boro i ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "Hay hinza ci kaŋ ni si hima ka fongu i ga sex waate",
+      "propuesta": "Hay hinza ci kaŋ ni si hima k'i miila da ni go ga margu nda boro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "Hay haarukom hinza ci kaŋ ga hin ka te salon de beauté ra",
+      "propuesta": "Hay haarukom hinza ci kaŋ ga hin ka te ni se nangu kaŋ ra i ga gaham hansandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Dalil hinza ci kaŋ single bara ga boori bisa boro nda bakasiney bara",
+      "propuesta": "Dalil hinza ci kaŋ boro kaŋ sinda bako gooroyaŋ ga boori bisa bako gonday"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Hay hinza ci kaŋ ni ga hima ka risk te i se doŋ",
+      "propuesta": "Hay hinza ci kaŋ ni ga hima ka kanbe kaa i se doŋ ba da a ga hin ka ni taabandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Hay hinza ci kaŋ ni ga day sex-shop ra",
+      "propuesta": "Hay hinza ci kaŋ ni ga day daari marguyaŋ jinayey day nango ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Sanni hinza ci kaŋ ni ga ci da ni zumbu ka hamiisa haw ma",
+      "propuesta": "Sanni hinza ci kaŋ ni ga ci da ni go ga ni bako gaham zumbayan ra me goy te, ka hamiisa haw maa"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Hay hinza ci kaŋ ni ga te da ni na Viagra boobo ŋwa, amma ni date si ye ka te",
+      "propuesta": "Hay hinza ci kaŋ ni ga te da ni na Viagra boobo ŋwa kaŋ ni bako nda ni marguyaŋ mana te"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "Hay hinza ci kaŋ ni ceeri sex waate",
+      "propuesta": "Hay hinza ci kaŋ ni bagu da ni go ga margu nda boro"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Sanni hinza ci kaŋ ni ga ci ni muusu se da a di ni go ga masturbation te",
+      "propuesta": "Sanni hinza ci kaŋ ni ga ci ni muuso se da a di ni go ga ni boŋ kaani da ni kambe"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Hay hinza ci kaŋ ni ga no ni date se",
+      "propuesta": "Hay hinza ci kaŋ ni ga no boro kaŋ ni ga ba k'a sunsum se"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Sanni hinza ci kaŋ ni si hima ka ci threesome waate",
+      "propuesta": "Sanni hinza ci kaŋ ni si hima ka ci boro hinza daari ra marguyaŋ waate"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Sanni hinza ci kaŋ ni si ci ni bakasiney se sex waate",
+      "propuesta": "Sanni hinza ci kaŋ ni si ga ci ni bako se da araŋ go ga margu"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "Hay hinza ci kaŋ ni ga soolu nda i date jina",
+      "propuesta": "Hay hinza ci kaŋ ni ga soolu hala ni ma margu nda ni bako"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Hay hinza ci kaŋ ga hin ka te boîte de nuit dark room ra",
+      "propuesta": "Hay hinza ci kaŋ ga hin ka te gaani fuwo ra fu-ize kubayante ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 48,
+      "original": "Hay hinza ci kaŋ ga hin ka te da ni bugu avion ra",
+      "propuesta": "Hay hinza ci kaŋ ga hin ka te da ni bugu beeni hi ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Hay hinza ci kaŋ ga hin ka laala da ni go ga sex te kambe hinka nda ce hinka boŋ",
+      "propuesta": "Hay hinza ci kaŋ ga hin ka laala da ni go ga margu nda boro kambe hinka nda ce hinka boŋ"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Hay hinza ci kaŋ ga hin ka laala sex facial waate",
+      "propuesta": "Hay hinza ci kaŋ ga hin ka laala da boro mani dere boro tana monduma ga"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Hay hinza ci kaŋ ga hin ka laala sexual fantasy livestream waate",
+      "propuesta": "Hay hinza ci kaŋ ga hin ka laala da boro go ga nga daari marguyaŋ miiley cabe borey se Internet ra waato folloku"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Hay hinza ci kaŋ ni ga hin ka du boîte de nuit toilette ra",
+      "propuesta": "Hay hinza ci kaŋ ni ga hin ka du gaani fuwo salanga ra"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Hay hinza ci kaŋ ni ga te ka micropenis kompense",
+      "propuesta": "Hay hinza ci kaŋ ni ga hin ka te ka hanji kayna gonday hasaraw kaynandi"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Hay hinza ci kaŋ ni ga maa da ni ɲaa kani nda ni cere beeroo",
+      "propuesta": "Hay hinza ci kaŋ ni ga maa da ni ɲaa margu nda ni cere kaŋ ni ga ba gumo"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Hay hinza ci kaŋ ga ni naŋ ni ma ni sexualité hã",
+      "propuesta": "Hay hinza ci kaŋ ga ni naŋ ni ma hã ni boŋ da ni ga ba alboro wala wayboro"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    65
   ]
 }
 <!-- AUDIT-END -->
