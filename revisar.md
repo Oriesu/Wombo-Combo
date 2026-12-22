@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -1877,12 +1877,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 533,
       "original": "Jeg har aldrig brugt brugt undertøj",
       "propuesta": "Jeg har aldrig gået med andres brugte undertøj"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "Jeg har aldrig brugt ovnen som opbevaring.",
+      "propuesta": "Jeg har aldrig brugt ovnen som opbevaringsplads."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Jeg har aldrig brugt et ord, hvis betydning ikke var helt klar i et forsøg på at fremstå mere intelligent.",
+      "propuesta": "Jeg har aldrig brugt et ord, jeg ikke helt kendte betydningen af, for at virke klogere."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Jeg har aldrig set gayporno",
+      "propuesta": "Jeg har aldrig set porno med homoseksuelle"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Jeg har aldrig set et resumé af en film, fordi jeg var for doven til at se den i sin helhed.",
+      "propuesta": "Jeg har aldrig set et resumé af en film, fordi jeg var for doven til at se hele filmen."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Jeg har aldrig forført nogen kun for at få noget",
+      "propuesta": "Jeg har aldrig flirtet med nogen bare for at få noget ud af det"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Jeg har aldrig sovet i samme seng som min bedste ven eller veninde",
+      "propuesta": "Jeg har aldrig haft sex med min bedste ven eller veninde"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Jeg har aldrig sovet i samme seng som en fremmed",
+      "propuesta": "Jeg har aldrig haft sex med en fremmed"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Jeg har aldrig kommet uden at sige til",
+      "propuesta": "Jeg er aldrig kommet uden at sige til"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Jeg har aldrig oprettet en fake-konto på sociale medier",
+      "propuesta": "Jeg har aldrig oprettet en falsk konto på sociale medier"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "Jeg har aldrig kommet til skade under sex",
+      "propuesta": "Jeg er aldrig kommet til skade under sex"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Jeg har aldrig onaneret med en livløs genstand",
+      "propuesta": "Jeg har aldrig onaneret med en genstand, der ikke var beregnet til det"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Jeg er aldrig flyttet hjemmefra eller skiftet bolig",
+      "propuesta": "Jeg er aldrig flyttet"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Jeg har aldrig taget et udfordrende billede af mig selv",
+      "propuesta": "Jeg har aldrig taget et frækt billede af mig selv"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Jeg har aldrig været tiltrukket af en ven til en, jeg datede",
+      "propuesta": "Jeg har aldrig været tiltrukket af en af min partners venner"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
