@@ -103,6 +103,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1241,12 +1247,306 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "Afsluttende mimikstafet! Hvert hold skriver 3 forskellige dyr til modstanderholdet. Holdene skiftes til at have 1 minut til at gætte de dyr, der bliver mimet. Skift den, der mimer, efter hvert rigtigt svar. Holdet, der gætter flest dyr, vinder spillet. Ved uafgjort gentager I med 3 andre dyr.",
       "propuesta": "Afsluttende stafet med miming! Hvert hold skriver 3 forskellige dyr til modstanderholdet. Holdene skiftes til at have 1 minut til at gætte de dyr, der bliver mimet. Skift den, der mimer, efter hvert rigtigt svar. Holdet, der gætter flest dyr, vinder spillet. Ved uafgjort gentager I med 3 andre dyr."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "Skiftes til at sige noget, I aldrig har gjort. Alle, der har gjort det, rækker hånden op",
+      "propuesta": "I skal skiftes til at sige noget, I aldrig har gjort. Alle, der har gjort det, rækker hånden op"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "Ingen har nogensinde bedt mig sætte tempoet ned under sex, fordi jeg gik for hurtigt frem",
+      "propuesta": "Ingen har nogensinde bedt mig sætte farten ned, fordi det gik for hurtigt"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Jeg har aldrig åbnet køleskabet flere gange og ventet på, at der dukkede nyt mad op.",
+      "propuesta": "Jeg har aldrig åbnet køleskabet flere gange i håb om, at der ville dukke noget nyt mad op."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Jeg er aldrig endt med at spise morgenmad ved daggry på et tidspunkt, hvor andre allerede var begyndt på dagen.",
+      "propuesta": "Jeg er aldrig endt med at spise en morgensnegl fra bageren efter en bytur, mens andre allerede var begyndt på deres dag."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Jeg har aldrig slukket og tændt for noget i håbet om, at det ville bevise, at jeg kender til computere.",
+      "propuesta": "Jeg har aldrig slukket og tændt noget igen i håb om at fremstå som en computerekspert."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "Jeg har aldrig støttet et hold, udelukkende fordi det vandt.",
+      "propuesta": "Jeg har aldrig holdt med et hold, bare fordi det vandt."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "Jeg har aldrig været enig med nogen uden at høre efter, hvad personen sagde",
+      "propuesta": "Jeg har aldrig nikket til den, der talte til mig, uden at høre efter."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "Jeg har aldrig Googlet noget midt i et skænderi bare for at bevise, at jeg havde ret.",
+      "propuesta": "Jeg har aldrig googlet noget midt i et skænderi bare for at bevise, at jeg havde ret."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Jeg har aldrig ledt efter slutningen af ​​en serie, før jeg afsluttede den.",
+      "propuesta": "Jeg har aldrig slået slutningen på en serie op, inden jeg havde set den færdig."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Jeg har aldrig beregnet, hvilken minimumskarakter jeg skulle bestå i stedet for at prøve at få en god karakter.",
+      "propuesta": "Jeg har aldrig regnet ud, hvilken karakter jeg mindst skulle have for at bestå, i stedet for at prøve at få en god karakter."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Jeg har aldrig ændret den musik, som en anden havde spillet, fordi jeg anså min for at være objektivt bedre.",
+      "propuesta": "Jeg har aldrig skiftet den musik, en anden havde sat på, fordi jeg syntes, at min egen var objektivt bedre."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Jeg har aldrig spist noget, der var faldet på gulvet efter fem sekunders reglen.",
+      "propuesta": "Jeg har aldrig spist noget, der var faldet på gulvet, med henvisning til femsekundersreglen."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Jeg har aldrig købt sportstøj med mere intention om at bære det på gaden end at dyrke sport.",
+      "propuesta": "Jeg har aldrig købt sportstøj mere for at gå med det til hverdag end for at dyrke sport."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Jeg har aldrig fortalt en historie, og halvvejs indså jeg, at jeg allerede havde fortalt den til den person.",
+      "propuesta": "Jeg har aldrig været halvvejs inde i en historie, da jeg indså, at jeg allerede havde fortalt den til den samme person."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Jeg har aldrig kritiseret nogens musiksmag ved at have rigtigt skrald på mine playlister.",
+      "propuesta": "Jeg har aldrig kritiseret en andens musiksmag, selv om mine egne afspilningslister er fyldt med skodmusik."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Jeg har aldrig ved en fejl liket et gammelt billede, mens jeg stalkede nogen",
+      "propuesta": "Jeg har aldrig ved en fejl trykket synes godt om på et gammelt billede, mens jeg sneg mig rundt på en andens profil."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Jeg har aldrig ghostet en date ved ikke at dukke op",
+      "propuesta": "Jeg har aldrig brændt en date af ved slet ikke at dukke op."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Jeg har aldrig kørt flere omgange for at finde en parkeringsplads bare for at slippe for at betale to euro.",
+      "propuesta": "Jeg har aldrig kørt rundt flere gange for at finde en parkeringsplads bare for at slippe for at betale 15 kr."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Jeg har aldrig skyldt mindre end to euro, og jeg har i al hemmelighed håbet, at den anden person ville glemme det.",
+      "propuesta": "Jeg har aldrig skyldt mindre end 15 kr. og i al hemmelighed håbet, at den anden person ville glemme det."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Jeg har aldrig forsvaret ét mærke kakaopulver frem for et andet med en intensitet, der er svær at retfærdiggøre.",
+      "propuesta": "Jeg har aldrig forsvaret Cocio eller Matilde-kakaomælk med en intensitet, der er svær at retfærdiggøre."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Jeg har aldrig forsvaret en specifik måde at tilberede en traditionel ret på, som om det var et spørgsmål om staten.",
+      "propuesta": "Jeg har aldrig diskuteret, om der skal brun sovs i en flæskestegssandwich, som om det var et spørgsmål af national betydning."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Jeg er aldrig holdt op med at træne, fordi noget gjorde mig ondt, som på magisk vis holdt op med at gøre ondt, da jeg kom hjem.",
+      "propuesta": "Jeg er aldrig holdt op med at træne på grund af smerter, der på magisk vis forsvandt, da jeg kom hjem."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "Jeg har aldrig efterladt en besked ubesvaret, fordi der var gået for lang tid, og jeg var flov.",
+      "propuesta": "Jeg har aldrig ladet en besked stå ubesvaret, fordi der var gået så lang tid, at jeg syntes, det var pinligt at svare."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Jeg har aldrig efterladt en beholder i køleskabet så længe, ​​at det var skræmmende at åbne den.",
+      "propuesta": "Jeg har aldrig haft en madbøtte stående i køleskabet så længe, at jeg ikke turde åbne den."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Jeg har aldrig efterladt en fejl eller defekt uløst i flere måneder, fordi \"det stadig virker.\"",
+      "propuesta": "Jeg har aldrig ladet noget, der var gået i stykker, stå i flere måneder, fordi »det virker jo stadig«."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Jeg har aldrig downloadet en applikation, jeg har åbnet den én gang og aldrig igen.",
+      "propuesta": "Jeg har aldrig hentet en app, åbnet den én gang og aldrig brugt den igen."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Jeg har aldrig sagt \"sikke en lorte mobiltelefon\", når problemet tydeligvis var mit.",
+      "propuesta": "Jeg har aldrig sagt »sikke en lortemobil«, når jeg tydeligvis selv var problemet."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Jeg har aldrig sagt \"ingen fornærmelse\" lige før jeg fornærmede nogen.",
+      "propuesta": "Jeg har aldrig sagt »ikke for at fornærme dig« lige før jeg fornærmede nogen."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Jeg har aldrig sagt \"det gjorde jeg\" når jeg så professionel sport fra sofaen.",
+      "propuesta": "Jeg har aldrig sagt »det kunne jeg også engang« fra sofaen, mens jeg så professionel sport."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "Jeg har aldrig sagt \"jeg dømmer ikke\" umiddelbart før jeg dømmer.",
+      "propuesta": "Jeg har aldrig sagt »jeg dømmer ikke« lige før jeg dømte nogen."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "Jeg har aldrig afleveret et papir uden at have læst det igen, fordi jeg foretrak ikke at vide det.",
+      "propuesta": "Jeg har aldrig afleveret en opgave uden at læse den igennem igen, fordi jeg helst ikke ville vide, hvor galt det stod til."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Jeg er aldrig endt i friendzone",
+      "propuesta": "Jeg er aldrig endt som bare en ven for den, jeg var forelsket i."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Jeg har aldrig overdrevet en anekdote, før det var teknisk fiktion.",
+      "propuesta": "Jeg har aldrig overdrevet en historie, indtil den nærmest var ren fiktion."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Jeg har aldrig foregivet at kunne en sang for ikke at ligne en bedstefar.",
+      "propuesta": "Jeg har aldrig ladet, som om jeg kendte en sang, for ikke at virke gammel."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Jeg har aldrig foregivet at forstå slutningen på en film.",
+      "propuesta": "Jeg har aldrig ladet, som om jeg forstod slutningen på en film."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Jeg har aldrig foregivet at forstå, hvad en mekaniker forklarede mig, så det ikke virkede som om, de nemt kunne snyde mig.",
+      "propuesta": "Jeg har aldrig ladet, som om jeg forstod mekanikerens forklaring, så mekanikeren ikke troede, at jeg var nem at snyde."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "Jeg har aldrig foregivet at være fokuseret på min telefon for at undgå at sige hej til nogen.",
+      "propuesta": "Jeg har aldrig ladet, som om jeg var optaget af min mobil for at undgå at hilse på nogen."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Jeg har aldrig foregivet at lave noget, når min chef eller lærer gik forbi.",
+      "propuesta": "Jeg har aldrig ladet, som om jeg var i gang med noget, når min chef eller lærer kom forbi."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Jeg har aldrig foregivet at have tekniske problemer for at bortforklare noget, jeg simpelthen ikke havde gjort.",
+      "propuesta": "Jeg har aldrig påstået at have tekniske problemer som undskyldning for noget, jeg ganske enkelt ikke havde gjort."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Jeg har aldrig foregivet at genkende nogen, der tydeligvis kendte mig, og jeg anede ikke, hvem de var.",
+      "propuesta": "Jeg har aldrig ladet, som om jeg genkendte en, der tydeligvis kendte mig, når jeg ikke anede, hvem det var."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "Jeg har aldrig foregivet at vide noget om fodbold under en samtale.",
+      "propuesta": "Jeg har aldrig ladet, som om jeg havde forstand på fodbold under en samtale."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Jeg har aldrig faket en orgasme",
+      "propuesta": "Jeg har aldrig foregivet at få en orgasme"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    180
   ]
 }
 <!-- AUDIT-END -->
