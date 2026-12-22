@@ -73,6 +73,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -1862,11 +1868,942 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "I na ni ce fête ra, ni ga hima ka hay hinza kande kaŋ ngey maa sintin nda ni maa harfu jina. Ifo no ni ga kande?",
       "propuesta": "I na ni ce bato ra, ni ga hima ka hay hinza kande kaŋ ngey maa sintin nda ni maa hantumize jina. Ifo no ni ga kande?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "May no ga hima ka boro kaŋ sinda lakkal gumo?",
+      "propuesta": "May no araŋ ga tammaha kaŋ sinda lakkal gumo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "May no ga hima ka i kidnapper?",
+      "propuesta": "May no araŋ ga tammaha kaŋ i ga di k'a konda tilas?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "May no ni ga ce da ni ga cadavre daarandi?",
+      "propuesta": "May no ni ga ce da ni ga buko kaŋ bu daarandi?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "May no ni si ga daŋ braquage hypothétique ra?",
+      "propuesta": "May no ni si ga daŋ zayyan gaabante fo kaŋ araŋ ga soolu ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "May no ga frime boobo te social media ga?",
+      "propuesta": "May no ga nga boŋ cabe ka bisa borey Internet ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "May no ga hima ka bugu ka bisa cin wo?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga bugu ka bisa cin wo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "May no ga hima ka kasu ra ben?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga kasu ra ben?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "May no ga hima ka jiiri boobo goro gungu kaŋ boro si no ga?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga jiiri boobo goro gungu kaŋ boro si no ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "May no ga hima ka reality show ra fatta?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga fatta tele ra borey gooroyaŋ cabe fooray ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "May no ga hima ka kani peluche banda hala sohoŋ?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga kani nda hamu danga bankaaray te hala sohoŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "May no ga hima ka goro nga hayrey do hala jiiri 40?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga goro nga hayrey do hala jiiri 40?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "May no ga hima ka alcool haŋ za susubay?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga baji haŋ za susubay?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "May no ga hima ka sumbayaŋ te ka boori ka bisa?",
+      "propuesta": "May no ga sunsum ka boori ka bisa borey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "May no ga hima ka voiture conduire ka laala ka bisa?",
+      "propuesta": "May no ga moota fun ka laala ka bisa borey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "May no ga hima ka goy du cirque ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga goy du cale-caley cabe nango ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "May no ga hima ka tammaha nga ga boori ka bisa mate kaŋ a go cimi ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga tammaha nga ga boori ka bisa mate kaŋ a go cimi ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "May no ga hima ka blague ci de boro kulu si haaru?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga foori sanni ci de boro kulu si haaru?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "May no ga hima ka daray fête cin fo ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga daray bato cin fo ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "May no ga hima ka ci «hunkuna ay si haŋ» de a ma ban bugu?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ci «hunkuna ay si haŋ» de a ma ban bugu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "May no ga hima ka ci «ay manti raciste, amma...»?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ci «ay manti raciste, amma...»?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "May no ga hima ka duniya may?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga duniya may?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "May no ga hima ka nga partner fongu nda bine saray?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga bako fongu nda bine saray?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "May no ga hima ka hansa boori waati kaŋ a du jiiri 70?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga hansa boori waati kaŋ a du jiiri 70?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "May no ga hima ka social media likes fongu waati kulu?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga miila zaari kulu boro marje kaŋ ga nga hayey ba Internet ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "May no ga hima ka sex du cin wo?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga margu nda boro hunkuna cin?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "May no ga hima ka sex te ka boori ka bisa?",
+      "propuesta": "May no ga margu ka boori ka bisa borey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "May no ga hima ka sex te ka laala ka bisa?",
+      "propuesta": "May no ga margu ka laala ka bisa borey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "May no ga hima ka ciya zanka futante ka bisa?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ciya zanka futante ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "May no ga hima ka 1980s waate bine kaani ka bisa?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga 1980s waate bine kaani ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "May no ga hima ka loterie du de ticket daray?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga loteri du de tikita biye daray?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "May no ga hima ka Hunger Games ra du jina?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga Hunger Games ra du jina?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "May no ga hima ka médaille olympique du?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga médaille olympique du?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "May no ga hima ka médaille paralympique du?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga médaille paralympique du?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "May no ga hima ka position étoile de mer te sex waate?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga salle ka kambe hinka nda ce hinka feeri da a go ga margu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "May no ga hima ka jinde boobo te daari ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga jinde boobo te daari ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "May no ga hima ka oral sex te ka boori ka bisa?",
+      "propuesta": "May no ga boro hay haya sunsum nda me ka boori ka bisa borey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "May no ga hima ka hãayan boobo hã film wala série waate?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga hãayan boobo hã film wala série waate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "May no ga hima ka hãayan saamo fo hã?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga hãayan saamo fo hã?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "May no ga hima ka cunnilingus boobo te nga fundi ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ na wayborotaray boobo loogu nga fundi ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "May no ga hima ka fellation boobo te nga fundi ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ na hanji boobo sunsum nga fundi ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "May no ga hima ka nga boŋ cabe danga a go ga haŋ za game sintin?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga boŋ cabe danga a go ga haŋ za fooray sintin?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "May no ga hima ka sex boobo te jirbi iyye wo ra?",
+      "propuesta": "May no na marguyaŋ boobo te ka bisa borey jirbi iyye wo ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "May no ga hima ka fu tonandi da a go ga ŋwaari hina?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga fu tonandi da a go ga ŋwaari hina?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "May no ga hima ka flirt laala? Da a du boro cin wo, a gonda revanche",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga taali te da a go ga bako ceeci? Da a du bako cin wo, a gonda fondo ka fansa te"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "May no ga hima ka gonda pénis beeri ka bisa?",
+      "propuesta": "May no araŋ ga tammaha kaŋ gonda hanji beeri ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "May no ga hima ka fête koyyaŋ kaŋay a se, amma da a koy a si ba ka ye fu?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga bato koyyaŋ kaŋay a se, amma da a koy a si ba ka ye fu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "May no ga hima ka i zanba nga partner ga?",
+      "propuesta": "May no araŋ ga tammaha i ga zanba nga bako ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "May no ga hima ka nga cere partner sambu?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga cere bako sambu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "May no ga hima ka veste sambu «au cas où» baa degré 30 ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga kway beeri sambu da a humburu yeeno baa fufule 30 degré no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "May no ga hima ka condom sambu nga banda?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga condom sambu nga banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "May no ga hima ka boro wi accident ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga boro wi hasaraw ra bila kaŋ a ga ba?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "May no ga hima ka nga ex ci sanni ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga bako jinaa ci sanni ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "May no ga hima ka bu jina zombie apocalypse ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga bu jina da bukey kaŋ tun ye ka borey gana?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "May no ga hima ka bu jina horror film ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga bu jina humburuko film ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "May no ga hima ka bu zama saamoyaŋ?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga bu zama saamoyaŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "May no ga hima ka bu vierge?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga bu vierge?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "May no ga hima ka haŋyaŋ tana hima a se?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga haŋyaŋ tana hima a se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "May no ga hima ka foie taaga hima a se nda gaabi?",
+      "propuesta": "May no araŋ ga tammaha kaŋ tasa taaga ga hima a se nda gaabi?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "May no ga hima ka message si tu?",
+      "propuesta": "May no araŋ ga tammaha kaŋ si tu batagey se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "May no ga hima ka boro tana si naŋ a ma salaŋ conversation ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ si naŋ boro tana ma salaŋ faakaray ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "May no ga hima ka gay kayna sex waate?",
+      "propuesta": "May no araŋ ga tammaha kaŋ si gay da a go ga margu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "May no ga hima ka sous-vêtements si daŋ?",
+      "propuesta": "May no araŋ ga tammaha kaŋ mana bankaaray cire wane daŋ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "May no ga hima ka si fongu hay kulu party banda?",
+      "propuesta": "May no araŋ ga tammaha kaŋ si fongu hay kulu bato cin banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "May no ga hima ka si hiijay abada?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga si hiijay abada?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "May no ga hima ka téléphone daray?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga sisiri daray?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "May no ga hima ka passeport daray voyage ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga naaruyaŋ takarda daray naaruyaŋ ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "May no ga hima ka virginité daray banda ka bisa borey?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga margu nda boro sorro sintina ka bisa borey banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "May no ga hima ka nga partner zanba?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga bako zanba?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "May no ga hima ka série, film wala jeu vidéo maa daŋ nga ize ga?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga film wala fooray ra boro fo maa daŋ nga ize ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "May no ga hima ka fête propose de a ma kaŋay a se?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ne iri ma koy bato de banda koyyaŋ kaŋay a se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "May no ga hima ka calorie boobo ton sex waate?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga gaham gaabi boobo wi marguyaŋ waate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "May no ga hima ka condom fo goy cee hinka?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga condom fo goy cee hinka?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "May no ga hima ka kani boro fo kaŋ go ne ɲaa wala baba banda?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga margu nda boro kaŋ go ne ɲaa wala baaba?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "May no ga hima ka plan kulu ra furo?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga yadda ka koy nangu kulu nda coro?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "May no ga hima ka nga maa barmay ka koy goro laabu tana?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga maa barmay ka koy goro laabu tana?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "May no ga hima ka hiijay jina?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga hiijay jina?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "May no ga hima ka ciya nonne?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ciya wayboro kaŋ na nga fundi kulu no Irikoy se kaabekwara ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "May no ga hima ka ciya stripteaseuse wala stripteaseur?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ciya gaaniko kaŋ ga nga bankaaray kaa borey jine?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "May no ga hima ka koonu borey jine?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga koonu borey jine?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "May no ga hima ka jirbi classe ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga jirbi lokkol ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "May no ga hima ka cereyaŋ te nda boro kaŋ a mana bay party cin ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga cereyaŋ te nda boro kaŋ a mana bay bato cin ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "May no ga hima ka ciya dɔnante?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ciya dɔnante?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "May no ga hima ka ciya noorukoni casino ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ciya noorukoni casino ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "May no ga hima ka piercing génital te?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga guusu sukka nga hay haya ga ka wura daŋ a ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "May no ga hima ka nga condom date de péremption bisa?",
+      "propuesta": "May no araŋ ga tammaha kaŋ nga condomey waati ga bisa hala a mana goy nd'i?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "May no ga hima ka secret fo fatta a me?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga gundu sanni fo ci bila a mana ba?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "May no ga hima ka hay kulu cimandi?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga hay kulu cimandi?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "May no ga hima ka masturbation te borey jine?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga boŋ kaani nda kambe borey jine?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "May no ga hima ka masturbation te boobo ka bisa?",
+      "propuesta": "May no ga nga boŋ kaani nda kambe boobo ka bisa borey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "May no ga hima ka furo gurjay ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga furo wongu ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "May no ga hima ka borey anniversaire fongu daray?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga borey hay zaari dinye?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "May no ga hima ka nga partner anniversaire fongu daray?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga bako hay zaari dinye?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "May no ga hima ka boŋ kuuru?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga boŋ kuuru?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "May no ga hima ka haaru waati kaŋ a si hima?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga haaru waati kaŋ a si hima?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "May no ga hima ka boro maa tattoo te, boro kaŋ a bay jirbi iyye hinne?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga boro fo maa hantum nga kuuru ga kaŋ a bay jirbi iyye hinne?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "May no ga hima ka pet fo te de a ma ci manti nga no?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga fu de a ma ne manti nga no?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "May no ga hima ka koy fu jina hunkuna?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga koy fu jina hunkuna?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "May no ga hima ka adoptandi?",
+      "propuesta": "May no araŋ ga tammaha kaŋ hayrey tana n'a biiri a manti ngey ize?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "May no ga hima ka ciya client VIP maison close ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ciya dayko beeri waykurey fu ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "May no ga hima ka borey contrôle te gumo?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ba ka borey taaba zama i ma hay kulu te mate kaŋ nga ga baa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "May no ga hima ka police ga di a?",
+      "propuesta": "May no araŋ ga tammaha kaŋ polisey ga di?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "May no ga hima ka ize du jina?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ize du jina?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "May no ga hima ka ciya infidèle?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga margu nda boro tana ba a gonda bako?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "May no ga hima ka nga partner ma a bana?",
+      "propuesta": "May no araŋ ga tammaha kaŋ nga bako ga nga gooroyaŋ nooro bana?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "May no ga hima ka ciya noorujaŋko?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ciya noorujaŋko?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "May no ga hima ka nga boŋ ganandi ka sunsum wanji nda gaabi?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga boŋ ganandi ka sunsum wanji nda gaabi?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "May no ga hima ka ciya sugar baby?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nooru du nga bako noorukoni ga bakasiney se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "May no ga hima ka ciya soumis sex waate?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga hanga nga bako se marguyaŋ waate?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "May no ga hima ka ciya maniaque tugu?",
+      "propuesta": "May no araŋ ga tammaha kaŋ gonda naamu dambarante a tugu borey se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "May no ga hima ka Squid Game ra fundi nda baani?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga Squid Game ra fundi nda baani?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "May no ga hima ka photo post social media ga bila fongu da borey tana boori wala manti?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga foto daŋ Internet ra bila ka guna da borey tana ga boori wala manti?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "May no ga hima ka nga hayrey ma a jiŋgar zama a go ne cin wo?",
+      "propuesta": "May no araŋ ga tammaha kaŋ nga hayrey ga a taabandi zama a go ne cin wo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "May no ga hima ka message tu jirbi 14 banda?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ni bataga tu jirbi 14 banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "May no ga hima ka ni faaba da ni go ga toilette kankam?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ni faaba da ni go ga salanga kankam?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "May no ga hima ka gonda dildo beeri ka bisa?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga gonda dildo beeri ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "May no ga hima ka club fo ma a furoyaŋ interdire?",
+      "propuesta": "May no araŋ ga tammaha kaŋ i ga ganji a ma gaani fu fo ra furo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "May no ga hima ka sex cee boobo te zaari folloŋ ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga margu cee boobo zaari folloku ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "May no ga hima ka poils pubiens boobo gonda?",
+      "propuesta": "May no araŋ ga tammaha kaŋ gonda hamni boobo nga hay haya ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "May no ga hima ka gonda ganda boori ka bisa?",
+      "propuesta": "May no gonda muuti boori ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "May no ga hima ka nga hayrey ma ciya arme nda wayme?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga hayrey ma ciya arme nda wayme?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "May no ga hima ka goût musical laala ka bisa?",
+      "propuesta": "May no gonda donni suubari laala ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "May no ga hima ka problème de dysfonction sexuelle du?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga sandi du da a ga margu nda boro?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "May no ga hima ka sex te nda boro kaŋ si boori?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga margu nda boro kaŋ ga meeri?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "May no ga hima ka sex te nda cawandikoy zama note ma tonton?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga margu nda cawandiko zama nga yoonay marje ma tonton?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "May no ga hima ka grossesse kaŋ a mana ba du wala boro fo naŋ a ma grossesse du bila plan?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga gunde du bila kaŋ a ga ba wala ka gunde daŋ boro tana gaa bila soolu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "May no ga hima ka nga reality show gonda?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga boŋ tele ra gooroyaŋ fooray du?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "May no ga hima ka nga partner naŋ jina?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga nga bako naŋ jina?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "May no ga hima ka yeewu cin wo?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga yeewu cin wo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "May no ga hima ka Viagra sambu?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga Viagra sambu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "May no ga hima ka goy te ferme ra?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga goy te fari ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "May no ga hima ka discothèque koy de a si danse?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga koy gaani fuwo ra de a si gaanu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "May no ga hima ka porno guna boobo ka bisa?",
+      "propuesta": "May no ga porno guna boobo ka bisa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "May no ga hima ka ye nga ex do?",
+      "propuesta": "May no araŋ ga tammaha kaŋ ga ye nga bako jinaa do?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
