@@ -168,6 +168,13 @@ class Localizer:
         regional = ARB_DIR / f"app_{locale.replace('-', '_')}.arb"
         if regional.is_file() and regional.name != f"app_{base}.arb":
             self.arb.update(load_non_ios_arb(regional))
+        # These two shared labels are absent from the traditional Chinese ARB.
+        # The simplified-Chinese values are also correct in traditional Chinese
+        # (成就 and the unchanged Wombo Combo brand).
+        if base == "zh_Hant":
+            chinese = load_non_ios_arb(ARB_DIR / "app_zh.arb")
+            for key in ("achievementsTitle", "gameWomboCombo"):
+                self.arb.setdefault(key, chinese[key])
         self.fallback = load_non_ios_arb(ARB_DIR / "app_en.arb")
         self.missing = set()
 
