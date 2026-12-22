@@ -109,9 +109,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1975,11 +2000,571 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 703,
       "original": "Jeg har aldrig været tiltrukket af en ven til en, jeg datede",
       "propuesta": "Jeg har aldrig været tiltrukket af en af min partners venner"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Gulvtæppe",
+      "propuesta": "Løst gulvtæppe"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "Støvle",
+      "propuesta": "Lang støvle"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "Sok",
+      "propuesta": "Ankelsok"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Havesnegl",
+      "propuesta": "Snegl med hus"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "Markedsfest",
+      "propuesta": "Kræmmermarked"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "Handske",
+      "propuesta": "Fingerhandske"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Urtete",
+      "propuesta": "Mynte-te"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Limonade",
+      "propuesta": "Citronlimonade"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "Papegøje",
+      "propuesta": "Ara"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "Melon",
+      "propuesta": "Honningmelon"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bjørn",
+      "propuesta": "Brunbjørn"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palme",
+      "propuesta": "Daddelpalme"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Skærm",
+      "propuesta": "Computerskærm"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Bukser",
+      "propuesta": "Habitbukser"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Suppe",
+      "propuesta": "Bouillon"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Sko",
+      "propuesta": "Laksko"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "Koral",
+      "propuesta": "Havsvamp"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "Maraton",
+      "propuesta": "Triatlon"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Vig",
+      "propuesta": "Fjord"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Slagtøj",
+      "propuesta": "Tamburin"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Strømpe",
+      "propuesta": "Knæstrømpe"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Sættevogn",
+      "propuesta": "Lastbil med sættevogn"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Skovsnegl",
+      "propuesta": "Nøgensnegl"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Triatlon",
+      "propuesta": "Maraton"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Skuffemøbel",
+      "propuesta": "Natbord"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Controller",
+      "propuesta": "Spilcontroller"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Grotte",
+      "propuesta": "Tunnel"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "Ortodontist",
+      "propuesta": "Tandtekniker"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Materialist",
+      "propuesta": "Helsekostbutik"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Vågenat",
+      "propuesta": "Mindesammenkomst"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Kæmpereje",
+      "propuesta": "Jomfruhummer"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Dis",
+      "propuesta": "Smog"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Brunbjørn",
+      "propuesta": "Sortbjørn"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Fjernsyn"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Vådområde",
+      "propuesta": "Sump"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Keyboard",
+      "propuesta": "Elektrisk klaver"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "Avenue",
+      "propuesta": "Boulevard"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korkeg",
+      "propuesta": "Bøg"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Privatbil med chauffør",
+      "propuesta": "Limousine"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Sneakers",
+      "propuesta": "Sportssko"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Gulvtæppe",
+      "propuesta": "Løst gulvtæppe"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "Støvle",
+      "propuesta": "Lang støvle"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "Sok",
+      "propuesta": "Ankelsok"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Havesnegl",
+      "propuesta": "Snegl med hus"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "Markedsfest",
+      "propuesta": "Kræmmermarked"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "Handske",
+      "propuesta": "Fingerhandske"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "Urtete",
+      "propuesta": "Mynte-te"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Limonade",
+      "propuesta": "Citronlimonade"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "Papegøje",
+      "propuesta": "Ara"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "Melon",
+      "propuesta": "Honningmelon"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bjørn",
+      "propuesta": "Brunbjørn"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palme",
+      "propuesta": "Daddelpalme"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Skærm",
+      "propuesta": "Computerskærm"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Bukser",
+      "propuesta": "Habitbukser"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Suppe",
+      "propuesta": "Bouillon"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Sko",
+      "propuesta": "Laksko"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "Koral",
+      "propuesta": "Havsvamp"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "Maraton",
+      "propuesta": "Triatlon"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Vig",
+      "propuesta": "Fjord"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Slagtøj",
+      "propuesta": "Tamburin"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Strømpe",
+      "propuesta": "Knæstrømpe"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Sættevogn",
+      "propuesta": "Lastbil med sættevogn"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Skovsnegl",
+      "propuesta": "Nøgensnegl"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Triatlon",
+      "propuesta": "Maraton"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Skuffemøbel",
+      "propuesta": "Natbord"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Controller",
+      "propuesta": "Spilcontroller"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Grotte",
+      "propuesta": "Tunnel"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "Ortodontist",
+      "propuesta": "Tandtekniker"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Materialist",
+      "propuesta": "Helsekostbutik"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Vågenat",
+      "propuesta": "Mindesammenkomst"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Kæmpereje",
+      "propuesta": "Jomfruhummer"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Dis",
+      "propuesta": "Smog"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Brunbjørn",
+      "propuesta": "Sortbjørn"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Fjernsyn"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Vådområde",
+      "propuesta": "Sump"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Keyboard",
+      "propuesta": "Elektrisk klaver"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "Avenue",
+      "propuesta": "Boulevard"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korkeg",
+      "propuesta": "Bøg"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Privatbil med chauffør",
+      "propuesta": "Limousine"
+    },
+    {
+      "ruta": "non_ios/game_data_da.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Sneakers",
+      "propuesta": "Sportssko"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
