@@ -1,4 +1,4 @@
-name: Export Google Play Game Stats
+name: Export and review Google Play Game Stats
 on:
   push:
     branches: [tools/game-stats-export-20261222]
