@@ -3252,3 +3252,69 @@ Lista ampliada mediante el escaneo íntegro de los 454 catálogos del repositori
 - zombies
 - zone
 - zoo
+
+## Candidatos frecuentes en francés
+
+Detectados al revisar catálogos con contacto lingüístico francés. Solo considerar corrección cuando el término no sea natural en la lengua y contexto; no aplicar como lista de prohibiciones. Para marcas, servicios y redes sociales, comprobar disponibilidad y familiaridad real dentro del bloque antes de adaptar; conservar su función y los nombres comerciales reconocibles.
+
+- accro au sexe
+- accro au téléphone
+- appareil dentaire
+- beaux-parents
+- camarade de travail
+- carte bancaire
+- chaussettes
+- climatisation
+- commissariat
+- conte érotique
+- coupe du monde
+- cours magistral
+- cousin issu de germain
+- demande en mariage
+- dessin animé
+- discothèque
+- douleur
+- défilé de mode
+- dépiler
+- détruire
+- entretien d'embauche
+- femme enceinte
+- glaçon
+- gorgée
+- historique de navigation
+- jouet sexuel
+- joueur
+- joueurs
+- laisse
+- lave-vaisselle
+- maquillage
+- matelas
+- maternité
+- mot de passe
+- murmurer
+- numéro au hasard
+- orgie
+- pattes de grenouille
+- permis de conduire
+- piscine publique
+- poubelle
+- poupée vaudou
+- proctologue
+- préliminaires
+- rendez-vous amoureux
+- rouge à lèvres
+- réseaux sociaux
+- salle à manger
+- saut à l'élastique
+- sous-vêtements
+- soutien-gorge
+- toilettes
+- téléphone
+- téléphonique
+- verre
+- vibromasseur
+- virginité
+- voiture
+- voyage
+- éjaculation
+- évaluation de performance
