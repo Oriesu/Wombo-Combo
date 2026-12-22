@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -1198,12 +1198,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 598,
       "original": "Jo mai m'he penedit d'un missatge enviat avui. Deixa el mòbil i no facis el gilipolles",
       "propuesta": "Jo mai m'he penedit d'un missatge enviat avui. Deixa el mòbil i no facis l'imbècil"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Jo mai m'he corregut sense avisar",
+      "propuesta": "Jo mai m'he escorregut sense avisar"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Jo mai m'he empalmat a classe",
+      "propuesta": "Jo mai he trempat a classe"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Jo mai m'he enrotllat amb algú amb més de 10 anys de diferència amb mi",
+      "propuesta": "Jo mai m'he enrotllat amb algú amb qui em portava més de 10 anys"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Jo mai m'he enrotllat amb algú amb més de 5 anys de diferència amb mi",
+      "propuesta": "Jo mai m'he enrotllat amb algú amb qui em portava més de 5 anys"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Jo mai m'he mudat",
+      "propuesta": "Jo mai he canviat de casa"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Jo mai m'he pegat de hòsties amb algú",
+      "propuesta": "Jo mai m'he fotut d'hòsties amb algú"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
