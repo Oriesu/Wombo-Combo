@@ -79,6 +79,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -2799,12 +2805,460 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "May no ga hima ka ye nga ex do?",
       "propuesta": "May no araŋ ga tammaha kaŋ ga ye nga bako jinaa do?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Ni ga baa ka nyum nda hari yeeno saison froide hinza wala boro hinza kaŋ ni ga ba ma ni wanji?",
+      "propuesta": "Ni ga baa ka nyum nda hari yeeno waati yeeno hinza ra wala boro hinza kaŋ ni ga ba ma ni wanji?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Ni ga baa ka piscine publique hari haŋ wala croissant kaŋ fun ziibi bidon ra ŋwa?",
+      "propuesta": "Ni ga baa ka hari haŋ jama nyumyaŋ nango ra wala buuru kaŋ i na kaa ziibi ra ŋwa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Ni ga baa ka shot haŋ boro kaŋ gonda hamni boobo nombril ra wala boro kaŋ sinda hinji me maayaŋ nda deenoo?",
+      "propuesta": "Ni ga baa ka baji kayna haŋ boro kaŋ gonda hamni boobo nga gunde funo ra wala boro kaŋ sinda hinji sunsum nda deenoo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Ni ga baa ka ni sex barmay waati kulu ni éternuer wala ni si hin ka bébé nda cupcake fay?",
+      "propuesta": "Ni ga baa ka bare alboro wala wayboro waati kulu ni ga atisi wala ni ma si hin ka zanka kayna nda buuru kaanante fay?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Ni ga baa ka bouillie ŋwa jiiri fo wala ni ce-kaynaa ma meuble kar zaari kulu handu hinza?",
+      "propuesta": "Ni ga baa ka kooko ŋwa jiiri fo wala ni ce-ize kaynaa ma fu jinay kar zaari kulu handu hinza?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Ni ga baa ka salade hinne ŋwa ni fundi kulu wala boro ham ŋwa cee fo?",
+      "propuesta": "Ni ga baa ka kobey nda hanƴaŋ hayey hinne ŋwa ni fundi kulu wala boro ham ŋwa cee fo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "Ni ga baa ka ni animal domestique ŋwa wala ni animal domestique ma ni ŋwa?",
+      "propuesta": "Ni ga baa ka ni alman kaŋ ni go ga kuru ŋwa wala a ma ni ŋwa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Ni ga baa ka orgasm te waati kulu boro ci «man no ni ga koy?» wala ni ma yeewu ni boŋ ga waati kaŋ Tal National donni fo tun?",
+      "propuesta": "Ni ga baa ka mani mun waati kulu boro ci ni se «Man no ni ga koy?» wala ni ma yeewu ni boŋ ga waati kaŋ Tal National donni fo tun?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Ni ga baa ka tammaha ni partner ga ni zanba amma a si te, wala a ma ni zanba de ni si bay?",
+      "propuesta": "Ni ga baa ka tammaha ni bako ga ni zanba amma a si te, wala a ma ni zanba de ni si bay?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Ni ga baa ka ni ex foto zeena like accident wala nude photo samba ni goy WhatsApp groupe ra?",
+      "propuesta": "Ni ga baa ka ni bako zeeno bi zeeno suuji bila anniya wala ni bi koonante samba ni goyterey WhatsApp jama ra bila anniya?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Ni ga baa ka homeless boro hinjey depile nda ni hinjey wala gorilla kaŋ cocaine gonda ma ni masturbate nda gaabi?",
+      "propuesta": "Ni ga baa ka boro kaŋ sinda fu hamni kaa nda ni hinjey wala gorilla kaŋ ga kokayin goyandi ma ni hanjo hamna nda nga gaabi kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Ni ga baa ka tun voiture coffre ra bila bay mate no ni koy no, wala ni voiture coffre feeri ka di boro go ga kani ra?",
+      "propuesta": "Ni ga baa ka tun moota banda jinay jisiyaŋ nango ra bila bay mate kaŋ ni koy no, wala a feeri ka di boro kaŋ go ga kani a ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Ni ga baa ka fondre waati kaŋ hari-yangu kar ni wala ni ma ciya hansi ŋwaari?",
+      "propuesta": "Ni ga baa ka hari-yangu ma ni nungu wala ni ma ciya hansi ŋwaari?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Ni ga baa ka dominer wala ka ciya soumis?",
+      "propuesta": "Ni ga baa ka jine bora ciya wala ka hanga boro taŋyaŋey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Ni ga baa ka goy du nda connection, salaire beeri amma boro kulu ga ni wangu, wala goy gaabi te Afrika ra zama ni ma izey faaba nda nooru kayna de boro kulu si ni goyo saabu?",
+      "propuesta": "Ni ga baa ka goy du boro faaba ra nda bana beeri amma boro kulu ga ni wangu, wala goy šenda te ka zankey faaba nda bana kayna de boro kulu si ni goyo saabu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Ni ga baa constipation jiiri fo wala diarrhée jiiri fo?",
+      "propuesta": "Ni ga baa ka si hin ka wa jiiri fo wala gunde zuru jiiri fo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Ni ga baa ka penalty kokorantaa mana furo Coupe du monde finale ra wala goy te ka zankey se ci Père Noël ti i hayrey?",
+      "propuesta": "Ni ga baa ka kubba kokorantaa hasara Duniya Kubba Beeroo benantaa ra wala goy te ka zankey se ci kaŋ Noël baaba ti i hayrey?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Ni ga baa ka sex te nda boro kulu waati kulu ni ga baa wala hay kulu day waati kulu ni ga baa?",
+      "propuesta": "Ni ga baa ka margu nda boro kulu waati kulu ni ga baa wala hay kulu day waati kulu ni ga baa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Ni ga baa ka 50,000 euro du wala ni cere beeroo ma million fo du?",
+      "propuesta": "Ni ga baa ka CFA miliyon 30 du wala ni cere beeroo ma CFA miliyon 600 du?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Ni ga baa ka «Waka Waka» ce nda jinde beeri orgasm kulu ga wala orgasm te waati kulu Shakira donni tun?",
+      "propuesta": "Ni ga baa ka «Waka Waka» ce nda jinde beeri waati kulu mani mun wala mani mun waati kulu Shakira donni tun?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Ni ga baa ka Mickey jinde gonda wala ni fonguyaŋ maa nda camionneur kaŋ gonda jiiri 50 de a ga sigari haŋ jinde?",
+      "propuesta": "Ni ga baa ka Mickey jinde gonda wala ni miiley maa nda moota beeri dirandiko kaŋ gonda jiiri 50 de a ga sigari haŋ jinde?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Ni ga baa ka lycée exam kulu ye te wala pandemic confinement ye ka sintin?",
+      "propuesta": "Ni ga baa ka cawyaŋ fu beeroo yoonayey kulu ye te wala wura dooru beeroo waato kaŋ borey goro i windey ra ye ka sintin?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Ni ga baa ka sex hinne nda me wala hinne nda kambe?",
+      "propuesta": "Ni ga baa ka margu nda me hinne wala nda kambe hinne?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Ni ga baa ka dentiste koy week kulu wala proctologue koy handu kulu?",
+      "propuesta": "Ni ga baa ka hinji safarikoy do koy jirbi iyye kulu wala dubura safarikoy do koy handu kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Ni ga baa ka ni maa ciya Adolf Hitler wala ni ma gonda a moyduma nda moustache?",
+      "propuesta": "Ni ga baa ka ni maa ciya Adolf Hitler wala ni ma gonda a moyduma nda a mehamno?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Ni ga baa ka kaa waati kulu hour fo jina wala kaa waati kulu hour fo banda?",
+      "propuesta": "Ni ga baa ka kaa waati kulu guuru fo jina wala kaa waati kulu guuru fo banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Ni ga baa ka hẽ waati kulu ni orgasm te wala orgasm te waati kulu ni hẽ?",
+      "propuesta": "Ni ga baa ka hẽ waati kulu mani mun wala mani mun waati kulu ni hẽ?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Ni ga baa ka gurjay nda taureau 50 kaŋ gonda chihuahua beeray wala chihuahua fo kaŋ gonda taureau beeray?",
+      "propuesta": "Ni ga baa ka gurjay nda haw alu 50 kaŋ gonda hansi Chihuahua kayno beeray wala Chihuahua fo kaŋ gonda haw alu beeray?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "Ni ga baa ka panda kokorantey wi bila boro ma bay wala ni chef ma ni haawi zaari kulu ni goy-kawey jine?",
+      "propuesta": "Ni ga baa ka panda kokorantey wi bila boro ma bay wala ni goy jine bora ma ni haawi zaari kulu ni goyterey jine?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Ni ga baa ka uriner ni me ra wala ŋwaari ŋwa ni dubura ra?",
+      "propuesta": "Ni ga baa ka harimun te ni me ra wala ŋwaari ŋwa ni dubura ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Ni ga baa ka inab fo uriner wala ananas fo déféquer?",
+      "propuesta": "Ni ga baa ka inab fo harimun te wala ananas fo wa?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Ni ga baa ka uriner ni boŋ ga waati kulu ni haaru wala déféquer ni boŋ ga waati kulu ni humburu?",
+      "propuesta": "Ni ga baa ka harimun te ni boŋ ga waati kulu ni haaru wala wa ni boŋ ga waati kulu ni humburu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Ni ga baa ka bu virgin wala sex te cee jina zaari fo ni bu jina de bay ni na ni fundi zaman daray?",
+      "propuesta": "Ni ga baa ka bu bila margu nda boro abada wala ka margu nda boro cee jina zaari fo ni bu jine de bay ni na ni fundi waato daray?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Ni ga baa ka hay noorukoni de nooru kulu daray jiiri 50 ga, wala hay noorujaŋko de loterie du jiiri 50 ga?",
+      "propuesta": "Ni ga baa ka hay noorukoni de nooru kulu daray jiiri 50 ga, wala hay noorujaŋko de nooru boobo du kaarayaŋ foyray ra jiiri 50 ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Ni fundi ga hima batterie: ni ga baa autonomie hour 4 wala autonomie sinda ban amma ni ga bu jiiri 50 ga?",
+      "propuesta": "Ni fundi ga hima batiri: ni ga baa a ma goy guuru 4 wala a ma goy bila ban amma ni ga bu jiiri 50 ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Ni ga baa ka si nyum abada wala si masturbation te abada?",
+      "propuesta": "Ni ga baa ka si nyum abada wala ka si ni boŋ moo daari abada?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Ni ga baa ka si hin ka ni coude plier wala salut nazi te waati kulu?",
+      "propuesta": "Ni ga baa ka si hin ka ni kanbe gungu lanbu wala Hitler borey foo kaayaa te waati kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Ni ga baa ka si boro fo ba nda ni bine koyne wala goût daray?",
+      "propuesta": "Ni ga baa ka si boro fo ba nda ni bine koyne wala ka ŋwaari kaanayaŋ si maa koyne?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Ni ga baa ka si vacances du koyne wala Fidel Castro discours hour fo maa susubay kulu?",
+      "propuesta": "Ni ga baa ka si fulanzam waati du koyne wala Fidel Castro sanni guuru fo maa susubay kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Ni ga baa ka si alcool haŋ koyne wala koy entretien d'embauche kulu ni bugu?",
+      "propuesta": "Ni ga baa ka si baji haŋ koyne wala ka koy goy ceeciyaŋ hãayaŋ kulu ra ni su?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Ni ga baa ka ni ma haw futu hour hinza nyumyaŋ banda wala ni ma hin ka nyum public nango hinne?",
+      "propuesta": "Ni ga baa ka ni ma haw futu guuru hinza nyumyaŋ banda wala ni ma hin ka nyum jama jine hinne?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Ni ga baa ka seringue ga candi crack tondo ra wala jirbi iyye goro squat fu ra?",
+      "propuesta": "Ni ga baa ka piciri kaŋ i ga safar furu nd'a ga candi crack tondoo ra wala jirbi iyye goro fu kaŋ i goro ra bila fondo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Would you rather sleep eight hours in just ten minutes but wake up screaming 'I'm a toaster!' for another thirty minutes, or never need to sleep but have to stand motionless like a mannequin for two hours every day?",
+      "propuesta": "Ni ga baa ka kani guuru 8 minti 10 ra hinne amma ka tun ka «Ay ti buuru tonandi jinay!» ce nda jinde beeri minti 30 koyne, wala ma si hima ka kani abada amma zaari kulu ka kay guuru 2 bila dira danga boro sawari?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Would you rather turn invisible whenever you want but your clothes remain visible, or walk through walls but trigger an alarm every time?",
+      "propuesta": "Ni ga baa ka hin ka tugu borey moyey ga waati kulu ni ga baa amma i ma ni bankarey di, wala ka bisa cin ra amma jeeri jinde ma tun cee kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Would you rather rewind time five minutes once a day but be chased by a hen for the next 24 hours, or stop time for five minutes a day but lose all your body hair when you do?",
+      "propuesta": "Ni ga baa ka waato ye minti 5 banda zaari ra cee fo amma goro way fo ma ni gana guuru 24 kaŋ ga kaa, wala ka waato kayandi minti 5 zaari kulu amma ni ga ni gaham hamney kulu daray?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Would you rather be able to fly, but only at walking speed, or teleport anywhere but always arrive dressed as a chicken?",
+      "propuesta": "Ni ga baa ka hin ka zuru beene nda boro dirayaa cahãri hinne wala ka bangay nango kulu ra saha fo ra amma ni ga to nda goro bankarey ga ni ga waati kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Would you rather have circus music play every time you enter a room, or have everyone applaud with relief every time you leave?",
+      "propuesta": "Ni ga baa ka farha gaŋayaŋ donni maa waati kulu ni furo fu-ize fo ra wala borey kulu ma kabay nda binekaanay waati kulu ni fatta?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Would you rather have your pants fall down whenever you sneeze, or scream like a goat whenever you yawn?",
+      "propuesta": "Ni ga baa ni mudun ma kaŋ waati kulu ni ga atisi wala ni ma ce danga hincin waati kulu ni ga me feeri jirbi sabbu se?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Ni ga baa ka Niger national team goal kulu ga boro kaŋ ga maan ni ma ni kar gumo wala duniya kaŋ Iniesta na hay Hollande ra de Hollande na Coupe du monde 2010 du?",
+      "propuesta": "Ni ga baa Nijar kubba jama ma gool daŋ cee kulu de boro kaŋ ga maan ni ma ni kar gumo wala ka goro duniya kaŋ ra laabu kaŋ ni si ba na Nijar zeeri Afirka Kubba Beeroo benantaa ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Ni ga baa ka WhatsApp message kulu copy koy ni partner do wala ni zaari kulu ma tabati hamster fo ga kaŋ ga suuban ni ma goro nda baani wala nda futay?",
+      "propuesta": "Ni ga baa ka ni WhatsApp batagaw kulu ma koy ni bako do mo wala ni zaari kulu ma tabati ganji muusu kayna fo ga kaŋ ga suuban ni ma goro nda baani wala nda futay?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Ni ga baa ka conga ra furo waati kulu ni fatta fu wala tun Tal National «Zoy Zoy» donni ga?",
+      "propuesta": "Ni ga baa ka furo borey kaŋ go ga gaana nda cere banda waati kulu ni fatta fu wala ka tun Tal National «Zoy Zoy» donni ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ni ga baa ka koy ni chef banda toilette ra ka salaŋ a se wala goy a diaper barmay sumo gurjay banda?",
+      "propuesta": "Ni ga baa ka koy ni goy jine bora banda salanga ra ka salaŋ a se wala goy te ka a zanka bankaro barmay sumo gurjay banda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Ni ga baa ka audio kulu kaŋ ni du jiiri fo ra ma minute 10 ka bisa wala ni ex nda nga partner taaga foto guna week kulu?",
+      "propuesta": "Ni ga baa ka jinde bataga kulu kaŋ ni du jiiri fo ra ma bisa minti 10 wala ni bako zeeno nda nga bako taaga bi foo guna jirbi iyye kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Ni ga baa next president ma religious extremist wala national football team ma si qualified World Cup ra abada?",
+      "propuesta": "Ni ga baa laabukoy taaga ma ciya addini fondo gaabi gana ko wala Nijar kubba jama ma si hin ka furo Duniya Kubba Beeroo ra abada?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Ni ga baa entertainment kulu ma teleshopping hinne wala heavy metal jinde beeri ma maa public nango kulu ra waati kulu?",
+      "propuesta": "Ni ga baa binekaanay jinay kulu ma dayyaŋ jinayey bangandiyan hinne ciya tele ra wala heavy metal donni ma maa nda jinde beeri jama nango kulu ra waati kulu?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Ni ga baa i ma drogue kilo 20 du ni valise ra wala cadavre ni voiture coffre ra?",
+      "propuesta": "Ni ga baa i ma safar futu kilo 20 du ni foolo ra wala buko ni moota banda jinay jisiyaŋ nango ra?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Ni ga baa kabar ma dira kaŋ ni saamo wala kaŋ ni sex laala?",
+      "propuesta": "Ni ga baa kabar ma dira kaŋ ni saamo wala ni si bay ka margu nda boro?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Ni ga baa Musée national Boubou Hama ma exhibition te ni love-history kulu ga wala ni ma kani ziibi camion ra handu fo?",
+      "propuesta": "Ni ga baa Nijar Musée national Boubou Hama ma ni bakasiney taariki kulu bangandi wala ni ma kani ziibi moota ra handu fo?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Ni ga baa queue kaŋ ni suuban ma ciya lent waati kulu wala toilette ma occupé waati kulu ni ga baa ka koy?",
+      "propuesta": "Ni ga baa fondo wala borey sorro kaŋ ni suuban ma ciya moso ka bisa waati kulu wala boro ma goro salanga ra waati kulu ni ga baa ka koy?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Ni ga baa ka hari hinne haŋ wala haŋyaŋ kulu ma urine goutte fo gonda?",
+      "propuesta": "Ni ga baa ka hari hinne haŋ wala haŋyaŋ kulu ma harimun toŋyaŋ fo gonda?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Ni ga baa requin ma ni kar de ni gonda piscine frite hinne défense se wala ours ma ni kar de ni gonda ballon d'eau hinne?",
+      "propuesta": "Ni ga baa teku hamisa beeri requin ma ni kar de ni gonda hari ciyaŋ sandi hinne ka ni boŋ faaba wala ours ma ni kar de ni gonda buluize kaŋ to nda hari hinne?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Ni ga baa i ma uriner ni ga wala i ma yeewu ni ga?",
+      "propuesta": "Ni ga baa i ma harimun te ni ga wala i ma yeewu ni ga?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Ni ga baa ni partner ma ni goro ka nga reproche maa goy banda zaari kulu wala oral sex kulu ma laala de ma ni dooru?",
+      "propuesta": "Ni ga baa ni bako ma ni gorandi ka nga asaarawey maa goy banda zaari kulu wala waati kulu i ga ni hanjo sunsum nda me i ma a te nda laala ka ni dooru?"
+    },
+    {
+      "ruta": "ios/game_data_dje.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
+      "propuesta": "Ni ga baa zanka kayney kulu ma ni cebe ka hẽ wala boro zeeney kulu ma tammaha kaŋ ni gonda i garaw?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
