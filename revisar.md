@@ -45,3 +45,80 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Bodo — game_data_brx.json
 
 - Impostor [0,32,63,117,127,162,183,176,218,236,276,297]: comprobar la distinción de términos regionales de insectos, instrumentos, animales acuáticos, lácteos y animales silvestres; en especial `बेरेमा/बेरे` (abeja/avispa), `इस्ला/आंखेम नाथुर` (tipos de gamba), `गाइखेर/गाइखेर दाखा` (leche/cuajada) y `खेंसियाल/गाद्रा` (zorro/chacal). Se usó el [diccionario Bihung](https://bihung.org/) como apoyo; los préstamos de fauna e instrumentos poco habituales requieren confirmación local.
+
+## Bloque activo de auditoría
+<!-- AUDIT-START -->
+{
+  "vuelta": 1,
+  "archivo": "game_data_ckb.json",
+  "base": "16a747fb2747a0ce44607e0d71267b2e0bc598c2",
+  "blobs": {
+    "ios/game_data_ckb.json": "e8e7e6feb9a6e6e8c8418f73ab99f5f8f7a81bc0",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "ios/game_data_en_world.json": "54374a27d446d8cad9cde00ab3425abe00876bbc",
+    "non_ios/game_data_ckb.json": "f3b0f1790a406d685a8eb77a2dfe0e6f8ad4074d",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
+  },
+  "revisado": {
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          19
+        ]
+      ]
+    },
+    "non_ios": {}
+  },
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "بە نۆرە ناوی شارە سەرەکییەکانی کوردستان و ناوچەکانی دەوروبەر بڵێن",
+      "propuesta": "بە نۆرە ناوی پایتەختەکانی ڕۆژهەڵاتی ناوەڕاست بڵێن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "بە نۆرە وتە بەناوبانگەکانی زنجیرەیەکی کۆمیدیی کوردی بڵێن کە پێشتر هەمووتان لەسەری ڕێککەوتوون",
+      "propuesta": "بە نۆرە وتە بەناوبانگەکانی زنجیرەی سپۆنج بۆب بڵێن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "بە نۆرە ناوی ئامێری میوزیک بڵێن",
+      "propuesta": "بە نۆرە ناوی ئامێرەکانی مۆسیقا بڵێن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "بە نۆرە ناوی مارکەکانی کحول بڵێن",
+      "propuesta": "بە نۆرە ناوی مارکەکانی خواردنەوە کحولییەکان بڵێن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "بە نۆرە ناوی کاراکتەرەکانی Simpsons بڵێن",
+      "propuesta": "بە نۆرە ناوی کەسایەتییەکانی زنجیرەی سیمپسۆن بڵێن"
+    },
+    {
+      "ruta": "ios/game_data_ckb.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "بە نۆرە ناوی پۆزیشنی Kamasutra بڵێن",
+      "propuesta": "بە نۆرە ناوی شێوازەکانی سێکس لە کاماسوترا بڵێن"
+    }
+  ],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    20
+  ]
+}
+<!-- AUDIT-END -->
