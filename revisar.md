@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          359
         ]
       ]
     },
@@ -1541,12 +1541,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Jeg har aldrig faket en orgasme",
       "propuesta": "Jeg har aldrig foregivet at få en orgasme"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Jeg har aldrig haft sex med mit kæledyr i samme rum",
+      "propuesta": "Jeg har aldrig haft sex, mens mit kæledyr så på"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "Jeg har aldrig haft sex ude i naturen",
+      "propuesta": "Jeg har aldrig haft sex i skoven"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Jeg har aldrig brugt penge på at spare mig selv for en latterlig mængde kræfter.",
+      "propuesta": "Jeg har aldrig brugt penge bare for at spare mig selv for en latterligt lille indsats."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Jeg har aldrig brugt mere end 400 euro på tøj på én dag",
+      "propuesta": "Jeg har aldrig brugt mere end 3.000 kr. på tøj på én dag"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "Jeg har aldrig tappet på noget og forventede, at det ville virke igen.",
+      "propuesta": "Jeg har aldrig givet noget et lille slag i håb om, at det ville virke igen."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Jeg har aldrig talt med et kæledyr, som om de helt forstod alle mine problemer.",
+      "propuesta": "Jeg har aldrig talt med et kæledyr, som om det forstod alle mine problemer."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Jeg har aldrig taget 30 praktisk talt identiske billeder for at ende med at uploade det første.",
+      "propuesta": "Jeg har aldrig taget 30 næsten ens billeder for til sidst at lægge det første op."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Jeg har aldrig givet eller fået brystsex",
+      "propuesta": "Jeg har aldrig fået eller givet sex mellem brysterne"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Jeg har aldrig dyrket bungee jumping",
+      "propuesta": "Jeg har aldrig sprunget elastikspring"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Jeg har aldrig sextet",
+      "propuesta": "Jeg har aldrig udvekslet seksuelle beskeder med nogen"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Jeg har aldrig livestreamet på Twitch",
+      "propuesta": "Jeg har aldrig sendt live på Twitch"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Jeg har aldrig holdt en præsentation uden tidligere at have læst det dias, der blev tildelt mig.",
+      "propuesta": "Jeg har aldrig holdt en præsentation uden først at have læst den side, jeg skulle fremlægge."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "Jeg har aldrig fremprovokeret en taktisk opkast for at kunne fortsætte med at drikke",
+      "propuesta": "Jeg har aldrig kastet op med vilje for at kunne fortsætte med at drikke"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Jeg har aldrig gået til en eksamen mere afhængig af tro end viden.",
+      "propuesta": "Jeg er aldrig gået til eksamen med mere tro på mirakler end på min faglige viden."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Jeg har aldrig prøvet at ordne noget derhjemme, jeg har gjort det værre og så har jeg ladet som om, at det allerede var sådan.",
+      "propuesta": "Jeg har aldrig prøvet at reparere noget derhjemme, gjort det værre og derefter ladet, som om det allerede var sådan."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Jeg har aldrig spillet strip poker",
+      "propuesta": "Jeg har aldrig spillet strip-poker"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Jeg har aldrig stille dømt alle i offentlig transport.",
+      "propuesta": "Jeg har aldrig siddet i offentlig transport og dømt alle de andre passagerer i mit stille sind."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Jeg har aldrig læst en notifikation uden at åbne beskeden for ikke at blive vist online.",
+      "propuesta": "Jeg har aldrig læst en besked i en notifikation uden at åbne den, for ikke at blive vist som aktiv."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Jeg er aldrig nået til slutningen af nytårsnedtællingen med munden stadig fuld af kransekage.",
+      "propuesta": "Jeg har aldrig kaldt en lærer for 'mor'"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "Jeg har aldrig brugt shapewear",
+      "propuesta": "Jeg har aldrig brugt formende undertøj"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Jeg har aldrig lugtet mad for at afgøre, om det stadig var lovligt at spise det.",
+      "propuesta": "Jeg har aldrig lugtet til mad for at afgøre, om det stadig var forsvarligt at spise den."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Jeg har aldrig betalt for noget og sagt 'I kan bare MobilePay mig' vel vidende, at jeg skulle jagte nogen i ugevis.",
+      "propuesta": "Jeg har aldrig lagt ud for noget og sagt »I kan bare sende pengene på MobilePay«, vel vidende at jeg skulle rykke nogen i ugevis."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Jeg har aldrig bestilt en salat og derefter stjålet mad fra andre.",
+      "propuesta": "Jeg har aldrig bestilt en salat og derefter taget af de andres mad."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Jeg har aldrig tænkt timer senere over det perfekte svar, jeg skulle have givet.",
+      "propuesta": "Jeg har aldrig fundet på det perfekte svar flere timer efter, at jeg skulle have givet det."
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Jeg har aldrig tabt mere end 100 euro på et kasino",
+      "propuesta": "Jeg har aldrig tabt mere end 750 kr. på et kasino"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    360
   ]
 }
 <!-- AUDIT-END -->
