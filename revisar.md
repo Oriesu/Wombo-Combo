@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          149
+          299
         ]
       ]
     },
@@ -946,12 +946,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Jo mai he donat esperma",
       "propuesta": "Jo mai he donat esperma per a reproducció assistida"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Jo mai he estat a la friendzone",
+      "propuesta": "Jo mai he volgut lligar amb algú que només em veia com una amistat"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Jo mai he fingit ser el nòvio d'algú",
+      "propuesta": "Jo mai he fingit ser la parella d'algú"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Jo mai he fet 30 fotos pràcticament iguals per acabar pujant la primera.",
+      "propuesta": "Jo mai he fet 30 fotos pràcticament iguals per acabar penjant la primera."
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Jo mai he fet ponting",
+      "propuesta": "Jo mai he fet un salt de pont"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "Jo mai he fet un simpa",
+      "propuesta": "Jo mai he marxat d'un local sense pagar el compte"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Jo mai he fet un striptease",
+      "propuesta": "Jo mai he fet un estriptís"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "Jo mai he anat a un club de striptease",
+      "propuesta": "Jo mai he anat a un club d'estriptís"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Jo mai he jugat a la galeta",
+      "propuesta": "Jo mai he jugat al joc sexual de la galeta"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Jo mai he jugat al strip poker",
+      "propuesta": "Jo mai he jugat al pòquer de despullar-se"
+    },
+    {
+      "ruta": "ios/game_data_ca.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Jo mai he portat brackets",
+      "propuesta": "Jo mai he portat aparell dental"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    150
+    300
   ]
 }
 <!-- AUDIT-END -->
