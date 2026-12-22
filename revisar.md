@@ -61,13 +61,160 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Vyjmenuj 3 důvody, proč je lepší být single",
+      "propuesta": "Vyjmenuj 3 důvody, proč je lepší nemít partnera ani partnerku"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Vyjmenuj 3 věci, které se můžou stát v darkroomu v klubu",
+      "propuesta": "Vyjmenuj 3 věci, které se můžou stát v temné místnosti v nočním klubu"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Vyjmenuj 3 věci, které se můžou pokazit během živého streamu o sexuálních fantaziích",
+      "propuesta": "Vyjmenuj 3 věci, které se můžou pokazit během živého vysílání o sexuálních fantaziích"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Vyjmenuj 3 způsoby, jak někoho tahat za nos a zdržovat ho",
+      "propuesta": "Vyjmenuj 3 způsoby, jak někoho odbýt a nic mu neslíbit"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Vyjmenuj 3 survival výzvy, které bys vyhrál/a",
+      "propuesta": "Vyjmenuj 3 zkoušky přežití, ve kterých bys vyhrál/a"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Vyjmenuj 3 důvody, proč před někým skrývat svoje stories na Instagramu",
+      "propuesta": "Vyjmenuj 3 důvody, proč před někým skrývat svoje příběhy na Instagramu"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Vyjmenuj 3 důvody, kvůli kterým bys změnil/a sexuální orientaci",
+      "propuesta": "Vyjmenuj 3 důvody, proč bys šel/šla na rande s někým stejného pohlaví"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Vyjmenuj 3 výhody randění s malým člověkem",
+      "propuesta": "Vyjmenuj 3 výhody randění s někým menšího vzrůstu"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Dej 3 výmluvy, kterými bys přesvědčil/a dítě, že jste neměli orální sex, když otevřelo dveře",
+      "propuesta": "Dej 3 výmluvy, kterými bys přesvědčil/a své dítě, že jste neměli orální sex, když otevřelo dveře"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Dej 3 důvody, proč mít sex v MHD nebo veřejné dopravě",
+      "propuesta": "Dej 3 důvody, proč mít sex ve veřejné dopravě"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Dej 3 důvody, proč v reality show předstírat, že jsi single",
+      "propuesta": "Dej 3 důvody, proč v reality show předstírat, že nemáš partnera ani partnerku"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Dej 3 důvody, proč mít sex s otcem i synem, ale ne s Duchem svatým",
+      "propuesta": "Dej 3 důvody, proč mít sex s otcem i jeho dospělým synem"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Vyjmenuj 3 reakce, kdyby ti partner nebo partnerka daroval/a strap-on",
+      "propuesta": "Vyjmenuj 3 reakce, kdyby ti partner nebo partnerka daroval/a připínací dildo"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Vyjmenuj 3 aplikace, bez kterých se neobejde žádný single",
+      "propuesta": "Vyjmenuj 3 aplikace, bez kterých se neobejde nikdo bez partnera"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Vyjmenuj 3 věci, které vydrží kratší dobu než Katalánská republika",
+      "propuesta": "Vyjmenuj 3 věci, které vydrží kratší dobu než novoroční předsevzetí"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Vyjmenuj 3 Erasmus destinace, kde víš, že bys měl/a víc sexu",
+      "propuesta": "Vyjmenuj 3 místa, kam bys jel/a na Erasmus a kde víš, že bys měl/a víc sexu"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Vyjmenuj 3 problémy s randěním s nymfomankou nebo nymfomanem",
+      "propuesta": "Vyjmenuj 3 problémy s randěním s někým, kdo je závislý na sexu"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Vyjmenuj 3 výhody golden showeru",
+      "propuesta": "Vyjmenuj 3 výhody zlatého deště"
+    },
+    {
+      "ruta": "ios/game_data_cs.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Vyjmenuj 3 důvody, proč si namazat penis Caesar dresinkem",
+      "propuesta": "Vyjmenuj 3 důvody, proč si namazat penis dresinkem na salát Caesar"
+    }
+  ],
   "siguiente": [
     "ios",
-    "rules",
+    "quienMasProbableFrases",
     0
   ]
 }
