@@ -89,7 +89,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -3287,12 +3287,439 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "कि सारे छोटे बच्चे तुहाडे कोल इशारा करदे ने ते रोना शुरू करदे ने या सारे बड़े लोक तुहानू गलती नाल किसे ऐसे व्यक्ति दे रूप च समझदे ने जो उंदे कोल पैसे दा कर्जा रखदा है?",
       "propuesta": "सारे निक्के बच्चे तेरी ओर इशारा करियै रोना शुरू करन जां सारे बुजुर्ग तुगी गलती कन्नै ओह् बंदा समझन जिसने उं'दे पैसे देने न?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "सारे flat-earther होन जां सारे मुंह खोलियै चबान?",
+      "propuesta": "सारे धरती गी चपटी मन्नन आह्ले होन जां सारे मुंह खोलियै चबान?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "तेरी मां erotic stories लिखै ते main character तूं होवें जां in-laws दे living room च तेरी nude portrait होवे?",
+      "propuesta": "तेरी मां कामुक क्हानियां लिखै ते उं'दे च मुख्य किरदार तूं होवें जां तेरे सस्स-सौह्रे दे खाने आह्ले कमरे च तेरी नंगी तस्वीर लगी होवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "तेरी मां तुगी leash कन्नै घुमाए जां हर बेल्लै गोद च चक्की फिरे?",
+      "propuesta": "तेरी मां तुगी पट्टे कन्नै घुमाए जां हर बेल्लै गोद च चुक्की फिरै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "नमा boss ओ ex होवे जेह्ड़ा तुगी hate करदा ऐ जां school च जिसगी तूं bully करदा हा ओ होवे ते ओ बी तुगी hate करदा होवे?",
+      "propuesta": "नमां कम्म दा मालिक तेरा पुराना प्रेमी साथी होवै जेह्ड़ा तुगी नफरत करदा ऐ जां स्कूल च जिसगी तूं तंग करदा हा ओह् होवै ते ओह् बी तुगी नफरत करदा होवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "partner sex करदे रोवै जां तुगी बहुत गंदी गालियां देवे?",
+      "propuesta": "तेरा प्रेमी साथी हमबिस्तर होंदे रोवै जां तुगी बड़ी गंदी गालियां देऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "partner तेरे best friend कन्नै sex करै जां तेरे family चा कुसै कन्नै?",
+      "propuesta": "तेरा प्रेमी साथी तेरे सभनें शा खास दोस्त कन्नै हमबिस्तर होऐ जां तेरे परिवार चा कुसै कन्नै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "partner तुगी same gender दे बंदे आस्तै छोड़ै जां opposite gender दे बंदे आस्तै?",
+      "propuesta": "तेरा प्रेमी साथी तुगी अपने गै लिंग दे बंदे आस्तै छोड़ै जां दूए लिंग दे बंदे आस्तै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "partner public च हर बेल्लै ‘मेरी जान’ आखै जां तेरी voodoo doll रखै ते fight च इस्तेमाल करै?",
+      "propuesta": "तेरा प्रेमी साथी सारें सामने हर बेल्लै «मेरी जान» आखै जां तेरे नांऽ दा जादू-टोने आह्ला पुतला रखै ते लड़ाई बेल्लै इस्तेमाल करै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "partner हर sex ते तेरे सिर ते bag पावै जां बाद च performance review देवे?",
+      "propuesta": "तेरा प्रेमी साथी हर बारी हमबिस्तर होंदे तेरे सिर पर थैला पावै जां बाद च तेरे प्रदर्शन गी नंबर देऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "partner दे शरीर ते ex दा नांऽ tattoo होवे ते हटाना नेईं चाहै, जां तुंदे शरीर ते अपना नांऽ tattoo करवाने दा obsession होवे?",
+      "propuesta": "तेरे प्रेमी साथी ने शरीर पर पुराने साथी दा नांऽ गुदाया होवै ते ओह् उसी हटाना नेईं चाहै जां तेरे शरीर पर अपना नांऽ गुदाने दी जिद्द करै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "partner दा इक lover होवे जिस कन्नै सचमुच प्यार करदा होवे जां बहुत सारे lovers होन पर कुसै कन्नै प्यार नेईं?",
+      "propuesta": "तेरे प्रेमी साथी दा इक गुप्त प्रेमी होवै जिस कन्नै ओह् सचमुच प्यार करदा होवै जां बड़े सारे होन पर कुसै कन्नै प्यार नेईं?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "क्या तुस्सां अपनी खुद दी छाया तुसेंगी दिन च त्रै बारी मारने दी कोशश करना पसंद करगे, या अपने आप गी वृषण दे मरोड़ दा सामना करना पसंद करगे?",
+      "propuesta": "तेरा परछांवा रोज त्रै बारी तुगी मारने दी कोशिश करै जां तेरे अंडकोष च मरोड़ पवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "तेरे पाद car horn वांग बज्जन जां हर पेशाब ते Tarzan वांग चिल्लाना पवै?",
+      "propuesta": "तेरे पाद गड्डी दे हार्न आह्ङर बज्जन जां हर बारी पेशाब करदे टारज़न आह्ङर चिल्लाना पवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "in-laws चा इक तुगी दिल कन्नै hate करै जां तुंदे प्रति बहुत physically attracted होवे ते साफ दिखै?",
+      "propuesta": "तेरे सस्स-सौह्रे चा इक तुगी दिल कन्नै नफरत करै जां तेरे शरीर पर फिदा होवै ते एह् साफ दिक्खै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "अपने ex दे baby रूप च reincarnate होना जां दुनिया दा सब थमां खुश कुत्ता?",
+      "propuesta": "अपने पुराने प्रेमी साथी दे बच्चे दे रूप च दोबारा जन्म लैना जां दुनिया दे सभनें शा खुश कुत्ते दे रूप च?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "हर बारी parents sex करदे होन तुगी पता लग्गै जां हर बारी तूं sex करें parents गी पता लग्गै?",
+      "propuesta": "हर बारी मां-बाप हमबिस्तर होन तुगी पता लग्गै जां हर बारी तूं होवें मां-बाप गी पता लग्गै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "सारे लोक केह् सोचदे न एह् तुगी पता होवे जां सारे तेरा हर thought जानन?",
+      "propuesta": "सारे लोक केह् सोचदे न एह् तुगी पता होवै जां सारे तेरी हर सोच जानन?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "cake ते बैठना जां cake खाना?",
+      "propuesta": "केक पर बैठना जां उसी खाना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "हर bathroom visit च लग्गै कोई दिक्खदा ऐ जां हर masturbation च?",
+      "propuesta": "हर बारी गुसलखाने जांदे लग्गै कोई दिक्खदा ऐ जां हर बारी अपने आप गी काम-सुख दिंदे?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "गलत कारण कन्नै public cancellation जां कदें oral sex नेईं मिलना?",
+      "propuesta": "गलती कन्नै सारे लोक तेरे खिलाफ होई जान जां कदें मुंह कन्नै यौन सुख नेईं मिलै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "चंगे millionaire दा slave होना जां complete asshole दा partner?",
+      "propuesta": "चंगे करोड़पति दा गुलाम होना जां बड़े हरामी बंदे दा प्रेमी साथी?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "सचमुच bad luck होवे पर कुसै गी पता नेईं जां bad luck नेईं होवे पर सारे मन्नन जे तूं मनहूस ऐं?",
+      "propuesta": "सचमुच मनहूस होवें पर कुसै गी पता नेईं जां मनहूस नेईं होवें पर सारे तुगी मनहूस मन्नन?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "invisible होना जां उड़ सकना?",
+      "propuesta": "अदृश्य होना जां उड्डी सकना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "anti-vax campaign दा face होना जां climate-denial campaign दा?",
+      "propuesta": "टीके दे खिलाफ अभियान दा चेहरा होना जां मौसम दे बदलाव गी झूठ आखने आह्ले अभियान दा?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "office च सारे तुगी hate करन पर promotions मिलदियां रौह्न जां सारे प्यार करन पर career कदें आगे नेईं वधै?",
+      "propuesta": "कम्म पर सारे तुगी नफरत करन पर तुगी तरक्की मिलदी रौह्वै जां सारे प्यार करन पर कदें तरक्की नेईं होऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "professional life च mediocre होना जां lover दे रूप च?",
+      "propuesta": "अपने कम्म च औसत दर्जे दा होना जां प्रेमी दे रूप च?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "racist होना जां homophobic?",
+      "propuesta": "नस्लवादी होना जां समलैंगिक लोकें कन्नै नफरत करना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "drugs कन्नै बरबाद brilliant musician होना जां पूरी health वाला mediocre musician?",
+      "propuesta": "नशीले पदार्थें कन्नै बरबाद होआ बड्डा संगीतकार होना जां पूरी सेहत आह्ला औसत संगीतकार?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "cult guru होना जां drug-trafficking network दा boss? जवाब justify कर",
+      "propuesta": "कुसै अंधविश्वासी संप्रदाय दा गुरु होना जां नशीले पदार्थें दी तस्करी दा सरगना? अपना जवाब समझा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "suppository होना जां toilet brush?",
+      "propuesta": "गुदा राहें पाने आह्ली दवाई होना जां शौचालय साफ करने आह्ला ब्रश?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "vegan होना जां feminist?",
+      "propuesta": "जानवरें थमां मिलने आह्ली कोई चीज़ नेईं खाना जां समान स्त्री अधिकारें दा समर्थक होना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "सारी जिंदगी virgin रहना जां cancer होना?",
+      "propuesta": "सारी जिंदगी कदें हमबिस्तर नेईं होना जां कैंसर होना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "butt सिरफ पत्तें कन्नै साफ करना जां हर हफ्ते 10 घंटे reality TV/gossip channels दिक्खना?",
+      "propuesta": "पिछवाड़ा सिरफ पत्तें कन्नै साफ करना जां हर हफ्ते 10 घंटे चुगलखोरी आह्ले टीवी चैनल दिक्खना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "orgasm आस्तै 3 घंटे लग्गन जां 40 seconds?",
+      "propuesta": "वीर्य निकलने च त्रै घंटे लग्गन जां 40 सेकंड?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "butt ते tattoo जां tongue piercing? कीऽ?",
+      "propuesta": "पिछवाड़े पर गोदना गुदाना जां जीभ च छेद कराइयै गह्ना पाना? कीऽ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "penis दा tattoo जां ex दा नांऽ?",
+      "propuesta": "लिंग दी तस्वीर गुदाना जां अपने पुराने प्रेमी साथी दा नांऽ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "दो मुंह जां दो anus?",
+      "propuesta": "दो मुंह जां दो गुदाएं होना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "ex दा चेहरा जां ex दा शरीर?",
+      "propuesta": "अपने पुराने प्रेमी साथी दा चेहरा जां ओदा शरीर?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "हर बेल्लै पेशाब लग्गेआ महसूस होना जां cliff थमां गिरदे वांग feeling?",
+      "propuesta": "हर बेल्लै पेशाब लग्गेआ महसूस होना जां खड्ड थमां डिग्गदे आह्ङर महसूस होना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "हर रात कान कोल mosquito buzz कन्नै सुत्तना जां जदूं कोई गल्ल करै background च ‘Baby Shark’ बज्जै?",
+      "propuesta": "हर रात कान कोल मच्छर दी भिनभिनाहट कन्नै सुत्तना जां जदूं बी कोई गल्ल करै पिच्छें «Baby Shark» बज्जै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "आविष्कार कीती गेदी कहावतें दे जरिए खास तौर उप्पर संवाद करना पौंदा ऐ जां तुंदी सारी गल्लबात बेतुका नैतिकता कन्नै खत्म होई जंदी ऐ?",
+      "propuesta": "सिरफ अपने बनाए मुहावरें कन्नै गल्ल करना जां हर गल्लबात इक बेतुके सबक कन्नै मुकानी पवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "तकिए कन्नै सोना पौंदा ऐ जेह्ड़ा हमेशा गर्म होंदा ऐ जां शावर हेड कन्नै शावर करना पौंदा ऐ जेह्ड़ा तुसेंगी साबुन पींदे होई बेइज्जत करदा ऐ?",
+      "propuesta": "हमेशा गरम रौह्ने आह्ले सिरहाने पर सुत्तना जां नहाने आह्ले फव्वारे कोला बेइज्जती सुननी जदूं तूं साबुन ला रेहा होवें?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "देश थमां exile होना जां सारी जिंदगी देश थमां बाहर नेईं जा सकना?",
+      "propuesta": "देश थमां निकाला होना जां सारी जिंदगी देश थमां बाह्र नेईं जाई सकना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "हर गल्ल hand puppet कन्नै करना जां तेरा इकलौता partner silicone sex doll होवे?",
+      "propuesta": "हर गल्ल हत्थ दी कठपुतली राहें करना जां तेरा इक्कला प्रेमी साथी सिलिकॉन दी यौन गुड़िया होवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "हर नौकरी दे इंटरव्यू च डायनासोर दी पोशाक पानी पौंदी ऐ या हर शादी च जोकर दे कपड़े पाईये दिखाई देनी पौंदी ऐ?",
+      "propuesta": "हर नौकरी दे साक्षात्कार च डायनासोर दा भेस पाना पवै जां हर ब्याह च मसखरे दा भेस पाना पवै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "इक bumblebee हर बेल्लै moon वांग तेरे चक्कर लावै जां घर थमां निकलदे हर बारी horse दे anus थमां keys कड्डनियां पैन?",
+      "propuesta": "इक भौंरा हर बेल्लै चन्नै आह्ङर तेरे चक्कर लांदा रौह्वै जां घर थमां निकलदे हर बारी घोड़े दी गुदा थमां चाबियां कड्डनियां पैन?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "चोरी करने आला robotic arm जां लोकें दे butt छूने आला robotic arm?",
+      "propuesta": "चोरी करने आह्ली मशीनी बांह जां लोकें दे पिछवाड़े छूने आह्ली मशीनी बांह?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "बहुत ugly face पर amazing body जां beautiful face पर awful body?",
+      "propuesta": "पिछवाड़े आह्ङर बदसूरत चेहरा पर शानदार शरीर जां बड़ा सोह्ना चेहरा पर बदसूरत शरीर?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "पूरा trust पर passion नेईं वाली relation जां पूरा passion पर trust नेईं वाली?",
+      "propuesta": "पूरा भरोसा पर कोई रोमांच नेईं आह्ला रिश्ता जां पूरा जुनून पर कोई भरोसा नेईं आह्ला रिश्ता?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "sugar दी severe allergy जां oral sex दी?",
+      "propuesta": "चीनी थमां बड़ी भयंकर एलर्जी जां मुंह कन्नै यौन सुख थमां?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "अपने friends कन्नै terrible foreplay जां grandparents कन्नै amazing foreplay?",
+      "propuesta": "अपने दोस्तें कन्नै हमबिस्तर होने थमां पैह्लें बड़ी खराब छेड़छाड़ जां अपने दादा-दादी कन्नै बड़ी जबरदस्त छेड़छाड़?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "दंदें दी जगह pubic hair जां pubic hair दी जगह दंद?",
+      "propuesta": "दंदें दी जगह गुप्त अंगें दे बाल जां गुप्त अंगें दे बालें दी जगह दंद?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "सारी जिंदगी baby voice जां old-person voice?",
+      "propuesta": "सारी जिंदगी निक्के बच्चे दी आवाज जां बुजुर्ग दी आवाज?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "कर्ज चुकाना ऐ: mafia थमां loan लैना जां परिचित बंदे गी kidnap करियै ransom मंगना?",
+      "propuesta": "कर्ज चुकाना ऐ: अपराधी गिरोह थमां उधार लैना जां परिचित बंदे गी अगवा करियै फिरौती मंगना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "इक साल prison toilets साफ करना जां गलती कन्नै 3 महीने mental hospital च बंद होना?",
+      "propuesta": "इक साल जेल दे शौचालय साफ करना जां गलती कन्नै 3 महीने मानसिक रोगें दे अस्पताल च बंद होना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "कुसै गी sex करदे दिक्खना जां कोई तुगी करदे दिक्खै?",
+      "propuesta": "कुसै गी हमबिस्तर होंदे दिक्खना जां कोई तुगी हमबिस्तर होंदे दिक्खै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "हत्थें च boxing gloves कन्नै जीना जां पैरें च flippers कन्नै?",
+      "propuesta": "हत्थें च मुक्केबाजी दे दस्ताने कन्नै जीना जां पैरें च तैरने आह्ले मेंढक-पैरें आह्ङर पंख कन्नै?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "‘1984’ वाली society च जीना जां total anarchy च?",
+      "propuesta": "«1984» आह्ले समाज च जीना जां बिल्कुल बिना शासन-व्यवस्था दे?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "porn बिना दुनिया जां हर साल Purge होने वाली दुनिया?",
+      "propuesta": "बिना अश्लील फिल्में दे दुनिया जां ऐसी दुनिया जित्थें हर साल इक दिन अपराधें दी खुल्ली छूट होऐ?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "हर सवेरै उठदे उल्टी करना जां incontinence?",
+      "propuesta": "हर सवेरै उठदे गै उल्टी करना जां पेशाब ते टट्टी रोकने पर काबू नेईं रौह्ना?"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "खौलती चाय गिरनी गै ऐ: नमे computer ते गिरै जां private parts ते?",
+      "propuesta": "खौलदी चाय डुल्ली जंदी ऐ: नमें कंप्यूटर पर डुल्लै जां गुप्त अंगें पर?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
