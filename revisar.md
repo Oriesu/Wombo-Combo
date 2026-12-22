@@ -157,7 +157,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          99
+          189
         ]
       ]
     }
@@ -20308,6 +20308,629 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Joueur kaŋ ni ga baa dessin te. Da boro kulu mana bay may no, ni ga haŋ; da i bay, dessin bora ma haŋ",
       "propuesta": "Ciyako kaŋ ni ga baa bi hantum! Da boro kulu mana bay may no, ni ga haŋ; da i bay, ciyako kaŋ bi ni hantum ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Hanji dessin te mate kaŋ ga cimi ka bisa",
+      "propuesta": "Hanji bi hantum mate kaŋ ga cimi ka bisa."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Kyrgyzstan capitale ci wala gorgée hinka haŋ. O ga ni se!",
+      "propuesta": "Kyrgyzstan laabu boŋ kwaara maa ci wala haŋyaŋ kayna hinka haŋ. O ga ni se!"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Tour hinka ra, ni nda joueur kaŋ go ni jine ma care challenge te",
+      "propuesta": "Waati kaŋ araŋ kulu ga ciya cee hinka ra, ni nda ciyako kaŋ go ni jine ma cere ciyaŋ te."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "Second 20 ra joueurey ga hin ka hay-izey fo ni ga nda ni kar. Ni ga hin ka zuru amma si ni boŋ hallasi wala tugu",
+      "propuesta": "Segon 20 ra ciyakey ga hin ka hay-izey hur ni ga nda ni kar. Ni ga hin ka zuru amma si ni boŋ hallasi wala tugu."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "Second 20 ra exercise te nango folloku ra nda donni, joueurey ma hay fo ni ga. Da ni wanji, gorgée gu haŋ",
+      "propuesta": "Segon 20 ra gaham gaabandi nango folloku ra nda donni, ciyakey ma hay fo hur ni ga, wala haŋyaŋ kayna gu haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Tour hinka kaŋ ga kaa ra, hay kulu te slow motion wala gorgée hinza haŋ",
+      "propuesta": "Hala araŋ kulu ga ciya cee hinka kaŋ ga kaa, hay kulu te moso gumo wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Tour fo ra ---- nda ni ma care di, wala araŋ hinka ma gorgée hinza haŋ",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, ---- nda ni ma cere di, wala araŋ hinka ma haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Tour fo ra ni kambe daŋ ni voisin kambe ŋwaari épaule ga, ni ce daŋ voisin kambe wowa ga. Da ni mana te wala ni na afo kaa, gorgée taaci haŋ",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, ni kambe daŋ ciyako kaŋ go ni kambe ŋwaari jampa ga, ni ce daŋ ciyako kaŋ go ni kambe wowa ga. Da ni mana te wala ni na afo kaa, haŋyaŋ kayna taaci haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Tour fo ra ni ti game caster; hay kulu kaŋ ga te narration te, wala gorgée hinka haŋ",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, ni ti foyray baaru ciko; hay kulu kaŋ ga te ci, wala haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Tour fo ra ni ti T-Rex. Si ni kambe gollo kaa ni gaham ga, wala gorgée hinza haŋ",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, ni ti T-Rex. Si ni kambe golley kaa ni gaham ga, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Tour fo ra salaŋ nda ni jinde sexy beeroo",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, salaŋ nda jinde kaŋ ga boro baayaŋ tunandi ka bisa."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Tour fo ra ni kambe tun waati kulu ni ba ka salaŋ, de batu permission. Da ni mana te, gorgée hinza haŋ",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, ni kambe tun waati kulu ni ba ka salaŋ, de batu hala i ni fondo no. Da ni mana te, haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Tour fo ra waati kulu joueur kaŋ go ni kambe wowa haŋ, a maa ci a hangay ra nda jinde sexy",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, waati kulu ciyako kaŋ go ni kambe wowa haŋ, a maa ci a hangay ra nda jinde kaŋ ga baayaŋ tunandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Tour fo ra sentence kulu ban nda «hala China borey mo ga bay wo». Dinyaŋ kulu ga gorgée fo",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, sanni kulu ban nda «Hala China borey mo ga bay wo». Dinyaŋ kulu ga haŋyaŋ kayna fo haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Tour fo ra, waati kulu ni haŋ ni ma orgasm jinde te banda. Da ni din, haŋ koyne",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, waati kulu ni haŋ ni ma daari binekaanu jinde te banda. Da ni din, haŋ koyne."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Tour fo ra, waati kulu ni haŋ ni ma ci: «Ay ga sex ba»",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, waati kulu ni haŋ ni ma ci: «Ay ga baa ka margu nda boro»."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Tour fo ra, waati kulu ni ga hima ka haŋ, joueur kaŋ go ni kambe ŋwaari ma ni haŋandi",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, waati kulu ni ga hima ka haŋ, ciyako kaŋ go ni kambe ŋwaari ma ni haŋandi."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Tour fo ra, waati kulu joueur fo ci ni ma tufay, ni ma tufay container folloku ra",
+      "propuesta": "Hala araŋ kulu ga ciya cee fo, waati kulu ciyako fo ci ni ma tufay, ni ma tufay gaasu folloku ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "Groupe ma suuban may no ni ga sumbay, wala gorgée hinza haŋ",
+      "propuesta": "Jama ma suuban may no ni ga sumbay, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Groupe ma suuban may se ni ga DM samba «Iri ga kubay?» wala gorgée hinza haŋ",
+      "propuesta": "Jama ma suuban may se ni ga bataga tugu samba «Iri ga kubay?» wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Groupe ma suuban may nda sex position foo no araŋ ga imitate, wala gorgée hinza haŋ",
+      "propuesta": "Jama ma suuban may banda nda marguyaŋ gorandiyan foo no araŋ ga sawari te, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Groupe ma foto kaŋ a suuban post ni story ga. Da ni wanji wala delete, ni verre toon ka ban",
+      "propuesta": "Jama ma bi kaŋ a suuban daŋ ni taariki bi ra. Da ni wanji wala ni n'a kaa, ni koppize toon ka a haŋ ka ban."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Groupe ma surprise shot te. Ni moy haw, a taba ka bay ifo no; da ni mana du, ni verre ban",
+      "propuesta": "Jama ma baji koppize kayna fo soolu bila ni bay. Ni moy haw, a taba ka bay ifo no; da ni mana du, ni koppize ban."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Joueur kaŋ go ni kambe ŋwaari ma number fo suuban, kambe wowa bora ma harfu fo suuban. Ni contacts ra harfu din ceeci, zumbu number din hala contact, de message samba: «Ay hinne go fu. Ni ga kaa?»",
+      "propuesta": "Ciyako kaŋ go ni kambe ŋwaari ma hinna fo suuban, kambe wowa bora ma hantumize fo suuban. Ni sisiri maa tira ra hantumizo din ceeci, zumbu hinna din hala boro maa, de bataga samba a se: «Ay hinne go fu. Ni ga kaa?»"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Joueurey tana ma video fo suuban. Da ni guna bila haaru, i kulu ga haŋ. Da ni haaru, ni ga haŋ",
+      "propuesta": "Ciyakey tana ma bi-dirante fo suuban. Da ni guna bila haaru, i kulu ga haŋ. Da ni haaru, ni ga haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Joueurey tana ma hay 2 hala #### suuban kaŋ ga hin ka jere care boŋ. Ni ma tower te nda ni me hinne; da ni mana hin, haŋ",
+      "propuesta": "Ciyakey tana ma hay 2 hala #### suuban kaŋ ga hin ka jere cere boŋ. Ni ma cin beeri te nda ni me hinne; da ni mana hin, haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Joueurey tana ma erotic nickname fo no ni se. Za sohoŋ i ma ni ce nda a",
+      "propuesta": "Ciyakey tana ma marguyaŋ maa fo no ni se. Za sohoŋ i ma ni ce nda a."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Boro hinka suuban i ma care sumbay. Kaŋ wanji ma haŋ",
+      "propuesta": "Boro hinka suuban i ma cere sumbay. Kaŋ wanji ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Joueur fo suuban a ma bankaaray fo kaa ni ga, wala gorgée hinza haŋ",
+      "propuesta": "Ciyako fo suuban a ma bankaray fo kaa ni ga, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Joueur fo suuban kaŋ ga haŋ wala ni challenge te ni nango tour hinka",
+      "propuesta": "Ciyako fo suuban kaŋ ga haŋ wala ni ciyaŋ te ni nango ra hala araŋ kulu ga ciya cee hinka."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Donni fo sintin ka doon. ---- ma koy jine. Da a mana bay, a ma gorgée hinza haŋ",
+      "propuesta": "Donni fo sintin ka doon. ---- ma koy jine. Da a mana bay, a ma haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "Ni gallery foto kokorante hinza cabe wala gorgée hinza haŋ",
+      "propuesta": "Ni sisiri bi kokorante hinza cabe wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Ni sous-vêtements cabe",
+      "propuesta": "Ni ganda bankarey cabe."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Message samba nda «Ay ga tammaha ay ga threesome te cin wo» de message tana «Oops, boro tana se ay baa ka samba» boro kaŋ ---- suuban se, wala gorgée hinza haŋ",
+      "propuesta": "Bataga samba nda «Ay ga tammaha ay ga margu nda boro hinka cin wo» de bataga tana «Ay na boro tana se ay baa ka samba» boro kaŋ ---- suuban se, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Sex proposition message samba ni WhatsApp boro hinzanta se wala gorgée hinza haŋ",
+      "propuesta": "Bataga samba ka marguyaŋ hã ni WhatsApp boro hinzanta se wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Private Instagram compte kaŋ joueurey suuban se request samba. Da a accept game waate, gorgée hinza no",
+      "propuesta": "Instagram maa tira tugante kaŋ ciyakey suuban se gana fondo hã. Da a yadda foyray waate, haŋyaŋ kayna hinza no."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Selfie fo samba ni ex se, wala gorgée hinza haŋ",
+      "propuesta": "Ni boŋ bi fo samba ni bako zeeno se, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Ni maa belch te wala gorgée hinka haŋ",
+      "propuesta": "Ni maa ci nda gunde haw fattandiyaŋ wala haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Hay fo suuban ka sensual danse te nda a, wala gorgée hinza haŋ",
+      "propuesta": "Hay fo suuban ka gaana kaŋ ga baayaŋ tunandi te nd'a, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Groupe ra boro fo suuban de araŋ hiijay scene te, wala gorgée hinza haŋ",
+      "propuesta": "Jama ra boro fo suuban de araŋ hiijay sawari te, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "Family groupe ra hantum «Araŋ ga ciya kaayi»",
+      "propuesta": "Almayaalo jama ra hantum «Araŋ ga ciya kaayi»."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Ni ex se hantum ka ci ni ga a miss, wala gorgée hinza haŋ",
+      "propuesta": "Ni bako zeeno se hantum ka ci a ga ni fongandi, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Ni ex se hantum: «Ay gonda chlamydia» wala gorgée hinza haŋ",
+      "propuesta": "Ni bako zeeno se hantum: «Ay gonda klamidiya dooro» wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Joueur kaŋ go ni kambe ŋwaari excite second 10 ra",
+      "propuesta": "Ciyako kaŋ go ni kambe ŋwaari marguyaŋ baayaŋ tunandi segon 10 ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Sex anecdote fo kaŋ te ni se ci, wala gorgée hinza haŋ",
+      "propuesta": "Marguyaŋ taariki fo kaŋ te ni se ci, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Orgasm fake te wala gorgée hinza haŋ",
+      "propuesta": "Marguyaŋ benantaa binekaanu jinde taari te wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Ni boŋ ga windi second 10 de haŋyaŋ fo no bila a ma mun. Da ni hin, borey kulu ma haŋ manti ni; da ni mana hin, ni ma haŋ",
+      "propuesta": "Ni boŋ ga windi segon 10 de koppize fo toon bila a ma mun. Da ni hin, borey kulu ma haŋ manti ni; da ni mana hin, ni ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Bouteille windi de boro kaŋ a cabe sumbay, wala gorgée hinza haŋ",
+      "propuesta": "Butal wala hay kaŋ ga hima a windi de boro kaŋ a cabe sumbay, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Bouteille wala hay himante fo windi. Gorgée mee no boro kaŋ a cabe ci, ni ma yaadin haŋ",
+      "propuesta": "Butal wala hay kaŋ ga hima a windi. Haŋyaŋ kayna mee no boro kaŋ a cabe ci, ni ma yaadin haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Zaŋ «GRENADE!» waati kulu ni ga baa ni tour jina. Boro kokorante kaŋ nga boŋ daabu ma haŋ",
+      "propuesta": "«GRENADE!» ce nda jinde waati kulu ni ga baa ni ciyaŋ jina. Boro kokorante kaŋ nga boŋ daabu ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Tour fo salaŋ danga ni go ga donni doon, wala gorgée hinza haŋ",
+      "propuesta": "Salaŋ danga ni go ga donni doon hala araŋ kulu ga ciya cee fo, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Tour fo salaŋ nda accent étranger. Da ni wanji wala din, haŋ",
+      "propuesta": "Salaŋ nda laabu tana sanni jinde hala araŋ kulu ga ciya cee fo. Da ni wanji wala din, haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 153,
+      "original": "Tour fo salaŋ nda GPS jinde. Da ni din, gorgée hinza",
+      "propuesta": "Salaŋ nda GPS jinde hala araŋ kulu ga ciya cee fo. Da ni din, haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Burpee #### te wala gorgée jare haŋ, round ka koy beene",
+      "propuesta": "Burpee #### te wala hinnaa jare haŋyaŋ kayna haŋ; da jare si timme, a tonton kambe beene."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Push-up gu te wala gorgée hinza haŋ",
+      "propuesta": "Kani laboo ga de ni boŋ tunandi nda kambey cee gu, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Push-up gu te joueur fo go ni cire. Zumbuy kulu ga a sumbay",
+      "propuesta": "Kani laboo ga de ni boŋ tunandi nda kambey cee gu, ciyako fo go ni cire. Zumbu kulu ga a sumbay."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Robot danse te wala gorgée hinza haŋ",
+      "propuesta": "Robot gaana te wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Challenge kaŋ borey tana no ni te, wala gorgée hinza haŋ",
+      "propuesta": "Ciyaŋ kaŋ borey tana no ni te, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Joueur fo suuban ni ma team te. Waati kulu afo haŋ, tana mo ma haŋ",
+      "propuesta": "Ciyako fo suuban araŋ ma ciyaŋ kuru te. Waati kulu afo haŋ, tana mo ma haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Ni ganda ŋaasuyaŋ dabari hinza mime bila kambe goy",
+      "propuesta": "Ni ganda ŋaasuyaŋ dabari hinza sawari te bila kambe goy."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Pierre-papier-ciseaux te nda joueur kaŋ go ni kambe wowa. Kaŋ daray ma haŋ",
+      "propuesta": "Tondi-tira-gurasa foyray te nda ciyako kaŋ go ni kambe wowa. Kaŋ daray ma haŋ!"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Twerk te!",
+      "propuesta": "Twerk gaana te!"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Massage te ---- se wala gorgée hinza haŋ",
+      "propuesta": "---- gaham hamna wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Arm-wrestling te nda ----. Kaŋ daray ma gorgée hinza haŋ",
+      "propuesta": "Kambe gaabi gurjay te nda ----. Kaŋ daray ma haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Rap te nda sanni gu kaŋ joueurey no ni. I no ga suuban da ni faaba wala ni haŋ",
+      "propuesta": "Rap doon nda sanni gu kaŋ ciyakey no ni. I no ga suuban da ni ga hallasi wala ni ga haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Freestyle battle te nda ----",
+      "propuesta": "Rap kaŋ araŋ ga taka sohõ gurjay te nda ----."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Hay jina kaŋ ni di masturbate danga a ti pénis, second 10",
+      "propuesta": "Hay jina kaŋ ni di hamna danga a ti hanji, segon 10."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Squat fo te hay fo go ni boŋ ga balance. Da a kaŋ, gorgée hinka haŋ",
+      "propuesta": "Ni gunguri lanbu ka zunbu ka tun cee fo, hay fo go ni boŋ ga. Da a kaŋ, haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Selfie te nda ni drink de foto samba ni ɲaa se, wala gorgée hinza haŋ",
+      "propuesta": "Ni boŋ bi te nda ni baji margante de bi samba ni ɲaa se, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Foto te nda joueur kulu, wala gorgée hinka haŋ",
+      "propuesta": "Bi te nda ciyako kulu, wala haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Foto te ni double menton cabe de samba ni crush se, wala gorgée hinza haŋ",
+      "propuesta": "Bi te ni me cire hinka cabe de a samba boro kaŋ ni ga ba se, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Groupe boro kulu me haw hẽ de ci may no haw futu ka bisa, wala gorgée hinza haŋ",
+      "propuesta": "Jama boro kulu me haw hẽ de ci may no haw futu ka bisa, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Joueur kaŋ groupe suuban aisselle haw hẽ",
+      "propuesta": "Ciyako kaŋ jama suuban kambe cire haw hẽ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Groupe ra boro fo imitate; borey ma bay may no, wala gorgée hinka haŋ",
+      "propuesta": "Jama ra boro fo sawari te; borey ma bay may no, wala haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Hamu dumi hinka imitate. Da boro kulu mana bay, gorgée hinka haŋ",
+      "propuesta": "Alman dumi hinka sawari te. Da boro kulu mana bay, haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Muusu imitate de naŋ boro kaŋ ni suuban ma ni mooru danga a ti ni maître",
+      "propuesta": "Muusu sawari te de naŋ boro kaŋ ni suuban ma ni mooru danga a ti ni koy."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Joueur kaŋ groupe suuban imitate. Da i tammaha ni mana convince, gorgée hinka haŋ",
+      "propuesta": "Ciyako kaŋ jama suuban sawari te. Da i tammaha ni mana te ka boori, haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Hansi imitate de hay kaŋ i ga ni se hur, ni me nda a kande, wala gorgée hinza haŋ",
+      "propuesta": "Hansi sawari te de hay kaŋ i ga hur ni se kande nda ni me hinne, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "Zombie imitate wala gorgée hinka haŋ",
+      "propuesta": "Buko kaŋ ga dira sawari te wala haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Goroŋo imitate wala gorgée hinka haŋ",
+      "propuesta": "Goroŋo sawari te wala haŋyaŋ kayna hinka haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Donni fo jinde imitate nda ni ganda saŋ kala boro fo a bay, wala gorgée hinza haŋ",
+      "propuesta": "Donni fo jinde te nda ni ganda saŋ kala boro fo a bay, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Hamu kaŋ joueur kaŋ go ni kambe ŋwaari suuban imitate",
+      "propuesta": "Alman kaŋ ciyako kaŋ go ni kambe ŋwaari suuban sawari te."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "German ra orgasm jinde imitate",
+      "propuesta": "Jarman sanni ra marguyaŋ benantaa jinde sawari te."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Film scene fo imitate. Da boro kulu mana guess, haŋ!",
+      "propuesta": "Silma bi fo jare sawari te. Da boro kulu mana bay, haŋ!"
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Film dɔnante fo imitate. Boro jina kaŋ guess ma gorgée hinza no",
+      "propuesta": "Silma bi dɔnante fo sawari te. Boro jina kaŋ bay ma haŋyaŋ kayna hinza no."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Rap second 10 improvise",
+      "propuesta": "Rap fo taka segundo 10 ra."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Ni chemise barmay nda boro kaŋ ti sex folloku tana, wala gorgée hinza haŋ",
+      "propuesta": "Ni boŋ bankaro barmay nda boro kaŋ alboro no da ni wayboro no wala wayboro da ni alboro no, wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Ni sex position favourite te nda ---- wala gorgée hinza haŋ",
+      "propuesta": "Marguyaŋ gorandiyan kaŋ ni ga ba ka bisa sawari te nda ---- wala haŋyaŋ kayna hinza haŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_dje.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "Story fo invent: «Le Petit Chaperon rouge érotique». Joueurey ma suuban da ni haŋ wala manti",
+      "propuesta": "Taariki fo taka: «Zanka kaŋ gonda fuula ciray – bakasiney». Ciyakey ma suuban da ni ga haŋ wala manti."
     }
   ],
   "siguiente": [
