@@ -135,6 +135,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -2399,11 +2435,718 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 270,
       "original": "Fahrdienstwagen",
       "propuesta": "Limousine"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Du bist jetzt der/die Verführer/in. Zwinkere einem Spieler zu, wann immer du willst. Die Person muss mit einem Anmachspruch antworten. Tut sie es nicht, trinkt sie 1 Schluck",
+      "propuesta": "Du bist jetzt der Aufreißer oder die Aufreißerin. Zwinkere jederzeit einem Spieler zu. Die Person muss dir ein Kompliment machen. Tut sie es nicht, trinkt sie 1 Schluck"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Ruf alle 3 Minuten die Uhrzeit, bis die Gruppe vergisst, dass du das machen musstest, oder bis das Spiel endet. Für jedes Mal, das du vergisst, trink 1 Schluck",
+      "propuesta": "Ruf alle 3 Minuten laut die Uhrzeit, bis die Gruppe diese Regel vergisst oder das Spiel endet. Trink 1 Schluck, sooft du es vergisst"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Niemand darf sein Handy anfassen, außer um Wombo Combo zu spielen oder eine Aufgabe zu erfüllen. Wer es zuerst tut, trinkt 3 Schlucke",
+      "propuesta": "Niemand darf sein Handy anfassen, außer um Wombo Combo zu spielen oder eine Aufgabe zu erfüllen. Wer die Regel zuerst bricht, trinkt 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Alle Spieler müssen das letzte Wort jedes Satzes wiederholen. Wiederholen. 1 Schluck pro Fehler. Fehler. Schluss ist, wenn jemand ein volles Glas auf Ex leert. Leert",
+      "propuesta": "Alle Spieler müssen das letzte Wort jedes Satzes wiederholen. Wiederholen. 1 Schluck pro Fehler. Fehler. Schluss ist, wenn jemand ein volles Glas auf Ex leert. Leert."
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Du und der Spieler dir gegenüber müsst jeweils die Aufgaben des anderen machen",
+      "propuesta": "Du und der Spieler dir gegenüber müsst sowohl eure eigenen Aufgaben als auch die Aufgaben des anderen erfüllen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Nenne 3 Gründe, warum Single sein besser ist",
+      "propuesta": "Nenne 3 Gründe, warum es besser ist, Single zu sein"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Nenne 3 Dinge, die du sagst, wenn du runtergehst und es nach Fisch riecht",
+      "propuesta": "Nenne 3 Dinge, die du sagst, wenn du beim Oralsex nach unten gehst und es nach Fisch riecht"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Nenne 3 Dinge, die man sowohl in einem Uber als auch im Bett sagen kann",
+      "propuesta": "Nenne 3 Dinge, die man sowohl im Taxi als auch im Bett sagen kann"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Nenne 3 Dinge, die du gerne nass machst",
+      "propuesta": "Nenne 3 Dinge, die du gerne eintunkst"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Nenne 3 Wege, auf einer Party gratis Drinks zu bekommen",
+      "propuesta": "Nenne 3 Wege, beim Feiern gratis an Getränke zu kommen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Nenne 3 Wege, jemandem zu sagen, dass der Reißverschluss offen ist",
+      "propuesta": "Nenne 3 Wege, jemandem zu sagen, dass sein Hosenstall offen ist"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Nenne 3 Wege, einen Rechten zu erkennen",
+      "propuesta": "Nenne 3 Wege, einen Rechtsradikalen zu erkennen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nenne 3 Wege, einen Fuckboy oder Aufreißer zu erkennen",
+      "propuesta": "Nenne 3 Wege, einen Typen zu erkennen, der nur auf Sex aus ist, oder einen Aufreißer"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nenne 3 typische Sprüche eines Barkeepers beim Bierzapfen",
+      "propuesta": "Nenne 3 typische Sprüche eines Aufreißers"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Nenne 3 Survival-Challenges, die du gewinnen würdest",
+      "propuesta": "Nenne 3 Überlebensprüfungen, bei denen du gewinnen würdest"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nenne 3 Gründe, Fotos mit deinem Ex zu löschen",
+      "propuesta": "Nenne 3 Gründe, Fotos mit deinem Ex nicht zu löschen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nenne 3 Gründe, ans andere Ufer zu wechseln",
+      "propuesta": "Nenne 3 Gründe, warum du mit jemandem deines Geschlechts ausgehen würdest"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nenne 3 Red Flags, wenn du jemanden kennenlernst",
+      "propuesta": "Nenne 3 Warnsignale, wenn du jemanden kennenlernst"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Nenne 3 Wege, ohne Eintritt in einen Club zu kommen",
+      "propuesta": "Nenne 3 Wege, in einen Club zu kommen, ohne Eintritt zu bezahlen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Beichte 3 Situationen, in die du dich reingeritten und später bereut hast",
+      "propuesta": "Beichte 3 blöde Sachen, in die du dich reingeritten hast und die du später bereut hast"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Nenne 3 Gründe, deinen Freund oder deine Freundin zu küssen",
+      "propuesta": "Nenne 3 Gründe, einen guten Freund oder eine gute Freundin zu küssen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Nenne 3 Gründe, zu verzeihen oder zu erklären, dass du keinen hochbekommen hast",
+      "propuesta": "Nenne 3 Gründe, eine Erektionspanne zu verzeihen oder zu entschuldigen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Nenne 3 Gründe, dich auf der Toilette einer S-Bahn oder eines Zuges zu verstecken",
+      "propuesta": "Nenne 3 Gründe, dich auf der Toilette eines Regionalzugs zu verstecken"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nenne 3 Gründe, nackt in der Öffentlichkeit herumzulaufen",
+      "propuesta": "Nenne 3 Gründe, FKK zu machen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Nenne 3 Gründe, einen Barkeeper mit nach Hause zu nehmen",
+      "propuesta": "Nenne 3 Gründe, die Kellnerin oder den Kellner mit nach Hause zu nehmen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Nenne 3 Gründe, sowohl mit dem Vater als auch mit dem Sohn zu schlafen – aber nicht mit dem Heiligen Geist",
+      "propuesta": "Nenne 3 Gründe, sowohl mit einem Vater als auch mit seinem erwachsenen Sohn zu schlafen"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nenne 3 Dinge, die echter sind als die Liebe in einer Dating-Realityshow",
+      "propuesta": "Nenne 3 Dinge, die echter sind als die Titten bei Temptation Island"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Nenne 3 Voraussetzungen, um Pornodarsteller zu werden",
+      "propuesta": "Nenne 3 Voraussetzungen, um Pornodarsteller oder Pornodarstellerin zu werden"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Nenne die 3 Vorteile einer Fernbeziehung",
+      "propuesta": "Nenne die 3 größten Vorteile einer Fernbeziehung"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Nenne 3 Vorteile einer Golden Shower",
+      "propuesta": "Nenne 3 Vorteile von Natursekt beim Sex"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Nenne 3 Dinge, die du gleichzeitig mit Sex machen kannst",
+      "propuesta": "Nenne 3 Dinge, die du gleichzeitig beim Sex machen kannst"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Nenne 3 Dinge, die du tust, wenn du merkst, dass du betrogen wurdest",
+      "propuesta": "Nenne 3 Dinge, die du tust, wenn du merkst, dass dein Partner dir fremdgegangen ist"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Nenne 3 Gründe, warum du freiwillig Covid-19 bekommen würdest",
+      "propuesta": "Nenne 3 Gründe, warum du dich mit Covid-19 anstecken könntest"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nenne 3 deutschsprachige Realityshows, die du als 'kein Trash-TV' verteidigen würdest",
+      "propuesta": "Nenne 3 Sendungen auf RTL, die kein Schrottfernsehen sind"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Wer würde am ehesten etwas verpeilt wirken?",
+      "propuesta": "Wer hat wohl am ehesten nicht alle Tassen im Schrank?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Wer würde am ehesten dein erster Anruf sein, wenn du eine Leiche verschwinden lassen müsstest?",
+      "propuesta": "Wen würdest du am ehesten anrufen, wenn du eine Leiche verschwinden lassen müsstest?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Wer würde am ehesten auf Social Media angeben?",
+      "propuesta": "Wer gibt in den sozialen Medien am meisten an?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Wer würde am ehesten richtig gut küssen?",
+      "propuesta": "Wer küsst wohl am besten?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Wer würde am ehesten richtig schlecht Auto fahren?",
+      "propuesta": "Wer fährt wohl am schlechtesten Auto?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Wer würde am ehesten seinen Partner vermissen?",
+      "propuesta": "Wer vermisst wohl am ehesten den eigenen Partner oder die eigene Partnerin?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Wer würde am ehesten als Kind der oder die Hässlichste gewesen sein?",
+      "propuesta": "Wer war wohl als Kind am hässlichsten?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Wer würde am ehesten in den 80ern glücklicher gewesen sein?",
+      "propuesta": "Wer wäre in den 80ern wohl glücklicher gewesen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Wer würde am ehesten die Hungerspiele gewinnen?",
+      "propuesta": "Wer würde am ehesten die Hungerspiele aus Die Tribute von Panem gewinnen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Wer würde am ehesten richtig viel Lärm im Bett machen?",
+      "propuesta": "Wer macht wohl am meisten Lärm im Bett?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Wer würde am ehesten beim Oralsex überzeugen?",
+      "propuesta": "Wer ist wohl am besten beim Oralsex?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Wer würde am ehesten in seinem Leben die meisten Muschis geleckt haben?",
+      "propuesta": "Wer hat in seinem Leben wohl die meisten Muschis geleckt?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Wer würde am ehesten in seinem Leben die meisten Schwänze gelutscht haben?",
+      "propuesta": "Wer hat in seinem Leben wohl die meisten Schwänze gelutscht?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Wer würde am ehesten diese Woche den meisten Sex gehabt haben?",
+      "propuesta": "Wer hatte wohl diese Woche am meisten Sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Wer würde am ehesten den größten haben?",
+      "propuesta": "Wer hat wohl den größten Schwanz?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Wer würde am ehesten Stripper werden?",
+      "propuesta": "Wer würde am ehesten Stripper oder Stripperin werden?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Wer würde sich am ehesten auf einer Partynacht mit einem völlig Fremden anfreunden?",
+      "propuesta": "Wer würde sich am ehesten in einer Partynacht mit einer völlig fremden Person anfreunden?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Wer würde am ehesten Kondome haben, die ablaufen?",
+      "propuesta": "Bei wem laufen die Kondome wohl ab, bevor sie benutzt werden?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Wer würde am ehesten extrem oft masturbieren?",
+      "propuesta": "Wer masturbiert wohl am häufigsten?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Wer würde am ehesten adoptiert worden sein?",
+      "propuesta": "Wer ist wohl adoptiert?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Wer würde am ehesten heimlich ein totaler Sexfreak sein?",
+      "propuesta": "Wer hat wohl heimlich eine Zwangsmacke?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Wer würde am ehesten helfen, während du die Kloschüssel umarmst? Dieser Engel darf seinen Schluck verschenken, wenn er will",
+      "propuesta": "Wer würde dir am ehesten helfen, während du die Kloschüssel umarmst? Dieser Engel darf seinen Schluck verschenken, wenn er will"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Wer würde am ehesten die meisten Schamhaare haben?",
+      "propuesta": "Wer hat wohl die meisten Schamhaare?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Wer würde am ehesten den besten Arsch haben?",
+      "propuesta": "Wer hat wohl den besten Arsch?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Wer würde am ehesten Probleme mit der sexuellen Leistung haben?",
+      "propuesta": "Wer hat wohl am ehesten mit einer sexuellen Funktionsstörung zu kämpfen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Wer würde am ehesten die meisten Pornos schauen?",
+      "propuesta": "Wer schaut wohl die meisten Pornos?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Ein Jahr lang Grießbrei essen oder dir 3 Monate lang jeden Tag den kleinen Zeh an einem Möbelstück stoßen?",
+      "propuesta": "Ein Jahr lang jeden Tag Grießbrei essen oder dir 3 Monate lang jeden Tag den kleinen Zeh an einem Möbelstück stoßen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Erfahren, dass deine Eltern jedes Wochenende Orgien mit mehr als 10 Leuten veranstalten, oder dass sie BDSM machen?",
+      "propuesta": "Erfahren, dass deine Eltern jedes Wochenende Orgien mit mehr als 10 Leuten veranstalten, oder dass sie Sadomasochismus praktizieren?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Einen extrem gut bezahlten Job nur durch Beziehungen bekommen und dafür von allen gehasst werden, oder dich für fast kein Geld beim Retten von Kindern kaputtarbeiten und keinerlei Anerkennung bekommen?",
+      "propuesta": "Einen extrem gut bezahlten Job nur durch Beziehungen bekommen und dafür von allen gehasst werden, oder dich für fast kein Geld beim Retten von Kindern in Afrika kaputtarbeiten und keinerlei Anerkennung bekommen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Würden Sie lieber acht Stunden in zehn Minuten schlafen, aber mit dem Ruf „Ich bin ein Toaster!“ aufwachen? Die nächsten dreißig Minuten ununterbrochen verbringen oder nie schlafen müssen, aber jeden Tag zwei Stunden lang still wie eine Schaufensterpuppe liegen müssen?",
+      "propuesta": "In zehn Minuten acht Stunden Schlaf bekommen, dafür aber nach dem Aufwachen eine halbe Stunde lang ununterbrochen „Ich bin ein Toaster!“ schreien, oder nie mehr schlafen müssen, dafür aber täglich zwei Stunden regungslos wie eine Schaufensterpuppe daliegen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Sich unsichtbar machen können, wann immer man will, die Kleidung aber trotzdem sichtbar ist, oder durch Wände gehen können, dabei aber einen Alarm auslösen?",
+      "propuesta": "Dich jederzeit unsichtbar machen können, wobei deine Kleidung sichtbar bleibt, oder durch Wände gehen können, wobei jedes Mal ein Alarm ausgelöst wird?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Einmal am Tag fünf Minuten in der Zeit zurückgehen können, aber die nächsten 24 Stunden von einem Huhn verfolgt werden, oder die Zeit fünf Minuten am Tag anhalten können, dabei aber völlig haarlos dastehen?",
+      "propuesta": "Einmal am Tag die Zeit um fünf Minuten zurückdrehen können, dafür aber 24 Stunden von einem Huhn verfolgt werden, oder die Zeit täglich fünf Minuten anhalten können, dabei aber am ganzen Körper sämtliche Haare verlieren?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Fliegen können, aber nur mit der Geschwindigkeit einer Person, die geht, oder teleportieren können, aber immer als Huhn verkleidet erscheinen?",
+      "propuesta": "Fliegen können, aber nur so schnell wie jemand zu Fuß, oder dich teleportieren können, aber immer als Huhn verkleidet auftauchen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Dass jedes Mal, wenn Sie einen Raum betreten, Zirkusmusik spielt oder dass jedes Mal, wenn Sie den Raum verlassen, alle Anwesenden erleichtert applaudieren?",
+      "propuesta": "Dass jedes Mal Zirkusmusik ertönt, wenn du einen Raum betrittst, oder dass jedes Mal alle erleichtert applaudieren, wenn du ihn verlässt?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Dass Ihnen jedes Mal, wenn Sie niesen, die Hose herunterfällt oder dass Sie jedes Mal, wenn Sie gähnen, wie eine Ziege schreien?",
+      "propuesta": "Dass dir jedes Mal die Hose herunterrutscht, wenn du niest, oder dass du jedes Mal wie eine Ziege meckerst, wenn du gähnst?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Eine Ausstellung über dein komplettes Liebesleben im Louvre bekommen oder einen Monat lang in einem Müllwagen schlafen?",
+      "propuesta": "Eine Ausstellung über dein ganzes Liebesleben in der Neuen Nationalgalerie in Berlin bekommen oder einen Monat lang in einem Müllwagen schlafen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Jeden Tag nach der Arbeit von deinem Partner hingesetzt werden, um dir eine lange Beschwerdeliste anzuhören, oder jedes Mal so schlechten Oralsex bekommen, dass es wehtut?",
+      "propuesta": "Jeden Tag nach der Arbeit die Vorwürfe deines Partners anhören müssen oder jedes Mal so schlechten Oralsex bekommen, dass es wehtut?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Möchten Sie lieber, dass Ihr eigener Schatten Sie dreimal am Tag umbringt, oder dass Sie selbst eine Hodentorsion erleiden?",
+      "propuesta": "Dass dein eigener Schatten dreimal täglich versucht, dich umzubringen, oder eine Hodentorsion erleiden?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Aus Versehen öffentlich gecancelt werden oder nie wieder Oralsex bekommen?",
+      "propuesta": "Irrtümlich öffentlich an den Pranger gestellt und boykottiert werden oder nie wieder Oralsex bekommen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Tatsächlich Pech bringen, ohne dass es jemand weiß, oder von allen für einen Pechvogel gehalten werden, obwohl du keiner bist?",
+      "propuesta": "Anderen Pech bringen, ohne dass es jemand weiß, oder dass alle glauben, du bringst ihnen Pech, obwohl das nicht stimmt?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Den Arsch tätowieren oder ein Zungenpiercing stechen lassen? Warum?",
+      "propuesta": "Dir den Arsch tätowieren oder ein Zungenpiercing stechen lassen? Warum?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Zwei Münder oder zwei Anusse haben?",
+      "propuesta": "Zwei Münder oder zwei After haben?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Müssen Sie ausschließlich mit erfundenen Sprichwörtern kommunizieren oder alle Ihre Gespräche mit einer absurden Moral enden?",
+      "propuesta": "Dich ausschließlich mit erfundenen Sprichwörtern verständigen müssen oder jedes Gespräch mit einer absurden Moral beenden müssen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Jeden Tag 10 Spannbettlaken falten oder zum Frühstück 10 trockene Zwieback essen, ohne etwas trinken zu dürfen?",
+      "propuesta": "Jeden Tag 10 Spannbettlaken falten oder zum Frühstück 10 Scheiben trockenen Zwieback essen, ohne etwas trinken zu dürfen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Müssen Sie mit einem immer warmen Kissen schlafen oder mit einem Duschkopf duschen, der Sie beim Einseifen beleidigt?",
+      "propuesta": "Immer auf einem warmen Kissen schlafen oder unter einem Duschkopf duschen müssen, der dich beim Einseifen beleidigt?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Müssen Sie zu jedem Vorstellungsgespräch ein Dinosaurierkostüm tragen oder als Clown auf jeder Hochzeit erscheinen?",
+      "propuesta": "Zu jedem Vorstellungsgespräch ein Dinosaurierkostüm tragen oder auf jeder Hochzeit als Clown erscheinen müssen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Ständig von einem riesigen Käfer wie vom Mond umkreist werden oder jedes Mal vor dem Rausgehen deine Hausschlüssel aus dem Anus eines Pferdes holen müssen?",
+      "propuesta": "Ständig von einer Hummel umkreist werden wie die Erde vom Mond oder jedes Mal vor dem Rausgehen deine Hausschlüssel aus dem Anus eines Pferdes holen müssen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Ein hässliches Gesicht und einen unglaublichen Körper oder ein wunderschönes Gesicht und einen komplett fertigen Körper haben?",
+      "propuesta": "Ein arschhässliches Gesicht und einen tollen Körper oder ein wunderschönes Gesicht und einen total unattraktiven Körper haben?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Wen stalkst du normalerweise online?",
+      "propuesta": "Wessen Profil schaust du dir heimlich am häufigsten an?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Ihr lauft alle einen Marathon: Wer kommt zuerst ins Ziel, wem fallen fast die Lungen raus und wer schummelt?",
+      "propuesta": "Ihr lauft alle einen Marathon: Wer kommt zuerst ins Ziel, wer keucht sich fast die Lunge aus dem Leib und wer schummelt?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Wie oft hast du an einem Tag masturbiert?",
+      "propuesta": "Wie oft hast du höchstens an einem einzigen Tag masturbiert?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Was ist dein Rekord beim Masturbieren an einem Tag?",
+      "propuesta": "Was ist dein Tagesrekord beim Masturbieren?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Was wäre deine erste Frage, wenn du nach 100 Jahren eingefroren wieder aufwachst?",
+      "propuesta": "Was wäre deine erste Frage, wenn du nach 100 Jahren im Tiefschlaf wieder auftauen und aufwachen würdest?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Erzähl von deinem letzten Mal Sex.",
+      "propuesta": "Erzähl, wie es beim letzten Mal Sex war."
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Von welchem Spieler würdest du dir ein XXX-Video anschauen?",
+      "propuesta": "Von welchem Spieler würdest du dir ein Pornovideo anschauen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Zähle alle Drogen auf, die du schon probiert hast. Wenn dir keine einfällt, trink!",
+      "propuesta": "Zähle alle Drogen auf, die du schon probiert hast. Wenn du keine nennen kannst, trink!"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Würdest du deinem Partner verzeihen, wenn er dich mit deinem besten Freund oder deiner besten Freundin betrügt?",
+      "propuesta": "Würdest du deinem Partner oder deiner Partnerin verzeihen, wenn du mit deinem besten Freund oder deiner besten Freundin betrogen würdest?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Was würdest du tun, wenn du im Nachttisch deiner Mutter einen Vibrator findest?",
+      "propuesta": "Was würdest du tun, wenn du auf dem Nachttisch deiner Mutter einen Vibrator findest?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Was würdest du tun, wenn der Partner deines Geschwisters mit dir flirtet?",
+      "propuesta": "Was würdest du tun, wenn dich der Partner oder die Partnerin deiner Schwester oder deines Bruders anmachen würde?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Was würdest du tun, wenn dein Partner verlangt, dass du seinen Namen tätowierst?",
+      "propuesta": "Was würdest du tun, wenn dein Partner dich bittet, dir seinen Namen tätowieren zu lassen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Was würde ---- lieber wählen: jeden Satz mit einer Beleidigung beenden oder in jedem Satz rülpsen? Wenn du falsch liegst, trink",
+      "propuesta": "Was würde ---- lieber wählen: jeden Satz mit einer Beleidigung beenden oder nach jedem Satz rülpsen? Wenn du falsch liegst, trink"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Wer von den Spielern hat deiner Meinung nach den größten, den kleinsten und den hässlichsten?",
+      "propuesta": "Wer von den Spielern hat deiner Meinung nach den größten, den kleinsten und den hässlichsten Schwanz?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Zeig auf den Spieler mit dem besten Körper oder trink 3 Schlucke",
+      "propuesta": "Zeig auf den Spieler, der deiner Meinung nach den besten Körper hat, oder trink 3 Schlucke"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Wenn du deinem Kind irgendeinen Namen der Welt geben müsstest, welchen?",
+      "propuesta": "Wenn du deinem Kind den Namen eines Ortes auf der Welt geben müsstest, welcher wäre es?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Würdest du für 300 Euro/Franken eine Kakerlake essen? Für wie wenig würdest du es machen?",
+      "propuesta": "Würdest du für 300 Euro/Franken eine Kakerlake essen? Für wie viel Geld würdest du es machen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Würdest du für 500 Euro/Franken das Sperma eines Fremden schlucken? Für wie wenig würdest du es machen?",
+      "propuesta": "Würdest du für 500 Euro/Franken das Sperma eines Fremden schlucken? Für wie viel Geld würdest du es machen?"
+    },
+    {
+      "ruta": "non_ios/game_data_de.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer bekommt eine Alkoholvergiftung und wer schläft mit dem Gastgeber?",
+      "propuesta": "Ihr geht alle auf eine Party: Wer schläft zuerst ein, wer landet im Alkoholkoma und wer schläft mit dem Gastgeber oder der Gastgeberin?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
