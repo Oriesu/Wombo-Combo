@@ -61,13 +61,391 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Skiftes til at nævne anime-serier",
+      "propuesta": "I skal skiftes til at nævne anime-serier"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Skiftes til at nævne europæiske hovedstæder",
+      "propuesta": "I skal skiftes til at nævne europæiske hovedstæder"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Skiftes til at nævne klassiske danske retter",
+      "propuesta": "I skal skiftes til at nævne klassiske danske retter"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Skiftes til at nævne diktatorer",
+      "propuesta": "I skal skiftes til at nævne diktatorer"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Skiftes til at nævne følger af at være fuld eller have tømmermænd",
+      "propuesta": "I skal skiftes til at nævne følger af at være fuld eller have tømmermænd"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Skiftes til at nævne reklameslogans",
+      "propuesta": "I skal skiftes til at nævne reklameslogans"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Skiftes til at nævne fuglearter",
+      "propuesta": "I skal skiftes til at nævne fuglearter"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Skiftes til at nævne undskyldninger for at aflyse en bytur",
+      "propuesta": "I skal skiftes til at nævne undskyldninger for at aflyse en bytur"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Skiftes til at nævne kendte replikker fra danske tv-serier",
+      "propuesta": "I skal skiftes til at nævne kendte replikker fra Klovn"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Skiftes til at nævne spillere fra det danske fodboldlandshold",
+      "propuesta": "I skal skiftes til at nævne spillere fra det danske fodboldlandshold"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Skiftes til at nævne musikinstrumenter",
+      "propuesta": "I skal skiftes til at nævne musikinstrumenter"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Skiftes til at nævne brætspil",
+      "propuesta": "I skal skiftes til at nævne brætspil"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Skiftes til at nævne alkoholmærker",
+      "propuesta": "I skal skiftes til at nævne alkoholmærker"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Skiftes til at nævne ting, man kan bruge i sengen",
+      "propuesta": "I skal skiftes til at nævne ting, man kan bruge i sengen"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Skiftes til at nævne lande i Sydamerika",
+      "propuesta": "I skal skiftes til at nævne lande i Sydamerika"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Skiftes til at nævne lande i alfabetisk rækkefølge",
+      "propuesta": "I skal skiftes til at nævne lande i alfabetisk rækkefølge"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Skiftes til at nævne figurer fra The Simpsons",
+      "propuesta": "I skal skiftes til at nævne figurer fra The Simpsons"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Skiftes til at nævne typiske asiatiske retter",
+      "propuesta": "I skal skiftes til at nævne typiske asiatiske retter"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Skiftes til at nævne stillinger fra Kama Sutra",
+      "propuesta": "I skal skiftes til at nævne stillinger fra Kama Sutra"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Skiftes til at sige forskellige måder at sige 'drikke' på; slang tæller",
+      "propuesta": "I skal skiftes til at sige forskellige måder at sige 'drikke' på; slang tæller"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Skiftes til at nævne superhelte",
+      "propuesta": "I skal skiftes til at nævne superhelte"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Skiftes til at nævne filmskurke",
+      "propuesta": "I skal skiftes til at nævne filmskurke"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nævn 3 ting, der er mere fake end en iPhone-konkurrence på Instagram",
+      "propuesta": "Nævn 3 ting, der er mere falske end en iPhone-konkurrence på Instagram"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nævn 3 ting, der kan ske i et dark room på en natklub",
+      "propuesta": "Nævn 3 ting, der kan ske i en natklubs mørkerum"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Nævn 3 ting, der bare er ren flex på sociale medier",
+      "propuesta": "Nævn 3 ting, folk kun gør for at imponere andre"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Nævn 3 ting, du elsker at gøre våde",
+      "propuesta": "Nævn 3 ting, du elsker at dyppe"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Nævn 3 måder at trække tiden ud med nogen på",
+      "propuesta": "Nævn 3 måder at holde nogen hen på"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Nævn 3 måder at fake en ulykke på",
+      "propuesta": "Nævn 3 måder at foregive, at der er sket en ulykke"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nævn 3 måder at genkende en fuckboy eller player på",
+      "propuesta": "Nævn 3 måder at genkende en fyr, der bare er ude efter sex, eller en skørtejæger"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nævn 3 replikker fra en påtrængende scorekarl",
+      "propuesta": "Nævn 3 typiske replikker fra en scorekarl"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Nævn 3 steder, hvor du regner med at stikke dine private dele ind i aften",
+      "propuesta": "Nævn 3 steder, hvor du regner med at stikke pikken ind i aften"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nævn 3 personer, der virkelig trænger til en hårtransplantation",
+      "propuesta": "Nævn 3 personer, der burde tage til Tyrkiet for at få en hårtransplantation"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nævn 3 grunde til at slette billeder med din eks",
+      "propuesta": "Nævn 3 grunde til ikke at slette billeder med din eks"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nævn 3 grunde til at skjule dine Instagram-stories for nogen",
+      "propuesta": "Nævn 3 grunde til at skjule dine historier på Instagram for nogen"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nævn 3 grunde til at skifte seksuel orientering",
+      "propuesta": "Nævn 3 grunde til, at du ville date en person af samme køn som dig selv"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Nævn 3 grundregler for, at et friends-with-benefits-forhold fungerer",
+      "propuesta": "Nævn 3 grundregler for, at et forhold med en bolleven fungerer"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Nævn 3 situationer, hvor glidecreme er et must",
+      "propuesta": "Nævn 3 situationer, hvor man ikke kan undvære glidecreme"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Giv 3 grunde til at tage en quickie lige her og nu",
+      "propuesta": "Giv 3 grunde til at tage en hurtig omgang sex lige her og nu"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Giv 3 grunde til at bruge privat browsing på mobilen",
+      "propuesta": "Giv 3 grunde til at bruge privat tilstand i mobilens browser"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Giv 3 grunde til at tage en pose over hovedet på nogen, mens I har sex",
+      "propuesta": "Giv 3 grunde til at putte en pose over hovedet på nogen, mens I har sex"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Giv 3 grunde til at gemme dig på toilettet i et tog eller i metroen",
+      "propuesta": "Giv 3 grunde til at skjule dig på toilettet i et regionaltog"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Giv 3 grunde til at knalde både faren og sønnen, men ikke Helligånden",
+      "propuesta": "Giv 3 grunde til at knalde både faren og hans voksne søn (men ikke Helligånden)"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nævn 3 ting, der er mere ægte end kroppene i et realityprogram",
+      "propuesta": "Nævn 3 ting, der er mere ægte end brysterne i Paradise Hotel"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Nævn 3 måder at gøre det tydeligt for din bedste ven, at du vil knalde",
+      "propuesta": "Nævn 3 måder at gøre det tydeligt for din bedste ven, at du vil knalde med vedkommende"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Forestil dig 3 ekstreme måder at gøre dig selv til grin på arbejdet",
+      "propuesta": "Forestil dig 3 ekstreme måder at kvaje dig på arbejdet"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Forestil dig 3 onde practical jokes, du ville lave på din roommate",
+      "propuesta": "Forestil dig 3 virkelig onde drillerier, du kunne udsætte din bofælle for"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nævn 3 steder, hvor du kan få den våd",
+      "propuesta": "Nævn 3 steder, hvor du kan få sex"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Nævn 3 fordele ved golden shower",
+      "propuesta": "Nævn 3 fordele ved at blive tisset på under sex"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nævn 3 programmer fra dansk kommercielt tv, som ikke er trash-tv",
+      "propuesta": "Nævn 3 programmer på TV 2, der ikke er skralde-tv"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Nævn 3 grunde til at smøre Caesar-dressing på dine private dele",
+      "propuesta": "Nævn 3 grunde til at smøre caesardressing på pikken"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Nævn 3 ting, man kan bruge en stav til",
+      "propuesta": "Nævn 3 ting, man kan bruge en politistav til"
+    },
+    {
+      "ruta": "ios/game_data_da.json",
+      "lista": "challenges123",
+      "indice": 409,
+      "original": "Nævn dine 3 største frygter",
+      "propuesta": "Nævn de 3 ting, du frygter mest"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "quienMasProbableFrases",
     0
   ]
 }
