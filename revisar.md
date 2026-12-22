@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          539
         ]
       ]
     },
@@ -1478,12 +1478,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 359,
       "original": "Ich habe noch nie eine STI gehabt",
       "propuesta": "Ich hatte noch nie eine sexuell übertragbare Infektion"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Ich habe noch nie Fisting ausprobiert",
+      "propuesta": "Ich habe noch nie ausprobiert, eine ganze Faust beim Sex einzuführen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Ich habe noch nie BDSM ausprobiert oder entsprechendes Spielzeug benutzt",
+      "propuesta": "Ich habe noch nie Sadomasochismus praktiziert oder entsprechendes Spielzeug benutzt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Ich habe noch nie ausprobiert, wie weit ich etwas schlucken kann",
+      "propuesta": "Ich habe noch nie ausprobiert, wie tief ich etwas in den Rachen bekommen kann"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Ich habe noch nie Magic Mushrooms probiert",
+      "propuesta": "Ich habe noch nie halluzinogene Pilze probiert"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Ich habe nie versprochen, ein Geheimnis zu bewahren und es einer „vertrauenswürdigen Person“ erzählt.",
+      "propuesta": "Ich habe noch nie versprochen, ein Geheimnis zu bewahren, und es dann doch einer »Vertrauensperson« erzählt."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Ich habe noch nie etwas verbrannt und versucht, andere davon zu überzeugen, dass es „geröstet“ wurde.",
+      "propuesta": "Ich habe noch nie etwas anbrennen lassen und versucht, den anderen einzureden, es sei nur »geröstet«."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "Ich habe noch nie einen Brief von der Verwaltung erhalten und bin davon ausgegangen, dass ich etwas falsch gemacht habe, bevor ich ihn geöffnet habe.",
+      "propuesta": "Ich habe noch nie bei einem Brief vom Amt schon vor dem Öffnen gedacht, dass ich irgendwas falsch gemacht habe."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Ich habe noch nie einen Geschirrspüler neu organisiert, nachdem jemand anderes ihn „falsch“ befüllt hatte.",
+      "propuesta": "Ich habe noch nie das Geschirr in der Spülmaschine umgeräumt, nachdem jemand anderes sie »falsch« eingeräumt hatte."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Ich habe den Namen nie dreifach überprüft, bevor ich eine mobile Überweisung gesendet habe, aus Angst, einen Fremden zu finanzieren.",
+      "propuesta": "Ich habe noch nie dreimal den Namen überprüft, bevor ich Geld per App verschickt habe, weil ich Angst hatte, es einer fremden Person zu überweisen."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Ich habe noch nie gebetet, ohne gläubig zu sein, kurz bevor ich eine Note gesehen habe.",
+      "propuesta": "Ich habe noch nie gebetet, kurz bevor ich meine Note erfahren habe, obwohl ich gar nicht gläubig bin."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "Ich habe noch nie über ein Lagerfeuer gesprungen",
+      "propuesta": "Ich bin noch nie über ein Lagerfeuer gesprungen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "Ich habe noch nie eine Festnahme durch die Polizei erlebt",
+      "propuesta": "Ich wurde noch nie von der Polizei festgenommen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Ich habe noch nie eine heimliche Affäre mit jemandem gehabt",
+      "propuesta": "Ich war noch nie die Geliebte oder der Geliebte einer vergebenen Person"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "Ich habe noch nie erlebt, dass mich jemand an ein Bett fesselt",
+      "propuesta": "Ich wurde noch nie mit Handschellen an ein Bett gefesselt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "Ich bin noch nie auf frischer Tat erwischt worden",
+      "propuesta": "Ich wurde noch nie mitten beim Sex erwischt"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Ich habe noch nie erlebt, dass meine Eltern mich high beim Heimkommen erwischt haben",
+      "propuesta": "Ich wurde noch nie bekifft erwischt, als ich nach Hause kam"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Ich habe noch nie etwas auf Social Media gepostet, nur damit mein Crush antwortet",
+      "propuesta": "Ich habe noch nie etwas in sozialen Medien gepostet, nur damit mein Schwarm antwortet"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Ich habe noch nie eine Geschichte hochgeladen und mehrmals nachgesehen, wer sie gesehen hat.",
+      "propuesta": "Ich habe noch nie eine Story veröffentlicht und danach mehrmals nachgesehen, wer sie gesehen hat."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Ich habe noch nie eine Alkoholvergiftung gehabt",
+      "propuesta": "Ich bin noch nie wegen einer Alkoholvergiftung ins Koma gefallen"
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Ich hatte noch nie einen Nachbarn, den ich anhand seiner Geräusche, aber nicht namentlich kannte.",
+      "propuesta": "Ich hatte noch nie Nachbarn, deren Geräusche ich auswendig kannte, deren Namen aber nicht."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Ich hatte noch nie einen Streit im Zusammenleben darüber, wer den Müll rausbringen soll.",
+      "propuesta": "Ich habe mich noch nie mit Mitbewohnern darüber gestritten, wer den Müll rausbringen muss."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Ich hatte noch nie eine Playlist, deren Namen ich zu zeigen peinlich wäre.",
+      "propuesta": "Ich hatte noch nie eine Wiedergabeliste, deren Name mir so peinlich war, dass ich ihn nicht zeigen wollte."
+    },
+    {
+      "ruta": "ios/game_data_de.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "Ich habe noch nie gebrauchte Unterwäsche getragen",
+      "propuesta": "Ich habe noch nie Unterwäsche aus zweiter Hand getragen"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    360
+    540
   ]
 }
 <!-- AUDIT-END -->
