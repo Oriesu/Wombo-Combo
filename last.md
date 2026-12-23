@@ -1,1 +1,1 @@
-game_data_fr_EUROPE.json
+game_data_fr_GF.json
