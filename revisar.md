@@ -186,6 +186,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
       ]
     }
   },
@@ -14420,12 +14426,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "yele-kɔlɔŋ kole",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Tɔɔ, e daa kaa « Idiot ». Nuu ɓe e daa ma lono kɛɛ, a kpele 1.",
+      "propuesta": "Tɔɔ e laa kaa «Túnuŋ». Nuu ɓe e laa ma lono kɛɛ, a kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Tɔɔ e kaa group-ŋai wɔ flirt-nuu. Kɛ e ɲii tɔnɔ ma eye-wink; a lɛɛ e ma lɛlɛ-woo. A kɛɛ, a kpele 1.",
+      "propuesta": "Tɔɔ e kaa group-ŋai wɔ flirt-nuu. E bɔ siŋ ɓe, player tɔnɔ ma eye-wink; a lɛɛ e ma lɛlɛ-woo bɔ. A ma fe kɛ, a kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Player kele e maa insult-woo tɔnɔ a daa. Ka daai-ŋai bɔ game-ŋai tɔnɔ su.",
+      "propuesta": "Player kele e kpɔɔ wɔ insult-woo tɔnɔ tɔŋ abe a laa. Ka laa-ŋai bɔ pèle tɔnɔ su."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Game-ŋai su siŋ 2, e pɛli nuu gbɛtɛ kɛ kpele e pɔɔ. Siŋ 1, e lɛɛ kpele nuu gbɛtɛ pɔɔ. Game-ŋai gɛɛ é gbɛli kɛɛ e ma kɛ mɛni kɛɛ, kpele e kɔpu tɔnɔ.",
+      "propuesta": "Pèle su siŋ 2, e pɛli nuu gbɛtɛ kɛ kpele e pɔɔ. Siŋ 1, e lɛɛ kpele nuu gbɛtɛ pɔɔ. Pèle ma gbɛli da e fe kɛ, e kɔpu tɔnɔ kpele siŋ tɔnɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Turn 3 su, e fe maa-pulu kɛ nuu e daa bɔ. E ma pulu, kpele 1.",
+      "propuesta": "Turn 3 su, e fe maa-pulu kɛ nuu e laa bɔ. E ma pulu, kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "For two rounds you must speak, purposely mispronouncing one of the difficult sounds in your language.",
+      "propuesta": "Turn 2 su, e lɛɛ lono nɔ e purposely wrong kɛ e woo wɔ difficult sound tɔnɔ ma."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Game-ŋai gbɛtɛ tɔnɔ su, siŋ kele e kpele, kpele 1 gbɛtɛ. Siŋ kele e kpele tɛɛ nuu-ŋai, tɔɔ mɛni-ŋai kɛ 2.",
+      "propuesta": "Pèle kpɛli tɔnɔ su, siŋ kele e kpele, kpele 1 gbɛtɛ. Siŋ kele e kpele tɛɛ nuu-ŋai, tɔɔ mɛni-ŋai kɛ 2."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Game-ŋai su, nuu ɓe e beer tɔŋ kɛ a yaa, a kpele 2 siŋ.",
+      "propuesta": "Pèle su, nuu ɓe bia tɔŋ kɛ a yaa, a kpele 2 siŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Player gbɛtɛ-ŋai ka e maa-gba mɛni ɓe a nɛɛ-kɛɛ da funny kpɔ. Maa-gba ŋa nɔ game-ŋai gbɛli.",
+      "propuesta": "Player gbɛtɛ-ŋai e maa-gba seye ɓe a uncomfortable kpɔ. Maa-gba ŋa nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Tɔŋ tɔnɔ: elbow-ŋai loo knee-ŋai. E fe dí kpɛlɛi nɔ game-ŋai gbɛli.",
+      "propuesta": "Tɔŋ tɔnɔ: elbow-ŋai loo ŋwúngbe-ŋai. E fe dí kpíri nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "Mɛni tɔnɔ tɔŋ; mɛnii kaa e lucky-mɛni. E fe a lɛɛ nɔ game-ŋai gbɛli.",
+      "propuesta": "Mɛni tɔnɔ tɔŋ; mɛnii kaa e lucky-mɛni. E fe a lɛɛ nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 11,
+      "original": "Woo tɔnɔ tɔŋ. Nuu gbi fe woo-ŋai lono nɔ game-ŋai gbɛli.",
+      "propuesta": "Woo tɔnɔ tɔŋ. Nuu gbi fe woo-ŋai lono nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Minute 3 kele, time-ŋai bɔ kpɔ nɔ group-ŋai é ɲina e ma kɛ mɛnii loo game é gbɛli. E ɲina siŋ, kpele 1.",
+      "propuesta": "Minute 3 kele, tãi bɔ kpɔ nɔ group-ŋai é ɲina e ma kɛ mɛnii loo pèle gbɛli. E ɲina siŋ, kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Tax yɔɔ pai: player kele e maa-gba mɛni tɔnɔ gɔ, a nɔ mɛni ma nɔ game-ŋai gbɛli.",
+      "propuesta": "Tax yɔɔ pai: player kele a seye tɔnɔ gɔ, a nɔ mɛni ma nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Nɔ game-ŋai gbɛli, nuu gbi fe li toilet su nɔ é kɔpu gbɛli tɔnɔ.",
+      "propuesta": "Nɔ pèle gbɛli, nuu gbi fe li kpó-pɛrɛ su nɔ a kɔpu gbɛli tɔnɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Player ɓe ka glasses, dí fe drink-box-ŋai ma. Dí pɛli dí wɔ drink-ŋai tɛɛ nuu gbɛtɛ-ŋai ma 😎",
+      "propuesta": "Player ɓe dí glasses zã, dí fe drink-box-ŋai ma. Dí pɛli dí wɔ drink-ŋai tɛɛ nuu gbɛtɛ-ŋai ma 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "Turn 2 pai-ŋai su, player ɓe e ɲɛɛ su kaa, a kpele 1 for a courage.",
+      "propuesta": "Turn 2 pai-ŋai su, player ɓe e ɲɛɛ su kaa, a kpele 1 pɔɔ courage."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Nuu gbi fe phone ma kɛ, tɔnɔ Wombo Combo loo challenge pɔɔ. Nuu tɔŋ ɓe a kɛ mɛnii, a kpele 3.",
+      "propuesta": "Nuu gbi fe phone ma kɛ, tɔnɔ Wombo Combo loo challenge pɔɔ. Nuu file ɓe a kɛ mɛnii, a kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 20,
+      "original": "« yes » da « no » fe bɔ nɔ game-ŋai gbɛli. Nuu ɓe a woo tɔnɔ bɔ, a kpele 2.",
+      "propuesta": "«Owéi» da «Kpao» fe bɔ nɔ pèle gbɛli. Nuu ɓe a woo tɔnɔ bɔ, a kpele 2."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "E fe e maa-kpulu tɔnɔ zã: e ɲɛɛ tɔnɔ kolo, da e yee da e kɔɔ ya tɔnɔ fe zã nɔ game-ŋai gbɛli.",
+      "propuesta": "E fe e kpono half tɔnɔ zã: e ɲɛɛ tɔnɔ kolo, da e yee da e kɔɔ ya tɔnɔ fe zã nɔ pèle gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Herb ma party-ŋai su kɛɛ, turn 2 su drink kele kaa smoke-puff tɔnɔ. Herb fe ɓɛ loo nuu tɔnɔ fe smoke kɛɛ, a wɔ drink-ŋai kɛ 2 ☺️",
+      "propuesta": "Cannabis ma party su, turn 2 su drink kele kaa smoke-puff tɔnɔ. Cannabis fe ɓɛ loo nuu tɔnɔ fe smoke, a wɔ drink-ŋai kɛ 2 ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "E holo month even su kɛɛ, e fe e yee tɔnɔ zã nɔ game-ŋai gbɛli. Month odd su kɛɛ, e fe e yee 2 kele zã.",
+      "propuesta": "E holo yálɔŋ even su kɛɛ, e fe e yee tɔnɔ zã nɔ pèle gbɛli. Yálɔŋ odd su kɛɛ, e fe e yee 2 kele zã."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Kɔpu tɔnɔ kɛ mɛni ɓe e bɔ a su. Nɔ a fe gbɛli, nuu kele kpele kɔpu tɔnɔ-ŋai su.",
+      "propuesta": "Kɔpu tɔnɔ hwɛɛ da mɛni ɓe e bɔ taa a su. Nɔ a fe gbɛli, nuu kele kpele kɔpu tɔnɔ su."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 28,
+      "original": "Nuu e daa bɔ kɛɛ, e fe maa-pulu. E ma pulu, kpele 1.",
+      "propuesta": "Nuu e laa bɔ kɛɛ, e fe maa-pulu. E ma pulu, kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Nuu kele lɛɛ sentence kele wɔ woo gbɛli bɔ pulu. Pulu. Error tɔnɔ = kpele 1. Error. A lɛɛ gbɛli siŋ nuu tɔnɔ kɔpu tɔnɔ kpele siŋ tɔnɔ. Tɔnɔ.",
+      "propuesta": "Nuu kele lɛɛ sentence kele wɔ woo gbɛli bɔ pulu. Pulu. Cɛɛ tɔnɔ = kpele 1. Cɛɛ. A lɛɛ gbɛli siŋ nuu tɔnɔ kɔpu full tɔnɔ kpele siŋ tɔnɔ. Full."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Game-ŋai su siŋ 2, e pɛli nuu gbɛtɛ kɛ challenge e pɔɔ. Siŋ 1, e lɛɛ challenge nuu gbɛtɛ pɔɔ kɛ. Game-ŋai gɛɛ é gbɛli kɛɛ e ma kɛ mɛni kɛɛ, nuu gbɛtɛ-ŋai can take revenge on e.",
+      "propuesta": "Pèle su siŋ 2, e pɛli nuu gbɛtɛ kɛ challenge e pɔɔ. Siŋ 1, e lɛɛ challenge nuu gbɛtɛ pɔɔ kɛ. Pèle ma gbɛli da e fe a kɛ, nuu gbɛtɛ-ŋai pɛli revenge kɛ e ma."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
-    0
+    "frikiQuestions",
+    22
   ]
 }
 <!-- AUDIT-END -->
