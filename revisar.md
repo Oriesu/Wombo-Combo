@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -756,11 +762,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 137,
       "original": "Olisiko sinulla lapsen ääni koko elämäsi vai vanhan miehen ääni koko elämäsi?",
       "propuesta": "Olisiko sinulla vauvan ääni koko elämäsi vai vanhuksen ääni koko elämäsi?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Ketä stalkkaat yleensä?",
+      "propuesta": "Kenen someprofiileja yleensä vakoilet?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Oletko koskaan nähnyt eroottista unta? Kerro",
+      "propuesta": "Oletko koskaan nähnyt märkää unta? Kerro siitä."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Oletko koskaan säätänyt useamman ihmisen kanssa saman illan aikana?",
+      "propuesta": "Oletko koskaan pussaillut useamman ihmisen kanssa saman illan aikana?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "Millainen luulet ---- olevan sängyssä?",
+      "propuesta": "Millainen ---- on mielestäsi sängyssä?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Kuinka monen ihmisen kanssa olet säätänyt?",
+      "propuesta": "Kuinka monen ihmisen kanssa olet pussaillut?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Kuinka monta kertaa olet masturboinut eniten päivässä?",
+      "propuesta": "Kuinka monta kertaa olet enimmillään masturboinut yhden päivän aikana?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Mikä on oudoin pornofilmisi, jonka olet nähnyt?",
+      "propuesta": "Mikä on oudoin pornovideo, jonka olet nähnyt?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Mikä on tyhmin asia, jonka teit lapsena?",
+      "propuesta": "Mikä on pahin tuhmuus, jonka teit lapsena?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Minkä huonon tavan myöntäisit kaikkein vähiten mielelläsi?",
+      "propuesta": "Mikä on salainen paheesi, josta nautit, vaikka vähän häpeät sitä?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Kuinka monta drinkkiä tarvitaan, ennen kuin pussailisit ---- kanssa?",
+      "propuesta": "Kuinka monta drinkkiä tarvitsisit, ennen kuin kielisuutelisit ---- kanssa?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Kerro tarina, joka on tapahtunut sinulle... tai ehkä ei. Muiden pitää arvata, onko se totta vai feikki.",
+      "propuesta": "Kerro tarina, joka on tapahtunut sinulle... tai ehkä ei. Muiden pitää arvata, onko se totta vai tarua."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Kenet pelaajista voisit kuvitella pornofilmiin?",
+      "propuesta": "Ketä pelaajista katsoisit pornovideolla?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Luettele kaikki päihteet, joita olet kokeillut.",
+      "propuesta": "Luettele kaikki huumeet, joita olet kokeillut."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Oletko koskaan deittaillut netissä tapaamaasi ihmistä?",
+      "propuesta": "Oletko koskaan käynyt treffeillä netissä tapaamasi ihmisen kanssa?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Oletko koskaan nähnyt eroottista unta jostakusta täällä olevasta?",
+      "propuesta": "Oletko koskaan nähnyt märkää unta jostakusta täällä olevasta?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Oletko koskaan imenyt jonkun varpaita?",
+      "propuesta": "Oletko koskaan imenyt jonkun jalkoja?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Mitä seksuaalista et usko koskaan tekeväsi?",
+      "propuesta": "Mitä seksuaalista tekoa et usko koskaan kokeilevasi?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Kuinka vanha olit, kun suutelit jotakuta ensimmäisen kerran?",
+      "propuesta": "Minkä ikäisenä sait ensisuudelmasi?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Mitä tekisit, jos löytäisit vibraattorin äitisi yöpöydältä?",
+      "propuesta": "Mitä tekisit, jos löytäisit vibraattorin äitisi yöpöydän laatikosta?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Mitä tekisit, jos makaisit yöllä sängyssä ja kuulisit jonkun murtautuvan kotiisi?",
+      "propuesta": "Mitä tekisit, jos makaisit yöllä sängyssä ja kuulisit jonkun varastavan tavaroita kodissasi?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Kenet pelaajista laittaisit mieluiten hetkeksi mutelle?",
+      "propuesta": "Kenen pelaajista haluaisit olevan hetken hiljaa?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Kumman luulet ---- valitsevan: lopettaa jokainen lause haukkumasanaan vai röyhtäistä jokaisen lauseen jälkeen?",
+      "propuesta": "Kumman luulet ---- valitsevan: lopettaa jokaisen lauseensa haukkumasanaan vai röyhtäistä jokaisen lauseensa aikana?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Kenellä pelaajista luulet olevan suurin, pienin ja rumin?",
+      "propuesta": "Kenellä pelaajista luulet olevan suurin, pienin ja rumin vehje?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Jättäisitkö kumppanisi miljoonasta dollarista?",
+      "propuesta": "Jättäisitkö kumppanisi miljoonasta eurosta?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Jos saisit 1 € jokaisesta ihmisestä, jonka kanssa olet säätänyt, mihin sinulla olisi juuri nyt varaa?",
+      "propuesta": "Jos saisit euron jokaisesta ihmisestä, jonka kanssa olet pussaillut, mihin sinulla olisi juuri nyt varaa?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
