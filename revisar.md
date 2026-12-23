@@ -134,7 +134,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          79
+          145
         ]
       ]
     },
@@ -950,12 +950,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "Attaveqarfippit allattorsimaffiani kikkut tamarmik anartaraangavit imaluunniit sex-eqaraangavit nalunaarummik pissarsisassappat?",
       "propuesta": "WhatsApp-imi attaveqarfippit allattorsimaffiani kikkut tamarmik anartaraangavit imaluunniit sex-eqaraangavit nalunaarummik pissarsisassappat?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Aappaq sex-ernerup nalaani qiasartoq imaluunniit ilinnik suaartarneq ajorpallaaq — kisianni ilumoorullugit?",
+      "propuesta": "Aappat sex-ernerup nalaani qiassava imaluunniit ilinnik qujassaarluni oqaasipalaanik ajorluinnartunik oqassava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Nammineq ullormut marloriarluni toqutsisoqarnissaanik misiliinissaq piumasarisinnaaviuk, imaluunniit nammineq testikeltorsion-imik misigisaqarnissaq?",
+      "propuesta": "Alanngavit ullormut pingasoriarluni toqunnissat misilittassavaa imaluunniit testikeltorsion-eqassavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Kukkullutit tamanut saqqummiunneqassavit imaluunniit oral sex pissarsiarinngisaannassaviuk?",
+      "propuesta": "Kukkullutit tamanut cancel-erneqassavit imaluunniit oral sex pissarsiarinngisaannassaviuk?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Millionilimmut kusanartumut inussiaassavit imaluunniit aappaq rassholerujussuarmut?",
+      "propuesta": "Millionilimmut inussiarnersumut inussiaassavit imaluunniit inummut ajorluinnartumut aappaassavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Suliffimmi kikkut tamarmik uumissuisuussaatit kisianni forfremmet-ertuartarlutit imaluunniit kikkut tamarmik nuannarisaat kisianni karrieremi siuariartunngisaannartoq?",
+      "propuesta": "Suliffimmi kikkut tamarmik uumissugarissavaatsit kisianni forfremmet-ertuartarlutit imaluunniit kikkut tamarmik nuannarissavaatsit kisianni karrieremi siuariartunngisaannassallutit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Penis tattoo-lerneqassava imaluunniit ex-ivit aqqa?",
+      "propuesta": "Penis-ip assinga tattoo-tut titartartissaviuk imaluunniit ex-ivit aqqa?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Oqaatsit pilersinneqarsimasut aqqutigalugit kisimi attaveqateqartariaqarneq imaluunniit oqaloqatigiinnerit tamarmik absurdimik moralimik naggaserneqartarnerat?",
+      "propuesta": "Ussatit nammineq pilersitat kisiisa atorlugit oqaloqateqartassavit imaluunniit oqaloqatigiinnerit tamarmik absurdimik moralimik naggaserneqartassappat?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Akissamik kissartumik imaluunniit dusjhoved-imik dusj-imik, qaqorsaarnermi illit qinngasaarisartumik, unnuisariaqarneq?",
+      "propuesta": "Akisami kissartuinnartumi sinittassavit imaluunniit uffarnermi qaqorsaartillutit dusjhoved-ip illit qinngasaartassavaatit?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    80
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
