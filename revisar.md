@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3578,11 +3590,263 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Mwen pa ta janm bo oswa kouche ak yon moun ki la a",
       "propuesta": "Mwen pa ta janm bo ak pasyon yon moun ki la a"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "bato",
+      "propuesta": "kannòt"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "kamera",
+      "propuesta": "aparèy foto"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "benyen bannann",
+      "propuesta": "beye bannann"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "eklips",
+      "propuesta": "eklips solèy"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "eskalad",
+      "propuesta": "grenpe wòch"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "foto",
+      "propuesta": "fotografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "jim",
+      "propuesta": "sal jimnastik"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "krikèt ensèk",
+      "propuesta": "krikèt"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "machin alave",
+      "propuesta": "machin lave rad"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "sitwon",
+      "propuesta": "sitwon jòn"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "moka",
+      "propuesta": "kafe moka"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "skate",
+      "propuesta": "planch ak wou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "lous",
+      "propuesta": "lous nwa"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "palmis",
+      "propuesta": "pye dat"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ekran",
+      "propuesta": "ekran pwojeksyon"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "pen pyebwa",
+      "propuesta": "pye pen"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "soulye",
+      "propuesta": "soulye abiye"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "yatch",
+      "propuesta": "yòt"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "mayot polo",
+      "propuesta": "mayo polo"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "kakawo",
+      "propuesta": "poud kakawo"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "kabinè tiwa",
+      "propuesta": "ti tab bò kabann"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "òtodontis",
+      "propuesta": "espesyalis aparèy dan"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "planch nèj",
+      "propuesta": "glise sou nèj ak yon planch"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "boutik remèd",
+      "propuesta": "boutik remèd fèy"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "gwo kribich",
+      "propuesta": "kribich dlo dous"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "lotèl jèn",
+      "propuesta": "obèj pou vwayajè"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "zèb",
+      "propuesta": "zèb (bèt ak ray nwa e blan)"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ji zoranj",
+      "propuesta": "gazoz zoranj"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "pwa",
+      "propuesta": "pwa fwi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "glas jele",
+      "propuesta": "glas"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "chenn vèt",
+      "propuesta": "pye akajou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "modèm",
+      "propuesta": "woutè"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "bato lagè",
+      "propuesta": "bato"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "machin sou aplikasyon",
+      "propuesta": "taptap"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "sèso",
+      "propuesta": "sèso rad"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "bwason fwi melanje",
+      "propuesta": "bwason lèt ak krèm glase"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
