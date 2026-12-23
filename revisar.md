@@ -100,6 +100,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          109
+        ]
       ]
     },
     "non_ios": {}
@@ -111,12 +117,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 7,
       "original": "რიგრიგობით დაასახელეთ სადმე გასვლის გადაფიქრების მიზეზები",
       "propuesta": "რიგრიგობით დაასახელეთ გასართობად გასვლის გაუქმების საბაბები"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "დაასახელე 3 საჭმელი, რომელსაც სიტუაციის გასახურებლად გამოიყენებდი",
+      "propuesta": "დაასახელე 3 საჭმელი, რომელსაც ვნების გასაღვივებლად გამოიყენებდი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "დაასახელე 3 ცნობილი ადამიანი, რომლებიც ცნობილნი არიან თავიანთი დიდი...",
+      "propuesta": "დაასახელე 3 ცნობილი ადამიანი, რომლებსაც დიდი... აქვთ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "დაასახელე 3 პაწაწინა რამ, რაც გაგიჟებს",
+      "propuesta": "დაასახელე 3 პაწაწინა რამ, რაც დღემდე გაოცებს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "დაასახელე 3 რამ, რის გამოც სინგლობა ჯობია",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ ჯობია მარტო ყოფნა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "დაასახელე 3 რამ, რის გამოც უნდა გაერისკა",
+      "propuesta": "დაასახელე 3 რამ, რაზეც უნდა გაგერისკა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "დაასახელე 3 რამ, რასაც ამბობ, როცა დაბლა ჩადიხარ და თევზის სუნი გცემს",
+      "propuesta": "დაასახელე 3 ფრაზა, რომელსაც ორალური სექსის დროს იტყოდი, თევზის სუნი რომ გეცა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "დაასახელე 3 რამ, რასაც ახალ აკიდებულს აჩუქებდი",
+      "propuesta": "დაასახელე 3 რამ, რასაც ადამიანს აჩუქებდი, ვისთანაც ახლახან დაიწყე შეხვედრა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "დაასახელე 3 რამ, რაც არ უნდა თქვა, როცა სამეულში გაქვს სექსი",
+      "propuesta": "დაასახელე 3 რამ, რაც სამკაციანი სექსის დროს არ უნდა თქვა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "დაასახელე 3 რამ, რაც შეიძლება ცუდად წავიდეს 'დოგის' დროს",
+      "propuesta": "დაასახელე 3 რამ, რაც შეიძლება ოთხზე დგომით სექსის დროს ცუდად წარიმართოს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "დაასახელე 3 რამ, რაც შეიძლება სახეზე გათავებისას აგერიოს",
+      "propuesta": "დაასახელე 3 რამ, რაც შეიძლება სახეზე გათავებისას ცუდად წარიმართოს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "დაასახელე 3 რამ, რაც შეიძლება ცუდად წავიდეს ონლაინ სექს-სტრიმის დროს",
+      "propuesta": "დაასახელე 3 რამ, რაც შეიძლება სექსუალურ ფანტაზიებზე პირდაპირი ეთერის დროს ცუდად წარიმართოს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "დაასახელე 3 რასაც კლუბის ტუალეტში იპოვი",
+      "propuesta": "დაასახელე 3 რამ, რასაც კლუბის ტუალეტში იპოვი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "დაასახელე 3 რამ, რითიც მიკროპენისს დააკომპენსირებ",
+      "propuesta": "დაასახელე 3 რამ, რითიც პენისის მცირე ზომას აანაზღაურებდი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "დაასახელე 3 რამ, რისი თქმაც Bolt-შიც და საწოლშიც შეიძლება",
+      "propuesta": "დაასახელე 3 რამ, რისი თქმაც ტაქსიშიც და საწოლშიც შეიძლება"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 63,
+      "original": "დაასახელე 3 რამ, რაც წყვილ-წყვილად მოდის",
+      "propuesta": "დაასახელე 3 რამ, რაც წყვილად გვხვდება"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "დაასახელე 3 მიზეზი, რომ ბოლო WhatsApp-ს არ უპასუხო",
+      "propuesta": "დაასახელე 3 საბაბი, რატომ არ უპასუხე WhatsApp-ის ბოლო შეტყობინებას"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "დაასახელე 3 ვალიდური მიზეზი, თუ რატომ არ ითვლება ორალური სექსი ღალატად",
+      "propuesta": "დაასახელე 3 დამაჯერებელი მიზეზი, რატომ არ ითვლება ორალური სექსი ღალატად"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "დაასახელე 3 გზა, რომ ფართიზე უფასო სასმელი იშოვო",
+      "propuesta": "დაასახელე 3 გზა, რომ წვეულებაზე უფასო სასმელი იშოვო"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "დაასახელე 3 გზა, რომ მტკვრის მარჯვენა სანაპიროზე 100-კილომეტრიანი საცობი შექმნა",
+      "propuesta": "დაასახელე 3 გზა, რომ დატვირთულ მაგისტრალზე 100-კილომეტრიანი საცობი შექმნა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "დაასახელე 3 გზა, რომ ვინმე თავიდან მოიშორო",
+      "propuesta": "დაასახელე 3 გზა, როგორ გადადო ვინმესთან შეხვედრა ისევ და ისევ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "დაასახელე 3 გზა, რომ შენს ექსს კვალი დაუტოვო",
+      "propuesta": "დაასახელე 3 გზა, რომ ყოფილ შეყვარებულს კვალი დაუტოვო"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "დაასახელე 3 გზა, როგორ გახდე ვირუსული",
+      "propuesta": "დაასახელე 3 გზა, როგორ მოიპოვო ინტერნეტში დიდი პოპულარობა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "დაასახელე ფართიზე იმ ადამიანის ამოცნობის 3 გზა, ვისაც ჯერ სექსი არ ჰქონია",
+      "propuesta": "დაასახელე წვეულებაზე იმ ადამიანის ამოცნობის 3 გზა, ვისაც ჯერ სექსი არ ჰქონია"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "დაასახელე გადახდის 3 გზა, როცა არც ბარათი გაქვს და არც ქეში",
+      "propuesta": "დაასახელე გადახდის 3 გზა, როცა არც ბარათი გაქვს და არც ნაღდი ფული"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "დაასახელე ფაქბოის ამოცნობის 3 გზა",
+      "propuesta": "დაასახელე მექალთანის ამოცნობის 3 გზა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "დაასახელე 3 გზა, რითიც მიხვდები, რომ ღრმა აქვს",
+      "propuesta": "დაასახელე 3 გზა, როგორ მიხვდე, რომ ღრმად შევიდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "დაასახელე 3 ფრაზა, რომელსაც ბარმენი ლუდის დასხმისას იტყოდა",
+      "propuesta": "დაასახელე 3 ტიპური ფრაზა, რომელსაც მექალთანე ვინმეს შესაბმელად იყენებს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "დაასახელე 3 ფრაზა, რაც ისევე გაგაბედნიერებს, როგორც 'ყველაფერი გადახდილია'",
+      "propuesta": "დაასახელე 3 ფრაზა, რომლებიც ისევე გაგაბედნიერებს, როგორც „სახლი გიმასპინძლდება“"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "დაასახელე 3 ფრაზა, რომელიც გამოგადგება როგორც გასაუბრებაზე, ისე სექს-შოფის პრეზენტაციაზე",
+      "propuesta": "დაასახელე 3 ფრაზა, რომელიც გამოგადგება როგორც გასაუბრებაზე, ისე სექსუალური სათამაშოების წვეულებაზე"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "დაასახელე მასწავლებლების 3 უცნაური ჩვევა",
+      "propuesta": "დაასახელე მასწავლებლების 3 გამაღიზიანებელი ჩვევა"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    110
   ]
 }
 <!-- AUDIT-END -->
