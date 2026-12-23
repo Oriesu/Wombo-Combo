@@ -246,6 +246,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          44
+        ]
       ]
     }
   },
@@ -8047,12 +8053,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: ແບ່ງເປັນທີມຢືນປະເຊີນກັນ ແລ້ວແຂ່ງ ຜັດກັນ ດື່ມໃຫ້ໝົດ. ທີມທຳອິດທີ່ໝົດຊະນະເກມ.",
       "propuesta": "Valar Drinkghulis: ແບ່ງເປັນສອງທີມຢືນຫັນໜ້າເຂົ້າຫາກັນ. ແຂ່ງດື່ມໃຫ້ໝົດແກ້ວໂດຍຜັດກັນດື່ມຄົນລະຄັ້ງໃນທີມ. ທີມທຳອິດທີ່ໝົດທຸກແກ້ວຊະນະເກມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "ເຈົ້າກັບ ---- ແຂ່ງ ບອດເທິລຟລິບ. ຄົນທີ່ຕັ້ງຂວດໄດ້ກ່ອນ ໃຫ້ອີກຄົນດື່ມ.",
+      "propuesta": "ເຈົ້າກັບ ---- ແຂ່ງໂຍນຂວດໃຫ້ໝຸນແລ້ວຕົກລົງຕັ້ງຊື່. ຄົນທີ່ເຮັດໄດ້ກ່ອນໃຫ້ອີກຄົນດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "ດື່ມ #### ຈິບ. ຄົນຂ້າງຂວາດື່ມນ້ອຍກວ່າ 1 ຈິບ, ຄົນຕໍ່ໄປນ້ອຍລົງອີກ 1 ຈິບ ຈົນຮອດ 0.",
+      "propuesta": "ດື່ມ #### ຈິບ. ຄົນຂ້າງຂວາດື່ມໜ້ອຍກວ່າເຈົ້າ 1 ຈິບ, ຄົນຂ້າງຂວາຂອງລາວດື່ມໜ້ອຍລົງອີກ 1 ຈິບ ຈົນຮອດ 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "ດື່ມ 6 ຈິບ. ຄົນຂ້າງຊ້າຍດື່ມນ້ອຍກວ່າ 1 ຈິບ, ຄົນຕໍ່ໄປນ້ອຍລົງອີກ 1 ຈິບ ຈົນຮອດ 0.",
+      "propuesta": "ດື່ມ 6 ຈິບ. ຄົນຂ້າງຊ້າຍດື່ມໜ້ອຍກວ່າເຈົ້າ 1 ຈິບ, ຄົນຂ້າງຊ້າຍຂອງລາວດື່ມໜ້ອຍລົງອີກ 1 ຈິບ ຈົນຮອດ 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "ຄົນທີ່ມື້ນີ້ເບິ່ງຫ່ວຍທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນທີ່ໜ້າຕາບໍ່ດີທີ່ສຸດຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "ຄົນທີ່ມື້ນີ້ເບິ່ງດີທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນໜ້າຕາດີທີ່ສຸດຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "ຄົນຮ້ອງເພງຫ່ວຍທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນຮ້ອງເພງຫ່ວຍທີ່ສຸດດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "ຄົນກິນເກັ່ງທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນທີ່ກິນຫຼາຍທີ່ສຸດຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "ຄົນຫຼ້າສຸດທີ່ເບິ່ງ ສື່ລາມົກ ດື່ມ.",
+      "propuesta": "ຄົນຫຼ້າສຸດທີ່ເບິ່ງໜັງໂປ້ຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "ຄົນຫຼ້າສຸດທີ່ເຄີຍຈູບສາມຄົນ ດື່ມ.",
+      "propuesta": "ຄົນທີ່ຫາກໍຈູບສາມຄົນພ້ອມກັນຫຼ້າສຸດຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "ດື່ມ 1 ຈິບຕໍ່ ແຈ້ງເຕືອນ ທີ່ຍັງບໍ່ເບິ່ງ 1 ອັນໃນໂທລະສັບ.",
+      "propuesta": "ດື່ມ 1 ຈິບຕໍ່ແຈ້ງເຕືອນທີ່ຍັງບໍ່ອ່ານ 1 ອັນໃນໂທລະສັບຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "ຄົນທີ່ໃສ່ ຊຸດ ແພງທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນທີ່ໃສ່ຊຸດແພງທີ່ສຸດດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "ຄົນທີ່ຊຸດຊັ້ນໃນ ເຊັກຊີ ທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນທີ່ໃສ່ຊຸດຊັ້ນໃນເຊັກຊີທີ່ສຸດດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "ຄົນທີ່ປາກ ເຊັກຊີ ທີ່ສຸດ ດື່ມ.",
+      "propuesta": "ຄົນທີ່ມີປາກເຊັກຊີທີ່ສຸດດື່ມ."
     }
   ],
   "siguiente": [
     "non_ios",
     "beber",
-    0
+    45
   ]
 }
 <!-- AUDIT-END -->
