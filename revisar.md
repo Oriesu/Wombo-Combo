@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -553,11 +559,130 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 391,
       "original": "לציין 3 מלכים או שליטים מההיסטוריה היהודית",
       "propuesta": "לציין 3 מלכים, מלכות או שליטים מההיסטוריה היהודית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "למי הכי פחות היית סומך/ת על תינוק?",
+      "propuesta": "על מי הכי פחות היית סומך/ת לשמור על הילד שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "מי הכי מתאמץ/ת להיראות כמו אינפלואנסר/ית ברשת?",
+      "propuesta": "מי הכי משוויץ/ה ברשתות החברתיות?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "מי הכי סביר שיגיע לריאליטי?",
+      "propuesta": "מי הכי סביר שיגיע לתוכנית ריאליטי כמו האח הגדול?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "מי עדיין ייראה/תיראה טוב בגיל 70?",
+      "propuesta": "מי עדיין יהיה/תהיה הכי סקסי/ת בגיל 70?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "מי בטח היה/הייתה הילד/ה הכי מפחיד/ה למראה?",
+      "propuesta": "מי כנראה היה/הייתה הילד/ה הכי מכוער/ת?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "מי היה/הייתה הכי מאושר/ת אם נולד/ה בשנות ה-80?",
+      "propuesta": "מי היה/הייתה הכי מאושר/ת אילו חי/ה בשנות ה־80?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "מי ינצח/תנצח ב-The Hunger Games?",
+      "propuesta": "מי ינצח/תנצח במשחקי הרעב?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "מי כנראה ליקק/ה הכי הרבה וגינות בחיים?",
+      "propuesta": "מי כנראה ליקק/ה הכי הרבה כוסים בחיים?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "מי כנראה מצץ/ה הכי הרבה פינים בחיים?",
+      "propuesta": "מי כנראה מצץ/ה הכי הרבה זינים בחיים?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "מי יהרוס/תהרוס הכול כשהוא/היא מנסה לפלרטט? אם יצא מזה משהו הערב — מגיע לו/ה רימאץ׳",
+      "propuesta": "מי יהרוס/תהרוס הכול כשהוא/היא מנסה להתחיל עם מישהו? אם יצליח לו/ה הערב, מגיע לו/ה סיבוב נוסף"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "מי יעשה/תעשה סצנה לפני שיוצאים למסיבה ואז יסרב/תסרב ללכת הביתה?",
+      "propuesta": "מי יתעצל/תתעצל לצאת מהבית ואז יסרב/תסרב לחזור הביתה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "מי הכי קונטרול פריק?",
+      "propuesta": "מי הכי אוהב/ת לשלוט בכל דבר?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "מי הכי קינקי בסתר?",
+      "propuesta": "מי הכי סביר שיש לו/ה אובססיה נסתרת לכל דבר?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "מי ישרוד/תשרוד את Squid Game?",
+      "propuesta": "מי ישרוד/תשרוד את משחק הדיונון?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "למי יש וייב שההורים שלו קרובי משפחה?",
+      "propuesta": "למי נראה שההורים שלו/ה אחים?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "מי מסוגל/ת לשכב עם מישהו שהוא/היא ממש לא נמשך/ת אליו?",
+      "propuesta": "מי מסוגל/ת לשכב עם מישהו מכוער?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "למי הכי סביר שיקרה היריון לא מתוכנן?",
+      "propuesta": "למי הכי סביר שיקרה היריון לא מתוכנן או שיכניס מישהי להיריון בלי להתכוון?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
