@@ -216,6 +216,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          77
+        ]
       ]
     }
   },
@@ -18153,12 +18159,355 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Ka kele party su li: nuu ɓe a sleep first, nuu ɓe alcohol poisoning gɛ, da nuu ɓe a sex kɛ host da?",
       "propuesta": "Ka kele party su li: nuu ɓe a nyii file, nuu ɓe alcohol coma gɛ, da nuu ɓe a sex kɛ host da?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- lɛɛ hickey tɛɛ e place ɓe a tɔŋ, loo e kpele 3.",
+      "propuesta": "---- lɛɛ hickey tɛɛ e kpono place ɓe a tɔŋ, a ma fe kɛ, e kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- place tɔŋ da ---- position tɔŋ. Nɔ place da position tɔnɔ ma turn 1, clothes da decoration ɓe gbɛtɛ-ŋai decide ma, loo kpele 4.",
+      "propuesta": "---- place tɔŋ da ---- position tɔŋ. Nɔ place da position tɔnɔ ma turn 1, seye da decoration ɓe gbɛtɛ-ŋai decide ma loo kpele 4."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- question whisper e ear su. Answer loud gɛɛ nuu kele maŋ. Nuu ɓe a bɔ question-ŋai kɔlɔŋ lɛɛ kpele 5, pulu question whisper a ma.",
+      "propuesta": "---- marê-kɛ e wóli su. Fâa kpɔ bɔ nɔ nuu kele maŋ. Nuu ɓe a bɔ marê kɔlɔŋ lɛɛ kpele 5, pulu marê bɔ low a pɔɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- da e synchronized squat 5 kɛ nɔ ka hands kolo. Down kele ma, ka bɔ « oh yes ».",
+      "propuesta": "----, ---- da e synchronized squat 5 kɛ nɔ ka yee-ŋai kolo. Down kele ma, ka bɔ «oh yes»."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----, ----, ----, ---- da ---- kele edible mɛni tɔnɔ gɛ. Mixture-ŋai ɓe dí kɛ e lɛɛ li loo kpele.",
+      "propuesta": "----, ----, ----, ---- da ---- kele mii-sɛŋ tɔnɔ gɛ. Mixture-ŋai ɓe dí kɛ e lɛɛ mii loo kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Mɛni 5 guess ɓe player-ŋai bag tɔnɔ su. Error kele = kpele 1.",
+      "propuesta": "Nuu gbɛtɛ-ŋai bɔrɔ loo backpack su mɛni 5 guess. Cɛɛ kele = kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "E player kele wɔ shoe size guess. Error kele = kpele 1.",
+      "propuesta": "Player kele wɔ kɔɔ-na kɔlɔ size guess. Cɛɛ kele = kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Knee ma nɔ da ---- praise turn tɔnɔ kele, loo kpele 4.",
+      "propuesta": "Ŋwúngbe ma nɔ da ---- praise turn tɔnɔ kele loo kpele 4."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Nuu ɓe group tɔŋ wɔ butt ma tap kɛ loo kpele 3.",
+      "propuesta": "Nuu ɓe group tɔŋ wɔ kpála ma tap kɛ loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Dance kɛ ridiculous kɛtɛ loo kpele 3.",
+      "propuesta": "Mala kɛ ridiculous kɛtɛ loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Macarena dance kɛ loo kpele 2.",
+      "propuesta": "Macarena ma mala kɛ loo kpele 2."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Afro song tɔnɔ ma dance kɛ ---- da. Nuu tɔnɔ ma refuse, a kpele 2.",
+      "propuesta": "Tango mala kɛ ---- da. Nuu tɔnɔ ma refuse, a kpele 2."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Song ɓe group tɔŋ ma dance kɛ.",
+      "propuesta": "Wúle ɓe group tɔŋ ma mala kɛ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Drink 1 nose ma loo 5 mouth ma.",
+      "propuesta": "Kpele 1 nose ma loo 5 la ma."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Drink 2 nɔ e fe hands zã. E ma fail, penalty 4 kpele.",
+      "propuesta": "Kpele 2 nɔ e fe yee-ŋai zã. E ma fail, penalty 4 kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Kpele 3, reason fe.",
+      "propuesta": "Kpele 3, e túnuŋ pɔɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Empty glass ɲa nɔ table ma, kpele number tɔnɔ.",
+      "propuesta": "Empty kɔpu ɲa nɔ têebele ma, kpele number tɔnɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Drink 1 nɔ e fe hands zã.",
+      "propuesta": "Kpele 1 nɔ e fe yee-ŋai zã."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "---- wɔ back kiss da shape tɔnɔ draw e daa ma. E ma refuse loo a fe shape guess, kpele 3.",
+      "propuesta": "---- wɔ pôlu kiss da shape tɔnɔ pɔye e la ma. E ma refuse loo a fe shape guess, kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Each player chooses an ingredient that your next drink should contain.",
+      "propuesta": "Player kele ingredient tɔnɔ tɔŋ nɔ e next kɔpu su a nɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Player kele word tɔnɔ tɔŋ. Nuu tɔnɔ ma send message ɓe word-ŋai kele a su, loo kpele 4.",
+      "propuesta": "Player kele woo tɔnɔ tɔŋ. Nuu tɔnɔ ma wèlêê tɛɛ ɓe woo-ŋai kele a su, loo kpele 4."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Player gbɛtɛ kele e bite place ɓe a tɔŋ ma. Nuu ɓe a refuse kpele 3. Pain fe.",
+      "propuesta": "Player gbɛtɛ kele e kpono place ɓe dí tɔŋ ma bite. Nuu ɓe a refuse kpele 3. Pain fe."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Player gbɛtɛ kele small slap tɛɛ e body part tɔnɔ ma, loo e kpele 1 player kele pɔɔ.",
+      "propuesta": "Player gbɛtɛ kele lɛɛ e kpono part ɓe dí tɔŋ ma slap tɔnɔ kɛ, loo e lɛɛ kpele 1 player gbɛtɛ kele pɔɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Player gbɛtɛ kele e body part tɔnɔ le place ɓe a tɔŋ. Nuu ɓe a refuse kpele 3. Abuse fe.",
+      "propuesta": "Player gbɛtɛ kele e kpono part tɔnɔ le place ɓe a tɔŋ. Nuu ɓe a refuse kpele 3. Abuse fe."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "E main messaging profile-photo change photo ɓe gbɛtɛ-ŋai tɔŋ ma nɔ party gbɛli, loo kpele 4.",
+      "propuesta": "WhatsApp profile-photo change photo ɓe gbɛtɛ-ŋai tɔŋ ma nɔ kpíni gbɛli, loo kpele 4."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Song chorus tɔnɔ song. Gbɛtɛ-ŋai ma fe a kɔlɔŋ, kpele 3.",
+      "propuesta": "Wúle chorus tɔnɔ too. Gbɛtɛ-ŋai ma fe a kɔlɔŋ, kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Opera song kɛ loo kpele 3.",
+      "propuesta": "Opera wúle too loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Child song tɔnɔ song loud kɛtɛ loo kpele 3.",
+      "propuesta": "Lôlon wɔ wúle tɔnɔ too loud kɛtɛ loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "E finger suck sensual ma.",
+      "propuesta": "E yee-gbua kpele sensual ma."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Instagram open, first photo ɓe e gɛ a mu comment « Ouf, HOT kpɔ ».",
+      "propuesta": "Instagram open, file photo ɓe e gɛ a mu comment « Ouf, HOT kpɔ »."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Ice cube ɲa e pɛli taa e mouth su test loo kpele 3.",
+      "propuesta": "Ice cube ɲa e pɛli taa e la su test loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Eyes kolo, player ɓe gbɛtɛ-ŋai tɔŋ wɔ butt ma taa da guess nuu ɓe; loo kpele 3.",
+      "propuesta": "E ɲɛɛ kolo, player ɓe gbɛtɛ-ŋai tɔŋ wɔ kpála ma taa da guess nuu ɓe loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Random story tɔnɔ answer mɛni ɓe group decide ma loo kpele 3.",
+      "propuesta": "Random kwèlèŋ tɔnɔ fâa mɛni ɓe group decide ma loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Siŋ girl tɔnɔ bɔ toilet su li, a carry e back ma nɔ toilet da pulu taa, loo kpele 3.",
+      "propuesta": "Siŋ girl tɔnɔ bɔ kpó-pɛrɛ su li, a carry e pôlu ma nɔ kpó-pɛrɛ da pulu taa loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Story tɔnɔ bɔ e pɔɔ. Gbɛtɛ-ŋai decide true loo false. Majority ma gɛ nɛlɛɛ, e kpele 2; a kɛɛ, nuu ɓe dí wrong kpele.",
+      "propuesta": "E maa wɔ kwèlèŋ tɔnɔ bɔ. Player gbɛtɛ decide true loo lie. Majority ma gɛ nɛlɛɛ, e kpele 2; a kɛɛ, nuu ɓe dí wrong kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "E self rotate #### siŋ, pulu run #### meter.",
+      "propuesta": "E kpɔɔ rotate #### siŋ, pulu run #### meter."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Lecture tɛɛ e friend-ŋai ma nɔ clitoris gɛ.",
+      "propuesta": "Lecture tɛɛ e wɔ barâa ma nɔ clitoris gɛ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Minute 5 kele time bɔ. E ma ɲina, kpele 3.",
+      "propuesta": "Minute 5 kele tãi bɔ. E ma ɲina, kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Table-ŋai yala go one-foot ma. E ma fail, kpele 3.",
+      "propuesta": "Têebele yala e kɔɔ tɔnɔ ma leap. E ma fail, kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Player kele kiss place ɓe a lono. Nuu kele ɓe e refuse pɔɔ, clothes tɔnɔ gɔ.",
+      "propuesta": "Player kele kiss place ɓe a lono. Nuu kele ɓe e refuse pɔɔ, e seye tɔnɔ gɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Massage second 15 tɛɛ player first ɓe a top gɔ. Nuu gbi ma fe, e self wɔ top gɔ.",
+      "propuesta": "Massage second 15 tɛɛ player file ɓe a yêke gɔ. Nuu gbi ma fe, e kpɔɔ wɔ yêke gɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Same gender abe e da nuu kele small kiss tɛɛ loo kpele 3.",
+      "propuesta": "Same gender abe e da nuu kele kuro-te kiss tɛɛ loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Different gender nuu kele small kiss tɛɛ loo kpele 3.",
+      "propuesta": "Different gender nuu kele kuro-te kiss tɛɛ loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "E self rotate second 10 loo kpele 3.",
+      "propuesta": "E kpɔɔ rotate second 10 loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Instagram ma first non-celebrity ɓe e gɛ a ma like 5 tɛɛ loo kpele 3.",
+      "propuesta": "Instagram ma file non-celebrity ɓe e gɛ a ma like 5 tɛɛ loo kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Oldest player small kiss tɛɛ.",
+      "propuesta": "Oldest player kuro-te kiss tɛɛ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Stand, e yee tɔnɔ taa e knee mu da try e nose ma taa. E ma hold second 6, drink stop turn 3.",
+      "propuesta": "Stand, e yee tɔnɔ taa e ŋwúngbe mu da e nose ma taa. E ma fe hold second 6, kpele stop turn 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "« kayak » spell backward. E ma fail, water glass kɛtɛ kpele; e ma win, kpele 3.",
+      "propuesta": "«kayak» spell pôlu-pere. E ma fail, nyai kɔpu kɛtɛ kpele; e ma win, kpele 3."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "E main messaging first private chat su love declare, family da group fe count, loo kpele 4.",
+      "propuesta": "WhatsApp file private chat su love declare, family da group fe count, loo kpele 4."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    78
   ]
 }
 <!-- AUDIT-END -->
