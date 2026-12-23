@@ -118,6 +118,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1550,11 +1556,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Vivere in un mondo senza porno o in un mondo dove una volta all'anno c'è la Purga?",
       "propuesta": "Vivere in un mondo senza porno o in un mondo in cui una volta all'anno si svolge la notte del giudizio come nel film?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Hai mai avuto dubbi sulla tua sessualità?",
+      "propuesta": "Hai mai avuto dubbi sul tuo orientamento sessuale?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Hai mai fatto un threesome?",
+      "propuesta": "Hai mai fatto sesso a tre?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Hai mai fatto un sogno erotico? Racconta",
+      "propuesta": "Hai mai fatto un sogno erotico culminato in un orgasmo? Racconta"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Quante volte ti sei masturbato in un giorno?",
+      "propuesta": "Qual è il maggior numero di volte in cui ti sei masturbato/a in un giorno?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Qual è il massimo di tempo che sei rimasto/a senza lavarti?",
+      "propuesta": "Quanto tempo sei rimasto/a al massimo senza farti la doccia?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Qual è il massimo di ore che sei rimasto/a sveglio/a?",
+      "propuesta": "Qual è il periodo più lungo in cui sei rimasto/a sveglio/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Qual è il tuo piacere proibito che non confesseresti mai?",
+      "propuesta": "Qual è quel piacere segreto di cui ti vergogni un po'?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Quando è stata l'ultima volta che ti sei masturbato?",
+      "propuesta": "Quando è stata l'ultima volta che ti sei masturbato/a?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Di quale giocatore guarderesti un video XXX?",
+      "propuesta": "Quale giocatore vorresti vedere in un video porno?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Faresti un threesome con due persone qui presenti?",
+      "propuesta": "Faresti sesso a tre con due persone qui presenti?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Perdoneresti il partner se ti tradisse con il tuo migliore amico/a?",
+      "propuesta": "Perdoneresti il partner se ti tradisse con il tuo migliore amico o la tua migliore amica?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Cosa faresti se mandassi per sbaglio una foto nuda nel gruppo della classe o del lavoro e non potessi cancellarla?",
+      "propuesta": "Cosa faresti se mandassi per sbaglio una tua foto di nudo nel gruppo della classe o del lavoro e non potessi cancellarla?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Cosa faresti se qualcuno minacciasse di rivelare il tuo segreto più grande se non gli dai una grossa somma?",
+      "propuesta": "Cosa faresti se qualcuno minacciasse di rivelare il tuo segreto più grande se non gli dessi 10.000 €?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Cosa faresti se ti offrissero qualche mese di stipendio per fare uno striptease davanti a 100 persone?",
+      "propuesta": "Cosa faresti se ti offrissero 5.000 € per fare uno spogliarello davanti a 100 persone?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Cosa faresti se il tuo migliore amico/a confessasse di essere innamorato/a di te?",
+      "propuesta": "Cosa faresti se il tuo migliore amico o la tua migliore amica confessasse di essere innamorato/a di te?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Cosa ne pensi dei threesome?",
+      "propuesta": "Cosa ne pensi del sesso a tre?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Se dovessi dare a tuo figlio qualsiasi nome al mondo, quale sceglieresti?",
+      "propuesta": "Se dovessi dare a tuo figlio il nome di un luogo nel mondo, quale sceglieresti?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Se ricevessi il prezzo di un caffè per ogni persona con cui sei stato/a, cosa potresti comprarti adesso?",
+      "propuesta": "Se ricevessi un euro per ogni persona con cui hai limonato, cosa potresti comprarti adesso?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Mangeresti uno scarafaggio per una settimana di stipendio? Qual è il minimo per cui lo faresti?",
+      "propuesta": "Mangeresti uno scarafaggio per 300 €? Qual è il minimo per cui lo faresti?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Andate tutti a una festa: chi si addormenta per primo, chi finisce in intossicazione alcolica e chi si fa la persona che ha organizzato la festa?",
+      "propuesta": "Andate tutti a una festa: chi si addormenta per primo, chi si prende un'intossicazione da alcol e chi va a letto con chi ha organizzato la festa?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
