@@ -226,6 +226,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -5493,11 +5499,347 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "Viagra लेवे के चांस केकर सबसे जादे हइ?",
       "propuesta": "वियाग्रा लेवे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "3 जाड़ा तक ठंडा पानी से नहाना कि अगिला 3 लोग जेकरा से प्यार होई ऊ तोरा ठुकरा कर दे?",
+      "propuesta": "3 जाड़ा तक ठंडा पानी से नहाना कि अगिला 3 लोग जेकरा से प्यार होई ऊ तोरा ठुकरा दे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "बाल भरल नाभि से शॉट पीना कि बिना दाँत वाला के जीभ चुम्मा देना?",
+      "propuesta": "बाल भरल नाभि से शॉट पीना कि बिना दाँत वाला के जीभ से चुम्मा देना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "केहू «कहाँ जा रहलऽ?» बोले त तुरते ऑर्गैज़्म हो जाना कि Arijit Singh के गाना बजते खुद पर उल्टी कर देना?",
+      "propuesta": "केहू «कहाँ जा रहलऽ?» बोले त तुरते ऑर्गैज़्म हो जाना कि अरिजीत सिंह के गाना बजते खुद पर उल्टी कर देना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "बिना धोखा के हमेशा लगे कि पार्टनर धोखा दे करऽ हइ कि पार्टनर सच में धोखा दे करे आउर तोरा पता नइ चले?",
+      "propuesta": "बिना धोखा के हमेशा लगे कि पार्टनर धोखा दे रहल हइ कि पार्टनर सच में धोखा दे आउ तोरा पता नइ चले?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "बारिश छूते घुल जाना कि कुकुर लोग के तोरा बहुत स्वादिष्ट लगना?",
+      "propuesta": "बारिश छूते घुल जाना कि कुकुर लोग के तू बहुत स्वादिष्ट लगना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "हावी करना कि सबमिसिव रहना?",
+      "propuesta": "हावी होना कि सबमिसिव रहना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "पता चले कि हर हफ्ता-अंत तोर माँ-बाप 10+ लोग के ऑर्जी करऽ हइ कि BDSM करऽ हइ?",
+      "propuesta": "पता चले कि हर हफ्ता-अंत तोर माँ-बाप 10 से जादे लोग के ऑर्जी करऽ हइ कि बीडीएसएम करऽ हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "ज़ॉम्बी प्रलय में ज़ॉम्बी के खाली कान चाटके मारा जा सके, कि ऊ तोरा हमला नइ करे लेकिन बदले में तोरा ओकरा हस्तमैथुन कर करे के पड़े?",
+      "propuesta": "ज़ॉम्बी प्रलय में ज़ॉम्बी के खाली कान चाटके मारा जा सके, कि ऊ तोरा पर हमला नइ करे लेकिन बदले में तोरा ओकर हस्तमैथुन करे के पड़े?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "दुनिया कप फाइनल के आखिरी पेनल्टी चूक करना कि बच्चा लोग के नौकरी में बताना कि Santa Claus असली नइ हइ?",
+      "propuesta": "दुनिया कप फाइनल के आखिरी पेनल्टी चूकना कि नौकरी में बच्चा लोग के बताना कि सांता क्लॉज असली नइ हइ, माँ-बापे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "₹50 लाख जीतना कि तोर सबसे नजदीकी दोस्त ₹10 करोड़ जीते?",
+      "propuesta": "₹16 लाख जीतना कि तोर सबसे नजदीकी दोस्त ₹3.25 करोड़ जीते?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "हर ऑर्गैज़्म पर «Waka Waka» चिल्लाना कि Shakira बजते ऑर्गैज़्म हो जाना?",
+      "propuesta": "हर ऑर्गैज़्म पर «वाका वाका» चिल्लाना कि शकीरा के गाना बजते ऑर्गैज़्म हो जाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Mickey Mouse के आवाज में बोलना कि अपन हर विचार 50 बरिस के लगातार सिगरेट पीए वाला ट्रक ड्राइवर के आवाज में सुनना?",
+      "propuesta": "मिक्की माउस के आवाज में बोलना कि अपन हर विचार 50 बरिस के सिगरेट पीए वाला ट्रक ड्राइवर के आवाज में सुनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "नाम Adolf Hitler होना कि ओकर चेहरा मिलना—मूँछ समेत?",
+      "propuesta": "नाम एडॉल्फ हिटलर होना कि ओकर चेहरा मिलना—मूँछ समेत?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "chihuahua आकार के 50 साँड़ से लड़ना कि साँड़ आकार के एक chihuahua से?",
+      "propuesta": "चिहुआहुआ कुकुर जेतना छोट 50 साँड़ से लड़ना कि साँड़ जेतना बड़का एक चिहुआहुआ से?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "आखिरी पांडा मार देना आउर केहू के पता नइ चले, कि बॉस रोज सबके सामने तोरा बेइज्जत करे?",
+      "propuesta": "आखिरी बचल पांडा सभ के मार देना आउ केहू के पता नइ चले, कि बॉस रोज सबके सामने तोरा बेइज्जत करे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "अंगूर जेतना चीज पेशाब से निकालना कि अनानास जेतना चीज टॉयलेट से?",
+      "propuesta": "अंगूर जेतना चीज पेशाब से निकालना कि अनानास जेतना चीज पाखाना से निकालना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "हँसते पेशाब निकल जाना कि डरते टॉयलेट निकल जाना?",
+      "propuesta": "हँसते अपने पर पेशाब निकल जाना कि डरते अपने पर पाखाना निकल जाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "1.30 m लंबा होना कि 2.40 m?",
+      "propuesta": "1.30 मीटर लंबा होना कि 2.40 मीटर?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "फेर कभी नहाना नइ कि फेर कभी हस्तमैथुन कर नइ करना?",
+      "propuesta": "फेर कभी नइ नहाना कि फेर कभी हस्तमैथुन नइ करना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "कोहनी कभी नइ मोड़ पाना कि हर सलाम में Nazi सलाम करना?",
+      "propuesta": "कोहनी कभी नइ मोड़ पाना कि हर सलाम में नाजी सलाम करना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "फेर कभी छुट्टी नइ मिलना कि रोज बिहान Fidel Castro के 1 घंटा भाषण सुनना?",
+      "propuesta": "फेर कभी छुट्टी नइ मिलना कि रोज बिहान फिदेल कास्त्रो के 1 घंटा भाषण सुनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "क्रैक के ढेर पर सुई पर गोड़ रखना कि स्क्वैट घर में एक हफ्ता रहना?",
+      "propuesta": "क्रैक के ढेर पर पड़ल सुई पर गोड़ पड़ना कि बिना इजाजत कबजा कइल घर में एक हफ्ता रहना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "जबो भारत छक्का मारे, सबसे नजदीक आदमी तोरा जोर से थप्पड़ मारे; कि अइसन दुनिया जहाँ Dhoni ऑस्ट्रेलिया में पैदा होलन आउर 2011 दुनिया कप ऑस्ट्रेलिया जीतलक?",
+      "propuesta": "जबो भारत छक्का मारे, सबसे नजदीक आदमी तोरा जोर से थप्पड़ मारे; कि अइसन दुनिया जहाँ धोनी ऑस्ट्रेलिया में पैदा होलन आउ 2011 दुनिया कप ऑस्ट्रेलिया जीतलक?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "अगिला प्रधानमंत्री धार्मिक कट्टरपंथी हो, कि भारत के फुटबॉल टीम फेर कभी विश्व कप खातिर क्वालिफाई नइ करे?",
+      "propuesta": "अगिला प्रधानमंत्री धार्मिक कट्टरपंथी हो, कि भारत के क्रिकेट टीम फेर कभी विश्व कप खातिर क्वालिफाई नइ करे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "दुनिया में खाली टेलीशॉपिंग मनोरंजन बचे, कि हर सार्वजनिक जगह पूरा आवाज हेवी मेटल बजे?",
+      "propuesta": "दुनिया में खाली टेलीशॉपिंग मनोरंजन बचे, कि हर सार्वजनिक जगह पूरा आवाज में हेवी मेटल बजे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "तोर सूटकेस में 20 kg नशा मिले कि कार के डिक्की में लाश?",
+      "propuesta": "तोर सूटकेस में 20 किलो नशीला पदार्थ मिले कि कार के डिक्की में लाश?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "बिहार संग्रहालय में तोर पूरा प्यार-जिन्दगी पर प्रदर्शनी लगे कि एक महीना कचरा ट्रक में सोना?",
+      "propuesta": "बिहार संग्रहालय में तोर पूरा प्रेम-जिनगी पर प्रदर्शनी लगे कि एक महीना कचरा ट्रक में सोना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "हर बेर टॉयलेट कि सेक्स करे पर तोर WhatsApp के सब कॉन्टैक्ट के सूचना मिले?",
+      "propuesta": "हर बेर पाखाना कि सेक्स करे पर तोर व्हाट्सऐप के सब कॉन्टैक्ट के सूचना मिले?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "तोर माँ कामुक स्टोरी लिखे आउर मुख्य पात्र तू रहऽ, कि ससुराल के चित्र कमरा में तोर नग्न चित्र टँगल हो?",
+      "propuesta": "तोर माँ कामुक कहानी लिखे आउ मुख्य किरदार तू रहऽ, कि ससुराल के खाना खाए वाला कमरा में तोर नंगा चित्र टँगल हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "नया बॉस तोर नफरत करे वाला एक्स हो, कि स्कूल में जेकरा तंग करना कइलऽ ऊ हो—आउर ऊ भी तोरा नफरत करे?",
+      "propuesta": "नया बॉस तोर नफरत करे वाला एक्स हो, कि स्कूल में जेकरा तू तंग करऽ हलऽ ऊ हो—आउ ऊ भी तोरा से नफरत करे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "पार्टनर तोरा एके लिंग वाला खातिर छोड़े कि दोसरा लिंग वाला खातिर?",
+      "propuesta": "पार्टनर तोरा अपन जइसन लिंग वाला केहू खातिर छोड़े कि अपना से दोसरा लिंग वाला खातिर?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "तोर पाद कार हॉर्न जइसन बजे कि पेशाब करते Tarzan वाला आवाज निकले?",
+      "propuesta": "तोर पाद कार के हॉर्न जइसन बजे कि पेशाब करत टारजन जइसन आवाज निकले?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "एक सास-ससुर तोरा जान से नफरत करे, कि तोरा बहुत यौन रूप से आकर्षक समझे आउर साफ दिखे?",
+      "propuesta": "सास कि ससुर में से एगो तोरा दिल से नफरत करे, कि तोरा पर बहुत फिदा हो आउ ई साफ दिखे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "पास के पड़ोसी से डेट करना—औसत हइ लेकिन नहावऽ हइ आउर कार हइ—कि सच्चा प्यार से मिले खातिर दू बस आउर ट्रेन बदलना?",
+      "propuesta": "पास के पड़ोसी से डेट करना—औसत हइ लेकिन नहावऽ हइ आउ कार हइ—कि सच्चा प्यार से मिले खातिर दू बस, मेट्रो आउ ट्रेन बदले के पड़े?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "6 महीना जेल कि एके लिंग सुरक्षा गार्ड के साथ सेक्स करके उसी दिन बाहर?",
+      "propuesta": "6 महीना जेल कि अपन जइसन लिंग वाला सुरक्षा गार्ड के साथ सेक्स करके ओही दिन बाहर निकलना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "हर टॉयलेट जाते लगे कि केहू देख रहल हइ, कि हर हस्तमैथुन कर करते?",
+      "propuesta": "हर टॉयलेट जाते लगे कि केहू देख रहल हइ, कि हर हस्तमैथुन करत घड़ी?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "गलती से सार्वजनिक रद्द हो जाना कि फेर कभी ओरल सेक्स नइ मिलना?",
+      "propuesta": "गलती से सोशल मीडिया पर लोग तोरा बहिष्कार कर दे कि फेर कभी ओरल सेक्स नइ मिलना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "अच्छा करोड़पति के गुलाम होना कि बहुत घटिया इंसान के पार्टनर?",
+      "propuesta": "अच्छा करोड़पति के गुलाम होना कि बहुत हरामी इंसान के पार्टनर?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "असल में बदकिस्मत होना लेकिन केहू नइ जाने, कि सब समझे तू बदकिस्मत हउ जबकि नइ हउ?",
+      "propuesta": "असल में मनहूस होना लेकिन केहू नइ जाने, कि सब समझे तू मनहूस हउ जबकि नइ हउ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "पंथ गुरु बनना कि नशा जाल के बॉस? जवाब कारण बतावऽ करऽ",
+      "propuesta": "पंथ गुरु बनना कि नशा के धंधा चलावे वाला सरगना? जवाब के कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "खुश बेघर बनके आराम से जीना कि आत्महत्या से 2 साल पहिले वाला Hitler बनना?",
+      "propuesta": "खुश बेघर आदमी बनके अमेरिका के मध्य-पश्चिम के डेमोक्रेटिक राज्य में जीना कि आत्महत्या से 2 साल पहिले वाला हिटलर बनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Trump के बाल होना कि Kajol जइसन जुड़ल भौंह?",
+      "propuesta": "ट्रंप के बाल होना कि काजोल जइसन जुड़ल भौंह?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "हर रात कान में मच्छर के भनभनाहट साथ सोना कि जबो केहू बात करे पीछे में «बच्चा शार्क» बजे?",
+      "propuesta": "हर रात कान में मच्छर के भनभनाहट साथ सोना कि जबो केहू बात करे पीछे में «बेबी शार्क» गाना बजे?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "रोज 10 फिटेड चादर मोड़ा करना कि बिहान 10 ठेकुआ बिना पानी खाए?",
+      "propuesta": "रोज 10 इलास्टिक वाला चादर मोड़ना कि बिहान 10 ठेकुआ बिना पानी पीए खाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "नाक में 6 cm मोटा, ना टूटे वाला एक बाल होना कि पिज्जा खाली चॉकलेट स्प्रेड के साथ खा पाना?",
+      "propuesta": "नाक में 6 सेंटीमीटर लमहर, मोटा, ना टूटे वाला एक बाल होना कि पिज्जा खाली चॉकलेट स्प्रेड के साथ खा पाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "जिनगी भर बच्चा आवाज़ कि बूढ़ा आवाज़?",
+      "propuesta": "जिनगी भर बच्चा जइसन आवाज कि बूढ़ा जइसन आवाज?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "जिनगी भर रोज माँ-बाप के सेक्स करते देखना कि एक बेर उनका साथ शामिल करना?",
+      "propuesta": "जिनगी भर रोज माँ-बाप के सेक्स करते देखना कि एक बेर उनका साथ शामिल होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "पोर्न बिना दुनिया कि अइसन दुनिया जहाँ साल में एक बेर Purge हो?",
+      "propuesta": "पोर्न बिना दुनिया कि अइसन दुनिया जहाँ साल में एक बेर «द पर्ज» जइसन दिन हो?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
