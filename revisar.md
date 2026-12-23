@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1815,12 +1815,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Nena mushani bika ukalonga sexe na aye, nani okobala ne nani okoboma",
       "propuesta": "Nena mushani wokalala nandi, mushani wokalonga nandi dibala ne mushani wokaboma."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Groupe ekotuna abe kipangujo; ufwaninwe kuyanola na vérité yonso",
+      "propuesta": "Groupe ikakutune kipangujo; ufwaninwe kuandamuna na bya bine byonso."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Le vraiment taille idi na importance? Mwanda wa bika?",
+      "propuesta": "Le bunene bwa goro budi na mushinga bya bine? Mwanda waka?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Le udi na danger ne obengi bashani 2: nani akozongisa musunsa umo ne nani akozongisa poso umo kunyuma?",
+      "propuesta": "Udi mu malwa ne obikila bashani 2: nani ukaandamuna bukidi ne nani ukaandamuna lumingo lwalondapo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Le udi na bolingo? Na nani?",
+      "propuesta": "Le waswa muntu? I nani?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Le walongele kala kupa kiss na muntu ya genre umo nobe?",
+      "propuesta": "Le wāpopela kala muntu wa sexe umo nobe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Le walongele kala kulonga besoin na kifuko uno yadi toilette ke? Wapi?",
+      "propuesta": "Le wākunya kala ku kifuko kyakadi WC ke? Kwepi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Le walongele kala kwivwana to kumona bambutwile nobe badi kusambakena?",
+      "propuesta": "Le wayuka nansha wamona kala bambutwile bobe balala pamo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Le walongele kala kulonga likambo uno udi na regret mwanda wadi molangwi?",
+      "propuesta": "Le wālonga kala mwanda wadi ushinka bulanda, kitatyi wadi mulangwe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Le walongele kala kusambakena na muntu ya genre umo nobe?",
+      "propuesta": "Le wālala kala na muntu wa sexe umo nobe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Le walongele kala kutoma maulu ya muntu?",
+      "propuesta": "Le wāmina kala maulu a muntu mu kanwa?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Le shi ba zombies bakoti: mushani bika udi na bunker, nani akokufa kumeso ne nani akosiba na zombie?",
+      "propuesta": "Ba zombies batukotele: mushani bika udi na bunker, nani ukafwa wa kumpala, ne nani ukalala na zombie?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Le okofuta mwanda wa kujokela na moment umo ya kala? Boniboni, wapi ne mwanda wa bika?",
+      "propuesta": "Le okafuta makuta mwanda wa kujokela ku kitatyi kya kala? Makuta anga, kitatyi bika ne mwanda waka?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Le okolimbisa infidélité ya partenaire nobe na meilleur ami nobe?",
+      "propuesta": "Le okalimbikila partenaire obe wālala na mulunda obe mutambe bonso?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Le okoboma muntu uno uyukile nansha kityetye ke mwanda wa argent boni?",
+      "propuesta": "Le bakupe makuta anga mwanda wa kuboma muntu oyukile nansha dimo ke?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Le okokata ba sourcils nobe mwanda wa argent boni?",
+      "propuesta": "Le bakupe makuta anga mwanda wa kusala misuki ya pa meso obe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Le activité sexuelle bika ulanga ukalonga nansha dimo?",
+      "propuesta": "Mwanda bika wa sexe wolanguluka ete okalonga nansha dimo ke?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Opesaki kiss ya kumeso na myaka boni?",
+      "propuesta": "Wadi na myaka inga kitatyi kyowāpopela muntu musunsa wa kumpala?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Bika ya kumeso ukalonga shi wanekenya loterie?",
+      "propuesta": "Bika byokalonga ku mpala shi wanekena loterie?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Le ukalonga bika shi ---- ayoki nyama bibi?",
+      "propuesta": "Le ukalonga bika shi ---- ununka bibi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "Le ukalonga bika shi uyukile ete voisin ya face atalaka abe na kwifyama bufuku yonso?",
+      "propuesta": "Le ukalonga bika shi wayuka ete voisin udi munkantyankatya wakutalanga mu bufyame bufuku bonso?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Le ukalonga bika shi otindi nude na erreur na groupe ya classe to mwingilo ne ubwanya ko supprimer kyo ke?",
+      "propuesta": "Le ukalonga bika shi watuma nude pampikwa diswa mu groupe ya classe nansha ya mwingilo ne ubwanya kujimija yo ke?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Le ukalonga bika shi wadi genre opposé difuku umo?",
+      "propuesta": "Le ukalonga bika shi wadi na sexe mukwabo mu difuku dimo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Le ukalonga bika shi okangi umo ya bambutwile nobe udi kulonga infidélité na mukwabo?",
+      "propuesta": "Le ukalonga bika shi wakwata umo wa bambutwile bobe wālala na muntu mukwabo pampikwa kuyuka kwa munandi?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
