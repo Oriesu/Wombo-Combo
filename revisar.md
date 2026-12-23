@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -1641,12 +1641,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 71,
       "original": "Pusti da ti ružem napišu nešto na čelu i drži to do kraja igre",
       "propuesta": "Pusti da ti ružem napišu riječ na čelu i ostavi je do kraja igre"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Izazovi bilo kojeg igrača na duel loših viceva. Prvi koji se nasmije gubi",
+      "propuesta": "Izazovi bilo kojeg igrača na dvoboj loših viceva. Prvi koji se nasmije gubi"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Tijekom 2 runde ti i igrač preko puta izvršavate oba svoja izazova",
+      "propuesta": "Tijekom 2 runde ti i igrač preko puta oboje izvršavate i svoj i tuđi izazov"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Tijekom jedne runde drži ruku na ramenu susjeda s desne strane i stopalo na susjedu s lijeve strane",
+      "propuesta": "Tijekom jedne runde drži jednu ruku na ramenu igrača s desne strane i jedno stopalo na igraču s lijeve strane"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "Tijekom jedne runde ti si T-Rex. Ne odvajaj laktove od bokova",
+      "propuesta": "Tijekom jedne runde ti si T-Rex. Ne odvajaj laktove od tijela"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Grupa bira kome ćeš poslati DM „Hoćemo se naći?“",
+      "propuesta": "Grupa bira kome ćeš poslati privatnu poruku „Hoćemo se naći?“"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Počni pjevati neki hit. ---- mora nastaviti",
+      "propuesta": "Počni pjevati neku pjesmu. ---- mora nastaviti"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Pošalji trećem kontaktu na WhatsAppu poruku u kojoj nudiš seks",
+      "propuesta": "Pošalji trećoj osobi na popisu razgovora u WhatsAppu poruku u kojoj predlažeš seks"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Pošalji selfie bivšem/bivšoj",
+      "propuesta": "Pošalji fotku sebe bivšem/bivšoj"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Podriguj svoje ime",
+      "propuesta": "Podrigivanjem izgovori svoje ime"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Pošalji bivšem/bivšoj da ti nedostaje",
+      "propuesta": "Pošalji bivšem/bivšoj poruku da ti nedostaje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Tijekom jedne runde izgovaraj sve kao u mjuziklu",
+      "propuesta": "Tijekom jedne runde govori isključivo pjevajući"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Pričaj glasom GPS-a jednu rundu",
+      "propuesta": "Pričaj kao navigacija jednu rundu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Obaraj ruku sa ----. Pobjednik bira pjesmu koju gubitnik mora pjevušiti",
+      "propuesta": "Obaraj ruku s ----. Pobjednik bira pjesmu koju gubitnik mora pjevušiti"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Smisli rap koristeći pet riječi koje ti daju ostali. Oni će ocijeniti tvoju izvedbu",
+      "propuesta": "Repaj koristeći pet riječi koje ti daju ostali. Oni će ocijeniti tvoju izvedbu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Odradi freestyle duel s ----",
+      "propuesta": "Improviziraj rap u dvoboju s ----"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Drkaj prvi predmet koji pronađeš 10 sekundi",
+      "propuesta": "Deset sekundi glumi da drkaš prvi predmet koji pronađeš"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Napravi selfie s najčudnijim predmetom koji pronađeš i pošalji ga majci",
+      "propuesta": "Fotografiraj se s najčudnijim predmetom koji pronađeš i pošalji fotografiju mami"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Napravi selfie s podbratkom i pošalji ga simpatiji",
+      "propuesta": "Fotografiraj se tako da ti se vidi podbradak i pošalji fotografiju simpatiji"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Pomiriši pazuh osobe koju grupa izabere",
+      "propuesta": "Pomiriši pazuhe osobe koju grupa izabere"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
