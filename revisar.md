@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -2874,12 +2874,369 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 88,
       "original": "क्या यहां किसी के बारे में इरॉटिक ड्रीम आया है?",
       "propuesta": "क्या यहाँ किसी के बारे में कामुक सपना आया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "क्या कभी किसी के पैर की उंगलियां चूसे हैं?",
+      "propuesta": "क्या कभी किसी के पैर चूसे हैं?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "क्या पास्ट के किसी मोमेंट में लौटने के लिए पैसे दोगे? कितने, कब और क्यों?",
+      "propuesta": "क्या अतीत के किसी पल में वापस लौटने के लिए पैसे दोगे? कितने, कब और क्यों?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "अगर पार्टनर तुम्हारे सबसे अच्छा दोस्त के साथ चीट करे तो माफ़ करोगे?",
+      "propuesta": "अगर पार्टनर तुम्हारे सबसे अच्छे दोस्त के साथ बेवफ़ाई करे तो क्या उसे माफ़ करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "किस अमाउंट के लिए किसी कम्प्लीट स्ट्रेंजर को मार दोगे?",
+      "propuesta": "कितने पैसे के लिए किसी बिल्कुल अजनबी इंसान को मार दोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "कितने पैसे के लिए आइब्रो शेव करोगे?",
+      "propuesta": "कितने पैसे के लिए अपनी भौंहें मुंडवाओगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "कौन सी सेक्सुअल प्रैक्टिस कभी ट्राय नहीं करोगे?",
+      "propuesta": "कौन-सी यौन क्रिया कभी आज़माना नहीं चाहोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "अगर पोर्न स्टार बनो तो स्टेज नेम क्या रखोगे?",
+      "propuesta": "अगर पोर्न स्टार बनो तो क्या उपनाम रखोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "पार्टी में की गई सबसे बोल्ड हरकत क्या है?",
+      "propuesta": "पार्टी में की गई सबसे हिम्मत वाली हरकत क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "पब्लिक में किया हुआ सबसे ग्रोस काम क्या है?",
+      "propuesta": "सबके सामने किया हुआ सबसे घिनौना काम क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "ड्रंक होकर किया हुआ सबसे एम्बैरसिंग काम क्या है?",
+      "propuesta": "नशे में किया हुआ सबसे शर्मनाक काम क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "ब्राउज़र हिस्ट्री में मिलने वाली सबसे एम्बैरसिंग चीज़ क्या है?",
+      "propuesta": "तुम्हारे इंटरनेट खोज इतिहास में मिलने वाली सबसे शर्मनाक चीज़ क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "सेक्स के दौरान तुम्हारे साथ हुई सबसे एम्बैरसिंग बात क्या है?",
+      "propuesta": "सेक्स के दौरान तुम्हारे साथ हुई सबसे शर्मनाक बात क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "तुम्हें सबसे ज़्यादा क्या टर्न ऑन करता है?",
+      "propuesta": "तुम्हें सबसे ज़्यादा कामुक रूप से क्या उत्तेजित करता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "फोन पर आखिरी चीज़ क्या सर्च की थी?",
+      "propuesta": "फोन पर आखिरी बार क्या खोजा था?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "अगर पता चले बॉस तुम्हें पसंद करता/करती है तो क्या करोगे?",
+      "propuesta": "अगर पता चले कि बॉस तुम्हारी ओर आकर्षित है तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "मां की बेडसाइड टेबल पर वाइब्रेटर मिल जाए तो क्या करोगे?",
+      "propuesta": "माँ की बिस्तर के पास वाली मेज़ की दराज़ में वाइब्रेटर मिल जाए तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "गलती से न्यूड फोटो क्लास या वर्क ग्रुप में भेज दो और डिलीट न कर सको तो क्या करोगे?",
+      "propuesta": "गलती से नग्न तस्वीर कक्षा या दफ़्तर के चैट ग्रुप में भेज दो और मिटा न सको तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "एक दिन के लिए दूसरे जेंडर के हो जाओ तो क्या करोगे?",
+      "propuesta": "एक दिन के लिए विपरीत लिंग के हो जाओ तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "एक पैरेंट को दूसरे को चीट करते पकड़ लो तो क्या करोगे?",
+      "propuesta": "माता-पिता में से एक को दूसरे से बेवफ़ाई करते पकड़ लो तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "कोई तुम्हारा सबसे बड़ा सीक्रेट खोलने की धमकी देकर ₹10 लाख मांगे तो क्या करोगे?",
+      "propuesta": "कोई तुम्हारा सबसे बड़ा राज़ खोलने की धमकी देकर ₹9.3 लाख माँगे तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "पता चले तीन जुड़वाँ होने वाले हैं तो क्या करोगे?",
+      "propuesta": "पता चले कि एक साथ तीन बच्चे होने वाले हैं तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "पता चले कि बिना जाने अपने दूर के कज़िन के साथ सो चुके हो तो क्या करोगे?",
+      "propuesta": "पता चले कि अनजाने में अपने दूर के चचेरे या ममेरे भाई या बहन के साथ सो चुके हो तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "अगर ड्रीम जॉब बहुत दूर मिले और उसके लिए सब छोड़ना पड़े तो क्या करोगे?",
+      "propuesta": "अगर मनपसंद नौकरी बहुत दूर मिले और उसके लिए सब छोड़ना पड़े तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 लोगों के सामने स्ट्रिप करने के लिए ₹5 लाख मिलें तो क्या करोगे?",
+      "propuesta": "100 लोगों के सामने कामुक ढंग से कपड़े उतारने के लिए ₹4.6 लाख मिलें तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "सबसे अच्छा दोस्त कहे कि वह तुमसे प्यार करता/करती है तो क्या करोगे?",
+      "propuesta": "सबसे अच्छा दोस्त कहे कि वह तुमसे प्यार करता है तो क्या करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "शरीर का कौन सा हिस्सा तुम्हें सबसे ज़्यादा टर्न ऑन करता है?",
+      "propuesta": "शरीर का कौन सा हिस्सा तुम्हें सबसे ज़्यादा कामुक रूप से उत्तेजित करता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "बाकी सबको बचाने के लिए यहां किसे कुर्बानी करोगे?",
+      "propuesta": "बाकी सबको बचाने के लिए यहाँ किसकी बलि दोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "तुम्हारे हिसाब से ---- क्या चुनेगा/चुनेगी: हर वाक्य गाली से खत्म करना या हर वाक्य के बाद डकार लेना?",
+      "propuesta": "तुम्हारे हिसाब से ---- क्या चुनेगा/चुनेगी: हर वाक्य गाली से खत्म करना या हर वाक्य के बीच डकार लेना?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "जिस काम को तुमने नहीं किया उसके लिए अरेस्ट होना, या जो तुमने किया उसके लिए दोस्त को जेल जाने देना?",
+      "propuesta": "जो काम तुमने नहीं किया उसके लिए जेल जाना, या जो तुमने किया उसके लिए दोस्त को जेल जाने देना?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "ग्रुप में सबसे स्मार्ट, सबसे सेक्सी और सबसे फनी कौन है?",
+      "propuesta": "ग्रुप में सबसे समझदार, सबसे आकर्षक और सबसे मज़ाकिया कौन है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "₹10 करोड़ के लिए पार्टनर से ब्रेकअप करोगे?",
+      "propuesta": "₹9.3 करोड़ के लिए पार्टनर से रिश्ता तोड़ोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "बॉस से बिना कन्सीक्वेन्स कुछ भी कह सको तो क्या कहोगे?",
+      "propuesta": "बॉस से बिना कोई नतीजा भुगते कुछ भी कह सको तो क्या कहोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "एक दिन के लिए किसी दूसरे खिलाड़ी बन सको तो किसे चुनोगे?",
+      "propuesta": "एक दिन के लिए कोई दूसरा खिलाड़ी बन सको तो किसे चुनोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "किसी भी सेलिब्रिटी के साथ सेक्स कर सको तो किसे चुनोगे?",
+      "propuesta": "किसी भी मशहूर हस्ती के साथ सेक्स कर सको तो किसे चुनोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "ज़िंदगी भर सिर्फ एक डिश खानी हो तो कौन सी?",
+      "propuesta": "ज़िंदगी भर सिर्फ एक पकवान खाना हो तो कौन सा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "3 दिन आइलैंड पर फंस जाओ तो किस खिलाड़ी को साथ ले जाओगे?",
+      "propuesta": "3 दिन द्वीप पर फँस जाओ तो किस खिलाड़ी को साथ ले जाओगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "यहां किसी एक खिलाड़ी का निप्पल लिक करना पड़े तो किसका?",
+      "propuesta": "यहाँ किसी एक खिलाड़ी का निप्पल चाटना पड़े तो किसका?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "बच्चे को कोई भी नाम दे सको तो क्या रखोगे?",
+      "propuesta": "बच्चे का नाम दुनिया की किसी जगह के नाम पर रखना पड़े तो क्या रखोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "हर हुक-अप के लिए ₹100 मिले तो अभी उन पैसों से क्या खरीद सकते हो?",
+      "propuesta": "जिन-जिन लोगों को गले लगाकर चूमा है, उनमें से हर एक के लिए ₹93 मिलें तो अभी उन पैसों से क्या खरीद सकते हो?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "तुम्हारा Guinness World Record हो तो किस चीज़ का होगा?",
+      "propuesta": "तुम्हारा गिनीज़ विश्व रिकॉर्ड हो तो किस चीज़ का होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "क्या ₹30,000 के लिए तिलचट्टा खाओगे? सबसे कम कितना चाहिए?",
+      "propuesta": "क्या ₹28,000 के लिए तिलचट्टा खाओगे? सबसे कम कितना चाहिए?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "क्या रिसीविंग साइड में एनल सेक्स पसंद है?",
+      "propuesta": "क्या तुम्हें गुदा में प्रवेश वाला सेक्स करवाना पसंद है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "क्या सेक्स के दौरान किसी ने तुम पर स्पिट किया है या तुमने किसी पर?",
+      "propuesta": "क्या सेक्स के दौरान किसी ने तुम पर थूका है या तुमने किसी पर?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "क्या कभी अपने गुदा में कुछ डाला है?",
+      "propuesta": "क्या कभी अपनी गुदा में कुछ डाला है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "क्या कभी एक्स की फोटो देखकर मास्टर्बेट किया है?",
+      "propuesta": "क्या कभी एक्स की तस्वीर देखकर हस्तमैथुन किया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "पार्टनर पोर्न एक्टर हो तो क्या तुम्हें प्रॉब्लम होगी?",
+      "propuesta": "पार्टनर पोर्न कलाकार हो तो क्या तुम्हें परेशानी होगी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "पब्लिक सेक्स का आइडिया तुम्हें टर्न ऑन करता है?",
+      "propuesta": "सार्वजनिक जगह पर सेक्स करने का खयाल तुम्हें उत्तेजित करता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "₹50 लाख के लिए ---- का चेहरा टैटू कराओगे?",
+      "propuesta": "₹46 लाख के लिए ---- का चेहरा गुदवाओगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "क्या सेम जेंडर के इंसान के साथ सेक्स करोगे?",
+      "propuesta": "क्या अपने ही लिंग के व्यक्ति के साथ सेक्स करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "क्या कोई सीक्रेट है जो किसी को नहीं पता?",
+      "propuesta": "क्या कोई राज़ है जो किसी को नहीं पता?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "तुम सब पार्टी जा रहे हो: कौन पहले सोएगा, किसे अल्कोहल पॉइज़निंग होगी और कौन होस्ट के साथ सोएगा?",
+      "propuesta": "तुम सब पार्टी में जा रहे हो: कौन पहले सोएगा, किसे शराब के ज़्यादा नशे से विषाक्तता होगी और कौन मेज़बान के साथ सोएगा?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
