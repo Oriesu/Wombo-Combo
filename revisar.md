@@ -4,7 +4,7 @@ Este archivo es una lista de trabajo, no un historial. El avance de los bloques 
 
 Los índices son base cero. Salvo indicación contraria, comprobar las dos plataformas por separado contra sus referencias.
 
-**Criterio vinculante (23/12/2026):** determinar toda cantidad monetaria según su capacidad de compra real en el mercado local (paridad de poder adquisitivo o precios representativos), no mediante conversión nominal. Conservar el orden de magnitud y las proporciones que exige cada reto; redondear a importes naturales. En bloques multidivisa, usar la referencia de poder adquisitivo adecuada al conjunto. Si el bloque está destinado a una diáspora sin mercado anfitrión único, como `ko_KP`, conservar las referencias generales de `en_world` (USD y servicios internacionales), sin adaptar a las restricciones de acceso del país de origen.
+Las decisiones de traducción y localización ya acordadas son vinculantes y se mantienen en [criterios.md](criterios.md); los criterios de naturalidad y detección de interferencias, en [codeswitching.md](codeswitching.md).
 
 - Pendiente de comprobación transversal: contrastar con este criterio los importes de los bloques ya auditados que se adaptaron por tipo de cambio nominal, incluidos kg y kac. Eliminar esta entrada cuando se hayan reevaluado.
 
