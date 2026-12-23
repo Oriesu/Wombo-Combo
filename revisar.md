@@ -184,7 +184,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          419
+          479
         ]
       ]
     },
@@ -8590,12 +8590,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 419,
       "original": "Meme, ntshiena nansha muenze: kushipa anyi kujimija anyi nabungisa tshintu eu badefisaki meme",
       "propuesta": "Tshitu muanji kubuka anyi kujimija tshintu tshivua bantu bandele to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Meme, ntshiena nansha muenze: kushipa anyi kujimija capote",
+      "propuesta": "Tshitu muanji kutshiba capote to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "Meme, ntshiena nansha muenze: kujika relation na message",
+      "propuesta": "Tshitu muanji kujika relation na message to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "Meme, ntshiena nansha muenze: kumanya kututa instrument ya musique",
+      "propuesta": "Tshitu muanji kumanya kututa instrument ya musique to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "Meme, ntshiena nansha muenze: kukuata bilamba na panier ya salité bualu ngakavuata kabidi",
+      "propuesta": "Tshitu muanji kukuata bilamba na panier ya salité bualu ngakavuata kabidi to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "Meme, ntshiena nansha muenze: kupatuka nzubu na bilamba ebaluki kunyima-kumpala",
+      "propuesta": "Tshitu muanji kupatuka nzubu na bilamba ebaluki kunyima-kumpala to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "Meme, ntshiena nansha muenze: kupatuka toilette na kuenza ba gestes bualu natula faute ya nyama bibi na muntu mukuabu",
+      "propuesta": "Tshitu muanji kupatuka mu WC ngenza gestes bu ne: muntu mukuabu uvua mulekele mununka mubi bua bantu kabangela faute to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "Meme, ntshiena nansha muenze: kupatuka pambelu ya buloba",
+      "propuesta": "Tshitu muanji kupatuka pambelu ya buloba to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 427,
+      "original": "Meme, ntshiena nansha muenze: kupatuka na télévision",
+      "propuesta": "Tshitu muanji kupatuka na télévision to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "Meme, ntshiena nansha muenze: kupatuka na ba informations",
+      "propuesta": "Tshitu muanji kupatuka na ba informations to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "Meme, ntshiena nansha muenze: kupumbwa muulu wa muntu ya camp",
+      "propuesta": "Tshitu muanji kupumbuka pa kapia ka camp to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "Meme, ntshiena nansha muenze: kumvua érection wa muntu mukuabu diba twadi kuja maja",
+      "propuesta": "Tshitu muanji kumvua érection wa muntu mukuabu diba twadi kuja maja to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "Meme, ntshiena nansha muenze: kumvua sympathie bua dictateur",
+      "propuesta": "Tshitu muanji kumvua sympathie bua dictateur to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Meme, ntshiena nansha muenze: bekale ko menacer meme na liwa",
+      "propuesta": "Kabatu muanji kungela buowa bua lufu to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Meme, ntshiena nansha muenze: kwikala complice ya infidélité",
+      "propuesta": "Tshitu muanji kwikala complice ya infidélité to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Meme, ntshiena nansha muenze: kwikala représentant ya classe",
+      "propuesta": "Tshitu muanji kwikala représentant ya classe to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "Meme, ntshiena nansha muenze: police ekanga meme",
+      "propuesta": "Police katu muanji kunkuata to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Meme, ntshiena nansha muenze: kwikala amant anyi maîtresse wa muntu",
+      "propuesta": "Tshitu muanji kwikala amant anyi maîtresse wa muntu to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "Meme, ntshiena nansha muenze: bakuata meme na menottes na bulalu",
+      "propuesta": "Kabatu muanji kunkuata ne menottes ku bulalu to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "Meme, ntshiena nansha muenze: babengananyi mu club",
+      "propuesta": "Kabatu muanji kumbengana mu club to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "Meme, ntshiena nansha muenze: babengananyi na établissement public",
+      "propuesta": "Kabatu muanji kumbengana mu établissement public to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Meme, ntshiena nansha muenze: kuenza infidélité anyi bengidija meme infidélité",
+      "propuesta": "Tshitu muanji kuenza infidélité anyi partenaire wanyi wakuenza infidélité kundi to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "Meme, ntshiena nansha muenze: kwikala muntu ya ndekelu kupatuka mu club",
+      "propuesta": "Tshitu muanji kwikala muntu ya ndekelu kupatuka mu club to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "Meme, ntshiena nansha muenze: kukuata amende",
+      "propuesta": "Tshitu muanji kukuata amende to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "Meme, ntshiena nansha muenze: kukuata amende bua vitesse",
+      "propuesta": "Tshitu muanji kukuata amende bua vitesse to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "Meme, ntshiena nansha muenze: muntu utala meme diba mvua kuenza sexe",
+      "propuesta": "Kakuena muntu ukatu muanji kungangila pamvua ngenza sexe to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "Meme, ntshiena nansha muenze: benza meme opération",
+      "propuesta": "Kabatu muanji kunsala opération to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "Meme, ntshiena nansha muenze: baledi banyi bakuata meme munui",
+      "propuesta": "Baledi banyi kabatu muanji kunkuata munui to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "Meme, ntshiena nansha muenze: bakuata meme na acte ya sexe",
+      "propuesta": "Kabatu muanji kunkuata mu acte wa sexe to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Meme, ntshiena nansha muenze: bakuata meme mu nzubu diba mvua high",
+      "propuesta": "Kabatu muanji kunkuata dîba dia kupingana ku nzubu mvua munue cannabis to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "Meme, ntshiena nansha muenze: baledi banyi bakuata meme ndi kubenda fodya",
+      "propuesta": "Baledi banyi kabatu muanji kunkuata ndi nnua fwanka to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Meme, ntshiena nansha muenze: beaux-parents bakuata meme ndi kuenza sexe",
+      "propuesta": "Beaux-parents banyi kabatu muanji kunkuata ndi ngenza sexe to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "Meme, ntshiena nansha muenze: baboya meme kumpala ya bantu",
+      "propuesta": "Kabatu muanji kumbenga kumpala kua bantu to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "Meme, ntshiena nansha muenze: bantu ibidi anyi kupita baboya meme na bufuku umue",
+      "propuesta": "Kabatu muanji kumbenga bantu babidi anyi kupita mu butuku bumue to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Meme, ntshiena nansha muenze: kwikala voyeur",
+      "propuesta": "Tshitu muanji kwikala voyeur to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Tshitu muanji kupuwisha kasumbu to bualu benamu bavua bamueneka kabayi mua kutantamena to.",
+      "propuesta": "Tshitu muanji kuteka groupe mute bua bena mu groupe eu bavua kabayi mua kutantamena to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Meme, ntshiena nansha muenze: kulota ete nabutamaki na buloba ya fiction",
+      "propuesta": "Tshitu muanji kulota ete nabutamaki na buloba ya fiction to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Tshitu muanji kuela tshiamu tshia nzembu bu mushindu wa kulongolola wa mbulamatadi to.",
+      "propuesta": "Tshitu muanji kupupa mu appareil électronique bu mushindu wa kulongolola yo to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "Meme, ntshiena nansha muenze: kusoupçonner ete baledi banyi basalá infidélité",
+      "propuesta": "Tshitu muanji kusoupçonner ete baledi banyi basalá infidélité to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Meme, ntshiena nansha muenze: kustalker muntu umue apa",
+      "propuesta": "Tshitu muanji kustalker muntu umue apa to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Meme, ntshiena nansha muenze: kuteka photo ya verre eu mvua kunua na réseau social",
+      "propuesta": "Tshitu muanji kuteka pa Instagram photo wa verre wa masanga umvua nnua to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Meme, ntshiena nansha muenze: kuteka tshintu na réseaux sociaux anu bualu crush nanyi azongisa réponse",
+      "propuesta": "Tshitu muanji kuteka tshintu na réseaux sociaux anu bualu crush nanyi azongisa réponse to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Tshitu muanji kuela muyuki nansha umue to, ne mvua mukonkonone misangu ya bungi bavua bawumone.",
+      "propuesta": "Tshitu muanji kuteka story ne kukonkonona misangu ya bungi nganyi udi muyimone to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Meme, ntshiena nansha muenze: kubuela coma éthylique",
+      "propuesta": "Tshitu muanji kubuela coma éthylique to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "Meme, ntshiena nansha muenze: kulomba ex wanyi na kulela azongela meme",
+      "propuesta": "Tshitu muanji kulomba ex wanyi na kulela azongela meme to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Tshitu muanji kuangata dîba dia bungi dia kuabanya makuta kupita dia kudia to.",
+      "propuesta": "Tshitu muanji kupitshisha dîba dia bungi mu kuabanya facture kupita mu kudia to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "Meme, ntshiena nansha muenze: kwikala na casier judiciaire",
+      "propuesta": "Tshitu muanji kwikala na casier judiciaire to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "Meme, ntshiena nansha muenze: kuyokela muntu umue apa zuwa",
+      "propuesta": "Tshitu muanji kuyokela muntu umue apa zuwa to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "Meme, ntshiena nansha muenze: kuenza fantasme na propriétaire wa téléphone eu",
+      "propuesta": "Tshitu muanji kuenza fantasme na propriétaire wa téléphone eu to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "Meme, ntshiena nansha muenze: kuenza fantasme sexuel na muntu umue wa groupe",
+      "propuesta": "Tshitu muanji kuenza fantasme sexuel na muntu umue wa groupe to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Meme, ntshiena nansha muenze: kwikala na mukoshi ya kupita 15 cm anyi nasambakena na muntu eu uvua na tshio",
+      "propuesta": "Tshitu muanji kuikala ne pénis mupite 15 cm anyi kulala ne muntu uvua ne pénis wa bunene au to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "Meme, ntshiena nansha muenze: kwikala na problème ya kukangula soutien-gorge",
+      "propuesta": "Tshitu muanji kwikala na problème ya kukangula soutien-gorge to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "Meme, ntshiena nansha muenze: bapekisa meme kubuela mu club",
+      "propuesta": "Kabatu muanji kunkandika kubuela mu club to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Meme, ntshiena nansha muenze: kutewa muntu anyi muntu ateya meme mushindu wa kukangula soutien-gorge",
+      "propuesta": "Tshitu muanji kulongesha muntu anyi kulongeshama mushindu wa kukangula soutien-gorge to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "Meme, ntshiena nansha muenze: ndi ne bua kuya toilette kupwa ya kudia tshintu pimenté bikole",
+      "propuesta": "Tshitu muanji kukengela kuya ku WC pashishe pa kudia tshintu tshia pilipili bikole to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 476,
+      "original": "Meme, ntshiena nansha muenze: ndi ne bua kuteka tshianza na mayi ya toilette",
+      "propuesta": "Tshitu muanji kukengela kuteka tshianza tshianyi mu mayi a WC to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "Meme, ntshiena nansha muenze: ndi ne bua kulekela sexe bua crise ya kuseka",
+      "propuesta": "Tshitu muanji kukengela kulekela sexe bua kuseka bikole to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "Meme, ntshiena nansha muenze: ndi ne bua kumona film umue musangu ibidi bualu nasibaki na musangu ya kumpala",
+      "propuesta": "Tshitu muanji kukengela kutangila film misangu ibidi bua mvua ngenza sexe pa musangu wa kumpala to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "Meme, ntshiena nansha muenze: ndi ne bua kumona film musangu ibidi bualu nayuka tshio",
+      "propuesta": "Tshitu muanji kukengela kutangila film misangu ibidi bua kuyumvua to."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    420
+    480
   ]
 }
 <!-- AUDIT-END -->
