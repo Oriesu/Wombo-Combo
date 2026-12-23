@@ -204,6 +204,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -9657,11 +9663,25 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Mikando ibidi mu jeu, ubwanya kulomba mushani mukwabo asale défi pa kifuko kyobe. Mukando umo, ufwaninwe kusala défi pa kifuko kya mushani mukwabo. Nansha jeu yakamana kukepa kusala kino, bakwanya kukufutusha",
       "propuesta": "Misunsa ibidi mu mukando, ubwanya kutuma mushani mukwabo alonga défi pa kifuko kyobe. Musunsa umo, udi na mushinga wa kulonga défi ya mushani mukwabo. Shi mukando wamana ne ukilonge ke, bashani bakwabo babwanya kukufutusha."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Mu tour, telai ba excuses mwanda wa kuannuler sortie",
+      "propuesta": "Mu tour, telai myanda ibwanya kunenwa mwanda wa kuleka kwenda na ba mulunda."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Mu tour, telai muswelo wa kunena 'kutoma'",
+      "propuesta": "Mu tour, telai miswelo mishilashilangane ya kunena «kutoma» (mineneno nayo idi miyampe)."
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
