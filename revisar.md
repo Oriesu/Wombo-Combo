@@ -95,6 +95,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -127,12 +133,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Հերթով «խմել» բառի հոմանիշներ ասեք (արտահայտություններն էլ են հաշվում)",
       "propuesta": "Հերթով «խմել» բառի հոմանիշներ ասեք (ժարգոնային արտահայտություններն էլ են հաշվում)"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 3,
+      "original": "Ասա 3 անցք, որի մեջ արդեն ոտքդ մտցրել ես",
+      "propuesta": "Ասա 3 անցք, որոնց մեջ արդեն ոտքդ մտցրել ես"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Ասա 3 հսկայական բան, որոնք արդեն մտել են քո փոքրիկ բերանը",
+      "propuesta": "Ասա 3 հսկայական բան, որոնք արդեն տեղավորվել են քո փոքրիկ բերանում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Ասա 3 շատ փոքր բան, որ քեզ զարմացնում է",
+      "propuesta": "Ասա 3 շատ փոքր բան, որոնք դեռ զարմացնում են քեզ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Ասա 3 պատճառ, թե ինչու միայնակ լինելն ավելի լավ է",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու առանց զուգընկերոջ լինելն ավելի լավ է"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Ասա 3 բան, որոնց համար արժեր ռիսկի գնալ",
+      "propuesta": "Ասա 3 բան, որոնց համար ժամանակին պետք է ռիսկի գնայիր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Ասա 3 բան, որ կգնեիր սեքս-շոփից",
+      "propuesta": "Ասա 3 բան, որ կգնեիր սեռական պարագաների խանութից"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Ասա 3 բան, որ կասեիր, եթե անցքը շփոթեր",
+      "propuesta": "Ասա 3 բան, որ կասեիր, եթե զուգընկերդ անցքերը շփոթեր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Ասա 3 բան, որ կնվիրեիր քո սիրախաղին",
+      "propuesta": "Ասա 3 բան, որ կնվիրեիր նրան, ում հետ հանդիպում ես"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Ասա 3 բան, որ չպետք է ասել եռյակի ժամանակ",
+      "propuesta": "Ասա 3 բան, որ չպետք է ասել երեքով սեքսի ժամանակ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Ասա 3 բան, որ կարող է սխալ գնալ չորեքթաթ սեքս անելիս",
+      "propuesta": "Ասա 3 բան, որ կարող է սխալ ընթանալ չորեքթաթ սեքս անելիս"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Ասա 3 բան, որ կարող է սխալ գնալ դեմքին սերմնաժայթքելու ժամանակ",
+      "propuesta": "Ասա 3 բան, որ կարող է սխալ ընթանալ դեմքին սերմնաժայթքելու ժամանակ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Ասա 3 բան, որ կարող է սխալ գնալ սեքսուալ ֆանտազիաների մասին ուղիղ եթեր անելիս",
+      "propuesta": "Ասա 3 բան, որ կարող է սխալ ընթանալ սեռական երևակայությունների մասին ուղիղ եթերի ժամանակ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Ասա 3 բան, որով կարելի է փոխհատուցել միկրոպենիսը",
+      "propuesta": "Ասա 3 բան, որ կարող ես անել չափազանց փոքր առնանդամը փոխհատուցելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Ասա 3 բան, որ մաքուր ցուցադրականություն են",
+      "propuesta": "Ասա 3 բան, որ մարդիկ անում են զուտ ցուցադրելու համար"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
