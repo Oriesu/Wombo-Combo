@@ -184,7 +184,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "frikiQuestions": [
         [
           0,
-          21
+          22
         ]
       ],
       "rules": [
@@ -14608,12 +14608,19 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Game-ŋai su siŋ 2, e pɛli nuu gbɛtɛ kɛ challenge e pɔɔ. Siŋ 1, e lɛɛ challenge nuu gbɛtɛ pɔɔ kɛ. Game-ŋai gɛɛ é gbɛli kɛɛ e ma kɛ mɛni kɛɛ, nuu gbɛtɛ-ŋai can take revenge on e.",
       "propuesta": "Pèle su siŋ 2, e pɛli nuu gbɛtɛ kɛ challenge e pɔɔ. Siŋ 1, e lɛɛ challenge nuu gbɛtɛ pɔɔ kɛ. Pèle ma gbɛli da e fe a kɛ, nuu gbɛtɛ-ŋai pɛli revenge kɛ e ma."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Ka bɔ movie villain-ŋai turn pɔɔ",
+      "propuesta": "Ka movie villain-ŋai laa bɔ tɛi-tɛi."
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
-    22
+    "challenges123",
+    0
   ]
 }
 <!-- AUDIT-END -->
