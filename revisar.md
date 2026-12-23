@@ -151,7 +151,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -5364,7 +5364,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 7,
       "original": "---- سُنٛد گلاس ختم کر",
-      "propuesta": "---- یَس اَگلا reto مِلِ سُہ کر"
+      "propuesta": "---- یَس یُس اَگلا چیلنج مِلِ سُہ ژٕ کر"
     },
     {
       "ruta": "ios/game_data_ks.json",
@@ -5715,12 +5715,390 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Instagram پٮ۪ٹھ گوڈنِس non-celebrity شخصَس 5 like دِی",
       "propuesta": "Instagram پٮ۪ٹھ گوڈنِس غیر مشہور شخصَس 5 لائک دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "ساروٕے کم عمر شخصَس kiss کر",
+      "propuesta": "ساروٕے کم عمر شخصَس چُمہٕ دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "ساروٕے بٔڈ عمر کھِلاڑی یَس اَکھ نٔنۍ kiss دِی",
+      "propuesta": "ساروٕے بٔڈ عمر کھِلاڑی یَس اَکھ نٔنۍ چُمہٕ دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "کھڑا گژھ، اَکھ اَتھ گوڈ ہٕنٛد بۄن نِی تہٕ ناک اَتھ لاگاونُک try کر۔ 6 second نہٕ ٹِکِکھ تہٕ 3 ٹرن drink مَت کر",
+      "propuesta": "کھڑا گژھ، اَکھ اَتھ گوڈ ہٕنٛد بۄن نِی تہٕ ناک اَتھ لاگاو۔ 6 سیکنڈ ٹِک"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "«kayak» الٹا spell کر۔ fail گژھِکھ تہٕ اَکھ بٔڈ گلاس آب چَو؛ صحیح گژھِکھ تہٕ چَو 3 گھوٗنٛٹ",
+      "propuesta": "«kayak» لفظ الٹا حرف حرف وَن۔ چاہے صحیح یا غلط گژھِکھ، اَکھ بٔڈ گلاس آب چَو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "family تہٕ group چھوڑِتھ پَننِہ main messaging app ہٕنٛد گوڈنِس private chat مَنٛز love confession سوز",
+      "propuesta": "خاندان تہٕ گروپ چھوڑِتھ WhatsApp ہِنٛدِ گوڈنِس چیٹَس مَنٛز محبتُک اقرار سوز"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "---- پَنُن اَتھ ژےٚ گلاسَس مَنٛز تراون دِی یا چَو 4 گھوٗنٛٹ",
+      "propuesta": "---- پَنُن اَنگہٕ ژےٚ کانَس مَنٛز تراون دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "---- ژےٚ Instagram پٮ۪ٹھ story پوسٹ کرن دِی۔ game ختم گژھنہٕ تام روزن دِی",
+      "propuesta": "---- ژےٚ Instagram پٮ۪ٹھ سٹوری تراون دِی۔ گیم ختم گژھنہٕ تام روزن دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "گروپَس 20 second ژےٚ pinch تہٕ tickle کرن دِی، یا 30 second کرن دِی۔ escape نہٕ",
+      "propuesta": "گروپَس 20 سیکنڈ ژےٚ چُٹکی تہٕ گُدگُدی کرن دِی، یا 30 سیکنڈ کرن دِی۔ بچنُک راہ نہٕ چھُ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "کٲنٛسہِ lipstick سۭتۍ ژےٚ forehead پٮ۪ٹھ اَکھ لفظ لیکھن دِی۔ game ختم گژھنہٕ تام روزن دِی",
+      "propuesta": "کٲنٛسہِ لپ سٹک سۭتۍ ژےٚ ماتھَس پٮ۪ٹھ اَکھ لفظ لیکھن دِی۔ گیم ختم گژھنہٕ تام روزن دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 72,
+      "original": "کٲنٛسہِ ژےٚ سرَس پٮ۪ٹھ egg ٹوٗٹرٲوُن دِی",
+      "propuesta": "کٲنٛسہِ ژےٚ سرَس پٮ۪ٹھ اَکھ ٹھوٗل ٹوٗٹرٲوُن دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "بیٚیہِ کھِلاڑی ژےٚ پننِہ مرضی ہُنٛد makeup کرن دِی",
+      "propuesta": "بیٚیہِ کھِلاڑی ژےٚ پننِہ مرضی ہُنٛد میک اپ کرن دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "پنُن phone ---- کُن دِی تہٕ 30 second یُس یژھ کَرَن دِی",
+      "propuesta": "پنُن فون ---- کُن دِی تہٕ 30 سیکنڈ یُس یژھ کَرَن دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "باقی ژےٚ pet کرن دِی ییلہِ ژٕ cat ہِش meow تہٕ purr کَران چھُکھ",
+      "propuesta": "باقی ژےٚ پیار کرن دِی ییلہِ ژٕ بِلرِ ہِش میاؤں تہٕ غرغر کَران چھُکھ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "پَنُن ناوٕ الٹا spell کر۔ غلطی گٔیہِ تہٕ چَو",
+      "propuesta": "پَنُن ناوٕ الٹا حرف حرف وَن۔ غلطی گٔیہِ تہٕ گوڈٕ پٮ۪ٹھ شروع کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "---- سۭتۍ challenge کر زِ کُس «BEEEEER!» ساروٕے دیر چیخِ۔ گوڈٕ رُکن وول چَیِہ 3 گھوٗنٛٹ",
+      "propuesta": "---- سۭتۍ مقابلہٕ کر زِ کُس «سلاماااا!» ساروٕے دیر وَنِ۔ گوڈٕ رُکن وول ہارِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "پَننِہ مرضی ہٕنٛد شخصَس rock-paper-scissors challenge دِی۔ ہارن وول چَیِہ 3 گھوٗنٛٹ",
+      "propuesta": "پَننِہ مرضی ہٕنٛد شخصَس کَنہِ، کاغذ، قینچی ہُنٛد مقابلہٕ کر۔ ہارن وول زِیٖتن وٲلِس ژارنہٕ آمٕژ نقل کَرِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "پَننِہ مرضی ہٕنٛد شخصَس bad-joke contest challenge دِی۔ گوڈٕ ہنسن وول چَیِہ 3 گھوٗنٛٹ",
+      "propuesta": "پَننِہ مرضی ہٕنٛد شخصَس خراب لطیفَن ہُنٛد مقابلہٕ دِی۔ گوڈٕ ہنسن وول ہارِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "کَس تہِ کھِلاڑی challenge دِی۔ گوڈٕ ہنسن وول پنُن گلاس اَکِس وارَس ختم کَرِ",
+      "propuesta": "کَس تہِ کھِلاڑی مقابلہٕ دِی۔ گوڈٕ ہنسن وول ہارِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "پَننِہ مرضی ہٕنٛد شخصَس staring contest challenge دِی۔ گوڈٕ blink کرن وول چَیِہ 3 گھوٗنٛٹ",
+      "propuesta": "پَننِہ مرضی ہٕنٛد شخصَس مقابلہٕ دِی تہٕ اَکھ اَکِس کُن وُچھِو۔ گوڈٕ اَچھ ژَٹُن وول ہارِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "---- ہٕنٛد ماجہٕ بابن ہٕنٛد first name وَن۔ ہر غلط ناوَس پٮ۪ٹھ 1 گھوٗنٛٹ",
+      "propuesta": "---- ہٕنٛد ماجہٕ بابن ہٕنٛد ناوٕ وَن۔ ہر غلط ناوَس بدلہٕ اَکھ مزٕدار ناوٕ بناو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "اَکھ tongue twister perfectly وَن",
+      "propuesta": "اَکھ زِبان الجھاون وول جملہٕ بالکل صحیح وَن"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "alphabet ہٕنٛد ہر حرف خٲطرٕ اَکھ ملک وَن۔ یَتھ حرفَس پٮ۪ٹھ ژٕ پھسِکھ تَتھ پٮ۪ٹھ 1 گھوٗنٛٹ",
+      "propuesta": "حروفِ تہجی ہٕنٛد ہر حرف خٲطرٕ اَکھ ملک وَن۔ کَتہٕ ہیکَکھ وَنِتھ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "کَس تہِ کھِلاڑی draw کر! کانٛہہ نہٕ پہچانِ تہٕ ژٕ چَو۔ پہچانَن تہٕ draw گومُت شخص چَیِہ",
+      "propuesta": "کَس تہِ کھِلاڑی ہٕنٛز تصویر بناو! باقیَن اندازٕ لاگُن چھُ زِ کُس چھُ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "جِتھ realistic ہیکَکھ penis draw کر",
+      "propuesta": "جِتھ حقیقتَس نٔزدیک ہیکَکھ عضوِ تناسلُک تصویر بناو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Kyrgyzstan ہُنٛد capital وَن یا چَو 2 گھوٗنٛٹ۔ bad luck",
+      "propuesta": "کرغزستانَک دارالحکومت وَن۔ فون مَت وُچھ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "2 ٹرن خٲطرٕ ژٕ تہٕ ژےٚ برونٛہہ وول شخص اَکھ اَکِس سُنٛد challenge کَرِو",
+      "propuesta": "2 ٹرن خٲطرٕ ژٕ تہٕ ژےٚ برونٛہہ وول شخص اَکھ اَکِس سُنٛد چیلنج کَرِو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "20 second باقی ژےٚ چیز throw تہٕ ہلکی مار دِتھ ہیکن۔ ژٕ دَوِتھ ہیکَکھ، مگر defend یا hide نہٕ",
+      "propuesta": "20 سیکنڈ باقی ژےٚ پٮ۪ٹھ چیز تراوِتھ تہٕ مار دِتھ ہیکن۔ ژٕ دَوِتھ ہیکَکھ، مگر دفاع یا لُکنہٕ نہٕ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "20 second گاوان exercise کر ییلہِ گروپ ژےٚ پٮ۪ٹھ چیز تراوان آسِہ، یا چَو 5 گھوٗنٛٹ",
+      "propuesta": "20 سیکنڈ گاوان ورزش کر ییلہِ گروپ ژےٚ توجہ ہٹاونُک کوشش کَران آسِہ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "اَگلہِ 2 ٹرن slow motion مَنٛز پَک",
+      "propuesta": "اَگلہِ 2 ٹرن آہستہٕ آہستہٕ حرکت کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "اَکھ ٹرن ---- تہٕ ژٕ hug کٔرِتھ روزِو، نہٕ تہٕ دۄنٛوے چَیِو 3 گھوٗنٛٹ",
+      "propuesta": "اَکھ ٹرن ---- تہٕ ژٕ اَکھ اَکِس گلے لٲوِتھ روزِو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "اَکھ ٹرن، اَکھ اَتھ دَچھِنہِ طرفہٕ کھِلاڑی ہٕنٛد shoulder پٮ۪ٹھ تہٕ اَکھ پاد کھوورِ طرفہٕ کھِلاڑی پٮ۪ٹھ تھاو۔ کَڈِکھ تہٕ چَو 4 گھوٗنٛٹ",
+      "propuesta": "اَکھ ٹرن، اَکھ اَتھ دَچھِنہِ طرفہٕ کھِلاڑی ہٕنٛدِ شانہَس پٮ۪ٹھ تہٕ اَکھ پاد کھوورِ طرفہٕ کھِلاڑی پٮ۪ٹھ تھاو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "اَکھ ٹرن ژٕ game commentator چھُکھ۔ یُس تہِ گژھِ سُہ comment کر",
+      "propuesta": "اَکھ ٹرن ژٕ گیمُک مبصر چھُکھ۔ یُس تہِ گژھِ سُہ بیان کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "اَکھ ٹرن ژٕ T-Rex چھُکھ۔ elbow جسم نِش الگ مَت کر",
+      "propuesta": "اَکھ ٹرن ژٕ T-Rex چھُکھ۔ کۄہن جسم نِش الگ مَت کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "اَکھ ٹرن پَننِہ ساروٕے sexy voice مَنٛز بات کر",
+      "propuesta": "اَکھ ٹرن پَننِہ ساروٕے جنسی کشش وٲلِہ آوازَس مَنٛز کتھ کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "اَکھ ٹرن، ییلہِ بات کرُن یژھِکھ اَتھ کھڑا کر تہٕ اجازت تام انتظار کر",
+      "propuesta": "اَکھ ٹرن، ییلہِ کتھ کرُن یژھِکھ اَتھ کھڑا کر تہٕ اجازت تام انتظار کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "اَکھ ٹرن، ہر لَٹہِ کھوورِ طرفہٕ کھِلاڑی چَیِہ تہٕ تَسُنٛد ناوٕ sensual پٲٹھۍ whisper کر",
+      "propuesta": "اَکھ ٹرن، ہر لَٹہِ کھوورِ طرفہٕ کھِلاڑی کتھ کَرِ تہٕ تَسُنٛد ناوٕ پیارٕ پٲٹھۍ آہستہٕ وَن"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "اَکھ ٹرن ہر جملہٕ «تہٕ یِہ گۄو پورٕ سرینگرَس تہِ پتا» سۭتۍ ختم کر۔ ہر بُھل پٮ۪ٹھ 1 گھوٗنٛٹ",
+      "propuesta": "اَکھ ٹرن ہر جملہٕ «تہٕ یِہ گۄو پورٕ سرینگرَس تہِ پتا» سۭتۍ ختم کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "اَکھ ٹرن، ہر لَٹہِ چَیِکھ تہٕ آخرَس moan کر۔ بُھلِکھ تہٕ بیٚیہِ چَو",
+      "propuesta": "اَکھ ٹرن، ہر لَٹہِ ژٕ جملہٕ ختم کَرِکھ تہٕ آخرَس آہ کَڈ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "اَکھ ٹرن، ہر لَٹہِ ژٕ چَیِکھ تہٕ وَن: «مےٚ چھُ sex پسند»",
+      "propuesta": "اَکھ ٹرن، ہر لَٹہِ ژےٚ وار یِیہِ تہٕ وَن: «مےٚ چھُ سیکس پسند»"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "اَکھ ٹرن، ییلہِ ژےٚ چُن پَیہِ، ژےٚ دَچھِنہِ طرفہٕ کھِلاڑی ژےٚ گلاس اَتھَس مَنٛز دِی",
+      "propuesta": "اَکھ ٹرن ژےٚ دَچھِنہِ طرفہٕ کھِلاڑی ژےٚ مِلن وٲلۍ سارۍ چیلنج زور سان پَرِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "گروپ decide کَرِ ژٕ کَس kiss کَرِکھ، یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "گروپ طے کَرِ ژٕ کَس چُمہٕ دِکھ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "گروپ ژارِ کَس private message مَنٛز «مِلَو؟» سوزِکھ، یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "گروپ ژارِ کَس ذاتی پیغامَس مَنٛز «مِلَو؟» سوزِکھ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "گروپ پَننِہ مرضی ہُنٛد photo ژےٚ story پٮ۪ٹھ پوسٹ کَرِ۔ انکار یا delete کَرِکھ تہٕ گلاس بھر تہٕ ختم کر",
+      "propuesta": "گروپ پَننِہ مرضی ہُنٛد فوٹو ژےٚ سٹوری پٮ۪ٹھ تراوِ۔ گیم ختم گژھنہٕ تام روزن دِی"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "گروپ ژےٚ surprise shot بناوِ۔ اَچھ بند کر، taste کر تہٕ guess کر کیا چھُ، یا پنُن گلاس ختم کر",
+      "propuesta": "گروپ ژےٚ اَکھ نامعلوم کھٮ۪نہٕ بناوِ۔ اَچھ بند کر تہٕ بوٚے سۭتۍ پہچان"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "دَچھِنہِ طرفہٕ کھِلاڑی اَکھ number ژارِ تہٕ کھوورِ طرفہٕ اَکھ letter۔ contacts مَنٛز سُہ letter لَب، تَمہِ number تام بۄن گژھ تہٕ سوز: «بہٕ گھرِ اَکلی چھُس۔ یِکھ؟»",
+      "propuesta": "دَچھِنہِ طرفہٕ کھِلاڑی اَکھ عدد ژارِ تہٕ کھوورِ طرفہٕ اَکھ حرف۔ رابطَن مَنٛز سُہ حرف لَب، تَمہِ عدد تام بۄن گژھ تہٕ سوز: «بہٕ گھرِ اَکلی چھُس۔ یِکھ؟»"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "باقی اَکھ video ژارن۔ ژٕ بغیر ہنسِتھ وُچھِکھ تہٕ سارِے چَیِن؛ ہنسِکھ تہٕ ژٕ چَو",
+      "propuesta": "باقی اَکھ ویڈیو ژارن۔ بغیر ہنسِتھ پورا وُچھنُک کوشش کر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "باقی 2 تہٕ #### ہٕنٛد درمیان stack گژھن وٲلۍ چیز ژارن۔ صرف بوٚٹھ سۭتۍ tower بناو۔ fail گژھِکھ تہٕ چَو",
+      "propuesta": "باقی 2 تہٕ #### ہٕنٛد درمیان اَکھ اَکِس پٮ۪ٹھ تھونہٕ لایق چیز ژارن۔ صرف بوٚٹھ سۭتۍ مینار بناو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "باقی ژےٚ erotic nickname دِن۔ وۄنۍ پٮ۪ٹھ تِم ژےٚ یِتھے ناوَس سۭتۍ بُلٲوَن",
+      "propuesta": "باقی ژےٚ جنسی عرفی ناوٕ دِن۔ وۄنۍ پٮ۪ٹھ تِم ژےٚ یِتھے ناوَس سۭتۍ بُلٲوَن"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "زٕ آدمۍ ژار یِم three-way kiss کَرَن",
+      "propuesta": "زٕ آدمۍ ژار یِم ژےٚ سۭتۍ تریہِ آدمیُن ہُنٛد چُمہٕ کَرَن"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "زٕ آدمۍ ژار یِم kiss کَرَن۔ یُس انکار کَرِ سُہ چَیِہ",
+      "propuesta": "زٕ آدمۍ ژار یِم اَکھ اَکِس چُمہٕ دِن"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "اَکھ کھِلاڑی ژار یُس اَگلہِ 2 ٹرن ژےٚ جاے چَیِہ یا ژےٚ challenge کَرِ",
+      "propuesta": "اَکھ کھِلاڑی ژار یُس اَگلہِ 2 ٹرن ژےٚ بدلہٕ ژےٚ چیلنج کَرِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "اَکھ song گاوُن شروع کر۔ ---- گژھِ continue کرُن۔ اگر تَس next نہٕ آو، سُہ چَیِہ 3 گھوٗنٛٹ",
+      "propuesta": "اَکھ گانٕ گاوُن شروع کر۔ ---- گژھِ سُہ گانٕ جاری تھاوُن"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "gallery ہٕنٛد آخری 3 photo دکھاو",
+      "propuesta": "گیلری ہٕنٛد آخری 3 فوٹو دکھاو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "پنُن underwear دکھاو",
+      "propuesta": "پننۍ اندرہٕ کپڑٕ دکھاو"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
