@@ -96,6 +96,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -1073,11 +1085,403 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 412,
       "original": "Kung nasusunog bahay mo, anong 3 bagay ang ililigtas mo?",
       "propuesta": "Kung nasusunog ang bahay mo, anong 3 bagay ang ililigtas mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Kung kailangan mong tumawag sa isang tao para tumulong magtago ng bangkay, sino?",
+      "propuesta": "Sino ang pinakamalamang na tatawagan mo para tumulong na itapon ang bangkay?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Sino ang pinaka-ma-flex sa social media?",
+      "propuesta": "Sino ang pinakamatindi kung mag-flex sa social media?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Sino ang pinakamalamang na pinakamagaling humalik?",
+      "propuesta": "Sino sa tingin mo ang pinakamagaling humalik?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Sino ang pinakamalamang na pinakamasamang magmaneho?",
+      "propuesta": "Sino sa tingin mo ang pinakasablay magmaneho?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Sino ang pinakamalamang na akala niya mas seksi siya kaysa sa totoo?",
+      "propuesta": "Sino ang pinakamalamang na akalaing mas seksi siya kaysa sa totoo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Sino ang pinakamalamang na magsabing “Hindi naman ako homophobic, pero...”?",
+      "propuesta": "Sino ang pinakamalamang na magsabing “Hindi naman ako racist, pero...”?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Sino ang pinakamalamang na seksi pa rin sa edad na 70?",
+      "propuesta": "Sino sa tingin mo ang pinakaseksi sa edad na 70?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Sino ang pinakamalamang na magaling sa kama?",
+      "propuesta": "Sino sa tingin mo ang pinakamagaling sa kama?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Sino ang pinakamalamang na magaling sa pakikipagtalik gamit ang bibig?",
+      "propuesta": "Sino sa tingin mo ang pinakamagaling mag-oral sex?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Sino ang pinakamalamang na pinakamaraming beses nang humimod ng puke sa buong buhay?",
+      "propuesta": "Sino ang pinakamalamang na pinakamarami nang hinimod na puke sa buong buhay niya?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Sino ang pinakamalamang na pinakamaraming beses nang sumubo ng titi sa buong buhay?",
+      "propuesta": "Sino ang pinakamalamang na pinakamarami nang sinubong titi sa buong buhay niya?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Sino ang pinakamalamang na nagpapanggap lang uminom mula nang magsimula ang laro?",
+      "propuesta": "Sino ang pinakamalamang na nagpapanggap lang na umiinom mula nang magsimula ang laro?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Sino ang pinakamalamang na agawin ang jowa mo?",
+      "propuesta": "Sino ang pinakamalamang na agawin ang jowa ng isang kaibigan?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Sino ang pinakamalamang na hindi nagpapa-singit sa usapan?",
+      "propuesta": "Sino ang pinakamalamang na hindi nagpapasalita ng iba sa usapan?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Sino ang pinakamalamang na mawala ang phone?",
+      "propuesta": "Sino ang pinakamalamang na mawalan ng cellphone?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Sino ang pinakamalamang na sa mas matandang edad pa mawalan ng pagkabirhen?",
+      "propuesta": "Sino ang pinakamalamang na pinakahuling mawawalan ng virginity?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Sino ang pinakamalamang na ipangalan ang anak sa tauhan sa serye, pelikula o laro?",
+      "propuesta": "Sino ang pinakamalamang na pangalanan ang anak niya ayon sa tauhan sa serye, pelikula o video game?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Sino ang pinakamalamang na maging unfaithful?",
+      "propuesta": "Sino ang pinakamalamang na hindi maging tapat sa jowa?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Sino ang pinakamalamang na mukhang normal pero lihim na sobrang kinky?",
+      "propuesta": "Sino ang pinakamalamang na lihim na obsesyonado sa lahat ng bagay?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Sino ang pinakamalamang na mabuhay sa Squid laro?",
+      "propuesta": "Sino ang pinakamalamang na mabuhay sa Squid Game?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Sino ang pinakamalamang na may mga magulang na magkamag-anak?",
+      "propuesta": "Sino ang pinakamalamang na magkapatid ang mga magulang niya?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Sino ang pinakamalamang na magkaroon ng hindi planadong pagbubuntis?",
+      "propuesta": "Sino ang pinakamalamang na mabuntis o makabuntis nang hindi planado?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Maligo lang sa malamig na tubig sa loob ng 3 taglamig o ma-reject ng susunod na 3 taong magugustuhan mo?",
+      "propuesta": "Maligo lang sa malamig na tubig sa loob ng 3 taglamig o ma-reject ng susunod na 3 taong mamahalin mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Makagalaw lang habang gumagapang-gapang o gumapang lang talaga?",
+      "propuesta": "Makakalakad lang nang padulas-dulas o makakagalaw lang nang pagapang?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Piliting bunutin gamit ang ngipin ang balahibo sa katawan ng taong walang tirahan o ipasalsal ang ari mo sa gorillang sabog sa cocaine?",
+      "propuesta": "Bunutin gamit ang ngipin ang balahibo sa katawan ng taong walang tirahan o ipasalsal nang buong lakas ang ari mo sa gorillang sabog sa cocaine?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Magising sa kompartimento ng kotse nang hindi alam kung paano ka napunta roon o buksan ito at may natutulog na tao sa loob?",
+      "propuesta": "Magising sa trunk ng kotse nang hindi alam kung paano ka napunta roon o buksan ang trunk ng sarili mong kotse at may makitang natutulog na tao sa loob?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Laging ikaw ang nangingibabaw o laging ikaw ang nagpapasakop?",
+      "propuesta": "Ikaw ang dominante o ikaw ang nagpapasakop?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Magkaroon ng sobrang taas na sahod dahil lang sa padrino at galit lahat sa’yo, o magtrabaho nang todo para tumulong sa mga bata pero mababa ang sahod at walang pagkilala?",
+      "propuesta": "Magkaroon ng sobrang taas na sahod dahil lang sa padrino at galit lahat sa iyo, o magkandakuba sa trabaho sa pagliligtas ng mga bata pero halos walang sahod at walang pagkilala?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Makipaglaban sa 50 bakang kasinglaki ng Chihuahua o 1 Chihuahua na kasinglaki ng baka?",
+      "propuesta": "Makipaglaban sa 50 torong kasinglaki ng Chihuahua o sa 1 Chihuahua na kasinglaki ng toro?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Umihi sa bibig o kumain gamit ang puwit?",
+      "propuesta": "Umihi sa pamamagitan ng bibig o kumain gamit ang puwit?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Mamatay na hindi pa nakikipagtalik, o unang makipagtalik sa araw bago ka mamatay at mapagtantong marami kang napalampas?",
+      "propuesta": "Mamatay na virgin o makipag-sex sa unang pagkakataon isang araw bago ka mamatay at mapagtantong nasayang ang buong buhay mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Hindi mo na maibaluktot ang iyong mga siko, o sa tuwing babati ka ay kailangan mong sumaludo na parang Nazi?",
+      "propuesta": "Hindi na maibaluktot ang mga siko o mapilitang sumaludo na parang Nazi tuwing bumabati ka?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Hindi na uminom ng alak o laging lasing sa bawat job interview?",
+      "propuesta": "Hindi na uminom ng alak kailanman o laging lasing sa bawat job interview habambuhay?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Matapakan ang syringe sa tambayan ng mga gumagamit ng crack o tumira nang isang linggo sa abandonadong gusali na may mga nakatira roon nang walang pahintulot?",
+      "propuesta": "Matapakan ang syringe na nasa ibabaw ng tumpok ng crack o tumira nang isang linggo sa abandonadong gusali na tinitirhan ng mga squatter?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Mas gugustuhin mo bang matulog ng walong oras sa loob ng sampung minuto, ngunit gumising na sumisigaw ng \"Toster ako!\" walang tigil sa susunod na tatlumpung minuto, o hindi na kailangang matulog, ngunit kailangang magsinungaling pa rin tulad ng isang mannequin sa loob ng dalawang oras araw-araw?",
+      "propuesta": "Makakatulog ng 8 oras sa loob lang ng 10 minuto pero sisigaw ng “Toaster ako!” nang tuloy-tuloy sa susunod na 30 minuto, o hindi na kailangang matulog pero kailangang tumayong parang mannequin nang 2 oras araw-araw?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Ang kakayahang bumalik sa nakaraan limang minuto isang beses sa isang araw, ngunit ang pagkakaroon ng manok ay humahabol sa iyo sa susunod na 24 na oras, o kaya mong ihinto ang oras ng limang minuto sa isang araw, ngunit naiwang ganap na walang buhok na ginagawa ito?",
+      "propuesta": "Maibalik ang oras nang 5 minuto isang beses sa isang araw pero hahabulin ka ng inahin sa susunod na 24 oras, o mapatigil ang oras nang 5 minuto bawat araw pero malalagas ang lahat ng buhok mo tuwing gagawin iyon?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Ang kakayahang lumipad, ngunit sa bilis lamang ng paglalakad ng isang tao, o ang kakayahang mag-teleport, ngunit laging lumalabas na nakadamit na parang manok?",
+      "propuesta": "Makakalipad ka pero kasingbilis lang ng paglalakad, o makakapag-teleport ka kahit saan pero laging darating na nakadamit na parang manok?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Na sa tuwing papasok ka sa isang silid ay tumutugtog ang musika sa sirko o sa tuwing aalis ka sa lahat ng naroroon ay pumapalakpak nang may kaluwagan?",
+      "propuesta": "May tutugtog na musika ng sirko tuwing papasok ka sa isang silid, o papalakpak sa ginhawa ang lahat tuwing aalis ka?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Na sa tuwing bumahing ka pantalon mo ay nahuhulog o sa tuwing humihikab ka sumisigaw ka na parang kambing?",
+      "propuesta": "Mahuhulog ang pantalon mo tuwing babahing ka o sisigaw ka na parang kambing tuwing hihikab ka?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Tuwing makaka-goal ang pambansang koponan ng Pilipinas, susuntukin ka nang malakas ng pinakamalapit na tao, o mabuhay sa mundong Pranses si Messi at France ang nanalo sa 2022 World Cup?",
+      "propuesta": "Sasampalin ka nang malakas ng pinakamalapit na tao tuwing makaka-goal ang pambansang football team, o mabuhay sa mundong Pranses si Messi at France ang nanalo sa 2022 World Cup?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Sa tuwing pupunta sa banyo ang boss mo, sasama ka para makipag-usap, o trabaho mong magpalit ng lampin ng mga sumo wrestler pagkatapos ng laban?",
+      "propuesta": "Sasamahan mong makipag-usap ang boss mo tuwing pupunta siya sa banyo, o trabaho mong magpalit ng diaper ng mga sumo wrestler pagkatapos ng laban?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Ang susunod na presidente ng Pilipinas ay isang panatikong ekstremista sa relihiyon o hindi kailanman makapasok sa World Cup ang pambansang koponan ng Pilipinas?",
+      "propuesta": "Maging relihiyosong ekstremista ang susunod na pinuno ng bansa mo o hindi na kailanman makapasok sa World Cup ang pambansang football team mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Mahulihan ng 20 kg na droga sa maleta o bangkay sa likuran ng kotse?",
+      "propuesta": "Mahulihan ng 20 kg na droga sa maleta o ng bangkay sa trunk ng kotse?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Magkaroon ang Louvre ng eksibit tungkol sa buong buhay-pag-ibig at buhay-seksuwal mo o matulog sa trak ng basura nang 1 buwan?",
+      "propuesta": "Magkaroon ng exhibit sa Louvre tungkol sa buong buhay pag-ibig mo o matulog sa trak ng basura nang 1 buwan?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Na ang lahat ng maliliit na bata ay tumuturo sa iyo at nagsimulang umiyak o na ang lahat ng matatandang tao ay napagkakamalan kang isang taong may utang sa kanila?",
+      "propuesta": "Ituturo ka ng lahat ng maliliit na bata at iiyak sila, o mapagkakamalan ka ng lahat ng matatanda na taong may utang sa kanila?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Ipasyal ka ng nanay mo na nakatali sa tali o kargahin ka buong araw?",
+      "propuesta": "Ipasyal ka ng nanay mo na nakatali na parang aso o kargahin ka niya palagi?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Mas gugustuhin mo bang subukan ng sarili mong anino na patayin ka ng tatlong beses sa isang araw, o ikaw mismo ang magdusa ng testicular torsion?",
+      "propuesta": "Susubukang patayin ka ng sarili mong anino nang 3 beses sa isang araw o makaranas ng pagkapilipit ng bayag (testicular torsion)?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Makipag-date sa kapitbahay na hindi gaanong kaakit-akit pero malinis at may kotse, o bumiyaheng malayo para makilala ang pag-ibig ng buhay mo?",
+      "propuesta": "Makipag-date sa kapitbahay na hindi gaanong kaakit-akit pero naliligo at may kotse, o sumakay ng dalawang bus, subway at tren para makita ang pag-ibig ng buhay mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Maging masayang walang tirahan sa Maynila, o maging si Hitler dalawang taon bago siya magpakamatay?",
+      "propuesta": "Maging masayang walang tirahan sa isang malaking lungsod o maging si Hitler dalawang taon bago siya magpakamatay?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Kailangang makipag-usap nang eksklusibo sa pamamagitan ng mga imbentong salawikain o ang lahat ng iyong mga pag-uusap ay magtatapos sa isang walang katotohanang moral?",
+      "propuesta": "Makipag-usap gamit lang ang mga imbentong salawikain o tapusin ang bawat usapan sa isang katawa-tawang aral?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Kailangang matulog na may unan na laging mainit o shower na may shower head na iniinsulto ka habang nagsasabon ka?",
+      "propuesta": "Matulog sa unan na laging mainit o maligo gamit ang shower na iniinsulto ka habang naliligo ka?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Mapilitang umalis ng Pilipinas habambuhay o hindi na kailanman makaalis ng Pilipinas?",
+      "propuesta": "Mapilitang umalis ng sarili mong bansa habambuhay o hindi na kailanman makaalis dito?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "May higanteng insekto na umiikot sa’yo na parang buwan o tuwing lalabas ka kukunin mo ang susi sa puwit ng kabayo?",
+      "propuesta": "May bubuyog na laging umiikot sa iyo na parang buwan o tuwing lalabas ka ay kukunin mo ang susi ng bahay sa butas ng puwit ng kabayo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "May 6 cm na makapal na buhok sa ilong na hindi mabunot o pizza na may Nutella lang ang puwedeng kainin?",
+      "propuesta": "May isang makapal na 6 cm na buhok sa ilong na hindi mabunot o pizza na may Nutella lang ang puwedeng kainin?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Pangit na paghahaplos at paglalambing bago makipagtalik kasama ang mga kaibigan mo o napakasarap na paghahaplos at paglalambing bago makipagtalik kasama ang mga lolo at lola mo?",
+      "propuesta": "Pangit na foreplay kasama ang mga kaibigan mo o napakasarap na foreplay kasama ang mga lolo at lola mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Sumuka tuwing paggising o mawalan ng control sa ihi/dumi?",
+      "propuesta": "Sumuka tuwing paggising o hindi mapigilan ang pag-ihi o pagdumi?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "verdades",
     0
   ]
 }
