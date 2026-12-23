@@ -4,6 +4,10 @@ Este archivo es una lista de trabajo, no un historial. El avance de los bloques 
 
 Los índices son base cero. Salvo indicación contraria, comprobar las dos plataformas por separado contra sus referencias.
 
+**Criterio vinculante (23/12/2026):** determinar toda cantidad monetaria según su capacidad de compra real en el mercado local (paridad de poder adquisitivo o precios representativos), no mediante conversión nominal. Conservar el orden de magnitud y las proporciones que exige cada reto; redondear a importes naturales. En bloques multidivisa, usar la referencia de poder adquisitivo adecuada al conjunto.
+
+- Pendiente de comprobación transversal: contrastar con este criterio los importes de los bloques ya auditados que se adaptaron por tipo de cambio nominal, incluidos kg, kac y ko_KP. Eliminar esta entrada cuando se hayan reevaluado.
+
 
 ## Afar — game_data_aa.json
 
@@ -100,7 +104,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ### ko_KP — adaptación de funciones digitales
 - Se han sustituido los retos dependientes de redes sociales extranjeras por acciones equivalentes con el teléfono, fotografías y contactos, porque el acceso general a Internet no está disponible. Queda por decidir si en una futura vuelta conviene retirar del bloque los retos cuya interacción social en línea no tenga equivalente directo. [Informe ONU A/81/346](https://digitallibrary.un.org/record/4129325/files/A_81_346-EN.pdf)
-- Las cantidades en won norcoreano están redondeadas según el orden de magnitud del mercado de diciembre de 2026; el tipo oficial y el de mercado divergen de manera extraordinaria. [Seguimiento de tipos](https://www.dailynk.com/english/market-trends-exchange-rate/)
 
 ## Bloque activo de auditoría
 
