@@ -2686,6 +2686,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 163,
       "original": "If you got one buck for every person you have hooked up with, what could you buy right now?",
       "propuesta": "If you got $1 for every person you have made out with, what could you buy right now?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Show the last 3 photos in your gallery",
+      "propuesta": "Let the other players see the last 3 photos in your phone's gallery"
     }
   ],
   "siguiente": null
