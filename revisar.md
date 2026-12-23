@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          209
         ]
       ]
     },
@@ -292,12 +292,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Jumıs intervyusında da, erotik oyınshıq prezentatsiyasında da aytıwǵa bolatuǵın 3 gápti ayt",
       "propuesta": "Jumısqa kiriw ushın sáwbetlesiwde de, jınıslıq oyınshıqlar otırısında da aytıwǵa bolatuǵın 3 gápti ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Oral qanaatlandırıwdıń 3 usılın ayt",
+      "propuesta": "Er adamnıń jınıslıq aǵzasın awız benen qanaatlandırıwdıń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Muǵallimlerdiń 3 ǵalati ádetin ayt",
+      "propuesta": "Muǵallimlerdiń ashıwıńdı keltiretuǵın 3 ádetin ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Óziń kórgen 3 ájayıp jer yamasa kórinisti ayt",
+      "propuesta": "Óziń kórgen 3 ájayıp nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "«Qaraqalpaqstan, alǵa!» dep baqıratuǵın 3 jaǵdaydı ayt",
+      "propuesta": "«Mámleketim jasasın!» yamasa soǵan uqsas gápti baqırıp aytatuǵın 3 jaǵdaydı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Balalıqta basıńnan ótken 3 shın uyatlı jaǵdaydı ayt",
+      "propuesta": "Balalıqta hámmemiz qılǵan 3 shın uyatlı isti ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Kóshede «awǵa shıǵıwdıń» 3 sebebin ayt",
+      "propuesta": "Túngi klubta tanısatuǵın adam izlep aylanıp júriwdiń 3 sebebin ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Santexniktiń «kassasına» tıǵıwǵa bolatuǵın 3 nárseni ayt",
+      "propuesta": "Santexniktiń ashılıp qalǵan quyrıq arasına salıwǵa bolatuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Tirik qalıw boyınsha birinshi bolıp túsken 3 sınawdı ayt",
+      "propuesta": "Tirik qalıw boyınsha jeńip shıǵatuǵın 3 sınawdı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Tańda meshitke barıwıńa 3 sebep ayt",
+      "propuesta": "String ish kiyim menen ibadatxanaǵa barıw ushın 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Exiń menen súwretlerdi óshiriwge 3 sebep ayt",
+      "propuesta": "Burınǵı súyikliń menen túsken súwretlerdi óshirmewge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Instagram storiyalarıńdı birewden jasırıwǵa 3 sebep ayt",
+      "propuesta": "Instagramdaǵı qısqa múddetli súwretlerińdi birewden jasırıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans akkauntı ashıwǵa 3 sebep ayt",
+      "propuesta": "OnlyFans-ta jeke bet ashıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Shepińdegi oyınshınıń OnlyFans akkauntı óte tabıslı bolıwına 3 sebep ayt",
+      "propuesta": "Shepińdegi oyınshınıń OnlyFans-taǵı jeke beti tabıslı bolıwına 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Kósheńniń arǵı betine ótip ketiwińe 3 sebep ayt",
+      "propuesta": "Óz jınısıńdaǵı adam menen ushırasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Birew menen tanısıp atırǵanda kórinetuǵın 3 red flagti ayt",
+      "propuesta": "Birew menen tanısıp atırǵanda saq bolıw kerekligin bildiretuǵın 3 belgini ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Turaqlı seks-sherik penen qatnas islewi ushın 3 tiykarǵı qaǵıydanı ayt",
+      "propuesta": "Dosıń menen jınıslıq qatnastı dawam ettiriw ushın 3 tiykarǵı qaǵıydanı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "Ofitsiant «Ne ákeleyin?» dep sorasa beretuǵın 3 juwaptı ayt",
+      "propuesta": "Barmen «Ne ákeleyin?» dep sorasa beretuǵın 3 juwaptı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Seksten keyingi bulshıq et awırıwın azaytıwdıń 3 usılın ayt",
+      "propuesta": "Seksten keyin bulshıq etleriń awırmawı ushın 3 usıldı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Quickie ushın 3 sebep ayt",
+      "propuesta": "Usı jerde, usı waqıtta tez seks qılıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Topless júriwge 3 sebep ayt",
+      "propuesta": "Belińnen joqarı jalańash júriwge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Social tarmaqlarǵa jupıń menen súwret qoymawǵa 3 sebep ayt",
+      "propuesta": "Sociallıq tarmaqlarǵa jupıń menen túsken súwretlerdi qoymawǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Dosıńnıń exi menen ushırasıwǵa 3 sebep ayt",
+      "propuesta": "Dosıńnıń burınǵı súyiklisi menen ushırasıwǵa 3 sebep ayt"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    210
   ]
 }
 <!-- AUDIT-END -->
