@@ -85,3 +85,31 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - Impostor [12,35,55,68,85,97,119,153,167,215,221,264,278]: confirmar reconocimiento regional y distinción entre las denominaciones de animales, alimentos, profesiones y útiles; las 260 parejas de posesivos/demostrativos artificiales se sustituyeron por conceptos distintos, con apoyo del [diccionario Dallet/Bouamara](https://www.dictionnaire-kabyle.com/) y del [Amawal](https://amawal.numidya.net/). En los tecnicismos franceses, distinguir préstamos reconocibles en Argelia de interferencias evitables.
 - `challenges123[150,152]` y `yoNuncaFrases[328]`: no hay evidencia concluyente de disponibilidad efectiva de OnlyFans para usuarios argelinos; se conserva la referencia mientras no se confirme una restricción. WhatsApp, Instagram, Telegram, TikTok y Tinder están disponibles (contraste de [uso en Argelia](https://datareportal.com/reports/digital-2026-algeria), [mediciones de acceso](https://explorer.ooni.org/) y [Tinder Argel](https://tinder.com/places/algeria/algiers)).
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "vuelta": 1,
+  "archivo": "game_data_kac.json",
+  "base": "5a6069cd8c5dfe4f496928b3b0330e969d97f74b",
+  "blobs": {
+    "non_ios/game_data_en_world.json": "e32758b303fea166cd403c6f2ef7ce9f354e5e2b",
+    "non_ios/game_data_kac.json": "3e30763a10961f53a39dd028ece10295ec8068d1",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "ios/game_data_kac.json": "f6709b523e6fd5ce29bc3d2adc1657c5c5e8c60c",
+    "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
