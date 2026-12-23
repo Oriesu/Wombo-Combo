@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -2779,12 +2785,467 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "A kpọrọ gị party, ị ga-eburu ihe 3 aha ha ji first letter nke aha gị amalite. Gịnị ka ị ga-eburu?",
       "propuesta": "A kpọrọ gị oriri, ị ga-eburu ihe 3 aha ha ji mkpụrụedemede mbụ nke aha gị amalite. Gịnị ka ị ga-eburu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Onye ka o yikarịrị ka ọ na-adị clueless ntakịrị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ naghị aghọta ihe ntakịrị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Onye ka o yikarịrị ka a ga-kidnap?",
+      "propuesta": "Onye ka o yikarịrị ka a ga-atọrọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Onye ka ị ga-akpọ first ma ọ bụrụ na unu chọrọ iwepụ dead body?",
+      "propuesta": "Onye ka ị ga-akpọ ozugbo ma ọ bụrụ na unu chọrọ iwepụ ozu mmadụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Onye ka ị gaghị include n’ime imaginary robbery?",
+      "propuesta": "Onye ka ị gaghị etinye n’atụmatụ izu ohi unu na-eche n’echiche?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Onye kacha show off na social media?",
+      "propuesta": "Onye kacha egosi onwe ya n’elu mgbasa ozi mmekọrịta mmadụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "Onye ka o yikarịrị ka ọ ga-ejedebe na prison?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ejedebe n’ụlọ mkpọrọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Onye ka o yikarịrị ka ọ ga-anọ ọtụtụ afọ na desert island?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-adị ndụ ọtụtụ afọ n’àgwàetiti mmadụ na-ebighị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Onye ka o yikarịrị ka ọ ga-abanye reality show dịka Big Brother Naija?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eso na mmemme telivishọn gbasara ndụ n’ezie dịka Big Brother Naija?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Onye ka o yikarịrị ka ọ ka na-eji stuffed toy ehi ụra?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ka na-ejide anụmanụ e mere eme dị nro ehi ụra?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Onye ka o yikarịrị ka ọ ga-aṅụ alcohol n’ụtụtụ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-aṅụ mmanya na-egbu egbu n’ụtụtụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Onye kacha kiss nke ọma?",
+      "propuesta": "Onye kacha asusu ọnụ nke ọma?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Onye kacha drive badly?",
+      "propuesta": "Onye kacha anya ụgbọala nke jọgburu onwe ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Onye ka o yikarịrị ka ọ ga-enweta ọrụ na circus?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enweta ọrụ n’ebe ngosi acrobat na ihe ọchị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Onye kacha eche na ọ hot karịa ka ọ dị n’ezie?",
+      "propuesta": "Onye kacha eche na ọ na-adọrọ mmasị n’ihe gbasara mmekọahụ karịa ka ọ dị n’ezie?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Onye ka o yikarịrị ka ọ ga-ekwu joke ma onye ọ bụla agaghị achị ọchị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ekwu njakịrị ma onye ọ bụla agaghị achị ọchị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Onye ka o yikarịrị ka ọ ga-apụ n’anya n’etiti night out?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-apụ n’anya n’etiti oriri n’abalị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Onye ka o yikarịrị ka ọ ga-asị 'anaghị m aṅụ n’abalị a' ma mechaa drunk?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-asị ‘anaghị m aṅụ mmanya n’abalị a’ ma mmanya mechaa gbuo ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Onye ka o yikarịrị ka ọ ga-asị 'abụghị m racist, mana…'?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-asị ‘anaghị m akpa ókè agbụrụ, mana…’?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Onye kacha miss partner ya mgbe partner ahụ anọghị?",
+      "propuesta": "Onye kacha atụ uche onye ya na ya na-akpa mgbe onye ahụ anọghị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Onye ka o yikarịrị ka ọ ka ga-adị hot mgbe ọ dị afọ 70?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-akacha adọrọ mmasị n’ihe gbasara mmekọahụ mgbe ọ dị afọ 70?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Onye ka o yikarịrị ka likes na social media ga-ejide isi ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọnụọgụ ndị gosiri na ha hụrụ ozi ya n’anya n’elu mgbasa ozi ga-ejide isi ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Onye ka o yikarịrị ka ọ ga-eme sex n’abalị a?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe mmekọahụ n’abalị a?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Onye ka o yikarịrị ka ọ bụ nwa kacha ugly mgbe ọ bụ nwata?",
+      "propuesta": "Onye ka o yikarịrị ka ọ bụ nwa kacha njọ n’anya mgbe ọ bụ nwata?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Onye ka o yikarịrị ka ọ ga-enwe obi ụtọ karịa ma ọ biri na 1980s?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe obi ụtọ karịa ma ọ biri n’afọ 1980 ruo 1989?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Onye ka o yikarịrị ka ọ ga-emeri lottery ma tufuo ticket?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emeri lọtrị ma tụfuo tiketi ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Onye ka o yikarịrị ka ọ ga-emeri Hunger Games?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emeri The Hunger Games?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Onye ka o yikarịrị ka ọ ga-enweta Olympic medal?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enweta ihe nrite n’egwuregwu Olympic?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Onye ka o yikarịrị ka ọ ga-enweta Paralympic medal?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enweta ihe nrite n’egwuregwu Paralympic?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Onye ka o yikarịrị ka ọ ga-edina dịka starfish n’oge sex?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-edina dị ka kpakpando oké osimiri n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Onye kacha eme noise n’elu akwa?",
+      "propuesta": "Onye kacha eme mkpọtụ n’elu akwa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Onye kacha mma na oral sex?",
+      "propuesta": "Onye kacha mma n’iji ọnụ nwee mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Onye kacha ajụ ọtụtụ ajụjụ mgbe movie ma ọ bụ series na-aga?",
+      "propuesta": "Onye kacha ajụ ọtụtụ ajụjụ mgbe ihe nkiri ma ọ bụ usoro ihe nkiri na-aga?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Onye ka o yikarịrị ka ọ ga-ajụ question dị ezigbo stupid?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ajụ ajụjụ nzuzu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Onye ka o yikarịrị ka ọ lickela pussy kacha ọtụtụ n’ime ndụ ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ rachala ikpu kacha ọtụtụ n’ime ndụ ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Onye ka o yikarịrị ka ọ suckela dicks kacha ọtụtụ n’ime ndụ ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ṅụọla amụ kacha ọtụtụ n’ime ndụ ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Onye ka o yikarịrị ka ọ na-pretend na ọ na-aṅụ kemgbe game malitere?",
+      "propuesta": "Onye ka o yikarịrị ka ọ na-eme ka à ga-asị na ọ na-aṅụ mmanya kemgbe egwuregwu malitere?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Onye ka o yikarịrị ka ọ meela sex kacha ọtụtụ n’izu a?",
+      "propuesta": "Onye ka o yikarịrị ka ọ nweela mmekọahụ ugboro kacha ọtụtụ n’izu a?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Onye ka o yikarịrị ka ọ ga-agba kitchen ọkụ mgbe ọ na-esi nri?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-agba ụlọ ọkụ mgbe ọ na-esi nri?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Onye ka o yikarịrị ka ọ ga-mess up flirting? Ọ bụrụ na ọ nweta hookup n’abalị a, nye ya rematch",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emejọ ihe mgbe ọ na-agbalị ịdọta ịhụnanya mmadụ? Ọ bụrụ na o merie n’abalị a, nye ya ohere ọzọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Onye ka o yikarịrị ka partner ya ga-cheat ya?",
+      "propuesta": "Onye ka o yikarịrị ka onye ya na ya na-akpa ga-aghọgbu ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Onye ka o yikarịrị ka ọ ga-ezuru friend ya partner?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anapụ enyi ya onye enyi ahụ na ya na-akpa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Onye ka o yikarịrị ka ọ ga-ewere jacket 'just in case' mgbe mmadụ niile kwuru na ọkụ dị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-ewere jaketị sị ‘ka m nwee ya ma ọ bụrụ na achọrọ ya’, mgbe okpomọkụ dị 30°C?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Onye ka o yikarịrị ka ọ nwere condom n’ahụ ya?",
+      "propuesta": "Onye ka o yikarịrị ka o ji kondọm?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Onye ka o yikarịrị ka ọ ga-egbu mmadụ by accident?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-egbu mmadụ n’amaghị ama?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Onye kacha ekwu maka ex ya?",
+      "propuesta": "Onye kacha ekwu maka onye ya na ya kpaburu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ first na zombie apocalypse?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ mbụ mgbe ndị nwụrụ anwụ bilitere ịwakpo mmadụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ first na horror movie?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ mbụ n’ihe nkiri egwu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ n’ihi stupid thing o mere?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ n’ihi ihe nzuzu o mere?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Onye ka o yikarịrị ka ọ ga-anwụ virgin?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-anwụ n’enweghị mmekọahụ ọ bụla?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Onye kacha chọọ drink ọzọ ugbu a?",
+      "propuesta": "Onye kacha chọọ iko mmanya ọzọ ugbu a?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Onye ka o yikarịrị ka ọ chọrọ new liver urgently?",
+      "propuesta": "Onye ka o yikarịrị ka ọ chọrọ imeju ọhụrụ ngwa ngwa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Onye kacha anaghị aza messages?",
+      "propuesta": "Onye kacha anaghị aza ozi?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Onye kacha anaghị ekwe ka ndị ọzọ kwuo okwu n’ime conversation?",
+      "propuesta": "Onye kacha anaghị ekwe ka ndị ọzọ kwuo okwu n’oge mkparịta ụka?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Onye ka o yikarịrị ka ọ gaghị adị ogologo n’elu akwa?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-emecha ngwa ngwa n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Onye ka o yikarịrị ka underwear adịghị ya ugbu a?",
+      "propuesta": "Onye ka o yikarịrị ka uwe ime adịghị ya ugbu a?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Onye ka o yikarịrị ka ọ gaghị echeta ihe ọ bụla mgbe night out gasịrị?",
+      "propuesta": "Onye ka o yikarịrị ka ọ gaghị echeta ihe ọ bụla mgbe oriri abalị gasịrị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Onye ka o yikarịrị ka ọ ga-atụfu phone ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-atụfu ekwentị ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Onye ka o yikarịrị ka ọ ga-atụfu passport ya na holiday?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-atụfu paspọtụ ya n’oge ezumike?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Onye ka o yikarịrị ka ọ ga-abụ last person ga-atụfu virginity?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enwe mmekọahụ nke mbụ mgbe ndị ọzọ niile nwela ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Onye ka o yikarịrị ka ọ ga-cheat partner ya?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-aghọgbu onye ya na ya na-akpa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Onye ka o yikarịrị ka ọ ga-enye nwa ya aha character sitere na series, movie ma ọ bụ video game?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-enye nwa ya aha onye agwa sitere n’usoro ihe nkiri, ihe nkiri ma ọ bụ egwuregwu vidio?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Onye ka o yikarịrị ka ọ ga-burn calories kacha ọtụtụ n’oge sex?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eji ike ahụ ya kacha ọtụtụ n’oge mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Onye ka o yikarịrị ka ọ ga-eji condom e jirila eme ihe ọzọ?",
+      "propuesta": "Onye ka o yikarịrị ka ọ ga-eji kondọm e jirila eme ihe ọzọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Onye ka o yikarịrị ka ọ ga-eme sex na nne ma ọ bụ nna nke onye nọ ebe a?",
+      "propuesta": "Onye ka o yikarịrị ka ya na nne ma ọ bụ nna nke onye nọ ebe a ga-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Onye kacha asị 'ee' nye plan ọ bụla?",
+      "propuesta": "Onye kacha asị ‘ee’ n’atụmatụ ọ bụla?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
