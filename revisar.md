@@ -150,6 +150,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -2331,12 +2337,278 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "هوون دچن پارتیەکێ: کی یەکەم رادزێ, کی دبە جۆما ئالکۆلێ ئوو کی ب ئۆرگانیزاتۆرێ پارتیێ رە سەکس دکە?",
       "propuesta": "هوون دچن پارتیەکێ: کی یەکەم دزێ، کی دکەڤە کۆمایا ئالکۆلێ و کی ب ئامادەکەرێ پارتیێ رە سەکس دکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- ل گوهێ تە پرسەک دکە. تو دڤێ بەرسڤێ ب دەنگێ بلند بدی دا کو هەموو ببهیزن. هەر کەس کو دخوازە پرسێ بزانە دڤێ 5 قورت ڤەخوە; پاشێ پرسێ ل گوهێ وی/وێ ببێژە",
+      "propuesta": "---- ل گوهێ تە پرسەک دکە. تو دڤێ بەرسڤێ ب دەنگێ بلند بدی دا کو هەموو ببهیزن. یێ کو دخوازە پرسێ بزانە دڤێ یەک جلێ خوە دەرخە؛ پاشێ پرسێ ل گوهێ وی ببێژە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- ئوو تو پشت ب پشت راوەستن ئوو سەکسا تەلەفۆنێ تەقلید بکن. هەکە کۆم نەپەژرینە, 3 قورت ڤەدخون",
+      "propuesta": "---- و تو پشت ب پشت راوەستن و سەکسا تەلەفۆنێ تەقلید بکن. کۆم دڤێ لیستا وە بنرخینە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- ئوو ---- هەر یەک شاپکەک ل تە بدە. ل گۆری خوە وان 1, 2 ئان 3 قورت بدن ڤەخوارن",
+      "propuesta": "----، ---- و ---- هەر یەک شاپکەک ل تە بدە."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ئوو تو ب دەستێن هەڤ گرتی 5 سقوات ب هەڤاهەنگی بکن. هەر جار دادکەڤن ببێژن 'ئۆه, ئەرێ'",
+      "propuesta": "----، ---- و تو ب دەستێن هەڤ گرتی 5 سکوات ب هەڤاهەنگی بکن. هەر جار دادکەڤن ببێژن «ئۆه، ئەرێ»"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "ڤەخوارنا ---- بقەدینە",
+      "propuesta": "ئەرکێ داهاتوو یێ ---- تو بکە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "5 تشت تەخمین بکە کو د چەنتەیێ کو لیستکڤانێن دن هلبژێرن دە هەنە. ژ بۆ هەر خەلەتیێ ڤەخوە",
+      "propuesta": "5 تشت تەخمین بکە کو د چەنتەیا لیستکڤانێن دن هلبژێرن دە هەنە. ژ بۆ هەر خەلەتیێ شاپکەک ل پشتا ستوویێ تە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "رەنگێ کنجێ هوندر ئێ هەر کەسی تەخمین بکە. ژ بۆ هەر خەلەتیێ ڤەخوە. ژ بۆ پشتراستکرنێ دڤێ نیشان بدن",
+      "propuesta": "رەنگێ کنجێ هوندر یێ هەر کەسی تەخمین بکە. ژ بۆ پشتراستکرنێ دڤێ نیشانی تە بدن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "مەزناهیا پێلاڤا هەر لیستکڤانی تەخمین بکە. ژ بۆ هەر خەلەتیێ ڤەخوە",
+      "propuesta": "مەزناهیا پێلاڤێن هەر لیستکڤانی تەخمین بکە. پێلاڤێن کو تە ژ هەموویان زێدەتر شاش تەخمین کرن ل پێن خوە بکە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "برەاکدانجە بکە",
+      "propuesta": "برێک دانس بکە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "ب ---- رە تانگۆ رەقس بکە. هەکە یەک ژ وە رەد بکە, 2 قورت ڤەخوە",
+      "propuesta": "ب ---- رە تانگۆ رەقس بکە."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "2 قورت بێ دەستان ڤەخوە. هەکە نەکارە, 4 قورت جەزا",
+      "propuesta": "2 قورت ئاڤ ژ قەدەهەکێ بێ بەکارئینانا دەستان ڤەخوە."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "سهۆتەک ژ ناڤۆکا ---- ڤەخوە یان 3 قورت ڤەخوە",
+      "propuesta": "تشتەک ژ ناڤۆکا ---- بخوە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "سهۆتەک سرکە ڤەخوە",
+      "propuesta": "شۆتەک سرکە ڤەخوە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "قورتەک بێ دەستان ڤەخوە",
+      "propuesta": "قورتەک ئاڤ ژ قاپەکێ بێ بەکارئینانا دەستان ڤەخوە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "ل پشتا ---- ب ماچان تشتەک خێز بکە; هەکە نەکی ئان ئەو تەخمین نەکە چ یە, 3 قورت ڤەخوە",
+      "propuesta": "ل پشتا ---- ب ماچان تشتەکێ کو دخوازی خێز بکە، هەتا ئەو تەخمین بکە چ یە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "هەر یاریزانێک پێکهاتەیەک هەڵدەبژێرێت کە خواردنەوەی داهاتووتان دەبێت تێیدا بێت.",
+      "propuesta": "هەر لیستکڤانەک مادەیەکێ ژ تشتێ کو تو ئێ بخوی ئان ڤەخوی هلبژێرە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "هەر لیستکڤانێ دن ل بەشا لاشێ تە یا کو هلبژێرە دەڤ بتە; یێ کو رەد بکە 3 قورت ڤەدخوە (سینۆر دەرباس نەکە)",
+      "propuesta": "هەر لیستکڤانێ دن ل بەشا لاشێ تە یا کو هلبژێرە دەڤ بتە (سینۆر دەرباس نەکە)"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "هەر لیستکڤانێ دن ل بەشا لاشێ تە یا کو هلبژێرە شاپکەک بدە; ژ بۆ هەر کەسەکی کو نەکە تو 1 قورت ڤەخوە",
+      "propuesta": "هەر لیستکڤانێ دن ل بەشا لاشێ تە یا کو هلبژێرە شاپکەک بدە، یان تو ژ بۆ هەر یەکی سکواتەک بکە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "هەر لیستکڤانێ دن ل بەشا لاشێ تە یا کو هلبژێرە زمان بخە; یێ کو رەد بکە 3 قورت ڤەدخوە (سینۆر دەرباس نەکە)",
+      "propuesta": "هەر لیستکڤانێ دن ل بەشا لاشێ تە یا کو هلبژێرە زمان بخە (سینۆر دەرباس نەکە)"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "ژ بۆ هەموو شەڤێ وێنەیێ پرۆفیلا تۆرا جڤاکی یا خوە ب وێنەیەک کو لیستکڤانێن دن هلبژێرن بگوهەرینە",
+      "propuesta": "ژ بۆ هەموو شەڤێ وێنەیا پرۆفیلا وهاتساپپێ یا خوە ب وێنەیەکا کو لیستکڤانێن دن هلبژێرن بگوهەرینە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "رەفرانا سترانەکێ ببێژە; هەکە لیستکڤانێن دن سترانێ ناس نەکن, 3 قورت ڤەخوە",
+      "propuesta": "رەفرانا سترانەکێ ببێژە؛ هەکە لیستکڤانێن دن سترانێ ناس نەکن، 2 دۆران ل سەر پێیان بمینە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "چاڤێن خوە بگرە ئوو بهێلە کەسەک تە ماچ بکە. تەخمین بکە کی بوو یان 3 قورت ڤەخوە",
+      "propuesta": "چاڤێن خوە بگرە و بهێلە کەسەک تە ماچ بکە. تەخمین بکە کی بوو"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "ل یەکەم وێنەیێ کو دەما ڤەکرنا تۆرا جڤاکی دەردکەڤە, بنڤیسە 'ئوفف, پر HOT 🔥'",
+      "propuesta": "ل یەکەم وێنەیا کو دەما ئنستاگرامێ ڤەدکی دەردکەڤە، بنڤیسە «ئوفف، پر HOT!»"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "ژۆکەر! کیژان لیستکڤان بخوازی ب کیژان مەیدانێ بخوازی مەیدان بدە",
+      "propuesta": "ژۆکەر! ژ هەر لیستکڤانێ کو دخوازی بخوازە هەر ئەرکێ کو دخوازی بکە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "ببینە چەند کوبێن جەمەدێ د دەڤێ تە دە جه دبن",
+      "propuesta": "ببینە چەند پارچەیێن جەمەدێ د دەڤێ تە دە جه دبن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "ژ ستۆریەک راندۆم رە ب تشتێ کو کۆم بریار ددە بەرسڤ بدە",
+      "propuesta": "ژ ستۆریەکا ب رێکەفت رە ب تشتێ کو کۆم بریار ددە بەرسڤ بدە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "کەنگێ لیستکڤانەک دخوازە هەرە دەستشۆیی, تو ئەو ل پشتا خوە ببە ئوو ڤەگەرینە",
+      "propuesta": "کەنگێ کچەک دخوازە بچە دەستشۆیی، تو وێ ل پشتا خوە ببە و ڤەگەرینە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "ژ 3-3 هەژمار بکە هەتا 66. هەکە شاش بکی, ڤەخوە",
+      "propuesta": "ژ 3-3 هەژمار بکە هەتا 99"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "هەنەکا هەری ئۆفانسیف کو دزانی ببێژە",
+      "propuesta": "هەنەکا هەری هەقارتکار کو دزانی ببێژە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "سıڕا لیستکڤانەکی دن ببێژە یان 3 قورت ڤەخوە",
+      "propuesta": "نهێنیەک ژ لیستکڤانێ ل راستێ خوە رە ببێژە، هەکە یا لیستکڤانێ ل چەپێ تە بە باشتر ئە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "چیرۆکەک دەربارێ خوە دە ببێژە. لیستکڤان دڤێ بریار بدن راست ئە ئان دەرەو. هەکە پرانیا وان راست تەخمین بکە, تو 2 قورت ڤەدخوی; هەکە نا, یێن شاش ڤەدخون",
+      "propuesta": "چیرۆکەک دەربارەی خوە ببێژە. لیستکڤان دڤێ بریار بدن راست ئە ئان دەرەو. هەکە پرانیا وان راست تەخمین بکە دکارن پرسەک ژ تە بکن؛ هەکە نا، تو دکاری ژ پرسەکێ خلاس ببی"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "یەک ژ وەت درەامێن خوە ببێژە",
+      "propuesta": "یەک ژ خەونێن خوە یێن سەکسی ببێژە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "ژ هەڤالێن خوە رە ماستەرجلاسس-ئەک بدە کو کلیتۆریس چاوا تێ دیتن",
+      "propuesta": "ژ هەڤالێن خوە رە دەرسەکا تەمام بدە کو کلیتۆریس چاوا تێ دیتن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "هەر 5 دەقەیان دەمژمێرێ ببێژە. هەکە ژ بیر بکی, 3 قورت ڤەخوە",
+      "propuesta": "هەر 5 دەقیقەیان دەمژمێرێ ببێژە. هەکە ژ بیر بکی دکارن فێشێن تە بکن"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "هەتا دۆر دیسا وەرە تە, دەستێ لیستکڤانێ ل راستێ خوە بگرە یان 4 قورت ڤەخوە",
+      "propuesta": "هەتا دۆر دیسا وەرە تە، دەستێ لیستکڤانێ ل راستێ خوە بگرە دا کو وندا نەبە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "ل سەر یەک لنگی جارەک ل دۆرا ماسەیێ بگەرە. هەکە بسەر نەکەڤە, 3 قورت ڤەخوە",
+      "propuesta": "ل سەر یەک لنگی جارەک ل دەورا ماسەیێ بگەرە. هەکە بسەر نەکەڤی، هەموو لیستکێ ب وی شێوەیێ بمینە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "ژ یەکەم لیستکڤانێ کو ت-سهرتێ خوە دەردخە رە 15 سانیەیان ماساژ بکە. هەکە کەس نەکە, تو دەرخە",
+      "propuesta": "ژ یەکەم لیستکڤانێ کو تی شرتێ خوە دەردخە رە 15 سانیەیان ماساژ بکە. هەکە کەس نەکە، تو دەرخە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "ژ یەکەم کەسێ نە-ناڤدار کو ل تۆرا جڤاکی دەردکەڤە رە 5 لکە بدە",
+      "propuesta": "ژ یەکەم کەسێ نە ناڤدار کو ل ئنستاگرامێ دەردکەڤە رە 5 لایک بدە"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
