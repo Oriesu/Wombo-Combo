@@ -228,6 +228,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -18536,11 +18542,459 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: players teamsांत वांटात, सामकारासामकार उबे रावात आनी glasses रिकामे करपाची relay करात. जी team पयलीं finish करता ती game जिंकता",
       "propuesta": "Valar Drinkghulis: दोन पंगडांनी वांटून सामकारासामकार उबे रावात आनी ग्लास रिकामे करपाची रिले शर्यत करात. जो पंगड पयलीं सोंपोवता तो खेळ जिखता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "तूं आनी ---- bottle flip करात. जो पयलीं करता तो दुसऱ्याक पाजतलो",
+      "propuesta": "तूं आनी ---- बॉटल फ्लिप करात. जो पयलीं करता तो दुसऱ्याक पाजतलो"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "#### घोट पिय; उजव्या वटेनचो एक कमी, फुडचो ताचेपरस एक कमी, आनी अशेंच zero मेरेन",
+      "propuesta": "#### घोट पिय; उजव्या वटेनचो एक कमी, फुडलो ताचेपरस एक कमी, आनी अशेंच शून्य मेरेन"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "दुसऱ्याच्या glassांतल्यान 2 घोट पिय",
+      "propuesta": "दुसऱ्याच्या ग्लासांतल्यान 2 घोट पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "6 घोट पिय; तुज्या डाव्या वटेनचो 5, फुडचो 4, आनी अशेंच zero मेरेन",
+      "propuesta": "6 घोट पिय; तुज्या दाव्या वटेनचो 5, फुडलो 4, आनी अशेंच शून्य मेरेन"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "फोनाचो सगळ्यांत व्हड addict पियेता",
+      "propuesta": "फोन वापरपाचें सगळ्यांत चड व्यसन आशिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "सगळ्यांत उंच player पियेता",
+      "propuesta": "सगळ्यांत उंच खेळपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "सगळ्यांत ठेंगणो player पियेता—ल्हान packet, व्हड धमाको",
+      "propuesta": "सगळ्यांत ठेंगणो खेळपी पियेता—ल्हान पॅकेट, व्हड धमाको"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "सगळ्यांत व्हड gambler पियेता",
+      "propuesta": "सगळ्यांत चड स्पर्धात्मक मनीस पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "सगळ्यांत unattractive player पियेता",
+      "propuesta": "सगळ्यांत कुरूप खेळपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "सगळ्यांत attractive player पियेता",
+      "propuesta": "सगळ्यांत सोबीत खेळपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "सगळ्यांत कंजूस player पियेता",
+      "propuesta": "सगळ्यांत कंजूस खेळपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "सगळ्यांत वायट singer पियेता",
+      "propuesta": "सगळ्यांत वायट गावपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "ज्याक sexाची सगळ्यांत चड तल्लफ आसा तो पियेता",
+      "propuesta": "ज्याक सेक्साची सगळ्यांत चड तल्लफ आसा तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "जाचें breakup सगळ्यांत recently जालां तो पियेता",
+      "propuesta": "जाचें नातें सगळ्यांत हालयच्या काळांत मोडलां तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "सगळ्यांत वायट music taste आशिल्लो पियेता",
+      "propuesta": "संगीताची सगळ्यांत वायट आवड आशिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "जो सदांच म्हणता «बस 5 minuteांत पावता» तो पियेता",
+      "propuesta": "जो सदांच म्हणटा «फकत 5 मिनटांनी पावता» तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "जो खंयच्याय party planाखातीर सदांच ready आसता तो पियेता",
+      "propuesta": "जो खंयच्याय बेताक सदांच तयार आसता तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "सगळ्यांत बरो music taste आशिल्लो पियेता",
+      "propuesta": "संगीताची सगळ्यांत बरी आवड आशिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "जाचो birthday सगळ्यांत लागीं आसा तो पियेता",
+      "propuesta": "जाचो वाडदीस सगळ्यांत लागीं आसा तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "जाणें partnerाशिवाय दुसऱ्या कोणाक सगळ्यांत recently kiss केलां तो पियेता",
+      "propuesta": "जाणें आपल्या पार्टनारा शिवाय दुसऱ्या कोणाक सगळ्यांत निमाणो किस केलो तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "जाणें सगळ्यांत recently condoms विकत घेतल्यात तो पियेता",
+      "propuesta": "जाणें सगळ्यांत निमाणे कंडोम विकत घेतले तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "जाणें सगळ्यांत recently message धाडला तो पियेता",
+      "propuesta": "जाणें सगळ्यांत निमाणो मेसेज धाडलो तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "जाणें सगळ्यांत recently carांत sex केलो तो पियेता",
+      "propuesta": "जाणें सगळ्यांत निमाणो गाडयेंत सेक्स केलो तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "जाणें सगळ्यांत recently porn पळयला तो पियेता",
+      "propuesta": "जाणें सगळ्यांत निमाणो पॉर्न पळयलो तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "जाणें सगळ्यांत recently triple kiss केलां तो पियेता",
+      "propuesta": "जाणें सगळ्यांत निमाणो तिघांचो किस केलो तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "सगळ्यांत drunk player पियेता",
+      "propuesta": "सगळ्यांत चड पिल्लो खेळपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "सगळ्यांत sober player पियेता",
+      "propuesta": "सगळ्यांत उणो पिल्लो खेळपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "फोनांतल्या दर unread notificationाखातीर 1 घोट पिय",
+      "propuesta": "फोनांतल्या दर न वाचिल्ल्या नोटिफिकेशना खातीर 1 घोट पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "जाच्याकडल्यान सगळ्यांत वायट smell येता तो पियेता",
+      "propuesta": "जाच्याकडल्यान सगळ्यांत वायट वास येता तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "white socks घाल्लो तो पियेता",
+      "propuesta": "धवे मोजे घातिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "slippers/chappals घाल्लो तो पियेता",
+      "propuesta": "चप्पल घातिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "सगळ्यांत expensive outfit आशिल्लो पियेता",
+      "propuesta": "सगळ्यांत मोलादीक कपडे घातिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "सगळ्यांत वायट underwear आशिल्लो पियेता",
+      "propuesta": "सगळ्यांत वायट भितरले कपडे घातिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "सगळ्यांत sexy underwear आशिल्लो पियेता",
+      "propuesta": "सगळ्यांत सेक्सी भितरले कपडे घातिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "ज्याक सगळ्यांत चड काळ sex मेळलो ना तो पियेता",
+      "propuesta": "ज्याक सगळ्यांत चड काळ सेक्स मेळलो ना तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "सगळ्यांत ticklish player पियेता",
+      "propuesta": "ज्याक सगळ्यांत चड गुदगुल्यो जातात तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "सगळ्यांत sexy lips आशिल्लो पियेता",
+      "propuesta": "सगळ्यांत सेक्सी तोंड आशिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "जाचे exes सगळ्यांत भयानक आसात तो पियेता",
+      "propuesta": "जाचे एक्स सगळ्यांत कुरूप आसात तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "सगळ्यांत वायट dressing आशिल्लो पियेता",
+      "propuesta": "सगळ्यांत वायट कपडे घालपी पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "cricket fans पितले",
+      "propuesta": "क्रिकेटाचे चाहते पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "gym freaks पितले",
+      "propuesta": "जिमाचें व्यसन आशिल्ले पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "ज्यांक आयज sex करपाचें आसा तांनी पिवचें; खरेंच जातलें अशें दिसता जाल्यार 2 घोट",
+      "propuesta": "ज्यांक आयज सेक्स करपाचें आसा तांनी पिवचें; खरेंच जातलें अशें दिसता जाल्यार 2 घोट"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "जांच्या चेहर्‍यार facial hair आसा ते सगळे पितले",
+      "propuesta": "जांच्या चेऱ्यार दाढी आसा ते सगळे पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "जांच्याकडेन driving licence आसा ते पितले",
+      "propuesta": "जांच्याकडेन ड्रायव्हिंग लायसन्स आसा ते पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "curly hair आशिल्ले सगळे पितले",
+      "propuesta": "कुरळे केंस आशिल्ले सगळे पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "मोबायल स्क्रीन मोडून वा खरोशिल्ली पियेवपी",
+      "propuesta": "फोनाची स्क्रीन फुटिल्ली वा ओरखडे आशिल्ली जांची आसा ते पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "जांच्याकडेन pets आसात ते पितले",
+      "propuesta": "जांच्याकडेन पाळीव जनावरां आसात ते पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "piercing आशिल्ले सगळे पितले",
+      "propuesta": "पिअर्सिंग आशिल्ले सगळे पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "tattoo आशिल्ले सगळे पितले",
+      "propuesta": "टॅटू आशिल्ले सगळे पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "जाची long-distance relationship जाल्या तो पियेता",
+      "propuesta": "जाणें पयसुल्लें नातें दवरलां तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "जाच्याकडेन 3 परस चड tattoos आसात तो पियेता",
+      "propuesta": "जाच्याकडेन 3 परस चड टॅटू आसात तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "जाच्या नांवांत «आ» आसा तो पियेता",
+      "propuesta": "जाच्या नांवांत «ए» आसा तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "जाच्या नांवांत «ई» आसा तो पियेता",
+      "propuesta": "जाच्या नांवांत «ओ» आसा तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "ह्या मस्त भेटीच्या नांवान सगळ्यांनी cheers करचें",
+      "propuesta": "ह्या मस्त भेटीच्या नांवान सगळ्यांनी ग्लास उखलचे"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "floor is lava: floorापसून पांय/शरीर उखलपाक जो last आसता ताणें glass सोंपोवचो",
+      "propuesta": "जमीन लावा आसा: सगळ्यांत निमाणो जमनी वयल्यान पांय उखलपी आपलो ग्लास सोंपोयता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "जो आतां relationshipांत आसा तो पियेता",
+      "propuesta": "जो आतां नात्यांत आसा तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "हलकी skin tone आशिल्लो पियेता",
+      "propuesta": "उजव्या रंगाची कात आशिल्लो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "blonde hair आशिल्ले पितले",
+      "propuesta": "सोनेरी केंस आशिल्ले पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "सगळ्या playersांची surnames सांग. दर चुकीक 1 घोट",
+      "propuesta": "सगळ्या खेळप्यांचीं आडनांवां सांग. दर चुकीक 1 घोट पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "एखादी film सांग. जाणें पळयली ना तो पियेता",
+      "propuesta": "एखादो सिनेमा सांग. जाणें पळयलो ना तो पियेता"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "heels घाल्लेले पितले",
+      "propuesta": "उंच टाचेचीं पांयतणां घातिल्ले पितले"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "watch घातली आसल्यार पिय",
+      "propuesta": "घड्याळ घातलां आसल्यार पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "rings घातल्यो आसल्यार पिय",
+      "propuesta": "आंगठ्यो घातल्यो आसल्यार पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "सगळ्यांनी फाटल्या roundांत जितलें पिलें तितलेंच पिवचें",
+      "propuesta": "सगळ्यांनी फाटल्या राउंडांत जितलें पिलें तितलेंच पिवचें"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
