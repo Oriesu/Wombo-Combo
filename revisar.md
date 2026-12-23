@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          49
+          99
         ]
       ]
     },
@@ -1954,12 +1954,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 47,
       "original": "Papasakok istoriją apie save. Kiti nusprendžia, ar ji tikra, ar išgalvota. Jei dauguma atspėja, gali tau užduoti klausimą. Jei ne, gali praleisti vieną klausimą.",
       "propuesta": "Papasakok istoriją apie save. Kiti žaidėjai turi atspėti, ar ji tikra, ar išgalvota. Jei dauguma atspėja, gali tau užduoti klausimą. Jei ne, gali praleisti vieną klausimą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Apšokinėk stalą ant vienos kojos. Jei nepavyks, lik taip iki žaidimo pabaigos.",
+      "propuesta": "Apšokinėk stalą ant vienos kojos. Jei nepavyks, ant vienos kojos lik iki žaidimo pabaigos."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Greitai pabučiuok visus tos pačios lyties žaidėjus.",
+      "propuesta": "Trumpai pabučiuok į lūpas visus tokios pat lyties kaip tu žaidėjus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Greitai pabučiuok visus priešingos lyties žaidėjus.",
+      "propuesta": "Trumpai pabučiuok į lūpas visus priešingos lyties žaidėjus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Palaikink 5 pirmo ne garsenybės profilio nuotraukas, kurį pamatai „Instagram“.",
+      "propuesta": "Palaikink 5 nuotraukas pirmo „Instagram“ pasirodžiusio žmogaus, kuris nėra garsenybė."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Greitai pabučiuok vyriausią žaidėją.",
+      "propuesta": "Trumpai pabučiuok į lūpas vyriausią žaidėją."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Paraidžiui pasakyk žodį „kayak“ atbulai. Jei nepavyks, išgerk didelę stiklinę vandens. Jei pavyks, irgi ją išgerk.",
+      "propuesta": "Paraidžiui pasakyk žodį „savas“ atbulai. Jei nepavyks, išgerk didelę stiklinę vandens. Jei pavyks, irgi ją išgerk."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Pirmam asmeniniam „WhatsApp“ pokalbiui sąraše parašyk meilės prisipažinimą (šeima ir grupės nesiskaito).",
+      "propuesta": "Parašyk meilės prisipažinimą žmogui, su kuriuo turi pirmą asmeninį pokalbį „WhatsApp“ sąraše (šeima ir grupės nesiskaito)."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Leisk kitam žaidėjui tave išdažyti kaip tik nori.",
+      "propuesta": "Leisk kitam žaidėjui padaryti tau tokį makiažą, kokį tik nori."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Mesk bet kuriam žaidėjui akmens, popieriaus ir žirklių iššūkį. Pralaimėtojas pamėgdžioja ką nors laimėtojo pasirinkimu.",
+      "propuesta": "Mesk iššūkį bet kuriam žaidėjui sužaisti „akmuo, popierius, žirklės“. Pralaimėtojas ką nors pamėgdžioja laimėtojo pasirinkimu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Mesk bet kuriam žaidėjui blogų bajerių dvikovą. Pirmas nusijuokęs pralaimi.",
+      "propuesta": "Iškviesk bet kurį žaidėją į blogų bajerių dvikovą. Pirmas nusijuokęs pralaimi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Įvardyk po šalį iš kiekvienos abėcėlės raidės. Kiek šalių sugebėsi įvardyti?",
+      "propuesta": "Įvardyk po šalį, kurios pavadinimas prasideda kiekviena abėcėlės raide. Kiek šalių sugebėsi įvardyti?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Nupiešk kuo tikroviškesnį penį.",
+      "propuesta": "Nupiešk kuo tikroviškesnį bybį."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "2 raundus tu ir priešais sėdintis žaidėjas atliekate abu iššūkius.",
+      "propuesta": "2 raundus tu ir priešais sėdintis žaidėjas turite kartu atlikti visas abiem tekusias užduotis."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    50
+    100
   ]
 }
 <!-- AUDIT-END -->
