@@ -1,1 +1,1 @@
-game_data_en_UK_IE.json
+game_data_en_WEST_AFRICA.json
