@@ -3351,3 +3351,7 @@ Revisar el contexto, especialmente en formas con prefijos o sufijos locales (`ng
 - pre-party
 - smoothie
 - upload story
+
+## Mezclas de escritura detectadas en nuosu (ii)
+
+- Buscar secuencias Han en frases de lenguas escritas principalmente en otro alfabeto (salvo nombres propios o préstamos establecidos). En yi, también detectar híbridos concatenados: `photosend`, `pourdrink`, `cupdrink`, `drinkpour`, `removetop`, `photomasturbate`, `nightclubtoilet`, `stealsteal`, `hit嗝`. No corregir automáticamente las marcas oficiales accesibles en el mercado correspondiente.
