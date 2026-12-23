@@ -1,1 +1,1 @@
-game_data_en_EAST_AFRICA.json
+game_data_en_FK.json
