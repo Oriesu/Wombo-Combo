@@ -244,6 +244,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -4118,11 +4124,109 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Nepaveicās: izpildi #### burpijus",
       "propuesta": "Nu gan ieberzies: izpildi #### burpijus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "---- vienu minūti rūpīgi pēta pretinieku komandas apģērbu. Tad iziet ārā, kamēr viņi sagatavo 6 jautājumus par savu apģērbu. Ja atbild pareizi vismaz uz 3, tava komanda uzvar.",
+      "propuesta": "----, tev ir viena minūte, lai rūpīgi izpētītu pretinieku komandas apģērbu. Tad izej ārā, kamēr viņi sagatavo 6 jautājumus par savu apģērbu. Ja pareizi atbildi vismaz uz 3, tava komanda uzvar."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "---- ir izvēles priekšā: vai nu izdzer visu glāzi bez komandas biedru palīdzības, vai katrs komandas biedrs izdzer 1 malku. Te atklājas īstie draugi.",
+      "propuesta": "----, tavai komandai jāizlemj, vai tu viens izdzer visu savu glāzi vai katrs komandas biedrs izdzer pa vienam malkam. Te atklājas īstie draugi."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Katra komanda izvēlas spēlētāju, kurš izdzer šotu, noliek glāzi otrādi, uzliek pirkstu uz glāzes un apiet tai 5 apļus.",
+      "propuesta": "Katra komanda izvēlas spēlētāju, kurš izdzer šotu, noliek glāzi otrādi, uzliek pirkstu uz glāzes un apiet tai 5 apļus. Uzvar tas, kurš pabeidz visātrāk."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Katra komanda izvēlas pārstāvi modes skatei. Tā spēlētāja komanda, kurš vissliktāk uzstājas uz modes skates mēles, zaudē kārtu.",
+      "propuesta": "Katra komanda izvēlas pārstāvi modes skatei. Tā spēlētāja komanda, kurš vissliktāk uzstājas uz modes skates podiuma, zaudē kārtu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Katra komanda sūta vienu pārstāvi ārā no telpas. Tad katra komanda paslēpj uz saviem biedriem 3 priekšmetus. Pārstāvjiem ar aizsietām acīm ir 2 minūtes atrast pretinieku priekšmetus.",
+      "propuesta": "Katra komanda sūta vienu pārstāvi ārā no telpas. Tad katra komanda paslēpj uz saviem biedriem 3 priekšmetus. Pārstāvjiem ar aizsietām acīm ir 2 minūtes atrast pretinieku priekšmetus. Uzvar komanda, kas atrod vairāk priekšmetu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Katra komanda izvēlas spēlētāju ar stiprākajiem augšstilbiem. Jums ir 20 sekundes pietupieniem.",
+      "propuesta": "Katra komanda izvēlas spēlētāju ar labākajiem augšstilbiem. Abi pārstāvji sacenšas pietupienos. Uzvar tas, kurš 20 sekundēs uztaisa vairāk pietupienu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Katra komanda izvēlas vienu pārstāvi. Viņi piepilda glāzi, izdzer to un spēlē Flip Cup.",
+      "propuesta": "Katra komanda izvēlas vienu pārstāvi. Abi piepilda glāzi, un uzvar tas, kurš pirmais izdzer savu glāzi un apgriež to otrādi ar vienu uzsitienu (Flip Cup)."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Komanda, kurā vairāk cilvēku lieto iepazīšanās lietotni, uzsauc par mīlestību un dzer.",
+      "propuesta": "Komanda, kurā vairāk cilvēku telefonā ir instalēta iepazīšanās lietotne, uzsauc tostu par mīlestību un dzer."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Pirmā komanda, kas atrod priekšmetu uz K, M un P, uzvar.",
+      "propuesta": "Pirmā komanda, kas atrod pa vienam priekšmetam, kura nosaukums sākas ar K, M un P, uzvar."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Spēlētājs, kura telefonā aizņemts visvairāk atmiņas, izcīna uzvaru savai komandai.",
+      "propuesta": "Spēlētājs, kura telefonā aizņemts visvairāk gigabaitu, izcīna uzvaru savai komandai."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Spēlētājs, kuram bijušas visilgākās attiecības no attāluma, nodrošina uzvaru savai komandai.",
+      "propuesta": "Spēlētājs, kuram bijušas visilgākās attāluma attiecības, nodrošina uzvaru savai komandai."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Pirmā komanda, kas uztaisa grupas selfiju, kur visi ir vienā pozā, uzvar.",
+      "propuesta": "Pirmā komanda, kas uztaisa grupas selfiju, kur visi rāda vienu un to pašu žestu, uzvar."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Uzvar komanda, kuras dalībniekiem kopā ir visvairāk pulksteņu un gredzenu",
+      "propuesta": "Uzvar komanda, kuras dalībniekiem kopā ir visvairāk pulksteņu un gredzenu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Paceliet rokas, kuri Wombo Combo bija spēlējuši jau pirms šodienas. Komanda ar vairāk rokām uzvar.",
+      "propuesta": "Paceliet rokas, ja esat spēlējuši Wombo Combo jau pirms šī vakara. Komanda ar vairāk paceltām rokām uzvar."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
