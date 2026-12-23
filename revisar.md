@@ -171,6 +171,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -11844,11 +11850,60 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 241,
       "original": "تفریحُک وقفہ",
       "propuesta": "سکولُک وقفہٕ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "لائف گارڈ",
+      "propuesta": "پانی مَنٛز جان بچاون وول"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ٹخنوں تک بوٹ",
+      "propuesta": "ٹخنَن تام بُوٹ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "دانت سیدھے کرنے والا ماہر",
+      "propuesta": "دَنٛد سیدھے کرن وول ڈاکٹر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "واش بیسن",
+      "propuesta": "اَتھ دھونُک بیسن"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "نَنہٕ بال",
+      "propuesta": "لوٚکُٹ پہاڑ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ہولم بلوط",
+      "propuesta": "ہمیشہ سبز بلوط"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "کرائے کی گاڑی",
+      "propuesta": "ڈرائیور وٲلۍ کرایہٕ گاڑی"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
