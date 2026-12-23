@@ -168,7 +168,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1266,12 +1266,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "---- stāv tev pretī. Cik dzērienu tev vajadzētu, lai ar šo cilvēku skūpstītos ar mēli?",
       "propuesta": "Cik dzērienu tev vajadzētu, lai skūpstītos ar ---- ar mēli?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Tev ir problēmas un tu zvani diviem spēlētājiem: kurš atbild uzreiz, bet kurš tikai pēc nedēļas?",
+      "propuesta": "Tu esi briesmās un zvani diviem spēlētājiem: kurš atbild uzreiz, bet kurš tikai pēc nedēļas?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Vai tev ir gadījies iemīlēties? Kurā?",
+      "propuesta": "Vai esi iemīlējies? Kurā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Vai tu piedalītos trijatā ar diviem cilvēkiem, kas ir šeit?",
+      "propuesta": "Vai tu piedalītos seksā trijatā ar diviem šeit klātesošajiem?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Vai tu bieži par sevi kaut ko samelo?",
+      "propuesta": "Vai ir kādi meli par sevi, ko tu mēdz stāstīt?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "---- šodien smird. Ko tu darītu?",
+      "propuesta": "Ko tu darītu, ja ---- nepatīkami ostu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Ko darītu, ja uzzinātu, ka patīc savam priekšniekam?",
+      "propuesta": "Ko darītu, ja uzzinātu, ka tavs priekšnieks ir tevī ieķēries?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
