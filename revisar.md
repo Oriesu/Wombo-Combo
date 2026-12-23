@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -2761,11 +2767,368 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Ka shiga uku: yi burpees ####",
       "propuesta": "Ka daure: yi motsa jikin burpee ####"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, faɗi sunayen ƙasashe 5 da suka fara da harafi ɗaya cikin daƙiƙa 10. Idan ka yi nasara, ɗayan ƙungiyar ta faɗi. Idan ka kasa, ƙungiyarka ta faɗi.",
+      "propuesta": "----, faɗi sunayen ƙasashe 5 da suka fara da harafi ɗaya cikin daƙiƙa 10. Idan ka yi nasara, ɗayan ƙungiyar ta sha kashi. Idan ka kasa, ƙungiyarka ta sha kashi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, yi ƙoƙarin jefa tsabar kuɗi cikin kofi daga tsayin kanka. Kana da dama 3. Idan tsabar ta shiga, ɗayan ƙungiyar ta faɗi. Idan ka kasa har sau uku, ƙungiyarka ta faɗi.",
+      "propuesta": "----, yi ƙoƙarin jefa tsabar kuɗi cikin kofi daga tsayin kanka. Kana da dama 3. Idan tsabar ta shiga, ɗayan ƙungiyar ta sha kashi. Idan ka kasa har sau uku, ƙungiyarka ta sha kashi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, idan kai da wani ɗan ƙungiyarka kuna son sumbatar juna a baki, ƙungiyarku ta ci. Idan kun zaɓi tsallakewa, kun faɗi a zagayen.",
+      "propuesta": "----, idan kai da wani ɗan ƙungiyarka kuna son sumbatar juna a baki, ƙungiyarku ta ci. Idan kun zaɓi tsallakewa, kun sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, kana da minti 1 ka nazarci kayan ɗayan ƙungiyar. Sai ka fita su shirya tambayoyi 6 wasa da kayan. Idan ka amsa 3 daidai, ƙungiyarka ta ci.",
+      "propuesta": "----, kana da minti 1 ka nazarci tufafin ɗayan ƙungiyar. Sai ka fita yayin da suke shirya tambayoyi 6 game da tufafinsu. Idan ka amsa 3 daidai, ƙungiyarka ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, ƙungiyarka ta faɗi haruffan abjadi daga ƙarshe zuwa farko, kowane ɗan wasa ya faɗi harafi ɗaya. Idan wani ya yi kuskure, kun faɗi a zagayen. Idan kun kai harafin A, ɗayan ƙungiyar ta faɗi.",
+      "propuesta": "----, ƙungiyarka ta sha kashi haruffan abjadi daga ƙarshe zuwa farko, kowane ɗan wasa ya faɗi harafi ɗaya. Idan wani ya yi kuskure, kun sha kashi a zagayen. Idan kun kai harafin A, ɗayan ƙungiyar ta sha kashi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, ƙungiyarka ta yi shiru na minti ɗaya. Idan wani ya yi magana, kun faɗi a zagayen. Idan ba wanda ya yi magana, ɗayan ƙungiyar ta faɗi.",
+      "propuesta": "----, ƙungiyarka ta yi shiru na minti ɗaya. Idan wani ya yi magana, kun sha kashi a zagayen. Idan ba wanda ya yi magana, ɗayan ƙungiyar ta sha kashi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, zaɓi wani daga ɗayan ƙungiyar. Ya rufe idanunsa ya gane abubuwa uku da za ka miƙa masa ta hanyar taɓawa. Idan ya kasa gane ko ɗaya daga cikinsu, ƙungiyarsa ta faɗi. Idan ya gane duka ukun, ƙungiyarka ta faɗi.",
+      "propuesta": "----, zaɓi wani daga ɗayan ƙungiyar. Ya rufe idanunsa ya gane abubuwa uku da za ka miƙa masa ta hanyar taɓawa. Idan ya kasa gane ko ɗaya daga cikinsu, ƙungiyarsa ta sha kashi. Idan ya gane duka ukun, ƙungiyarka ta sha kashi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "Da zarar an ƙidaya zuwa uku, kowa ya rufe bakinsa ya hura kumatunsa. Ƙungiyar wanda ya fara dariya ta faɗi a zagayen.",
+      "propuesta": "Da zarar an ƙidaya zuwa uku, kowa ya rufe bakinsa ya hura kumatunsa. Ƙungiyar wanda ya fara dariya ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "Ƙungiyoyin su yi wa juna tambayoyin da ba na sirri ba bi da bi. Ƙungiyar farko da ba ta san amsa ba ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyoyin su yi wa juna tambayoyin da ba na sirri ba bi da bi. Ƙungiyar farko da ba ta san amsa ba ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Ƙungiyar wanda ya fi kowa sayen kaya ta intanet kwanan nan ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar wanda ya fi kowa sayen kaya ta intanet kwanan nan ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Ƙungiyar da ke da ɗan wasa mafi gajarta ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar da ke da ɗan wasa mafi gajarta ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Kowace ƙungiya ta zaɓi wakili don gasar nuna kaya. Ɗan wasan da salon tafiyarsa a dandali ya fi muni ya sa ƙungiyarsa ta faɗi a zagayen.",
+      "propuesta": "Kowace ƙungiya ta zaɓi wakili don gasar nuna kaya. Ɗan wasan da salon tafiyarsa a dandali ya fi muni ya sa ƙungiyarsa ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Kowace ƙungiya ta zaɓi wakili don gasar tura jiki sama da hannuwa. Wanda ya yi sau mafi ƙaranci ya sa ƙungiyarsa ta faɗi a zagayen.",
+      "propuesta": "Kowace ƙungiya ta zaɓi wakili don gasar tura jiki sama da hannuwa. Wanda ya yi sau mafi ƙaranci ya sa ƙungiyarsa ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Kowace ƙungiya tana da daƙiƙa 30 ta rubuta waƙoƙin da ke ɗauke da kalmar «rawa». Ƙungiyar da ta rubuta mafi ƙarancin waƙoƙi ta faɗi a zagayen.",
+      "propuesta": "Kowace ƙungiya tana da daƙiƙa 30 ta rubuta waƙoƙin da ke ɗauke da kalmar «rawa». Ƙungiyar da ta rubuta mafi ƙarancin waƙoƙi ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Ƙungiyar wanda yake da saƙonnin da bai karanta ba mafi yawa ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar wanda yake da saƙonnin da bai karanta ba mafi yawa ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Ƙungiyar wanda ya yi barci mafi ƙaranci a wannan makon ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar wanda ya yi barci mafi ƙaranci a wannan makon ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Ƙungiyar da birthday ɗin wani membanta ya fi kusa ta ci.",
+      "propuesta": "Ƙungiyar da ke da ɗan wasan da ranar haihuwarsa ta fi kusa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Ƙungiyar da ke da mutane marasa masoyi mafi yawa ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar da ke da mutane marasa masoyi mafi yawa ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Ƙungiyar da ke da piercings mafi yawa ta ci.",
+      "propuesta": "Ƙungiyar da ke da huda jiki na saka kayan ado mafi yawa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Ƙungiyar da ta fi yawan tsofaffin masoya idan an haɗa na dukkan 'yan ƙungiyar ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar da ta fi yawan tsofaffin masoya idan an haɗa na dukkan 'yan ƙungiyar ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Ƙungiyar da ke da 'yan wasa mafi yawa da suka girka manhajar neman masoyi ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar da ke da 'yan wasa mafi yawa da suka girka manhajar neman masoyi ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Ƙungiyar da ke da 'yan wasa mafi yawa da suka sa tabarau ko ruwan tabarau da ake sawa a ido ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar da ke da 'yan wasa mafi yawa da suka sa tabarau ko ruwan tabarau da ake sawa a ido ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Ƙungiyar da ke da 'yan wasa mafi yawa da suka taɓa wallafa wani abu a TikTok ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar da ke da 'yan wasa mafi yawa da suka taɓa wallafa ɗan gajeren bidiyo a Instagram Reels ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Ƙungiyar da ta fi yawan zanen dabbobi a jiki idan an haɗa na dukkan 'yan ƙungiyar ta faɗi a zagayen. Idan kun yi kunnen doki, zagayen ya ƙare babu mai nasara.",
+      "propuesta": "Ƙungiyar da ta fi yawan zanen dabbobi a jiki idan an haɗa na dukkan 'yan ƙungiyar ta sha kashi a zagayen. Idan kun yi kunnen doki, zagayen ya ƙare babu mai nasara."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Wa ya fi kowa fara sabon aiki kwanan nan? Ƙungiyarsa ta faɗi a zagayen.",
+      "propuesta": "Wa ya fi kowa fara sabon aiki kwanan nan? Ƙungiyarsa ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Ɗayan ƙungiyar ta rubuta waƙoƙi 5. ----, zaɓi ɗan ƙungiyarka ya yi waƙoƙin ta hanyar cewa 'woof' kamar ƙaramin kare. Kana da minti 2 ka gane su duka. Idan ka gane su duka, ɗayan ƙungiyar ta faɗi. Idan ka kasa, ƙungiyarka ta faɗi.",
+      "propuesta": "Ɗayan ƙungiyar ta rubuta waƙoƙi 5. ----, zaɓi ɗan ƙungiyarka ya rera su da sautin 'hau-hau' kawai kamar kare. Kana da minti 2 ka gane su duka. Idan ka gane su duka, ɗayan ƙungiyar ta sha kashi. Idan ka kasa, ƙungiyarka ta sha kashi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Ɗayan ƙungiyar ta rubuta kalmomi 5 a ɓoye, kowace tana da haruffa 4 zuwa 5. ----, zaɓi ɗan ƙungiyarka ya rubuta haruffan kalmomin ɗaya bayan ɗaya da motsin duwawunsa. Kana da minti 2 ka gane su duka. Idan ka gane su duka, ɗayan ƙungiyar ta faɗi. Idan ka kasa, ƙungiyarka ta faɗi.",
+      "propuesta": "Ɗayan ƙungiyar ta rubuta kalmomi 5 a ɓoye, kowace tana da haruffa 4 zuwa 5. ----, zaɓi ɗan ƙungiyarka ya rubuta haruffan kalmomin ɗaya bayan ɗaya da motsin duwawunsa. Kana da minti 2 ka gane su duka. Idan ka gane su duka, ɗayan ƙungiyar ta sha kashi. Idan ka kasa, ƙungiyarka ta sha kashi."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Ƙungiyar da ke da 'yan wasa mafi yawa sanye da wandon jins ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar da ke da 'yan wasa mafi yawa sanye da wandon jins ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Ɗan wasan da wayarsa ke amfani da storage mafi yawa ya sa ƙungiyarsa ta ci.",
+      "propuesta": "Ɗan wasan da ya fi amfani da ma'ajiyar bayanai ta wayarsa ya sa ƙungiyarsa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Ƙungiyar wanda ya wallafa wani abu a Instagram na baya-bayan nan ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar wanda ya wallafa wani abu a Instagram na baya-bayan nan ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Ɗan wasa na farko da ya shafa dabbar gida na gidan ya sa ƙungiyarsa ta ci. Idan babu dabbar gida, shafa mutumin da ke karanta wannan.",
+      "propuesta": "Ɗan wasa na farko da ya shafa dabbar gidan ya sa ƙungiyarsa ta ci. Idan babu dabbar gida, shafa mutumin da ke karanta wannan."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Ƙungiyar ta farko da ta sa membobinta biyu su sumbaci juna a baki ta ci.",
+      "propuesta": "Ƙungiyar ta farko da 'yan wasanta biyu suka sumbaci juna a baki ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Ƙungiyar ta farko da ta rikita gashin kowane memba gaba ɗaya ta ci.",
+      "propuesta": "Ƙungiyar ta farko da ta rikitar da gashin duk 'yan wasanta gaba ɗaya ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Ɗan wasa na farko da ya nuna cute childhood hoto ya sa ƙungiyarsa ta ci.",
+      "propuesta": "Ɗan wasa na farko da ya nuna kyakkyawan hotonsa na lokacin yarinta ya sa ƙungiyarsa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Ƙungiyar da ke da left-handed players mafi yawa ta ci.",
+      "propuesta": "Ƙungiyar da ke da 'yan wasa masu amfani da hannun hagu mafi yawa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Ƙungiyar da ke da lighters mafi yawa ta ci.",
+      "propuesta": "Ƙungiyar da ke da na'urorin kunna wuta mafi yawa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Ƙungiyar da membobinta ke yin sports iri-iri mafi yawa ta ci.",
+      "propuesta": "Ƙungiyar da 'yan wasanta ke yin wasannin motsa jiki nau'i-nau'i mafi yawa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Ƙungiyar da za ta iya rera choruses na waƙoƙin World Cup mafi yawa tare ta ci.",
+      "propuesta": "Ƙungiyar da za ta iya rera amshin waƙoƙin Kofin Duniya mafi yawa tare ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Ƙungiyar da za ta iya faɗin surnames na 'yan ɗayan ƙungiyar mafi yawa ta ci.",
+      "propuesta": "Ƙungiyar da za ta iya faɗin sunayen dangin 'yan ɗayan ƙungiyar mafi yawa ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Ƙungiyar da ta fi yawan agogo ko zobba idan an haɗa na dukkan ’yan ƙungiyar ta ci.",
+      "propuesta": "Ƙungiyar da ta fi yawan agogo da zobba idan an haɗa na dukkan 'yan ƙungiyar ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Ƙungiyar ta farko da ta jera kanta bisa alphabetical order na surname ta ci.",
+      "propuesta": "Ƙungiyar ta farko da 'yan wasanta suka jera kansu bisa jerin haruffan sunayen danginsu ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Ɗaga hannu idan ka taɓa Wombo Combo kafin yau da dare. Ƙungiyar da ke da hannaye mafi yawa ta ci.",
+      "propuesta": "Ɗaga hannu idan ka taɓa yin wasan Wombo Combo kafin yau da dare. Ƙungiyar da ta fi yawan hannayen da aka ɗaga ta ci."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Ƙungiyoyin su zagi juna bi da bi ta sabuwar hanya, ba tare da maimaitawa ba. Ƙungiyar da tunaninta ya ƙare ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyoyin su zagi juna bi da bi ta sabuwar hanya, ba tare da maimaitawa ba. Ƙungiyar da tunaninta ya ƙare ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Ƙungiyoyin su faɗi uzurin fasa fita bi da bi. Ƙungiyar da ta maimaita uzuri ko ta rasa sabon uzuri ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyoyin su faɗi uzurin fasa fita bi da bi. Ƙungiyar da ta maimaita uzuri ko ta rasa sabon uzuri ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Na tsawon zagaye biyu, 'yan kowace ƙungiya su guji taɓa juna. Idan 'yan ƙungiya ɗaya biyu suka taɓa juna, ƙungiyarsu ta faɗi a zagayen.",
+      "propuesta": "Na tsawon zagaye biyu, 'yan kowace ƙungiya su guji taɓa juna. Idan 'yan ƙungiya ɗaya biyu suka taɓa juna, ƙungiyarsu ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Wa ya fi kowa rabuwa da masoyinsa kwanan nan? Ƙungiyarsa ta faɗi a zagayen.",
+      "propuesta": "Wa ya fi kowa rabuwa da masoyinsa kwanan nan? Ƙungiyarsa ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Wa ya sa ƙararrawar farkawa da wuri fiye da kowa don gobe? Ƙungiyarsa ta faɗi a zagayen.",
+      "propuesta": "Wa ya sa ƙararrawar farkawa da wuri fiye da kowa don gobe? Ƙungiyarsa ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Ƙungiyar mutum na ƙarshe da ya je bayan gida ta faɗi a zagayen.",
+      "propuesta": "Ƙungiyar mutum na ƙarshe da ya je bayan gida ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Idan wata ƙungiya ta fi ɗayar yawan 'yan wasa, ta faɗi a wannan zagayen don daidaita fa'idarta. Idan yawansu ɗaya ne, kun yi kunnen doki.",
+      "propuesta": "Idan wata ƙungiya ta fi ɗayar yawan 'yan wasa, ta sha kashi a wannan zagayen don daidaita fa'idarta. Idan yawansu ɗaya ne, kun yi kunnen doki."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Kowane ɗan wasa da ya sa wani abu ja yana ba ƙungiyarsa maki ɗaya. Ƙungiyar da ta samu maki mafi ƙaranci ta faɗi a zagayen.",
+      "propuesta": "Kowane ɗan wasa da ya sa wani abu ja yana ba ƙungiyarsa maki ɗaya. Ƙungiyar da ta samu maki mafi ƙaranci ta sha kashi a zagayen."
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Wakili ɗaya daga kowace ƙungiya ya riƙe gutsuren ƙanƙara a cikin dunƙulen hannunsa har sai ya narke. Wanda ya fara sakin nasa ya sa ƙungiyarsa ta faɗi a zagayen.",
+      "propuesta": "Wakili ɗaya daga kowace ƙungiya ya riƙe gutsuren ƙanƙara a cikin dunƙulen hannunsa har sai ya narke. Wanda ya fara sakin nasa ya sa ƙungiyarsa ta sha kashi a zagayen."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
