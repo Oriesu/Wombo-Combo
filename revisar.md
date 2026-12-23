@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          559
         ]
       ]
     },
@@ -3372,12 +3372,215 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 468,
       "original": "ಈ ಫೋನ್ನ ಮಾಲೀಕ ಬಗ್ಗೆ ನನಗೆ ಎಂದಿಗೂ ಕಲ್ಪನೆ ಬಂದಿಲ್ಲ",
       "propuesta": "ಈ ಫೋನ್‌ನ ಮಾಲೀಕರ ಬಗ್ಗೆ ಲೈಂಗಿಕ ಕಲ್ಪನೆ ಮಾಡಿಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "ಸಂಬಂಧನಲ್ಲಿ ಇದ್ದ ವ್ಯಕ್ತಿ ಜೊತೆ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಈಗಾಗಲೇ ಪಾರ್ಟ್ನರ್ ಇರುವ ವ್ಯಕ್ತಿ ಜೊತೆ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "ಕಾಲುಚೀಲಗಳು ಹಾಕಿಕೊಂಡು ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಸಾಕ್ಸ್ ಹಾಕಿಕೊಂಡು ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "ವಿಮಾನನಲ್ಲಿ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ವಿಮಾನದಲ್ಲಿ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "ರೆಗೇಟೋನ್ಗೆ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ರೆಗೇಟೋನ್ ಕೇಳುತ್ತಾ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "ಮತ್ತಿನಲ್ಲಿ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಗಾಂಜಾ ಸೇದಿದ ಮತ್ತಿನಲ್ಲಿ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "ನನಗೆ ಎಂದಿಗೂ ಬಾಧ್ಯತೆಯಿಲ್ಲದ ಆಪ್ತ ಸಂಬಂಧ ಇರಲಿಲ್ಲ",
+      "propuesta": "ನನಗೆ ಎಂದಿಗೂ ಫ್ರೆಂಡ್ಸ್ ವಿತ್ ಬೆನಿಫಿಟ್ಸ್ ಇರಲಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "ಬೇಕಾದ ಸಮಯದಲ್ಲಿ ನನಗೆ ಎಂದಿಗೂ ಎರೆಕ್ಷನ್ ಸಮಸ್ಯೆ ಆಗಿಲ್ಲ",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಧ್ಯೆ ಎರೆಕ್ಷನ್ ಕಳೆದುಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "ಇಲ್ಲಿರುವ ಯಾರ ಬಗ್ಗೆ ನನಗೆ ಎಂದಿಗೂ ಕಾಮಪ್ರಚೋದಕ ಕನಸು ಬಂದಿಲ್ಲ",
+      "propuesta": "ಇಲ್ಲಿರುವ ಯಾರಾದರೂ ಬಗ್ಗೆ ಕನಸು ಕಂಡು ನಿದ್ದೆಯಲ್ಲಿ ಸ್ಖಲನ ಆಗಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "ಸಾಧ್ಯ ಗರ್ಭಧಾರಣೆ ಬಗ್ಗೆ ನನಗೆ ಎಂದಿಗೂ ಹೆದರಿಸು ಆಗಿಲ್ಲ",
+      "propuesta": "ಗರ್ಭಿಣಿಯಾಗಿರಬಹುದೆಂಬ ಭಯ ನನಗೆ ಎಂದಿಗೂ ಆಗಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "ನನ್ನ ನೆರೆಹೊರೆಯವರು ಎಂದಿಗೂ ಅವರ ಶಬ್ದಗಳಿಂದ ನನಗೆ ಸಂಪೂರ್ಣವಾಗಿ ತಿಳಿದಿರಲಿಲ್ಲ ಆದರೆ ಹೆಸರಿನಿಂದಲ್ಲ.",
+      "propuesta": "ಪಕ್ಕದ ಮನೆಯವರ ಹೆಸರೇ ಗೊತ್ತಿಲ್ಲದಿದ್ದರೂ ಅವರ ಸದ್ದುಗಳಿಂದ ಅವರನ್ನು ಚೆನ್ನಾಗಿ ಗುರುತಿಸುವಂತಾಗಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "ಕಸವನ್ನು ಯಾರು ತೆಗೆಯಬೇಕು ಎಂಬುದರ ಬಗ್ಗೆ ನಾನು ಎಂದಿಗೂ ಸಹಜೀವನದ ವಾದವನ್ನು ಹೊಂದಿಲ್ಲ.",
+      "propuesta": "ಕಸವನ್ನು ಯಾರು ಹೊರಗೆ ಹಾಕಬೇಕು ಅಂತ ಒಟ್ಟಿಗೆ ವಾಸಿಸುವವರ ಜೊತೆ ಜಗಳ ಮಾಡಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "ನಾನು ಎಂದಿಗೂ ಪ್ಲೇಪಟ್ಟಿಯನ್ನು ಹೊಂದಿಲ್ಲ, ಅದರ ಹೆಸರನ್ನು ತೋರಿಸಲು ನಾನು ಮುಜುಗರಪಡುತ್ತೇನೆ.",
+      "propuesta": "ಹೆಸರು ತೋರಿಸಲೂ ನಾಚಿಕೆಯಾಗುವ ಪ್ಲೇಲಿಸ್ಟ್ ನನ್ನ ಬಳಿ ಎಂದಿಗೂ ಇರಲಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "ರಬ್ಬರ್ ಅನ್ನು ಸಂಪೂರ್ಣ ಮುಗಿಯುವವರೆಗೆ ನಾನು ಎಂದಿಗೂ ಬಳಸದಿದ್ದೇನೆ",
+      "propuesta": "ಒಂದು ಎರೇಸರ್ ಅನ್ನು ಪೂರ್ತಿ ಮುಗಿಯುವವರೆಗೆ ಬಳಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "ಜೋಕ್‌ಗೆ ಫ್ಲರ್ಟ್ ಮಾಡಿ ಇಷ್ಟು ಚೆನ್ನಾಗಿ ಹೇಗೆ ಆಯಿತು ಎಂದು ನನ್ನನ್ನೇ ಸರ್ಪ್ರೈಸ್ ಮಾಡಿಕೊಳ್ಳುವ ಪರಿಸ್ಥಿತಿ ನನಗೆ ಎಂದಿಗೂ ಬಂದಿಲ್ಲ",
+      "propuesta": "ತಮಾಷೆಗೆ ಫ್ಲರ್ಟ್ ಮಾಡಿ ಅಂದುಕೊಂಡಿದ್ದಕ್ಕಿಂತ ಚೆನ್ನಾಗಿ ಸಕ್ಸಸ್ ಆಗಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "ನನ್ನದೇ ಮ್ಯೂಸಿಕ್ ಬ್ಯಾಂಡ್ ನನಗೆ ಎಂದಿಗೂ ಇರಲಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಮ್ಯೂಸಿಕ್ ಬ್ಯಾಂಡ್‌ನಲ್ಲಿ ವಾದಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "ನಾನು ಎಂದಿಗೂ ಹಾರ್ಡ್ ಮಾದಕವಸ್ತುಗಳು ಯೂಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಹಾರ್ಡ್ ಡ್ರಗ್ಸ್ ತೆಗೆದುಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "ಫಾರ್ಟ್ ಮರೆಮಾಡಲು ನಾನು ಎಂದಿಗೂ ಕೆಮ್ಮು ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಹೂಸಿನ ಶಬ್ದ ಮರೆಮಾಡಲು ಕೆಮ್ಮಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "ಟಾಯ್ಲೆಟ್ ಕಾಗದ ಹೊರತು ಬೇರೆ ಯಾವುದರಿಂದಲೂ ಬಟ್ ಅನ್ನು ನಾನು ಎಂದಿಗೂ ತೊಳೆಯಿಲ್ಲ",
+      "propuesta": "ಟಾಯ್ಲೆಟ್ ಪೇಪರ್ ಬದಲು ಬೇರೆ ಯಾವುದನ್ನಾದರೂ ಬಳಸಿ ಕುಂಡಿ ಸ್ವಚ್ಛ ಮಾಡಿಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "ನನ್ನ ಫೋನ್ನಲ್ಲಿ ಎಂದಿಗೂ ಡೇಟಿಂಗ್ ಆಪ್ ಇರಲಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ Tinder ಬಳಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "ಪೋಷಕರುರಿಂದ ಕಾಂಡೋಮ್ ನಾನು ಎಂದಿಗೂ ತೆಗೆದುಕೊಂಡಿಲ್ಲ",
+      "propuesta": "ಪೋಷಕರ ಕಾಂಡೋಮ್ ಬಳಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "ನಾನು ಎಂದಿಗೂ ಭಗಾಂಕುರದ ಉತ್ತೇಜಕ ಬಳಸಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಕ್ಲಿಟೋರಿಸ್ ಸಕ್ಷನ್ ಟಾಯ್ ಬಳಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "ನಾನು ಹಳೆಯ ಫೋಟೋವನ್ನು ಎಂದಿಗೂ ಬಳಸಿಲ್ಲ ಏಕೆಂದರೆ ಇತ್ತೀಚಿನ ದಿನಗಳಲ್ಲಿ ಅದು ಕೆಟ್ಟದಾಗಿದೆ.",
+      "propuesta": "ಈಗಿನ ಫೋಟೋಗಳಲ್ಲಿ ಕೆಟ್ಟದಾಗಿ ಕಾಣುತ್ತೇನೆ ಅಂತ ಹಳೆಯ ಫೋಟೋ ಬಳಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "ನಾನು ಒಲೆಯಲ್ಲಿ ಎಂದಿಗೂ ಶೇಖರಣೆಯಾಗಿ ಬಳಸಿಲ್ಲ.",
+      "propuesta": "ಓವನ್ ಅನ್ನು ವಸ್ತು ಇಡುವ ಕಪಾಟಿನಂತೆ ಬಳಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "ಇಡೀ ದಿನ ಚಲಿಸದಿರಲು ನಾನು ಎಂದಿಗೂ ಶೂಲೇಸ್‌ಗಳನ್ನು ಕ್ಷಮಿಸಿಲ್ಲ.",
+      "propuesta": "ವ್ಯಾಯಾಮ ಮಾಡಿ ಮೈಕೈ ನೋವಾಗುತ್ತಿದೆ ಅಂತ ಇಡೀ ದಿನ ಅಲುಗಾಡದೆ ಇರಲು ನೆಪ ಹೇಳಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "ಹೆಚ್ಚು ಬುದ್ಧಿವಂತಿಕೆ ತೋರುವ ಪ್ರಯತ್ನದಲ್ಲಿ ಅರ್ಥವು ಸಂಪೂರ್ಣವಾಗಿ ಸ್ಪಷ್ಟವಾಗಿಲ್ಲದ ಪದವನ್ನು ನಾನು ಎಂದಿಗೂ ಬಳಸಿಲ್ಲ.",
+      "propuesta": "ಬುದ್ಧಿವಂತನಂತೆ ಕಾಣಲು ಅರ್ಥ ಪೂರ್ತಿ ಗೊತ್ತಿಲ್ಲದ ಪದ ಬಳಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "ನಾನು ಎಂದಿಗೂ ಮಾದಕವಸ್ತುಗಳು ಮಾರಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಡ್ರಗ್ಸ್ ಮಾರಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "ನನ್ನ ಪೋಷಕರುರಲ್ಲಿ ಯಾರನ್ನೂ ನಾನು ಎಂದಿಗೂ ಮತ್ತಿನಲ್ಲಿ ನೋಡಿಲ್ಲ",
+      "propuesta": "ನನ್ನ ಅಪ್ಪ ಅಥವಾ ಅಮ್ಮ ಡ್ರಗ್ಸ್‌ನ ಮತ್ತಿನಲ್ಲಿರುವುದನ್ನು ಎಂದಿಗೂ ನೋಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "ನಾನು ಅದನ್ನು ಹೋಲದ ಯಾವುದನ್ನಾದರೂ ಸಾಂಪ್ರದಾಯಿಕ ಭಕ್ಷ್ಯ ಎಂದು ಕರೆಯುವುದನ್ನು ನಾನು ನೋಡಿಲ್ಲ ಮತ್ತು ಇದು ಅಪರಾಧವಾಗಬೇಕು ಎಂದು ನಾನು ಭಾವಿಸಿದೆ.",
+      "propuesta": "ಯಾವುದೋ ಊಟಕ್ಕೆ «ಬಿರಿಯಾನಿ» ಅಂತ ಹೆಸರಿಟ್ಟಿದ್ದನ್ನು ನೋಡಿ ಅದು ಅಪರಾಧವಾಗಬೇಕು ಅಂತ ಯೋಚಿಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "ನಾನು ಚಲನಚಿತ್ರದ ಸಾರಾಂಶವನ್ನು ನೋಡಿಲ್ಲ ಏಕೆಂದರೆ ನಾನು ಅದನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನೋಡುವ ಸೋಮಾರಿಯಾಗಿದ್ದೆ.",
+      "propuesta": "ಸಿನಿಮಾ ಪೂರ್ತಿ ನೋಡಲು ಸೋಮಾರಿತನದಿಂದ ಸಾರಾಂಶವನ್ನಷ್ಟೇ ನೋಡಿಲ್ಲ."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    560
   ]
 }
 <!-- AUDIT-END -->
