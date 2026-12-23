@@ -172,6 +172,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          37
+        ]
       ]
     },
     "non_ios": {}
@@ -2813,7 +2819,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
   "siguiente": [
     "ios",
     "equipos",
-    0
+    38
   ]
 }
 <!-- AUDIT-END -->
