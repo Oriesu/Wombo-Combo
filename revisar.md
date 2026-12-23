@@ -132,13 +132,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Na tour, botanga ba anime",
+      "propuesta": "Na ngala na ngala, botanga ba anime"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Na tour, botanga ba capitales ya Europe",
+      "propuesta": "Na ngala na ngala, botanga bingumba-mikonzi ya Afrika"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Na tour, botanga bilei ya Afrika ya kati",
+      "propuesta": "Na ngala na ngala, botanga bilei ya Afrika ya katikati"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Na tour, botanga ba dictateurs",
+      "propuesta": "Na ngala na ngala, botanga ba dictateurs"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Na tour, botanga ba effets ya kolangwa to gueule de bois",
+      "propuesta": "Na ngala na ngala, botanga makambo oyo ekómelaka nzoto soki moto alangwi to mokolo oyo elandi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Na tour, botanga ba slogans ya publicité",
+      "propuesta": "Na ngala na ngala, botanga ba slogans ya publicité"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Na tour, botanga ba espèces ya bandeke",
+      "propuesta": "Na ngala na ngala, botanga ba espèces ya bandeke"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Na tour, botanga ba excuses mpo na koannuler sortie",
+      "propuesta": "Na ngala na ngala, boloba bantina ya kozongisa nsima sortie moko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Na tour, botanga ba phrases ya ba chansons ya rumba congolaise oyo bato mingi bayebi",
+      "propuesta": "Na ngala na ngala, boloba bafraze oyo eyebani mingi na ba séries ya comédie ya Congo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Na tour, botanga ba footballeurs africains",
+      "propuesta": "Na ngala na ngala, botanga bafootballeurs ya Afrika"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Na tour, botanga ba instruments ya musique",
+      "propuesta": "Na ngala na ngala, botanga ba instruments ya musique"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Na tour, botanga ba jeux de société",
+      "propuesta": "Na ngala na ngala, botanga ba jeux de société"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Na tour, botanga ba marques ya masanga",
+      "propuesta": "Na ngala na ngala, botanga ba marques ya masanga"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Na tour, botanga biloko oyo ekoki kosalelama na mbeto",
+      "propuesta": "Na ngala na ngala, botanga biloko oyo bokoki kosalela na mbeto"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Na tour, botanga mikili ya Amerika ya Sudi",
+      "propuesta": "Na ngala na ngala, botanga mikili ya Amerika ya Sudi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Na tour, botanga mikili na ordre alphabétique",
+      "propuesta": "Na ngala na ngala, botanga bikólo na molɔngɔ ya balɛtrɛ"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Na tour, botanga ba personnages ya Simpsons",
+      "propuesta": "Na ngala na ngala, botanga ba personnages ya Simpsons"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Na tour, botanga bilei ya Asie",
+      "propuesta": "Na ngala na ngala, botanga bilei ya Asie"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Na tour, botanga ba positions ya Kamasutra",
+      "propuesta": "Na ngala na ngala, botanga ba positions ya Kamasutra"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Na tour, botanga ndenge ya koloba 'komela'. ba expressions mpe endimami",
+      "propuesta": "Na ngala na ngala, boloba maloba mosusu oyo ezali na ndimbola ya 'komɛla' (ba expressions mpe endimami)"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Na tour, botanga ba super-héros",
+      "propuesta": "Na ngala na ngala, botanga ba super-héros"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Na tour, botanga ba méchants ya ba films",
+      "propuesta": "Na ngala na ngala, botanga bato mabe oyo bazalaka na ba films"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
