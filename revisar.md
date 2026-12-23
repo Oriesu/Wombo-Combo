@@ -148,6 +148,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {
@@ -2044,11 +2050,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Ajorsarputit: #### burpees suliakkit",
       "propuesta": "Ajorsarputit: #### burpees suliakkit!"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Holdit tamarmik pinnguartoq siffiaasaginnerpaaq toqqassavaat. Sinniisut seeqqumminnik peqittarlutik nikuittarlutillu unammissapput. Sekundit 20-t iluanni amerlaneriarluni taamaaliortoq ajugaassaaq.",
+      "propuesta": "Holdit tamarmik pinnguartoq quttoriminnerpaaq toqqassavaat. Sinniisut squat-inik unammissapput. Sekundit 20-t iluanni amerlanerpaanik squat-ertoq ajugaassaaq."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Holdit tamarmik inuit attaveqatigiittarfiini malinnaasortik katissavaat. Holdi katillugit amerlanerpaanik malinnaasulik ajugaassaaq.",
+      "propuesta": "Holdit tamarmik Instagram-imi malinnaasortik katissavaat. Holdi katillugit amerlanerpaanik malinnaasulik ajugaassaaq."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Holdi inuit attaveqatigiittarfiinut videomik saqqummiussisimasunik amerlanerpaanik ilaasortalik ajorsassaaq.",
+      "propuesta": "Holdi TikTok-imut saqqummiussisimasunik amerlanerpaanik ilaasortalik ajorsassaaq."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Holdi aapparisimasaminnut inuit attaveqatigiittarfiini suli malinnaasunik amerlanerpaanik ilaasortalik ajugaassaaq.",
+      "propuesta": "Holdi aapparisimasaminnut Instagram-imi suli malinnaasunik amerlanerpaanik ilaasortalik ajugaassaaq."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Kina kingulliulluni inuit attaveqatigiittarfiinut saqqummiussiva? Taassuma holdia ajorsassaaq.",
+      "propuesta": "Kina kingulliulluni Instagram-imut saqqummiussiva? Taassuma holdia ajorsassaaq."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Holdi nalunaaquttanik assammiornik assammiunillu katillugit amerlanerpaanik peqartoq ajugaassaaq.",
+      "propuesta": "Holdi nalunaaquttanik assammiornik ring-inillu katillugit amerlanerpaanik peqartoq ajugaassaaq."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
