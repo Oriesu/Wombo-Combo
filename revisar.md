@@ -242,7 +242,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          124
+          184
         ]
       ]
     }
@@ -6449,12 +6449,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "ग्रुप तय करतइ केकरा DM में «मिलबऽ?» लिखबऽ। मना त 3 घूँट",
       "propuesta": "ग्रुप तय करतइ केकरा डीएम में «मिलबऽ?» लिखबऽ। मना त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "बाकी खिलाड़ी 2 से #### तक अइसन चीज चुनतइ जे ढेर हो सके। खाली मुँह से मीनार बनावऽ; नाकाम त पीऽ",
+      "propuesta": "बाकी खिलाड़ी 2 से #### तक अइसन चीज चुनतइ जे एक पर एक रखल जा सके। खाली मुँह से मीनार बनावऽ; नइ बनल त पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "एक खिलाड़ी चुनऽ जे अगिला 2 दौर तोर पेय कि चुनौती अपने लेतइ",
+      "propuesta": "एक खिलाड़ी चुनऽ जे अगिला 2 दौर तोर बदले पीतइ कि तोर चुनौती पूरा करतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "WhatsApp के तिसरका कॉन्टैक्ट के सेक्स के प्रस्ताव भेजऽ कि 3 घूँट पीऽ",
+      "propuesta": "व्हाट्सऐप के तिसरका कॉन्टैक्ट के सेक्स के प्रस्ताव भेजऽ कि 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "बाकी खिलाड़ी जे निजी Instagram अकाउंट चुने ओकरा फॉलो रिक्वेस्ट भेजऽ। खेल खतम होवे से पहिले स्वीकार कर ले त 3 घूँट बाँटऽ",
+      "propuesta": "बाकी खिलाड़ी जे निजी इंस्टाग्राम अकाउंट चुने ओकरा फॉलो रिक्वेस्ट भेजऽ। खेल खतम होवे से पहिले स्वीकार कर ले त 3 घूँट बाँटऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "ग्रुप से एक आदमी चुनऽ आउर दुनू अपन शादी अभिनय करऽ, नइ त 3 घूँट",
+      "propuesta": "ग्रुप से एगो आदमी चुनऽ आउ दुनू अपन बियाह के नाटक करऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "ऑर्गैज़्म नकली करऽ, नइ त 3 घूँट",
+      "propuesta": "ऑर्गैज़्म के नाटक करऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "बोतल घुमावऽ आउर जिधर इशारा करे ओकरा चुम्मा करऽ, नइ त 3 घूँट",
+      "propuesta": "बोतल कि ओइसने कोनो चीज घुमावऽ आउ जिधर इशारा करे ओकरा चुम्मा करऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "फेर तोर बारी आवे पहिले जब मन करे «GRENADE!» चिल्लावऽ। सबसे आखिरी में माथा ढँके वाला पीतइ",
+      "propuesta": "फेर तोर बारी आवे पहिले जब मन करे «ग्रेनेड!» चिल्लावऽ। सबसे आखिरी में माथा ढँके वाला पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 153,
+      "original": "1 दौर GPS आवाज़ में बोलऽ। भूललऽ त 3 घूँट",
+      "propuesta": "1 दौर जीपीएस जइसन आवाज में बोलऽ। भूललऽ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "---- के साथ हाथ-कुश्ती करऽ। हारल 3 घूँट पीतइ",
+      "propuesta": "---- के साथ पंजा लड़ावऽ। हारल आदमी 3 घूँट पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "माथा पर चीज संतुलन करके एक स्क्वैट करऽ। गिरल त 2 घूँट",
+      "propuesta": "माथा पर चीज संतुलन करके एक उठक-बैठक करऽ। नइ कर पइलऽ त 2 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "पेय हाथ में लेके सेल्फी खींचऽ आउर माँ के भेजऽ, नइ त 3 घूँट",
+      "propuesta": "अपन दारू वाला मिक्स ड्रिंक के साथे सेल्फी खींचऽ आउ माँ के भेजऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "ग्रुप के केहू के नकल करऽ। बाकी अंदाज करतइ; नइ पइलक त 2 घूँट",
+      "propuesta": "ग्रुप के केहू के नकल करऽ आउ बाकी लोग के अंदाज लगावे देऽ कि केकर नकल हइ; नइ त 2 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "दू जानवर नकल करऽ। केहू नइ पहिचानलक त 2 घूँट",
+      "propuesta": "दू गो जानवर के नकल करऽ। केहू नइ पहिचानलक त 2 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "बिल्ली नकल करऽ आउर अपन पसंद के मालिक से पालतू करवावऽ",
+      "propuesta": "बिल्ली के नकल करऽ आउ अपन पसंद के मालिक से अपना के सहलावे दऽ"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    125
+    185
   ]
 }
 <!-- AUDIT-END -->
