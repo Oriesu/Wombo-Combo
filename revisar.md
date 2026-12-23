@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          359
         ]
       ]
     },
@@ -583,12 +583,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Izdomā 3 paskaidrojumus, ja tevi pieķer ar krānu burkā.",
       "propuesta": "Izdomā 3 paskaidrojumus, ja tevi pieķer ar krānu ievārījuma burkā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Izdomā 3 īpaši pretīgus veidus, kā darbā visu sačakarēt.",
+      "propuesta": "Izdomā 3 ekstrēmus veidus, kā darbā visu sačakarēt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Nosauc 3 lietas, kas notika tikai tāpēc, ka neuzdrošinājies atzīt, ka kaut ko nezini.",
+      "propuesta": "Nosauc 3 lietas, kas notika tikai tāpēc, ka neatzini, ka kaut ko nemāki."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "Nosauc 3 cilvēkus, kuru redzēšana tev samaitā kuņģi.",
+      "propuesta": "Nosauc 3 cilvēkus, kurus ieraugot tev gribas vemt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Nosauc 3 draugus, kuriem nekādā gadījumā nevajadzētu būt nomodā līdz septiņiem no rīta.",
+      "propuesta": "Nosauc 3 draugus, kuri nevar izturēt nomodā līdz septiņiem no rīta."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Norādi uz 3 spēlētājiem, kuriem visvairāk vajag seksu.",
+      "propuesta": "Nosauc 3 spēlētājus, kuriem visvairāk vajag seksu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Nosauc 3 lietas, ko darītu, ja uz vienu dienu pamostos cita dzimuma ķermenī.",
+      "propuesta": "Nosauc 3 lietas, ko darītu, ja kļūtu par pretējā dzimuma cilvēku."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Nosauc 3 lietas, kas var izaugt, pat ja tām nepieskaries.",
+      "propuesta": "Nosauc 3 lietas, ko vari palielināt, tām nepieskaroties."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Nosauc 3 lietas, ko darītu, lai izvairītos no soda.",
+      "propuesta": "Nosauc 3 lietas, ko būtu spējīgs izdarīt, lai izvairītos no naudas soda."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Nosauc 3 mīnusus pornozvaigznes darbam.",
+      "propuesta": "Nosauc 3 mīnusus pornoaktiera darbam."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Nosauc 3 veidus, kā atvērt alu bez pudeļu attaisāmā.",
+      "propuesta": "Nosauc 3 veidus, kā atvērt alus pudeli bez pudeļu attaisāmā."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    300
+    360
   ]
 }
 <!-- AUDIT-END -->
