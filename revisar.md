@@ -256,6 +256,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -5012,11 +5018,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 713,
       "original": "Man nekad nav sanācis nopirsties un pēc tam vainojis kādu citu.",
       "propuesta": "Man nekad nav gadījies nopirsties un pēc tam novelt vainu uz kādu citu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Tu un ---- metat pudeli, mēģinot to nostādīt stāvus. Kuram izdodas pirmajam, tas liek otram dzert.",
+      "propuesta": "Tu un ---- sacenšaties bottle flip: metat pudeli, mēģinot to nostādīt stāvus. Kuram izdodas pirmajam, tas liek otram dzert."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Izdzer 3 malkus, ja uzskati, ka kādam šeit tiešām ir briesmīgs vārds.",
+      "propuesta": "Izdzer 3 malkus, ja uzskati, ka kādam šeit ir sūdīgs vārds."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Dzer viskonkurētspējīgākais.",
+      "propuesta": "Dzer tas, kuram visvairāk patīk sacensties."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Dzer tas, kurš uz katru piedāvājumu iziet ārā saka “jā”.",
+      "propuesta": "Dzer tas, kurš vienmēr piekrīt pilnīgi visiem plāniem."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Izdzer 1 malku par katru nelasīto paziņojumu.",
+      "propuesta": "Izdzer 1 malku par katru nelasīto paziņojumu savā telefonā."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Dzer tas, kuram visvairāk bail no kutināšanas.",
+      "propuesta": "Dzer tas, kuram visvairāk kut."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Tiem, kam saplīsis vai saskrāpēts mobilā ekrāna dzēriens",
+      "propuesta": "Dzer visi, kuriem telefona ekrāns ir saplēsts vai saskrāpēts."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Vientuļie dzer",
+      "propuesta": "Dzer visi, kuriem nav partnera."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Dzer visi, kuri ir bijuši attiecībās no attāluma.",
+      "propuesta": "Dzer visi, kuriem bijušas attāluma attiecības."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "impostorComunes",
     0
   ]
 }
