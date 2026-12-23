@@ -156,7 +156,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3042,11 +3049,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 230,
       "original": "Detective",
       "propuesta": "Investigatore"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Da adesso sei il seduttore o la seduttrice. Fai l'occhiolino a chi vuoi e quella persona deve risponderti con una frase per rimorchiare. Se non lo fa, beve 1 sorso",
+      "propuesta": "Da adesso sei il seduttore o la seduttrice del gruppo. Fai l'occhiolino a chi vuoi e quella persona deve farti un complimento. Se non lo fa, beve 1 sorso"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Per questa partita, chi fa il furbo e passa alla birra beve il doppio",
+      "propuesta": "Per questa partita, chi si tira indietro e passa alla birra beve il doppio"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Scegli gomiti o ginocchia. Non puoi piegarli per il resto della partita",
+      "propuesta": "Scegli gomiti o ginocchia. Non puoi piegare le articolazioni che hai scelto per il resto della partita"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Nessuno può toccare il telefono, tranne per giocare a Wombo Combo o completare una sfida. Il primo che lo fa beve 3 sorsi",
+      "propuesta": "Nessuno può toccare il telefono, tranne per giocare a Wombo Combo o completare una sfida. Il primo che infrange la regola beve 3 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Se sei nato in un mese pari, non puoi usare un braccio per tutta la partita. Se sei nato in un mese dispari, non puoi usarne nessuno",
+      "propuesta": "Se sei nato/a in un mese pari, non puoi usare un braccio per tutta la partita. Se sei nato/a in un mese dispari, non puoi usarne nessuno"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Tu e il giocatore di fronte dovete fare le sfide l'uno dell'altro",
+      "propuesta": "Tu e il giocatore di fronte dovete fare entrambe le sfide, sia la tua sia la sua"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
