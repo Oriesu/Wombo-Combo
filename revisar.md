@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -9964,11 +9976,4211 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Mi huutorataako jokkondiral renndo e intarneet ngam mawninde travel photos am",
       "propuesta": "Mi huutorataako jokkondiral renndo e intarneet ngam mawnitorde hoore am dow yahdu am"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "suudu",
+      "propuesta": "benggaare"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "taabal",
+      "propuesta": "manto"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "deftere",
+      "propuesta": "hayre toownde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "karambol",
+      "propuesta": "akordeon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "lekkol",
+      "propuesta": "fijooɗo filmu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "gatal",
+      "propuesta": "penta ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "dolokke",
+      "propuesta": "ADN"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "saaku",
+      "propuesta": "ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "laɓi",
+      "propuesta": "foolde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "pileeti",
+      "propuesta": "albaccel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "kuyer",
+      "propuesta": "taapi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "kuri",
+      "propuesta": "jaaɓnirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "tande",
+      "propuesta": "giisoore"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "nagge",
+      "propuesta": "arp"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "baalii",
+      "propuesta": "mahoowo suudu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "mboddi",
+      "propuesta": "hayre bahari"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "leggal",
+      "propuesta": "maaro"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "bantara",
+      "propuesta": "masiŋ muusirgal mbuɓɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "basalle",
+      "propuesta": "ɗiwotooɗo asamaan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "kaaba",
+      "propuesta": "ganndo koode"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "maaro",
+      "propuesta": "fijirde doggol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "kosan",
+      "propuesta": "atom"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "bireedi",
+      "propuesta": "kuutorɗe nanirde noppi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "kaccu",
+      "propuesta": "bis"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "jakatu",
+      "propuesta": "ndaw"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "salaadi",
+      "propuesta": "laana ndiwoowa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "lanɗan",
+      "propuesta": "bakteri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "maafe",
+      "propuesta": "cikkitaare bahari"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "ndiyan",
+      "propuesta": "dillinowo ɓandu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "piya",
+      "propuesta": "bale"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "powabar",
+      "propuesta": "ballal juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "taku",
+      "propuesta": "laana tokoosa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "liƴƴi",
+      "propuesta": "tummbude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "maafe suppu",
+      "propuesta": "batiri ruttinirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "saare",
+      "propuesta": "beesbol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ombugol",
+      "propuesta": "suudu defte"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "yahugol",
+      "propuesta": "welo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ñaamugol",
+      "propuesta": "nyifnoowo yiite"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "addugol",
+      "propuesta": "ladde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "jangugol",
+      "propuesta": "botte toowɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "suudu am",
+      "propuesta": "boks"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "suudu amen",
+      "propuesta": "taalal daande"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "Miɗo yiɗi suudu",
+      "propuesta": "puccu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "Miɗo jogii suudu",
+      "propuesta": "kaktus"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "baafal am",
+      "propuesta": "kafe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "baafal amen",
+      "propuesta": "comci koyɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "Miɗo yiɗi baafal",
+      "propuesta": "leeso"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "Miɗo jogii baafal",
+      "propuesta": "doonyorgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "taabal am",
+      "propuesta": "masiŋ nataangal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "taabal amen",
+      "propuesta": "oto roondirɗo jawdi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "Miɗo yiɗi taabal",
+      "propuesta": "tiširt"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "Miɗo jogii taabal",
+      "propuesta": "kaaraɓ"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "jullere am",
+      "propuesta": "kanguru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "jullere amen",
+      "propuesta": "laana joofirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "Miɗo yiɗi jullere",
+      "propuesta": "kapusino"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Miɗo jogii jullere",
+      "propuesta": "jamhoonyoldu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "deftere am",
+      "propuesta": "baaylo leɗɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "deftere amen",
+      "propuesta": "ndiyam yanɗam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "Miɗo yiɗi deftere",
+      "propuesta": "suudu haɓre"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "Miɗo jogii deftere",
+      "propuesta": "sokola"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "kayee am",
+      "propuesta": "sokola wulɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "kayee amen",
+      "propuesta": "manto toɓo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "Miɗo yiɗi kayee",
+      "propuesta": "fijirde welo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "Miɗo jogii kayee",
+      "propuesta": "lewla"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "karambol am",
+      "propuesta": "sinema"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "karambol amen",
+      "propuesta": "ɓoggol taƴre"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "Miɗo yiɗi karambol",
+      "propuesta": "janngirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "Miɗo jogii karambol",
+      "propuesta": "oto"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "lakre am",
+      "propuesta": "defotooɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "lakre amen",
+      "propuesta": "kokonat"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "Miɗo yiɗi lakre",
+      "propuesta": "fusee asamaan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "Miɗo jogii lakre",
+      "propuesta": "kuseŋ"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "lekkol am",
+      "propuesta": "kola"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "lekkol amen",
+      "propuesta": "lekkol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "Miɗo yiɗi lekkol",
+      "propuesta": "deftere nataali"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "Miɗo jogii lekkol",
+      "propuesta": "komod"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "tablo am",
+      "propuesta": "kompa nataangal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "tablo amen",
+      "propuesta": "hawrondiral gime"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "Miɗo yiɗi tablo",
+      "propuesta": "masiŋ fijirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "Miɗo jogii tablo",
+      "propuesta": "helmere sirre"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "gatal am",
+      "propuesta": "ɓatakuru laylaytol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "gatal amen",
+      "propuesta": "ridewo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "Miɗo yiɗi gatal",
+      "propuesta": "kroket"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "Miɗo jogii gatal",
+      "propuesta": "kayee"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "wudere am",
+      "propuesta": "kuddu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "wudere amen",
+      "propuesta": "waawre kaaƴe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "Miɗo yiɗi wudere",
+      "propuesta": "ñalawma jibinannde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "Miɗo jogii wudere",
+      "propuesta": "dolfen"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "dolokke am",
+      "propuesta": "doktoor ñiiƴe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "dolokke amen",
+      "propuesta": "jeeri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "Miɗo yiɗi dolokke",
+      "propuesta": "salminde yaltugol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "Miɗo jogii dolokke",
+      "propuesta": "diksiyoneer"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "paɗal am",
+      "propuesta": "diplom"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "paɗal amen",
+      "propuesta": "puff-puff"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "Miɗo yiɗi paɗal",
+      "propuesta": "daraagon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "Miɗo jogii paɗal",
+      "propuesta": "droon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "saaku am",
+      "propuesta": "lootirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "saaku amen",
+      "propuesta": "tuddu njaareendi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Miɗo yiɗi saaku",
+      "propuesta": "naange niɓɓere"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "Miɗo jogii saaku",
+      "propuesta": "nyiiwa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "jiifa am",
+      "propuesta": "salat"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "jiifa amen",
+      "propuesta": "ƴawugol kaaƴe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "Miɗo yiɗi jiifa",
+      "propuesta": "yaare"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "Miɗo jogii jiifa",
+      "propuesta": "taabal winndirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "laɓi am",
+      "propuesta": "haɓre kaafahi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "laɓi amen",
+      "propuesta": "spageti"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "Miɗo yiɗi laɓi",
+      "propuesta": "ndaarorgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "Miɗo jogii laɓi",
+      "propuesta": "skii"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "furseeti am",
+      "propuesta": "dartorde laana njoorndi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "furseeti amen",
+      "propuesta": "stadiyon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "Miɗo yiɗi furseeti",
+      "propuesta": "kaɓirgal defte"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "Miɗo jogii furseeti",
+      "propuesta": "ƴeewndorde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "pileeti am",
+      "propuesta": "ginnol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "pileeti amen",
+      "propuesta": "suudu lekki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "Miɗo yiɗi pileeti",
+      "propuesta": "nokku fijirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "Miɗo jogii pileeti",
+      "propuesta": "flamingo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "taasi am",
+      "propuesta": "flaan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "taasi amen",
+      "propuesta": "fuluut"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Miɗo yiɗi taasi",
+      "propuesta": "natal foto"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "Miɗo jogii taasi",
+      "propuesta": "nattoowo foto"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "kuyer am",
+      "propuesta": "lootirgal defirdu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "kuyer amen",
+      "propuesta": "fereez"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "Miɗo yiɗi kuyer",
+      "propuesta": "janaaza"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "Miɗo jogii kuyer",
+      "propuesta": "wan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "siyon am",
+      "propuesta": "ballal koyɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "siyon amen",
+      "propuesta": "biskit"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "Miɗo yiɗi siyon",
+      "propuesta": "gertogal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Miɗo jogii siyon",
+      "propuesta": "širimp"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "kuri am",
+      "propuesta": "muusuuru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "kuri amen",
+      "propuesta": "maafe tamaati"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "Miɗo yiɗi kuri",
+      "propuesta": "suudu fijirde ɓandu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "Miɗo jogii kuri",
+      "propuesta": "ɓuuɓri ndiyam dillotoori"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "hurgo am",
+      "propuesta": "timmal janngugol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "hurgo amen",
+      "propuesta": "ndiyam sukuru kankamɓam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "Miɗo yiɗi hurgo",
+      "propuesta": "toɓo kankamɓo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "Miɗo jogii hurgo",
+      "propuesta": "robine"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "tande am",
+      "propuesta": "come"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "tande amen",
+      "propuesta": "comci juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "Miɗo yiɗi tande",
+      "propuesta": "gitar"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "Miɗo jogii tande",
+      "propuesta": "amburger"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "galle am",
+      "propuesta": "krem ɓuuɓɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "galle amen",
+      "propuesta": "mbaam maayo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "Miɗo yiɗi galle",
+      "propuesta": "oki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "Miɗo jogii galle",
+      "propuesta": "korondollu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "nagge am",
+      "propuesta": "foorno"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "nagge amen",
+      "propuesta": "lopitaal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "Miɗo yiɗi nagge",
+      "propuesta": "otel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "Miɗo jogii nagge",
+      "propuesta": "ayman"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "mbeewa am",
+      "propuesta": "enprimante"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "mbeewa amen",
+      "propuesta": "ataaya haako"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "Miɗo yiɗi mbeewa",
+      "propuesta": "leydi hakkunde maayo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "Miɗo jogii mbeewa",
+      "propuesta": "baabirɗo ladde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "baalii am",
+      "propuesta": "teew nagge"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "baalii amen",
+      "propuesta": "remooɗo puɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "Miɗo yiɗi baalii",
+      "propuesta": "jiraf"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "Miɗo jogii baalii",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "gerto am",
+      "propuesta": "ñaawoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "gerto amen",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "Miɗo yiɗi gerto",
+      "propuesta": "laboratoor"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "Miɗo jogii gerto",
+      "propuesta": "fitila"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "mboddi am",
+      "propuesta": "krayoŋ"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "mboddi amen",
+      "propuesta": "masiŋ lootirde conci"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "Miɗo yiɗi mboddi",
+      "propuesta": "kosam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "Miɗo jogii mboddi",
+      "propuesta": "laddeeru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "bareeru am",
+      "propuesta": "deftere"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "bareeru amen",
+      "propuesta": "wojere ladde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "Miɗo yiɗi bareeru",
+      "propuesta": "leemburu haaɗɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Miɗo jogii bareeru",
+      "propuesta": "ndiyam leemburu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "leggal am",
+      "propuesta": "toɓo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "leggal amen",
+      "propuesta": "ceegaaru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "Miɗo yiɗi leggal",
+      "propuesta": "cootu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "Miɗo jogii leggal",
+      "propuesta": "lewru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "buruure am",
+      "propuesta": "pom"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "buruure amen",
+      "propuesta": "kaart leydi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "Miɗo yiɗi buruure",
+      "propuesta": "dabidabiwal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "Miɗo jogii buruure",
+      "propuesta": "doktoor"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "bantara am",
+      "propuesta": "meduus"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "bantara amen",
+      "propuesta": "musel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "Miɗo yiɗi bantara",
+      "propuesta": "melon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "Miɗo jogii bantara",
+      "propuesta": "keele USB"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "putee am",
+      "propuesta": "luumo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "putee amen",
+      "propuesta": "kuutorgal nanndirgal daande"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "Miɗo yiɗi putee",
+      "propuesta": "mikroskop"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "Miɗo jogii putee",
+      "propuesta": "juuri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "basalle am",
+      "propuesta": "saak ɓaawo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "basalle amen",
+      "propuesta": "moka"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Miɗo yiɗi basalle",
+      "propuesta": "sketbord"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "Miɗo jogii basalle",
+      "propuesta": "fello"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "tamaati am",
+      "propuesta": "ɓowngu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "tamaati amen",
+      "propuesta": "telefon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "Miɗo yiɗi tamaati",
+      "propuesta": "wilwilndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "Miɗo jogii tamaati",
+      "propuesta": "suudu jiyeyaaɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "kaaba am",
+      "propuesta": "leemunne"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "kaaba amen",
+      "propuesta": "lootugol e ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "Miɗo yiɗi kaaba",
+      "propuesta": "laana asamaan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "Miɗo jogii kaaba",
+      "propuesta": "Kirismas"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "lacciri am",
+      "propuesta": "frijideer"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "lacciri amen",
+      "propuesta": "niɓɓere henndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "Miɗo yiɗi lacciri",
+      "propuesta": "neej"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "Miɗo jogii lacciri",
+      "propuesta": "oseyan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "maaro am",
+      "propuesta": "opera"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "maaro amen",
+      "propuesta": "ordinater"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Miɗo yiɗi maaro",
+      "propuesta": "urs baleeru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "Miɗo jogii maaro",
+      "propuesta": "maaro e nebban"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "ñiiri am",
+      "propuesta": "dateehi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "ñiiri amen",
+      "propuesta": "buuru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "Miɗo yiɗi ñiiri",
+      "propuesta": "nokku defirdu buroodu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "Miɗo jogii ñiiri",
+      "propuesta": "defotooɗo buroodu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "kosan am",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "kosan amen",
+      "propuesta": "parda hollirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Miɗo yiɗi kosan",
+      "propuesta": "pantoŋ"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "Miɗo jogii kosan",
+      "propuesta": "lowre ndiyam e puɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ɓiraadan am",
+      "propuesta": "parku"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "ɓiraadan amen",
+      "propuesta": "pompiteeri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "Miɗo yiɗi ɓiraadan",
+      "propuesta": "cuɗi noppi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "Miɗo jogii ɓiraadan",
+      "propuesta": "konkomber"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "bireedi am",
+      "propuesta": "kabarunoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "bireedi amen",
+      "propuesta": "rawaandu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "Miɗo yiɗi bireedi",
+      "propuesta": "liingu klown"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "Miɗo jogii bireedi",
+      "propuesta": "piyano"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "sukkar am",
+      "propuesta": "pinguŋ"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "sukkar amen",
+      "propuesta": "pin"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "Miɗo yiɗi sukkar",
+      "propuesta": "pentotooɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "Miɗo jogii sukkar",
+      "propuesta": "gujjo bahari"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "kaccu am",
+      "propuesta": "tablo baleewo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "kaccu amen",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "Miɗo yiɗi kaccu",
+      "propuesta": "planeta"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "Miɗo jogii kaccu",
+      "propuesta": "banaana"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "leemune am",
+      "propuesta": "sera maayo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "leemune amen",
+      "propuesta": "jaaynde wuro"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "Miɗo yiɗi leemune",
+      "propuesta": "polis"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Miɗo jogii leemune",
+      "propuesta": "leydi huɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "jakatu am",
+      "propuesta": "ekkitinoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "jakatu amen",
+      "propuesta": "damal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "Miɗo yiɗi jakatu",
+      "propuesta": "port"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "Miɗo jogii jakatu",
+      "propuesta": "kibel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "kobokobo am",
+      "propuesta": "oktopus"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "kobokobo amen",
+      "propuesta": "kaɓirgal jungo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "Miɗo yiɗi kobokobo",
+      "propuesta": "fromaas"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "Miɗo jogii kobokobo",
+      "propuesta": "ɗaɗol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "salaadi am",
+      "propuesta": "suri ordinater"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "salaadi amen",
+      "propuesta": "fowtugol janngirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "Miɗo yiɗi salaadi",
+      "propuesta": "regil"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "Miɗo jogii salaadi",
+      "propuesta": "montre"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "suu am",
+      "propuesta": "nokku nyaamirdu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "suu amen",
+      "propuesta": "natal yeeso"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "Miɗo yiɗi suu",
+      "propuesta": "laamɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "Miɗo jogii suu",
+      "propuesta": "maayo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "lanɗan am",
+      "propuesta": "šeenu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "lanɗan amen",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "Miɗo yiɗi lanɗan",
+      "propuesta": "roos"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "Miɗo jogii lanɗan",
+      "propuesta": "stilo feltir"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ñamaku am",
+      "propuesta": "router"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "ñamaku amen",
+      "propuesta": "ragbi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "Miɗo yiɗi ñamaku",
+      "propuesta": "dara leeso"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "Miɗo jogii ñamaku",
+      "propuesta": "sosis"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "maafe am",
+      "propuesta": "salmon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "maafe amen",
+      "propuesta": "sardin"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "Miɗo yiɗi maafe",
+      "propuesta": "paanel defirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "Miɗo jogii maafe",
+      "propuesta": "aawdi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "teew am",
+      "propuesta": "sofa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "teew amen",
+      "propuesta": "hat"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Miɗo yiɗi teew",
+      "propuesta": "suppu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "Miɗo jogii teew",
+      "propuesta": "laana les ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ndiyan am",
+      "propuesta": "jogiiɗo doole keeriiɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ndiyan amen",
+      "propuesta": "surf"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "Miɗo yiɗi ndiyan",
+      "propuesta": "suši"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "Miɗo jogii ndiyan",
+      "propuesta": "jullere"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "neɓɓan am",
+      "propuesta": "tako"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "neɓɓan amen",
+      "propuesta": "keeki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "Miɗo yiɗi neɓɓan",
+      "propuesta": "taksi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Miɗo jogii neɓɓan",
+      "propuesta": "laana ɓoggol dow"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "piya am",
+      "propuesta": "ɓoggol comci"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "piya amen",
+      "propuesta": "tenis"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "Miɗo yiɗi piya",
+      "propuesta": "ɓetirgal nguleeki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "Miɗo jogii piya",
+      "propuesta": "jawdi suudiidi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "buudi am",
+      "propuesta": "šark"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "buudi amen",
+      "propuesta": "tamaati"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "Miɗo yiɗi buudi",
+      "propuesta": "ndiyam tonik"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "Miɗo jogii buudi",
+      "propuesta": "omlet"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "powabar am",
+      "propuesta": "kunkiriire"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "powabar amen",
+      "propuesta": "trakteer"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "Miɗo yiɗi powabar",
+      "propuesta": "trefel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "Miɗo jogii powabar",
+      "propuesta": "laana njoorndi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "tiga am",
+      "propuesta": "trompet"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "tiga amen",
+      "propuesta": "inabi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "Miɗo yiɗi tiga",
+      "propuesta": "nagge"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "Miɗo jogii tiga",
+      "propuesta": "laana leppi henndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "taku am",
+      "propuesta": "henorde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "taku amen",
+      "propuesta": "dolokke"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "Miɗo yiɗi taku",
+      "propuesta": "doktoor kulle"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "Miɗo jogii taku",
+      "propuesta": "fijirde ordinater"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "boofo am",
+      "propuesta": "wiyolon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "boofo amen",
+      "propuesta": "fello yiite"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "Miɗo yiɗi boofo",
+      "propuesta": "karot"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Miɗo jogii boofo",
+      "propuesta": "paɗe tedduɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "liƴƴi am",
+      "propuesta": "nokku kulle"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "liƴƴi amen",
+      "propuesta": "junkuuru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "Miɗo yiɗi liƴƴi",
+      "propuesta": "paɗe leɗɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "Miɗo jogii liƴƴi",
+      "propuesta": "ndiyam ɓiɗɗi lekki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "baafal",
+      "propuesta": "njabbattu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "jullere",
+      "propuesta": "wese"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "kayee",
+      "propuesta": "lowre luggunde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "lakre",
+      "propuesta": "armoonika"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "tablo",
+      "propuesta": "yimmoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "wudere",
+      "propuesta": "penta nebban"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "paɗal",
+      "propuesta": "kromosom"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "jiifa",
+      "propuesta": "ndiyam gas"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "furseeti",
+      "propuesta": "foondu ndiwtotoondu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "taasi",
+      "propuesta": "albasal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "siyon",
+      "propuesta": "daago"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "hurgo",
+      "propuesta": "lowre laylaytol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "galle",
+      "propuesta": "amster"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "mbeewa",
+      "propuesta": "liir"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "gerto",
+      "propuesta": "injeniyer"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "bareeru",
+      "propuesta": "koray"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "buruure",
+      "propuesta": "makkaroni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "putee",
+      "propuesta": "suurirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "tamaati",
+      "propuesta": "doginoowo laana ndiwoowa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "lacciri",
+      "propuesta": "ganndo henndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ñiiri",
+      "propuesta": "maraton"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ɓiraadan",
+      "propuesta": "molekul"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "sukkar",
+      "propuesta": "mbowtorde daande"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "leemune",
+      "propuesta": "tramway"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "kobokobo",
+      "propuesta": "emu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "suu",
+      "propuesta": "elikopter"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "ñamaku",
+      "propuesta": "wirus"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "teew",
+      "propuesta": "golfu bahari"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "neɓɓan",
+      "propuesta": "jimnast"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "buudi",
+      "propuesta": "dillugol ɓandu jooni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "tiga",
+      "propuesta": "volley"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "boofo",
+      "propuesta": "yot"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "maafe haako",
+      "propuesta": "kuutorɗe fiyirɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "maafe tiga",
+      "propuesta": "batiri laawol gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "wuro",
+      "propuesta": "kriket"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "udditugol",
+      "propuesta": "nokku yeeyirdu defte"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "arugol",
+      "propuesta": "skuter"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "yarugol",
+      "propuesta": "kisnoowo ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "jonnugol",
+      "propuesta": "ladde keewɗe leɗɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "jannugol",
+      "propuesta": "botte pamɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "suudu maa",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "suudu mon",
+      "propuesta": "karawat"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "Miɗo faala suudu",
+      "propuesta": "araawa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "Mi yi'ii suudu",
+      "propuesta": "alowe wera"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "baafal maa",
+      "propuesta": "ataaya"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "baafal mon",
+      "propuesta": "comci juutɗi koyɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "Miɗo faala baafal",
+      "propuesta": "saaka ɗaanirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "Mi yi'ii baafal",
+      "propuesta": "huutooru"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "taabal maa",
+      "propuesta": "linetti woɗɗitirɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "taabal mon",
+      "propuesta": "oto roondirɗo jogitorde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "Miɗo faala taabal",
+      "propuesta": "polo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "Mi yi'ii taabal",
+      "propuesta": "lobooster"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "jullere maa",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "jullere mon",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "Miɗo faala jullere",
+      "propuesta": "kafe e kosam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Mi yi'ii jullere",
+      "propuesta": "ulel alaa suudu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "deftere maa",
+      "propuesta": "mahoowo kaɓirɗe leɗɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "deftere mon",
+      "propuesta": "ɓulniraande"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "Miɗo faala deftere",
+      "propuesta": "saare laamɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "Mi yi'ii deftere",
+      "propuesta": "bonbon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "kayee maa",
+      "propuesta": "leydiire kakao"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "kayee mon",
+      "propuesta": "parasol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Miɗo faala kayee",
+      "propuesta": "fijirde tati"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "Mi yi'ii kayee",
+      "propuesta": "kooba"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "karambol maa",
+      "propuesta": "teaatir"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "karambol mon",
+      "propuesta": "ɓoggi dow kace"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "Miɗo faala karambol",
+      "propuesta": "hawrondiral janngugol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "Mi yi'ii karambol",
+      "propuesta": "moto"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "lakre maa",
+      "propuesta": "hokkoowo nyaamdu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "lakre mon",
+      "propuesta": "awokado"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "Miɗo faala lakre",
+      "propuesta": "sondi asamaan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "Mi yi'ii lakre",
+      "propuesta": "hooreerde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "lekkol maa",
+      "propuesta": "limonada gas"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "lekkol mon",
+      "propuesta": "jaami'a"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "Miɗo faala lekkol",
+      "propuesta": "fillayee nataali"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Mi yi'ii lekkol",
+      "propuesta": "taabal sara leeso"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "tablo maa",
+      "propuesta": "ekeer"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "tablo mon",
+      "propuesta": "juulde mawnde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Miɗo faala tablo",
+      "propuesta": "kuutorgal ɗowirgal fijirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "Mi yi'ii tablo",
+      "propuesta": "limgal PIN"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "gatal maa",
+      "propuesta": "ɓatakuru telefon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "gatal mon",
+      "propuesta": "stor"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Miɗo faala gatal",
+      "propuesta": "fataya"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "Mi yi'ii gatal",
+      "propuesta": "deftere sahaa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "wudere maa",
+      "propuesta": "furseeti"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "wudere mon",
+      "propuesta": "suudu kaaƴe tokoosu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "Miɗo faala wudere",
+      "propuesta": "dewgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "Mi yi'ii wudere",
+      "propuesta": "baleen"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "dolokke maa",
+      "propuesta": "feewnitoowo ñiiƴe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "dolokke mon",
+      "propuesta": "ladde huɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "Miɗo faala dolokke",
+      "propuesta": "jaɓɓugol ñaari"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "Mi yi'ii dolokke",
+      "propuesta": "deftere ganndal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "paɗal maa",
+      "propuesta": "seedamfaagu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "paɗal mon",
+      "propuesta": "šuros"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "Miɗo faala paɗal",
+      "propuesta": "dinosaur"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "Mi yi'ii paɗal",
+      "propuesta": "robot laaɓnirɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "saaku maa",
+      "propuesta": "bañwaal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "saaku mon",
+      "propuesta": "oasis"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "Miɗo faala saaku",
+      "propuesta": "jayngol asamaan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "Mi yi'ii saaku",
+      "propuesta": "rinoseros"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "jiifa maa",
+      "propuesta": "haako wuɗɗinaaɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "jiifa mon",
+      "propuesta": "yahdu e fello"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "Miɗo faala jiifa",
+      "propuesta": "caycaydowal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "Mi yi'ii jiifa",
+      "propuesta": "taabal nyaamirgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "laɓi maa",
+      "propuesta": "ferde paɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "laɓi mon",
+      "propuesta": "paasta tokoosa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "Miɗo faala laɓi",
+      "propuesta": "galaas"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "Mi yi'ii laɓi",
+      "propuesta": "alluwal ɓuuɓri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "furseeti maa",
+      "propuesta": "dartorde laana ndiwoowa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "furseeti mon",
+      "propuesta": "suudu fijirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "Miɗo faala furseeti",
+      "propuesta": "kaɓirgal conci"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "Mi yi'ii furseeti",
+      "propuesta": "golle janngirde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "pileeti maa",
+      "propuesta": "mayɗo ummiiɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "pileeti mon",
+      "propuesta": "nokku yeeyirdu lekki aada"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Miɗo faala pileeti",
+      "propuesta": "luumo laawol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "Mi yi'ii pileeti",
+      "propuesta": "coodal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "taasi maa",
+      "propuesta": "krem ñaamdu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "taasi mon",
+      "propuesta": "klarinet"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "Miɗo faala taasi",
+      "propuesta": "natal juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "Mi yi'ii taasi",
+      "propuesta": "nattoowo filmu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "kuyer maa",
+      "propuesta": "lootirgal yeeso"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "kuyer mon",
+      "propuesta": "framboos"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Miɗo faala kuyer",
+      "propuesta": "hawrondiral siftorgol mayɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "Mi yi'ii kuyer",
+      "propuesta": "pikup"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "siyon maa",
+      "propuesta": "basket"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "siyon mon",
+      "propuesta": "mufin"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "Miɗo faala siyon",
+      "propuesta": "baata"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Mi yi'ii siyon",
+      "propuesta": "kaaraɓ maayo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "kuri maa",
+      "propuesta": "tiger"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "kuri mon",
+      "propuesta": "maafe kaccu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "Miɗo faala kuri",
+      "propuesta": "nokku fijuuji semmbe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "Mi yi'ii kuri",
+      "propuesta": "fello ndiyam kankamɓam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "hurgo maa",
+      "propuesta": "hokkugol dokke teddungal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "hurgo mon",
+      "propuesta": "ataaya ɓuuɓɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "Miɗo faala hurgo",
+      "propuesta": "ɓuuɓri dow leydi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "Mi yi'ii hurgo",
+      "propuesta": "tuuyoo ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "tande maa",
+      "propuesta": "faral"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "tande mon",
+      "propuesta": "coltal jungo haa honɗe goote"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "Miɗo faala tande",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "Mi yi'ii tande",
+      "propuesta": "hotdog"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "galle maa",
+      "propuesta": "sorbe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "galle mon",
+      "propuesta": "eda"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "Miɗo faala galle",
+      "propuesta": "lakros"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "Mi yi'ii galle",
+      "propuesta": "ngangaawu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "nagge maa",
+      "propuesta": "mikrowaaw"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "nagge mon",
+      "propuesta": "suudu cellal pamarel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "Miɗo faala nagge",
+      "propuesta": "suudu hoɗorɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "Mi yi'ii nagge",
+      "propuesta": "ayman elektriki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "mbeewa maa",
+      "propuesta": "skaneer"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "mbeewa mon",
+      "propuesta": "ataaya kamomil"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "Miɗo faala mbeewa",
+      "propuesta": "leydi naatndi e maayo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "Mi yi'ii mbeewa",
+      "propuesta": "baabirɗo saare"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "baalii maa",
+      "propuesta": "teew kolokolo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "baalii mon",
+      "propuesta": "demoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "Miɗo faala baalii",
+      "propuesta": "allumbaana"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "Mi yi'ii baalii",
+      "propuesta": "taekwondo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "gerto maa",
+      "propuesta": "awoka"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "gerto mon",
+      "propuesta": "mangoro"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "Miɗo faala gerto",
+      "propuesta": "suudu ndaarirde koode"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "Mi yi'ii gerto",
+      "propuesta": "lantern"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "mboddi maa",
+      "propuesta": "stilo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "mboddi mon",
+      "propuesta": "masiŋ lootirde leƴƴe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "Miɗo faala mboddi",
+      "propuesta": "ɗaaniiɗam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "Mi yi'ii mboddi",
+      "propuesta": "cirgu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "bareeru maa",
+      "propuesta": "jaŋngirde kabaruuji"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "bareeru mon",
+      "propuesta": "wojere cuuɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "Miɗo faala bareeru",
+      "propuesta": "limet"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Mi yi'ii bareeru",
+      "propuesta": "ndiyam leemu gas"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "leggal maa",
+      "propuesta": "henndu toɓo mawɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "leggal mon",
+      "propuesta": "peruš"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "Miɗo faala leggal",
+      "propuesta": "borborngal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "Mi yi'ii leggal",
+      "propuesta": "naange"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "buruure maa",
+      "propuesta": "poar"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "buruure mon",
+      "propuesta": "kompa laawol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "Miɗo faala buruure",
+      "propuesta": "battal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "Mi yi'ii buruure",
+      "propuesta": "wallitoowo doktoor"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "bantara maa",
+      "propuesta": "anemon bahari"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "bantara mon",
+      "propuesta": "alhaali"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "Miɗo faala bantara",
+      "propuesta": "kankame"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "Mi yi'ii bantara",
+      "propuesta": "disk dur"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "putee maa",
+      "propuesta": "suupermarše"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "putee mon",
+      "propuesta": "kuutorgal mooftirgal daande"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "Miɗo faala putee",
+      "propuesta": "teleskop"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "Mi yi'ii putee",
+      "propuesta": "konfitir"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "basalle maa",
+      "propuesta": "waliisa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "basalle mon",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "Miɗo faala basalle",
+      "propuesta": "paɗe rool"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "Mi yi'ii basalle",
+      "propuesta": "tuddu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "tamaati maa",
+      "propuesta": "buubu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "tamaati mon",
+      "propuesta": "montre smart"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "Miɗo faala tamaati",
+      "propuesta": "juuriire"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "Mi yi'ii tamaati",
+      "propuesta": "suudu nataali"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "kaaba maa",
+      "propuesta": "mandarin"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "kaaba mon",
+      "propuesta": "njippugol les ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "Miɗo faala kaaba",
+      "propuesta": "satelit"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "Mi yi'ii kaaba",
+      "propuesta": "hitaande hesere"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "lacciri maa",
+      "propuesta": "konjelatoor"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "lacciri mon",
+      "propuesta": "ɓuuɓri henndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "Miɗo faala lacciri",
+      "propuesta": "ndiyam kankamɓam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "Mi yi'ii lacciri",
+      "propuesta": "bahari"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "maaro maa",
+      "propuesta": "muzikal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "maaro mon",
+      "propuesta": "tablet"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Miɗo faala maaro",
+      "propuesta": "urs boɗeeɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "Mi yi'ii maaro",
+      "propuesta": "risoto"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ñiiri maa",
+      "propuesta": "kokonathi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ñiiri mon",
+      "propuesta": "buuru wuɗɗinaaɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "Miɗo faala ñiiri",
+      "propuesta": "nokku yeeyirdu keeki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "Mi yi'ii ñiiri",
+      "propuesta": "defotooɗo keeki"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "kosan maa",
+      "propuesta": "urs daneejo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "kosan mon",
+      "propuesta": "yeeso ordinater"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "Miɗo faala kosan",
+      "propuesta": "jin"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Mi yi'ii kosan",
+      "propuesta": "leydi ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ɓiraadan maa",
+      "propuesta": "sardiŋ"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ɓiraadan mon",
+      "propuesta": "bantara"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "Miɗo faala ɓiraadan",
+      "propuesta": "horɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "Mi yi'ii ɓiraadan",
+      "propuesta": "zukini"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "bireedi maa",
+      "propuesta": "binndoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "bireedi mon",
+      "propuesta": "luwuu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "Miɗo faala bireedi",
+      "propuesta": "liingu puufotooɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Mi yi'ii bireedi",
+      "propuesta": "klavir gime"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "sukkar maa",
+      "propuesta": "pafin"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "sukkar mon",
+      "propuesta": "sapin"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "Miɗo faala sukkar",
+      "propuesta": "nattotooɗo hayre"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "Mi yi'ii sukkar",
+      "propuesta": "yilloowo aduna"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "kaccu maa",
+      "propuesta": "projektor"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "kaccu mon",
+      "propuesta": "kalzone"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "Miɗo faala kaccu",
+      "propuesta": "hoodere"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "Mi yi'ii kaccu",
+      "propuesta": "anaana"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "leemune maa",
+      "propuesta": "lootirde ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "leemune mon",
+      "propuesta": "laawol mawngol wuro"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "Miɗo faala leemune",
+      "propuesta": "yiyloowo goonga"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "Mi yi'ii leemune",
+      "propuesta": "ngesa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "jakatu maa",
+      "propuesta": "janngooɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "jakatu mon",
+      "propuesta": "damal mawngal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "Miɗo faala jakatu",
+      "propuesta": "dartorde laana e sera maayo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "Mi yi'ii jakatu",
+      "propuesta": "ɓellellu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "kobokobo maa",
+      "propuesta": "kalmar"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "kobokobo mon",
+      "propuesta": "kaɓirgal daande"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "Miɗo faala kobokobo",
+      "propuesta": "nebban kosam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "Mi yi'ii kobokobo",
+      "propuesta": "calɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "salaadi maa",
+      "propuesta": "taapal suri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "salaadi mon",
+      "propuesta": "fowtugol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "Miɗo faala salaadi",
+      "propuesta": "raportor"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "Mi yi'ii salaadi",
+      "propuesta": "kronometir"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "suu maa",
+      "propuesta": "nokku yarirde kafe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "suu mon",
+      "propuesta": "natal hoore mum"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "Miɗo faala suu",
+      "propuesta": "lamɗo laamɓe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "Mi yi'ii suu",
+      "propuesta": "weendu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "lanɗan maa",
+      "propuesta": "kaayasedra"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "lanɗan mon",
+      "propuesta": "neɗɗo iwɗo e asamaan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "Miɗo faala lanɗan",
+      "propuesta": "tilip"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Mi yi'ii lanɗan",
+      "propuesta": "marker mawɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ñamaku maa",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ñamaku mon",
+      "propuesta": "ballal Amerik"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "Miɗo faala ñamaku",
+      "propuesta": "bernde sudditirnde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "Mi yi'ii ñamaku",
+      "propuesta": "šoriso"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "maafe maa",
+      "propuesta": "ton"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "maafe mon",
+      "propuesta": "anšowa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "Miɗo faala maafe",
+      "propuesta": "faandu defirdu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "Mi yi'ii maafe",
+      "propuesta": "fuɗngo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "teew maa",
+      "propuesta": "faatey"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "teew mon",
+      "propuesta": "meetel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "Miɗo faala teew",
+      "propuesta": "suppu krem"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Mi yi'ii teew",
+      "propuesta": "laana mawɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ndiyan maa",
+      "propuesta": "bonɗo filmu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ndiyan mon",
+      "propuesta": "surf henndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "Miɗo faala ndiyan",
+      "propuesta": "sašimi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "Mi yi'ii ndiyan",
+      "propuesta": "siyon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "neɓɓan maa",
+      "propuesta": "burito"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "neɓɓan mon",
+      "propuesta": "patiseri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Miɗo faala neɓɓan",
+      "propuesta": "oto noddirteeɗo e telefon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "Mi yi'ii neɓɓan",
+      "propuesta": "laana ɓoggol les"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "piya maa",
+      "propuesta": "kaɓirgal comci"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "piya mon",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "Miɗo faala piya",
+      "propuesta": "ɓetirgal semmbe henndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "Mi yi'ii piya",
+      "propuesta": "kaɓirgal kaŋŋe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "buudi maa",
+      "propuesta": "ray"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "buudi mon",
+      "propuesta": "tattase"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Miɗo faala buudi",
+      "propuesta": "njaraŋ ñamaku gas"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "Mi yi'ii buudi",
+      "propuesta": "boofooje dillondiraaɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "powabar maa",
+      "propuesta": "noora"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "powabar mon",
+      "propuesta": "masiŋ gasirgal leydi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "Miɗo faala powabar",
+      "propuesta": "fujeer"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "Mi yi'ii powabar",
+      "propuesta": "metro"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "tiga maa",
+      "propuesta": "saksofoon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "tiga mon",
+      "propuesta": "šeeri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "Miɗo faala tiga",
+      "propuesta": "mbaalu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "Mi yi'ii tiga",
+      "propuesta": "laana ɗiɗi jokkondiraaɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "taku maa",
+      "propuesta": "balkoŋ"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "taku mon",
+      "propuesta": "jup"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "Miɗo faala taku",
+      "propuesta": "ganndo nguurndam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "Mi yi'ii taku",
+      "propuesta": "fijirde taabal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "boofo maa",
+      "propuesta": "wiyolonseel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "boofo mon",
+      "propuesta": "ndiyam wulɗam puufotooɗam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "Miɗo faala boofo",
+      "propuesta": "kaccu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Mi yi'ii boofo",
+      "propuesta": "paɗe doggol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "liƴƴi maa",
+      "propuesta": "suudu liɗɗi ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "liƴƴi mon",
+      "propuesta": "gaydoombal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "Miɗo faala liƴƴi",
+      "propuesta": "paɗe udditiiɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Mi yi'ii liƴƴi",
+      "propuesta": "kosam dillondiram"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
