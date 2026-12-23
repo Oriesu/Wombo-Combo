@@ -1,1 +1,1 @@
-game_data_en_KIRIBATI_NAURU.json
+game_data_en_MARIANAS.json
