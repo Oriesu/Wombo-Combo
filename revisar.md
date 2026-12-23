@@ -156,7 +156,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2447,11 +2484,1159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 287,
       "original": "Katamaran",
       "propuesta": "Tvíbytnubátur"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Nú sérð þú um daðrið. Blikkaðu einhvern augunum hvenær sem þú vilt og viðkomandi verður að svara með hrósi. Ef það gerist ekki, drekkurðu 1 sopa.",
+      "propuesta": "Nú ert þú opinber daðrari hópsins. Blikkaðu einhvern leikmann hvenær sem þú vilt og viðkomandi verður að hrósa þér. Ef það gerist ekki drekkur viðkomandi 1 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Hver leikmaður velur sér blótsyrði sem gælunafn. Aðrir verða að nota það út leikinn.",
+      "propuesta": "Hver leikmaður velur sér móðgun sem gælunafn. Allir verða að nota þessi nöfn út leikinn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Næstu 3 umferðir má enginn snúa sér við þegar kallað er á hann. Sá sem gerir það drekkur 1 sopa.",
+      "propuesta": "Næstu 3 umferðir máttu ekki snúa þér við þegar einhver kallar á þig. Ef þú gerir það drekkurðu 1 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Í tvær umferðir skaltu rúlla öllum r-hljóðum ýkt þegar þú talar.",
+      "propuesta": "Í tvær umferðir skaltu bera öll þ- og ð-hljóð fram sem t eða d."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Hinir leikmennirnir klæða þig eins vandræðalega og þeir geta. Þú verður þannig út leikinn.",
+      "propuesta": "Hinir leikmennirnir klæða þig eins óþægilega og vandræðalega og þeir geta. Þú verður þannig út leikinn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Þú ert opinberi drykkjumaður hópsins: í hvert skipti sem röðin kemur að þér drekkurðu 1 sopa og lætur einhvern annan drekka 1.",
+      "propuesta": "Þú ert opinberi fyllibytta hópsins: í hvert skipti sem röðin kemur að þér drekkurðu 1 sopa og lætur einhvern annan drekka 1 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Skatturinn kallar: hver leikmaður tekur af sér eina flík og er án hennar út leikinn.",
+      "propuesta": "Skatturinn hefur fundið upp nýtt gjald: hver leikmaður tekur af sér eina flík og er án hennar út leikinn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Enginn má snerta símann sinn nema til að spila Wombo Combo eða leysa verkefni. Sá fyrsti sem gerir það drekkur 3 sopa.",
+      "propuesta": "Enginn má snerta símann sinn nema til að spila Wombo Combo eða leysa verkefni. Sá fyrsti sem brýtur regluna drekkur 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Þú mátt ekki nota annan helming líkamans: lokaðu öðru auganu og ekki nota handlegg eða fót sömu megin út leikinn.",
+      "propuesta": "Þú mátt ekki nota aðra hlið líkamans: hyljið annað augað og notaðu hvorki handlegg né fót sömu megin út leikinn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Ef þú fæddist í sléttri mánaðartölu máttu ekki nota annan handlegginn út leikinn. Ef talan er oddatala máttu ekki nota hvorugan.",
+      "propuesta": "Ef þú fæddist í mánuði með sléttri tölu máttu ekki nota annan handlegginn út leikinn. Ef mánaðartalan er oddatala máttu ekki nota hvorugan handlegginn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Fylltu eitt glas af hverju sem þú vilt. Þar til það er tómt drekka allir úr því.",
+      "propuesta": "Helltu drykk í glas og settu hvað sem þú vilt í það. Þar til það er tómt drekka allir úr sama glasinu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Skiptist á að nefna afleiðingar fyllerís eða timburmanna",
+      "propuesta": "Skiptist á að nefna afleiðingar ölvunar eða timburmanna"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Nefndu 3 fræga einstaklinga sem eru þekktir fyrir sitt stóra…",
+      "propuesta": "Nefndu 3 fræga einstaklinga sem eru þekktir fyrir hvað þeir eru með stórt…"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nefndu 3 hluti sem eru falskari en gjafaleikir á Instagram sem enginn vinnur.",
+      "propuesta": "Nefndu 3 hluti sem eru falskari en loforð um ókeypis síma í gjafaleik á Instagram."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Nefndu 3 hluti sem þér fannst ógeðslegir sem barn en finnst góðir núna.",
+      "propuesta": "Nefndu 3 hluti sem þér fannst ógeðslegir sem barn en elskar núna."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Nefndu 3 hluti sem þú segir þegar þú ferð niður og finnur fiskilykt.",
+      "propuesta": "Nefndu 3 hluti sem þú segir þegar þú ætlar að veita munnmök og finnur fiskilykt."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Nefndu 3 hluti sem erfitt er að koma inn í í fyrstu tilraun.",
+      "propuesta": "Nefndu 3 hluti sem erfitt er að koma inn í fyrstu tilraun."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Nefndu 3 hluti sem þú myndir gefa manneskju sem þú fílar.",
+      "propuesta": "Nefndu 3 hluti sem þú myndir gefa manneskju sem þú hefur verið að hitta."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nefndu 3 hluti sem geta gerst í dimmu herbergi á skemmtistað.",
+      "propuesta": "Nefndu 3 hluti sem geta gerst í myrkraherbergi á skemmtistað."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Nefndu 3 hluti sem geta farið úrskeiðis ef einhver fær það yfir andlitið á einhverjum öðrum.",
+      "propuesta": "Nefndu 3 hluti sem geta farið úrskeiðis þegar sáðlát lendir á andliti einhvers."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Nefndu 3 hluti sem geta farið úrskeiðis í erótísku live-i.",
+      "propuesta": "Nefndu 3 hluti sem geta farið úrskeiðis í beinni útsendingu um kynferðislegar fantasíur."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Nefndu 3 hluti sem hægt er að nota til að bæta upp fyrir örtyppi.",
+      "propuesta": "Nefndu 3 hluti sem þú getur gert til að bæta upp fyrir örtyppi."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Nefndu 3 leiðir til að búa til 100 km umferðarteppu á Miklubraut.",
+      "propuesta": "Nefndu 3 leiðir til að valda 100 km langri umferðarteppu á fjölförnum þjóðvegi."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Nefndu 3 leiðir til að losna við manneskju sem er að reyna við þig.",
+      "propuesta": "Nefndu 3 leiðir til að halda einhverjum áfram á biðstöðu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Nefndu 3 leiðir til að finna þann sem er enn óreyndur í partýinu.",
+      "propuesta": "Nefndu 3 leiðir til að finna þann sem hefur aldrei stundað kynlíf í partýinu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nefndu 3 merki um að einhver sé óforbetranlegur daðrari.",
+      "propuesta": "Nefndu 3 merki um að einhver sé kvennabósi eða óforbetranlegur daðrari."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Nefndu 3 leiðir til að vita að hann sé kominn djúpt inn.",
+      "propuesta": "Nefndu 3 leiðir til að vita að það sé komið djúpt inn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Nefndu 3 setningar sem gleðja þig jafn mikið og „ég borga í kvöld“.",
+      "propuesta": "Nefndu 3 setningar sem gleðja þig jafn mikið og „þetta er á kostnað hússins“."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Nefndu 3 klikkaða hluti sem þú myndir gera fyrir eina almennilega kynlífsnótt.",
+      "propuesta": "Nefndu 3 klikkaða hluti sem þú myndir gera til að fá að ríða."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Nefndu 3 mismunandi leiðir til að gefa munnmök.",
+      "propuesta": "Nefndu 3 mismunandi leiðir til að sjúga typpi."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Nefndu 3 dæmigerða kennarasiði.",
+      "propuesta": "Nefndu 3 pirrandi ávana sem kennarar hafa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Nefndu 3 skipti þegar þú hefur látið stefnumótið borga reikninginn.",
+      "propuesta": "Nefndu 3 aðstæður þar sem þú myndir láta manneskjuna sem þú ert á stefnumóti með borga."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Nefndu 3 ástæður fyrir því að sleikja á sér fingurinn.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að sjúga á sér fingurinn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Nefndu 3 ástæður fyrir því að taka heiðurshring í partýi svo allir taki eftir þér.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að rölta um skemmtistað í leit að einhverjum til að sofa hjá."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Nefndu 3 ástæður fyrir því að fara á stefnumót með 85 ára manneskju.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fara á stefnumót með 85 ára karlmanni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Nefndu 3 hluti sem væri hægt að troða milli rasskinnanna.",
+      "propuesta": "Nefndu 3 hluti sem væri hægt að stinga í rassaskoru iðnaðarmanns sem beygir sig niður."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nefndu 3 manneskjur sem ættu að fara til Tyrklands í hárígræðslu.",
+      "propuesta": "Nefndu 3 manneskjur sem sárvantar hárígræðslu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Nefndu 3 hluti sem eru jafn slæmir og að skíta á sig þegar ekkert klósettpappír er til.",
+      "propuesta": "Nefndu 3 hluti sem eru jafn slæmir og að kúka og uppgötva að klósettpappírinn er búinn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nefndu 3 ástæður fyrir því að eyða myndunum með fyrrverandi.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að eyða ekki myndunum af þér og fyrrverandi."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nefndu 3 ástæður fyrir því að fela Instagram-story frá einhverjum.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fela Instagram-sögurnar þínar fyrir einhverjum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nefndu 3 ástæður fyrir því að þú myndir breyta um kynhneigð.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að þú myndir fara á stefnumót með manneskju af sama kyni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nefndu 3 rauð flögg sem þú tekur eftir þegar þú kynnist nýrri manneskju.",
+      "propuesta": "Nefndu 3 viðvörunarmerki sem þú tekur eftir þegar þú kynnist nýrri manneskju."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Nefndu 3 rök fyrir því að María mey hafi ekki verið svona púrítönsk.",
+      "propuesta": "Nefndu 3 rök fyrir því að María mey hafi kannski ekki verið svona saklaus."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Nefndu 3 ástæður fyrir einu fljótlegu „hér og nú“.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að taka einn snöggan hér og nú."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Nefndu 3 ástæður fyrir því að fara í sólbað án topps.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að vera ber að ofan."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Nefndu 3 ástæður fyrir því að fela sig á klósetti í lest.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fela sig á klósetti í rútu eða ferju."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nefndu 3 ástæður fyrir því að gerast nektarsinni.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að vera nakin á almannafæri."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Nefndu 3 ástæður fyrir því að fara í raunveruleikaþátt þegar þú ert á lausu.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fara í raunveruleikaþátt og þykjast vera á lausu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Nefndu 3 viðbrögð ef makinn gefur þér strap-on.",
+      "propuesta": "Nefndu 3 viðbrögð ef makinn gefur þér óladildó."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nefndu 3 hluti sem eru raunverulegri en brjóst í raunveruleikaþáttum.",
+      "propuesta": "Nefndu 3 hluti sem eru raunverulegri en gervibrjóst í stefnumótaþætti."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Nefndu 3 hluti sem endast skemur en kosningaloforð.",
+      "propuesta": "Nefndu 3 hluti sem endast skemur en hjónaband frægs fólks."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Nefndu 3 hluti sem þú myndir aldrei segja við foreldra makans.",
+      "propuesta": "Nefndu 3 hluti sem þú myndir aldrei segja við tengdamömmu þína."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Nefndu 3 leiðir til að láta besta vininn vita að þú myndir sofa hjá honum.",
+      "propuesta": "Nefndu 3 leiðir til að segja besta vini þínum að þig langi að sofa hjá honum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "Nefndu 3 orð sem eiga alls ekki saman.",
+      "propuesta": "Nefndu 3 orð sem hafa ekkert með hvert annað að gera."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Nefndu 3 áskriftir sem þú gætir ekki lifað án.",
+      "propuesta": "Nefndu 3 mánaðaráskriftir sem þú gætir ekki lifað án."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Nefndu 3 kosti við langtímasamband.",
+      "propuesta": "Nefndu 3 kosti við fjarsamband."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Finndu 3 skýringar ef einhver gripi þig með typpið í krukku.",
+      "propuesta": "Finndu 3 skýringar ef einhver gripi þig með typpið í sultukrukku."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Finndu 3 sérstaklega ógeðslegar leiðir til að klúðra öllu í vinnunni.",
+      "propuesta": "Finndu 3 öfgafullar leiðir til að klúðra öllu í vinnunni."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Finndu 3 ógeðslega hluti sem þú gætir gert sambýlingnum.",
+      "propuesta": "Ímyndaðu þér 3 hræðileg hrekki sem þú gætir gert sambýlingnum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Nefndu 3 hluti sem gerðust bara af því að þú þorðir ekki að viðurkenna að þú vissir eitthvað ekki.",
+      "propuesta": "Nefndu 3 hluti sem gerðust bara af því að þú neitaðir að viðurkenna að þú kynni ekki að gera eitthvað."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nefndu 3 staði þar sem þú getur bleytt hann.",
+      "propuesta": "Nefndu 3 staði þar sem þú gætir bleytt typpið."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "Nefndu 3 manneskjur sem gera þig óglatt þegar þú sérð þær.",
+      "propuesta": "Nefndu 3 manneskjur sem þig langar að æla þegar þú sérð."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Nefndu 3 vini sem ættu alls ekki að vera vakandi til sjö um morguninn.",
+      "propuesta": "Nefndu 3 vini sem myndu ekki endast á djamminu til sjö um morguninn."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Nefndu 3 vini sem þú hefur þegar séð nakta eða myndir sjá nakta.",
+      "propuesta": "Nefndu 3 vini sem þú hefur þegar séð nakta eða langar að sjá nakta."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Nefndu 3 kaup sem þú hefur gert alveg á impuls.",
+      "propuesta": "Nefndu 3 skyndikaup sem þú hefur gert."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "Nefndu 3 hluti sem þú hefur gert og fóru í taugarnar á foreldrunum.",
+      "propuesta": "Nefndu 3 hluti sem þú hefur gert og gerðu foreldra þína reiða."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Nefndu 3 hluti sem geta stækkað þó þú snertir þá ekki.",
+      "propuesta": "Nefndu 3 hluti sem þú getur stækkað án þess að snerta þá."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Nefndu 3 lönd þar sem meðalstærð typpis er sögð vera mest.",
+      "propuesta": "Nefndu 3 lönd þar sem meðalstærð typpis er sögð vera yfir heimsmeðaltali."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nefndu 3 konunga Spánar.",
+      "propuesta": "Nefndu 3 konunga eða drottningar frá mismunandi löndum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Nefndu 3 bestu líkamlegu eiginleikana þína.",
+      "propuesta": "Nefndu 3 það besta við útlit þitt."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Hver er líklegast með nokkrar skrúfur lausar?",
+      "propuesta": "Hver er líklegast svolítið áttavilltur?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Hver myndi líklegast enn búa hjá foreldrunum þegar fertugsaldurinn nálgast?",
+      "propuesta": "Hver myndi líklegast enn búa hjá foreldrunum fertugur?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Hver myndi líklegast vinna verðlaun á Paralympics?",
+      "propuesta": "Hver myndi líklegast vinna verðlaun á Ólympíumóti fatlaðra?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Hver kann minnst að daðra? Ef heppnin er með í kvöld er heiðurinn endurheimtur.",
+      "propuesta": "Hver er líklegast til að klúðra daðrinu? Ef viðkomandi fær að ríða í kvöld fær hann annað tækifæri."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Hver er með stærsta?",
+      "propuesta": "Hver er líklegast með það stærsta?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Hvern er líklegast að maki haldi framhjá?",
+      "propuesta": "Hjá hverjum er líklegast að makinn haldi framhjá?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Hver myndi líklegast deyja af fáránlegustu ástæðunni?",
+      "propuesta": "Hver myndi líklegast deyja við að gera eitthvað heimskulegt?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Hver giftist aldrei?",
+      "propuesta": "Hver er líklegast til að giftast aldrei?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Hver myndi líklegast eignast vin úr ókunnugri manneskju á einni djammnótt?",
+      "propuesta": "Hver myndi líklegast eignast nýjan vin á djamminu sem hann þekkti ekki áður?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Hver myndi líklegast kjafta frá leyndarmáli?",
+      "propuesta": "Hver myndi líklegast kjafta frá leyndarmáli óvart?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Hver trúir öllu auðveldast? Sú manneskja drekkur 3 sopa. Ef hún trúði þessu líka, látið hana vera. Ef ekki, bara 1 sopa.",
+      "propuesta": "Hver trúir öllu auðveldast? Sú manneskja drekkur 3 sopa. Ef hún trúði þessu líka drekkur hún alla þrjá; ef ekki, bara 1 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Hver myndi líklegast fá sér nafn einhvers tattúverað eftir viku af kynnum?",
+      "propuesta": "Hver myndi líklegast láta húðflúra á sig nafn einhvers sem hann kynntist fyrir viku?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Hver myndi líklegast lifa á ríkum maka?",
+      "propuesta": "Hver myndi líklegast eiga í ástarsambandi gegn fjárhagslegum stuðningi?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Hver felur skrýtnasta vanann?",
+      "propuesta": "Hver er líklegast til að vera leynilega með allt á heilanum?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Hver myndi halda í hárið á þér meðan þú knúsar klósettskálina? Góði samverjinn má gefa öðrum sopann sinn.",
+      "propuesta": "Hver myndi helst hjálpa þér meðan þú knúsar klósettskálina? Þessi engill má gefa einhverjum öðrum sopann sinn ef hann vill."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Hver er líklegast með kynlífstruflun?",
+      "propuesta": "Hver er líklegast til að eiga í erfiðleikum með frammistöðu í rúminu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Hver myndi líklegast lenda í óvæntri meðgöngu?",
+      "propuesta": "Hver er líklegast til að verða óvænt ólétt eða gera einhvern ólétta óvart?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Hver ætti sinn eigin raunveruleikaþátt?",
+      "propuesta": "Hver er líklegast til að fá sinn eigin raunveruleikaþátt?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Hvort myndirðu frekar taka skot úr loðnum nafla eða tungukyssta tannlausa manneskju?",
+      "propuesta": "Hvort myndirðu frekar taka skot úr loðnum nafla eða tungukissa tannlausa manneskju?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Hvort myndirðu frekar fá fullnægingu í hvert skipti sem einhver spyr „Hvert ertu að fara?“ eða æla í hvert skipti sem lag með Herra Hnetusmjöri kemur á?",
+      "propuesta": "Hvort myndirðu frekar fá fullnægingu í hvert skipti sem einhver spyr „Hvert ertu að fara?“ eða æla yfir sjálfan þig í hvert skipti sem lag með Shakiru kemur á?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Hvort myndirðu frekar læka óvart gamla mynd hjá fyrrverandi eða senda óvart nektarmynd í vinnu-WhatsApp-grúppuna?",
+      "propuesta": "Hvort myndirðu frekar setja óvart læk við gamla mynd hjá fyrrverandi eða senda óvart nektarmynd í WhatsApp-hópinn í vinnunni?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Hvort myndirðu frekar ríða geit aftan frá án þess að nokkur fái nokkurn tíma að vita það eða sleppa því en allir séu sannfærðir um að þú hafir gert það? Kynlíf er kynlíf…",
+      "propuesta": "Hvort myndirðu frekar stunda endaþarmsmök með geit án þess að nokkur fái nokkurn tíma að vita það eða sleppa því en allir séu sannfærðir um að þú hafir gert það? Okkar á milli, kynlíf er kynlíf…"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Hvort myndirðu frekar bráðna í hvert skipti sem það rignir eða lykta ómótstæðilega girnilega fyrir hundum?",
+      "propuesta": "Hvort myndirðu frekar leysast upp þegar rigning snertir þig eða líta út eins og gómsætur matur í augum hunda?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Hvort myndirðu frekar komast að því að foreldrar þínir haldi tíu manna orgíu hverja helgi eða að þau séu algjörlega á kafi í BDSM?",
+      "propuesta": "Hvort myndirðu frekar komast að því að foreldrar þínir taki þátt í orgíu með meira en tíu manns hverja helgi eða að þau stundi BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Hvort myndirðu frekar græða fúlgur í vinnu sem allir hata eða fá skítalaun fyrir að bjarga börnum í Afríku án þess að nokkur meti það?",
+      "propuesta": "Hvort myndirðu frekar fá mjög vel launaða vinnu eingöngu vegna tengsla og láta alla hata þig fyrir það eða þræla þér út við að bjarga börnum fyrir nánast engin laun og án þess að nokkur meti það?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Hvort myndirðu frekar fá 7.500.000 kr. eða leyfa besta vini þínum að fá 150.000.000 kr.?",
+      "propuesta": "Hvort myndirðu frekar vinna 6.400.000 kr. eða að besti vinur þinn ynni 127.000.000 kr.?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Hvort myndirðu frekar taka öll skólaprófin aftur eða upplifa alla Covid-einangrunina aftur frá byrjun?",
+      "propuesta": "Hvort myndirðu frekar taka öll framhaldsskólaprófin aftur eða upplifa alla Covid-einangrunina aftur frá byrjun?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Hvort myndirðu frekar missa getuna til að beygja olnbogann eða þurfa að heilsa öllum með nasistakveðju?",
+      "propuesta": "Hvort myndirðu frekar missa getuna til að beygja olnbogana eða þurfa að heilsa öllum með nasistakveðju?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Viltu frekar sofa átta tíma á tíu mínútum, en vakna og hrópa \"Ég er brauðrist!\" stanslaust næstu þrjátíu mínúturnar, eða að þurfa aldrei að sofa, en þurfa að liggja kyrr eins og mannekkja í tvo tíma á hverjum degi?",
+      "propuesta": "Hvort myndirðu frekar sofa átta tíma á tíu mínútum en vakna öskrandi „Ég er brauðrist!“ næsta hálftímann, eða þurfa aldrei að sofa en þurfa að standa hreyfingarlaus eins og sýningardúkka í tvo tíma á dag?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Að geta orðið ósýnilegur hvenær sem þú vilt, en fötin þín eru enn sýnileg, eða geta gengið í gegnum veggi, en hringt í viðvörun þegar þú gerir það?",
+      "propuesta": "Hvort myndirðu frekar geta orðið ósýnileg manneskja hvenær sem þú vilt en fötin væru enn sýnileg, eða geta gengið í gegnum veggi en kveikt á viðvörunarkerfi í hvert skipti?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Að geta farið aftur í tímann fimm mínútur einu sinni á dag, en láta kjúkling elta þig næsta sólarhringinn, eða geta stöðvað tímann fimm mínútur á dag, en vera alveg ber með hárið?",
+      "propuesta": "Hvort myndirðu frekar geta spólað fimm mínútur til baka einu sinni á dag en verið elt af hænu næsta sólarhringinn eða stöðvað tímann í fimm mínútur á dag en misst öll líkamshárin við það?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Að geta flogið, en aðeins á hraða þess að maður gengur, eða geta fjarfært, en virðist alltaf klæddur eins og kjúklingur?",
+      "propuesta": "Hvort myndirðu frekar geta flogið en bara á gönguhraða eða geta fært þig á augabragði hvert sem er en alltaf komið klædd í kjúklingabúning?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Að í hvert skipti sem þú kemur inn í herbergi spilar sirkustónlist eða að í hvert skipti sem þú yfirgefur allir viðstaddir klappa léttir?",
+      "propuesta": "Hvort myndirðu frekar að sirkustónlist færi í gang í hvert skipti sem þú kæmir inn í herbergi eða allir klöppuðu fegnir í hvert skipti sem þú færir út?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Að í hvert skipti sem þú hnerrar detti buxurnar þínar niður eða að í hvert skipti sem þú geispur öskrar þú eins og geit?",
+      "propuesta": "Hvort myndirðu frekar að buxurnar dyttu af þér í hvert skipti sem þú hnerrar eða öskra eins og geit í hvert skipti sem þú geispar?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Hvort myndirðu frekar fá almennilegan kinnhest í hvert skipti sem landsliðið skorar eða lifa í heimi þar sem Messi fæddist í Brasilíu og Brasilía vann HM 2010?",
+      "propuesta": "Hvort myndirðu frekar fá almennilegan kinnhest frá næstu manneskju í hvert skipti sem landsliðið skorar eða lifa í heimi þar sem Messi fæddist í Frakklandi og Frakkland vann HM 2022?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Hvort myndirðu frekar láta makann fá afrit af hverjum WhatsApp-skilaboðum eða láta hamstur ákveða á hverjum morgni hvort dagurinn verði góður eða slæmur?",
+      "propuesta": "Hvort myndirðu frekar láta makann fá afrit af öllum WhatsApp-skilaboðum sem þú sendir eða láta hamstur ákveða á hverjum morgni hvort dagurinn verði góður eða skelfilegur?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Hvort myndirðu frekar hlusta í heilt ár bara á raddskilaboð sem eru að minnsta kosti 10 mínútur eða sjá nýja mynd af fyrrverandi og nýja makanum í hverri viku?",
+      "propuesta": "Hvort myndirðu frekar fá einungis raddskilaboð sem eru lengri en 10 mínútur í heilt ár eða sjá nýja mynd af fyrrverandi og nýja makanum í hverri viku?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Hvort myndirðu frekar að næsti forseti Íslands verði trúarofstækismaður eða að íslenska landsliðið í fótbolta komist aldrei aftur á HM?",
+      "propuesta": "Hvort myndirðu frekar að næsti forsætisráðherra Íslands yrði trúarofstækismaður eða að íslenska landsliðið í fótbolta kæmist aldrei aftur á HM?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Að allir litlu krakkarnir bendi á þig og fari að gráta eða að allt eldra fólkið villi þig fyrir einhvern sem skuldar þeim peninga?",
+      "propuesta": "Hvort myndirðu frekar að öll lítil börn bentu á þig og færu að gráta eða að allt eldra fólk héldi að þú værir manneskja sem skuldaði þeim peninga?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Hvort myndirðu frekar láta besta vininn fara í þríhyrning með makanum og öðru foreldrinu þínu eða stela peningum úr sameiginlega fyrirtækinu ykkar og rústa lífi þínu?",
+      "propuesta": "Hvort myndirðu frekar láta besta vin þinn stunda kynlíf í þríhyrningi með makanum og öðru foreldrinu þínu eða láta vininn svíkja þig í gegnum sameiginlega fyrirtækið ykkar og skilja þig eftir allslaus?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Hvort myndirðu frekar láta makann vera með nafn fyrrverandi tattúverað og neita að fjarlægja það eða láta makann neyða þig til að tattúvera nafnið sitt?",
+      "propuesta": "Hvort myndirðu frekar láta makann halda húðflúri með nafni fyrrverandi og neita að fjarlægja það eða vera með það á heilanum að láta þig húðflúra nafnið sitt?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Viltu frekar láta þinn eigin skuggi reyna að drepa þig þrisvar á dag, eða þjást af eistnasnúningi sjálfur?",
+      "propuesta": "Hvort myndirðu frekar láta þinn eigin skugga reyna að drepa þig þrisvar á dag eða fá eistnasnúning?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Hvort myndirðu frekar deita miðlungsheita en snyrtilega nágrannann með bíl eða taka tvo strætóa, leigubíl og flug til að hitta ástina í lífi þínu?",
+      "propuesta": "Hvort myndirðu frekar fara á stefnumót með lítt aðlaðandi en snyrtilegum nágranna sem á bíl eða taka tvo strætisvagna, leigubíl og flug til að hitta ástina í lífi þínu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Hvort myndirðu frekar finna alltaf fyrir því að einhver horfi á þig þegar þú kúkar eða þegar þú fróar þér?",
+      "propuesta": "Hvort myndirðu frekar finna alltaf fyrir því að einhver horfi á þig þegar þú ferð á klósettið eða þegar þú fróar þér?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Hvort myndirðu frekar sætta þig við miðlungsferil eða miðlungs kynlíf?",
+      "propuesta": "Hvort myndirðu frekar vera miðlungs í vinnunni eða miðlungs í rúminu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Hvort myndirðu frekar lifa með rasísk viðhorf eða hómófóbísk viðhorf?",
+      "propuesta": "Hvort myndirðu frekar vera rasisti eða haldin fordómum gegn samkynhneigðu fólki?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Hvort myndirðu frekar vera hamingjusamur heimilislaus einstaklingur í demókratísku miðvesturríki Bandaríkjanna eða vera í sporum Hitlers tveimur árum fyrir sjálfsvíg hans?",
+      "propuesta": "Hvort myndirðu frekar vera hamingjusöm heimilislaus manneskja í stórborg eða vera Hitler tveimur árum fyrir sjálfsvíg hans?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Hvort myndirðu frekar þurrka þér bara með laufblöðum eða horfa á 10 tíma af fræga-fólks sjónvarpi í hverri viku?",
+      "propuesta": "Hvort myndirðu frekar mega bara þurrka þér með laufblöðum eða þurfa að horfa á 10 tíma af slúðurþáttum um fræga fólkið í hverri viku?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Hvort myndirðu frekar geta bara pissað liggjandi eða fylla út eyðublað og eyða klukkutíma í skriffinnsku fyrir hvert kynlíf?",
+      "propuesta": "Hvort myndirðu frekar geta bara pissað liggjandi eða þurfa í hvert skipti sem þig langar í kynlíf að fylla út eyðublað og eyða klukkutíma á opinberri skrifstofu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Hvort myndirðu frekar fá tattú á rassinn eða gat í tunguna? Af hverju?",
+      "propuesta": "Hvort myndirðu frekar fá húðflúr á rassinn eða gat í tunguna? Af hverju?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Hvort myndirðu frekar tattúvera typpi eða nafn fyrrverandi?",
+      "propuesta": "Hvort myndirðu frekar fá húðflúr af typpi eða húðflúra nafn fyrrverandi á þig?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Að þurfa að eiga samskipti eingöngu í gegnum uppspuna spakmæli eða láta öll samtöl þín enda með fáránlegu siðferði?",
+      "propuesta": "Hvort myndirðu frekar mega aðeins tjá þig með uppspunnum málsháttum eða þurfa að enda öll samtöl á fáránlegum boðskap?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Hvort myndirðu frekar brjóta saman 10 gúmmílök á hverjum degi eða borða 10 þurra piparkökukarla í morgunmat án þess að drekka neitt?",
+      "propuesta": "Hvort myndirðu frekar brjóta saman 10 gúmmílök á hverjum degi eða borða 10 mjög þurrar kexkökur í morgunmat án þess að drekka neitt?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Að þurfa að sofa með kodda sem er alltaf hlýr eða sturta með sturtuhaus sem móðgar þig á meðan þú sápur upp?",
+      "propuesta": "Hvort myndirðu frekar sofa á kodda sem er alltaf heitur eða fara í sturtu þar sem sturtuhausinn móðgar þig á meðan þú þværð þér?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Hvort myndirðu frekar tala alltaf með handbrúðu á hendinni eða eiga sílikondúkku sem eina makann þinn?",
+      "propuesta": "Hvort myndirðu frekar geta aðeins talað í gegnum handbrúðu eða eiga kynlífsdúkku úr sílikoni sem eina maka þinn?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Að þurfa að vera í risaeðlubúningi í hvert atvinnuviðtal eða mæta í hvert brúðkaup klæddur sem trúður?",
+      "propuesta": "Hvort myndirðu frekar mæta í hvert atvinnuviðtal í risaeðlubúningi eða mæta í hvert brúðkaup í trúðabúningi?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Hvort myndirðu frekar láta eitt óeyðandi 6 cm þykkt hár vaxa úr nefinu eða mega bara borða pítsu með Nutella?",
+      "propuesta": "Hvort myndirðu frekar láta eitt þykkt, óbrjótanlegt 6 cm langt hár vaxa úr nefinu eða mega bara borða pítsu með Nutella?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Hvort myndirðu frekar vera með hár í stað tanna eða tennur í stað skapahára?",
+      "propuesta": "Hvort myndirðu frekar vera með skapahár í stað tanna eða tennur í stað skapahára?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "Hvort myndirðu frekar horfa á foreldrana stunda kynlíf á hverjum degi eða taka þátt einu sinni?",
+      "propuesta": "Hvort myndirðu frekar horfa á foreldra þína stunda kynlíf á hverjum degi það sem eftir er ævinnar eða taka þátt einu sinni?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Hvenær misstirðu meydóminn og með hverjum?",
+      "propuesta": "Hvað varstu gömul/gamall þegar þú misstir meydóminn og með hverjum?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Hvað kaustu í síðustu kosningum?",
+      "propuesta": "Hvaða flokk kaustu í síðustu kosningum?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Hvern stalkarðu mest á samfélagsmiðlum?",
+      "propuesta": "Hvern njósnarðu helst um á netinu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Hefurðu einhvern tíma tekið þátt í þríhyrningi? Ef ekki, drekktu — kannski hjálpar það.",
+      "propuesta": "Hefurðu einhvern tíma tekið þátt í þríhyrningi? Ef ekki, drekktu. Kannski hjálpar það þér að lenda í einum."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Hvernig hefur kynlífið gengið hjá þér undanfarið?",
+      "propuesta": "Hvernig voru síðustu kynlífsreynslur þínar?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Með hversu mörgum hefurðu kysst eða farið í alvöru sleik?",
+      "propuesta": "Við hversu margar manneskjur hefurðu farið í sleik?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Með hvaða listamanni myndirðu eyða einni algjörlega villtri nótt?",
+      "propuesta": "Með hvaða listamanni myndirðu eiga eina villta nótt?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Hvað er heimskulegasta sem þú gerðir sem barn? Ef það er ekki nógu klikkað, drekktu.",
+      "propuesta": "Hvað er það versta sem þú gerðir sem barn? Ef hinum finnst það ekki nógu slæmt, drekktu!"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Hver er versti eiginleikinn þinn?",
+      "propuesta": "Hver er versti gallinn þinn?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Hver er uppáhalds kynlífsstellingin þín? Sýndu hana líka!",
+      "propuesta": "Hver er uppáhaldskynlífsstellingin þín? Sýndu hana líka!"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Hvaða leynilega vana skammastu þín fyrir að viðurkenna?",
+      "propuesta": "Hvað finnst þér leynilega gaman að gera en skammast þín fyrir að viðurkenna?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Hver er vandræðalegasti staðurinn þar sem þú hefur þurft að kúka?",
+      "propuesta": "Hver er óþægilegasti staðurinn þar sem þú hefur þurft að kúka?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Hver er vandræðalegasti staðurinn þar sem þú hefur stundað kynlíf?",
+      "propuesta": "Hver er óþægilegasti staðurinn þar sem þú hefur stundað kynlíf?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Segðu eina sögu um þig sem má vera sönn eða uppspuni. Hinir giska. Ef þeir giska rétt, drekkurðu.",
+      "propuesta": "Segðu sögu sem kom fyrir þig… eða kannski ekki. Hinir leikmennirnir eiga að giska á hvort hún sé sönn. Ef þeir giska rétt drekkurðu!"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Hvaða leikmann myndirðu helst vilja sjá í XXX-myndbandi?",
+      "propuesta": "Hvaða leikmann myndirðu helst vilja sjá í klámmyndbandi?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Segðu hvern af leikmönnunum þú myndir sofa hjá, giftast og drepa, eða drekktu 3 sopa.",
+      "propuesta": "Segðu hjá hvaða leikmanni þú myndir sofa, hverjum þú myndir giftast og hvern þú myndir drepa, eða drekktu 3 sopa."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Hefurðu einhvern tíma verið í orgíu? Myndirðu fara?",
+      "propuesta": "Hefurðu einhvern tíma tekið þátt í orgíu? Myndirðu gera það?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Hefurðu einhvern tíma hitt í alvörunni manneskju sem þú kynntist á netinu?",
+      "propuesta": "Hefurðu einhvern tíma farið á stefnumót með manneskju sem þú kynntist á netinu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Hefurðu einhvern tíma stundað símasex? Ef já, segðu frá; ef ekki, drekktu.",
+      "propuesta": "Hefurðu einhvern tíma stundað kynlíf í gegnum síma? Ef já, segðu frá; ef ekki, drekktu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Hefurðu einhvern tíma sleikt fætur á einhverjum?",
+      "propuesta": "Hefurðu einhvern tíma sogið á einhverjum fæturna?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Hvað kynferðislegt myndirðu aldrei prófa?",
+      "propuesta": "Hvaða kynlífsathöfn heldurðu að þú myndir aldrei prófa?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Hvað myndirðu gera ef þú kæmist að því að yfirmaðurinn hefði meiri áhuga á þér en bara vinnulega?",
+      "propuesta": "Hvað myndirðu gera ef þú kæmist að því að yfirmaðurinn girntist þig?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Hvað myndirðu gera ef þú lægir í rúminu um nótt og heyrðir einhvern brjótast inn?",
+      "propuesta": "Hvað myndirðu gera ef þú lægir í rúminu um nótt og heyrðir einhvern stela hlutum á heimilinu þínu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Hvað myndirðu gera ef þér væri hótað: borgaðu 1.500.000 kr. eða stærsta leyndarmálið þitt verður opinbert?",
+      "propuesta": "Hvað myndirðu gera ef þér væri hótað: borgaðu 1.270.000 kr. eða stærsta leyndarmálið þitt verður opinbert?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Hvað myndirðu gera ef þér væru boðnar 750.000 kr. fyrir stripp fyrir framan 100 manns?",
+      "propuesta": "Hvað myndirðu gera ef þér væru boðnar 635.000 kr. fyrir nektardans fyrir framan 100 manns?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Hvað myndirðu gera ef makinn bæði þig að tattúvera nafnið sitt?",
+      "propuesta": "Hvað myndirðu gera ef makinn bæði þig að fá þér húðflúr með nafninu sínu?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Hvern hér myndirðu fórna til að bjarga öllum hinum?",
+      "propuesta": "Hverjum hér myndirðu fórna til að bjarga öllum hinum?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "---- þarf að velja milli tveggja hörmunga: enda hverja setningu á blótsyrði eða ropa í miðri hverri setningu. Hvað heldurðu að verði valið? Ef þú giskar vitlaust, drekktu.",
+      "propuesta": "Hvað heldurðu að ---- myndi frekar vilja: enda hverja setningu á móðgun eða ropa í hverri setningu? Ef þú giskar vitlaust, drekktu."
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Myndirðu hætta með makanum fyrir 150.000.000 kr.?",
+      "propuesta": "Myndirðu hætta með makanum fyrir 127.000.000 kr.?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Ef þú færir á eyðieyju í 3 daga, hvaða leikmann myndirðu taka með?",
+      "propuesta": "Ef þú strandaðir á eyðieyju í 3 daga, hvaða leikmann myndirðu taka með?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Ef þú fengir 150 kr. fyrir hverja manneskju sem þú hefur farið í alvöru sleik við, hvað gætirðu keypt núna?",
+      "propuesta": "Ef þú fengir 125 kr. fyrir hverja manneskju sem þú hefur farið í sleik við, hvað gætirðu keypt núna?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Myndirðu borða kakkalakka fyrir 45.000 kr.? Hvað þyrfti annars mikið til?",
+      "propuesta": "Myndirðu borða kakkalakka fyrir 38.000 kr.? Hvað þyrfti annars mikið til?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Hafið þið einhvern tíma hrækt hvort á annað í kynlífi?",
+      "propuesta": "Hefur einhver einhvern tíma hrækt á þig eða hefurðu hrækt á einhvern í kynlífi?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "---- situr fyrir á tattúskissu. Myndirðu tattúvera andlit þessarar manneskju á þig fyrir 7.500.000 kr.?",
+      "propuesta": "Myndirðu láta húðflúra andlitið á ---- á þig fyrir 6.400.000 kr.?"
+    },
+    {
+      "ruta": "non_ios/game_data_is.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Myndirðu kyngja sæði frá ókunnugri manneskju fyrir 75.000 kr.? Hvað þyrfti annars mikið til?",
+      "propuesta": "Myndirðu kyngja sæði frá ókunnugri manneskju fyrir 64.000 kr.? Hvað þyrfti annars mikið til?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
