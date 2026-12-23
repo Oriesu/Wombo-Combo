@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          269
+          369
         ]
       ]
     },
@@ -973,12 +973,327 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 268,
       "original": "कंडोम के 3 ब्रांड्स बताओ",
       "propuesta": "कंडोम के 3 ब्रांड बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "3 मोमेंट्स बताओ जब तुम अपनी पिछवाड़ा कसकर पकड़ते हो",
+      "propuesta": "3 मौके बताओ जब तुम अपने नितंब कस लेते हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "अमीर पार्टी गर्ल/बॉय के 3 घिसे-पिटे नाम बताओ",
+      "propuesta": "पार्टी करने वाले लड़के या लड़की के 3 घिसे-पिटे नाम बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "3 रोज़मर्रा की चीज़ें बताओ जो तुम्हें टर्न ऑन करती हैं",
+      "propuesta": "3 रोज़मर्रा की चीज़ें बताओ जो तुम्हें कामुक रूप से उत्तेजित करती हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "सेक्सोलॉजिस्ट से पूछने वाले 3 सवाल बताओ",
+      "propuesta": "यौन रोग विशेषज्ञ से पूछने वाले 3 सवाल बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "अत्यधिक यौन इच्छा वाले इंसान के साथ रिलेशनशिप की 3 समस्याएँ बताओ",
+      "propuesta": "सेक्स की लत वाले इंसान के साथ रिश्ता रखने की 3 समस्याएँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "3 प्रोफेशन्स बताओ जिनसे तुम्हें सेक्सुअल फैंटेसीज़ आती हैं",
+      "propuesta": "3 पेशे बताओ जिनके बारे में तुम्हारी यौन कल्पनाएँ हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "पोर्न एक्टर/एक्ट्रेस के लिए 3 रिक्वायरमेंट्स बताओ",
+      "propuesta": "पोर्न कलाकार बनने के लिए 3 ज़रूरी योग्यताएँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "3 साइन्स बताओ कि सामने वाला तुम्हारे साथ सोना चाहता है",
+      "propuesta": "3 संकेत बताओ कि सामने वाला तुम्हारे साथ सोना चाहता है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "3 सिचुएशन्स बताओ जब सोने का नाटक करना बेहतर है",
+      "propuesta": "3 हालात बताओ जब सोने का नाटक करना बेहतर है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "एग्ज़ाम में चीटिंग करने के 3 तरीके बताओ",
+      "propuesta": "स्कूल की परीक्षा में नकल करने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "शॉवर में मास्टर्बेट करने के 3 फायदे बताओ",
+      "propuesta": "नहाते वक्त हस्तमैथुन करने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "लॉन्ग-डिस्टेंस रिलेशनशिप के 3 फायदे बताओ",
+      "propuesta": "दूर रहकर प्रेम संबंध निभाने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "3 सेक्स पोज़िशन्स बताओ या करके दिखाओ जिन्हें ट्राय करना चाहते हो",
+      "propuesta": "3 यौन मुद्राएँ बताओ या करके दिखाओ जिन्हें आज़माना चाहते हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "अब तक मुंह में डाली गई 3 सबसे बड़ी चीज़ें बताओ",
+      "propuesta": "अब तक खाई हुई 3 सबसे बड़ी चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "अगर हम शरीर स्वैप कर लें तो तुम 3 क्या चीज़ें करोगे",
+      "propuesta": "अगर हम दोनों के शरीर बदल जाएँ तो तुम क्या 3 चीज़ें करोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "3 चीज़ें इमैजिन करो जो 70 साल की उम्र में भी कर सकोगे",
+      "propuesta": "कल्पना करो कि 70 साल की उम्र में भी तुम कौन-सी 3 चीज़ें कर सकोगे"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "एक साल बिना सेक्स के रहने के बाद होने वाली 3 चीज़ें इमैजिन करो",
+      "propuesta": "कल्पना करो कि एक साल बिना सेक्स के रहने के बाद कौन-सी 3 चीज़ें हो सकती हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "अगर जैम के जार में लिंग के साथ पकड़े जाओ तो 3 एक्सप्लेनेशन्स बनाओ",
+      "propuesta": "अगर जैम के जार में लिंग डालते पकड़े जाओ तो 3 सफाइयाँ सोचो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "फ्लैटमेट पर करने के 3 ब्रूटल प्रैंक्स बताओ",
+      "propuesta": "अपने साथ रहने वाले साथी के साथ करने के लिए 3 भयानक मज़ाक सोचो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "डेट की 3 सबसे ऑकवर्ड सिचुएशन्स इमैजिन करो",
+      "propuesta": "डेट पर हो सकने वाली 3 सबसे शर्मनाक परिस्थितियों की कल्पना करो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "एक दिन इनविज़िबल हो जाओ तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "एक दिन अदृश्य हो जाओ तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "टाइम रोक सको तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "समय रोक सको तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "अगर पक्का पता हो कि कोई कन्सीक्वेन्स नहीं होगा तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "अगर पक्का पता हो कि कोई नतीजा नहीं भुगतना पड़ेगा तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "लिफ्ट की ऑकवर्ड साइलेंस से भी ऑकवर्ड 3 चीज़ें बताओ",
+      "propuesta": "3 चीज़ें बताओ जो लिफ्ट में छाई असहज चुप्पी से भी ज़्यादा असहज हों"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "पब्लिक वाई-फाई से भी स्लो 3 चीज़ें बताओ",
+      "propuesta": "सार्वजनिक वाई-फाई से भी धीमी 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "डेली सोप के एंडिंग से भी ज़्यादा प्रेडिक्टेबल 3 चीज़ें बताओ",
+      "propuesta": "टीवी धारावाहिक के अंत से भी ज़्यादा आसानी से अंदाज़ा लगाई जा सकने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "3 बेकार स्किल्स बताओ जिन पर पता नहीं क्यों गर्व है",
+      "propuesta": "3 बेकार हुनर बताओ जिन पर तुम्हें पता नहीं क्यों गर्व है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "3 जगहें बताओ जहां ब्रश डुबोया जा सकता है",
+      "propuesta": "3 आविष्कार बताओ जिनकी दुनिया को सख्त ज़रूरत है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "3 जगहें बताओ जहां तुम भीग सकते हो",
+      "propuesta": "3 जगहें बताओ जहाँ तुम अपना लिंग भिगो सकते हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "3 मोमेंट्स बताओ जब तुम चारों हाथ-पैर पर होते हो",
+      "propuesta": "3 मौके बताओ जब तुम चारों हाथ-पैर पर होते हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "3 करंट पोर्न एक्टर्स/एक्ट्रेसेज़ के नाम बताओ",
+      "propuesta": "3 मौजूदा पोर्न कलाकारों के नाम बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "3 दोस्तों के नाम बताओ जिन्हें न्यूड देख चुके हो या देखना चाहोगे",
+      "propuesta": "3 दोस्तों के नाम बताओ जिन्हें नग्न देख चुके हो या देखना चाहोगे"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "सुबह उठते ही ऑटोमैटिकली खोलने वाले 3 ऐप्स बताओ",
+      "propuesta": "सुबह उठते ही बिना सोचे खोलने वाले 3 ऐप बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "अपने ब्रेस्ट्स के लिए 3 उपनाम बताओ",
+      "propuesta": "अपने स्तनों के लिए 3 उपनाम बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "3 चीज़ें बताओ जो बड़ी स्माइल के साथ करते हो",
+      "propuesta": "3 चीज़ें बताओ जो चेहरे पर बड़ी मुस्कान के साथ करते हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "चीटिंग पता चलने पर करने वाली 3 चीज़ें बताओ",
+      "propuesta": "बेवफ़ाई का पता चलने पर करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "एक दिन के लिए दूसरे जेंडर के हो जाओ तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "एक दिन के लिए विपरीत लिंग के हो जाओ तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "3 चीज़ें बताओ जिनसे माता-पिता को पागल कर चुके हो",
+      "propuesta": "3 चीज़ें बताओ जिनसे तुमने माता-पिता को गुस्सा दिलाया है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "फाइन से बचने के लिए करने को तैयार 3 चीज़ें बताओ",
+      "propuesta": "जुर्माने से बचने के लिए करने को तैयार 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "ज़हरीले रिश्ते के 3 साइन्स बताओ",
+      "propuesta": "ज़हरीले रिश्ते के 3 संकेत बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 सेक्सुअल फैंटेसीज़ बताओ",
+      "propuesta": "3 सेक्सी पोशाकें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "सेक्सुअल मीनिंग वाले 3 इमोजी बताओ",
+      "propuesta": "यौन अर्थ वाले 3 इमोजी बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "बॉटल ओपनर के बिना बीयर खोलने के 3 तरीके बताओ",
+      "propuesta": "बोतल खोलने वाले औज़ार के बिना बीयर खोलने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "टीचर की 3 टिपिकल लाइन्स बताओ",
+      "propuesta": "शिक्षकों के 3 आम जुमले बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "पोर्न की 3 टिपिकल लाइन्स बताओ",
+      "propuesta": "पोर्न फिल्मों के 3 आम जुमले बताओ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    270
+    370
   ]
 }
 <!-- AUDIT-END -->
