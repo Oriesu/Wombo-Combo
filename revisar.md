@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1251,12 +1257,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Կնախընտրեի՞ր ապրել առանց պոռնոյի աշխարհում, թե աշխարհում, որտեղ տարին մեկ անգամ «մաքրում» է լինում",
       "propuesta": "Կնախընտրեի՞ր ապրել առանց պոռնոյի աշխարհում, թե աշխարհում, որտեղ տարին մեկ անգամ «Մաքրում» ֆիլմի պես բոլոր հանցագործությունները թույլատրվում են"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Ո՞ւմ ես սովորաբար ստալք անում",
+      "propuesta": "Ո՞ւմ սոցցանցերին ես սովորաբար գաղտնի հետևում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Երբևէ կասկածե՞լ ես քո սեքսուալության վրա",
+      "propuesta": "Երբևէ կասկածե՞լ ես քո սեռական կողմնորոշմանը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Երբևէ եռյակ արե՞լ ես։",
+      "propuesta": "Երբևէ երեքով սեքս արե՞լ ես։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Երբևէ նույն գիշեր մի քանի մարդու հետ համբուրվե՞լ կամ կապվե՞լ ես",
+      "propuesta": "Երբևէ նույն գիշեր մի քանի մարդու հետ կրքոտ համբուրվե՞լ ես"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Քանի՞ մարդու հետ ես համբուրվել կամ կապվել",
+      "propuesta": "Քանի՞ մարդու հետ ես կրքոտ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Օրվա ընթացքում ո՞րն է ամենից շատ ձեռնաշարժությամբ զբաղվել:",
+      "propuesta": "Առավելագույնը քանի՞ անգամ ես մեկ օրում ձեռնաշարժություն արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Ո՞րն է քո սիրելի խառը ալկոհոլային խմիչքը",
+      "propuesta": "Ո՞րն է քո սիրելի ալկոհոլային կոկտեյլը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Մեկ օրում ձեռնաշարժության քո ռեկորդը ո՞րն է",
+      "propuesta": "Ո՞րն է մեկ օրում ձեռնաշարժություն անելու քո անձնական առավելագույն թիվը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Ո՞րն է քո գաղտնի կախվածությունը կամ վատ սովորությունը",
+      "propuesta": "Ո՞ր գաղտնի հաճույքդ ես ամաչում խոստովանել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Ե՞րբ եք վերջին անգամ զբաղվել ձեռնաշարժությամբ:",
+      "propuesta": "Վերջին անգամ ե՞րբ ես ձեռնաշարժություն արել"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
