@@ -228,6 +228,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
       ]
     }
   },
@@ -3703,6 +3709,657 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 118,
       "original": "두 팀이 번갈아 약속을 당일 취소할 핑계를 말해. 이미 나온 핑계를 반복하거나 새 핑계를 말하지 못하는 팀이 이번 라운드에서 져.",
       "propuesta": "두 팀이 번갈아 약속을 취소할 핑계를 말해. 이미 나온 핑계를 반복하거나 새 핑계를 말하지 못하는 팀이 이번 라운드에서 져."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "내 거 작다는 말을 들어본 적 없어",
+      "propuesta": "내 성기가 작다는 말을 들어본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "나는 다른 사람 취향을 가지고 사람을 판단하지 않아",
+      "propuesta": "나는 다른 사람의 취향을 비난하지 않아"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "섹스 중에 누군가를 할퀴거나 할퀴어진 적 없어",
+      "propuesta": "섹스 중에 누군가를 할퀴거나 할큄을 당한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "그룹에서 아무도 내 편이 아니어서 슬쩍 의견을 바꾼 적 없어",
+      "propuesta": "다들 내 의견에 동의하지 않아서 슬쩍 의견을 바꾼 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "골이 취소됐는데도 골인 줄 알고 세리머니한 적 없어",
+      "propuesta": "나중에 취소된 골을 보고 세리머니한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "법정 음주 가능 나이가 되기 전에 술을 사본 적 없어",
+      "propuesta": "미성년자일 때 술을 사본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "내가 몇 명과 후크업했는지 진지하게 세어 본 적 없어",
+      "propuesta": "몇 명과 키스하거나 진한 스킨십을 했는지 세어 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "시험에서 컨닝하고도 베낀 상대보다 점수가 낮았던 적 없어",
+      "propuesta": "시험에서 커닝하고도 베낀 상대보다 점수가 낮았던 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "일부러 상대가 더 원하게 만든 채 끝낸 적 없어",
+      "propuesta": "상대가 더 하고 싶어 하는데 끝낸 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "둘 중 한 명과 후크업하고 싶어서 커플이 헤어졌으면 좋겠다고 바란 적 없어",
+      "propuesta": "둘 중 한 명을 꼬시고 싶어서 커플이 헤어졌으면 좋겠다고 바란 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "후크업하려고 누군가를 일부러 취하게 만든 적 없어",
+      "propuesta": "누군가를 꼬시려고 일부러 취하게 만든 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "부모님 앞에서 멀쩡한 척해 본 적 없어",
+      "propuesta": "부모님 앞에서 술에 안 취한 척해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "하루에 옷값으로 일주일치 월급보다 더 써본 적 없어",
+      "propuesta": "하루에 옷값으로 60만 원 넘게 써본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "섹스할 때 너무 크게 신음해 본 적 없어",
+      "propuesta": "너무 크게 신음해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "상의를 벗고 돌아다닌 적 없어",
+      "propuesta": "가슴을 드러낸 채 일광욕을 해본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "온라인에서 라이브 방송을 해본 적 없어",
+      "propuesta": "치지직에서 라이브 방송을 해본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "후크업한 사람 전부를 목록으로 적어 본 적 없어",
+      "propuesta": "키스하거나 진한 스킨십을 한 사람을 전부 목록으로 적어 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "약에 취한 채 수업에 간 적 없어",
+      "propuesta": "대마에 취한 채 수업에 간 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "계산서 나오자 다른 사람이 내게 하려고 화장실로 도망간 적 없어",
+      "propuesta": "다른 사람들이 내 몫까지 계산했으면 해서 계산할 때 화장실로 도망간 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "유명인과 후크업하려고 해본 적 없어",
+      "propuesta": "유명인을 꼬시려고 해본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "음식을 이용한 더러운 성적 벌칙 게임을 해본 적 없어",
+      "propuesta": "과자에 정액을 묻히고 마지막에 사정한 사람이 그걸 먹는 게임을 해본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "누군가의 엉덩이를 핥거나 내 엉덩이를 핥게 해본 적 없어",
+      "propuesta": "누군가의 항문을 핥거나 내 항문을 핥게 해본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "몰래 남의 휴대폰을 읽어 본 적 없어",
+      "propuesta": "몰래 남의 휴대폰을 뒤져 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "제3자를 질투하게 만들려고 누군가와 후크업한 적 없어",
+      "propuesta": "누군가를 질투하게 하려고 다른 사람을 꼬신 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "연애 중에 다른 사람과 후크업한 적 없어",
+      "propuesta": "연애 중에 다른 사람을 꼬신 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "바텐더와 후크업한 적 없어",
+      "propuesta": "술집 직원을 꼬신 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "발로 누군가를 자극해 본 적 없어",
+      "propuesta": "발로 누군가를 자위시킨 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "운전하면서 손으로 누군가를 자극해 본 적 없어",
+      "propuesta": "운전하면서 손으로 누군가를 자위시킨 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "내가 몇 명과 후크업했는지 거짓말한 적 없어",
+      "propuesta": "몇 명과 키스하거나 진한 스킨십을 했는지 거짓말한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "누군가와 후크업했다고 거짓말한 적 없어",
+      "propuesta": "누군가와 키스하거나 진한 스킨십을 했다고 거짓말한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "누군가와 후크업하려고 나 자신에 대해 거짓말한 적 없어",
+      "propuesta": "누군가를 꼬시려고 나 자신에 대해 거짓말한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "누구와 후크업했는지 기억이 안 나서 남이 알려준 적 없어",
+      "propuesta": "누구와 키스했는지 기억이 안 나서 남이 알려준 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "속옷 벗은 뒤 냄새 맡아 본 적 없어",
+      "propuesta": "팬티 벗은 뒤 냄새 맡아 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "성인 크리에이터의 유료 구독을 결제해 본 적 없어",
+      "propuesta": "온리팬스를 유료로 구독해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "나는 오라 배틀에 참가해 본 적이 없다",
+      "propuesta": "오라 배틀에 참가해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "보는 시간보다 뭘 볼지 고르는 데 더 오래 쓴 적 없어",
+      "propuesta": "드라마를 보는 시간보다 뭘 볼지 고르는 데 더 오래 쓴 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "카지노에서 감당할 수 없는 만큼 돈을 잃어 본 적 없어",
+      "propuesta": "카지노에서 15만 원 넘게 잃어 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "누군가 자위하는 걸 들킨 현장을 본 적 없어",
+      "propuesta": "누군가 자위하는 걸 목격한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "나보다 10살 이상 많은 사람과 섹스해 본 적 없어",
+      "propuesta": "나보다 10살 많은 사람과 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "나보다 10살 이상 어린 사람과 섹스해 본 적 없어",
+      "propuesta": "나보다 10살 어린 사람과 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "시골에서 섹스해 본 적 없어",
+      "propuesta": "들판에서 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "누군가 자는 동안 성적으로 장난친 적 없어",
+      "propuesta": "누군가 자는 동안 짓궂은 장난을 친 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "나는 숨을 쉬어 본 적이 없다",
+      "propuesta": "숨을 쉬어 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "하루 생활비보다 비싼 물건을 훔쳐 본 적 없어",
+      "propuesta": "7만 원 넘는 물건을 훔쳐 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "악기 하나라도 제대로 배워 본 적 없어",
+      "propuesta": "악기를 연주할 줄 알았던 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "독재자에게 연민을 느낀 적 없어",
+      "propuesta": "독재자에게 호감을 느낀 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "섹스하다 현장에서 들킨 적 없어",
+      "propuesta": "현행범으로 딱 걸린 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "약에 취한 채 집에 들어오다 들킨 적 없어",
+      "propuesta": "대마에 취한 채 집에 들어오다 들킨 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "시댁이나 처가 식구에게 섹스하다 들킨 적 없어",
+      "propuesta": "장인이나 장모, 시부모에게 섹스하다 들킨 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "내 술 사진을 SNS에 올린 적 없어",
+      "propuesta": "내 술잔 사진을 인스타그램에 올린 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "급성 알코올 중독에 걸린 적 없어",
+      "propuesta": "급성 알코올 중독으로 혼수상태에 빠진 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "다 같이 아는 떼창곡을 이웃이 들을 만큼 크게 틀어 놓고 섹스해 본 적 없어",
+      "propuesta": "레게톤을 들으면서 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "약에 취한 채 섹스해 본 적 없어",
+      "propuesta": "대마에 취한 채 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "약에 너무 취해서 몸을 못 가눌 정도로 망가진 적 없어",
+      "propuesta": "대마에 취해 얼굴이 창백해지고 심하게 몸이 안 좋아진 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "필요할 때 발기가 안 된 적 없어",
+      "propuesta": "섹스 도중에 발기가 풀린 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "밴드 멤버였던 적 없어",
+      "propuesta": "밴드에서 연주해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "향 있는 콘돔을 써본 적 없어",
+      "propuesta": "맛이 첨가된 콘돔을 써본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "부모님 중 누군가가 약에 취한 모습을 본 적 없어",
+      "propuesta": "부모님 중 한 명이 마약에 취한 모습을 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "친구 몸에 토하거나 오줌 싼 적 없어",
+      "propuesta": "누군가의 몸에 토하거나 오줌 싼 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "애널 섹스 후 빼보니 지저분한 게 묻어 나온 적 없어",
+      "propuesta": "애널 섹스 후 뺐더니 성기에 똥이 묻어 나온 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "친구가 누군가와 후크업하도록 도와준 적 없어",
+      "propuesta": "친구가 맘에 드는 사람을 꼬실 수 있게 도와준 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "직원이 '맛있게 드세요'라고 했는데 무심코 '네, 맛있게 드세요'라고 답한 적 없어",
+      "propuesta": "직원이 ‘맛있게 드세요’라고 했는데 무심코 ‘댁도요’라고 답한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "데이팅 앱에서 만난 사람과 섹스해 본 적 없어",
+      "propuesta": "틴더에서 만난 사람과 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "향 있는 콘돔 낀 성기에 오럴해 준 적 없어",
+      "propuesta": "맛이 첨가된 콘돔을 낀 성기에 오럴해 준 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "상대에게 알리지 않고 갑자기 오르가슴을 느낀 적 없어",
+      "propuesta": "상대에게 미리 알리지 않고 사정한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "부모님과 같이 있을 때 약에 취해 본 적 없어",
+      "propuesta": "부모님과 같이 있을 때 술에 취해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "3일 넘게 계속 약에 취해 있던 적 없어",
+      "propuesta": "사흘 넘게 연속으로 술에 취한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "아침부터 약에 취해 본 적 없어",
+      "propuesta": "아침부터 술에 취한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "혼자 약에 취해 본 적 없어",
+      "propuesta": "혼자 술에 취한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "자기 성기에 입이 닿는지 몸을 접어 본 적 없어",
+      "propuesta": "내 성기를 스스로 빨아 보려고 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "나보다 10살 넘게 많거나 어린 사람과 후크업한 적 없어",
+      "propuesta": "나보다 10살 넘게 많거나 어린 사람과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "나보다 5살 넘게 많거나 어린 사람과 후크업한 적 없어",
+      "propuesta": "나보다 5살 넘게 많거나 어린 사람과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "제3자를 상처 주려고만 누군가와 후크업한 적 없어",
+      "propuesta": "제3자의 마음을 상하게 하려고 누군가와 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "너무 외로워서 아무하고나 후크업한 적 없어",
+      "propuesta": "너무 외로워서 아무하고나 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "불쌍해서 누군가와 후크업한 적 없어",
+      "propuesta": "불쌍해서 누군가와 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "여기 있는 누군가와 후크업한 적 없어",
+      "propuesta": "여기 있는 누군가와 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "방금 토한 사람과 후크업한 적 없어",
+      "propuesta": "방금 토한 사람과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "별로 안 좋아하는 사람과 후크업한 적 없어",
+      "propuesta": "마음에 들지 않는 사람과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "애인 있는 사람과 후크업한 적 없어",
+      "propuesta": "애인 있는 사람과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "후크업하고 바로 후회한 적 없어",
+      "propuesta": "누군가와 키스하거나 진한 스킨십을 하고 바로 후회한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "하룻밤에 서로 다른 성별의 두 명 이상과 후크업한 적 없어",
+      "propuesta": "하룻밤에 서로 다른 성별의 두 명 이상과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "하룻밤에 두 명 이상과 후크업한 적 없어",
+      "propuesta": "하룻밤에 두 명 이상과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "동시에 두 명과 후크업한 적 없어",
+      "propuesta": "두 사람과 동시에 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "친구도 후크업했던 같은 사람과 후크업한 적 없어",
+      "propuesta": "친구가 키스하거나 진한 스킨십을 한 사람과 나도 그렇게 해본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "베프와 후크업한 적 없어",
+      "propuesta": "베프와 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "지금 이 문장을 읽는 사람과 후크업한 적 없어",
+      "propuesta": "지금 이 문장을 읽는 사람과 키스하거나 진한 스킨십을 한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "외국인과 후크업하거나 섹스해 본 적 없어",
+      "propuesta": "외국인과 키스하거나 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "친구의 전 애인과 후크업하거나 섹스해 본 적 없어",
+      "propuesta": "친구의 전 애인과 키스하거나 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "여러 명이 같이 자위하는 자리에 있어 본 적 없어",
+      "propuesta": "여러 명이 같이 자위해 본 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "누군가와 후크업한 사실 자체를 완전히 잊어버린 적 없어",
+      "propuesta": "키스하거나 진한 스킨십을 했던 사람을 완전히 잊어버린 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "여기 있는 누군가와 후크업하고 싶다고 생각한 적 없어",
+      "propuesta": "여기 있는 누군가와 키스하거나 진한 스킨십을 하고 싶다고 생각한 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "섹스 중 음경 아래쪽 피부가 찢어진 적 없어",
+      "propuesta": "섹스 중 음경의 포피소대가 찢어진 적 없어"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "난 여기 있는 누구와도 후크업 안 할 거야",
+      "propuesta": "난 여기 있는 누구와도 키스하거나 진한 스킨십을 하지 않을 거야"
     }
   ],
   "siguiente": [
