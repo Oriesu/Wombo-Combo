@@ -107,7 +107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          179
         ]
       ]
     },
@@ -498,12 +498,446 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 78,
       "original": "Ini-d 3 n yiberdan iwakken ad teǧǧeḍ trace ɣef ex-ik.",
       "propuesta": "Ini-d 3 n yiberdan iwakken ad teǧǧeḍ lǧerra ɣef win yid-k yellan zik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 80,
+      "original": "Ini-d 3 n yiberdan iwakken ad tferḍeḍ rriḥa n yiḍarren-ik mi ara tekkseḍ isebbaḍen.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad teffreḍ rriḥa diri n yiḍarren-ik mi ara tekkseḍ isebbaḍen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tefkiḍ-d gaz.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tfukkeḍ-d aberraḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "Ini-d 3 n yiberdan iwakken ad tesbanḍ accident amzun d tidet.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad tesbanḍ yiwen n lexṣara amzun d tidet."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Ini-d 3 n yiberdan iwakken ad tiliḍ viral deg internet.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad k-issinen aṭas n yimdanen deg Internet."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "Ini-d 3 n yiberdan iwakken ad terrḍ l'alcool ɣer club war ma k-id-ttafen.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad terreḍ ccrab ɣer umkan n unecreḥ n yiḍ war ma k-id-ttafen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Ini-d 3 n yiberdan iwakken ad tferḍeḍ hickey i yellan deg yiri-k.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad teffreḍ lǧerra n usuden i yellan deg yiri-k."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "Ini-d 3 n yiberdan iwakken ad txellṣeḍ ma ulac carte, ulac cash.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad txellṣeḍ ma ulac takarḍa n lbanka, ulac idrimen deg ufus-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Ini-d 3 n yismal i d-yemmalen yiwen nationaliste extremiste.",
+      "propuesta": "Ini-d 3 n yismal i d-yemmalen yiwen i yellan deg tama n uyeffus aṭas deg tsertit."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Ini-d 3 n yismal i d-yemmalen fuckboy neɣ coureur.",
+      "propuesta": "Ini-d 3 n yismal i d-yemmalen yiwen yettnadin dima ɣef teqcicin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Ini-d 3 n tifyar i izmer ad yini employé n bar i yettḥawalen ad ysedhu client.",
+      "propuesta": "Ini-d 3 n tifyar i yettini win yettnadin dima ɣef teqcicin iwakken ad tent-yesɛu."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Ini-d 3 n tifyar i tzemreḍ ad tiniḍ deg entretien d deg présentation n jouets érotiques.",
+      "propuesta": "Ini-d 3 n tifyar i tzemreḍ ad tiniḍ deg umeslay n usuter n uxeddim u deg tmeɣra n wuraren n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "Ini-d 3 n liquids ideg tzemreḍ ad teɛummeḍ.",
+      "propuesta": "Ini-d 3 n tɣawsiwin izerbuben ideg tzemreḍ ad teɛummeḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "Ini-d 3 n yimukan ideg yella-d vomi-ik.",
+      "propuesta": "Ini-d 3 n yimukan ideg terriḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "Ini-d 3 n yimukan strange i masturbation.",
+      "propuesta": "Ini-d 3 n yimukan ur nelli d lɛada i tukksa n lebɣi n tuzzuft iman-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Ini-d 3 n lɛwayed strange n yiselmaden.",
+      "propuesta": "Ini-d 3 n lɛwayed n yiselmaden i k-yessufuɣen seg leɛqel-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Ini-d 3 n yimukan neɣ paysages i k-icebbḥen aṭas i twalaḍ yakan.",
+      "propuesta": "Ini-d 3 n tɣawsiwin icebḥen aṭas i twalaḍ yakan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "Ini-d 3 n lweqt icebḥen deg toilettes.",
+      "propuesta": "Ini-d 3 n lweqt icebḥen deg tazeqfaɣt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "Ini-d 3 n situations ideg d axir ad tjemɛeḍ acebbub-ik.",
+      "propuesta": "Ini-d 3 n tegnatin ideg d axir ad tjemɛeḍ acebbub-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Ini-d 3 n situations ideg ara tessawleḍ «Leqbayel, avanti!»",
+      "propuesta": "Ini-d 3 n tegnatin ideg ara tessawleḍ «Tanmirt i tmurt-iw!»"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Ini-d 3 n tikkal ideg teǧǧiḍ win yid-k deg rendez-vous ad yexleṣ facture.",
+      "propuesta": "Ini-d 3 n tikkal ideg teǧǧiḍ win yid-k deg temlilit ad ixelleṣ lḥisab."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Ini-d 3 n situations ideg ur ilaq ara akken tebɣuḍ ad tɣelḍeḍ deg yisem.",
+      "propuesta": "Ini-d 3 n tegnatin ideg ur ilaq ara ad tɣelḍeḍ deg yisem."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Ini-d 3 n situations i naked photo.",
+      "propuesta": "Ini-d 3 n tegnatin i wakken ad teṭṭfeḍ tugna n yiman-ik ɛaryan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Ini-d 3 n situations n lḥecma n tidet i k-ḍran mi telliḍ d ameẓẓyan.",
+      "propuesta": "Ini-d 3 n tɣawsiwin n lḥecma n tidet i nexdem akk mi nella d imeẓẓyanen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Ini-d 3 n sebbat iɣef ara teffɣeḍ «ɣer ṣṣayd» deg ubrid.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara teddeḍ deg umkan n unecreḥ n yiḍ iwakken ad tafeḍ yiwen i wassaɣ n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "Ini-d 3 n sebbat iɣef ara d-qqimeḍ ɛaryan deg musée.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara teqqimeḍ ɛaryan deg usalay."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Ini-d 3 n sebbat iɣef ara tettekkiḍ deg concours télé.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara tettekkiḍ deg wurar n tilibizyu."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer émission de rencontre.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara tettekkiḍ deg wahil n tilibizyu n timliliyin n tayri."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer rendez-vous akked urgaz n 85 n yiseggasen.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara temlileḍ deg tayri akked urgaz n 85 n yiseggasen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Ini-d 3 n tɣawsiwin i tzemreḍ ad terrḍ deg «caisse» n plombier.",
+      "propuesta": "Ini-d 3 n tɣawsiwin i tzemreḍ ad terreḍ gar yidarren n win ixeddmen aman mi ara d-teban tẓekka-s."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Ini-d 3 n yimdanen i ilaq ad ruḥen ɣer Turkiya i greffe de cheveux.",
+      "propuesta": "Ini-d 3 n yimdanen i ilaq ad sɛun acebbub-nsen tikelt nniḍen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Ini-d 3 n lmakla i txeddmeḍ dima, maca ma yečča-tent chef n tidet ad tent-isuṣef.",
+      "propuesta": "Ini-d 3 n lmakla i txeddmeḍ dima, maca ma yečča-tent Gordon Ramsay ad tent-isuṣef."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "Ini-d 3 n propositions iɣef ara tiniḍ «ih» war ccek.",
+      "propuesta": "Ini-d 3 n yisumar iɣef ara tiniḍ «ih» imir-nni."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Ini-d 3 n tests n survie iɣef ara teffɣeḍ d amezwaru.",
+      "propuesta": "Ini-d 3 n tirmitin n tmennaɛt n tudert ideg izemreḍ ad ternuḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Ini-d 3 n situations diri ugar n ad tafeḍ ulac papier toilette deffir ma tfukkeḍ.",
+      "propuesta": "Ini-d 3 n tegnatin diri am mi ara texdmeḍ tazekka u ad tafeḍ ulac lkaɣeḍ n tazeqfaɣt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer tmezgida zik n ṣṣbeḥ.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer umkan n taẓallit s uselkim n ddaw imeẓẓi."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Ini-d 3 n sebbat iɣef ara tawiḍ beurre ɣer rendez-vous-ik i d-iteddun n Tinder.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara tawiḍ udi ɣer temlilit-ik i d-iteddun n Tinder."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Ini-d 3 n sebbat iɣef ara terrḍ pénis deg fontaine de chocolat.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara terreḍ uzuf-ik deg tala n ccukulata."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Ini-d 3 n sebbat iwakken ad tekkseḍ tugniwin-ik akked ex-ik.",
+      "propuesta": "Ini-d 3 n sebbat iwakken ur tekkseḍ ara tugniwin-ik akked win yid-k yellan zik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Ini-d 3 n sebbat iɣef ara tferḍeḍ stories Instagram-ik i yiwen.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara teffreḍ tugniwin-ik n kra n wakud deg Instagram i yiwen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Ini-d 3 n sebbat iɣef ara teldiḍ compte OnlyFans.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara teldiḍ amiḍan deg OnlyFans."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Ini-d 3 n sebbat iɣef ara tqebleḍ axeddim n uzenzi n bracelets souvenirs deg umḍiq n touristes.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara tqebleḍ axeddim n kra n wakud i uznuzu n imeqyasen n ufus deg ssuq yellan ɣer tama n yilel."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ini-d 3 n sebbat iɣef compte OnlyFans n umurar i ɣur-k ɣer zelmaḍ ara yeddu aṭas.",
+      "propuesta": "Ini-d 3 n sebbat iɣef amiḍan n OnlyFans n umurar i yellan ɣer zelmaḍ-ik yezmer ad yerbeḥ aṭas."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ini-d 3 n sebbat iɣef ara tɛeddiḍ ɣer tama-nniḍen n ubrid.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara temlileḍ deg tayri akked yiwen n tuzzuft am kečč."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "Ini-d 3 n réactions ara txedmeḍ ma d-k-ṭṭfen deg trahison.",
+      "propuesta": "Ini-d 3 n tigawin ara txedmeḍ ma d-k-ṭṭfen txedmeḍ lxiyana."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Ini-d 3 n red flags i d-yettbanen mi ara tessneḍ yiwen.",
+      "propuesta": "Ini-d 3 n yismal i k-yettaken aḥader mi ara tessneḍ yiwen amaynut."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Ini-d 3 n yilugan igejdanen iwakken relation akked sex-friend ad teddu.",
+      "propuesta": "Ini-d 3 n yilugan igejdanen iwakken assaɣ n tuzzuft akked umeddukel war tayri ad yeddu."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "Ini-d 3 n tiririyin ara d-tefkeḍ ma yenna-d serveur «D acu ara awiɣ?».",
+      "propuesta": "Ini-d 3 n tiririyin ara d-tefkeḍ ma yenna-d win ixeddmen deg lbar «D acu ara d-awiɣ?»"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "Ini-d 3 n situations ideg ilaq-ik iles-ik.",
+      "propuesta": "Ini-d 3 n tegnatin ideg iles-ik yezmer ad k-yeɛiwen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "Ini-d 3 n situations ideg d axir ad teskidbeḍ wala ad tiniḍ tidet.",
+      "propuesta": "Ini-d 3 n tegnatin ideg d axir ad teskidbeḍ wala ad tiniḍ tidet."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Ini-d 3 n situations ideg ur tettidirḍ ara war lubrifiant.",
+      "propuesta": "Ini-d 3 n tegnatin ideg ilaq ddwa n usemlil deg tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Ini-d 3 n tactiques iwakken ad tekcmeḍ ɣer club war ma txellṣeḍ.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad tekcmeḍ ɣer umkan n unecreḥ n yiḍ war ma txellṣeḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "Ini-d 3 n «méthodes» iwakken ad tsemɣureḍ pénis.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad tsemɣureḍ uzuf."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Ini-d 3 n yiberdan iwakken ad tesneɣseḍ aqraḥ n muscles deffir sexe.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ur k-ttaqqaren ara leɛḍal deffir wassaɣ n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Ini-d 3 n types n punition i k-yesseḥmayen.",
+      "propuesta": "Ini-d 3 n wanawen n uɛaqeb i k-yesseḥmayen lebɣi n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Ini-d 3 n yiberdan n usemres n corde.",
+      "propuesta": "Ini-d 3 n yiberdan n usemres n umrar."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Ini-d 3 n yisemras strange n brosse à dents électrique.",
+      "propuesta": "Ini-d 3 n yisemras ur nettwaḥsab ara n ufexxar n tuɣmas s trisiti."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Ini-d 3 n yiberdan n usemres n pommeau de douche.",
+      "propuesta": "Ini-d 3 n yiberdan n usemres n uqerru n ddic."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Ini-d 3 n «avantages» n ad truḥeḍ ɣer bordel akked baba-k.",
+      "propuesta": "Ini-d 3 n lfaydat n ad truḥeḍ ɣer bordel akked baba-k."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Ini-d 3 n avantages n ad tiliḍ akked yiwen meẓẓiy deg lqedd.",
+      "propuesta": "Ini-d 3 n lfaydat n ad tiliḍ akked yiwen meẓẓi deg lqedd."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Ini-d 3 n avantages n ad tiliḍ akked yiwen ur yettwali ara.",
+      "propuesta": "Ini-d 3 n lfaydat n ad tiliḍ akked yiwen ur yettwali ara."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "Ini-d 3 n avantages n yidmaren imeẓẓyanen.",
+      "propuesta": "Ini-d 3 n lfaydat n yidmaren imeẓẓyanen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Ini-d 3 n défauts imeqqranen n win i yellan ɣer uyeffus-ik.",
+      "propuesta": "Ini-d 3 n tuccḍiwin timeqqranin n win i yellan ɣer uyeffus-ik."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    180
   ]
 }
 <!-- AUDIT-END -->
