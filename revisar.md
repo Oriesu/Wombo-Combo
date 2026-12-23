@@ -77,6 +77,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          69
+        ]
       ]
     },
     "non_ios": {}
@@ -235,12 +241,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 21,
       "original": "རེས་མོ་བཞིན་དུ་གློག་བརྙན་གྱི་མི་ངན གི་མིང་སླབ",
       "propuesta": "རེས་མོ་བཞིན་དུ་གློག་བརྙན་གྱི་མི་ངན་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "ཚ་དྲོད་བཟོ་ནི་ལུ་སྤྱོད་འོང་མནོ་བའི་ཟ་ཆས་གསུམ་སླབ།",
+      "propuesta": "འཁྲིག་འདོད་སྦོམ་སུ་བཟོ་ནིའི་དོན་ལུ་སྤྱོད་ནིའི་ཟ་ཆས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "ཁྱོད་དང་གཅིག་ཁར porn བལྟ་ཚུགས་པའི་ཆ་རོགས་གསུམ་སླབ།",
+      "propuesta": "ཁྱོད་དང་གཅིག་ཁར འཁྲིག་པའི་པར་བརྙན་ བལྟ་ཚུགས་པའི་ཆ་རོགས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "གཟུགས་སྦོམ་དྲགས་ཟེར་སྐད་གྲགས་ཅན་གསུམ་སླབ...",
+      "propuesta": "ག་ཅི་ཅིག་སྦོམ་དྲགས་ཡོདཔ་ལས་སྐད་གྲགས་ཅན་འགྱོ་མི་གསུམ་སླབ..."
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "beauty salon ནང་བྱུང་སྲིད་པའི་དགོད་བྲོའི་ལས་གསུམ་སླབ།",
+      "propuesta": "མཛེས་བཟོ་ཁང་ནང་བྱུང་སྲིད་པའི་དགོད་བྲོའི་ལས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "གཅིག་པུ་སྡོད་ནི་ལེགས་པའི་རྒྱུ་མཚན་གསུམ་སླབ།",
+      "propuesta": "དགའ་རོགས་མེད་པར་སྡོད་ནི་ལེགས་པའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "sex shop ནང་ཉོ་འོང་མནོ་བའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "འཁྲིག་པའི་ཅ་ཆས་བཙོང་སའི་ཚོང་ཁང་ནང་ཉོ་འོང་མནོ་བའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "hangover དང་གཉིད་སད་ཚེ་སླབ་ནིའི་ཚིག་གསུམ་སླབ།",
+      "propuesta": "ཆང་འཐུང་ཚར་བའི་ནངས་པ་མགུ་ན་སྟེ་གཉིད་སད་ཚེ་སླབ་ནིའི་ཚིག་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Viagra མང་དྲགས་ལེན་ཞིནམ་ལས date ཆ་མེད་བཏང་བ་ཅིན་འབད་ནིའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "Viagra མང་དྲགས་ལེན་ཞིནམ་ལས་དགའ་རོགས་དང་འཕྱད་ནི་ཆ་མེད་བཏང་བ་ཅིན་འབད་ནིའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "རང་གི porn གློག་བརྙན་ནང་འབད་འོང་མནོ་བའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "རང་གི འཁྲིག་པའི་པར་བརྙན་ གློག་བརྙན་ནང་འབད་འོང་མནོ་བའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "date འགྱོ་མི་ཅིག་ལུ་བྱིན་ནིའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "དགའ་མི་ཅིག་ལུ་གསོལ་ར་བྱིན་ནིའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "threesome ནང་སླབ་མི་ཉན་པའི་ཚིག་གསུམ་སླབ།",
+      "propuesta": "མི་གསུམ་གཅིག་ཁར་འཁྲིག་པ་འབད་བའི་སྐབས་སླབ་མི་ཉན་པའི་ཚིག་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "date ཧེ་མ་གྲ་སྒྲིག་འབད་ནིའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "དགའ་མི་དང་འཕྱད་ནིའི་ཧེ་མ་གྲ་སྒྲིག་འབད་ནིའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "nightclub གི་མུན་ཁང་ནང་བྱུང་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ གི་མུན་ཁང་ནང་བྱུང་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Ouija board སྤྱོད་དུས་བྱུང་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "Ouija གི་པང་ལེབ་ཀྱིས་རྩེདམོ་རྩེདཔ་ད་བྱུང་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "འཁྲིག་བསམ་སྐོར live stream འབད་དུས་འཛོལ་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "འཁྲིག་བསམ་སྐོར་ཐད་བསྒྱུར་ལས་རིམ་སྟོནམ་ད་འཛོལ་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "nightclub གི་ཆབ་གསང་ནང་ཐོབ་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ གི་ཆབ་གསང་ནང་ཐོབ་སྲིད་པའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "micropenis གི་ཚབ་ལུ་ཁ་སྐོང་འབད་ནིའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "ཕོའི་མཚན་མ་ཧ་ཅང་ཆུང་ཀུ་ཨིན་པའི་ཁ་སྐོང་ལུ་འབད་ཚུགས་པའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "taxi ནང་དང་ཉལ་ཁྲི་གུ་གཉིས་ཆ་ར་སླབ་ཚུགས་པའི་ཚིག་གསུམ་སླབ།",
+      "propuesta": "གླ་འཁོར་ནང་དང་ཉལ་ཁྲི་གུ་གཉིས་ཆ་ར་སླབ་ཚུགས་པའི་ཚིག་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "རང་གི་འཁྲིག་འདོད་ལུ་དོགས་པ་བཟོ་བའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "རང་ག་ལུ་འཁྲིག་འདོད་སྐྱེདཔ་ཨིན་ན་དོགས་པ་བཟོ་བའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "nightclub ཆབ་གསང་བཟུམ་བཙོག་པའི་ཅ་ལ་གསུམ་སླབ།",
+      "propuesta": "ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ ཆབ་གསང་བཟུམ་བཙོག་པའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "WhatsApp འཕྲིན་མཇུག་ཤོས་ལུ་ལན་མ་བྱིན་པའི་ཁ་གསལ་གསུམ་སླབ།",
+      "propuesta": "WhatsApp འཕྲིན་མཇུག་ཤོས་ལུ་ལན་མ་བྱིན་པའི་ཁ་གཏམ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "ཁ་གི་འཁྲིག་སྤྱོད་ཁ་གཞན་འགྱོ་བ་མེན་པའི་ཁ་གསལ་གསུམ་སླབ།",
+      "propuesta": "ཁ་གི་འཁྲིག་སྤྱོད་འབད་མི་འདི་རང་གི་དགའ་རོགས་ལུ་སྙིང་མེདཔ་མེན་ཟེར་སླབ་ནིའི་ཁ་གཏམ་གསུམ་སླབ།"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    70
   ]
 }
 <!-- AUDIT-END -->
