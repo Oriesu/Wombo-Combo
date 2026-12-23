@@ -242,7 +242,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          64
+          124
         ]
       ]
     }
@@ -6323,12 +6323,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "एक गोड़ पर मेज के चारो ओर घूमऽ। नाकाम त 3 घूँट",
       "propuesta": "एक गोड़ पर मेज के चारो ओर कूदते घूमऽ। नइ कर पइलऽ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "हर खिलाड़ी के गले लगना करऽ, नइ त 2 घूँट पीऽ",
+      "propuesta": "हर खिलाड़ी के गले लगावऽ, नइ त 2 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "अपन लिंग के सब खिलाड़ी के एक छोट चुम्मा देऽ, नइ त 3 घूँट",
+      "propuesta": "अपन जइसन लिंग वाला सब खिलाड़ी के एगो छोट चुम्मा देऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Instagram पर दिखे वाला पहिला गैर-मशहूर आदमी के 5 फोटो लाइक करऽ, कि 3 घूँट पीऽ",
+      "propuesta": "इंस्टाग्राम पर दिखे वाला पहिला गैर-मशहूर आदमी के 5 फोटो लाइक करऽ, कि 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "«kayak» उल्टा हिज्जे करऽ। नइ कर पइलऽ त एक बढ़िया गिलास पानी पीऽ; कर पइलऽ त 3 घूँट",
+      "propuesta": "«नयन» शब्द के अक्षर उल्टा क्रम में बोलऽ। नइ कर पइलऽ त एक बढ़िया गिलास पानी पीऽ; कर पइलऽ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "WhatsApp के पहिला निजी चैट में प्यार जतावऽ—परिवार कि ग्रुप नइ—कि 4 घूँट पीऽ",
+      "propuesta": "व्हाट्सऐप के पहिला निजी चैट में प्यार जतावऽ—परिवार कि ग्रुप नइ—कि 4 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "---- के 7 सेकंड तोर गांड़ दबावे देऽ। केहू मना करे त 3 घूँट",
+      "propuesta": "---- के 7 सेकंड तोर गांड़ दबावे देऽ। जे मना करे ऊ 3 घूँट पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "बाकी खिलाड़ी से पालतू करवावऽ आउर बिल्ली जइसन म्याऊँ/घुरघुर करऽ, नइ त 3 घूँट",
+      "propuesta": "बाकी खिलाड़ी के तोरा सहलावे देऽ आउ बिल्ली जइसन म्याऊँ आउ घुरघुर करऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "अपन नाम उल्टा हिज्जे करऽ। गलती त पीऽ",
+      "propuesta": "अपन नाम के अक्षर उल्टा क्रम में बोलऽ। गलती त पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "---- के चुनौती देऽ कि «BEEEEEER!» सबसे देर तक चिल्लावे। पहिले रुकल 3 घूँट पीतइ",
+      "propuesta": "---- के चुनौती देऽ कि «बियऽऽऽऽर!» जेतना देर हो सके चिल्लावे। पहिले रुके वाला 3 घूँट पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "जे खिलाड़ी चाहऽ ओकरा घूरत रहना मुकाबला देऽ। पहिले पलक झपकावऽ कइल 3 घूँट पीतइ",
+      "propuesta": "जे खिलाड़ी चाहऽ ओकरा चुनौती देऽ: एक-दोसरा के आँख में देखऽ। पहिले पलक झपकावे वाला 3 घूँट पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "एक जीभ जीभ घुमावे वाला वाक्य सही बोलऽ, नइ त 3 घूँट",
+      "propuesta": "कोनो जीभ उलझावे वाला वाक्य एकदम सही बोलऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "जे खिलाड़ी चाहऽ ओकर चित्र बनावऽ। केहू पहिचान नइ पइलक त तू पीऽ; पहिचान गेल त चित्र वाला पीतइ",
+      "propuesta": "जे खिलाड़ी चाहऽ ओकर चित्र बनावऽ। केहू पहिचान नइ पइलक त तू पीऽ; पहिचान गेल त जेकर चित्र बनवलऽ, ऊ पीतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "सबसे असल-जइसन पेनिस खींच करऽ",
+      "propuesta": "सबसे असली जइसन लिंग के चित्र बनावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Kyrgyzstan के राजधानी बतावऽ, नइ त 2 घूँट पीऽ। कठिन किस्मत",
+      "propuesta": "किर्गिस्तान के राजधानी बतावऽ, नइ त 2 घूँट पीऽ। अब भुगतऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "एक दौर ---- आउर तू गले लगना में रहऽ, नइ त 3-3 घूँट पीऽ",
+      "propuesta": "एक दौर ---- आउ तू एक-दोसरा के गले लगाके रहऽ, नइ त 3-3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "एक दौर तू गेम के वाचक हउ: जे कुछ हो रहल हइ सब बयान करऽ, नइ त 2 घूँट",
+      "propuesta": "एक दौर तू खेल के कमेंटेटर हउ: जे कुछ हो रहल हइ सब बतावऽ, नइ त 2 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "एक दौर जब बोलना हो हाथ उठावऽ आउर इजाजत के रुकना करऽ, नइ त 3 घूँट",
+      "propuesta": "एक दौर जब बोलना हो हाथ उठावऽ आउ इजाजत मिले तक रुकऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "ग्रुप तय करतइ केकरा DM में «मिलबऽ?» लिखबऽ। मना त 3 घूँट",
+      "propuesta": "ग्रुप तय करतइ केकरा डीएम में «मिलबऽ?» लिखबऽ। मना त 3 घूँट पीऽ"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    65
+    125
   ]
 }
 <!-- AUDIT-END -->
