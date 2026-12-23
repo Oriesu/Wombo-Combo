@@ -148,6 +148,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {
@@ -873,11 +879,305 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "다 같이 파티에 갔다고 해보자. 누가 제일 먼저 잠들고, 누가 급성 알코올 중독에 걸리고, 누가 파티 주최자와 잘까?",
       "propuesta": "다 같이 파티에 갔다고 해보자. 누가 제일 먼저 잠들고, 누가 급성 알코올 중독으로 혼수상태에 빠지고, 누가 파티 주최자와 잘까?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "----이/가 물 한 통을 네 머리 위로 전부 부어",
+      "propuesta": "----에게 물 한 통을 네 머리 위로 전부 붓게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "----이/가 장소를, ----이/가 포즈를 정해. 한 라운드 동안 그 장소에서 그 포즈로 있고, 다른 사람들이 마음대로 꾸미게 해",
+      "propuesta": "----에게 장소를, ----에게 포즈를 정하게 해. 한 라운드 동안 그 장소에서 그 포즈로 있고, 다른 사람들이 원하는 옷과 장식으로 꾸미게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "----이/가 네 귀에 질문을 속삭여. 답은 모두 들리게 말해. 질문이 궁금한 사람은 옷 한 벌을 벗어야 해. 그 사람의 귀에 질문을 속삭여 줘",
+      "propuesta": "----에게 네 귀에 질문을 속삭이게 해. 답은 모두 들리게 말해. 질문이 궁금한 사람은 옷 한 벌을 벗어야 해. 그 사람의 귀에 질문을 속삭여 줘"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "너와 ----은/는 등을 맞대고 폰섹스 연기를 해. 다른 사람들이 너희의 연기를 평가해",
+      "propuesta": "너와 ----, 둘이 등을 맞대고 폰섹스 연기를 해. 다른 사람들이 너희의 연기를 평가해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ----, ----은/는 각자 먹을 수 있는 걸 하나씩 찾아. 마지막에 다 섞어서 네가 먹거나 마셔",
+      "propuesta": "----, ----, ----, ----, ----에게 각자 먹을 수 있는 걸 하나씩 찾아오게 해. 마지막에 다 섞어서 네가 먹거나 마셔"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "한 라운드 내내 무릎 꿇고 ----을/를 칭찬해",
+      "propuesta": "한 라운드 내내 무릎을 꿇고 ----에게 찬양을 바쳐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "여기 모두가 아는 노래에 맞춰 ----과/와 춤춰.",
+      "propuesta": "----에게 탱고를 같이 추자고 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "각 플레이어가 단어를 하나씩 골라. 그 단어가 모두 들어간 메시지를 누군가에게보내",
+      "propuesta": "각 플레이어가 단어를 하나씩 골라. 그 단어가 모두 들어간 메시지를 누군가에게 보내"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "다른 플레이어들은 각자 네 몸에서 원하는 곳을 한 번 때리거나 플레이어 수만큼 스쿼트를 해",
+      "propuesta": "다른 플레이어들이 각자 네 몸에서 원하는 곳을 한 번 때리게 하거나, 네가 다른 플레이어 한 명당 스쿼트 하나씩 해."
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "가장 많이 쓰는 메신저 프로필 사진을 다른 사람들이 고른 사진으로 바꿔. 오늘 밤 끝날 때까지 못 바꿔",
+      "propuesta": "카톡 프로필 사진을 다른 사람들이 고른 사진으로 바꿔. 오늘 밤 끝날 때까지 못 바꿔"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "SNS를 열고 처음 보이는 사진에 '와, 개핫하다 🔥'라고 댓글 달아",
+      "propuesta": "인스타그램을 열고 처음 보이는 사진에 ‘와, 개핫하다 🔥’라고 댓글 달아"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "아무 SNS 스토리 하나를 골라 다른 사람들이 시키는 내용으로 답장해",
+      "propuesta": "아무 인스타 스토리 하나를 골라 다른 사람들이 시키는 내용으로 답장해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "네가 꾼 야한 꿈 하나를 얘기해",
+      "propuesta": "몽정했던 꿈 하나를 얘기해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "5분마다 시간을 외쳐. 까먹으면 다른 사람들이 널 놀려도 돼",
+      "propuesta": "5분마다 시간을 외쳐. 까먹으면 다른 사람들이 널 욕해도 돼"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "SNS를 열고 처음 보이는 일반인 사진 5장에 연속으로 좋아요 눌러",
+      "propuesta": "인스타그램을 열고 처음 보이는 일반인 사진 5장에 연속으로 좋아요 눌러"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "최근 채팅 목록에서 첫 1:1 대화 상대에게 사랑한다고 고백해. 가족이나 단톡방은 제외",
+      "propuesta": "카톡 채팅 목록에서 첫 1:1 대화 상대에게 사랑한다고 고백해. 가족이나 단톡방은 제외"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "----이/가 네 귀에 손가락 하나를 넣게 해",
+      "propuesta": "----에게 네 귀에 손가락 하나를 넣게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "----이/가 네 SNS 계정으로 스토리 하나를 올리게 해. 게임 끝날 때까지 지우면 안 돼",
+      "propuesta": "----에게 네 인스타 계정으로 스토리 하나를 올리게 해. 게임 끝날 때까지 지우면 안 돼"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "----이/가 네 몸에 침 뱉게 해",
+      "propuesta": "----에게 네 몸에 침을 뱉게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "----이/가 찬물 한 컵을 네게 끼얹게 해",
+      "propuesta": "----에게 찬물 한 컵을 네게 끼얹게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "----과/와 '안녀어어어엉!'을 누가 더 오래 말하나 대결해. 먼저 멈춘 사람이 져",
+      "propuesta": "----에게 ‘안녀어어어엉!’을 누가 더 오래 말하나 대결을 신청해. 먼저 멈춘 사람이 져"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "영어 알파벳 A부터 Z까지 각 글자로 시작하는 나라를 하나씩 말해. 몇 개나 할 수 있어?",
+      "propuesta": "한글 자음 ㄱ부터 ㅎ까지 각각으로 시작하는 나라를 하나씩 말해. 몇 개나 할 수 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "다음 2라운드 동안 너와 맞은편 플레이어는 서로의 도전을 대신 수행해",
+      "propuesta": "다음 2라운드 동안 너와 맞은편 플레이어는 두 사람에게 나오는 도전을 모두 수행해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "이번 라운드 내내 너와 ----은/는 계속 껴안고 있어",
+      "propuesta": "이번 라운드 내내 ----에게 꼭 붙어서 서로 껴안고 있어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "노래 하나를 시작해. ----이/가 이어서 불러야 해",
+      "propuesta": "노래 하나를 시작해. ----에게 이어서 부르게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "----이/가 고른 사람에게 '나 오늘 쓰리섬 할 것 같아'라고 보내고 바로 '아 잘못 보냈다'라고 보내",
+      "propuesta": "----에게 사람 한 명을 고르게 해. 그 사람에게 ‘나 오늘 쓰리섬 할 것 같아’라고 보내고 바로 ‘아 잘못 보냈다’라고 보내"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "최근 채팅 목록의 세 번째 사람에게 섹스하자고 메시지 보내",
+      "propuesta": "카톡 채팅 목록의 세 번째 사람에게 섹스하자고 메시지 보내"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "다른 사람들이 고른 비공개 SNS 계정에 팔로우 요청을 보내. 게임 끝나기 전에 받아주면 흉내를 낼 사람을 한 명 골라",
+      "propuesta": "다른 사람들이 고른 비공개 인스타 계정에 팔로우 요청을 보내. 게임 끝나기 전에 받아주면 흉내를 낼 사람을 한 명 골라"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "트림하는 것처럼 네 이름을 말해",
+      "propuesta": "트림하면서 네 이름을 말해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "----과/와 팔씨름해. 이긴 사람이 고른 노래를 진 사람이 흥얼거려",
+      "propuesta": "----에게 팔씨름 대결을 신청해. 이긴 사람이 고른 노래를 진 사람이 흥얼거려"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "----과/와 프리스타일 랩 배틀해",
+      "propuesta": "----에게 프리스타일 랩 배틀을 신청해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "손에 제일 먼저 잡히는 물건을 이용해 10초 동안 자위하는 척해",
+      "propuesta": "손에 제일 먼저 잡히는 물건을 10초 동안 손으로 자위시켜 주는 척해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "누군가에게 음성메시지를 보내면서 인생 최고의 오르가슴을 느끼는 척해",
+      "propuesta": "누군가에게 카톡 음성메시지로 인생 최고의 오르가슴 소리를 연기해서 보내"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "----과/와 눈을 마주치고 번갈아 레게톤 가사에 나올 법한 작업 멘트를 말해. 먼저 웃거나 막히는 사람이 져",
+      "propuesta": "----의 눈을 보면서 번갈아 레게톤 가사에 나올 법한 작업 멘트를 말해. 먼저 웃거나 막히는 사람이 져"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "갤러리의 마지막 사진을 SNS에 올려",
+      "propuesta": "갤러리의 마지막 사진을 인스타그램에 올려"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "아무 SNS 스토리 하나를 골라 최대한 똑같이 따라 찍어서 네 스토리에 올려. 상대가 알아챌까?",
+      "propuesta": "아무 인스타 스토리 하나를 골라 최대한 똑같이 따라 찍어서 네 스토리에 올려. 상대가 알아챌까?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "SNS 앱 하나에 '마카레나'를 부르는 영상을 올려. 다음 라운드까지 지우면 안 돼",
+      "propuesta": "틱톡에 ‘마카레나’를 부르는 영상을 올려. 다음 라운드까지 지우면 안 돼"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "이번 라운드 내내 물건 ####개를 손에 들고 있어",
+      "propuesta": "이번 라운드 내내 물건 ####개를 하나도 떨어뜨리지 않고 들고 있어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "한 라운드 동안 모든 문장 끝에 '좆'을 붙여",
+      "propuesta": "한 라운드 동안 모든 문장 끝에 ‘야, 인마’를 붙여"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "너와 ----이/가 30초 동안 윗몸일으키기 대결해. 이긴 사람이 진 사람에게 도전 하나를 줄 수 있어",
+      "propuesta": "너와 ----, 둘이 30초 동안 윗몸일으키기 대결을 해. 이긴 사람이 진 사람에게 도전 하나를 줘"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "너와 ----이/가 패션쇼 해. 더 못한 사람은 다른 사람들이 정한 도전을 수행해",
+      "propuesta": "너와 ----, 둘이 패션쇼를 해. 더 못한 사람은 다른 사람들이 정한 도전을 수행해"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "바닥에 누워. ----이/가 ####0cm 높이에서 부드러운 물건을 빈 용기에 떨어뜨려 넣어 봐",
+      "propuesta": "바닥에 누워. ----에게 ####0cm 높이에서 부드러운 물건을 빈 용기에 떨어뜨려 넣게 해"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
