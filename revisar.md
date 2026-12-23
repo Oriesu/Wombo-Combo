@@ -118,6 +118,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -171,12 +177,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 16,
       "original": "Nikittaallusi The Simpsons-imi inuttaannik taaguisaritsi",
       "propuesta": "Nikittaallusi The Simpsons-imi inuttaasunik taaguisaritsi"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Piumassuseqalersitsiniarlutit nerisassat atortussatit pingasut taakkit",
+      "propuesta": "Sex-erusulersitsiniarlutit nerisassat atortussatit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Aqaguani aalakoornerup aqaguani kingunerinik naalliuuteqarlutit iteruit oqaatigisinnaasatit pingasut taakkit",
+      "propuesta": "Aalakoornerup aqaguani naalliullutit iteruit oqaatigisinnaasatit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Sisamanik nallarsimalluni kingornatigut sex-ernerup nalaani ajutoorsinnaasut pingasut taakkit",
+      "propuesta": "Sisamanik nallatillutit sex-ernerup nalaani ajutoorsinnaasut pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "WhatsApp-imi nassiussat kingulliit akinngitsoornerannut utoqqatsissutit pingasut taakkit.",
+      "propuesta": "WhatsApp-imi nalunaarut kingulleq akinngitsoornerannut utoqqatsissutit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Qarlinnik mingullutit anillannissamut qanillinerit oqaatiginiarlugu oqariaatsit pingasut taakkit",
+      "propuesta": "Perusuersariartupallariaqarnerit oqaatiginiarlugu oqariaatsit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Rush hour-imi 100 km-inik biilinik siuleriiaartitsiniarluni periaatsit pingasut taakkit",
+      "propuesta": "Nuummi rush hour-imi biilit 100 km-inik siuleriiaartinniarlugit periaatsit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Qarlisavit siua ammasoq inummut oqaatiginiarlugu periaatsit pingasut taakkit",
+      "propuesta": "Inuk qarlimi saavanik ammasoqarnerarlugu oqarfiginiarlugu periaatsit pingasut taakkit"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
