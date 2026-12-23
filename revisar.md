@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -2297,12 +2297,264 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 191,
       "original": "מעולם לא עשיתי סקס בחוץ",
       "propuesta": "מעולם לא עשיתי סקס ביער"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "מעולם לא הוצאתי כסף כדי לחסוך לעצמי כמות מגוחכת של מאמץ.",
+      "propuesta": "מעולם לא הוצאתי כסף רק כדי לחסוך לעצמי מאמץ מגוחך וקטן."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "מעולם לא הוצאתי יותר מ-1,600 ₪ על בגדים ביום אחד",
+      "propuesta": "מעולם לא הוצאתי יותר מ־1,700 ₪ על בגדים ביום אחד"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "מעולם לא גנחתי ממש חזק",
+      "propuesta": "מעולם לא גנחתי חזק מדי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "מעולם לא הקשתי על משהו מצפה שהוא יעבוד שוב.",
+      "propuesta": "מעולם לא טפחתי על מכשיר בתקווה שהוא יחזור לעבוד."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "מעולם לא אחסנתי שקית מכולת בתוך שקית מכולת אחרת.",
+      "propuesta": "מעולם לא שמרתי שקית קניות בתוך שקית קניות אחרת."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "מעולם לא עשיתי נודיזם בחוף",
+      "propuesta": "מעולם לא הסתובבתי עירום/ה בחוף"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "מעולם לא עשיתי טיט-ג׳וב ולא עשו לי",
+      "propuesta": "מעולם לא עשיתי או קיבלתי אוננות בין השדיים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "מעולם לא עשיתי סקסטינג",
+      "propuesta": "מעולם לא החלפתי הודעות מיניות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "מעולם לא עשיתי סטרים ב-Twitch",
+      "propuesta": "מעולם לא שידרתי בשידור חי בטוויץ׳"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "מעולם לא צילמתי אוכל וכשסיימתי לצלם כבר היה קר.",
+      "propuesta": "מעולם לא התעכבתי כל כך בצילום האוכל שלי שעד שסיימתי הוא כבר התקרר."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "אף פעם לא צילמתי אחרי אימון כי במשך עשר דקות זה נראה כאילו אני חזק.",
+      "propuesta": "מעולם לא צילמתי את עצמי מיד אחרי אימון כי במשך עשר דקות נראיתי ממש שרירי/ת."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "מעולם לא הכנתי רשימה של כל ההוקאפים שלי",
+      "propuesta": "מעולם לא הכנתי רשימה של כל האנשים שהתמזמזתי איתם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "אף פעם לא הלכתי לשיעור רק בגלל שהם קיבלו מפקד.",
+      "propuesta": "מעולם לא הלכתי לשיעור רק כי בדקו בו נוכחות."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "מעולם לא הלכתי לעשות הליך משוכנע שיש לי את כל הניירות וחסר לי בדיוק הנייר שהייתי צריך.",
+      "propuesta": "מעולם לא הלכתי למשרד ממשלתי בטוח/ה שיש לי את כל המסמכים וגיליתי שחסר לי בדיוק המסמך הנחוץ."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "מעולם לא הלכתי למבחן תלוי יותר באמונה מאשר בידע.",
+      "propuesta": "מעולם לא הגעתי למבחן כשאני מסתמך/ת על אמונה יותר מאשר על ידע."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "מעולם לא הייתי אצל פסיכולוג/ית או מטפל/ת",
+      "propuesta": "מעולם לא הייתי אצל פסיכולוג/ית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "מעולם לא קיללתי את ההורים מתוך כעס",
+      "propuesta": "מעולם לא העלבתי את ההורים בצורה רצינית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "אף פעם לא ניסיתי לתקן משהו בבית, החמרתי את זה ואז העמדתי פנים שזה כבר היה ככה.",
+      "propuesta": "מעולם לא ניסיתי לתקן משהו בבית, החמרתי את המצב ואז העמדתי פנים שככה זה היה מראש."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "מעולם לא שיחקתי משחק תפקידים שולחני",
+      "propuesta": "מעולם לא שיחקתי במשחק תפקידים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "מעולם לא שיחקתי אמת או חובה עם סיבוב בקבוק",
+      "propuesta": "מעולם לא שיחקתי במשחק סיבוב הבקבוק"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "מעולם לא שיחקתי משחק סקס עם ביסקוויט/עוגייה",
+      "propuesta": "מעולם לא שיחקתי משחק משימות מיניות מגעיל שכולל אוכל"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "לפני היום מעולם לא שיחקתי Wombo Combo",
+      "propuesta": "לפני הערב מעולם לא שיחקתי ב־Wombo Combo"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "מעולם לא שיחקתי beer pong",
+      "propuesta": "מעולם לא שיחקתי ביר פונג"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "מעולם לא השקעתי יותר מ-500 שעות באותו משחק",
+      "propuesta": "מעולם לא השקעתי יותר מ־500 שעות באותו משחק וידאו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "מעולם לא שפטתי בשקט את כולם בתחבורה הציבורית.",
+      "propuesta": "מעולם לא שפטתי בלב את כל האנשים בתחבורה הציבורית."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "מעולם לא קראתי הודעה בלי לפתוח את ההודעה כדי לא להופיע באינטרנט.",
+      "propuesta": "מעולם לא קראתי התראה בלי לפתוח את ההודעה כדי שלא יראו שאני מחובר/ת."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "מעולם לא היה לי הוקאפ רק כדי לגרום לאדם שלישי לקנא",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו רק כדי לגרום למישהו אחר לקנא"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "מעולם לא היה לי הוקאפ עם מישהו אחר בזמן שהייתי בזוגיות",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו אחר בזמן שהייתי בזוגיות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "מעולם לא היה לי הוקאפ עם מלצר/ית",
+      "propuesta": "מעולם לא התמזמזתי עם מלצר/ית או ברמן/ית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "מעולם לא היה לי הוקאפ עם מישהו שהכרתי באינטרנט",
+      "propuesta": "מעולם לא פלירטטתי עם מישהו באינטרנט"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "מעולם לא הייתי שיכור/ה עוד לפני שהמסיבה התחילה",
+      "propuesta": "מעולם לא הגעתי שיכור/ה למפגש לשתייה שלפני המסיבה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "מעולם לא לבשתי גרביים לא תואמות",
+      "propuesta": "מעולם לא גרבתי שני גרביים לא תואמים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "מעולם לא הבאתי כריך עטוף בנייר אלומיניום שהכינה אמי בגיל לא מוצדק.",
+      "propuesta": "מעולם לא הבאתי איתי כריך שאמא עטפה לי בנייר אלומיניום בגיל שבו אני כבר ממש גדול/ה בשביל זה."
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "מעולם לא לבשתי מחטב/ת",
+      "propuesta": "מעולם לא לבשתי בגד מחטב"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "מעולם לא שלחתי הודעה קולית בזמן שעשיתי קקי",
+      "propuesta": "מעולם לא שלחתי הודעה קולית בזמן שהשתנתי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "מעולם לא נתתי למישהו ביד עם הרגליים",
+      "propuesta": "מעולם לא אוננתי למישהו עם הרגליים"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
