@@ -163,7 +163,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -8212,12 +8212,425 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "مےٚ کَدہِ married شخص سۭتۍ sex نہٕ کٔرمُت",
       "propuesta": "مےٚ کَدہِ شٲدی شُدہ شخصَس سۭتۍ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "مےٚ کَدہِ پننِہ جنس ہٕنٛد شخص سۭتۍ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ پننِہ جنس ہٕنٛد شخص سۭتۍ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "مےٚ کَدہِ تَس شخصَس سۭتۍ sex نہٕ کٔرمُت یَس بہٕ تَمہِ دۄہ گوڈٕ مِلُس",
+      "propuesta": "مےٚ کَدہِ تَس شخصَس سۭتۍ سیکس نہٕ کٔرمُت یَس بہٕ تَمہِ دۄہ گوڈٕ مِلُس"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "مےٚ کَدہِ بچہٕ وٲلۍ شخص سۭتۍ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ بچہٕ وٲلۍ شخص سۭتۍ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "مےٚ کَدہِ تَمہِ شخص سۭتۍ sex نہٕ کٔرمُت یَس سۭتۍ بیٚیہِ کھِلاڑی تہِ کرمُت آسِہ",
+      "propuesta": "مےٚ کَدہِ تَمہِ شخص سۭتۍ سیکس نہٕ کٔرمُت یَس سۭتۍ بیٚیہِ کھِلاڑی تہِ کرمُت آسِہ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "مےٚ کَدہِ period دوران sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ ماہواری دوران سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "breakup پَتہٕ مےٚ کَدہِ ex سۭتۍ دوبارٕ sex نہٕ کٔرمُت",
+      "propuesta": "رشتہٕ ختم گژھنہٕ پَتہٕ مےٚ کَدہِ پرانِس ساتھی سۭتۍ دوبارٕ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "مےٚ کَدہِ pet room مَنٛز آسِتھ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ پَنُن پٲلِتھ تھوٚومُت جانور برونٛہہ آسِتھ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "مےٚ کَدہِ coworker سۭتۍ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ نوکری ساتھی سۭتۍ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "مےٚ کَدہِ family member سۭتۍ sex نہٕ کٔرمُت۔",
+      "propuesta": "مےٚ کَدہِ خاندانُکِس آدمِس سۭتۍ سیکس نہٕ کٔرمُت۔"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "مےٚ کَدہِ tourist سۭتۍ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ سیاحَس سۭتۍ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "مےٚ کَدہِ دوست سُنٛد گھر sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ دوست سُنٛد گھر سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "مےٚ کَدہِ جنگلَس مَنٛز sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ جنگلَس مَنٛز سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "مےٚ کَدہِ car hood پٮ۪ٹھ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ گاڑِ ہِنٛدِ بونٹَس پٮ۪ٹھ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "مےٚ کَدہِ cinema مَنٛز sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ سینماہَس مَنٛز سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "مےٚ کَدہِ car مَنٛز sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ گاڑی مَنٛز سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "مےٚ کَدہِ ماجہٕ بابن ہٕنٛد room مَنٛز sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ ماجہٕ بابن ہٕنٛدِ کمرَس مَنٛز سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "مےٚ کَدہِ work پٮ۪ٹھ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ نوکری پٮ۪ٹھ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "مےٚ کَدہِ pool مَنٛز sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ تالابَس مَنٛز سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "مےٚ کَدہِ beach پٮ۪ٹھ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ سمندر کنارَس پٮ۪ٹھ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "مےٚ کَدہِ public place مَنٛز sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ عوامی جایہِ مَنٛز سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "مےٚ کَدہِ tent مَنٛز sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ خیمَس مَنٛز سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "مےٚ کَدہِ table پٮ۪ٹھ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ میزِ پٮ۪ٹھ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "مےٚ کَدہِ بیٚیہِ شخص گھرِ آسِتھ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ بیٚیہِ شخص گھرِ آسِتھ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "مےٚ کَدہِ porn وُچھان sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ پورن فلم وُچھان سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "مےٚ کَدہِ دل نہٕ یژھِتھ sex نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ دل نہٕ یژھِتھ سیکس نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "مےٚ کَدہِ shisha نہٕ smoke کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ حقہٕ نہٕ چوٚو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "مےٚ کَدہِ ماجہٕ بابن سۭتۍ smoke نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ ماجہٕ بابن سۭتۍ سگریٹ نہٕ چوٚو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "مےٚ کَدہِ family member سۭتۍ smoke نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ خاندانُکِس آدمِس سۭتۍ سگریٹ نہٕ چوٚو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "مےٚ کَدہِ cannabis نہٕ smoke کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ بھنگ نہٕ چٔیہِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "مےٚ کوٚر نہٕ زِ مےٚ ہیٚکہٕ کانٛہہ تہٕ وقتہٕ کُنہِ تہٕ وقتہٕ مٲنتھ کٲم کٔرتھ۔",
+      "propuesta": "مےٚ کَدہِ اَکھ ذرٕ محنت بچاونہٕ خٲطرٕ پیسہٕ نہٕ خرچ کٔرۍ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "مےٚ کَدہِ اَکِس دۄہَس مَنٛز کپٕرن پٮ۪ٹھ اَکھ مہینٕ rent کھۄتہٕ زیادٕ پیسہٕ نہٕ خرچ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ اَکِس دۄہَس مَنٛز کپٕرَن پٮ۪ٹھ ₹13,000 کھۄتہٕ زیادٕ پیسہٕ نہٕ خرچ کٔرۍ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "مےٚ کَدہِ اَکِس مہینَس مَنٛز کھٮ۪نہٕ کھۄتہٕ alcohol پٮ۪ٹھ زیادٕ پیسہٕ نہٕ خرچ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ اَکِس مہینَس مَنٛز کھٮ۪نہٕ کھۄتہٕ شرابَس پٮ۪ٹھ زیادٕ پیسہٕ نہٕ خرچ کٔرۍ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "مےٚ کَدہِ sex دوران بہت زور سان moan نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ سیکس دوران بہت زور سان آہ نہٕ کٔڈ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "مےٚ کوٚر نہٕ یمو ہلکہٕ سان کُنہٕ چیزس پیٹھ تہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہٕ ہلکہ",
+      "propuesta": "مےٚ کَدہِ کانٛہہ چیز ہلکہٕ سان نہٕ مار یِہ سوچِتھ زِ یہِ بیٚیہِ کام کَرِ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "مےٚ کَدہِ boss پٮ۪ٹھ نہٕ چیخمُت",
+      "propuesta": "مےٚ کَدہِ افسرَس پٮ۪ٹھ نہٕ چیخمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "مےٚ کَدہِ porn video favorites مَنٛز نہٕ add کٔرمُت",
+      "propuesta": "مےٚ کَدہِ پورن ویڈیو پسندیدہٕ فہرستَس مَنٛز نہٕ تھوو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "مےٚ کوٚر نہٕ گوٚو سُوپر مارکیٹس ہٕنٛدۍ بیگہٕ سُوپر مارکیٹس ہٕنٛدۍ بیگہٕ اندر تھٲومٕتۍ۔",
+      "propuesta": "مےٚ کَدہِ سپر مارکیٹُک تھیلی بیٚیہِ تَمہِ سپر مارکیٹَکِس تھیلی مَنٛز نہٕ تھوو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "مےٚ کوٚر نہٕ کانٛہہ تہٕ مہینہٕ تام اکھ خالی خانہٕ محفوظ کٔرِتھ، کیازکہِ مےٚ یقین زِ یہٕ چُھ کُنہٕ چیز خٲطرٕہ مفید۔",
+      "propuesta": "مےٚ کَدہِ اَکھ خالی ڈبہٕ مہینَن تام نہٕ تھوو یِہ سوچِتھ زِ «یہِ کانٛہہ کام یِیہِ»"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "مےٚ کوٚر نہٕ گوٚو کتھہٕ پالتو جانورس سۭتۍ یتھ پٲٹھۍ زِ تم چِھ پنن تمام مسائل پورٕ پٲٹھۍ سمجھان۔",
+      "propuesta": "مےٚ کَدہِ پَننِس پالِتھ تھوٚومِتِس جانورَس سۭتۍ یِتھ پٲٹھۍ کتھ نہٕ کٔر زِ سُہ میٲنۍ سارۍ مسئلہٕ سمجھن وول آسِہ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "مےٚ کوٚر نہٕ گوڈنٕکِس اپ لوڈ کرنہٕ خٲطرٕہ تقریباً 30 کھوتہٕ زیادٕ تصاویر بنٲومٕچ کوشش۔",
+      "propuesta": "مےٚ کَدہِ تقریباً اَکھے ہِش 30 فوٹو نہٕ ہیوٚتۍ تہٕ آخرَس گوڈنِچ فوٹو تراو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "مےٚ کَدہِ school یا university مَنٛز sexual چیز نہٕ کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ سکول یا یونیورسٹی مَنٛز جنسی چیز نہٕ کٔرمٕژ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "مےٚ کَدہِ club toilet مَنٛز نوٚو دوست نہٕ بنوومُت",
+      "propuesta": "مےٚ کَدہِ کلب کِس غسل خانَس مَنٛز نوٚو دوست نہٕ بنوومُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "ییلہِ کانٛہہ مےٚ kiss کرن یژھ، بہٕ کَدہِ پَتہٕ نہٕ ہٹمُت",
+      "propuesta": "ییلہِ کانٛہہ مےٚ چُمہٕ دِن یژھ، بہٕ کَدہِ پَتہٕ نہٕ ہٹمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "مےٚ کَدہِ permission بغیر class نہٕ bunk کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ اجازت بغیر کلاس نہٕ چھوٗڑ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "مےٚ کَدہِ beach پٮ۪ٹھ naturism نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ سمندر کنارَس پٮ۪ٹھ ننگہٕ روزُن نہٕ آزماو"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "مےٚ کَدہِ Spanish handjob نہٕ دِتھ تہٕ نہٕ receive کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ چھاتَن سۭتۍ عضوِ تناسل رگڑنُک جنسی عمل نہٕ کوٚر تہٕ نہٕ مےٚ سۭتۍ کانٛہہ کوٚر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "مےٚ کَدہِ skydiving نہٕ کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ پیراشوٹ جمپ نہٕ کٔر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "مےٚ کوٚر نہٕ کانٛہہ برٛۄنٛہہ کٲم",
+      "propuesta": "مےٚ کَدہِ بنجی جمپ نہٕ کٔر"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "مےٚ کَدہِ sexting نہٕ کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ سیکسٹنگ نہٕ کٔرمٕژ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "مےٚ کَدہِ snowboarding نہٕ کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ سنو بورڈنگ نہٕ کٔرمٕژ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "مےٚ کَدہِ surfing نہٕ کٔرمٕژ",
+      "propuesta": "مےٚ کَدہِ سرفنگ نہٕ کٔرمٕژ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "مےٚ کَدہِ topless نہٕ گٔوس",
+      "propuesta": "بہٕ کَدہِ ٹاپ لیس نہٕ گومُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "مےٚ کَدہِ burping contest مَنٛز حصہٕ نہٕ نِمُت",
+      "propuesta": "مےٚ کَدہِ ڈکار دِنہٕ مقابلَس مَنٛز حصہٕ نہٕ نِمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "مےٚ کَدہِ Twitch پٮ۪ٹھ live نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ Twitch پٮ۪ٹھ لایِو سٹریم نہٕ کٔرمٕژ"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "بہٕ کَدہِ bill نہٕ دِتھ نہٕ نیرمُت",
+      "propuesta": "بہٕ کَدہِ بِل نہٕ دِتھ نہٕ نیرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "مےٚ کَدہِ striptease نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ سٹرپ ٹیز نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "مےٚ کَدہِ threesome نہٕ کٔرمُت",
+      "propuesta": "مےٚ کَدہِ تھری سم نہٕ کٔرمُت"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "مےٚ کوٚر نہٕ یمو برونٛہہ کنہٕ تہٕ اکھ نمائش کٔرِتھ ییلہٕ نہٕ مےٚ گوٚو سلائیڈس پیٚٹھ کٲم کٔرمٕژ۔",
+      "propuesta": "مےٚ کَدہِ پیشکش نہٕ کٔر ییلہِ مےٚ پَننِہ وارٕ ہِنٛز سلائیڈ برونٛہہ پٔرمٕژ نہٕ ٲس"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "مےٚ کوٚر نہٕ زِ تہندین کھانہٕ ہندس تصویرس منٛز تہٕ ییلہٕ مےٚ تہٕ یہٕ کرُن ختم کوٚرم تہٕ اوس گوٚو سرد۔",
+      "propuesta": "مےٚ کَدہِ کھٮ۪نہٕ ہٕنٛز فوٹو نِتھ اَتھ کٔدر دیر نہٕ کٔر زِ کھٮ۪نہٕ ٹھنڈُ گٔو"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
