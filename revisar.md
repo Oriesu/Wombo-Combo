@@ -114,6 +114,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -559,11 +565,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 152,
       "original": "Kui läheksid 3 päevaks üksikule saarele, millise mängija kaasa võtaksid?",
       "propuesta": "Kui jääksid kolmeks päevaks üksikule saarele lõksu, millise mängija kaasa võtaksid?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Tee breakdance'i.",
+      "propuesta": "Tantsi breiktantsu."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Joo üks shot äädikat.",
+      "propuesta": "Joo pits äädikat."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Iga teine mängija annab sulle ühe laksu enda valitud kehapiirkonda või teeb iga mängija kohta ühe küki.",
+      "propuesta": "Iga teine mängija annab sulle ühe laksu enda valitud kehapiirkonda või teed sina iga teise mängija kohta ühe küki."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Vasta juhuslikule story'le täpselt sellega, mida seltskond sulle ette ütleb.",
+      "propuesta": "Vasta juhuslikule sotsiaalmeedialoole täpselt nii, nagu seltskond sulle ette ütleb."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Räägi endast üks lugu. Teised otsustavad, kas see on tõsi või vale. Kui enamus arvab õigesti, võib ta sulle küsimuse esitada. Kui ei, võid ühe küsimuse vahele jätta.",
+      "propuesta": "Räägi endast üks lugu. Teised otsustavad, kas see on tõsi või vale. Kui enamik arvab õigesti, võivad nad sulle küsimuse esitada. Kui ei, võid ühe küsimuse vahele jätta."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Pane like esimese mittekuulsa inimese viiele postitusele, kelle Instagram sulle ette viskab.",
+      "propuesta": "Märgi Instagramis meeldivaks viie foto jagu postitusi esimeselt inimeselt, kes pole kuulus ja kelle pilte näed."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "---- postitab sinu kontolt Instagrami story. See jääb üles mängu lõpuni.",
+      "propuesta": "Lase mängijal ---- oma Instagrami kontole lugu postitada. See jääb üles mängu lõpuni."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Seltskond valib sinu story jaoks pildi. Hoia seda seal mängu lõpuni.",
+      "propuesta": "Seltskond valib sinu sotsiaalmeedialoo jaoks pildi. Hoia seda seal mängu lõpuni."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Saada oma WhatsAppi kolmandale inimesele „Kas me seksiksime?“.",
+      "propuesta": "Saada oma WhatsAppi vestlusloendi kolmandale inimesele sõnum, milles teed ettepaneku seksida."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Saada eksile selfie.",
+      "propuesta": "Saada eksile endast tehtud pilt."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Tee #### burpee'd.",
+      "propuesta": "Tee #### burpee-harjutust."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerki!",
+      "propuesta": "Tantsi puusi ja tagumikku raputades (twerk)."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Tee esimesele kättejuhtuvale esemele 10 sekundit käsikat.",
+      "propuesta": "Teeskle 10 sekundit, et masturbeerid esimest kättejuhtuvat eset."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Tee selfie kõige veidrama esemega, mille leiad, ja saada emale.",
+      "propuesta": "Tee endast pilt kõige veidrama esemega, mille leiad, ja saada emale."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Tee endast meelega võimalikult kole topeltlõuaga selfie ja saada see inimesele, kes sulle meeldib.",
+      "propuesta": "Tee endast topeltlõuaga pilt ja saada see inimesele, kes sulle meeldib."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Nuusuta selle mängija kaenlaalust, kelle seltskond valib.",
+      "propuesta": "Nuusuta selle mängija kaenlaaluseid, kelle seltskond valib."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Viska münti. Kull: võta üks riideese seljast. Kiri: pane enda valitud mängija üks riideese seljast võtma.",
+      "propuesta": "Viska münti. Kull: võta üks riideese seljast. Kiri: võta enda valitud mängijalt üks riideese seljast."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Helista viimasele inimesele, kellega rääkisid.",
+      "propuesta": "Helista inimesele, kellega pidasid viimase telefonikõne."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Vaata ----le silma ja öelge kordamööda oma parimaid reggaetonilauljate stiilis lauseid. Kes esimesena naerab või ei oska jätkata, kaotab.",
+      "propuesta": "Vaata mängijale ---- silma ja öelge kordamööda oma parimaid räpilaulusõnu. Kes esimesena naerab või ei oska jätkata, kaotab."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Tantsi endast paremal oleva mängijaga seksikat reggaetonit.",
+      "propuesta": "Tantsi endast paremal oleva mängijaga puusi vastu tema puusi hõõrudes."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Vali juhuslik Instagrami story ja postita enda oma, mis matkib seda võimalikult täpselt. Kas nad saavad aru?",
+      "propuesta": "Vali juhuslik Instagrami lugu ja postita enda oma, mis matkib seda võimalikult täpselt. Kas nad saavad aru?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "Kui tuli põleb, kustuta; kui ei põle, pane põlema. Jätke nii üheks vooruks.",
+      "propuesta": "Kui tuli põleb, kustuta see; kui ei põle, pane põlema. Jäta nii üheks vooruks."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Kehvasti läks: tee #### burpeed",
+      "propuesta": "Kehvasti läks: tee #### burpee-harjutust."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
