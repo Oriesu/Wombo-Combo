@@ -140,13 +140,35 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Pēc kārtas sauciet atrunas, lai atceltu vakara iziešanu",
+      "propuesta": "Pēc kārtas nosauciet atrunas, lai atceltu sarunātu iziešanu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Pēc kārtas sauciet citātus no “Nelūgtie viesi”",
+      "propuesta": "Pēc kārtas sauciet citātus no seriāla “Nelūgtie viesi”."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
