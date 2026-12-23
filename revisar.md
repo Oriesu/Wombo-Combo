@@ -182,6 +182,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -1739,12 +1775,855 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "Kui läheksid 3 päevaks üksikule saarele, millise mängija kaasa võtaksid?",
       "propuesta": "Kui jääksid kolmeks päevaks üksikule saarele lõksu, millise mängija kaasa võtaksid?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- teeb sulle musiarmi enda valitud kohta või joob 3 lonksu.",
+      "propuesta": "---- teeb sulle enda valitud kehapiirkonda musiarmi. Kui ta seda ei tee, jood sina 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- sosistab sulle ühe küsimuse. Vasta valjusti, et kõik kuuleksid. Kes tahab küsimust teada, joob 5 lonksu ja siis sosistad selle talle.",
+      "propuesta": "---- sosistab sulle ühe küsimuse kõrva. Vasta valjusti, et kõik vastust kuuleksid. Kes tahab küsimust teada, joob 5 lonksu ja siis sosistad küsimuse talle kõrva."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ja ---- annavad sulle igaüks ühe laksu. Sina otsustad, kes joob 1, kes 2 ja kes 3 lonksu.",
+      "propuesta": "----, ---- ja ---- annavad sulle igaüks ühe laksu. Määra igaühele oma äranägemise järgi 1, 2 või 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Tee breakdance'i või joo 2 lonksu.",
+      "propuesta": "Tantsi breiktantsu või joo 2 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Joo üks shot ---- nabast või joo 3 lonksu.",
+      "propuesta": "Joo pits kanget jooki ---- nabast või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Joo üks shot äädikat.",
+      "propuesta": "Joo pits äädikat."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Iga teine mängija annab sulle ühe laksu enda valitud kehapiirkonda või jood iga mängija eest 1 lonksu.",
+      "propuesta": "Iga teine mängija annab sulle ühe laksu enda valitud kehapiirkonda või jood sina iga teise mängija eest ühe lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Vasta juhuslikule story'le täpselt sellega, mida seltskond sulle ette ütleb, või joo 3 lonksu.",
+      "propuesta": "Vasta juhuslikule sotsiaalmeedialoole täpselt nii, nagu seltskond sulle ette ütleb, või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Pane like esimese mittekuulsa inimese viiele postitusele, kelle Instagram sulle ette viskab, või joo 3 lonksu.",
+      "propuesta": "Märgi Instagramis meeldivaks viie foto jagu postitusi esimeselt inimeselt, kes pole kuulus ja kelle pilte näed, või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "---- postitab sinu kontolt Instagrami story. See jääb üles mängu lõpuni.",
+      "propuesta": "Lase mängijal ---- oma Instagrami kontole lugu postitada. See jääb üles mängu lõpuni."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "---- käperdab su tagumikku 7 sekundit. Kui kumbki keeldub, joo 3 lonksu.",
+      "propuesta": "Lase mängijal ---- 7 sekundit su tagumikku käperdada. Kes keeldub, joob 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Ütle oma nimi tagurpidi. Kui eksid, jood.",
+      "propuesta": "Ütle oma nimi tähtede kaupa tagurpidi. Kui eksid, jood."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Võistelge halbade naljade rääkimises. Kes esimesena naerab, joob 3 lonksu.",
+      "propuesta": "Esita enda valitud mängijale halbade naljade võistluse väljakutse. Kes esimesena naerab, joob 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Võistelge, kes esimesena silmi pilgutab. Kaotaja joob 3 lonksu.",
+      "propuesta": "Esita enda valitud mängijale väljakutse: vaadake üksteisele silma. Kes esimesena pilgutab, joob 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Joonista üks mängija! Kui keegi ära ei tunne, jood sina. Kui tuntakse, joob see, keda joonistasid.",
+      "propuesta": "Joonista enda valitud mängija! Kui keegi teda ära ei tunne, jood sina. Kui ta ära tuntakse, joob joonistatud mängija."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Iga kord, kui sinust vasakul olev mängija joob, sosista sensuaalselt tema nime.",
+      "propuesta": "Ühe vooru jooksul sosista sensuaalselt sinust vasakul oleva mängija nime iga kord, kui ta joob."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Seltskond postitab sinu story'sse enda valitud pildi. Kui keeldud või kustutad, täida klaas ja joo see tühjaks.",
+      "propuesta": "Seltskond postitab sinu sotsiaalmeedialoosse enda valitud pildi. Kui keeldud või kustutad selle, täida klaas ja joo see tühjaks."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Seltskond valmistab sulle üllatusshot'i. Arva kinnisilmi, mis seal sees on, või joo oma klaas tühjaks.",
+      "propuesta": "Seltskond valmistab sulle üllatusjoogi pitsi. Seo silmad kinni ja arva ära, mis seal sees on, või joo oma klaas tühjaks."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Saada oma WhatsAppi kolmandale inimesele „Kas me seksiksime?“ või joo 3 lonksu.",
+      "propuesta": "Saada oma WhatsAppi vestlusloendi kolmandale inimesele sõnum, milles teed ettepaneku seksida, või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Saada eksile selfie või joo 3 lonksu.",
+      "propuesta": "Saada eksile endast tehtud pilt või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Tee #### burpee'd või joo pool sellest arvust lonkse, ümardades üles.",
+      "propuesta": "Tee #### burpee-harjutust või joo pool sellest arvust lonkse, ümardades üles."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Twerki!",
+      "propuesta": "Tantsi puusi ja tagumikku raputades (twerk)."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Tee esimesele kättejuhtuvale esemele 10 sekundit käsikat.",
+      "propuesta": "Teeskle 10 sekundit, et masturbeerid esimest kättejuhtuvat eset."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Tee oma joogiga selfie ja saada emale või joo 3 lonksu.",
+      "propuesta": "Tee endast koos joogiga pilt ja saada emale või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Tee endast meelega võimalikult kole topeltlõuaga selfie ja saada see inimesele, kes sulle meeldib, või joo 3 lonksu.",
+      "propuesta": "Tee endast topeltlõuaga pilt ja saada see inimesele, kes sulle meeldib, või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Nuusuta selle mängija kaenlaalust, kelle seltskond valib.",
+      "propuesta": "Nuusuta selle mängija kaenlaaluseid, kelle seltskond valib."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Viska münti. Kull: võta üks riideese seljast. Kiri: pane enda valitud mängija üks riideese seljast võtma.",
+      "propuesta": "Viska münti. Kull: võta üks riideese seljast. Kiri: võta enda valitud mängijalt üks riideese seljast."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Helista viimasele inimesele, kellega rääkisid, või joo 3 lonksu.",
+      "propuesta": "Helista inimesele, kellega pidasid viimase telefonikõne, või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Võta esimene E-tähega kontakt — ema ei loe — ja laula talle „Palju õnne sulle“. Kui teed ära, vali keegi, kes joob oma joogi lõpuni.",
+      "propuesta": "Helista esimesele E-tähega kontaktile (ema ei loe) ja laula talle „Palju õnne sulle“. Kui teed ära, vali keegi, kes joob oma joogi lõpuni."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mängi pantomiimi: ärkad hommikuse erektsiooniga.",
+      "propuesta": "Mängi pantomiimi, et teised arvaksid ära: ärkad hommikuse erektsiooniga."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Mängi pantomiimi: lakud ühte munandit.",
+      "propuesta": "Mängi pantomiimi, et teised arvaksid ära: lakud ühte munandit."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mängi pantomiimi: paned kondoomi peale.",
+      "propuesta": "Mängi pantomiimi, et teised arvaksid ära: paned kondoomi peale."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Vaata ----le silma ja öelge kordamööda oma parimaid reggaetonilauljate stiilis lauseid. Kes esimesena naerab või ei oska jätkata, joob.",
+      "propuesta": "Vaata mängijale ---- silma ja öelge kordamööda oma parimaid räpilaulusõnu. Kes esimesena naerab või ei oska jätkata, joob."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Tundub, et sul on alkoholiallergia ja keel läks paiste. Hoia keel ühe vooru jooksul suust väljas või joo 5 lonksu.",
+      "propuesta": "Teeskle, et sul on alkoholiallergia ja keel on paiste läinud. Hoia keel ühe vooru jooksul suust väljas või joo 5 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Tantsi endast paremal oleva mängijaga seksikat reggaetonit või joo 3 lonksu.",
+      "propuesta": "Tantsi endast paremal oleva mängijaga puusi vastu tema puusi hõõrudes või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Näita 30 sekundit oma tagumikku, et seltskond saaks hinnata, kas see on hea. Kui öeldakse ei, joo 2 lonksu; kui jah, 3.",
+      "propuesta": "Aja 30 sekundiks tagumik upakile, et seltskond saaks hääletada, kas sul on ilus tagumik. Kui öeldakse ei, joo 2 lonksu; kui jah, 3."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Võta oma särk üheks vooruks seljast või joo 3 lonksu.",
+      "propuesta": "Võta oma särk seljast kuni sinu järgmise korrani või joo 3 lonksu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Vali juhuslik Instagrami story ja postita enda oma, mis matkib seda võimalikult täpselt. Kas nad saavad aru?",
+      "propuesta": "Vali juhuslik Instagrami lugu ja postita enda oma, mis matkib seda võimalikult täpselt. Kas nad saavad aru?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 254,
+      "original": "Kui tuli põleb, kustuta; kui ei põle, pane põlema. Jätke nii üheks vooruks.",
+      "propuesta": "Kui tuli põleb, kustuta see; kui ei põle, pane põlema. Jäta nii üheks vooruks."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Kehvasti läks: tee #### burpeed",
+      "propuesta": "Kehvasti läks: tee #### burpee-harjutust."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, vali üks tiimikaaslane shot'i tegema. Kui ta keeldub, kaotab sinu tiim vooru.",
+      "propuesta": "----, vali üks tiimikaaslane, kes joob pitsi kanget jooki. Kui ta keeldub, kaotab sinu tiim vooru."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Iga tiim valib mängija, kes joob shot'i, paneb klaasi tagurpidi, asetab sõrme klaasile ja teeb selle ümber 5 ringi.",
+      "propuesta": "Iga tiim valib mängija, kes joob pitsi kanget jooki, paneb klaasi tagurpidi, asetab sõrme klaasile ja teeb selle ümber 5 ringi. Kiireim mängija võidab."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Iga tiim saadab ühe esindaja ruumist välja. Siis peidab kumbki tiim oma liikmete peale 3 eset. Kinniseotud silmadega on esindajatel 2 minutit, et vastastiimi esemed üles leida.",
+      "propuesta": "Iga tiim saadab ühe esindaja ruumist välja. Siis peidab kumbki tiim oma liikmete keha külge 3 eset. Kinniseotud silmadega esindajatel on 2 minutit, et vastastiimi esemed üles leida. Võidab tiim, kes leiab rohkem esemeid."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Iga tiim valib kõige tugevamate reitega mängija. Esindajatel on 20 sekundit kükkide tegemiseks.",
+      "propuesta": "Iga tiim valib kõige paremate reitega mängija. Esindajatel on kükkide tegemiseks 20 sekundit. Võidab see, kes teeb kõige rohkem kükke."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Iga tiim valib ühe esindaja. Nad täidavad klaasi, joovad tühjaks ja teevad flip cup'i.",
+      "propuesta": "Iga tiim valib ühe esindaja. Esindajad täidavad oma topsid ja joovad need tühjaks. Võidab see, kes esimesena ühe sõrmenipsuga topsi õhku pöörab nii, et see maandub tagurpidi."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Rohkemate piercing'utega tiim võidab.",
+      "propuesta": "Võidab tiim, kelle liikmetel on kokku kõige rohkem augustusi."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Esimene mängija, kes maja lemmiklooma paitab, võidab oma tiimile. Kui looma pole, paitage seda, kes teksti loeb.",
+      "propuesta": "Esimene mängija, kes maja lemmiklooma paitab, toob oma tiimile võidu. Kui looma pole, paitage seda, kes teksti loeb."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Mängija, kes suudab keelega nina puudutada, võidab oma tiimile.",
+      "propuesta": "Mängija, kes suudab keelega oma nina puudutada, toob oma tiimile võidu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Esimene tiim, kes teeb grupiselfie, kus kõik teevad sama žesti, võidab.",
+      "propuesta": "Esimene tiim, kes teeb endast grupipildi, kus kõik teevad sama žesti, võidab."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Esimene mängija, kes näitab endast armsat lapsepõlvepilti, võidab oma tiimile.",
+      "propuesta": "Esimene mängija, kes näitab endast armsat lapsepõlvepilti, toob oma tiimile võidu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Tiim, kes suudab koos laulda rohkem Eurovisioni refrääne, võidab.",
+      "propuesta": "Tiim, kes suudab koos laulda rohkem Eurovisiooni laulude refrääne, võidab."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Tõstke käsi, kes olid Wombo Combot enne tänast juba mänginud. Rohkemate kätega tiim võidab.",
+      "propuesta": "Tõstke käsi, kui olete Wombo Combot enne tänast juba mänginud. Rohkemate tõstetud kätega tiim võidab."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Kes läks kõige hiljuti lahku? Tema tiim kaotab vooru ja ärge laske tal eksile kirjutada.",
+      "propuesta": "Kes läks kõige hiljuti lahku? Tema tiim kaotab vooru ega tohi lasta tal eksile kirjutada."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Sina ja ---- teete bottle flip'i. Kellel pudel esimesena püsti maandub, paneb teise jooma.",
+      "propuesta": "Sina ja ---- proovite pudelit visata nii, et see maanduks püsti. Kellel see esimesena õnnestub, paneb teise jooma."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Joo 1 lonks iga lugemata teavituse eest.",
+      "propuesta": "Joo 1 lonks iga oma telefoni lugemata teavituse eest."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Kalade märgi inimesed joovad",
+      "propuesta": "Kalade tähtkujus sündinud joovad."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Kellel on mobiiliekraan katki või kriimustatud jooki",
+      "propuesta": "Joovad kõik, kelle telefoni ekraan on katki või kriimustatud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Joovad kõik, kellel on piercing.",
+      "propuesta": "Joovad kõik, kellel on kehaaugustus."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Selle imelise seltskonna terviseks.",
+      "propuesta": "Joome kõik selle imelise seltskonna terviseks."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Ma pole kunagi midagi välja ja sisse lülitanud, lootes, et see tõestab, et tean arvutitest.",
+      "propuesta": "Ma pole kunagi midagi välja ja sisse lülitanud, lootes, et see tõestab, et tunnen arvuteid."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Ma pole kunagi põlevat shot'i joonud.",
+      "propuesta": "Ma pole kunagi põlevat pitsitäit kanget jooki joonud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Ma pole kunagi oma arvamust pisut muutnud, kui avastasin, et keegi grupist ei nõustunud minuga.",
+      "propuesta": "Ma pole kunagi oma arvamust pisut muutnud, kui avastasin, et mitte keegi grupist ei nõustunud minuga."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "Ma pole kunagi One Directionit laulnud.",
+      "propuesta": "Ma pole kunagi One Directioni laule laulnud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Ma pole kunagi rääkinud anekdooti \"ilma nimesid andmata\", mis annaks piisavalt teavet, et teada saada, kellest ma räägin.",
+      "propuesta": "Ma pole kunagi rääkinud lugu „nimesid nimetamata“, kuid andnud nii palju üksikasju, et kõik said aru, kellest räägin."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Ma pole kunagi kellegi vana pilti laikinud, kui tema profiili läbi kammisin.",
+      "propuesta": "Ma pole kunagi kogemata kellegi vana pilti meeldivaks märkinud, kui tema profiili läbi kammisin."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Ma pole kunagi jätnud ühtegi viga või defekti kuude kaupa parandamata, sest \"see töötab ikka\".",
+      "propuesta": "Ma pole kunagi midagi katkist kuude kaupa parandamata jätnud, sest „see ju veel töötab“."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Ma pole kunagi olnud kellegi esimene.",
+      "propuesta": "Ma pole kunagi olnud kellegi esimene seksipartner."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Ma pole kunagi diivanilt profisporti vaadates öelnud \"ma tegin seda\".",
+      "propuesta": "Ma pole kunagi diivanilt profisporti vaadates öelnud „ma vanasti tegin ka seda“."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Ma pole kunagi saatnud nimemakset selgitusega, mida võiks kohtus tõendina kasutada.",
+      "propuesta": "Ma pole kunagi teinud mobiiliga ülekannet selgitusega, mida võiks kohtus tõendina kasutada."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "Ma pole kunagi sama laulu nii palju kordi kuulanud, et oleksin seda vihkanud.",
+      "propuesta": "Ma pole kunagi sama laulu nii palju kordi kuulanud, et oleksin seda lõpuks vihkama hakanud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Ma pole kunagi teeselnud, et olen kellegi poiss-sõber.",
+      "propuesta": "Ma pole kunagi teeselnud, et olen kellegi partner."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "Ma pole kunagi maganud inimesega, kellega on maganud ka mõni teine siin mängija.",
+      "propuesta": "Ma pole kunagi maganud inimesega, kellega on maganud ka mõni teine siinviibiv mängija."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "Ma pole kunagi liiga kõvasti oianud.",
+      "propuesta": "Ma pole kunagi seksi ajal liiga kõvasti oianud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Ma pole kunagi hoidnud Selveri kilekotti teise Selveri kilekoti sees.",
+      "propuesta": "Ma pole kunagi hoidnud Selveri või mõne teise toidupoe kilekotti sama poe teise kilekoti sees."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Ma pole kunagi rindade vahele seksi teinud ega saanud.",
+      "propuesta": "Ma pole kunagi kellegi peenist rindade vahel hõõrunud ega lasknud enda oma rindade vahel hõõruda."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Ma pole kunagi benji-hüpet teinud",
+      "propuesta": "Ma pole kunagi benji-hüpet teinud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Ma pole kunagi palja ülakehaga päevitanud.",
+      "propuesta": "Ma pole kunagi avalikus kohas palja ülakehaga olnud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Ma pole kunagi Twitchis striiminud.",
+      "propuesta": "Ma pole kunagi Twitchis otseülekannet teinud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Ma pole kunagi toidust fotot teinud ja kui pildistamise lõpetasin, oli juba külm.",
+      "propuesta": "Ma pole kunagi toidust nii kaua pilte teinud, et see oli lõpetades juba külm."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "Ma pole kunagi klassis käinud lihtsalt sellepärast, et nad võtsid nimelise kõne.",
+      "propuesta": "Ma pole kunagi tundi läinud ainult sellepärast, et kontrolliti kohalolekut."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "Ma pole kunagi beer pong'i mänginud",
+      "propuesta": "Ma pole kunagi õllepongi mänginud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "Ma pole kunagi paintball'i mänginud.",
+      "propuesta": "Ma pole kunagi värvikuulimängu (paintball'i) mänginud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Ma pole kunagi ühte ja sama mängu üle 500 tunni mänginud.",
+      "propuesta": "Ma pole kunagi ühte ja sama videomängu üle 500 tunni mänginud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Ma pole kunagi selles „Ma pole kunagi“ mängus valetanud.",
+      "propuesta": "Ma pole kunagi selle „Ma pole kunagi“ vooru jooksul valetanud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Ma pole kunagi midagi kinni maksnud ja öelnud „tehke mulle nimemakse“, teades, et pean kedagi nädalaid taga ajama.",
+      "propuesta": "Ma pole kunagi midagi kinni maksnud ja öelnud „kandke mulle hiljem raha üle“, teades, et pean kedagi nädalaid taga ajama."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Ma pole kunagi mõelnud, et üle kahe minuti pikkune heli peaks olema ebaseaduslik.",
+      "propuesta": "Ma pole kunagi mõelnud, et üle kahe minuti pikkune häälsõnum peaks olema ebaseaduslik."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Ma pole kunagi fisting'ut proovinud.",
+      "propuesta": "Ma pole kunagi proovinud rusikaga tungimist (fisting'ut)."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Ma pole kunagi raha laenanud, mõeldes sellele, et tõenäoliselt ei näe ma seda enam kunagi.",
+      "propuesta": "Ma pole kunagi kellelegi raha laenanud, mõeldes, et tõenäoliselt ei näe ma seda raha enam kunagi."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Ma pole kunagi testinud, kui sügavale midagi alla neelata suudan.",
+      "propuesta": "Ma pole kunagi proovinud, kui sügavale kurku suudan midagi pista."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Ma pole kunagi klaasi sisu näkku saanud.",
+      "propuesta": "Ma pole kunagi jooki näkku saanud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Ma pole kunagi kontrollinud, millal mu partner viimati online oli.",
+      "propuesta": "Ma pole kunagi kontrollinud, millal mu partner viimati võrgus oli."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Ma pole kunagi enne nimemakse saatmist nime kolm korda kontrollinud, kartes kogemata mõnd võõrast rahastada.",
+      "propuesta": "Ma pole kunagi enne mobiiliga ülekande tegemist saaja nime kolm korda kontrollinud, kartes kogemata võõrale raha saata."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Ma pole kunagi aidanud kellelgi petmist varjata.",
+      "propuesta": "Ma pole kunagi aidanud kellelgi oma partnerit petta."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Ma pole kunagi lugu üles laadinud ja olen mitu korda kontrollinud, kes on seda näinud.",
+      "propuesta": "Ma pole kunagi sotsiaalmeediasse lugu postitanud ja siis mitu korda kontrollinud, kes seda näinud on."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "Ma pole kunagi seksi pooleli jätnud, sest hakkasin naerma.",
+      "propuesta": "Ma pole kunagi seksi pooleli jätnud, sest ei suutnud naermist lõpetada."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Ma pole kunagi midagi toppinud, et see suurem paistaks.",
+      "propuesta": "Ma pole kunagi polstrit kasutanud, et miski suurem paistaks."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Ma pole kunagi näinud midagi, mida nimetati „paellaks“, ja mõelnud, et see peaks olema kuritegu.",
+      "propuesta": "Ma pole kunagi näinud midagi, mida nimetati „mulgipudruks“, kuigi see polnud üldse mulgipudru moodi, ja mõelnud, et see peaks olema kuritegu."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Ma pole kunagi näinud filmi kokkuvõtet, sest olin liiga laisk, et seda tervikuna vaadata.",
+      "propuesta": "Ma pole kunagi filmi kokkuvõtet vaadanud, sest olin liiga laisk, et filmi tervikuna vaadata."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Ma pole kunagi ühe õhtu jooksul rohkem kui kahele peenisele oraalseksi teinud.",
+      "propuesta": "Ma pole kunagi ühe õhtu jooksul rohkem kui kaht peenist suhu võtnud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Ma pole kunagi ilma ette hoiatamata tulnud.",
+      "propuesta": "Ma pole kunagi orgasmi saanud ilma teist inimest ette hoiatamata."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Ma pole kunagi vale augu otsa sattunud ega lasknud kellelgi valesse auku minna.",
+      "propuesta": "Ma pole kunagi sattunud valesse auku ega kogenud, et keegi teine satub minu puhul valesse auku."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Ma pole kunagi teinud „kiire pihukas ja magama“.",
+      "propuesta": "Ma pole kunagi masturbeerinud ja kohe magama läinud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Ma pole kunagi kellegagi amelenud ainult selleks, et kolmandat inimest vihastada.",
+      "propuesta": "Ma pole kunagi kellegagi amelenud ainult selleks, et kolmandale inimesele haiget teha."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Ma pole kunagi välismaalasega amelenud või maganud.",
+      "propuesta": "Ma pole kunagi välismaalasega amelenud ega seksinud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Ma pole kunagi sõbra eksiga amelenud või maganud.",
+      "propuesta": "Ma pole kunagi sõbra eksiga amelenud ega seksinud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Ma pole kunagi kellegagi väga hullusti kakelnud.",
+      "propuesta": "Ma pole kunagi kellegagi füüsiliselt kakelnud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Ma pole kunagi muretsenud selle pärast, mitu like'i mu postitus sotsiaalmeedias sai.",
+      "propuesta": "Ma pole kunagi muretsenud selle pärast, mitu meeldimist mu postitus sotsiaalmeedias sai."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mokakann",
+      "propuesta": "Mokakohv"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Karu",
+      "propuesta": "Mustkaru"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Ekraan",
+      "propuesta": "Projektsiooniekraan"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Köisraudtee",
+      "propuesta": "Gondellift"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Löökpillid",
+      "propuesta": "Tamburiin"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Kakao",
+      "propuesta": "Kakaopulber"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Sahtlikapp",
+      "propuesta": "Öökapp"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Grotto",
+      "propuesta": "Grott"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tiigerkrevett",
+      "propuesta": "Jõevähk"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "Tangupuder",
+      "propuesta": "Kartulipuder"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korgitamm",
+      "propuesta": "Mahagonipuu"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Juhiga rendiauto",
+      "propuesta": "Sõidujagamisauto"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "Mägitramm",
+      "propuesta": "Köisraudtee"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ingveriõlu",
+      "propuesta": "Ingverilimonaad"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "retos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
