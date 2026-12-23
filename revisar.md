@@ -254,6 +254,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -19731,11 +19737,389 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: muvirane teams 2, muemelane ni mupake relay ya omaliha copos. Team yoopacerya omala iwina game.",
       "propuesta": "Valar Drinkghulis: muvirane makhuuru 2, mweemelane ni mpake corrida de estafetas ya omaliha ikopho. Nikhuuru noopacerya omala ninxintta othweela."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Nyu ni ---- mupake bottle flip. Yoopacerya owerya anawurya mukhwaaya.",
+      "propuesta": "Nyu ni ---- mupake bottle flip. Yoopacerya owerya oniwiriha mukhwaaya owurya."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Otheene mukhombe murima. Otheene awurye, ahiri mutthu ookiserya opacerya ophepa.",
+      "propuesta": "Otheene mukhombe epheyo anyu. Otheene awurye, ahiri mutthu ookiserya ovula epheyo."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Muwurye tragos ####; player a direita awurye emosa vakhaani, ettharaka emosa vakhaani, mpakha 0.",
+      "propuesta": "Muwurye tragos ####; mutthu a moono woolopwana awurye emosa vakhaani, ettharaka emosa vakhaani, mpaka 0."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Muwurye 2 tragos okhuma copo ahiri anyu.",
+      "propuesta": "Muwurye 2 tragos okhuma ekopho ehiri ya anyu."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Muwurye 3 tragos akhala munupuwela mutthu va ena nsina noopolwa.",
+      "propuesta": "Muwurye 3 tragos akhala munupuwela mutthu va orina nsina nootakhala vanceene."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Muwurye 6; player a esquerda awurye 5, ettharaka 4, mpakha 0.",
+      "propuesta": "Muwurye 6; mutthu a moono wothiyana awurye 5, ettharaka 4, mpaka 0."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Mutthu ori addicted ni telefone vanceene awurye.",
+      "propuesta": "Mutthu onirumeela telefone vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Mutthu omukhaani vanceene awurye.",
+      "propuesta": "Mutthu omukhaani vanceene awurye, wi arukunuwe perfume."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Mutthu competitive vanceene awurye.",
+      "propuesta": "Mutthu oniphavela oxintta vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "Mutthu stingy vanceene awurye.",
+      "propuesta": "Mutthu ohiniphavela ovaha musurukhu awe awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Mutthu onitthuna sexo vanceene awurye.",
+      "propuesta": "Mutthu onithuna orupihana vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Mutthu aamaliherya relationship recent vanceene awurye.",
+      "propuesta": "Mutthu aamaliherye ophenta okathi woohipisa vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Mutthu ori ni music taste yoohiloka vanceene awurye.",
+      "propuesta": "Mutthu onisiveliwa masipo ootakhala vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Mutthu onaseka easy vanceene awurye.",
+      "propuesta": "Mutthu onittheya moowaakuveya vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Mutthu ori ready wa plan yotheene awurye.",
+      "propuesta": "Mutthu oneemererya plano yotheene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Mutthu ori ni music taste yaphaama vanceene awurye.",
+      "propuesta": "Mutthu onisiveliwa masipo ooreera vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Mutthu birthday awe ori vakhaani vanceene awurye.",
+      "propuesta": "Mutthu nihiku nooyariwa nawe niri vaakhiviru vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Mutthu yookiserya obeija mutthu ahiri parceiro awe awurye.",
+      "propuesta": "Mutthu yookiserya ophootana ni mutthu ahiri parceiro awe awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Mutthu yookiserya osuma condoms awurye.",
+      "propuesta": "Mutthu yookiserya othuma preservativos awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Mutthu yookiserya orumiha message awurye.",
+      "propuesta": "Mutthu yookiserya orumiha mensagem awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Mutthu yookiserya opaka sexo mu carro awurye.",
+      "propuesta": "Mutthu yookiserya orupihana mu motokari awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Mutthu yookiserya opaka triple kiss awurye.",
+      "propuesta": "Mutthu yookiserya ophootana atthu araru vamosa awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Mutthu sober vanceene awurye.",
+      "propuesta": "Mutthu ohahapalile vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Muwurye trago 1 wa notification yotheene unread mu telefone anyu.",
+      "propuesta": "Muwurye trago 1 wa notificação yotheene ehisomiwe mu telefone anyu."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Mutthu onukha ohiloka vanceene awurye.",
+      "propuesta": "Mutthu onunkha pure vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Mutthu oniflirt vanceene awurye.",
+      "propuesta": "Mutthu oniphwanya atthu a ophenta vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Mutthu awari outfit ya preço yuulupale awurye.",
+      "propuesta": "Mutthu awarenle ikuwo sa mutengo muulupale awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Mutthu awari underwear yoohiloka vanceene awurye.",
+      "propuesta": "Mutthu awarenle ikuwo sa vathi sootakhala vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Mutthu awari underwear sexy vanceene awurye.",
+      "propuesta": "Mutthu awarenle ikuwo sa vathi sexy vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Mutthu aakhala ahina sexo mutthenkeso woolap'a vanceene awurye.",
+      "propuesta": "Mutthu aakhala moohirupihana okathi woolap'a vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Mutthu ticklish vanceene awurye.",
+      "propuesta": "Mutthu onitheya moowaakuveya okathi akwariwaka awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Mutthu ori ni milomo sexy vanceene awurye.",
+      "propuesta": "Mutthu ori ni iyano sexy vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "Mutthu ori ni erutthu yuulupale vanceene awurye.",
+      "propuesta": "Mutthu ori ni ehipa yuulupale vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Mutthu ori ni exes scary vanceene awurye.",
+      "propuesta": "Mutthu arina ex ahireera oweha vanceene awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Fans ya futebol awurye.",
+      "propuesta": "Atthu aniphenta futebol awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Atthu anifuma awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Atthu anitthuna sexo olelo awurye; 2 tragos akhala anuupuwela ena chance.",
+      "propuesta": "Atthu anithuna orupihana olelo awurye; 2 tragos akhala anuupuwela wi aniwerya."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "People of the Pisces sign drink",
+      "propuesta": "Atthu a signo ya Peixes awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Atthu ena facial hair awurye.",
+      "propuesta": "Atthu arina ereru awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Atthu ena ikharari curly awurye.",
+      "propuesta": "Atthu arina ikharari soorukunuxeya awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Those who have a broken or scratched mobile screen drink",
+      "propuesta": "Atthu arina ecrã ya telefone yoopweya wala yookhwarhiwa awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Atthu ena pets awurye.",
+      "propuesta": "Atthu arina axinama sa owannya awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Atthu ena tattoos awurye.",
+      "propuesta": "Atthu arina tatuagens awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Atthu ahirina parceiro awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Mutthu aatonko okhala ni long-distance relationship awurye.",
+      "propuesta": "Mutthu aatonko okhala ni ophenta ni mutthu ori ottai awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Atthu ena tattoos 3+ awurye.",
+      "propuesta": "Atthu arina tatuagens sinceene ovikana 3 awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Otheene mupake toast wa encontro ela yaphaama.",
+      "propuesta": "Otheene mpake brinde mwaha wa okumana ola wooreera."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Round ettharaka, mutthu onaseka ni mutthu onimusekiha awurye.",
+      "propuesta": "Round ettharaka, mutthu onittheya ni mutthu onimuttheyihiha awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Vathi ti lava: mutthu ookiserya okwela va esika yoophula amaliherye copo awe.",
+      "propuesta": "Vathi ti lava: mutthu ookiserya okwela va esika yoophula amalihe ekopho awe."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Atthu 80 kg+ emaliherye drinks aya.",
+      "propuesta": "Atthu 80 kg+ amalihe yowurya aya."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Atthu ena skin tone claire awurye.",
+      "propuesta": "Atthu arina ekopa yooteela awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Atthu ena ikharari blonde awurye.",
+      "propuesta": "Atthu arina ikharari loiros awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Mwahimye surnames sa players otheene. Muwurye wa erro yotheene.",
+      "propuesta": "Mwahimye masina a amusi a atthu otheene ari othweela. Muwurye wa yoovonya yotheene."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Players otheene awurye quantidade emosa ni yawuryale round ettharaka.",
+      "propuesta": "Atthu otheene awurye tragos sawa ni yawuryale round evinre."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
