@@ -148,13 +148,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߊߣߌߡߋ ߕߏߜ߭ߏߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߊߣߌߡߋ ߕߐ߮ ߟߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ߊߟߌ ߦߋ ߝߏ ߢߏߏ ߞߏߏ: ߛߋߣߋߜ߭ߊߡߓߌߊ ߣߌ ߜ߭ߎߌߣߋߊ ߝߏߏߕߓߊߟߟ ߕߋߊߡߏߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߋߙߐߔ ߖߡߊ߬ߣߊ ߟߎ߬ ߟߊ߫ ߞߊߔߌߕߊ߯ߟߏߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "ߊߟߌ ߦߋ ߝߏ ߢߏߏ ߞߏߏ: ߛߋߣߋߜ߭ߊߡߓߌߊ ߣߌ ߜ߭ߎߌߣߋߊ ߘߎߡߎߣߏߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߡߊ߲ߘߋ߲ ߞߊ߬ ߘߊߥߎ߲ߠߌ߲ ߛߎߜ߭ߎߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߘߌߞߕߊߕߋߙߌߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߝߊ߯ߡߊߟߎ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߖߡߊ߬ߣߊ ߡߊߙߊ ߝߊ߲ߞߊ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߛߎ-ߡߌߣߣߌ ߖߎߜ߭ߎ ߥߊߟߌߡߊ ߟߋߣߘߋߡߊߌߣ ߞߊ ߕߏߏߙߏߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߘߟߐ߬ ߡߌ߲߬ߠߌ߲ ߟߊ߫ ߕߏ߯ߙߏߟߎ ߥߟߊ߫ ߊ߬ ߞߊ߬ ߕߏ߯ߙߏߟߎ ߛߊ߯ߡߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߔߎߓߟߌߗߌߕߋ ߛߟߏߜ߭ߊߣߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߝߋ߲ ߝߋ߯ߙߋߟߊ߯ߟߎ ߟߊ߫ ߞߎߡߊ ߟߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߞߏߣߏ ߛߎߜ߭ߎߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߞߣߐ߫ ߛߎߜ߭ߎߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߛߊߓߊߓߎ ߡߌߣߣߎ ߓߋ ߛߋ ߞߊ ߓߏߟߌ ߘߏߏ ߕߎߜ߭ߎߦߊ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߛߊߓߊߓߎ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߕߊ߯ ߦߏߙߏ ߘߏ߫ ߟߊ߫ ߓߊߟߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ߊߟߌ ߦߋ ߝߏ ߢߏߏ ߞߏߏ: ߡߊߣߘߌߣߜ߭ ߡߎߛߌߗ ߣߌ ߘߏߣ ߛߎߜ߭ߎߏߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: The Simpsons ߝߌ߯ߡߏ߯ ߟߊ߫ ߞߎߡߊ ߟߎ߬ ߡߍ߲ ߠߎ߬ ߓߍ߯ ߦߋ߫ ߟߐ߲߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "ߊߟߌ ߦߋ ߝߏ ߢߏߏ ߞߏߏ: ߛߋߣߋߜ߭ߊߡߓߌߊ ߣߌ ߜ߭ߎߌߣߋߊ ߝߏߏߕߓߊߟߟߞߋߋߟߊߊߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߡߊ߲ߘߋ߲ ߞߊߕߊߘߊߡߝߎߟߊ߯ߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߡߎߛߌߞ߫ߎߋ ߓߊߊߙߊߞߋߡߌߣߋߣߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߘߐ߲߬ߞߟߌ ߟߊ߫ ߓߊ߯ߙߊߞߋߡߌߣߋ߲ߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߕߊߓߟߋ ߕߎߟߏߣߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߕߊߓߎߟߏ߯ ߞߊ߲߬ ߕߎߟߏ߲ߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߘߏߟߏ ߡߊߙߞ߫ߎߋߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߘߟߐ߬ ߡߊߙߌߞߏߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߝߋߢ߭ߏߟߎ ߡߌߣߣߎ ߓߋ ߛߋ ߞߊ ߓߊߊߙߊ ߞߋ ߛߌߣߏߏ ߦߏߙߏ ߟߊ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߝߋ߲ ߠߎ߬ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߓߊ߯ߙߊ ߞߍ߫ ߟߊߝߋ߲ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "ߊߟߌ ߦߋ ߝߏ ߢߏߏ ߞߏߏ: South America ߖߊߡߊߣߊ ߕߏߜ߭ߏߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߊߡߋߙߌߞߌ ߥߏߙߏߘߎߜ߭ߎ ߝߊ߲ߞߊ ߖߡߊ߬ߣߊ ߕߐ߮ ߟߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߖߊߡߊߣߊ ߕߏߜ߭ߏߟߎ ߊߟߔߤߊߓߋߕ ߛߌߙߊߟߊ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߖߡߊ߬ߣߊ ߕߐ߮ ߟߎ߬ ߊߟߌߝߊߓߋ߯ߕߏ߯ ߟߊ߫ ߛߌߙߊߟߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: Simpsons ߞߊ ߔߋߙߛߏߣߣߊߜ߭ߋߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: The Simpsons ߞߣߐ߫ ߡߐ߱ ߟߎ߬ ߕߐ߮ ߟߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߊߖ߭ߌ ߞߊ ߘߎߡߎߣߌ ߘߊߝߊߟߋߣߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߊߖ߭ߌ ߞߊ߬ ߘߊߥߎ߲ߠߌ߲ ߘߊߝߊߟߋ߲ߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: Kamasutra ߔߏߛߌߕߌߏߣߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: Kamasutra ߘߍ߭ ߞߍ߫ ߗߏߜ߭ߏ ߏ߬ ߟߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: « ߡߌߣ » ߞߏߙߏߞߋ ߞߎߡߊߟߎ ߥߊߟߌߡߊ ߋߞ߭ߔߙߋߛߛߌߏߣߛ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߞߎߡߊ ߟߎ߬ ߡߍ߲ ߠߎ߬ ߓߍ߫ 'ߡߍ߲' ߣߏ ߟߊ߫ ߝߐ߫߸ ߥߟߊ߫ ߞߎߡߊߝߊߟߌ߲ߟߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߛߎߔߋߙ-ߤߋߙߏߛ ߕߏߜ߭ߏߟߎ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߛߎߔߋߙ-ߤߋߙߏߛ ߕߐ߮ ߟߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "ߊߟߌ ߓߋ ߝߏ ߢߏߏ ߞߏߏ: ߝߌߟߡ ߞߊ ߖߎߜ߭ߎ ߔߋߙߛߏߣߣߊߜ߭ߋߛ",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲: ߝߌ߯ߡߏߟߎ ߞߣߐ߫ ߡߐ߱ ߖߎߜߎ ߟߎ߬."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
