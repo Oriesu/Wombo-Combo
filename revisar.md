@@ -112,13 +112,287 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
-    "non_ios": {}
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Кезекпен діктаторларды айтыңдар",
+      "propuesta": "Кезекпен диктаторларды атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Кезекпен мас болу немесе похмел салдарларын айтыңдар",
+      "propuesta": "Кезекпен мас болудың немесе ішімдіктен кейінгі бас жазудың салдарын атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Кезекпен реклама слоганларын айтыңдар",
+      "propuesta": "Кезекпен жарнама слогандарын айтыңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Кезекпен қус түрлерін айтыңдар",
+      "propuesta": "Кезекпен құс түрлерін атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Кезекпен ушырасыуды немесе серуенді бекер етіу үшін бахәнелер айтыңдар",
+      "propuesta": "Кезекпен кездесуге не қыдыруға бармаудың сылтауларын айтыңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Кезекпен Қазақстандағы танымал фильмдер және сериалдардан есте қалған сөздерді айтыңдар",
+      "propuesta": "Кезекпен Қазақстанда танымал фильмдер мен сериалдардың есте қалған сөздерін айтыңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Кезекпен музыка әсбапларын айтыңдар",
+      "propuesta": "Кезекпен музыкалық аспаптарды атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Кезекпен стол ойынларын айтыңдар",
+      "propuesta": "Кезекпен үстел ойындарын атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Кезекпен алкогол брендлерін айтыңдар",
+      "propuesta": "Кезекпен алкоголь брендтерін атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Кезекпен төсекте қолдануға болатын бұйымларды айтыңдар",
+      "propuesta": "Кезекпен төсекте қолдануға болатын заттарды атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Кезекпен Қубла Амеріка мемлекетлерін айтыңдар",
+      "propuesta": "Кезекпен Оңтүстік Америка елдерін атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Кезекпен мемлекетлерді әліпбе тәртібінде айтыңдар",
+      "propuesta": "Кезекпен елдерді әліпби ретімен атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Кезекпен «Сімпсонлар» қахарманларын айтыңдар",
+      "propuesta": "Кезекпен «Симпсондар» кейіпкерлерін атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Кезекпен Азияның белгілі тағамдарйн айтыңдар",
+      "propuesta": "Кезекпен Азияның танымал тағамдарын атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Кезекпен Камасутра позаларын айтыңдар",
+      "propuesta": "Кезекпен Камасутра позаларын атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Кезекпен «ішу» сөзінің сінонім немесе сланг варіантларын айтыңдар",
+      "propuesta": "Кезекпен «ішу» сөзінің синонимдерін және жаргондағы баламаларын айтыңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Кезекпен суперқахарманларды айтыңдар",
+      "propuesta": "Кезекпен суперқаһармандарды атаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Кезекпен філмлердегі жауыз қахарманларды айтыңдар",
+      "propuesta": "Кезекпен фильмдердегі жауыз кейіпкерлерді атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Кезекпен діктаторларды айтыңдар",
+      "propuesta": "Кезекпен диктаторларды атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Кезекпен мас болу немесе похмел салдарларын айтыңдар",
+      "propuesta": "Кезекпен мас болудың немесе ішімдіктен кейінгі бас жазудың салдарын атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Кезекпен реклама слоганларын айтыңдар",
+      "propuesta": "Кезекпен жарнама слогандарын айтыңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Кезекпен қус түрлерін айтыңдар",
+      "propuesta": "Кезекпен құс түрлерін атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Кезекпен ушырасыуды немесе серуенді бекер етіу үшін бахәнелер айтыңдар",
+      "propuesta": "Кезекпен кездесуге не қыдыруға бармаудың сылтауларын айтыңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Кезекпен Қазақстандағы танымал фильмдер және сериалдардан есте қалған сөздерді айтыңдар",
+      "propuesta": "Кезекпен Қазақстанда танымал фильмдер мен сериалдардың есте қалған сөздерін айтыңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Кезекпен музыка әсбапларын айтыңдар",
+      "propuesta": "Кезекпен музыкалық аспаптарды атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Кезекпен стол ойынларын айтыңдар",
+      "propuesta": "Кезекпен үстел ойындарын атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Кезекпен алкогол брендлерін айтыңдар",
+      "propuesta": "Кезекпен алкоголь брендтерін атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Кезекпен төсекте қолдануға болатын бұйымларды айтыңдар",
+      "propuesta": "Кезекпен төсекте қолдануға болатын заттарды атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Кезекпен Қубла Амеріка мемлекетлерін айтыңдар",
+      "propuesta": "Кезекпен Оңтүстік Америка елдерін атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Кезекпен мемлекетлерді әліпбе тәртібінде айтыңдар",
+      "propuesta": "Кезекпен елдерді әліпби ретімен атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Кезекпен «Сімпсонлар» қахарманларын айтыңдар",
+      "propuesta": "Кезекпен «Симпсондар» кейіпкерлерін атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Кезекпен Азияның белгілі тағамдарйн айтыңдар",
+      "propuesta": "Кезекпен Азияның танымал тағамдарын атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Кезекпен Камасутра позаларын айтыңдар",
+      "propuesta": "Кезекпен Камасутра позаларын атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Кезекпен видеоойын серияларын айтыңдар",
+      "propuesta": "Кезекпен бейнеойын серияларын атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Кезекпен «ішу» сөзінің сінонім немесе сланг варіантларын айтыңдар",
+      "propuesta": "Кезекпен «ішу» сөзінің синонимдерін және жаргондағы баламаларын айтыңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Кезекпен суперқахарманларды айтыңдар",
+      "propuesta": "Кезекпен суперқаһармандарды атаңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Кезекпен філмлердегі жауыз қахарманларды айтыңдар",
+      "propuesta": "Кезекпен фильмдердегі жауыз кейіпкерлерді атаңдар"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
