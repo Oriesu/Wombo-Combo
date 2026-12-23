@@ -200,6 +200,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -11725,11 +11731,333 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "3 تایبەتمەندیێن لاشی یێن خوە یێن هەری باش ببێژە",
       "propuesta": "3 تایبەتمەندیێن جەستەیی یێن خوە یێن هەری باش ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "کی هەری زێدە دبە کو هنەکی کێمتێگهشتی بە?",
+      "propuesta": "کی هەری زێدە دبە کو هەندەک کێم عقل بە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "کی ل تۆرێن جڤاکی هەری زێدە ژ بۆ خوە نیشاندانێ یە?",
+      "propuesta": "کی ل تۆڕێن جڤاکی هەری زێدە خوە نیشان ددە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "کی هەری زێدە دبە کو د رەالتی سهۆوەک وەک Big Brother دە دەرکەڤە?",
+      "propuesta": "کی هەری زێدە دبە کو د بەرنامەیەکا رەالیتی وەک Big Brother دە دەرکەڤە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "کی هەری زێدە دبە کو خوە ژ راستیێ بەدەوتر/سەکسیتر ببینە?",
+      "propuesta": "کی هەری زێدە دبە کو خوە ژ یا کو ب راستی یە جوانتر ببینە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "کی هەری زێدە دبە کو بێریا پارتنەرێ خوە بکە?",
+      "propuesta": "کی هەری زێدە دبە کو بێریا هەڤژینێ خوە بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "کی هەری زێدە دبە کو د 70 سالیا خوە دە هین ژی سەکسی/بەدەو بە?",
+      "propuesta": "کی هەری زێدە دبە کو د 70 سالیا خوە دە هین ژی سەکسی بێ؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "کی هەری زێدە دبە کو ب لکە-ئان ل تۆرێن جڤاکی ئۆبسەسیف بە?",
+      "propuesta": "کی هەری زێدە دبە کو ئاشقێ لایکێن ل تۆڕێن جڤاکی ببە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "کی هەری زێدە دبە کو دەما سەکسێ وەک ماسیا ستێرکێ بێهەرەکەت بمینە?",
+      "propuesta": "کی هەری زێدە دبە کو دەما سەکسێ وەک ماسیا ستێرکێ دەست و پێن خوە ڤەکری بێ هەرەکەت بمینە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "کی هەری زێدە دبە کو ل نڤینێ دەنگ بکە?",
+      "propuesta": "کی هەری زێدە دبە کو ل نڤینێ زێدەتر دەنگ بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "کی هەری زێدە دبە کو د ناڤ سەرال/فیلمێ دە پرسان بکە?",
+      "propuesta": "کی هەری زێدە دبە کو د ناڤ زنجیرەیا تەلەڤیزیۆنێ ئان فیلمێ دە پرسان بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "کی هەری زێدە دبە کو د ژیانا خوە دە زێدەتر پەنس لێلیسیبە?",
+      "propuesta": "کی هەری زێدە دبە کو د ژیانا خوە دە زێدەتر ئەندامێن نێرینە مژیبن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "کی هەری زێدە دبە کو ژ دەستپێکا لیستکێ خوە وەک کو ڤەدخوە نیشان دابە?",
+      "propuesta": "کی هەری زێدە دبە کو ژ دەستپێکا لیستکێ خوە وەک کەسەکێ ڤەدخوە نیشان دابە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "کی هەری زێدە دبە کو دەما فلرتێ هەر تشت خەراب بکە? هەکە ئیشەڤ سەرکەفتی ببە, مافێ رەڤانشێ هەیە",
+      "propuesta": "کی هەری زێدە دبە کو دەما فلرتێ هەر تشتێ خەراب بکە؟ هەکە ئیشەڤ سەرکەفتی ببە، مافێ تۆلکرنێ هەیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "کی هەری زێدە دبە کو یا وی هەری مەزن بە?",
+      "propuesta": "کی هەری زێدە دبە کو ئەندامێ وی یێ نێرینە هەری مەزن بە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "کی هەری زێدە دبە کو پارتنەرێ وی ل وی خیانەت بکە?",
+      "propuesta": "کی هەری زێدە دبە کو هەڤژینێ وی ل وی خیانەت بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "کی هەری زێدە دبە کو پارتنەرێ هەڤالا/هەڤالێ خوە ژێ بستینە?",
+      "propuesta": "کی هەری زێدە دبە کو هەڤژینێ هەڤالێ خوە ژێ بستینە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "کی هەری زێدە دبە کو بەهسا ئەخا خوە بکە?",
+      "propuesta": "کی هەری زێدە دبە کو بەهسا هەڤژینێ خوە یێ بەرێ بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "کی هەری زێدە دبە کو د ئاپۆجالیپسە-ئا زۆمبیان دە یەکەم بمرە?",
+      "propuesta": "کی هەری زێدە دبە کو د داویا جیهانێ یا زۆمبیان دە یەکەم بمرە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "کی هەری زێدە دبە کو ناڤێ کاراکتەرەک ژ سەرال/فیلم/لیستکێ ل زارۆکێ خوە بکە?",
+      "propuesta": "کی هەری زێدە دبە کو ناڤێ کاراکتەرەکێ زنجیرەیا تەلەڤیزیۆنێ، فیلمێ ئان لیستکا ڤیدیۆیێ ل زارۆکێ خوە بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "کی هەری زێدە دبە کو ب دێ ئان باڤێ یەکی ژ مە رە رازێ?",
+      "propuesta": "کی هەری زێدە دبە کو ب دێ ئان باڤێ یەکی ژ مە رە سەکس بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "کی هەری زێدە دبە کو ل جاسنۆ دەولەمەند ببە?",
+      "propuesta": "کی هەری زێدە دبە کو ل کازینۆیێ دەولەمەند ببە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "کی هەری زێدە دبە کو پەرجنگ ل ئۆرگانێن زایەندی بکە?",
+      "propuesta": "کی هەری زێدە دبە کو پێرسینگ ل ئەندامێن زایەندی بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "کی هەری زێدە دبە کو کۆندۆمێن وی هەتا تاریخا قەداندنێ بێنە?",
+      "propuesta": "کی هەری زێدە دبە کو دەمێ بەکارهینانا کۆندۆمێن وی بۆرە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "کی هەری زێدە دبە کو سıڕەک ژ دەڤێ وی دەرکەڤە?",
+      "propuesta": "کی هەری زێدە دبە کو نهێنیەک ژ دەڤێ وی دەرکەڤە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "کی هەری زێدە دبە کو هەر تشتی باوەر بکە? ئەو لیستکڤان 3 قورت ڤەدخوە. هەکە راستی باوەر بکە, بهێلە هەموو 3ئان ڤەخوە; هەکە نەپێچە, تەنێ 1 قورت",
+      "propuesta": "کی هەری زێدە دبە کو هەر تشتی باوەر بکە؟ ئەو لیستکڤان 3 قورت ڤەدخوە. هەکە باوەر بکە، بهێلە هەموو 3 قورتان ڤەخوە؛ هەکە باوەر نەکە، تەنێ 1 قورت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "کی هەری زێدە دبە کو رۆژبوونا پارتنەرێ خوە ژ بیر بکە?",
+      "propuesta": "کی هەری زێدە دبە کو رۆژبوونا هەڤژینێ خوە ژ بیر بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "کی هەری زێدە دبە کو کەلەک ببە?",
+      "propuesta": "کی هەری زێدە دبە کو کەچل ببە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "کی هەری زێدە دبە کو ناڤێ کەسەکی کو تەنێ هەفتەیەک ئە ناس دکە تاتتۆۆ بکە?",
+      "propuesta": "کی هەری زێدە دبە کو ناڤێ کەسەکی کو تەنێ هەفتەیەک ئە ناس دکە تاتۆ بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "کی هەری زێدە دبە کو ئادۆپت بووبە?",
+      "propuesta": "کی هەری زێدە دبە کو وەک زارۆک هاتیبە خۆدانکرن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "کی هەری زێدە دبە کو مüشتەریێ VIP یێ برۆتهەلەکێ بە?",
+      "propuesta": "کی هەری زێدە دبە کو موشتەریێ VIP یێ مالەکا فحوشێ بە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "کی هەری زێدە دبە کو کۆنترۆلکەر بە?",
+      "propuesta": "کی هەری زێدە دبە کو دخوازە هەر کەسی کۆنترۆل بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "کی هەری زێدە دبە کو پارتنەرێ وی مەسرەفێن وی بدە?",
+      "propuesta": "کی هەری زێدە دبە کو هەڤژینێ وی مەسرەفێن وی بدە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "کی هەری زێدە دبە کو د رەدکرنا ماچێ دە پرۆفەسیۆنەل بە?",
+      "propuesta": "کی هەری زێدە دبە کو د رەدکرنا ماچێ دە ژێهاتی بە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "کی هەری زێدە دبە کو سوگار بابی بە?",
+      "propuesta": "کی هەری زێدە دبە کو شوگەر بێبی بە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "کی هەری زێدە دبە کو د سەکسێ دە سوبمسسڤە بە?",
+      "propuesta": "کی هەری زێدە دبە کو د سەکسێ دە بەر هۆکاریێ کەسێ دن بە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "کی هەری زێدە دبە کو ب ڤەشارتی ئۆبسەسیف/مانیاک بە?",
+      "propuesta": "کی هەری زێدە دبە کو ب ڤەشارتی کەسەکێ وسواسێ بە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "کی هەری زێدە دبە کو وێنەیەک ل تۆرێن جڤاکی بکە, بێیی کو ل کەسێن دن د وێنەیێ دە باش دەرکەتنە ئان نا بنێرە?",
+      "propuesta": "کی هەری زێدە دبە کو وێنەیەک ل تۆڕێن جڤاکی پارڤە بکە، بێیی کو ل کەسێن دن د وێنەیێ دە باش دەرکەتنە ئان نا بنێرە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "کی هەری زێدە دبە کو دەما تو قەلیا دەستشۆیێ هەمبێز دکی ئالیکاریا تە بکە? ئەو مەلایکەت دکارە هەکە بخوازە قورتێ خوە بدە کەسەکی دن",
+      "propuesta": "کی هەری زێدە دبە کو دەما تو قەلیا دەستشۆیێ هەمبێز دکی ئالیکاریا تە بکە؟ ئەو مەلایکەت دکارە هەکە بخوازە قورتێ خوە دیاری بدە کەسەکی دن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "کی هەری زێدە دبە کو دلدۆ یا هەری مەزن هەبە?",
+      "propuesta": "کی هەری زێدە دبە کو دلدۆیا هەری مەزن هەبە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "کی هەری زێدە دبە کو پۆرێ ئۆرگانێن زایەندی زێدە هەبە?",
+      "propuesta": "کی هەری زێدە دبە کو پۆرێ دەوروبەرێ ئەندامێن زایەندی زێدەتر هەبە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "کی هەری زێدە دبە کو دێ ئوو باڤێ وی خزمێن پر نێزیک بن?",
+      "propuesta": "کی هەری زێدە دبە کو دێ و باڤێ وی خوشک و برا بن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "کی هەری زێدە دبە کو پرسگرێکا پەرفۆرمانسا سەکسی هەبە?",
+      "propuesta": "کی هەری زێدە دبە کو پرسگرێکێن کارکردنا سەکسی هەبە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "کی هەری زێدە دبە کو ب دوجانیبوونا نەدلخواز رە روو ب روو بمینە?",
+      "propuesta": "کی هەری زێدە دبە کو بێ پلاندانێ دووگیان ببە ئان کەسەکێ دن دووگیان بکە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "کی هەری زێدە دبە کو رەالتی سهۆوا خوە هەبە?",
+      "propuesta": "کی هەری زێدە دبە کو بەرنامەیەکا رەالتی یا خوە هەبە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "کی هەری زێدە دبە کو زووتر ژ پارتنەرێ خوە ڤەقەتە?",
+      "propuesta": "کی هەری زێدە دبە کو زووتر ژ هەڤژینێ خوە ڤەقەتە؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "کی هەری زێدە دبە کو دیسا ب ئەخا خوە رە ببە یەک?",
+      "propuesta": "کی هەری زێدە دبە کو دیسا ب هەڤژینێ خوە یێ بەرێ رە ببە یەک؟"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
