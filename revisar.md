@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          119
+          179
         ]
       ]
     }
@@ -6452,12 +6452,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Grupė pasirenka, kam turi parašyti „Gal susitinkam?“ arba gerk 3 gurkšnius.",
       "propuesta": "Grupė pasirenka, kam privačia žinute parašysi „Gal susitinkam?“, arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Grupė įkelia bet kurią pasirinktą nuotrauką į tavo istoriją. Atsisakysi arba ištrinsi – prisipilk pilną taurę ir išgerk.",
+      "propuesta": "Grupė įkelia bet kurią pasirinktą nuotrauką į tavo story. Atsisakysi arba ištrinsi — prisipilk pilną taurę ir išgerk ją iki galo."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Grupė pagamina tau netikėtą šotą. Užsirišk akis ir atspėk, kas jame, arba išgerk viską.",
+      "propuesta": "Grupė pagamina tau netikėtą šotą. Užsirišk akis ir atspėk, kas jame, arba išgerk visą savo taurę."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Išrink du žmones trijų žmonių bučiniui.",
+      "propuesta": "Išsirink du žmones, su kuriais pasibučiuosi trise."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Tam, ką pasirinks ----, parašyk „Man atrodo, šiąnakt bus seksas trise“ ir tada „Oi, ne tam žmogui“. Arba gerk 3 gurkšnius.",
+      "propuesta": "Tam, ką pasirinks ----, nusiųsk žinutę „Man atrodo, šiąnakt bus seksas trise“ ir tada antrą žinutę „Oi, ne tam žmogui“, arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Nusiųsk asmenukę savo eks arba gerk 3 gurkšnius.",
+      "propuesta": "Nusiųsk selfie savo eks arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Parašyk eks: „Turiu chlamidiją“ arba gerk 3 gurkšnius.",
+      "propuesta": "Parašyk eks: „Sergu chlamidioze“ arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Per 10 sekundžių sujaudink žaidėją iš dešinės.",
+      "propuesta": "Per 10 sekundžių seksualiai sujaudink žaidėją iš dešinės."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Padaryk #### burpee arba gerk pusę tiek gurkšnių, apvalinant į viršų.",
+      "propuesta": "Padaryk #### burpees arba gerk perpus mažiau gurkšnių (suapvalink į didesnę pusę)."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Susiporuok su bet kuriuo žaidėju. Kaskart geriant vienam, geria ir kitas.",
+      "propuesta": "Susiburk į komandą su pasirinktu žaidėju. Kaskart geriant vienam, geria ir kitas."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Be rankų pantomima parodyk 3 būdus pasikasyti užpakalį.",
+      "propuesta": "Pantomima parodyk 3 būdus pasikasyti užpakalį nenaudojant rankų."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Susiremk rankomis su žaidėju, kurio vardas ----. Pralaimėtojas geria 3 gurkšnius.",
+      "propuesta": "Išbandykite rankų lenkimą: tu ir ----. Pralaimėtojas geria 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Surenk laisvojo stiliaus repo dvikovą su žaidėju, kurio vardas ----.",
+      "propuesta": "Surenk freestyle repo dvikovą su žaidėju, kurio vardas ----."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "10 sekundžių apsimesk masturbuojantis pirmą rastą daiktą.",
+      "propuesta": "10 sekundžių imituok, kad ranka masturbuoji pirmą rastą daiktą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Pasidaryk asmenukę su savo gėrimu ir nusiųsk mamai arba gerk 3 gurkšnius.",
+      "propuesta": "Pasidaryk selfie su savo alkoholiniu kokteiliu ir nusiųsk mamai arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Nusifotografuok išryškinęs dvigubą pagurklį ir nusiųsk žmogui, kuris tau patinka, arba gerk 3 gurkšnius.",
+      "propuesta": "Nusifotografuok išryškinęs dvigubą pagurklį ir nusiųsk savo simpatijai arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Pamėgdžiok ką nors iš grupės ir leisk kitiems atspėti. Jei neatspėja – gerk 2 gurkšnius.",
+      "propuesta": "Pamėgdžiok ką nors iš grupės ir leisk kitiems atspėti, kas tai, arba gerk 2 gurkšnius."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
