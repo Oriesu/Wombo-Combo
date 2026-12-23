@@ -107,6 +107,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -531,12 +537,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 126,
       "original": "Kinek lenne saját realityje?",
       "propuesta": "Kinek lenne saját valóságshow-ja?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Inkább jól fizetett protekciós lennél, akit mindenki utál, vagy éhbérért dolgoznál emberéletek megmentésén úgy, hogy senki sem becsüli meg?",
+      "propuesta": "Inkább jól fizetett protekciós lennél, akit mindenki utál, vagy éhbérért dolgoznál éjt nappallá téve, hogy gyerekek életét mentsd, és senki sem becsülne meg?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Inkább kapnál 20 millió forintot, vagy a legjobb barátod kapna 400 milliót?",
+      "propuesta": "Inkább nyernél 17 millió forintot, vagy a legjobb barátod nyerne 340 milliót?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Inkább bepisilnél minden nevetésnél, vagy beszarás lenne minden ijedtség vége?",
+      "propuesta": "Inkább bepisilnél, valahányszor nevetsz, vagy beszarnál, valahányszor megijedsz?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Inkább aludnál nyolc órát tíz perc alatt, de úgy ébredsz fel, hogy \"Kipirító vagyok!\" megállás nélkül a következő harminc percben, vagy soha nem kell aludnod, de minden nap két órát kell mozdulatlanul feküdnöd, mint egy próbababa?",
+      "propuesta": "Inkább nyolc óra alvást letudnál tíz perc alatt, de ébredés után fél órán át azt ordítanád, hogy „Kenyérpirító vagyok!”, vagy sosem kellene aludnod, de naponta két órán át mozdulatlanul kellene állnod, mint egy próbababa?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Tudsz láthatatlanná válni, amikor csak akarsz, de a ruháid továbbra is láthatóak, vagy képes vagy átmenni a falakon, de megszólalsz?",
+      "propuesta": "Inkább bármikor láthatatlanná válhatnál, de a ruháid látszanának, vagy átmehetnél a falakon, de mindig megszólalna egy riasztó?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Naponta egyszer öt percet vissza tud menni az időben, de a következő 24 órában egy csirke üldöz, vagy napi öt percre meg tudja állítani az időt, de teljesen csupasz hajjal?",
+      "propuesta": "Inkább naponta egyszer öt percet visszatekerhetnél az időben, de utána 24 órán át egy tyúk üldözne, vagy naponta öt percre megállíthatnád az időt, de minden testszőrzeted kihullana?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Képes repülni, de csak egy sétáló ember sebességével, vagy képes teleportálni, de mindig csirkének öltözve jelenik meg?",
+      "propuesta": "Inkább tudnál repülni, de csak gyalogtempóban, vagy bárhová teleportálhatnál, de mindig csirkejelmezben érkeznél?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Hogy valahányszor belépsz egy terembe, cirkuszi zene szól, vagy amikor kilépsz, minden jelenlévő megkönnyebbülten tapsol?",
+      "propuesta": "Inkább cirkuszi zene szólna, valahányszor belépsz egy terembe, vagy mindenki megkönnyebbülten tapsolna, amikor kilépsz?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Hogy valahányszor tüsszögsz, leesik a nadrágod, vagy minden alkalommal, amikor ásítasz, úgy sikoltozol, mint egy kecske?",
+      "propuesta": "Inkább minden tüsszentésnél leesne a nadrágod, vagy minden ásításnál úgy üvöltenél, mint egy kecske?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Inkább csak teleshop létezne szórakozásként, vagy minden nyilvános helyen bömbölne a heavy metal?",
+      "propuesta": "Inkább csak tévés vásárlási műsorok léteznének szórakozásként, vagy minden nyilvános helyen bömbölne a heavy metal?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Hogy az összes kisgyerek rád mutogat és sírni kezd, vagy hogy az összes idősebb ember összetéveszt téged valakivel, aki tartozik nekik?",
+      "propuesta": "Inkább minden kisgyerek rád mutatna és sírni kezdene, vagy minden idős ember összetévesztene valakivel, aki tartozik neki?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
