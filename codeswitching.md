@@ -3389,3 +3389,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ## Ciluba (`lua`): señales adicionales de revisión
 
 - `Meme, ntshiena nansha muenze:` en Yo nunca indica una plantilla artificial: revisar la proposición y utilizar negación `Tshitu muanji ... to` o una forma no agentiva cuando corresponda. `mukoshi` en contexto de genitales y `tshiseka` en contexto de ganar pueden ser falsos equivalentes. No sustituir automáticamente fuera de su contexto ni tratar los préstamos naturales como errores.
+
+### Magahi (`mag`)
+
+- Cadenas completas en inglés detectadas en `non_ios/beber`: `Smokers drink`, `Pisces drink`, `Single people drink`. Revisar expresiones completas fuera de la lengua objetivo, no solo coincidencias de palabras sueltas.
+- Detectar duplicación mecánica de verbos en devanagari (`कर करते`, `कर कइले`, `मेसेज मेसेज`, `जीभ जीभ`); interpretar según el contexto y la lengua, nunca sustitución ciega. Las marcas, títulos y abreviaturas internacionales no son por sí solos errores.

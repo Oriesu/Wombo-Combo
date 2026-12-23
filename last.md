@@ -1,1 +1,1 @@
-game_data_lv.json
+game_data_mag.json
