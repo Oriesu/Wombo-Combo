@@ -119,6 +119,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -781,12 +787,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 174,
       "original": "Magadra tetováltatnád ---- arcát 20 millió forintért?",
       "propuesta": "Magadra tetováltatnád ---- arcát 17 millió forintért?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- és te üljetek egymásnak háttal, és játsszatok el egy telefonszexet. A társaság értékeli az előadásotokat.",
+      "propuesta": "---- és te álljatok egymásnak háttal, és játsszatok el egy telefonszexet. A társaság értékeli az előadásotokat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Találj ki 5 dolgot, ami a többiek által kiválasztott táskában vagy hátizsákban van. Minden hibáért kapsz egy enyhe tarkón legyintést.",
+      "propuesta": "Találj ki 5 dolgot, ami a többiek által kiválasztott táskában vagy hátizsákban van. Minden hibáért kapsz egy tarkón legyintést."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Táncolj el egy dalt, amit a társaság választ.",
+      "propuesta": "Táncolj egy dalra, amit a társaság választ."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Minden játékos választ egy szót. Küldj valakinek egy üzenetet, amelyben az összes szó szerepel",
+      "propuesta": "Minden játékos választ egy szót. Küldj valakinek egy üzenetet, amelyben az összes szó szerepel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Minden más játékos csapjon rád egyszer az általa választott testrészen, vagy végezzen játékosonként egy guggolást.",
+      "propuesta": "Minden más játékos csapjon rád egyszer az általa választott testrészen, vagy végezz minden másik játékos után egy guggolást."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Írd oda, hogy „Uhh, de HOT” az első Instagram-poszt alá, amit meglátsz.",
+      "propuesta": "Írd oda, hogy „Hű, de dögös!” az első fotó alá, amit az Instagramon meglátsz."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Meséld el a legcikibb szexuális élményedet.",
+      "propuesta": "Meséld el a legrosszabb szexuális élményedet."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Lájkold be az első nem híres ember 5 posztját, akit az Instagram feldob.",
+      "propuesta": "Lájkold az első nem híres ember 5 fotóját, akit az Instagram feldob."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 76,
+      "original": "Hagyj kitépni néhány szőrszálat a karodból.",
+      "propuesta": "Hagyd, hogy kitépjenek néhány szőrszálat a karodból."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
