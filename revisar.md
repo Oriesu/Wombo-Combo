@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          499
+          599
         ]
       ]
     },
@@ -1843,12 +1843,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 495,
       "original": "약에 너무 취해서 몸을 못 가눌 정도로 망가진 적 없어",
       "propuesta": "대마에 취해 얼굴이 창백해지고 심하게 몸이 안 좋아진 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "필요할 때 발기가 안 된 적 없어",
+      "propuesta": "섹스 도중에 발기가 풀린 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "밴드 멤버였던 적 없어",
+      "propuesta": "밴드에서 연주해 본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "향 있는 콘돔을 써본 적 없어",
+      "propuesta": "맛이 첨가된 콘돔을 써본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "부모님 중 누군가가 약에 취한 모습을 본 적 없어",
+      "propuesta": "부모님 중 한 명이 마약에 취한 모습을 본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "친구 몸에 토하거나 오줌 싼 적 없어",
+      "propuesta": "누군가의 몸에 토하거나 오줌 싼 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "애널 섹스 후 빼보니 지저분한 게 묻어 나온 적 없어",
+      "propuesta": "애널 섹스 후 뺐더니 성기에 똥이 묻어 나온 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "친구가 누군가와 후크업하도록 도와준 적 없어",
+      "propuesta": "친구가 맘에 드는 사람을 꼬실 수 있게 도와준 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "직원이 '맛있게 드세요'라고 했는데 무심코 '네, 맛있게 드세요'라고 답한 적 없어",
+      "propuesta": "직원이 ‘맛있게 드세요’라고 했는데 무심코 ‘댁도요’라고 답한 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "데이팅 앱에서 만난 사람과 섹스해 본 적 없어",
+      "propuesta": "틴더에서 만난 사람과 섹스해 본 적 없어"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    500
+    600
   ]
 }
 <!-- AUDIT-END -->
