@@ -116,7 +116,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          89
+          145
         ]
       ]
     },
@@ -1074,12 +1074,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 87,
       "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
       "propuesta": "Óz sayań kúnine úsh ret seni óltiriwge urınıwı ma, ya mayshiq beziniń buralıp qalıwı ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Exińniń balası bolıp qayta tuwılıw ma, ya dúnyadaǵı eń baxtlı iyt bolıw ma?",
+      "propuesta": "Burınǵı súyiklińniń balası bolıp qayta tuwılıw ma, ya dúnyadaǵı eń baxtlı iyt bolıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Qáteń ushın social tarmaqta «cancel» bolıw ma, ya endi hesh qashan oral seks qılmaw ma?",
+      "propuesta": "Qátelik penen jámiyet aldında boykotqa ushıraw ma, ya endi hesh qashan basqalardan oral seks almaw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Jaqsı milliarderdıń qulı bolıw ma, ya óte jaman adamnıń jupı bolıw ma?",
+      "propuesta": "Jaqsı millionerdıń qulı bolıw ma, ya óte jaman adamnıń jupı bolıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Sátsiz bolıp, hesh kim bilmey qalıwı ma, ya sátsiz bolmasań da hámme solay dep oylawı ma?",
+      "propuesta": "Basqalarǵa sátsizlik alıp kelip, hesh kim bilmey qalıwı ma, ya sátsizlik alıp kelmeseń de hámme solay dep oylawı ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Baxtlı úysiz bolıp jasaw ma, ya Hitler bolıp ózin óltiriwinen eki jıl aldınǵı dáwirde jasaw ma?",
+      "propuesta": "Úlken qalada baxtlı úysiz bolıp jasaw ma, ya ózin óltiriwinen eki jıl aldınǵı Hitler bolıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Ómir boyı bokira qalıw ma, ya rak bolıw ma?",
+      "propuesta": "Ómir boyı seks qılmaw ma, ya rak keseline shalınıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Artıńdı tek terek japıraǵı menen súrtiw me, ya háptesine 10 saat gossip-shou kóriw me?",
+      "propuesta": "Artıńdı tek terek japıraǵı menen súrtiw me, ya háptesine tanımalı adamlar haqqında ósek aytatuǵın kórsetiwlerdi 10 saat kóriw me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Tek jatıp siyew me, ya hár seks aldınan bir saatlıq notarial forma hám rásmiy qaǵaz toltırıw ma?",
+      "propuesta": "Tek jatıp siyew me, ya hár seks qılǵıń kelgende bir arzanı toltırıp, mámleketlik mákemede bir saat ótkeriw me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Penis súwretin tatu qıldırıw ma, ya exińniń atın ba?",
+      "propuesta": "Penis súwretin tatu qıldırıw ma, ya burınǵı súyiklińniń atın ba?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Exińniń júzi sende bolıwı ma, ya onıń denesi me?",
+      "propuesta": "Burınǵı súyiklińniń júzi sende bolıwı ma, ya onıń denesi me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Would you rather only communicate through made-up proverbs, or have to end every conversation with an absurd moral?",
+      "propuesta": "Tek óziń oylap tapqan naqıl-maqallar menen sóylesiw me, ya hár sáwbetti aqılǵa sıymaytuǵın sabaq penen juwmaqlaw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Would you rather sleep on an always-hot pillow, or shower under a showerhead that insults you while you wash?",
+      "propuesta": "Hár dayım ıssı jastıqta uyıqlaw ma, ya shomılıp atırǵanıńda seni haqaretleytuǵın dush astında shomılıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
+      "propuesta": "Jumısqa kiriw ushın hár sáwbetlesiwge dinozavr kiyiminde barıw ma, ya hár toyǵa kloun kiyiminde barıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Murnıńda 6 sm qalıń, úzilmeýtuǵın bir tal túk bolıw ma, ya pitsanı tek shokolad kremi menen jew me?",
+      "propuesta": "Murnıńda 6 sm qalıń, úzilmeytuǵın bir tal túk bolıwı ma, ya pitsanı tek shokolad kremi menen jew me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Doslarıń menen qorqınıshlı preliminariyalar ma, ya ata-ájeń menen ájayıp preliminariyalar ma?",
+      "propuesta": "Doslarıń menen jaman seks aldınǵı erkelewler me, ya ata-ájeń menen ájayıp seks aldınǵı erkelewler me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Basqalardı seks qılıp atırǵanda kóriw me, ya olardıń seni kóriwi me?",
+      "propuesta": "Basqalardıń seks qılıp atırǵanın kóriw me, ya sen seks qılıp atırǵanda olardıń seni kóriwi me?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    90
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
