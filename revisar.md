@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          119
+          145
         ]
       ]
     },
@@ -3393,12 +3393,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 117,
       "original": "Udi usungula tshinyi: kutatouer mukoshi nansha dina dia ex webe?",
       "propuesta": "Udi usungula tshinyi: kutatouer pénis anyi dîna dia ex webe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Udi usungula tshinyi: kwikala na tshiseka ya ex webe nansha mubidi wa ex webe?",
+      "propuesta": "Udi usungula tshinyi: kuikala ne mpala wa ex webe anyi mubidi wa ex webe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Kuikala ne bua kuyukila anu ku diambuluisha dia nsumuinu mienza anyi kuikala ne miyuki yebe yonso ijika ne bikadilu bibi anyi?",
+      "propuesta": "Udi usungula tshinyi: kuyukila ne bantu anu ne nsumuinu iudi mufunde wewe nkayebe, anyi kujikija miyuki yebe yonso ne dilongesha dia tshilowa?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Udi usungula tshinyi: kukuata ba draps-housses 10 dituku yonso nansha kudia biscuits 10 ya kukauka na dinda kayi ne kunua?",
+      "propuesta": "Udi usungula tshinyi: kufungila ba draps-housses 10 dituku dionso, anyi kudia biscuits 10 miyume ku dinda kayi munue nansha tshintu tshimue to?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Udi ne tshia kulala ne tshilamba tshia kulala tshidi anu ne kapia anyi kuowa mâyi ne tshilamba tshia kuowa mâyi tshidi tshikupenda paudi wela sabune anyi?",
+      "propuesta": "Udi usungula tshinyi: kulala ne oreiller udi ne kapia dîba dionso, anyi kusukula ne pommeau de douche utu ukupenda powela savon?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Udi usungula tshinyi: kuya exil pambelu ya buloba nansha kupatuka kabidi nansha umue na buloba nebe?",
+      "propuesta": "Udi usungula tshinyi: kuya mu exil pambelu pa ditunga, anyi kupanga kupatuka mu ditunga diebe muoyo webe mujima?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Kudi ne tshia kuvuala tshilamba tshia dinosaure ku nkonko yonso ya mudimu anyi kulua ku dibaka dionso muvuale bu muena bundu anyi?",
+      "propuesta": "Udi usungula tshinyi: kuvuala déguisement wa dinosaure ku ba entretiens d'embauche bonso, anyi kuya ku dibaka dionso muvuale bu clown?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Udi usungula tshinyi: abeille tshinene ezingaka wewe bu ngondo diba yonso, nansha kubimisa bafungola wa nzubu na anus ya mpunda diba dionso udi musue kupatuka?",
+      "propuesta": "Udi usungula tshinyi: ditumba dinene dia nzoyi dikuzunguluka bu ngondo misangu yonso, anyi kupatula bafungula ba nzubu mu anus wa mpunda dîba dionso diudi musue kupatuka?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Udi usungula tshinyi: kwikala na tshiseka bu matshi kadi mubidi wa kukamwa, nansha tshiseka ya muimpe bia menemene kadi mubidi wa bibi?",
+      "propuesta": "Udi usungula tshinyi: kuikala ne mpala mubi bu matako kadi mubidi muimpe menemene, anyi mpala muimpe menemene kadi mubidi mubi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Udi na nyongo ya kufuta: usungule kulomba argent kudi ya mafia nansha kukuata muntu eu mmumanye ne kulomba rançon?",
+      "propuesta": "Udi ne dibanza dia makuta: udi usungula kulomba makuta kudi mafia anyi kukuata muntu udi mumanye ku bukole ne kulomba rançon?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Biwikala usopa tasse ya thé wa muntu: usungula bua iye pa ordinateur webe mupia anyi pa parties génitales ebe?",
+      "propuesta": "Udi umwangata tasse wa thé udi upela: udi usungula amwangike pa ordinateur webe mupia-mupia anyi pa parties génitales ebe?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    120
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
