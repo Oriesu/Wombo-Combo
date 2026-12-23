@@ -114,13 +114,27 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
-    "non_ios": {}
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
   "cambios": [],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
