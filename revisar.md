@@ -148,6 +148,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -180,12 +186,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "बारी-बारी «पिअब» लेल अलग-अलग चलताऊ शब्द कि अभिव्यक्ति बाजू",
       "propuesta": "बारी-बारी «पिअब» लेल दोसर समानार्थी शब्द वा अभिव्यक्ति बाजू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "एहन 3 चीज कहू जिनकर लेल हाथक जरूरत नहि पड़ैत अछि",
+      "propuesta": "एहन 3 काज कहू जाहिमे हाथक जरूरत नहि पड़ैत अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Viagraक 3 विकल्प कहू",
+      "propuesta": "वियाग्राक 3 विकल्प कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "3 बहुत पैघ चीज कहू जे तोहर मुँह मे जा चुकल अछि",
+      "propuesta": "3 बहुत पैघ चीज कहू जे तोहर छोट मुँह मे जा चुकल अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "3 बात सभ कहू जे नीचा जाइत समय मछली जेना बदबू आय तँ कहबह",
+      "propuesta": "ओरल सेक्स करबाक लेल नीचा जाइत समय माछ सन गंध आय तँ कहबाक वला 3 बात कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "जँ बहुत बेसी Viagra ले ली आ डेट रद्द भऽ गेल तँ करबाक वला 3 चीज सभ कहू",
+      "propuesta": "जँ बहुत बेसी वियाग्रा लऽ लिअ आ डेट रद्द भऽ जाय तँ करबाक वला 3 काज कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "मंदिर, मस्जिद, चर्च कि कोनो पूजा-स्थल मे प्रार्थनाक अलावाक जा सकबाक वला 3 चीज सभ कहू",
+      "propuesta": "पूजा-स्थल मे प्रार्थनाक अलावे कऽ सकबाक वला 3 काज कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "3 चीज सभ कहू जे 5 साल पहिने तोँ बेहतर करैत छल",
+      "propuesta": "3 काज कहू जे 5 साल पहिने तोँ बेसी नीक करैत छलह"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "3 चीज सभ कहू जे सेक्सक दौरान तोँ तोड़ी अछि",
+      "propuesta": "3 चीज कहू जे सेक्सक दौरान तोँ तोड़ने छह"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "जँ बिल्ली तोरा हस्तमैथुन कर करैत पकड़ ले तँ ओकरा कहबाक वला 3 बात सभ कहू",
+      "propuesta": "जँ बिल्ली तोरा हस्तमैथुन करैत देखि लिअय तँ ओकरा कहबाक वला 3 बात कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 40,
+      "original": "3 चीज सभ कहू जे महीने मे एक बेर सँ बेसी नहि करैत",
+      "propuesta": "3 काज कहू जे तोँ महीना मे एक बेर सँ बेसी नहि करैत छह"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "3 चीज सभ कहू जे अंधेरे मे नहि कर सकैत",
+      "propuesta": "3 काज कहू जे बत्ती बन्न रहला पर नहि कऽ सकैत छह"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Ouija बोर्ड खेलैत समय होयबाक वला 3 चीज सभ कहू",
+      "propuesta": "ऊइजा बोर्ड खेलैत समय होयबाक वला 3 चीज कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "फेशियलक दौरान गलत भऽ सकैत 3 चीज सभ कहू",
+      "propuesta": "चेहरा पर वीर्य पड़बाक यौन क्रियाक दौरान गलत भऽ सकैत 3 चीज कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "माइक्रोपेनिसक भरपाई करबाक वला 3 चीज सभ कहू",
+      "propuesta": "बहुत छोट लिंगक भरपाई करबाक वला 3 चीज कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "3 बात कहू जे Uber मे सेहो आ बिछान पर सेहो कही जा सकैत अछि",
+      "propuesta": "3 बात कहू जे ऐप सँ बोलाओल टैक्सी मे सेहो आ बिछौन पर सेहो कहल जा सकैत अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "सोशल मीडिया पर खाली दिखावा वला 3 चीज सभ कहू",
+      "propuesta": "खाली देखाबा वला 3 चीज कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "जँ तोहर माय तोहर सबसे घनिष्ठ दोस्त संग सूतू जाय तँ महसूस होयबाक वला 3 भावना कहू",
+      "propuesta": "जँ तोहर माय तोहर सभसँ घनिष्ठ दोस्त संग सूति जाय तँ महसूस होयबाक वला 3 भावना कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "3 चीज सभ कहू जे तोरा अपन यौन रुझान पर संदेह करा दें",
+      "propuesta": "3 चीज कहू जे तोरा अपन यौन रुझान पर संदेह करा दैत अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "3 चीज सभ कहू जिनकर सँ रोंगटे खड़े हो जाइत अछि",
+      "propuesta": "3 चीज कहू जाहिसँ रोआँ ठाढ़ भऽ जाइत अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 62,
+      "original": "3 चीज सभ कहू जे जीबैक मन ही खत्म कर दें",
+      "propuesta": "3 चीज कहू जे जीबाक इच्छा खतम कऽ दैत अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "नाइटक्लबक टॉयलेट जितनी गंदी 3 चीज सभ कहू",
+      "propuesta": "नाइटक्लबक टॉयलेट जतेक गंदा 3 चीज कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 66,
+      "original": "प्यार मे कएल गेल अपन 3 गलतियां कहू",
+      "propuesta": "प्यार मे अपन कएल 3 गलती कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "3 ठोस कारण कहू कि ओरल सेक्स केँ धोखा किएक नहि मानल जायब चाही",
+      "propuesta": "3 ठोस बहाना कहू जे ओरल सेक्स केँ बेवफाई किएक नहि मानल जेबाक चाही"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "जँ हस्तमैथुन कर करैत पकड़े जाउ तँ देबाक वला 3 सफाइयां कहू",
+      "propuesta": "जँ हस्तमैथुन करैत पकड़ल जाय तँ देबाक वला 3 सफाई कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "दरभंगा–जयनगर NH-527B पर 100 kmक ट्रैफिक जाम लगायबाक 3 तरीका कहू",
+      "propuesta": "दरभंगा–जयनगर एनएच-527बी पर 100 किलोमीटरक ट्रैफिक जाम लगायबाक 3 तरीका कहू"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
