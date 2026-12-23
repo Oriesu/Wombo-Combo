@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          159
+          179
         ]
       ]
     },
@@ -1282,12 +1282,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "아이 이름을 세상 아무 이름으로 지어야 한다면?",
       "propuesta": "아이 이름을 세계 어딘가의 지명으로 지어야 한다면 어떤 이름을 고를래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "훅업한 사람 한 명당 20위안을 받는다면 지금 뭘 살 수 있어?",
+      "propuesta": "훅업한 사람 한 명당 7위안을 받는다면 지금 뭘 살 수 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "바퀴벌레 먹으면 3,000위안. 할래? 최소 얼마면 가능?",
+      "propuesta": "바퀴벌레를 2,000위안에 먹을래? 얼마면 먹겠어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "애널을 받는 걸 좋아해?",
+      "propuesta": "항문에 삽입당하는 걸 좋아해?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "---- 얼굴을 몸에 문신하면 20만 위안. 할래?",
+      "propuesta": "35만 위안을 준다면 ----의 얼굴을 몸에 문신할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "우리 다 파티 가면 누가 먼저 자고, 누가 알코올중독으로 쓰러지고, 누가 집주인과 잘까?",
+      "propuesta": "우리 다 파티에 가면 누가 먼저 자고, 누가 급성 알코올 중독으로 혼수상태에 빠지고, 누가 파티 주최자와 잘까?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    160
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
