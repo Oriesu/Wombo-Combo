@@ -136,13 +136,49 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Iš eilės vardykite anime",
+      "propuesta": "Iš eilės vardykite anime serialus"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Iš eilės vardykite girtumo arba pagirių pasekmes",
+      "propuesta": "Iš eilės vardykite girtumo arba pagirių simptomus"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Iš eilės vardykite pasiteisinimus, kodėl atšaukiate išėjimą į miestą",
+      "propuesta": "Iš eilės vardykite pasiteisinimus, kaip išsisukti nuo susitikimo"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Iš eilės vardykite žodžio „gerti“ sinonimus ir slengo variantus",
+      "propuesta": "Iš eilės vardykite žodžio „gerti“ sinonimus (tinka ir posakiai)"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
