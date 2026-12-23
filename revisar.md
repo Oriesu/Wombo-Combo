@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          259
+          309
         ]
       ]
     },
@@ -866,12 +866,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 253,
       "original": "ບອກ 3 ຢ່າງທີ່ ຫຸ່ນຍົນ ເຮັດໄດ້ດີກວ່າແຟນຂອງເຈົ້າ.",
       "propuesta": "ບອກ 3 ຢ່າງທີ່ຫຸ່ນຍົນເຮັດໄດ້ດີກວ່າແຟນຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "ບອກ 3 ບ່ອນສຸດຍອດສຳລັບ ນັດພົບ.",
+      "propuesta": "ບອກ 3 ບ່ອນສຸດຍອດສຳລັບໄປເດດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "ບອກ 3 ຊື່ ພາບຈຳ ຂອງ ງານປາຕີ້ ສາວ ຫຼື ງານປາຕີ້ ໜຸ່ມ.",
+      "propuesta": "ບອກ 3 ຊື່ທີ່ຟັງແລ້ວນຶກເຖິງໄວລຸ້ນແນວຊ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "ບອກ 3 ຂອງໃຊ້ປະຈຳວັນທີ່ເຮັດໃຫ້ເຈົ້າ ມີອາລົມທາງເພດ.",
+      "propuesta": "ບອກ 3 ຂອງໃຊ້ປະຈຳວັນທີ່ເຮັດໃຫ້ເຈົ້າມີອາລົມທາງເພດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "ບອກ 3 ບັນຫາຂອງການ ນັດພົບ ກັບຄົນຕິດເຊັກ.",
+      "propuesta": "ບອກ 3 ບັນຫາຂອງການຄົບກັບຄົນຕິດເຊັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບບໍ່ເອົາຮູບແຟນແລະລູກເປັນ ພາບພື້ນຫຼັງ ໂທລະສັບ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະບໍ່ເອົາຮູບແຟນແລະລູກເປັນຮູບພື້ນຫຼັງໂທລະສັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບມີ ເຊັກ ຕຸກກະຕາ ເປົ່າລົມ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະມີຕຸກກະຕາເປົ່າລົມສຳລັບມີເຊັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "ບອກ 3 ເງື່ອນໄຂສຳລັບເປັນ ນັກສະແດງໜັງໂປ້.",
+      "propuesta": "ບອກ 3 ເງື່ອນໄຂຂອງການເປັນນັກສະແດງໜັງໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "ບອກ 3 ຄ່າສະໝັກ ລາຍເດືອນທີ່ຂາດບໍ່ໄດ້.",
+      "propuesta": "ບອກ 3 ບໍລິການທີ່ເຈົ້າຕ້ອງສະໝັກຈ່າຍລາຍເດືອນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "ບອກ 3 ວິທີແອບເອົາເຫຼົ້າເຂົ້າ ງານປາຕີ້.",
+      "propuesta": "ບອກ 3 ວິທີແອບເອົາເຫຼົ້າເຂົ້າງານປາຕີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "ບອກ ຫຼືສະແດງ 3 ທ່າເຊັກທີ່ຢາກລອງ.",
+      "propuesta": "ບອກ ຫຼືສະແດງ 3 ທ່າເຊັກທີ່ເຈົ້າຢາກລອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "ຄິດ ການແກລ້ງ ຫ່ວຍໆ 3 ຢ່າງເພື່ອແກລ້ງ ຄົນຢູ່ຫ້ອງນຳ.",
+      "propuesta": "ຄິດເລື່ອງແກ້ງແຮງໆ 3 ຢ່າງທີ່ຈະເຮັດກັບໝູ່ຮ່ວມຫ້ອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "ຄິດ 3 ສະຖານະການຂາຍໜ້າສຸດໆໃນ ນັດພົບ.",
+      "propuesta": "ຄິດ 3 ເລື່ອງທີ່ຂາຍໜ້າສຸດໆໃນເວລາໄປເດດ."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    260
+    310
   ]
 }
 <!-- AUDIT-END -->
