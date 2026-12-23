@@ -137,6 +137,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -960,12 +966,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Te vexwendine partyekê û divê 3 tişt ku bi tîpa yekem a navê te dest pê dikin bi xwe re bibî. Çi dibî?",
       "propuesta": "Te vexwendine şahiyekê û divê 3 tişt ku bi tîpa yekem a navê te dest pê dikin bi xwe re bibî. Çi dibî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Kî herî zêde dibe ku hinekî kêmtêgihiştî be?",
+      "propuesta": "Kî herî zêde dibe ku hinekî bêaqil be?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Kî li torên civakî herî zêde ji bo xwe nîşandanê ye?",
+      "propuesta": "Kî li torên civakî herî zêde xwe nîşan dide?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Kî herî zêde dibe ku di reality showek wek Big Brother de derkeve?",
+      "propuesta": "Kî herî zêde dibe ku di bernameyeke reality show wek Big Brother de derkeve?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Kî herî zêde dibe ku hîn jî bi pelûşê razê?",
+      "propuesta": "Kî herî zêde dibe ku hîn jî bi hirçê pelûşê razê?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Kî herî zêde dibe ku di şevek partyê de winda bibe?",
+      "propuesta": "Kî herî zêde dibe ku di şeveke şahiyê de winda bibe?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Kî herî zêde dibe ku bibêje 'ez nijadperest nînim, lê...?'",
+      "propuesta": "Kî herî zêde dibe ku bibêje 'ez nijadperest nînim, lê...'?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kî herî zêde dibe ku bi like-an li torên civakî obsesîf be?",
+      "propuesta": "Kî herî zêde dibe ku li torên civakî bi like-an ve obsesîf be?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Kî herî zêde dibe ku di zaroktiyê de yê herî nebedew bûbe?",
+      "propuesta": "Kî herî zêde dibe ku di zaroktiya xwe de yê herî nebedew bûbe?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Kî herî zêde dibe ku Hunger Games qezenc bike?",
+      "propuesta": "Kî herî zêde dibe ku di Açlık Oyunları de biqezence?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Kî herî zêde dibe ku li nivînê deng bike?",
+      "propuesta": "Kî herî zêde dibe ku li nivînê zêdetir deng bike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Kî herî zêde dibe ku dema flirtê her tişt xerab bike? Heke îşev serkeftî bibe, mafê revanşê heye",
+      "propuesta": "Kî herî zêde dibe ku dema dixwaze dilê kesekî bi dest bixe her tişt xerab bike? Heke îşev serkeftî bibe, mafê revanşê heye"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Kî herî zêde dibe ku tembel be derkeve partyê, lê paşê qet nexwaze vegere malê?",
+      "propuesta": "Kî herî zêde dibe ku dilê wî nexwaze biçê şahiyê, lê paşê qet nexwaze vegere malê?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Kî herî zêde dibe ku behsa exa xwe bike?",
+      "propuesta": "Kî herî zêde dibe ku behsa evîndarê xwe yê berê bike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Kî herî zêde dibe ku di apocalypse-a zombiyan de yekem bimire?",
+      "propuesta": "Kî herî zêde dibe ku di dawîya cîhanê ya zombiyan de yekem bimire?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
