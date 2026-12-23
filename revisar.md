@@ -178,6 +178,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -2891,12 +2897,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 103,
       "original": "ທັງສອງທີມຜັດກັນຄິດຄຳແຊວແບບສ້າງສັນເພື່ອແຊວທີມອື່ນ ໂດຍຫ້າມເວົ້າຊ້ຳ. ທີມທີ່ຄິດບໍ່ອອກກ່ອນເສຍຮອບນີ້.",
       "propuesta": "ທັງສອງທີມຜັດກັນຄິດຄຳດ່າແບບສ້າງສັນເພື່ອດ່າທີມອື່ນໂດຍຫ້າມເວົ້າຊ້ຳ. ທີມທີ່ຄິດບໍ່ອອກກ່ອນເສຍຮອບນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຮັດໂທລະສັບຕົກລົງຫ້ອງນ້ຳ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເຮັດໂທລະສັບຕົກລົງໂຖສ້ວມ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຈີ ຖົງຢາງ ແຕກຕອນກຳລັງໃຊ້.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຖົງຢາງແຕກຕອນກຳລັງໃຊ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "ຂ້ອຍບໍ່ຕັດສິນຄົນອື່ນຈາກລົດນິຍົມຂອງເຂົາເປັນປະຈຳ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຕຳນິຄົນອື່ນເພາະລົດນິຍົມຂອງເຂົາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "ຢູ່ບ້ານ ຂ້ອຍບໍ່ປະປະຕູຫ້ອງນ້ຳເປີດໄວ້ເປັນປະຈຳ.",
+      "propuesta": "ຢູ່ບ້ານ ຂ້ອຍບໍ່ເຄີຍປ່ອຍປະຕູຫ້ອງນ້ຳເປີດໄວ້ຕອນໃຊ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຫາກໍກິນເຂົ້າປຽກເປັນອາຫານເຊົ້າສຳເລັດ ຕອນຄົນອື່ນເລີ່ມມື້ໄປແລ້ວ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍອອກທ່ຽວຈົນເຊົ້າແລ້ວໄປກິນເຂົ້າປຽກຕອນຄົນອື່ນກຳລັງເລີ່ມມື້ໃໝ່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "ຂ້ອຍບໍ່ເຄີຍກົດຍອມຮັບ ຄຸກກີ້ ໂດຍບໍ່ຮູ້ເລີຍວ່າກຳລັງຍອມຮັບຫຍັງ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກົດຍອມຮັບຄຸກກີ້ຂອງເວັບໂດຍບໍ່ຮູ້ເລີຍວ່າກຳລັງຍອມຮັບຫຍັງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຂູດໃຜ ຫຼືຖືກຂູດຕອນມີເຊັກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຂ່ວນໃຜ ຫຼືຖືກຂ່ວນຕອນມີເຊັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຂະຫຍາຍຟອນ ຫຼືຂອບໜ້າເຈ້ຍເພື່ອໃຫ້ວຽກເບິ່ງຍາວຂຶ້ນ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເພີ່ມຂະໜາດຕົວໜັງສື ຫຼືຂອບໜ້າເຈ້ຍເພື່ອໃຫ້ບົດລາຍງານເບິ່ງຍາວຂຶ້ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "ຂ້ອຍບໍ່ເຄີຍດື່ມ ຄັອກເທວ ເກີນ 5 ແກ້ວໃນຄືນດຽວ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍດື່ມເຫຼົ້າປະສົມເກີນ 5 ແກ້ວໃນຄືນດຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "ຂ້ອຍບໍ່ເຄີຍດື່ມ ຕິດໄຟ ຊັອດ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍດື່ມເຫຼົ້າຊັອດທີ່ມີໄຟລຸກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຄົ້ນຫາ ອອນລາຍ ຫາວິທີ ຈີບ ໃຫ້ເກັ່ງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຄົ້ນຫາໃນອິນເຕີເນັດວ່າຈະຈີບຄົນໃຫ້ເກັ່ງແນວໃດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຄົ້ນຫາ ອອນລາຍ ຫາວິທີເຮັດ ຮ່ວມເພດທາງປາກ ໃຫ້ດີຂຶ້ນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຄົ້ນຫາໃນອິນເຕີເນັດວ່າຈະມີເຊັກທາງປາກໃຫ້ເກັ່ງຂຶ້ນແນວໃດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ Google ຊື່ຕົນເອງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຄົ້ນຫາຊື່ຕົນເອງໃນ Google."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຖ່າຍໜັກຢູ່ຫາດ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຂີ້ຢູ່ຫາດຊາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "ຂ້ອຍບໍ່ເຄີຍປ່ຽນ ທ່າຮ່ວມເພດ ເພາະເປັນຕະຄິວ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍປ່ຽນທ່າຕອນມີເຊັກເພາະເປັນຕະຄິວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "ຂ້ອຍບໍ່ເຄີຍປ່ຽນຊື່ ລາຍຊື່ຕິດຕໍ່ ເພື່ອຊ່ອນວ່າເປັນໃຜ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍປ່ຽນຊື່ຄົນໃນລາຍຊື່ຕິດຕໍ່ເພື່ອຊ່ອນວ່າເປັນໃຜ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຖືກຖະຫຼົ່ມ ແຜນກັບໝູ່ເພື່ອໄປມີເຊັກກັບໃຜ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຍົກເລີກນັດກັບໝູ່ເພື່ອໄປມີເຊັກກັບໃຜ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "ຂ້ອຍບໍ່ເຄີຍກິນອາຫານແລງແບບໜ້າເສົ້າພຽງເພາະຂີ້ຄ້ານແຕ່ງກິນ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກິນອາຫານແລງແບບຫ່ວຍສຸດໆເພາະຂີ້ຄ້ານແຕ່ງກິນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "ຂ້ອຍບໍ່ເຄີຍກິນອາຫານທີ່ມີ ກັນຊາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກິນອາຫານທີ່ມີກັນຊາ."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
