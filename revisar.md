@@ -156,7 +156,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          69
+          133
         ]
       ]
     },
@@ -813,12 +813,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 62,
       "original": "Kurš visdrīzāk šobrīd ir bez apakšveļas?",
       "propuesta": "Kurš visdrīzāk nevalkā apakšveļu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Kurš uz katru piedāvājumu iziet ārā saka “jā”?",
+      "propuesta": "Kurš visdrīzāk piekrīt jebkuram plānam?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Kurš visdrīzāk aizietu uz klosteri?",
+      "propuesta": "Kurš visdrīzāk kļūtu par mūķeni?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Kurš ballītē visvieglāk sāk sarunu ar svešinieku?",
+      "propuesta": "Kurš ballītē visdrīzāk sadraudzētos ar svešinieku?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Kuram visdrīzāk mājās ir prezervatīvi ar beigušos derīguma termiņu?",
+      "propuesta": "Kuram visdrīzāk beigtos prezervatīvu derīguma termiņš?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Kurš sāktu smieties vissliktākajā iespējamajā brīdī?",
+      "propuesta": "Kurš visdrīzāk sāktu smieties nepiemērotā brīdī?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Kurš visvairāk izskatās pēc adoptēta?",
+      "propuesta": "Kurš visdrīzāk ir adoptēts?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kurš visdrīzāk dzīvotu uz bagāta partnera rēķina?",
+      "propuesta": "Kurš visdrīzāk būtu sugar baby?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kurš slēpj visdīvaināko ieradumu?",
+      "propuesta": "Kurš visdrīzāk slepenībā ir maniaks?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kurš ieliktu grupas bildi, kur pats izskatās lieliski, bet visi pārējie briesmīgi?",
+      "propuesta": "Kurš visdrīzāk ieliktu bildi sociālajos tīklos, neuztraucoties par to, kā tajā izskatās pārējie?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Kura vecāki visdrīzāk dusmotos, ka viņš šovakar ir šeit?",
+      "propuesta": "Kuru vecāki visdrīzāk sodītu par to, ka viņš šovakar ir šeit?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Kurš pieturētu tavus matus, kamēr tu apskauj tualetes podu?",
+      "propuesta": "Kurš visdrīzāk tev palīdzētu, kamēr tu apskauj tualetes podu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Kuru nav laiduši klubā iekšā vai ar kuru tas visdrīzāk notiktu?",
+      "propuesta": "Kuram visdrīzāk aizliegtu ieiet klubā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Kurš visdrīzāk pārgulētu ar cilvēku, ko visi pārējie uzskata par neglītu?",
+      "propuesta": "Kurš visdrīzāk pārgulētu ar neglītu cilvēku?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kuram visdrīzāk gadītos nevēlama grūtniecība?",
+      "propuesta": "Kuram visdrīzāk gadītos nevēlama grūtniecība vai kurš neplānoti padarītu kādu grūtu?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    70
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
