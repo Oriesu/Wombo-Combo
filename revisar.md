@@ -137,6 +137,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -2839,12 +2845,565 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Keti nge ta vukana ti muntu mosi ya kikanda na nge?",
       "propuesta": "Keti nge ta vukisa nitu ti muntu mosi ya sexe mosi ti nge?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "----Yandi ke losilaka nge masa na dibungu mosi ya nene",
+      "propuesta": "---- fwete losila nge masa yonso ya récipient mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "----kupona kisika mosi mpi----kupona kisika. Bikala pana na kisika yina sambu na nzietelo mosi, kulwata mpi kuyidika yo mutindu bantu ya nkaka ke zola, to kunwa 4 malafu",
+      "propuesta": "---- ta pona kisika mpi ---- ta pona position. Bikala na kisika mpi na position yina sambu na nzietelo mosi, kulwata mpi kuyidika mutindu bantu ya nkaka ke zola"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "----kuyula nge ngiufula mosi na dikutu. Pesa mvutu na ndinga ya ngolo sambu bantu yonso kuwa mvutu. Konso muntu yina ke zola kuzaba ngiufula yai fwete nwa mwa malafu tanu, mpi na nima nge ke sosila bo yo",
+      "propuesta": "---- ke yula nge ngiufula mosi na dikutu. Pesa mvutu na ndinga ya ngolo sambu bantu yonso kuwa yo. Muntu yina ke zola kuzaba ngiufula fwete katula lele mosi. Zabisa yandi ngiufula na dikutu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "Nge mpi----Telama na nima mpi sala bonso nde nge ke vukisa nitu na telefone. Kana kimvuka ya bantu ke ndima ve, bo zole fwete nwa malafu 3",
+      "propuesta": "Nge mpi ----, beno pesa mukongo mpi sala bonso nde beno ke sala sexe na telefone. Kimvuka ta pesa beno note"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----,  Bankaka----mpi----Konso muntu ke bulaka nge makofi mbala mosi. Bika bo nwa ndambu mosi, ndambu zole to ndambu tatu konso muntu, ata nge pona nki.",
+      "propuesta": "----, ---- mpi ---- fwete bula nge mbata mosi konso muntu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----,  Bankaka----mpi nge ke sala ba squat tanu ya bo me vukisa na ntangu nge ke simbana na maboko. Konso ntangu yina nge ke kulumuka, tuba nde, 'Ee'",
+      "propuesta": "----, ---- mpi nge, beno sala ba squat tanu kintwadi na kusimbana maboko. Konso ntangu beno ke kulumuka, beno tuba 'Oh, oui!'"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----,  Bankaka----,  Bankaka----,  Bankaka----mpi----Konso muntu ke zwaka kima mosi ya kudia. Nge fwete dia to kunwa nkisi ya nsuka",
+      "propuesta": "----, ----, ----, ---- mpi ---- fwete sosa konso muntu kima mosi ya kudia. Nge fwete dia to kunwa mélange yina"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "Manisa kunwa ya----",
+      "propuesta": "Sala défi ya ke landa ya ----"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Yindula bima tanu yina kele na kati ya saki to saki yina bansaka ya nkaka me pona. Beno nwa nzungu mosi sambu na konso ngindu ya mbi yina beno me sala",
+      "propuesta": "Yindula bima tanu na kati ya sac à main to sac à dos yina bantu ya nkaka me pona. Konso kifu, bo pesa nge mbata mosi na nima ya ntu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Yindula mukubu ya bilele ya kati ya konso nsadi. Kana nge me sala kifu, nwa dikopa mosi ya malafu. Bo fwete songa nge yo sambu nge zaba",
+      "propuesta": "Yindula couleur ya bilele ya kati ya konso muntu ya nsaka. Bo fwete songa nge yo sambu na kuzaba kana nge me nunga"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Yindula bunene ya basapatu ya konso nsadi. Beno nwa nzungu mosi sambu na konso ngindu ya mbi yina beno me sala",
+      "propuesta": "Yindula pointure ya basapatu ya konso muntu ya nsaka. Lwata basapatu ya muntu yina nge me sala kifu ya kuluta nene"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Fukama mpi kumisa----na nzyunga ya mvimba to nwa malafu iya",
+      "propuesta": "Fukama mpi kumisa ---- sambu na tour ya mvimba"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Sala mwa kukina",
+      "propuesta": "Kina breakdance"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Beno meka na kukina Macarena",
+      "propuesta": "Kina Macarena"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Tansa tango ti----Na ntangu yina . Kana muntu mosi na kati na beno ke buya, beno nwa vinu zole",
+      "propuesta": "Tansa tango ti ----"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Beno nwa masa mbala zole kukonda kusadila maboko na beno. Kana nge nunga ve, nwa malafu iya ya ndola.",
+      "propuesta": "Nwa masa mbala zole na verre kukonda kusadila maboko"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Nwa chupito na ombilic ya----to nwa malafu tatu",
+      "propuesta": "Dia kima mosi na nombril ya ----"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Nwa chupito ya vinaigre",
+      "propuesta": "Nwa shot mosi ya vinaigre"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Baka dikopa mosi kukonda kusadila maboko na nge",
+      "propuesta": "Nwa masa mbala mosi na récipient kukonda kusadila maboko"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Beno pukumuna konso muntu yina beno me pona to beno nwa vinu ya fioti-fioti",
+      "propuesta": "Pesa beze na muntu yina kimvuka me pona"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Beno pukumuna nsaka mosi ya babakala to ya bankento",
+      "propuesta": "Pesa beze na muntu ya nsaka ya sexe mosi ti nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Beno pesa yandi beze .----Yandi kevutuka mpi kebaka konso kitini yina nge kezola. Kana nge buya to bo me zaba ve, beno nwa malafu tatu",
+      "propuesta": "Pesa mukongo ya ---- beze na kusala dessin ya nge zola tii yandi ta zaba yo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Konso nsaka ke ponaka kima yina malafu na nge ya ke landa fwete vanda ti yo.",
+      "propuesta": "Konso muntu ya nsaka ta pona ingrédient mosi ya kima yina nge fwete dia to kunwa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Konso muntu ya nsaka fwete pona ngogo mosi. Tinda nsangu yina kele ti bangogo yonso na muntu mosi to nwa malafu 4",
+      "propuesta": "Konso muntu ya nsaka ta pona ngogo mosi. Tinda mesaje yina kele ti bangogo yonso na muntu mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Konso nsadi ya nkaka fwete pesa nge mordida na kitini ya nitu yina yandi me pona; muntu yina ke buya ke nwa malafu tatu",
+      "propuesta": "Konso nsadi ya nkaka fwete luma nge na kitini ya nitu yina yandi me pona (kuleka ndilu ve)"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Konso nsadi ya nkaka fwete pesa nge bofetada na kitini ya nitu yina yandi me pona, to nge nwa dikopa mosi sambu na konso nsadi",
+      "propuesta": "Konso nsadi ya nkaka fwete pesa nge mbata na kitini ya nitu yina yandi me pona, to nge sala squat mosi sambu na konso nsadi ya nkaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Konso nsadi ya nkaka fwete laka nge na kitini ya nitu yina yandi me pona; muntu yina ke buya ke nwa malafu tatu",
+      "propuesta": "Konso nsadi ya nkaka fwete laka nge na kitini ya nitu yina yandi me pona (kuleka ndilu ve)"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Balula foto na nge ya WhatsApp sambu na mpimpa ya mvimba na foto yina bansaka ya nkaka me pona to nwa malafu 4",
+      "propuesta": "Soba foto ya profil na nge ya WhatsApp sambu na mpimpa ya mvimba na foto yina bansadi ya nkaka me pona"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Beno yimba nkunga mosi. Kana bansaka ya nkaka me zaba yo ve, beno nwa yo mbala tatu",
+      "propuesta": "Yimba refrain ya nkunga mosi. Kana bansadi ya nkaka me zaba yo ve, bikala ya kutelema sambu na tours zole"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Beno yimba miziki",
+      "propuesta": "Yimba opéra"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Yula meso mpi bika nde muntu mosi kupesa nge beze. Yindula nani yo vandaka to nwa malafu tatu.",
+      "propuesta": "Kanga meso mpi bika muntu mosi kupesa nge beze. Yindula nani yo vandaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Comment 'Damn, HOT' na foto ya ntete yina nge ta mona ntangu nge ta kangula Instagram",
+      "propuesta": "Sonika 'Damn, HOT' na foto ya ntete yina nge ta mona ntangu nge ta kangula Instagram"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Nkisi ya mfinda! Lomba konso muntu na kusala konso diambu yina nge me zola",
+      "propuesta": "Joker! Pona muntu mosi na kimvuka mpi pesa yandi défi ya nge zola"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "Kana nge me kanga meso, simba nsongi ya nsaka yina bantu ya nkaka me pona mpi zaba nani yo kele to nwa mwa malafu tatu",
+      "propuesta": "Kanga meso, simba mfututu ya nsadi yina bantu ya nkaka me pona mpi zaba nani yo kele"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Pesa mvutu na disolo mosi ya kukonda kukana ti konso kima yina kimvuka ke zola to nwa masa 3",
+      "propuesta": "Pesa mvutu na story mosi ya hasard ti kima yina kimvuka me pona"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Konso ntangu yina mwana-nkento mosi kezola kukwenda na suku, kunata yandi kuna mpi kuvutuka na lweka na nge",
+      "propuesta": "Konso ntangu mwana-nkento mosi ke zola kukwenda na WC, nata yandi na mukongo kuna mpi vutula yandi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Tadila 3 na 3 tii na 66. Kana Nge Me Sala Kifu, Nwa",
+      "propuesta": "Tanga 3 na 3 tii na 99"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Tela nsaka mosi ya mbi yina nge me zaba to nwa masa zole",
+      "propuesta": "Tela kiseku ya kuluta kufinga yina nge me zaba"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Tuba kinsweki mosi sambu na nsaka ya nkaka to nwa malafu tatu",
+      "propuesta": "Zabisa nsadi ya diboko ya kibakala kinsweki mosi. Yo kele mbote kuluta kana kele kinsweki ya nsadi ya diboko ya kimama"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Tela disolo mosi ya me tala nge mosi. Bansaka ya nkaka ke bakaka lukanu kana yo kele ya kieleka to ya luvunu. Kana mingi na kati na bo me zaba mbote, beno nwa mwa malafu zole. Kana ve, bantu yonso yina vandaka kunwa malafu ya mbi",
+      "propuesta": "Tela disolo mosi ya nge mosi. Bansadi ya nkaka fwete zaba kana yo kele kieleka to luvunu. Kana mingi me zaba mbote, bo lenda yula nge ngiufula mosi; kana ve, nge lenda buya ngiufula mosi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Tubila ntangu konso minuta tanu. Kana nge me vila, nwa mwa malafu tatu",
+      "propuesta": "Tuba heure konso minuta tanu. Kana nge vila, bo lenda finga nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Simba nsadi na diboko na nge ya kitata tii kuna nge ta vutuka na nima to nwa malafu 4",
+      "propuesta": "Simba diboko ya muntu ya nsaka na diboko na nge ya kibakala tii na tour na nge ya ke landa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Telama na zulu ya mesa na makulu mosi. Kana nge me nunga ve, nwa malafu tatu",
+      "propuesta": "Baluka mesa na dikulu mosi. Kana nge nunga ve, bikala mutindu yina na nsaka ya mvimba"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 54,
+      "original": "Yambana ti konso nsadi to nwa malafu zole",
+      "propuesta": "Yambana ti konso muntu ya nsaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Pesa bantu yonso ya kikanda na nge beze",
+      "propuesta": "Pesa beze ya nkufi na bantu yonso ya sexe mosi ti nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Pesa mpusu mosi ya nkufi na konso muntu ya kikanda ya nzenza",
+      "propuesta": "Pesa beze ya nkufi na konso muntu ya sexe ya nkaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Tambula na nima na nima sambu na sekonde 10",
+      "propuesta": "Baluka nge mosi sambu na sekonde 10"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Mu mbandu bafoto 5 ya muntu ya ntete yina nge me mona ve na Instagram to ya nge me nwa malafu 3",
+      "propuesta": "Pesa 5 likes na bafoto ya muntu ya ntete ya me zabanaka ve yina nge mona na Instagram"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "Pesa mwana na nge ya leke beze",
+      "propuesta": "Pesa beze na muntu ya nsaka ya kuluta leke"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Ntangu nge ke telama, tula diboko na nge na nsi ya lutiti mpi meka kusimba musapi na nge ti yo. Kana nge lenda kanga yo ve sambu na sekonde sambanu, yambula kunwa sambu na bamputa tatu",
+      "propuesta": "Ntangu nge ke telema, luta diboko na nge na nsi ya dikungulu mpi simba mbombo na nge ti yo. Kanga mutindu yina sambu na sekonde sambanu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Sonika ngogo 'kayak' na nima. Kana nge nunga ve, nwa dikopa mosi ya masa. Kana nge nunga, nwa mwa malafu tatu",
+      "propuesta": "Tuba balettre ya ngogo 'kayak' na nima. Kana nge nunga ve, nwa verre ya masa; kana nge nunga, nwa yo mpi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Zabisa yandi zola na nge----to nwa mwa malafu tatu",
+      "propuesta": "Zabisa ---- zola na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Zabisa zola na nge na muntu ya ntete yina nge ke solula ti yandi na WhatsApp, kansi ve muntu ya dibuta to groupe, to nwa mwa malafu 4",
+      "propuesta": "Zabisa zola na nge na muntu ya ntete na liste ya chats ya WhatsApp (bantu ya dibuta mpi bagroupe kele ve)"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Bika .----tula diboko na nge na malafu na nge to nwa malafu 4",
+      "propuesta": "Bika ---- tula musapi mosi na dikutu na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Bika .----tula disolo na nge na compte na nge ya Instagram. Bika yo pana tii kuna nsaka ta mana",
+      "propuesta": "Bika ---- tula story na compte na nge ya Instagram. Bika yo tii na nsuka ya nsaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Bika .----pesa nge dikopa mosi ya masa ya madidi",
+      "propuesta": "Bika ---- losila nge verre ya masa ya madidi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "Bika bantu yina kele na kati na beno kusimba nge mpi kuseka nge sekonde 20, to bika bo sala yo sekonde 30. Kele ve ti mutindu ya kutina",
+      "propuesta": "Bika kimvuka kufina nge mpi kusala nge chatouille sambu na sekonde 20 to 30. Kele ve ti mutindu ya kutina"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Bika nde muntu mosi kusonika ngogo mosi na ntwala na nge ti lipstick. Bika yo pana tii na nsuka ya nsaka to nwa malafu iya",
+      "propuesta": "Bika muntu mosi kusonika ngogo mosi na mbunzu na nge ti rouge à lèvres. Bika yo tii na nsuka ya nsaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Pesa telefone na nge na----mpi bika bo sala konso kima yina bo ke zola sambu na sekonde 30 to kunwa malafu 4",
+      "propuesta": "Pesa telefone na nge na ---- sambu yandi sala kima yandi zola na sekonde 30"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 76,
+      "original": "Bika muntu mosi kubasisa mwa nsuki na diboko na nge to kunwa malafu tatu",
+      "propuesta": "Bika muntu mosi kubasisa mwa nsuki na diboko na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Sonika zina na nge na nima. Kana nge sala kifu, nwa",
+      "propuesta": "Tuba balettre ya zina na nge na nima. Kana nge sala kifu, yantika diaka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Mpasi----na kubokaka nde 'BEEEEEEER!' na nsungi mosi ya nda kibeni. Muntu ya ntete yina ta yambula kunwa malafu tatu",
+      "propuesta": "Nwana ti ---- na kutuba 'BONJOUUUUUR!' ntangu nda kuluta. Muntu ya ntete ya kuyambula me vidisa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Sakana pierre-papier-ciseaux ti nsadi yina nge me pona. Muntu yina me vidisa ke nwa malafu tatu",
+      "propuesta": "Sakana pierre-papier-ciseaux ti nsadi yina nge me pona. Muntu yina me vidisa ta landa mbandu yina muntu yina me nunga ta pona"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Sosa konso nsadi na kunwana ti nsaka mosi ya mbi. Muntu ya ntete yina ta seka ta nwa mwa malafu tatu",
+      "propuesta": "Pona nsadi mpi beno sala duel ya baseku ya mbi. Muntu ya ntete ya kuseka me vidisa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Sosa konso nsadi. Muntu ya ntete yina ke seka me manisa kunwa na mbala mosi",
+      "propuesta": "Pona nsadi. Muntu ya ntete ya kuseka me vidisa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Sosa konso nsadi na kukwenda na nsaka mosi ya kutala na dikebi yonso. Muntu ya ntete yina ke bulaka meso ta nwa mwa malafu tatu",
+      "propuesta": "Pona nsadi. Beno talana na meso. Muntu ya ntete ya kubula meso me vidisa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Tubila bazina ya----Bibuti na yandi. Beno nwa nzungu mosi sambu na konso zina yina beno me sala kifu",
+      "propuesta": "Tuba bazina ya bibuti ya ----. Konso zina nge me sala kifu, sala zina ya kuseka"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Tuba trabalenguas mosi mbote-mbote",
+      "propuesta": "Tuba virelangue mosi mbote-mbote"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Pesa zina ya insi mosi yina ke yantika na konso kisono ya alfabe. Beno nwa dikopa mosi sambu na konso mukanda yina beno kelemba",
+      "propuesta": "Pesa zina ya insi mosi yina ke yantika na konso lettre ya alfabete. Nge nunga ikwa?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Tunga kifwanisu ya nsadi yina nge me pona. Kana ata muntu mosi ve me zaba nani yo kele, nge nwa; kana bo zaba, nsadi yina me tungama ke nwa",
+      "propuesta": "Tunga kifwanisu ya nsadi yina nge me pona. Bansadi ya nkaka fwete zaba nani yo kele"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Tela beto ntu-mbanza ya Kirghizistan to nwa malafu zole. Yo kele mawa mingi.",
+      "propuesta": "Tela beto capitale ya Kirghizistan kukonda kutala telefone"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Na nsungi ya bangunga zole, nge ti muntu yina kele na ntwala na nge fwete nwana sambu na kununga bampasi ya nkaka",
+      "propuesta": "Sambu na tours zole, nge mpi nsadi ya ntwala na nge beno sala défis ya beno zole"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Sambu na sekonde 20, sala ngalasisi na kisika yina nge kele ntangu nge ke yimba ntangu bantu ke losa bima na nge, to nwa mwa malafu tanu",
+      "propuesta": "Sambu na sekonde 20, sala exercice na kisika nge kele ntangu nge ke yimba mpi kimvuka ke meka kuvukisa mabanza na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Sambu na nzietelo mosi, nge ti----Beno fwete kangama na maboko to beno fwete nwa yo mbala tatu",
+      "propuesta": "Sambu na tour mosi, nge mpi ---- beno bikala ya kuyambana"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Na nzyunga mosi, tula diboko na nge na dikulu ya muntu ya kitata mpi dikulu na nge na muntu ya kimama; kana nge katula yo, nwa malafu iya",
+      "propuesta": "Sambu na tour mosi, tula diboko na nge na dipeka ya muntu ya diboko ya kibakala mpi dikulu na nge na zulu ya muntu ya diboko ya kimama"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Sambu na mbala mosi, nge kele ntendula. Tubila mambu yonso yina me salama to nwa malafu zole",
+      "propuesta": "Sambu na tour mosi, vanda caster ya nsaka. Tela mambu yonso yina ke salama"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "Sambu na mbala mosi, nge kele T-Rex. Tula maboko na nge na nitu na nge",
+      "propuesta": "Sambu na tour mosi, nge kele T-Rex. Kubasisa ve bakulungu ya maboko na nitu na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Sambu na mbala mosi, katula diboko na nge konso ntangu yina nge ta zola kutuba mpi vingila nde bo pesa nge nswa",
+      "propuesta": "Sambu na tour mosi, tedimisa diboko konso ntangu nge ta zola kutuba mpi vingila nde bo pesa nge nswa"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Sambu na mbala mosi, finga zina ya muntu yina kele na diboko na nge ya kimama na ndinga mosi ya kitoko konso ntangu yina bo kenwa malafu",
+      "propuesta": "Sambu na tour mosi, tuba na ndinga ya fioti mpi ya sexy zina ya muntu ya diboko ya kimama konso ntangu yandi ke tuba"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
