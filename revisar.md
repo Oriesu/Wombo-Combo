@@ -122,7 +122,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -136,7 +136,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     }
@@ -4460,12 +4460,1552 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Пенісің мурабба банкасына қысылып турғанда усталып қалсаң беретін 3 түсіндіруді ойлап тап",
       "propuesta": "Пенисің тосап құтысында тұрғанда ұсталып қалсаң, айтатын 3 сылтау ойлап тап"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Жумыста өте қатты уәлдетқа қалыудың 3 екстремал тәсілін ойлап тап",
+      "propuesta": "Жұмыста масқара болудың 3 шектен шыққан тәсілін ойлап тап"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Квартіраласыңа істеуға болатын 3 жаман пріколды ойлап тап",
+      "propuesta": "Пәтерлесіңе жасайтын 3 жаман приколды ойлап тап"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Ушырасыудағы ең уәлдетлы 3 жағдаідй ойлап тап",
+      "propuesta": "Кездесудегі ең ұят 3 жағдайды елестет"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "«Кіріуге болмайды» белгісі турыуы керек 3 жерді айт",
+      "propuesta": "«Кіруге болмайды» белгісі тұруы керек 3 жерді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "3 түрлі тілде біреуді дозаққа жібер",
+      "propuesta": "Біреуді 3 түрлі тілде боқтап жібер"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Бір күнге көрінбейтуғын болсаң істеатуғын 3 нәрсені айт",
+      "propuesta": "Бір күнге көзге көрінбейтін болсаң, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "Уақытты тоқтата алсаң істеатуғын 3 нәрсені айт",
+      "propuesta": "Уақытты тоқтата алсаң, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Хеш қандай салдар болмайтуғынына 100% ісенсең істеатуғын 3 нәрсені айт",
+      "propuesta": "Ешқандай салдары болмайтынына толық сенсең, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Бір істі білмейтуғыныңды мойынламағаның үшін болған 3 уақыәлдены айт",
+      "propuesta": "Бір істі білмейтініңді мойындамағандықтан болған 3 жағдайды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Қыәлдерды жеуден басқа іслеуге болатын 3 нәрсені айт",
+      "propuesta": "Қиярды жеуден басқа онымен істейтін 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Қасықты тамақ жеуден басқа қолдануға болатын 3 нәрсені айт",
+      "propuesta": "Қасықты тамақ жеуден басқа қолданудың 3 тәсілін ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Стрінг теоріәлдесынан да түсіндіріу қыйын 3 нәрсені айт",
+      "propuesta": "Ішектер теориясынан да түсіндіру қиын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Ліфт ішіндегі тынышлықтан да қолайсыз 3 нәрсені айт",
+      "propuesta": "Лифттегі үнсіздіктен де ыңғайсыз 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "Жәмійетлік Уі‑Фі-дан да әсте 3 нәрсені айт",
+      "propuesta": "Қоғамдық Wi-Fi-дан да баяу 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Серіал фіналынан да алдын ала біліуге болатын 3 нәрсені айт",
+      "propuesta": "Телесериалдың финалынан да алдын ала болжауға болатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Порно көріп болғаннан кейін өзіңе айтатын 3 сөзті айт",
+      "propuesta": "Порно көріп болған соң өзіңе айтатын 3 сөзді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Пайдасыз болса да мақтанатуғын 3 қәбілетіңді айт",
+      "propuesta": "Пайдасыз болса да мақтанатын 3 қабілетіңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Адамзаттың төменлеуін дәліллейтуғын 3 ойыптабысты айт",
+      "propuesta": "Адамзаттың азғындағанын көрсететін 3 өнертабысты ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "Дүнәлдеға тез арада керек болған 3 ойыптабысты айт",
+      "propuesta": "Әлемге шұғыл қажет 3 өнертабысты ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Оны суулантырыуға болатын 3 жерді айт",
+      "propuesta": "Оны сулауға болатын 3 жерді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "Жумырығыңды тығыуға болатын 3 жерді айт",
+      "propuesta": "Жұдырығыңды тығуға болатын 3 жерді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Сені байлап қойыулары мүмкін болған 3 жерді айт",
+      "propuesta": "Сені байлап қоюы мүмкін 3 жерді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Төрт аәлдеқлап қалыуың мүмкін 3 жағдаідй айт",
+      "propuesta": "Төртаяқтап қалатын 3 сәтті ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Порно версіәлдесын көргің келетуғын 3 філмді айт",
+      "propuesta": "Порно нұсқасын көргің келетін 3 фильмді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Секс уақытында қоңырауына жауап бере алатуғын 3 адамды айт",
+      "propuesta": "Секс кезінде қоңырауына жауап берер 3 адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "Көрсең жүрегің айнійтуғын 3 адамды айт",
+      "propuesta": "Көргенде құсқың келетін 3 адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Қосны бөлмеден есіткің келмейтуғын 3 дауысты айт",
+      "propuesta": "Көрші бөлмеден естігің келмейтін 3 дыбысты ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Азанғы саат 7-ге дейін шыдай алмайтуғын 3 досыңды айт",
+      "propuesta": "Таңғы сағат 7-ге дейін шыдамайтын 3 досыңды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "Ійттей сілекейі ағатуғын 3 адамды айт",
+      "propuesta": "Иттен де көп сілекейі ағатын 3 адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Ойыншылар арасынан секске ең мүқтаж 3 адамды айт",
+      "propuesta": "Ойыншылардың ішінен секске ең мұқтаж 3 адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Хәзіргі 3 порно актйор немесе актрісаны айт",
+      "propuesta": "Қазіргі 3 порноактерді немесе порноактрисаны ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Жалаңаш көрген немесе көруге қарсы болмаған 3 досыңды айт",
+      "propuesta": "Жалаңаш көрген немесе көргің келетін 3 досыңды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Ойғанғаның және автомат түрде ашатуғын 3 апп-ты айт",
+      "propuesta": "Оянған соң автоматты түрде ашатын 3 қосымшаны ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Көкіреклеріңе қоәлдетуғын 3 лақапты айт",
+      "propuesta": "Кеудеңе қояр 3 лақап атты ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Голден шоуердың 3 «пайдасын» айт",
+      "propuesta": "Алтын жаңбырдың 3 «пайдасын» ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Імпулс және істеген 3 сатып алыуыңды айт",
+      "propuesta": "Ойланбай сатып алған 3 затыңды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 336,
+      "original": "Артықша пул жұмсайтуғын 3 нәрсеңді айт",
+      "propuesta": "Артық ақша жұмсайтын 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Реалітй-шоу көріп үйренетуғын 3 нәрсені айт",
+      "propuesta": "Реалити-шоу қарап үйренетін 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Пул орнын басалмайтуғын 3 нәрсені айт",
+      "propuesta": "Ақша орнын баса алмайтын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Секс және бір уақытта іслеуге болатын 3 нәрсені айт",
+      "propuesta": "Секс кезінде қатар істей алатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Өте тар екенін түсінгеніңде істеатуғын 3 нәрсені айт",
+      "propuesta": "Тым тар екенін түсінгенде істейтін 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Ерніңде үлкен күлімсіреу және істеатуғын 3 нәрсені айт",
+      "propuesta": "Күлімсіреп істейтін 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Досларыңнан жақсырақ істеатуғын 3 нәрсеңді айт",
+      "propuesta": "Достарыңнан жақсырақ істейтін 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Сені алдағанын білсең істеатуғын 3 нәрсені айт",
+      "propuesta": "Жұбыңның көзіңе шөп салғанын білсең, жасайтын 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Қарама-қарсы жынысқа айланып қалсаң істеатуғын 3 нәрсені айт",
+      "propuesta": "Қарама-қарсы жыныстағы адамға айналсаң, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "Ата-анаңның ашыуын шығарған 3 ісіңді айт",
+      "propuesta": "Ата-анаңның ашуын келтірген 3 ісіңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Уақыт өтіуі және жақсы «қартаймайтуғын» 3 нәрсені айт",
+      "propuesta": "Уақыт өте нашарлайтын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 347,
+      "original": "Ешқашан жемейтуғын 3 нәрсені айт",
+      "propuesta": "Ешқашан жемейтін 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Сабақта да, секс уақытында да айтуға болатын 3 сөзті айт",
+      "propuesta": "Сабақта да, секс кезінде де айтуға болатын 3 сөзді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Вібратор орнын баса алатуғын 3 нәрсені айт",
+      "propuesta": "Вибратордың орнын баса алатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Тійместен үлкейтіуге болатын 3 нәрсені айт",
+      "propuesta": "Тимей-ақ үлкейтуге болатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Жарымадан қутылыу үшін істеуға таәлдер болған 3 нәрсеңді айт",
+      "propuesta": "Айыппұлдан құтылу үшін жасауға дайын 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 352,
+      "original": "Сыныушаң 3 нәрсені айт",
+      "propuesta": "Оңай сынатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Саған іслеуін жақсы көретуғын 3 нәрсені айт",
+      "propuesta": "Басқалардың саған жасағанын ұнататын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Токсік қатнаста екеніңді ойлататуғын 3 нәрсені айт",
+      "propuesta": "Токсикалық қарым-қатынаста екеніңді ойлататын 3 нәрсені ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Порно актйор немесе актріса болудың 3 кемшілігін айт",
+      "propuesta": "Порноактер немесе порноактриса болудың 3 кемшілігін ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Сексуал 3 костйумды айт",
+      "propuesta": "Сексуалды 3 костюмді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Жыныслық мәнісі бар 3 еможіді айт",
+      "propuesta": "Сексуалдық мағынасы бар 3 эмодзиді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Әжең түсінбейтуғын 3 сөз дізбегін айт",
+      "propuesta": "Әжең түсінбейтін 3 сөз тіркесін ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Опенер болмастан піво ашыудың 3 тәсілін айт",
+      "propuesta": "Сыраны ашқышсыз ашудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Жұбыңды немесе досыңды тез ашыуландырыудың 3 тәсілін айт",
+      "propuesta": "Жұбыңды немесе досыңды тез ашуландырудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Үйде қол кішен жасаудйң 3 тәсілін айт",
+      "propuesta": "Үйде қолдан жасалған кісен жасаудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Мійді тазалаудың 3 тәсілін айт",
+      "propuesta": "Ойыңды тазартудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Қосныларды оәлдетыудың 3 тәсілін айт",
+      "propuesta": "Көршілеріңді оятудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Ітібарды тартыудың 3 тәсілін айт",
+      "propuesta": "Назар аудартудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "Муғаллімлер айтатын әдетій 3 сөзті айт",
+      "propuesta": "Мұғалімдер жиі айтатын 3 сөзді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Порнода көп айтылатуғын 3 сөзті айт",
+      "propuesta": "Порнода жиі айтылатын 3 сөзді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "Мас күйде секс жасаудің 3 қолайсызлығын айт",
+      "propuesta": "Мас күйде секс жасаудың 3 қолайсыз тұсын ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Баслығыңды ушыратыуды қәлемейтуғын 3 жерді айт",
+      "propuesta": "Бастығыңды кездестіргің келмейтін 3 жерді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Іғал 3 жерді айт",
+      "propuesta": "Ылғал 3 жерді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "СОВІД-19 жуқтырыуың мүмкін болған 3 себепті айт",
+      "propuesta": "COVID-19 жұқтыруға барудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Пеніс өлшеміне жақын 3 бұйымды айт",
+      "propuesta": "Пениспен шамалас 3 затты ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Орташа пеніс өлшемі үлкенірек деп есапланатуғын 3 мемлекетті айт",
+      "propuesta": "Пенистің орташа өлшемі әлемдік орташадан жоғары деп ойлайтын 3 елді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Ешқашан түгін алмайтуғын денеңдегі 3 жерді айт",
+      "propuesta": "Ешқашан түгін алмайтын денеңнің 3 жерін ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Шепіңдегі ойыншы «патас іслер» істеғысы келетуғын 3 адамды айт",
+      "propuesta": "Сол жағыңдағы ойыншы төсекте «бұзықтық» жасағысы келетін 3 адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 376,
+      "original": "Түсіңде тез-тез көрінетін 3 адамды айт",
+      "propuesta": "Түсіңе жиі кіретін 3 адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Порно філмлерде көп ушырасатуғын 3 кәсіпті айт",
+      "propuesta": "Порнофильмдерде жиі кездесетін 3 мамандықты ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Қәте телефон номерін беруге 3 себеп айт",
+      "propuesta": "Қате телефон нөмірін берудің 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Секс уақытында носкіні шешпеуге 3 себеп айт",
+      "propuesta": "Секс кезінде шұлықты шешпеудің 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Тыныш секс жасауға 3 себеп айт",
+      "propuesta": "Үнсіз секс жасаудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Анал ағартыу жасатыуға 3 себеп айт",
+      "propuesta": "Анусты ағартудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Душта секс істемауға 3 себеп айт",
+      "propuesta": "Душта секс жасамаудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Үш адамлық секстен бас тартыуға 3 себеп айт",
+      "propuesta": "Үшеулеп секстен бас тартудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Жасалма тырнақ тағыуға 3 себеп айт",
+      "propuesta": "Жасанды тырнақ тағудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Ағзаңды соусқа батырыуға 3 себеп айт",
+      "propuesta": "Пенисіңе Цезарь соусын жағудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Садықлық белбеуін қолдануға 3 себеп айт",
+      "propuesta": "Пәктік белбеуін тағудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Досыңның анасы және жатыуың керек екеніне 3 себеп айт",
+      "propuesta": "Досыңның анасымен жатудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 389,
+      "original": "Және бала болып қалыуға 3 себеп айт",
+      "propuesta": "Қайта бала болудың 3 себебін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Секстен кейін «менде хламідіәлде бар» десе көрсететуғын 3 реактсіәлдеңды айт",
+      "propuesta": "Секстен кейін біреу «менде хламидиоз бар» десе, 3 реакцияңды айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Оның кішкене екенін көрсететуғын 3 белгіні айт",
+      "propuesta": "Оның пенисі кішкентай екенін көрсететін 3 белгіні ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Оның өте үлкен екенін көрсететуғын 3 белгіні айт",
+      "propuesta": "Оның пенисі өте үлкен екенін көрсететін 3 белгіні ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Ішінде жасағың келетуғын 3 серіалды айт",
+      "propuesta": "Әлемінде өмір сүргің келетін 3 сериалды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "«Секс істеу»дың 3 сінонім немесе сланг варіантын айт",
+      "propuesta": "«Секс жасау» тіркесінің 3 синонимін немесе жаргон баламасын айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Машына сені жолда қалдырмауы сәрт болған 3 жағдаідй айт",
+      "propuesta": "Көлігің жолда бұзылмауы тиіс 3 жағдайды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "«Ол жаққа емес!» деп аіқйратйн 3 жағдаідй айт",
+      "propuesta": "«Ол жаққа емес!» деп айқайлайтын 3 жағдайды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Келіп, көріп турып жауап бермей қоәлдетуғын 3 түрлі хабарды айт",
+      "propuesta": "Оқып, жауап бермей қалдыратын 3 түрлі хабарламаны ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Дубінканы пайдаланыудың 3 тәсілін айт",
+      "propuesta": "Дубинканы қолданудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Ең жақын досың және жатыудың 3 артықшылығын айт",
+      "propuesta": "Ең жақын досыңмен жатудың 3 артықшылығын ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "18 жасқа толмаған болудың 3 артықшылығын айт",
+      "propuesta": "18 жасқа толмаған болудың 3 артықшылығын ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Қамақда болған 3 белгілі адамды айт",
+      "propuesta": "Түрмеде болған 3 танымал адамды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Ең ғалаті 3 порно категоріәлдены айт",
+      "propuesta": "Ең оғаш 3 порно жанрын ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Денеңнің ең аз жууатуғын 3 бөлімін айт",
+      "propuesta": "Денеңнің ең сирек жуатын 3 бөлігін ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Үйде секс жасау үшін ең жақсы 3 жерді айт",
+      "propuesta": "Үйде секс жасауға ең жақсы 3 жерді ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Балалықтағы ең жақсы 3 көрсетіуіңді айт",
+      "propuesta": "Балалық шағыңдағы ең жақсы 3 телебағдарламаны ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Алған ең жаман 3 сыйлықңды айт",
+      "propuesta": "Алған ең жаман 3 сыйлығыңды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Ең жаман 3 буржды айт",
+      "propuesta": "Ең жаман 3 зодиак белгісін ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Сыртқы көрінісіңдегі ең жақсы 3 жақті айт",
+      "propuesta": "Сырт келбетіңнің ең жақсы 3 тұсын ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "А әрібі және басланатуғын бір қала, бір мійуе және бір хайуанды айт",
+      "propuesta": "А әрпінен басталатын бір қала, бір жеміс және бір жануарды ата"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Үйің жанып атырса, қутқаратуғын 3 нәрсең не?",
+      "propuesta": "Үйің өртенсе, құтқарар 3 затың қандай?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Партйге шақырыуды және атыңның бірінші әрібі және басланатуғын 3 нәрсе алып барыуың керек. Не алып барасаң?",
+      "propuesta": "Кешке шақырылдың және есіміңнің бірінші әрпінен басталатын 3 нәрсе алып келуің керек. Не алып барасың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Жумыста өте қатты уәлдетқа қалыудың 3 екстремал тәсілін ойлап тап",
+      "propuesta": "Жұмыста масқара болудың 3 шектен шыққан тәсілін ойлап тап"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Квартіраласыңа істеуға болатын 3 жаман пріколды ойлап тап",
+      "propuesta": "Пәтерлесіңе жасайтын 3 жаман приколды ойлап тап"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Ушырасыудағы ең уәлдетлы 3 жағдаідй ойлап тап",
+      "propuesta": "Кездесудегі ең ұят 3 жағдайды елестет"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "«Кіріуге болмайды» белгісі турыуы керек 3 жерді айт",
+      "propuesta": "«Кіруге болмайды» белгісі тұруы керек 3 жерді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "3 түрлі тілде біреуді дозаққа жібер",
+      "propuesta": "Біреуді 3 түрлі тілде боқтап жібер"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Бір күнге көрінбейтуғын болсаң істеатуғын 3 нәрсені айт",
+      "propuesta": "Бір күнге көзге көрінбейтін болсаң, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "Уақытты тоқтата алсаң істеатуғын 3 нәрсені айт",
+      "propuesta": "Уақытты тоқтата алсаң, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Хеш қандай салдар болмайтуғынына 100% ісенсең істеатуғын 3 нәрсені айт",
+      "propuesta": "Ешқандай салдары болмайтынына толық сенсең, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "Бір істі білмейтуғыныңды мойынламағаның үшін болған 3 уақыәлдены айт",
+      "propuesta": "Бір істі білмейтініңді мойындамағандықтан болған 3 жағдайды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Қыәлдерды жеуден басқа іслеуге болатын 3 нәрсені айт",
+      "propuesta": "Қиярды жеуден басқа онымен істейтін 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Қасықты тамақ жеуден басқа қолдануға болатын 3 нәрсені айт",
+      "propuesta": "Қасықты тамақ жеуден басқа қолданудың 3 тәсілін ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Стрінг теоріәлдесынан да түсіндіріу қыйын 3 нәрсені айт",
+      "propuesta": "Ішектер теориясынан да түсіндіру қиын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Ліфт ішіндегі тынышлықтан да қолайсыз 3 нәрсені айт",
+      "propuesta": "Лифттегі үнсіздіктен де ыңғайсыз 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "Жәмійетлік Уі‑Фі-дан да әсте 3 нәрсені айт",
+      "propuesta": "Қоғамдық Wi-Fi-дан да баяу 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Серіал фіналынан да алдын ала біліуге болатын 3 нәрсені айт",
+      "propuesta": "Телесериалдың финалынан да алдын ала болжауға болатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Порно көріп болғаннан кейін өзіңе айтатын 3 сөзті айт",
+      "propuesta": "Порно көріп болған соң өзіңе айтатын 3 сөзді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Пайдасыз болса да мақтанатуғын 3 қәбілетіңді айт",
+      "propuesta": "Пайдасыз болса да мақтанатын 3 қабілетіңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Адамзаттың төменлеуін дәліллейтуғын 3 ойыптабысты айт",
+      "propuesta": "Адамзаттың азғындағанын көрсететін 3 өнертабысты ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "Дүнәлдеға тез арада керек болған 3 ойыптабысты айт",
+      "propuesta": "Әлемге шұғыл қажет 3 өнертабысты ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Оны суулантырыуға болатын 3 жерді айт",
+      "propuesta": "Оны сулауға болатын 3 жерді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "Жумырығыңды тығыуға болатын 3 жерді айт",
+      "propuesta": "Жұдырығыңды тығуға болатын 3 жерді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Сені байлап қойыулары мүмкін болған 3 жерді айт",
+      "propuesta": "Сені байлап қоюы мүмкін 3 жерді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Төрт аәлдеқлап қалыуың мүмкін 3 жағдаідй айт",
+      "propuesta": "Төртаяқтап қалатын 3 сәтті ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Порно версіәлдесын көргің келетуғын 3 філмді айт",
+      "propuesta": "Порно нұсқасын көргің келетін 3 фильмді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Секс уақытында қоңырауына жауап бере алатуғын 3 адамды айт",
+      "propuesta": "Секс кезінде қоңырауына жауап берер 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "Көрсең жүрегің айнійтуғын 3 адамды айт",
+      "propuesta": "Көргенде құсқың келетін 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Қосны бөлмеден есіткің келмейтуғын 3 дауысты айт",
+      "propuesta": "Көрші бөлмеден естігің келмейтін 3 дыбысты ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Азанғы саат 7-ге дейін шыдай алмайтуғын 3 досыңды айт",
+      "propuesta": "Таңғы сағат 7-ге дейін шыдамайтын 3 досыңды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "Ійттей сілекейі ағатуғын 3 адамды айт",
+      "propuesta": "Иттен де көп сілекейі ағатын 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Ойыншылар арасынан секске ең мүқтаж 3 адамды айт",
+      "propuesta": "Ойыншылардың ішінен секске ең мұқтаж 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Хәзіргі 3 порно актйор немесе актрісаны айт",
+      "propuesta": "Қазіргі 3 порноактерді немесе порноактрисаны ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Жалаңаш көрген немесе көруге қарсы болмаған 3 досыңды айт",
+      "propuesta": "Жалаңаш көрген немесе көргің келетін 3 досыңды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Ойғанғаның және автомат түрде ашатуғын 3 апп-ты айт",
+      "propuesta": "Оянған соң автоматты түрде ашатын 3 қосымшаны ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Көкіреклеріңе қоәлдетуғын 3 лақапты айт",
+      "propuesta": "Кеудеңе қояр 3 лақап атты ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Голден шоуердың 3 «пайдасын» айт",
+      "propuesta": "Алтын жаңбырдың 3 «пайдасын» ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "Імпулс және істеген 3 сатып алыуыңды айт",
+      "propuesta": "Ойланбай сатып алған 3 затыңды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 336,
+      "original": "Артықша пул жұмсайтуғын 3 нәрсеңді айт",
+      "propuesta": "Артық ақша жұмсайтын 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Реалітй-шоу көріп үйренетуғын 3 нәрсені айт",
+      "propuesta": "Реалити-шоу қарап үйренетін 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "Пул орнын басалмайтуғын 3 нәрсені айт",
+      "propuesta": "Ақша орнын баса алмайтын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Секс және бір уақытта іслеуге болатын 3 нәрсені айт",
+      "propuesta": "Секс кезінде қатар істей алатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Өте тар екенін түсінгеніңде істеатуғын 3 нәрсені айт",
+      "propuesta": "Тым тар екенін түсінгенде істейтін 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Ерніңде үлкен күлімсіреу және істеатуғын 3 нәрсені айт",
+      "propuesta": "Күлімсіреп істейтін 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Досларыңнан жақсырақ істеатуғын 3 нәрсеңді айт",
+      "propuesta": "Достарыңнан жақсырақ істейтін 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Сені алдағанын білсең істеатуғын 3 нәрсені айт",
+      "propuesta": "Жұбыңның көзіңе шөп салғанын білсең, жасайтын 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Қарама-қарсы жынысқа айланып қалсаң істеатуғын 3 нәрсені айт",
+      "propuesta": "Қарама-қарсы жыныстағы адамға айналсаң, жасар 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "Ата-анаңның ашыуын шығарған 3 ісіңді айт",
+      "propuesta": "Ата-анаңның ашуын келтірген 3 ісіңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Уақыт өтіуі және жақсы «қартаймайтуғын» 3 нәрсені айт",
+      "propuesta": "Уақыт өте нашарлайтын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 347,
+      "original": "Ешқашан жемейтуғын 3 нәрсені айт",
+      "propuesta": "Ешқашан жемейтін 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Сабақта да, секс уақытында да айтуға болатын 3 сөзті айт",
+      "propuesta": "Сабақта да, секс кезінде де айтуға болатын 3 сөзді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Вібратор орнын баса алатуғын 3 нәрсені айт",
+      "propuesta": "Вибратордың орнын баса алатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Тійместен үлкейтіуге болатын 3 нәрсені айт",
+      "propuesta": "Тимей-ақ үлкейтуге болатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Жарымадан қутылыу үшін істеуға таәлдер болған 3 нәрсеңді айт",
+      "propuesta": "Айыппұлдан құтылу үшін жасауға дайын 3 нәрсеңді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 352,
+      "original": "Сыныушаң 3 нәрсені айт",
+      "propuesta": "Оңай сынатын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Саған іслеуін жақсы көретуғын 3 нәрсені айт",
+      "propuesta": "Басқалардың саған жасағанын ұнататын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Токсік қатнаста екеніңді ойлататуғын 3 нәрсені айт",
+      "propuesta": "Токсикалық қарым-қатынаста екеніңді ойлататын 3 нәрсені ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Порно актйор немесе актріса болудың 3 кемшілігін айт",
+      "propuesta": "Порноактер немесе порноактриса болудың 3 кемшілігін ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Сексуал 3 костйумды айт",
+      "propuesta": "Сексуалды 3 костюмді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Жыныслық мәнісі бар 3 еможіді айт",
+      "propuesta": "Сексуалдық мағынасы бар 3 эмодзиді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Әжең түсінбейтуғын 3 сөз дізбегін айт",
+      "propuesta": "Әжең түсінбейтін 3 сөз тіркесін ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Опенер болмастан піво ашыудың 3 тәсілін айт",
+      "propuesta": "Сыраны ашқышсыз ашудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Жұбыңды немесе досыңды тез ашыуландырыудың 3 тәсілін айт",
+      "propuesta": "Жұбыңды немесе досыңды тез ашуландырудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Үйде қол кішен жасаудйң 3 тәсілін айт",
+      "propuesta": "Үйде қолдан жасалған кісен жасаудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Мійді тазалаудың 3 тәсілін айт",
+      "propuesta": "Ойыңды тазартудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Қосныларды оәлдетыудың 3 тәсілін айт",
+      "propuesta": "Көршілеріңді оятудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Ітібарды тартыудың 3 тәсілін айт",
+      "propuesta": "Назар аудартудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "Муғаллімлер айтатын әдетій 3 сөзті айт",
+      "propuesta": "Мұғалімдер жиі айтатын 3 сөзді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Порнода көп айтылатуғын 3 сөзті айт",
+      "propuesta": "Порнода жиі айтылатын 3 сөзді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "Мас күйде секс жасаудің 3 қолайсызлығын айт",
+      "propuesta": "Мас күйде секс жасаудың 3 қолайсыз тұсын ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Баслығыңды ушыратыуды қәлемейтуғын 3 жерді айт",
+      "propuesta": "Бастығыңды кездестіргің келмейтін 3 жерді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Іғал 3 жерді айт",
+      "propuesta": "Ылғал 3 жерді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "СОВІД-19 жуқтырыуың мүмкін болған 3 себепті айт",
+      "propuesta": "COVID-19 жұқтыруға барудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Пеніс өлшеміне жақын 3 бұйымды айт",
+      "propuesta": "Пениспен шамалас 3 затты ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Орташа пеніс өлшемі үлкенірек деп есапланатуғын 3 мемлекетті айт",
+      "propuesta": "Пенистің орташа өлшемі әлемдік орташадан жоғары деп ойлайтын 3 елді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Ешқашан түгін алмайтуғын денеңдегі 3 жерді айт",
+      "propuesta": "Ешқашан түгін алмайтын денеңнің 3 жерін ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Шепіңдегі ойыншы «патас іслер» істеғысы келетуғын 3 адамды айт",
+      "propuesta": "Сол жағыңдағы ойыншы төсекте «бұзықтық» жасағысы келетін 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 376,
+      "original": "Түсіңде тез-тез көрінетін 3 адамды айт",
+      "propuesta": "Түсіңе жиі кіретін 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Порно філмлерде көп ушырасатуғын 3 кәсіпті айт",
+      "propuesta": "Порнофильмдерде жиі кездесетін 3 мамандықты ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Қәте телефон номерін беруге 3 себеп айт",
+      "propuesta": "Қате телефон нөмірін берудің 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Секс уақытында носкіні шешпеуге 3 себеп айт",
+      "propuesta": "Секс кезінде шұлықты шешпеудің 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Тыныш секс жасауға 3 себеп айт",
+      "propuesta": "Үнсіз секс жасаудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Анал ағартыу жасатыуға 3 себеп айт",
+      "propuesta": "Анусты ағартудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Душта секс істемауға 3 себеп айт",
+      "propuesta": "Душта секс жасамаудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Үш адамлық секстен бас тартыуға 3 себеп айт",
+      "propuesta": "Үшеулеп секстен бас тартудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Жасалма тырнақ тағыуға 3 себеп айт",
+      "propuesta": "Жасанды тырнақ тағудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Ағзаңды соусқа батырыуға 3 себеп айт",
+      "propuesta": "Пенисіңе Цезарь соусын жағудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Садықлық белбеуін қолдануға 3 себеп айт",
+      "propuesta": "Пәктік белбеуін тағудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Досыңның анасы және жатыуың керек екеніне 3 себеп айт",
+      "propuesta": "Досыңның анасымен жатудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 389,
+      "original": "Және бала болып қалыуға 3 себеп айт",
+      "propuesta": "Қайта бала болудың 3 себебін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Секстен кейін «менде хламідіәлде бар» десе көрсететуғын 3 реактсіәлдеңды айт",
+      "propuesta": "Секстен кейін біреу «менде хламидиоз бар» десе, 3 реакцияңды айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Оның кішкене екенін көрсететуғын 3 белгіні айт",
+      "propuesta": "Оның пенисі кішкентай екенін көрсететін 3 белгіні ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Оның өте үлкен екенін көрсететуғын 3 белгіні айт",
+      "propuesta": "Оның пенисі өте үлкен екенін көрсететін 3 белгіні ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Ішінде жасағың келетуғын 3 серіалды айт",
+      "propuesta": "Әлемінде өмір сүргің келетін 3 сериалды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "«Секс істеу»дың 3 сінонім немесе сланг варіантын айт",
+      "propuesta": "«Секс жасау» тіркесінің 3 синонимін немесе жаргон баламасын айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Машына сені жолда қалдырмауы сәрт болған 3 жағдаідй айт",
+      "propuesta": "Көлігің жолда бұзылмауы тиіс 3 жағдайды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "«Ол жаққа емес!» деп аіқйратйн 3 жағдаідй айт",
+      "propuesta": "«Ол жаққа емес!» деп айқайлайтын 3 жағдайды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Келіп, көріп турып жауап бермей қоәлдетуғын 3 түрлі хабарды айт",
+      "propuesta": "Оқып, жауап бермей қалдыратын 3 түрлі хабарламаны ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Дубінканы пайдаланыудың 3 тәсілін айт",
+      "propuesta": "Дубинканы қолданудың 3 тәсілін айт"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Ең жақын досың және жатыудың 3 артықшылығын айт",
+      "propuesta": "Ең жақын досыңмен жатудың 3 артықшылығын ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "18 жасқа толмаған болудың 3 артықшылығын айт",
+      "propuesta": "18 жасқа толмаған болудың 3 артықшылығын ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Қамақда болған 3 белгілі адамды айт",
+      "propuesta": "Түрмеде болған 3 танымал адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Ең ғалаті 3 порно категоріәлдены айт",
+      "propuesta": "Ең оғаш 3 порно жанрын ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "Денеңнің ең аз жууатуғын 3 бөлімін айт",
+      "propuesta": "Денеңнің ең сирек жуатын 3 бөлігін ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Үйде секс жасау үшін ең жақсы 3 жерді айт",
+      "propuesta": "Үйде секс жасауға ең жақсы 3 жерді ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Балалықтағы ең жақсы 3 көрсетіуіңді айт",
+      "propuesta": "Балалық шағыңдағы ең жақсы 3 телебағдарламаны ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "Алған ең жаман 3 сыйлықңды айт",
+      "propuesta": "Алған ең жаман 3 сыйлығыңды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Ең жаман 3 буржды айт",
+      "propuesta": "Ең жаман 3 зодиак белгісін ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Сыртқы көрінісіңдегі ең жақсы 3 жақті айт",
+      "propuesta": "Сырт келбетіңнің ең жақсы 3 тұсын ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "А әрібі және басланатуғын бір қала, бір мійуе және бір хайуанды айт",
+      "propuesta": "А әрпінен басталатын бір қала, бір жеміс және бір жануарды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Үйің жанып атырса, қутқаратуғын 3 нәрсең не?",
+      "propuesta": "Үйің өртенсе, құтқарар 3 затың қандай?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Партйге шақырыуды және атыңның бірінші әрібі және басланатуғын 3 нәрсе алып барыуың керек. Не алып барасаң?",
+      "propuesta": "Кешке шақырылдың және есіміңнің бірінші әрпінен басталатын 3 нәрсе алып келуің керек. Не алып барасың?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
