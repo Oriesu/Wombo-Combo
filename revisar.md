@@ -114,6 +114,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -1259,11 +1265,410 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 174,
       "original": "Hevði tú tatoverað andlitið hjá ---- fyri 50.000 evrur?",
       "propuesta": "Hevði tú tatoverað andlitið hjá ---- á teg sjálva/n fyri 375.000 krónur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- og tú gera 5 synkroniseraðar squats hond í hond. Hvørja ferð tit fara niður, siga tit 'áh, ja'",
+      "propuesta": "----, ---- og tú gera 5 knæboyggingar í senn, meðan tit halda hvør í aðra í hondina. Hvørja ferð tit fara niður, siga tit 'áh, ja'"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Gita skóstøddina hjá hvørjum spælara. Lat teg í skógvarnar hjá tí, hvørs skóstødd tú gitti mest skeivt",
+      "propuesta": "Gita skóstøddina hjá hvørjum spælara. Far í skógvarnar hjá teimum, hvørs skóstødd tú gitti mest skeivt"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Tilbið ---- á knæ allan rundan",
+      "propuesta": "Far á knæ og prísa ---- alt umfarið"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdance",
+      "propuesta": "Dansa breakdance"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Dansa tango við ----",
+      "propuesta": "Dansa salsa við ----"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Hvør av hinum spælarunum skal geva tær ein lúsing eitt stað á kroppinum, sum viðkomandi sjálvur velur, ella gera eina squat fyri hvønn spælara",
+      "propuesta": "Lat hvønn av hinum spælarunum geva tær ein lúsing eitt stað á kroppinum, sum tey sjálv velja, ella ger sjálv/ur eina knæboygging fyri hvønn av hinum spælarunum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Skift profilmyndina á einum sosialum miðli restina av kvøldinum til eina mynd, hini velja",
+      "propuesta": "Skift profilmyndina á WhatsApp til eina mynd, hini velja, og hav hana restina av kvøldinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Skriva 'Uff, HOT' undir fyrstu myndini, tú sært, tá tú letur ein sosialan miðil upp",
+      "propuesta": "Skriva 'Uff, lekkurt!' undir fyrstu myndini, tú sært, tá tú letur Instagram upp"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Fortel um mest tragisku seksuellu upplivingina hjá tær",
+      "propuesta": "Fortel um ringastu seksuellu upplivingina hjá tær"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Fortel eina søgu um teg. Hini avgera, um hon er sonn ella fake. Gitar meirilutin rætt, kunnu tey seta tær ein spurning. Annars kanst tú sleppa undan at svara einum spurningi",
+      "propuesta": "Fortel eina søgu um teg. Hini avgera, um hon er sonn ella uppspunnin. Gitar meirilutin rætt, kunnu tey seta tær ein spurning. Annars kanst tú sleppa undan at svara einum spurningi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Fortel um ein av erotisku dreymunum hjá tær",
+      "propuesta": "Fortel um ein dreym, har tú fekst útloysing"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Sig, hvat klokkan er, fimta hvønn minutt. Gloymir tú tað, kunnu hini arga teg",
+      "propuesta": "Sig, hvat klokkan er, fimta hvønn minutt. Gloymir tú tað, kunnu hini skelda teg"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Gev 15 sekund av massage til fyrsta spælaran, sum tekur troyggjuna av. Ger eingin tað, tekur tú tína egnu av",
+      "propuesta": "Gev fyrsta spælaranum, sum tekur troyggjuna av, massagu í 15 sekund. Ger eingin tað, tekur tú tína egnu av"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Kyss øll av tínum egna kyni á munnin",
+      "propuesta": "Gev øllum av tínum egna kyni ein skjótan koss á munnin"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Kyss øll av øðrum kyni á munnin",
+      "propuesta": "Gev øllum av hinum kyninum ein skjótan koss á munnin"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Like'a 5 myndir hjá fyrsta ókenda persóninum, sum kemur fram á einum sosialum miðli",
+      "propuesta": "Dáma 5 myndir hjá fyrsta ókenda persóninum, tú sært á Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Stava orðið 'kayak' aftureftir. Miseydnast tað, drekkur tú eitt stórt glas av vatni; eydnast tað, drekkur tú eisini eitt stórt glas av vatni",
+      "propuesta": "Stava orðið 'anna' aftureftir. Miseydnast tað, drekkur tú eitt glas av vatni; eydnast tað, drekkur tú eisini eitt glas av vatni"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Send eina kærleiksváttan í fyrsta chattinum, tú hevur, men ikki til familju ella ein bólk",
+      "propuesta": "Send eina kærleiksváttan til fyrsta persónin á listanum yvir samrøður á WhatsApp, tó ikki til familjulimir ella bólkar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Lat ---- leggja eina story út á einum sosialum miðli hjá tær. Hon skal liggja til spælið er liðugt",
+      "propuesta": "Lat ---- leggja eina story út á Instagram hjá tær. Hon skal liggja til spælið er liðugt"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Lat ein spælara smyrja makeup á teg júst, sum viðkomandi vil",
+      "propuesta": "Lat ein spælara smyrja teg, júst sum viðkomandi vil"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Avbjóða ein spælara, tú sjálv/ur velur, til eina stirri-kapping. Tann, sum blunkar fyrst, tapir",
+      "propuesta": "Avbjóða ein spælara, tú sjálv/ur velur, til at stara uttan at blunka. Tann, sum blunkar fyrst, tapir"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Sig eina tungubrótara perfekt",
+      "propuesta": "Sig ein torføran tungubrótara uttan at gera feil"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Nevn eitt land, sum byrjar við hvørjum bókstavi í alfabetinum. Hvussu nógv klárar tú?",
+      "propuesta": "Nevn eitt land fyri hvønn bókstav í stavraðnum. Hvussu nógv klárar tú?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Í 20 sekund kunnu hini kasta ting eftir tær og sláa teg. Tú kanst rýma, men ikki verja teg ella goyma teg",
+      "propuesta": "Í 20 sekund kunnu hini kasta ting eftir tær og sláa teg. Tú kanst rýma, men ikki sláa aftur ella goyma teg"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Í næstu tveimum umførunum skalt tú flyta teg í slowmotion",
+      "propuesta": "Í næstu tveimum umførunum skalt tú flyta teg spakuliga, sum í seinum filmi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Í eitt umfar ert tú frásøgufólk í dystinum: kommentera alt, sum hendir",
+      "propuesta": "Í eitt umfar ert tú frásøgufólk: sig frá øllum, sum hendir"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Tosa við mest seksutu røddini hjá tær í eitt umfar",
+      "propuesta": "Tosa við tínari mest eggjandi rødd í eitt umfar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Í eitt umfar endar tú hvønn setning við 'og tað vita sjálvt kinesararnir'",
+      "propuesta": "Í eitt umfar endar tú hvønn setning við 'og tað vita sjálvt fólk á Mars'"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Bólkurin velur eina mynd til eina story á einum sosialum miðli hjá tær. Lat hana vera har, til spælið er liðugt",
+      "propuesta": "Bólkurin velur eina mynd til eina story hjá tær. Lat hana vera har, til spælið er liðugt"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Hini velja millum 2 og #### ting, sum kunnu stakkast. Bygg eitt torn bara við munninum",
+      "propuesta": "Hini velja millum 2 og #### ting, sum kunnu leggjast hvørt oman á annað. Bygg eitt torn bara við munninum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Vel tveir persónar, sum skulu geva hvørjum øðrum eitt trývegis koss saman við tær",
+      "propuesta": "Vel tveir persónar, sum skulu kyssa teg og hvønn annan í senn"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Send 'Eg haldi, eg skal hava ein trekant í kvøld' og síðani 'Ups, skeivur persónur' til tann, ---- velur",
+      "propuesta": "Send 'Eg haldi, vit verða trý, sum hava sex í kvøld' og síðani 'Ups, skeivur persónur' til tann, ---- velur"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Send boð til triðja persónin í chattlistanum hjá tær og bjóða sex",
+      "propuesta": "Send boð til triðja persónin á samrøðulistanum á WhatsApp og bjóða sex"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Send eina fylgjarabeiðni til eina privata konto á einum sosialum miðli, sum hini velja. Verður tú góðkend/ur áðrenn spælið endar, vel onkran at herma eftir onkrum",
+      "propuesta": "Bið um at fylgja einari privatari Instagram-kontu, sum hini velja. Verður tú góðkend/ur áðrenn spælið endar, vel onkran at herma eftir onkrum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Fake eina orgasmu",
+      "propuesta": "Lat sum um tú fært orgasmu"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Gev fyrsta lutinum, tú finnur, eitt handjob í 10 sekund",
+      "propuesta": "Lat sum um tú runkar fyrsta lutin, tú finnur, í 10 sekund"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Ger eina squat við einum luti balanserandi á høvdinum",
+      "propuesta": "Ger eina knæboygging, meðan tú javnvigar ein lut á høvdinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Tak eina mynd við dupultkinn og send henni til crushið",
+      "propuesta": "Tak eina mynd, har tú hevur dupultkinn, og send hana til tann, tær dámar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Herma eftir eini kettu og lat ein persón, tú sjálv/ur velur, kela tær",
+      "propuesta": "Herma eftir eini kettu og lat persónin, tú velur sum eigara, kela tær"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Send einum eina ljóðboðan, har tú fakir bestu orgasmuni",
+      "propuesta": "Send onkrum eini ljóðboð á WhatsApp, har tú letst fáa tína bestu orgasmu"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Hygg ---- í eyguni og skiftist um at koma við tykkara mest cheesy uppáhaldum. Tann, sum flennur ella fær tomt av hugskotum fyrst, tapir",
+      "propuesta": "Hygg ---- í eyguni og skiftist um at siga tykkara bestu rapparím. Tann, sum flennur ella steðgar fyrst, tapir"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Vís 3 seinastu myndirnar í gallarínum",
+      "propuesta": "Lat hinar spælararnar síggja 3 seinastu myndirnar í myndasavninum á fartelefonini"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Ver still/ur í eitt umfar",
+      "propuesta": "Tosa ikki í eitt umfar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Ynsk tær nakað realistiskt. Til spælið endar skulu hini syrgja fyri, at ynskið verður uppfylt.",
+      "propuesta": "Ynsk tær nakað, ið kann henda. Til spælið endar skulu hini royna at fáa ynskið uppfylt."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Statt á øllum fýra og goy sum ein hundur",
+      "propuesta": "Statt á øllum fýra og goy sum ein hundahvølpur"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Balancera eitt tómt glas á høvdinum í 8 sekund",
+      "propuesta": "Javnviga eitt tómt glas á høvdinum í 8 sekund"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Finn upp á ein milkshake og legg hann fram fyri bólkin, sum um tú ert tænari",
+      "propuesta": "Finn upp á ein smoothie og legg hann fram fyri bólkin, sum um tú ert tænari"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Legg seinastu myndina úr gallarínum út á einum sosialum miðli",
+      "propuesta": "Legg seinastu myndina úr gallarínum út á Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Ver solidarisk/ur og ger avbjóðingarnar hjá spælarunum vinstrumegin og høgrumegin",
+      "propuesta": "Hjálp hinum: ger avbjóðingarnar fyri spælararnar vinstrumegin og høgrumegin"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Vel eina tilvildarliga story á einum sosialum miðli og legg tína egnu út, har tú hermir eftir henni so væl sum gjørligt. Man nakar varnast?",
+      "propuesta": "Vel eina tilvildarliga story á Instagram og legg tína egnu út, har tú hermir eftir henni so væl sum gjørligt. Man nakar varnast?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Lat sum um tú heldur ein mikrofon og kommentera alt, sum hendir í rundanum",
+      "propuesta": "Lat sum um tú heldur ein ljóðnema og sig frá øllum, sum hendir í umfarinum"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Legg eitt stutt video út á einum sosialum miðli, har tú syngur 'Macarena'. Lat tað liggja til næsta umfar",
+      "propuesta": "Legg eitt video út á TikTok, har tú syngur 'Macarena'. Lat tað liggja til næsta umfar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Dekka eyguni og gita, hvør fruktsevja ein spælari gevur tær",
+      "propuesta": "Lat eyguni aftur og gita, hvat slag av fruktsevju ein spælari gevur tær"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Dekka eyguni og gita, hvør hvør spælari er, við at føla upp á andlitið",
+      "propuesta": "Bind fyri eyguni og gita, hvør hvør spælari er, við at føla upp á andlitið"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Enda hvønn setning við 'for helvede' í eitt umfar",
+      "propuesta": "Enda hvønn setning við 'mín vinur' í eitt umfar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Tú og ---- gera magavenjingar í 30 sekund. Vinnarin gevur taparanum eina avbjóðing",
+      "propuesta": "Tú og ---- gera sit-ups í 30 sekund. Vinnarin gevur taparanum eina avbjóðing"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Tú og ---- gera eitt modeshow. Tann, sum gongur ringast, ger avbjóðingina, bólkurin velur",
+      "propuesta": "Tú og ---- hava eina mótasýning. Tann, sum gongur ringast, ger avbjóðingina, bólkurin velur"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
