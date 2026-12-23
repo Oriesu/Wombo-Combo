@@ -126,7 +126,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -138,6 +145,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "ios/game_data_ko_KR.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "차례대로 약속을 당일 취소할 핑계를 말해",
+      "propuesta": "차례대로 약속을 취소할 핑계를 말해"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "차례대로 한국 도시 이름을 말해",
+      "propuesta": "차례대로 아시아 나라의 수도를 말해"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
       "lista": "frikiQuestions",
       "indice": 7,
       "original": "차례대로 약속을 당일 취소할 핑계를 말해",
