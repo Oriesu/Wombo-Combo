@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1664,11 +1670,340 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 246,
       "original": "Tú og ---- gera eitt modeshow. Tann, sum gongur ringast, ger avbjóðingina, bólkurin velur",
       "propuesta": "Tú og ---- hava eina mótasýning. Tann, sum gongur ringast, ger avbjóðingina, bólkurin velur"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, tel til 100 fýra og fýra. Gert tú feil, tapir títt lið umfarðið. Kemur tú til 100 uttan feil, tapir hitt liðið.",
+      "propuesta": "----, tel til 100 fýra og fýra. Gert tú feil, tapir títt lið umfarið. Kemur tú til 100 uttan feil, tapir hitt liðið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, um tú og ein liðfelagi bæði vilja kyssast á munnin, vinnur lið tykkara. Velja tit at leypa um avbjóðingina, tapir lið tykkara umfarðið.",
+      "propuesta": "----, um tú og ein liðfelagi bæði vilja kyssast á munnin, vinnur lið tykkara. Velja tit at leypa um avbjóðingina, tapir lið tykkara umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, tú hevur 1 minutt at kanna klæðini hjá mótstøðuliðnum. Far síðani út, meðan tey gera 6 spurningar um tey. Svarar tú rætt upp á 3, vinnur títt lið.",
+      "propuesta": "----, tú hevur 1 minutt at kanna klæðini hjá mótstøðuliðnum. Far síðani út, meðan tey gera 6 spurningar um tey. Svarar tú rætt upp á minst 3, vinnur títt lið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, títt lið skal siga stavraðið afturábak, ein bókstav fyri hvønn spælara. Ger onkur feil, tapa tit umfarðið. Koma tit til A, tapir hitt liðið.",
+      "propuesta": "----, títt lið skal siga stavraðið afturábak, ein bókstav fyri hvønn spælara. Ger onkur feil, tapa tit umfarið. Koma tit til A, tapir hitt liðið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, títt lið skal vera kvirt í ein minutt. Tosar onkur, tapa tit umfarðið. Tosar eingin, tapir hitt liðið.",
+      "propuesta": "----, títt lið skal vera kvirt í ein minutt. Tosar onkur, tapa tit umfarið. Tosar eingin, tapir hitt liðið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, vel ein spælara á hinum liðnum. Við afturlatnum eygum skal spælarin kenna 3 lutir, sum tú gevur honum, bert við at nerta við teir. Fer ein skeivt, tapir hansara lið. Kennir hann allar tríggjar, tapir títt lið.",
+      "propuesta": "----, vel ein spælara á hinum liðnum. Við afturlatnum eygum skal spælarin kenna 3 lutir, sum tú gevur viðkomandi, bert við at nerta við teir. Er nakað svar skeivt, tapir liðið hjá viðkomandi umfarið. Eru øll svar røtt, tapir títt lið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "Tá ið talt er upp í trý, lata øll munnin aftur og blása kinnar upp. Liðið hjá tí, sum flennir fyrst, tapir umfarðið.",
+      "propuesta": "Tá ið talt er upp í trý, lata øll munnin aftur og blása kinnar upp. Liðið hjá tí, sum flennir fyrst, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "Liðini skiftast um at seta hvørjum øðrum ópersónligar spurningar. Fyrsta liðið, sum ikki dugir at svara, tapir umfarðið.",
+      "propuesta": "Liðini skiftast um at seta hvørjum øðrum ópersónligar spurningar. Fyrsta liðið, sum ikki dugir at svara, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "Liðini skiftast um at seta hvørjum øðrum persónligar spurningar og svara teimum. Liðið, sum setur tann mest pínliga spurningin, vinnur umfarðið.",
+      "propuesta": "Liðini skiftast um at seta hvørjum øðrum persónligar spurningar og svara teimum. Liðið, sum setur tann mest pínliga spurningin, vinnur umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Liðið hjá spælaranum, sum seinast keypti nakað á netinum, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum seinast keypti nakað á netinum, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Liðið við lægsta spælaranum tapir umfarðið.",
+      "propuesta": "Liðið við lægsta spælaranum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Hvørt lið velur eitt umboð og setur eitt glas á høvdið á borðið. Umboðini leggja ein fingur á botnin á glasinum og ganga 5 ferðir runt um tað. Tann, sum fyrst er liðugur, vinnur.",
+      "propuesta": "Hvørt lið velur eitt umboð og setur eitt glas á høvdið á borðið. Umboðini leggja ein fingur á botnin á glasinum og ganga 5 ferðir runt um tað. Liðið hjá tí, sum fyrst er liðugur, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Hvørt lið velur eitt umboð til eina mótasýning. Liðið hjá spælaranum við ringasta stíli á pallinum tapir umfarðið.",
+      "propuesta": "Hvørt lið velur eitt umboð til eina mótasýning. Liðið hjá spælaranum við ringasta stíli á pallinum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Hvørt lið velur eitt umboð, sum fer út úr rúminum. Síðani goyma liðini 3 lutir í klæðunum ella tætt við kroppin hjá liðfeløgum. Við bind fyri eygunum hava umboðini 2 minuttir at finna lutirnar hjá mótstøðuliðnum. Flest funnir vinnur.",
+      "propuesta": "Hvørt lið velur eitt umboð, sum fer út úr rúminum. Síðani goymir hvørt lið 3 lutir hjá sínum liðfeløgum. Við bind fyri eygunum hava umboðini 2 minuttir at finna lutirnar hjá mótstøðuliðnum. Liðið, sum finnur flest lutir, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Hvørt lið velur spælaran við bestu lærunum. Tey kappast í squats. Flest upp á 20 sekund vinnur.",
+      "propuesta": "Hvørt lið velur spælaran við bestu lærunum. Tey kappast í knæboyggingum. Tann, sum ger flestar upp á 20 sekund, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Hvørt lið velur eitt umboð til eina kapping í armboyggingum. Liðið hjá tí, sum ger færri armboyggingar, tapir umfarðið.",
+      "propuesta": "Hvørt lið velur eitt umboð til eina kapping í armboyggingum. Liðið hjá tí, sum ger færri armboyggingar, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Hvørt lið hevur 30 sekund at skriva sangir, sum innihalda orðið «dansa». Liðið, sum skrivar færri sangir, tapir umfarðið.",
+      "propuesta": "Hvørt lið hevur 30 sekund at skriva sangir, sum innihalda orðið «dansa». Liðið, sum skrivar færri sangir, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Liðið hjá spælaranum við flest ólisnum boðum tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum við flest ólisnum boðum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Liðið við elsta spælaranum vinnur umfarðið.",
+      "propuesta": "Liðið við elsta spælaranum vinnur umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Liðið hjá spælaranum, sum hevur sovið minst hesa vikuna, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum hevur sovið minst hesa vikuna, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Liðið við flest stakum spælarum tapir umfarðið.",
+      "propuesta": "Liðið við flest stakum spælarum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Liðið við flest fylgjarum á sosialum miðlum tilsamans vinnur.",
+      "propuesta": "Liðið við flest fylgjarum á Instagram tilsamans vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Liðið við flest fyrrverandi makum tilsamans tapir umfarðið.",
+      "propuesta": "Liðið við flest fyrrverandi makum tilsamans tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Liðið við flest spælarum, sum hava eina dating-app uppsetta, tapir umfarðið.",
+      "propuesta": "Liðið við flest spælarum, sum hava eina dating-app uppsetta, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Liðið við flest spælarum, sum brúka brillur ella kontaktlinsur, tapir umfarðið.",
+      "propuesta": "Liðið við flest spælarum, sum brúka brillur ella kontaktlinsur, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Liðið við flest spælarum, sum nakrantíð hava lagt eitt video út á sosialar miðlar, tapir umfarðið.",
+      "propuesta": "Liðið við flest spælarum, sum hava lagt nakað út á TikTok, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Liðið við flest djóratattoo tilsamans tapir umfarðið. Er talið tað sama, endar umfarðið javnt.",
+      "propuesta": "Liðið við flest djóratattoo tilsamans tapir umfarið. Er talið tað sama, endar umfarið javnt."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Hvør byrjaði seinast í nýggjum arbeiði? Liðið hjá tí spælaranum tapir umfarðið.",
+      "propuesta": "Hvør byrjaði seinast í nýggjum arbeiði? Liðið hjá tí spælaranum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Liðið við flest spælarum í jeans tapir umfarðið.",
+      "propuesta": "Liðið við flest spælarum í jeans tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Liðið við flest spælarum, sum framvegis fylgja eksinum á sosialum miðlum, vinnur.",
+      "propuesta": "Liðið við flest spælarum, sum framvegis fylgja eksinum á Instagram, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Liðið hjá spælaranum, sum seinast legði nakað út á sosialar miðlar, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum seinast legði nakað út á Instagram, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Fyrsta liðið, sum tekur eina bólkaselfie, har øll gera sama tekin, vinnur.",
+      "propuesta": "Fyrsta liðið, sum tekur eina bólkaselfie, har øll gera somu grimasa ella rørslu, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Tillukku til snillingin, sum skeyt upp hetta spælið! Títt lið vinnur hetta umfarðið sjálvvirkandi.",
+      "propuesta": "Tillukku til snillingin, sum skeyt upp hetta spælið! Títt lið vinnur hetta umfarið sjálvvirkandi."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Liðið, sum syngur ein føðingardagssang seinast og mest dramatisk, vinnur.",
+      "propuesta": "Liðið, sum syngur ein føðingardagssang spakuligast og mest dramatiskt, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Liðið, sum kann nevna flest sangir hjá Aggrasoppum upp á 30 sekund, vinnur.",
+      "propuesta": "Liðið, sum skrivar flest sangir hjá Aggrasoppum upp á 30 sekund, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Liðið við spælaranum, sum hevur dýrasta outfit, vinnur.",
+      "propuesta": "Liðið við spælaranum, sum er í dýrastu klæðunum, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Fyrsta liðið, sum stillar seg í alfabetiskari raðfylgju eftir eftirnavni, vinnur.",
+      "propuesta": "Fyrsta liðið, sum stillar seg í bókstavarøð eftir eftirnavni, vinnur."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Liðini skiftast um at háða hvørt annað á skapandi hátt uttan at endurtaka seg. Fyrsta liðið, sum ikki hevur fleiri hugskot, tapir umfarðið.",
+      "propuesta": "Liðini skiftast um at háða hvørt annað á skapandi hátt uttan at endurtaka seg. Fyrsta liðið, sum ikki hevur fleiri hugskot, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Liðini skiftast um at finna umberingar fyri at avlýsa eina útferð. Liðið, sum endurtekur eina umbering ella ikki hevur fleiri hugskot, tapir umfarðið.",
+      "propuesta": "Liðini skiftast um at finna umberingar fyri at avlýsa ein túr í býin. Liðið, sum endurtekur eina umbering ella ikki hevur fleiri hugskot, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Næstu 2 umførini mugu liðfelagar ikki nerta við hvønn annan. Nerta tveir liðfelagar við hvønn annan, tapir teirra lið tað umfarðið.",
+      "propuesta": "Næstu 2 umførini mugu liðfelagar ikki nerta við hvønn annan. Nerta tveir liðfelagar við hvønn annan, tapir teirra lið tað umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Hvør fór seinast frá makanum? Liðið hjá tí spælaranum tapir umfarðið.",
+      "propuesta": "Hvør hevur seinast verið ígjøgnum eitt brot í einum parlagi? Liðið hjá tí spælaranum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Hvør hevur sett tíðligasta vekjaran í morgin? Liðið hjá tí spælaranum tapir umfarðið.",
+      "propuesta": "Hvør hevur sett tíðligasta vekjaran í morgin? Liðið hjá tí spælaranum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Liðið hjá spælaranum, sum seinast var á vesinum, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum seinast var á vesinum, tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Um annað liðið hevur fleiri spælarar, tapir størra liðið hetta umfarðið fyri at javna fyrimunin. Eru liðini líka stór, endar umfarðið javnt.",
+      "propuesta": "Um annað liðið hevur fleiri spælarar, tapir størra liðið hetta umfarið fyri at javna fyrimunin. Eru liðini líka stór, endar umfarið javnt."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Felags klemm! Tað, sum hendir í spælinum, verður verandi í spælinum.",
+      "propuesta": "Felags favntak! Tað, sum hendir í spælinum, verður verandi í spælinum."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Hvør spælari, sum hevur nakað reytt á sær, fær 1 stig til sítt egna lið. Liðið við færri stigum tapir umfarðið.",
+      "propuesta": "Hvør spælari, sum hevur nakað reytt á sær, fær 1 stig til sítt egna lið. Liðið við færri stigum tapir umfarið."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Eitt umboð úr hvørjum liði heldur einum ísterningi í knýttari hond, til hann bráðnar. Liðið hjá tí, sum fyrst sleppur, tapir umfarðið.",
+      "propuesta": "Eitt umboð úr hvørjum liði heldur einum ísterningi í knýttari hond, til hann bráðnar. Liðið hjá tí, sum fyrst sleppur, tapir umfarið."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
