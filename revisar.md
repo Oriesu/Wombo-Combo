@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -3018,12 +3018,250 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 595,
       "original": "Aku nggak pernah daftar gym lalu datang kurang dari lima kali",
       "propuesta": "Aku nggak pernah daftar pusat kebugaran lalu datang kurang dari lima kali"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Aku belum pernah memberi oral ke lebih dari dua penis dalam satu malam",
+      "propuesta": "Aku belum pernah mengisap lebih dari dua penis dalam satu malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Aku belum pernah memberi oral ke lebih dari satu perempuan dalam satu malam",
+      "propuesta": "Aku belum pernah melakukan seks oral pada lebih dari satu perempuan dalam satu malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Aku belum pernah blowjob saat penisnya memakai kondom",
+      "propuesta": "Aku belum pernah mengisap penis yang memakai kondom"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Aku belum pernah blowjob lewat kondom rasa",
+      "propuesta": "Aku belum pernah mengisap penis yang memakai kondom rasa"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Aku belum pernah ngamuk gara-gara video game",
+      "propuesta": "Aku belum pernah ngamuk gara-gara gim video"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Aku belum pernah salah lubang atau membiarkan orang lain salah lubang",
+      "propuesta": "Aku belum pernah salah masuk lubang atau mengalami hal itu saat seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Aku belum pernah hook up dengan orang yang beda umur lebih dari 10 tahun dariku",
+      "propuesta": "Aku belum pernah bermesraan dengan orang yang beda umur lebih dari 10 tahun dariku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Aku belum pernah hook up dengan orang yang beda umur lebih dari 5 tahun dariku",
+      "propuesta": "Aku belum pernah bermesraan dengan orang yang beda umur lebih dari 5 tahun dariku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Aku belum pernah hook up dengan seseorang cuma buat menyakiti orang ketiga",
+      "propuesta": "Aku belum pernah bermesraan dengan seseorang cuma buat menyakiti orang ketiga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Aku belum pernah hook up dengan seseorang karena terlalu putus asa",
+      "propuesta": "Aku belum pernah bermesraan dengan seseorang karena terlalu putus asa"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Aku belum pernah hook up dengan seseorang karena kasihan",
+      "propuesta": "Aku belum pernah bermesraan dengan seseorang karena kasihan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Aku belum pernah hook up dengan seseorang yang ada di sini",
+      "propuesta": "Aku belum pernah bermesraan dengan seseorang yang ada di sini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Aku belum pernah hook up dengan seseorang yang baru saja muntah",
+      "propuesta": "Aku belum pernah bermesraan dengan seseorang yang baru saja muntah"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Aku belum pernah hook up dengan orang yang sebenarnya nggak kusuka",
+      "propuesta": "Aku belum pernah bermesraan dengan orang yang sebenarnya nggak kusuka"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Aku belum pernah hook up dengan orang yang punya pasangan",
+      "propuesta": "Aku belum pernah bermesraan dengan orang yang punya pasangan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Aku belum pernah hook up dengan seseorang lalu langsung menyesal",
+      "propuesta": "Aku belum pernah bermesraan dengan seseorang lalu langsung menyesal"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Aku belum pernah hook up dengan dua orang atau lebih dengan gender berbeda dalam satu malam",
+      "propuesta": "Aku belum pernah bermesraan dengan dua orang atau lebih yang berjenis kelamin berbeda dalam satu malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Aku belum pernah hook up dengan dua orang atau lebih dalam satu malam",
+      "propuesta": "Aku belum pernah bermesraan dengan dua orang atau lebih dalam satu malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Aku belum pernah hook up dengan dua orang sekaligus",
+      "propuesta": "Aku belum pernah bermesraan dengan dua orang sekaligus"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Aku belum pernah hook up dengan orang yang sebelumnya juga pernah hook up dengan temanku",
+      "propuesta": "Aku belum pernah bermesraan dengan orang yang juga pernah bermesraan dengan temanku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Aku belum pernah hook up dengan sahabatku",
+      "propuesta": "Aku belum pernah bermesraan dengan sahabatku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Aku belum pernah hook up dengan orang yang sedang membaca ini",
+      "propuesta": "Aku belum pernah bermesraan dengan orang yang sedang membaca ini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Aku belum pernah hook up atau tidur dengan orang dari negara lain",
+      "propuesta": "Aku belum pernah bermesraan atau berhubungan seks dengan orang dari negara lain"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Aku belum pernah hook up atau tidur dengan mantan pasangan seorang teman",
+      "propuesta": "Aku belum pernah bermesraan atau berhubungan seks dengan mantan pasangan seorang teman"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Aku belum pernah masturbasi pakai benda yang bukan sex toy",
+      "propuesta": "Aku belum pernah masturbasi pakai benda yang bukan dibuat untuk seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Aku belum pernah lupa pernah hook up dengan seseorang",
+      "propuesta": "Aku belum pernah lupa pada seseorang yang pernah bermesraan denganku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Aku belum pernah khawatir soal berapa banyak like yang kudapat di media sosial",
+      "propuesta": "Aku belum pernah khawatir soal berapa banyak tanda suka yang kudapat di media sosial"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Aku belum pernah ingin hook up dengan seseorang yang ada di sini",
+      "propuesta": "Aku belum pernah ingin bermesraan dengan seseorang yang ada di sini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Aku belum pernah menggaruk bokong lalu mencium jariku",
+      "propuesta": "Aku belum pernah menggaruk bokong lalu mengendus jariku"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Aku belum pernah merobek frenulum penis saat seks",
+      "propuesta": "Aku belum pernah mengalami robeknya tali kulit di bawah kepala penis saat seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Aku belum pernah tertarik pada saudara sendiri",
+      "propuesta": "Aku belum pernah tertarik pada kerabat sendiri"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Aku belum pernah tidur dengan mantan",
+      "propuesta": "Aku belum pernah berhubungan seks dengan mantan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Aku nggak akan hook up dengan seseorang yang ada di sini",
+      "propuesta": "Aku nggak akan bermesraan dengan siapa pun yang ada di sini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Aku nggak akan seks dengan seseorang yang ada di sini",
+      "propuesta": "Aku nggak akan berhubungan seks dengan siapa pun yang ada di sini"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
