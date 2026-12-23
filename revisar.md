@@ -962,7 +962,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 28,
       "original": "40-nik ukioqaleruit ikinngutitit tamarmik sinnerlugit aningaasarsiaqarnerussappat imaluunniit amerlanerpaanik aningaasarsiaqassavit kisianni ukiumut ataasiarluniinnaq ikinngutitit takusinnaassallugit?",
-      "propuesta": "40-nik ukioqaleruit ikinngutivinnit aningaasarsiaqarnerpaajunat aningaasarsiaqarnerpaajunngitsuunnginnissat, imaluunniit aningaasarsiaqarnerpaassavit kisianni ukiumut ataasiarluniinnaq takusinnaassallugit?"
+      "propuesta": "40-nik ukioqaleruit ikinngutivit akornanni aningaasarsianik ikinnerpaanik pissarsisartuussavit, imaluunniit amerlanerpaanik pissarsisartuussavit kisianni ikinngutitit ukiumut ataasiarluniinnaq takusinnaallugit?"
     },
     {
       "ruta": "ios/game_data_kl.json",
@@ -1151,7 +1151,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 32,
       "original": "40-nik ukioqaleruit ikinngutitit tamarmik sinnerlugit aningaasarsiaqarnerussappat imaluunniit amerlanerpaanik aningaasarsiaqassavit kisianni ukiumut ataasiarluniinnaq ikinngutitit takusinnaassallugit?",
-      "propuesta": "40-nik ukioqaleruit ikinngutivinnit aningaasarsiaqarnerpaajunat aningaasarsiaqarnerpaajunngitsuunnginnissat, imaluunniit aningaasarsiaqarnerpaassavit kisianni ukiumut ataasiarluniinnaq takusinnaassallugit?"
+      "propuesta": "40-nik ukioqaleruit ikinngutivit akornanni aningaasarsianik ikinnerpaanik pissarsisartuussavit, imaluunniit amerlanerpaanik pissarsisartuussavit kisianni ikinngutitit ukiumut ataasiarluniinnaq takusinnaallugit?"
     },
     {
       "ruta": "non_ios/game_data_kl.json",
@@ -2222,7 +2222,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 1,
       "original": "Kialuunniit mikisuuteqarnerarnikuunngilaanga",
-      "propuesta": "Kialuunniit penisiga mikisuunerarnikuunngisaannarpaat"
+      "propuesta": "Kialuunniit penisiga mikisuunerarnikuunngilaa"
     },
     {
       "ruta": "ios/game_data_kl.json",
@@ -2397,7 +2397,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 225,
       "original": "Iviangit akornanni sex-imik tunniussimanngisaannarpara imaluunniit pissarsiarisimanngisaannarpara",
-      "propuesta": "Ivinngit akornanni penis atorlugu sex-eqarnikuunngisaannarpunga, nammineq taamatut pineqarnikuunanilu"
+      "propuesta": "Iviangit akornanni penis atorlugu sex-eqarnikuunngisaannarpunga, nammineq taamatut pineqarnikuunanilu"
     },
     {
       "ruta": "ios/game_data_kl.json",
@@ -2782,14 +2782,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 577,
       "original": "Inuk meriaatillunga nutsai tigummisimanikuunngisaannarpakka",
-      "propuesta": "Inuk meriaat matsillugu nutsai tigummisimanikuunngisaannarpakka"
+      "propuesta": "Inuk meriartillugu nutsai tigummisimanikuunngisaannarpakka"
     },
     {
       "ruta": "ios/game_data_kl.json",
       "lista": "yoNuncaFrases",
       "indice": 590,
       "original": "Ikinngutiga pitsaanerpaamik siniffimmi ataatsimoorluta sininnikuunngisaannarpunga.",
-      "propuesta": "Ikinngutiga pitsaanerpaamik sex-eqatiginnikuunngisaannarpara."
+      "propuesta": "Ikinngutiga pitsaanerpaaq sex-eqatiginikuunngisaannarpara."
     },
     {
       "ruta": "ios/game_data_kl.json",
@@ -2950,7 +2950,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 1,
       "original": "Kialuunniit mikisuuteqarnerarnikuunngilaanga",
-      "propuesta": "Kialuunniit penisiga mikisuunerarnikuunngisaannarpaat"
+      "propuesta": "Kialuunniit penisiga mikisuunerarnikuunngilaa"
     },
     {
       "ruta": "non_ios/game_data_kl.json",
@@ -3125,7 +3125,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 225,
       "original": "Iviangit akornanni sex-imik tunniussimanngisaannarpara imaluunniit pissarsiarisimanngisaannarpara",
-      "propuesta": "Ivinngit akornanni penis atorlugu sex-eqarnikuunngisaannarpunga, nammineq taamatut pineqarnikuunanilu"
+      "propuesta": "Iviangit akornanni penis atorlugu sex-eqarnikuunngisaannarpunga, nammineq taamatut pineqarnikuunanilu"
     },
     {
       "ruta": "non_ios/game_data_kl.json",
@@ -3510,14 +3510,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 577,
       "original": "Inuk meriaatillunga nutsai tigummisimanikuunngisaannarpakka",
-      "propuesta": "Inuk meriaat matsillugu nutsai tigummisimanikuunngisaannarpakka"
+      "propuesta": "Inuk meriartillugu nutsai tigummisimanikuunngisaannarpakka"
     },
     {
       "ruta": "non_ios/game_data_kl.json",
       "lista": "yoNuncaFrases",
       "indice": 590,
       "original": "Ikinngutiga pitsaanerpaamik siniffimmi ataatsimoorluta sininnikuunngisaannarpunga.",
-      "propuesta": "Ikinngutiga pitsaanerpaamik sex-eqatiginnikuunngisaannarpara."
+      "propuesta": "Ikinngutiga pitsaanerpaaq sex-eqatiginikuunngisaannarpara."
     },
     {
       "ruta": "non_ios/game_data_kl.json",
@@ -12134,7 +12134,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "beber",
       "indice": 12,
       "original": "Piumannginnerpaaq imissaaq",
-      "propuesta": "Aningaasanoortuunnginnerpaaq imissaaq"
+      "propuesta": "Nærig-nerpaaq imissaaq"
     },
     {
       "ruta": "non_ios/game_data_kl.json",
