@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -1976,12 +1976,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Le ukalonga bika shi okangi umo ya bambutwile nobe udi kulonga infidélité na mukwabo?",
       "propuesta": "Le ukalonga bika shi wakwata umo wa bambutwile bobe wālala na muntu mukwabo pampikwa kuyuka kwa munandi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Le ukalonga bika shi muntu a blackmailer abe ete akobimisa secret nobe ya kikatampe shi wapa aye 10 000 dollars ke?",
+      "propuesta": "Le ukalonga bika shi muntu wakukanika kumwanga mwanda obe mukatampe wa bufyame shi kamwapana 9 000 dollars US ke?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Le ukalonga bika shi bayebisi abe ukekala na ba triplés?",
+      "propuesta": "Le ukalonga bika shi bakuyebija ete ukekala na bana basatu babutukila pamo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Le ukalonga bika shi uyukile ete, pampikwa kuyuka, osibaki na cousin nobe ya deuxième degré?",
+      "propuesta": "Le ukalonga bika shi wayuka ete wālala na cousin obe wa deuxième degré pampikwa kuyuka?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Le ukalonga bika shi bapesi abe mwingilo ya ndoto nobe na kifuko ya mosika ne ufwaninwe kuleka yonso mwanda wende?",
+      "propuesta": "Le ukalonga bika shi bakupana mwingilo wa miloto yobe ku kifuko kilampe bininge ne ufwaninwe kuleka byonso mwanda wa kuya?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Le ukalonga bika shi basengi abe striptease kumeso ya bantu 100 mwanda wa 5 000 dollars?",
+      "propuesta": "Le ukalonga bika shi bakutuna kulonga striptease ku meso a bantu 100 po bakupe 4 500 dollars US?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Le ukalonga bika shi meilleur ami nobe ayebisi abe ete usaka abe na bolingo?",
+      "propuesta": "Le ukalonga bika shi mulunda obe mutambe bonso wakulondolola ete ukuswa?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Le ukalonga bika shi okei musunsa ya kumeso na njibo ya beaux-parents ne obomi toilette?",
+      "propuesta": "Le ukalonga bika shi waenda ku njibo ya bambutwile ba partenaire obe musunsa wa kumpala, ne wakanga WC?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Le mushani bika usaka ushikata ndoe mwa kitatyi?",
+      "propuesta": "Mushani bika wosaka atwame ndondo mwa kitatyi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Le kipangujo bika obangaka ete ebima Mu ino jeu?",
+      "propuesta": "I kipangujo bika kyotyina kukuswanina mu uno mukando?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Le na bashani, nani ulanga udi na uno ya kikatampe kutabuka, ya kityetye kutabuka ne ya bibi kutabuka?",
+      "propuesta": "Mu bashani, i nani wolanguluka ete udi na goro mukatampe kutabuka, mutyetye kutabuka ne mubi kutabuka?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Nani ubwanya kufwa kumeso, ne muswelo bika?",
+      "propuesta": "I nani ubwanya kufwa wa kumpala, ne muswelo bika?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Le okotika partenaire nobe mwanda wa million 1 ya dollars?",
+      "propuesta": "Le okaleka partenaire obe mwanda wa 900 000 dollars US?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Le shi wābwenye kusambakena na célébrité yonso, nani?",
+      "propuesta": "Shi wabwele kulala na célébrité yense, ukatonga nani?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Le shi otikali abe umo na île mikolo 3, mushani bika okomema?",
+      "propuesta": "Shi watikala abe mwine pa île mafuku 3, ukamema mushani bika?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Le shi wakwata chance ya kulupuka na mushani umo, nani?",
+      "propuesta": "Shi wadi na chance ya kwenda ku rendez-vous na mushani umo, i nani?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Le shi ufwaninwe kukwata argent mu muswelo illégal, ukalonga muswelo bika?",
+      "propuesta": "Shi ufwaninwe kusanga makuta mu muswelo upekishibwe, ukalonga muswelo bika?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Le shi wadi na dollar 1 mwanda wa muntu yonso uno wālongele kala kusambakena na aye, ubwanya kusomba bika sikoyo?",
+      "propuesta": "Shi wakwata francs congolais 2 000 mwanda wa muntu ense wowāpopela, le okasomba bika lelo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Le okolia cafard mwanda wa 300 dollars? Shi ke, mwanda wa boni?",
+      "propuesta": "Le okadya cafard mwanda wa 270 dollars US? Shi ke, mwanda wa makuta anga?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Le balongele kala kuswa abe to abe wālongele kala kuswa muntu kitatyi mudi kusambakena?",
+      "propuesta": "Le muntu wakufwisha kala mate nansha wāfwisha mate pa muntu kitatyi mudi kulala pamo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Le ulonganga pipi na douche?",
+      "propuesta": "Le osubanga ku douche?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Le okotatouer inekenya ya ---- mwanda wa 50 000 dollars?",
+      "propuesta": "Le okatatouer mpala ya ---- mwanda wa 45 000 dollars US?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Le udi na secret uno Kutupu muntu nansha umo uyukile?",
+      "propuesta": "Le udi na mwanda wa bufyame uyukile muntu nansha umo ke?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
