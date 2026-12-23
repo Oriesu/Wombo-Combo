@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -2272,12 +2272,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 90,
       "original": "Telefonnummeriga allagartamut allallugu qimannikuunngisaannarpara",
       "propuesta": "Telefonnummeriga allagartamut allallugu inummut tunniunnikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Inuup siullerpaamik sex-eqarnini tigunikuunngisaannarpara",
+      "propuesta": "Inummik siullerpaamik sex-eqartumik sex-eqateqarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Ilinnut pineqanngitsumik ilassineq akissuteqarfiginikuunngisaannarpara.",
+      "propuesta": "Uannut pineqanngitsumik ilassineq akissuteqarfiginikuunngisaannarpara."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "Ullut pingasut tulleriillugit «aqagu aallartissaanga» oqarsimanngisaannarpunga.",
+      "propuesta": "Ullut pingasut sinnerlugit tulleriillugit «aqagu aallartissaanga» oqarsimanngisaannarpunga."
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "Kunissitillunga suaartarnikuunngisaannarpunga",
+      "propuesta": "Kunissitillunga bøvsernikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "Uffarfimmi inummik isertortumik isiginnaarusuttarnikuunngisaannarpunga",
+      "propuesta": "Uffarfimmi inummik isertortumik isiginnaarnikuunngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Friendzone-mi naammassinnikuunngisaannarpunga",
+      "propuesta": "Friendzone-miilersimanngisaannarpunga"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "Atsiorneq falsk-ernikuunngisaannarpara",
+      "propuesta": "Atsiorneq peqquserlullunga allannikuunngisaannarpara"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Uumasuutit ini ataatsimiittoq sex-eqarnikuunngisaannarpunga",
+      "propuesta": "Uumasuutiga isiginnaartillugu sex-eqarnikuunngisaannarpunga"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
