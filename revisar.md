@@ -494,20 +494,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kaa.json",
       "lista": "challenges123",
-      "indice": 150,
-      "original": "OnlyFans akkauntı ashıwǵa 3 sebep ayt",
-      "propuesta": "OnlyFans-ta jeke bet ashıwǵa 3 sebep ayt"
-    },
-    {
-      "ruta": "ios/game_data_kaa.json",
-      "lista": "challenges123",
-      "indice": 152,
-      "original": "Shepińdegi oyınshınıń OnlyFans akkauntı óte tabıslı bolıwına 3 sebep ayt",
-      "propuesta": "Shepińdegi oyınshınıń OnlyFans-taǵı jeke beti tabıslı bolıwına 3 sebep ayt"
-    },
-    {
-      "ruta": "ios/game_data_kaa.json",
-      "lista": "challenges123",
       "indice": 154,
       "original": "Kósheńniń arǵı betine ótip ketiwińe 3 sebep ayt",
       "propuesta": "Óz jınısıńdaǵı adam menen ushırasıwǵa 3 sebep ayt"
@@ -1176,13 +1162,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 85,
       "original": "Jupıń exiniń atın tatu qıldırıp, óshiriwdi qálemeýi me, ya seni de óz atın tatu qıldırıwǵa obsesiv túrde májbúrlewi me?",
       "propuesta": "Jupıń burınǵı súyiklisiniń atın tatu qıldırıp, óshiriwdi qálemewi me, ya seni de óz atın tatu qıldırıwǵa tınbay májbúrlewi me?"
-    },
-    {
-      "ruta": "ios/game_data_kaa.json",
-      "lista": "preferencias",
-      "indice": 87,
-      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
-      "propuesta": "Óz sayań kúnine úsh ret seni óltiriwge urınıwı ma, ya mayshiq beziniń buralıp qalıwı ma?"
     },
     {
       "ruta": "ios/game_data_kaa.json",
@@ -4603,13 +4582,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kaa.json",
       "lista": "impostorComunes",
-      "indice": 140,
-      "original": "úlken ot",
-      "propuesta": "balmuzdaq"
-    },
-    {
-      "ruta": "ios/game_data_kaa.json",
-      "lista": "impostorComunes",
       "indice": 141,
       "original": "jańa ot",
       "propuesta": "begemot"
@@ -5061,20 +5033,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 205,
       "original": "úlken qus",
       "propuesta": "nan"
-    },
-    {
-      "ruta": "ios/game_data_kaa.json",
-      "lista": "impostorComunes",
-      "indice": 206,
-      "original": "jańa qus",
-      "propuesta": "nanbayxana"
-    },
-    {
-      "ruta": "ios/game_data_kaa.json",
-      "lista": "impostorComunes",
-      "indice": 207,
-      "original": "aq qus",
-      "propuesta": "nanbay"
     },
     {
       "ruta": "ios/game_data_kaa.json",
@@ -6948,13 +6906,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kaa.json",
       "lista": "impostorSimilares",
-      "indice": 175,
-      "original": "kishkene qar",
-      "propuesta": "meditsina miyirbike"
-    },
-    {
-      "ruta": "ios/game_data_kaa.json",
-      "lista": "impostorSimilares",
       "indice": 176,
       "original": "eski qar",
       "propuesta": "aktiniya"
@@ -8117,20 +8068,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kaa.json",
       "lista": "challenges123",
-      "indice": 150,
-      "original": "OnlyFans akkauntı ashıwǵa 3 sebep ayt",
-      "propuesta": "OnlyFans-ta jeke bet ashıwǵa 3 sebep ayt"
-    },
-    {
-      "ruta": "non_ios/game_data_kaa.json",
-      "lista": "challenges123",
-      "indice": 152,
-      "original": "Shepińdegi oyınshınıń OnlyFans akkauntı óte tabıslı bolıwına 3 sebep ayt",
-      "propuesta": "Shepińdegi oyınshınıń OnlyFans-taǵı jeke beti tabıslı bolıwına 3 sebep ayt"
-    },
-    {
-      "ruta": "non_ios/game_data_kaa.json",
-      "lista": "challenges123",
       "indice": 154,
       "original": "Kósheńniń arǵı betine ótip ketiwińe 3 sebep ayt",
       "propuesta": "Óz jınısıńdaǵı adam menen ushırasıwǵa 3 sebep ayt"
@@ -8827,13 +8764,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 91,
       "original": "Jupıń exiniń atın tatu qıldırıp, óshiriwdi qálemeýi me, ya seni de óz atın tatu qıldırıwǵa obsesiv túrde májbúrlewi me?",
       "propuesta": "Jupıń burınǵı súyiklisiniń atın tatu qıldırıp, óshiriwdi qálemewi me, ya seni de óz atın tatu qıldırıwǵa tınbay májbúrlewi me?"
-    },
-    {
-      "ruta": "non_ios/game_data_kaa.json",
-      "lista": "preferencias",
-      "indice": 93,
-      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
-      "propuesta": "Óz sayań kúnine úsh ret seni óltiriwge urınıwı ma, ya mayshiq beziniń buralıp qalıwı ma?"
     },
     {
       "ruta": "non_ios/game_data_kaa.json",
@@ -12569,13 +12499,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kaa.json",
       "lista": "impostorComunes",
-      "indice": 140,
-      "original": "úlken ot",
-      "propuesta": "balmuzdaq"
-    },
-    {
-      "ruta": "non_ios/game_data_kaa.json",
-      "lista": "impostorComunes",
       "indice": 141,
       "original": "jańa ot",
       "propuesta": "begemot"
@@ -13027,20 +12950,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 205,
       "original": "úlken qus",
       "propuesta": "nan"
-    },
-    {
-      "ruta": "non_ios/game_data_kaa.json",
-      "lista": "impostorComunes",
-      "indice": 206,
-      "original": "jańa qus",
-      "propuesta": "nanbayxana"
-    },
-    {
-      "ruta": "non_ios/game_data_kaa.json",
-      "lista": "impostorComunes",
-      "indice": 207,
-      "original": "aq qus",
-      "propuesta": "nanbay"
     },
     {
       "ruta": "non_ios/game_data_kaa.json",
@@ -14914,13 +14823,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kaa.json",
       "lista": "impostorSimilares",
-      "indice": 175,
-      "original": "kishkene qar",
-      "propuesta": "meditsina miyirbike"
-    },
-    {
-      "ruta": "non_ios/game_data_kaa.json",
-      "lista": "impostorSimilares",
       "indice": 176,
       "original": "eski qar",
       "propuesta": "aktiniya"
@@ -15785,6 +15687,132 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "sol vertolyot",
       "propuesta": "sútli kokteyl"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "Óz sayań kúnine úsh ret seni óltiriwge urınıwı ma, ya urıq beziniń buralıp qalıwı ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans akkauntı ashıwǵa 3 sebep ayt",
+      "propuesta": "Aqılı erotik mazmun járiyalaytuǵın jeke bet ashıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Shepińdegi oyınshınıń OnlyFans akkauntı óte tabıslı bolıwına 3 sebep ayt",
+      "propuesta": "Shepińdegi oyınshınıń aqılı erotik mazmun járiyalaytuǵın jeke beti tabıslı bolıwına 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Men hesh qashan Pornhub Premium ushın pul tólemegenmen yamasa sınap kórmegenmen",
+      "propuesta": "Men hesh qashan aqılı porno saytqa pul tólemegenmen yamasa onı sınap kórmegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Men hesh qashan OnlyFans jazılıwı ushın pul tólemegenmen",
+      "propuesta": "Men hesh qashan birewdiń erotik mazmunına jazılıw ushın pul tólemegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "úlken ot",
+      "propuesta": "muzqaymaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "jańa qus",
+      "propuesta": "nawbayxana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "aq qus",
+      "propuesta": "nawbay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "kishkene qar",
+      "propuesta": "miyirbiyke"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "Óz sayań kúnine úsh ret seni óltiriwge urınıwı ma, ya urıq beziniń buralıp qalıwı ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans akkauntı ashıwǵa 3 sebep ayt",
+      "propuesta": "Aqılı erotik mazmun járiyalaytuǵın jeke bet ashıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Shepińdegi oyınshınıń OnlyFans akkauntı óte tabıslı bolıwına 3 sebep ayt",
+      "propuesta": "Shepińdegi oyınshınıń aqılı erotik mazmun járiyalaytuǵın jeke beti tabıslı bolıwına 3 sebep ayt"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Men hesh qashan Pornhub Premium ushın pul tólemegenmen yamasa sınap kórmegenmen",
+      "propuesta": "Men hesh qashan aqılı porno saytqa pul tólemegenmen yamasa onı sınap kórmegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Men hesh qashan OnlyFans jazılıwı ushın pul tólemegenmen",
+      "propuesta": "Men hesh qashan birewdiń erotik mazmunına jazılıw ushın pul tólemegenmen"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "úlken ot",
+      "propuesta": "muzqaymaq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "jańa qus",
+      "propuesta": "nawbayxana"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "aq qus",
+      "propuesta": "nawbay"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "kishkene qar",
+      "propuesta": "miyirbiyke"
     }
   ],
   "siguiente": null
