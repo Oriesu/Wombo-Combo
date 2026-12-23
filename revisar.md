@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -1597,12 +1597,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 593,
       "original": "Én még soha nem sajátítottam ki olyat, amit kölcsönadtak.",
       "propuesta": "Én még soha nem tartottam meg olyat, amit kölcsönadtak nekem."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Én még soha nem nyaltam ki egynél több vaginát ugyanazon az estén.",
+      "propuesta": "Én még soha nem nyaltam ki egynél több nőt ugyanazon az estén."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Én még soha nem próbáltam orálisan kielégíteni saját magamat.",
+      "propuesta": "Én még soha nem próbáltam leszopni a saját farkamat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Én még soha nem kavartam olyannal, akivel több mint 10 év korkülönbség volt köztünk.",
+      "propuesta": "Én még soha nem smároltam olyannal, akivel több mint 10 év korkülönbség volt köztünk."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Én még soha nem kavartam olyannal, akivel több mint 5 év korkülönbség volt köztünk.",
+      "propuesta": "Én még soha nem smároltam olyannal, akivel több mint 5 év korkülönbség volt köztünk."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Én még soha nem kavartam valakivel csak azért, hogy egy harmadik embert felbosszantsak.",
+      "propuesta": "Én még soha nem smároltam valakivel csak azért, hogy egy harmadik embert felbosszantsak."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Én még soha nem kavartam valakivel puszta kétségbeesésből.",
+      "propuesta": "Én még soha nem smároltam valakivel puszta kétségbeesésből."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Én még soha nem kavartam valakivel sajnálatból.",
+      "propuesta": "Én még soha nem smároltam valakivel sajnálatból."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Én még soha nem kavartam valakivel a jelenlévők közül.",
+      "propuesta": "Én még soha nem smároltam valakivel a jelenlévők közül."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Én még soha nem kavartam olyannal, aki épp előtte hányt.",
+      "propuesta": "Én még soha nem smároltam olyannal, aki épp előtte hányt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Én még soha nem kavartam olyannal, aki nem is tetszett.",
+      "propuesta": "Én még soha nem smároltam olyannal, aki nem is tetszett."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Én még soha nem kavartam olyannal, akinek párja volt.",
+      "propuesta": "Én még soha nem smároltam olyannal, akinek párja volt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Én még soha nem kavartam valakivel úgy, hogy rögtön utána megbántam.",
+      "propuesta": "Én még soha nem smároltam valakivel úgy, hogy rögtön utána megbántam."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Én még soha nem kavartam két vagy több különböző nemű emberrel egy este alatt.",
+      "propuesta": "Én még soha nem smároltam két vagy több különböző nemű emberrel egy este alatt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Én még soha nem kavartam két vagy több emberrel egy este alatt.",
+      "propuesta": "Én még soha nem smároltam két vagy több emberrel egy este alatt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Én még soha nem kavartam egyszerre két emberrel.",
+      "propuesta": "Én még soha nem smároltam egyszerre két emberrel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Én még soha nem kavartam ugyanazzal az emberrel, mint egy barátom.",
+      "propuesta": "Én még soha nem smároltam ugyanazzal az emberrel, mint egy barátom."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Én még soha nem kavartam a legjobb barátommal.",
+      "propuesta": "Én még soha nem smároltam a legjobb barátommal."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Én még soha nem kavartam azzal, aki ezt olvassa.",
+      "propuesta": "Én még soha nem smároltam azzal, aki ezt olvassa."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Én még soha nem kavartam vagy feküdtem le külföldivel.",
+      "propuesta": "Én még soha nem csókolóztam vagy feküdtem le külföldivel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Én még soha nem kavartam vagy feküdtem le egy barátom exével.",
+      "propuesta": "Én még soha nem csókolóztam vagy feküdtem le egy barátom exével."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Én még soha nem maszturbáltam élettelen tárggyal.",
+      "propuesta": "Én még soha nem maszturbáltam olyan tárggyal, amit nem szexre terveztek."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Én még soha nem felejtettem el valakit, akivel kavartam.",
+      "propuesta": "Én még soha nem felejtettem el valakit, akivel csókolóztam."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Én még soha nem akartam kavarni valakivel a jelenlévők közül.",
+      "propuesta": "Én még soha nem akartam csókolózni valakivel a jelenlévők közül."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Én még soha nem kavarnék valakivel innen.",
+      "propuesta": "Soha nem smárolnék senkivel az itt lévők közül."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "Én még soha nem halnék meg más emberért.",
+      "propuesta": "Soha nem halnék meg más emberért."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Én még soha nem feküdnék le valakivel a jelenlévők közül.",
+      "propuesta": "Soha nem feküdnék le senkivel a jelenlévők közül."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
