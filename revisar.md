@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          720
         ]
       ]
     },
@@ -2544,12 +2544,355 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 354,
       "original": "Hindi pa ako kailanman natiketan dahil sa paglabag sa batas-trapiko.",
       "propuesta": "Hindi pa ako kailanman nabawasan ng puntos sa driver's license dahil sa paglabag sa batas-trapiko."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "Hindi pa ako kailanman naka-sex ng taong mahigit 10 taon ang tanda sa akin.",
+      "propuesta": "Hindi pa ako kailanman naka-sex ng taong 10 taon ang tanda sa akin."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "Hindi pa ako kailanman naka-sex ng taong mahigit 10 taon ang bata sa akin.",
+      "propuesta": "Hindi pa ako kailanman naka-sex ng taong 10 taon ang bata sa akin."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Hindi pa ako kailanman nagsagawa ng sex gamit ang bibig sa taong hindi inalis ang buhok sa ari.",
+      "propuesta": "Hindi pa ako kailanman nag-oral sex sa taong hindi ahit ang buhok sa ari."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Hindi pa ako kailanman sinubukang alamin gaano kalalim kaya kong lunukin ang isang bagay.",
+      "propuesta": "Hindi pa ako kailanman sumubok kung gaano kalalim ang kaya kong ipasok sa lalamunan."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "Hindi pa ako kailanman tumikim ng sarili kong semen.",
+      "propuesta": "Hindi pa ako kailanman tumikim ng sarili kong semilya."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Hindi pa ako may sinunog tapos pinilit kumbinsihin ang iba na “toasted lang”.",
+      "propuesta": "Hindi pa ako nakasunog ng pagkain tapos sinubukang kumbinsihin ang iba na “toasted lang”."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Hindi pa ako kailanman gustong matulog kasama kapatid ng friend.",
+      "propuesta": "Hindi pa ako kailanman gustong makipag-sex sa kapatid ng kaibigan ko."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Hindi pa ako kailanman gustong matulog kasama jowa ng friend.",
+      "propuesta": "Hindi pa ako kailanman gustong makipag-sex sa jowa ng kaibigan ko."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Hindi pa ako kailanman gustong matulog kasama parent ng friend.",
+      "propuesta": "Hindi pa ako kailanman gustong makipag-sex sa nanay o tatay ng kaibigan ko."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Hindi pa ako kailanman nagka-hickey.",
+      "propuesta": "Hindi pa ako kailanman nagka-tsikinini."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "Hindi pa ako kailanman nag-book ng hotel para lang mag-sex.",
+      "propuesta": "Hindi pa ako kailanman nag-reserve ng kuwarto sa hotel para lang makipag-sex."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Hindi pa ako nag-triple-check ng pangalan bago mag-GCash dahil takot akong mapadalhan ang maling tao.",
+      "propuesta": "Hindi pa ako nag-triple-check ng pangalan bago mag-transfer ng pera sa cellphone dahil takot akong mapadalhan ang maling tao."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Hindi pa ako kailanman nakapunit ng condom.",
+      "propuesta": "Hindi ko pa kailanman napunit ang isang condom."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "Hindi pa ako kailanman lumabas ng bahay na baligtad ang pang-itaas kong damit.",
+      "propuesta": "Hindi pa ako kailanman lumabas ng bahay na nakabaligtad ang damit ko, nasa labas ang loob nito."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "Hindi pa ako kailanman umalis ng Pilipinas.",
+      "propuesta": "Hindi pa ako kailanman nakalabas ng sarili kong bansa."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Hindi pa ako kailanman naging presidente ng klase.",
+      "propuesta": "Hindi pa ako kailanman naging kinatawan ng klase."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "Hindi pa ako kailanman na-fine.",
+      "propuesta": "Hindi pa ako kailanman namultahan."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Hindi pa ako kailanman nakasama ng taong may penis na over 15 cm.",
+      "propuesta": "Hindi pa ako kailanman nagkaroon ng titi na mahigit 15 cm ang haba o nakasama ng taong mayroon nito."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Hindi pa ako kailanman nagturo sa tao magtanggal ng bra o tinuruan.",
+      "propuesta": "Hindi pa ako kailanman nagturo sa ibang tao o tinuruang magtanggal ng bra."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Hindi pa ako kailanman naka-sex habang may reggaeton.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex habang nakikinig sa reggaeton."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Hindi pa ako kailanman hindi tinigasan nang gusto ko.",
+      "propuesta": "Hindi pa ako kailanman nabigong patigasin ang ari ko kung kailan ko gusto."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Hindi pa ako kailanman natakot na baka buntis ako.",
+      "propuesta": "Hindi pa ako kailanman kinabahang may hindi planadong pagbubuntis."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Hindi pa ako kailanman naospital pagkatapos ng isang gabing pamamasyal.",
+      "propuesta": "Hindi pa ako kailanman nauwi sa ospital pagkatapos gumimik sa gabi."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "Hindi pa ako kailanman sumubok ng matapang na droga.",
+      "propuesta": "Hindi pa ako kailanman uminom o gumamit ng matapang na droga."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Hindi pa ako ginamit ang pananakit ng muscles pagkatapos mag-workout bilang dahilan para hindi gumalaw buong araw.",
+      "propuesta": "Hindi ko pa ginamit na dahilan ang pananakit ng muscles para hindi kumilos buong araw."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "Hindi pa ako bumiyahe nang mahigit isang oras para lang makipagtalik.",
+      "propuesta": "Hindi pa ako bumiyahe nang isang oras o higit pa para lang makipagtalik."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Hindi pa ako nakakita ng tinawag na “paella” at naisip na dapat krimen ang tawagin iyong paella.",
+      "propuesta": "Hindi pa ako nakakita ng pagkaing ipinipilit na tradisyonal na lutuin at naisip kong dapat krimen ang tawagin itong ganoon."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Hindi pa ako kailanman nagsuka o umihi sa kaibigan ko.",
+      "propuesta": "Hindi pa ako kailanman nagsuka o umihi sa katawan ng ibang tao."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Hindi pa ako kailanman nagtanggal ng ari pagkatapos makipagtalik sa puwit na may kasamang dumi.",
+      "propuesta": "Hindi pa ako kailanman may dumi sa ari nang hugutin ito pagkatapos ng anal sex."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Hindi pa ako kailanman nakahanap ng kalandian para sa kaibigan ko.",
+      "propuesta": "Hindi pa ako kailanman tumulong sa kaibigan kong humanap ng makakahalikan."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Hindi pa ako kailanman nagsabi sa bata na hindi totoo si Santa Claus, Tooth Fairy o similar.",
+      "propuesta": "Hindi pa ako kailanman nagsabi sa bata ng totoo tungkol kay Santa Claus, Tooth Fairy o iba pang katulad nito."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Hindi pa ako kailanman naka-sex habang may ibang tao nearby. Kasama ang pusa.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex habang may ibang tao sa malapit (kasama ang pusa)."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Hindi pa ako kailanman nakipag-sex kahit wala talaga akong gana.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex nang ayaw ko naman talaga."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Hindi pa ako kailanman natulog kasama stranger.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex sa isang hindi ko kilala."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Hindi pa ako kailanman nagpigil ng utot habang nakikipagtalik gamit ang bibig.",
+      "propuesta": "Hindi pa ako kailanman nagpigil ng utot habang binibigyan ako ng oral sex."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Hindi pa ako kailanman skinny-dipping.",
+      "propuesta": "Hindi pa ako kailanman lumangoy nang hubo't hubad sa dagat."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Hindi pa ako kailanman nagsagawa ng sex gamit ang bibig sa higit sa 1 babae sa iisang gabi.",
+      "propuesta": "Hindi pa ako kailanman humimod ng puke ng higit sa isang babae sa iisang gabi."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Hindi pa ako kailanman sumubo ng 2 titi nang sabay.",
+      "propuesta": "Hindi pa ako kailanman sumubo ng higit sa isang titi nang sabay."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Hindi pa ako kailanman nag-orgasm nang hindi sinasabi sa partner.",
+      "propuesta": "Hindi pa ako kailanman nag-orgasm nang hindi sinasabihan ang katalik ko bago iyon."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Hindi pa ako kailanman nalaman later na may nanonood pala habang nagse-sex ako. Kasama ang pusa.",
+      "propuesta": "Hindi ko pa kailanman nalaman na may nanonood pala sa akin habang nakikipag-sex ako. Kasama ang pusa."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Hindi pa ako kailanman nagsuot ng costume habang nakikipag-sex.",
+      "propuesta": "Hindi pa ako kailanman nagbihis na parang ibang tauhan habang nakikipag-sex."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Hindi pa ako kailanman naka-sex ng neighbor.",
+      "propuesta": "Hindi pa ako kailanman naka-sex ng kapitbahay."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Hindi pa ako kailanman nakalimot na may date ako.",
+      "propuesta": "Hindi pa ako kailanman nakalimot na may napagkasunduan akong lakad kasama ang isang tao."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Hindi pa ako kailanman kinamot pwet ko tapos inamoy daliri.",
+      "propuesta": "Hindi pa ako kailanman nangamot ng puwit tapos inamoy ang mga daliri ko."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Hindi pa ako kailanman napunit ang frenulum habang sex.",
+      "propuesta": "Hindi pa ako kailanman napunitan ng frenulum (balat sa ilalim ng ulo ng titi) habang nakikipag-sex."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Hindi pa ako kailanman natulog kasama ex.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex sa ex ko."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Since nagsimula ang laro, hindi pa ako dumighay o umutot.",
+      "propuesta": "Mula nang magsimula ang laro, hindi pa ako dumighay o umutot."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Hindi pa ako kailanman nag-silent fart.",
+      "propuesta": "Hindi pa ako kailanman umutot nang walang tunog."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Hindi pa ako kailanman umutot tapos sinisi iba.",
+      "propuesta": "Hindi pa ako kailanman umutot tapos ibinintang ito sa iba."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    360
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
