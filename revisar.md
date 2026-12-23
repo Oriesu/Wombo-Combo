@@ -170,6 +170,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1385,12 +1391,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Jūs ejat dzert: kurš aizmieg pirmais, kurš dabū saindēšanos ar alkoholu un kurš pārgulēs ar mājas saimnieku?",
       "propuesta": "Jūs ejat uz ballīti: kurš aizmieg pirmais, kurš nonāk alkohola komā un kurš pārgulēs ar ballītes rīkotāju?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- un ---- katrs atrod kaut ko ēdamu. Tev jāapēd maisījums vai jādzer.",
+      "propuesta": "----, ----, ----, ---- un ---- katrs atrod kaut ko ēdamu. Tev jāapēd vai jāizdzer iegūtais maisījums."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Katrs pārējais spēlētājs iedod tev vienu pļauku pa paša izvēlētu ķermeņa vietu vai veic pa vienam pietupienam par katru spēlētāju.",
+      "propuesta": "Katrs pārējais spēlētājs iedod tev pa pļaukai paša izvēlētā ķermeņa vietā, vai arī tu uztaisi pa vienam pietupienam par katru no viņiem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Pie pirmā Instagram ieraksta, ko redzi, ieraksti: “Ak dievs, cik karsti 🔥”.",
+      "propuesta": "Pie pirmās fotogrāfijas, ko redzi, atverot Instagram, ieraksti: «Uff, cik HOT!»"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Apskati galdu, lecot apkārt tam uz vienas kājas. Ja nesanāk, paliec tā līdz spēles beigām.",
+      "propuesta": "Aplec apkārt galdam uz vienas kājas. Ja nesanāk, paliec tā līdz spēles beigām."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
