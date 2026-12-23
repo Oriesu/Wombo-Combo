@@ -134,6 +134,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -180,12 +186,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "Кезек менен «ичүү» деген маанидеги сөздөрдү же сөз айкаштарын атагыла",
       "propuesta": "Кезек менен «ичүү» дегендин синонимдерин атагыла (сөз айкаштары да жарайт)"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Viagraнын ордуна жүрө турган 3 нерсени ата",
+      "propuesta": "Виагранын ордуна жүрө турган 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Өзүнүн чоң... менен белгилүү 3 атактууну ата",
+      "propuesta": "Өзүнүн чоң...у менен белгилүү 3 атактууну ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagramдагы «телефон утуп ал» деген розыгрыштан да жасалма 3 нерсени ата",
+      "propuesta": "Инстаграмдагы «телефон утуп ал» деген ойнотмо акциядан да жасалма 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Барса болмок деп кийин өкүнгөн 3 тобокелди ата",
+      "propuesta": "Тобокел кылбай койгонуңа өкүнгөн 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Viagraны ашыкча ичип алып, дейтиң отмена болгондо кыла турган 3 нерсени ата",
+      "propuesta": "Виаграны ашыкча ичип алып, жолугушууң болбой калганда кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Чиркөөдө же башка ибадатканада дуба кылуудан башка кыла турган 3 нерсени ата",
+      "propuesta": "Мечитте же башка ибадатканада дуба кылуудан башка кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "Дейттин алдында даярдай турган 3 нерсени ата",
+      "propuesta": "Сүйүү жолугушуусунун алдында даярдай турган 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Ouija ойноп жатканда боло турган 3 нерсени ата",
+      "propuesta": "Рух чакырган Уижанын тактасы менен ойногондо боло турган 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Фейшл учурунда туура эмес кетиши мүмкүн болгон 3 нерсени ата",
+      "propuesta": "Бетке сперма чачканда туура эмес кетиши мүмкүн болгон 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Микропенисти компенсациялаш үчүн кыла турган 3 нерсени ата",
+      "propuesta": "Микропенистин ордун толтуруш үчүн кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Таксиде да, төшөктө да айтууга боло турган 3 фразаны ата",
+      "propuesta": "Яндекс Go таксисинде да, төшөктө да айтууга боло турган 3 фразаны ата"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
