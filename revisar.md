@@ -112,6 +112,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -613,11 +619,200 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "誰が一番AVを見る量が多そう？",
       "propuesta": "誰が一番AVをたくさん見てそう？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "毛むくじゃらのへそでショットを飲むのと、歯が一本もない人とディープキスするの、どっち？",
+      "propuesta": "毛むくじゃらのへそからお酒を一気に飲むのと、歯が一本もない人とディープキスするの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "誰かに「どこ行くの？」と言われるたびイくのと、YOASOBIの曲が流れるたび自分に吐くの、どっち？",
+      "propuesta": "誰かに「どこ行くの？」と聞かれるたびにイくのと、シャキーラの曲が流れるたび自分の体に吐くの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "攻める側と受ける側、どっち？",
+      "propuesta": "セックスで主導権を握る側と、相手に委ねる側、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "コネ入社で高給だけど全員から嫌われるのと、低賃金で人命救助を続けても誰にも評価されないの、どっち？",
+      "propuesta": "コネだけで高給の仕事に就いてみんなから嫌われるのと、わずかな給料で子どもを救うために死ぬほど働いても誰にも評価されないの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "自分が500万円もらうのと、親友が1億円もらうの、どっち？",
+      "propuesta": "自分が800万円もらうのと、親友が1億6000万円もらうの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "イくたびに「Waka Waka！」と叫ぶのと、Shakiraが流れるたびイくの、どっち？",
+      "propuesta": "イくたびに「Waka Waka！」と叫ぶのと、シャキーラの曲が流れるたびにイくの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "一生ミッキーの声で話すのと、自分の頭の中の声が50歳のヘビースモーカーのおっさんになるの、どっち？",
+      "propuesta": "一生ミッキーの声で話すのと、自分の頭の中の声がタバコを吸う50歳のトラック運転手のおっさんの声になるの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "高校までの試験を全部もう一度受けるのと、コロナ禍の自粛生活を最初からやり直すの、どっち？",
+      "propuesta": "高校の試験を全部もう一度受けるのと、コロナ禍の自粛生活を初日からやり直すの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "8時間眠って10分で寝て、目が覚めて「トースターだ！」と叫びたいですか？次の30分間ノンストップで過ごすのか、それとも寝る必要はないのに、毎日2時間マネキンのようにじっと横たわっていなければならないのか？",
+      "propuesta": "10分で8時間分眠れるけど、目が覚めてから30分間ずっと「私はトースターだ！」と叫ぶのと、睡眠は一切不要だけど毎日2時間マネキンのように立ったまま動けないの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "いつでも透明になれるのに服は見える、あるいは壁を通り抜けることができるが、その際に警報が鳴る、といったことはありますか?",
+      "propuesta": "好きな時に透明人間になれるけど服だけは見えるのと、壁をすり抜けられるけどそのたびに警報が鳴るの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "1日1回5分間時間を遡ることができるが、次の24時間ニワトリに追いかけられるのか、それとも1日5分間時間を止めることができるが、そうすることで髪の毛がまったくない状態になるのか？",
+      "propuesta": "1日1回、時間を5分巻き戻せるけどその後24時間メンドリに追いかけられるのと、1日5分だけ時間を止められるけどそのたびに全身の体毛が抜けるの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "空は飛べるけど人間の歩く速度しかないとか、テレポートはできるけど常にニワトリの格好をしているとか？",
+      "propuesta": "歩くくらいの速度でしか飛べないのと、どこへでも瞬間移動できるけど必ずニワトリの着ぐるみ姿で到着するの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "あなたが部屋に入るたびにサーカスの音楽が流れること、あるいはあなたが部屋を出るたびにその場にいた全員が安堵の表情で拍手を送ることはありますか？",
+      "propuesta": "部屋に入るたびにサーカスの音楽が流れるのと、部屋を出るたびにみんながホッとして拍手するの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "くしゃみをするたびにズボンがずり落ちたり、あくびをするたびにヤギのような叫び声を上げたりすることはありますか？",
+      "propuesta": "くしゃみのたびにズボンがずり落ちるのと、あくびのたびにヤギみたいに叫ぶの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "日本代表がゴールするたび一番近い人に全力で殴られるのと、日本がW杯に一度も出たことのない世界で暮らすの、どっち？",
+      "propuesta": "日本代表がゴールするたび一番近い人に思いっきりビンタされるのと、日本がW杯に一度も出たことのない世界で暮らすの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "小さな子供たちがみんなあなたを指さして泣き始めるとか、年配の人たちがあなたをお金を借りている人だと勘違いするとか？",
+      "propuesta": "小さな子どもたち全員に指をさされて泣かれるのと、お年寄り全員にお金を貸した相手と間違えられるの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "恋人が自分の親友と寝るのと、自分の家族の誰かと寝るの、どっち？",
+      "propuesta": "恋人が自分の親友とセックスするのと、自分の家族の誰かとセックスするの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "恋人が同性の相手のために自分を振るのと、異性の相手のために振るの、どっち？",
+      "propuesta": "恋人が自分と同性の相手のために自分を振るのと、自分と異性の相手のために振るの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "自分の影が1日に3回あなたを殺そうとするのと、自分自身が精巣捻転に苦しむのとどちらがいいですか?",
+      "propuesta": "自分の影が1日に3回自分を殺そうとするのと、精巣捻転になるの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "徒歩5分のまあまあな相手と付き合うのと、運命の相手に会うたびバス2本、地下鉄、電車を乗り継ぐの、どっち？",
+      "propuesta": "見た目はイマイチでもちゃんとシャワーを浴びて車も持ってる近所の人と付き合うのと、運命の相手に会うたびバス2本、地下鉄、電車を乗り継ぐの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "身に覚えがないのにSNSで大炎上するのと、一生オーラルセックスなし、どっち？",
+      "propuesta": "身に覚えがないのにSNSで大炎上するのと、一生オーラルセックスをしてもらえなくなるの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "ハワイで幸せなホームレスになるのと、自殺する2年前のヒトラーになるの、どっち？",
+      "propuesta": "大都市で幸せなホームレスになるのと、自殺する2年前のヒトラーになるの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "寝転がらないとおしっこできないのと、セックスするたび書類を埋めて役所で1時間手続きしないといけないの、どっち？",
+      "propuesta": "寝転がらないとおしっこできないのと、セックスしたくなるたび書類を埋めて役所で1時間手続きしないといけないの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "でっち上げられたことわざだけを使ってコミュニケーションをとらなければならないのか、それともすべての会話が不条理な教訓で終わってしまうのか?",
+      "propuesta": "でっち上げたことわざだけで会話するのと、どんな会話もくだらない教訓で締めくくらなきゃいけないの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "常に温かい枕で寝たり、石鹸を付けるときにあなたを侮辱するようなシャワーヘッドでシャワーを浴びたりしなければなりませんか?",
+      "propuesta": "いつも熱い枕で寝るのと、体を洗っている間ずっと悪口を言ってくるシャワーヘッドでシャワーを浴びるの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "就職面接のたびに恐竜の衣装を着たり、結婚式にピエロの格好で出席しなければなりませんか?",
+      "propuesta": "就職面接のたびに恐竜の着ぐるみを着るのと、結婚式のたびにピエロの格好で出席するの、どっち？"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "鼻の中に太さ6cmで絶対切れない毛が1本生えるのと、ピザにチョコスプレッドを塗らないと食べられないの、どっち？",
+      "propuesta": "鼻から長さ6cmで太くて絶対切れない毛が1本生えるのと、ヌテラを塗ったピザしか食べられないの、どっち？"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
