@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          199
         ]
       ]
     },
@@ -491,12 +491,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 157,
       "original": "3 reaksiyon bibêje heke di xiyanetê de te bigirin",
       "propuesta": "3 kardanewe bibêje heke di xiyanetê de te bigirin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "3 taktîk bibêje ku bê pere têkeve klûbê",
+      "propuesta": "3 rê bibêje ku bê pere bikevî dîskoyê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "3 teknîk bibêje ku piştî seksê masûlên te neêşin",
+      "propuesta": "3 rê bibêje ku piştî seksê masûlên te neêşin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "3 karanîn bibêje ku dikarî ji serê duşê bikî",
+      "propuesta": "3 tişt bibêje ku dikarî bi serê duşê bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "3 avantaj bibêje ku bi bavê xwe re biçî klûbek seksî",
+      "propuesta": "3 feyde bibêje ku bi bavê xwe re biçî mala fuhûşê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "3 avantaj bibêje ku bi kesekî kurt re derkeve",
+      "propuesta": "3 feyde bibêje ku bi kesekî kurt re derkeve"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "3 avantaj bibêje ku bi kesekî kor re derkeve",
+      "propuesta": "3 feyde bibêje ku bi kesekî kor re derkeve"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "3 avantaj bibêje ku pêsîrên biçûk hebin",
+      "propuesta": "3 feyde bibêje ku pêsîrên biçûk hebin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Bi 3 awayan temam bike: 'Rojekê çûm cihê ibadetê da ku...'",
+      "propuesta": "Bi 3 awayan temam bike: 'Rojekê çûm mizgeftê da ku...'"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "3 argûman bide ku Meryema Pîroz ewqas jî 'pak' nebû",
+      "propuesta": "3 delîl bide ku Meryema Pîroz ewqas jî 'pak' nebû"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "3 şîret bide ji bo ku her du topan di heman demê de têxî devê xwe",
+      "propuesta": "3 şîret bide ji bo ku her du hêkan di heman demê de têxî devê xwe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "3 bahane bide da ku zarokê xwe îqna bikî ku dema derî vekir, hûn seksa devkî nedikirin",
+      "propuesta": "3 bahane bide da ku zarokê xwe îqna bikî ku dema derî vekir, we seksa bi dev nedikir"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "3 sedem bide ku wêneyek tazî bişînî",
+      "propuesta": "3 sedem bide ku wêneyê xwe yê tazî bişînî"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    200
   ]
 }
 <!-- AUDIT-END -->
