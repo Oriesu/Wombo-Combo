@@ -1,1 +1,1 @@
-game_data_fr_MU_RE_SC.json
+game_data_fr_POLYNESIA.json
