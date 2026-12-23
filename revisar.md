@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -131,7 +131,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     }
@@ -864,12 +864,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 198,
       "original": "Pesa bikuma tatu sambu na kukwenda na suku ti nduku na nge",
       "propuesta": "Pesa bikuma tatu sambu na kukwenda na suku ya masa ti nduku na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Pesa bikuma tatu yina lenda sala nde mbula na nge kuwila nge mpasi",
+      "propuesta": "Pesa bikuma tatu yina lenda sala nde vagin na nge kuwila nge mpasi"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Pesa bikuma tatu yina fwete pusa nge na kuvukisa nitu na kisika ya bantu mingi ke tambulaka",
+      "propuesta": "Pesa bikuma tatu yina fwete pusa nge na kuvukisa nitu na transport en commun"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Pesa bikuma tatu yina lenda pusa nge na kusonga nde nge kele mpumpa na reality show",
+      "propuesta": "Pesa bikuma tatu yina lenda pusa nge na kukusa nde nge kele mpumpa na reality show"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Pesa bikuma tatu sambu na kulala ti tata mpi mwana, kansi ve ti mpeve santu.",
+      "propuesta": "Pesa bikuma tatu sambu na kulala ti tata mpi mwana (kansi ve ti Mpeve Santu)"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Pesa bamvutu tatu kana nkwelani na nge me pesa nge arnés ti penis ya plastiki",
+      "propuesta": "Pesa bamvutu tatu kana nkwelani na nge me pesa nge harnais ti dildo"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Pesa bazina ya bima tatu ya kieleka kuluta mabene yina nge ke mona na reality show",
+      "propuesta": "Pesa bazina ya bima tatu ya kieleka kuluta mabene ya luvunu yina nge ke mona na reality show ya zola"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Pesa bazina ya mambu tatu yina ke zingaka mingi kuluta makwela ya bantu ya lukumu",
+      "propuesta": "Pesa mambu tatu yina ke zingaka ntangu fioti kuluta makwela ya bantu ya lukumu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 244,
+      "original": "Tubila mambu tatu yina nge fwete sala sambu na kulala mbote",
+      "propuesta": "Pesa bima tatu yina kele mfunu sambu na kulala mbote"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Pesa bazina ya bilumbu tatu ya mvula yina nge ke zaba nde nge ta kwenda ve na masa",
+      "propuesta": "Pesa bazina ya bilumbu tatu ya mvula yina nge ke zaba nde nge ta yobila ve"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Zina ya bamarke tatu ya bakondome",
+      "propuesta": "Pesa bazina ya bamarke tatu ya bakondome"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Pesa bazina tatu ya bantu ya style ya rue, choni/cani",
+      "propuesta": "Pesa bazina tatu ya bantu yina ke salamaka bonso bantoko ya feti"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Pesa bazina ya bampasi tatu yina nge lenda kutana ti yo kana nge ke solula ti muntu ya kele ti mpusa ya sex mingi ntangu yonso",
+      "propuesta": "Pesa bazina ya bampasi tatu yina nge lenda kutana ti yo kana nge kele na zola ti muntu ya kele na mpusa ya sex mingi ntangu yonso"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Pesa bikuma tatu yina fwete pusa nge ve na kutula nkwelani mpi bana na nge na telefone na nge",
+      "propuesta": "Pesa bikuma tatu sambu na kutula ve foto ya nkwelani mpi bana na nge bonso fond d'écran ya telefone na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Tubila mambote tatu ya kudikusa na douche",
+      "propuesta": "Tubila mambote tatu ya kumasturber na douche"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Pesa bambandu tatu ya mambote ya relation ya ntama",
+      "propuesta": "Pesa mambote tatu ya relation ya zola na distance"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Pesa bikuma tatu yina lenda sala nde mbula na nge kuwila nge mpasi",
+      "propuesta": "Pesa bikuma tatu yina lenda sala nde vagin na nge kuwila nge mpasi"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Pesa bikuma tatu yina fwete pusa nge na kuvukisa nitu na kisika ya bantu mingi ke tambulaka",
+      "propuesta": "Pesa bikuma tatu yina fwete pusa nge na kuvukisa nitu na transport en commun"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Pesa bikuma tatu yina lenda pusa nge na kusonga nde nge kele mpumpa na reality show",
+      "propuesta": "Pesa bikuma tatu yina lenda pusa nge na kukusa nde nge kele mpumpa na reality show"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Pesa bikuma tatu sambu na kulala ti tata mpi mwana, kansi ve ti mpeve santu.",
+      "propuesta": "Pesa bikuma tatu sambu na kulala ti tata mpi mwana (kansi ve ti Mpeve Santu)"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Pesa bamvutu tatu kana nkwelani na nge me pesa nge arnés ti penis ya plastiki",
+      "propuesta": "Pesa bamvutu tatu kana nkwelani na nge me pesa nge harnais ti dildo"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Pesa bazina ya bima tatu ya kieleka kuluta mabene yina nge ke mona na reality show",
+      "propuesta": "Pesa bazina ya bima tatu ya kieleka kuluta mabene ya luvunu yina nge ke mona na reality show ya zola"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Pesa bazina ya mambu tatu yina ke zingaka mingi kuluta makwela ya bantu ya lukumu",
+      "propuesta": "Pesa mambu tatu yina ke zingaka ntangu fioti kuluta makwela ya bantu ya lukumu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 244,
+      "original": "Tubila mambu tatu yina nge fwete sala sambu na kulala mbote",
+      "propuesta": "Pesa bima tatu yina kele mfunu sambu na kulala mbote"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Pesa bazina ya bilumbu tatu ya mvula yina nge ke zaba nde nge ta kwenda ve na masa",
+      "propuesta": "Pesa bazina ya bilumbu tatu ya mvula yina nge ke zaba nde nge ta yobila ve"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Zina ya bamarke tatu ya bakondome",
+      "propuesta": "Pesa bazina ya bamarke tatu ya bakondome"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Pesa bazina tatu ya bantu ya style ya rue, choni/cani",
+      "propuesta": "Pesa bazina tatu ya bantu yina ke salamaka bonso bantoko ya feti"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Pesa bazina ya bampasi tatu yina nge lenda kutana ti yo kana nge ke solula ti muntu ya kele ti mpusa ya sex mingi ntangu yonso",
+      "propuesta": "Pesa bazina ya bampasi tatu yina nge lenda kutana ti yo kana nge kele na zola ti muntu ya kele na mpusa ya sex mingi ntangu yonso"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Pesa bikuma tatu yina fwete pusa nge ve na kutula nkwelani mpi bana na nge na telefone na nge",
+      "propuesta": "Pesa bikuma tatu sambu na kutula ve foto ya nkwelani mpi bana na nge bonso fond d'écran ya telefone na nge"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Tubila mambote tatu ya kudikusa na douche",
+      "propuesta": "Tubila mambote tatu ya kumasturber na douche"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Pesa bambandu tatu ya mambote ya relation ya ntama",
+      "propuesta": "Pesa mambote tatu ya relation ya zola na distance"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
