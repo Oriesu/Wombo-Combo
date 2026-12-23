@@ -188,6 +188,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -10656,11 +10662,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "د ناڤ لیستکێ دە دوو جاران دکاری لیستکڤانەکی دن بدی کو مەیدانەکێ ل شوونا تە بکە. جارەکێ دڤێ تو مەیدانەکێ ل شوونا لیستکڤانەکی دن بکی. هەکە لیستک بقەدە ئوو تە ئەڤ نەکربە, ئەو دکارن تۆلا خوە ژ تە بستینن",
       "propuesta": "د ناڤ لیستکێ دە دوو جاران دکاری لیستکڤانەکی دن بدی کو ئەرکەکێ ل شوونا تە بکە. جارەکێ دڤێ تو ئەرکەکێ ل شوونا لیستکڤانەکی دن بکی. هەکە لیستک بقەدە و تە ئەڤ نەکربە، ئەو دکارن تۆلا خوە ژ تە بستینن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "ب دۆرێ ناڤێن ئانمەیان ببێژن",
+      "propuesta": "ب دۆرێ ناڤێن ئانیمەیان ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ب دۆرێ پایتەختێن ئەورۆپایێ ببێژن",
+      "propuesta": "ب دۆرێ پایتەختێن خاورمیانێ ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "ب دۆرێ جورەیێن چووکان ببێژن",
+      "propuesta": "ب دۆرێ جورێن چۆلان ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ب دۆرێ گۆتنێن ناڤدار ئێن سەرالێن تەلەڤیزیۆنێ ببێژن",
+      "propuesta": "ب دۆرێ گۆتنێن ناڤدار ژ زنجیرەیێن کۆمیدی یێن تەلەڤیزیۆنێ ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ب دۆرێ کاراکتەرێن تهە سمپسۆنس ببێژن",
+      "propuesta": "ب دۆرێ کاراکتەرێن سیمپسۆن ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "ب دۆرێ خوارنێن کەڤنەشۆپی یێن ئاسیایێ ببێژن",
+      "propuesta": "ب دۆرێ خوارنێن نەریتی یێن ئاسیایێ ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ب دۆرێ رێزکێن لیستکێن ڤیدیۆیێ ببێژن",
+      "propuesta": "ب دۆرێ زنجیرەیێن لیستکێن ڤیدیۆیێ ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "ب دۆرێ پەیڤ ئوو گۆتنێن کو واتەیا 'ڤەخوارن' دکن ببێژن",
+      "propuesta": "ب دۆرێ پەیڤ و گۆتنێن هەمان واتەیا «ڤەخوارن» ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "ب دۆرێ سوپەرقەهرەمان ببێژن",
+      "propuesta": "ب دۆرێ ناڤێن پاڵەوانێن سوپەر ببێژن"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
