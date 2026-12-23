@@ -1,1 +1,1 @@
-game_data_el.json
+game_data_en_AU_NZ.json
