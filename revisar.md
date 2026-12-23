@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -200,12 +200,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 70,
       "original": "«ತುಂಬಾ ಜೋರಾಗಿ ಮಲಬದ್ಧತೆ ಬಂದಿದೆ» ಅನ್ನುವುದನ್ನು ಹೇಳುವ 3 ಬೇರೆ ರೀತಿಗಳನ್ನು ಹೇಳು",
       "propuesta": "«ಈಗಲೇ ಕಕ್ಕಸ್ಸಿಗೆ ಹೋಗಬೇಕು» ಅನ್ನುವುದನ್ನು ಹೇಳುವ 3 ಬೇರೆ ರೀತಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "ಅಪಘಾತದಂತೆ ತೋರಿಸುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಪಘಾತವಾದಂತೆ ನಟಿಸುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "ಕ್ಲಬ್ ಒಳಗೆ ಮದ್ಯ ಕಳ್ಳಸಾಗಣೆ ಮಾಡುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನೈಟ್‌ಕ್ಲಬ್ ಒಳಗೆ ಕದ್ದು ಮದ್ಯ ತೆಗೆದುಕೊಂಡು ಹೋಗುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "ಬಿಯರ್ ಸುರಿಸುವ ಬಾರ್ಟೆಂಡರ್ ಹೇಳುವ 3 ಟಿಪಿಕಲ್ ಲೈನ್‌ಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಎಲ್ಲರ ಮೇಲೂ ಲೈನ್ ಹೊಡೆಯುವ ವ್ಯಕ್ತಿ ಹೇಳುವ 3 ಟಿಪಿಕಲ್ ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«ಇದು ಮನೆಯ ಕಡೆಯಿಂದ» ಎನ್ನುವುದಷ್ಟು ಖುಷಿ ಕೊಡುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "«ಎಲ್ಲದಕ್ಕೂ ದುಡ್ಡು ಕೊಟ್ಟಾಗಿದೆ» ಎನ್ನುವುದಷ್ಟು ಖುಷಿ ಕೊಡುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "85 ವರ್ಷದ ವ್ಯಕ್ತಿಯೊಂದಿಗೆ ಡೇಟ್‌ಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "85 ವರ್ಷದ ಗಂಡಸಿನೊಂದಿಗೆ ಡೇಟ್‌ಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ಪ್ಲಂಬರ್ನ ಬಟ್ ಕ್ರ್ಯಾಕ್ನಲ್ಲಿ ಸಿಕ್ಕಿಸಬಹುದಾದ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಪ್ಲಂಬರ್ ಬಗ್ಗಿದಾಗ ಪ್ಯಾಂಟ್ ಮೇಲೆ ಕಾಣುವ ಕುಂಡಿಯ ಸೀಳಿನಲ್ಲಿ ಸಿಕ್ಕಿಸಬಹುದಾದ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "ನೀನು ಫಸ್ಟ್ ಬರಬಹುದಾದ 3 ಸರ್ವೈವಲ್ ಚಾಲೆಂಜ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ನೀನು ಫಸ್ಟ್ ಬರಬಹುದಾದ 3 ಸರ್ವೈವಲ್ ಚಾಲೆಂಜ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ಮುಂದಿನ ಡೇಟಿಂಗ್ ಆ್ಯಪ್‌ನ ಭೇಟಿಗೆ ಬೆಣ್ಣೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಮುಂದಿನ Tinder ಡೇಟ್‌ಗೆ ಬೆಣ್ಣೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "ನಿನ್ನ ಸ್ಟೋರಿಗಳು ಅನ್ನು ಯಾರಿಂದಾದರೂ ಹೈಡ್ ಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ Instagram ಸ್ಟೋರಿಗಳನ್ನು ಯಾರಿಂದಾದರೂ ಹೈಡ್ ಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "ರಸ್ತೆ ದಾಟಿ ಮತ್ತೊಂದು ಬದಿಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನದೇ ಲಿಂಗದ ವ್ಯಕ್ತಿಯ ಜೊತೆ ಡೇಟ್‌ಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "ಚೀಟಿಂಗ್ ಮಾಡುತ್ತಾ ಸಿಕ್ಕಿಬಿದ್ದರೆ ಕೊಡುವ 3 ರಿಯಾಕ್ಷನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಚೀಟಿಂಗ್ ಮಾಡುತ್ತಾ ಸಿಕ್ಕಿಬಿದ್ದರೆ ಕೊಡುವ 3 ರಿಯಾಕ್ಷನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "ಹೊಸ ವ್ಯಕ್ತಿಯಲ್ಲಿ ಕಾಣಬಹುದಾದ 3 ಕೆಂಪು ಧ್ವಜಗಳು ಹೇಳು",
+      "propuesta": "ಹೊಸ ವ್ಯಕ್ತಿಯನ್ನು ಪರಿಚಯ ಮಾಡಿಕೊಳ್ಳುವಾಗ ಕಾಣಬಹುದಾದ 3 ರೆಡ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "ಬಾಧ್ಯತೆಯಿಲ್ಲದ ಆಪ್ತ ಸಂಬಂಧ ಸಂಬಂಧಕ್ಕೆ 3 ಮೂಲಭೂತ ನಿಯಮಗಳು ಹೇಳು",
+      "propuesta": "ಫ್ರೆಂಡ್ಸ್ ವಿತ್ ಬೆನಿಫಿಟ್ಸ್ ಸಂಬಂಧ ಚೆನ್ನಾಗಿ ನಡೆಯಲು 3 ಮೂಲಭೂತ ನಿಯಮಗಳನ್ನು ಹೇಳು"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
