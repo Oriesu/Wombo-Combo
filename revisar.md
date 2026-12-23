@@ -3045,7 +3045,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 103,
       "original": "Ame kae nàbu be anye unfaithful?",
-      "propuesta": "Ame kae nàbu be mawɔ nuteƒe na eƒe lɔlɔ̃tɔ o?"
+      "propuesta": "Ame kae nàbu be anye lɔlɔ̃me ƒe nuteƒemawɔla?"
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -3633,7 +3633,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 71,
       "original": "Nàtia shark nadze ŋuwò eye pool noodle ko le asiwò atsɔ aɖe wò ɖokui, alo bear nadze ŋuwò eye water balloon ko le asiwò?",
-      "propuesta": "Nàtia be shark nadze ŋuwò eye tsi me tɔtɔ ƒe kpeɖeŋunu kɔkɔetɔ si le abe ka didi ene ko le asiwò atsɔ aʋli ɖokuiwò ta alo bear nadze ŋuwò eye bɔlu si me tsi le ko le asiwò?"
+      "propuesta": "Nàtia be gbohlotsu nadze ŋuwò eye tsi me tɔtɔ ƒe kpeɖeŋunu kɔkɔetɔ si le abe ka didi ene ko le asiwò atsɔ aʋli ɖokuiwò ta alo gana nadze ŋuwò eye bɔlu si me tsi le ko le asiwò?"
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -4284,7 +4284,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 39,
       "original": "Zi nenie nèwɔ masturbation le ŋkeke ɖeka me wu?",
-      "propuesta": "Zi nenie nye zi geɖetɔ si nèwɔ ɖokuiwò ƒe gbɔdɔdɔ le ŋkeke ɖeka me?"
+      "propuesta": "Zi geɖe nenie nye wò ŋutɔ ƒe dzidzedze le ɖokuiwò ƒe gbɔdɔdɔ wɔwɔ le ŋkeke ɖeka me?"
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -5187,7 +5187,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 21,
       "original": "No vinegar ƒe shot 1",
-      "propuesta": "No vinegar ƒe kpluvi ɖeka."
+      "propuesta": "No vinɛga ƒe kpluvi ɖeka."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -5250,7 +5250,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 30,
       "original": "Player bubu sia player bubu naƒo wò le wò ŋutilã ƒe akpa si wòtia, alo no sip 1 le player sia player ta",
-      "propuesta": "Fefewɔla bubu ɖe sia ɖe naƒo asiwò ɖe wò ŋutilã ƒe akpa si wòtia la dzi zi ɖeka, alo wò ŋutɔ nàbɔ kloawo adze anyi eye nàlɔ ɖe dzi zi ɖeka le ame ɖe sia ɖe ta."
+      "propuesta": "Fefewɔla bubu ɖe sia ɖe naƒo wò asi ɖe wò ŋutilã ƒe akpa si wòtia la dzi zi ɖeka, alo wò ŋutɔ nàbɔ kloawo adze anyi eye nàlɔ ɖe dzi zi ɖeka le ame ɖe sia ɖe ta."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -8967,7 +8967,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 382,
       "original": "Nyemé hard drug kpɔ ɖa kpɔ o",
-      "propuesta": "Nyemezã atike manyamanya si trɔa ame ƒe susu vevie kpɔ o."
+      "propuesta": "Nyemete atike manyamanya si trɔa ame ƒe susu vevie kpɔ ɖa kpɔ o."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -10647,7 +10647,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 646,
       "original": "Nyemé hook up kple ame aɖe le afisia kpɔ o",
-      "propuesta": "Nyemetu nu na ame aɖe si le afisia kpɔ o."
+      "propuesta": "Nyemetu nu didi na ame aɖe si le afisia le lɔlɔ̃me kpɔ o."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -10710,7 +10710,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 655,
       "original": "Nyemé hook up kple nye xɔlɔ̃ vevitɔ kpɔ o",
-      "propuesta": "Nyemetu nu na nye xɔ̃ nyuitɔ kpɔ o."
+      "propuesta": "Nyemetu nu didi na nye xɔ̃ nyuitɔ le lɔlɔ̃me kpɔ o."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -18431,7 +18431,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 103,
       "original": "Ame kae nàbu be anye unfaithful?",
-      "propuesta": "Ame kae nàbu be mawɔ nuteƒe na eƒe lɔlɔ̃tɔ o?"
+      "propuesta": "Ame kae nàbu be anye lɔlɔ̃me ƒe nuteƒemawɔla?"
     },
     {
       "ruta": "non_ios/game_data_ee.json",
@@ -19040,7 +19040,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 75,
       "original": "Nàtia shark nadze ŋuwò eye pool noodle ko le asiwò atsɔ aɖe wò ɖokui, alo bear nadze ŋuwò eye water balloon ko le asiwò?",
-      "propuesta": "Nàtia be shark nadze ŋuwò eye tsi me tɔtɔ ƒe kpeɖeŋunu kɔkɔetɔ si le abe ka didi ene ko le asiwò atsɔ aʋli ɖokuiwò ta alo bear nadze ŋuwò eye bɔlu si me tsi le ko le asiwò?"
+      "propuesta": "Nàtia be gbohlotsu nadze ŋuwò eye tsi me tɔtɔ ƒe kpeɖeŋunu kɔkɔetɔ si le abe ka didi ene ko le asiwò atsɔ aʋli ɖokuiwò ta alo gana nadze ŋuwò eye bɔlu si me tsi le ko le asiwò?"
     },
     {
       "ruta": "non_ios/game_data_ee.json",
@@ -19740,7 +19740,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 40,
       "original": "Zi nenie nèwɔ masturbation le ŋkeke ɖeka me wu?",
-      "propuesta": "Zi nenie nye zi geɖetɔ si nèwɔ ɖokuiwò ƒe gbɔdɔdɔ le ŋkeke ɖeka me?"
+      "propuesta": "Zi geɖe nenie nye wò ŋutɔ ƒe dzidzedze le ɖokuiwò ƒe gbɔdɔdɔ wɔwɔ le ŋkeke ɖeka me?"
     },
     {
       "ruta": "non_ios/game_data_ee.json",
@@ -20734,7 +20734,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 28,
       "original": "No vinegar ƒe shot 1",
-      "propuesta": "No vinegar ƒe kpluvi ɖeka."
+      "propuesta": "No vinɛga ƒe kpluvi ɖeka."
     },
     {
       "ruta": "non_ios/game_data_ee.json",
@@ -25746,7 +25746,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 382,
       "original": "Nyemé hard drug kpɔ ɖa kpɔ o",
-      "propuesta": "Nyemezã atike manyamanya si trɔa ame ƒe susu vevie kpɔ o."
+      "propuesta": "Nyemete atike manyamanya si trɔa ame ƒe susu vevie kpɔ ɖa kpɔ o."
     },
     {
       "ruta": "non_ios/game_data_ee.json",
@@ -27426,7 +27426,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 646,
       "original": "Nyemé hook up kple ame aɖe le afisia kpɔ o",
-      "propuesta": "Nyemetu nu na ame aɖe si le afisia kpɔ o."
+      "propuesta": "Nyemetu nu didi na ame aɖe si le afisia le lɔlɔ̃me kpɔ o."
     },
     {
       "ruta": "non_ios/game_data_ee.json",
@@ -27489,7 +27489,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 655,
       "original": "Nyemé hook up kple nye xɔlɔ̃ vevitɔ kpɔ o",
-      "propuesta": "Nyemetu nu na nye xɔ̃ nyuitɔ kpɔ o."
+      "propuesta": "Nyemetu nu didi na nye xɔ̃ nyuitɔ le lɔlɔ̃me kpɔ o."
     },
     {
       "ruta": "non_ios/game_data_ee.json",
@@ -32131,6 +32131,139 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "agba ɣie",
       "propuesta": "notsi kple atikutsetse nono"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Ame kae nàbu be maɖe mɔ ame bubu naƒo nu le conversation me o?",
+      "propuesta": "Ame kae nàbu be maɖe mɔ ame bubu naƒo nu le dzeɖoɖo me o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Ame kae nàbu be age fight me?",
+      "propuesta": "Ame kae nàbu be age aʋawɔwɔ me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Wò quality nyuitɔ kae?",
+      "propuesta": "Wò nɔnɔme nyuitɔ kae?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Nyemeʋli Milo alo Bournvita ta kple ŋusẽ si ŋu wòsesẽ be woatsɔ aɖo kpe edzii kpɔ o",
+      "propuesta": "Nyemeʋli Milo alo Ovaltine ta kple ŋusẽ si ŋu wòsesẽ be woatsɔ aɖo kpe edzii kpɔ o"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Nyemetsɔ sandwich si woxatsa ɖe aluminum-gbadzɛ si danye dzra ɖo le ƒe si mesɔ o me vɛ kpɔ o.",
+      "propuesta": "Nyemetsɔ abolo si me nuɖuɖu bubu le, si danye dzra ɖo hexe ɖe aluminiɔm ƒe avɔ me, va le ƒe si mesɔ o me kpɔ o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Nyemelé ŋku ɖe nye bank account ŋu kpɔ hetso nya me be anyo wu be matu dɔbiagbalẽvia o.",
+      "propuesta": "Nyemekpɔ ga si le nye gadzraɖoƒe ƒe akɔnta me eye metso nya me be anyo wu be matu dɔwɔnu la kpɔ o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Nyemebia salad eye emegbe mefi nuɖuɖu le ame bubuwo si kpɔ o.",
+      "propuesta": "Nyemebia amamama nuɖuɖu eye emegbe mefi nuɖuɖu le ame bubuwo si kpɔ o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Nyemezã ŋutilãvevesese si tso exercise me tsɔ do taflatse kpɔ be nyemaʋuʋu ŋkeke bliboa o.",
+      "propuesta": "Nyemezã ŋutilãvevesese si tso ŋutilãkpekpeɖeŋu wɔwɔ me tsɔ do taflatse be nyemaʋu ɖokuinye le ŋkeke blibo me o kpɔ o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Nàtia Donald Trump ƒe taɖa alo Frida Kahlo ƒe eyebrow?",
+      "propuesta": "Nàtia Donald Trump ƒe taɖa alo Frida Kahlo ƒe ŋku dzi fuwo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Ame kae nàbu be maɖe mɔ ame bubu naƒo nu le conversation me o?",
+      "propuesta": "Ame kae nàbu be maɖe mɔ ame bubu naƒo nu le dzeɖoɖo me o?"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Ame kae nàbu be age fight me?",
+      "propuesta": "Ame kae nàbu be age aʋawɔwɔ me?"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Wò quality nyuitɔ kae?",
+      "propuesta": "Wò nɔnɔme nyuitɔ kae?"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Nyemeʋli Milo alo Bournvita ta kple ŋusẽ si ŋu wòsesẽ be woatsɔ aɖo kpe edzii kpɔ o",
+      "propuesta": "Nyemeʋli Milo alo Ovaltine ta kple ŋusẽ si ŋu wòsesẽ be woatsɔ aɖo kpe edzii kpɔ o"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Nyemetsɔ sandwich si woxatsa ɖe aluminum-gbadzɛ si danye dzra ɖo le ƒe si mesɔ o me vɛ kpɔ o.",
+      "propuesta": "Nyemetsɔ abolo si me nuɖuɖu bubu le, si danye dzra ɖo hexe ɖe aluminiɔm ƒe avɔ me, va le ƒe si mesɔ o me kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Nyemelé ŋku ɖe nye bank account ŋu kpɔ hetso nya me be anyo wu be matu dɔbiagbalẽvia o.",
+      "propuesta": "Nyemekpɔ ga si le nye gadzraɖoƒe ƒe akɔnta me eye metso nya me be anyo wu be matu dɔwɔnu la kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Nyemebia salad eye emegbe mefi nuɖuɖu le ame bubuwo si kpɔ o.",
+      "propuesta": "Nyemebia amamama nuɖuɖu eye emegbe mefi nuɖuɖu le ame bubuwo si kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Nyemezã ŋutilãvevesese si tso exercise me tsɔ do taflatse kpɔ be nyemaʋuʋu ŋkeke bliboa o.",
+      "propuesta": "Nyemezã ŋutilãvevesese si tso ŋutilãkpekpeɖeŋu wɔwɔ me tsɔ do taflatse be nyemaʋu ɖokuinye le ŋkeke blibo me o kpɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Nàtia Donald Trump ƒe taɖa alo Frida Kahlo ƒe eyebrow?",
+      "propuesta": "Nàtia Donald Trump ƒe taɖa alo Frida Kahlo ƒe ŋku dzi fuwo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ƒuƒoƒo si me ame siwo da video ɖe TikTok dzi kpɔ la sɔ gbɔ wu la maɖu dzi ɖe ɣeyiɣi sia me o.",
+      "propuesta": "Ƒuƒoƒo si me ame siwo da sinitata kpui ɖe TikTok dzi kpɔ la sɔ gbɔ wu la maɖu dzi ɖe ɣeyiɣi sia me o."
     }
   ],
   "siguiente": null
