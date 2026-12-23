@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          639
+          720
         ]
       ]
     },
@@ -3715,12 +3715,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 639,
       "original": "ನನ್ನನ್ನೇ ನಾನು ಬ್ಲೋಜಾಬ್ ಕೊಡಲು ಎಂದಿಗೂ ಪ್ರಯತ್ನಿಸಿಲ್ಲ",
       "propuesta": "ನನ್ನದೇ ಲಿಂಗವನ್ನು ಚೀಪಲು ಪ್ರಯತ್ನಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "ಸೆಕ್ಸ್ ತಪ್ಪಿಸು ಮಾಡಲು ಅನಾರೋಗ್ಯ ಆಗಿರುವಂತೆ ನಾನು ಎಂದಿಗೂ ನಟಿಸಿಲ್ಲ",
+      "propuesta": "ಸೆಕ್ಸ್ ತಪ್ಪಿಸಲು ಹುಷಾರಿಲ್ಲದಂತೆ ನಟಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "ಒಂದೇ ರಾತ್ರಿ ಬೇರೆ ಬೇರೆ ಲಿಂಗಗಳುನ 2 ಅಥವಾ ಹೆಚ್ಚು ಜನರ ಜೊತೆ ನಾನು ಎಂದಿಗೂ ಹುಕ್‌ಅಪ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಒಂದೇ ರಾತ್ರಿ ಬೇರೆ ಬೇರೆ ಲಿಂಗದ ಇಬ್ಬರು ಅಥವಾ ಹೆಚ್ಚು ಜನರ ಜೊತೆ ಮೇಕ್‌ಔಟ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "ಬಟ್ ಅನ್ನು ಅಷ್ಟು ಜೋರಾಗಿ ಒರೆಸು ಮಾಡಿ ಕಾಗದ ಹರಿದು ಬೆರಳು ಗುದದ್ವಾರಗೆ ಟಚ್ ಆಗುವಂತೆ ನಾನು ಎಂದಿಗೂ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಕುಂಡಿಯನ್ನು ಎಷ್ಟು ಜೋರಾಗಿ ಒರೆಸಿದ್ದೆನೆಂದರೆ ಪೇಪರ್ ಹರಿದು ಬೆರಳು ಗುದಕ್ಕೆ ತಾಗುವಂತಾಗಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "ಹಾಸಿಗೆ ಹೊದಿಕೆನ ವೀರ್ಯ ಕಲೆ ಅನ್ನು ನಾನು ಎಂದಿಗೂ ತೊಳೆದಿಲ್ಲ",
+      "propuesta": "ಬೆಡ್‌ಶೀಟ್‌ನ ಮೇಲಿನ ವೀರ್ಯದ ಕಲೆ ಸ್ವಚ್ಛ ಮಾಡಿಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "ಬೇರೆ ಜನರ ಎದುರು ನಾನು ಎಂದಿಗೂ ಹಸ್ತಮೈಥುನ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಗ್ರೂಪ್‌ನಲ್ಲಿ ಹಸ್ತಮೈಥುನ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "ಕಳೆದ 24 ಗಂಟೆಗಳುನಲ್ಲಿ ನಾನು ಹಸ್ತಮೈಥುನ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಕಳೆದ 24 ಗಂಟೆಗಳಲ್ಲಿ ಹಸ್ತಮೈಥುನ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "ಬೇಸರನಲ್ಲಿ ನಾನು ಎಂದಿಗೂ ಹಸ್ತಮೈಥುನ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಬೇಸರದಿಂದ ಹಸ್ತಮೈಥುನ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "ನನ್ನ ಗುದದ್ವಾರನಲ್ಲಿ ಬೆರಳು ನಾನು ಎಂದಿಗೂ ಹಾಕಿಲ್ಲ",
+      "propuesta": "ನನ್ನ ಗುದದೊಳಗೆ ಬೆರಳು ಹಾಕಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "ನಾನು ಎಂದಿಗೂ ಉಗುರುಗಳು ಕಚ್ಚಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಉಗುರು ಕಚ್ಚಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಲೈಕ್‌ಗಳು ಸಂಖ್ಯೆಗೆ ನಾನು ಎಂದಿಗೂ ಒತ್ತಡ ತೆಗೆದುಕೊಂಡಿಲ್ಲ",
+      "propuesta": "ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಲೈಕ್‌ಗಳ ಸಂಖ್ಯೆಯ ಬಗ್ಗೆ ಚಿಂತಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "ಇಲ್ಲಿರುವ ಯಾರ ಮೇಲೆ ಲೈನ್ ಹೊಡೆಯಬೇಕು ಎಂದು ನಾನು ಎಂದಿಗೂ ಬಯಸಿಲ್ಲ",
+      "propuesta": "ಇಲ್ಲಿರುವ ಯಾರೊಂದಿಗೂ ಮೇಕ್‌ಔಟ್ ಮಾಡಬೇಕು ಅಂತ ಬಯಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "ಬಟ್ ಕೆರೆದು ಬೆರಳುಗಳು ವಾಸನೆ ನಾನು ಎಂದಿಗೂ ನೋಡಿಲ್ಲ",
+      "propuesta": "ಕುಂಡಿ ಕೆರೆದು ಬೆರಳುಗಳ ವಾಸನೆ ನೋಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "ಅಂತ್ಯಕ್ರಿಯೆನಲ್ಲಿ ನಾನು ಎಂದಿಗೂ ನಗಿಲ್ಲ",
+      "propuesta": "ಅಂತ್ಯಕ್ರಿಯೆಯಲ್ಲಿ ನಗಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "ನನ್ನ ಸ್ಪಷ್ಟ/ನ್ಯೂಡ್ ಫೋಟೋ ಅನ್ನು ನಾನು ಎಂದಿಗೂ ತೆಗೆದುಕೊಂಡಿಲ್ಲ",
+      "propuesta": "ನನ್ನದೇ ಪ್ರಚೋದನಕಾರಿ ಫೋಟೋ ತೆಗೆದುಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "ಫಾರ್ಟ್ ಮಾಡಿ ದೋಷಾರೋಪಣೆ ಅನ್ನು ಬೇರೆ ಯಾರ ಮೇಲೂ ನಾನು ಎಂದಿಗೂ ಹಾಕಿಲ್ಲ",
+      "propuesta": "ಹೂಸು ಬಿಟ್ಟು ಬೇರೆಯವರ ಮೇಲೆ ತಪ್ಪು ಹಾಕಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "ಜಾಬ್ ಇಂಟರ್ವ್ಯೂಗೆ ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಸೆಕ್ಸಿ ಉಡುಪು ನಾನು ಎಂದಿಗೂ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಜಾಬ್ ಇಂಟರ್ವ್ಯೂಗೆ ಬೇಕೆಂದೇ ಸೆಕ್ಸಿಯಾಗಿ ಬಟ್ಟೆ ಹಾಕಿಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "ಸೆಕ್ಸ್ ಬದಲು ಒಳ್ಳೆಯ ಆಹಾರ ಅನ್ನು ನಾನು ಯಾವತ್ತೂ ಆರಿಸು ಮಾಡುವುದಿಲ್ಲ",
+      "propuesta": "ಸೆಕ್ಸ್ ಬದಲು ಒಳ್ಳೆಯ ಊಟವನ್ನು ಎಂದಿಗೂ ಆಯ್ಕೆ ಮಾಡಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "ಟ್ರಾವೆಲ್ ಶೋಆಫ್ ಮಾಡಲು ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ನಾನು ಯಾವತ್ತೂ ಯೂಸ್ ಮಾಡುವುದಿಲ್ಲ",
+      "propuesta": "ನನ್ನ ಟ್ರಿಪ್‌ಗಳ ಬಗ್ಗೆ ಶೋ-ಆಫ್ ಮಾಡಲು ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಬಳಸುವುದಿಲ್ಲ"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    640
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
