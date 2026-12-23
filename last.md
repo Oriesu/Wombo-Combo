@@ -1,1 +1,1 @@
-game_data_es_MX.json
+game_data_es_NORANDINO.json
