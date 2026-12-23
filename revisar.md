@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          579
+          659
         ]
       ]
     },
@@ -3232,12 +3232,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 574,
       "original": "누군가를 오르가슴 느끼게 해본 적 없어.",
       "propuesta": "누군가를 오르가슴에 이르게 한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "나는 체육관에 가입한 적이 없으며 5번도 채 안 갔습니다.",
+      "propuesta": "헬스장에 등록하고 다섯 번도 안 간 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "알몸으로 수영해본 적 없어.",
+      "propuesta": "해변에서 알몸으로 수영해본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "하룻밤에 성기 두 개 넘게 블로잡해본 적 없어.",
+      "propuesta": "하룻밤에 자지 두 개 넘게 빨아본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "하룻밤에 여성 두 명 이상에게 오럴해본 적 없어.",
+      "propuesta": "하룻밤에 보지를 두 명 이상 핥아본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "성기 두 개를 동시에 블로잡해본 적 없어.",
+      "propuesta": "동시에 자지 두 개 이상을 빨아본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "향 있는 콘돔을 통해 블로잡해본 적 없어.",
+      "propuesta": "맛이 첨가된 콘돔을 낀 자지를 빨아본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "상대에게 말 안 하고 오르가슴한 적 없어.",
+      "propuesta": "미리 알리지 않고 사정한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "나중에 알고 보니 누군가 내 섹스를 보고 있었던 적 없어. 고양이도 포함.",
+      "propuesta": "섹스 도중에 누군가 보고 있다는 걸 알아챈 적 없어. 고양이도 포함."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "자기 성기를 스스로 입으로 해보려 한 적 없어.",
+      "propuesta": "내 자지를 스스로 빨아 보려고 한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "싫어하는 사람과 훅업한 적 없어.",
+      "propuesta": "마음에 들지 않는 사람과 훅업한 적 없어."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    580
+    660
   ]
 }
 <!-- AUDIT-END -->
