@@ -111,7 +111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -4359,12 +4359,411 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "ꆏ ꀉꑳꐯꇯ ꆏꏭꇇꌺꄉꊉꉆ, ꋋꈨꑭ ꊿꂷꑋꂷꐯꇯ ꆏ ꋀꊇꌠꎆꃀ debt ꐥꌠꊿ ꉬꄷꌧꉌ ꎺ？",
       "propuesta": "ꆏꀉꑳꈀꐥꆏꏭꇇꏸꐕꄉꊊꉆ，ꅀꃆꃀꈀꐥꆏꋀꊇꎭꎆꐥꌠꊿꉬꄷꉪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "ꆏ ꊿꐥꌠ都相信地球是平的， ꋋꈨꑭ ꊿꐥꌠꋩ东西都张着嘴嚼ꎺ？",
+      "propuesta": "ꆏꊿꈀꐥꋧꃅꆹꎷꅉꉬꄷꅇꑇꄻ，ꅀꊿꈀꐥꈂꀸꁉꄉꋚꋠꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "ꆏ Weixin ꇬcontactꐯꇯꅽꐔ ꃅꄮnotificationꑌ，ꋋꈨꑭ ꉌꂵꃅꄮnotificationꑌꎺ？",
+      "propuesta": "ꆏꐔꃅꄮꑌ Weixin ꇬꊿꈀꐥꅇꂷꑌꄻ，ꅀꉻꊿꐊꄉꂣꄮꑌꅇꂷꑌꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "ꆏ ꀉꂿ写以ꆏ为主角的情色小ꉙ， ꋋꈨꑭ 岳ꀉꂿꀉꄉ/公婆在饭厅挂一幅ꆏꌠnaked画ꎺ？",
+      "propuesta": "ꅽꀉꂿꆏꊿꀋꉬꀋꄿꌠꉬꄉꈬꆹꄻꌠꅇꂷꁱꄻ，ꅀꀀꁈꀀꃀꑍꂷꋠꅉꇬꆏꀠꅪꌠꑴꁱꍈꄉꐥꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "ꆏ ꀉꂿ用牵绳遛ꆏ， ꋋꈨꑭ 永远把ꆏ抱在怀里ꎺ？",
+      "propuesta": "ꅽꀉꂿꆏꏣꌌꌊꁧꄻ，ꅀꍅꃅꆏꇇꇬꊏꄉꐥꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "ꆏ 新ꌊꁈ是恨ꌦꆏꌠex， ꋋꈨꑭ 学生时代被ꆏ欺负过、现在也恨ꌦꆏꌠꊿꎺ？",
+      "propuesta": "ꅽꈌꑌꏀꌠꆹꆏꇭꅽꌠꉻꉂꌠꊿꉬ，ꅀꌷꅉꇬꆏꇧꊋꃅꀐꌠꊿꀋꃅꑌꆏꇭꅽꌠꉬꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "ꆏ partnerꉌꂵꃅ时ꉆ， ꋋꈨꑭ 骂ꆏ，而且是往ꌦ里骂ꎺ？",
+      "propuesta": "ꅽꉂꌠꊿꆏꌋꆀꂣꄮꊊꉆ，ꅀꆏꏭꏿꉉꀉꑌꉉꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "ꆏ partnerꌋꆀꆏꃅꐯꎆꀕꌠꉌꂵꃅ， ꋋꈨꑭ ꌋꆀꆏꀉꄉꂷ里某个ꊿꉌꂵꃅꎺ？",
+      "propuesta": "ꅽꉂꌠꊿꅽꐋꀨꈻꌠꌋꆀꐊꄉꂣ，ꅀꅽꏤꊿꋍꂷꌋꆀꐊꄉꂣꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "ꆏ partner为了同sexꇁꄿꆏ， ꋋꈨꑭ 为了异sexꇁꄿꆏꎺ？",
+      "propuesta": "ꅽꉂꌠꊿꆏꄉꌊꋌꌺꃰꉬꄮꌺꃰꉂ，ꌋꅪꉬꄮꌋꅪꉂ，ꅀꋌꌺꃰꉬꄮꌋꅪꉂ，ꌋꅪꉬꄮꌺꃰꉂꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "ꆏ partner永远当众叫ꆏ‘小宝贝’， ꋋꈨꑭ 拥有一个ꆏ的巫毒娃娃，每次吵架都拿来用ꎺ？",
+      "propuesta": "ꅽꉂꌠꊿꊿꈀꐥꂴꆽꆏꏭ «ꅽꉂꌠꀉꑳ» ꄷꍝ，ꅀꆏꎴꄻꌠꊿꏦꌤꋍꂷꐥꄉꅇꎛꄮꑌꌬꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "ꆏ 每次ꉌꂵꃅpartner都给ꆏ头上套袋子， ꋋꈨꑭ 结束后给ꆏ做一份‘表现评估’ꎺ？",
+      "propuesta": "ꅽꉂꌠꊿꆏꌋꆀꂣꄮꑌꅽꀂꏾꏭꁱꑳꉱ，ꅀꂣꀐꄉꆏꃅꈻꀋꈻꄷꉉꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "ꆏ partner保留exꂓ的纹身、ꌦ都不洗掉， ꋋꈨꑭ 疯狂逼ꆏ纹上ꋍꂓꎺ？",
+      "propuesta": "ꅽꉂꌠꊿꉻꉂꌠꊿꂓꇭꀧꇬꁱꄉꍀꀋꏾ，ꅀꋌꌠꂓꆏꇭꀧꇬꁱꑟꌶꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "ꆏ partner有一个真正ꉌꂵ着的情ꊿ， ꋋꈨꑭ 有ꀉꑌꀉꑌ完全不ꉌꂵ的情ꊿꎺ？",
+      "propuesta": "ꅽꉂꌠꊿꉂꐯꌠꊿꉻꋍꂷꐥ，ꅀꀋꉂꌠꊿꉻꀉꑌꀉꑌꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "ꆏ 每次放屁都像汽车喇叭， ꋋꈨꑭ 每次pee都必须发出泰山吼ꎺ？",
+      "propuesta": "ꆏꌧꄮꑌꍮꊪꅇꌦꃅꅐ，ꅀꍂꄻꄮꑌ Tarzan ꃅꍝꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "ꆏ 投胎成ex的宝宝， ꋋꈨꑭ 全ꃅꄷ最幸福的ꈌꎺ？",
+      "propuesta": "ꆏꉻꉂꌠꊿꌺꃅꀱꄉꒆ，ꅀꋧꃅꇬꐥꌒꀉꑌꌠꈌꃅꀱꄉꒆꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "ꆏ 每次ꀉꂿꀉꄉꉌꂵꃅꆏ都会ꌧ， ꋋꈨꑭ ꋀꊇ每次都ꌧꆏꑞꄮꉌꂵꃅꎺ？",
+      "propuesta": "ꆏꀿꃀꑍꂷꂣꄮꑌꌧ，ꅀꋀꊇꆏꉻꊿꐊꄉꂣꄮꑌꌧꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "ꆏ ꌧ自己哪一天ꌦ， ꋋꈨꑭ ꌧ自己怎么ꌦꎺ？",
+      "propuesta": "ꆏꑞꑍꌗꌠꌧ，ꅀꑞꃅꌗꌠꒉꄸꌧꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "ꆏ ꌧꊿꐥꌠ在想ꑞ， ꋋꈨꑭ ꊿꐥꌠ都ꌧꆏ在想ꑞꎺ？",
+      "propuesta": "ꆏꊿꈀꐥꑞꉪꌠꌧ，ꅀꊿꈀꐥꆏꑞꉪꌠꌧꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "ꆏ 和隔壁邻居约会——长得一般但会洗澡又有ꍮꊪ—— ꋋꈨꑭ 每次见真ꉌꂵ都要坐半天public transportꎺ？",
+      "propuesta": "ꆏꃷꇎꑓꂮꌠꑌꒈꋌꄉꍮꊪꐥꌠꊿꌋꆀꉂꄉꌥ，ꅀꅽꉂꐯꌠꊿꌥꎆꃅꊿꌊꁧꌠꍮꊪꑍꂷ、ꎷꈜꍮꊪꑍꂷꌬꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "ꆏ 坐在蛋糕上， ꋋꈨꑭ ꋩ掉那个蛋糕ꎺ？",
+      "propuesta": "ꆏꎭꏬꀑꇬꑌ，ꅀꎭꏬꋠꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "ꆏ 每次上ꉜꊰꅉ都觉得有ꊿꇬꂿ， ꋋꈨꑭ 每次masturbate都觉得有ꊿꇬꂿꎺ？",
+      "propuesta": "ꆏꅊꁧꒉꄮꑌꊿꆏꉜꄷꉪ，ꅀꆏꀋꏭꇇꌌꈬꆹꄻꄮꑌꊿꆏꉜꄷꉪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "ꆏ 当一个善良百万富翁的佣ꊿ， ꋋꈨꑭ 当一个超级混蛋的partnerꎺ？",
+      "propuesta": "ꆏꎆꀉꑌꐥꄉꉌꂵꂄꌠꊿꏭꑘꁨꃅ，ꅀꊿꁘꉂꄉꐊꄉꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "ꆏ 真的会带来霉运但没ꊿꌧ， ꋋꈨꑭ 明明不会却ꊿꐥꌠ都觉得ꆏ很衰ꎺ？",
+      "propuesta": "ꆏꎼꃏꌊꇁꌠꐯꄉꊿꋍꂷꑌꀋꌧ，ꅀꎼꃏꀋꌊꇁꄉꑌꊿꈀꐥꆏꌊꇁꌠꄷꉪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "ꆏ 隐形， ꋋꈨꑭ 会飞ꎺ？",
+      "propuesta": "ꆏꊿꆏꉜꀋꄎ，ꅀꆏꃅꐚꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "ꆏ 成为公司里ꊿꊿ讨厌但一直升职的ꊿ， ꋋꈨꑭ ꊿꊿꉌꂵ却永远升不上去的ꊿꎺ？",
+      "propuesta": "ꆏꑘꁨꇬꊿꈀꐥꇭꅽꌠꑌꊥꃀꀉꒉꐛꇁ，ꅀꊿꈀꐥꉂꌠꑌꊥꃀꀱꀋꐛꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "ꆏ ꌤꃅ能力普通， ꋋꈨꑭ 床上表现普通ꎺ？",
+      "propuesta": "ꆏꑘꁨꃅꑓꂮꌠꉬ，ꅀꉻꊿꐊꄉꂣꃅꑓꂮꌠꉬꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "ꆏ 是种族主义者， ꋋꈨꑭ 恐同者ꎺ？",
+      "propuesta": "ꆏꊿꋅꉻꉻꌠꊿꇭꅽ，ꅀꌺꃰꌺꃰꉂꌠꊿꌋꅪꌋꅪꉂꌠꊿꇭꅽꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "ꆏ 一辈子保持处男/处女， ꋋꈨꑭ 得癌症ꎺ？",
+      "propuesta": "ꆏꈎꊂꇬꉻꊿꐊꄉꀋꂣꀋꉆ，ꅀꆅꀉꒉꌠꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "ꆏ 只能边跳舞边ꁧ， ꋋꈨꑭ 只能唱着ꉙꎺ？",
+      "propuesta": "ꆏꀛꐂꄉꄡꁧꄎ，ꅀꑵꉙꃅꄡꅇꉉꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "ꆏ 只能大喊着ꉙ， ꋋꈨꑭ 只能耳语ꎺ？",
+      "propuesta": "ꆏꍝꄉꄡꅇꉉꄎ，ꅀꌕꉉꄉꄡꅇꉉꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "ꆏ 以后只能用树叶擦ꈁꁧ， ꋋꈨꑭ 每周ꂿ10ꄮꈉ名ꊿ八卦节目ꎺ？",
+      "propuesta": "ꆏꌩꆏꌌꄡꁓꅔꋋꑻꄎ，ꅀꆏꊂꂱꑱ10ꄮꈉꂓꅑꌠꊿꅇꂷꒌꉜꏸꇬꉜꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "ꆏ 以后只能躺着pee， ꋋꈨꑭ 每次想ꉌꂵꃅ都要填表，再去government部门耗一ꄮꈉꎺ？",
+      "propuesta": "ꆏꏀꄉꄡꍂꄻꄎ，ꅀꉻꊿꐊꄉꂣꏾꄮꑌꁱꂷꁱꄉꏱꅉꇬꄮꈉꋍꄮꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "ꆏ ꇬꈁꁧ上纹身， ꋋꈨꑭ 打舌钉ꎺ？为ꑞꎺ？",
+      "propuesta": "ꆏꁓꅔꇬꌐꁱ，ꅀꉐꆂꇬꐬꂿꄉꊵꑵꅑꌠꈀꑵꌋꎺ？ꒉꄸꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "ꆏ ꇬꑳꍂ上纹身， ꋋꈨꑭ 纹上exꌠꂓꎺ？",
+      "propuesta": "ꆏꁜꇬꌐꁱ，ꅀꉻꉂꌠꊿꂓꇭꀧꇬꁱꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "ꆏ 有两张嘴， ꋋꈨꑭ 两个肛门ꎺ？",
+      "propuesta": "ꆏꈂꀸꑍꂷꐥ，ꅀꁓꅔꐬꑍꂷꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "ꆏ 拥有唐纳德·特朗普的头发， ꋋꈨꑭ 弗里达·卡罗的眉毛ꎺ？",
+      "propuesta": "ꆏ Donald Trump ꌠꀍꑐꐥ，ꅀ Frida Kahlo ꌠꑓꑐꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "ꆏ 拥有ex的脸， ꋋꈨꑭ exꌠꃅꊭꎺ？",
+      "propuesta": "ꆏꉻꉂꌠꊿꑊꐥ，ꅀꉻꉂꌠꊿꇭꀧꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "ꆏ 一直有快尿裤子的感觉， ꋋꈨꑭ 一直感觉自己正在掉下悬崖ꎺ？",
+      "propuesta": "ꆏꍅꃅꆞꇬꍂꄻꎭꄷꉪ，ꅀꍅꃅꃅꈜꀊꂥꇬꊰꎭꄷꉪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "ꆏ 每晚ꑌ觉耳边都有蚊子嗡嗡叫， ꋋꈨꑭ 每次有ꊿ跟ꆏ讲话背景都会响《Baby Shark》ꎺ？",
+      "propuesta": "ꆏꌋꂱꑱꏀꄮꅳꇬꁮꋍꂷꅇꌦꅐ，ꅀꊿꆏꌋꆀꅇꉉꄮꑌ Baby Shark ꑵꉙꈨꇁꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "ꆏ proverb ꊨꏦꃅꄉ ꋋꑵꌠꅇꉉ, ꋋꈨꑭ ꅇꉉꌠꐯꇯ absurd moral ꋍꑵꉉꄉꑌꌐ ꎺ？",
+      "propuesta": "ꆏꈍꎞꏧꌠꌌꄡꅇꉉꄎ，ꅀꅇꉉꌠꈀꐥꂫꇬꏦꑴꅑꌠꋍꑵꉉꎭꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "ꆏ ꑍꑍ折10张床笠， ꋋꈨꑭ 早餐ꋩ10片超干饼干而且不能ꅝꒉꎺ？",
+      "propuesta": "ꆏꑍꑍ10ꁬꈈꇉꄂ，ꅀꍬꋠꄮꎭꏬꃶꌠ10ꁱꋠꄉꒉꀋꅝꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "ꆏ ꑍꑍ hot pillow ꇬꑌ, ꋋꈨꑭ showerhead ꆏꒉꃅꄮ ꆏꏭ insult ꃅ ꎺ？",
+      "propuesta": "ꆏꍅꃅꊸꌠꀑꈑꇬꏀ，ꅀꒈꋌꄮꒉꅐꌠꏦꌤꆏꏭꏿꉉꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "ꆏ 被迫永远ꇁꄿ自己的国ꀉꄉꂷ， ꋋꈨꑭ 余生永远不准出国ꎺ？",
+      "propuesta": "ꆏꅽꃅꄷꄉꅐꁧꄉꈍꄮꑌꀋꀱꄎ，ꅀꈎꊂꇬꅽꃅꄷꄉꅐꁧꀋꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "ꆏ 一只巨型甲虫永远像月亮一样绕着ꆏ转， ꋋꈨꑭ 每次出门都必须从马的肛门里拿出ꀉꄉꂷ门钥匙ꎺ？",
+      "propuesta": "ꆏꐚꀉꒉꌠꋍꂷꆪꃅꆏꈭꈭꏮ，ꅀꆏꉈꏭꅐꁧꄮꑌꃅꌠꁓꅔꐬꇬꅽꀋꄿꁉꅍꀖꅐꎭꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "ꆏ 有一只专门偷东西的机械手臂， ꋋꈨꑭ 一只一直乱摸别ꊿꈁꁧ的机械手臂ꎺ？",
+      "propuesta": "ꆏꏦꌤꇇꋍꁨꊵꑵꈐꌠꐥ，ꅀꏦꌤꇇꋍꁨꉻꊿꁓꅔꍅꃅꐛꌠꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "ꆏ 鼻孔长出一根6厘米、超粗又剪不断的毛， ꋋꈨꑭ 以后披萨只能配能多益ꋩꎺ？",
+      "propuesta": "ꆏꋋꄉꇬꑐꋍꋇ6 cm ꀉꒉꌠꏧꀋꄎꌠꐥ，ꅀꈎꊂꇬ pizza Nutella ꌌꄡꋠꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "ꆏ 脸很丑但身材超好， ꋋꈨꑭ 脸超美但身材很差ꎺ？",
+      "propuesta": "ꆏꑊꃠꄉꇭꀧꉜꌒꀉꑌ，ꅀꑊꉜꌒꀉꑌꄉꇭꀧꃠꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "ꆏ 感情里完全互相信任但毫无激情， ꋋꈨꑭ 激情爆棚却完全ꀋꐥ信任ꎺ？",
+      "propuesta": "ꆏꉂꌠꊿꌋꆀꐯꐊꄉꉈꊪꀉꑌꑌꉌꂵꀋꇿ，ꅀꉌꂵꇿꀉꑌꑌꐯꐊꄉꀋꉈꊪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "ꆏ 对糖严重过敏， ꋋꈨꑭ 对oral sex严重过敏ꎺ？",
+      "propuesta": "ꆏꋌꊂꋚꋠꄮꁮꌠꐥ，ꅀꈂꀸꌌꂣꄮꁮꌠꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "ꆏ 牙齿全部变成阴毛， ꋋꈨꑭ 阴毛全部变成牙齿ꎺ？",
+      "propuesta": "ꆏꎐꈀꐥꇭꀧꉻꊿꀋꉜꄎꌠꅉꇬꑐꐛ，ꅀꑐꈀꐥꎐꐛꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "ꆏ 一辈子都是婴儿声音， ꋋꈨꑭ 一辈子都是老ꊿ声音ꎺ？",
+      "propuesta": "ꆏꈎꊂꇬꀉꑳꅇꌦꐥ，ꅀꃆꃀꅇꌦꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "ꆏ 清洗prisontoiletꋍꈨ， ꋋꈨꑭ 被误送进精神病院住3个月ꎺ？",
+      "propuesta": "ꆏꈎꋍꈎꏦꑳꇬꅊꁧꒉꅉꋋꑻꃅꑘꁨꃅ，ꅀꀋꉪꄉꉌꂵꆅꌠꆅꉚꅉꇬꆪꌕꆪꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "ꆏ ꂿ别ꊿꉌꂵꃅ， ꋋꈨꑭ 让别ꊿꂿꆏꉌꂵꃅꎺ？",
+      "propuesta": "ꆏꉻꊿꐊꄉꂣꌠꉜ，ꅀꉻꊿꆏꐊꄉꂣꌠꉜꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "ꆏ 双手一直戴拳击手套， ꋋꈨꑭ 双脚一直穿蛙鞋生活ꎺ？",
+      "propuesta": "ꆏꍅꃅꇵꊫꈩꀜꌠꇇꑳꈚ，ꅀꑭꇬꒉꇬꐚꄎꌠꑬꅮꈚꄉꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "ꆏ 住在《1984》的社会里， ꋋꈨꑭ 完全无government状态ꎺ？",
+      "propuesta": "ꆏ 1984 ꄯꒉꇬꉉꌠꃅꄷꇬꐥ，ꅀꏱꅉꀋꐥꌠꃅꄷꇬꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "ꆏ 活在ꀋꐥ色情内容的ꃅꄷ， ꋋꈨꑭ 活在每年发生一次《ꊿ类清除计划》ꌠꃅꄷꎺ？",
+      "propuesta": "ꆏꉻꊿꂣꌠꄆꑳꀋꐥꌠꋧꃅꇬꐥ，ꅀꈎꂱꑱ The Purge ꃅꐛꌠꋧꃅꇬꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "ꆏ ꑍꑍ醒来都ꐷ， ꋋꈨꑭ 长期失禁ꎺ？",
+      "propuesta": "ꆏꑍꑍꀀꄓꄮꐷ，ꅀꍅꃅꍂꐔꈜꀋꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "ꆏ不小心打翻一杯滚烫的茶。倒在新电脑上， ꋋꈨꑭ 倒在自己的生殖器上ꎺ？",
+      "propuesta": "ꆏꆿꒉꈁꆽꌠꀞꍗꋍꂷꅐꀐ。ꅽꃷꁨꏦꌤꏀꌠꇬꅐ，ꅀꅽꇭꀧꉻꊿꀋꉜꄎꌠꅉꇬꅐꌠꈀꑵꌋꎺ？"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
