@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          242
+          283
         ]
       ]
     }
@@ -12724,12 +12724,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 242,
       "original": "Talula kivwalwa umo, to toma ba gorgées 3",
       "propuesta": "Fumya kivwalwa kimo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Talula kivwalwa umo mu muswelo sexy, to toma ba gorgées 3",
+      "propuesta": "Fumya kivwalwa kimo mu muswelo wa sexy nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Zwa mbata na mushani mukwabo, to toma ba gorgées 3",
+      "propuesta": "Kwatibwa mbata umo na mushani mukwabo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Bashani bakwabo bakobeta abe ba tapes na mutwe ####; gorgée yonso watoma elongoli tape umo",
+      "propuesta": "Bashani bakwabo bakukume ku nkingo misunsa ####. Gorgée yonso yotoma ikufumye frappe umo."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Zala solidaire ne longa ba défis ya mushani ya mwana-mukaji ne ya mwana-mulume nobe mwanda nabo, to toma ba gorgées 4",
+      "propuesta": "Kwasha bakwabo: longa ba défis ba mushani wa ku lumu lwa monde ne mushani wa ku lumu lwa balume mu bifuko byabo, nansha toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Tonga story umo ya hasard na réseau social ne tula story yobe uno emekoli kyo muswelo ibwanya. Bakoyeba?",
+      "propuesta": "Tonga story imo pa hasard pa Instagram ne tula story yobe idi kumekola yo. Le bakayuka?"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "Shi otiki bashani bakwabo batula photo yonso uno basaka na réseaux sociaux nobe, pana ba gorgées 10; shi ke, toma 2",
+      "propuesta": "Shi waleka bashani bakwabo batule photo yonso basaka pa réseaux sociaux yobe, pana ba gorgées 10. Shi ke, toma ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Shi malili idi, talula kivwalwa umo. Shi molunge idi, talula ibidi. Shi wapela, toma ba gorgées 3",
+      "propuesta": "Shi kudi malili, fumya kivwalwa kimo. Shi kudi kapya, fumya bibidi. Shi waboya, toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 254,
+      "original": "Shi lumière epeli, kufwa kyo; shi ekufi, pelisa kyo. Tikala bongo tour umo",
+      "propuesta": "Shi mwinda wapela, uzimye. Shi wazima, upelije. Tikala bongo tour umo."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 255,
+      "original": "Fanda na maulu ya ---- ba tours 2, to toma ba gorgées 4",
+      "propuesta": "Fanda pa maulu a ---- mu ba tours babidi nansha toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Sorry not sorry: manija verre nobe mobimba",
+      "propuesta": "Sorry not sorry: manija gilasi obe mobimba."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Tula vidéo na réseau social udi kuvina ndombolo. Leka kyo kufika tour uno ikaiya",
+      "propuesta": "Tula vidéo pa TikTok udi kwimba lwimbo lwa ndombolo. Leka yo kufika tour ulonda."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 260,
+      "original": "Kwata bintu #### na tour uno pampikwa umo ekweya, to toma ba gorgées 3",
+      "propuesta": "Simba bintu #### mu uno tour pampikwa kuponya nansha kimo, nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Nena mikolo ya poso na litoyi ya mushani ya mutamba nobe ya mwana-mukaji na diwi ya se ne mu muswelo sexy, to toma ba gorgées 3",
+      "propuesta": "Nena mafuku a lumingo mu ditwi dya mushani udi ku lumu lobe lwa monde na diwi dya nshi ne sexy, nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Nena basanza ya mwaka na litoyi ya mushani ya mutamba nobe ya mwana-mulume na diwi ya se ne mu muswelo sexy, to toma ba gorgées 3",
+      "propuesta": "Nena myeji ya mwaka mu ditwi dya mushani udi ku lumu lobe lwa balume na diwi dya nshi ne sexy, nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 264,
+      "original": "Zipa meso ne languluka boisson uno mushani wapa abe. Zongela kufika uyukile",
+      "propuesta": "Finika meso ne tongola boisson ikupane mushani. Zongela kufika watongola biyampe."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "Zipa meso ne languluka nani udi Mushani yense na kukwata inekenya. Toma mwanda wa faute yonso",
+      "propuesta": "Finika meso ne tongola i nani mushani ense ne kusimba mpala yandi. Toma pa faute yonso."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Zongela mélodie ya lwimbo uno usaka enka na son 'ka' kudi ya voisin ya mutamba nobe ya mwana-mulume. Shi uyukile, pana ba gorgées 3; shi ke, abe toma kyo",
+      "propuesta": "Lula lwimbo lwotonga na son «ka» ku mushani udi ku lumu lobe lwa balume. Shi watongola, apane ba gorgées 3; shi ke, abe toma o."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Manija kinenwa yonso na 'goro' tour umo. Shi waviluka, toma",
+      "propuesta": "Manija binenwa byobe byonso na «goro» tour umo. Shi waviluka, toma!"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "Udi na ba essais 3 mwanda wa kwela kintu na verre ya mushani uno udi mosika kutabuka. Shi wakosa, toma ba gorgées 3",
+      "propuesta": "Udi na ba essais 3 ba kwela kintu mu gilasi wa mushani udi kulampe kutabuka nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Udi na tour umo mwanda wa kukwata ba photos ya mushani umo pampikwa uyuke. Shi wanekenya, aye atoma ba gorgées 2; shi akangi abe, abe utoma",
+      "propuesta": "Udi na tour umo wa kukwata photos ya mushani umo pampikwa aye kuyuka. Shi wanekena, mushani wana atome ba gorgées 2. Shi wakukwata, abe toma o."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "Ela coin. Shi face yalupuka, pana mushani ya face nobe kiss, to toma ba gorgées 3",
+      "propuesta": "Ela pièce de monnaie mu diulu. Shi face yafuma, popela mushani udi munkantyankatya nobe nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "Kwea na se ne mekola mbisi yalupuka na mema kitatyi udi kuganga 'MAGIKAAAARP!', to toma ba gorgées 3",
+      "propuesta": "Kwea ku nshi ne mekolá mbisi udi kunja kwa mema, ugange «MAGIKAAAARP!» nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 273,
+      "original": "Longa rot ya bikomo, to toma ba gorgées 2",
+      "propuesta": "Longa rot wa diwi dikatampe nansha toma ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "Kwata masoko ya Bantu bonso na groupe, to toma ba gorgées 3",
+      "propuesta": "Simba misoko ya bantu bonso mu groupe nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 282,
+      "original": "Enda abe umo miniti 5 na muntu uno groupe itonga, to toma ba gorgées 3",
+      "propuesta": "Enda kufunda na muntu utongelwe na groupe minutes 5 banwe babidi enka nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Waponena mu malwa: sala #### burpees",
+      "propuesta": "Wadi na malwa! Longa #### burpees."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    243
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
