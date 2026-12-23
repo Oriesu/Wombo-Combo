@@ -110,7 +110,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          119
+          133
         ]
       ]
     },
@@ -767,12 +767,19 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "ვინ პასუხობს მესიჯებს ორი კვირის დაგვიანებით?",
       "propuesta": "ვინ პასუხობს შეტყობინებებს ორი კვირის დაგვიანებით?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "ვის აქვს ყველაზე დიდი შანსი, ექსს დაუბრუნდეს?",
+      "propuesta": "ვის აქვს ყველაზე დიდი შანსი, ყოფილ შეყვარებულს დაუბრუნდეს?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    120
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
