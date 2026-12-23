@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          499
         ]
       ]
     },
@@ -1401,12 +1401,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 376,
       "original": "Én még soha nem teszteltem, milyen mélyre tudok lenyelni valamit.",
       "propuesta": "Én még soha nem próbálgattam, milyen mélyre tudok valamit a torkomba venni."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Engem még soha nem ütöttek meg azért, mert ráhajtottam valakire.",
+      "propuesta": "Engem még soha nem pofoztak fel azért, mert ráhajtottam valakire."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Soha nem szerveztem át mosogatógépet, miután valaki más \"rosszul\" töltötte be.",
+      "propuesta": "Soha nem pakoltam át a mosogatógépet, miután valaki más „rosszul” pakolta be."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Soha nem halogattam az orvoshoz/fogorvoshoz menést addig, amíg a testem világossá nem tette, hogy a tárgyalás már nem lehetséges.",
+      "propuesta": "Soha nem halogattam addig az orvost vagy fogorvost, amíg a testem világossá nem tette, hogy már nincs alkudozás."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Én még soha nem loptam 20 000 forintnál értékesebb dolgot.",
+      "propuesta": "Én még soha nem loptam 17 000 forintnál értékesebb dolgot."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Engem még soha nem fenyegettek meg halálosan.",
+      "propuesta": "Engem még soha nem fenyegettek meg azzal, hogy megölnek."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Én még soha nem segítettem valakinek eltitkolni a megcsalását.",
+      "propuesta": "Én még soha nem segítettem senkinek megcsalni a párját."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Soha nem némítottam le egy csoportos chatet azért, mert elviselhetetlennek tartottam a tagjait.",
+      "propuesta": "Soha nem némítottam le egy csoportos beszélgetést azért, mert elviselhetetlennek tartottam a tagjait."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Én még soha nem álmodoztam arról, hogy egy fantasyvilágban születtem.",
+      "propuesta": "Én még soha nem álmodtam arról, hogy egy kitalált világban születtem."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Én még soha nem stalkoltam valakit a jelenlévők közül.",
+      "propuesta": "Én még soha nem böngésztem titokban valamelyik jelenlévő közösségi oldalait."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Én még soha nem posztoltam valamit csak azért, hátha válaszol rá a crushom.",
+      "propuesta": "Én még soha nem posztoltam valamit csak azért, hátha válaszol rá az, aki tetszik nekem."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Én még soha nem rendelkeztem 15 cm-nél nagyobb pénisszel, és nem is voltam együtt olyannal, akinek ekkora volt.",
+      "propuesta": "Én még soha nem voltam együtt olyannal, akinek 15 cm-nél hosszabb pénisze volt, és nekem sem volt ekkora."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Én még soha nem kértem segítséget melltartó kikapcsolásához, és nekem sem kellett megmutatnom másnak.",
+      "propuesta": "Én még soha nem tanítottam meg senkinek, hogyan kell kikapcsolni egy melltartót, és engem sem tanítottak erre."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Én még soha nem voltam teljes filmszakadásban ivás után.",
+      "propuesta": "Én még soha nem téptem be annyira, hogy komolyan rosszul legyek."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Én még soha nem fogtam dildót a kezemben.",
+      "propuesta": "Én még soha nem fogtam műpéniszt a kezemben."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Én még soha nem crusholtam rá egy barátom testvérére.",
+      "propuesta": "Én még soha nem zúgtam bele egy barátom testvérébe."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    500
   ]
 }
 <!-- AUDIT-END -->
