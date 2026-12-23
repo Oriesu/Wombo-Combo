@@ -152,7 +152,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          44
+          89
         ]
       ]
     },
@@ -1236,12 +1236,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 40,
       "original": "ໃຜມີແນວໂນ້ມຈະເຄີຍ ອົມອະໄວຍະວະເພດ ຫຼາຍສຸດ?",
       "propuesta": "ໃຜມີແນວໂນ້ມຈະເຄີຍອົມຂອງລັບຜູ້ຊາຍຫຼາຍຄົນທີ່ສຸດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "ໃຜມີແນວໂນ້ມຈະເວົ້າເຖິງ ແຟນເກົ່າ ຂອງຕົນ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະເວົ້າເຖິງແຟນເກົ່າຂອງຕົນ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "ໃຜມີແນວໂນ້ມຈະຕາຍກ່ອນໃນ ຊອມບີ ວັນສິ້ນໂລກ?",
+      "propuesta": "ໃຜໜ້າຈະຕາຍກ່ອນໝູ່ຖ້າຊອມບີຄອງໂລກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "ໃຜມີແນວໂນ້ມຈະຕາຍທັງທີ່ຍັງ ຄົນທີ່ບໍ່ເຄີຍມີເຊັກ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະຕາຍໄປໂດຍບໍ່ເຄີຍມີເຊັກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "ໃຜມີແນວໂນ້ມຈະຕ້ອງການອີກ 1 ຈິບ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະຕ້ອງການອີກ 1 ແກ້ວ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "ໃຜມີແນວໂນ້ມຈະເຮັດ ພາສປອດ ຫາຍຕອນທ່ຽວ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະເຮັດໜັງສືຜ່ານແດນຫາຍຕອນໄປທ່ຽວ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "ໃຜມີແນວໂນ້ມຈະເສຍ ການບໍ່ເຄີຍມີເຊັກ ຊ້າສຸດ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະໄດ້ມີເຊັກເທື່ອທຳອິດຊ້າທີ່ສຸດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "ໃຜມີແນວໂນ້ມຈະຕັ້ງຊື່ລູກຕາມຕົວລະຄອນ ຊີຣີ, ໜັງ ຫຼື ວິດີໂອ ເກມ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະຕັ້ງຊື່ລູກຕາມຕົວລະຄອນໃນຊີຣີ, ໜັງ ຫຼືເກມ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "ໃຜມີແນວໂນ້ມຈະເຜົາ ແຄລໍຣີ ຫຼາຍສຸດຕອນມີເຊັກ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະເຜົາແຄລໍຣີຫຼາຍທີ່ສຸດຕອນມີເຊັກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "ໃຜມີແນວໂນ້ມຈະກາຍເປັນ ນັກເຕັ້ນຖອດເສື້ອ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະກາຍເປັນນັກເຕັ້ນເປື້ອງຜ້າ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "ໃຜມີແນວໂນ້ມຈະລວຍຈາກ ກາຊີໂນ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະລວຍຈາກກາຊີໂນ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "ໃຜມີແນວໂນ້ມຈະເຈາະ ການເຈາະ ທີ່ອະໄວຍະວະເພດ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະເຈາະຂອງລັບເພື່ອໃສ່ເຄື່ອງປະດັບ?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    45
+    90
   ]
 }
 <!-- AUDIT-END -->
