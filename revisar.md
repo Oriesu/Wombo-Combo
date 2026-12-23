@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -4590,12 +4596,376 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Ị wụsara tea na-ekpo ọkụ. Ị ga-ahọrọ ka ọ daa n’elu new computer gị ma ọ bụ private parts gị?",
       "propuesta": "Ị wụsara otu iko tii na-ekpo ọkụ nke ukwuu. Ị ga-ahọrọ ka ọ daa n’elu kọmputa ọhụrụ gị, ka ọ bụ n’elu akụkụ ahụ gị nke mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Cartoon character gịnị ka ị ga-achọ ime sex na ya?",
+      "propuesta": "Kedu onye agwa n’ihe nkiri eserese ị ga-achọ ka unu nwee mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Afọ ole ka ị dị mgbe virginity gị furu, ọ bụ onye ka i mere ya na ya?",
+      "propuesta": "Afọ ole ka ị dị mgbe i nwere mmekọahụ nke mbụ, ònye ka i mere ya na ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Party/party political nke i voteere na election ikpeazụ bụ nke gịnị?",
+      "propuesta": "Kedu pati ndọrọ ndọrọ ọchịchị i nyere votu na ntuli aka ikpeazụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Onye ka ị na-stalk online kacha?",
+      "propuesta": "Onye ka ị na-enyocha n’ịntanetị na nzuzo ugboro ugboro?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Ị tụleela sexuality gị mgbe ọ bụla?",
+      "propuesta": "Ị jụọla onwe gị ụdị onye agụụ mmekọahụ gị na-adọta gị n’ebe ọ nọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Ị sendela naked photos nke onwe gị?",
+      "propuesta": "Ị zipụla foto onwe gị ị gba ọtọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Ị meela threesome?",
+      "propuesta": "Ị nweela mmekọahụ mmadụ atọ ọnụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Ị nweela wet dream? Kọwaa ya",
+      "propuesta": "Ị rọọla nrọ mmiri nke mmekọahụ? Kọwaa ya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Ị hook upela na ọtụtụ mmadụ n’otu abalị?",
+      "propuesta": "Ị susula ọtụtụ mmadụ ọnụ n’otu abalị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "Ị hapụla ebe n’akwụghị bill?",
+      "propuesta": "Ị hapụla ebe n’akwụghị ụgwọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "Ị na-abụ abụ n’ime shower?",
+      "propuesta": "Ị na-abụ abụ mgbe ị na-asa ahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Nickname gịnị ka ị ga-enye private parts gị?",
+      "propuesta": "Kedu aha otutu ị ga-enye akụkụ ahụ gị nke mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Kedu ka sexual experience gị ikpeazụ siri gaa?",
+      "propuesta": "Kedu ka ahụmịhe mmekọahụ gị ikpeazụ siri gaa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "Mmadụ ole ka i meela sex na ha?",
+      "propuesta": "Mmadụ ole ka gị na ha nweela mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Mmadụ ole ka i hook upela na ha?",
+      "propuesta": "Mmadụ ole ka ị susula ọnụ n’ụzọ ịhụnanya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Afọ ole ka ị dị mgbe i mere sex first?",
+      "propuesta": "Afọ ole ka ị dị mgbe i nwere mmekọahụ nke mbụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Artist gịnị ka ị ga-achọ iso nwee wild night?",
+      "propuesta": "Kedu onye nka ị ga-achọ iso nọrọ abalị ara?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "Afọ ole ka ị dị mgbe i kiss first?",
+      "propuesta": "Afọ ole ka ị dị mgbe i susuru mmadụ ọnụ nke mbụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Famous person gịnị ka ị ga-achọ ime sex na ya?",
+      "propuesta": "Kedu onye ama ama ị ga-achọ ka unu nwee mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Onye ka best sex experience gị bụ na ya? Kọọrọ anyị!",
+      "propuesta": "Onye ka gị na ya nwere mmekọahụ kacha atọ gị ụtọ? Kọọrọ anyị!"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Unu niile na-agba marathon: onye ga-finish first, onye ga-adị ka akpa ume ya na-apụta, onye kwa ga-cheat?",
+      "propuesta": "Unu niile na-agba ọsọ marathon: onye ga-eru njedebe mbụ, onye ga-afụ ụfụ ka akpa ume ya na-apụta, ònye ga-eme wayo?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Ị kwenyere na ghosts?",
+      "propuesta": "Ị kwenyere na mmụọ ndị nwụrụ anwụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "Ebee bụ ebe kacha weird i meela sex?",
+      "propuesta": "Ebee bụ ebe kacha dị iche gị na mmadụ nwere mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Kedu oge kacha emecha onwe gị n'otu ụbọchị?",
+      "propuesta": "Ugboro ole kacha ọtụtụ ị gbooro onwe gị agụụ mmekọahụ n’otu ụbọchị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Ebee bụ ebe kacha njọ i masturbatela?",
+      "propuesta": "Ebee bụ ebe kacha njọ ị gbooro onwe gị agụụ mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Porn video kacha weird i leela bụ nke gịnị?",
+      "propuesta": "Kedu vidio mmekọahụ kacha dị iche ị kirila?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Gịnị bụ stupid thing kacha ibu i mere mgbe ị bụ nwata?",
+      "propuesta": "Gịnị bụ ihe kacha arụ arụ i mere mgbe ị bụ nwata?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Sex position kacha weird i tryla bụ nke gịnị?",
+      "propuesta": "Kedu ọnọdụ ahụ kacha dị iche ị nwara mgbe ị na-enwe mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Mixed drink gịnị ka ị kacha amasị?",
+      "propuesta": "Kedu mmanya e gwakọtara agwakọta kacha amasị gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Gịnị bụ sexual fantasy gị?",
+      "propuesta": "Gịnị bụ echiche mmekọahụ ị na-enwe?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Hours ole bụ record gị ịnọ na-ehi ụraghị?",
+      "propuesta": "Awa ole kacha ogologo i nọrọ n’ehighị ụra?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 36,
+      "original": "Gịnị bụ fear gị kacha ibu?",
+      "propuesta": "Gịnị bụ ihe kacha atụ gị egwu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Gịnị bụ quality gị kacha mma?",
+      "propuesta": "Gịnị bụ àgwà gị kacha mma?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Gịnị bụ flaw gị kacha njọ?",
+      "propuesta": "Gịnị bụ adịghị mma gị kacha njọ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Ugboro ole bụ masturbation record gị n’otu ụbọchị?",
+      "propuesta": "Ugboro ole kacha ọtụtụ ị gbooro onwe gị agụụ mmekọahụ n’ime otu ụbọchị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Gịnị bụ secret guilty pleasure gị?",
+      "propuesta": "Gịnị bụ ihe ụtọ nzuzo ị na-enwe ma ihere na-eme gị ikweta ya?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Ebee bụ ebe kacha uncomfortable i shitela?",
+      "propuesta": "Ebee bụ ebe kacha enye gị nsogbu ị gara nsị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Ebee bụ ebe kacha uncomfortable i meela sex?",
+      "propuesta": "Ebee bụ ebe kacha enye gị nsogbu gị na mmadụ nwere mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Gịnị bụ dirtiest thing i meela n’elu akwa?",
+      "propuesta": "Gịnị bụ ihe kacha ruru unyi i meela n’elu akwa?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Gịnị bụ worst date gị? Gịnị mere?",
+      "propuesta": "Kedu nzute ịhụnanya gị kacha njọ? Gịnị mere?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Gịnị bụ most embarrassing moment gị?",
+      "propuesta": "Kedu oge kacha enye gị ihere n’ime ndụ gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Ọ bụrụ na i tetara mgbe a freezechara gị afọ 100, ajụjụ mbụ gị ga-abụ gịnị?",
+      "propuesta": "Ọ bụrụ na i tetara mgbe oyi jidere gị afọ 100, ajụjụ mbụ gị ga-abụ gịnị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Kedu apps 3 kacha mma dị na phone gị?",
+      "propuesta": "Kedu ngwa 3 kacha mma dị n’ekwentị gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Kedu mgbe ikpeazụ ị na-emetọ onwe gị?",
+      "propuesta": "Kedu mgbe ikpeazụ ị gbooro onwe gị agụụ mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Olee mgbe ikpeazụ i mere sex?",
+      "propuesta": "Olee mgbe ikpeazụ i nwere mmekọahụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Drinks ole ka ị ga-achọ tupu i French-kiss ----?",
+      "propuesta": "Iko mmanya ole ka ị ga-aṅụ tupu iji ire susuo ---- ọnụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Kedu oge kacha ogologo i nọrọ na-enweghị sex kemgbe first time gị?",
+      "propuesta": "Kedu oge kacha ogologo i nọrọ n’enweghị mmekọahụ kemgbe oge mbụ gị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Ogologo oge ole ka ọ dị kemgbe i lechara social media nke ex gị?",
+      "propuesta": "Ogologo oge ole ka ọ dị kemgbe i lechara mgbasa ozi mmekọrịta mmadụ nke onye gị na ya kpaburu?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Kọọrọ anyị story mere gị… ma ọ bụ eleghị anya o meghị. Players ndị ọzọ ga-guess ma ọ bụ eziokwu.",
+      "propuesta": "Kọọrọ anyị akụkọ mere gị… ma ọ bụ eleghị anya o meghị. Ndị egwuregwu ndị ọzọ ga-eche ma ọ bụ eziokwu ma ọ bụ ụgha."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Kọọrọ anyị gbasara last time i mere sex.",
+      "propuesta": "Kọọrọ anyị gbasara oge ikpeazụ i nwere mmekọahụ."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Song gịnị ka ị maara lyrics ya niile?",
+      "propuesta": "Kedu egwu ị maara okwu ya niile?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "XXX video nke player gịnị ka ị ga-ele?",
+      "propuesta": "Kedu onye egwuregwu ị ga-achọ ịhụ ya na vidio XXX?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
