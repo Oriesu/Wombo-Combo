@@ -90,6 +90,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -647,11 +653,179 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "Πες τα 3 πιο δυνατά σωματικά σου χαρακτηριστικά.",
       "propuesta": "Πες τα 3 καλύτερα σωματικά σου χαρακτηριστικά."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ποιος είναι πιο πιθανό να του λείπει καμιά βίδα;",
+      "propuesta": "Ποιος είναι πιο πιθανό να μην είναι και πολύ στροφάτος;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Ποιος είναι πιο πιθανό να τον απαγάγουν;",
+      "propuesta": "Ποιον είναι πιο πιθανό να απαγάγουν;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Ποιος το παίζει περισσότερο ιστορία στα social media;",
+      "propuesta": "Ποιος το παίζει περισσότερο ιστορία στα κοινωνικά δίκτυα;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Ποιος νομίζει ότι είναι πολύ πιο καυτός απ’ όσο είναι στην πραγματικότητα;",
+      "propuesta": "Ποιος νομίζει ότι είναι πολύ πιο σέξι απ’ όσο είναι στην πραγματικότητα;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Ποιος θα είναι ακόμα καυτός στα 70;",
+      "propuesta": "Ποιος είναι πιο πιθανό να είναι πιο σέξι στα 70 του;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Ποιος έχει τη μεγαλύτερη εμμονή με τα likes;",
+      "propuesta": "Ποιος έχει τη μεγαλύτερη εμμονή με τα λάικ στα κοινωνικά δίκτυα;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Ποιος είναι πιο πιθανό να κέρδιζε στους Αγώνες Πείνας;",
+      "propuesta": "Ποιος είναι πιο πιθανό να κερδίσει στους Αγώνες Πείνας;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Ποιος είναι πιο πιθανό να κέρδιζε ολυμπιακό μετάλλιο;",
+      "propuesta": "Ποιος είναι πιο πιθανό να κερδίσει ολυμπιακό μετάλλιο;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Ποιος είναι πιο πιθανό να κέρδιζε παραολυμπιακό μετάλλιο;",
+      "propuesta": "Ποιος είναι πιο πιθανό να κερδίσει παραολυμπιακό μετάλλιο;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Ποιος την έχει μεγαλύτερη;",
+      "propuesta": "Ποιος είναι πιο πιθανό να την έχει μεγαλύτερη;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Ποιος είναι πιο πιθανό να κουβαλήσει ζακέτα «για παν ενδεχόμενο» με 30 βαθμούς;",
+      "propuesta": "Ποιος είναι πιο πιθανό να κουβαλήσει ζακέτα «για παν ενδεχόμενο», ενώ έχει 30 βαθμούς;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Ποιος μιλάει περισσότερο για τον/την πρώην του;",
+      "propuesta": "Ποιος είναι πιο πιθανό να αναφέρει τον ή την πρώην του;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Ποιος χρειάζεται περισσότερο άλλο ένα ποτό;",
+      "propuesta": "Ποιος είναι πιο πιθανό να χρειάζεται άλλο ένα ποτό;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Ποιος θα έδινε στο παιδί του όνομα από σειρά, ταινία ή videogame;",
+      "propuesta": "Ποιος θα έδινε στο παιδί του όνομα από σειρά, ταινία ή βιντεοπαιχνίδι;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Ποιος είναι πιο πιθανό να γίνει stripper;",
+      "propuesta": "Ποιος είναι πιο πιθανό να γίνει στρίπερ;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Ποιος είναι πιο πιθανό να κάνει piercing στα γεννητικά του όργανα;",
+      "propuesta": "Ποιος είναι πιο πιθανό να κάνει τρύπημα για σκουλαρίκι στα γεννητικά του όργανα;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Ποιος είναι πιο πιθανό να ξεχάσει τα γενέθλια του ίδιου του συντρόφου του;",
+      "propuesta": "Ποιος είναι πιο πιθανό να ξεχάσει τα γενέθλια του ή της συντρόφου του;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Ποιος είναι πιο πιθανό να καραφλιάσει;",
+      "propuesta": "Ποιος είναι πιο πιθανό να φαλακρώσει;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Ποιος είναι ο μεγαλύτερος control freak;",
+      "propuesta": "Ποιος είναι πιο πιθανό να θέλει να ελέγχει τα πάντα;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Ποιος είναι πιο πιθανό να απατήσει τη σχέση του;",
+      "propuesta": "Ποιος είναι πιο πιθανό να είναι άπιστος;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Ποιος θα ανέβαζε ομαδική φωτογραφία όπου αυτός βγήκε τέλειος και οι υπόλοιποι χάλια;",
+      "propuesta": "Ποιος θα ανέβαζε φωτογραφία στα κοινωνικά δίκτυα χωρίς να νοιάζεται αν οι υπόλοιποι βγήκαν καλά;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Ποιος έχει το μεγαλύτερο dildo;",
+      "propuesta": "Ποιος είναι πιο πιθανό να έχει το μεγαλύτερο ψεύτικο πέος;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Ποιος θα είχε δικό του reality;",
+      "propuesta": "Ποιος θα είχε δικό του ριάλιτι;"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Ποιος θα χωρίσει πρώτος από τη σχέση του;",
+      "propuesta": "Ποιος θα χώριζε πρώτος τον ή τη σύντροφό του;"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
