@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          599
         ]
       ]
     },
@@ -2183,12 +2183,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 475,
       "original": "მე არასოდეს დამჭირვებია ტუალეტში წასვლა ზედმეტად ცხარეს ჭამის მერე",
       "propuesta": "მე არასოდეს გავქცეულვარ ტუალეტში ზედმეტად ცხარე საჭმლის ჭამის შემდეგ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "მე არასოდეს მქონია ქრაში მეგობრის და-ძმაზე",
+      "propuesta": "მე არასოდეს მომწონებია მეგობრის და ან ძმა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "მე არასოდეს მქონია ქრაში მასწავლებელზე",
+      "propuesta": "მე არასოდეს მომწონებია მასწავლებელი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "მე არასოდეს მყოლია სექს-მეგობარი",
+      "propuesta": "მე არასოდეს მყოლია მეგობარი, რომელთანაც სექსიც მქონდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "მე არასოდეს მქონია სველი სიზმარი აქ მყოფთაგან რომელიმეზე",
+      "propuesta": "მე არასოდეს მქონია ეროტიკული სიზმარი ორგაზმით აქ მყოფთაგან რომელიმეზე"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "მე არასოდეს შემშინებია ორსულობაზე",
+      "propuesta": "მე არასოდეს შემშინებია, რომ მე ან ვინმე ჩემ გამო დაორსულდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "მე არასოდეს მქონია ფლეილისტი, რომლის სახელის ჩვენებაც შემრცხვებოდა.",
+      "propuesta": "მე არასოდეს მქონია სიმღერების სია, რომლის სახელის ჩვენებაც შემრცხვებოდა."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "მე არასოდეს მქონია მუსიკალური ჯგუფი",
+      "propuesta": "მე არასოდეს ვყოფილვარ მუსიკალური ჯგუფის წევრი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "მე არასოდეს გამიკეთებია მზის სათვალე, რომ სხვისთვის მეყურებინა",
+      "propuesta": "მე არასოდეს მიკეთებია მზის სათვალე მხოლოდ იმისთვის, რომ ვინმესთვის შეუმჩნევლად მეყურებინა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "მე არასოდეს მიმირწყევია ან მომიშარდავს მეგობრისთვის",
+      "propuesta": "მე არასოდეს მიმირწყევია ან მომიშარდავს ვინმესთვის"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "მე არასოდეს შევრიგებივარ ჩემს ექსს",
+      "propuesta": "მე არასოდეს შევრიგებივარ ჩემს ყოფილ შეყვარებულს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "მე არასოდეს დამიძინია ჩემს საუკეთესო მეგობართან",
+      "propuesta": "მე არასოდეს მქონია სექსი ჩემს საუკეთესო მეგობართან"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "მე არასოდეს დამიძინია უცნობთან",
+      "propuesta": "მე არასოდეს მქონია სექსი უცნობთან"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "მე არასოდეს მივლია დარბაზში ვინმეს 'შესაკერად'",
+      "propuesta": "მე არასოდეს ჩავწერილვარ სპორტდარბაზში მხოლოდ იმისთვის, რომ ვინმე შემება"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "მე არასოდეს მინანია დღეს გაგზავნილი მესიჯი. გაუშვი ხელი ტელეფონს და მორჩი ყლეობების კეთებას",
+      "propuesta": "მე არასოდეს მინანია დღეს გაგზავნილი შეტყობინება. გადადე ტელეფონი და მორჩი სისულელეების კეთებას"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    600
   ]
 }
 <!-- AUDIT-END -->
