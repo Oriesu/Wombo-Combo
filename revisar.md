@@ -114,6 +114,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -937,11 +943,361 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 161,
       "original": "Jos saisit 1 € jokaisesta ihmisestä, jonka kanssa olet säätänyt, mihin sinulla olisi juuri nyt varaa?",
       "propuesta": "Jos saisit euron jokaisesta ihmisestä, jonka kanssa olet pussaillut, mihin sinulla olisi juuri nyt varaa?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- valitsee paikan ja ---- asennon. Ole siinä paikassa ja asennossa yhden kierroksen ajan, pukeutuneena ja laitettuna muiden päättämällä tavalla",
+      "propuesta": "---- valitsee paikan ja ---- asennon. Pysy siinä paikassa ja asennossa yhden kierroksen ajan muiden päättämässä asussa ja koristeissa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Arvaa 5 asiaa, jotka ovat muiden valitsemassa laukussa tai repussa. Jokaisesta väärästä arvauksesta kevyt taputus takaraivoon",
+      "propuesta": "Arvaa 5 asiaa, jotka ovat muiden valitsemassa laukussa tai repussa. Saat jokaisesta väärästä arvauksesta kevyen läpsäytyksen takaraivoon."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdanceaa",
+      "propuesta": "Tanssi breikkiä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Tanssi tangoa ---- kanssa.",
+      "propuesta": "Tanssi salsaa ---- kanssa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Kaikki muut saavat läimäyttää sinua kerran itse valitsemaansa kohtaan kehoa tai tehdä yhden kyykyn jokaista pelaajaa kohti",
+      "propuesta": "Kaikki muut saavat läimäyttää sinua kerran itse valitsemaansa kohtaan kehoa, tai sinä teet yhden kyykyn jokaista muuta pelaajaa kohti."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Vaihda WhatsApp-profiilikuvaksesi muiden valitsema kuva loppuillaksi",
+      "propuesta": "Vaihda viestisovelluksesi profiilikuvaksi muiden valitsema kuva loppuillaksi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Kirjoita ”Huhhuh, HOT” ensimmäisen kuvan alle, jonka näet avatessasi Instagramin",
+      "propuesta": "Kirjoita ”Huhhuh, kuuma!” ensimmäisen kuvan alle, joka tulee vastaan avatessasi käyttämäsi somepalvelun"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Vastaa satunnaiseen stooriin ryhmän päättämällä tavalla",
+      "propuesta": "Vastaa satunnaiseen somessa näkyvään tarinaan ryhmän päättämällä viestillä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Laske 99:ään kolmen välein",
+      "propuesta": "Laske kolmosen välein 99:ään"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Kerro järkyttävin vitsi, jonka osaat",
+      "propuesta": "Kerro loukkaavin vitsi, jonka osaat"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Kerro yhdestä eroottisesta unestasi",
+      "propuesta": "Kerro muille yhdestä märästä unestasi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Tykkää viidestä kuvasta ensimmäiseltä ei-julkkikselta, joka tulee vastaan Instagramissa",
+      "propuesta": "Tykkää viidestä kuvasta, jotka kuuluvat ensimmäiselle ei-julkkikselle, joka tulee vastaan somessa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Tavaa sana ”kayak” takaperin. Jos epäonnistut, juo lasi vettä; jos onnistut, tee samoin",
+      "propuesta": "Tavaa sana ”tutut” takaperin. Jos epäonnistut, juo lasi vettä; jos onnistut, tee samoin"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Lähetä rakkaudentunnustus ensimmäiseen yksityiseen WhatsApp-chattiin, mutta ei perheenjäsenelle tai ryhmään",
+      "propuesta": "Tunnusta rakkautesi viestisovelluksesi keskustelulistan ensimmäiselle henkilölle, perheenjäseniä ja ryhmäkeskusteluja lukuun ottamatta"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Anna ---- julkaista stoori Instagram-tililläsi. Sen pitää pysyä näkyvissä pelin loppuun asti",
+      "propuesta": "Anna ---- julkaista tarina someprofiilissasi. Sen pitää pysyä näkyvissä pelin loppuun asti"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 72,
+      "original": "Anna jonkun rikkoa kananmuna päällesi",
+      "propuesta": "Anna jonkun rikkoa kananmuna pääsi päällä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Sano kielensolmija täydellisesti",
+      "propuesta": "Sano jokin vaikea kielenvääntäjä virheettömästi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Yhden kierroksen ajan sinun ja ---- pitää pitää toisistanne kiinni",
+      "propuesta": "Sinun ja ---- pitää halata toisianne yhden kierroksen ajan"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Olet yhden kierroksen ajan urheiluselostaja: kommentoi kaikkea mitä tapahtuu",
+      "propuesta": "Ole yhden kierroksen ajan selostajana: kerro kaikki, mitä tapahtuu"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Lopeta yhden kierroksen ajan jokainen lause sanoihin ”ja sen tietää Erkkikin”",
+      "propuesta": "Lopeta yhden kierroksen ajan jokainen lause sanoihin ”ja sen tietävät marsilaisetkin”"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Ryhmä valitsee kuvan stooriisi. Pidä se siellä pelin loppuun asti",
+      "propuesta": "Ryhmä valitsee kuvan sometarinaasi. Pidä se siellä pelin loppuun asti"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Ryhmä valitsee yllätysruoan. Sulje silmäsi ja yritä tunnistaa se hajun perusteella",
+      "propuesta": "Ryhmä valmistaa sinulle yllätyksenä jonkin ruoan. Sulje silmäsi ja yritä tunnistaa se hajun perusteella"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Lähetä WhatsApp-listasi kolmannelle henkilölle viesti ja ehdota seksiä",
+      "propuesta": "Lähetä viestisovelluksesi keskustelulistan kolmannelle henkilölle viesti ja ehdota seksiä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Lähetä seuraamispyyntö muiden valitsemalle yksityiselle Instagram-tilille. Jos sinut hyväksytään ennen pelin loppua, valitse joku tekemään imitaatio",
+      "propuesta": "Lähetä seuraamispyyntö muiden valitsemalle yksityiselle sometilille. Jos pyyntö hyväksytään ennen pelin loppua, valitse joku matkimaan haluamaasi asiaa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Lähetä selfie eksällesi",
+      "propuesta": "Lähetä omakuva eksällesi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Puhu GPS-äänellä yhden kierroksen ajan",
+      "propuesta": "Puhu kuin navigaattori yhden kierroksen ajan"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Tee #### burpeeta",
+      "propuesta": "Tee #### yleisliikettä (burpeeta)"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Näytä 3 tapaa raapia persettä ilman käsiä",
+      "propuesta": "Esitä pantomiimina 3 tapaa raapia persettä ilman käsiä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Vedä freestyle-battle ----:a vastaan",
+      "propuesta": "Käy improvisoitu räppikisa pelaajaa ---- vastaan"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Anna ensimmäiselle löytämällesi esineelle käsipeliä 10 sekuntia",
+      "propuesta": "Esitä masturboivasi ensimmäistä löytämääsi esinettä 10 sekunnin ajan"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Tee kyykky esine tasapainossa pääsi päällä",
+      "propuesta": "Tee kyykky tasapainoillen samalla esine pääsi päällä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Ota selfie oudoimman löytämäsi esineen kanssa ja lähetä se äidillesi",
+      "propuesta": "Ota itsestäsi kuva oudoimman löytämäsi esineen kanssa ja lähetä se äidillesi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Haista kaikkien hengitystä ja sano kenellä on pahin hengitys",
+      "propuesta": "Haista kaikkien hengitystä ja sano, kenen hengitys haisee pahimmalta"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Haista ryhmän valitseman henkilön kainaloa",
+      "propuesta": "Haista ryhmän valitseman pelaajan kainaloita"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Freestyle-räppää 10 sekuntia",
+      "propuesta": "Improvisoi räppiä 10 sekuntia"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Soita ensimmäiselle M:llä alkavalle kontaktille, mutsi ei käy, ja laula syntymäpäivälaulu. Jos teet sen, valitse joku laulamaan toinen kappale",
+      "propuesta": "Soita ensimmäiselle M:llä alkavan nimen yhteystiedolle, äitiäsi lukuun ottamatta, ja laula syntymäpäivälaulu. Jos teet sen, valitse joku laulamaan toinen kappale"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Lähetä jollekulle WhatsApp-ääniviesti, jossa feikkaat parhaan orgasmin",
+      "propuesta": "Lähetä jollekulle ääniviesti viestisovelluksella ja teeskentele saavasi elämäsi parhaan orgasmin"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Katso ---- silmiin ja keksikää vuorotellen mahdollisimman myötähäpeää aiheuttavia iskurepliikkejä. Ensimmäisenä naurava tai ideat loppuun käyttävä häviää",
+      "propuesta": "Katso ---- silmiin ja lausukaa vuorotellen parhaita räppisanoituksia, joita tunnette. Ensimmäisenä naurava tai sanoissa takelteleva häviää"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Näytä galleriasi 3 viimeisintä kuvaa",
+      "propuesta": "Anna muiden katsoa puhelimesi kuvagallerian kolme tuoreinta kuvaa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Toivo jotain realistista. Pelin loppuun asti muiden pitää huolehtia siitä, että toiveesi toteutuu",
+      "propuesta": "Toivo jotain realistista. Muiden pitää yrittää toteuttaa toiveesi ennen pelin loppua"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Mene nelinkontin ja hauku kuin koira",
+      "propuesta": "Mene nelinkontin ja hauku kuin koiranpentu"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Julkaise galleriasi viimeisin kuva Instagramissa",
+      "propuesta": "Julkaise galleriasi viimeisin kuva käyttämässäsi somepalvelussa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Riisu paitasi yhden kierroksen ajaksi",
+      "propuesta": "Riisu paitasi seuraavaan vuoroosi asti"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Valitse satunnainen Instagram-stoori ja julkaise oma, jossa matkit sitä mahdollisimman hyvin. Huomaakohan kukaan?",
+      "propuesta": "Matki mahdollisimman tarkasti satunnaista somessa näkyvää tarinaa omassa julkaisussasi. Huomaavatkohan muut?"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Jos sinulla on kylmä, riisu yksi vaatekappale. Jos on kuuma, riisu kaksi",
+      "propuesta": "Jos ulkona on kylmä, riisu yksi vaatekappale. Jos on kuuma, riisu kaksi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Julkaise TikTok-video, jossa laulat ”Macarenaa”. Pidä se näkyvissä seuraavaan kierrokseen asti",
+      "propuesta": "Julkaise lyhyt video käyttämässäsi somepalvelussa, jossa laulat ”Macarenaa”. Pidä se näkyvissä seuraavaan kierrokseen asti"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Lopeta jokainen lause sanaan ”vittu” yhden kierroksen ajan",
+      "propuesta": "Lopeta jokainen lause sanaan ”kamu” yhden kierroksen ajan"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Sinä ja ---- teette vatsalihaksia 30 sekunnin ajan. Voittaja antaa häviäjälle haasteen",
+      "propuesta": "Sinä ja ---- teette istumaannousuja 30 sekunnin ajan. Voittaja antaa häviäjälle haasteen"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Sinä ja ---- pidätte muotinäytöksen. Huonommin catwalkilla kävelevä tekee ryhmän valitseman haasteen",
+      "propuesta": "Sinä ja ---- pidätte muotinäytöksen. Huonommin näytöslavalla kävelevä tekee ryhmän valitseman haasteen"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Paska mäihä: tee #### burpeeta",
+      "propuesta": "Ei auta valittaa: tee #### yleisliikettä (burpeeta)"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
