@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -7092,12 +7092,467 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 598,
       "original": "मुझे कभी आज भेजे किसी मैसेज का पछतावा नहीं हुआ। फोन नीचे रखो और बेवकूफ़ी बंद करो",
       "propuesta": "मुझे कभी आज भेजे किसी संदेश का पछतावा नहीं हुआ। फोन नीचे रखो और बेवकूफ़ी बंद करो।"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "मैंने कभी एक ही रात में दो से ज़्यादा लिंगों पर ओरल सेक्स नहीं किया",
+      "propuesta": "मैंने कभी एक ही रात में दो से ज़्यादा लिंग नहीं चूसे"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "मैंने कभी एक ही रात में एक से ज़्यादा योनि पर ओरल सेक्स नहीं किया",
+      "propuesta": "मैंने कभी एक ही रात में एक से ज़्यादा महिलाओं को ओरल सेक्स नहीं दिया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "मैंने कभी एक ही समय में एक से ज़्यादा लिंगों पर ओरल सेक्स नहीं किया",
+      "propuesta": "मैंने कभी एक ही समय में एक से ज़्यादा लिंग नहीं चूसे"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "मैंने कभी कंडोम पहने लिंग पर ओरल सेक्स नहीं किया",
+      "propuesta": "मैंने कभी कंडोम पहने लिंग को नहीं चूसा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "मैंने कभी फ्लेवर वाले कंडोम पहने लिंग पर ओरल सेक्स नहीं किया",
+      "propuesta": "मैंने कभी स्वाद वाला कंडोम पहने लिंग को नहीं चूसा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "मैंने कभी बिना बताए ऑर्गैज़्म नहीं किया",
+      "propuesta": "मैंने कभी दूसरे व्यक्ति को पहले बताए बिना चरमसुख नहीं पाया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "इंटिमेट हिस्से के बाल साफ़ करते समय मैंने कभी खुद को नहीं काटा",
+      "propuesta": "गुप्तांगों के बाल साफ़ करते समय मैंने कभी खुद को नहीं काटा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "मैंने कभी सोशल मीडिया पर नकली अकाउंट नहीं बनाया",
+      "propuesta": "मैंने कभी सोशल मीडिया पर नकली खाता नहीं बनाया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "मैंने कभी सेक्स करते समय कोई कॉस्ट्यूम नहीं पहना",
+      "propuesta": "मैंने कभी सेक्स करते समय कोई खास पोशाक नहीं पहनी"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "क्लास में मुझे कभी इरेक्शन नहीं हुआ",
+      "propuesta": "कक्षा में मेरा लिंग कभी उत्तेजित नहीं हुआ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "मैं कभी वीडियो गेम खेलते हुए गुस्से से पागल नहीं हुआ/हुई",
+      "propuesta": "मुझे कभी वीडियो गेम खेलते समय गुस्सा नहीं आया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "मैंने कभी ऐशट्रे से सिगरेट की बची हुई बट उठाकर नहीं पी",
+      "propuesta": "मैंने कभी ऐशट्रे में पड़ी सिगरेट की बुझी हुई ठूँठ नहीं पी"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "मास्टर्बेट करते समय मैंने कभी खुद को चोट नहीं पहुँचाई",
+      "propuesta": "हस्तमैथुन करते समय मैंने कभी खुद को चोट नहीं पहुँचाई"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "मैंने कभी मास्टर्बेट करके सीधे सोने नहीं चला/चली गया",
+      "propuesta": "मैंने कभी हस्तमैथुन करके तुरंत नींद नहीं ली"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "मैं कभी अपने एक्स के साथ ट्रिप पर नहीं गया/गई",
+      "propuesta": "मैं कभी अपने एक्स के साथ यात्रा पर नहीं गया/गई"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "मैंने कभी यहाँ मौजूद दो लोगों को सेक्स करते हुए इमैजिन नहीं किया",
+      "propuesta": "मैंने कभी यहाँ मौजूद दो लोगों को सेक्स करते हुए कल्पना में नहीं देखा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "मैंने कभी किसी दोस्त के लिंग का साइज़ इमैजिन नहीं किया",
+      "propuesta": "मैंने कभी किसी दोस्त के लिंग के आकार की कल्पना नहीं की"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "मैंने कभी खुद को ओरल सेक्स देने की कोशिश नहीं की",
+      "propuesta": "मैंने कभी अपना लिंग खुद चूसने की कोशिश नहीं की"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "मैंने कभी अपने से दस साल से ज़्यादा उम्र के अंतर वाले किसी इंसान के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी अपने से दस साल से ज़्यादा बड़े या छोटे किसी इंसान को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "मैंने कभी अपने से पाँच साल से ज़्यादा उम्र के अंतर वाले किसी इंसान के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी अपने से पाँच साल से ज़्यादा बड़े या छोटे किसी इंसान को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "मैंने कभी किसी तीसरे को जलाने के लिए किसी के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी किसी और का दिल दुखाने के लिए किसी को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "मैंने कभी हताशा में किसी के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी हताशा में किसी को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "मैंने कभी तरस खाकर किसी के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी तरस खाकर किसी को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "मैंने कभी यहाँ मौजूद किसी के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी यहाँ मौजूद किसी को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "मैंने कभी किसी ऐसे इंसान के साथ हुक-अप नहीं किया जिसने अभी-अभी उल्टी की हो",
+      "propuesta": "मैंने कभी किसी ऐसे इंसान को गले लगाकर नहीं चूमा जिसने अभी-अभी उल्टी की हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "मैंने कभी किसी ऐसे इंसान के साथ हुक-अप नहीं किया जो मुझे पसंद ही न हो",
+      "propuesta": "मैंने कभी किसी ऐसे इंसान को गले लगाकर नहीं चूमा जो मुझे पसंद ही न हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "मैंने कभी किसी ऐसे इंसान के साथ हुक-अप नहीं किया जिसका पहले से पार्टनर हो",
+      "propuesta": "मैंने कभी किसी ऐसे इंसान को गले लगाकर नहीं चूमा जिसका पहले से पार्टनर हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "मैंने कभी हुक-अप करके तुरंत पछतावा नहीं किया",
+      "propuesta": "मैंने कभी किसी को गले लगाकर चूमने के तुरंत बाद पछतावा नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "मैंने कभी एक रात में अलग-अलग जेंडर के दो या ज़्यादा लोगों के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी एक रात में अलग-अलग लिंग के दो या ज़्यादा लोगों को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "मैंने कभी एक रात में दो या ज़्यादा लोगों के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी एक रात में दो या ज़्यादा लोगों को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "मैंने कभी एक ही समय में दो लोगों के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी एक ही समय में दो लोगों को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "मैंने कभी उसी इंसान के साथ हुक-अप नहीं किया जिसके साथ मेरा कोई दोस्त भी कर चुका हो",
+      "propuesta": "मैंने कभी उस इंसान को गले लगाकर नहीं चूमा जिसे मेरे दोस्त ने भी गले लगाकर चूमा हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "मैंने कभी अपने सबसे अच्छे दोस्त/दोस्त के साथ हुक-अप नहीं किया",
+      "propuesta": "मैंने कभी अपने सबसे अच्छे दोस्त को गले लगाकर नहीं चूमा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "मैंने कभी उस इंसान के साथ हुक-अप नहीं किया जो अभी यह पढ़ रहा है",
+      "propuesta": "मैंने कभी उस इंसान को गले लगाकर नहीं चूमा जो अभी यह पढ़ रहा है"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "मैंने कभी किसी विदेशी के साथ हुक-अप या सेक्स नहीं किया",
+      "propuesta": "मैंने कभी किसी विदेशी को गले लगाकर नहीं चूमा या उसके साथ सेक्स नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "मैंने कभी किसी दोस्त के एक्स के साथ हुक-अप या सेक्स नहीं किया",
+      "propuesta": "मैंने कभी किसी दोस्त के एक्स को गले लगाकर नहीं चूमा या उसके साथ सेक्स नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "मैंने कभी एक ही दिन में चार बार मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी एक ही दिन में चार बार हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "मैंने कभी खाने की चीज़ से मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी खाने की चीज़ से हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "मैंने कभी किसी दोस्त के साथ मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी किसी दोस्त के साथ हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "मैंने कभी ऐसी चीज़ से मास्टर्बेट नहीं किया जो उसके लिए बनी ही न हो",
+      "propuesta": "मैंने कभी ऐसी चीज़ से हस्तमैथुन नहीं किया जो उसके लिए बनी ही न हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "मैंने कभी किसी गैर-पोर्न फिल्म को देखकर मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी गैर-पोर्न फिल्म देखते हुए हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "मैंने कभी किसी दोस्त के घर मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी किसी दोस्त के घर हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "मैंने कभी क्लास या काम पर मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी कक्षा या काम पर हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "मैंने कभी सिनेमा में मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी सिनेमा हॉल में हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "मैंने कभी कार में मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी कार में हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "मैंने कभी समूह में मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी समूह में हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "मैंने पिछले 24 घंटों में कभी मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने पिछले 24 घंटों में हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "मैंने कभी किसी सार्वजनिक जगह पर मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी किसी सार्वजनिक जगह पर हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "मैंने कभी उठते ही मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी उठते ही हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "मैंने कभी यहाँ मौजूद किसी के बारे में सोचकर मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी यहाँ मौजूद किसी के बारे में सोचकर हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "मैंने कभी सिर्फ बोरियत की वजह से मास्टर्बेट नहीं किया",
+      "propuesta": "मैंने कभी सिर्फ ऊब की वजह से हस्तमैथुन नहीं किया"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "मैंने कभी मास्टर्बेट करने के बाद बिना हाथ धोए नहीं छोड़ा",
+      "propuesta": "मैंने कभी हस्तमैथुन करने के बाद हाथ धोना नहीं छोड़ा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "मैं कभी घर नहीं बदला",
+      "propuesta": "मैंने कभी अपना घर नहीं बदला"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "मैं कभी यह नहीं भूला/भूली कि मैंने किसके साथ हुक-अप किया था",
+      "propuesta": "मैं कभी उस इंसान को नहीं भूला/भूली जिसे गले लगाकर चूमा था"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "मैं कभी किसी से मिलने का प्लान नहीं भूला/भूली",
+      "propuesta": "मैं कभी किसी से मिलने की तय बात नहीं भूला/भूली"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "मैंने कभी अपने एक्स के साथ वापस आने के बारे में नहीं सोचा",
+      "propuesta": "मैंने कभी अपने एक्स के साथ रिश्ता फिर शुरू करने के बारे में गंभीरता से नहीं सोचा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "मैं कभी बीच पर इरेक्शन छिपाने के लिए पेट के बल नहीं लेटा/लेटी",
+      "propuesta": "मैं कभी समुद्र किनारे अपने लिंग का तनाव छिपाने के लिए पेट के बल नहीं लेटा/लेटी"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "मैंने कभी यहाँ मौजूद किसी के साथ हुक-अप करने की इच्छा नहीं की",
+      "propuesta": "मैंने कभी यहाँ मौजूद किसी को गले लगाकर चूमने की इच्छा नहीं की"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "सेक्स करते समय मेरा फ्रेनुलम कभी नहीं फटा",
+      "propuesta": "सेक्स करते समय मेरे लिंग के अग्रभाग के नीचे की त्वचा की पट्टी (फ्रेनुलम) कभी नहीं फटी"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "मैंने कभी अपनी कोई उकसाने वाली/सेक्सी फोटो नहीं खींची",
+      "propuesta": "मैंने कभी अपनी कोई कामुक तस्वीर नहीं खींची"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "मैं कभी यहाँ मौजूद किसी के पिता या माँ की तरफ सेक्सुअली आकर्षित नहीं हुआ/हुई",
+      "propuesta": "मैं कभी यहाँ मौजूद किसी के पिता या माँ की तरफ यौन रूप से आकर्षित नहीं हुआ/हुई"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "गेम शुरू होने के बाद मैंने कभी डकार या पाद नहीं मारा",
+      "propuesta": "खेल शुरू होने के बाद मैंने कभी डकार नहीं ली या पाद नहीं मारा"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "मैंने कभी जॉब इंटरव्यू के लिए जानबूझकर सेक्सी कपड़े नहीं पहने",
+      "propuesta": "मैंने कभी नौकरी के इंटरव्यू के लिए जानबूझकर सेक्सी कपड़े नहीं पहने"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "मैं यहाँ मौजूद किसी के साथ कभी हुक-अप नहीं करूँगा/करूँगी",
+      "propuesta": "मैं यहाँ मौजूद किसी को कभी गले लगाकर नहीं चूमूँगा/चूमूँगी"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "मैं अच्छे खाने को सेक्स से कभी ज़्यादा पसंद नहीं करता/करती",
+      "propuesta": "मैं कभी सेक्स की जगह बढ़िया खाना नहीं चुनता/चुनती"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
