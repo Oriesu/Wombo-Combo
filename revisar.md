@@ -143,6 +143,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {
@@ -5378,11 +5384,60 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 282,
       "original": "Beno lutisa minuta 5 beno mosi ti konso muntu yina beno ke zola to beno nwa mwa malafu tatu",
       "propuesta": "Kwenda minuta 5 nge kaka ti muntu yina kimvuka me pona to nwa malafu mbala tatu"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Konso ekipi ta pona muntu yina kele na bibelo ya kuluta kitoko. Bantu yina zole ta fukama mpi kutelama mbala mingi. Muntu yina ta sala yo mbala mingi kuluta na basekonde 20 ta nunga.",
+      "propuesta": "Konso ekipi ta pona muntu yina kele na cuisses ya kuluta kitoko. Bantu yina zole ta sala duel ya squats. Muntu yina ta sala squats mingi kuluta na basekonde 20 ta nunga."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Konso ekipi ta pona muntu mosi. Bo ta tula maboko na ntoto, kukulumusa mpi kunangula nitu na ngolo ya maboko. Ekipi ya muntu yina ta sala yo mbala fioti ta vidisa.",
+      "propuesta": "Konso ekipi ta pona muntu mosi sambu na compétition ya flexions. Ekipi ya muntu yina ta sala flexions fioti kuluta ta vidisa."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Ekipi yina kele na mabulu mingi kuluta ya kutula bijoux na nitu ta nunga.",
+      "propuesta": "Ekipi yina kele na piercings mingi kuluta ta nunga."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Beno tanga bitatu ya bambisi na nitu ya bantu ya konso ekipi. Ekipi yina kele na yo mingi ta vidisa. Kana ntalu kele kiteso mosi, ata ekipi mosi ve ta nunga.",
+      "propuesta": "Beno tanga tatouages yonso ya bambisi na nitu ya bantu ya konso ekipi. Ekipi yina kele na yo mingi ta vidisa. Kana ntalu kele kiteso mosi, kele égalité."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Ekipi ya muntu ya ntete na kulembika mbisi ya nzo na diboko ta nunga. Kana mbisi kele ve, beno lenda sala yo na muntu yina ke tanga.",
+      "propuesta": "Ekipi ya muntu ya ntete na kusimba mbisi ya nzo na mawete ta nunga. Kana mbisi kele ve, simba muntu yina ke tanga na mawete."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Ekipi ya ntete na kubaka foto ya bantu na yo yonso ntangu bo ke sala kidimbu mosi ta nunga.",
+      "propuesta": "Ekipi ya ntete na kubaka selfie ya groupe ntangu bantu yonso ya ekipi ke sala kidimbu mosi ta nunga."
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Ekipi yina ta yimba kumosi bitini ya ke vutukilaka ya bankunga mingi kuluta ya kizunga ya Mazanga ya Nene ta nunga.",
+      "propuesta": "Ekipi yina ta yimba kintwadi refrains mingi kuluta ya bankunga ya ba artistes ya Festival Amani ta nunga."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
