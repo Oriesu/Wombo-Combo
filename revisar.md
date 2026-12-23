@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -2168,11 +2174,60 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 248,
       "original": "Humiga sa sahig at hayaang lampasan ka ng ibang mga manlalaro.",
       "propuesta": "Humiga sa sahig at hayaang humakbang sa ibabaw mo ang ibang manlalaro."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, kung pareho ninyong gusto ng isang teammate na maghalikan sa labi, panalo ang team ninyo. Kung pareho ninyong pipiliing lumaktaw, talo ang team ninyo sa round.",
+      "propuesta": "----, kung may teammate kang gustong makipaghalikan sa iyo sa labi at pareho kayong sang-ayon, panalo ang team ninyo. Kung pipiliin ninyong lumaktaw, talo ang team ninyo sa round."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "May isang minuto si ---- para kabisaduhin ang mga kasuotan ng kalabang koponan. Lalabas siya habang naghahanda sila ng 6 na tanong. Kapag 3 ang tama, panalo ang koponan mo.",
+      "propuesta": "----, may isang minuto ka para kabisaduhin ang mga kasuotan ng kalabang team. Lumabas habang naghahanda sila ng 6 na tanong tungkol sa suot nila. Kapag hindi bababa sa 3 ang tama mong sagot, panalo ang team mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Bawat team magpalabas ng 1 tao sa kuwarto. Tapos magtago ng 3 bagay sa mga miyembro. May 2 minuto ang mga kinatawang nakapiring para hanapin ang mga itinago ng kabilang team. Panalo ang mas maraming nahanap.",
+      "propuesta": "Magpapalabas ng tig-isang manlalaro sa kuwarto ang bawat team. Pagkatapos, magtatago sila ng 3 bagay sa katawan ng mga miyembro nila. May 2 minuto ang mga kinatawang nakapiring para hanapin ang mga bagay ng kalabang team. Panalo ang team na may mas maraming nahanap."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Bawat team pumili ng may pinakamagandang hita. Mag-squat sa loob ng 20 segundo.",
+      "propuesta": "Pumili ang bawat team ng manlalarong may pinakamagandang hita. Ang kinatawang makakagawa ng pinakamaraming squat sa loob ng 20 segundo ang panalo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Panalo ang team ng unang makahaplos ng hayop sa bahay. Walang alaga? Haplusin ang nagbabasa nito.",
+      "propuesta": "Panalo ang team ng unang makahaplos ng alaga sa bahay. Walang alaga? Haplusin ang nagbabasa nito."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Sinumang kayang dilaan sariling ilong, panalo team niya.",
+      "propuesta": "Panalo ang team ng manlalarong kayang maabot ng dila ang sariling ilong."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Panalo ang team ng unang magpakita ng nakakatuwang litrato noong bata pa siya.",
+      "propuesta": "Panalo ang team ng unang magpakita ng cute na litrato niya noong bata pa siya."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
