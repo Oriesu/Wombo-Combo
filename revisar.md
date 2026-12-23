@@ -630,13 +630,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 81,
-      "original": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tefkiḍ-d gaz.",
-      "propuesta": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tfukkeḍ-d aberraḥ."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 83,
       "original": "Ini-d 3 n yiberdan iwakken ad tesbanḍ accident amzun d tidet.",
       "propuesta": "Ini-d 3 n yiberdan iwakken ad tesbanḍ yiwen n lexṣara amzun d tidet."
@@ -749,13 +742,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 114,
-      "original": "Ini-d 3 n situations ideg ara tessawleḍ «Leqbayel, avanti!»",
-      "propuesta": "Ini-d 3 n tegnatin ideg ara tessawleḍ «Tanmirt i tmurt-iw!»"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 115,
       "original": "Ini-d 3 n tikkal ideg teǧǧiḍ win yid-k deg rendez-vous ad yexleṣ facture.",
       "propuesta": "Ini-d 3 n tikkal ideg teǧǧiḍ win yid-k deg temlilit ad ixelleṣ lḥisab."
@@ -854,13 +840,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 141,
-      "original": "Ini-d 3 n situations diri ugar n ad tafeḍ ulac papier toilette deffir ma tfukkeḍ.",
-      "propuesta": "Ini-d 3 n tegnatin diri am mi ara texdmeḍ tazekka u ad tafeḍ ulac lkaɣeḍ n tazeqfaɣt."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 143,
       "original": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer tmezgida zik n ṣṣbeḥ.",
       "propuesta": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer umkan n taẓallit s uselkim n ddaw imeẓẓi."
@@ -913,13 +892,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 152,
       "original": "Ini-d 3 n sebbat iɣef compte OnlyFans n umurar i ɣur-k ɣer zelmaḍ ara yeddu aṭas.",
       "propuesta": "Ini-d 3 n sebbat iɣef amiḍan n OnlyFans n umurar i yellan ɣer zelmaḍ-ik yezmer ad yerbeḥ aṭas."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "challenges123",
-      "indice": 154,
-      "original": "Ini-d 3 n sebbat iɣef ara tɛeddiḍ ɣer tama-nniḍen n ubrid.",
-      "propuesta": "Ini-d 3 n sebbat iɣef ara temlileḍ deg tayri akked yiwen n tuzzuft am kečč."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -1060,13 +1032,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 185,
       "original": "Ef-d 3 n «preuves» belli Maryam ur telli ara s waṭas n «pureté» akken qqaren.",
       "propuesta": "Ef-d 3 n leḥǧuǧ belli Maryam ur teẓdig ara am wakken qqaren."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "challenges123",
-      "indice": 186,
-      "original": "Ef-d 3 n leṣlaḥ i wakken ad terreḍ sin «boules» deg uqemmum deg yiwet n tikkelt.",
-      "propuesta": "Ef-d 3 n leṣlaḥ i wakken ad terreḍ snat n tkerḍiwin n wergaz deg uqemmum deg yiwet n tikkelt."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -1274,13 +1239,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 232,
-      "original": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi tettṛuḥuḍ ɣer toilettes.",
-      "propuesta": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi ara texdmeḍ tazekka."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 234,
       "original": "Ini-d 3 n tɣawsiwin i d-yettbanen «s tidet» ugar n yidmaren n silicone deg reality shows.",
       "propuesta": "Ini-d 3 n tɣawsiwin i d-yettbanen s tidet ugar n yidmaren n silicone deg wahil n tilibizyu n timliliyin n tayri."
@@ -1319,13 +1277,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 243,
       "original": "Ini-d 3 n tɣawsiwin i txeddmen xir wid n yidurar n Leqbayel ɣef wid n saḥel — neɣ inversement, fren kečč.",
       "propuesta": "Ini-d 3 n tɣawsiwin i xeddmen wid n wenẓul xir n wid n ugafa."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "challenges123",
-      "indice": 248,
-      "original": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi telliḍ deg toilettes.",
-      "propuesta": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi ara texdmeḍ tazekka."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -2436,13 +2387,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "preferencias",
-      "indice": 2,
-      "original": "Tferneḍ ad tesweḍ shot seg tmezzuɣt yesɛan acebbub, neɣ ad tesmeɣreḍ s yiles akked yiwen ur nesɛi ara tuɣmas?",
-      "propuesta": "Tferneḍ ad tesweḍ lkas ameẓẓyan seg temmiṭ yesɛan ccɛer, neɣ ad tsudneḍ s yiles yiwen ur nesɛi ara tuɣmas?"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "preferencias",
       "indice": 3,
       "original": "Yal tikelt ara tɛeṭseḍ ad ibeddel sex-ik, neɣ ur tettissineḍ ara ad tferqeḍ gar bébé d umɣar?",
       "propuesta": "Tferneḍ yal tikkelt ara tɛeṭseḍ ad ibeddel ljins-ik, neɣ ur tezmireḍ ara ad tferqeḍ gar aqcic ameẓẓyan d ugato ameẓẓyan?"
@@ -2488,13 +2432,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 10,
       "original": "Tferneḍ ad tḥesbeḍ partenaire-ik ixeddɛek ur ixeddɛ ara, neɣ ad k-ixdeɛ s tidet ur tettissineḍ ara i lebda?",
       "propuesta": "Tferneḍ ad tɣileḍ win yid-k deg tayri ixdeɛ-k xas ur k-ixdiɛ ara, neɣ ad k-ixdeɛ s tidet u ur teẓriḍ ara i lebda?"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 11,
-      "original": "Tferneḍ ad teldiḍ like par erreur ɣef photo taqburt n ex-ik, neɣ ad tazneḍ photo nue par erreur ɣer groupe Telegram n service?",
-      "propuesta": "Tferneḍ s tuccḍa ad tessemenyifeḍ tugna taqburt n win yid-k yellan zik, neɣ ad tazneḍ tugna n yiman-ik ɛaryan ɣer ugraw Telegram n uxeddim?"
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -2751,13 +2688,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "preferencias",
-      "indice": 60,
-      "original": "Tferneḍ copie n yal message Telegram-ik ad truḥ ɣer partenaire-ik, neɣ humeur-ik yal ass ad yessefrek-it hamster?",
-      "propuesta": "Tferneḍ yal izen i tazneḍ deg Telegram ad t-yaweḍ daɣen win yid-k deg tayri, neɣ yal ass hamster ad yefren ma ad tesɛuḍ ass yelhan neɣ ass diri?"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "preferencias",
       "indice": 63,
       "original": "Tferneḍ aseggas kamel yal vocal i d-k-yusan ad yili 10 minutes+, neɣ yal semaine ad twaliḍ ex-ik akked nouveau partenaire-is deg photo?",
       "propuesta": "Tferneḍ aseggas kamel yal izen s ṣṣut i d-k-yusan ad yili ugar n 10 n ddqayeq, neɣ yal ddurt ad twaliḍ win yid-k yellan zik akked win yid-s amaynut deg tugna?"
@@ -2817,13 +2747,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 75,
       "original": "Tferneḍ akk medden ad amnen belli lqaɛa plate, neɣ akk medden ad ččen s uqemmum yeldi?",
       "propuesta": "Tferneḍ akk medden ad amnen belli lqaɛa d talwiḥt, neɣ akk medden ad ččen s uqemmum yeldi?"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 76,
-      "original": "Tferneḍ yal grand besoin ad d-yas notification i contacts Telegram-ik, neɣ yal ma txedmeḍ sex?",
-      "propuesta": "Tferneḍ yal ma txedmeḍ lḥaǧa-k tameqqrant yal yiwen deg Telegram-ik ad as-d-yaweḍ izen, neɣ yal ma txedmeḍ assaɣ n tuzzuft?"
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -3108,13 +3031,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "preferencias",
-      "indice": 127,
-      "original": "Tferneḍ dima ad tmeslayeḍ s marionnette n ufus, neɣ partenaire-ik kan ad yili poupée sexuelle en silicone?",
-      "propuesta": "Tferneḍ dima ad tmeslayeḍ s tṣunḍut n ufus i yettbanen am umdan, neɣ win ara yilin yid-k kan deg tayri ad yili d poupée sexuelle n silicone?"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "preferencias",
       "indice": 128,
       "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
       "propuesta": "Tferneḍ ad telseḍ aselkim n dinozavr ɣer yal ameslay n usuter n uxeddim, neɣ ad truh s uselkim n clown ɣer yal tameɣra n zwaǧ?"
@@ -3125,13 +3041,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "Tferneḍ arraw n uzrem yiwen ad izzi ɣer-k dima am waggur ɣer lqaɛa, neɣ yal ma teffɣeḍ seg uxxam ad tawiḍ tasarut seg anus n uɛudi?",
       "propuesta": "Tferneḍ yiwen n ubugqes ad izzi ɣur-k dima am waggur ɣer lqaɛa, neɣ yal ma teffɣeḍ seg uxxam ad d-tawiḍ tasarut-ik seg usekkun n uɛudi?"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 130,
-      "original": "Tferneḍ afus robot iḥemmel ad yaker, neɣ afus robot i yttwali dima ifassen n medden ɣer derrière-nsen?",
-      "propuesta": "Tferneḍ afus n robot i yettakren tiɣawsiwin, neɣ afus n robot i yetplusen aqerqur n medden dima?"
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -3160,13 +3069,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 135,
       "original": "Tferneḍ préliminaires horribles d yimdukal-ik, neɣ préliminaires incroyables d jeddi-k neɣ setti-k?",
       "propuesta": "Tferneḍ tigawin n tuzzuft uqbel assaɣ diri akked yimdukal-ik, neɣ tigawin uqbel assaɣ igerrzen akked jeddi-k d setti-k?"
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 136,
-      "original": "Tferneḍ tuɣmas deg umkan n pubis, neɣ pubis deg umkan n tuɣmas?",
-      "propuesta": "Tferneḍ ccɛer n usekkun deg umkan n tuɣmas, neɣ tuɣmas deg umkan n ccɛer n usekkun?"
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -4214,13 +4116,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "retos",
-      "indice": 4,
-      "original": "----, ---- d ---- yal yiwen ad k-iḍreb yiwet n claquette. Sakin efk-asen 1, 2 neɣ 3 gorgées am tebɣiḍ.",
-      "propuesta": "----, ---- d ---- yal yiwen ad k-iḍreb yiwet n teẓdima."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
       "indice": 5,
       "original": "----, ---- d kečč ṭṭfem ifassen u xedmem 5 squats f yiwet n tikelt. Yal ma tehḍrem, inimet «oh, ih».",
       "propuesta": "----, ---- d kečč ṭṭfem ifassen, qqimet u kkeret 5 n tikkal f yiwet n tikkelt. Yal ma tessudrem, init «oh, ih»."
@@ -4291,13 +4186,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "retos",
-      "indice": 19,
-      "original": "Sew 2 gorgées bla ifassen. Ma ur tzemreḍ ara, 4 n jaza.",
-      "propuesta": "Sew sin n yizeǧǧuyen n waman seg lkas war ma tesqedceḍ ifassen."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
       "indice": 20,
       "original": "Sew shot seg tmiḍt n ----, neɣ sew 3 gorgées.",
       "propuesta": "Ečč kra n lmakla seg temmiṭ n ----."
@@ -4308,13 +4196,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 21,
       "original": "Sew yiwen shot n vinaigre.",
       "propuesta": "Sew yiwen n lkas ameẓẓyan n lxell."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
-      "indice": 22,
-      "original": "Sew 1 gorgée bla ma tesqedceḍ ifassen.",
-      "propuesta": "Sew yiwen n yizeǧǧuy n waman seg yiwen n weḍref war ma tesqedceḍ ifassen."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -4368,23 +4249,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "retos",
-      "indice": 30,
-      "original": "Yal amurar-nniḍen ad k-iḍreb yiwet n claquette deg umkan n tfekka i yefren. Yal win yugin, kečč sew 1 gorgée.",
-      "propuesta": "Yal amurar-nniḍen ad k-iḍreb yiwet n teẓdima deg umkan n tfekka i yefren, neɣ kečč qqim u kker yiwet n tikkelt i yal amurar-nniḍen."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
       "indice": 31,
       "original": "Yal amurar-nniḍen ad yesleɣ yiwet n tikelt umkan n tfekka i yefren. Win yugin ad yesew 3 gorgées — ḥder i les limites.",
       "propuesta": "Yal amurar-nniḍen ad yelles umkan n tfekka-k i yefren. Ur tɛeddim ara tilisa."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
-      "indice": 32,
-      "original": "Bedel photo profil Telegram-ik s photo i tfernen wiyaḍ i yiḍ kamel",
-      "propuesta": "Beddel tugna n umiḍan Telegram-ik s tugna i tfernen wiyaḍ i yiḍ kamel."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -4588,13 +4455,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 63,
       "original": "Ini «kayak» s les lettres deffir ɣer zdat. Ma ur tzemreḍ ara, sew verre ameqqran n waman; ma tzemreḍ, sew 3 gorgées.",
       "propuesta": "Ini «kayak» s yisekkilen deffir ɣer zdat. Ma ur tzemreḍ ara, sew lkas n waman; ma tzemreḍ, sew lkas n waman daɣen."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
-      "indice": 65,
-      "original": "Azen i premier chat privé deg Telegram message yellan am «ḥemmleɣ-k» — ur ttḥasab ara twacult d groupes —",
-      "propuesta": "Azen i umdan amezwaru deg tebdart n yiznan n Telegram «ḥemmleɣ-k», kkes twacult d yigrawen."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -4886,13 +4746,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kab.json",
       "lista": "retos",
-      "indice": 111,
-      "original": "Wiyaḍ ad ferneḍ seg 2 ar #### n tɣawsiwin zemrent ad rkunt. Xdem tour kan s uqemmum. Ma ur tzemreḍ ara, sew.",
-      "propuesta": "Wiyaḍ ad fernen seg 2 ar #### n tɣawsiwin i izemren ad ilint yiwet ɣef tayeḍ. Xdem yiwen n umaḍal s uqemmum kan."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
       "indice": 112,
       "original": "Wiyaḍ ad k-fken laqab érotique. Seg tura akk ad k-ssiwlen s yisem-nni.",
       "propuesta": "Wiyaḍ ad k-fken laqab n tuzzuft. Seg tura medden akk ad k-ssiwlen s yisem-nni."
@@ -4952,13 +4805,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 120,
       "original": "Azen i win i yefren ----: «Ahat ass-a ad xedmeɣ threesome», sakin «Oops, erreur de destinataire»",
       "propuesta": "Azen i win i yefren ----: «Ahat iḍ-a ad sɛuɣ assaɣ n tuzzuft gar kraḍ», sakin «Ay, ɣelḍeɣ amdan»."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
-      "indice": 121,
-      "original": "Azen i contact privé wis 3 deg Telegram message i d-yessumer sex",
-      "propuesta": "Azen i umdan wis kraḍ deg tebdart n yiznan n Telegram izen i d-yessumren assaɣ n tuzzuft."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -5365,13 +5211,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 187,
       "original": "Ččar aqemmum-ik s yiwen liquide. Armi d nnuba-k, ur tettsewḍ ara ur tessefḍeḍ ara.",
       "propuesta": "Ččar aqemmum-ik s yiwet n tɣawsa izerbuben. Armi d-yas nnuba-k, ur tettbleɛeḍ ara, ur tessusufeḍ ara."
-    },
-    {
-      "ruta": "ios/game_data_kab.json",
-      "lista": "retos",
-      "indice": 188,
-      "original": "Azen vocal deg Telegram i yiwen, xdem meilleur faux orgasme-ik.",
-      "propuesta": "Azen izen s ṣṣut deg Telegram i yiwen, xdem amzun tesɛiḍ orgasme igerrzen akk."
     },
     {
       "ruta": "ios/game_data_kab.json",
@@ -14959,13 +14798,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 81,
-      "original": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tefkiḍ-d gaz.",
-      "propuesta": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tfukkeḍ-d aberraḥ."
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 83,
       "original": "Ini-d 3 n yiberdan iwakken ad tesbanḍ accident amzun d tidet.",
       "propuesta": "Ini-d 3 n yiberdan iwakken ad tesbanḍ yiwen n lexṣara amzun d tidet."
@@ -15078,13 +14910,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 114,
-      "original": "Ini-d 3 n situations ideg ara tessawleḍ «Leqbayel, avanti!»",
-      "propuesta": "Ini-d 3 n tegnatin ideg ara tessawleḍ «Tanmirt i tmurt-iw!»"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 115,
       "original": "Ini-d 3 n tikkal ideg teǧǧiḍ win yid-k deg rendez-vous ad yexleṣ facture.",
       "propuesta": "Ini-d 3 n tikkal ideg teǧǧiḍ win yid-k deg temlilit ad ixelleṣ lḥisab."
@@ -15183,13 +15008,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 141,
-      "original": "Ini-d 3 n situations diri ugar n ad tafeḍ ulac papier toilette deffir ma tfukkeḍ.",
-      "propuesta": "Ini-d 3 n tegnatin diri am mi ara texdmeḍ tazekka u ad tafeḍ ulac lkaɣeḍ n tazeqfaɣt."
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 143,
       "original": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer tmezgida zik n ṣṣbeḥ.",
       "propuesta": "Ini-d 3 n sebbat iɣef ara truḥeḍ ɣer umkan n taẓallit s uselkim n ddaw imeẓẓi."
@@ -15242,13 +15060,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 152,
       "original": "Ini-d 3 n sebbat iɣef compte OnlyFans n umurar i ɣur-k ɣer zelmaḍ ara yeddu aṭas.",
       "propuesta": "Ini-d 3 n sebbat iɣef amiḍan n OnlyFans n umurar i yellan ɣer zelmaḍ-ik yezmer ad yerbeḥ aṭas."
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "challenges123",
-      "indice": 154,
-      "original": "Ini-d 3 n sebbat iɣef ara tɛeddiḍ ɣer tama-nniḍen n ubrid.",
-      "propuesta": "Ini-d 3 n sebbat iɣef ara temlileḍ deg tayri akked yiwen n tuzzuft am kečč."
     },
     {
       "ruta": "non_ios/game_data_kab.json",
@@ -15389,13 +15200,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 185,
       "original": "Ef-d 3 n «preuves» belli Maryam ur telli ara s waṭas n «pureté» akken qqaren.",
       "propuesta": "Ef-d 3 n leḥǧuǧ belli Maryam ur teẓdig ara am wakken qqaren."
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "challenges123",
-      "indice": 186,
-      "original": "Ef-d 3 n leṣlaḥ i wakken ad terreḍ sin «boules» deg uqemmum deg yiwet n tikkelt.",
-      "propuesta": "Ef-d 3 n leṣlaḥ i wakken ad terreḍ snat n tkerḍiwin n wergaz deg uqemmum deg yiwet n tikkelt."
     },
     {
       "ruta": "non_ios/game_data_kab.json",
@@ -15603,13 +15407,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kab.json",
       "lista": "challenges123",
-      "indice": 232,
-      "original": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi tettṛuḥuḍ ɣer toilettes.",
-      "propuesta": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi ara texdmeḍ tazekka."
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "challenges123",
       "indice": 234,
       "original": "Ini-d 3 n tɣawsiwin i d-yettbanen «s tidet» ugar n yidmaren n silicone deg reality shows.",
       "propuesta": "Ini-d 3 n tɣawsiwin i d-yettbanen s tidet ugar n yidmaren n silicone deg wahil n tilibizyu n timliliyin n tayri."
@@ -15648,13 +15445,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 243,
       "original": "Ini-d 3 n tɣawsiwin i txeddmen xir wid n yidurar n Leqbayel ɣef wid n saḥel — neɣ inversement, fren kečč.",
       "propuesta": "Ini-d 3 n tɣawsiwin i xeddmen wid n wenẓul xir n wid n ugafa."
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "challenges123",
-      "indice": 248,
-      "original": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi telliḍ deg toilettes.",
-      "propuesta": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi ara texdmeḍ tazekka."
     },
     {
       "ruta": "non_ios/game_data_kab.json",
@@ -16779,13 +16569,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kab.json",
       "lista": "preferencias",
-      "indice": 3,
-      "original": "Tferneḍ ad tesweḍ shot seg tmezzuɣt yesɛan acebbub, neɣ ad tesmeɣreḍ s yiles akked yiwen ur nesɛi ara tuɣmas?",
-      "propuesta": "Tferneḍ ad tesweḍ lkas ameẓẓyan seg temmiṭ yesɛan ccɛer, neɣ ad tsudneḍ s yiles yiwen ur nesɛi ara tuɣmas?"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "preferencias",
       "indice": 4,
       "original": "Yal tikelt ara tɛeṭseḍ ad ibeddel sex-ik, neɣ ur tettissineḍ ara ad tferqeḍ gar bébé d umɣar?",
       "propuesta": "Tferneḍ yal tikkelt ara tɛeṭseḍ ad ibeddel ljins-ik, neɣ ur tezmireḍ ara ad tferqeḍ gar aqcic ameẓẓyan d ugato ameẓẓyan?"
@@ -16831,13 +16614,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 11,
       "original": "Tferneḍ ad tḥesbeḍ partenaire-ik ixeddɛek ur ixeddɛ ara, neɣ ad k-ixdeɛ s tidet ur tettissineḍ ara i lebda?",
       "propuesta": "Tferneḍ ad tɣileḍ win yid-k deg tayri ixdeɛ-k xas ur k-ixdiɛ ara, neɣ ad k-ixdeɛ s tidet u ur teẓriḍ ara i lebda?"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 12,
-      "original": "Tferneḍ ad teldiḍ like par erreur ɣef photo taqburt n ex-ik, neɣ ad tazneḍ photo nue par erreur ɣer groupe Telegram n service?",
-      "propuesta": "Tferneḍ s tuccḍa ad tessemenyifeḍ tugna taqburt n win yid-k yellan zik, neɣ ad tazneḍ tugna n yiman-ik ɛaryan ɣer ugraw Telegram n uxeddim?"
     },
     {
       "ruta": "non_ios/game_data_kab.json",
@@ -17115,13 +16891,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kab.json",
       "lista": "preferencias",
-      "indice": 64,
-      "original": "Tferneḍ copie n yal message Telegram-ik ad truḥ ɣer partenaire-ik, neɣ humeur-ik yal ass ad yessefrek-it hamster?",
-      "propuesta": "Tferneḍ yal izen i tazneḍ deg Telegram ad t-yaweḍ daɣen win yid-k deg tayri, neɣ yal ass hamster ad yefren ma ad tesɛuḍ ass yelhan neɣ ass diri?"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "preferencias",
       "indice": 67,
       "original": "Tferneḍ aseggas kamel yal vocal i d-k-yusan ad yili 10 minutes+, neɣ yal semaine ad twaliḍ ex-ik akked nouveau partenaire-is deg photo?",
       "propuesta": "Tferneḍ aseggas kamel yal izen s ṣṣut i d-k-yusan ad yili ugar n 10 n ddqayeq, neɣ yal ddurt ad twaliḍ win yid-k yellan zik akked win yid-s amaynut deg tugna?"
@@ -17181,13 +16950,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "Tferneḍ akk medden ad amnen belli lqaɛa plate, neɣ akk medden ad ččen s uqemmum yeldi?",
       "propuesta": "Tferneḍ akk medden ad amnen belli lqaɛa d talwiḥt, neɣ akk medden ad ččen s uqemmum yeldi?"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 80,
-      "original": "Tferneḍ yal grand besoin ad d-yas notification i contacts Telegram-ik, neɣ yal ma txedmeḍ sex?",
-      "propuesta": "Tferneḍ yal ma txedmeḍ lḥaǧa-k tameqqrant yal yiwen deg Telegram-ik ad as-d-yaweḍ izen, neɣ yal ma txedmeḍ assaɣ n tuzzuft?"
     },
     {
       "ruta": "non_ios/game_data_kab.json",
@@ -17493,13 +17255,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kab.json",
       "lista": "preferencias",
-      "indice": 134,
-      "original": "Tferneḍ dima ad tmeslayeḍ s marionnette n ufus, neɣ partenaire-ik kan ad yili poupée sexuelle en silicone?",
-      "propuesta": "Tferneḍ dima ad tmeslayeḍ s tṣunḍut n ufus i yettbanen am umdan, neɣ win ara yilin yid-k kan deg tayri ad yili d poupée sexuelle n silicone?"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "preferencias",
       "indice": 135,
       "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
       "propuesta": "Tferneḍ ad telseḍ aselkim n dinozavr ɣer yal ameslay n usuter n uxeddim, neɣ ad truh s uselkim n clown ɣer yal tameɣra n zwaǧ?"
@@ -17510,13 +17265,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 136,
       "original": "Tferneḍ arraw n uzrem yiwen ad izzi ɣer-k dima am waggur ɣer lqaɛa, neɣ yal ma teffɣeḍ seg uxxam ad tawiḍ tasarut seg anus n uɛudi?",
       "propuesta": "Tferneḍ yiwen n ubugqes ad izzi ɣur-k dima am waggur ɣer lqaɛa, neɣ yal ma teffɣeḍ seg uxxam ad d-tawiḍ tasarut-ik seg usekkun n uɛudi?"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 137,
-      "original": "Tferneḍ afus robot iḥemmel ad yaker, neɣ afus robot i yttwali dima ifassen n medden ɣer derrière-nsen?",
-      "propuesta": "Tferneḍ afus n robot i yettakren tiɣawsiwin, neɣ afus n robot i yetplusen aqerqur n medden dima?"
     },
     {
       "ruta": "non_ios/game_data_kab.json",
@@ -17545,13 +17293,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 142,
       "original": "Tferneḍ préliminaires horribles d yimdukal-ik, neɣ préliminaires incroyables d jeddi-k neɣ setti-k?",
       "propuesta": "Tferneḍ tigawin n tuzzuft uqbel assaɣ diri akked yimdukal-ik, neɣ tigawin uqbel assaɣ igerrzen akked jeddi-k d setti-k?"
-    },
-    {
-      "ruta": "non_ios/game_data_kab.json",
-      "lista": "preferencias",
-      "indice": 143,
-      "original": "Tferneḍ tuɣmas deg umkan n pubis, neɣ pubis deg umkan n tuɣmas?",
-      "propuesta": "Tferneḍ ccɛer n usekkun deg umkan n tuɣmas, neɣ tuɣmas deg umkan n ccɛer n usekkun?"
     },
     {
       "ruta": "non_ios/game_data_kab.json",
@@ -29662,6 +29403,293 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "aglim-inna",
       "propuesta": "jus"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Ini-d 3 n tiḥeǧǧa iwakken ur d-tarraḍ ara i izen aneggaru deg Telegram.",
+      "propuesta": "Ini-d 3 n tiḥeǧǧa iwakken ur d-tarraḍ ara i izen aneggaru deg WhatsApp."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tefkiḍ-d gaz.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad teffreḍ awriḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Ini-d 3 n situations ideg ara tessawleḍ «Leqbayel, avanti!»",
+      "propuesta": "Ini-d 3 n tegnatin ideg ara d-tessiwleḍ «Ad tidir tmurt-iw!»"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Ini-d 3 n situations diri ugar n ad tafeḍ ulac papier toilette deffir ma tfukkeḍ.",
+      "propuesta": "Ini-d 3 n tegnatin n diri am mi ara txedmeḍ lḥaǧa-k tameqqrant u ad tafeḍ ulac lkaɣeḍ n toilette."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Ini-d 3 n sebbat iɣef ara tesfuḥeḍ afus-ik deffir ma tḥukkeḍ taẓekka-k.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara tesfuḥeḍ afus-ik deffir ma tḥukkeḍ aqerqur-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ini-d 3 n sebbat iɣef ara tɛeddiḍ ɣer tama-nniḍen n ubrid.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara temlileḍ deg tayri akked yiwen n ljins-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Ef-d 3 n leṣlaḥ i wakken ad terreḍ sin «boules» deg uqemmum deg yiwet n tikkelt.",
+      "propuesta": "Ef-d 3 n leṣlaḥ iwakken ad terreḍ sin n testicules deg uqemmum deg yiwet n tikkelt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi tettṛuḥuḍ ɣer toilettes.",
+      "propuesta": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi ara txedmeḍ lḥaǧa-k tameqqrant."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi telliḍ deg toilettes.",
+      "propuesta": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi ara txedmeḍ lḥaǧa-k tameqqrant."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Tferneḍ ad tesweḍ shot seg tmezzuɣt yesɛan acebbub, neɣ ad tesmeɣreḍ s yiles akked yiwen ur nesɛi ara tuɣmas?",
+      "propuesta": "Tferneḍ ad tesweḍ lkas ameẓẓyan seg timiṭ yesɛan ccɛer neɣ ad tsudneḍ s yiles yiwen ur nesɛi ara tuɣmas?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Tferneḍ ad teldiḍ like par erreur ɣef photo taqburt n ex-ik, neɣ ad tazneḍ photo nue par erreur ɣer groupe Telegram n service?",
+      "propuesta": "Tferneḍ s tuccḍa ad tessemenyifeḍ tugna taqburt n win yid-k yellan zik, neɣ ad tazneḍ tugna n yiman-ik ɛaryan ɣer ugraw WhatsApp n uxeddim?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Tferneḍ copie n yal message Telegram-ik ad truḥ ɣer partenaire-ik, neɣ humeur-ik yal ass ad yessefrek-it hamster?",
+      "propuesta": "Tferneḍ yal izen i tazneḍ deg WhatsApp ad t-yaweḍ daɣen win yid-k deg tayri, neɣ yal ass hamster ad yefren ma ad tesɛuḍ ass yelhan neɣ ass diri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Tferneḍ yal grand besoin ad d-yas notification i contacts Telegram-ik, neɣ yal ma txedmeḍ sex?",
+      "propuesta": "Tferneḍ yal ma txedmeḍ lḥaǧa-k tameqqrant yal yiwen deg WhatsApp-ik ad as-d-yaweḍ izen, neɣ yal ma txedmeḍ assaɣ n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Tferneḍ dima ad tmeslayeḍ s marionnette n ufus, neɣ partenaire-ik kan ad yili poupée sexuelle en silicone?",
+      "propuesta": "Tferneḍ dima ad tmeslayeḍ s tɣawsa n wurar s ufus i yettbanen am umdan, neɣ win ara yilin yid-k kan deg tayri ad yili d poupée sexuelle n silicone?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Tferneḍ afus robot iḥemmel ad yaker, neɣ afus robot i yttwali dima ifassen n medden ɣer derrière-nsen?",
+      "propuesta": "Tferneḍ aɣil n robot i yettakren tiɣawsiwin, neɣ aɣil n robot i yeṭṭafen aqerqur n medden dima?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Tferneḍ tuɣmas deg umkan n pubis, neɣ pubis deg umkan n tuɣmas?",
+      "propuesta": "Tferneḍ ccɛer n yiḥricen n tuzzuft deg umkan n tuɣmas-ik, neɣ tuɣmas deg umkan n ccɛer n yiḥricen n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- d ---- yal yiwen ad k-iḍreb yiwet n claquette. Sakin efk-asen 1, 2 neɣ 3 gorgées am tebɣiḍ.",
+      "propuesta": "----, ---- d ---- yal yiwen ad k-iḍreb yiwen n ubeqqa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Sew 2 gorgées bla ifassen. Ma ur tzemreḍ ara, 4 n jaza.",
+      "propuesta": "Jɣem aman seg lkas snat n tikkal war ma tesqedceḍ ifassen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Sew 1 gorgée bla ma tesqedceḍ ifassen.",
+      "propuesta": "Jɣem aman seg yiwen n weḍref yiwet n tikkelt war ma tesqedceḍ ifassen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Yal amurar-nniḍen ad k-iḍreb yiwet n claquette deg umkan n tfekka i yefren. Yal win yugin, kečč sew 1 gorgée.",
+      "propuesta": "Yal amurar-nniḍen ad k-iḍreb yiwen n ubeqqa deg umkan n tfekka i yefren, neɣ kečč qqim u kker yiwet n tikkelt i yal amurar-nniḍen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Bedel photo profil Telegram-ik s photo i tfernen wiyaḍ i yiḍ kamel",
+      "propuesta": "Beddel tugna n umiḍan WhatsApp-ik s tugna i tfernen wiyaḍ i yiḍ kamel."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Azen i premier chat privé deg Telegram message yellan am «ḥemmleɣ-k» — ur ttḥasab ara twacult d groupes —",
+      "propuesta": "Azen i umdan amezwaru deg tebdart n yiznan n WhatsApp «ḥemmleɣ-k», kkes twacult d yigrawen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Wiyaḍ ad ferneḍ seg 2 ar #### n tɣawsiwin zemrent ad rkunt. Xdem tour kan s uqemmum. Ma ur tzemreḍ ara, sew.",
+      "propuesta": "Wiyaḍ ad fren gar 2 d #### n tɣawsiwin i izemren ad ttwasersent yiwet ɣef tayeḍ. Sers-itent yiwet ɣef tayeḍ s uqemmum kan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Azen i contact privé wis 3 deg Telegram message i d-yessumer sex",
+      "propuesta": "Azen i umdan wis kraḍ deg tebdart n yiznan n WhatsApp izen i d-yessumren assaɣ n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Azen vocal deg Telegram i yiwen, xdem meilleur faux orgasme-ik.",
+      "propuesta": "Azen izen s ṣṣut deg WhatsApp i yiwen, xdem amzun tesɛiḍ orgasme igerrzen akk."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Ini-d 3 n tiḥeǧǧa iwakken ur d-tarraḍ ara i izen aneggaru deg Telegram.",
+      "propuesta": "Ini-d 3 n tiḥeǧǧa iwakken ur d-tarraḍ ara i izen aneggaru deg WhatsApp."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "Ini-d 3 n yiberdan iwakken ur d-yettban ara belli tefkiḍ-d gaz.",
+      "propuesta": "Ini-d 3 n yiberdan iwakken ad teffreḍ awriḍ."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Ini-d 3 n situations ideg ara tessawleḍ «Leqbayel, avanti!»",
+      "propuesta": "Ini-d 3 n tegnatin ideg ara d-tessiwleḍ «Ad tidir tmurt-iw!»"
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Ini-d 3 n situations diri ugar n ad tafeḍ ulac papier toilette deffir ma tfukkeḍ.",
+      "propuesta": "Ini-d 3 n tegnatin n diri am mi ara txedmeḍ lḥaǧa-k tameqqrant u ad tafeḍ ulac lkaɣeḍ n toilette."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Ini-d 3 n sebbat iɣef ara tesfuḥeḍ afus-ik deffir ma tḥukkeḍ taẓekka-k.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara tesfuḥeḍ afus-ik deffir ma tḥukkeḍ aqerqur-ik."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ini-d 3 n sebbat iɣef ara tɛeddiḍ ɣer tama-nniḍen n ubrid.",
+      "propuesta": "Ini-d 3 n sebbat iɣef ara temlileḍ deg tayri akked yiwen n ljins-ik."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Ef-d 3 n leṣlaḥ i wakken ad terreḍ sin «boules» deg uqemmum deg yiwet n tikkelt.",
+      "propuesta": "Ef-d 3 n leṣlaḥ iwakken ad terreḍ sin n testicules deg uqemmum deg yiwet n tikkelt."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi tettṛuḥuḍ ɣer toilettes.",
+      "propuesta": "Ini-d 3 n tɣawsiwin iɣef tettxemmimeḍ mi ara txedmeḍ lḥaǧa-k tameqqrant."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi telliḍ deg toilettes.",
+      "propuesta": "Ini-d 3 n tɣawsiwin i tzemreḍ ad txedmeḍ mi ara txedmeḍ lḥaǧa-k tameqqrant."
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Tferneḍ ad tesweḍ shot seg tmezzuɣt yesɛan acebbub, neɣ ad tesmeɣreḍ s yiles akked yiwen ur nesɛi ara tuɣmas?",
+      "propuesta": "Tferneḍ ad tesweḍ lkas ameẓẓyan seg timiṭ yesɛan ccɛer neɣ ad tsudneḍ s yiles yiwen ur nesɛi ara tuɣmas?"
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Tferneḍ ad teldiḍ like par erreur ɣef photo taqburt n ex-ik, neɣ ad tazneḍ photo nue par erreur ɣer groupe Telegram n service?",
+      "propuesta": "Tferneḍ s tuccḍa ad tessemenyifeḍ tugna taqburt n win yid-k yellan zik, neɣ ad tazneḍ tugna n yiman-ik ɛaryan ɣer ugraw WhatsApp n uxeddim?"
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Tferneḍ copie n yal message Telegram-ik ad truḥ ɣer partenaire-ik, neɣ humeur-ik yal ass ad yessefrek-it hamster?",
+      "propuesta": "Tferneḍ yal izen i tazneḍ deg WhatsApp ad t-yaweḍ daɣen win yid-k deg tayri, neɣ yal ass hamster ad yefren ma ad tesɛuḍ ass yelhan neɣ ass diri?"
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Tferneḍ yal grand besoin ad d-yas notification i contacts Telegram-ik, neɣ yal ma txedmeḍ sex?",
+      "propuesta": "Tferneḍ yal ma txedmeḍ lḥaǧa-k tameqqrant yal yiwen deg WhatsApp-ik ad as-d-yaweḍ izen, neɣ yal ma txedmeḍ assaɣ n tuzzuft?"
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Tferneḍ dima ad tmeslayeḍ s marionnette n ufus, neɣ partenaire-ik kan ad yili poupée sexuelle en silicone?",
+      "propuesta": "Tferneḍ dima ad tmeslayeḍ s tɣawsa n wurar s ufus i yettbanen am umdan, neɣ win ara yilin yid-k kan deg tayri ad yili d poupée sexuelle n silicone?"
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Tferneḍ afus robot iḥemmel ad yaker, neɣ afus robot i yttwali dima ifassen n medden ɣer derrière-nsen?",
+      "propuesta": "Tferneḍ aɣil n robot i yettakren tiɣawsiwin, neɣ aɣil n robot i yeṭṭafen aqerqur n medden dima?"
+    },
+    {
+      "ruta": "non_ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Tferneḍ tuɣmas deg umkan n pubis, neɣ pubis deg umkan n tuɣmas?",
+      "propuesta": "Tferneḍ ccɛer n yiḥricen n tuzzuft deg umkan n tuɣmas-ik, neɣ tuɣmas deg umkan n ccɛer n yiḥricen n tuzzuft?"
     }
   ],
   "siguiente": null
