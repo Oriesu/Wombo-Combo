@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          159
+          179
         ]
       ]
     },
@@ -1569,12 +1569,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "ಮಗುವಿಗೆ ಯಾವ ಹೆಸರು ಬೇಕಾದರೂ ಇಡಬಹುದಾದರೆ ಏನು ಇಡುತ್ತೀಯ?",
       "propuesta": "ಮಗುವಿಗೆ ಜಗತ್ತಿನ ಯಾವುದಾದರೂ ಒಂದು ಊರು ಅಥವಾ ಜಾಗದ ಹೆಸರನ್ನೇ ಇಡಬೇಕಾದರೆ ಯಾವುದು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "ಸ್ವೀಕರಿಸುವ ಬದಿನಲ್ಲಿ ಅನಲ್ ಸೆಕ್ಸ್ ನಿನಗೆ ಇಷ್ಟವೇ?",
+      "propuesta": "ಅನಲ್ ಸೆಕ್ಸ್‌ನಲ್ಲಿ ನಿನ್ನ ಗುದದಲ್ಲಿ ಲಿಂಗ ಹಾಕಿಸಿಕೊಳ್ಳುವುದು ಇಷ್ಟವೇ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ಯಾರಾದರೂ ನಿನ್ನ ಮೇಲೆ ಉಗುಳು ಮಾಡಿದ್ದಾರಾ ಅಥವಾ ನೀನು ಯಾರ ಮೇಲಾದರೂ?",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ಯಾರಾದರೂ ನಿನ್ನ ಮೇಲೆ ಉಗುಳಿದ್ದಾರಾ ಅಥವಾ ನೀನು ಯಾರ ಮೇಲಾದರೂ ಉಗುಳಿದ್ದೀಯಾ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "ನಿನ್ನ ಗುದದ್ವಾರನಲ್ಲಿ ಏನಾದರೂ ಹಾಕಿದ್ದೀಯಾ?",
+      "propuesta": "ನಿನ್ನ ಗುದದ್ವಾರದಲ್ಲಿ ಏನಾದರೂ ಹಾಕಿಕೊಂಡಿದ್ದೀಯಾ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "ಪಾರ್ಟ್‌ನರ್ ಪೋರ್ನ್ ನಟ ಆಗಿದ್ದರೆ ನಿನಗೆ ಸಮಸ್ಯೆ ಆಗುತ್ತದೆಯಾ?",
+      "propuesta": "ಪಾರ್ಟ್ನರ್ ಪೋರ್ನ್ ನಟ ಅಥವಾ ನಟಿಯಾಗಿದ್ದರೆ ನಿನಗೆ ಸಮಸ್ಯೆಯಾಗುತ್ತದೆಯಾ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "ನೀವೆಲ್ಲ ಪಾರ್ಟಿಗೆ ಹೋಗುತ್ತಿದ್ದೀರಿ: ಯಾರು ಮೊದಲು ಮಲಗುತ್ತಾರೆ, ಯಾರಿಗೆ ಮದ್ಯ ವಿಷಬಾಧೆ ಆಗುತ್ತದೆ, ಯಾರು ನಿರೂಪಕ ಜೊತೆ ಮಲಗುತ್ತಾರೆ?",
+      "propuesta": "ನೀವೆಲ್ಲ ಪಾರ್ಟಿಗೆ ಹೋಗ್ತಿದ್ದೀರಿ: ಯಾರು ಮೊದಲು ಮಲಗುತ್ತಾರೆ, ಯಾರಿಗೆ ಕುಡಿದು ಕೋಮಾ ಬರುತ್ತದೆ, ಯಾರು ಪಾರ್ಟಿ ಆಯೋಜಿಸಿದವರ ಜೊತೆ ಮಲಗುತ್ತಾರೆ?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    160
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
