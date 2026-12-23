@@ -78,13 +78,561 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_CARIBE.json": "de3e39d2d8257427719c2c93998baf433a5a7fb1"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Take turns naming famous SpongeBob SquarePants quotes",
+      "propuesta": "Take turns naming famous quotes from SpongeBob SquarePants"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Remember the questions, sentences or challenges from the last 3 turns",
+      "propuesta": "Recall the questions, statements or challenges from the last 3 turns"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Name 3 things more fake than a free-phone giveaway on social media",
+      "propuesta": "Name 3 things more fake than a free-phone giveaway on Instagram"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Name 3 things you hated as a child but love now",
+      "propuesta": "Name 3 things that disgusted you as a child but you love now"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Name 3 things you would give to someone you're flirting with",
+      "propuesta": "Name 3 things you'd give someone you've been seeing"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Name 3 things you love getting wet",
+      "propuesta": "Name 3 things you love to get wet"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Name 3 ways to say you really need to poop",
+      "propuesta": "Name 3 ways to say you really need to take a shit"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Name 3 ways to make last night's hookup leave your place",
+      "propuesta": "Name 3 ways to get last night's date to leave your place"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Name 3 things a bartender might say while serving a beer",
+      "propuesta": "Name 3 typical pick-up lines a player would use"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Name 3 moments when you let your date pay",
+      "propuesta": "Name 3 times when you let your date pay"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Name 3 truly embarrassing moments you had as a child",
+      "propuesta": "Name 3 truly embarrassing things we did as children"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Name 3 reasons to have hemorrhoids",
+      "propuesta": "Name 3 reasons you might get hemorrhoids"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Name 3 things as awful as pooping and finding there is no toilet paper",
+      "propuesta": "Name 3 things as awful as taking a shit and finding there's no toilet paper"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Name 3 reasons to poop in your hand",
+      "propuesta": "Name 3 reasons to shit in your hand"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Name 3 reasons why you might switch your sexual orientation",
+      "propuesta": "Name 3 reasons you would date someone of your own gender"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Give 3 reasons why the group's biggest goody-two-shoes might not be so innocent after all",
+      "propuesta": "Give 3 arguments that the Virgin Mary wasn't so innocent after all"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Give 3 reasons to meet your friend's ex",
+      "propuesta": "Give 3 reasons to meet up with your friend's ex"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Give 3 reasons to sleep with both the father and the son, but not the Holy Spirit",
+      "propuesta": "Give 3 reasons to sleep with both the father and the son (but not the Holy Spirit)"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Name 3 things more real than the boobs on Love Island",
+      "propuesta": "Name 3 things more real than the boobs on Love Link Caribbean"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Name 3 things your grandmother always says",
+      "propuesta": "Name 3 phrases your grandmother always says"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Name 3 moments when you squeeze your butt",
+      "propuesta": "Name 3 moments when you clench your butt cheeks"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Name 3 places where you can get it wet",
+      "propuesta": "Name 3 places where you could get your dick wet"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Name 3 friends you have already seen or would see naked",
+      "propuesta": "Name 3 friends you've already seen naked or would like to see naked"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Name 3 reasons you might catch COVID-19",
+      "propuesta": "Name 3 reasons you'd be willing to catch COVID-19"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Name 3 shows on commercial TV that aren't trash TV",
+      "propuesta": "Name 3 shows on Caribbean TV that aren't trash TV"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Who is most likely to appear on Big Brother?",
+      "propuesta": "Who is most likely to appear on a reality show like Big Brother?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Who is most likely to say 'I am not racist, but...' ?",
+      "propuesta": "Who is most likely to say 'I'm not racist, but...'?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Who is most likely to still be hot at 70?",
+      "propuesta": "Who is most likely to be the hottest at 70?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Who is most likely to last no time in bed?",
+      "propuesta": "Who is most likely to last no time at all in bed?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Who is most likely to lose their virginity the latest?",
+      "propuesta": "Who is most likely to lose their virginity last?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Who is most likely to secretly be obsessive about everything?",
+      "propuesta": "Who is most likely to be secretly obsessive?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Who is most likely to post a photo without caring whether everyone else looks terrible?",
+      "propuesta": "Who is most likely to post a photo on social media without caring whether everyone else looks good?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Who is most likely to help you while you hug the toilet?",
+      "propuesta": "Who is most likely to help you while you're hugging the toilet?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Only be able to walk while slipping around or only crawl?",
+      "propuesta": "Only be able to walk by slipping and sliding or only be able to crawl?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Wake up in the trunk of a car with no idea how you got there or open your own trunk and find someone sleeping inside?",
+      "propuesta": "Wake up in the trunk of a car with no idea how you got there or open the trunk of your own car and find someone sleeping inside?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Win 50 grand or have your best friend win a million?",
+      "propuesta": "Win US$50,000 or have your best friend win US$1 million?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Pee out a grape or poop out a pineapple?",
+      "propuesta": "Piss out a grape or shit out a pineapple?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Pee yourself whenever you laugh or poop yourself whenever you get scared?",
+      "propuesta": "Piss yourself whenever you laugh or shit yourself whenever you get scared?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Every time your national team scores, the nearest person hits you hard, or live in a world where Messi was born in Brazil and Brazil won the 2010 World Cup?",
+      "propuesta": "Every time your national team scores, the nearest person hits you hard, or live in a world where Messi was born in France and France won the 2022 World Cup?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Have the Louvre open an exhibition about your entire love life or sleep inside a garbage truck for a month?",
+      "propuesta": "Have a major national art gallery open an exhibition about your entire love life or sleep inside a garbage truck for a month?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Have all your WhatsApp contacts get a notification every time you poop or every time you have sex?",
+      "propuesta": "Have all your WhatsApp contacts get a notification every time you take a shit or every time you have sex?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Be enslaved by a kind millionaire or be the partner of a complete asshole?",
+      "propuesta": "Be the slave of a kind millionaire or be the partner of a complete asshole?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Be a happy homeless person in a Democratic Midwestern state or be Hitler two years before his suicide?",
+      "propuesta": "Be a happy homeless person in a major city or be Hitler two years before his suicide?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Have you ever hooked up with several people in the same night?",
+      "propuesta": "Have you ever made out with several people in the same night?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "How many people have you hooked up with?",
+      "propuesta": "How many people have you made out with?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "What is the most uncomfortable place where you have had to poop?",
+      "propuesta": "What is the most uncomfortable place where you've had to take a shit?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "You are in danger and call 2 players: who answers immediately and who replies a week later?",
+      "propuesta": "You're in danger and call 2 players: who picks up right away and who gets back to you a week later?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Have you ever pooped somewhere that wasn't a bathroom? Where?",
+      "propuesta": "Have you ever taken a shit somewhere that wasn't a bathroom? Where?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "How old were you when you had your first kiss?",
+      "propuesta": "At what age did you have your first kiss?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "What would you do if you accidentally sent a nude to your class or work group and couldn't delete it?",
+      "propuesta": "What would you do if you accidentally sent a nude to your class or work group chat and couldn't delete it?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "What would you do if someone threatened to reveal your biggest secret unless you paid them €10,000?",
+      "propuesta": "What would you do if someone threatened to reveal your biggest secret unless you paid them US$10,000?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "What would you do if someone offered you €5,000 to perform a striptease in front of 100 people?",
+      "propuesta": "What would you do if someone offered you US$5,000 to perform a striptease in front of 100 people?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Would you break up with your partner for $1,000,000?",
+      "propuesta": "Would you break up with your partner for US$1 million?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "If you were stuck on an island for 3 days, which player would you take with you?",
+      "propuesta": "If you were stranded on an island for 3 days, which player would you take with you?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "If you got €1 for every person you have hooked up with, what could you buy right now?",
+      "propuesta": "If you got US$1 for every person you have made out with, what could you buy right now?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Would you eat a cockroach for €300? If not, how much would it take?",
+      "propuesta": "Would you eat a cockroach for US$300? How much would it take?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Would you tattoo ----'s face on yourself for €50,000?",
+      "propuesta": "Would you tattoo ----'s face on yourself for US$50,000?"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Guess 5 things inside a bag or backpack chosen by the other players. One light tap on the back of your head for every wrong guess",
+      "propuesta": "Guess 5 things inside a bag or backpack chosen by the other players. Get a slap on the back of your head for every wrong guess"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Dance tango with ----.",
+      "propuesta": "Dance salsa with ----."
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Every other player gives you one slap on any body part they choose or does a squat for each player",
+      "propuesta": "Every other player gives you one slap on a body part of their choice, or you do one squat per other player."
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Whenever a girl wants to go to the bathroom, carry her there and back on your back",
+      "propuesta": "Whenever a girl wants to go to the bathroom, give her a piggyback ride there and back"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "For 2 rounds, you and the player opposite you do both challenges",
+      "propuesta": "For 2 rounds, you and the player opposite you do each other's challenges"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "For the next 2 rounds, move in slow motion",
+      "propuesta": "For the next 2 rounds, act in slow motion"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "For one round, you and ---- must stay hugging",
+      "propuesta": "For one round, you and ---- must stay in each other's arms"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Look ---- in the eyes and take turns saying your best rapper lines. The first to laugh or get stuck loses",
+      "propuesta": "Look ---- in the eyes and take turns saying your best lines from reggaeton artists. The first to laugh or get stuck loses"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Show the last 3 photos in your gallery",
+      "propuesta": "Let the other players see the last 3 photos in your phone's gallery"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Take your shirt off for one turn",
+      "propuesta": "Take your shirt off until your next turn"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "End every sentence with 'bro' for one round",
+      "propuesta": "End every sentence with 'man' for one round"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Suck it: do #### burpees",
+      "propuesta": "Suck it up: do #### burpees"
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Each team chooses the player with the best thighs. They compete to do the most squats in 20 seconds.",
+      "propuesta": "Each team chooses the player with the best thighs. The representative who does the most squats in 20 seconds wins."
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "The team that can sing the most Eurovision song choruses together wins.",
+      "propuesta": "The team that can sing the most choruses from soca songs together wins."
+    },
+    {
+      "ruta": "ios/game_data_en_CARIBE.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Who has the earliest morning alarm? Their team loses the round.",
+      "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "yoNuncaFrases",
     0
   ]
 }
