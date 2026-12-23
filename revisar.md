@@ -108,7 +108,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          179
+          251
         ]
       ]
     },
@@ -6134,12 +6134,488 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Xlẽ message sia message si nàxɔ le gbe gã me le round 3 me",
       "propuesta": "Xlẽ gbedeasi ɖe sia ɖe si nàxɔ le gbe gã me le fefe ƒe ɣeyiɣi etɔ̃ me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Tsitre eye wɔ abe Cupid si le aŋutrɔ ƒum ɖe player eve si nètia ŋu ene. Ele be woagbugbɔ nu alo nano sip 3",
+      "propuesta": "Tsi tre eye wɔ abe Cupid si le aŋutrɔ ƒum ɖe fefewɔla eve si nètia ŋu ene. Ele be woatu nu na nɔewo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Ƒo telefon na ame aɖe random eye wɔ ame tsitsi si orgasm le va ƒe nɔnɔme",
+      "propuesta": "Ƒo telefon na ame aɖe si nètia màbu ŋuti o eye wɔ ametsitsi si gbɔdɔdɔ ƒe dzidzɔ gãtɔ le vem la ƒe nɔnɔme."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Ƒo telefon na stranger aɖe eye gblɔ le serious me be 'Míewu e. Nu kae míawɔ kple corpse la?'",
+      "propuesta": "Ƒo telefon na ame aɖe si mènye nyam o, eye gblɔ le nyateƒeme be «Míewu e vɔ. Nu kae míawɔ kple kukua la?»"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Ƒo telefon na family member aɖe eye na wòaxɔe se be nèle fu me alo nèna ame aɖe le fu me",
+      "propuesta": "Ƒo telefon na wò ƒometɔ aɖe eye na wòaxɔe se be fu le wò alo nèna ame aɖe xɔ fu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Ƒo telefon na number random aɖe eye order pizza. Yi edzi nàbiae gɔ̃ hã ne wogblɔ be number vodadae",
+      "propuesta": "Ƒo telefon na xexlẽdzesi ɖe sia ɖe eye bia pizza. Yi biabia la dzi ne wogblɔ be xexlẽdzesi vodadae gɔ̃ hã."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Ƒo telefon na contact gbãtɔ si ƒe ŋkɔ dze egɔme kple M, negbe Mum, eye dzi 'Happy Birthday'. Ne èwɔe la, tia player ɖeka nano eƒe glass la katã",
+      "propuesta": "Ƒo telefon na ame gbãtɔ si le wò telefon me eye eƒe ŋkɔ dze egɔme kple M (dada meli o), eye dzi «Happy Birthday». Ne èwɔe la, tia ame aɖe be wòadzi ha bubu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Yɔ wò nu kple liquid ɖe sia ɖe. Megame alo tu o va se ɖe wò tour bubu",
+      "propuesta": "Yɔ wò nu kple tsi ƒomevi ɖe sia ɖe. Mègame alo natu o vaseɖe fefe la nagava wò gbɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Ðo WhatsApp voice message na ame aɖe esi nèwɔ abe orgasm nyuitɔ le ŋuwò ene",
+      "propuesta": "Ɖo WhatsApp ƒe gbedeasi kple gbe na ame aɖe, eye wɔ abe gbɔdɔdɔ ƒe dzidzɔ nyuitɔ gãtɔ le ŋuwò ene."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "Tu wò ŋkuwo le round ɖeka me",
+      "propuesta": "Tu ŋkuwo le fefe ƒe ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Tsɔ ice cube de wò shirt me eye ɖe mɔ nanɔ afima va se ɖe esime wòablanu",
+      "propuesta": "Tsɔ tsikpe ɖeka de wò ŋgɔwu me eye nàgblẽe ɖi afima vaseɖe esime wòatrɔ zu tsi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Kpɔ ---- ƒe ŋku me eye miatrɔ egbe egbe miagblɔ miaƒe rapper line nyuitɔwo. Ame gbãtɔ si ako nu alo wò word abu la nano",
+      "propuesta": "Kpɔ ---- ƒe ŋku me eye miatrɔ nu, ame ɖeka megbe ame bubu, miagblɔ Afrobeats hadzila ƒe nya nyuitɔwo. Ame gbãtɔ si ako nu alo awɔ vodada la ƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Kpɔ dzi, tsɔ card ɖo wò ŋgɔ eye na wòadze wò nu me asi manɔmee. Ne edze la, no",
+      "propuesta": "Kpɔ dzi, tsɔ agbalẽvi aɖe ɖo ŋgɔwò eye na wòadze nuwò me màzã asiwò o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Fia photo mamlɛtɔ etɔ̃ le wò gallery",
+      "propuesta": "Fia foto mamlɛtɔ etɔ̃ le wò telefon ƒe foto dzraɖoƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Yi edzi nàƒo asi le round ɖeka me",
+      "propuesta": "Ƒo asi màdzudzɔ o le fefe ƒe ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Meɖe busunya o va se ɖe wò tour bubu",
+      "propuesta": "Mègblɔ busunya aɖeke o vaseɖe fefe la nagava wò gbɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Meƒo nu le round ɖeka me o",
+      "propuesta": "Mèƒo nu o le fefe ƒe ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Meɖe ŋku le second 30 me o",
+      "propuesta": "Mèɖe ŋku o le sɛkɔnd 30 me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Wɔ abe allergy le ŋuwò na alcohol eye wò aɖe ɖe lolo ene. Wɔ game le round ɖeka me kple aɖe ɖe go alo no sip 5",
+      "propuesta": "Bu be nèse naneke le aɖewò me o. Ƒo fefe le fefe ƒe ɣeyiɣi ɖeka me kple aɖewò si nèɖe ɖe go la."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Tsɔ wò asi yi wò klo te eye nàka wò nose. Lé alea le second 10 me esi ame sia ame le nukoko wɔm le ŋuwò",
+      "propuesta": "Tsɔ asiwò to wò klo te eye ka wò ŋɔti kpli. Nɔ nenema sɛkɔnd 10 esime fefewɔla bubuawo le nukoko wɔm ɖe ŋuwò vie."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Nɔ tsitre le round 3 siwo gbɔna me",
+      "propuesta": "Nɔ tsitre le fefe ƒe ɣeyiɣi etɔ̃ siwo gbɔna me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Wɔ grind kple player si le wò ɖusime",
+      "propuesta": "Ɖu ɣe kple fefewɔla si le wò ɖusime, eye na miaƒe alimewo naʋu ɖe nɔewo dzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Wɔ wish ɖeka si ate ŋu adzɔ. Va se ɖe game la ƒe nuwuwu la, ele be player bubuwo nawɔ agbagba be wòava eme",
+      "propuesta": "Gblɔ didi ɖeka si ate ŋu ava eme. Vaseɖe fefe la ƒe nuwuwu, ele be fefewɔla bubuawo nawɔ agbagba be wòava eme."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Bia ---- be wòanye wò srɔ̃ le romantic mɔ ŋutɔ me",
+      "propuesta": "Bia ---- kple lɔlɔ̃ gã be wòanye wò srɔ̃."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Do wò butt go le second 30 me eye group la navote be eƒe nyonyo le ŋutɔa. Ne ao la, no sip 2; ne ee la, no sip 3",
+      "propuesta": "Bɔ ɖe ŋgɔ eye nàɖe afɔmewò ɖe megbe le sɛkɔnd 30 me, be fefewɔla ƒuƒoƒo la nabu be afɔme nyui lolo le asiwò hã."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Nɔ afɔ kple asi ene eye no tsi tso player bubu ƒe asime alo no sip 5",
+      "propuesta": "Nɔ afɔ eve kple asi eve dzi eye wɔ abe avu si le tsi nom ene."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Nɔ afɔ kple asi ene eye do gbe abe avuvi ene",
+      "propuesta": "Nɔ afɔ eve kple asi eve dzi eye do gbe abe avuvi ene."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Nɔ player si nàwɔ push-up 5 ƒe te",
+      "propuesta": "Mlɔ anyi le fefewɔla si alɔ̃ awɔ asiwo ƒe mɔkpɔkpɔ zi atɔ̃ la ƒe te."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Tsɔ glass ɖo wò ta dzi le balance me. Ne edze hafi second 8 la, no",
+      "propuesta": "Tsɔ kplu si me nane mele o aɖo tawò dzi, lé e kpoo afima le sɛkɔnd 8 me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Tsɔ afɔkpa ɖo wò ta dzi le round ɖeka me. Ne edze la, no sip 4",
+      "propuesta": "Tsɔ afɔkpa aɖe ɖo tawò dzi le fefe ƒe ɣeyiɣi ɖeka me eye te kpɔ be magblẽe ɖe anyi o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Wɔ drink abe bartender ene na ame si ƒe glass le ƒuƒlu wu",
+      "propuesta": "Wɔ nuɖuɖu kple nono si wohe ɖe nɔewo me aɖe, eye fia fefewɔla ƒuƒoƒo la wò ŋutɔ abe nuɖuƒe dɔwɔla ene."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Ðo photo mamlɛtɔ le wò gallery ɖe Instagram dzi",
+      "propuesta": "Ɖo wò telefon ƒe foto dzraɖoƒe ƒe foto mamlɛtɔ ɖe Instagram dzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Nɔ underwear me eye ƑU! Alo no sip 3",
+      "propuesta": "Nɔ kple awu gɔmevi ko, eye ƑU DU!"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Ðe player bubu ƒe awu ɖeka asi manɔmee",
+      "propuesta": "Ɖe fefewɔla bubu ƒe awu ɖeka màzã asiwò o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Ðe player bubu ƒe shirt",
+      "propuesta": "Ɖe fefewɔla bubu ƒe ŋgɔwu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Ðe wò shirt le tour ɖeka me",
+      "propuesta": "Ɖe wò ŋgɔwu le fefe ƒe ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Ðe mɔ player bubu naƒo wò zi ɖeka",
+      "propuesta": "Ɖe mɔ fefewɔla bubu naƒo asi ɖe tome na wò."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Player bubuwo naƒo wò megbe ƒe ta #### le bɔbɔe. Sip sia sip si nàno aɖe ɖeka ɖa",
+      "propuesta": "Do fefewɔla ƒuƒoƒo la kpɔ be woawɔ ŋkume nukokoetɔ ####. Te kpɔ be màko nu o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Yɔ ---- ƒe glass ale si nèdi",
+      "propuesta": "Dzra tsi kplu ɖeka ɖo na ---- eye tsɔe nɛ abe èle nuɖuƒe xɔasi gã aɖe me ene."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Trɔ ɖokuiwò le anyigba dzi va se ɖe zikpui nava ŋuwò. Ne mesi o la, player bubuwo ate ŋu akpe ɖe ŋuwò",
+      "propuesta": "Trɔ xlã ɖokuiwò le anyigba dzi bene nàƒu ɖo, ne manɔ wo gbɔ o la, fefewɔla bubuawo ate ŋu akpe ɖe ŋuwò."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Wɔ dɔmenyo: wɔ challenge na player si le wò miame kple esi le wò ɖusime ɖe wo teƒe",
+      "propuesta": "Wɔ dɔmenyo: wɔ dodokpɔ si ava fefewɔla si le wò miame kple esi le wò ɖusime gbɔ ɖe wo teƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Tia random Instagram story eye ɖo wò ŋutɔ ƒe story si sɔ kple e ŋutɔ. Woade dzesia?",
+      "propuesta": "Tia ame aɖe ƒe foto alo sinitata si woɖo ŋkeke ɖeka ɖe Instagram dzi màbu ŋuti o eye ɖo wò ŋutɔ ƒe tata si wòawɔ be wòasɔ kple e wu dzi. Woade dzesia?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Ne nèɖe mɔ player bubuwo naɖo photo siwo wòdi ɖe wò social media dzi la, na sip 10 ame bubuwo. Ne ao la, no sip 2",
+      "propuesta": "Ɖe mɔ fefewɔla bubuawo natia wò foto ɖeka le wò internet dzi ƒomedodoƒewo me eye woawɔ nya aɖe aŋlɔ ɖe egbɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Ne yame fa la, ɖe awu ɖeka. Ne yame xɔ dzo la, ɖe eve. Ne nègbe la, no sip 3",
+      "propuesta": "Ne yame fa la, ɖe awu ɖeka. Ne yame xɔ dzo la, ɖe eve."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "Ne akaɖia le keklẽm la, tsi akaɖia; ne mele keklẽm o la, na akaɖia naklẽ. Wɔe le round ɖeka me",
+      "propuesta": "Ne akaɖi la le keklẽm la, tsi akaɖi la nu; ne mele keklẽm o la, na wòaklẽ. Wɔe le fefe ƒe ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Nɔ ---- ƒe klo dzi le round 2 me",
+      "propuesta": "Nɔ ---- ƒe klo dzi le fefe ƒe ɣeyiɣi eve me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Wɔ abe microphone le asiwò ene eye gblɔ nu sia nu si dzɔna le round sia me",
+      "propuesta": "Wɔ abe gbeɖeɖetenu le asiwò ene eye gblɔ nu sia nu si dzɔna le fefe ƒe ɣeyiɣi sia me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Ðo TikTok video si me nèdzi 'Macarena'. Nɔ ɖe edzi va se ɖe round si gbɔna",
+      "propuesta": "Ɖo sinitata kpui si me nèdzi «Macarena» ɖe TikTok dzi. Gblẽe ɖi vaseɖe fefe ƒe ɣeyiɣi si kplɔe ɖo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Lé nu #### le round sia katã me magblẽ ɖeka o",
+      "propuesta": "Lé nu #### le fefe ƒe ɣeyiɣi sia katã me màna ɖekae nadze anyi o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Whisper kwasiɖa ƒe ŋkekewo ɖe player si le wò miame ƒe to me kple sexy gbe",
+      "propuesta": "Gblɔ kwasiɖa ƒe ŋkekewo le fefewɔla si le wò miame ƒe to me kple gbe blewu si le lɔlɔ̃me dzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Whisper ƒe ƒe ɣletiwo ɖe player si le wò ɖusime ƒe to me kple sexy gbe",
+      "propuesta": "Gblɔ ƒe ƒe ɣletiwo le fefewɔla si le wò ɖusime ƒe to me kple gbe blewu si le lɔlɔ̃me dzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Xɔ wò ŋkuwo dzi le round ɖeka me",
+      "propuesta": "Xɔ ŋkuwo dzi le fefe ƒe ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Xɔ wò ŋkuwo dzi eye guess drink si player bubu na wò. Gbugbɔ awɔe va se ɖe esime nàɖo ŋu",
+      "propuesta": "Xɔ ŋkuwo dzi eye bu atikutsetse ƒe tsi si fefewɔla aɖe na wò la."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Xɔ wò ŋkuwo dzi eye de player sia player dzesi kple woƒe ŋkume kaka. No le vodada sia vodada ta",
+      "propuesta": "Xɔ ŋkuwo dzi eye bu fefewɔla ɖe sia ɖe si nye to woƒe ŋkume kaka dzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Hum ha si nèdi kple 'ka' gbe ko na player si le wò ɖusime. Ne wòguess la, na sip 3; ne ao la, no wo",
+      "propuesta": "Dzi ha si nèdi kple «ka» ƒe gbe ko na wò ɖusime tɔ. Ne ede ha la dzesi la, eya dzi wòava be wòadzi bubu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Wuwu sentence sia sentence kple 'bro' le round ɖeka me. Ne nèŋlɔ la, no!",
+      "propuesta": "Wu wò nya sia nya nu kple «nɔvi» le fefe ƒe ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "Second 8 le asiwò be nàtsɔ wò aɖe aka wò nose asi manɔmee",
+      "propuesta": "Sɛkɔnd 8 le asiwò be nàtsɔ aɖewò aka ŋɔtiwò màzã asiwò o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Attempt etɔ̃ le asiwò be nàƒu nu aɖe age player si le didi wu ƒe glass me alo no sip 3",
+      "propuesta": "Mɔ etɔ̃ le asiwò be nàƒu nu aɖe ade kplu si me nane mele o eye wòle fefewɔla si nɔ didi tso gbɔwò wu la gbɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Round ɖeka le asiwò be nàɖe player bubu ƒe photo wòmanya o. Ne ète ŋu la, player si nèɖe eƒe photo la nano sip 2; ne wònya la, wò nano",
+      "propuesta": "Fefe ƒe ɣeyiɣi ɖeka le asiwò be nàɖe foto nukokoetɔ aɖe kple fefewɔla aɖe. Fefewɔla ƒuƒoƒo la atia be nunana sɔe hã."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Ƒu coin. Ne heads la, gbugbɔ nu kple player si le wò ŋgɔ",
+      "propuesta": "Ƒu ga ɖeka yi dzi. Ne ga la ƒe ta va la, tu nu na fefewɔla si le ŋgɔwò."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Wɔ burp gã aɖe",
+      "propuesta": "Ɖe ya tso nuwò me le gbe sesĩe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "No sip ɖeka, lé e le wò nu me eye dzi ha. Ne ame aɖeke mate ŋu ade ha la dzesi o la, tu e gbugbɔ ɖe wò glass me. Ɖe sia nàte ŋu",
+      "propuesta": "Dzi ha aɖe kple nu tutu. Ele be fefewɔla bubuawo nanya ha si nye la."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Wò kple ---- miawɔ sit-up le second 30 me. Ame si aɖu dzi la na challenge evelia",
+      "propuesta": "Wò kple ---- mialɔ dzi ɖe wò dɔme dzi zi geɖe le sɛkɔnd 30 me. Dzidula la ana dodokpɔ aɖe ame si ƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Wò kple ---- miawɔ fashion show. Ame si awɔe vɔ̃ wu la nawɔ challenge si group la tia",
+      "propuesta": "Wò kple ---- miafia awuwo abe awufiala ene. Ame si awɔe vɔ̃ wu la awɔ dodokpɔ si fefewɔla ƒuƒoƒo la tia."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Dɔ alɔ̃ le anyi. Ele be ---- nakɔ drink ge wò nu me tso ####0 cm dzi",
+      "propuesta": "Mlɔ anyi. Ele be ---- nate akpɔ be yeadze nu blɔtɔ aɖe ade ze ɖeka si me nane mele o me tso kɔkɔme ####0 cm."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Dɔ alɔ̃ le anyi eye ɖe mɔ player bubuwo naɖe afɔ ɖe ŋuwò dzi",
+      "propuesta": "Mlɔ anyi eye ɖe mɔ fefewɔla bubuawo nato dziwò ayi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Nɔ wò ɖeka kple ame si nètia le minute 5 me, alo ɣeyiɣi si nèbu be hiã",
+      "propuesta": "Nɔ mi ame eve kple ame si nètia la ko le miniti 5 me, alo ɣeyiɣi si nèbu be wòhiã."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Nɔ wò ɖeka le minute 5 me kple ame si group la tia",
+      "propuesta": "Nɔ mi ame eve kple ame si fefewɔla ƒuƒoƒo la tia la ko le miniti 5 me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Ège ɖe afɔku me: wɔ burpees ####",
+      "propuesta": "Èva kpɔ fukpekpe: wɔ burpee ƒe ŋutilãkpekpeɖeŋu dɔ zi ####."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    180
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
