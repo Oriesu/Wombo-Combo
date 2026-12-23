@@ -214,6 +214,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -14455,11 +14461,172 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Tuloŋ kono, i be se ka tuloŋkeelaa were la défi ke i no la siña fila. Siña kiliŋ i ka kan ka défi ke tuloŋkeelaa were no la. Ni tuloŋ banna i ma a ke, alu be se ka i la juru sara",
       "propuesta": "Tuloŋ kono, siñaa fila i be se ka tuloŋkeelaa were to a ka défi ke i noo na. Siñaa kiliŋ i ka kan ka défi ke tuloŋkeelaa were noo na. Ni tuloŋ banna i ma a ke, a toolu be se ka u monee bo i la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Ali be fo ñoo koo: anime togolu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: anime togolu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ali ye fo ñoo koo: Senegambia ni Guinea football teamolu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: Yurop jamanaalu la kapitaalolu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Ali ye fo ñoo koo: Senegambia ni Guinea dumunolu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: Senegambia ni Gine ka dumuni sugulu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Ali be fo ñoo koo: diktaterilu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: faamalu minnu be jamana mara fanka la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Ali be fo ñoo koo: su-minni jugu walima lendemain ka toorolu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: dolo minoo la toorolu walima a ka toorolu saama."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Ali be fo ñoo koo: publicité sloganlu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: feŋ feerelaalu la kumalu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Ali be fo ñoo koo: kono sugulu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: kono sugulu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Ali be fo ñoo koo: sababu minnu be se ka boli doo tuguya",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: sababu minnu be se ka taa yoro doo la bali."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Ali ye fo ñoo koo: Manding music ni don suguolu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: The Simpsons fiimoo la kumalu minnu bee ye loŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Ali ye fo ñoo koo: Senegambia ni Guinea footballkeelaalu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: Senegambia ni Gine katadamfulaalu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Ali be fo ñoo koo: musique baarakeminenlu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: donkili la baarakeminenlu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Ali be fo ñoo koo: table tulonlu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: tabuloo kaŋ tulonlu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Ali be fo ñoo koo: dolo marquelu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: doloo marikolu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Ali be fo ñoo koo: feŋolu minnu be se ka baara ke sinoo yoro la",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: feŋolu minnu be se ka baara ke laaraŋo kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Ali ye fo ñoo koo: South America jamana togolu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: Amerikiwo worodugu fanka jamana togolu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Ali be fo ñoo koo: jamana togolu alphabet sirala",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: jamana togolu alifabeetoo la sirala."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Ali be fo ñoo koo: Simpsons ka personnagelu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: The Simpsons kono moolu togolu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Ali be fo ñoo koo: Azi ka dumuni dafalenlu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: Azi ka dumuni dafalenlu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Ali be fo ñoo koo: Kamasutra positionlu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: Kamasutra sameroo ke cogo olu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Ali be fo ñoo koo: video game sagalu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: videojogo série togolu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Ali be fo ñoo koo: « min » koroke kumalu walima expressions",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: kumalu minnu be 'min' no la fo, walima kumafalinlu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Ali be fo ñoo koo: super-héros togolu",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: super-héros togolu."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Ali be fo ñoo koo: film ka jugu personnages",
+      "propuesta": "Ali bee ye fo kiliŋ-kiliŋ: fiimolu kono moo jawolu."
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
