@@ -170,6 +170,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -14250,11 +14262,907 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "Mɛ̌ wɛ a lìn ɖɔ unexpected pregnancy nava enu?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na xɔ yɔ̀ alo na do yɔ̀ mɛ ɖò accident mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "A jlo A na dɔ alɔ̃ kpóɖó avu alo kpóɖó towe tɔ́?",
+      "propuesta": "A jlo nà dɔ alɔ̃ kpóɖó avǔn alo kpóɖó tɔ́ towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "A jlo cold shower ɖò winter 3 mɛ alo ɖɔ mɛ atɔ̀n ɖé lɛ nàlɔ̃ emegbe na gbɛ towe?",
+      "propuesta": "A jlo nà lɛ wŭ kpóɖó sin fá ɖò hwenu jɔhɔn fá atɔ̀n mɛ alo mɛ atɔ̀n ɖé lɛ nà yi wan nú na gbɛ towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "A jlo shot sín belly button ɖé fu ɖò nu alo French-kiss mɛ ɖé aɖu meli ɖò nǔ mɛ?",
+      "propuesta": "A jlo nà nù shot sín hɔ̀nɖé ɖé fún ɖò nu alo nà kísì nú mɛ ɖé aɖu meli ɖò nǔ mɛ kpóɖó ɖɛ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "A jlo nàlike towe ex sín photo xoxo ɖò accident mɛ alo nàɖo nude ɖe towe dɔwɔfe group chat mɛ ɖò accident mɛ?",
+      "propuesta": "A jlo nà ɖɔ ɖɔ fɔtó xoxo towe ex tɔn nyɔ nú we ɖò accident mɛ alo nà ɖo fɔtó towe amama yì towe dɔwɔfe bɔ́lù WhatsApp mɛ ɖò accident mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "A jlo a na blo anal sex kpóɖó gɔ̃ bɔ̀ mɛ aɖeke manya ǎ, alo mèwɔe ǎ amɔ mɛ é mɛ na lìn ɖɔ nèwɔe? Mía dome ɔ́, sex ce sex...",
+      "propuesta": "A jlo nà wa ayɔ̆ kpóɖó gbɔ̃ ɖò adigwè mɛ bɔ mɛ ɖokpo ma nya gbede ǎ, alo ma wa é ǎ bɔ mɛ bí na lìn ɖɔ a wa é? Mǐ dome, ayɔ̆ wɛ ayɔ̆..."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "A jlo nàfɔ ɖò car boot mɛ bɔ̀ mànya ale ɖé nège afima ǎ, alo nàvu towe wutu sín boot bɔ̀ a na kpɔ́n mɛ ɖé ɖò alɔ̃ dɔm ɖò mɛ?",
+      "propuesta": "A jlo nàfɔ ɖò mɔ́tɔ́ boot mɛ bɔ̀ mànya ale ɖé nège afima ǎ, alo nàvu towe wutu sín boot bɔ̀ a na kpɔ́n mɛ ɖé ɖò alɔ̃ dɔm ɖò mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "A jlo A tùn ɖɔ towe mɛjitɔ lɛ wɔa orgy kpóɖó mɛ hú 10 weekend é weekend alo ɖɔ wowɔa BDSM?",
+      "propuesta": "A jlo nà nya ɖɔ mɛjitɔ́ towe lɛ nɔ wa ayɔ̆ kpóɖó mɛ hú 10 ɖò kwasiɖa sín godo bí alo ɖɔ ye nɔ wa BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "A jlo azɔ́ ɖé akwɛ ɖò nu wutu amɔ connection ko wutu nèxɔe bɔ̀ mɛ é mɛ lé fu towe, alo a na blo azɔ́ sesẽ ɖé kpóɖó akwɛ vi bɔ̀ mɛ aɖeke maɖo nyìkɔ́ towe ǎ?",
+      "propuesta": "A jlo azɔ́ ɖé akwɛ ɖò nu gègé amɔ xɔntɔn lɛ ko wutu nèxɔe bɔ̀ mɛ bí lé fu we, alo a na blo azɔ́ sesẽ ɖɔ a na xwlɛ ɖevi lɛ gan kpóɖó akwɛ́ vi bɔ̀ mɛ aɖeke ma ɖo nyìkɔ́ we ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Le zombie apocalypse mɛ, A jlo ɖɔ ear licky ko nàwu zombiewo alo ɖɔ woamagawu towe ǎ nú a na blo masturbation na ye?",
+      "propuesta": "Nú zombi lɛ gba gbɛ ɔ́, a jlo ɖɔ mɛ sixú hu ye nú e nù ye tó ko, alo ɖɔ ye na jo we ɖó nú a zã alɔ̀ bo na ye adɔgan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "A jlo nàmiss penalty sɔgbe ɖò World Cup final alo a na blo azɔ́ ɖé mɛ A na ɖɔ na ɖevi suewo ɖɔ ye sín childhood character favorite menɔ gbɛ wutu ǎ?",
+      "propuesta": "A jlo nà bu penalty sɔgbe ɖò World Cup final alo a na blo azɔ́ ɖé mɛ a na ɖɔ na ɖevi lɛ ɖɔ Père Noël meli ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "A jlo A na ɖù akwɛ ɖé atrɔ towe gbɛ alo towe xwé̃ nyuitɔ na ɖù akwɛ ma sín zi blawè?",
+      "propuesta": "A jlo A na ɖù 30 000 000 FCFA alo towe xɔntɔn vívɛ́ná na ɖù 600 000 000 FCFA?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "A jlo nàgbugbɔ secondary-school examwo bí blo alo nàgbugbɔ towe school sín sín sɔgbe sín azǎn títɔ́?",
+      "propuesta": "A jlo nàgbugbɔ secondaire sín examen lɛ bí blo alo nàgbugbɔ nɔ xwé mɛ sín COVID-19 sín azǎn títɔ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "A jlo hwenu A xɔ sín 40 ɔ́ A na xɔ akwɛ vi hú towe xwé̃ye bí, alo A na xɔ akwɛ gègé hú ye amɔ a na kpɔ́n ye zi ɖokpo ko ɖò sín 1 mɛ?",
+      "propuesta": "A jlo hwenu A xɔ sín 40 ɔ́ A na xɔ akwɛ vi hú towe xɔntɔn lɛ bí, alo A na xɔ akwɛ gègé hú ye amɔ a na kpɔ́n ye zi ɖokpo ko ɖò sín 1 mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "A jlo nàva hour 1 hwɛ whemɛ é whemɛ alo nàva hour 1 ɖò godo whemɛ é whemɛ?",
+      "propuesta": "A jlo nàva ganxixo 1 hwɛ whemɛ é whemɛ alo nàva ganxixo 1 ɖò godo whemɛ é whemɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "A jlo nàtsi ɖò nǔ mɛ alo A na ɖù nǔ sín butt mɛ?",
+      "propuesta": "A jlo nàtsi ɖò nǔ mɛ alo A na ɖù nǔ sín yonu mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "A jlo holiday manɔ asitowe kpɔ́n ǎ alo nàse political speech hour 1 ndi é ndi?",
+      "propuesta": "A jlo ma yì gbɔjɛ kpɔ́n ǎ alo nàse Fidel Castro sín xó ɖé na xɔ ganxixo 1 ɖò zănzàn é zănzàn mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "A jlo màno alcohol kpɔ́n ǎ alo nàva job interview é job interview mɛ nèno ahan?",
+      "propuesta": "A jlo màno ahan kpɔ́n ǎ alo nàva job interview é job interview mɛ nèno ahan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "A ka na jló na dɔ́ amlɔ nú ganxixo tantɔn ɖò cɛju wǒ mɛ, bo na fɔ́n bo na ɖò xó sú wɛ ɖɔ \"Un nyí toaster!\" ma nɔte nú cɛju gban e bɔ d’ewu lɛ é ǎ, alǒ é ma ɖó hudo amlɔ tɔn gbeɖé ǎ, amɔ̌, é ɖó na nɔ mlɔ́ ayǐ cí mannequin ɖɔhun nú ganxixo wè ayihɔngbe ayihɔngbe à?",
+      "propuesta": "A jlo nàdɔ alɔ̃ nú ganxixo 8 ɖò cɛju 10 mɛ, bo fɔ́n bo xò gbe ɖɔ 'Un nyí toaster!' nú cɛju 30, alo alɔ̃ ma hiã we ǎ amɔ nànɔ te ma hùn ɖokui ǎ abe mannequin ɖi nú ganxixo wè azǎn é azǎn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Enyi a kpéwú bo lɛkɔ yì hwexónu nú cɛju atɔ́ɔ́n azɔn ɖokpo ɖò kéze ɖokpo mɛ, bo ka ɖó kokló ɖé bɔ é ɖò we nya wɛ ɖò ganxixo 24 e bɔ d’ewu lɛ é mɛ, alǒ, a sixu ɖó hwenu te nú cɛju atɔ́ɔ́n ɖò kéze ɖokpo mɛ, bo ka nɔ jó ɖa towe dó bǐ mlɛ́mlɛ́ bo nɔ wà mɔ̌ à?",
+      "propuesta": "A jlo nàlɛkɔ hwenu mɛ nú cɛju 5 zi ɖokpo ɖò azǎn mɛ bɔ̀ kokló asi na nya we nú ganxixo 24, alo nàɖó hwenu te nú cɛju 5 bɔ̀ fún awu towe tɔn bí na bu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ðó hweɖebǔnu e a xò kɔ́ é ɔ, cokoto towe nɔ jɛ dò alǒ hweɖebǔnu e a xò kɔ́ é ɔ, a nɔ súxó gbɔ̌ ɖɔhun à?",
+      "propuesta": "A jlo cokoto towe na jɛ dò nú a xò kɔ́ alo nà xò gbe abe gbɔ̌ ɖi hwenu a hìnhán?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "A jlo nú towe team favorite kpɔ́n goal ɔ́, mɛ ɖé te ɖe jí towe nagblẽ towe wutu, alo towe sporting rival gãtɔ na ɖù tournament gã é gã?",
+      "propuesta": "A jlo nú Benɛɛ sín football team ɖù goal, mɛ ɖé te ɖe we nu na xò we ɖò nukunmɛ, alo nànɔ gbɛ ɖò xexeame ɖé mɛ Messi nyí Flansɛnu bɔ̀ France ɖù World Cup 2022?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "A jlo message é message ɖé nàɖo ɔ́ akɔ yì towe partner gɔ hã, alo azǎn é azǎn hamster ɖé natia ɖɔ towe azǎn anyo alo agblẽ?",
+      "propuesta": "A jlo wɛ̀n é wɛ̀n ɖé nàɖo ɖò WhatsApp jí na yì towe partner gɔ hã, alo azǎn é azǎn hamster ɖé na tia ɖɔ towe azǎn na nyɔ alo na gblẽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "A jlo nú towe boss yì toilet ɔ́ ele ɖɔ A na yì akpe ɖe enu kpóɖó nufofo, alo towe azɔ́ nanye ɖɔ nàtrɔ é sín nappy ɖò sumo fight godo?",
+      "propuesta": "A jlo nú towe boss yì adadojí ɔ́ a na yì ɖɔ xó kpóɖó e, alo towe azɔ́ na nyí ɖɔ nà trɔ couches na sumo fight tɔ lɛ ɖò fight godo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "A jlo ɖò sín 1 mɛ voice message é voice message na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín partner yeye sín photo?",
+      "propuesta": "A jlo ɖò sín 1 mɛ voice wɛ̀n é voice wɛ̀n na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín partner yeye sín fɔtó?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "A jlo political leader ɖé gbɔna nanye religious extremist alo towe team favorite magaɖu tournament gã kpɔ́n ǎ?",
+      "propuesta": "A jlo Benɛɛ sín gán ɖé gbɔna na nyí mɛ ɖé nɔ ɖò sinsɛn mɛ hú ali ɔ́, alo Benɛɛ sín football team ma na yì World Cup kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "A jlo woakpɔ drug 20 kg ɖò towe suitcase mɛ alo corpse ɖò towe car boot mɛ?",
+      "propuesta": "A jlo woakpɔ drug 20 kg ɖò agban towe mɛ alo cyɔ́ ɖò mɔ́tɔ́ towe sín gudo mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "A jlo museum xɔnkɔ ɖé navu exhibition sín towe wañ-gbɛ bí nu alo A na dɔ alɔ̃ ɖò rubbish truck mɛ ɖò mois 1?",
+      "propuesta": "A jlo ɖɔ xɔ́ ɖàxó ɖé mɛ ye nɔ fia aworan ɖò to ɔ́ mɛ na fia gbɛ wan yíyí towe tɔn bí, alo nà dɔ alɔ̃ ɖò mɔ́tɔ́ ɖé nɔ xɔ zunkɔ́ mɛ sun ɖokpo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "A jlo A jlo line blewu tɔ whe ɖé sia ɖé alo toilet na nɔ́ occupied whe ɖé sia ɖé nèhiãe?",
+      "propuesta": "A jlo A jlo line blewu tɔ whe ɖé sia ɖé alo adadojí na nɔ́ occupied whe ɖé sia ɖé nèhiãe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "A jlo towe messaging-app contactwo bí na xɔ notification nú nèyi toilet alo nú a blo sex?",
+      "propuesta": "A jlo mɛ ɖé lɛ ɖò towe WhatsApp jí bí na xɔ wɛ̀n nú nèyi adadojí alo nú a blo sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "A jlo towe vi na trɔ zu porn star alo ele ɖɔ A na ɖɔ na eya ɖɔ towenye porn star kpɔ́n?",
+      "propuesta": "A jlo ɖɔ vi towe na wa sinema ayɔ̆ tɔn, alo nà ɖɔ nú é ɖɔ wò hã wa sinema ayɔ̆ tɔn hwɛ gbɔn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "A jlo towe xwé̃ nyuitɔ na blo threesome kpóɖó towe partner kpóɖó towe mɛjitɔ lɛ mɛ ɖé ɖokpo, alo toweaxɔ towe akwɛ sín company ɖé mievɔ̃ ɖo bɔ̀ toweana a lìn nǔ é nǔ?",
+      "propuesta": "A jlo ɖɔ xɔntɔn vívɛ́ná towe na wa ayɔ̆ mɛ atɔ̀n kpóɖó wañtɔ́ towe kpóɖó mɛjitɔ́ towe lɛ ɖokpo, alo e na bló ajɔ́ ɖé mǐ jɛ ɖe jí kpóɖó ɖò alakpa mɛ bo xɔ akwɛ́ towe bí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "A jlo towe boss yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò suku bɔ̀ eya hã lé fu towe?",
+      "propuesta": "A jlo towe boss yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò sùkú bɔ̀ eya hã lé fu towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "A jlo towe partner nadɔ alɔ̃ kpóɖó towe xwé̃ nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?",
+      "propuesta": "A jlo towe partner nadɔ alɔ̃ kpóɖó towe xɔntɔn nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "A jlo towe partner nagblẽ towe ɖe mɛ ɖé ce sex ɖokpo kpóɖó towe nu alo sex ɖevo?",
+      "propuesta": "A jlo towe partner na jo we do bo yì gɔ mɛ ɖé ɖò sex ɖokpo kpóɖó é alo ɖò sex ɖevó?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "A jlo towe partner natsɔ bag ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?",
+      "propuesta": "A jlo towe partner natsɔ sákì ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "A jlo towe fartwo naɖi abe car horn ɖi alo nàdo Tarzan sín gbe nú A ɖò sin?",
+      "propuesta": "A jlo towe fartwo naɖi abe mɔ́tɔ́ horn ɖi alo nàdo Tarzan sín gbe nú A ɖò sin?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "A jlo woagbugbɔ ɖù mɛ towe abe towe ex sín baby ɖi alo abe avu ɖé ɖò dzidzɔ mɛ hú ɖò xexeame ɖi?",
+      "propuesta": "A jlo woagbugbɔ ji we abe towe ex sín vi ɖi alo abe avu ɖé ɖò dzidzɔ mɛ hú ɖò xexeame ɖi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "A jlo A tùn mɛ é mɛ sín gègé alo mɛ é mɛ nanya towe susu?",
+      "propuesta": "A jlo nà tùn mɛ bí sín susu alo mɛ bí na tùn towe susu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "A jlo A na yì date kpóɖó towe neighbor ɖé menyo wutu ǎ amɔ towekplɔa eɖokui bɔ̀ car ɖò egbɔ, alo A na zɔ ali sín afã ɖò azǎn mɛ ɖɔ a na kpɔ́n towe wañtɔ wutu?",
+      "propuesta": "A jlo A na yì date kpóɖó towe neighbor ɖé menyo wutu ǎ amɔ towekplɔa eɖokui bɔ̀ mɔ́tɔ́ ɖò egbɔ, alo A na zɔ ali sín afã ɖò azǎn mɛ ɖɔ a na kpɔ́n towe wañtɔ wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "A jlo mois 6 ɖò gaxɔ mɛ alo security guard ɖé ce sex ɖokpo kpóɖó towe na blo sex kpóɖó towe bɔ̀ nàdzo ɖò azǎn ma?",
+      "propuesta": "A jlo nà nɔ gaxɔ mɛ sun ayizɛn alo hɔ́ntɔ́ ɖé nyi sunnu alo nyɔnu ɖi wò na wa ayɔ̆ kpóɖó we bɔ a na tɔ́n azǎn énɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi toilet alo nú a blo masturbation?",
+      "propuesta": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi adadojí alo nú a blo masturbation?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "A jlo woacancel towe ɖò public ɖò faute mɛ alo màxɔ oral sex kpɔ́n ǎ?",
+      "propuesta": "A jlo woacancel towe ɖò public ɖò hwɛ mɛ alo màxɔ oral sex kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "A jlo nànye suppository alo toilet brush?",
+      "propuesta": "A jlo nànye suppository alo adadojí brush?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "A jlo nànye homeless person ɖé ɖò dzidzɔ mɛ ɖò New York alo Hitler sín wè hwɛ toweawɔ suicide?",
+      "propuesta": "A jlo nànye mɛ ɖé xwé ma ɖò nu ǎ amɔ ɖò dzidzɔ mɛ ɖò du ɖàxó mɛ alo Hitler xwè wè hwɛ é na hu éɖéé?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "A jlo ati sín angba ko A na ze ze aklɔ towe butt alo a na kpɔ́n celebrity gossip show hour 10 kwasiɖa é kwasiɖa?",
+      "propuesta": "A jlo ati sín angba ko A na ze ze aklɔ towe yonu alo a na kpɔ́n celebrity gossip show hour 10 kwasiɖa é kwasiɖa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "A jlo butt tattoo alo tongue piercing? Nuka wutu?",
+      "propuesta": "A jlo yonu tattoo alo tongue piercing? Nuka wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "A jlo penis sín tattoo alo towe ex sín nyìkɔ́ sín tattoo?",
+      "propuesta": "A jlo adà sín tattoo alo towe ex sín nyìkɔ́ sín tattoo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "A jlo nǔ wè alo anus wè?",
+      "propuesta": "A jlo nǔ wè alo adigwè wè?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "A jlo beetle lolo ɖé nafo xlã towe abe mois ɖi whemɛ é whemɛ alo nàɖe towe xwé sín keys sín sɔ sín anus mɛ nú a jlo ɖɔ nàdzo?",
+      "propuesta": "A jlo bumblebee ɖé nafo xlã we abe sun ɖi whemɛ é whemɛ alo nàɖe towe xwé sín keys sín sɔ sín adigwè mɛ nú a jlo ɖɔ nàdzo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "A jlo robotic arm ɖé fia nǔ alo ɖé ka amewo sín butt whemɛ é whemɛ?",
+      "propuesta": "A jlo robotic arm ɖé fia nǔ alo ɖé ka amewo sín yonu whemɛ é whemɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "A jlo foreplay vɔ̃ kpóɖó towe xwé̃ye alo foreplay nyui kpóɖó towe grandparents?",
+      "propuesta": "A jlo foreplay vɔ̃ kpóɖó towe xɔntɔn lɛ alo foreplay nyui kpóɖó towe grandparents?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò mois 3 mɛ ɖò faute wutu?",
+      "propuesta": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò mois 3 mɛ ɖò hwɛ wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Wò partner kpóɖó towe mɛjitɔ lɛ mɛ ɖé ɖokpo trɔ awu, bɔ̀ sex kpóɖó ye mɛ ɖé ɖokpo ko sɔ nu atrɔe godo. Nàwɔ sex kpóɖó towe partner ɖò towe dzila sín awu mɛ alo towe dzila ɖò towe partner sín awu mɛ?",
+      "propuesta": "Wañtɔ́ towe kpóɖó mɛjitɔ́ towe lɛ ɖokpo ɖyɔ wŭ ye. Wa ayɔ̆ kpóɖó ɖokpo sín ye ko sixú bló ye lɛ yì wŭ ye mɛ. Nà wa ayɔ̆ kpóɖó wañtɔ́ towe ɖò wŭ mɛjitɔ́ towe mɛ alo kpóɖó mɛjitɔ́ towe ɖò wŭ wañtɔ́ towe mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé nakpɔ towe?",
+      "propuesta": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé na kpɔ́n we hwenu a ɖò sex blo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "A jlo a na kpɔ́n towe mɛjitɔ lɛ ɖò sex blo azǎn é azǎn ɖò towe gbɛ bí alo nàde ye dome zi ɖokpo?",
+      "propuesta": "A jlo nà kpɔ́n mɛjitɔ́ towe lɛ ɖò ayɔ̆ wawá mɛ azǎn bí ɖò gbɛ towe bí mɛ alo nà kpe ɖe ye jí zi ɖokpo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Cartoon character tɛ́ a na blo sex kpóɖó?",
+      "propuesta": "Mɛ tɛ́ ɖò cartoon mɛ ɔ́ kpóɖó a na blo sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Party tɛ́ a vote na ɖò election sɔgbe?",
+      "propuesta": "xwe tɛ́ a vote na ɖò election sɔgbe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Mɛ̌ tɛ́ a nɔ stalk online gègé?",
+      "propuesta": "Mɛ tɛ́ a nɔ kpɔ́n ɖò internet jí whemɛ gègé?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "A ko ɖo naked photo towe kpɔ́n à?",
+      "propuesta": "A ko ɖo fɔtó towe amama kpɔ́n à?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "A ko blo trio kpɔ́n à? Nú ǎ, nù gorgée: e sɔ na kpe ɖe jí",
+      "propuesta": "A ko wa ayɔ̆ mɛ atɔ̀n kpɔ́n à? Nú ǎ, nù: e sixú kpe ɖe jí nú we."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "A ko hook up kpóɖó mɛ gègé ɖò zán ɖokpó mɛ kpɔ́n à?",
+      "propuesta": "A ko kísì nú mɛ gègé ɖò zán ɖokpó mɛ kpɔ́n à?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "A nɔ jìhàn ɖò douche mɛ à?",
+      "propuesta": "A nɔ jìhàn hwenu a ɖò wŭ lɛ̀ wɛ à?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Mɛ nenie kpóɖó nèhook up kpɔ́n?",
+      "propuesta": "Mɛ nenie wɛ a ko kísì nú?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Fe nenie A xɔ hwenu a blo sex gbã?",
+      "propuesta": "Xwè nabí a xɔ hwenu a blo sex gbã?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "Fe nenie A xɔ hwenu nègbugbɔ nǔ gbã?",
+      "propuesta": "Xwè nabí a xɔ hwenu a kísì nú mɛ ɖé gbã?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Celebrity tɛ́ kpóɖó a na blo sex?",
+      "propuesta": "Mɛ tɛ́ ɖé mɛ bí tùn ɔ́ kpóɖó a na blo sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Mi bí miele marathon jí: mɛ tɛ́ axɔ godo, mɛ tɛ́ àfɔ̀ nu wutu, bɔ̀ mɛ tɛ́ blo cheating?",
+      "propuesta": "Mǐ bí mǐ ɖò marathon jí: mɛ tɛ́ axɔ nukɔn, mɛ tɛ́ gbɔjɛ na, bɔ̀ mɛ tɛ́ blo cheating?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Nǔ vɔ̃tɔ tɛ́ a blo hwenu nènye ɖevi? Ne mewɔ nǔ wutu ǎ ɔ́, nù!",
+      "propuesta": "Nǔ vɔ̃tɔ tɛ́ a blo hwenu a nyi ɖevi? Nú e ma vɔ̃ hú ǎ, nù!"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Hour nenie ce diditɔ ɖé nègbɔ alɔ̃ dɔdɔ nu?",
+      "propuesta": "Ganxixo nabí a ko nɔ a ma dɔ alɔ̃ ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Wò quality nyuitɔ tɛ́?",
+      "propuesta": "Nǔ nyuitɔ tɛ́ ɖò towe mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Wò faute gãtɔ tɛ́?",
+      "propuesta": "Hwɛ gãtɔ tɛ́ ɖò towe mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Sex position ka nèlɔ̃ hú? Fiae na Mǐ!",
+      "propuesta": "Ali tɛ́ a yi wan nú hú ɖò ayɔ̆ wawá mɛ? Fiae nú mǐ!"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Tefe sesẽtɔ tɛ́ mɛ nèyi toilet kpɔ́n?",
+      "propuesta": "Tefe sesẽtɔ tɛ́ mɛ nèyi adadojí kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "App nyuitɔ atɔ̀n kawoe ɖò towe phone jí?",
+      "propuesta": "App nyuitɔ atɔ̀n kawoe ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Drink nenie nàhiã hwɛ nàFrench-kiss ----?",
+      "propuesta": "Ahan nenie nàhiã hwɛ nàkísì nú ---- kpóɖó ɖɛ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Ɖɔ nǔ ɖé ɖé míenya sín jí towe ǎ na Mǐ alo nù sip 2",
+      "propuesta": "Ɖɔ nǔ ɖé mǐ ma nya sín jí towe ǎ nú mǐ alo nù gŏ wè."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Ɖɔ nutinya ɖé ɖé dzɔ ɖe jí towe... alo meɖe ǎ. Player ɖévò lɛ nagblɔ ɖɔ nyatefee alo alakpa. Ne woɖo nu ɔ́, nù!",
+      "propuesta": "Ɖɔ hwenuxó ɖé dzɔ ɖe jí towe... alo e ma dzɔ ǎ. Ayihúntɔ́ ɖevó lɛ na lìn ɖɔ nyatefe wɛ alo alakpa. Nú ye ɖɔ xó sɔgbe, nù!"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Player tɛ́ a na kpɔ́n ɖò XXX video mɛ?",
+      "propuesta": "Ayihúntɔ́ tɛ́ a na kpɔ́n ɖò XXX video mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Ɖɔ player ɖé kpóɖó a na blo sex, hwenu kpóɖó nàɖe srɔ̃, kpóɖó hwenu nàwu alo nù sip 3",
+      "propuesta": "Ɖɔ ayihúntɔ́ ɖé kpóɖó a na wa ayɔ̆, mɛ ɖé a na ɖe srɔ̃, bo mɛ ɖé a na hu alo nù gŏ atɔ̀n."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Group ɔ́ abia towe biabia ɖé. Ɖo enu kpóɖó nyatefe bí alo nù sip 2",
+      "propuesta": "Kplékplé ɔ́ na kàn we nǔ ɖé. Ɖo enu kpóɖó nyatefe bí alo nù gŏ wè."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Xlẽ drug é drug ɖé A kpɔ́n kpɔ́n. Ne mète nu na ɖɔ ɖokpo ǎ ɔ́, nù!",
+      "propuesta": "Xlẽ drogù ɖé lɛ a kpɔ́n kpɔ́n. Nú a ma sixú ɖɔ ɖokpo ǎ, nù!"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Enye 2040: mɛ tɛ́ xwé akwɛ, mɛ tɛ́ kplɔ flying car, bɔ̀ mɛ tɛ́ nɔ́ bridge te?",
+      "propuesta": "Xwè 2040 wɛ: mɛ tɛ́ nye gannɔ̀, mɛ tɛ́ kun mɔ́tɔ́ ɖé nɔ zɔn ɖò jixwe, bo mɛ tɛ́ nɔ́ bridge te?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Nèle danger mɛ bɔ̀ nèfo telefon na player wè: mɛ tɛ́ ɖo nu enumake, bɔ̀ mɛ tɛ́ ɖo nu kwasiɖa ɖokpo godo?",
+      "propuesta": "A ɖò danger mɛ bo yɔ ayihúntɔ́ wè ɖò tɛ́lɛ́fɔ́nù jí: mɛ tɛ́ na ɖo nu enumake, bo mɛ tɛ́ na ɖo nu kwasiɖa ɖokpo godo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Nèle wañ mea? Mɛ tɛ́ nu?",
+      "propuesta": "A ɖó wan nú mɛ ɖé à? Mɛ tɛ́ nu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Ègbugbɔ nǔ kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe kpɔ́n?",
+      "propuesta": "A ko kísì nú mɛ ɖé ɖò sex ɖokpo kpóɖó towe kpɔ́n à?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Èyi toilet ɖò te ɖé má nyi toilet ǎ kpɔ́n? Afika?",
+      "propuesta": "Èyi adadojí ɖò te ɖé má nyi adadojí ǎ kpɔ́n? Afika?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Èwɔ rim job na mɛ alo mɛ blo na towe kpɔ́n?",
+      "propuesta": "A ko le mɛ ɖé sín yonu alo mɛ ɖé ko le towe tɔn kpɔ́n à?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Èwɔ phone sex kpɔ́n? Ne ee ɔ́, ɖɔ enu nyá. Ne ao ɔ́, nù!",
+      "propuesta": "A ko wa ayɔ̆ gbɔn tɛ́lɛ́fɔ́nù jí kpɔ́n à? Nú ɛɛn, ɖɔ enu xó. Nú ao, nù!"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Zombiewo wá: player tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?",
+      "propuesta": "Zombiewo wá: ayihúntɔ́ tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Nàxe fe ɖɔ A na dɔ alɔ̃ kpóɖó mɛ ɖé ɖé ɖò afisia? Ga nenie? Mɛ tɛ́?",
+      "propuesta": "Nà xè akwɛ́ nú a na wa ayɔ̆ kpóɖó mɛ ɖé ɖò afisia à? Akwɛ́ nenie? Mɛ tɛ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xwé̃ nyuitɔ?",
+      "propuesta": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xɔntɔn nyuitɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Ga nenie woatsɔ na na towe hwɛ nànlɔ towe eyebrowwo?",
+      "propuesta": "Akwɛ́ nenie ye na na we hwɛ nà xwlɛ́ towe nǔkúnfún lɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Nǔ tɛ́ nàtrɔ nú A sɔ nu agbugbɔ ayi sín 10 godo?",
+      "propuesta": "Nǔ tɛ́ nàtrɔ nú a sɔ nu agbugbɔ ayi xwè 10 godo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Fe nenie A xɔ hwenu nègbugbɔ nǔ gbã? Nù sip ɖé ce xexlẽme ma sín afã",
+      "propuesta": "Xwè nenie a ɖó hwenu a kísì nú mɛ gbã? Nù gŏ ɖé sɔ xexlẽmɛ xwè énɛ sín afã."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Nǔ boldtɔ tɛ́ a blo ɖò party kpɔ́n?",
+      "propuesta": "Nǔ boldtɔ tɛ́ a blo ɖò xwe kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Nǔ zikpuitɔ tɛ́ a blo ɖò public kpɔ́n?",
+      "propuesta": "Nǔ vɔ̃tɔ tɛ́ a blo ɖò mɛ bí nukɔn kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Nǔ sɔgbe tɛ́ nèsearch ɖò towe phone jí?",
+      "propuesta": "Nǔ sɔgbe tɛ́ nèba ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Nǔ tɛ́ a na blo nú nèɖo nude ɖe towe class alo azɔ́ group mɛ ɖò accident mɛ bɔ̀ A ma sɔ nu aɖee ǎ?",
+      "propuesta": "Nǔ tɛ́ a na blo nú nèɖo fɔtó towe amama yì towe kílásì alo azɔ́ group mɛ ɖò accident mɛ bo a ma sɔ nu aɖee ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ yeafia towe secret gãtɔ negbe nèxe akwɛ ɖé sɔ nu atrɔ towe gbɛ?",
+      "propuesta": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ ye na ɖe towe secret gãtɔ afia nú a ma xe 6 000 000 FCFA ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ yeana towe mois ɖokpo sín dɔga ɖɔ a na blo striptease ɖò mɛ 100 godo?",
+      "propuesta": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ ye na na we 3 000 000 FCFA ɖɔ nà blo striptease ɖò mɛ 100 nukɔn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Nǔ tɛ́ a na blo nú towe xwé̃ nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?",
+      "propuesta": "Nǔ tɛ́ a na blo nú towe xɔntɔn nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Nǔ tɛ́ a na blo nú nèyi towe in-laws gɔ zi títɔ́ bɔ̀ nàblock toilet?",
+      "propuesta": "Nǔ tɛ́ a na blo nú nèyi towe in-laws gɔ zi títɔ́ bɔ̀ nàblock adadojí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Player tɛ́ a jlo ɖɔ toweanɔ silence vie?",
+      "propuesta": "Ayihúntɔ́ tɛ́ a jlo ɖɔ é na nɔ abɔ̆ vie?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Player tɛ́ é ɖò ɖɔ woade zoo mɛ?",
+      "propuesta": "ayihúntɔ́ tɛ́ é ɖò ɖɔ woade zoo mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Nǔ tɛ́ ---- atia: sentence é sentence na blo busunya sín nǔwuwu alo belch na blo ɖò sentence é sentence mɛ? Ne nèguess faute ɔ́, nù",
+      "propuesta": "Nǔ tɛ́ ---- na tia: ɖɔ busunya ɖò xóɖíɖɔ́ ɖokpo kpo ɖokpo sín godo alo xɔ̀ ɖò xóɖíɖɔ́ ɖokpo kpo ɖokpo mɛ? Nú a ma ɖɔ xó sɔgbe ǎ, nù."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "A jlo woade towe gaxɔ ɖò nǔ ɖé mèwɔ ǎ wutu alo towe xwé̃ nage gaxɔ ɖò nǔ ɖé a blo wutu?",
+      "propuesta": "A jlo woade towe gaxɔ ɖò nǔ ɖé mèwɔ ǎ wutu alo towe xɔntɔn nage gaxɔ ɖò nǔ ɖé a blo wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Nàgblẽ towe partner ɖò akwɛ ɖé sɔ nu atrɔ towe gbɛ wutu?",
+      "propuesta": "Nà jo towe partner do nú 600 000 000 FCFA wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Fia player ɖé A lìn ɖɔ é sín awu nyo hú alo nù sip 3",
+      "propuesta": "Fia ayihúntɔ́ ɖé a lìn ɖɔ é sín wŭ nyɔ̌ hú alo nù gŏ atɔ̀n."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Ne A sɔ nu afle car ɖe é ɖe ɔ́, hwenu tɛ́ A jlo?",
+      "propuesta": "Nú a sɔ nu afle mɔ́tɔ́ ɖe é ɖe ɔ́, mɔ́tɔ́ tɛ́ a jlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Ne A sɔ nu atrɔ zu player ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?",
+      "propuesta": "Ne A sɔ nu atrɔ zu ayihúntɔ́ ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, player tɛ́ nàkplɔ?",
+      "propuesta": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, ayihúntɔ́ tɛ́ nàkplɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Ne ali ɖò asitowe ɖɔ A na yì date kpóɖó player ɖokpo ɔ́, mɛ tɛ́?",
+      "propuesta": "Ne ali ɖò asitowe ɖɔ A na yì date kpóɖó ayihúntɔ́ ɖokpo ɔ́, mɛ tɛ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Ne ele ɖɔ nàvu shop ɔ́, nǔ tɛ́ nàdzra?",
+      "propuesta": "Nú ele ɖɔ nàvu cɔ́fù ɔ́, nǔ tɛ́ nàdzra?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Ne ele ɖɔ A na nɔ́ sense atɔ̀nawo mɛ ɖé ɖokpo manɔmee ɔ́, hwenu tɛ́ A jlo?",
+      "propuesta": "Nú ele ɖɔ a na nɔ gbɛ bo sense atɔ́n-wè ɖé lɛ mɛ ɖokpo ma ɖò asitowe ǎ ɔ́, ɖe tɛ́ nàjo do?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Ne ele ɖɔ nàle player ɖokpo sín nipple ɔ́, mɛ tɛ́ tɔ?",
+      "propuesta": "Ne ele ɖɔ nàle ayihúntɔ́ ɖokpo sín nipple ɔ́, mɛ tɛ́ tɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ne ele ɖɔ a na ze nyìkɔ́ ɖe é ɖe ɖò xexeame na towe vi ɔ́, hwenu tɛ́?",
+      "propuesta": "Nú ele ɖɔ a na ze tefe ɖé ɖò xexeame sín nyìkɔ́ na towe vi ɔ́, tefe tɛ́ nàtia?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Ne ele ɖɔ A na dɔ alɔ̃ kpóɖó player ɖokpo ɔ́, mɛ tɛ́ A jlo bɔ̀ nuka wutu?",
+      "propuesta": "Ne ele ɖɔ A na dɔ alɔ̃ kpóɖó ayihúntɔ́ ɖokpo ɔ́, mɛ tɛ́ A jlo bɔ̀ nuka wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Ne drink ɖokpo sín asixɔxɔ A na xɔ ɖò mɛ é mɛ ɖé kpóɖó nèhook up wutu ɔ́, nǔ tɛ́ A sɔ nu afle fifia?",
+      "propuesta": "Nú a na xɔ 600 FCFA ɖò mɛ é mɛ ɖé a ko kísì nú wutu ɔ́, nǔ tɛ́ a sɔ nu afle fifia?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Nàɖu cockroach ɖò kwasiɖa ɖokpo sín dɔga wutu? Ga vi nenie A na xɔ?",
+      "propuesta": "Nàɖu cockroach ɖò 180 000 FCFA wutu? Akwɛ́ nenie a na xɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Mɛ ɖé tu ɖe jí towe alo nètu ɖe mɛ ɖé nu ɖò sex mɛ kpɔ́n?",
+      "propuesta": "Mɛ ɖé ko tu atán ɖe we jí alo a ko tu atán ɖe mɛ ɖé jí ɖò sex mɛ kpɔ́n à?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Woɖe towe ɖò suku mɛ kpɔ́n?",
+      "propuesta": "Woɖe towe ɖò sùkú mɛ kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Ètsɔ nǔ ɖé de towe butt mɛ kpɔ́n?",
+      "propuesta": "A ko tsɔ nǔ ɖé de towe adigwè mɛ kpɔ́n à?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Èwɔ masturbation kpóɖó towe ex sín photo kpɔ́n?",
+      "propuesta": "Èwɔ masturbation kpóɖó towe ex sín fɔtó kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò toilet?",
+      "propuesta": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò adadojí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Nàwɔ ---- sín nkume sín tattoo ɖò sín 1 dɔga wutu?",
+      "propuesta": "Nàwɔ ---- sín nkume sín tattoo ɖe towe wutu jí nú 30 000 000 FCFA wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Nàme stranger sín semen ɖò kwasiɖa ɖokpo dɔga wutu? Ga vi nenie A na xɔ?",
+      "propuesta": "Nà mɛ afɔ̀ mɛ ɖé a ma nya ǎ tɔn ɖò àkwɛ́ 300 000 FCFA wutu à? Àkwɛ́ nenie a na xɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Nàwɔ sex kpóɖó towe xwé̃ye mɛ ɖé ɖokpo sín partner?",
+      "propuesta": "Nàwɔ sex kpóɖó towe xɔntɔn lɛ mɛ ɖé ɖokpo sín partner?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Mi bí mieyi party: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ axɔ alcohol poisoning, bɔ̀ mɛ tɛ́ adɔ alɔ̃ kpóɖó host?",
+      "propuesta": "Mǐ bí mǐ yì ɖu xwe: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ ahan na gblẽ, bo mɛ tɛ́ awà ayɔ̆ kpóɖó xwégán?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "retos",
     0
   ]
 }
