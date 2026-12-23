@@ -192,6 +192,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          141
+        ]
       ]
     }
   },
@@ -3317,12 +3323,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 168,
       "original": "学校を退学・停学になったことある？",
       "propuesta": "学校を退学させられたことある？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "----に容器1杯の水を頭からかけてもらう",
+      "propuesta": "----に容器1杯分の水をかけてもらう"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "----が体の場所を選び、----がポーズを選ぶ。みんなが決めた格好と飾りで、その場所・ポーズのまま1ラウンド過ごすか、4口飲んで",
+      "propuesta": "----が場所を選び、----がポーズを選ぶ。みんなが決めた格好と飾りで、その場所・ポーズのまま1ラウンド過ごすか、4口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "----が耳元で質問する。答えだけ全員に聞こえる声で言う。質問まで知りたい人は5口飲み、質問した本人から耳打ちしてもらう",
+      "propuesta": "----が耳元で質問する。答えだけ全員に聞こえる声で言う。質問まで知りたい人は5口飲み、その人に質問を耳打ちしてあげて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "みんなが選んだ曲を1曲踊って",
+      "propuesta": "みんなが選んだ曲に合わせて踊って"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "----の背中にキスで好きな絵を描いて。やらないか、相手が当てられなかったら3口",
+      "propuesta": "----の背中にキスで好きな絵を描いて。やらないか、相手が当てられなかったら自分が3口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "みんなに、次のドリンクへ入れる材料を1人1つずつ決めてもらう",
+      "propuesta": "次に自分が飲むドリンクに入れる材料を、各プレイヤーに1つずつ決めてもらって"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "他の全員から、それぞれ好きな体の場所を1回ずつ平手打ちしてもらうか、人数分1口ずつ飲んで",
+      "propuesta": "他の全員から、それぞれ好きな体の部位を1回ずつ平手で叩いてもらう。嫌なら自分が、他のプレイヤー1人につき1口飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "自分の指を色っぽく舐めて",
+      "propuesta": "自分の指を色っぽくしゃぶって"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "自分の体験談を1つ話す。みんなは本当か嘘か投票。多数派が当てたら自分が2口、外した人はそれぞれ飲む",
+      "propuesta": "自分の体験談を1つ話して。みんなが本当か嘘かを当てる。過半数が正解なら自分が2口飲み、そうでなければ外した人がそれぞれ飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "エッチな夢でイった話を1つして",
+      "propuesta": "エッチな夢を見たときの話を1つして"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "「kayak」を逆から一文字ずつ言って。失敗したら大きなコップ1杯の水、成功したら酒を3口",
+      "propuesta": "「しんぶんし」を逆から一文字ずつ言って。失敗したらコップ1杯の水を飲む。成功したら3口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "----に7秒お尻を触らせる。どちらかが拒否したら3口",
+      "propuesta": "----に7秒お尻を触らせて。拒否した方が3口飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "----に冷水をコップ1杯かけてもらう",
+      "propuesta": "----にコップ1杯の冷水をかけてもらう"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "2ラウンドの間、自分と向かいの人はお互いのチャレンジもやる",
+      "propuesta": "2ラウンドの間、自分と向かいの人は2人ともお互いのチャレンジを両方やる"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "1ラウンド、右隣の肩に手、左隣に足を乗せ続ける。外したら4口",
+      "propuesta": "1ラウンド、右隣の人の肩に片手、左隣の人に片足を乗せ続ける。やらないか、どちらか一方でも離したら4口飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "みんなが動画を1本選ぶ。笑わず最後まで見られたら全員が飲む。笑ったら自分が飲む",
+      "propuesta": "みんなが動画を1本選ぶ。笑わず最後まで見られたら他の全員が飲む。笑ったら自分が飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "みんなが自分にエロいあだ名を付ける。これ以降はその名前で呼ばれる",
+      "propuesta": "みんなが自分にエロいあだ名を付ける。これ以降は全員がその名前で呼ぶこと"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "2人選んで3人キスをして",
+      "propuesta": "2人選んで、自分も含めた3人で同時にキスして"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "自分が歌い始め、----が続きを歌う。知らなければ3口飲む",
+      "propuesta": "自分が歌い始め、----が続きを歌う。曲を知らなければ相手が3口飲む"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    142
   ]
 }
 <!-- AUDIT-END -->
