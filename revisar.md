@@ -176,6 +176,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1524,12 +1530,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Nepaveicās: izpildi #### burpijus",
       "propuesta": "Nu gan ieberzies: izpildi #### burpijus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "---- vienu minūti rūpīgi pēta pretinieku komandas apģērbu. Tad iziet ārā, kamēr viņi sagatavo 6 jautājumus par savu apģērbu. Ja atbild pareizi vismaz uz 3, tava komanda uzvar.",
+      "propuesta": "----, tev ir viena minūte, lai rūpīgi izpētītu pretinieku komandas apģērbu. Tad izej ārā, kamēr viņi sagatavo 6 jautājumus par savu apģērbu. Ja pareizi atbildi vismaz uz 3, tava komanda uzvar."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Katra komanda izvēlas pārstāvi modes skatei. Tā spēlētāja komanda, kurš vissliktāk uzstājas uz modes skates mēles, zaudē kārtu.",
+      "propuesta": "Katra komanda izvēlas pārstāvi modes skatei. Tā spēlētāja komanda, kurš vissliktāk uzstājas uz modes skates podiuma, zaudē kārtu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Katra komanda sūta vienu pārstāvi ārā no telpas. Tad katra komanda paslēpj uz saviem biedriem 3 priekšmetus. Pārstāvjiem ar aizsietām acīm ir 2 minūtes atrast pretinieku priekšmetus.",
+      "propuesta": "Katra komanda sūta vienu pārstāvi ārā no telpas. Tad katra komanda paslēpj uz saviem biedriem 3 priekšmetus. Pārstāvjiem ar aizsietām acīm ir 2 minūtes atrast pretinieku priekšmetus. Uzvar komanda, kas atrod vairāk priekšmetu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Katra komanda izvēlas spēlētāju ar stiprākajiem augšstilbiem. Jums ir 20 sekundes pietupieniem.",
+      "propuesta": "Katra komanda izvēlas spēlētāju ar labākajiem augšstilbiem. Abi pārstāvji sacenšas pietupienos. Uzvar tas, kurš 20 sekundēs uztaisa vairāk pietupienu."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
