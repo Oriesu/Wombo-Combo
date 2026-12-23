@@ -120,6 +120,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -663,11 +681,739 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 107,
       "original": "Who has the earliest alarm tomorrow morning? Their team loses the round.",
       "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Never have I ever been told mine is small",
+      "propuesta": "Never have I ever been told my penis is small"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Never have I ever looked for the end of a series before finishing it.",
+      "propuesta": "Never have I ever looked up the ending of a series before finishing it"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Never have I ever looked for glasses while wearing them.",
+      "propuesta": "Never have I ever looked for my glasses while wearing them."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "Never have I ever pooped outdoors",
+      "propuesta": "Never have I ever taken a shit outdoors"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "Never have I ever pooped on a beach",
+      "propuesta": "Never have I ever taken a shit on a beach"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "Never have I ever pooped and had toilet water splash me",
+      "propuesta": "Never have I ever had toilet water splash me while taking a shit"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Never have I ever changed the music that someone else had played because I considered mine to be objectively better.",
+      "propuesta": "Never have I ever changed someone else's music because I thought mine was objectively better."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Never have I ever celebrated a goal that didn't count",
+      "propuesta": "Never have I ever celebrated a goal that was disallowed"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Never have I ever competed with someone to hook up with the same person",
+      "propuesta": "Never have I ever competed with someone to pick up the same person"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Never have I ever counted how many people I have hooked up with",
+      "propuesta": "Never have I ever counted how many people I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Never have I ever driven around looking for parking just to avoid paying two euros",
+      "propuesta": "Never have I ever driven around looking for free parking just to avoid paying R40"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Never have I ever owed someone less than two euros and secretly hoped they'd forget",
+      "propuesta": "Never have I ever owed someone less than R40 and secretly hoped they'd forget"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "Never have I ever left dog poop on the street without picking it up",
+      "propuesta": "Never have I ever left dog shit on the street without picking it up"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Never have I ever left a fault or defect unfixed for months because \"it still works.\"",
+      "propuesta": "Never have I ever left something broken unfixed for months because 'it still works.'"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Never have I ever wished a couple would break up so I could try to flirt with one of them",
+      "propuesta": "Never have I ever wished a couple would break up so I could get with one of them"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Never have I ever returned a greeting that was not actually addressed to me.",
+      "propuesta": "Never have I ever waved or said hello back to someone who was actually greeting someone else."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Never have I ever said 'as my teammate explained' because I had absolutely nothing to add",
+      "propuesta": "Never have I ever said 'as my classmate explained' because I had no fucking clue what else to add"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "Never have I ever said \"one and we're gone\" knowing perfectly well that it was a lie.",
+      "propuesta": "Never have I ever said 'one more and we're off' knowing perfectly well it was a lie."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "Never have I ever walked into a room and completely forgotten what I was going for.",
+      "propuesta": "Never have I ever walked into a room and completely forgotten what I went in for."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Never have I ever sent a mobile money transfer with a payment reference that could be used as evidence in court",
+      "propuesta": "Never have I ever sent a PayShap payment with a reference that could be used as evidence in court"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Never have I ever sent a sexual message to the wrong person",
+      "propuesta": "Never have I ever sent a sexy message to the wrong person"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Never have I ever waited for pay day as if it were Christmas.",
+      "propuesta": "Never have I ever waited for payday as if it were Christmas."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Never have I ever pretended to recognize someone who clearly knew me and I had no fucking idea who they were.",
+      "propuesta": "Never have I ever pretended to recognise someone who clearly knew me when I had no fucking idea who they were."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Never have I ever had sex during a period",
+      "propuesta": "Never have I ever had sex while I or my partner was on their period"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Never have I ever spent more than €400 on clothes in one day",
+      "propuesta": "Never have I ever spent more than R8,000 on clothes in one day"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Never have I ever given a presentation without having previously read the slide that was assigned to me.",
+      "propuesta": "Never have I ever given a presentation without reading my assigned slide beforehand"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Never have I ever taken a photo of food and when I finished taking it it was already cold.",
+      "propuesta": "Never have I ever taken so long to photograph my food that it was already cold by the time I finished"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Never have I ever made a list of everyone I have hooked up with",
+      "propuesta": "Never have I ever made a list of everyone I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Never have I ever tried to fix something at home, I have made it worse and then I have pretended that it was already like that.",
+      "propuesta": "Never have I ever tried to fix something at home, made it worse, then pretended it was already like that."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Never have I ever hooked up with someone just to make another person jealous",
+      "propuesta": "Never have I ever got with someone just to make another person jealous"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Never have I ever arrived drunk at a pre-party",
+      "propuesta": "Never have I ever turned up drunk to pre-drinks"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "Never have I ever sent photos of my poop",
+      "propuesta": "Never have I ever sent photos of my shit"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Never have I ever lied during this Never Have I Ever",
+      "propuesta": "Never have I ever lied in this round of Never Have I Ever"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Never have I ever lied about how many people I have hooked up with",
+      "propuesta": "Never have I ever lied about how many people I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Never have I ever lied about myself to hook up with someone",
+      "propuesta": "Never have I ever lied about myself to pick someone up"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Never have I ever looked at my bank account and decided it was better to close the application.",
+      "propuesta": "Never have I ever looked at my bank account and decided it was better to close the banking app."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Never have I ever needed someone to remind me who I hooked up with because I couldn't remember",
+      "propuesta": "Never have I ever needed someone to remind me who I'd made out with because I couldn't remember"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Never have I ever paid for something and said 'just pay me back later' knowing I'd be chasing people for weeks",
+      "propuesta": "Never have I ever paid for something and said 'You can PayShap me later,' knowing I'd have to chase people for weeks"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Never have I ever paid for premium access to a porn site",
+      "propuesta": "Never have I ever paid for or tried premium access to a porn site"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Never have I ever paid for an adult-content subscription",
+      "propuesta": "Never have I ever paid for an OnlyFans subscription"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Never have I ever thought that an audio of more than two minutes should be illegal.",
+      "propuesta": "Never have I ever thought that a voice message longer than two minutes should be illegal"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Never have I ever thought \"what a bunch of assholes\" looking at my own group of friends.",
+      "propuesta": "Never have I ever thought 'what a bunch of assholes' while looking at my own group of friends."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Never have I ever lost more than €100 at a casino",
+      "propuesta": "Never have I ever lost more than R2,000 at a casino"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Never have I ever lost points on my driving licence",
+      "propuesta": "Never have I ever been penalised for a driving offence"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Never have I ever promised to keep a secret and told it to someone \"trusted.\"",
+      "propuesta": "Never have I ever promised to keep a secret and then told someone I trusted."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Never have I ever delayed going to the doctor/dentist until my body has made it clear that negotiating was no longer an option.",
+      "propuesta": "Never have I ever put off going to the doctor or dentist until my body made it clear that negotiating was no longer an option."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Never have I ever checked my partner's last seen",
+      "propuesta": "Never have I ever checked when my partner was last online"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Never have I ever checked a name three times before sending mobile money because I was scared of paying a stranger",
+      "propuesta": "Never have I ever triple-checked the recipient's name before sending a PayShap payment because I was afraid of paying a stranger"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Never have I ever prayed without being a believer just before seeing a note.",
+      "propuesta": "Never have I ever prayed despite not being religious just before checking my exam mark"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Never have I ever stolen something worth more than €50",
+      "propuesta": "Never have I ever stolen something worth more than R1,000"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Never have I ever been a class representative",
+      "propuesta": "Never have I ever been the class rep"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "Never have I ever received a speeding ticket",
+      "propuesta": "Never have I ever been fined for speeding"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Never have I ever silenced a group because its members seemed unbearable to me.",
+      "propuesta": "Never have I ever muted a group chat because the people in it were unbearable"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Never have I ever uploaded a story and I have checked several times who had seen it.",
+      "propuesta": "Never have I ever posted a story and checked several times who had seen it."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Never have I ever had more than 50 tabs open in the browser.",
+      "propuesta": "Never have I ever had more than 50 browser tabs open."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Never have I ever had a neighbor whom I knew perfectly by their noises but not by name.",
+      "propuesta": "Never have I ever had a neighbour I knew better by their noises than by their name."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Never have I ever had a cohabitation argument over who should take out the trash.",
+      "propuesta": "Never have I ever argued with someone I lived with over who should take out the rubbish."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Never have I ever had a playlist whose name I would be embarrassed to show.",
+      "propuesta": "Never have I ever had a playlist with a name I'd be embarrassed to show anyone."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Never have I ever used an eraser until it was completely gone",
+      "propuesta": "Never have I ever used up an entire pencil eraser"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "Never have I ever used an old photo because nowadays it turned out worse.",
+      "propuesta": "Never have I ever used an old photo because I looked worse in more recent ones"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Never have I ever seen a summary of a movie because I was too lazy to watch it in its entirety.",
+      "propuesta": "Never have I ever watched a summary of a movie because I was too lazy to watch the whole thing."
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Never have I ever helped a friend hook up with someone",
+      "propuesta": "Never have I ever helped a friend find someone to make out with"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Never have I ever joined a gym to hook up with people",
+      "propuesta": "Never have I ever joined a gym to try to get with someone"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Never have I ever joined the gym and I have gone less than five times.",
+      "propuesta": "Never have I ever joined a gym and gone fewer than five times"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Never have I ever regretted who I lost my virginity to",
+      "propuesta": "Never have I ever regretted the person I lost my virginity to"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Never have I ever pooped myself",
+      "propuesta": "Never have I ever shit myself"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Never have I ever worn a costume during sex",
+      "propuesta": "Never have I ever dressed up in a costume while having sex"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "Never have I ever wondered about a friend's penis size",
+      "propuesta": "Never have I ever imagined how big a friend's penis is"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Never have I ever hooked up with someone more than 10 years older or younger than me",
+      "propuesta": "Never have I ever made out with someone more than 10 years older or younger than me"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Never have I ever hooked up with someone more than 5 years older or younger than me",
+      "propuesta": "Never have I ever made out with someone more than 5 years older or younger than me"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Never have I ever hooked up with someone just to hurt a third person",
+      "propuesta": "Never have I ever made out with someone just to hurt someone else"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Never have I ever hooked up with someone out of desperation",
+      "propuesta": "Never have I ever made out with someone out of desperation"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Never have I ever hooked up with someone out of pity",
+      "propuesta": "Never have I ever made out with someone out of pity"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Never have I ever hooked up with someone here",
+      "propuesta": "Never have I ever made out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Never have I ever hooked up with someone who had vomited shortly beforehand",
+      "propuesta": "Never have I ever made out with someone who had just vomited"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Never have I ever hooked up with someone I didn't like",
+      "propuesta": "Never have I ever made out with someone I didn't like"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Never have I ever hooked up with someone who was in a relationship",
+      "propuesta": "Never have I ever made out with someone who was in a relationship"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Never have I ever hooked up with someone and immediately regretted it",
+      "propuesta": "Never have I ever made out with someone and immediately regretted it"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Never have I ever hooked up with 2 or more people of different genders in one night",
+      "propuesta": "Never have I ever made out with two or more people of different genders in one night"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Never have I ever hooked up with 2 or more people in one night",
+      "propuesta": "Never have I ever made out with two or more people in one night"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Never have I ever hooked up with 2 people at the same time",
+      "propuesta": "Never have I ever made out with two people at the same time"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Never have I ever hooked up with the same person as a friend of mine",
+      "propuesta": "Never have I ever made out with the same person as a friend of mine"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Never have I ever hooked up with my best friend",
+      "propuesta": "Never have I ever made out with my best friend"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Never have I ever hooked up with the person reading this",
+      "propuesta": "Never have I ever made out with the person reading this"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Never have I ever hooked up or slept with someone from another country",
+      "propuesta": "Never have I ever made out with or slept with someone from another country"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Never have I ever hooked up or slept with a friend's ex",
+      "propuesta": "Never have I ever made out with or slept with a friend's ex"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Never have I ever forgotten someone I hooked up with",
+      "propuesta": "Never have I ever forgotten someone I made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Never have I ever wanted to hook up with someone here",
+      "propuesta": "Never have I ever wanted to make out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "I would never hook up with someone here",
+      "propuesta": "I would never make out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Eclipse",
+      "propuesta": "Solar eclipse"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Shrimp",
+      "propuesta": "Prawn"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "Kiwi",
+      "propuesta": "Kiwifruit"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bear",
+      "propuesta": "Black bear"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palm tree",
+      "propuesta": "Date palm"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Screen",
+      "propuesta": "Projection screen"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Shoe",
+      "propuesta": "Dress shoe"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Cocoa",
+      "propuesta": "Cocoa powder"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Drawer unit",
+      "propuesta": "Bedside table"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Prawn",
+      "propuesta": "Crayfish"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "Coconut tree",
+      "propuesta": "Coconut palm"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Computer monitor"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Holm oak",
+      "propuesta": "Acacia"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "Pepper",
+      "propuesta": "Bell pepper"
+    },
+    {
+      "ruta": "ios/game_data_en_SOUTH_AFRICA.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "Sandal",
+      "propuesta": "Flip-flop"
     }
   ],
   "siguiente": [
-    "ios",
-    "yoNuncaFrases",
+    "non_ios",
+    "rules",
     0
   ]
 }
