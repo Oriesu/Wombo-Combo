@@ -94,14 +94,154 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_ja.json": "6a669541e29ce7298d44f0c746e2a980e5d17cd8"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          139
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "順番にセックスの体位を挙げる",
+      "propuesta": "順番にカーマ・スートラに出てくる体位を挙げる"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "直近3ターンの質問・セリフ・チャレンジを思い出して",
+      "propuesta": "直近3ターンの質問・お題・チャレンジを思い出して"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "SNSの「スマホ当選キャンペーン」より信用できないものを3つ挙げて",
+      "propuesta": "Instagramの「スマホが無料で当たるキャンペーン」より信用できないものを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "小さすぎるのにテンションが上がるものを3つ挙げて",
+      "propuesta": "ものすごく小さいのに驚かされるものを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 21,
+      "original": "69を断る理由を3つ挙げて",
+      "propuesta": "シックスナインを断る理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "下手したら逮捕されることを3つ挙げて",
+      "propuesta": "刑務所行きになりそうなことを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "エロ配信中に起こりそうなトラブルを3つ挙げて",
+      "propuesta": "性癖や性的な妄想を語るライブ配信中に起こりそうなトラブルを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "自分のセクシュアリティを考え直しそうになるものを3つ挙げて",
+      "propuesta": "自分の性的指向を疑ってしまいそうなことを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "首都高で100km級の渋滞を起こす方法を3つ挙げて",
+      "propuesta": "混雑した高速道路で100km級の渋滞を起こす方法を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "クラブに酒を持ち込む方法を3つ挙げて",
+      "propuesta": "クラブにこっそり酒を持ち込む方法を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "居酒屋の店員が言いそうなセリフを3つ挙げて",
+      "propuesta": "ナンパ好きな人がよく使う口説き文句を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "親に見つからないコンドームの隠し場所を3つ挙げて",
+      "propuesta": "母親に見つからないコンドームの隠し場所を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "今夜、自分のアレを入れたい場所を3つ挙げて",
+      "propuesta": "今夜、自分のアレを入れるつもりの場所を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "先生にありがちな癖を3つ挙げて",
+      "propuesta": "先生のイラッとする癖を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "裸の写真を撮るのにちょうどいいタイミングを3つ挙げて",
+      "propuesta": "自分の裸の写真を撮るのにちょうどいいタイミングを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "色気全開でフロアを一周したくなる理由を3つ挙げて",
+      "propuesta": "クラブでナンパ相手を探してフロアを歩き回る理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ケツの割れ目に入れられそうなものを3つ挙げて",
+      "propuesta": "かがんだ配管工のズボンから見えるお尻の割れ目に入れられそうなものを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "植毛のためトルコへ行った方がよさそうな人を3人挙げて",
+      "propuesta": "植毛が本当に必要そうな人を3人挙げて"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    140
   ]
 }
 <!-- AUDIT-END -->
