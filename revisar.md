@@ -202,6 +202,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -15900,11 +15906,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ߔߋ߯ߛߊߙߌߙߊߣߖߏ߯ ߞߌߟߌߣߜ߭",
       "propuesta": "ߖߌߙߌߘߋ߲ߖߌߦߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ߘߊ߯",
+      "propuesta": "ߘߏ߲ߘߏߟߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ߞߊߣߞߊߙߊߣߏ",
+      "propuesta": "ߞߊ߲߬ߓߌߟߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "ߛߊߣߛߊߣߖߏ",
+      "propuesta": "ߙߊߝ߭ߌߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "ߞߊߓߌߣߋ߯ߕߏ߯",
+      "propuesta": "ߊߟߌߡߐߙߌߞߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "ߖߏߣߞߏߣߖߏ",
+      "propuesta": "ߘߐ߲߬ߞߟߌ߬ߟߊ߬ߟߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "ߖߊ߯ߡߋߣߏ",
+      "propuesta": "ߔߋߌ߲ߕߎߙߋ ߊ ߤߎߌߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "ߓߌߕߌߞߏ߯",
+      "propuesta": "ߛ߭ߙߏߡߏߛߏߡߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "ߓߎߞߏ߯",
+      "propuesta": "ߖߌ ߜ߭ߊߖ߭ߡߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "ߋߛߊߣߛߋ߯ߙߏ߯",
+      "propuesta": "ߝߊߎߗߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "ߖߌߓߌߣߘߊ߯",
+      "propuesta": "ߖߊ߬ߓߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "ߓߋߣߕߋߖߏ",
+      "propuesta": "ߕߊ߬ߔߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ߓߊߣߕߊߓߊ߯",
+      "propuesta": "ߛߌߕߋ ߥߋߓ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "ߛߌߟߊߝߊߕߏ߯",
+      "propuesta": "ߤߊߡߛߕߋߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "ߛߌ߯ߙߊߣߏ",
+      "propuesta": "ߟߦߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "ߔߊߖߊ߯ߛߏ߯",
+      "propuesta": "ߌ߲ߜ߭ߋߣߌߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "ߘߊߙߊߓߏ߯",
+      "propuesta": "ߗߏߙߊߌߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ߞߎߙߎߕߏ߯",
+      "propuesta": "ߔߊߕߋ ߊߟߌߡߋ߲ߕߊߌߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "ߣߊ߯ߝߏ߯",
+      "propuesta": "ߛߌߙߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ߞߊߥߊ߯ߛߏ߯",
+      "propuesta": "ߔߌߟߏߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "ߛߊߣߕߌߙߊߣߖߏ",
+      "propuesta": "ߡߋߕߋߏߙߏߟߏߜ߭ߎߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ߞߏ߯ߖߊ߯ߙߏ߯",
+      "propuesta": "ߡߊߙߊߕߤߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ߞߎߣߊߣߖߏ",
+      "propuesta": "ߝߎߢߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ߔߊߟߊ߯ߕߏ߯",
+      "propuesta": "ߤߊߎߕ-ߔߊߙߟߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ߞߊ߯ߛߏ߯",
+      "propuesta": "ߕߙߊߡߥߊߦ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "ߔߏ߯ߕߏ߯",
+      "propuesta": "ߋߡߋߎ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "ߏߡߏ߯",
+      "propuesta": "ߣߊ߯ߣߊ߮"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "ߓߎߟߎߥߏ",
+      "propuesta": "ߓߊ߰ߙߋ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "ߘߊ߯ߞߊߣߘߋ߯",
+      "propuesta": "ߖߌߘߏ߮"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "ߞߋߡߓߏ߯",
+      "propuesta": "ߜ߭ߦߡߣߊߛߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "ߛߌߕߏ߯",
+      "propuesta": "ߘߊ߲ߛߋ ߗߏ߲ߕߋߡߔߏߙߊߌߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ߡߓߎ߯ߛߏ߯",
+      "propuesta": "ߝ߭ߏߟߟߋߦߓߊߟߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "ߞߋ߯ߛߏ߯",
+      "propuesta": "ߦߊߗߤߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "ߓߊߙߌߜ߭ߏ߯",
+      "propuesta": "ߔߋߙߗߎߛߛߌߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ߞߊߙߕߏߣߖߏ",
+      "propuesta": "ߔߌߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "ߓߊߟߏ߯ߕߏ߯",
+      "propuesta": "ߗߙߌߗߞߋߕ ߛߔߏߙߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "ߓߊߟߊߣߛߏ߯",
+      "propuesta": "ߓߎߞߏ߯ ߝߋ߯ߙߋߦߏߙߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ߛߎߡߊߣߘߊߣߖߏ",
+      "propuesta": "ߕߙߏߕߌߣߋߕߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "ߛߌ߯ߡߊߣߏ߯",
+      "propuesta": "ߛߊߎߝ߭ߋߕߊߜ߭ߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ߕߎߥߏ߯",
+      "propuesta": "ߖߎ߲ߜ߭ߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "ߢߊߣߞߊߕߊߢ߭ߏ",
+      "propuesta": "ߓߏߕߕߌߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ߌ ߟߊ ߓߎߣߖߏ",
+      "propuesta": "ߘߊ߬ߘߌ߬ߟߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ߊߟߌ ߟߊ ߓߎߣߖߏ",
+      "propuesta": "ߘߊߓߌ߲ߛߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ߥߏ ߓߎߣߖߏ",
+      "propuesta": "ߝߊ߬ߟߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ߓߎߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߊߟߏߋ ߝ߭ߋߙߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ߌ ߟߊ ߘߊ߯",
+      "propuesta": "ߘߎ߬ߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ߊߟߌ ߟߊ ߘߊ߯",
+      "propuesta": "ߓߊߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "ߥߏ ߘߊ߯",
+      "propuesta": "ߝߊ߯ߦߊ߲ߖߊߟߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "ߘߊ߯ ߝߎߟߊ",
+      "propuesta": "ߌߜ߭ߎߊߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ߌ ߟߊ ߔߊߟߊߣߕߋ߯ߙߏ߯",
+      "propuesta": "ߖߎߡߋߟߟߋߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "ߊߟߌ ߟߊ ߔߊߟߊߣߕߋ߯ߙߏ߯",
+      "propuesta": "ߛߋߡߌ-ߙߋߡߏߙߞߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "ߥߏ ߔߊߟߊߣߕߋ߯ߙߏ߯",
+      "propuesta": "ߔߏߟߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "ߔߊߟߊߣߕߋ߯ߙߏ߯ ߝߎߟߊ",
+      "propuesta": "ߣߘߋ߯ߙߌ߲ߘߋ߯ߙߌߢߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "ߌ ߟߊ ߞߊߣߞߊߙߊߣߏ",
+      "propuesta": "ߞߏߊߟߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "ߊߟߌ ߟߊ ߞߊߣߞߊߙߊߣߏ",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "ߥߏ ߞߊߣߞߊߙߊߣߏ",
+      "propuesta": "ߟߊߌߕ ߗߊߝߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "ߞߊߣߞߊߙߊߣߏ ߝߎߟߊ",
+      "propuesta": "ߟߌߡߊߗߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ߌ ߟߊ ߓߌߟߏ߯",
+      "propuesta": "ߋߓߋߣߌߛߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "ߊߟߌ ߟߊ ߓߌߟߏ߯",
+      "propuesta": "ߕߋ߲߬ߞߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "ߥߏ ߓߌߟߏ߯",
+      "propuesta": "ߞߎߓߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "ߓߌߟߏ߯ ߝߎߟߊ",
+      "propuesta": "ߓߐ߲߬ߓߐ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "ߌ ߟߊ ߛߊߣߛߊߣߖߏ",
+      "propuesta": "ߗߊߗߊߏ ߡߎߜ߭ߎ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "ߊߟߌ ߟߊ ߛߊߣߛߊߣߖߏ",
+      "propuesta": "ߥߊ߯ߘߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "ߥߏ ߛߊߣߛߊߣߖߏ",
+      "propuesta": "ߕߙߌߊߕߟߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "ߛߊߣߛߊߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߙߋ߲ߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ߌ ߟߊ ߡߎߙߎߓߎߣߖߏ",
+      "propuesta": "ߓߙߊߘߐߦߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ߊߟߌ ߟߊ ߡߎߙߎߓߎߣߖߏ",
+      "propuesta": "ߓߙߋߕߋߟߟߋߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ߥߏ ߡߎߙߎߓߎߣߖߏ",
+      "propuesta": "ߟߞߊ߬ߙߊ߲߬ߘߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ߡߎߙߎߓߎߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߔߏߔߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ߌ ߟߊ ߞߊߓߌߣߋ߯ߕߏ߯",
+      "propuesta": "ߛߋߙߝ߭ߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ߊߟߌ ߟߊ ߞߊߓߌߣߋ߯ߕߏ߯",
+      "propuesta": "ߔߌߦߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "ߥߏ ߞߊߓߌߣߋ߯ߕߏ߯",
+      "propuesta": "ߛߏ߲ߘߋ ߛߔߊߕߌߊߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ߞߊߓߌߣߋ߯ߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߞߎ߲߬ߞߘߐ߬ߘߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ߌ ߟߊ ߛߊ߯ߟߏ߯",
+      "propuesta": "ߟߋߡߏ߲ ߛߏߘߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ߊߟߌ ߟߊ ߛߊ߯ߟߏ߯",
+      "propuesta": "ߖߊ߯ߓߘߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ߥߏ ߛߊ߯ߟߏ߯",
+      "propuesta": "ߙߏߡߊ߲ ߜ߭ߙߊߝߌߞߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ߛߊ߯ߟߏ߯ ߝߎߟߊ",
+      "propuesta": "ߕߊߓߟߋ ߟߋ߬ ߣߎߌߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ߌ ߟߊ ߖߏߣߞߏߣߖߏ",
+      "propuesta": "ߋߞߋߙߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "ߊߟߌ ߟߊ ߖߏߣߞߏߣߖߏ",
+      "propuesta": "ߝߋߛߕߌߝ߭ߊߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "ߥߏ ߖߏߣߞߏߣߖߏ",
+      "propuesta": "ߡߊߣߋߕߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "ߖߏߣߞߏߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߗߏߘߋ PIN"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ߌ ߟߊ ߡߌߛߌߙߏ߯",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ߊߟߌ ߟߊ ߡߌߛߌߙߏ߯",
+      "propuesta": "ߛߕߏߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ߥߏ ߡߌߛߌߙߏ߯",
+      "propuesta": "ߔߊߛߕߋߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ߡߌߛߌߙߏ߯ ߝߎߟߊ",
+      "propuesta": "ߊߜ߭ߋ߲ߘߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "ߌ ߟߊ ߖߊ߯ߡߋߣߏ",
+      "propuesta": "ߛߍ߰ߓߌ߲ߞߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "ߊߟߌ ߟߊ ߖߊ߯ߡߋߣߏ",
+      "propuesta": "ߝߊߟߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "ߥߏ ߖߊ߯ߡߋߣߏ",
+      "propuesta": "ߞߢߐ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "ߖߊ߯ߡߋߣߏ ߝߎߟߊ",
+      "propuesta": "ߡߏߛߏߡߏߛߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ߌ ߟߊ ߡߊߙߌߛߋ߯",
+      "propuesta": "ߏߙߕߤߏߘߏ߲ߕߌߛߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ߊߟߌ ߟߊ ߡߊߙߌߛߋ߯",
+      "propuesta": "ߜߍߞߊ߲ߠߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "ߥߏ ߡߊߙߌߛߋ߯",
+      "propuesta": "ߟߊ߬ߓߍ߲߬ߠߌ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "ߡߊߙߌߛߋ߯ ߝߎߟߊ",
+      "propuesta": "ߋ߲ߗߦߗߟߏߔߋߘߌߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "ߌ ߟߊ ߓߌߕߌߞߏ߯",
+      "propuesta": "ߛߙߋߓߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "ߊߟߌ ߟߊ ߓߌߕߌߞߏ߯",
+      "propuesta": "ߛ߭ߎߙߙߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "ߥߏ ߓߌߕߌߞߏ߯",
+      "propuesta": "ߘߌߣߏߛߊߎߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "ߓߌߕߌߞߏ߯ ߝߎߟߊ",
+      "propuesta": "ߊߛߔߌߙߊߕߋߎߙ ߙߏߓߏߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "ߌ ߟߊ ߞߊߙߊߣߓߎߣߖߏ",
+      "propuesta": "ߓߊߌߜ߭ߣߏߌߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "ߊߟߌ ߟߊ ߞߊߙߊߣߓߎߣߖߏ",
+      "propuesta": "ߏߊߛߌߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "ߥߏ ߞߊߙߊߣߓߎߣߖߏ",
+      "propuesta": "ߊߎߙߏߙߋ ߓߏߙߋߊߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "ߞߊߙߊߣߓߎߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߞߙߊ߬ߞߊ߬ߘߊ߯ߡߎ߭"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ߌ ߟߊ ߓߎߞߏ߯",
+      "propuesta": "ߦߌߙߌߡߊߣߏߟߎ ߖߋߣߋ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ߊߟߌ ߟߊ ߓߎߞߏ߯",
+      "propuesta": "ߙߊ߲ߘߏ߲ߣߋ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ߥߏ ߓߎߞߏ߯",
+      "propuesta": "ߕߊߟߋ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ߓߎߞߏ߯ ߝߎߟߊ",
+      "propuesta": "ߕߊߓߎߟߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ߌ ߟߊ ߟߏߔߌߕߊ߯ߣߏ߯",
+      "propuesta": "ߓߌ߲߭ ߟߊߛߋ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "ߊߟߌ ߟߊ ߟߏߔߌߕߊ߯ߣߏ߯",
+      "propuesta": "ߡߊߗߊߙߏߣߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "ߥߏ ߟߏߔߌߕߊ߯ߣߏ߯",
+      "propuesta": "ߘߎ߬ߡߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "ߟߏߔߌߕߊ߯ߣߏ߯ ߝߎߟߊ",
+      "propuesta": "ߛߣߏߥߓߏߊߙߘ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ߌ ߟߊ ߋߛߊߣߛߋ߯ߙߏ߯",
+      "propuesta": "ߊߥߌߦߐ߲ߛߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ߊߟߌ ߟߊ ߋߛߊߣߛߋ߯ߙߏ߯",
+      "propuesta": "ߊߙߋߣߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ߥߏ ߋߛߊߣߛߋ߯ߙߏ߯",
+      "propuesta": "ߊ߬ߙߌ߬ߡߐߙߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ߋߛߊߣߛߋ߯ߙߏ߯ ߝߎߟߊ",
+      "propuesta": "ߛߏ ߞߊ߬ߙߊ߲߬ߓߊ߯ߙߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ߌ ߟߊ ߞߏߟߏߣߖߏ",
+      "propuesta": "ߖ߭ߏߡߓߌߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ߊߟߌ ߟߊ ߞߏߟߏߣߖߏ",
+      "propuesta": "ߝߎߙߊߞߋ߲ߘߏ߯ ߓߌߕߌߞߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ߥߏ ߞߏߟߏߣߖߏ",
+      "propuesta": "ߡߊߙߗߤߋ ߟߋ߬ ߙߎߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ߞߏߟߏߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߓߊߟߊߛߊ߬ߡߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "ߌ ߟߊ ߖߌߓߌߣߘߊ߯",
+      "propuesta": "ߕߎߓߊ߯ߓߎߛߎ߲ߞߎߢߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "ߊߟߌ ߟߊ ߖߌߓߌߣߘߊ߯",
+      "propuesta": "ߗߟߊߙߌߣߋߕߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "ߥߏ ߖߌߓߌߣߘߊ߯",
+      "propuesta": "ߌߟߟߎߛߕߙߊߕߌߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "ߖߌߓߌߣߘߊ߯ ߝߎߟߊ",
+      "propuesta": "ߗߊߡߋߙߊߡߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ߌ ߟߊ ߞߊ߯ߙߊ߯ߛߏ߯",
+      "propuesta": "ߢߍ߲߮ ߟߊߝ߭ߊߓߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "ߊߟߌ ߟߊ ߞߊ߯ߙߊ߯ߛߏ߯",
+      "propuesta": "ߝߙߊߡߓߏߌߛߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "ߥߏ ߞߊ߯ߙߊ߯ߛߏ߯",
+      "propuesta": "ߝ߭ߋߌߟߟߋ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ߞߊ߯ߙߊ߯ߛߏ߯ ߝߎߟߊ",
+      "propuesta": "ߔߌߗߞ-ߎߔ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ߌ ߟߊ ߓߋߣߕߋߖߏ",
+      "propuesta": "ߓߊߛߞߋߕߓߊߟߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ߊߟߌ ߟߊ ߓߋߣߕߋߖߏ",
+      "propuesta": "ߡߎߝߌ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ߥߏ ߓߋߣߕߋߖߏ",
+      "propuesta": "ߓߎߙߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ߓߋߣߕߋߖߏ ߝߎߟߊ",
+      "propuesta": "ߋߗߙߋߝ߭ߌߛߛߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ߌ ߟߊ ߡߊߣߞߊߛߌ߯ߣߏ߯",
+      "propuesta": "ߛߏߟߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ߊߟߌ ߟߊ ߡߊߣߞߊߛߌ߯ߣߏ߯",
+      "propuesta": "ߓߊߡߓߊߙߏ߯ ߛߎߔߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "ߥߏ ߡߊߣߞߊߛߌ߯ߣߏ߯",
+      "propuesta": "ߗߋ߲ߕߙߋ ߛߔߏߙߕߌߝ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "ߡߊߣߞߊߛߌ߯ߣߏ߯ ߝߎߟߊ",
+      "propuesta": "ߌߗߋߓߋߙߜ߭"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ߌ ߟߊ ߓߊߣߕߊߓߊ߯",
+      "propuesta": "ߔߙߌߞߛ ߗߋߙߋߡߏߣߌߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "ߊߟߌ ߟߊ ߓߊߣߕߊߓߊ߯",
+      "propuesta": "ߘߎ߬ߕߋ ߣߍߣߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ߥߏ ߓߊߣߕߊߓߊ߯",
+      "propuesta": "ߓߊ߲ߖߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "ߓߊߣߕߊߓߊ߯ ߝߎߟߊ",
+      "propuesta": "ߕߎߙߏ߯ߡߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ߌ ߟߊ ߛߌߟߊߞߎߡߓߋߣߖߏ",
+      "propuesta": "ߕߐ߲߬ߞߛߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ߊߟߌ ߟߊ ߛߌߟߊߞߎߡߓߋߣߖߏ",
+      "propuesta": "ߡߎߝߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "ߥߏ ߛߌߟߊߞߎߡߓߋߣߖߏ",
+      "propuesta": "ߎߞߎߟߋߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "ߛߌߟߊߞߎߡߓߋߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߤߏߕ-ߘߏߜ߭"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "ߌ ߟߊ ߛߌߟߊߝߊߕߏ߯",
+      "propuesta": "ߛߏߙߓߋߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "ߊߟߌ ߟߊ ߛߌߟߊߝߊߕߏ߯",
+      "propuesta": "ߓߎߝߝߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "ߥߏ ߛߌߟߊߝߊߕߏ߯",
+      "propuesta": "ߟߊߗߙߏߛߛߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "ߛߌߟߊߝߊߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߖߋ߯ߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "ߌ ߟߊ ߕߊߓߎߟߏ߯",
+      "propuesta": "ߡߌߗߙߏ-ߏ߲ߘߋߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "ߊߟߌ ߟߊ ߕߊߓߎߟߏ߯",
+      "propuesta": "ߗߟߌߣߌߞߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "ߥߏ ߕߊߓߎߟߏ߯",
+      "propuesta": "ߊߎߓߋߙߜ߭ߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "ߕߊߓߎߟߏ߯ ߝߎߟߊ",
+      "propuesta": "ߋߟߋߗߕߙߏߊߌߡߊ߲ߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "ߌ ߟߊ ߛߌ߯ߙߊߣߏ",
+      "propuesta": "ߛߗߊ߲ߣߋߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "ߊߟߌ ߟߊ ߛߌ߯ߙߊߣߏ",
+      "propuesta": "ߗߊߡߏߡߌߟߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "ߥߏ ߛߌ߯ߙߊߣߏ",
+      "propuesta": "ߔߋߣߌ߲ߛߎߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "ߛߌ߯ߙߊߣߏ ߝߎߟߊ",
+      "propuesta": "ߞߐ߬ߛߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ߌ ߟߊ ߟߊ߯ߙߏߣߖߏ",
+      "propuesta": "ߘߌ߲ߘߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "ߊߟߌ ߟߊ ߟߊ߯ߙߏߣߖߏ",
+      "propuesta": "ߛߣߍ߬ߞߍ߬ߟߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "ߥߏ ߟߊ߯ߙߏߣߖߏ",
+      "propuesta": "ߖ߭ߋߓߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "ߟߊ߯ߙߏߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߕߊߋߞߥߏ߲ߘߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "ߌ ߟߊ ߔߊߖߊ߯ߛߏ߯",
+      "propuesta": "ߟߏ߯ߦߊ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "ߊߟߌ ߟߊ ߔߊߖߊ߯ߛߏ߯",
+      "propuesta": "ߡߊ߲ߞߏߙߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "ߥߏ ߔߊߖߊ߯ߛߏ߯",
+      "propuesta": "ߏߓߛߋߙߝ߭ߊߕߏߌߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "ߔߊߖߊ߯ߛߏ߯ ߝߎߟߊ",
+      "propuesta": "ߕߊߘߎ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ߌ ߟߊ ߞߎߣߟߊ߯ߙߊߣߏ",
+      "propuesta": "ߞߊߟߊ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ߊߟߌ ߟߊ ߞߎߣߟߊ߯ߙߊߣߏ",
+      "propuesta": "ߟߊߝ߭ߋ-ߝ߭ߊߌߛߛߋߟߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ߥߏ ߞߎߣߟߊ߯ߙߊߣߏ",
+      "propuesta": "ߦߊߎߙߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ߞߎߣߟߊ߯ߙߊߣߏ ߝߎߟߊ",
+      "propuesta": "ߛߏߟߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ߌ ߟߊ ߘߊߙߊߓߏ߯",
+      "propuesta": "ߝߐ߰ߓߍ߬ߝߐ߯ߓߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ߊߟߌ ߟߊ ߘߊߙߊߓߏ߯",
+      "propuesta": "ߟߊߔߌ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "ߥߏ ߘߊߙߊߓߏ߯",
+      "propuesta": "ߟߊߛߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ߘߊߙߊߓߏ߯ ߝߎߟߊ",
+      "propuesta": "ߛߊߙߊ߯ߛߏ߯ ߛߏߘߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ߌ ߟߊ ߘߋߣߘߌߞߏ߯",
+      "propuesta": "ߛߊ߲ߝߢߐ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "ߊߟߌ ߟߊ ߘߋߣߘߌߞߏ߯",
+      "propuesta": "ߔߋߙߙߎߗߤߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ߥߏ ߘߋߣߘߌߞߏ߯",
+      "propuesta": "ߞߓߐ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ߘߋߣߘߌߞߏ߯ ߝߎߟߊ",
+      "propuesta": "ߕߋ߬ߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ߌ ߟߊ ߞߎߙߎߕߏ߯",
+      "propuesta": "ߞߙߊ߬ߖߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ߊߟߌ ߟߊ ߞߎߙߎߕߏ߯",
+      "propuesta": "ߓߊߙߌߟߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "ߥߏ ߞߎߙߎߕߏ߯",
+      "propuesta": "ߛߎߘߎ߲ߓߌ߬ߢߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "ߞߎߙߎߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߣߏ߯ߛߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "ߌ ߟߊ ߛߊߡߊߕߏ߯",
+      "propuesta": "ߊߣߋߡߏߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ߊߟߌ ߟߊ ߛߊߡߊߕߏ߯",
+      "propuesta": "ߔߊߟߎߙߘߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ߥߏ ߛߊߡߊߕߏ߯",
+      "propuesta": "ߔߊߛߕߋߞߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "ߛߊߡߊߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߘߌߛߞߋ ߘߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ߌ ߟߊ ߣߊ߯ߝߏ߯",
+      "propuesta": "ߛߎߔߋߙߡߊߙߗߤߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ߊߟߌ ߟߊ ߣߊ߯ߝߏ߯",
+      "propuesta": "ߋ߲ߙߋߜ߭ߌߛߕߙߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ߥߏ ߣߊ߯ߝߏ߯",
+      "propuesta": "ߟߏ߲ߞߏߙߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ߣߊ߯ߝߏ߯ ߝߎߟߊ",
+      "propuesta": "ߕߌ߲ߕߌ߲ߡߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ߌ ߟߊ ߘߏ߯ߙߏߛߏ߯",
+      "propuesta": "ߘߋ߭"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ߊߟߌ ߟߊ ߘߏ߯ߙߏߛߏ߯",
+      "propuesta": "ߋߛߔߙߋߛߛߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ߥߏ ߘߏ߯ߙߏߛߏ߯",
+      "propuesta": "ߔߊߕߌ߲ߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "ߘߏ߯ߙߏߛߏ߯ ߝߎߟߊ",
+      "propuesta": "ߕߌ߲ߘߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ߌ ߟߊ ߞߊߥߊ߯ߛߏ߯",
+      "propuesta": "ߟߌߡߐ߮"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "ߊߟߌ ߟߊ ߞߊߥߊ߯ߛߏ߯",
+      "propuesta": "ߡߏ߲ߕߙߋ ߗߏ߲ߣߋߗߕߋ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "ߥߏ ߞߊߥߊ߯ߛߏ߯",
+      "propuesta": "ߜߌ߲߬ߜߌ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "ߞߊߥߊ߯ߛߏ߯ ߝߎߟߊ",
+      "propuesta": "ߜ߭ߊߟߋߙߌߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ߌ ߟߊ ߝߊ߯ߣߏ߯",
+      "propuesta": "ߡߊ߲ߘߊߙߌߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ߊߟߌ ߟߊ ߝߊ߯ߣߏ߯",
+      "propuesta": "ߔߟߏ߲ߜ߭ߋ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ߥߏ ߝߊ߯ߣߏ߯",
+      "propuesta": "ߛߊߕߋߟߟߌߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ߝߊ߯ߣߏ߯ ߝߎߟߊ",
+      "propuesta": "ߛߊ߲ ߞߎߙߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "ߌ ߟߊ ߛߊߣߕߌߙߊߣߖߏ",
+      "propuesta": "ߗߏ߲ߜ߭ߋߟߊߕߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ߊߟߌ ߟߊ ߛߊߣߕߌߙߊߣߖߏ",
+      "propuesta": "ߓߎ߲߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "ߥߏ ߛߊߣߕߌߙߊߣߖߏ",
+      "propuesta": "ߖߌߛߌ߲ߓߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "ߛߊߣߕߌߙߊߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߞߐ߰ߖߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ߌ ߟߊ ߡߎߙߏ߯",
+      "propuesta": "ߗߏߡߋߘߌߋ ߡߎߛߌߗߊߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "ߊߟߌ ߟߊ ߡߎߙߏ߯",
+      "propuesta": "ߡߛߐߙߋ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "ߥߏ ߡߎߙߏ߯",
+      "propuesta": "ߎߙߛ ߓߙߎ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "ߡߎߙߏ߯ ߝߎߟߊ",
+      "propuesta": "ߙߌߛߏߕߕߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ߌ ߟߊ ߞߏ߯ߖߊ߯ߙߏ߯",
+      "propuesta": "ߞߏߞߏߦߌߙߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ߊߟߌ ߟߊ ߞߏ߯ߖߊ߯ߙߏ߯",
+      "propuesta": "ߔߊߌ߲ ߜ߭ߙߌߟߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "ߥߏ ߞߏ߯ߖߊ߯ߙߏ߯",
+      "propuesta": "ߔߊߕߌߛߛߋߙߌߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "ߞߏ߯ߖߊ߯ߙߏ߯ ߝߎߟߊ",
+      "propuesta": "ߔߊߕߌߛߛߌߋߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ߌ ߟߊ ߡߌߙߊߣߖߏ",
+      "propuesta": "ߎߙߛ ߔߏߟߊߌߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ߊߟߌ ߟߊ ߡߌߙߊߣߖߏ",
+      "propuesta": "ߡߏߣߌߕߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ߥߏ ߡߌߙߊߣߖߏ",
+      "propuesta": "ߖߋߊ߲ߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ߡߌߙߊߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߖ߭ߏߣߋ ߤߎߡߌߘߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ߌ ߟߊ ߞߎߣߊߣߖߏ",
+      "propuesta": "ߞߊ߯ߘߌ߯ߣߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ߊߟߌ ߟߊ ߞߎߣߊߣߖߏ",
+      "propuesta": "ߥߎߛߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "ߥߏ ߞߎߣߊߣߖߏ",
+      "propuesta": "ߞߐ߬ߦߌ߬ߣߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "ߞߎߣߊߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߗߎߙߜ߭ߋߕߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ߌ ߟߊ ߓߏ߯ߟߏ߯",
+      "propuesta": "ߛߊߝߋ߯ߙߌߟߊ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ߊߟߌ ߟߊ ߓߏ߯ߟߏ߯",
+      "propuesta": "ߛߎߟߎߥߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "ߥߏ ߓߏ߯ߟߏ߯",
+      "propuesta": "ߔߏߌߛߛߏ߲-ߓߊߟߟߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ߓߏ߯ߟߏ߯ ߝߎߟߊ",
+      "propuesta": "ߗߟߊߝ߭ߌߋߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ߌ ߟߊ ߔߊߟߊ߯ߕߏ߯",
+      "propuesta": "ߡߊߗߊߙߋߎߞߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ߊߟߌ ߟߊ ߔߊߟߊ߯ߕߏ߯",
+      "propuesta": "ߛߊߔߌ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "ߥߏ ߔߊߟߊ߯ߕߏ߯",
+      "propuesta": "ߛߗߎߟߔߕߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "ߔߊߟߊ߯ߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߛߌߟߊߓߐߛߐ߯ߣߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "ߌ ߟߊ ߞߊߟߋߙߏ߯",
+      "propuesta": "ߔߙߏߖߋߗߕߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "ߊߟߌ ߟߊ ߞߊߟߋߙߏ߯",
+      "propuesta": "ߗߊߟߖ߭ߏߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "ߥߏ ߞߊߟߋߙߏ߯",
+      "propuesta": "ߟߏ߬ߟߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "ߞߊߟߋߙߏ߯ ߝߎߟߊ",
+      "propuesta": "ߖߊ߬ߓߌߓߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ߌ ߟߊ ߞߊ߯ߛߏ߯",
+      "propuesta": "ߔߌߛߗߌߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ߊߟߌ ߟߊ ߞߊ߯ߛߏ߯",
+      "propuesta": "ߡߍߘߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "ߥߏ ߞߊ߯ߛߏ߯",
+      "propuesta": "ߘߋߕߋߗߕߌߝ߭ߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ߞߊ߯ߛߏ߯ ߝߎߟߊ",
+      "propuesta": "ߝߏ߬ߘߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "ߌ ߟߊ ߛߌ߯ߔߊ߯ߣߏ߯",
+      "propuesta": "ߞߊ߬ߙߊ߲߬ߘߋ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "ߊߟߌ ߟߊ ߛߌ߯ߔߊ߯ߣߏ߯",
+      "propuesta": "ߔߏߙߕߊߌߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "ߥߏ ߛߌ߯ߔߊ߯ߣߏ߯",
+      "propuesta": "ߓߍߟߍ߲ߦߙߐ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "ߛߌ߯ߔߊ߯ߣߏ߯ ߝߎߟߊ",
+      "propuesta": "ߝߘߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ߌ ߟߊ ߔߏ߯ߕߏ߯",
+      "propuesta": "ߗߊߟߡߊߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ߊߟߌ ߟߊ ߔߏ߯ߕߏ߯",
+      "propuesta": "ߞߐߣߐ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ߥߏ ߔߏ߯ߕߏ߯",
+      "propuesta": "ߝߍ߬ߣߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ߔߏ߯ߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߓߏߟߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ߌ ߟߊ ߝߋ߯ߙߏ߯",
+      "propuesta": "ߢߌߣߊߣߍ߲ ߘߊߒߞߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ߊߟߌ ߟߊ ߝߋ߯ߙߏ߯",
+      "propuesta": "ߔߊߎߛߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "ߥߏ ߝߋ߯ߙߏ߯",
+      "propuesta": "ߙߊߔߔߏߙߕߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ߝߋ߯ߙߏ߯ ߝߎߟߊ",
+      "propuesta": "ߛ߭ߙߏߣߏߡߋߕߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ߌ ߟߊ ߞߊߣߘߌߦߏ߯",
+      "propuesta": "ߗߊߝߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ߊߟߌ ߟߊ ߞߊߣߘߌߦߏ߯",
+      "propuesta": "ߊߎߕߏߔߏߙߕߙߊߌߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "ߥߏ ߞߊߣߘߌߦߏ߯",
+      "propuesta": "ߋߡߔߋߙߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ߞߊߣߘߌߦߏ߯ ߝߎߟߊ",
+      "propuesta": "ߟߊߗ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ߌ ߟߊ ߖߎߟߏ߯",
+      "propuesta": "ߊߗߊߖߎ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "ߊߟߌ ߟߊ ߖߎߟߏ߯",
+      "propuesta": "ߋߞߛߕߙߊߕߋߙߙߋߛߕߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "ߥߏ ߖߎߟߏ߯",
+      "propuesta": "ߕߎߟߌߔߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "ߖߎߟߏ߯ ߝߎߟߊ",
+      "propuesta": "ߡߊߙߞߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ߌ ߟߊ ߛߌߕߏ߯",
+      "propuesta": "ߡߏߘߋߡ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ߊߟߌ ߟߊ ߛߌߕߏ߯",
+      "propuesta": "ߝߏ߯ߕߓߊߟߟ ߊߡߋߙߌߗߊߌ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "ߥߏ ߛߌߕߏ߯",
+      "propuesta": "ߓߘߌߒߞߊ߲߭"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ߛߌߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߛ߭ߏߙߌߖ߭ߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ߌ ߟߊ ߓߏ߯ߕߏ߯",
+      "propuesta": "ߕߤߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ߊߟߌ ߟߊ ߓߏ߯ߕߏ߯",
+      "propuesta": "ߊ߲ߗߤߏߌߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ߥߏ ߓߏ߯ߕߏ߯",
+      "propuesta": "ߞߊߟߋ߯ߙߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "ߓߏ߯ߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߝߍߘߍ߲߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "ߌ ߟߊ ߡߓߎ߯ߛߏ߯",
+      "propuesta": "ߝߊߎߕߋߎߌߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ߊߟߌ ߟߊ ߡߓߎ߯ߛߏ߯",
+      "propuesta": "ߓߊ߲߬ߝߎߟߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "ߥߏ ߡߓߎ߯ߛߏ߯",
+      "propuesta": "ߛߎߔߋ ߗߙߋߡߋߎߛߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ߡߓߎ߯ߛߏ߯ ߝߎߟߊ",
+      "propuesta": "ߓߊߕߏߢߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ߌ ߟߊ ߛߌߣߛߌߣߖߏ",
+      "propuesta": "ߡߋߗߤߊ߲ߕ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ߊߟߌ ߟߊ ߛߌߣߛߌߣߖߏ",
+      "propuesta": "ߥߌ߲ߘߛߎߙߝ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ߥߏ ߛߌߣߛߌߣߖߏ",
+      "propuesta": "ߛߊߛ߭ߌߡߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ߛߌߣߛߌߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߥߊ߰ߣߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ߌ ߟߊ ߞߋ߯ߛߏ߯",
+      "propuesta": "ߓߎߙߙߌߕߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "ߊߟߌ ߟߊ ߞߋ߯ߛߏ߯",
+      "propuesta": "ߔߊߕߌߛߛߋߙߌߋ ߜ߭ߊߕߋߊߎ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "ߥߏ ߞߋ߯ߛߏ߯",
+      "propuesta": "ߕߊߞߛߌ ߊߔ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "ߞߋ߯ߛߏ߯ ߝߎߟߊ",
+      "propuesta": "ߝߎߣߌߗߎߟߊߌߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ߌ ߟߊ ߞߊߓߏ߯",
+      "propuesta": "ߗߌ߲ߕߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ߊߟߌ ߟߊ ߞߊߓߏ߯",
+      "propuesta": "ߔߊߘߋߟ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "ߥߏ ߞߊߓߏ߯",
+      "propuesta": "ߓߊߙߏߡߋߕߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ߞߊߓߏ߯ ߝߎߟߊ",
+      "propuesta": "ߓߌߖߎ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ߌ ߟߊ ߓߊߙߌߜ߭ߏ߯",
+      "propuesta": "ߞߏߕߋߙߋ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ߊߟߌ ߟߊ ߓߊߙߌߜ߭ߏ߯",
+      "propuesta": "ߞߊ߯ߣߏ߯ߟߎ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "ߥߏ ߓߊߙߌߜ߭ߏ߯",
+      "propuesta": "ߖߌ߲ߖߊ߲ߓߋ߯ߙߏ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ߓߊߙߌߜ߭ߏ߯ ߝߎߟߊ",
+      "propuesta": "œߎߝߛ ߓߙߎߌߟߟߋߛ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ߌ ߟߊ ߔߊߞߋ߯ߕߏ߯",
+      "propuesta": "ߓߊ߲߬ߓߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ߊߟߌ ߟߊ ߔߊߞߋ߯ߕߏ߯",
+      "propuesta": "ߋߞߛߗߊߝ߭ߊߕߋߎߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ߥߏ ߔߊߞߋ߯ߕߏ߯",
+      "propuesta": "ߝߎߜ߭ߋߙߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ߔߊߞߋ߯ߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߡߋߕߙߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ߌ ߟߊ ߞߊߙߕߏߣߖߏ",
+      "propuesta": "ߛߊߞߛߏߝߏߣߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ߊߟߌ ߟߊ ߞߊߙߕߏߣߖߏ",
+      "propuesta": "ߗߋߙߌߛߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "ߥߏ ߞߊߙߕߏߣߖߏ",
+      "propuesta": "ߛߊ߱"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ߞߊߙߕߏߣߖߏ ߝߎߟߊ",
+      "propuesta": "ߗߊߕߊߡߊߙߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ߌ ߟߊ ߘߎߡߓߏ߯",
+      "propuesta": "ߓߊߟߗߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ߊߟߌ ߟߊ ߘߎߡߓߏ߯",
+      "propuesta": "ߓߊߒߕߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "ߥߏ ߘߎߡߓߏ߯",
+      "propuesta": "ߓߌߏߟߏߜ߭ߌߛߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ߘߎߡߓߏ߯ ߝߎߟߊ",
+      "propuesta": "ߕߊߓߎߟߏ߯ ߕߏߟߏ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ߌ ߟߊ ߓߊߟߏ߯ߕߏ߯",
+      "propuesta": "ߝ߭ߌߏߟߏ߲ߗߋߟߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ߊߟߌ ߟߊ ߓߊߟߏ߯ߕߏ߯",
+      "propuesta": "ߜ߭ߋߦߛߋߙ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ߥߏ ߓߊߟߏ߯ߕߏ߯",
+      "propuesta": "ߖߋ߭"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ߓߊߟߏ߯ߕߏ߯ ߝߎߟߊ",
+      "propuesta": "ߓߊߛߞߋߕ ߛߊ߲ߞߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ߌ ߟߊ ߔߋ߯ߛߊߙߌߙߊߣߖߏ߯",
+      "propuesta": "ߊߞߊߙߌߎߡ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ߊߟߌ ߟߊ ߔߋ߯ߛߊߙߌߙߊߣߖߏ߯",
+      "propuesta": "ߞߏ߲ߞߏߥߟߎ߬ߣߍ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "ߥߏ ߔߋ߯ߛߊߙߌߙߊߣߖߏ߯",
+      "propuesta": "ߛߊ߲ߘߊߟߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ߔߋ߯ߛߊߙߌߙߊߣߖߏ߯ ߝߎߟߊ",
+      "propuesta": "ߡߌߟߞߛ߭ߊߞߋ"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
