@@ -198,6 +198,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -9658,11 +9670,277 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Bittiń: #### berpi isle",
       "propuesta": "Bittiń: #### ret burpi shınıǵıwın orınla"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, komandańa baylanıslısań: komandańdaǵı hár bir sınǵan yamasa sızılǵan telefon ekranı ushın ish",
+      "propuesta": "----, taǵdırıń komandańa baylanıslı: komandańdaǵı hár bir sınǵan yamasa sızılǵan telefon ekranı ushın 1 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, qarsı komandanıń kiyimlerin 1 minut diqqat penen kór. Keyin shıǵıp tur; olar outfitleri haqqında 6 soraw tayarlaydı. 3-ewin tapsań komandań jeńedi.",
+      "propuesta": "----, qarsı komandanıń kiyimlerin bir minut dıqqat penen kórip al. Keyin bólmeden shıǵıp tur. Olar kiyimleri haqqında altı soraw tayarlasın. Úshewine durıs juwap berseń, komandań jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, komandań tańlaydı: sen stakanıńdı tawsatasań ba yamasa olardıń hár biri 1 jutımdan ishe me. Haqıyqıy doslar osında bilinadi",
+      "propuesta": "----, komandań tańlaydı: sen stakanıńdı tawsatasań ba yamasa olardıń hár biri 1 jutımdan ishe me. Haqıyqıy doslar usı jerde bilinedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Hár komanda shot ishetuǵın bir oyınshını tańlaydı. Tawsatqannan keyin stakandı teris qoyıp, ústine barmaǵın qoyadı hám 5 ret aynaladı. Tezirek pitirgen jeńedi.",
+      "propuesta": "Hár komanda shot ishetuǵın bir oyınshını tańlaydı. Tawsatqannan keyin stakandı tóńkerip qoyıp, ústine bir barmaǵın qoyadı hám stakandı 5 ret aylanıp shıǵadı. Tezirek pitirgen jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Hár komanda moda kórsetiliwine bir wákil tańlasın. Saxnada kiyimi eń jaman kóringen oyınshınıń komandası bul raundta jeńiledi.",
+      "propuesta": "Hár komanda moda kórsetiliwine bir wákil tańlasın. Podiumda eń jaman júrgen oyınshınıń komandası bul raundta jeńiledi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Hár komanda bir wákilin bólmeden shıǵaradı. Keyin komanda aǵzalarınıń denesine 3 buyım jasırıladı. Kózi baylanǵan wákiller 2 minutta qarsı komandadaǵı buyımlardı tabadı.",
+      "propuesta": "Hár komanda bir wákil tańlap, onı bólmeden shıǵarsın. Keyin hár komanda óz oyınshılarınıń denesinde úsh zat jasıradı. Wákiller kózin baylap, qarsı komanda jasırǵan zatlardı eki minut izlesin. Zatlardı kóbirek tapqan komanda jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Hár komanda san bulshıq etleri eń kúshli oyınshını tańlaydı. 20 sekundta kim kóbirek squat qılsa jeńedi.",
+      "propuesta": "Hár komanda san bulshıq etleri eń kúshli oyınshını tańlasın. Jigirma sekundta eń kóp ret otırıp-turǵan oyınshı jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Hár komanda wákil tańlap, stakanın toltıradı. Kim birinshi tawsatıp flip cup qılsa jeńedi.",
+      "propuesta": "Hár komanda bir wákil tańlaydı hám ekewi stakanın toltıradı. Kim birinshi ishimligin tawsatıp, stakandı bir barmaq háreketi menen tóńkerip túsirse, sol jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Telefonında tanısıw appı ornatılǵanlar kóbirek komanda súyispenshilik húrmetine tost qılıp ishedi",
+      "propuesta": "Telefonında tanısıw qosımshası ornatılǵanlar kóbirek komanda súyispenshilik húrmetine tost qılıp ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "TikTokqa jazba jaylaǵan oyınshıları kóbirek komanda bul raundta jeńiledi.",
+      "propuesta": "Telegramda óziniń qısqa múddetli videosın járiyalaǵan oyınshıları kóbirek komanda bul raundta jeńiledi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Qarsı komanda bes qosıqtıń atın jazsın. ----, komandańnan bir oyınshını tańla. Ol qosıqlardı kúshiktey tek «haw» dep ırǵaqlasın. Bárin tabıwǵa eki minutıń bar. Bárin tapsań, qarsı komanda jeńiledi. Tapmasań, komandań jeńiledi.",
+      "propuesta": "Qarsı komanda bes qosıqtıń atın jazsın. ----, óz komandańnan birewdi tańla. Ol iyttey tek «haw-haw» dep qosıqlardıń namasın aytıp bersin. Bárin tabıwǵa eki minutıń bar. Besewin de tapsań, qarsı komanda jeńiledi. Bolmasa komandań jeńiledi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "C, M hám T háriplerinen baslanatuǵın birewden buyımdı birinshi tapqan komanda jeńedi.",
+      "propuesta": "B, M hám T háriplerinen baslanatuǵın birewden buyımdı birinshi tapqan komanda jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Instagramda eksin ele follow qılatuǵınları kóbirek komanda jeńedi.",
+      "propuesta": "Instagramda burınǵı súyiklisiniń betine ele jazılǵan aǵzaları kóbirek komanda jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Tilin murnına birinshi tiygize alǵan oyınshı komandasına jeńis ákeledi.",
+      "propuesta": "Tilin murnına tiygize alatuǵın oyınshı komandasına jeńis ákeledi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Bul háptede eń qızıǵı tús kórgen oyınshı túsin aytıp bersin. Onıń komandası jeńedi.",
+      "propuesta": "Bul háptede eń ǵalati tús kórgen oyınshı túsin aytıp bersin. Onıń komandası jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Bári birdey bet-álpet qılǵan topar selfisin birinshi alǵan komanda jeńedi.",
+      "propuesta": "Bári birdey bet-álpet yamasa ım-ishara qılǵan topar súwretin birinshi túsirgen komanda jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Bárshe aǵzalarınıń shashın tolıq shatasdırıp bolǵan birinshi komanda jeńedi.",
+      "propuesta": "Bárshe aǵzalarınıń shashın tolıq shatastırıp bolǵan birinshi komanda jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Bul oyındı oynawdı usınǵan dánishpandı qutlıqlaymız! Onıń komandası bul raundtı avtomatik túrde jeńedi.",
+      "propuesta": "Bul oyındı oynawdı usınǵan aqıllı oyınshını qutlıqlaymız! Onıń komandası bul raundta ózinen-ózi jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Aǵzaları taqqan qol saatları menen júziklerdiń ulıwma sanı eń kóp komanda jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Eń qımbat outfiti bar oyınshı qaysı komandada bolsa, sol komanda jeńedi.",
+      "propuesta": "Eń qımbat kiyimler kiygen oyınshı qaysı komandada bolsa, sol komanda jeńedi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "Komandalar gezeklesip bir-birin dóretiwshilik penen haqaretlesin. Aldın aytılǵan sózdi qaytalamań. Jańa sóz taba almaǵan birinshi komanda bul raundta jeńiledi.",
+      "propuesta": "Komandalar gezeklesip qarsı komandanı jańasha sóz benen mısqıllasın. Aldın aytılǵan sózdi qaytalamań. Jańa sóz taba almaǵan birinshi komanda bul raundta jeńiledi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Eki raund dawamında bir komandadaǵı oyınshılar bir-birine qol tiygizbesin. Eki oyınshı bir-birine tiygizse, olardıń komandası sol raundta jeńiledi.",
+      "propuesta": "Eki raund dawamında bir komandadaǵı oyınshılar bir-birine tiymesin. Eki oyınshı bir-birine tiyse, olardıń komandası sol raundta jeńiledi."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: eki komandaǵa bólining hám qarama-qarsı turıń. Ishimliklerdi tawsatıw estafetasın qılıń. Birinshi pitirgen komanda oyındı jeńedi",
+      "propuesta": "Valar Drinkghulis: eki komandaǵa bólinińler hám qarama-qarsı turıńlar. Ishimliklerdi tawsatıw estafetasında jarısıńlar. Hár bir aǵzası birinshi bolıp ishimin tawsatqan komanda oyında jeńedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- menen bottle flip qılıń. Birinshi qılǵan ekinshisin ishedi",
+      "propuesta": "---- menen butılkanı hawada aylandırıp, tik túsiriwge urınıńlar. Birinshi bolıp qıla alǵan ekinshisine ishtiredi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Bári demıńizdi uslap turıń. Eń soń dem alǵan adamnan basqa bári ishedi",
+      "propuesta": "Bárińiz demińizdi uslap turıń. Demi eń uzaq waqıt uslanǵan adamnan basqa bári ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "#### jutım ish. Ońıńdaǵı birewge kem, onnan keyingige jáne birewge kem hám 0-ge shekem",
+      "propuesta": "#### jutım ish. Ońıńdaǵı adam bir jutımǵa kem, onnan keyingisi jáne bir jutımǵa kem ishedi, solay 0-ge shekem"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "6 jutım ish. Shap jaǵıńdaǵı 5, onnan keyingisi 4 hám solay 0-ge shekem",
+      "propuesta": "6 jutım ish. Shep jaǵıńdaǵı 5, onnan keyingisi 4 hám solay 0-ge shekem"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Eń boyı páseń adam ishedi — «atırǵa aynalsın»",
+      "propuesta": "Boyı eń pás adam ishedi — jaqsı nárseler kishkene qutıda boladı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Jubı joq adamdı eń soń súygen adam ishedi",
+      "propuesta": "Óz jupınan basqa adamdı eń soń súygen adam ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Outfiti eń qımbat adam ishedi",
+      "propuesta": "Kiyimleriniń bahası eń qımbat adam ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Eksleri eń kóriksiz adam ishedi",
+      "propuesta": "Burınǵı súyiklileri eń kóriksiz adam ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Shegetuǵın adamlar ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbro'lar ishedi",
+      "propuesta": "Sport zalına turaqlı baratuǵınlar ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "Balıq burjında tuwılǵanlar ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "Telefon ekranı sınǵan yamasa sızılǵan adamlar ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Jupı joq adamlar ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Uzaq aralıqtan qatnası bar adam ishedi",
+      "propuesta": "Uzaq aralıqtan qatnası bolǵan adamlar ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Barlıq oyınshınıń familiyasın ayt. Hár qáte ushın ish",
+      "propuesta": "Barlıq oyınshınıń familiyasın ayt. Hár qáte ushın 1 jutım ish"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
