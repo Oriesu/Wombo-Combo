@@ -198,7 +198,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -9559,11 +9566,102 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ngábo ne muntu",
       "propuesta": "Milk-shake"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Tamba pano dijina dyobe idi 'Zoba'. Muntu ense ukakwita na dijina dyobe dya bine atome gorgée 1",
+      "propuesta": "Tamba pano dijina dyobe i «Zoba». Muntu ense ukakubikila na dijina dyobe dya bine atome gorgée 1."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Pano udi séducteur. Ubwanya kututa liso ku mushani umo kitatyi kyonso; aye ufwaninwe kukujokeja na compliment. Shi kakulongelapo, toma gorgée 1",
+      "propuesta": "Pano udi séducteur. Tuta liso ku mushani wotonga kitatyi kyonso; aye afwaninwe kukuandamuna na compliment. Shi kalongelepo, aye atome gorgée 1."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Musunsa ibidi na jeu, ubwanya kutuma mushani mukwabo atoma na kifuko nobe. Musunsa umo, abe mine ufwaninwe kutoma na kifuko ya mushani mukwabo. Shi jeu yamanine ne wālongele kyo ke, manija verre nobe",
+      "propuesta": "Misunsa ibidi mu mukando ubwanya kutuma mushani mukwabo atoma pa kifuko kyobe. Musunsa umo, abe ofwaninwe kutoma pa kifuko kya mushani mukwabo. Shi mukando wamana ne ukilonge ke, manija gilasi obe."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Mu ba tours 3, epekisami kubaluka shi babengi banwe; muntu abaluki atoma gorgée 1",
+      "propuesta": "Mu ba tours basatu, kubaluka shi bakubikila ke; muntu ubaluka atome gorgée 1."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Mu bikondo bibidi, udi ne bua kuakula ne mêyi mabi a muakulu webe.",
+      "propuesta": "Mu ba tours babidi, nena ne ludimi lubikile mu mino, uvwishe son ya «s» bininge."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Tonga ba coudes to mabolongo. Ubwanya monka kugumba uno watonga ke Kufika jeu ikamana",
+      "propuesta": "Tonga ba coudes nansha mafukameno. Kugumba bitongo byowatonga ke kufika mukando umane."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Udi Cupidon: tonga bashani ibidi uno bakokoma couple. Shi umo watoma, mukwabo ne atoma",
+      "propuesta": "Udi Cupidon: tonga bashani babidi bakafika bu couple. Shi umo watoma, mukwabo naye atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Mpako esengi taxe ya kubakisa: Mushani yense utalula kivwalwa umo ne atikala kubulwa kyo Kufika jeu ikamana",
+      "propuesta": "Service ya impôts isaka taxe mupya: mushani ense afumye kivwalwa kimo ne atikale pampikwa kyo kufika mukando umane."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Shi 'Marie-Jeanne' udi na soirée uno, Mu ba tours 2 ba gorgées ekokoma ba taffes. Shi udi ke to mushani abendaka fodya ke, ba gorgées ikale enka musunsa ibidi ☺️​",
+      "propuesta": "Shi «Marie-Jeanne» (cannabis) udi pa uno fête, mu ba tours 2 ba gorgées bakashintulula ba taffes. Shi udi ke nansha mushani kayibendapo, ba gorgées bakale babidi ☺️​"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Shi obotamaki na kweji ya nombre pair, ubwanya kwingidija kuboko umo ke na jeu mobimba. Shi ke, ubwanya kwingidija maboko yonso ibidi ke",
+      "propuesta": "Shi wavutuka mu mwezi wa nombre pair, ubwanya kwingidija kuboko kumo enka mu mukando mobimba. Shi ke, kuboko nansha kumo ke."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Kitatyi kyonso muntu wānene 'Tour ya nani?' to 'Idi tour nami?', toma gorgée 1",
+      "propuesta": "Toma gorgée 1 kitatyi kyonso muntu watuna «Tour ya nani?» nansha «I tour yami?»"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Bashani bonso bazongela liloba ya mfulo ya kinenwa yonso. Kinenwa. Gorgée 1 mwanda wa faute. Faute. Ikamana kitatyi muntu umo asilisi verre na aye mobimba. Mobimba",
+      "propuesta": "Bashani bonso bazongele kinenwa kya mfulo kya phrase yonso. Phrase. Gorgée 1 pa faute. Faute. Mukao ukamana shi muntu umo wamanija gilasi wandi mutonde. Mutonde."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Mikando ibidi mu jeu, ubwanya kulomba mushani mukwabo asale défi pa kifuko kyobe. Mukando umo, ufwaninwe kusala défi pa kifuko kya mushani mukwabo. Nansha jeu yakamana kukepa kusala kino, bakwanya kukufutusha",
+      "propuesta": "Misunsa ibidi mu mukando, ubwanya kutuma mushani mukwabo alonga défi pa kifuko kyobe. Musunsa umo, udi na mushinga wa kulonga défi ya mushani mukwabo. Shi mukando wamana ne ukilonge ke, bashani bakwabo babwanya kukufutusha."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
