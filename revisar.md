@@ -196,6 +196,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -7423,11 +7429,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Оюн учурунда эки жолу башка оюнчуга өз тапшырмаңды аткарта аласың. Бир жолу башка оюнчунун тапшырмасын аткарышың керек. Оюн бүткөнгө чейин аткарбасаң, алар сенден өч ала алышат",
       "propuesta": "Оюн учурунда эки жолу башка оюнчуга өз тапшырмаңды аткарта аласың. Бир жолу башка оюнчунун тапшырмасын аткарышың керек. Оюн бүткөнгө чейин аткарбасаң, калган оюнчулар сенден өч ала алышат."
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Кезек менен Европанын борбор шаарларын атагыла",
+      "propuesta": "Кезек менен Азия өлкөлөрүнүн борбор шаарларын атагыла"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Кезек менен мас болгондун же эртеси баш оорунун кесепеттерин атагыла",
+      "propuesta": "Кезек менен мас болуунун же похмельенин терс таасирлерин атагыла"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Кезек менен жолугушууну жокко чыгарганга шылтоолорду айткыла",
+      "propuesta": "Кезек менен сейилдөөгө же отурушуга барбай калуунун шылтоолорун атагыла"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Кезек менен белгилүү сериалдардагы культ фразаларды атагыла",
+      "propuesta": "Кезек менен белгилүү сериалдардагы эсте калган сөздөрдү айткыла"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Кезек менен The Simpsons каармандарын атагыла",
+      "propuesta": "Кезек менен «Симпсондордун» каармандарын атагыла"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Кезек менен «ичүү» деген маанидеги сөздөрдү же сөз айкаштарын атагыла",
+      "propuesta": "Кезек менен «ичүү» дегендин синонимдерин атагыла (сөз айкаштары да жарайт)"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
