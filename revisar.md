@@ -268,6 +268,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -8790,12 +8796,344 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 291,
       "original": "वीडियो खेल",
       "propuesta": "वीडियो गेम"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "तेल के रंग से बनल चित्र",
+      "propuesta": "तेलरंग चित्र"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "आवाज वाला स्पीकर",
+      "propuesta": "स्पीकर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "कसरत करे वाला",
+      "propuesta": "जिमनास्ट"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "नया नाच",
+      "propuesta": "आधुनिक नाच"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "फेंके वाली बैटरी",
+      "propuesta": "सूखा सेल"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "पैर वाला स्कूटर",
+      "propuesta": "किक स्कूटर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "घृतकुमारी",
+      "propuesta": "एलोवेरा"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "दूरबीन",
+      "propuesta": "बाइनोक्युलर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "बिन खोल के घोंघा",
+      "propuesta": "बिना खोल के घोंघा"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "ककाओ के पेय",
+      "propuesta": "कोको पाउडर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "बारहसिंघा",
+      "propuesta": "रेनडियर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "तिकोना पटरी",
+      "propuesta": "सेट स्क्वेयर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "छोटी कंदरा",
+      "propuesta": "कंदरा"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "दाँत सीधा करे वाला डाक्टर",
+      "propuesta": "दाँत सीधा करे वाला विशेषज्ञ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "सफाई वाला रोबोट",
+      "propuesta": "रोबोट वैक्यूम क्लीनर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "ध्रुवीय ज्योति",
+      "propuesta": "ध्रुवीय रोशनी"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "घर के काम",
+      "propuesta": "होमवर्क"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "वीडियो बनावे वाला",
+      "propuesta": "कैमरामैन"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "खेल के केंद्र",
+      "propuesta": "स्पोर्ट्स कॉम्प्लेक्स"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "इनाम के समारोह",
+      "propuesta": "पुरस्कार समारोह"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ऊन के दस्ताना",
+      "propuesta": "बिना अलग अँगुरी वाला दस्ताना"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "स्कैन करे के मशीन",
+      "propuesta": "स्कैनर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "बबूने के चाह",
+      "propuesta": "कैमोमाइल के चाह"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "चोखा",
+      "propuesta": "तंदूरी चिकन"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "भौंरा",
+      "propuesta": "भृंग"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "दिशा बतावे वाला कम्पास",
+      "propuesta": "कम्पास"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "व्याध-पतंग",
+      "propuesta": "ड्रैगनफ्लाई"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "आवाज रिकार्ड करे के मशीन",
+      "propuesta": "रिकॉर्डर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "दूरदर्शी",
+      "propuesta": "टेलीस्कोप"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "सोहराय",
+      "propuesta": "होली"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "छोट समुंदर",
+      "propuesta": "समुंदर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "नारियल का पेड़",
+      "propuesta": "नारियल के पेड़"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "मिठाई बनावे वाला",
+      "propuesta": "हलवाई"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "गील धरती",
+      "propuesta": "दलदली जमीन"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "संगीत कीबोर्ड",
+      "propuesta": "कीबोर्ड"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "पढ़े वाला विद्यार्थी",
+      "propuesta": "विद्यार्थी"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "कोना नापे वाला",
+      "propuesta": "प्रोट्रैक्टर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "समय नापे वाला घड़ी",
+      "propuesta": "स्टॉपवॉच"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "अपन चित्र",
+      "propuesta": "सेल्फ पोर्ट्रेट"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "हाइलाइटर",
+      "propuesta": "मार्कर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "लड़ाई के जहाज",
+      "propuesta": "जहाज"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "हवा से सर्फिंग",
+      "propuesta": "विंडसर्फिंग"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "क्रीम केक",
+      "propuesta": "पेस्ट्री"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "ऐप से बुलावल मोटर",
+      "propuesta": "ऐप कैब"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "घड़ियाल",
+      "propuesta": "मगरमच्छ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "माटी खोदे वाला मशीन",
+      "propuesta": "जेसीबी"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "बरामदा",
+      "propuesta": "बालकनी"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "बोर्ड खेल",
+      "propuesta": "बोर्ड गेम"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
