@@ -182,6 +182,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -941,12 +977,323 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "¿Qué harías si enviaras una nude por error al grupo de clase o trabajo y no pudieras borrarla?",
       "propuesta": "¿Qué harías si enviaras una foto íntima por error al grupo de clase o trabajo y no pudieras borrarla?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- debe hacerte un chupetón donde quiera o tú bebes 3 tragos",
+      "propuesta": "---- debe hacerte un chupetón en la parte del cuerpo que elija. Si no lo hace, tú bebes 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- y tú harán 5 sentadillas sincronizadas dándose las manos. Cada vez que bajen, digan 'oh, sí'",
+      "propuesta": "----, ---- y tú harán 5 sentadillas sincronizadas tomándose de las manos. Cada vez que bajen, digan 'oh, sí'"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Besa la espalda de ---- dibujando la forma que quieras. Si te niegas o no adivina qué es, bebe 3 tragos",
+      "propuesta": "Besa la espalda de ---- dibujando lo que quieras. Si no lo haces o no adivina qué es, bebe 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Todos los demás jugadores te dan una cachetada en la parte del cuerpo que elijan, o tú bebes 1 trago por cada jugador",
+      "propuesta": "Todos los demás jugadores deben darte una cachetada en la parte del cuerpo que elijan, o tú bebes 1 trago por cada uno de ellos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Comenta 'Uff, qué HOT' en la primera foto que te aparezca al abrir Instagram",
+      "propuesta": "Comenta 'Uf, qué sexy' en la primera foto que te aparezca al abrir Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Dale 5 likes a la primera persona no famosa que te aparezca en Instagram o bebe 3 tragos",
+      "propuesta": "Dale 'me gusta' a 5 fotos de la primera persona no famosa que te aparezca en Instagram o bebe 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Declara tu amor en tu primer chat de WhatsApp, sin contar familiares ni grupos, o bebe 4 tragos",
+      "propuesta": "Declara tu amor a la primera persona de tu lista de chats de WhatsApp, sin contar familiares ni grupos, o bebe 4 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "¡Dibuja a cualquier jugador! Si nadie lo reconoce, bebes. Si lo reconocen, bebe el jugador dibujado",
+      "propuesta": "¡Dibuja al jugador que quieras! Si nadie lo reconoce, bebes. Si lo reconocen, bebe el jugador dibujado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Durante 2 rondas, tú y el jugador de enfrente hacen los retos de ambos",
+      "propuesta": "Durante 2 rondas, tú y el jugador de enfrente deberán hacer los retos de ambos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Envía una solicitud a una cuenta privada de Instagram elegida por los demás. Si te acepta antes de que termine el juego, reparte 3 tragos",
+      "propuesta": "Envía una solicitud de seguimiento a una cuenta privada de Instagram elegida por los demás. Si te acepta antes de que termine el juego, reparte 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Haz una batalla de freestyle con ----",
+      "propuesta": "Haz una batalla de rap improvisado con ----"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Hazte una foto enseñando papada y mándasela a tu crush o bebe 3 tragos",
+      "propuesta": "Hazte una foto enseñando papada y mándasela a la persona que te gusta o bebe 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "Tú y ---- hacéis abdominales durante 30 segundos. Quien gane manda un reto a quien pierda",
+      "propuesta": "Tú y ---- harán abdominales durante 30 segundos. Quien gane manda un reto a quien pierda"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "Tú y ---- hacéis un pase de modelos. Quien lo haga peor cumple un reto elegido por el grupo",
+      "propuesta": "Tú y ---- harán un pase de modelos. Quien lo haga peor cumple un reto elegido por el grupo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, tienes un minuto para fijarte en la ropa del equipo contrario. Luego sal mientras preparan 6 preguntas sobre sus prendas. Si aciertas 3, gana tu equipo.",
+      "propuesta": "----, tienes un minuto para fijarte en la ropa del equipo contrario. Luego sal mientras preparan 6 preguntas sobre sus prendas. Si aciertas al menos 3, gana tu equipo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Cada equipo elige a un representante y ambos llenan sus vasos. El primero que termine su bebida y complete un flip cup gana.",
+      "propuesta": "Cada equipo elige a un representante y ambos llenan sus vasos. El primero que termine su bebida y consiga voltear su vaso vacío de un toque para que caiga boca abajo gana."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "El equipo con más integrantes que tengan instalada una app de citas brinda y bebe en honor al amor",
+      "propuesta": "El equipo con más integrantes que tengan instalada una aplicación de citas brinda y bebe en honor al amor"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "El primer jugador que acaricie a la mascota de la casa hace ganar a su equipo. Si no hay mascota, acaricia a quien esté leyendo esto.",
+      "propuesta": "El primer jugador que acaricie a la mascota de la casa hace ganar a su equipo. Si no hay mascota, vale con acariciar a quien esté leyendo esto."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- y tú hacéis un bottle flip. El primero que lo consiga hace beber al otro",
+      "propuesta": "---- y tú compiten lanzando una botella parcialmente llena para que caiga de pie. El primero que lo consiga hace beber al otro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Bebe 3 tragos si piensas que alguien de aquí tiene un nombre horrible",
+      "propuesta": "Bebe 3 tragos si piensas que alguien de aquí tiene un nombre de mierda"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Beben los gymbros",
+      "propuesta": "Beben los fanáticos del gimnasio"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Beben los que tengan la pantalla del móvil rota o rayada",
+      "propuesta": "Toman los que tengan la pantalla del celular rota o rayada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Yo nunca he conocido a un/a stripper",
+      "propuesta": "Yo nunca he conocido personalmente a alguien que hace striptease"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Yo nunca he dado like a una foto antigua mientras stalkeaba a alguien",
+      "propuesta": "Yo nunca le he dado 'me gusta' a una foto antigua mientras espiaba el perfil de alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Yo nunca he enviado una transferencia móvil con un concepto que podría utilizarse como prueba judicial.",
+      "propuesta": "Yo nunca he enviado dinero por Muni Dinero con un concepto que podría utilizarse como prueba judicial."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Yo nunca he estado en la friendzone",
+      "propuesta": "Yo nunca me he quedado en la zona de amigos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Yo nunca he fumado shisha",
+      "propuesta": "Yo nunca he fumado en una cachimba"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Yo nunca he hecho bungee jumping",
+      "propuesta": "Yo nunca he hecho puenting"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Yo nunca he hecho sexting",
+      "propuesta": "Yo nunca he intercambiado mensajes o fotos sexuales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Yo nunca he jugado a un juego de rol/RPG",
+      "propuesta": "Yo nunca he jugado a un juego de rol"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Yo nunca he jugado al strip poker",
+      "propuesta": "Yo nunca he jugado al póquer de prendas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Yo nunca he pagado algo y he dicho «ya me lo mandan por Muni Dinero» sabiendo que tendría que perseguir a alguien durante semanas.",
+      "propuesta": "Yo nunca he pagado algo y he dicho «después me mandan el dinero por Muni Dinero» sabiendo que tendría que perseguir a alguien durante semanas."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Yo nunca he pensado que un audio de más de dos minutos debería ser ilegal.",
+      "propuesta": "Yo nunca he pensado que un mensaje de voz de más de dos minutos debería ser ilegal."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Yo nunca he practicado fisting",
+      "propuesta": "Yo nunca he practicado la penetración con el puño (fisting)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Yo nunca he recibido el contenido de un vaso en la cara",
+      "propuesta": "Yo nunca he recibido una bebida en la cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Yo nunca he revisado tres veces el nombre antes de mandar dinero por Muni Dinero por miedo a financiar a un desconocido.",
+      "propuesta": "Yo nunca he revisado tres veces el nombre antes de mandar dinero por Muni Dinero por miedo a enviárselo a un desconocido."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Yo nunca he sido infiel ni me han sido infiel",
+      "propuesta": "Yo nunca he sido infiel ni me han sido infieles"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Yo nunca he stalkeado a alguien aquí presente",
+      "propuesta": "Yo nunca he espiado el perfil de alguien aquí presente en redes sociales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Yo nunca he subido algo a las redes sociales solo para que me respondiera mi crush",
+      "propuesta": "Yo nunca he subido algo a las redes sociales solo para que me respondiera la persona que me gusta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Yo nunca he tenido una playlist cuyo nombre me daría vergüenza enseñar.",
+      "propuesta": "Yo nunca he tenido una lista de reproducción cuyo nombre me daría vergüenza mostrar."
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Yo nunca he usado una app de citas",
+      "propuesta": "Yo nunca he usado una aplicación de citas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Yo nunca he usado un test de embarazo",
+      "propuesta": "Yo nunca he usado una prueba de embarazo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Yo nunca elijo una buena comida antes que el sexo",
+      "propuesta": "Yo nunca he preferido una buena comida antes que el sexo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_GQ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Yo nunca tendría sexo con alguien de aquí",
+      "propuesta": "Yo nunca he deseado tener sexo con alguien de aquí"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "retos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
