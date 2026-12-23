@@ -191,7 +191,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          194
+          283
         ]
       ]
     }
@@ -4711,12 +4711,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 189,
       "original": "להמציא את הסיפור «כיפה אדומה האירוטית». האחרים מחליטים אם לשתות או לא",
       "propuesta": "להמציא את הסיפור «כיפה אדומה האירוטית». האחרים מחליטים אם את/ה שותה או לא"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "לשכנע קרוב משפחה שאת בהיריון או שהכנסת מישהי להיריון, או לשתות 5 שלוקים",
+      "propuesta": "להתקשר לקרוב משפחה ולשכנע אותו שאת בהיריון או שהכנסת מישהי להיריון, או לשתות 5 שלוקים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "לשלוח למישהו בוואטסאפ הודעה קולית של האורגזמה הכי טובה שלך",
+      "propuesta": "לשלוח למישהו בוואטסאפ הודעה קולית שבה את/ה מחקה את האורגזמה הכי טובה שלך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "להסתכל ל---- בעיניים ולהחליף משפטי פתיחה הכי קרינג׳ שאפשר. הראשון שצוחק או נתקע שותה",
+      "propuesta": "להסתכל ל---- בעיניים ולצטט בתורות את שורות הראפ הכי טובות שאתם מכירים. הראשון שצוחק או נתקע שותה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "להראות את 3 התמונות האחרונות בגלריה",
+      "propuesta": "להראות לשאר השחקנים את 3 התמונות האחרונות בגלריה שלך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "להעביר יד מתחת לברך ולגעת באף. בזמן שהאחרים מנסים להצחיק אותך, להחזיק 10 שניות",
+      "propuesta": "להעביר יד מתחת לברך ולגעת באף. להישאר ככה 10 שניות בזמן שכולם צוחקים עליך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "לעשות גריינד עם השחקן מימינך או לשתות 3 שלוקים",
+      "propuesta": "לרקוד צמוד ולהתחכך בשחקן מימינך או לשתות 3 שלוקים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "לעמוד 30 שניות עם התחת בחוץ. הקבוצה מצביעה אם הוא גדול או לא. לא? 2 שלוקים; כן? 3",
+      "propuesta": "להבליט את התחת במשך 30 שניות בזמן שהקבוצה מצביעה אם הוא שווה או לא. לא? 2 שלוקים; כן? 3"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "להעלות לרשת החברתית את התמונה האחרונה בגלריה",
+      "propuesta": "להעלות לאינסטגרם את התמונה האחרונה בגלריה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "שאר השחקנים נותנים לך #### סטירות/כאפות קלות; אפשר לבטל אחת על כל שלוק ששותים",
+      "propuesta": "שאר השחקנים נותנים לך #### כאפות קלות בעורף. אפשר לבטל כאפה אחת על כל שלוק ששותים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "לבחור סטורי אקראי ולהעלות סטורי שמעתיק אותו הכי קרוב שאפשר. האם ישימו לב?",
+      "propuesta": "לבחור סטורי אקראי באינסטגרם ולהעלות סטורי משלך שמעתיק אותו כמה שיותר במדויק. האם ישימו לב?"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "לדמיין שיש לך מיקרופון ולעשות פרשנות לייב לכל הסיבוב",
+      "propuesta": "לדמיין שיש לך מיקרופון ולדווח בשידור חי על כל מה שקורה בסיבוב הזה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "להעלות לרשת סרטון שבו את/ה שר/ה «Macarena». לא למחוק עד הסיבוב הבא",
+      "propuesta": "להעלות לטיקטוק סרטון שבו את/ה שר/ה «מקרנה». לא למחוק עד הסיבוב הבא"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 263,
+      "original": "להישאר סיבוב שלם עם עיניים עצומות",
+      "propuesta": "לכסות את העיניים במשך סיבוב שלם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "במשך סיבוב לסיים כל משפט ב«כוסאומו». שכחת? לשתות!",
+      "propuesta": "במשך סיבוב לסיים כל משפט ב«אחי». שכחת? לשתות!"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "במהלך סיבוב לצלם שחקן בלי שישים לב. הצלחת? הוא שותה 2; נתפסת? את/ה שותה",
+      "propuesta": "במהלך סיבוב לצלם שחקן בלי שישים לב. הצלחת? הוא שותה 2 שלוקים; נתפסת? את/ה שותה את שניהם"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "ליפול לרצפה כמו דג מחוץ למים ולצעוק «MAGIKAAARP!» או לשתות 3 שלוקים",
+      "propuesta": "ליפול לרצפה כמו דג מחוץ למים ולצעוק «מג'יקאאאארפ!» או לשתות 3 שלוקים"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 279,
+      "original": "לשכב על הרצפה ולתת לאחרים ללכת מעליך או לעבור מעליך",
+      "propuesta": "לשכב על הרצפה ולתת לאחרים לעבור מעליך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "נדפקת: עשה #### ברפיז",
+      "propuesta": "נדפקת: לעשות #### ברפיז"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    195
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
