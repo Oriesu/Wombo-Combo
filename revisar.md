@@ -230,6 +230,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -16319,11 +16325,550 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 131,
       "original": "Ti pani onwerya orowa club nto ohivina?",
       "propuesta": "Ti pani onwerya orowa discoteca nto ohivina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Mwaathanle exeeni: opaka sexo ni mwaana a epusi wala ni paapa anyu?",
+      "propuesta": "Mwaathanle exeeni: orupihana ni mwalapwa wala ni paapa anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Mwaathanle exeeni: orapa ni maasi ooriirya mwa ma-hiver 3 wala okhoottiwa ni atthu 3 munrowa anyu ophenta?",
+      "propuesta": "Mwaathanle exeeni: orapa ni maasi ooriirya ikathi 3 sa opheyo wala okhoottiwa ni atthu 3 munrowa anyu ophenta?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Mwaathanle exeeni: owurya shot munnaveluni murina ikharari sinceene wala obeijar ni nttaava mutthu ohirina meno?",
+      "propuesta": "Mwaathanle exeeni: owurya shot munnaveluni murina ikharari sinceene wala ophootana ni nlumi ni mutthu ohirina maarino?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Mwaathanle exeeni: olya pet anyu wala omhiya akhure nyuwo?",
+      "propuesta": "Mwaathanle exeeni: olya mwaamunama anyu a owannya wala omhiya akhure nyuwo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Mwaathanle exeeni: ovaha like moohiphavela mu foto ya khalai ya ex anyu wala orumiha nude moohiphavela mu grupo ya muteko?",
+      "propuesta": "Mwaathanle exeeni: ovaha like moohiphavela mu foto ya khalai ya ex anyu wala orumiha foto anyu bolumu moohiphavela mu grupo ya WhatsApp ya muteko?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Mwaathanle exeeni: opaka sexo anal ni epuri nto khuuvo onisuwela, wala ohopaka masi atthu otheene akupale wiira moopaka? Ekhweeli, sexo ti sexo...",
+      "propuesta": "Mwaathanle exeeni: opaka sexo anal ni epuri nto khuuvo onisuwela, wala ohopaka masi atthu otheene akupale wiira moopaka? Ekeekhai, sexo ti sexo..."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Mwaathanle exeeni: omdepilar mutthu a ephironi ni meno wala gorila oohapala cocaine omasturbari nyuwo ni ikuru sootheene?",
+      "propuesta": "Mwaathanle exeeni: omukuxa ikharari ni maarino mutthu a ephironi wala gorila oohapala cocaína omasturbar nyuwo ni ikuru sootheene?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Mwaathanle exeeni: ovenya muhina porta-bagagens ya motokari moohisuwela moota mwaakelinhe anyu, wala ohula porta-bagagens anyu nto muphwaye stranger orupalemo?",
+      "propuesta": "Mwaathanle exeeni: ovenya muhina porta-bagagens ya motokari moohisuwela moota mwaakelinhe anyu, wala ohula porta-bagagens anyu nto muphwaye mutthu muhinimusuwela arupalemo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Mwaathanle exeeni: onyunyeya khula evara epula enookhwattani wala okhala ooreera olyiwa ni ipusi?",
+      "propuesta": "Mwaathanle exeeni: onyunyeya khula evara epula enookhwattani wala okhala ooreera olyiwa ni imwalapwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Mwaathanle exeeni: okhala dominant wala submisso?",
+      "propuesta": "Mwaathanle exeeni: olamulela wala olamuleliwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Mwaathanle exeeni: osuwela wiira khula weekend asitiithi anyu anipaka orgia ya atthu 10+ wala anipaka sadomasoquismo?",
+      "propuesta": "Mwaathanle exeeni: osuwela wiira khula fim de semana asitiithi anyu anipaka orgia ya atthu 10+ wala anipaka sadomasoquismo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Mu apocalypse zombie, mwaathanle exeeni: owiiva zombie paahi mwalambe nttwi nawe, wala awo ahiwukowani akhala wiira munmasturbari?",
+      "propuesta": "Mu apocalipse zombi, mwaathanle exeeni: owiiva zombi paahi mwalataka nttwi nawe, wala awo ahiwukowani akhala wiira munmasturbari?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Mwaathanle exeeni: opaka sexo ni mutthu ootheene muniphavela anyu khula okathi wala othuma etthu yotheene muniphavela anyu khula okathi?",
+      "propuesta": "Mwaathanle exeeni: orupihana ni mutthu ootheene muniphavela anyu khula okathi wala othuma etthu yotheene muniphavela anyu khula okathi?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Mwaathanle exeeni: ophwanya 3 milhões de meticais wala best friend anyu aphwanye 60 milhões?",
+      "propuesta": "Mwaathanle exeeni: ophwanya 2.100.000 MT wala mpatthani anyu oophentiwa vanceene aphwanye 42.000.000 MT?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Mwaathanle exeeni: wopa 'Waka Waka' khula evara muniphwanya orgasmo wala ophwanya orgasmo khula evara Shakira oniipa?",
+      "propuesta": "Mwaathanle exeeni: okhuwela 'Waka Waka' khula evara muniphwanya orgasmo wala ophwanya orgasmo khula evara Shakira oniipa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Mwaathanle exeeni: nsina nanyu okhala Adolf Hitler wala okhalana face ni moustache awe?",
+      "propuesta": "Mwaathanle exeeni: nsina nanyu okhala Adolf Hitler wala okhalana ekhove ni ereru sawe?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Mwaathanle exeeni: osula mwaano wala olya ni anus?",
+      "propuesta": "Mwaathanle exeeni: orusa mwaano wala olya ni nthumu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Mwaathanle exeeni: osula uva wala opaka cocó ananás?",
+      "propuesta": "Mwaathanle exeeni: orusa uva wala onya ananás?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Mwaathanle exeeni: wiisulela khula evara muntheya anyu wala wiirela cocó khula evara munoova anyu?",
+      "propuesta": "Mwaathanle exeeni: wiirusa khula evara muntheya anyu wala wiinya khula evara munoova anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Mwaathanle exeeni: okhwa virgin wala opaka sexo oopacerya nihiku nimosa vahinatthi okhwa nto musuwele wiira mwaahihonona okumi anyu?",
+      "propuesta": "Mwaathanle exeeni: okhwa moohinatthi orupihana wala orupihana oopacerya nihiku nimosa vahinatthi okhwa nto musuwele wiira mwaahihonona okumi anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Mwaathanle exeeni: okhwa ni woova masi atthu akupale mwaakhwa ni murettele, wala okhwa ni murettele masi atthu akupale mwaahaawa vanci?",
+      "propuesta": "Mwaathanle exeeni: okhwa muhaawaka vanceene masi atthu akupale mwaakhwa ni murettele, wala okhwa ni murettele masi atthu akupale mwaahaawa vanci?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Mwaathanle exeeni: ohuwurya álcool tho wala ophiya oohapala mu entrevista de emprego yotheene ya okumi anyu?",
+      "propuesta": "Mwaathanle exeeni: ohuwurya niipha tho wala ophiya oohapala mu entrevista ya muteko yotheene ya okumi anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Mwaathanle exeeni: okhwarha seringa eri mwa pilha ya droga wala okhala esumana 1 mu empa yoovariwa ni strangers?",
+      "propuesta": "Mwaathanle exeeni: okhwarha seringa eri mwa pilha ya droga wala okhala esumana 1 mu empa yoovariwa ni atthu oohisuweliwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Would you rather sleep eight hours in ten minutes, but wake up shouting \"I'm a toaster!\" non-stop for the next thirty minutes, or never needing to sleep, but having to lie still like a mannequin for two hours every day?",
+      "propuesta": "Mwaathanle exeeni: orupa horas 8 mu minutos 10 paahi, masi ovenya mukhuwelaka 'Miyo toradeira!' minutos 30, wala ohithuneya orupa tho, masi okhala moohisukuma ntoko manequim horas 2 khula nihiku?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Being able to become invisible whenever you want, but your clothes are still visible, or being able to walk through walls, but sound an alarm when doing so?",
+      "propuesta": "Mwaathanle exeeni: okhala moohiwaaniwa khula okathi muniphavela, masi ikuwo sanyu sinooniwa, wala ovira maphomani masi alarme eniipa khula evara?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Being able to go back in time five minutes once a day, but having a chicken chase you for the next 24 hours, or being able to stop time five minutes a day, but being left completely bare of hair doing so?",
+      "propuesta": "Mwaathanle exeeni: otthikela okathi wa khalai minutos 5 emaara emosa nihiku, masi mwalapwa wa ekoko woottharelani horas 24, wala omaliha okathi minutos 5 nihiku masi murimeliwe ikharari sootheene?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Being able to fly, but only at the speed of a person walking, or being able to teleport, but always appear dressed as a chicken?",
+      "propuesta": "Mwaathanle exeeni: ovava moowaakuveya ntoko mutthu onetta paahi, wala okhuma opuro okina nto ophiya opuro mukina moohipisa masi muwareke ikuwo sa ekoko khula evara?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "That every time you enter a room circus music plays or that every time you leave everyone present applauds with relief?",
+      "propuesta": "Mwaathanle exeeni: khula evara munikela mu ekwatthi nsipo na circo niipe, wala khula evara munikhuma atthu otheene aopeke mata ahakalalaka?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "That every time you sneeze your pants fall down or that every time you yawn you scream like a goat?",
+      "propuesta": "Mwaathanle exeeni: khula evara munisinha calça anyu emore, wala khula evara muniyula mukhuwele ntoko epuri?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Mwaathanle exeeni: khula mensagem munirumiha anyu eroweke cópia wa parceiro, wala destino anyu khula nihiku ethaneliwe ni hamster akhala nihiku ninrowa oreera wala otakhala?",
+      "propuesta": "Mwaathanle exeeni: khula mensagem ya WhatsApp munirumiha anyu eroweke cópia wa parceiro, wala destino anyu khula nihiku ethaneliwe ni hamster akhala nihiku ninrowa oreera wala otakhala?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Mwaathanle exeeni: khula evara munikhuma owannya strangers awukuseeni mu conga, wala ovenya khula nihiku ni nsipo na party mwaavolale anyu?",
+      "propuesta": "Mwaathanle exeeni: khula evara munikhuma owannya atthu oohisuweliwa awukuseeni mu dança, wala ovenya khula nihiku ni nsipo na festa mwaavolale anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Mwaathanle exeeni: khula evara chefe anyu onrowa casa de banho murowe olavula ni yena, wala omuturukuxela fralda nuumala combates de sumo?",
+      "propuesta": "Mwaathanle exeeni: khula evara chefe anyu onrowa exaworo murowe olavula ni yena, wala omuturukuxela fralda nuumala combates de sumo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Mwaathanle exeeni: ophwanyiwa ni 20 kg ya droga mu mala anyu wala cadáver mu porta-bagagens ya motokari anyu?",
+      "propuesta": "Mwaathanle exeeni: ophwanyiwa ni 20 kg ya droga mu mala anyu wala murutthu mu porta-bagagens ya motokari anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Mwaathanle exeeni: rumor omware wiira nyuwo muri mpulwa wala wiira munipaka sexo vootakhala?",
+      "propuesta": "Mwaathanle exeeni: rumor omware wiira nyuwo muri mpulwa wala wiira munirupihana vootakhala?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Mwaathanle exeeni: museu yuulupale opaka exposição ya história anyu ya ophenta yootheene wala orupa mweeri 1 mu camião ya lixo?",
+      "propuesta": "Mwaathanle exeeni: Museu Nacional de Arte ya Moçambique opaka exposição ya história anyu ya ophenta yootheene wala orupa mweeri 1 mu camião ya lixo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Mwaathanle exeeni: othanla khula okathi fila yootepa slow wala casa de banho okhala ocupada khula evara muniphavela anyu orowa?",
+      "propuesta": "Mwaathanle exeeni: othanla khula okathi fila yootepa ovicecela wala exaworo okhala ocupada khula evara muniphavela anyu orowa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Mwaathanle exeeni: owurya paahi maasi wala khula drink anyu ekhalemo gota 1 ya murette?",
+      "propuesta": "Mwaathanle exeeni: owurya paahi maasi wala khula yowurya anyu ekhalemo gota 1 ya miyoso?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Mwaathanle exeeni: mutthu oosuleleni wala ootapikeleni?",
+      "propuesta": "Mwaathanle exeeni: mutthu ooruseleni wala ootapikeleni?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "That all the little kids point at you and start crying or that all the older people mistake you for someone who owes them money?",
+      "propuesta": "Mwaathanle exeeni: anamwane otheene akhaani oothonyeryeni nto apacerye onla, wala atthu otheene oowunnuwa oonyuupuweleni wiira ti nyuwo anaphavela aya musurukhu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Mwaathanle exeeni: contactos anyu otheene aphwanye alerta khula evara munipaka anyu cocó wala khula evara munipaka anyu sexo?",
+      "propuesta": "Mwaathanle exeeni: atthu otheene a WhatsApp anyu aphwanye alerta khula evara munnya anyu wala khula evara munirupihana anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Mwaathanle exeeni: mwana anyu okhala estrela porno wala nyuwo wehaana omuleela wiira mwaari estrela porno?",
+      "propuesta": "Mwaathanle exeeni: mwana anyu okhala actor a porno oosuweliwa vanceene wala nyuwo wehaana omuleela wiira mwaari actor a porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Mwaathanle exeeni: maama anyu olepe histórias eróticas nyuwo muri personagem principal, wala asitiithi a parceiro anyu ahele quadro anyu bolumu mu sala?",
+      "propuesta": "Mwaathanle exeeni: maai anyu olepe histórias eróticas nyuwo muri personagem principal, wala asitiithi a parceiro anyu ahele quadro anyu bolumu mu sala?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Mwaathanle exeeni: maama anyu oweettihe ni trela wala okuxeni mmatatani khula okathi?",
+      "propuesta": "Mwaathanle exeeni: maai anyu oweettihe ni nrutthi wala okuxeni mmatatani khula okathi?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Mwaathanle exeeni: best friend anyu opaka threesome ni parceiro anyu ni mmosa a asitiithi anyu, wala oowoothani mu negócio mwaahulale anyu vamosa nto ohiyeni moohirina musurukhu?",
+      "propuesta": "Mwaathanle exeeni: mpatthani anyu oophentiwa vanceene orupihana atthu araru ni parceiro anyu ni mmosa a asitiithi anyu, wala oowoothani mu negócio mwaahulale anyu vamosa nto ohiyeni moohirina musurukhu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Mwaathanle exeeni: parceiro anyu onla okathi wa sexo wala ootakheni vootakhala ni murima wootheene?",
+      "propuesta": "Mwaathanle exeeni: parceiro anyu onla okathi wa orupihana wala ootakheni vootakhala ni murima wootheene?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Mwaathanle exeeni: parceiro anyu opaka sexo ni best friend anyu wala ni mutthu a emusi anyu?",
+      "propuesta": "Mwaathanle exeeni: parceiro anyu orupihana ni mpatthani anyu oophentiwa vanceene wala ni mutthu a emusi anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Mwaathanle exeeni: parceiro anyu ohele saco mmuru mwanyu khula sexo wala oohe avaliação ya performance nuumala?",
+      "propuesta": "Mwaathanle exeeni: parceiro anyu ohele saco mmuru mwanyu khula okathi munirupihana wala oohe avaliação ya moota mwaapanke anyu nuumala?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Would you rather have your own shadow try to kill you three times a day, or suffer testicular torsion yourself?",
+      "propuesta": "Mwaathanle exeeni: niphwiyo nanyu niyelele wiivani ikwaha 3 khula nihiku, wala testículos sanyu sirukunushe ni wiirela?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Mwaathanle exeeni: pets anyu owiira ntoko buzina ya motokari wala wopa ntoko Tarzan khula evara munisula anyu?",
+      "propuesta": "Mwaathanle exeeni: epheyo enikhuma nthumuni mwanyu yiire ntoko buzina ya motokari wala okhuwela ntoko Tarzan khula evara munirusa anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Mwaathanle exeeni: otthikela oyariwa ntoko bebé a ex anyu wala ntoko epusi yoohakalala ovikana seelapo?",
+      "propuesta": "Mwaathanle exeeni: otthikela oyariwa ntoko mwaana a ex anyu wala ntoko mwalapwa oohakalala ovikana seelapo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Mwaathanle exeeni: osuwela vaavo asitiithi anyu anipaka sexo wala awo osuwela vaavo nyuwo munipaka?",
+      "propuesta": "Mwaathanle exeeni: osuwela vaavo asitiithi anyu anirupihana wala awo osuwela vaavo nyuwo munirupihana?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Mwaathanle exeeni: orowa date ni vizinho anyu average-looking orina motokari ni onrapa, wala okuxa buses ni transport sinceene wira moone ophenta wa okumi anyu?",
+      "propuesta": "Mwaathanle exeeni: okumana ni mutthu a vaakhiviru oohireera vanci orina motokari ni onrapa, wala okuxa machapa manli ni comboio wira moone ophenta wa okumi anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Mwaathanle exeeni: myeeri 6 mukhatteya wala omhiya guarda a sexo emosa na anyu opaka sexo nanyu nto mukhume nihiku nenlo?",
+      "propuesta": "Mwaathanle exeeni: myeeri 6 mukhatteya wala omhiya guarda a género emosa ni nyu orupihana nanyu nto mukhume nihiku nenlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Mwaathanle exeeni: wiiwa ntoko mutthu onnoowehani khula evara munrowa anyu casa de banho wala khula evara munimasturbar?",
+      "propuesta": "Mwaathanle exeeni: wiiwa ntoko mutthu onnoowehani khula evara munrowa anyu exaworo wala khula evara munimasturbar?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Mwaathanle exeeni: okhala invisible wala owerya ovava?",
+      "propuesta": "Mwaathanle exeeni: ohinooniwa wala owerya ovava?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Mwaathanle exeeni: okhala face ya campanha anti-vacina wala campanha onihootta mudança climática?",
+      "propuesta": "Mwaathanle exeeni: okhala ekhove ya campanha anti-vacina wala campanha onihootta mudança climática?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Mwaathanle exeeni: atthu otheene a muteko awutakhaliheni masi promotion ikhale, wala otheene awuphenteni masi promotion khiiwo?",
+      "propuesta": "Mwaathanle exeeni: atthu otheene a muteko awutakhaliheni masi muteko anyu wunnuwe kweekwe, wala otheene awuphenteni masi muteko anyu ohunnuwe?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Mwaathanle exeeni: okhala average professional wala average lover?",
+      "propuesta": "Mwaathanle exeeni: okhala mutthu ohinipaka saana muteko awe wala amante ohinipaka saana?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Mwaathanle exeeni: okhala músico muulupale ohononiwe ni droga wala músico average masi erutthu yoolipa?",
+      "propuesta": "Mwaathanle exeeni: okhala músico muulupale ohononiwe ni droga wala músico ohiniipa vanci masi erutthu yoolipa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Mwaathanle exeeni: okhala virgin okumi wootheene wala okhalana cancro?",
+      "propuesta": "Mwaathanle exeeni: ohirupihana ni mutthu okumi wootheene wala okhalana cancro?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Mwaathanle exeeni: wiipukuta mathako paahi ni mataakuru wala oweha horas 10 a programas de fofoca khula esumana?",
+      "propuesta": "Mwaathanle exeeni: wiipukuta nikhuttu paahi ni mathakuro wala oweha horas 10 a programas de fofoca khula esumana?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Mwaathanle exeeni: osula paahi muruparaka wala, khula evara muniphavela sexo, osariha formulário ni oviriha hora 1 mu escritório?",
+      "propuesta": "Mwaathanle exeeni: orusa paahi muruparaka wala, khula evara muniphavela orupihana, osariha formulário ni oviriha hora 1 mu escritório?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Mwaathanle exeeni: tattoo mmathakoni wala piercing mwa nttaava? Mwaha wa exeeni?",
+      "propuesta": "Mwaathanle exeeni: otatuar nikhuttu wala opaka piercing mwa nlumi? Mwaha wa exeeni?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Mwaathanle exeeni: otatuar pênis wala nsina na ex anyu?",
+      "propuesta": "Mwaathanle exeeni: otatuar elopwana wala nsina na ex anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Mwaathanle exeeni: okhalana miyano miili wala anus piili?",
+      "propuesta": "Mwaathanle exeeni: okhalana iyano piili wala nthumu piili?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Mwaathanle exeeni: okhalana face ya ex anyu wala erutthu ya ex anyu?",
+      "propuesta": "Mwaathanle exeeni: okhalana ekhove ya ex anyu wala erutthu ya ex anyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Mwaathanle exeeni: wiiwa khula okathi ntoko munrowa osula wala ntoko munrowa omora vamwaako?",
+      "propuesta": "Mwaathanle exeeni: wiiwa khula okathi ntoko munrowa orusa wala ntoko munrowa omora vamwaako?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Mwaathanle exeeni: orupa khula ohiyu ni mosquito oniipa vattwi, wala khula conversation yiiraka 'Baby Shark' eniipa?",
+      "propuesta": "Mwaathanle exeeni: orupa khula ohiyu ni mosquito oniipa vattwi, wala khula evara mutthu onoolavulani 'Baby Shark' eniipa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Having to communicate exclusively through invented proverbs or having all your conversations end with an absurd moral?",
+      "propuesta": "Mwaathanle exeeni: olavula paahi ni moolumo a miruku mwaapanke anyu, wala khula olavula wanyu omale ni miruku sa pooti?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Having to sleep with a pillow that is always warm or shower with a shower head that insults you while you soap up?",
+      "propuesta": "Mwaathanle exeeni: orupa ni almofada yooviha kweekwe wala orapa ni chuveiro enootakha okathi munirapiha anyu ni sabão?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Having to wear a dinosaur costume to every job interview or show up to every wedding dressed as a clown?",
+      "propuesta": "Mwaathanle exeeni: owara ikuwo sa dinossauro mu entrevistas sootheene sa muteko wala ophiya mu mathelano ootheene muwarenle ntoko palhaço?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Mwaathanle exeeni: bee yuulupale woorukureryani khula okathi ntoko mweeri wala okumiha chaves mwa anus ya cavalo khula evara muniphavela anyu okhuma?",
+      "propuesta": "Mwaathanle exeeni: nyoxi yuulupale woorukureryani khula okathi ntoko mweeri wala okumiha chaves mwa nthumu wa cavalo khula evara muniphavela anyu okhuma?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Mwaathanle exeeni: okhalana ntata ya robot oniiva wala oniivaraka mathako a atthu?",
+      "propuesta": "Mwaathanle exeeni: okhalana ntata ya robot eniiya itthu wala enivaraka makhuttu a atthu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Mwaathanle exeeni: okhalana face ntoko mathako ni erutthu yooreera, wala face yooreera vanci ni erutthu yootakhala?",
+      "propuesta": "Mwaathanle exeeni: okhalana ekhove ntoko nikhuttu ni erutthu yooreera, wala ekhove yooreera vanci ni erutthu yootakhala?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Parceiro anyu ni mmosa a asitiithi anyu aaturukuxana irutthu, nto anitthikela paahi akhala wiira munipaka sexo ni mmosa. Mwaathanle parceiro anyu mu erutthu ya tiithi wala tiithi mu erutthu ya parceiro?",
+      "propuesta": "Parceiro anyu ni mmosa a asitiithi anyu aaturukuxana irutthu, nto anitthikela paahi akhala wiira munirupihana ni mmosa. Mwaathanle parceiro anyu mu erutthu ya tiithi wala tiithi mu erutthu ya parceiro?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Mwaathanle exeeni: oweha mutthu apakaka sexo wala atthu awehaka nyuwo mupakaka?",
+      "propuesta": "Mwaathanle exeeni: oweha mutthu arupihanaka wala atthu awehaka nyuwo murupihanaka?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "Mwaathanle exeeni: oweha asitiithi anyu apakaka sexo khula nihiku na okumi wala okela naawo evara emosa?",
+      "propuesta": "Mwaathanle exeeni: oweha asitiithi anyu arupihanaka khula nihiku na okumi wala okela naawo evara emosa?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
