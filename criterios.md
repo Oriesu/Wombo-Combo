@@ -47,3 +47,8 @@ Los casos de publicación de stories, likes y solicitudes a cuentas privadas se 
 ## Alcance de los cambios
 
 Trabajar directamente en `audit-tr`; no tocar `main`, ARB, la hoja, otras ramas ni abrir PR o fusionar. Las referencias ES/EN se mantienen salvo autorización expresa para corregirlas (como las correcciones y eliminaciones anteriores). Actualizar `last.md` al completar cada bloque y persistir los avances sin marcar como resuelta una duda lingüística que permanezca abierta.
+
+## Cachemir (`ks`)
+
+- Público de habla cachemir, escritura persoárabe. Usar INR con PPA doméstica de India 2025 (19,838916 INR por dólar internacional frente a 0,607856 EUR en España; aprox. ₹32,64 por euro español), redondeando a rupias, lakh y crore según escala. Ejemplos: 50.000 € → ₹16 lakh; 1 millón € → ₹3,2 crore; 300 € → ₹10.000.
+- Para TikTok, usar Instagram Reels por la restricción india ([PIB](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1635206&lang=2&reg=48)); mantener WhatsApp, Instagram, Telegram y Tinder cuando corresponda a la mecánica. Bizum → UPI. Eliminar únicamente el inciso cristiano de padre e hijo. Emplear referencias culturales indias reconocibles (Bigg Boss, Arijit Singh, cricket, Bournvita/Horlicks) y mantener términos juveniles asentados cuando sean comprensibles.
