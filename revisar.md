@@ -496,13 +496,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hy.json",
       "lista": "challenges123",
-      "indice": 143,
-      "original": "Ասա եկեղեցի թոնգով գնալու 3 պատճառ",
-      "propuesta": "Ասա եկեղեցի զոլավոր նեղ ներքնաշորով գնալու 3 պատճառ"
-    },
-    {
-      "ruta": "ios/game_data_hy.json",
-      "lista": "challenges123",
       "indice": 144,
       "original": "Ասա Tinder-ի հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։",
       "propuesta": "Ասա ծանոթությունների հավելվածով կազմակերպած հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։"
@@ -527,13 +520,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 148,
       "original": "Ասա 3 պատճառ՝ Instagram-ի սթորիներդ մեկից թաքցնելու համար։",
       "propuesta": "Ասա 3 պատճառ՝ սոցցանցում ժամանակավոր հրապարակումներդ մեկից թաքցնելու համար։"
-    },
-    {
-      "ruta": "ios/game_data_hy.json",
-      "lista": "challenges123",
-      "indice": 152,
-      "original": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը մեծ պոտենցիալ կունենար։",
-      "propuesta": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը կարող էր մեծ հաջողություն ունենալ։"
     },
     {
       "ruta": "ios/game_data_hy.json",
@@ -737,13 +723,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 312,
       "original": "Ասա 3 բան, որ վերելակի լռությունից էլ անհարմար է",
       "propuesta": "Ասա 3 բան, որոնք վերելակում տիրող լռությունից ավելի անհարմար են"
-    },
-    {
-      "ruta": "ios/game_data_hy.json",
-      "lista": "challenges123",
-      "indice": 314,
-      "original": "Ասա 3 բան, որ սերիալի վերջաբանից էլ կանխատեսելի է",
-      "propuesta": "Ասա 3 բան, որոնք սերիալի կանխատեսելի վերջաբանից էլ կանխատեսելի են"
     },
     {
       "ruta": "ios/game_data_hy.json",
@@ -1882,13 +1861,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hy.json",
       "lista": "retos",
-      "indice": 137,
-      "original": "#### բըրպի արա",
-      "propuesta": "#### անգամ կքանիստից անցիր հրումի դիրքի, ապա ցատկելով կանգնիր"
-    },
-    {
-      "ruta": "ios/game_data_hy.json",
-      "lista": "retos",
       "indice": 142,
       "original": "Թիմ կազմիր ում հետ ուզես։ Մի ռաունդ միասին կատարեք երկուսիդ բաժին հասած առաջադրանքները",
       "propuesta": "Թիմ կազմիր ում հետ ուզես։ Մի խաղափուլ միասին կատարեք երկուսիդ բաժին հասած առաջադրանքները"
@@ -2119,13 +2091,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "ios/game_data_hy.json",
-      "lista": "retos",
-      "indice": 251,
-      "original": "Բախտդ չբերեց. արա #### բըրփի",
-      "propuesta": "Բախտդ չբերեց. #### անգամ կքանիստից անցիր հրումի դիրքի, ապա ցատկելով կանգնիր"
-    },
-    {
-      "ruta": "ios/game_data_hy.json",
       "lista": "equipos",
       "indice": 0,
       "original": "----, 4-ական հաշվելով հասիր 100-ի։ Սխալվես՝ թիմդ պարտվում է ռաունդում։ Առանց սխալի հասնես 100-ի՝ հակառակ թիմը պարտվում է։",
@@ -2263,13 +2228,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Ամենաշատ առանց զուգընկերոջ անդամներ ունեցող թիմը պարտվում է ռաունդում։",
       "propuesta": "Ամենաշատ առանց զուգընկերոջ անդամներ ունեցող թիմը պարտվում է խաղափուլում։"
-    },
-    {
-      "ruta": "ios/game_data_hy.json",
-      "lista": "equipos",
-      "indice": 60,
-      "original": "Instagram-ում ընդհանուր ամենաշատ հետևորդներ ունեցող թիմը հաղթում է։",
-      "propuesta": "Ամենաշատ ընդհանուր հետևորդներն ունեցող թիմը հաղթում է իր անդամների նախընտրած սոցցանցում։"
     },
     {
       "ruta": "ios/game_data_hy.json",
@@ -4521,13 +4479,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hy.json",
       "lista": "challenges123",
-      "indice": 143,
-      "original": "Ասա եկեղեցի թոնգով գնալու 3 պատճառ",
-      "propuesta": "Ասա եկեղեցի զոլավոր նեղ ներքնաշորով գնալու 3 պատճառ"
-    },
-    {
-      "ruta": "non_ios/game_data_hy.json",
-      "lista": "challenges123",
       "indice": 144,
       "original": "Ասա Tinder-ի հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։",
       "propuesta": "Ասա ծանոթությունների հավելվածով կազմակերպած հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։"
@@ -4552,13 +4503,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 148,
       "original": "Ասա 3 պատճառ՝ Instagram-ի սթորիներդ մեկից թաքցնելու համար։",
       "propuesta": "Ասա 3 պատճառ՝ սոցցանցում ժամանակավոր հրապարակումներդ մեկից թաքցնելու համար։"
-    },
-    {
-      "ruta": "non_ios/game_data_hy.json",
-      "lista": "challenges123",
-      "indice": 152,
-      "original": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը մեծ պոտենցիալ կունենար։",
-      "propuesta": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը կարող էր մեծ հաջողություն ունենալ։"
     },
     {
       "ruta": "non_ios/game_data_hy.json",
@@ -4762,13 +4706,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 312,
       "original": "Ասա 3 բան, որ վերելակի լռությունից էլ անհարմար է",
       "propuesta": "Ասա 3 բան, որոնք վերելակում տիրող լռությունից ավելի անհարմար են"
-    },
-    {
-      "ruta": "non_ios/game_data_hy.json",
-      "lista": "challenges123",
-      "indice": 314,
-      "original": "Ասա 3 բան, որ սերիալի վերջաբանից էլ կանխատեսելի է",
-      "propuesta": "Ասա 3 բան, որոնք սերիալի կանխատեսելի վերջաբանից էլ կանխատեսելի են"
     },
     {
       "ruta": "non_ios/game_data_hy.json",
@@ -6019,13 +5956,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hy.json",
       "lista": "retos",
-      "indice": 154,
-      "original": "#### բըրպի արա կամ դրա կեսի չափ կում խմիր՝ կլորացնելով վերև",
-      "propuesta": "#### անգամ կքանիստից անցիր հրումի դիրքի, ապա ցատկելով կանգնիր կամ դրա կեսի չափ կում խմիր՝ կլորացնելով վերև"
-    },
-    {
-      "ruta": "non_ios/game_data_hy.json",
-      "lista": "retos",
       "indice": 162,
       "original": "Թվերք արա",
       "propuesta": "Հետույքդ ռիթմիկ շարժելով պարիր"
@@ -6229,13 +6159,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hy.json",
       "lista": "retos",
-      "indice": 258,
-      "original": "TikTok-ում «La Macarena» երգելով տեսանյութ դիր։ Թող մինչև հաջորդ ռաունդը մնա։",
-      "propuesta": "TikTok-ում «La Macarena» երգելով տեսանյութ դիր։ Թող մինչև հաջորդ խաղափուլը մնա։"
-    },
-    {
-      "ruta": "non_ios/game_data_hy.json",
-      "lista": "retos",
       "indice": 259,
       "original": "Բարձրացիր աթոռին, կրծքիդ հարվածիր ու Tarzan-ի պես բղավիր",
       "propuesta": "Բարձրացիր աթոռին, կրծքիդ հարվածիր ու Տարզանի պես բղավիր"
@@ -6379,13 +6302,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 65,
       "original": "Ամենամոտ ծնունդ ունեցող խաղացողի թիմը հաղթում է։",
       "propuesta": "Այն խաղացողի թիմն է հաղթում, ում ծննդյան օրն ամենամոտն է։"
-    },
-    {
-      "ruta": "non_ios/game_data_hy.json",
-      "lista": "equipos",
-      "indice": 67,
-      "original": "Instagram-ում ընդհանուր ամենաշատ հետևորդներն ունեցող թիմը հաղթում է։",
-      "propuesta": "Ամենաշատ ընդհանուր հետևորդներն ունեցող թիմը հաղթում է, եթե բոլորն իրենց թիվը ցույց են տալիս նույն սոցցանցում։"
     },
     {
       "ruta": "non_ios/game_data_hy.json",
@@ -8311,6 +8227,118 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 284,
       "original": "լրագիր",
       "propuesta": "շաբաթաթերթ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Ասա 3 բան, որոնք ավելի կեղծ են, քան Instagram-ի «հեռախոս շահիր» խաղարկումները։",
+      "propuesta": "Ասա 3 բան, որոնք ավելի կեղծ են, քան սոցցանցերի «անվճար հեռախոս շահիր» խաղարկումները։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ասա եկեղեցի թոնգով գնալու 3 պատճառ",
+      "propuesta": "Ասա եկեղեցի հետույքի արանքով անցնող նեղ ներքնաշորով գնալու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Ասա OnlyFans հաշիվ բացելու 3 պատճառ։",
+      "propuesta": "Ասա վճարովի անձնական բովանդակության հարթակում հաշիվ բացելու 3 պատճառ։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը մեծ պոտենցիալ կունենար։",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի՝ վճարովի անձնական բովանդակության հաշիվը կարող էր մեծ հաջողություն ունենալ։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Ասա 3 բան, որ սերիալի վերջաբանից էլ կանխատեսելի է",
+      "propuesta": "Ասա 3 բան, որոնք սերիալի վերջաբանից էլ կանխատեսելի են"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Instagram-ում ընդհանուր ամենաշատ հետևորդներ ունեցող թիմը հաղթում է։",
+      "propuesta": "Հաղթում է այն թիմը, որի անդամները նույն սոցցանցում ընդհանուր առմամբ ամենաշատ հետևորդներն ունեն։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "#### բըրպի արա",
+      "propuesta": "#### անգամ կքանիստից անցիր հրումի դիրքի, հրում արա, ապա ցատկելով կանգնիր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Բախտդ չբերեց. արա #### բըրփի",
+      "propuesta": "Բախտդ չբերեց. #### անգամ կքանիստից անցիր հրումի դիրքի, հրում արա, ապա ցատկելով կանգնիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Ասա 3 բան, որոնք ավելի կեղծ են, քան Instagram-ի «հեռախոս շահիր» խաղարկումները։",
+      "propuesta": "Ասա 3 բան, որոնք ավելի կեղծ են, քան սոցցանցերի «անվճար հեռախոս շահիր» խաղարկումները։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ասա եկեղեցի թոնգով գնալու 3 պատճառ",
+      "propuesta": "Ասա եկեղեցի հետույքի արանքով անցնող նեղ ներքնաշորով գնալու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Ասա OnlyFans հաշիվ բացելու 3 պատճառ։",
+      "propuesta": "Ասա վճարովի անձնական բովանդակության հարթակում հաշիվ բացելու 3 պատճառ։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը մեծ պոտենցիալ կունենար։",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի՝ վճարովի անձնական բովանդակության հաշիվը կարող էր մեծ հաջողություն ունենալ։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Ասա 3 բան, որ սերիալի վերջաբանից էլ կանխատեսելի է",
+      "propuesta": "Ասա 3 բան, որոնք սերիալի վերջաբանից էլ կանխատեսելի են"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Instagram-ում ընդհանուր ամենաշատ հետևորդներն ունեցող թիմը հաղթում է։",
+      "propuesta": "Հաղթում է այն թիմը, որի անդամները նույն սոցցանցում ընդհանուր առմամբ ամենաշատ հետևորդներն ունեն։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "#### բըրպի արա կամ դրա կեսի չափ կում խմիր՝ կլորացնելով վերև",
+      "propuesta": "#### անգամ կքանիստից անցիր հրումի դիրքի, հրում արա, ապա ցատկելով կանգնիր կամ դրա կեսի չափ կում խմիր՝ կլորացնելով վերև"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "TikTok-ում «La Macarena» երգելով տեսանյութ դիր։ Թող մինչև հաջորդ ռաունդը մնա։",
+      "propuesta": "Կարճ տեսանյութերի հավելվածում «La Macarena» երգելով տեսանյութ հրապարակիր։ Թող մինչև հաջորդ խաղափուլը մնա։"
     }
   ],
   "siguiente": null
