@@ -133,7 +133,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          64
+          133
         ]
       ]
     },
@@ -2876,12 +2876,467 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "کَدہِ شادی نہٕ کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
       "propuesta": "کَدہِ شادی نہٕ کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "phone ہیراونُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "فون ہیراونُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "سفرَس مَنٛز passport ہیراونُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "سفرَس مَنٛز پاسپورٹ ہیراونُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "ساروٕے دیر virginity ختم گژھن وول کُس آسِہ؟",
+      "propuesta": "ساروٕے دیر کنوارٕ پن ختم گژھن وول کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "پَننِس partner سۭتۍ cheating کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پَننِس محبوبَس سۭتۍ بے وفٲیی کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "پَننِس بچس series، film یا video game character ہُنٛد ناوٕ دِنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پَننِس بچس سیریز، فلم یا ویڈیو گیم کِس کردارُک ناوٕ دِنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "باہر نیرنُک plan بناوِتھ پَتہٕ lazy گژھن وول کُس چھُ؟",
+      "propuesta": "پارٹی گژھنُک مشورٕ دِتھ پَتہٕ سستی کرن وول کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "sex دوران ساروٕے زیادٕ calories burn کران کُس آسِہ؟",
+      "propuesta": "سیکس دوران ساروٕے زیادٕ کیلوری خرچ کران کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "اَکھے condom دوٚہراوُن استعمال کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "اَکھے کنڈوم دوبارٕ استعمال کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "یِتھ موجود کُنہِ شخص سٕنٛز ماجہٕ یا باب سۭتۍ sex کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "یِتھ موجود کُنہِ شخص سٕنٛز ماجہٕ یا باب سۭتۍ سیکس کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "ہر قسمُک plan قبول کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "ہر قسمُک پروگرام قبول کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "پنُن ناوٕ بدلِتھ بیٚیہِ ملکَس مَنٛز روزنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پنُن ناوٕ بدلِتھ بیٚیہِ ملکَس مَنٛز روزنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "nun/religious sister گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "راہبہٕ گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "stripper گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "سٹرپر گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "public مَنٛز کپٕر کَڈنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "لوکَن برونٛہہ کپٕر کَڈنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "class مَنٛز نیٖندر کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "کلاسَس مَنٛز نیٖندر کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "party مَنٛز stranger سۭتۍ دوست گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پارٹی مَنٛز اجنبی سۭتۍ دوست گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "مشہور گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "مشہور گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "casino پٮ۪ٹھ امیر گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "کیسینو پٮ۪ٹھ امیر گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "private parts pierce کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "جنسی اعضا پٮ۪ٹھ چھید کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "condom expiry تام رکھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "کنڈوم ہٕنٛز آخر تاریخ گزرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "غلطی سۭتۍ راز کھولنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "غلطی سۭتۍ راز کھولنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "ہر چیز ماننُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "ہر چیز ماننُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "public مَنٛز masturbation کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "لوکَن برونٛہہ مشت زنی کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "ساروٕے زیادٕ masturbation کَران کُس آسِہ؟",
+      "propuesta": "ساروٕے زیادٕ مشت زنی کَران کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "fight مَنٛز پھسنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "لڑٲیی مَنٛز پھسنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "بیٚیَن ہٕنٛد birthday بُھلنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "بیٚیَن ہٕنٛد زٲم دۄہ بُھلنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "پَننِس partner سُنٛد birthday بُھلنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پَننِس محبوب سُنٛد زٲم دۄہ بُھلنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "گنجہٕ گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "گنجہٕ گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "ساروٕے غلط وقتَس ہنسنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "ساروٕے غلط وقتَس ہنسنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "اَکھ ہفتہٕ برونٛہہ ملِمِتۍ شخص سُنٛد ناوٕ tattoo کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "اَکھ ہفتہٕ برونٛہہ ملِمِتۍ شخص سُنٛد ناوٕ ٹیٹو کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "fart کٔرِتھ انکار کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پاد کٔرِتھ انکار کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "adopted آسُنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "گود نِنہٕ آمت آسُنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "brothel ہُنٛد VIP customer گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "کوٹھَک VIP گاہک گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "controlling گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "بیٚیَن قابو کرُن یژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "arrest گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "گرفتار گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "infidelity کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "بے وفٲیی کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "پَننِس partner ہٕنٛد پیسن پٮ۪ٹھ روزنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پَننِس ساتھی ہٕنٛد پیسن پٮ۪ٹھ روزنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "غریب گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "غریب گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "kiss avoid کرنہٕ مَنٛز pro کُس آسِہ؟",
+      "propuesta": "چُمہٕ نِش بچنہٕ مَنٛز ماہر کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "sugar baby گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "شُگر بیبی گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "sex دوران submissive گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "سیکس دوران فرمانبردار گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "رازٕ پٲٹھۍ pervert آسُنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "رازٕ پٲٹھۍ جنونی آسُنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Squid Game survive کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "Squid Game مَنٛز زندٕ بچنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "social media پٮ۪ٹھ photo پوسٹ کَرِتھ بیٚیہِ لوگ بدصورت وُچھن یا نہٕ، پروا نہٕ کرن وول کُس چھُ؟",
+      "propuesta": "سوشل میڈیا پٮ۪ٹھ فوٹو تراوان، بیٚیہِ لوگ بدصورت وُچھن یا نہٕ، پروا نہٕ کرن وول کُس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "اَز راتہٕ یِتھ آسُن وجہہٕ سۭتۍ پننہِ ماجہٕ بابن سۭتۍ problem گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "اَز راتہٕ یِتھ آسُن وجہہٕ سۭتۍ پننہِ ماجہٕ بابن نِش سزا مِلنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "اَکھ message ہُنٛد جواب دِنہٕ مَنٛز زٕ ہفتہٕ نِنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "اَکھ پیغام ہُنٛد جواب دِنہٕ مَنٛز زٕ ہفتہٕ نِنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "ییلہِ ژٕ toilet گلے لگان چھُکھ تیلہِ ژےٚ مدد کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "ییلہِ ژٕ بیت الخلا ہُنٛد پیالہٕ گلے لگان چھُکھ تیلہِ ژےٚ مدد کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "ساروٕے بٔڈ dildo کَس آسِہ؟",
+      "propuesta": "ساروٕے بٔڈ مصنوعی عضوِ تناسل کَس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "club مَنٛز entry ban گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "کلب مَنٛز داخلہٕ منع گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "اَکِس دۄہَس مَنٛز ساروٕے زیادٕ sex کرمُت کَس آسِہ؟",
+      "propuesta": "اَکِس دۄہَس مَنٛز ساروٕے زیادٕ سیکس کرمُت کَس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "ساروٕے زیادٕ pubic hair کَس آسِہ؟",
+      "propuesta": "جنسی اعضا پٮ۪ٹھ ساروٕے زیادٕ بال کَس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "ساروٕے اچھِ butt کَس آسِہ؟",
+      "propuesta": "ساروٕے اچھۍ گاٹھۍ کَس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "ساروٕے خراب music taste کَس آسِہ؟",
+      "propuesta": "موسیقی ہُنٛد ساروٕے خراب ذوق کَس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "sexual dysfunction گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "جنسی کمزوری گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "بدصورت شخص سۭتۍ sex کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "بدصورت شخص سۭتۍ سیکس کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "اچھِ grade خٲطرٕ teacher سۭتۍ sex کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "اچھِ نمبر خٲطرٕ استادَس سۭتۍ سیکس کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "unwanted pregnancy گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "بغیر منصوبہٕ حاملہٕ گژھنُک یا کٲنٛسہِ حاملہٕ کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "پنُن reality show آسُنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پنُن ریئلٹی شو آسُنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "پَننِس partner سۭتۍ گوڈٕ breakup کرن وول کُس آسِہ؟",
+      "propuesta": "پَننِس ساتھی سۭتۍ گوڈٕ رشتہٕ ختم کرن وول کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "اَز راتہٕ آخرَس vomit کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "اَز راتہٕ آخرَس اُلٹی کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra نِنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "Viagra نِنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "farm پٮ۪ٹھ کام کرنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "کھیتَس پٮ۪ٹھ کام کرنُک ساروٕے زیادٕ امکان کَس چھُ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "club گژھِتھ dance نہٕ کرن وول کُس آسِہ؟",
+      "propuesta": "کلب گژھِتھ نژُن نہٕ کرن وول کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "ساروٕے زیادٕ porn وُچھن وول کُس آسِہ؟",
+      "propuesta": "ساروٕے زیادٕ پورن وُچھن وول کُس آسِہ؟"
+    },
+    {
+      "ruta": "ios/game_data_ks.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "پَننِس ex سۭتۍ واپس گژھنُک ساروٕے زیادٕ chance کَس چھُ؟",
+      "propuesta": "پَننِس پرانِس ساتھی سۭتۍ واپس گژھنُک ساروٕے زیادٕ امکان کَس چھُ؟"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    65
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
