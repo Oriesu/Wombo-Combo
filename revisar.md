@@ -126,6 +126,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -795,12 +801,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 102,
       "original": "Tõstke käsi, kes olid Wombo Combot enne tänast juba mänginud. Rohkemate kätega tiim võidab.",
       "propuesta": "Tõstke käsi, kui olete Wombo Combot enne tänast juba mänginud. Rohkemate tõstetud kätega tiim võidab."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Ma pole kunagi midagi välja ja sisse lülitanud, lootes, et see tõestab, et tean arvutitest.",
+      "propuesta": "Ma pole kunagi midagi välja ja sisse lülitanud, lootes, et see tõestab, et tunnen arvuteid."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Ma pole kunagi põlevat shot'i joonud.",
+      "propuesta": "Ma pole kunagi põlevat pitsitäit kanget jooki joonud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Ma pole kunagi oma arvamust pisut muutnud, kui avastasin, et keegi grupist ei nõustunud minuga.",
+      "propuesta": "Ma pole kunagi oma arvamust pisut muutnud, kui avastasin, et mitte keegi grupist ei nõustunud minuga."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "Ma pole kunagi One Directionit laulnud.",
+      "propuesta": "Ma pole kunagi One Directioni laule laulnud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Ma pole kunagi rääkinud anekdooti \"ilma nimesid andmata\", mis annaks piisavalt teavet, et teada saada, kellest ma räägin.",
+      "propuesta": "Ma pole kunagi rääkinud lugu „nimesid nimetamata“, kuid andnud nii palju üksikasju, et kõik said aru, kellest räägin."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Ma pole kunagi kellegi vana pilti laikinud, kui tema profiili läbi kammisin.",
+      "propuesta": "Ma pole kunagi kogemata kellegi vana pilti meeldivaks märkinud, kui tema profiili läbi kammisin."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Ma pole kunagi jätnud ühtegi viga või defekti kuude kaupa parandamata, sest \"see töötab ikka\".",
+      "propuesta": "Ma pole kunagi midagi katkist kuude kaupa parandamata jätnud, sest „see ju veel töötab“."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Ma pole kunagi olnud kellegi esimene.",
+      "propuesta": "Ma pole kunagi olnud kellegi esimene seksipartner."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Ma pole kunagi diivanilt profisporti vaadates öelnud \"ma tegin seda\".",
+      "propuesta": "Ma pole kunagi diivanilt profisporti vaadates öelnud „ma vanasti tegin ka seda“."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Ma pole kunagi saatnud nimemakset selgitusega, mida võiks kohtus tõendina kasutada.",
+      "propuesta": "Ma pole kunagi teinud mobiiliga ülekannet selgitusega, mida võiks kohtus tõendina kasutada."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "Ma pole kunagi sama laulu nii palju kordi kuulanud, et oleksin seda vihkanud.",
+      "propuesta": "Ma pole kunagi sama laulu nii palju kordi kuulanud, et oleksin seda lõpuks vihkama hakanud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Ma pole kunagi teeselnud, et olen kellegi poiss-sõber.",
+      "propuesta": "Ma pole kunagi teeselnud, et olen kellegi partner."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    180
   ]
 }
 <!-- AUDIT-END -->
