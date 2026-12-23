@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -1137,11 +1149,109 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 691,
       "original": "Ma pole kunagi muretsenud selle pärast, mitu like'i mu postitus sotsiaalmeedias sai.",
       "propuesta": "Ma pole kunagi muretsenud selle pärast, mitu meeldimist mu postitus sotsiaalmeedias sai."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mokakann",
+      "propuesta": "Mokakohv"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Karu",
+      "propuesta": "Mustkaru"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Ekraan",
+      "propuesta": "Projektsiooniekraan"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Köisraudtee",
+      "propuesta": "Gondellift"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Löökpillid",
+      "propuesta": "Tamburiin"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Kakao",
+      "propuesta": "Kakaopulber"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Sahtlikapp",
+      "propuesta": "Öökapp"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Grotto",
+      "propuesta": "Grott"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tiigerkrevett",
+      "propuesta": "Jõevähk"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "Tangupuder",
+      "propuesta": "Kartulipuder"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korgitamm",
+      "propuesta": "Mahagonipuu"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Juhiga rendiauto",
+      "propuesta": "Sõidujagamisauto"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "Mägitramm",
+      "propuesta": "Köisraudtee"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ingveriõlu",
+      "propuesta": "Ingverilimonaad"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
