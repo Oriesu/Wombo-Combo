@@ -1,1 +1,1 @@
-game_data_es_CL.json
+game_data_es_ES.json
