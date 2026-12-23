@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          59
+          139
         ]
       ]
     },
@@ -231,12 +231,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 57,
       "original": "Ասա 3 բան, որ մաքուր ցուցադրականություն են",
       "propuesta": "Ասա 3 բան, որ մարդիկ անում են զուտ ցուցադրելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Ասա 3 բան, որ ստիպում է կասկածել քո սեքսուալությանը",
+      "propuesta": "Ասա 3 բան, որոնք կստիպեին քեզ կասկածել քո սեռական կողմնորոշմանը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 62,
+      "original": "Ասա 3 բան, որ կյանքից հոգնեցնում է",
+      "propuesta": "Ասա 3 բան, որոնք ապրելու ցանկությունդ կորցնել են տալիս"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Ասա 3 արդարացում՝ վերջին WhatsApp հաղորդագրությանը չպատասխանելու համար։",
+      "propuesta": "Ասա 3 արդարացում՝ վերջին հաղորդագրությանը չպատասխանելու համար։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Ասա 3 պատճառ, թե ինչու օրալ սեքսը պարտադիր չի նշանակում դավաճանություն",
+      "propuesta": "Ասա 3 համոզիչ պատճառ, թե ինչու բերանային սեքսը չի համարվում դավաճանություն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Ասա 3 ձև՝ ասելու, որ շտապ ուզում ես զուգարան",
+      "propuesta": "Ասա 3 ձև՝ ասելու, որ շատ շտապ պետք է կղես"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Ասա Երևանի Մյասնիկյան պողոտայում 100 կմ խցանում ստեղծելու 3 ձև։",
+      "propuesta": "Ասա 3 ձև՝ բանուկ մայրուղու վրա 100 կմ երկարությամբ խցանում առաջացնելու համար։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Ասա վիրալ դառնալու 3 ձև",
+      "propuesta": "Ասա համացանցում արագ տարածվելու 3 ձև"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Ասա համբույրի հետքը թաքցնելու 3 ձև",
+      "propuesta": "Ասա ծծելուց մնացած հետքը թաքցնելու 3 ձև"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Ասա դիմապակու անցքը փակելու 3 ձև",
+      "propuesta": "Ասա դիմապակու անցքը փակելու 3 եղանակ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Ասա մեկին կպցնողի 3 տիպիկ արտահայտություն",
+      "propuesta": "Ասա 3 տիպիկ արտահայտություն, որոնցով սիրամոլը ծանոթանում է մարդկանց հետ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Ասա 3 արտահայտություն, որ քեզ այնքան կուրախացնեն, որքան «ամեն ինչ վճարված է» լսելը",
+      "propuesta": "Ասա 3 արտահայտություն, որ քեզ այնքան կուրախացնեն, որքան «հաստատության հաշվին է» լսելը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Ասա 3 արտահայտություն, որ կարելի է ասել և՛ աշխատանքի հարցազրույցում, և՛ սեքս-թոյերի երեկույթում",
+      "propuesta": "Ասա 3 արտահայտություն, որ կարելի է ասել և՛ աշխատանքի հարցազրույցում, և՛ սեռական խաղալիքների երեկույթում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Ասա ուսուցիչների 3 սովորություն",
+      "propuesta": "Ասա 3 նյարդայնացնող սովորություն, որ ունեն ուսուցիչները"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Ասա 3 դեպք, երբ թողել ես, որ ժամադրությանդ մյուս մարդը վճարի",
+      "propuesta": "Ասա 3 դեպք, երբ թողել ես, որ ժամադրության ժամանակ դիմացինդ վճարի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Ասա մերկ լուսանկար անելու 3 հարմար պահ",
+      "propuesta": "Ասա ինքդ քեզ մերկ լուսանկարելու 3 հարմար պահ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Ասա 3 պատճառ՝ քաղաքով պտտվելու ու մեկի հետ կապվելու համար",
+      "propuesta": "Ասա 3 պատճառ՝ գիշերային ակումբում պտտվելու և սիրախաղի համար մեկին գտնելու"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Ասա ժավել խմելու 3 պատճառ",
+      "propuesta": "Ասա սպիտակեցնող հեղուկ խմելու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Ասա 3 առարկա, որ կարող ես մտցնել «ջրմուղագործի խնայատուփը»",
+      "propuesta": "Ասա 3 առարկա, որ կարող ես խցկել ջրմուղագործի՝ տաբատից երևացող հետույքի արանքը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Ասա 3 ուտեստ, որ միշտ պատրաստում ես, բայց հայտնի շեֆ-խոհարարը համտեսելուն պես կթքեր",
+      "propuesta": "Ասա 3 ուտեստ, որ միշտ պատրաստում ես, բայց Գորդոն Ռամզին համտեսելուն պես կթքեր"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    60
+    140
   ]
 }
 <!-- AUDIT-END -->
