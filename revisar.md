@@ -84,13 +84,407 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Cita 3 canciones horribles cuya letra se sepa todo el mundo",
+      "propuesta": "Cita 3 canciones de mierda cuya letra se sepa todo el mundo"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Cita 3 cosas minúsculas que todavía te sorprendan",
+      "propuesta": "Cita 3 cosas minúsculas que te dejen alucinado/a"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Cita 3 cosas que pueden salir mal durante un facial",
+      "propuesta": "Cita 3 cosas que pueden salir mal cuando alguien eyacula en tu cara"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Cita 3 formas de reconocer a un tipo que finge interés solo para acostarse con alguien o a un mujeriego",
+      "propuesta": "Cita 3 formas de reconocer a un ligón o mujeriego"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cita 3 razones por las que cruzarías a la otra acera",
+      "propuesta": "Cita 3 razones por las que saldrías con alguien de tu mismo sexo"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Da 3 consejos para comerte las dos bolas al mismo tiempo",
+      "propuesta": "Da 3 consejos para meterte los dos testículos en la boca al mismo tiempo"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Da 3 razones para presentarte a un reality show con tu pareja",
+      "propuesta": "Da 3 razones para presentarte a un programa de telerrealidad con tu pareja"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Da 3 razones para presentarte a un reality show fingiendo estar soltero",
+      "propuesta": "Da 3 razones para presentarte a un programa de telerrealidad fingiendo estar soltero/a"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Da 3 reacciones cuando tu pareja te regala un arnés con pene",
+      "propuesta": "Da 3 reacciones cuando tu pareja te regala un arnés con un pene artificial"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Di 3 apps indispensables para una persona soltera",
+      "propuesta": "Di 3 aplicaciones indispensables para una persona soltera"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 294,
+      "original": "Enumera 3 cosas que dé vergüenza admitir",
+      "propuesta": "Enumera 3 cosas que den vergüenza admitir"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Nombra 3 cosas que aprendes viendo un reality show",
+      "propuesta": "Nombra 3 cosas que aprendes viendo un programa de telerrealidad"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "¿Quién posturea más en redes sociales?",
+      "propuesta": "¿Quién presume más en redes sociales?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "¿Quién es más probable que aparezca en Gran Hermano?",
+      "propuesta": "¿Quién es más probable que aparezca en un programa como Gran Hermano?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "¿Quién es más probable que esté obsesionado con los likes en redes sociales?",
+      "propuesta": "¿Quién es más probable que se obsesione con los 'me gusta' en redes sociales?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "¿Quién es más probable que se convierta en stripper?",
+      "propuesta": "¿Quién es más probable que se dedique al estriptis?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "¿Quién es más probable que sea sugar baby?",
+      "propuesta": "¿Quién es más probable que tenga una pareja adinerada que le mantenga a cambio de compañía?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "¿Quién es más probable que tenga su propio reality show?",
+      "propuesta": "¿Quién es más probable que tenga su propio programa de telerrealidad?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un cupcake?",
+      "propuesta": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un pastelito?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "¿Dar like por accidente a una foto vieja de tu ex o mandar sin querer una nude al grupo de WhatsApp del trabajo?",
+      "propuesta": "¿Darle 'me gusta' por accidente a una foto vieja de tu ex o mandar sin querer una foto íntima al grupo de WhatsApp del trabajo?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "¿Pisar una jeringuilla encima de una montaña de crack o pasar una semana en una casa ocupada por desconocidos?",
+      "propuesta": "¿Pisar una jeringuilla encima de una montaña de crack o pasar una semana en una casa ocupada ilegalmente?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente desnudo de pelo al hacerlo?",
+      "propuesta": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente sin pelo al hacerlo?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "¿Que cada vez que el Nzalang Nacional meta un gol la persona más cercana te dé una bofetada tremenda o vivir en un mundo en el que el Nzalang nunca llegó a semifinales de la CAN 2015?",
+      "propuesta": "¿Que cada vez que el Nzalang Nacional meta un gol la persona más cercana te dé una bofetada tremenda o vivir en un mundo en el que el Nzalang nunca llegó a semifinales de la Copa Africana de Naciones de 2015?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "¿Que cada mensaje que envíes le llegue también a tu pareja o que tu destino diario dependa de un hámster que decide si tu día será bueno o horrible?",
+      "propuesta": "¿Que cada mensaje que envíes por WhatsApp le llegue también a tu pareja o que tu destino diario dependa de un hámster que decide si tu día será bueno o horrible?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "¿Que tu pareja te llame 'bichito de amor' delante de todo el mundo o que tenga un muñeco vudú tuyo y lo use cada vez que discuten?",
+      "propuesta": "¿Que tu pareja te llame 'bichito de amor' delante de todo el mundo o que tenga un muñeco vudú tuyo y lo use cada vez que discutan?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "¿Ser esclavo de un millonario bondadoso o pareja de una persona muy cruel?",
+      "propuesta": "¿Ser esclavo de un millonario bondadoso o pareja de una persona muy hija de puta?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "¿Tener que dormir con una almohada siempre caliente o ducharte con una alcachofa que te insulta mientras te enjabonas?",
+      "propuesta": "¿Tener que dormir con una almohada siempre caliente o ducharte con una ducha que te insulta mientras te enjabonas?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "¿Tener una cara horrible y un cuerpo increíble o una cara preciosa y un cuerpo desastroso?",
+      "propuesta": "¿Tener una cara de culo y un cuerpo increíble o una cara preciosa y un cuerpo desastroso?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "¿A quién sueles stalkear en internet?",
+      "propuesta": "¿A quién sueles espiar en redes sociales?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "¿Qué edad tenías cuando diste tu primer beso?",
+      "propuesta": "¿A qué edad diste tu primer beso?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "¿Cuál es tu bebida mezclada favorita?",
+      "propuesta": "¿Cuál es tu combinación de licor y refresco favorita?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "¿Qué harías si enviaras una nude por error al grupo de clase o trabajo y no pudieras borrarla?",
+      "propuesta": "¿Qué harías si enviaras una foto íntima por error al grupo de clase o trabajo y no pudieras borrarla?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- y tú harán 5 sentadillas sincronizadas dándose las manos. Cada vez que bajen, digan 'oh, sí'",
+      "propuesta": "----, ---- y tú harán 5 sentadillas sincronizadas tomándose de las manos. Cada vez que bajen, digan 'oh, sí'"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Adivina la talla de zapato de cada jugador. Ponte aquellos con los que hayas fallado por más",
+      "propuesta": "Adivina la talla de zapato de cada jugador. Ponte los zapatos de quien más lejos hayas estado de acertar"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o hará una sentadilla por jugador",
+      "propuesta": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o tú haces una sentadilla por cada uno de ellos"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Comenta 'Uff, qué HOT' en la primera foto que te aparezca al abrir Instagram",
+      "propuesta": "Comenta 'Uf, qué sexy' en la primera foto que te aparezca al abrir Instagram"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Da la vuelta a la mesa a la pata coja. Si fallas, quédate así toda la partida",
+      "propuesta": "Da una vuelta a la mesa saltando en un solo pie. Si fallas, quédate así toda la partida"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Dale 5 likes a la primera persona no famosa que te aparezca en Instagram",
+      "propuesta": "Dale 'me gusta' a 5 fotos de la primera persona no famosa que te aparezca en Instagram"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Declara tu amor en tu primer chat de WhatsApp, sin contar familiares ni grupos",
+      "propuesta": "Declara tu amor a la primera persona de tu lista de chats de WhatsApp, sin contar familiares ni grupos"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Di un país que empiece con cada letra del abecedario. ¿Cuántas consigues?",
+      "propuesta": "Di un país que empiece con cada letra del abecedario. ¿Cuántas aciertas?"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Durante 2 rondas, tú y el jugador de enfrente hacen los retos de ambos",
+      "propuesta": "Durante 2 rondas, tú y el jugador de enfrente deberán hacer los retos de ambos"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Envía una solicitud a una cuenta privada de Instagram que el resto de jugadores elija. Si te acepta en lo que dura la partida, elige a alguien para que haga una imitación",
+      "propuesta": "Envía una solicitud de seguimiento a una cuenta privada de Instagram que elijan los demás jugadores. Si te acepta antes de que termine la partida, elige a alguien para que haga una imitación"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Haz una batalla de freestyle con ----",
+      "propuesta": "Haz una batalla de rap improvisado con ----"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Hazte una foto enseñando papada y mándasela a tu crush",
+      "propuesta": "Hazte una foto enseñando papada y mándasela a la persona que te gusta"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Tú y ---- hacéis abdominales durante 30 segundos. Quien gane manda un reto a quien pierda",
+      "propuesta": "Tú y ---- harán abdominales durante 30 segundos. Quien gane manda un reto a quien pierda"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Tú y ---- hacéis un pase de modelos. Quien lo haga peor cumple un reto elegido por el grupo",
+      "propuesta": "Tú y ---- harán un pase de modelos. Quien lo haga peor cumple un reto elegido por el grupo"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, tienes un minuto para fijarte en la ropa del equipo contrario. Luego sal mientras preparan 6 preguntas sobre sus prendas. Si aciertas 3, gana tu equipo.",
+      "propuesta": "----, tienes un minuto para fijarte en la ropa del equipo contrario. Luego sal mientras preparan 6 preguntas sobre sus prendas. Si aciertas al menos 3, gana tu equipo."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "El equipo con la mayor variedad de colores en sus outfits gana.",
+      "propuesta": "El equipo con la mayor variedad de colores en su ropa gana."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "El primer jugador que acaricie a la mascota de la casa hace ganar a su equipo. Si no hay mascota, acaricia a quien esté leyendo esto.",
+      "propuesta": "El primer jugador que acaricie a la mascota de la casa hace ganar a su equipo. Si no hay mascota, vale con acariciar a quien esté leyendo esto."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de mimo tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres.",
+      "propuesta": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de representante tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "yoNuncaFrases",
     0
   ]
 }
