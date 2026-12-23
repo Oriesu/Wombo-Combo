@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          69
+          133
         ]
       ]
     },
@@ -1498,12 +1498,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 69,
       "original": "Nani nde akoki mingi kopesa mwana na ye kombo ya série, film to jeu vidéo?",
       "propuesta": "Nani nde akoki mingi kopesa mwana na ye nkombo ya personnage ya série, film to jeu vidéo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Nani nde akoki mingi ko brûler ba calories mingi ntango ya sexe?",
+      "propuesta": "Nani nde akoki mingi kobimisa makasi ya nzoto (calories) koleka bato mosusu ntango azali kosiba?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Nani nde akoki mingi kokoma religieuse?",
+      "propuesta": "Nani nde akoki mingi kokoma sœur religieuse?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Nani nde akoki mingi kokoma stripper?",
+      "propuesta": "Nani nde akoki mingi kokoma moto oyo asalaka striptease?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Nani nde akoki mingi kotika ba capotes na ye esila date?",
+      "propuesta": "Nani nde akoki mingi kotika ba capotes na ye eleka date ya kosalela yango?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Nani nde akoki mingi kobimisa secret na kozanga koyeba?",
+      "propuesta": "Nani nde akoki mingi kobimisa sekele kozanga mokano?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Nani nde akoki mingi komasturber mbala mingi?",
+      "propuesta": "Nani nde akoki mingi komasturber mbala mingi koleka?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Nani nde akoki mingi kokoma chauve?",
+      "propuesta": "Nani nde akoki mingi kozanga suki na motó?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Nani nde akoki mingi kotia pet mpe kondima te ete ezali ye?",
+      "propuesta": "Nani nde akoki mingi kobimisa mopepe na masoko mpe kowangana ete ezali ye?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Nani nde akoki mingi kozala adopté?",
+      "propuesta": "Nani nde akoki mingi kozala mwana oyo baboti mosusu bazwaki lokola mwana na bango?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Nani nde akoki mingi kozala infidèle?",
+      "propuesta": "Nani nde akoki mingi kozala moto oyo azangi bosembo na partenaire na ye?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Nani nde akoki mingi kobatelama na mbongo ya partenaire na ye?",
+      "propuesta": "Nani nde akoki mingi kofanda kaka na mbongo oyo partenaire na ye apesaka ye?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Nani nde akoki mingi kozala pauvre?",
+      "propuesta": "Nani nde akoki mingi kozala mobola?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Nani nde akoki mingi kozala champion ya kopɛngola kiss na moment ya suka?",
+      "propuesta": "Nani nde akoki mingi kozala champion ya kokima lipwepwe na ntango ya suka?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Nani nde akoki mingi kozala sugar baby?",
+      "propuesta": "Nani nde akoki mingi kozala sugar baby, moto oyo azwaka mbongo na partenaire ya mbongo mingi?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Nani nde akoki mingi kopesa baboti na ye kanda mpo azali awa lelo na butu?",
+      "propuesta": "Nani nde baboti na ye bakoki mingi kopesa ye etumbu mpo azali awa lelo na butu?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Nani nde akoki mingi kosala rapports sexuels mingi na mokolo moko?",
+      "propuesta": "Nani nde akoki mingi kosiba mbala mingi koleka na mokolo moko?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Nani nde akoki mingi kozala na baboti oyo bazali bandeko?",
+      "propuesta": "Nani nde akoki mingi kozala na tata mpe mama oyo bazali ndeko ya libumu moko?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Nani nde akoki mingi kozwa grossesse oyo alingaki te?",
+      "propuesta": "Nani nde akoki mingi kozwa zemi oyo alingaki te to kopesa moto mosusu zemi kozanga mokano?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Nani nde akoki mingi kozala na reality show na ye moko?",
+      "propuesta": "Nani nde akoki mingi kozala na émission ya téléréalité na ye moko?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Nani nde akoki mingi kotala porno mingi?",
+      "propuesta": "Nani nde akoki mingi kotala porno koleka bato mosusu?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    70
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
