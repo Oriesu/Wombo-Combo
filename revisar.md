@@ -240,7 +240,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          124
+          184
         ]
       ]
     }
@@ -19768,12 +19768,250 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 124,
       "original": "Banayi bakuabu basungula vidéo. Biwikala otali tshio kayi ne kuseka, bobo yonso banue. Biwikala waseka, wewe unua",
       "propuesta": "Banayi bakuabu basungule vidéo. Biwikala watangila yonso kayi ne kuseka, bonso banuayi. Biwikala waseka, wewe nua."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Banayi bakuabu basungula bintu bukata ya 2 ne #### eu tshidi mua kutandama muulu ya mukuabu. Enza tour na tshio anu na mukana; biwikala yapona, nua",
+      "propuesta": "Banayi bakuabu basungule bintu pankatshi pa 2 ne #### bidi mua kutandamibua. Enza tour ne bintu abi anu ne mukana. Biwikala wakosa, nua."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Sungula bantu ibidi bualu nuenze kiss ya bantu misato",
+      "propuesta": "Sungula bantu babidi nutuane mishiku ne bantu basatu pamo."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Sungula bantu ibidi bapese bobo umue kiss. Udi wakabenga anue",
+      "propuesta": "Sungula bantu babidi batuane mishiku. Muntu ubenga anue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Sungula munayi umue eu akomela anyi neuenza ba défis nebe bualu Mu misangu 2",
+      "propuesta": "Sungula munayi umue ne anue anyi enze ba défis bebe pa muaba webe ba tours babidi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "Lakisa photos 3 ya ndekelu na galerie nebe, anyi nua gorgées 3",
+      "propuesta": "Leja ba photos 3 ba ndekelu mu galerie webe, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Tuma 'Je pense faire un trio ce soir' ne kunyima 'Oups, mauvais destinataire' na muntu eu ---- wakasungula, anyi nua gorgées 3",
+      "propuesta": "Tuma message «Ndi ngela meji ne: neenze trio lelu butuku» ne pashishe «Oups, nakosa muntu» kudi muntu udi ---- usungula, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Tuma message ya kuproposer sexe na contact ya misato na messagerie nebe, anyi nua gorgées 3",
+      "propuesta": "Tuma message wa kulomba sexe kudi muntu wa busatu pa WhatsApp webe, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Tuma demande na compte privé eu groupe isungula na réseau social. Biwikala bandimi wewe kumpala jeu yajika, pesha gorgées 3",
+      "propuesta": "Tuma demande ku compte privé wa Instagram udi banayi bakuabu basungula. Biwikala akuitabuja kumpala kua tshisakana kujika, pesha ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Sungula muntu umue mu groupe ne nuenze bu mudi kubala, anyi nua gorgées 3",
+      "propuesta": "Sungula muntu umue mu groupe ne idikijayi dibaka dienu, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Kunua ex webe ne londolola yeye ete ubulwa yeye, anyi nua gorgées 3",
+      "propuesta": "Fundila ex webe ne umuambile ne: udi ne bulanda bua kupangila yeye, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Kunua ex webe: 'Ndi na chlamydia', anyi nua gorgées 3",
+      "propuesta": "Fundila ex webe «Ndi ne chlamydia», anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Pesha munayi ya mutamba nebe wa mulume mpusa na secondes 10",
+      "propuesta": "Pesha munayi udi ku luseke luebe lua balume dijinga dia sexe mu masegonde 10."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Limbola anecdote sexuelle umue eu yajika kufundila wewe, anyi nua gorgées 3",
+      "propuesta": "Londolola muyuki wa sexe wakakufikila, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Enza bu wakwata orgasme, anyi nua gorgées 3",
+      "propuesta": "Dileja bu muntu udi upeta orgasme, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Zinga wewe umue secondes 10 ne uja verre kayi ne kusopa. Biwikala waseka, Bantu bonso banue pambelu pa wewe; biwikala wakosa, nua",
+      "propuesta": "Zunguluka wewe nkayebe masegonde 10 ne uja verre kayi umwangile nansha atshianana to. Biwikala wakumbaja, bonso banuayi pambelu pebe. Biwikala wakosa, nua."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Balola bouteille anyi tshintu ya mushindu wana ne pesha muntu eu etali kiss, anyi nua gorgées 3",
+      "propuesta": "Balula bouteille anyi tshintu tshia mushindu umue ne tua muntu tshiditshileja mishiku, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Ganga 'GRENADE!' diba yonso udi musue kumpala tour nebe ezonga. Muntu wa ndekelu kuzipa mutu anue",
+      "propuesta": "Ela mbila «GRENADE!» dîba dionso diudi musue kumpala kua tour webe kupingana. Muntu wa ndekelu kufinika mutu anue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Enza burpees ####, anyi nua ndambo ya nombre wana ya gorgées, arrondir muulu",
+      "propuesta": "Enza burpees #### anyi nua ndambo wa nombre au mu ba gorgées (bakila too ne nombre entier ulonda)."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Enza pompes 5 na munayi umue na panshi nebe. Diba tshionso okiti, pesha yeye kiss",
+      "propuesta": "Enza pompes 5 ne munayi umue panshi pebe. Dîba dionso dipueka, mutua mishiku."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Uidikija na mubidi mushindu 3 ya komikɔta na matshi kayi ne kuenzesha bianza",
+      "propuesta": "Idikija mishindu 3 ya kudikosa matako kayi ne kuenzesha bianza."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Enza pierre-papier-ciseaux na munayi ya mutamba nebe wa mukaji. Udi wajimija anue",
+      "propuesta": "Enza pierre-papier-ciseaux ne munayi udi ku luseke luebe lua bakaji. Udi ujimija anue!"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Enza rap na meyi 5 eu banayi bakuabu bapesi wewe. Bobo bakata biwikala obiki anyi wakanua",
+      "propuesta": "Enza rap ne meyi 5 adi banayi bakuabu bakupesha. Bobu basungule biwikala wapanda anyi wanua."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Enza squat umue na tshintu ikwatwe équilibre muulu ya mutu. Biwikala yapona, nua gorgées 2",
+      "propuesta": "Enza squat umue ne tshintu tshimane en équilibre pa mutu webe. Biwikala wakosa, nua ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Angata photo eu tshidi kulakisa double menton ne tuma na crush nebe, anyi nua gorgées 3",
+      "propuesta": "Angata photo udi uleja double menton ne tuma yo kudi crush webe, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Ivwana nyama ya mpema ya Bantu bonso mu groupe ne amba nganyi udi na eu ya bibi kupita, anyi nua gorgées 3",
+      "propuesta": "Nunka mpema wa bantu bonso mu groupe ne amba nganyi udi ne mununka mubi kupita, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Ivwana nyama ya ba aisselles wa munayi eu groupe isungula",
+      "propuesta": "Nunka kwapa kua munayi udi groupe isungula."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Uidikija muntu umue mu groupe ne leka bakuabu bela meji ne nganyi, anyi nua gorgées 2",
+      "propuesta": "Idikija muntu umue mu groupe ne bakuabu batongolole nganyi, anyi nua ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Uidikija banyema ibidi. Biwikala Kutupu muntu nansha umue mmumanye, nua gorgées 2",
+      "propuesta": "Idikija nyama ibidi. Biwikala kakuena muntu mumanye yo to, nua ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Uidikija anu ne leka 'maître' eu wakasungula ukuata wewe",
+      "propuesta": "Idikija dipaka ne leka «maître» udi usungula akusense."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Uidikija munayi eu groupe isungula. Biwikala banayi bakanisi wakenza tshio bimpe to, nua gorgées 2",
+      "propuesta": "Idikija munayi udi groupe isungula. Biwikala banayi bela meji ne: kuyi mumuidikeje bimpe to, nua ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Uidikija nsoso, anyi nua gorgées 2",
+      "propuesta": "Idikija nkutshi, anyi nua ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Uidikija son ya musambu na kututa matshi nebe kufika muntu umue umanye, anyi nua gorgées 3",
+      "propuesta": "Idikija son wa musambu ne kutapa matako ebe too ne padi muntu umue utongolola musambu, anyi nua ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Uidikija nyama eu munayi ya mutamba nebe wa mulume wakasungula",
+      "propuesta": "Idikija nyama udi munayi wa ku luseke luebe lua balume usungula."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Uidikija scène umue ya film. Biwikala Kutupu muntu nansha umue mmumanye, nua",
+      "propuesta": "Idikija scène umue wa film. Biwikala kakuena muntu utongolola to, nua!"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    125
+    185
   ]
 }
 <!-- AUDIT-END -->
