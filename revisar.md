@@ -150,6 +150,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          49
+        ]
       ]
     },
     "non_ios": {}
@@ -1638,12 +1644,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Nani nde akoki mingi kotala porno mingi?",
       "propuesta": "Nani nde akoki mingi kotala porno koleka bato mosusu?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Okopona nini: kosukola na mai ya malili na ba hivers 3 to bato 3 oyo okolinga na nsima baboya yo?",
+      "propuesta": "Okopona nini: kosukola na mai ya malili na bileko 3 ya malili to bato 3 oyo okolinga na nsima baboya yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Okopona nini: komela shot na nombril ya suki mingi to kopesa kiss ya lolemo na moto azangi mino?",
+      "propuesta": "Okopona nini: komela shot na mototu oyo etondi na suki to kopesa lipwepwe na lolemo na moto azangi mino?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Okopona nini: kobongola sexe mbala nyonso osinze to kokoka koyeba te bébé na cupcake?",
+      "propuesta": "Okopona nini: kobongola sexe mbala nyonso osinze to kokoka kokesenisa bébé na gâteau ya moke te?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Okopona nini: kotambola ntango nyonso ozali ko glisser to kotambola na quatre pattes?",
+      "propuesta": "Okopona nini: kotambola ntango nyonso ozali koselela to kotambola na maboko mpe na mabɔlɔngɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Okopona nini: kosilisa mbala nyonso moto atuni 'Ozali kokende wapi?' to komisanza mbala nyonso nzembo ya star moko oyo oyebi ebɛti?",
+      "propuesta": "Okopona nini: kozwa orgasme mbala nyonso moto atuni 'Ozali kokende wapi?' to komisanza mbala nyonso nzembo moko ya star ya Congo ebɛti?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Okopona nini: kokanisa partenaire na yo azali kosala infidélité ata asalaka te, to asala yango mpe oyeba te?",
+      "propuesta": "Okopona nini: kokanisa ete partenaire na yo akosi yo na moto mosusu nzokande asali yango te, to akosa yo na moto mosusu mpe oyeba te?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Okopona nini: kopesa like na accident na photo ya kala ya ex na yo to kotinda nude na erreur na groupe WhatsApp ya mosala?",
+      "propuesta": "Okopona nini: kopesa like kozanga mokano na photo ya kala ya ex na yo to kotinda photo na yo bolumbu na erreur na groupe WhatsApp ya mosala?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Okopona nini: ko épiler moto ya rue na mino to gorille oyo amelá cocaïne amasturber yo na makasi nyonso?",
+      "propuesta": "Okopona nini: kolongola suki ya moto ya rue na mino to gorille oyo ekoki kotika cocaïne te emasturber yo na makasi nyonso?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Okopona nini: kolamuka na coffre ya motuka sans koyeba ndenge okomaki kuna to kofungola coffre na yo mpe kokuta moto alali kati?",
+      "propuesta": "Okopona nini: kolamuka na coffre ya motuka kozanga koyeba ndenge okomaki kuna to kofungola coffre ya motuka na yo mpe kokuta moto alali kati?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Okopona nini: kozwa 50 000 dollars to meilleur ami na yo azwa million 1?",
+      "propuesta": "Okopona nini: kozwa 45 000 dollars to moninga na yo ya motema azwa 900 000 dollars?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Okopona nini: koganga 'Waka Waka' mbala nyonso osilisi to kosilisa mbala nyonso Shakira ebɛti?",
+      "propuesta": "Okopona nini: koganga 'Waka Waka' mbala nyonso ozwi orgasme to kozwa orgasme mbala nyonso nzembo ya Shakira ebɛti?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Okopona nini: koloba na mongongo ya Mickey to koyoka makanisi na yo na mongongo ya chauffeur ya camion molangi ya mibu 50?",
+      "propuesta": "Okopona nini: koloba na mongongo ya Mickey to koyoka makanisi na yo na mongongo ya chauffeur ya camion ya mibu 50 oyo amelaka makaya?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Okopona nini: kosuba na monoko to kolia na anus?",
+      "propuesta": "Okopona nini: kosuba na monoko to kolia na libulu ya masoko?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Okopona nini: kosuba raisin to kosala besoin ananas?",
+      "propuesta": "Okopona nini: kosuba mbuma moko ya raisin to kobimisa ananas na masoko?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Okopona nini: kokufa vierge to kosiba mbala ya liboso mokolo moko liboso ya kokufa mpe koyeba ete obebisaki bomoi na yo nyonso?",
+      "propuesta": "Okopona nini: kokufa kozanga kosiba mokolo moko to kosiba mbala ya liboso mokolo moko liboso ya kokufa mpe koyeba ete obebisaki bomoi na yo nyonso?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Okopona nini: kobotama riche mpe kobungisa nyonso na mibu 50, to kobotama pauvre mpe kolonga loterie na mibu 50?",
+      "propuesta": "Okopona nini: kobotama mozwi mpe kobungisa nyonso na mibu 50, to kobotama mobola mpe kolonga loterie na mibu 50?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Okopona nini: kokoka kogumba ba coudes te to kopesa salut nazi ntango nyonso?",
+      "propuesta": "Okopona nini: kokoka kogumba mabɔlɔngɔ ya maboko te to kopesa salut nazi ntango nyonso?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Okopona nini: kozala lisusu na vacances te to koyoka discours ya heure moko ya dictateur moko tongo nyonso?",
+      "propuesta": "Okopona nini: kozala lisusu na vacances te to koyoka discours ya ngonga moko ya Fidel Castro tongo nyonso?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    50
   ]
 }
 <!-- AUDIT-END -->
