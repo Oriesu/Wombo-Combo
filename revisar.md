@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -7773,12 +7779,432 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "ꆏ惨了：Burpee #### ꃅ。",
       "propuesta": "ꆏꌬ：ꅉꇬꑌꄉꇇꑍꑭꑍꄂ，ꑭꑍꑭꊁꏯꅐꄉꀱꇁꄉꀀꄓꄉꐂ #### ꄐ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----，ꆏ从0开始，每次加4，数到100。出错则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ；全部数对则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，0 ꄉꇬꂾꇖꋍꄐꋍꄐꇱꄉ 100 ꑟꃷ。ꆹꑽꆏꅽꊿꁥꈩꀜꋋꈭꈔ；100 ꑟꄉꀋꆹꑽꆏꉻꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----，10ꇙ内ꉙꄉ5个以同一字母开头ꌠꇩꏤ。成功则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，否则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，10 s ꇬꁱꂷꑍꀋꉬꌠꂴꐯꅐꌠꃅꄷꉬꂷꂓꉉ。ꃅꌬꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----，从头部高度把一枚硬币丢进杯子。ꆏꐥ3次ꊜꋽꄮ。丢中则另一ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，全部没中则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꅽꀂꏾꈯꄿꄉꎆꅊꋍꂷꀞꍗꇬꇵꎭ。ꆏꌕꄐꃅꄎ。ꇵꑌꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꌕꄐꈀꐥꀋꑌꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----，如果ꆏ和同一ꌩꏪꊿꁥ的一名ꐋꀨ都同意，就ꈜ对ꈜꁬ一下，ꅽꌩꏪꊿꁥꊋ。否则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꆏꌋꆀꅽꊿꁥꇬꊿꋍꂷꑍꂷꈁꆏꂱꑆꐊꄉꁬꏶ。ꅽꊿꁥꊋ。ꀋꃅꈁꆏꅽꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----，ꆏꐥ1ꃏ仔细看另一ꌩꏪꊿꁥꌠꃢꈜ，然后离开。对方根据衣服准备6个ꅇꎼ。答对3个，ꅽꌩꏪꊿꁥ就ꊋ。",
+      "propuesta": "----，ꆏ1 min ꇬꉻꊿꁥꃢꈜꑽꏹꉜ，ꊁꆏꅐꁧ。ꋀꊇꃢꈜꅇꂷꃘꑵꅲꎭꌠꄻ。ꆏꌕꑵꅇꀱꉉꉬꆏꅽꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----，ꆍꌩꏪꊿꁥ倒着ꉙ完整个英文字母表，每ꊿꋍ字母。有人出错则本队输掉本轮；全部正确则另一队输掉本轮。",
+      "propuesta": "----，ꆍꊿꁥꑱꇩꉙꁱꂷꊁꄉꂴꏯꀱꄉꂱꑱꋍꂷꉉ。ꊿꋍꂷꆹꑽꆏꆍꊿꁥꈩꀜꋋꈭꈔ；A ꑟꆏꉻꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----，ꆍꌩꏪꊿꁥ必须安静1ꃏ。有人开口则本队输掉本轮，否则另一队输掉本轮。",
+      "propuesta": "----，ꆍꊿꁥ1 min ꇬꅇꀋꉉꄉꐥ。ꊿꋍꂷꅇꉉꆏꆍꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꉻꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----，选另一ꌩꏪꊿꁥ一名ꌩꏪꊿ闭眼，只用手摸来辨认ꆏ给的3样ꀋꂿ。答错任何一样则他所在队输掉本轮；全部答对则ꅽꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "----，ꉻꊿꁥꄉꊿꋍꂷꌋꄉꑓꂭꄻ。ꆏꌞꌠꊵꑵꌕꑵꇇꌌꐛꄉꑞꉬꌠꄤ。ꋍꑵꑌꄤꆹꑽꆏꋌꊿꁥꈩꀜꋋꈭꈔ；ꌕꑵꈀꐥꄤꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "数到3，ꂷꌠꊿ闭嘴鼓起腮帮。最先笑出来ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꌕꃷꑟꆏꊿꈀꐥꈂꀸꂭꄉꁧꑓꄀꐕ。ꇬꂾꒉꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "ꌩꏪꊿꁥꑍꂷ轮流问对方不涉及隐私ꌠꅇꎼ。最先答不出来ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꑍꁥꋴꑌꁮꃅꅇꂷꉘꌠꀋꉬꌠꅇꂷꐊꅲ。ꇬꂾꅇꀱꀋꉉꄎꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "ꌩꏪꊿꁥꑍꂷ轮流问对方私ꊿꅇꎼ，每个问题都要回答。问出最尴尬问题ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꑍꁥꋴꑌꁮꃅꅇꂷꉘꌠꐊꅲꄉꅇꀱꉉ。ꎲꄏꀉꑌꌠꅇꂷꅲꌠꊿꁥꈩꀜꋋꈭꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "最近一次网购时间最接近现在ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꃷꁨꇬꊵꑵꃼꀐꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "最矮ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꈯꄿꂶꎭꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "ꌩꏪꊿꁥꂷꂷ派一名代表，把空杯倒扣在桌上，手指压住杯底，绕杯子走5圈。最快完成ꌠꊿ所在队ꊋ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉꀞꍗꋍꂷꀱꅔꄉꍌꊪꇬꄂ。ꇇꏸꋍꏸꌌꀞꍗꀑꇬꐛꄉꀞꍗꈭꈭꉬꄐꁧ。ꇬꂾꌬꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "ꊿꋍꊈꋑꀋꋒꃅꊿꋍꂷꌋꌊ，**** ꋓꉚꎻ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉ **** ꇬꊋꑌꎭꄻ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "ꌩꏪꊿꁥꂷꂷ派一ꊿ走秀。台步表现最差ꌠꊿ所在队输掉本轮。",
+      "propuesta": "ꊿꁥꂱꑱꊿꋍꂷꌋꄉꃢꈜꉜꄻꄉꁧꌠꈩꀜꃅ。ꁧꌠꃅꄸꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "ꌩꏪꊿꁥꂷꂷ各派一ꊿ离开房间，然后各队把3样ꀋꂿ藏在ꐋꀨ身上。代表蒙眼后ꐥ2ꃏ找对方队伍藏的东西。找到最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꂱꑱꊿꋍꂷꌋꄉꁨꇬꄉꅐꁧꄻ。ꊿꁥꂱꑱꊵꑵꌕꑵꅽꊿꁥꊿꇭꀧꇬꉘ。ꎃꊐꊿꑓꉱꄉ2 min ꇬꉻꊿꁥꉘꌠꊵꑵꎹ。ꎹꑌꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "ꌩꏪꊿꁥꂷꂷ选出大腿最强ꌠꊿ，20ꇙ内比深蹲。做得最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꂱꑱꁱꊋꑌꀉꑌꌠꊿꋍꂷꌋ。20 s ꇬꑌꄉꀀꄓꄉꊋꑌꎭ。ꃅꄐꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "ꌩꏪꊿꁥꂷꂷ派一ꊿ比俯卧撑。做得最少ꌠꊿ所在队输掉本轮。",
+      "propuesta": "ꊿꁥꂱꑱꊿꋍꂷꌋꄉꇇꑍꇇꌌꇭꀧꐕꄉꊋꑌꎭ。ꃅꄐꀄꊭꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "ꌩꏪꊿꁥꂷꂷ派一名代表，将空塑料杯放在桌边，用手指弹一下使杯子在空中翻转并倒扣落桌。最先成功ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉꀞꍗꇤꀠꀠꌠꋍꂷꍌꊪꁆꇬꄂ。ꇇꏸꌌꐂꄻꄉꀱꅔꄉꍌꊪꇬꉜꄻꌠꇬꂾꃅꄎꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "ꌩꏪꊿꁥꂷꂷ选出关于前任故事最戏剧化ꌠꊿ，把细节都ꉙ出来。故事最惨ꌠꊿ所在队ꊋ。",
+      "propuesta": "ꊿꁥꂱꑱꉻꉂꌠꊿꅇꂷꉌꂵꄸꀉꑌꐥꌠꊿꌋ。ꑍꂷꈀꐥꅇꂷꉉ。ꅇꂷꉌꂵꄸꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "ꌩꏪꊿꁥꂷꂷꐥ30ꇙ写出歌词里有“ꀛꐂ”ꌠꑵ。写得较少ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꂱꑱ30 s ꇬ «ꀛꐂ» ꅇꂷꐥꌠꑵꉙꂓꀉꑌꁱ。ꁱꑌꀄꊭꀉꑌꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "ꂷꌠꊿꉙꄉꎺꀉꌠ星座。星座种类最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꈩꀜꊿꂱꑱꅽꈎꆪꑍꌗꌐꂷꉉ。ꌐꂷꑵꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "未读ꅇꆠ最多ꌠꊿ所在ꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꅇꂷꀋꉜꀋꉆꌠꀉꑌꐥꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "最年长ꌠꌩꏪꊿ所在队ꊋ。",
+      "propuesta": "ꈎꀉꑌꌠꈩꀜꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "这周睡得最少ꌠꊿ所在队输掉本轮。",
+      "propuesta": "ꆏꊂꋋꆏꇬꏀꀄꊭꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "ꒆꑍ最接近ꉪꑍꌠꊿ所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꒆꑍꀃꑍꌋꆀꄹꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "单身ꊿ数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꉂꌠꊿꀋꐥꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ],
   "pendientesLinguisticos": {
     "descripcion": "El nuosu (ii_CN) presenta sustituciones de vocabulario incorrectas y mezcla sistemática de caracteres Han, inglés y silabario yi. La revisión de tramos incluye correcciones léxicas contrastadas con Ma/Walters (2008), CLDR y gramática, pero la redacción completa de muchas frases, en particular terminología sexual y tecnológica, aún no puede considerarse validada. Los índices siguientes son casos de codeswitching residual detectados en el tramo revisado; no son todos los posibles problemas de naturalidad.",
