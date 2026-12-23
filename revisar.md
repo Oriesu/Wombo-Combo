@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -1027,12 +1027,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 357,
       "original": "ບອກ 3 ອີໂມຈິ ທີ່ມີຄວາມໝາຍທາງເພດ.",
       "propuesta": "ບອກ 3 ອີໂມຈິທີ່ສື່ຄວາມໝາຍທາງເພດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "ບອກ 3 ວິທີເຮັດກຸນແຈມື ເຮັດເອງ.",
+      "propuesta": "ບອກ 3 ວິທີເຮັດກຸນແຈມືຂຶ້ນເອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ມັກໄດ້ຍິນໃນ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ມັກໄດ້ຍິນໃນໜັງໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "ບອກ 3 ບ່ອນທີ່ບໍ່ຢາກພົບ ຫົວໜ້າ.",
+      "propuesta": "ບອກ 3 ບ່ອນທີ່ບໍ່ຢາກພົບຫົວໜ້າຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "ບອກ 3 ອາຊີບທີ່ມັກປາກົດໃນໜັງ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ອາຊີບທີ່ມັກເຫັນໃນໜັງໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "ບອກ 3 ລາຍການຣີອາລິຕີ ທີ່ເຈົ້າຈະປົກປ້ອງວ່າ ‘ບໍ່ແມ່ນ ຂີ້ເຫຍື້ອ ໂທລະພາບ’.",
+      "propuesta": "ບອກ 3 ລາຍການຣີອາລິຕີທີ່ເຈົ້າຄິດວ່າບໍ່ແມ່ນລາຍການໄຮ້ສາລະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບ ຟອກຂາວ ຮູທະວານ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປຟອກສີຮູທະວານໃຫ້ຂາວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບປະຕິເສດ ເຊັກສາມຄົນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະປະຕິເສດການມີເຊັກສາມຄົນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "ບອກ 3 ປະຕິກິລິຍາເມື່ອຄົນທີ່ເຈົ້າມີເຊັກນຳມາບອກວ່າຕົນມີ ຄລາມີເດຍ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດເມື່ອຄົນທີ່ເຈົ້າມີເຊັກນຳມາບອກຫຼັງມີເຊັກວ່າລາວຕິດເຊື້ອຄລາມີເດຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "ບອກ 3 ຊີຣີ ທີ່ຢາກໄປຢູ່ໃນໂລກນັ້ນ.",
+      "propuesta": "ບອກ 3 ຊີຣີທີ່ເຈົ້າຢາກໄປຢູ່ໃນໂລກຂອງເລື່ອງນັ້ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "ບອກ 3 ໝວດ ສື່ລາມົກ ທີ່ແປກສຸດ.",
+      "propuesta": "ບອກ 3 ໝວດໜັງໂປ້ທີ່ແປກທີ່ສຸດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "ບອກຊື່ເມືອງ 1 ແຫ່ງ ໝາກໄມ້ 1 ຢ່າງ ແລະສັດ 1 ຕົວທີ່ຂຶ້ນຕົ້ນດ້ວຍ A.",
+      "propuesta": "ບອກຊື່ເມືອງ 1 ແຫ່ງ ໝາກໄມ້ 1 ຢ່າງ ແລະສັດ 1 ຕົວທີ່ຂຶ້ນຕົ້ນດ້ວຍ ກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "ເຈົ້າຖືກເຊີນໄປ ງານປາຕີ້ ແລະຕ້ອງເອົາ 3 ຢ່າງທີ່ຂຶ້ນຕົ້ນດ້ວຍຕົວອັກສອນຕົ້ນຂອງຊື່ເຈົ້າ. ຈະເອົາຫຍັງ?",
+      "propuesta": "ເຈົ້າຖືກເຊີນໄປງານປາຕີ້ ແລະຕ້ອງເອົາ 3 ຢ່າງທີ່ຂຶ້ນຕົ້ນດ້ວຍຕົວອັກສອນຕົ້ນຂອງຊື່ເຈົ້າ. ຈະເອົາຫຍັງ?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
