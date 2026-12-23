@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -287,12 +287,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Site 3 fraz ki ta fè w kontan menm jan ak lè w tande 'Se kay la k ap peye'",
       "propuesta": "Site 3 fraz ki ta fè w kontan menm jan ak lè w tande 'Se sou kont restoran an'"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Site 3 bagay fou ou ta fè pou jwenn sèks",
+      "propuesta": "Site 3 bagay fou ou ta fè pou rive fè sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Site 3 kote ou pral mete pati prive w aswè a",
+      "propuesta": "Site 3 kote ou pral mete kòk ou aswè a"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Site 3 move abitid pwofesè genyen",
+      "propuesta": "Site 3 abitid pwofesè yo ki konn raz"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Site 3 moman kote ou pa dwe janm rele move non an",
+      "propuesta": "Site 3 moman kote ou pa dwe janm di yon move non"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Site 3 bon moman pou pran yon foto toutouni de tèt ou",
+      "propuesta": "Site 3 bon moman pou pran foto tèt ou toutouni"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Site 3 rezon pou mache nan klèb la ap chèche yon moun pou pase lannuit avè l",
+      "propuesta": "Site 3 rezon pou fè wonn klèb la ap chèche yon moun pou w bo"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Site 3 moun ou ta fè yon fim porno avèk yo",
+      "propuesta": "Site 3 moun ou ta fè yon fim pònografi avèk yo"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Site 3 moun ki ta dwe ale Latiki pou fè yon transplantasyon cheve",
+      "propuesta": "Site 3 moun ki bezwen fè yon transplantasyon cheve toutbon"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Site 3 malè ki rèd menm jan ak kaka epi dekouvri pa gen papye twalèt",
+      "propuesta": "Site 3 bagay ki rèd menm jan ak lè w fin kaka epi ou dekouvri pa gen papye twalèt"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Site 3 rezon pou efase foto ak ansyen mennaj ou",
+      "propuesta": "Site 3 rezon pou pa efase foto ou ak ansyen mennaj ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Site 3 rezon pou kache story Instagram ou pou yon moun",
+      "propuesta": "Site 3 rezon pou kache piblikasyon tanporè ou sou Instagram pou yon moun"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Site 3 rezon ki fè yon moun kite mesaj ou sou seen",
+      "propuesta": "Site 3 rezon ki fè yon moun li mesaj ou men li pa reponn ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Site 3 rezon ki ta fè w chanje oryantasyon seksyèl ou",
+      "propuesta": "Site 3 rezon ki ta fè w soti nan yon randevou amoure ak yon moun menm sèks avè w"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Site 3 règ debaz pou yon relasyon zanmi ak avantaj mache",
+      "propuesta": "Site 3 règ debaz pou yon relasyon kote zanmi konn fè sèks ansanm san yo pa mennaj mache byen"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Site 3 fason pou pa leve ak kò w ap fè w mal apre sèks",
+      "propuesta": "Site 3 fason pou evite kò w fè w mal apre sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Site 3 pi move kote pou filme porno",
+      "propuesta": "Site 3 pi move kote pou filme pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Bay 3 konsèy pou mete toude boul yo nan bouch an menm tan",
+      "propuesta": "Bay 3 konsèy pou mete toude grenn yo nan bouch an menm tan"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Bay 3 eskiz apre ou fini nan 2 segonn",
+      "propuesta": "Bay 3 eskiz lè w voye nan 2 segonn"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Bay 3 rezon pou fè yon rapid kounye a menm",
+      "propuesta": "Bay 3 rezon pou w fè yon ti sèks rapid la a menm"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Bay 3 rezon pou voye yon foto toutouni",
+      "propuesta": "Bay 3 rezon pou voye yon foto tèt ou toutouni"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Bay 3 rezon pou pa poste foto ak mennaj ou sou rezo sosyal",
+      "propuesta": "Bay 3 rezon pou pa mete foto ak mennaj ou sou rezo sosyal"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
