@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          39
+          84
         ]
       ]
     },
@@ -4130,12 +4130,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 30,
       "original": "བལྟ་མྱོང་བའི porn ཡ་མཚན་ཅན་ཤོས་ག་ཅི?",
       "propuesta": "རང་གིས་བལྟ་མྱོང་བའི་འཁྲིག་པའི་པར་བརྙན་ཧ་ལས་སི་སི་ཤོས་ག་ཅི་སྨོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "གསང་བའི guilty pleasure ག་ཅི?",
+      "propuesta": "མི་ལུ་སླབ་མ་ཚུགས་རུང་རང་དགའ་བའི་ངན་གོམས་ག་ཅི་ཨིན་ན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "date སྐྱོ་ཤོས་ག་ཅི? ག་ཅི་འབད?",
+      "propuesta": "རང་གིས་དགའ་མི་དང་འཕྱད་མྱོང་བའི་དུས་སྐབས་སྐྱོ་ཤོས་ག་ཅི་སྨོ? ག་ཅི་འབད?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "ལོ་100 གྱང་ཁ་གཏོང་སྟེ་གཉིད་སད་པ་ཅིན་དྲི་བ་དང་པ་ག་ཅི་འདྲི་འོང?",
+      "propuesta": "ལོ་100 འཁྱེགས་ནས་སྡོད་ཞིནམ་ལས་གཉིད་སད་པ་ཅིན་དྲི་བ་དང་པ་ག་ཅི་འདྲི་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "ཁ་པར་ནང app ལེགས་ཤོས་3 ག་ཅི?",
+      "propuesta": "རང་གི་ཁ་པར་ནང་གི་མཉེན་ཆས་ལེགས་ཤོས་3 ག་ཅི་སྨོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "When was the last time you masturbated?",
+      "propuesta": "རང་གི་མཚན་མ་རང་གིས་མཇུག་ལུ་ནམ་སྤྱད་ཅི?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "---- ལུ French kiss བྱིན་ནི་ལུ་ཧུབ་ག་དེམ་ཅིག་དགོ?",
+      "propuesta": "---- ལུ་ལྕེ་དང་བཅས་པའི་འོ་བྱིན་ནི་ལུ་ཆང་ཕོརཔ་ག་དེམ་ཅིག་འཐུང་དགོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "ex གི social media མཇུག་ལུ་ནམ་བལྟ་ཡི?",
+      "propuesta": "དགའ་རོགས་ཧེ་མམ་གྱི་མི་སྡེའི་བརྡ་བརྒྱུད་མཐའ་མཇུག་ནམ་བལྟ་ཡི?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "རང་ལུ་བྱུང་མྱོང་བའི་སྒྲུང་ཅིག་སླབ། བདེན་རྫུན་གཞན་ཚུ་གིས་ཚོད་དཔག་འབད།",
+      "propuesta": "རང་ལུ་བྱུང་མྱོང་བའམ་བཟོ་བཏོན་འབད་བའི་སྒྲུང་ཅིག་སླབ། གཞན་ཚུ་གིས་བདེན་རྫུན་ཚོད་དཔག་འབད་དགོ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "རྩེད་མི་ག་ཅིག་གི XXX ཝི་ཌིའོ་བལྟ་འོང?",
+      "propuesta": "རྩེད་མི་ག་གི་འཁྲིག་པའི་པར་བརྙན་བལྟ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "ནཱ་ཡོད་པའི་མི་གཉིས་དང threesome འབད་འོང་ག?",
+      "propuesta": "ནཱ་ཡོད་པའི་མི་གཉིས་དང་གཅིག་ཁར་མི་གསུམ་འཁྲིག་པ་འབད་འོང་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "rim job བྱིན་ཡང་ན་ཐོབ་མྱོང་ཡོད་ག?",
+      "propuesta": "རྐུབ་ཁུང་ལྕེ་གིས་ལྡག་མྱོང་བའམ་རང་གི་རྐུབ་ཁུང་ལྡག་བཅུག་མྱོང་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "sex toy ཉོ་མྱོང་ཡོད་ག? ག་ཅི?",
+      "propuesta": "འཁྲིག་པའི་རྩེད་ཆས་ཉོ་མྱོང་ཡོད་ག? ག་ཅི་སྨོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "orgy ནང་འཛུལ་མྱོང་ཡོད་ག? འཛུལ་འོང་ག?",
+      "propuesta": "མི་མངམ་གཅིག་ཁར་འཁྲིག་པ་འབད་སར་བཅའ་མར་གཏོགས་མྱོང་ཡོད་ག? འབད་འོང་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "online གུ་མཇལ་མི་དང date འགྱོ་མྱོང་ཡོད་ག?",
+      "propuesta": "ཡོངས་འབྲེལ་ལས་ངོ་ཤེས་མི་ཅིག་དང་མཇལ་མྱོང་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "དགའ་རོགས་ལུ་ཁ་གཞན་འགྱོ་མྱོང་ཡོད་ག? ག་དང?",
+      "propuesta": "རང་གི་དགའ་རོགས་ལུ་སྙིང་མེདཔ་འབད་མྱོང་ཡོད་ག? ག་དང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "phone sex འབད་མྱོང་ཡོད་ག? ཡོད་པ་ཅིན་སླབ།",
+      "propuesta": "ཁ་པར་ལས་འཁྲིག་པའི་ཁ་གཏམ་སླབ་མྱོང་ཡོད་ག? ཡོད་པ་ཅིན་སྐོར་ལས་སླབ།"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    40
+    85
   ]
 }
 <!-- AUDIT-END -->
