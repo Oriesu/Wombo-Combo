@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          199
+          251
         ]
       ]
     },
@@ -1737,12 +1737,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 191,
       "original": "---- niń kózine qarap gezek penen eń zor reggaeton gáplerińdi aytıńlar. Birinshi kúlgen yamasa gáp taba almaǵan jeńiledi",
       "propuesta": "---- niń kózine qarap, gezek penen reggeton qosıqlarınıń eń jaqsı sózlerin aytıńlar. Birinshi kúlgen yamasa gáp taba almaǵan jeńiledi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Ońıńdaǵı oyınshı menen óte jaqın biy biyle",
+      "propuesta": "Ońıńdaǵı oyınshı menen jambasıńızdı bir-birińizge súykep biyleńler"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "5 otjimaniya qılıwǵa jurat etken oyınshınıń astına jat",
+      "propuesta": "Qollarına súyenip denesin 5 ret kóterip-túsiriwge jurat etken oyınshınıń astına jat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Bir miyweli sutli kokteyl oylap tap hám onı ofitsiant sıyaqlı toparǵa tanıstır",
+      "propuesta": "Bir miyweli qoyıw ishimlik oylap tap hám onı ofitsiant sıyaqlı toparǵa tanıstır"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Instagramnan tosattan storiy tańla hám múmkin qadar aynan soǵan uqsatıp óz storiyaga qoy. Sezer me eken?",
+      "propuesta": "Instagramnan tosattan bir qısqa múddetli járiyalawdı tańla hám soǵan múmkin qadar uqsatıp óziń de járiyala. Iyesi sezer me eken?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Qalǵan oyınshılar social tarmaqlarıńnan bir súwret tańlap, oǵan jazıw oylap tapsın",
+      "propuesta": "Qalǵan oyınshılar sociallıq tarmaqlarıńnan bir súwret tańlap, oǵan jazıw oylap tapsın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Qolıńda mikrofon baraday bir raundtaǵı waqıyalardı tikeley komment et",
+      "propuesta": "Qolıńda mikrofon baraday bir raundtaǵı waqıyalardı tikeley aytıp bar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "TikTokqa «Macarena» aytıp atırǵan videońdı sal. Keyingi raundqa shekem óshirme",
+      "propuesta": "Telegramda «Macarena» aytıp atırǵan videońdı qısqa múddetli járiyalaw retinde sal. Keyingi raundqa shekem óshirme"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Qálegen qosıqtı tek «ka» dawısı menen oń qosnıńa xirgoyi et. Tapsa, xirgoyi etiw gezegi oǵan ótedi",
+      "propuesta": "Qálegen qosıqtı tek «ka» dawısı menen oń qosnıńa ıńıldap ayt. Tapsa, qosıq aytıw gezegi oǵan ótedi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Bir raund hár gápińdi «brat» dep juwmaqlap tur",
+      "propuesta": "Bir raund hár gápińdi «dosım» dep juwmaqlap tur"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Erinlerińdi ashpastan bir qosıqtı xirgoyi et. Qalǵanlar qaysı qosıq ekenin tapsın",
+      "propuesta": "Erinlerińdi ashpastan bir qosıqtı ıńıldap ayt. Qalǵanlar qaysı qosıq ekenin tapsın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Sen hám ---- 30 sekund press qılasız. Jeńgen jeńilgenge tapsırma beredi",
+      "propuesta": "Sen hám ---- 30 sekund arqańız benen jatıp deneńizdi kóteriw shınıǵıwında jarısasız. Jeńgen jeńilgenge tapsırma beredi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Bittiń: #### berpi isle",
+      "propuesta": "Bittiń: #### ret burpi shınıǵıwın orınla"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    200
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
