@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3711,11 +3723,228 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Nikad se ne bih spetljao/spetljala s nekim iz ove ekipe",
       "propuesta": "Nikad se ne bih ljubio/ljubila s nekim iz ove ekipe"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "Brod",
+      "propuesta": "Barka"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Akumulator",
+      "propuesta": "Punjiva baterija"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "Rak",
+      "propuesta": "Rakovica"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Pomrčina",
+      "propuesta": "Pomrčina Sunca"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "Polica",
+      "propuesta": "Polica za knjige"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Moka lončić",
+      "propuesta": "Moka kava"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Skateboard",
+      "propuesta": "Daska za skejtanje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Medvjed",
+      "propuesta": "Crni medvjed"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palma",
+      "propuesta": "Datuljina palma"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Zaslon",
+      "propuesta": "Projekcijsko platno"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "Ploča",
+      "propuesta": "Školska ploča"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "Miš",
+      "propuesta": "Računalni miš"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Odmor na nastavi",
+      "propuesta": "Školski odmor"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "Sušilo za rublje",
+      "propuesta": "Uže za sušenje rublja"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Cipela",
+      "propuesta": "Elegantna cipela"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Baterija",
+      "propuesta": "Jednokratna baterija"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Ladičar",
+      "propuesta": "Noćni ormarić"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Pećina",
+      "propuesta": "Mala pećina"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "Snowboard",
+      "propuesta": "Daskanje na snijegu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Drogerija",
+      "propuesta": "Trgovina ljekovitim biljem"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Buvljak",
+      "propuesta": "Ulična tržnica"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tigrasta kozica",
+      "propuesta": "Riječni rak"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "Ledena kava",
+      "propuesta": "Ledeni čaj"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "Skakavac",
+      "propuesta": "Zrikavac"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "Kapija",
+      "propuesta": "Dvorišna vrata"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Hrast plutnjak",
+      "propuesta": "Mahagonij"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "Salama",
+      "propuesta": "Chorizo"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Ratni brod",
+      "propuesta": "Brod"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Vozilo s vozačem",
+      "propuesta": "Vozilo naručeno aplikacijom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Tenisica",
+      "propuesta": "Tenisica za trčanje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Frappé",
+      "propuesta": "Mliječni shake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
