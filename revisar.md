@@ -2652,13 +2652,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ht.json",
       "lista": "yoNuncaFrases",
-      "indice": 189,
-      "original": "Mwen poko janm fè sèks ak yon touris",
-      "propuesta": "Mwen poko janm fè sèks ak yon touri"
-    },
-    {
-      "ruta": "ios/game_data_ht.json",
-      "lista": "yoNuncaFrases",
       "indice": 203,
       "original": "Mwen poko janm fè sèks pandan m t ap gade porno",
       "propuesta": "Mwen poko janm fè sèks pandan m t ap gade pònografi"
@@ -2788,13 +2781,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 249,
       "original": "Mwen poko janm ale nan yon strip club",
       "propuesta": "Mwen poko janm ale nan yon klèb kote moun danse ap dezabiye yo"
-    },
-    {
-      "ruta": "ios/game_data_ht.json",
-      "lista": "yoNuncaFrases",
-      "indice": 251,
-      "original": "Mwen poko janm ale nan yon festival",
-      "propuesta": "Mwen poko janm ale nan yon festivite"
     },
     {
       "ruta": "ios/game_data_ht.json",
@@ -3464,13 +3450,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ht.json",
       "lista": "yoNuncaFrases",
-      "indice": 632,
-      "original": "Mwen poko janm fimen yon bout sigarèt mwen pran nan sandriye",
-      "propuesta": "Mwen poko janm fimen yon bout sigarèt mwen pran nan sannriye"
-    },
-    {
-      "ruta": "ios/game_data_ht.json",
-      "lista": "yoNuncaFrases",
       "indice": 641,
       "original": "Mwen poko janm bo oswa kouche ak yon moun ki gen plis pase 10 an diferans avè m",
       "propuesta": "Mwen poko janm bo ak pasyon ak yon moun ki gen plis pase 10 an diferans avè m"
@@ -3894,13 +3873,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 263,
       "original": "bato lagè",
       "propuesta": "bato"
-    },
-    {
-      "ruta": "ios/game_data_ht.json",
-      "lista": "impostorSimilares",
-      "indice": 270,
-      "original": "machin sou aplikasyon",
-      "propuesta": "taptap"
     },
     {
       "ruta": "ios/game_data_ht.json",
@@ -6691,13 +6663,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ht.json",
       "lista": "yoNuncaFrases",
-      "indice": 189,
-      "original": "Mwen poko janm fè sèks ak yon touris",
-      "propuesta": "Mwen poko janm fè sèks ak yon touri"
-    },
-    {
-      "ruta": "non_ios/game_data_ht.json",
-      "lista": "yoNuncaFrases",
       "indice": 203,
       "original": "Mwen poko janm fè sèks pandan m t ap gade porno",
       "propuesta": "Mwen poko janm fè sèks pandan m t ap gade pònografi"
@@ -6827,13 +6792,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 249,
       "original": "Mwen poko janm ale nan yon strip club",
       "propuesta": "Mwen poko janm ale nan yon klèb kote moun danse ap dezabiye yo"
-    },
-    {
-      "ruta": "non_ios/game_data_ht.json",
-      "lista": "yoNuncaFrases",
-      "indice": 251,
-      "original": "Mwen poko janm ale nan yon festival",
-      "propuesta": "Mwen poko janm ale nan yon festivite"
     },
     {
       "ruta": "non_ios/game_data_ht.json",
@@ -7503,13 +7461,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ht.json",
       "lista": "yoNuncaFrases",
-      "indice": 632,
-      "original": "Mwen poko janm fimen yon bout sigarèt mwen pran nan sandriye",
-      "propuesta": "Mwen poko janm fimen yon bout sigarèt mwen pran nan sannriye"
-    },
-    {
-      "ruta": "non_ios/game_data_ht.json",
-      "lista": "yoNuncaFrases",
       "indice": 641,
       "original": "Mwen poko janm bo oswa kouche ak yon moun ki gen plis pase 10 an diferans avè m",
       "propuesta": "Mwen poko janm bo ak pasyon ak yon moun ki gen plis pase 10 an diferans avè m"
@@ -7937,13 +7888,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ht.json",
       "lista": "impostorSimilares",
-      "indice": 270,
-      "original": "machin sou aplikasyon",
-      "propuesta": "taptap"
-    },
-    {
-      "ruta": "non_ios/game_data_ht.json",
-      "lista": "impostorSimilares",
       "indice": 272,
       "original": "sèso",
       "propuesta": "sèso rad"
@@ -7954,6 +7898,48 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "bwason fwi melanje",
       "propuesta": "bwason lèt ak krèm glase"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Kiyès ki entelijan an, kiyès ki sexy a epi kiyès ki komik la nan gwoup la?",
+      "propuesta": "Kiyès ki entelijan an, kiyès ki pi atiran an epi kiyès ki komik la nan gwoup la?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "routeur",
+      "propuesta": "woutè"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "machin sou aplikasyon",
+      "propuesta": "taptap"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Kiyès ki entelijan an, kiyès ki sexy a epi kiyès ki komik la nan gwoup la?",
+      "propuesta": "Kiyès ki entelijan an, kiyès ki pi atiran an epi kiyès ki komik la nan gwoup la?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "routeur",
+      "propuesta": "woutè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "machin sou aplikasyon",
+      "propuesta": "taptap"
     }
   ],
   "siguiente": null
