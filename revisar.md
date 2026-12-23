@@ -94,7 +94,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          209
+          413
         ]
       ]
     },
@@ -247,12 +247,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 197,
       "original": "Nimeta 3 põhjust, miks palja ülakehaga päevitada.",
       "propuesta": "Nimeta 3 põhjust, miks palja ülakehaga ringi käia."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Nimeta 3 põhjust, miks vallalisena tõsielusaatesse minna.",
+      "propuesta": "Nimeta 3 põhjust, miks minna tõsielusaatesse, teeseldes, et oled vallaline."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Nimeta 3 põhjust, miks magada nii isa kui pojaga, aga mitte Püha Vaimuga.",
+      "propuesta": "Nimeta 3 põhjust, miks magada nii isa kui ka pojaga."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Nimeta 3 reaktsiooni, kui partner kingib sulle strap-on'i.",
+      "propuesta": "Nimeta 3 reaktsiooni, kui partner kingib sulle vööle kinnitatava dildo."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Näita 3 mängijat, kes vajavad kõige rohkem seksi.",
+      "propuesta": "Nimeta 3 mängijat, kes vajavad kõige rohkem seksi."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Nimeta 3 asja, mis võivad kasvada ilma, et neid puudutaksid.",
+      "propuesta": "Nimeta 3 asja, mida saad ilma puudutamata suuremaks teha."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Nimeta 3 asja, mida sulle meeldib, kui sinuga tehakse.",
+      "propuesta": "Nimeta 3 asja, mida sulle meeldib lasta endaga teha."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Nimeta pornostaar olemise 3 miinust.",
+      "propuesta": "Nimeta pornostaariks olemise 3 miinust."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Nimeta 3 märki, et tal on väike.",
+      "propuesta": "Nimeta 3 märki, et tal on väike peenis."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Nimeta 3 märki, et tal on hiiglaslik.",
+      "propuesta": "Nimeta 3 märki, et tal on hiiglaslik peenis."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    210
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
