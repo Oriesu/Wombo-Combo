@@ -138,6 +138,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -1136,12 +1142,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "얼굴은 별로인데 몸은 완벽 vs 얼굴은 완벽인데 몸은 별로?",
       "propuesta": "얼굴은 엉덩이처럼 못생겼지만 몸매는 완벽하기 vs 얼굴은 완벽하지만 몸매는 엉망인 상태로 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "가장 최근 국가 단위 투표나 선거에서 누구를 지지했어?",
+      "propuesta": "최근 선거나 투표에서 어느 후보를 지지했어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "미친 하룻밤을 보낼 연예인 한 명을 고른다면?",
+      "propuesta": "어느 가수나 배우와 미친 하룻밤을 보내고 싶어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "최고의 성적 경험은 누구와였어? 풀어봐!",
+      "propuesta": "인생 최고의 섹스는 누구와 했을 때였어? 얘기해 봐!"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "우리끼리 마라톤하면 누가 1등, 누가 거의 죽고, 누가 반칙할까?",
+      "propuesta": "우리 모두 마라톤을 뛴다면 누가 1등이고, 누가 숨 넘어갈 지경이 되고, 누가 반칙할까?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "하루에 가장 많이 자위한 횟수는 몇 번입니까?",
+      "propuesta": "하루에 가장 많이 자위한 횟수는 몇 번이야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "제일 곤란한 곳에서 똥 싸야 했던 적은?",
+      "propuesta": "똥을 싸야 했던 곳 중 가장 곤란했던 곳은 어디야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "제일 불편한 곳에서 섹스한 적은?",
+      "propuesta": "섹스했던 곳 중 가장 불편했던 곳은 어디야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "마지막으로 자위한 게 언제였나요?",
+      "propuesta": "마지막으로 자위한 게 언제야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "----와 프렌치키스하려면 몇 모금 마셔야 가능해?",
+      "propuesta": "----와 혀를 섞어 키스하려면 술 몇 잔을 마셔야겠어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "오르지에 참가해본 적 있어? 없다면 해보고 싶어?",
+      "propuesta": "집단 섹스에 참가해 본 적 있어? 해 보고 싶어?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
