@@ -198,6 +198,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -4933,11 +4945,410 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 267,
       "original": "Finisci ogni frase con 'cazzo' per un turno. Se te ne dimentichi, bevi!",
       "propuesta": "Finisci ogni frase con 'fra' per un turno. Se te ne dimentichi, bevi!"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, il tuo destino dipende dalla squadra: bevi 1 sorso per ogni schermo del telefono rotto o crepato nella tua squadra",
+      "propuesta": "----, il tuo destino dipende dalla squadra: bevi 1 sorso per ogni schermo del telefono rotto o graffiato nella tua squadra"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, hai un minuto per osservare bene i vestiti dell'altra squadra. Poi allontanati mentre preparano 6 domande sui loro outfit. Se ne azzecchi 3, vince la tua squadra.",
+      "propuesta": "----, hai un minuto per osservare bene i vestiti dell'altra squadra. Poi allontanati mentre preparano 6 domande sul loro abbigliamento. Se ne azzecchi 3, vince la tua squadra."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Ogni squadra sceglie un rappresentante per sfidarsi in ****",
+      "propuesta": "Ogni squadra sceglie un rappresentante per gareggiare in ****"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Ogni squadra sceglie il giocatore con le cosce migliori. I due si sfidano a fare più squat possibile in 20 secondi.",
+      "propuesta": "Ogni squadra sceglie il giocatore con le cosce migliori. I due si sfidano a fare più squat possibile in 20 secondi. Vince chi ne fa di più."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Ogni squadra sceglie un rappresentante e i due riempiono i bicchieri. Vince chi finisce per primo il drink e completa un flip cup.",
+      "propuesta": "Ogni squadra sceglie un rappresentante e i due riempiono i bicchieri. Vince chi per primo finisce il proprio drink e, con un colpetto, fa girare il bicchiere e lo fa atterrare capovolto."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Vince la squadra con il giocatore che compie gli anni prima.",
+      "propuesta": "Vince la squadra del giocatore il cui compleanno è più vicino."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Il giocatore che ha viaggiato più a lungo per arrivare qui distribuisce 5 sorsi tra i giocatori dell'altra squadra",
+      "propuesta": "Il giocatore che ha percorso più strada per arrivare qui distribuisce 5 sorsi tra i giocatori dell'altra squadra"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Vince la squadra con il giocatore che indossa l'outfit più costoso.",
+      "propuesta": "Vince la squadra con il giocatore che indossa i vestiti più costosi."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Alza la mano se avevi già giocato a Wombo Combo prima di stasera. Vince la squadra con più mani alzate.",
+      "propuesta": "Alzate la mano se avevate già giocato a Wombo Combo prima di stasera. Vince la squadra con più mani alzate."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Per due turni, i membri di ogni squadra devono evitare di toccarsi tra loro. Se due si toccano, la loro squadra perde quel turno.",
+      "propuesta": "Per due turni, i membri di ogni squadra devono evitare di toccarsi tra loro. Se due compagni di squadra si toccano, la loro squadra perde quel turno."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "Chi ha impostato la sveglia per domani più presto di tutti? La sua squadra perde il turno.",
+      "propuesta": "Chi ha impostato la sveglia all'ora più mattiniera per domani? La sua squadra perde il turno."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "Se una squadra ha più giocatori dell'altra, perde questo turno per compensare il vantaggio. Se hanno lo stesso numero di giocatori, il turno è pari.",
+      "propuesta": "Se una squadra ha più giocatori dell'altra, perde questo turno per compensare il vantaggio. Se hanno lo stesso numero di giocatori, il turno finisce in pareggio."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "È ora di riempire i bicchieri: vince la prima squadra che li riempie tutti.",
+      "propuesta": "È ora di riempire di nuovo i bicchieri: vince la prima squadra che li riempie tutti."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: dividetevi in squadre una di fronte all'altra e fate una staffetta per finire i drink. La prima squadra che finisce vince la partita",
+      "propuesta": "Valar Drinkghulis: dividetevi in squadre una di fronte all'altra e fate una staffetta in cui ogni giocatore finisce il proprio bicchiere prima che beva il successivo. La prima squadra che finisce vince la partita"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Tu e ---- fate un bottle flip. Il primo che ci riesce fa bere l'altro",
+      "propuesta": "Tu e ---- provate a lanciare una bottiglia facendola atterrare in piedi. Il primo che ci riesce fa bere l'altro"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Beve chi ha più disperatamente voglia di fare sesso",
+      "propuesta": "Beve chi muore dalla voglia di fare sesso"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Beve chi accetta qualsiasi piano",
+      "propuesta": "Beve chi dice sempre di sì a qualsiasi proposta di uscire"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Beve chi compie gli anni prima",
+      "propuesta": "Beve chi ha il compleanno più vicino"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Beve chi ha l'outfit più costoso",
+      "propuesta": "Beve chi indossa i vestiti più costosi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Bevono i gym bro",
+      "propuesta": "Bevono i fanatici della palestra"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Beve chi vuole fare sesso oggi. 2 sorsi se pensi che succederà davvero",
+      "propuesta": "Beve chi vuole fare sesso oggi. Se pensi che succederà davvero, bevi 2 sorsi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Bevono i Pesci",
+      "propuesta": "Beve chi è del segno dei Pesci"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Il pavimento è lava: l'ultima persona a mettersi in alto finisce il bicchiere.",
+      "propuesta": "Il pavimento è lava: l'ultima persona a staccarsi da terra finisce il bicchiere."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Beve chi è fidanzato/a",
+      "propuesta": "Beve chi ha una relazione"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "Se hai un orologio, bevi",
+      "propuesta": "Se indossi un orologio, bevi"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
