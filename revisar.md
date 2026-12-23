@@ -916,13 +916,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "challenges123",
-      "indice": 97,
-      "original": "Kwuo ahịrịokwu 3 bartender nwere ike ikwu mgbe ọ na-enye beer",
-      "propuesta": "Kwuo ahịrịokwu 3 onye na-achọ ịdọta ịhụnanya mmadụ na-ekwukarị"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "challenges123",
       "indice": 98,
       "original": "Kwuo ahịrịokwu 3 ga-eme gị obi ụtọ dịka ịnụ 'Ọ bụ free!'",
       "propuesta": "Kwuo ahịrịokwu 3 ga-eme gị obi ụtọ dịka ịnụ ‘Nke a bụ n’efu!’"
@@ -1245,23 +1238,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "challenges123",
-      "indice": 150,
-      "original": "Kwuo ihe 3 kpatara ị ga-eji mepee OnlyFans account",
-      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji mepee akaụntụ OnlyFans"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "challenges123",
       "indice": 151,
       "original": "Kwuo ihe 3 kpatara ị ga-eji nabata temporary job n’ebe tourist spot na-ejupụta mmadụ",
       "propuesta": "Kwuo ihe 3 kpatara ị ga-eji nabata ọrụ nwa oge nke ire ọla aka n’ahịa dị n’akụkụ mmiri"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "challenges123",
-      "indice": 152,
-      "original": "Kwuo ihe 3 kpatara OnlyFans account nke player nọ n’aka ekpe gị ga-eji nwee nnukwu potential",
-      "propuesta": "Kwuo ihe 3 kpatara akaụntụ OnlyFans nke onye egwuregwu nọ n’aka ekpe gị ga-eji nwee nnukwu ihe ịga nke ọma"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -2473,13 +2452,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 343,
       "original": "Kpọọ ihe 3 ị na-eme mgbe ị chọpụtara na partner gị cheat gị",
       "propuesta": "Kpọọ ihe 3 ị na-eme mgbe ị chọpụtara na onye gị na ya na-akpa ghọgburu gị"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "challenges123",
-      "indice": 344,
-      "original": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ opposite sex",
-      "propuesta": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ onye nwere mmekọahụ nke ọzọ otu ụbọchị"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -3765,13 +3737,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "preferencias",
-      "indice": 3,
-      "original": "Ị ga-ahọrọ ka sex gị gbanwee mgbe ọ bụla i sneeze ma ọ bụ ka ị ghara ịmata ọdịiche dị n’etiti baby na cupcake?",
-      "propuesta": "Ị ga-ahọrọ ịgbanwe ịbụ nwoke ma ọ bụ nwanyị mgbe ọ bụla ị zere ọnụ, ka ọ bụ ghara ịmata ọdịiche dị n’etiti nwa ọhụrụ na obere achịcha?"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "preferencias",
       "indice": 4,
       "original": "Ị ga-ahọrọ ka ị na-slip mgbe ọ bụla ị na-eje ije ma ọ bụ ka naanị all fours ka ị na-eji aga?",
       "propuesta": "Ị ga-ahọrọ ka ị na-amị amị mgbe ọ bụla ị na-eje ije, ka ọ bụ ka ị na-aga naanị n’aka na ikpere?"
@@ -3817,13 +3782,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 10,
       "original": "Ị ga-ahọrọ iche na partner gị na-cheat gị mgbe ọ naghị eme ya ma ọ bụ ka ọ cheat gị n’ezie ma ị ghara ịmata?",
       "propuesta": "Ị ga-ahọrọ iche na onye gị na ya na-akpa na-aghọgbu gị mgbe ọ naghị eme ya, ka ọ bụ ka ọ ghọgbuo gị n’ezie ma ị ghara ịmata?"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "preferencias",
-      "indice": 11,
-      "original": "Ị ga-ahọrọ accidentally like old photo nke ex gị ma ọ bụ mistakenly send nude gaa work WhatsApp group?",
-      "propuesta": "Ị ga-ahọrọ igosi n’amaghị ama na ị hụrụ foto ochie onye gị na ya kpaburu n’anya, ka ọ bụ izipụ foto ị gba ọtọ n’amaghị ama n’otu WhatsApp nke ọrụ?"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -4097,13 +4055,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 57,
       "original": "Na mgbe ọ bụla ị banyere n'ime ụlọ na-egwu egwuregwu egwuregwu ma ọ bụ na mgbe ọ bụla ị hapụrụ onye ọ bụla bịara na-eto eto na ahụ efe?",
       "propuesta": "Ị ga-ahọrọ ka egwu ngosi egwuregwu na ihe ọchị daa mgbe ọ bụla ị banyere n’ụlọ, ka ọ bụ ka ndị niile nọ n’ụlọ kụọ aka n’obi ụtọ mgbe ọ bụla ị pụtara?"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "preferencias",
-      "indice": 58,
-      "original": "Na oge ọ bụla ị na-asụ ude uwe ogologo ọkpa gị na-ada ka ọ bụ na oge ọ bụla ị na-asụ ude ị na-eti mkpu ka ewu?",
-      "propuesta": "Ị ga-ahọrọ ka uwe ogologo ọkpa gị daa mgbe ọ bụla ị zere ọnụ, ka ọ bụ ka ị tie mkpu dịka ewu mgbe ọ bụla i meghere ọnụ n’ihi ụra?"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -5424,13 +5375,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "verdades",
-      "indice": 119,
-      "original": "Gịnị ka ị ga-eme ma ị bụrụ opposite gender otu ụbọchị?",
-      "propuesta": "Gịnị ka ị ga-eme ma ị ghọọ onye nwere mmekọahụ nke ọzọ otu ụbọchị?"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "verdades",
       "indice": 120,
       "original": "Gịnị ka ị ga-eme ma partner nke sibling gị try flirt gị?",
       "propuesta": "Gịnị ka ị ga-eme ma onye nwanne gị na ya na-akpa nwaa ịdọta ịhụnanya gị?"
@@ -6215,23 +6159,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "retos",
-      "indice": 57,
-      "original": "Nye onye ọ bụla opposite gender quick kiss",
-      "propuesta": "Susuo onye ọ bụla nke mmekọahụ ya dị iche na nke gị ọnụ ngwa ngwa"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
       "indice": 58,
       "original": "Tụgharịa gburugburu seconds 10",
       "propuesta": "Tụgharịa gburugburu sekọnd 10"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 59,
-      "original": "Like photos 5 mbụ nke first non-famous person i hụrụ na Instagram",
-      "propuesta": "Gosi na ị hụrụ foto 5 nke onye mbụ na-abụghị onye ama ama i hụrụ na Instagram n’anya"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -6253,13 +6183,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 62,
       "original": "Kwụrụ, tinye aka gị n’okpuru knee gị ma metụ nose gị. Jide position ahụ seconds 6",
       "propuesta": "Guzo, tinye aka gị n’okpuru ikpere gị ma metụ imi gị. Nọ n’ọnọdụ ahụ sekọnd 6"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 63,
-      "original": "Spell 'kayak' backwards. Ọ bụrụ na i fail, ṅụọ nnukwu glass mmiri. Ọ bụrụ na i succeed, ṅụọ nnukwu glass mmiri kwa",
-      "propuesta": "Kpọọ mkpụrụedemede nke ‘kayak’ site n’azụ ruo n’ihu. Ọ bụrụ na i mehiere, ṅụọ otu nnukwu iko mmiri. Ọ bụrụ na i mee ya nke ọma, ṅụọkwa otu nnukwu iko mmiri"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -6348,37 +6271,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "retos",
-      "indice": 78,
-      "original": "Challenge ---- ka unu tie mkpu 'HELLOOOOO!' ogologo oge unu nwere ike. Onye mbụ kwụsịrị bụ loser",
-      "propuesta": "Maa ---- aka ka unu tie mkpu ‘NDEWOOOOO!’ ogologo oge unu nwere ike. Onye mbụ kwụsịrị meriri ya"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
       "indice": 79,
       "original": "Challenge player ọ bụla na rock, paper, scissors. Loser ga-imitate ihe winner họọrọ",
       "propuesta": "Maa onye egwuregwu ọ bụla aka n’egwuregwu nkume, akwụkwọ, mkpa. Onye e meriri ga-eṅomi ihe onye meriri họọrọ"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 80,
-      "original": "Challenge player ọ bụla na bad-joke battle. Onye mbụ chịrị ọchị bụ loser",
-      "propuesta": "Maa onye egwuregwu ọ bụla aka n’asọmpi njakịrị ọjọọ. Onye mbụ chịrị ọchị meriri ya"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 81,
-      "original": "Challenge player ọ bụla. Onye mbụ chịrị ọchị bụ loser",
-      "propuesta": "Maa onye egwuregwu ọ bụla aka. Onye mbụ chịrị ọchị meriri ya"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 82,
-      "original": "Challenge player ọ bụla na staring contest. Onye mbụ blink bụ loser",
-      "propuesta": "Maa onye egwuregwu ọ bụla aka n’asọmpi ile ibe unu anya. Onye mbụ mechiri anya meriri ya"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -6400,13 +6295,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 85,
       "original": "Kpọọ otu country malitere na letter ọ bụla nke alphabet. Ole ka i nwere ike ịkpọ?",
       "propuesta": "Kpọọ aha otu mba malitere na mkpụrụedemede ọ bụla nke usoro mkpụrụedemede. Ole ka i nwere ike ịkpọ?"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 86,
-      "original": "Draw player ọ bụla! Players ndị ọzọ ga-guess onye ọ bụ",
-      "propuesta": "See foto onye egwuregwu ọ bụla! Ndị egwuregwu ndị ọzọ ga-eche onye ọ bụ"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -6729,13 +6617,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Spin bottle ma ọ bụ object yiri ya, kiss person ọ pointere",
       "propuesta": "Tụgharịa karama ma ọ bụ ihe yiri ya, susuo onye ọnụ nke ọ tụrụ aka n’ebe ọ nọ"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 133,
-      "original": "Tie mkpu 'GRENADE!' oge ọ bụla tupu turn gị ọzọ. Onye ikpeazụ kpuchiri isi ya bụ loser",
-      "propuesta": "Tie mkpu ‘OGBUNIGWE!’ oge ọ bụla tupu oge egwuregwu gị ọzọ. Onye ikpeazụ kpuchiri isi ya meriri ya"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -8581,13 +8462,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "yoNuncaFrases",
-      "indice": 156,
-      "original": "Ọ dịtụbeghị mgbe m gara skiing",
-      "propuesta": "Ọ dịbeghị mgbe m ji osisi e ji asọ n’elu snow gwuo egwuregwu"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
       "indice": 157,
       "original": "Ọ dịtụbeghị mgbe ọ fọrọ nke nta ka m nwụọ na party",
       "propuesta": "Ọ dịbeghị mgbe ọ fọrọ nke nta ka m nwụọ mgbe m gara oriri n’abalị"
@@ -9011,13 +8885,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 228,
       "original": "Ọ dịtụbeghị mgbe m sext",
       "propuesta": "Ọ dịbeghị mgbe m zitere ozi na-akpali agụụ mmekọahụ"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
-      "indice": 229,
-      "original": "Ọ dịtụbeghị mgbe m snowboard",
-      "propuesta": "Ọ dịbeghị mgbe m ji otu mbadamba sụọ n’elu snow"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -10072,13 +9939,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ig.json",
       "lista": "yoNuncaFrases",
-      "indice": 395,
-      "original": "Ọ dịtụbeghị mgbe m scratch private parts m n’ihu ọha",
-      "propuesta": "Ọ dịbeghị mgbe m kọrọ akụkụ ahụ nzuzo m n’ihu ọha"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
       "indice": 396,
       "original": "Ọ dịtụbeghị mgbe m scratch car onye ọzọ",
       "propuesta": "Ọ dịbeghị mgbe m kpụchapụrụ agba ụgbọala onye ọzọ"
@@ -11041,13 +10901,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 540,
       "original": "Ọ dịtụbeghị mgbe m jiri pregnancy test",
       "propuesta": "Ọ dịbeghị mgbe m jiri ihe nyocha ime"
-    },
-    {
-      "ruta": "ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
-      "indice": 541,
-      "original": "Ọ dịtụbeghị mgbe m jiri otu sanitary pad gafee otu ụbọchị",
-      "propuesta": "Ọ dịbeghị mgbe m jiri otu ihe eji amata ọbara ịhụ nsọ gafee otu ụbọchị"
     },
     {
       "ruta": "ios/game_data_ig.json",
@@ -12417,13 +12270,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "rules",
-      "indice": 1,
-      "original": "Ugbu a ị bụ flirt master nke group. Kpee player ọ bụla anya mgbe ọ bụla ịchọrọ; onye ahụ ga-eji pickup line zaghachi gị. Ọ bụrụ na o meghị, ọ ga-aṅụ sip 1",
-      "propuesta": "Ị bụ onye ligide ndị ọzọ n’ụzọ ịhụnanya n’otu a. Kpee onye egwuregwu ọ bụla anya mgbe ọ bụla ịchọrọ; onye ahụ ga-eto gị. Ọ bụrụ na o meghị, ọ ga-aṅụ otu ntakịrị mmanya"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "rules",
       "indice": 2,
       "original": "Player ọ bụla họrọ otu okwu mkparị ka ọ bụrụ nickname ya. Unu niile ga-eji nickname ndị ahụ ruo mgbe game kwụsịrị",
       "propuesta": "Onye egwuregwu ọ bụla họrọ otu okwu mkparị ka ọ bụrụ aha otutu ya. Unu niile ga-eji aha otutu ndị ahụ ruo mgbe egwuregwu gwụsịrị"
@@ -13334,13 +13180,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "challenges123",
-      "indice": 97,
-      "original": "Kwuo ahịrịokwu 3 bartender nwere ike ikwu mgbe ọ na-enye beer",
-      "propuesta": "Kwuo ahịrịokwu 3 onye na-achọ ịdọta ịhụnanya mmadụ na-ekwukarị"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "challenges123",
       "indice": 98,
       "original": "Kwuo ahịrịokwu 3 ga-eme gị obi ụtọ dịka ịnụ 'Ọ bụ free!'",
       "propuesta": "Kwuo ahịrịokwu 3 ga-eme gị obi ụtọ dịka ịnụ ‘Nke a bụ n’efu!’"
@@ -13663,23 +13502,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "challenges123",
-      "indice": 150,
-      "original": "Kwuo ihe 3 kpatara ị ga-eji mepee OnlyFans account",
-      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji mepee akaụntụ OnlyFans"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "challenges123",
       "indice": 151,
       "original": "Kwuo ihe 3 kpatara ị ga-eji nabata temporary job n’ebe tourist spot na-ejupụta mmadụ",
       "propuesta": "Kwuo ihe 3 kpatara ị ga-eji nabata ọrụ nwa oge nke ire ọla aka n’ahịa dị n’akụkụ mmiri"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "challenges123",
-      "indice": 152,
-      "original": "Kwuo ihe 3 kpatara OnlyFans account nke player nọ n’aka ekpe gị ga-eji nwee nnukwu potential",
-      "propuesta": "Kwuo ihe 3 kpatara akaụntụ OnlyFans nke onye egwuregwu nọ n’aka ekpe gị ga-eji nwee nnukwu ihe ịga nke ọma"
     },
     {
       "ruta": "non_ios/game_data_ig.json",
@@ -14891,13 +14716,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 343,
       "original": "Kpọọ ihe 3 ị na-eme mgbe ị chọpụtara na partner gị cheat gị",
       "propuesta": "Kpọọ ihe 3 ị na-eme mgbe ị chọpụtara na onye gị na ya na-akpa ghọgburu gị"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "challenges123",
-      "indice": 344,
-      "original": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ opposite sex",
-      "propuesta": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ onye nwere mmekọahụ nke ọzọ otu ụbọchị"
     },
     {
       "ruta": "non_ios/game_data_ig.json",
@@ -16197,13 +16015,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "preferencias",
-      "indice": 4,
-      "original": "Ị ga-ahọrọ ka sex gị gbanwee mgbe ọ bụla i sneeze ma ọ bụ ka ị ghara ịmata ọdịiche dị n’etiti baby na cupcake?",
-      "propuesta": "Ị ga-ahọrọ ịgbanwe ịbụ nwoke ma ọ bụ nwanyị mgbe ọ bụla ị zere ọnụ, ka ọ bụ ghara ịmata ọdịiche dị n’etiti nwa ọhụrụ na obere achịcha?"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "preferencias",
       "indice": 5,
       "original": "Ị ga-ahọrọ ka ị na-slip mgbe ọ bụla ị na-eje ije ma ọ bụ ka naanị all fours ka ị na-eji aga?",
       "propuesta": "Ị ga-ahọrọ ka ị na-amị amị mgbe ọ bụla ị na-eje ije, ka ọ bụ ka ị na-aga naanị n’aka na ikpere?"
@@ -16249,13 +16060,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 11,
       "original": "Ị ga-ahọrọ iche na partner gị na-cheat gị mgbe ọ naghị eme ya ma ọ bụ ka ọ cheat gị n’ezie ma ị ghara ịmata?",
       "propuesta": "Ị ga-ahọrọ iche na onye gị na ya na-akpa na-aghọgbu gị mgbe ọ naghị eme ya, ka ọ bụ ka ọ ghọgbuo gị n’ezie ma ị ghara ịmata?"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "preferencias",
-      "indice": 12,
-      "original": "Ị ga-ahọrọ accidentally like old photo nke ex gị ma ọ bụ mistakenly send nude gaa work WhatsApp group?",
-      "propuesta": "Ị ga-ahọrọ igosi n’amaghị ama na ị hụrụ foto ochie onye gị na ya kpaburu n’anya, ka ọ bụ izipụ foto ị gba ọtọ n’amaghị ama n’otu WhatsApp nke ọrụ?"
     },
     {
       "ruta": "non_ios/game_data_ig.json",
@@ -16550,13 +16354,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 61,
       "original": "Na mgbe ọ bụla ị banyere n'ime ụlọ na-egwu egwuregwu egwuregwu ma ọ bụ na mgbe ọ bụla ị hapụrụ onye ọ bụla bịara na-eto eto na ahụ efe?",
       "propuesta": "Ị ga-ahọrọ ka egwu ngosi egwuregwu na ihe ọchị daa mgbe ọ bụla ị banyere n’ụlọ, ka ọ bụ ka ndị niile nọ n’ụlọ kụọ aka n’obi ụtọ mgbe ọ bụla ị pụtara?"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "preferencias",
-      "indice": 62,
-      "original": "Na oge ọ bụla ị na-asụ ude uwe ogologo ọkpa gị na-ada ka ọ bụ na oge ọ bụla ị na-asụ ude ị na-eti mkpu ka ewu?",
-      "propuesta": "Ị ga-ahọrọ ka uwe ogologo ọkpa gị daa mgbe ọ bụla ị zere ọnụ, ka ọ bụ ka ị tie mkpu dịka ewu mgbe ọ bụla i meghere ọnụ n’ihi ụra?"
     },
     {
       "ruta": "non_ios/game_data_ig.json",
@@ -17933,13 +17730,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "verdades",
-      "indice": 121,
-      "original": "Gịnị ka ị ga-eme ma ị bụrụ opposite gender otu ụbọchị?",
-      "propuesta": "Gịnị ka ị ga-eme ma ị ghọọ onye nwere mmekọahụ nke ọzọ otu ụbọchị?"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "verdades",
       "indice": 122,
       "original": "Gịnị ka ị ga-eme ma partner nke sibling gị try flirt gị?",
       "propuesta": "Gịnị ka ị ga-eme ma onye nwanne gị na ya na-akpa nwaa ịdọta ịhụnanya gị?"
@@ -18542,13 +18332,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "retos",
-      "indice": 28,
-      "original": "Ṅụọ vinegar shot",
-      "propuesta": "Ṅụọ otu obere iko mmanya gbara ụka (vinegar)"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "retos",
       "indice": 29,
       "original": "Ṅụọ sip 1 n’enweghị iji aka",
       "propuesta": "Ṅụọ otu ntakịrị n’ejighị aka gị"
@@ -19021,13 +18804,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Kpọọ otu country maka letter ọ bụla nke alphabet. Letter ọ bụla i fail bụ sip 1",
       "propuesta": "Kpọọ aha otu mba malitere na mkpụrụedemede ọ bụla nke abịdịị. Ṅụọ otu ntakịrị maka mkpụrụedemede ọ bụla ị na-enwetaghị"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "retos",
-      "indice": 99,
-      "original": "Draw player ọ bụla! Ọ bụrụ na onye ọ bụla amataghị ya, ị ṅụọ. Ọ bụrụ na mmadụ amata, player i draw bụ safe",
-      "propuesta": "See foto onye egwuregwu ọ bụla! Ọ bụrụ na onye ọ bụla amataghị ya, ị ṅụọ. Ọ bụrụ na mmadụ amata ya, onye egwuregwu i sere ga-aṅụ."
     },
     {
       "ruta": "non_ios/game_data_ig.json",
@@ -22147,13 +21923,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "yoNuncaFrases",
-      "indice": 156,
-      "original": "Ọ dịtụbeghị mgbe m gara skiing",
-      "propuesta": "Ọ dịbeghị mgbe m ji osisi e ji asọ n’elu snow gwuo egwuregwu"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
       "indice": 157,
       "original": "Ọ dịtụbeghị mgbe ọ fọrọ nke nta ka m nwụọ na party",
       "propuesta": "Ọ dịbeghị mgbe ọ fọrọ nke nta ka m nwụọ mgbe m gara oriri n’abalị"
@@ -22577,13 +22346,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 228,
       "original": "Ọ dịtụbeghị mgbe m sext",
       "propuesta": "Ọ dịbeghị mgbe m zitere ozi na-akpali agụụ mmekọahụ"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
-      "indice": 229,
-      "original": "Ọ dịtụbeghị mgbe m snowboard",
-      "propuesta": "Ọ dịbeghị mgbe m ji otu mbadamba sụọ n’elu snow"
     },
     {
       "ruta": "non_ios/game_data_ig.json",
@@ -23638,13 +23400,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ig.json",
       "lista": "yoNuncaFrases",
-      "indice": 395,
-      "original": "Ọ dịtụbeghị mgbe m scratch private parts m n’ihu ọha",
-      "propuesta": "Ọ dịbeghị mgbe m kọrọ akụkụ ahụ nzuzo m n’ihu ọha"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
       "indice": 396,
       "original": "Ọ dịtụbeghị mgbe m scratch car onye ọzọ",
       "propuesta": "Ọ dịbeghị mgbe m kpụchapụrụ agba ụgbọala onye ọzọ"
@@ -24607,13 +24362,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 540,
       "original": "Ọ dịtụbeghị mgbe m jiri pregnancy test",
       "propuesta": "Ọ dịbeghị mgbe m jiri ihe nyocha ime"
-    },
-    {
-      "ruta": "non_ios/game_data_ig.json",
-      "lista": "yoNuncaFrases",
-      "indice": 541,
-      "original": "Ọ dịtụbeghị mgbe m jiri otu sanitary pad gafee otu ụbọchị",
-      "propuesta": "Ọ dịbeghị mgbe m jiri otu ihe eji amata ọbara ịhụ nsọ gafee otu ụbọchị"
     },
     {
       "ruta": "non_ios/game_data_ig.json",
@@ -25972,6 +25720,272 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 289,
       "original": "ịkpọ asị",
       "propuesta": "obi ọjọọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Kwuo ahịrịokwu 3 bartender nwere ike ikwu mgbe ọ na-enye beer",
+      "propuesta": "Kpọọ ahịrịokwu 3 onye na-achụ ndị mmadụ n’ụzọ ịhụnanya na-ekwukarị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji mepee OnlyFans account",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji mepee akaụntụ ebe a na-akwụ ụgwọ ile ọdịnaya nke ndị okenye"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Kwuo ihe 3 kpatara OnlyFans account nke player nọ n’aka ekpe gị ga-eji nwee nnukwu potential",
+      "propuesta": "Kwuo ihe 3 kpatara akaụntụ onye egwuregwu nọ n’aka ekpe gị n’ebe a na-akwụ ụgwọ ile ọdịnaya nke ndị okenye ga-eji nwee nnukwu ihe ịga nke ọma"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ opposite sex",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ nwoke ma ọ bụrụ na ị bụ nwanyị, ma ọ bụ nwanyị ma ọ bụrụ na ị bụ nwoke, otu ụbọchị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Gịnị ka ị ga-eme ma ị bụrụ opposite gender otu ụbọchị?",
+      "propuesta": "Gịnị ka ị ga-eme ma ị ghọọ nwoke ma ọ bụrụ na ị bụ nwanyị, ma ọ bụ nwanyị ma ọ bụrụ na ị bụ nwoke, otu ụbọchị?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Nye onye ọ bụla opposite gender quick kiss",
+      "propuesta": "Susuo onye ọ bụla nke okike nke ọzọ ọnụ ngwa ngwa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Like photos 5 mbụ nke first non-famous person i hụrụ na Instagram",
+      "propuesta": "Pịa akara mmasị na foto ise nke onye mbụ na-abụghị onye a ma ama i hụrụ na Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Spell 'kayak' backwards. Ọ bụrụ na i fail, ṅụọ nnukwu glass mmiri. Ọ bụrụ na i succeed, ṅụọ nnukwu glass mmiri kwa",
+      "propuesta": "Kpọpụta mkpụrụedemede nke okwu «aja» site n’azụ. Ọ bụrụ na i mehiere, ṅụọ otu nnukwu iko mmiri. Ọ bụrụ na i mee ya nke ọma, ṅụọkwa otu nnukwu iko mmiri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Challenge ---- ka unu tie mkpu 'HELLOOOOO!' ogologo oge unu nwere ike. Onye mbụ kwụsịrị bụ loser",
+      "propuesta": "Maa ---- aka ka unu tie mkpu ‘NDEWOOOOO!’ ogologo oge unu nwere ike. Onye mbụ kwụsịrị bụ onye e meriri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Challenge player ọ bụla na bad-joke battle. Onye mbụ chịrị ọchị bụ loser",
+      "propuesta": "Sọọ onye egwuregwu ọ bụla mpi ịkọ njakịrị na-adịghị atọ ọchị. Onye mbụ chịrị ọchị bụ onye e meriri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Challenge player ọ bụla. Onye mbụ chịrị ọchị bụ loser",
+      "propuesta": "Sọọ onye egwuregwu ọ bụla mpi. Onye mbụ chịrị ọchị bụ onye e meriri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Challenge player ọ bụla na staring contest. Onye mbụ blink bụ loser",
+      "propuesta": "Sọọ onye egwuregwu ọ bụla mpi ile ibe unu anya. Onye mbụ mechiri anya bụ onye e meriri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Draw player ọ bụla! Players ndị ọzọ ga-guess onye ọ bụ",
+      "propuesta": "See eserese onye egwuregwu ọ bụla! Ndị egwuregwu ndị ọzọ ga-anwa ịmata onye ị sere"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Tie mkpu 'GRENADE!' oge ọ bụla tupu turn gị ọzọ. Onye ikpeazụ kpuchiri isi ya bụ loser",
+      "propuesta": "Tie mkpu ‘OGBUNIGWE!’ oge ọ bụla tupu oge egwuregwu gị ọzọ. Onye ikpeazụ kpuchiri isi ya bụ onye e meriri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Ị ga-ahọrọ ka sex gị gbanwee mgbe ọ bụla i sneeze ma ọ bụ ka ị ghara ịmata ọdịiche dị n’etiti baby na cupcake?",
+      "propuesta": "Ị ga-ahọrọ ịgbanwe ịbụ nwoke ma ọ bụ nwanyị mgbe ọ bụla ị zere uzere, ka ọ bụ ghara ịmata ọdịiche dị n’etiti nwa ọhụrụ na obere achịcha?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Ị ga-ahọrọ accidentally like old photo nke ex gị ma ọ bụ mistakenly send nude gaa work WhatsApp group?",
+      "propuesta": "Ị ga-ahọrọ ịpị akara mmasị n’amaghị ama na foto ochie onye gị na ya kpaburu, ka ọ bụ izipụ foto ị gba ọtọ n’amaghị ama n’otu WhatsApp nke ọrụ?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Na oge ọ bụla ị na-asụ ude uwe ogologo ọkpa gị na-ada ka ọ bụ na oge ọ bụla ị na-asụ ude ị na-eti mkpu ka ewu?",
+      "propuesta": "Ị ga-ahọrọ ka uwe ogologo ọkpa gị daa mgbe ọ bụla ị zere uzere, ka ọ bụ ka ị tie mkpu dịka ewu mgbe ọ bụla i meghere ọnụ n’ihi ụra?"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "Ọ dịtụbeghị mgbe m gara skiing",
+      "propuesta": "Ọ dịbeghị mgbe m ji osisi e ji asọ n’elu akpụrụ mmiri ọcha na-ada site n’eluigwe gwuo egwuregwu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Ọ dịtụbeghị mgbe m snowboard",
+      "propuesta": "Ọ dịbeghị mgbe m ji otu mbadamba sụọ n’elu akpụrụ mmiri ọcha na-ada site n’eluigwe"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Ọ dịtụbeghị mgbe m scratch private parts m n’ihu ọha",
+      "propuesta": "Ọ dịbeghị mgbe m kpụkọrọ akụkụ ahụ nzuzo m n’ihu ọha"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "Ọ dịtụbeghị mgbe m jiri otu sanitary pad gafee otu ụbọchị",
+      "propuesta": "Ọ dịbeghị mgbe m jiri otu ihe eji amị ọbara ịhụ nsọ gafee otu ụbọchị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "tram",
+      "propuesta": "ụgbọ okporo ígwè obodo"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Ugbu a ị bụ flirt master nke group. Kpee player ọ bụla anya mgbe ọ bụla ịchọrọ; onye ahụ ga-eji pickup line zaghachi gị. Ọ bụrụ na o meghị, ọ ga-aṅụ sip 1",
+      "propuesta": "Ugbu a, ị bụ onye na-achụ ndị ọzọ n’ụzọ ịhụnanya nke otu a. Kpee onye egwuregwu ọ bụla anya mgbe ọ bụla ịchọrọ; onye ahụ ga-eto gị. Ọ bụrụ na o meghị, ọ ga-aṅụ otu ntakịrị mmanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Gịnị ka ị ga-eme ma ị bụrụ opposite gender otu ụbọchị?",
+      "propuesta": "Gịnị ka ị ga-eme ma ị ghọọ nwoke ma ọ bụrụ na ị bụ nwanyị, ma ọ bụ nwanyị ma ọ bụrụ na ị bụ nwoke, otu ụbọchị?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Ṅụọ vinegar shot",
+      "propuesta": "Ṅụọ otu obere iko mmiri mmanya gbara ụka"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Draw player ọ bụla! Ọ bụrụ na onye ọ bụla amataghị ya, ị ṅụọ. Ọ bụrụ na mmadụ amata, player i draw bụ safe",
+      "propuesta": "See eserese onye egwuregwu ọ bụla! Ọ bụrụ na onye ọ bụla amataghị ya, ị ṅụọ. Ọ bụrụ na mmadụ amata ya, onye egwuregwu i sere ga-aṅụ."
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Ị ga-ahọrọ ka sex gị gbanwee mgbe ọ bụla i sneeze ma ọ bụ ka ị ghara ịmata ọdịiche dị n’etiti baby na cupcake?",
+      "propuesta": "Ị ga-ahọrọ ịgbanwe ịbụ nwoke ma ọ bụ nwanyị mgbe ọ bụla ị zere uzere, ka ọ bụ ghara ịmata ọdịiche dị n’etiti nwa ọhụrụ na obere achịcha?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Ị ga-ahọrọ accidentally like old photo nke ex gị ma ọ bụ mistakenly send nude gaa work WhatsApp group?",
+      "propuesta": "Ị ga-ahọrọ ịpị akara mmasị n’amaghị ama na foto ochie onye gị na ya kpaburu, ka ọ bụ izipụ foto ị gba ọtọ n’amaghị ama n’otu WhatsApp nke ọrụ?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Na oge ọ bụla ị na-asụ ude uwe ogologo ọkpa gị na-ada ka ọ bụ na oge ọ bụla ị na-asụ ude ị na-eti mkpu ka ewu?",
+      "propuesta": "Ị ga-ahọrọ ka uwe ogologo ọkpa gị daa mgbe ọ bụla ị zere uzere, ka ọ bụ ka ị tie mkpu dịka ewu mgbe ọ bụla i meghere ọnụ n’ihi ụra?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Kwuo ahịrịokwu 3 bartender nwere ike ikwu mgbe ọ na-enye beer",
+      "propuesta": "Kpọọ ahịrịokwu 3 onye na-achụ ndị mmadụ n’ụzọ ịhụnanya na-ekwukarị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Kwuo ihe 3 kpatara ị ga-eji mepee OnlyFans account",
+      "propuesta": "Kwuo ihe 3 kpatara ị ga-eji mepee akaụntụ ebe a na-akwụ ụgwọ ile ọdịnaya nke ndị okenye"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Kwuo ihe 3 kpatara OnlyFans account nke player nọ n’aka ekpe gị ga-eji nwee nnukwu potential",
+      "propuesta": "Kwuo ihe 3 kpatara akaụntụ onye egwuregwu nọ n’aka ekpe gị n’ebe a na-akwụ ụgwọ ile ọdịnaya nke ndị okenye ga-eji nwee nnukwu ihe ịga nke ọma"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ opposite sex",
+      "propuesta": "Kpọọ ihe 3 ị ga-eme ma ị ghọọ nwoke ma ọ bụrụ na ị bụ nwanyị, ma ọ bụ nwanyị ma ọ bụrụ na ị bụ nwoke, otu ụbọchị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "Ọ dịtụbeghị mgbe m gara skiing",
+      "propuesta": "Ọ dịbeghị mgbe m ji osisi e ji asọ n’elu akpụrụ mmiri ọcha na-ada site n’eluigwe gwuo egwuregwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Ọ dịtụbeghị mgbe m snowboard",
+      "propuesta": "Ọ dịbeghị mgbe m ji otu mbadamba sụọ n’elu akpụrụ mmiri ọcha na-ada site n’eluigwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Ọ dịtụbeghị mgbe m scratch private parts m n’ihu ọha",
+      "propuesta": "Ọ dịbeghị mgbe m kpụkọrọ akụkụ ahụ nzuzo m n’ihu ọha"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "Ọ dịtụbeghị mgbe m jiri otu sanitary pad gafee otu ụbọchị",
+      "propuesta": "Ọ dịbeghị mgbe m jiri otu ihe eji amị ọbara ịhụ nsọ gafee otu ụbọchị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "tram",
+      "propuesta": "ụgbọ okporo ígwè obodo"
     }
   ],
   "siguiente": null
