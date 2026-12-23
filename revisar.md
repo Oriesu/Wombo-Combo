@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          239
         ]
       ]
     },
@@ -613,12 +613,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "친구 이상 연인 미만 관계를 유지할 기본 규칙 3개.",
       "propuesta": "섹스파트너와 친구 관계를 잘 유지할 기본 규칙 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "성기가 더 커 보이거나 느껴지게 하는 방법 3개.",
+      "propuesta": "성기를 더 크게 만드는 방법 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "아빠와 유흥업소 가는 장점 3개.",
+      "propuesta": "아빠와 성매매 업소에 가는 장점 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "세 가지로 완성해: 죽어도 이것보단 낫다...",
+      "propuesta": "세 가지로 완성해: 차라리 죽고 말지, ..."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2초 만에 끝났을 때 둘러댈 말 3개.",
+      "propuesta": "2초 만에 사정했을 때 둘러댈 말 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "상의 벗을 이유 3개.",
+      "propuesta": "가슴을 드러낸 채 다닐 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "발기가 안 됐을 때 둘러댈 이유 3개.",
+      "propuesta": "섹스 도중 발기가 풀렸을 때 둘러댈 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "나쁜 친구를 둘 이유 3개.",
+      "propuesta": "못생긴 친구를 둘 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "공공장소에서 알몸일 이유 3개.",
+      "propuesta": "누드로 지낼 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "부모와 성인 자녀 둘 다와 잘 이유 3개. 성령은 빼고.",
+      "propuesta": "아버지와 아들 둘 다와 잘 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "리얼리티TV보다 더 현실적인 것 3개.",
+      "propuesta": "연애 리얼리티쇼 출연자들의 가슴보다 더 진짜 같은 것 3개."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    240
   ]
 }
 <!-- AUDIT-END -->
