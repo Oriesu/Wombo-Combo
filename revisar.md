@@ -266,6 +266,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -27870,12 +27876,2108 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ciibi ne tshintu",
       "propuesta": "Jus wa bimuma"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "kapia",
+      "propuesta": "Ditetembue"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ngondo",
+      "propuesta": "Veste"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "butuku",
+      "propuesta": "Buina"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "tshipepele",
+      "propuesta": "Harmonica"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "mukungulu",
+      "propuesta": "Muimbi"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "dibue",
+      "propuesta": "Peinture à l'huile"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "mbuwu",
+      "propuesta": "Chromosome"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "tâtu",
+      "propuesta": "Mayi a gaz"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "mukulu",
+      "propuesta": "Faucon"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "mukàjì",
+      "propuesta": "Nsahola"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "mwânà",
+      "propuesta": "Moquette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "dîsu",
+      "propuesta": "Site web"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "diulu",
+      "propuesta": "Hamster"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "ludimi",
+      "propuesta": "Lyre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "dikasa",
+      "propuesta": "Ingénieur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "mashi",
+      "propuesta": "Corail"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "nyao",
+      "propuesta": "Pâtes"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "nyunyu",
+      "propuesta": "Lukombo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "diyi",
+      "propuesta": "Pilote"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "buitshi",
+      "propuesta": "Météorologue"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "nsukadi",
+      "propuesta": "Marathon"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "mampa",
+      "propuesta": "Molécule"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "tshiayi",
+      "propuesta": "Haut-parleur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "oranje",
+      "propuesta": "Tramway"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "cibambalu",
+      "propuesta": "Émeu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "cimenga",
+      "propuesta": "Hélicoptère"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "dîkù",
+      "propuesta": "Virus"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "mudimu",
+      "propuesta": "Golfe"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "mesa",
+      "propuesta": "Gymnaste"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "dîyì",
+      "propuesta": "Danse contemporaine"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "mâyi ne dîba",
+      "propuesta": "Volley-ball"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "mâyi ne mutoto",
+      "propuesta": "Yacht"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "mâyi ne mvula",
+      "propuesta": "Percussions"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "mâyi ne buloba",
+      "propuesta": "Pile électrique"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "mâyi ne mukuna",
+      "propuesta": "Cricket"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "kapia ne ngondo",
+      "propuesta": "Librairie"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "kapia ne butuku",
+      "propuesta": "Trottinette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "kapia ne tshipepele",
+      "propuesta": "Sauveteur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "kapia ne dibue",
+      "propuesta": "Ditu dinene"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "kapia ne mbuwu",
+      "propuesta": "Bottine"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "dîba ne mutoto",
+      "propuesta": "Karaté"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "dîba ne mvula",
+      "propuesta": "Cravate"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "dîba ne buloba",
+      "propuesta": "Âne"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "dîba ne mukuna",
+      "propuesta": "Aloe vera"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "dîba ne muanzankongolo",
+      "propuesta": "Tshiayi"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ngondo ne butuku",
+      "propuesta": "Bas"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "ngondo ne tshipepele",
+      "propuesta": "Buanda"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "ngondo ne dibue",
+      "propuesta": "Nsamba"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ngondo ne mbuwu",
+      "propuesta": "Jumelles"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "ngondo ne mukungulu",
+      "propuesta": "Semi-remorque"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "mutoto ne mvula",
+      "propuesta": "Polo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "mutoto ne buloba",
+      "propuesta": "Langouste"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "mutoto ne mukuna",
+      "propuesta": "Koala"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "mutoto ne muanzankongolo",
+      "propuesta": "Kayak"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "mutoto ne neje",
+      "propuesta": "Café latte"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "butuku ne tshipepele",
+      "propuesta": "Limace"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "butuku ne dibue",
+      "propuesta": "Ébéniste"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "butuku ne mbuwu",
+      "propuesta": "Source d'eau"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "butuku ne mukungulu",
+      "propuesta": "Palais"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "butuku ne mâyi",
+      "propuesta": "Caramel"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "mvula ne buloba",
+      "propuesta": "Cacao"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "mvula ne mukuna",
+      "propuesta": "Parapluie"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "mvula ne muanzankongolo",
+      "propuesta": "Triathlon"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "mvula ne neje",
+      "propuesta": "Renne"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "mvula ne kapia",
+      "propuesta": "Théâtre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "tshipepele ne dibue",
+      "propuesta": "Bretelles"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "tshipepele ne mbuwu",
+      "propuesta": "Séminaire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "tshipepele ne mukungulu",
+      "propuesta": "Moto"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "tshipepele ne mâyi",
+      "propuesta": "Serveur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "tshipepele ne dîba",
+      "propuesta": "Avocat"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "buloba ne mukuna",
+      "propuesta": "Sonde spatiale"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "buloba ne muanzankongolo",
+      "propuesta": "Musamu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "buloba ne neje",
+      "propuesta": "Soda citron"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "buloba ne kapia",
+      "propuesta": "Université"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "buloba ne ngondo",
+      "propuesta": "Roman graphique"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "dibue ne mbuwu",
+      "propuesta": "Meuble à tiroirs"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "dibue ne mukungulu",
+      "propuesta": "Équerre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "dibue ne mâyi",
+      "propuesta": "Festival"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "dibue ne dîba",
+      "propuesta": "Manette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "dibue ne mutoto",
+      "propuesta": "Code PIN"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "mukuna ne muanzankongolo",
+      "propuesta": "SMS"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "mukuna ne neje",
+      "propuesta": "Store"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "mukuna ne kapia",
+      "propuesta": "Petit chausson farci"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "mukuna ne ngondo",
+      "propuesta": "Agenda"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "mukuna ne butuku",
+      "propuesta": "Nkalafa"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "mbuwu ne mukungulu",
+      "propuesta": "Lubue"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "mbuwu ne mâyi",
+      "propuesta": "Dibaka"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "mbuwu ne dîba",
+      "propuesta": "Baleine"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "mbuwu ne mutoto",
+      "propuesta": "Orthodontiste"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "mbuwu ne mvula",
+      "propuesta": "Savane"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "muanzankongolo ne neje",
+      "propuesta": "Diakidila"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "muanzankongolo ne kapia",
+      "propuesta": "Encyclopédie"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "muanzankongolo ne ngondo",
+      "propuesta": "Certificat"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "muanzankongolo ne butuku",
+      "propuesta": "Churro"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "muanzankongolo ne tshipepele",
+      "propuesta": "Dinosaure"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "mukungulu ne mâyi",
+      "propuesta": "Robot aspirateur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "mukungulu ne dîba",
+      "propuesta": "Baignoire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "mukungulu ne mutoto",
+      "propuesta": "Oasis"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "mukungulu ne mvula",
+      "propuesta": "Aurore boréale"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "mukungulu ne buloba",
+      "propuesta": "Rhinocéros"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "mutu ne ditshu",
+      "propuesta": "Légumes grillés"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "mutu ne mukana",
+      "propuesta": "Randonnée"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "mutu ne ludimi",
+      "propuesta": "Ntande"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "mutu ne dikasa",
+      "propuesta": "Mesa wa kudya"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "mutu ne mufuba",
+      "propuesta": "Tir à l'arc"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "dîsu ne diulu",
+      "propuesta": "Macaroni"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "dîsu ne dinu",
+      "propuesta": "Verre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "dîsu ne tshianza",
+      "propuesta": "Snowboard"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "dîsu ne mutshima",
+      "propuesta": "Aéroport"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "dîsu ne mashi",
+      "propuesta": "Salle de sport"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ditshu ne mukana",
+      "propuesta": "Armoire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ditshu ne ludimi",
+      "propuesta": "Devoir"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ditshu ne dikasa",
+      "propuesta": "Zombie"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ditshu ne mufuba",
+      "propuesta": "Dépôt pharmaceutique"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ditshu ne munu",
+      "propuesta": "Marché aux puces"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "diulu ne dinu",
+      "propuesta": "Héron"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "diulu ne tshianza",
+      "propuesta": "Crème dessert"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "diulu ne mutshima",
+      "propuesta": "Clarinette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "diulu ne mashi",
+      "propuesta": "Illustration"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "diulu ne mutu",
+      "propuesta": "Cameraman"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "mukana ne ludimi",
+      "propuesta": "Lavabo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "mukana ne dikasa",
+      "propuesta": "Framboise"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "mukana ne mufuba",
+      "propuesta": "Veillée funèbre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "mukana ne munu",
+      "propuesta": "Pick-up"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "mukana ne dîsu",
+      "propuesta": "Basketball"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "dinu ne tshianza",
+      "propuesta": "Madeleine"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "dinu ne mutshima",
+      "propuesta": "Mpatu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "dinu ne mashi",
+      "propuesta": "Grosse crevette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "dinu ne mutu",
+      "propuesta": "Tigre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "dinu ne ditshu",
+      "propuesta": "Crème froide de tomate"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "ludimi ne dikasa",
+      "propuesta": "Complexe sportif"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "ludimi ne mufuba",
+      "propuesta": "Iceberg"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ludimi ne munu",
+      "propuesta": "Remise de prix"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "ludimi ne dîsu",
+      "propuesta": "Horchata"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ludimi ne diulu",
+      "propuesta": "Givre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "tshianza ne mutshima",
+      "propuesta": "Tuyau d'arrosage"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "tshianza ne mashi",
+      "propuesta": "Luhasu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "tshianza ne mutu",
+      "propuesta": "Moufle"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "tshianza ne ditshu",
+      "propuesta": "Ukulélé"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "tshianza ne mukana",
+      "propuesta": "Hot-dog"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "dikasa ne mufuba",
+      "propuesta": "Sorbet"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "dikasa ne munu",
+      "propuesta": "Mbowo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "dikasa ne dîsu",
+      "propuesta": "Lacrosse"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "dikasa ne diulu",
+      "propuesta": "Musuasu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "dikasa ne dinu",
+      "propuesta": "Micro-ondes"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "mutshima ne mashi",
+      "propuesta": "Clinique"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "mutshima ne mutu",
+      "propuesta": "Auberge"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "mutshima ne ditshu",
+      "propuesta": "Électroaimant"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "mutshima ne mukana",
+      "propuesta": "Scanner"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "mutshima ne ludimi",
+      "propuesta": "Camomille"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "mufuba ne munu",
+      "propuesta": "Péninsule"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "mufuba ne dîsu",
+      "propuesta": "Ngulube"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "mufuba ne diulu",
+      "propuesta": "Dinde"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "mufuba ne dinu",
+      "propuesta": "Muena budimi"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "mufuba ne tshianza",
+      "propuesta": "Zèbre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "mashi ne mutu",
+      "propuesta": "Taekwondo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "mashi ne ditshu",
+      "propuesta": "Avocat wa tribunal"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "mashi ne mukana",
+      "propuesta": "Mangue"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "mashi ne ludimi",
+      "propuesta": "Observatoire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "mashi ne dikasa",
+      "propuesta": "Lanterne"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "munu ne dîsu",
+      "propuesta": "Stylo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "munu ne diulu",
+      "propuesta": "Lave-vaisselle"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "munu ne dinu",
+      "propuesta": "Yaourt"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "munu ne tshianza",
+      "propuesta": "Nkashama"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "munu ne mutshima",
+      "propuesta": "Revue"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "mâmu ne kaku",
+      "propuesta": "Lapin"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "mâmu ne mulùme",
+      "propuesta": "Citron vert"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "mâmu ne muntu",
+      "propuesta": "Jus d'orange"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "mâmu ne mulunda",
+      "propuesta": "Tshihuhu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "mâmu ne cikòlò",
+      "propuesta": "Perruche"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "tâtu ne mukulu",
+      "propuesta": "Scarabée"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "tâtu ne mukàjì",
+      "propuesta": "Dîba"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "tâtu ne mwânà",
+      "propuesta": "Poire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "tâtu ne dîkù",
+      "propuesta": "Boussole"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "tâtu ne cimenga",
+      "propuesta": "Libellule"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "kaku ne mulùme",
+      "propuesta": "Infirmier"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "kaku ne muntu",
+      "propuesta": "Anémone de mer"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "kaku ne mulunda",
+      "propuesta": "Palourde"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "kaku ne cikòlò",
+      "propuesta": "Pastèque"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "kaku ne ditùnga",
+      "propuesta": "Disque dur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "mukulu ne mukàjì",
+      "propuesta": "Supermarché"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "mukulu ne mwânà",
+      "propuesta": "Enregistreur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "mukulu ne dîkù",
+      "propuesta": "Télescope"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "mukulu ne cimenga",
+      "propuesta": "Confiture"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "mukulu ne mâmu",
+      "propuesta": "Valise"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "mulùme ne muntu",
+      "propuesta": "Café noir"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "mulùme ne mulunda",
+      "propuesta": "Patins à roulettes"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "mulùme ne cikòlò",
+      "propuesta": "Mukuna mukese"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "mulùme ne ditùnga",
+      "propuesta": "Lujiji"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "mulùme ne tâtu",
+      "propuesta": "Montre connectée"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "mukàjì ne mwânà",
+      "propuesta": "Tshipungulu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "mukàjì ne dîkù",
+      "propuesta": "Galerie d'art"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "mukàjì ne cimenga",
+      "propuesta": "Mandarine"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "mukàjì ne mâmu",
+      "propuesta": "Plongée"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "mukàjì ne kaku",
+      "propuesta": "Satellite"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "muntu ne mulunda",
+      "propuesta": "Tshidimu tshipia"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "muntu ne cikòlò",
+      "propuesta": "Congélateur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "muntu ne ditùnga",
+      "propuesta": "Brume"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "muntu ne tâtu",
+      "propuesta": "Mayi makuatakane"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "muntu ne mukulu",
+      "propuesta": "Mer"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "mwânà ne dîkù",
+      "propuesta": "Comédie musicale"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "mwânà ne cimenga",
+      "propuesta": "Tablette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "mwânà ne mâmu",
+      "propuesta": "Ours brun"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "mwânà ne kaku",
+      "propuesta": "Risotto"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "mwânà ne mulùme",
+      "propuesta": "Cocotier"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "mulunda ne cikòlò",
+      "propuesta": "Mampa ma grillé"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "mulunda ne ditùnga",
+      "propuesta": "Pâtisserie"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "mulunda ne tâtu",
+      "propuesta": "Pâtissier"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "mulunda ne mukulu",
+      "propuesta": "Ours polaire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "mulunda ne mukàjì",
+      "propuesta": "Moniteur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "dîkù ne cimenga",
+      "propuesta": "Jean"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "dîkù ne mâmu",
+      "propuesta": "Zone humide"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "dîkù ne kaku",
+      "propuesta": "Jardin"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "dîkù ne mulùme",
+      "propuesta": "Kandolo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "dîkù ne muntu",
+      "propuesta": "Mpeta"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "mbwa ne mushipa",
+      "propuesta": "Courgette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "mbwa ne tshibiyibiyi",
+      "propuesta": "Musoneki"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "mbwa ne ngandu",
+      "propuesta": "Loup"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "mbwa ne kalulu",
+      "propuesta": "Poisson-globe"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "mbwa ne diyi",
+      "propuesta": "Clavier musical"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "nyao ne nyunyu",
+      "propuesta": "Macareux"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "nyao ne kabalu",
+      "propuesta": "Sapin"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "nyao ne nzolu",
+      "propuesta": "Sculpteur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "nyao ne ludimba",
+      "propuesta": "Explorateur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "nyao ne nyama",
+      "propuesta": "Projecteur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "mushipa ne tshibiyibiyi",
+      "propuesta": "Calzone"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "mushipa ne ngandu",
+      "propuesta": "Mutoto"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "mushipa ne kalulu",
+      "propuesta": "Kangujingunji"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "mushipa ne diyi",
+      "propuesta": "Piscine"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "mushipa ne mabele",
+      "propuesta": "Avenue"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "nyunyu ne kabalu",
+      "propuesta": "Détective"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "nyunyu ne nzolu",
+      "propuesta": "Budimi"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "nyunyu ne ludimba",
+      "propuesta": "Mulongi"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "nyunyu ne nyama",
+      "propuesta": "Portail"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "nyunyu ne mbwa",
+      "propuesta": "Embarcadère"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "tshibiyibiyi ne ngandu",
+      "propuesta": "Tique"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "tshibiyibiyi ne kalulu",
+      "propuesta": "Calmar"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "tshibiyibiyi ne diyi",
+      "propuesta": "Collier"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "tshibiyibiyi ne mabele",
+      "propuesta": "Beurre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "tshibiyibiyi ne nyao",
+      "propuesta": "Ditamba"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "kabalu ne nzolu",
+      "propuesta": "Tapis de souris"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "kabalu ne ludimba",
+      "propuesta": "Dipemena"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "kabalu ne nyama",
+      "propuesta": "Rapporteur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "kabalu ne mbwa",
+      "propuesta": "Chronomètre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "kabalu ne mushipa",
+      "propuesta": "Cafétéria"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ngandu ne kalulu",
+      "propuesta": "Autoportrait"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "ngandu ne diyi",
+      "propuesta": "Empereur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ngandu ne mabele",
+      "propuesta": "Dijiba"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ngandu ne nyao",
+      "propuesta": "Chêne vert"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "ngandu ne nyunyu",
+      "propuesta": "Extraterrestre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "mabele ne luepu",
+      "propuesta": "Tulipe"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "mabele ne losa",
+      "propuesta": "Marqueur"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "mabele ne tshiayi",
+      "propuesta": "Modem"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "mabele ne shokola",
+      "propuesta": "Football américain"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "mabele ne mamuma",
+      "propuesta": "Couverture"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "buitshi ne nsukadi",
+      "propuesta": "Chorizo"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "buitshi ne mampa",
+      "propuesta": "Thon"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "buitshi ne kafe",
+      "propuesta": "Anchois"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "buitshi ne oranje",
+      "propuesta": "Casserole"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "buitshi ne nyama",
+      "propuesta": "Pousse"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "luepu ne losa",
+      "propuesta": "Fauteuil"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "luepu ne tshiayi",
+      "propuesta": "Casquette"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "luepu ne shokola",
+      "propuesta": "Velouté"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "luepu ne mamuma",
+      "propuesta": "Navire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "luepu ne mâyi",
+      "propuesta": "Méchant"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "nsukadi ne mampa",
+      "propuesta": "Planche à voile"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "nsukadi ne kafe",
+      "propuesta": "Sashimi"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "nsukadi ne oranje",
+      "propuesta": "Nkuasa"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "nsukadi ne nyama",
+      "propuesta": "Burrito"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "nsukadi ne mabele",
+      "propuesta": "Gâteau"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "losa ne tshiayi",
+      "propuesta": "Taxi via application"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "losa ne shokola",
+      "propuesta": "Funiculaire"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "losa ne mamuma",
+      "propuesta": "Cintre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "losa ne mâyi",
+      "propuesta": "Padel"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "losa ne buitshi",
+      "propuesta": "Baromètre"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "mampa ne kafe",
+      "propuesta": "Bijou"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "mampa ne oranje",
+      "propuesta": "Raie"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "mampa ne nyama",
+      "propuesta": "Poivron"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "mampa ne mabele",
+      "propuesta": "Ginger ale"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "mampa ne luepu",
+      "propuesta": "Œufs brouillés"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "tshiayi ne shokola",
+      "propuesta": "Ngandu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "tshiayi ne mamuma",
+      "propuesta": "Pelleteuse"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "tshiayi ne mâyi",
+      "propuesta": "Fougère"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "tshiayi ne buitshi",
+      "propuesta": "Métro"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "tshiayi ne nsukadi",
+      "propuesta": "Saxophone"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "nzubu ne ciibi",
+      "propuesta": "Cerise"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "nzubu ne dîyì",
+      "propuesta": "Mukoko"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "nzubu ne nkwasa",
+      "propuesta": "Catamaran"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "nzubu ne mpeta",
+      "propuesta": "Balcon"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "nzubu ne tshilamba",
+      "propuesta": "Jupe"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "mukanda ne cibambalu",
+      "propuesta": "Biologiste"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "mukanda ne mesa",
+      "propuesta": "Jeu de société"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "mukanda ne môtô",
+      "propuesta": "Violoncelle"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "mukanda ne ordinatere",
+      "propuesta": "Geyser"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "mukanda ne tshintu",
+      "propuesta": "Ditanga"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ciibi ne dîyì",
+      "propuesta": "Basket"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ciibi ne nkwasa",
+      "propuesta": "Aquarium"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ciibi ne mpeta",
+      "propuesta": "Chacal"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "ciibi ne tshilamba",
+      "propuesta": "Sandale"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ciibi ne nzubu",
+      "propuesta": "Milk-shake"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
