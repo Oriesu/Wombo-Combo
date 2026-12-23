@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -726,11 +732,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Kehvasti läks: tee #### burpeed",
       "propuesta": "Kehvasti läks: tee #### burpee-harjutust."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Iga tiim saadab ühe esindaja ruumist välja. Siis peidab kumbki tiim oma liikmete peale 3 eset. Kinniseotud silmadega on esindajatel 2 minutit, et vastastiimi esemed üles leida.",
+      "propuesta": "Iga tiim saadab ühe esindaja ruumist välja. Siis peidab kumbki tiim oma liikmete keha külge 3 eset. Kinniseotud silmadega esindajatel on 2 minutit, et vastastiimi esemed üles leida. Võidab tiim, kes leiab rohkem esemeid."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Iga tiim valib kõige tugevamate reitega mängija. Esindajatel on 20 sekundit kükkide tegemiseks.",
+      "propuesta": "Iga tiim valib kõige paremate reitega mängija. Esindajatel on kükkide tegemiseks 20 sekundit. Võidab see, kes teeb kõige rohkem kükke."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Rohkemate piercing'utega tiim võidab.",
+      "propuesta": "Võidab tiim, kelle liikmetel on kokku kõige rohkem augustusi."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Esimene mängija, kes maja lemmiklooma paitab, võidab oma tiimile. Kui looma pole, paitage seda, kes teksti loeb.",
+      "propuesta": "Esimene mängija, kes maja lemmiklooma paitab, toob oma tiimile võidu. Kui looma pole, paitage seda, kes teksti loeb."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Mängija, kes suudab keelega nina puudutada, võidab oma tiimile.",
+      "propuesta": "Mängija, kes suudab keelega oma nina puudutada, toob oma tiimile võidu."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Esimene tiim, kes teeb grupiselfie, kus kõik teevad sama žesti, võidab.",
+      "propuesta": "Esimene tiim, kes teeb endast grupipildi, kus kõik teevad sama žesti, võidab."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Esimene mängija, kes näitab endast armsat lapsepõlvepilti, võidab oma tiimile.",
+      "propuesta": "Esimene mängija, kes näitab endast armsat lapsepõlvepilti, toob oma tiimile võidu."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Tiim, kes suudab koos laulda rohkem Eurovisioni refrääne, võidab.",
+      "propuesta": "Tiim, kes suudab koos laulda rohkem Eurovisiooni laulude refrääne, võidab."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Tõstke käsi, kes olid Wombo Combot enne tänast juba mänginud. Rohkemate kätega tiim võidab.",
+      "propuesta": "Tõstke käsi, kui olete Wombo Combot enne tänast juba mänginud. Rohkemate tõstetud kätega tiim võidab."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
