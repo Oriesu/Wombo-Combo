@@ -124,6 +124,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -1416,12 +1422,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Partyge keldińler: kim birinshi uyıqlap qaladı, kim alkogolden esinen tanadı hám kim party iyesi menen jatadı?",
       "propuesta": "Bárińiz otırısqa keldińler: kim birinshi uyıqlap qaladı, kim alkogolden záhárlenedi hám kim otırıs iyesi menen jatadı?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- hám sen qol uslasıp bir waqıtta 5 squat qılasız. Hár tómen túskenińde «oh, awa» deńler",
+      "propuesta": "----, ---- hám sen qol uslasıp bir waqıtta 5 ret otırıp-turasız. Hár tómen túskenińizde «oh, awa» deńler"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- hám ---- hár biri bir jewlik tawıp keledi. Bári aralastırıladı hám sen jep yamasa iship tawsasań",
+      "propuesta": "----, ----, ----, ---- hám ---- hár biri jewge bolatuǵın bir nárse tawıp keledi. Bári aralastırıladı, sen aralaspanı jep yamasa iship tawsatıwıń kerek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "30 sekund demıńdi uslap tur",
+      "propuesta": "30 sekund demińdi uslap tur"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Pútkil raund dawamında ---- aldında dizelep kompliment ayt",
+      "propuesta": "Pútkil raund dawamında dizelep turıp ---- ti maqta"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Bir shot sirke ish",
+      "propuesta": "Bir kishkene stakan sirke ish"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "---- niń arqasına súyip qálegen nárseńdi «sız». Ol ne ekenin tapqansha dawam et",
+      "propuesta": "---- niń arqasın súyip, qálegen súwretińdi sız. Ol ne ekenin tapqansha dawam et"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerine bir shapalaq uradı yamasa hár oyınshı ushın bir ret otırıp-turadı",
+      "propuesta": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerine bir shapalaq uradı, yamasa sen hár bir basqa oyınshı ushın bir ret otırıp-turasań"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Instagramdı ashqanda shıqqan birinshi súwretke «Uff, óte HOT» dep komment jaz",
+      "propuesta": "Instagramdı ashqanda shıqqan birinshi súwretke «Uff, qanday seksual!» dep pikir jaz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Tosattan bir storiyaga topar aytqan gáp penen juwap ber",
+      "propuesta": "Tosattan tańlaǵan qısqa múddetli járiyalawǵa topar aytqan gáp penen juwap ber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Bir qız hájetxanaǵa barmaqshı bolsa, barıp kelgenshe iyıǵıńda kóterip bar",
+      "propuesta": "Bir qız hájetxanaǵa barmaqshı bolsa, onı arqańa mindirip alıp bar hám alıp qayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Biletuǵın eń haqaretli prikolıńdı ayt",
+      "propuesta": "Biletuǵın eń haqaretli házilińdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Eń jaman jınıslıq tájiriybeńdi ayıp ber",
+      "propuesta": "Eń jaman jınıslıq tájiriybeńdi aytıp ber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Erotik túslerińniń birewin ayıp ber",
+      "propuesta": "Orgazm bolǵan erotik túslerińniń birewin aytıp ber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Doslarıńa klitordı qalay tabıw haqqında «master-klass» ót",
+      "propuesta": "Doslarıńa klitordı qalay tabıwdı úyret"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Instagramda shıqqan birinshi belgili emes adamnıń 5 postına layk bas",
+      "propuesta": "Instagramda shıqqan birinshi tanımalı emes adamnıń 5 súwretin unat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "«kayak» sózin kerisine háriplep ayt. Qıla almasań bir úlken stakan suw ish, qıla alsań da suw ish",
+      "propuesta": "«ata» sózin kerisine háriplep ayt. Qıla almasań bir stakan suw ish, qıla alsań da solay et"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "---- Instagram akkauntıńa bir storiy qoyıwı kerek. Oyın pitkenshe óshirme",
+      "propuesta": "---- Instagramdaǵı jeke betińe bir qısqa múddetli súwret járiyalasın. Oyın pitkenshe óshirme"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "Topar seni 20 sekund shımlap hám qıtıqlap tursın yamasa 30 sekund shıda. Qashıp qutılıw joq",
+      "propuesta": "Topar seni 20 sekund shımlap hám qıtıqlap tursın yamasa 30 sekund solay etsin. Qashıp qutılıw joq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Qálegen oyınshını jaman prikollar dueline shaqır. Birinshi kúlgen jeńiledi",
+      "propuesta": "Qálegen oyınshını jaman háziller jarısına shaqır. Birinshi kúlgen jeńiledi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "2 raund dawamında sen hám qarama-qarsıńdaǵı oyınshı ekińizge túsken tapsırmalardı birge orınlaysız",
+      "propuesta": "2 raund dawamında sen de, qarama-qarsıńdaǵı oyınshı da ekińizge túsken hár eki tapsırmanı orınlaysız"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "20 sekund dawamında qalǵanlar saǵan jeńil buyımlar atıp hám tiyip turıwı múmkin. Qashıwıń múmkin, biraq qarsı tura almaysań hám jasırıwǵa bolmaydı",
+      "propuesta": "20 sekund dawamında qalǵanlar saǵan buyımlar atıp, urıwı múmkin. Qasha alasań, biraq juwap retinde urıwǵa yamasa jasırınıwǵa bolmaydı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Bir raund oyınnıń kommentatorısan: bolıp atırǵan bárin túsindirip bar",
+      "propuesta": "Bir raund oyınnıń túsindiriwshisiseń: bolıp atırǵan bárin aytıp bar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Bir raund shepińdegi oyınshı hár sóylegeninde onıń atın qulaǵına seksual túrde sıbırla",
+      "propuesta": "Bir raund shepińdegi oyınshı hár sóylegeninde onıń atın qulaǵına seksual dawıs penen sıbırla"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
