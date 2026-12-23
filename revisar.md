@@ -186,6 +186,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -10648,12 +10654,712 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Meme, tshitu ngenza bualu ebu to: kuenzesha réseaux sociaux bua kumilakisa na voyages yanyi",
       "propuesta": "Tshitu ngenza mudimu ne réseaux sociaux bua kudileja bua ba voyages yanyi to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "mâyi",
+      "propuesta": "Lunyiki"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "dîba",
+      "propuesta": "Tshikowela"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "mutoto",
+      "propuesta": "Mukuna wa mabue"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "mvula",
+      "propuesta": "Accordéon"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "muanzankongolo",
+      "propuesta": "Munayi wa film"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "buloba",
+      "propuesta": "Aquarelle"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "mukuna",
+      "propuesta": "ADN"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "mâmu",
+      "propuesta": "Mayi"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "kaku",
+      "propuesta": "Aigle"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "mulùme",
+      "propuesta": "Ail"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "muntu",
+      "propuesta": "Tapis"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "mutu",
+      "propuesta": "Application"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "ditshu",
+      "propuesta": "Mushindi"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "dinu",
+      "propuesta": "Harpe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "tshianza",
+      "propuesta": "Architecte"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "mutshima",
+      "propuesta": "Récif"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "mbwa",
+      "propuesta": "Luoso"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "mushipa",
+      "propuesta": "Aspirateur"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "tshibiyibiyi",
+      "propuesta": "Astronaute"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "mabele",
+      "propuesta": "Astronome"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "luepu",
+      "propuesta": "Athlétisme"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "losa",
+      "propuesta": "Atome"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "kafe",
+      "propuesta": "Écouteurs"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "shokola",
+      "propuesta": "Bus"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "nzubu",
+      "propuesta": "Autruche"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "cikòlò",
+      "propuesta": "Avion"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ditùnga",
+      "propuesta": "Bactérie"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "mpeta",
+      "propuesta": "Baie"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "ciibi",
+      "propuesta": "Muena maja"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "mukanda",
+      "propuesta": "Ballet"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "mâyi ne kapia",
+      "propuesta": "Handball"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "mâyi ne ngondo",
+      "propuesta": "Bateau"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "mâyi ne butuku",
+      "propuesta": "Batterie de musique"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "mâyi ne tshipepele",
+      "propuesta": "Batterie électrique"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "mâyi ne dibue",
+      "propuesta": "Baseball"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "kapia ne dîba",
+      "propuesta": "Bibliothèque"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "kapia ne mutoto",
+      "propuesta": "Vélo"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "kapia ne mvula",
+      "propuesta": "Pompier"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "kapia ne buloba",
+      "propuesta": "Ditshitu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "kapia ne mukuna",
+      "propuesta": "Botte"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "dîba ne ngondo",
+      "propuesta": "Boxe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "dîba ne butuku",
+      "propuesta": "Écharpe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "dîba ne tshipepele",
+      "propuesta": "Kabalu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "dîba ne dibue",
+      "propuesta": "Cactus"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "dîba ne mbuwu",
+      "propuesta": "Kafe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "ngondo ne mutoto",
+      "propuesta": "Chaussette"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "ngondo ne mvula",
+      "propuesta": "Bulalu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "ngondo ne buloba",
+      "propuesta": "Lungonyonyi"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ngondo ne mukuna",
+      "propuesta": "Appareil photo"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "ngondo ne muanzankongolo",
+      "propuesta": "Camion"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "mutoto ne butuku",
+      "propuesta": "Maillot"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "mutoto ne tshipepele",
+      "propuesta": "Lukala"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "mutoto ne dibue",
+      "propuesta": "Kangourou"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "mutoto ne mbuwu",
+      "propuesta": "Buatu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "mutoto ne mukungulu",
+      "propuesta": "Cappuccino"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "butuku ne mvula",
+      "propuesta": "Dilandi"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "butuku ne buloba",
+      "propuesta": "Menuisier"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "butuku ne mukuna",
+      "propuesta": "Tshibila"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "butuku ne muanzankongolo",
+      "propuesta": "Château"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "butuku ne neje",
+      "propuesta": "Chocolat"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "mvula ne tshipepele",
+      "propuesta": "Chocolat ya kapya"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "mvula ne dibue",
+      "propuesta": "Imperméable"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "mvula ne mbuwu",
+      "propuesta": "Cyclisme"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "mvula ne mukungulu",
+      "propuesta": "Cerf"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "mvula ne mâyi",
+      "propuesta": "Cinéma"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "tshipepele ne buloba",
+      "propuesta": "Mukuba"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "tshipepele ne mukuna",
+      "propuesta": "Kalasa"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "tshipepele ne muanzankongolo",
+      "propuesta": "Motoka"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "tshipepele ne neje",
+      "propuesta": "Mulambi"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "tshipepele ne kapia",
+      "propuesta": "Noix de coco"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "buloba ne dibue",
+      "propuesta": "Fusée"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "buloba ne mbuwu",
+      "propuesta": "Coussin"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "buloba ne mukungulu",
+      "propuesta": "Cola"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "buloba ne mâyi",
+      "propuesta": "Tshilongelu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "buloba ne dîba",
+      "propuesta": "Bande dessinée"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "dibue ne mukuna",
+      "propuesta": "Commode"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "dibue ne muanzankongolo",
+      "propuesta": "Compas"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "dibue ne neje",
+      "propuesta": "Concert"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "dibue ne kapia",
+      "propuesta": "Console"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "dibue ne ngondo",
+      "propuesta": "Mot de passe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "mukuna ne mbuwu",
+      "propuesta": "Email"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "mukuna ne mukungulu",
+      "propuesta": "Rideau"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "mukuna ne mâyi",
+      "propuesta": "Croquette"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "mukuna ne dîba",
+      "propuesta": "Cahier"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "mukuna ne mutoto",
+      "propuesta": "Nkutu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "mbuwu ne muanzankongolo",
+      "propuesta": "Lubinga"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "mbuwu ne neje",
+      "propuesta": "Anniversaire"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "mbuwu ne kapia",
+      "propuesta": "Dauphin"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "mbuwu ne ngondo",
+      "propuesta": "Dentiste"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "mbuwu ne butuku",
+      "propuesta": "Désert"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "muanzankongolo ne mukungulu",
+      "propuesta": "Dilaya dia kuya"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "muanzankongolo ne mâyi",
+      "propuesta": "Dictionnaire"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "muanzankongolo ne dîba",
+      "propuesta": "Diplôme"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "muanzankongolo ne mutoto",
+      "propuesta": "Donut"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "muanzankongolo ne mvula",
+      "propuesta": "Dragon"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "mukungulu ne neje",
+      "propuesta": "Drone"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "mukungulu ne kapia",
+      "propuesta": "Douche"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "mukungulu ne ngondo",
+      "propuesta": "Dune"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "mukungulu ne butuku",
+      "propuesta": "Éclipse"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "mukungulu ne tshipepele",
+      "propuesta": "Nzevu"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
