@@ -126,6 +126,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -823,12 +829,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "ನಿನ್ನ ನೋಟನಲ್ಲಿ ನಿನಗೆ ಇಷ್ಟವಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
       "propuesta": "ನಿನ್ನ ದೇಹದಲ್ಲಿ ನಿನಗೆ ಇಷ್ಟವಾದ 3 ಭಾಗಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "ತನ್ನದೇ ಲೋಕದಲ್ಲಿ ಹೆಚ್ಚು ಕಳೆದುಹೋಗಿರುವವರು ಯಾರು?",
+      "propuesta": "ಸ್ವಲ್ಪ ತಲೆ ಕೆಟ್ಟವರ ಹಾಗೆ ಕಾಣುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಇನ್ಫ್ಲುವೆನ್ಸರ್ ಆಗೋ ನಾಟಕ ಹೆಚ್ಚು ಮಾಡುವವರು ಯಾರು?",
+      "propuesta": "ಸೋಶಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಶೋ-ಆಫ್ ಮಾಡುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "ಒಂಟಿ ಐಲ್ಯಾಂಡ್ನಲ್ಲಿ ಹಲವು ವರ್ಷ ಸರ್ವೈವ್ ಮಾಡಬಲ್ಲವರು ಯಾರು?",
+      "propuesta": "ಜನರಿಲ್ಲದ ದ್ವೀಪದಲ್ಲಿ ಹಲವು ವರ್ಷ ಬದುಕಬಲ್ಲವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "ರಿಯಾಲಿಟಿ ಶೋಗೆ ಹೋಗುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಇರುವವರು ಯಾರು?",
+      "propuesta": "Bigg Bossಗೆ ಹೋಗುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಇರುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "ಇನ್ನೂ ಸ್ಟಫ್ಡ್ ಆಟಿಕೆ ಹಿಡಿದು ಮಲಗುವವರು ಯಾರು?",
+      "propuesta": "ಇನ್ನೂ ಟೆಡ್ಡಿ ಬೇರ್ ಹಿಡಿದು ಮಲಗುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "40 ವರ್ಷದಾದರೂ ಪೋಷಕರು ಜೊತೆ ವಾಸಿಸುವವರು ಯಾರು?",
+      "propuesta": "40 ವರ್ಷದಾದರೂ ಪೋಷಕರ ಜೊತೆ ವಾಸಿಸುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಲೈಕ್‌ಗಳುಗೆ ಹೆಚ್ಚು ಹುಚ್ಚು ಇರುವವರು ಯಾರು?",
+      "propuesta": "ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಲೈಕ್‌ಗಳಿಗೆ ಹೆಚ್ಚು ಹುಚ್ಚು ಇರುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "ಬಾಲ್ಯದಲ್ಲಿ ಹೆಚ್ಚು ಭಯಾನಕವಾಗಿ ಕಾಣುತ್ತಿದ್ದವರು ಯಾರು?",
+      "propuesta": "ಬಾಲ್ಯದಲ್ಲಿ ಅತಿ ಕೆಟ್ಟದಾಗಿ ಕಾಣುತ್ತಿದ್ದವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "1980ರ ದಶಕದಲ್ಲಿ ಹುಟ್ಟಿದ್ದರೆ ಹೆಚ್ಚು ಖುಷಿಯಾಗಿರುತ್ತಿದ್ದವರು ಯಾರು?",
+      "propuesta": "80ರ ದಶಕದಲ್ಲಿ ಬದುಕಿದ್ದರೆ ಹೆಚ್ಚು ಖುಷಿಯಾಗಿರುತ್ತಿದ್ದವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ನಕ್ಷತ್ರ ಮೀನು ಹಾಗೆ ಬಿದ್ದುಕೊಳ್ಳುವವರು ಯಾರು?",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ಸ್ಟಾರ್‌ಫಿಶ್ ಹಾಗೆ ಕೈಕಾಲು ಚಾಚಿಕೊಂಡು ಸುಮ್ಮನೆ ಬಿದ್ದುಕೊಳ್ಳುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "ಇಲ್ಲಿಯವರೆಗೆ ಅತಿ ಹೆಚ್ಚು ಯೋನಿಗಳು ಲಿಕ್ ಮಾಡಿರುವವರು ಯಾರು?",
+      "propuesta": "ಇಲ್ಲಿಯವರೆಗೆ ಅತಿ ಹೆಚ್ಚು ಯೋನಿಗಳನ್ನು ನೆಕ್ಕಿದವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "ಇಲ್ಲಿಯವರೆಗೆ ಅತಿ ಹೆಚ್ಚು ಶಿಶ್ನಗಳು ಸಕ್ ಮಾಡಿರುವವರು ಯಾರು?",
+      "propuesta": "ಇಲ್ಲಿಯವರೆಗೆ ಅತಿ ಹೆಚ್ಚು ಲಿಂಗಗಳನ್ನು ಚೀಪಿದವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "ಅತಿ ದೊಡ್ಡದು ಇರಬಹುದಾದವರು ಯಾರು?",
+      "propuesta": "ಅತಿ ದೊಡ್ಡ ಲಿಂಗ ಇರಬಹುದಾದವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "ಚೀಟ್ ಆಗುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಇರುವವರು ಯಾರು?",
+      "propuesta": "ತಮ್ಮ ಪಾರ್ಟ್ನರ್‌ನಿಂದ ಮೋಸ ಹೋಗುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು ಇರುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "ಜಾಂಬಿ ಪ್ರಳಯನಲ್ಲಿ ಮೊದಲಿಗೆ ಸಾಯುವವರು ಯಾರು?",
+      "propuesta": "ಜಾಂಬಿ ದಾಳಿಯಲ್ಲಿ ಮೊದಲಿಗೆ ಸಾಯುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "ಮೆಸೇಜ್‌ಗಳುಗೆ ಅತಿ ಕಡಿಮೆ ರಿಪ್ಲೈ ಮಾಡುವವರು ಯಾರು?",
+      "propuesta": "ಮೆಸೇಜ್‌ಗಳಿಗೆ ರಿಪ್ಲೈ ಮಾಡದೇ ಇರುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ಅತಿ ಹೆಚ್ಚು ಕ್ಯಾಲೊರಿಗಳು ಬರ್ನ್ ಮಾಡುವವರು ಯಾರು?",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ಅತಿ ಹೆಚ್ಚು ಕ್ಯಾಲೊರಿ ಬರ್ನ್ ಮಾಡುವವರು ಯಾರು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "ಹೆಸರು ಬದಲಿಸಿ ಬೇರೆ ದೇಶದಲ್ಲಿ ನೆಲೆಸು ಆಗುವವರು ಯಾರು?",
+      "propuesta": "ಹೆಸರು ಬದಲಾಯಿಸಿಕೊಂಡು ಬೇರೆ ದೇಶದಲ್ಲಿ ನೆಲೆಸುವವರು ಯಾರು?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
