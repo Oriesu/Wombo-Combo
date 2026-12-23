@@ -3428,3 +3428,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Mongol cirílico (`mn_MN`)
 
 - Revisar interferencias `submissive`, `roleplay`, `retouch`, `notification`, `padding`, `trainer`, `fake account`, `group hug`, `clitoral suction toy`, `subscription`, `titjob`, `stalk хийж`, `flirt хийж`, `squat хий`, `vibrator хэрэглэж`; contextualizar los préstamos asentados en público joven, las siglas y las marcas. Detectar calcos semánticos: `жигнэмэг` cuando corresponde a cookies del navegador, `гутлын үдээс` para agujetas musculares, `өгүүллэг` para story de redes.
+
+### Manipuri / Meitei (`mni`)
+
+- Detectar transliteraciones latinas de vocabulario local pegadas a texto bengalí: `nakoŋ`, `nok-honba`, `thakpa pamliba`, `thugaihon-u`, `heijill-o`, `tai-hon-ganu`, `koir-o`, `chur-o`, `piro`. No son necesariamente préstamos ingleses; corregir la escritura y la expresión en contexto.
+- Revisar la mezcla de Meitei Mayek y escritura bengalí en una misma oración o baraja, además de intrusiones puntuales de otros alfabetos (p. ej. malayalam). No confundir una escritura válida de la lengua con un error universal: esta decisión se refiere al catálogo bengalí existente. Conservar marcas, siglas, títulos y préstamos técnicos genuinos.
