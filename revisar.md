@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          319
         ]
       ]
     },
@@ -534,12 +534,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 236,
       "original": "2-मिनट Maggi से भी कम टिके वाला 3 चीज बतावऽ",
       "propuesta": "2-मिनट मैगी से भी कम टिके वाला 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "टॉयलेट करते करे लायक 3 काम बतावऽ",
+      "propuesta": "पाखाना करत करे लायक 3 काम बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "3 छात्र विनिमय जगह बतावऽ जहाँ तोरा लागऽ हइ जादे सेक्स होई",
+      "propuesta": "पढ़ाई खातिर दोसरा देश जाए के 3 जगह बतावऽ जहाँ तोरा सबले जादे सेक्स मिले के उम्मीद हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "साल के 3 दिन बतावऽ जब तू पक्का नइ नहइबऽ",
+      "propuesta": "साल के 3 दिन बतावऽ जब तू नइ नहइबऽ, ई पक्का हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "3 पूरा देसी/छपरी किसिम नाम बतावऽ",
+      "propuesta": "3 छपरी किसिम के नाम बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "आपस में बिलकुल असंबंधित 3 शब्द बोलऽ",
+      "propuesta": "आपस में कोनो संबंध नइ रहे वाला 3 शब्द बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "अतियौन-आसक्त के साथ डेट करे के 3 समस्या बतावऽ",
+      "propuesta": "सेक्स के लत लागल आदमी के साथ डेट करे के 3 समस्या बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "3 पेशा बतावऽ जेकरा सोचके कल्पना आवऽ हइ",
+      "propuesta": "3 पेशा बतावऽ जेकर बारे में तोरा यौन कल्पना आवऽ हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "फुलावे वाला गुड़िया रखे के 3 कारण देऽ",
+      "propuesta": "फुलावे वाला सेक्स गुड़िया रखे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "तोर पार्टनर तोरा छोड़ना काहे नइ चाही—3 कारण देऽ",
+      "propuesta": "तोर पार्टनर तोरा काहे नइ छोड़े के चाही—3 कारण देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "जिनगी के 3 जरूरी महीने के सदस्यता बतावऽ",
+      "propuesta": "जिनगी में हर महीना जरूरी 3 सब्सक्रिप्शन बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "स्कूल में धोखा करे के 3 तरीका बतावऽ",
+      "propuesta": "स्कूल में नकल करे के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "शावर में हस्तमैथुन कर करे के 3 फायदा बतावऽ",
+      "propuesta": "शावर में हस्तमैथुन करे के 3 फायदा बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "3 जगह बतावऽ जहाँ «निषेध प्रवेश» संकेत होना चाही",
+      "propuesta": "3 जगह बतावऽ जहाँ «भीतर जाए के मनाही» वाला बोर्ड होना चाही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "स्ट्रिंग थ्योरी से भी कठिन समझावे वाला 3 चीज बतावऽ",
+      "propuesta": "स्ट्रिंग थ्योरी से भी कठिन समझावे वाला 3 बात बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "दैनिक धारावाहिक के अंत से भी जादे पहिले से बूझाए वाला 3 चीज बतावऽ",
+      "propuesta": "टीवी सीरियल के अंत से भी जादे पहिले से बूझाए वाला 3 चीज बतावऽ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    320
   ]
 }
 <!-- AUDIT-END -->
