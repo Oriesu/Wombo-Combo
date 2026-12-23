@@ -153,7 +153,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          49
+          99
         ]
       ]
     },
@@ -1643,12 +1643,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 47,
       "original": "We cara dawî kengê masturbasyon kir?",
       "propuesta": "Te cara dawî kengê masturbasyon kir?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Çend e ku tu li torên civakî yên exa xwe nenêrî?",
+      "propuesta": "Çiqas dem e ku tu li torên civakî yên evîndarê xwe yê berê nenêrî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Çîrokek bibêje; dikare rast be an derew. Lîstikvan divê texmîn bikin.",
+      "propuesta": "Çîrokek bibêje; dikare bi te qewimîbe an na. Lîstikvan divê texmîn bikin ka derew e an na."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Ji 1 heta 10, tu ji bo performansa xwe ya seksî çend puan dide xwe?",
+      "propuesta": "Ji 1 heta 10, dema seks dikî tu çend puanan didî xwe?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Hemû madeyên hişbir ku te ceribandine rêz bike.",
+      "propuesta": "Hemû madeyên hişbir ku te ceribandine rêz bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Te qet li cihê ku destşoyî nebû destşoyî kiriye? Li ku?",
+      "propuesta": "Te qet li cihê ku destşoyî nebû qeş kiriye? Li ku?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Te qet seks toy kirî? Kîjan?",
+      "propuesta": "Te qet pêlîstokeke seksî kirîye? Kîjan?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Te qet wet dream bi kesekî li vir re dîtiye?",
+      "propuesta": "Te qet xewneke şil bi kesekî li vir re dîtiye?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    50
+    100
   ]
 }
 <!-- AUDIT-END -->
