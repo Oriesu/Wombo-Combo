@@ -137,7 +137,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          79
+          133
         ]
       ]
     },
@@ -2439,12 +2439,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "Nuu ɓe a pɛli marriage first kɛ?",
       "propuesta": "Nuu ɓe a pɛli marriage file kɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Nuu ɓe a pɛli sleep kɛ class su?",
+      "propuesta": "Nuu ɓe a pɛli nyii class su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Nuu ɓe a pɛli stranger da friend kɛ party su?",
+      "propuesta": "Nuu ɓe a pɛli nɔya da barân kɛ party su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Nuu ɓe a pɛli fight su li?",
+      "propuesta": "Nuu ɓe a pɛli namu su li?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Nuu ɓe a pɛli bald kɛ?",
+      "propuesta": "Nuu ɓe a pɛli kpólaaŋ kɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Nuu ɓe a pɛli laugh moment nyɔ kɛtɛ su?",
+      "propuesta": "Nuu ɓe a pɛli yɛle moment nyɔ kɛtɛ su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Nuu ɓe a pɛli tattoo kɛ nuu daa ma ɓe a gɛɛ week 1 tɔnɔ?",
+      "propuesta": "Nuu ɓe a pɛli tattoo kɛ nuu laa ma ɓe a gɛɛ lɔku 1 tɔnɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "Nuu ɓe a pɛli li first nyii?",
+      "propuesta": "Nuu ɓe a pɛli li file nyii?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Nuu ɓe a pɛli arrest gɛ?",
+      "propuesta": "Nuu ɓe police-ŋai pɛli arrest kɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Nuu ɓe a pɛli child first ya?",
+      "propuesta": "Nuu ɓe a pɛli lôlon file ya?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Nuu ɓe a pɛli live e partner wɔ money ma?",
+      "propuesta": "Nuu ɓe a pɛli live e partner wɔ sɛŋ-kau ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Nuu ɓe a pɛli sugar baby kɛ?",
+      "propuesta": "Nuu ɓe a pɛli sugar lôkuro kɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Nuu ɓe a pɛli submissive kɛ sex time?",
+      "propuesta": "Nuu ɓe a pɛli submissive kɛ sex tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Nuu ɓe a pɛli Squid Game survive?",
+      "propuesta": "Nuu ɓe a pɛli Squid Pèle survive?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Nuu ɓe a pɛli problem gɛ e parent-ŋai da kula a kaa ɓɛ nyii?",
+      "propuesta": "Nuu ɓe a pɛli punishment gɛ a lee da a nân da kula a kaa ɓɛ nyii?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Nuu ɓe a pɛli week 2 tɔŋ nɔ message answer?",
+      "propuesta": "Nuu ɓe a pɛli lɔku 2 tɔŋ nɔ wèlêê fâa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Nuu ɓe a pɛli e kpɔ siŋ e toilet hug kɛi vomit ma?",
+      "propuesta": "Nuu ɓe a pɛli e kpɔ siŋ e kpó-pɛrɛ hug kɛi vomit ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Nuu ɓe a pɛli sex kɛ tamaa day 1 su?",
+      "propuesta": "Nuu ɓe a pɛli sex kɛ tamaa yele 1 su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Nuu ɓe a pɛli butt lɛlɛ ɓuri ya?",
+      "propuesta": "Nuu ɓe a pɛli kpála lɛlɛ ɓuri ya?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Nuu ɓe a pɛli parent-ŋai nɔ brother da sister?",
+      "propuesta": "Nuu ɓe a pɛli a lee da a nân nɔ brother da sister?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Nuu ɓe a pɛli sex kɛ teacher da nɔ grade lɛlɛ gɛ?",
+      "propuesta": "Nuu ɓe a pɛli sex kɛ sen-lé-nuu da nɔ grade lɛlɛ gɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Nuu ɓe a pɛli unwanted pregnancy gɛ?",
+      "propuesta": "Nuu ɓe a pɛli unwanted pregnancy gɛ loo a kɛ nuu gbɛtɛ ma nɔ plan fe?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Nuu ɓe a pɛli e self reality-show ya?",
+      "propuesta": "Nuu ɓe a pɛli e kpɔɔ reality-show ya?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Nuu ɓe a pɛli work kɛ farm ma?",
+      "propuesta": "Nuu ɓe a pɛli tii kɛ kpâlan ma?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    80
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
