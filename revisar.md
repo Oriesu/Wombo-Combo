@@ -67,3 +67,31 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - `rules[32]` non_ios: la frase final «Si la partida acaba se pueden vengar» omite la condición (si no se ha hecho el reto ajeno obligatorio) y quién puede vengarse. Aclarar la consecuencia en la fuente cuando se autorice su edición.
 - `verdades[21,101]` iOS y [21,103] non_ios: dos preguntas casi idénticas sobre la edad del primer beso; en non_ios la segunda sí añade una penalización. En iOS [27,39] también se repite la pregunta sobre el récord de masturbaciones en un día. Confirmar si las repeticiones son intencionales.
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "vuelta": 1,
+  "archivo": "game_data_es_RIOPLATENSE.json",
+  "base": "07d84648ff358fd58a87e184a767d7c98b7e769b",
+  "blobs": {
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "non_ios/game_data_es_RIOPLATENSE.json": "46735b1b4424b656a0ba4ce8155d95dddd2b288c",
+    "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "non_ios/game_data_en_world.json": "e32758b303fea166cd403c6f2ef7ce9f354e5e2b",
+    "ios/game_data_es_RIOPLATENSE.json": "ab246702b002cba6ea94554f500eb6db7b30b8a7"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
