@@ -182,6 +182,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
       ]
     }
   },
@@ -3391,11 +3397,431 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 163,
       "original": "Jos saisit 1 € jokaisesta ihmisestä, jonka kanssa olet säätänyt, mihin sinulla olisi juuri nyt varaa?",
       "propuesta": "Jos saisit euron jokaisesta ihmisestä, jonka kanssa olet pussaillut, mihin sinulla olisi juuri nyt varaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- tekee sinulle fritsun johonkin kohtaan kehoa, tai ota 3 hörppyä",
+      "propuesta": "Anna ---- tehdä sinulle fritsu hänen valitsemaansa kohtaan kehoa. Jos sitä ei tehdä, sinä otat 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- valitsee paikan ja ---- asennon. Ole siinä paikassa ja asennossa yhden kierroksen ajan, pukeutuneena ja laitettuna muiden päättämällä tavalla, tai ota 4 hörppyä",
+      "propuesta": "---- valitsee paikan ja ---- asennon. Pysy siellä siinä asennossa yhden kierroksen ajan muiden valitsemissa vaatteissa ja koristeluissa tai ota 4 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- kuiskaa kysymyksen korvaasi. Vastaa ääneen niin, että kaikki kuulevat. Sen, joka haluaa tietää kysymyksen, pitää juoda 5 hörppyä; sitten kysymys kuiskataan hänelle",
+      "propuesta": "---- kuiskaa sinulle kysymyksen. Vastaa ääneen kaikkien kuullen. Jokainen, joka haluaa tietää kysymyksen, ottaa 5 hörppyä, minkä jälkeen kuiskaat kysymyksen hänelle"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "Sinä ja ---- seisotte selät vastakkain ja esitätte puhelinseksiä. Jos ryhmä ei ole tyytyväinen suoritukseen, otatte 3 hörppyä",
+      "propuesta": "Sinä ja ---- seisotte selät vastakkain ja esitätte puhelinseksiä. Jos muut eivät hyväksy esitystä, otatte kumpikin 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ja ---- läimäyttävät sinua kukin kerran. Jaa heille sitten omalla päätökselläsi 1, 2 ja 3 hörppyä",
+      "propuesta": "----, ---- ja ---- läimäyttävät sinua kukin kerran. Määrää sitten jokaiselle haluamasi määrä: 1, 2 tai 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Haista paska: tyhjennä koko lasi",
+      "propuesta": "Pohjanmaan kautta: tyhjennä lasisi kerralla"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Juo ---- juoma",
+      "propuesta": "Tyhjennä ---- lasi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Arvaa jokaisen pelaajan kengännumero. Juo jokaisesta väärästä arvauksesta",
+      "propuesta": "Arvaa jokaisen pelaajan kengännumero. Ota 1 hörppy jokaisesta väärästä arvauksesta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Breakdanceaa tai ota 2 hörppyä",
+      "propuesta": "Tanssi breikkiä tai ota 2 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "Jokainen pelaaja valitsee sanan. Lähetä jollekulle viesti, jossa on kaikki sanat, tai juo 4 kulausta",
+      "propuesta": "Jokainen pelaaja valitsee sanan. Lähetä jollekulle kaikki nämä sanat sisältävä viesti tai ota 4 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Kaikki muut saavat purra sinua itse valitsemaansa kohtaan kehoa. Kieltäytyvä ottaa 3 hörppyä. Pysykää järkevissä rajoissa",
+      "propuesta": "Jokainen muu pelaaja puree sinua itse valitsemaansa kohtaan kehoa. Jokainen kieltäytyvä ottaa 3 hörppyä. Pysykää järkevissä rajoissa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Kaikki muut saavat läimäyttää sinua kerran itse valitsemaansa kohtaan kehoa. Jos kieltäydyt, ota 1 hörppy jokaista pelaajaa kohti",
+      "propuesta": "Anna jokaisen muun pelaajan läimäyttää sinua kerran itse valitsemaansa kohtaan kehoa tai ota 1 hörppy jokaista muuta pelaajaa kohti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Kaikki muut saavat nuolla sinua itse valitsemaansa kohtaan kehoa. Kieltäytyvä ottaa 3 hörppyä. Pysykää järkevissä rajoissa",
+      "propuesta": "Jokainen muu pelaaja nuolee sinua itse valitsemaansa kohtaan kehoa. Jokainen kieltäytyvä ottaa 3 hörppyä. Pysykää järkevissä rajoissa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Vaihda WhatsApp-profiilikuvaksesi muiden valitsema kuva loppuillaksi tai ota 4 hörppyä",
+      "propuesta": "Vaihda viestisovelluksesi profiilikuvaksi muiden valitsema kuva loppuillaksi tai ota 4 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Kirjoita ”Huhhuh, HOT” ensimmäisen kuvan alle, jonka näet avatessasi Instagramin",
+      "propuesta": "Kirjoita ”Huhhuh, kuuma!” ensimmäisen kuvan alle, joka tulee vastaan avatessasi käyttämäsi somepalvelun"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Vastaa satunnaiseen stooriin ryhmän päättämällä tavalla tai ota 3 hörppyä",
+      "propuesta": "Vastaa somessa näkyvään satunnaiseen tarinaan ryhmän päättämällä tavalla tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 54,
+      "original": "Laske 66:een kolmen välein. Jos teet virheen, juo",
+      "propuesta": "Laske kolmosen välein 66:een. Jos teet virheen, juo"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Kerro järkyttävin vitsi, jonka osaat, tai ota 2 hörppyä",
+      "propuesta": "Kerro loukkaavin vitsi, jonka osaat, tai ota 2 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Kerro yhdestä eroottisesta unestasi",
+      "propuesta": "Kerro muille yhdestä märästä unestasi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Tykkää viidestä kuvasta ensimmäiseltä ei-julkkikselta, joka tulee vastaan Instagramissa, tai ota 3 hörppyä",
+      "propuesta": "Tykkää somessa viidestä ensimmäisen vastaan tulevan tavallisen ihmisen kuvasta (ei julkkiksia) tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Tavaa sana ”kayak” takaperin. Jos epäonnistut, juo iso lasi vettä; jos onnistut, ota 3 hörppyä",
+      "propuesta": "Tavaa sana ”tutut” takaperin. Jos epäonnistut, juo iso lasi vettä; jos onnistut, ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Lähetä rakkaudentunnustus ensimmäiseen yksityiseen WhatsApp-chattiin, mutta ei perheenjäsenelle tai ryhmään, tai ota 4 hörppyä",
+      "propuesta": "Lähetä rakkaudentunnustus viestisovelluksesi keskustelulistan ensimmäiselle henkilölle, ei perheenjäsenelle eikä ryhmäkeskusteluun, tai ota 4 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Anna ---- julkaista stoori Instagram-tililläsi. Sen pitää pysyä näkyvissä pelin loppuun asti",
+      "propuesta": "Anna ---- julkaista tarina someprofiilissasi. Sen pitää pysyä näkyvissä pelin loppuun asti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Anna ---- pitää kättään pepullasi 7 sekunnin ajan. Jos jompikumpi kieltäytyy, ota 3 hörppyä",
+      "propuesta": "Anna ---- pitää kättään pepullasi 7 sekunnin ajan. Kumpikin kieltäytyvä ottaa 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Anna jonkun rikkoa kananmuna päällesi tai ota 3 hörppyä",
+      "propuesta": "Anna jonkun rikkoa kananmuna pääsi päällä tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Haasta valitsemasi pelaaja. Ensimmäisenä naurava tyhjentää lasinsa",
+      "propuesta": "Haasta valitsemasi pelaaja. Ensimmäisenä naurava tyhjentää lasinsa yhdellä kertaa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Sano kielensolmija täydellisesti tai ota 3 hörppyä",
+      "propuesta": "Sano kielenvääntäjä virheettömästi tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Yhden kierroksen ajan sinun ja ---- pitää pitää toisistanne kiinni tai ottaa 3 hörppyä",
+      "propuesta": "Sinun ja ---- pitää halata toisianne yhden kierroksen ajan tai otatte kumpikin 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Yhden kierroksen ajan pidä toinen käsi oikealla olevan pelaajan olkapäällä ja toinen jalka vasemmalla olevan pelaajan päällä. Jos irrotat, ota 4 hörppyä",
+      "propuesta": "Pidä yhden kierroksen ajan toinen käsi oikealla olevan pelaajan olkapäällä ja toinen jalka vasemmalla olevan pelaajan päällä. Jos kieltäydyt tai irrotat käden tai jalan, ota 4 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Olet yhden kierroksen ajan urheiluselostaja: kommentoi kaikkea mitä tapahtuu tai ota 2 hörppyä",
+      "propuesta": "Olet yhden kierroksen ajan selostaja: selosta kaikkea, mitä tapahtuu, tai ota 2 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Lopeta yhden kierroksen ajan jokainen lause sanoihin ”ja sen tietää Erkkikin”. Ota 1 hörppy aina kun unohdat",
+      "propuesta": "Lopeta yhden kierroksen ajan jokainen lause sanoihin ”ja sen tietävät marsilaisetkin”. Ota 1 hörppy aina kun unohdat"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Ryhmä julkaisee valitsemansa kuvan yhdellä sometililläsi. Jos kieltäydyt tai poistat sen, täytä lasisi ja tyhjennä se",
+      "propuesta": "Ryhmä julkaisee valitsemansa kuvan somesi tarinassa. Jos kieltäydyt tai poistat sen, täytä lasisi ja tyhjennä se"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Muut valitsevat videon. Jos pystyt katsomaan sen nauramatta, kaikki juovat. Jos naurat, sinä juot",
+      "propuesta": "Muut valitsevat videon. Jos pystyt katsomaan sen nauramatta loppuun asti, kaikki muut juovat. Jos naurat, sinä juot"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Lähetä WhatsApp-listasi kolmannelle henkilölle viesti ja ehdota seksiä, tai ota 3 hörppyä",
+      "propuesta": "Lähetä viestisovelluksesi keskustelulistan kolmannelle henkilölle viesti ja ehdota seksiä tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Lähetä seuraamispyyntö muiden valitsemalle yksityiselle Instagram-tilille. Jos sinut hyväksytään ennen pelin loppua, jaa 3 hörppyä",
+      "propuesta": "Lähetä seuraamispyyntö muiden valitsemalle yksityiselle sometilille. Jos pyyntö hyväksytään ennen pelin loppua, jaa 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Lähetä selfie eksällesi tai ota 3 hörppyä",
+      "propuesta": "Lähetä omakuva eksällesi tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Näytä 3 tapaa raapia persettä ilman käsiä",
+      "propuesta": "Esitä pantomiimina 3 tapaa raapia persettä ilman käsiä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Vedä freestyle-battle ----:a vastaan",
+      "propuesta": "Käy improvisoitu räppikisa pelaajaa ---- vastaan"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Anna ensimmäiselle löytämällesi esineelle käsipeliä 10 sekuntia",
+      "propuesta": "Esitä masturboivasi ensimmäistä löytämääsi esinettä 10 sekunnin ajan"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Haista ryhmän valitseman henkilön kainaloa",
+      "propuesta": "Haista ryhmän valitseman pelaajan kainaloita"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Freestyle-räppää 10 sekuntia",
+      "propuesta": "Improvisoi räppiä 10 sekuntia"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Nouse seisomaan ja esitä Amoria, joka ampuu nuolia kahta valitsemaasi pelaajaa kohti. Heidän pitää suudella tai ottaa 3 hörppyä",
+      "propuesta": "Nouse seisomaan ja esitä Amoria, joka ampuu nuolia kahta valitsemaasi pelaajaa kohti. Heidän pitää suudella toisiaan tai ottaa kumpikin 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Lähetä jollekulle WhatsApp-ääniviesti, jossa feikkaat parhaan orgasmin",
+      "propuesta": "Lähetä jollekulle ääniviesti viestisovelluksella ja teeskentele saavasi elämäsi parhaan orgasmin"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Lähetä seksikäs kuva ---- WhatsAppissa",
+      "propuesta": "Lähetä seksikäs kuva ---- viestisovelluksella"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Katso ---- silmiin ja keksikää vuorotellen mahdollisimman myötähäpeää aiheuttavia iskurepliikkejä. Ensimmäisenä naurava tai ideat loppuun käyttävä juo",
+      "propuesta": "Katso ---- silmiin ja lausukaa vuorotellen parhaita räppisäkeistöjä, jotka tiedätte. Ensimmäisenä naurava tai sanoissa takelteleva juo"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Näytä galleriasi 3 viimeisintä kuvaa",
+      "propuesta": "Anna muiden katsoa puhelimesi kuvagallerian kolme tuoreinta kuvaa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Toivo jotain realistista. Pelin loppuun asti muiden pitää huolehtia siitä, että toiveesi toteutuu",
+      "propuesta": "Toivo jotain realistista. Muiden pitää yrittää toteuttaa toiveesi ennen pelin loppua"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Työnnä peppu ulos 30 sekunniksi samalla kun ryhmä äänestää, onko sinulla iso perse. Jos ei, ota 2 hörppyä; jos kyllä, ota 3",
+      "propuesta": "Työnnä peppu ulos 30 sekunniksi samalla kun ryhmä äänestää, onko sinulla hyvä perse. Jos ei, ota 2 hörppyä; jos kyllä, ota 3"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Mene nelinkontin ja hauku kuin koira",
+      "propuesta": "Mene nelinkontin ja hauku kuin koiranpentu"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Julkaise galleriasi viimeisin kuva Instagramissa",
+      "propuesta": "Julkaise galleriasi viimeisin kuva käyttämässäsi somepalvelussa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Muut antavat sinulle #### läimäytystä takaraivoon; jokainen juomasi hörppy poistaa yhden läimäytyksen",
+      "propuesta": "Muut antavat sinulle #### kevyttä kopautusta takaraivoon; jokainen juomasi hörppy poistaa yhden kopautuksen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Valitse satunnainen Instagram-stoori ja julkaise oma, jossa matkit sitä mahdollisimman hyvin. Huomaakohan kukaan?",
+      "propuesta": "Matki mahdollisimman tarkasti satunnaista somessa näkyvää tarinaa omassa julkaisussasi. Huomaavatkohan muut?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Julkaise TikTok-video, jossa laulat ”Macarenaa”. Pidä se näkyvissä seuraavaan kierrokseen asti",
+      "propuesta": "Julkaise lyhyt video käyttämässäsi somepalvelussa, jossa laulat ”Macarenaa”. Pidä se näkyvissä seuraavaan kierrokseen asti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Kuiskaa viikonpäivät seksikkäällä äänellä vasemmalla puolellasi olevan pelaajan korvaan tai juo 3 kulausta",
+      "propuesta": "Kuiskaa viikonpäivät seksikkäällä äänellä vasemmalla puolellasi olevan pelaajan korvaan tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Kuiskaa vuoden kuukaudet seksikkäällä äänellä oikealla puolellasi olevan pelaajan korvaan tai juo 3 kulausta",
+      "propuesta": "Kuiskaa kuukaudet seksikkäällä äänellä oikealla puolellasi olevan pelaajan korvaan tai ota 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Lopeta jokainen lause sanaan ”vittu” yhden kierroksen ajan. Jos unohdat, juo!",
+      "propuesta": "Lopeta jokainen lause sanaan ”kamu” yhden kierroksen ajan. Jos unohdat, juo!"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Sinulla on yksi kierros aikaa ottaa kuvia yhdestä pelaajasta jäämättä kiinni. Jos onnistut, hän ottaa 2 hörppyä. Jos jäät kiinni, juot",
+      "propuesta": "Sinulla on yksi kierros aikaa ottaa kuvia toisesta pelaajasta hänen huomaamattaan. Jos onnistut, hän ottaa 2 hörppyä. Jos jäät kiinni, sinä otat ne"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "Sinä ja ---- teette vatsalihaksia 30 sekunnin ajan. Voittaja antaa häviäjälle haasteen",
+      "propuesta": "Sinä ja ---- teette istumaannousuja 30 sekunnin ajan. Voittaja antaa häviäjälle haasteen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "Sinä ja ---- pidätte muotinäytöksen. Huonommin catwalkilla kävelevä tekee ryhmän valitseman haasteen",
+      "propuesta": "Sinä ja ---- pidätte muotinäytöksen. Huonommin näytöslavalla kävelevä tekee ryhmän valitseman haasteen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Paska mäihä: tee #### burpeeta",
+      "propuesta": "Ei auta valittaa: tee #### yleisliikettä (burpeeta)"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
+    "equipos",
     0
   ]
 }
