@@ -149,7 +149,7 @@ const Map<String, String> _localeRouteGroups = <String, String>{
   'mg': 'en_MG',
   'mn_CN': 'mn_CN mn_Mong_CN',
   'mn_MN': 'mn_MN ug_Cyrl_MN',
-  'mnv': 'mnw_MM',
+  'mnw': 'mnw_MM',
   'ms_CC': 'ms_Arab_CC ms_CC',
   'ms_MY_SG_BN': 'bjn_MY bug_MY dtp_MY en_BN iba_MY jv_MY ms_Arab_BN ms_BN ms_MY ms_SG zmi_MY',
   'mt': 'en_MT',
