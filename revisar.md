@@ -2208,7 +2208,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 9,
       "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 Big Brother Naija؟",
-      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 𞤨𞤮𞤪𞤮𞤺𞤢𞤪𞤢𞤥 𞤼𞤫𞤤𞤫 𞤦𞤢𞤲𞤢 𞤄𞤭𞤺 𞤄𞤪𞤮𞤼𞤸𞤫𞤪؟"
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 𞤨𞤮𞤪𞤮𞤺𞤢𞤪𞤢𞤥 𞤼𞤫𞤤𞤫 𞤦𞤢𞤲𞤢 𞤄𞤭𞤺 𞤄𞤪𞤮𞤼𞤸𞤫𞤪 𞤐𞤢𞤭𞤶𞤢؟"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -5057,7 +5057,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 63,
       "original": "𞤅𞤨𞤫𞤤𞥆 '𞤳𞤢𞤴𞤢𞤳' 𞤫 𞤩𞤢𞥄𞤱𞤮. 𞤅𞤮 𞤢 𞤶𞤵𞥅𞤥𞤭𞥅, 𞤴𞤢𞤪𞤵 𞤳𞤢𞥄𞤧 𞤥𞤢𞤱𞤯𞤮 𞤲𞤣𞤭𞤴𞤢𞤥; 𞤧𞤮 𞤢 𞤬𞤫𞥅𞤱𞤭, 𞤴𞤢𞤪𞤵 𞥓",
-      "propuesta": "𞤂𞤭𞤥 𞤢𞤤𞤳𞤵𞤤𞤫 '𞤳𞤢𞤴𞤢𞤳' 𞤫 𞤩𞤢𞥄𞤱𞤮. 𞤅𞤮 𞤢 𞤶𞤵𞥅𞤥𞤭𞥅, 𞤴𞤢𞤪𞤵 𞤳𞤢𞥄𞤧 𞤲𞤣𞤭𞤴𞤢𞤥; 𞤧𞤮 𞤢 𞤬𞤫𞥅𞤱𞤭, 𞤱𞤢𞤯𞤪𞤵 𞤯𞤵𞤥 𞤳𞤢𞤣𞤭"
+      "propuesta": "𞤂𞤭𞤥 𞤢𞤤𞤳𞤵𞤤𞤫 '𞤢𞤲𞤢' 𞤫 𞤩𞤢𞥄𞤱𞤮. 𞤅𞤮 𞤢 𞤶𞤵𞥅𞤥𞤭𞥅, 𞤴𞤢𞤪𞤵 𞤳𞤢𞥄𞤧 𞤲𞤣𞤭𞤴𞤢𞤥; 𞤧𞤮 𞤢 𞤬𞤫𞥅𞤱𞤭, 𞤱𞤢𞤯𞤪𞤵 𞤯𞤵𞤥 𞤳𞤢𞤣𞤭"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -5099,7 +5099,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 72,
       "original": "𞤀𞤷𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤦𞤮𞤲𞥆 𞤫𞤺𞥆 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄",
-      "propuesta": "𞤀𞤷𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤦𞤮𞤲𞥆 𞤩𞤭𞤲𞥆𞤺𞤫𞤤 𞤺𞤫𞤪𞤼𞤮𞤺𞤢𞤤 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄"
+      "propuesta": "𞤀𞤷𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤦𞤮𞤲𞥆 𞤩𞤮𞤷𞥆𞤮𞥅𞤲𞤣𞤫 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -6107,7 +6107,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 228,
       "original": "𞤆𞤮𞤧𞤼 𞤾𞤭𞤣𞤫𞤮 𞤫 𞤚𞤭𞤳𞤚𞤮𞤳 𞤼𞤢𞤱𞤢 𞤢 𞤴𞤭𞤥𞤦𞤢 '𞤂𞤢 𞤃𞤢𞤷𞤢𞤪𞤫𞤲𞤢'. 𞤀𞤷𞥆𞤮 𞤯𞤵𞤥 𞤨𞤮𞤧𞤼 𞤸𞤢𞥄 𞤪𞤮𞤵𞤲𞤣 𞤺𞤢𞤪𞤮𞥅𞤱𞤮",
-      "propuesta": "𞤏𞤭𞤲𞥆𞤣𞤵 𞤱𞤭𞤣𞤫𞤱𞤮𞥅 𞤫 𞤚𞤭𞤳𞤚𞤮𞤳 𞤼𞤢𞤱𞤢 𞤢 𞤴𞤭𞤥𞤦𞤢 '𞤂𞤢 𞤃𞤢𞤷𞤢𞤪𞤫𞤲𞤢'. 𞤀𞤷𞥆𞤮 𞤯𞤵𞤥 𞤼𞤮𞤲 𞤸𞤢𞥄 𞤣𞤮𞤺𞥆𞤮𞤤 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤺𞤢𞤪𞤮𞥅𞤱𞤮"
+      "propuesta": "𞤏𞤭𞤲𞥆𞤣𞤵 𞤱𞤭𞤣𞤫𞤱𞤮𞥅 𞤪𞤢𞤩𞥆𞤮 𞤫 𞤶𞤢𞥄𞤩𞤲𞤭𞤪𞤺𞤢𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤥𞤢𞥄 𞤼𞤢𞤱𞤢 𞤢 𞤴𞤭𞤥𞤦𞤢 '𞤂𞤢 𞤃𞤢𞤷𞤢𞤪𞤫𞤲𞤢'. 𞤀𞤷𞥆𞤮 𞤯𞤵𞤥 𞤼𞤮𞤲 𞤸𞤢𞥄 𞤣𞤮𞤺𞥆𞤮𞤤 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤺𞤢𞤪𞤮𞥅𞤱𞤮"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -8606,7 +8606,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 390,
       "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤭𞤯𞤵𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤆𞤮𞤳𞤫𞤥𞤮𞤲 𞤼𞤪𞤢𞤭𞤲𞤫𞤪",
-      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤭𞤯𞤵𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤱𞤮 𞤆𞤮𞤳é𞤥𞤮𞤲"
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤭𞤯𞤵𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤱𞤮 𞤆𞤮𞤳𞤫𞤥𞤮𞤲"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -11924,7 +11924,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 183,
       "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤨𞤵𞤼𞤫𞥅",
-      "propuesta": "𞤤𞤭𞤯𞥆𞤭"
+      "propuesta": "𞤶𞤵𞥅𞤪𞤭"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -12078,7 +12078,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 205,
       "original": "𞤻𞤭𞥅𞤪𞤭 𞤢𞤥𞤫𞤲",
-      "propuesta": "𞤦𞤵𞤪𞤮𞥅𞤣𞤵"
+      "propuesta": "𞤦𞤵𞥅𞤪𞤵"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -13877,7 +13877,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorSimilares",
       "indice": 162,
       "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤲𞥋𞤦𞤮𞤣𞥆𞤭",
-      "propuesta": "𞤴𞤢𞥄𞤱𞤵𞤪"
+      "propuesta": "𞤯𞤢𞥄𞤲𞤭𞥅𞤯𞤢𞤥"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -14178,7 +14178,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorSimilares",
       "indice": 205,
       "original": "𞤻𞤭𞥅𞤪𞤭 𞤥𞤮𞤲",
-      "propuesta": "𞤦𞤵𞤪𞤮𞥅𞤣𞤵 𞤱𞤵𞤯𞥆𞤭𞤲𞤢𞥄𞤯𞤮"
+      "propuesta": "𞤦𞤵𞥅𞤪𞤵 𞤱𞤵𞤯𞥆𞤭𞤲𞤢𞥄𞤯𞤮"
     },
     {
       "ruta": "ios/game_data_ff_EAST.json",
@@ -16950,7 +16950,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 9,
       "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 Big Brother Naija؟",
-      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 𞤨𞤮𞤪𞤮𞤺𞤢𞤪𞤢𞤥 𞤼𞤫𞤤𞤫 𞤦𞤢𞤲𞤢 𞤄𞤭𞤺 𞤄𞤪𞤮𞤼𞤸𞤫𞤪؟"
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤴𞤭'𞤫𞥅𞤣𞤫 𞤫 𞤨𞤮𞤪𞤮𞤺𞤢𞤪𞤢𞤥 𞤼𞤫𞤤𞤫 𞤦𞤢𞤲𞤢 𞤄𞤭𞤺 𞤄𞤪𞤮𞤼𞤸𞤫𞤪 𞤐𞤢𞤭𞤶𞤢؟"
     },
     {
       "ruta": "non_ios/game_data_ff_EAST.json",
@@ -19918,7 +19918,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 85,
       "original": "𞤀𞤷𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤦𞤮𞤲𞥆 𞤫𞤺𞥆 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄 𞤱𞤢𞤤𞥆𞤢 𞤴𞤢𞤪𞤵 𞥓",
-      "propuesta": "𞤀𞤷𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤦𞤮𞤲𞥆 𞤩𞤭𞤲𞥆𞤺𞤫𞤤 𞤺𞤫𞤪𞤼𞤮𞤺𞤢𞤤 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄 𞤱𞤢𞤤𞥆𞤢 𞤴𞤢𞤪𞤵 𞥓"
+      "propuesta": "𞤀𞤷𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤦𞤮𞤲𞥆 𞤩𞤮𞤷𞥆𞤮𞥅𞤲𞤣𞤫 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄 𞤱𞤢𞤤𞥆𞤢 𞤴𞤢𞤪𞤵 𞥓"
     },
     {
       "ruta": "non_ios/game_data_ff_EAST.json",
@@ -24174,7 +24174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 390,
       "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤭𞤯𞤵𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤆𞤮𞤳𞤫𞤥𞤮𞤲 𞤼𞤪𞤢𞤭𞤲𞤫𞤪",
-      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤭𞤯𞤵𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤱𞤮 𞤆𞤮𞤳é𞤥𞤮𞤲"
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤭𞤯𞤵𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤱𞤮 𞤆𞤮𞤳𞤫𞤥𞤮𞤲"
     },
     {
       "ruta": "non_ios/game_data_ff_EAST.json",
@@ -27492,7 +27492,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 183,
       "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤨𞤵𞤼𞤫𞥅",
-      "propuesta": "𞤤𞤭𞤯𞥆𞤭"
+      "propuesta": "𞤶𞤵𞥅𞤪𞤭"
     },
     {
       "ruta": "non_ios/game_data_ff_EAST.json",
@@ -27646,7 +27646,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 205,
       "original": "𞤻𞤭𞥅𞤪𞤭 𞤢𞤥𞤫𞤲",
-      "propuesta": "𞤦𞤵𞤪𞤮𞥅𞤣𞤵"
+      "propuesta": "𞤦𞤵𞥅𞤪𞤵"
     },
     {
       "ruta": "non_ios/game_data_ff_EAST.json",
@@ -29445,7 +29445,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorSimilares",
       "indice": 162,
       "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤲𞥋𞤦𞤮𞤣𞥆𞤭",
-      "propuesta": "𞤴𞤢𞥄𞤱𞤵𞤪"
+      "propuesta": "𞤯𞤢𞥄𞤲𞤭𞥅𞤯𞤢𞤥"
     },
     {
       "ruta": "non_ios/game_data_ff_EAST.json",
@@ -29746,7 +29746,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorSimilares",
       "indice": 205,
       "original": "𞤻𞤭𞥅𞤪𞤭 𞤥𞤮𞤲",
-      "propuesta": "𞤦𞤵𞤪𞤮𞥅𞤣𞤵 𞤱𞤵𞤯𞥆𞤭𞤲𞤢𞥄𞤯𞤮"
+      "propuesta": "𞤦𞤵𞥅𞤪𞤵 𞤱𞤵𞤯𞥆𞤭𞤲𞤢𞥄𞤯𞤮"
     },
     {
       "ruta": "non_ios/game_data_ff_EAST.json",
@@ -30405,6 +30405,188 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤭𞤰𞥆𞤭",
       "propuesta": "𞤳𞤮𞤧𞤢𞤥 𞤣𞤭𞤤𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "𞤖𞤢𞥄𞤤 𞤺𞤵𞤪𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤥𞤵𞤥-𞤫𞤲",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤺𞤵𞤪𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤥𞤵𞤥-𞤫𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤬𞤮𞤼𞤢𞥄𞤤𞤭 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤬𞤮𞤼𞤢𞥄𞤤𞤭 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤱𞤭'𞤢𞤼𞤢𞥄 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤢𞥄 𞤲𞤣𞤫 𞤮𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤱𞤭'𞤢𞤼𞤢𞥄 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄 𞤲𞤣𞤫 𞤮𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤥𞤦𞤢𞥄𞤱𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿 𞤫 𞤶𞤵𞥅𞤯𞤫 𞤫 𞤳𞤮𞤨𞤨𞤭",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤥𞤦𞤢𞥄𞤱𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤶𞤵𞥅𞤯𞤫 𞤫 𞤳𞤮𞤨𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤲𞤢𞤲𞤢𞤼𞤢 𞤧𞤮 𞤴𞤵𞤥𞥆𞤢 𞤥𞤢𞥄 𞤱𞤢𞤯𞤭 𞤧𞤫𞤿 𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤩𞤢𞤣𞤵𞤣𞤫",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤲𞤢𞤲𞤢𞤼𞤢 𞤧𞤮 𞤴𞤵𞤥𞥆𞤢 𞤥𞤢𞥄 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤩𞤢𞤣𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "𞤖𞤢𞥄𞤤 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤼𞤢𞤼𞤭 𞤲𞤣𞤫𞤪 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤥𞤮𞤼𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤼𞤢𞤼𞤭 𞤲𞤣𞤫𞤪 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤥𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤢𞥄𞤴𞤫𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤢𞥄𞤴𞤫𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤴𞤭𞤯𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤴𞤭𞤯𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "𞤖𞤢𞥄𞤤 𞤬𞤫𞤼𞤭𞥃𞤫𞤧 𞤧𞤫𞤿 𞤼𞤢𞤼𞤭",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤴𞤭𞤯𞥆𞤫 𞤳𞤫𞥅𞤪𞤭𞥅𞤯𞤫 𞤼𞤢𞤼𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤰𞤢𞤥𞤣𞤫 𞤰𞤢𞤥𞤤𞤫 𞤲𞤣𞤫𞤪 𞤬𞤭𞤤𞤥 𞤱𞤢𞤤𞥆𞤢 𞤧𞤫𞤪𞤭𞤫𞤧؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤰𞤢𞤥𞤣𞤫 𞤰𞤢𞤥𞤤𞤫 𞤲𞤣𞤫𞤪 𞤬𞤭𞤤𞤥 𞤱𞤢𞤤𞥆𞤢 𞤧𞤫𞥅𞤪𞤭𞥅؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤫 𞤲𞤣𞤢𞥄𞤪𞤢 𞤳𞤢𞤥 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤫 𞤲𞤣𞤢𞥄𞤪𞤢 𞤳𞤢𞤥 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤫𞤥𞤼𞤵𞤣𞤫 𞤲𞤺𞤢𞤥 𞤥𞤭 𞤱𞤢𞤯𞤭 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤫𞤥𞤼𞤵𞤣𞤫 𞤲𞤺𞤢𞤥 𞤥𞤭 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "𞤖𞤢𞥄𞤤 𞤺𞤵𞤪𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤥𞤵𞤥-𞤫𞤲",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤺𞤵𞤪𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤥𞤵𞤥-𞤫𞤲"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤬𞤮𞤼𞤢𞥄𞤤𞤭 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤬𞤮𞤼𞤢𞥄𞤤𞤭 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤱𞤭'𞤢𞤼𞤢𞥄 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤢𞥄 𞤲𞤣𞤫 𞤮𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤱𞤭'𞤢𞤼𞤢𞥄 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄 𞤲𞤣𞤫 𞤮𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤥𞤦𞤢𞥄𞤱𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿 𞤫 𞤶𞤵𞥅𞤯𞤫 𞤫 𞤳𞤮𞤨𞤨𞤭",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤥𞤦𞤢𞥄𞤱𞤭 𞤦𞤮𞤲𞥆𞤵𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤶𞤵𞥅𞤯𞤫 𞤫 𞤳𞤮𞤨𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤲𞤢𞤲𞤢𞤼𞤢 𞤧𞤮 𞤴𞤵𞤥𞥆𞤢 𞤥𞤢𞥄 𞤱𞤢𞤯𞤭 𞤧𞤫𞤿 𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤩𞤢𞤣𞤵𞤣𞤫",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤲𞤢𞤲𞤢𞤼𞤢 𞤧𞤮 𞤴𞤵𞤥𞥆𞤢 𞤥𞤢𞥄 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤩𞤢𞤣𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "𞤖𞤢𞥄𞤤 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤼𞤢𞤼𞤭 𞤲𞤣𞤫𞤪 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤥𞤮𞤼𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤼𞤢𞤼𞤭 𞤲𞤣𞤫𞤪 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤥𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤢𞥄𞤴𞤫𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤢𞥄𞤴𞤫𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤴𞤭𞤯𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤴𞤭𞤯𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "𞤖𞤢𞥄𞤤 𞤬𞤫𞤼𞤭𞥃𞤫𞤧 𞤧𞤫𞤿 𞤼𞤢𞤼𞤭",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤴𞤭𞤯𞥆𞤫 𞤳𞤫𞥅𞤪𞤭𞥅𞤯𞤫 𞤼𞤢𞤼𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤰𞤢𞤥𞤣𞤫 𞤰𞤢𞤥𞤤𞤫 𞤲𞤣𞤫𞤪 𞤬𞤭𞤤𞤥 𞤱𞤢𞤤𞥆𞤢 𞤧𞤫𞤪𞤭𞤫𞤧؟",
+      "propuesta": "𞤖𞤮𞤤 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤢𞥄𞤱𞤣𞤫 𞤰𞤢𞤥𞤣𞤫 𞤰𞤢𞤥𞤤𞤫 𞤲𞤣𞤫𞤪 𞤬𞤭𞤤𞤥 𞤱𞤢𞤤𞥆𞤢 𞤧𞤫𞥅𞤪𞤭𞥅؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤫 𞤲𞤣𞤢𞥄𞤪𞤢 𞤳𞤢𞤥 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤫 𞤲𞤣𞤢𞥄𞤪𞤢 𞤳𞤢𞤥 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤫𞤥𞤼𞤵𞤣𞤫 𞤲𞤺𞤢𞤥 𞤥𞤭 𞤱𞤢𞤯𞤭 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤫𞤥𞤼𞤵𞤣𞤫 𞤲𞤺𞤢𞤥 𞤥𞤭 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮"
     }
   ],
   "siguiente": null
