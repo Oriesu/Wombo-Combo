@@ -62,3 +62,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Ewe — game_data_ee.json
 
 - Impostor: revisar únicamente las equivalencias descriptivas o préstamos de especies poco conocidas en el área lingüística (p. ej., emú, reno, koala, frailecillo y herón), y las distinciones técnicas de farmacia/botica y rotulador/marcador. Los 300 pares se reconstruyeron, sin duplicados. Referencias: [Peace Corps Togo](https://www.livelingua.com/peace-corps/Ewe/Ewe%20Course%20-2010.pdf) y [A. et al., nombres de animales en ewe](https://royalliteglobal.com/languages-and-literatures/article/view/906).
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_en_CAROLINE_MARSHALL.json",
+  "base": "c90f93cdc71fb6f4dcc0b00ebd544eab3ecf18d9",
+  "blobs": {
+    "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b",
+    "non_ios/game_data_en_CAROLINE_MARSHALL.json": "3b60bef8bf6cf732b8ec143a75dc2db2e4d4c771",
+    "ios/game_data_en_CAROLINE_MARSHALL.json": "d80f82506edcc096d7c045700b4f981401b653f4",
+    "ios/game_data_en_world.json": "54374a27d446d8cad9cde00ab3425abe00876bbc",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
