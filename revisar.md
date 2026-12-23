@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          204
+          254
         ]
       ]
     },
@@ -7018,12 +7018,362 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 204,
       "original": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བཞིན་དུ་འཁྲིག་པ་འབད མ་མྱོང་།",
       "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བཞིན་དུ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "ང་གིས་ནམ་ཡང་hookah དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆུ་དུང་གི་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་དང་གཅིག་ཁར་དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་དང་གཅིག་ཁར་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "ང་གིས་ནམ་ཡང་ཉེ་ཚན་དང་གཅིག་ཁར་དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེ་ཚན་དང་གཅིག་ཁར་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "ང་གིས་ནམ་ཡང་cannabis དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཀ་ན་བི་སི་སྨྱོ་རྫས་ཀྱི་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "I have never spent money to save myself a ridiculous amount of effort.",
+      "propuesta": "ང་གིས་ནམ་ཡང་འབད་བརྩོན་ཨ་ཙི་ཅིག་མ་འབད་ནིའི་དོན་ལུ་དངུལ་ཟད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་གོ་ལ་ལུ Nu. 40,000 ལས་མངམ་ཟད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་གོ་ལ་ལུ Nu. 40,000 ལས་མངམ་ཟད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "ང་གིས་ནམ་ཡང་ཟླཝ་གཅིག་ནང་ཟ་མ་ལས་ཆང་ལུ་དངུལ་མངམ་ཟད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླཝ་གཅིག་ནང་ཟ་མ་ལས་ཆང་ལུ་དངུལ་མངམ་ཟད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "ང་གིས་ནམ་ཡང་སྐད་སྦོམ་དྲགས་སྦེ་འཁྲིག་སྐད་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐད་སྦོམ་དྲགས་སྦེ་འཁྲིག་སྐད་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "I have never tapped something expecting it to work again.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཅིག་ལོག་ལཱ་འབད་འོང་མནོ་སྟེ་འཇམ་ཏོང་ཏོ་བརྡབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "ང་གིས་ནམ་ཡང་ལཱ་དཔོན་ལུ་སྐད་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་དཔོན་ལུ་སྐད་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "ང་གིས་ནམ་ཡང་porn video ཅིག favorites ནང་བཞག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་པར་བརྙན་ཅིག་དགའ་ཤོས་ཀྱི་ཐོ་ནང་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "I have never stored a grocery bag inside another grocery bag.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཚོང་ཁང་གི་ཁུག་མ་ཅིག་ཁུག་མ་གཞན་ཅིག་གི་ནང་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "I have never kept an empty box for months because \"it's sure to be useful for something.\"",
+      "propuesta": "ང་གིས་ནམ་ཡང་«ཅ་ལ་ག་ཅི་ཅིག་གི་དོན་ལུ་དགོ་འོང་» མནོ་སྟེ་སྒྲོམ་སྟོངམ་ཅིག་ཟླཝ་ལེ་ཤ་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "I have never talked to a pet as if they perfectly understood all my problems.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་དཀའ་ངལ་ག་ར་ལེགས་ཤོམ་སྦེ་ཧ་གོཝ་བཟུམ་སྦེ་ཁྱིམ་ནང་གསོ་བའི་སེམས་ཅན་ལུ་ཁ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "I have never taken 30 practically identical photos to end up uploading the first one.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཧ་ལམ་དྲན་འདྲ་བའི་པར་30 བཏབ་ཞིནམ་ལས་པར་དང་པ་རང་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་གྲྭ་ཡང་ན་སློབ་གྲྭ་ཆེ་བ་ནང་འཁྲིག་སྤྱོད་ག་ཅི་རང་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་གྲྭ་ཡང་ན་སློབ་གྲྭ་ཆེ་བ་ནང་འཁྲིག་སྤྱོད་ག་ཅི་རང་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "ང་གིས་ནམ་ཡང་nightclub གི་ཆབ་གསང་ནང་ཆ་རོགས་གསརཔ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་གི་ཆབ་གསང་ནང་ཆ་རོགས་གསརཔ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་འོ་བྱིན་ཚོད་བལྟ་དུས་རྒྱབ་བཤིག་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་འོ་བྱིན་ཚོད་བལྟ་དུས་རྒྱབ་བཤིག་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ཆད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ཆད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "ང་གིས་ནམ་ཡང་མཚོ་འགྲམ་ལུ་གཅེར་བུ་སྦེ་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཙང་ཆུའི་མཐའ་མར་གཅེར་བུར་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "ང་གིས་ནམ་ཡང་titjob བྱིན་ཡང་ན་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུ་མ་གཉིས་ཀྱི་བར་ན་ཕོ་མཚན་བཙུགས་ཏེ་འཁྲིག་སྤྱོད་འབད་མ་མྱོང་ཡང་ན་འབད་མ་བཅུག།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "ང་གིས་ནམ་ཡང་skydiving འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གནམ་གྲུ་ལས་གདུགས་དང་གཅིག་ཁར་མར་མཆོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "I have never done bungee jumping",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟམ་པ་གུ་རྐངམ་ལུ་ཐགཔ་བཏགས་ཏེ་མར་མཆོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "ང་གིས་ནམ་ཡང་sexting འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་པར་ཐོག་འཁྲིག་པའི་འཕྲིན་དང་པར་བརྗེ་སོར་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "ང་གིས་ནམ་ཡང་snowboarding འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གངས་ཁར་རྐངམ་གཉིས་ཤིང་ལེབ་གཅིག་གུ་བཏགས་ཏེ་བཤུད་རྩེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "ང་གིས་ནམ་ཡང་surfing འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱ་མཚོའི་རྦ་རླབས་གུ་པང་ལེབ་བཞག་སྟེ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་སྟོད་གཅེར་བུ་སྦེ་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་སྟོད་གཅེར་བུ་སྦེ་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 232,
+      "original": "ང་གིས་ནམ་ཡང་69 འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་69 འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "ང་གིས་ནམ་ཡང་སྐྱུག་རླུང་འགྲན་བསྡུར་ནང་འཛུལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྒྲེགས་པ་བཏོན་ནིའི་འགྲན་བསྡུར་ནང་འཛུལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "ང་གིས་ནམ་ཡང་Twitch གུ stream འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Twitch གུ་ཐད་བསྒྱུར་ལས་རིམ་སྟོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "ང་གིས་ནམ་ཡང་རིན་མ་སྤྲོད་པར་བྱོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རིན་མ་སྤྲོད་པར་བྱོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "ང་གིས་ནམ་ཡང་striptease འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཞབས་ཁྲ་རྐྱབ་བཞིན་དུ་གོ་ལ་ཕུད་ནིའི་འཁྲབ་སྟོན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "ང་གིས་ནམ་ཡང་མི་གསུམ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གསུམ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "I have never given a presentation without having previously read the slide that was assigned to me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལུ་ཕོག་མི་སྟོན་ཆའི་ཤོག་ལེབ་ཧེ་མ་མ་བཀླགས་པར་ངག་ཐོག་གསལ་སྟོན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "I have never taken a photo of food and when I finished taking it it was already cold.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མའི་པར་བཏབ་དེ་ཚར་བའི་སྐབས་ཟ་མ་གྱངམོ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "I have never taken a photo after training because for ten minutes it seemed like I was strong.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལུས་སྦྱོང་གི་ཤུལ་ལུ་སྐར་མ་10 རིང་རང་ཤུགས་ཅན་བཟུམ་མཐོངམ་ལས་པར་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ག་རའི་ཐོ་ཡིག་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ག་རའི་ཐོ་ཡིག་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་ད་རུང་འཐུང་ཚུགས་ནི་ལུ་རང་གིས་རང་སྐྱུག་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་ད་རུང་འཐུང་ཚུགས་ནི་ལུ་རང་གིས་རང་སྐྱུག་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་པ་ལས་བྱོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་པ་ལས་བྱོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ་སློབ་ཁང་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ་སློབ་ཁང་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་སློབ་ཁང་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་སློབ་ཁང་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "I have never gone to class just because they took roll call.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ནང་མིང་ཐོ་ལེན་ནིའི་དོན་ལུ་ཙམ་ཅིག་སློབ་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "I have never gone to do a procedure convinced that I had all the papers and I have been missing exactly the paper I needed.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡིག་ཆ་ག་ར་འབག་ཡོད་མནོ་སྟེ་ལས་དོན་ཅིག་འབད་བར་འགྱོཝ་ད་དགོ་མི་ཡིག་ཆ་དེ་རང་མེདཔ་འཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "ང་གིས་ནམ་ཡང་casino ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱན་རྩེ་སའི་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "ང་གིས་ནམ་ཡང་strip club ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཞབས་ཁྲ་རྐྱབ་བཞིན་དུ་གོ་ལ་ཕུད་མིའི་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "I have never gone to an exam depending more on faith than knowledge.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཤེས་བྱ་ལས་ལྷག་སྟེ་དད་པ་ལུ་བློ་གཏད་དེ་ཆོས་རྒྱུགས་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "ང་གིས་ནམ་ཡང་festival ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྤྲོ་སྟོན་ཆེན་མོ་ཅིག་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་རྐྱངམ་ཅིག་དོན་ལུ hotel ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་རྐྱངམ་ཅིག་གི་དོན་ལུ་མགྲོན་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "ང་གིས་ནམ་ཡང་རིན་རྩིས་འོང་དུས་གཞན་གྱིས་སྤྲོད་བཅུག་ནི་ལུ་ཆབ་གསང་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རིན་རྩིས་འོང་དུས་གཞན་གྱིས་སྤྲོད་བཅུག་ནི་ལུ་ཆབ་གསང་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལགཔ་བཀལ་ནི་གཙོ་བོ་སྦེ་གློག་བརྙན་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལགཔ་བཀལ་ནི་གཙོ་བོ་སྦེ་གློག་བརྙན་ལུ་འགྱོ་མ་མྱོང་།"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    205
+    255
   ]
 }
 <!-- AUDIT-END -->
