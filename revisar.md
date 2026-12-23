@@ -114,6 +114,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -2981,11 +2987,851 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Party hta shaga ai hte na mying a shawng letter hte hpaw ai hpan 3 la sa ra ai. Hpa la sa na?",
       "propuesta": "Pyaw ai poi kaw nang hpe shaga ai, na mying a shawng laika hte hpang ai hpan 3 la sa ra ai. Hpa la sa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Gara wa gaw n-gun yawm ai hta grau stupid rai na?",
+      "propuesta": "Gara wa gaw hpa mung n chye ai zawn rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Gara wa hpe kidnap galaw na chance grau nga ai?",
+      "propuesta": "Gara wa hpe kaga masha ni hkam la sa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Dead body hpe disappear shangun na garum ra yang shawng gara wa hpe phone shaga na?",
+      "propuesta": "Si ai masha a hkum hpe n mu shangun na garum ra yang shawng gara wa hpe phone shaga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Hypothetical robbery hta gara wa hpe hpa ten mung n bang na?",
+      "propuesta": "Lagu galaw na ngu myit shawn ai aten gara wa hpe hpa ten mung n bang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Social media hta gara wa gaw show-off grau galaw ai?",
+      "propuesta": "Internet hta gara wa gaw tinang a lu su hpan ni grau madun ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Ndai shana gara wa gaw gra drunk rai wa na?",
+      "propuesta": "Ndai shana gara wa gaw grai charu nang wa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "Gara wa prison shang na chance grau nga ai?",
+      "propuesta": "Gara wa hkring hku shang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Gara wa gaw deserted island hta ning law law nga lu na?",
+      "propuesta": "Gara wa gaw masha n nga ai panglai kap kaw ning law law nga lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Gara wa reality show hta pru na?",
+      "propuesta": "Big Brother zawn ai TV reality show kaw gara wa pru na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Gara wa ya mung soft toy hpe hpawt da nna yup ai rai na?",
+      "propuesta": "Gara wa ya mung hpan nam ai ma ginsup hpan hpe hpawt da nna yup ai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Gara wa morning kaw na alcohol lu nga sai rai na?",
+      "propuesta": "Gara wa shani hkying kaw na charu lu nga sai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Gara wa kiss grau kaja galaw ai?",
+      "propuesta": "Gara wa n-gup hte chyup ai hta grau kaja ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Gara wa car drive gra bad rai na?",
+      "propuesta": "Gara wa mawda shawng ai hta grau n kaja ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Gara wa circus hta job lu na?",
+      "propuesta": "Gara wa circus kaw bungli lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Gara wa gaw tinang hpe real hta na grau tsawm ai ngu myit ai?",
+      "propuesta": "Gara wa gaw tinang hpe teng ai hta grau tsawm ai ngu myit ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Gara wa joke tsun tim wa mi mung n hkrung shangun ai?",
+      "propuesta": "Gara wa gaw ngwi ga tsun tim kadai mung n ngwi na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Party aten gara wa disappear rai wa na?",
+      "propuesta": "Shana pyaw na sa ai aten gara wa n mu mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Gara wa «ndai shana n lu na» ngu tsun nna hpang de drunk rai wa na?",
+      "propuesta": "Gara wa «Ndai shana n lu na» ngu tsun nna hpang de charu nang mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Gara wa «ngai racist n rai, rai tim...» ngu ga hpaw na?",
+      "propuesta": "Gara wa «Ngai amyu kaga ni hpe n shadu, raitim...» ngu tsun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Gara wa world hpe control galaw na?",
+      "propuesta": "Gara wa mungkan ting hpe uphkang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Gara wa tinang a partner hpe grau miss galaw ai?",
+      "propuesta": "Gara wa tinang a tsawra ai wa hpe grau shachyen na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "70 ning hta gara wa gaw grau attractive rai na?",
+      "propuesta": "70 ning hta gara wa grau tsawm ai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Social media likes hpe gara wa grau serious la ai?",
+      "propuesta": "Internet hta masha ni ra ai ngu masat jaw ai hpe gara wa grau ahkyak da ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Ndai shana gara wa sex galaw na chance nga ai?",
+      "propuesta": "Ndai shana gara wa sex galaw lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Gara wa sex grau kaja galaw ai?",
+      "propuesta": "Yup hkum kaw gara wa sex grau kaja galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Gara wa sex gra bad galaw ai?",
+      "propuesta": "Yup hkum kaw gara wa sex grau n kaja galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Kasha aten gara wa gra awkward rai ai?",
+      "propuesta": "Ma rai nga ai aten gara wa grau n tsawm ai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Gara wa 1980s hta grau happy rai na?",
+      "propuesta": "Gara wa 1980 ning ni hta grau pyaw ai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Gara wa lottery win nna ticket hpe lost galaw na?",
+      "propuesta": "Gara wa lottery awng nna ticket hpe sum mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Gara wa «Hunger Games» hta win na?",
+      "propuesta": "Gara wa «The Hunger Games» hta awng na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Gara wa Olympic medal win na?",
+      "propuesta": "Gara wa Olympic medal lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Gara wa Paralympic medal win na?",
+      "propuesta": "Gara wa Paralympic medal lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Gara wa sex aten «starfish» zawn sha nga na?",
+      "propuesta": "Gara wa sex galaw nga ai aten panglai sumri zawn shingni n htawt ai hku sha nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Gara wa bed hta nsen gra kaba pru na?",
+      "propuesta": "Gara wa yup hkum kaw nsen grau kaba pru na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Gara wa oral sex grau kaja galaw ai?",
+      "propuesta": "Gara wa n-gup hte sex grau kaja galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Series shing n rai film yu ai ten gara wa question nsen n nga hku san nga ai?",
+      "propuesta": "Series shing n rai sumla ga yu nga ai aten gara wa ga san law law san nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Gara wa gra stupid question san na?",
+      "propuesta": "Gara wa hkam n mai ai ga san san na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Gara wa tinang a life hta vagina grau law hku lick galaw sai rai na?",
+      "propuesta": "Gara wa tinang a asak hkrung ai laman vagina grau law law lick galaw yu ai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Gara wa tinang a life hta penis grau law hku suck galaw sai rai na?",
+      "propuesta": "Gara wa tinang a asak hkrung ai laman penis grau law law chyup yu ai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Game shuru ai kaw na lu nga zawn pretend galaw nga ai wa gara?",
+      "propuesta": "Ginsup hpang ai kaw na lu nga ai zawn masu galaw nga ai wa gara?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Ndai week hta gara wa sex grau law galaw sai?",
+      "propuesta": "Ndai laban hta gara wa sex grau law galaw sai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Gara wa dating hta hkyak hkyak embarrassing rai wa na? Ndai shana luck nga yang revenge la u",
+      "propuesta": "Gara wa tsawra ai wa tam ai aten shara hkum lu na? Ndai shana gam nga nna hkrum lu yang bai chyam na ahkang lu na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Gara wa a private part grau kaba rai na?",
+      "propuesta": "Gara wa a penis grau kaba rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Gara wa party sa na lazy rai nna sa ngut yang nta n bai mayu na?",
+      "propuesta": "Gara wa pyaw na sa ai hpe zingri nga nna sa ngut yang nta n bai mayu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Gara wa hpe partner cheat galaw na chance nga ai?",
+      "propuesta": "Gara wa a tsawra ai wa kaga hte makoi sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Gara wa friend a partner hpe la kau na?",
+      "propuesta": "Gara wa manang a tsawra ai wa hpe la kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "+30°C hta mung «just in case» ngu jacket la sa na gara?",
+      "propuesta": "Shabrang 30°C rai tim «ma ra jang ra wa na» ngu kaba hpun la sa na gara?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Gara wa condom hpe always la sa ai?",
+      "propuesta": "Gara wa condom hpe aten shagu la sa ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Gara wa accidentally person langai hpe sat kau na?",
+      "propuesta": "Gara wa n myit ai hku masha langai hpe sat kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Gara wa ga shagu hta ex hpe bang tsun na?",
+      "propuesta": "Gara wa ga shagu hta moi tsawra lai wa sai wa a lam bang tsun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Zombie apocalypse hta shawng si na gara?",
+      "propuesta": "Zombie ni mungkan hpe rim yang shawng si na wa gara?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Horror film hta shawng si na gara?",
+      "propuesta": "Hkrit shangun ai sumla ga hta shawng si na wa gara?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Gara wa tinang a stupidity majaw si na?",
+      "propuesta": "Gara wa tinang a n chye ai lam majaw si na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Gara wa virgin hku si na?",
+      "propuesta": "Gara wa sex n galaw yu shi ai hku si na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Gara wa hpe drink langai bai ra dik ai?",
+      "propuesta": "Gara wa hpe lu na hpan langai bai ra ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Gara wa message hpe n htan ai?",
+      "propuesta": "Gara wa laika hpe n htan ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Gara wa conversation hta kaga ni hpe ga n jaw ai?",
+      "propuesta": "Gara wa ga tsun nga ai aten kaga ni hpe ga tsun ahkang n jaw ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Gara wa bed hta gra hkyak finish wa na?",
+      "propuesta": "Gara wa yup hkum kaw sex grai lawan ngut mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Gara wa underwear n hpun ai hku sa ai?",
+      "propuesta": "Gara wa kata bu hpun n bu ai hku sa ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Gara wa party hpang hpa mung n myit dum lu na?",
+      "propuesta": "Gara wa shana pyaw ai poi hpang hpa mung n myit dum lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Gara wa hpa ten mung married n rai na?",
+      "propuesta": "Gara wa hpa ten mung num la n rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Gara wa phone lost galaw na?",
+      "propuesta": "Gara wa phone sum mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Trip hta gara wa passport lost galaw na?",
+      "propuesta": "Nhtoi hkring ai aten shara kaga de sa yang gara wa passport sum mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Gara wa virginity hpe gra hpang hta sha lose galaw na?",
+      "propuesta": "Gara wa hpang jahtum kaw sha shawng lang sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Gara wa cheat galaw na?",
+      "propuesta": "Gara wa tsawra ai wa nga nga kaga hte makoi sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Gara wa kasha hpe series, film shing n rai video-game character a mying jaw na?",
+      "propuesta": "Gara wa kasha hpe sumla ga, series shing n rai video ginsup kaw na masha a mying jaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Gara wa shawng party sa na ngu propose galaw nna hpang de tinang lazy rai wa na?",
+      "propuesta": "Gara wa shawng pyaw na sa ga ngu tsun nna hpang de tinang zingri wa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Gara wa condom hpe reuse galaw na?",
+      "propuesta": "Gara wa condom hpe bai lang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Gara wa ndai kaw nga ai wa langai a nu shing n rai wa hte yup na?",
+      "propuesta": "Gara wa ndai kaw nga ai wa langai a nu shing n rai wa hte sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Gara wa plan hpa rai tim «sa na» ngu htan na?",
+      "propuesta": "Gara wa sa na lam hpa rai tim «sa ga» ngu htan na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Gara wa mying galai nna kaga mungdan de move sa na?",
+      "propuesta": "Gara wa mying galai nna kaga mungdan de nga na sa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Gara wa shawng married rai na?",
+      "propuesta": "Gara wa shawng num la rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Gara wa nun rai wa na?",
+      "propuesta": "Gara wa hpung nu rai wa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Gara wa stripper rai wa na?",
+      "propuesta": "Gara wa bu hpun raw nna htawt ai wa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "Gara wa public hta hpun palaw raw kau na?",
+      "propuesta": "Gara wa masha ni a shawng kaw bu hpun raw kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Gara wa class hta yup wa na?",
+      "propuesta": "Gara wa jawng hta yup mat wa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Gara wa party hta n chye ai wa hte hkyak hkyak friend rai wa na?",
+      "propuesta": "Gara wa shana pyaw na sa nna n chye ai masha hte ahkyak sha manang rai wa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "Gara wa famous rai wa na?",
+      "propuesta": "Gara wa mying kaba rai wa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Gara wa casino hta rich rai wa na?",
+      "propuesta": "Gara wa casino kaw sut masa kaba tai wa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Gara wa genital piercing galaw na?",
+      "propuesta": "Gara wa sex hkum shara kaw piercing bang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Gara wa a condom ni n jai shi ai hta expiry wa na?",
+      "propuesta": "Gara wa a condom ni n lang yu shi ai hta aten hkrit mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Gara wa secret hpe accidentally tsun kau na?",
+      "propuesta": "Gara wa makoi da ai lam hpe n myit ai hku tsun kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Gara wa hpan shagu hpe believe hkyak galaw ai?",
+      "propuesta": "Gara wa hpan shagu hpe hkyak sha kam ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Gara wa public hta masturbate galaw na?",
+      "propuesta": "Gara wa masha ni a shawng kaw masturbate galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Gara wa fight hta shang na?",
+      "propuesta": "Gara wa gasat ai lam hta shang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Gara wa kaga ni a birthday malap na?",
+      "propuesta": "Gara wa kaga ni a shangai nhtoi malap na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Gara wa partner a birthday malap na?",
+      "propuesta": "Gara wa tsawra ai wa a shangai nhtoi malap na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Gara wa a hair shawng hkrat shuru na?",
+      "propuesta": "Gara wa a kara shawng hkrat ngut na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Gara wa n hkrak ai time hta hkrung kau na?",
+      "propuesta": "Gara wa n hkrak ai aten hta ngwi kau na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Gara wa week langai sha chye ai person a mying hpe tattoo galaw na?",
+      "propuesta": "Gara wa laban langai sha chye ai masha a mying hpe tattoo galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Gara wa fart galaw nna «ngai n rai» ngu tsun na?",
+      "propuesta": "Gara wa fart galaw nna «Ngai n rai» ngu tsun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Gara wa adopted rai na?",
+      "propuesta": "Gara wa kaga masha ni la nna kasha hku shangai da ai wa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Gara wa brothel a VIP customer rai na?",
+      "propuesta": "Gara wa sex dut ai nta kaw VIP mari lu ai wa tai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Gara wa partner hpe gra control galaw ai?",
+      "propuesta": "Gara wa tsawra ai wa hpe grau uphkang mayu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Gara wa arrest rai na?",
+      "propuesta": "Gara wa hpe police ni rim la na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Gara wa traitor rai na?",
+      "propuesta": "Gara wa tsawra ai wa nga tim kaga hte makoi sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Gara wa partner a gumhpraw hte nga na?",
+      "propuesta": "Gara wa tsawra ai wa a gumhpraw hte nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Gara wa poor rai wa na?",
+      "propuesta": "Gara wa gumhpraw n nga ai wa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Gara wa kiss shawng jahtum second hta hprawng kau ai professional rai na?",
+      "propuesta": "Gara wa n-gup hte chyup la na shawng jahtum aten hprawng kau chye ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Gara wa sugar baby rai na?",
+      "propuesta": "Gara wa sut masa kaba ai masha hte gumhpraw majaw tsawra lam nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Gara wa sex aten submissive rai na?",
+      "propuesta": "Gara wa sex galaw ai aten kaga wa a ga hpe madat ai wa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Gara wa secret obsessive maniac rai na?",
+      "propuesta": "Gara wa makoi da ai hku hpan shagu hpe myit hkrit nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Gara wa kaga ni photo hta n tsawm tim social media hta post galaw na?",
+      "propuesta": "Gara wa kaga ni sumla kaw n tsawm tim internet hta shadang da na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Ndai shana ndai kaw nga ai majaw gara wa hpe nu-wa ni grau scold galaw na?",
+      "propuesta": "Ndai shana ndai kaw nga ai majaw gara wa hpe nu-wa ni grau hkan hte tsun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Gara wa message hpe week 2 hpang sha htan na?",
+      "propuesta": "Gara wa laika hpe laban lahkawng hpang sha htan na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Nang toilet hpe hpawt nga ai ten gara wa nang hpe garum na?",
+      "propuesta": "Nang toilet hpe hpawt da nna n-gup kaw na lusha hkru kau nga ai aten gara wa nang hpe garum na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Gara wa club langai hta ban da sai rai na?",
+      "propuesta": "Gara wa hpe shana ginsup shara langai kaw hkum shang ngu tsun da sai rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Gara wa hta pubic hair grau law nga ai?",
+      "propuesta": "Gara wa hta sex hkum shara na hpun grau law nga ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Gara wa a ass grau tsawm ai?",
+      "propuesta": "Gara wa a dang grau tsawm ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Gara wa a nu-wa ni shada relative rai na?",
+      "propuesta": "Gara wa a nu-wa lahkawng gaw shada kanau rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Gara wa a music taste gra bad rai ai?",
+      "propuesta": "Gara wa n kaja ai mahkawn ni hpe grau ra ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Gara wa hta sexual dysfunction problem nga na?",
+      "propuesta": "Gara wa sex galaw na yak hkak nga na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Gara wa n tsawm ai person hte yup na?",
+      "propuesta": "Gara wa n tsawm ai masha hte sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Gara wa grade shatsaw na matu teacher hte yup na?",
+      "propuesta": "Gara wa jawng masat shatsaw na matu sara hte sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Gara wa hta unplanned pregnancy byin na?",
+      "propuesta": "Gara wa myit n shawn ai hku kasha hkam la na shing n rai kaga wa hpe kasha hkam la shangun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Gara wa partner hte shawng breakup galaw na?",
+      "propuesta": "Gara wa tsawra ai wa hte shawng daw hka mat na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Ndai shana gara wa vomit galaw nna ngut na?",
+      "propuesta": "Ndai shana gara wa n-gup kaw na lusha hkru kau nna ngut na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Gara wa farm hta work galaw na?",
+      "propuesta": "Gara wa dum hta bungli galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Gara wa club sa nna dance hpa mung n galaw na?",
+      "propuesta": "Gara wa shana ginsup shara kaw sa nna hpa mung htawt n galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Gara wa ex hpang bai wa na?",
+      "propuesta": "Gara wa moi tsawra lai wa sai wa hte bai rau nga na?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
