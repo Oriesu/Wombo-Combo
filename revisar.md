@@ -234,7 +234,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          185
+          242
         ]
       ]
     }
@@ -12909,12 +12909,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 185,
       "original": "Mekola film célèbre. Moto ya liboso koyeba apesa ba gorgées 3",
       "propuesta": "Mekola film oyo eyebani mingi. Moto ya liboso koyeba apesa ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Improviser rap ya secondes 10",
+      "propuesta": "Bimisa rap ya secondes 10 na makanisi na yo kaka"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Bobongola chemise na yo na ya moto ya genre mosusu, to mela ba gorgées 3",
+      "propuesta": "Bongola T-shirt na yo na ya moto ya sexe mosusu, to mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Kanisa lisolo mpo na mosani ya mopanzi na yo ya mobali, to mela ba gorgées 3",
+      "propuesta": "Bimisa lisolo moko mpo na mosani oyo azali na droite na yo, to mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Moto ya loboko na yo ya mobali apona elamba moko oyo okolongola",
+      "propuesta": "Mosani oyo azali na droite na yo apona elamba moko oyo okolongola"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Bwaka coin. Soki pile ebimi, mela ba gorgées 4. Soki face ebimi, mela 5. Chance na yo",
+      "propuesta": "Bwaka pièce ya mbongo. Soki pile ebimi, mela ba gorgées 4. Soki face ebimi, mela 5. Ezali bongo"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Telemá mpe mekola Cupidon azali kobwaka ba flèches na basani mibale oyo oponi. Basengeli kopesana kiss to komela ba gorgées 3",
+      "propuesta": "Telemá mpe mekola Cupidon azali kobwaka ba flèches na basani mibale oyo oponi. Basengeli kopesana lipwepwe to komela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Benga numéro ya hasard mpe senga pizza. Koba ata soki balobi ozangi numéro",
+      "propuesta": "Benga numéro moko ya hasard mpe senga pizza. Koba ata soki balobi ete obungi numéro"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Tondisa monoko na liquide moko; okoki komela to kobwaka nsɔi te tii tour na yo ekoya lisusu",
+      "propuesta": "Tondisa monoko na liquide moko; okoki komela to kobwaka nsɔi te tii ngala na yo ezonga"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mimique! Mekola fraze oyo mpo basusu bakanisa: kolamuka na érection",
+      "propuesta": "Mimique! Mekola fraze oyo mpo basusu bayeba yango: kolamuka na érection"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Mimique! Mekola fraze oyo mpo basusu bakanisa: kolembola testicule",
+      "propuesta": "Mimique! Mekola fraze oyo mpo basusu bayeba yango: kolembola testicule"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mimique! Mekola fraze oyo mpo basusu bakanisa: kolata capote",
+      "propuesta": "Mimique! Mekola fraze oyo mpo basusu bayeba yango: kolata capote"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Talana na miso na ---- mpe, moto na moto, boloba ba phrases ya rumba to ndombolo ya séduction. Moto ya liboso koseka to kozanga idée amela",
+      "propuesta": "Talana na miso na ---- mpe, na ngala na ngala, boloba bafraze na bino ya malamu koleka ya rumba to ndombolo ya séduction. Moto ya liboso koseka to kobunga amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Talá likolo, tia carte na front mpe salá ete ekóma na monoko sans maboko. Soki ekweyi, mela",
+      "propuesta": "Talá likolo, tia carte na elongi ya likolo mpe salá ete ekóma na monoko kozanga kosalela maboko. Soki ekweyi, mela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Lokola ozali allergique na alcool mpe lolemo na yo evimbi: jouer tour moko na lolemo libanda, to mela ba gorgées 5",
+      "propuesta": "Emonani lokola ozali allergique na alcool mpe lolemo na yo evimbi. Sakana ngala moko na lolemo libanda, to mela ba gorgées 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Bina ndombolo très proche na mosani ya mopanzi na yo ya mobali, to mela ba gorgées 3",
+      "propuesta": "Bina ndombolo na masoko pene mpenza na mosani oyo azali na droite na yo, to mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Kota na quatre pattes mpe mela mai oyo mosani apesi yo na maboko na ye, to mela ba gorgées 5",
+      "propuesta": "Kita na maboko mpe na mabɔlɔngɔ mpe mela mai oyo mosani apesi yo na maboko na ye, to mela ba gorgées 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Kota na quatre pattes mpe ganga lokola mbwa",
+      "propuesta": "Kita na maboko mpe na mabɔlɔngɔ mpe ganga lokola mbwa ya moke"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Salela moto oyo verre na ye ezali vide koleka boisson lokola barman",
+      "propuesta": "Salela moto oyo verre na ye ezali pene ya kozala vide koleka boisson lokola ozali barman"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    186
+    243
   ]
 }
 <!-- AUDIT-END -->
