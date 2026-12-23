@@ -172,7 +172,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          177
         ]
       ]
     },
@@ -2908,12 +2908,425 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 89,
       "original": "Mwaatonko onyoonyela minwe sa mutthu?",
       "propuesta": "Mwaatonko ophoota manawu a mutthu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Zombie apocalypse: player taani ana bunker, pani onakhwa yoopacerya, ni pani onapaka sexo ni zombie?",
+      "propuesta": "Mazombi anniphiyani: mutthu taani a othweela orina bunker, pani onakhwa yoopacerya, ni pani onarupihana ni zombi?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Mwaalivelaka parceiro anyu akhala ocheat ni best friend anyu?",
+      "propuesta": "Mwaamuhiyeryaka parceiro anyu akhala aarupihanne ni mpatthani anyu oophentiwa vanceene?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Mwaari porn star, stage name anyu yaakhala taani?",
+      "propuesta": "Mwaari actor a porno, nsina nanyu na muteko naakhala taani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Mwaabeijiwe yoopacerya ni iyaakha sikavi?",
+      "propuesta": "Mwaaphootanne yoopacerya ni iyaakha sikavi?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Exeeni yoocereya vanceene mwaatonko opaka mu party?",
+      "propuesta": "Exeeni yoocereya vanceene mwaatonko opaka mu festa?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Exeeni yoonyaruwiha vanceene mwaatonko opaka mwaari drunk?",
+      "propuesta": "Exeeni ya ehaaya vanceene mwaatonko opaka mwaari moohapala?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Exeeni yoohiloka vanceene mwaatonko ovekiwa opaka mu cama?",
+      "propuesta": "Exeeni yoohiloka vanceene mwaatonko ovekiwa opaka va olili?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Exeeni yoonyaruwiha vanceene pooti okhala mu browser history anyu?",
+      "propuesta": "Exeeni ya ehaaya vanceene pooti ophwanyiwa mu histórico ya internet anyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Exeeni yoonyaruwiha vanceene yaakhumelenleni mu sexo?",
+      "propuesta": "Exeeni ya ehaaya vanceene yaakhumelenleni murupihanaka?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Exeeni eni turn on nyu vanceene?",
+      "propuesta": "Exeeni enivahani ntthuno vanceene?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Etthu taani yookiserya mwaiviile? Mwaapaka sai?",
+      "propuesta": "Etthu taani yookiserya mwaaiyile? Mwaapaka sai?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Munapaka exeeni akhala muchuwile boss anyu oniphentani?",
+      "propuesta": "Munapaka exeeni akhala muchuwile chefe anyu oniphentani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Munapaka exeeni akhala mwakumana ni mama anyu mu club?",
+      "propuesta": "Munapaka exeeni akhala mwakumana ni maai anyu mu discoteca?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Munapaka exeeni akhala mwarumiha nude mu grupo ya escola/trabalho mwaahikhanle odelete?",
+      "propuesta": "Munapaka exeeni akhala mwarumiha foto anyu bolumu mu grupo ya escola/muteko moohiphavela ni mwaahikhanle omaliha?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Munapaka exeeni akhala mwaawiwa ladrão akela mpa ohiyu?",
+      "propuesta": "Munapaka exeeni akhala mwaari va olili ohiyu nto mwiiwe namwiiya mpa mwanyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Munapaka exeeni akhala parceiro a munna/murokora anyu anaflirt ni nyu?",
+      "propuesta": "Munapaka exeeni akhala parceiro a munna/murokora anyu oniphavela ophootana ni nyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Munapaka exeeni akhala mwaakumana papa wala mama anyu ocheat mukhwaaya?",
+      "propuesta": "Munapaka exeeni akhala mwaakumana paapa wala maai anyu arupihanaka ni mutthu mukina?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Munapaka exeeni akhala mutthu aniblackmailani wi mwaahe vava 600 000 meticais?",
+      "propuesta": "Munapaka exeeni akhala mutthu aniwopani wi onrowa ohimya segredo anyu yuulupale akhala khamunivaha 420.000 MT?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Munapaka exeeni akhala mwaapewa dream job ottai vanceene ni munaphwanela othamala?",
+      "propuesta": "Munapaka exeeni akhala mwaapewa muteko muniphavela anyu vanceene ottai vanceene ni munaphwanela ohiya sootheene?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Munapaka exeeni akhala mwaapewa 300 000 meticais wi mwiirule vahoolo wa atthu 100?",
+      "propuesta": "Munapaka exeeni akhala mwaapewa 210.000 MT wi mwiirule vahoolo wa atthu 100?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Munapaka exeeni akhala best friend anyu ohimya wi oniphentani?",
+      "propuesta": "Munapaka exeeni akhala mpatthani anyu oophentiwa vanceene ohimya wi oniphentani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Munapaka exeeni akhala mwaari yoopacerya mpa wa sogros ni mwaafunula toilet?",
+      "propuesta": "Munapaka exeeni akhala mwaari yoopacerya mpa wa asitiithi a parceiro ni mwaawale sanita?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Player taani mwaaphentaaka amaleke olavula mwa vakhaani?",
+      "propuesta": "Mutthu taani ori othweela mwaaphentaaka amaleke olavula mwa vakhaani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Player taani onaphwanela okiwa zoo?",
+      "propuesta": "Mutthu taani ori othweela onaphwanela okiwa zoo?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Nikhuuru taani na erutthu ninni turn on nyu vanceene?",
+      "propuesta": "Nikhuuru taani na erutthu ninnivahani ntthuno vanceene?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Munupuwela sai mwaha wa threesome?",
+      "propuesta": "Munupuwela sai mwaha wa orupihana atthu araru?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "---- onathanla exeeni: omaliha frase yotheene ni insult, wala oburp mutthara frase yotheene?",
+      "propuesta": "---- onathanla exeeni: omaliha nuulumo nootheene ni matakho, wala okumiha ekhanana mutthara nuulumo nootheene?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Mwaathanla exeeni: okiwa jela mwaha wa etthu mwaahipaka, wala friend anyu okiwa jela mwaha wa etthu mwaapakaanyu?",
+      "propuesta": "Mwaathanla exeeni: okiwa mukhatteya mwaha wa etthu mwaahipaka, wala mpatthani anyu okiwa mukhatteya mwaha wa etthu mwaapakaanyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Nikoho taani munovanyu wi nikhume mu game ela?",
+      "propuesta": "Nikoho taani munovanyu wi nikhume mu othweela ola?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Muniphenta wiiveka exeeni mu cama?",
+      "propuesta": "Muniphenta oleeliwa exeeni va olili?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Mu grupo, ti pani munupuwela okhala ni penis yuulupale, emukhaani ni yoohiloka vanceene?",
+      "propuesta": "Mu atthu ari othweela, ti pani munupuwela okhala ni elopwana yuulupale, emukhaani ni yoohiloka vanceene?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Ti pani smart vanceene, sexy vanceene ni funny vanceene mu grupo?",
+      "propuesta": "Ti pani ori ni miruku vanceene, oreera vanceene ni onitheyihiha vanceene mu grupo?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Mwaamwasa parceiro anyu mwaha wa 60 milhões de meticais?",
+      "propuesta": "Mwaamwasa parceiro anyu mwaha wa 42.000.000 MT?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Mwooniherye player ari ni body yaphaama vanceene.",
+      "propuesta": "Mwooniherye mutthu ari othweela orina erutthu yaphaama vanceene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Mwaaweryaka ohimya boss anyu etthu yotheene ahivo consequence, mwaahimya exeeni?",
+      "propuesta": "Mwaaweryaka ohimya chefe anyu etthu yotheene ahivo consequência, mwaahimya exeeni?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Mwaaweryaka okhala player mukina nihiku nimosa, ti pani?",
+      "propuesta": "Mwaaweryaka okhala mutthu mukina ari othweela nihiku nimosa, ti pani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Mwaaweryaka okhala ni enama taani ya pet, taani ni mwaha wa exeeni?",
+      "propuesta": "Mwaaweryaka okhala ni mwaamunama taani a owannya, taani ni mwaha wa exeeni?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Mwaaweryaka opaka sexo ni celebridade taani, ti pani?",
+      "propuesta": "Mwaaweryaka orupihana ni celebridade taani, ti pani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Mwakhalaka ilha mahiku 3, player taani mwaattharaka?",
+      "propuesta": "Mwakhalaka ilha mahiku 3, mutthu taani ari othweela mwaakuxa?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Ex anyu akhala porn actor, mwaaweha vídeo awe?",
+      "propuesta": "Ex anyu akhala actor a porno, mwaaweha vídeo awe?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Mwaaphwanela okela date ni player emosa va, ti pani?",
+      "propuesta": "Mwaaphwanela okumana ni mutthu mmosa ari othweela va, ti pani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Mwaaphwanela opaka mali mwa ilegal, mwaapaka sai?",
+      "propuesta": "Mwaaphwanela ophwanya musurukhu mwa ilegal, mwaapaka sai?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Mwaaphwanela olya nipple ya player emosa, ti ya pani?",
+      "propuesta": "Mwaaphwanela olata nipele na mutthu mmosa ari othweela, ti na pani?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Mwaaphwanela opaka sexo ni player emosa, ti pani ni mwaha wa exeeni?",
+      "propuesta": "Mwaaphwanela orupihana ni mutthu mmosa ari othweela, ti pani ni mwaha wa exeeni?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Mwaari ni 60 meticais wa hookup yotheene mwaatonko opaka, mwaasuma exeeni vano?",
+      "propuesta": "Mwaari ni 42 MT wa mutthu mmosa-mmosa mwaaphootanne anyu ni awe, mwaasuma exeeni vano?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Mwaalya barata mwaha wa 20 000 meticais? Akhala nna, mali sikavi?",
+      "propuesta": "Mwaalya barata mwaha wa 12.600 MT? Akhala nna, musurukhu sikavi?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Muniphenta okhala receiving side mu anal sex?",
+      "propuesta": "Muniphenta orupihaniwa mwa nthumu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Mwaatonko osena mutthu mu sexo, wala mutthu aakusena?",
+      "propuesta": "Mwaatonko osena mutthu murupihanaka, wala mutthu aakusena?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Mwaatonko othamiheriwa escola/college?",
+      "propuesta": "Mwaatonko othamiheriwa escola?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Mwaatonko ohela etthu mu anus anyu?",
+      "propuesta": "Mwaatonko ohela etthu mwa nthumu wanyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Parceria anyu akhala porn actor, yaakhala problema?",
+      "propuesta": "Parceiro anyu akhala actor wala actriz porno, yaakhala problema?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Muniwashing maboko mahiku otheene mutthara toilette?",
+      "propuesta": "Munirapiha mata khula evara vahinatthi okhuma exaworo?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Munipiss mu banho?",
+      "propuesta": "Munirusa okathi munirapa anyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Sexo va público eni turn on nyu?",
+      "propuesta": "Orupihana va público ennivahani ntthuno?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Mwaatatuaka face ya ---- mwaha wa 3 milhões de meticais?",
+      "propuesta": "Mwaatatuaka ekhove ya ---- mwaha wa 2.100.000 MT?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Mwaapaka sexo ni parceiro a friend anyu?",
+      "propuesta": "Mwaarupihanaka ni parceiro a mpatthani anyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Mwaapaka sexo ni mutthu a gênero emosa ni nyu?",
+      "propuesta": "Mwaarupihanaka ni mutthu a género emosa ni nyu?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Munakhala ni secret mutthu mukina ahichuwenle?",
+      "propuesta": "Munakhala ni segredo mutthu mukina ahichuwenle?"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Mwathiyana party: pani onarupa yoopacerya, pani onakhala ni coma etílico, ni pani onapaka sexo ni host?",
+      "propuesta": "Mwanrowa otheene festa: pani onarupa yoopacerya, pani onakhala ni coma etílico, ni pani onarupihana ni mutthu olokihenrye festa?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
