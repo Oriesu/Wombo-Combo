@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          359
         ]
       ]
     },
@@ -2236,12 +2236,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "هیچ‌وقت ارگاسم الکی نکردم",
       "propuesta": "هیچ‌وقت وانمود نکرده‌ام که به اوج لذت جنسی رسیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "هیچ‌وقت موقع پریود سکس نداشتم",
+      "propuesta": "هیچ‌وقت در زمانی که خودم یا شریک جنسی‌ام عادت ماهانه داشتیم سکس نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "هیچ‌وقت بعد از کات دوباره با اکسم نخوابیدم",
+      "propuesta": "هیچ‌وقت بعد از جدایی دوباره با شریک قبلیم نخوابیدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "هیچ‌وقت توی یه روز بیشتر از ۴۰۰ یورو خرج لباس نکردم",
+      "propuesta": "هیچ‌وقت توی یه روز بیشتر از معادل ۵۰۰ دلار خرج لباس نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "هیچ‌وقت یه ویدیوی پورن رو فیوریت نکردم",
+      "propuesta": "هیچ‌وقت یه ویدیوی پورن رو به فهرست علاقه‌مندی‌هام اضافه نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "هیچ‌وقت ۳۰ تا عکس تقریباً یکسان نگرفتم که آخرش همون اولی رو پست کنم.",
+      "propuesta": "هیچ‌وقت ۳۰ تا عکس تقریباً یکسان نگرفتم که آخرش همون اولی رو منتشر کنم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "هیچ‌وقت توی دستشویی کلاب با غریبه‌ها رفیق نشدم",
+      "propuesta": "هیچ‌وقت توی دستشویی یه باشگاه شبانه با غریبه‌ها رفیق نشدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "هیچ‌وقت تیت‌جاب ندادم یا نگرفتم",
+      "propuesta": "هیچ‌وقت آلت کسی رو بین سینه‌هام تحریک نکردم یا کسی این کار رو برای من نکرده"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "هیچ‌وقت سکستینگ نکردم",
+      "propuesta": "هیچ‌وقت پیام جنسی ردوبدل نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "هیچ‌وقت اسنوبرد نکردم",
+      "propuesta": "هیچ‌وقت با تختهٔ برفی از دامنه پایین نیامده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "هیچ‌وقت تاپ‌لس نشدم",
+      "propuesta": "هیچ‌وقت با بالاتنهٔ برهنه بیرون نرفتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "هیچ‌وقت توی آپارات گیم لایو استریم نکردم",
+      "propuesta": "هیچ‌وقت توی یه برنامهٔ پخش زندهٔ اینترنتی بازی رایانه‌ای رو زنده پخش نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "هیچ‌وقت استریپ‌تیز نکردم",
+      "propuesta": "هیچ‌وقت رقص همراه با درآوردن لباس انجام ندادم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "هیچ‌وقت تری‌سام نداشتم",
+      "propuesta": "هیچ‌وقت سکس سه‌نفره نداشتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "هیچ‌وقت از غذام عکس نگرفتم و اون‌قدر طولش ندادم که وقتی تموم شد غذا سرد شده باشه.",
+      "propuesta": "هیچ‌وقت اون‌قدر از غذام عکس نگرفتم که غذا سرد بشه."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "هیچ‌وقت از آدم‌هایی که باهاشون لب گرفتم لیست نساختم",
+      "propuesta": "هیچ‌وقت فهرستی از آدم‌هایی که باهاشون لب گرفتم درست نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "هیچ‌وقت عمدی بالا نیاوردم که بتونم بیشتر بخورم",
+      "propuesta": "هیچ‌وقت عمداً استفراغ نکرده‌ام تا بتوانم بیشتر مشروب بنوشم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "هیچ‌وقت برای یه کار اداری با اطمینان از اینکه همهٔ مدارک رو دارم نرفتم و بعد نفهمیدم دقیقاً همون مدرکی که لازم بوده همراهم نیست.",
+      "propuesta": "هیچ‌وقت پیش نیومده برای یه کار اداری با خیال راحت برم و بعد بفهمم دقیقاً همون مدرکی که لازم بوده همراهم نیست."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "هیچ‌وقت پام به استریپ‌کلاب باز نشده",
+      "propuesta": "هیچ‌وقت به باشگاه رقص برهنه نرفتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "هیچ‌وقت فستیوال نرفتم",
+      "propuesta": "هیچ‌وقت به جشنواره نرفتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "هیچ‌وقت روی تصمیم کسی برای جداشدن از پارتنرش تأثیر نذاشتم",
+      "propuesta": "هیچ‌وقت روی تصمیم کسی برای جداشدن از شریکش تأثیر نذاشتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "هیچ‌وقت بازی نقش‌آفرینی یا RPG بازی نکردم",
+      "propuesta": "هیچ‌وقت بازی نقش‌آفرینی نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "هیچ‌وقت بازی بطری انجام ندادم",
+      "propuesta": "هیچ‌وقت بازی چرخوندن بطری انجام ندادم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "هیچ‌وقت بازی جنسی «بیسکویت» رو انجام ندادم",
+      "propuesta": "هیچ‌وقت بازی چندش‌آورِ چالش جنسی با خوراکی انجام ندادم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "هیچ‌وقت beer pong بازی نکردم",
+      "propuesta": "هیچ‌وقت بازی پرتاب توپ پینگ‌پنگ توی لیوان‌های آبجو نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "هیچ‌وقت پینت‌بال بازی نکردم",
+      "propuesta": "هیچ‌وقت بازی تیراندازی با گلوله‌های رنگی انجام نداده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "هیچ‌وقت strip poker بازی نکردم",
+      "propuesta": "هیچ‌وقت پوکر با شرط درآوردن لباس بازی نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "هیچ‌وقت نوتیفیکیشن رو بدون باز کردن پیام نخوندم فقط برای اینکه آنلاین یا سین‌خورده به نظر نیام.",
+      "propuesta": "هیچ‌وقت اعلان یه پیام رو بدون باز کردنش نخوندم فقط برای اینکه معلوم نشه آنلاینم یا پیام رو خوندم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "هیچ‌وقت با بارتندر یا گارسون مخ نزدم",
+      "propuesta": "هیچ‌وقت با پیشخدمت یا کسی که نوشیدنی سرو می‌کنه وارد رابطه نشدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "هیچ‌وقت مست به پیش‌مهمونی نرسیدم",
+      "propuesta": "هیچ‌وقت مست به دورهمی قبل از مهمونی نرسیدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "هیچ‌وقت موقع ادرار کردن ویس نفرستادم",
+      "propuesta": "هیچ‌وقت موقع ادرار کردن پیام صوتی نفرستادم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "هیچ‌وقت یه کار رو یک دقیقه مونده به ددلاین نفرستادم.",
+      "propuesta": "هیچ‌وقت یه تکلیف رو یک دقیقه مونده به مهلتش نفرستادم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "هیچ‌وقت موجودی حسابم رو ندیدم و تصمیم نگرفتم بهتره اپ رو ببندم.",
+      "propuesta": "هیچ‌وقت موجودی حسابم رو ندیدم و تصمیم نگرفتم بهتره برنامهٔ بانک رو ببندم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "هیچ‌وقت برای Pornhub Premium پول ندادم یا امتحانش نکردم",
+      "propuesta": "هیچ‌وقت برای دسترسی ویژه به یه سایت پورن پول ندادم یا امتحانش نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "هیچ‌وقت اشتراک OnlyFans نخریدم",
+      "propuesta": "هیچ‌وقت اشتراک صفحهٔ پولی یه تولیدکنندهٔ محتوای بزرگسالان رو نخریدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "من هرگز در نبرد هاله شرکت نکرده ام",
+      "propuesta": "هیچ‌وقت توی رقابت جذابیت و کاریزما شرکت نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "هیچ‌وقت توی اورجی شرکت نکردم",
+      "propuesta": "هیچ‌وقت توی سکس گروهی شرکت نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "هیچ‌وقت از DJ آهنگ درخواست نکردم",
+      "propuesta": "هیچ‌وقت از کسی که توی مهمونی موسیقی پخش می‌کنه درخواست آهنگ نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "هیچ‌وقت فکر نکردم بهترین سکس زندگیم با اکسم بوده",
+      "propuesta": "هیچ‌وقت فکر نکردم بهترین سکس زندگیم با شریک قبلیم بوده"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "هیچ‌وقت فکر نکردم شاید آ‌سکشوال باشم",
+      "propuesta": "هیچ‌وقت فکر نکردم شاید هیچ کشش جنسی‌ای به کسی ندارم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "هیچ‌وقت فکر نکردم ویس بیشتر از دو دقیقه باید غیرقانونی باشه.",
+      "propuesta": "هیچ‌وقت فکر نکردم پیام صوتی بیشتر از دو دقیقه باید غیرقانونی باشه."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "هیچ‌وقت تو کازینو بیشتر از ۱۰۰ یورو نباختم",
+      "propuesta": "هیچ‌وقت توی کازینو بیشتر از معادل ۱۰۰ دلار نباختم"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    360
   ]
 }
 <!-- AUDIT-END -->
