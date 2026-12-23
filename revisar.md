@@ -142,6 +142,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -699,12 +705,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "끓는 차 한 잔을 떨어뜨려야 해. 새 컴퓨터 위에 쏟을래, 아니면 중요 부위에 쏟을래?",
       "propuesta": "끓는 차 한 잔을 떨어뜨려야 해. 새 컴퓨터 위에 쏟을래, 아니면 성기에 쏟을래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "----은/는 어떤 동물을 닮았어?",
+      "propuesta": "----의 얼굴은 어떤 동물을 닮았어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "평소 남들에게 숨기는 정치적 의견 하나를 말해봐",
+      "propuesta": "지난 선거에서 어느 정당에 투표했어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "하룻밤에 여러 명과 후크업해 본 적 있어?",
+      "propuesta": "하룻밤에 여러 명과 키스하거나 진한 스킨십을 해 본 적 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "지금까지 몇 명과 후크업했어?",
+      "propuesta": "지금까지 몇 명과 키스하거나 진한 스킨십을 해봤어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "다 같이 마라톤을 뛴다면 누가 제일 먼저 완주하고, 누가 폐 튀어나올 만큼 기침하고, 누가 꼼수 쓸까?",
+      "propuesta": "다 같이 마라톤을 뛴다면 누가 제일 먼저 완주하고, 누가 숨 넘어갈 지경이 되고, 누가 반칙할까?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "똥이 너무 마려웠던 곳 중 제일 최악은 어디야?",
+      "propuesta": "똥을 싸야 했던 곳 중 제일 곤란했던 곳은 어디야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "침대에서 해본 것 중 제일 야한 건 뭐야?",
+      "propuesta": "침대에서 해본 것 중 제일 더러운 짓은 뭐야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "마지막으로 자위한 게 언제였나요?",
+      "propuesta": "마지막으로 자위한 게 언제야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "----과/와 프렌치 키스하려면 술 몇 잔 필요해?",
+      "propuesta": "----에게 프렌치 키스를 하려면 술 몇 잔이 필요해?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "우리가 모르는 네 비밀 하나 말해.",
+      "propuesta": "우리가 모르는 네 얘기 하나 말해."
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "여기서 두 명을 골라 쓰리섬한다면 누구야?",
+      "propuesta": "여기 있는 두 사람과 쓰리섬 할 수 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "변기 말고 다른 곳에 똥 싸본 적 있어? 어디?",
+      "propuesta": "화장실이 아닌 곳에서 똥 싸본 적 있어? 어디?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "시험에서 컨닝해 본 적 있어?",
+      "propuesta": "시험에서 커닝해 본 적 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "남들에게 자주 하는 자기 관련 거짓말이 있어?",
+      "propuesta": "자신에 대해 자주 하는 거짓말이 있어?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
