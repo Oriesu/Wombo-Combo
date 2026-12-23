@@ -138,26 +138,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_mg.json",
-  "base": "a3b262dd14c891c88b2365d20cccc59d7d3912de",
-  "blobs": {
-    "ios/game_data_mg.json": "22f826ccb6900687ea2c22661973e6f5ea64fba1",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_mg.json": "d91d1c6204ccccb2c93c41b6a20816153f2a7ec8",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_mg.json","base":"a3b262dd14c891c88b2365d20cccc59d7d3912de","blobs":{"ios/game_data_mg.json":"22f826ccb6900687ea2c22661973e6f5ea64fba1","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_mg.json":"d91d1c6204ccccb2c93c41b6a20816153f2a7ec8","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":1,"original":"Mifandimby milaza renivohitra any Eoropa","propuesta":"Mifandimby mitanisa renivohitry ny firenena any Afrika"},{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":4,"original":"Mifandimby milaza vokatry ny fety be alikaola na hangover","propuesta":"Mifandimby milaza ny vokatry ny fahamamoana na ny ampitso maraina rehefa avy nisotro be"},{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":5,"original":"Mifandimby milaza slogan dokambarotra","propuesta":"Mifandimby mitanisa teny filamatra amin’ny dokambarotra"},{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":7,"original":"Mifandimby milaza fialan-tsiny hanafoanana sortie","propuesta":"Mifandimby milaza fialan-tsiny hanafoanana fiarahana mivoaka"},{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":16,"original":"Mifandimby milaza personnage ao amin’ny Simpsons","propuesta":"Mifandimby mitanisa olona ao amin’ny Simpsons"},{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":18,"original":"Mifandimby milaza position Kamasutra","propuesta":"Mifandimby mitanisa paozin’ny Kamasutra"},{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":20,"original":"Mifandimby milaza super-héros","propuesta":"Mifandimby mitanisa mahery fo manana hery miavaka"},{"ruta":"ios/game_data_mg.json","lista":"frikiQuestions","indice":21,"original":"Mifandimby milaza méchant amin’ny film","propuesta":"Mifandimby mitanisa olon-dratsy ao amin’ny sarimihetsika"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
