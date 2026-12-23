@@ -107,6 +107,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -888,12 +894,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Siapa yang paling mungkin paling banyak nonton porno?",
       "propuesta": "Siapa yang kira-kira paling banyak nonton film porno?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Mending minum satu shot dari pusar berbulu atau French kiss sama orang yang nggak punya gigi?",
+      "propuesta": "Mending minum segelas kecil minuman keras dari pusar berbulu atau ciuman pakai lidah sama orang yang nggak punya gigi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Mending ganti gender setiap kali bersin atau selamanya nggak bisa membedakan bayi dan cupcake?",
+      "propuesta": "Mending berubah jenis kelamin setiap kali bersin atau selamanya nggak bisa membedakan bayi dan kue mangkuk?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Mending nggak sengaja nge-like foto lama mantan atau nggak sengaja kirim foto telanjang ke grup WhatsApp kantor?",
+      "propuesta": "Mending nggak sengaja menyukai foto lama mantan atau nggak sengaja kirim foto telanjang ke grup WhatsApp kantor?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Mending dominan atau submissive?",
+      "propuesta": "Mending mendominasi atau didominasi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Mending kamu menang Rp1 miliar atau sahabatmu menang Rp20 miliar?",
+      "propuesta": "Mending kamu menang Rp920 juta atau sahabatmu menang Rp18,4 miliar?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Mending selamanya cuma boleh pakai mulut atau cuma boleh pakai tangan?",
+      "propuesta": "Mending selamanya cuma boleh melakukan seks pakai mulut atau cuma pakai tangan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Mending nggak pernah liburan lagi atau dengar pidato politik satu jam setiap pagi?",
+      "propuesta": "Mending nggak pernah liburan lagi atau dengar pidato Fidel Castro satu jam setiap pagi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Apakah Anda lebih suka tidur delapan jam dalam sepuluh menit, tetapi terbangun sambil berteriak, \"Saya seorang pemanggang roti!\" tanpa henti selama tiga puluh menit berikutnya, atau tidak pernah perlu tidur, namun harus berbaring diam seperti manekin selama dua jam setiap hari?",
+      "propuesta": "Mending tidur delapan jam cuma dalam sepuluh menit tapi begitu bangun harus teriak 'Aku pemanggang roti!' tanpa henti selama 30 menit, atau nggak pernah perlu tidur tapi harus berdiri diam kayak maneken selama dua jam setiap hari?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Mampu menjadi tidak terlihat kapan pun Anda mau, namun pakaian Anda masih terlihat, atau mampu berjalan menembus dinding, namun membunyikan alarm saat melakukannya?",
+      "propuesta": "Mending bisa jadi tak terlihat kapan pun tapi pakaianmu masih kelihatan, atau bisa menembus tembok tapi setiap kali alarm berbunyi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Mampu kembali ke masa lalu lima menit sekali sehari, namun mendapati seekor ayam mengejar Anda selama 24 jam berikutnya, atau mampu menghentikan waktu lima menit sehari, namun dibiarkan telanjang sepenuhnya saat melakukan hal tersebut?",
+      "propuesta": "Mending bisa memundurkan waktu 5 menit sekali sehari tapi dikejar ayam betina selama 24 jam berikutnya, atau bisa menghentikan waktu selama 5 menit sehari tapi seluruh rambut dan bulu tubuhmu rontok setiap kali melakukannya?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Bisa terbang, tapi hanya dengan kecepatan berjalan orang, atau bisa berteleportasi, tapi selalu tampil berpakaian seperti ayam?",
+      "propuesta": "Mending bisa terbang tapi cuma secepat orang berjalan, atau bisa berpindah tempat seketika tapi selalu muncul dengan kostum ayam?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Bahwa setiap kali Anda memasuki ruangan sirkus musik diputar atau setiap kali Anda keluar semua orang yang hadir bertepuk tangan lega?",
+      "propuesta": "Mending musik sirkus diputar setiap kali kamu masuk ruangan atau semua orang bertepuk tangan lega setiap kali kamu keluar?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Bahwa setiap kali bersin celanamu jatuh atau setiap kali menguap kamu menjerit seperti kambing?",
+      "propuesta": "Mending celanamu melorot setiap kali bersin atau kamu menjerit kayak kambing setiap kali menguap?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Mending setiap keluar rumah orang asing menyeretmu ke barisan conga atau setiap bangun tidur lagu pertama yang diputar 'Macarena'?",
+      "propuesta": "Mending setiap keluar rumah orang asing menyeretmu ke barisan orang yang menari sambil berpegangan, atau setiap bangun tidur lagu pertama yang diputar 'Macarena'?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Mending tinggal di bawah pemerintahan ekstremis agama atau tim olahraga favoritmu nggak pernah juara turnamen besar lagi?",
+      "propuesta": "Mending pemimpin Indonesia berikutnya seorang ekstremis agama atau Timnas Indonesia nggak pernah lolos ke Piala Dunia lagi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Mending diserang hiu cuma berbekal pelampung kolam atau diserang beruang cuma berbekal balon air?",
+      "propuesta": "Mending diserang hiu dan cuma bisa melawan pakai pelampung busa berbentuk tabung, atau diserang beruang cuma berbekal balon air?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Mending setiap pulang kerja pasangan duduk dan mengomel panjang lebar atau setiap oral yang kamu terima selalu sangat buruk sampai sakit?",
+      "propuesta": "Mending setiap pulang kerja pasangan mendudukkanmu dan mengomel panjang lebar atau setiap seks oral yang kamu terima selalu sangat buruk sampai sakit?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Bahwa semua anak kecil menunjuk ke arah Anda dan mulai menangis atau semua orang yang lebih tua salah mengira Anda sebagai orang yang berhutang uang kepada mereka?",
+      "propuesta": "Mending semua anak kecil menunjuk kamu lalu menangis, atau semua orang lanjut usia salah mengira kamu sebagai orang yang berutang kepada mereka?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
