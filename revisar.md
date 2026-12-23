@@ -194,6 +194,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -3830,11 +3836,137 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 411,
       "original": "A로 시작하는 도시, 과일, 동물을 하나씩.",
       "propuesta": "ㄱ으로 시작하는 도시, 과일, 동물을 하나씩."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "누가 제일 멍하게 살 것 같아?",
+      "propuesta": "누가 제일 얼빠진 것 같아?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "가짜 강도 팀을 꾸린다면 제일 데려가기 싫은 사람은?",
+      "propuesta": "가상의 은행 강도 팀을 꾸린다면 제일 데려가기 싫은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "‘난 차별하는 건 아닌데…’라는 말을 제일 할 것 같은 사람은?",
+      "propuesta": "‘난 인종차별주의자는 아닌데…’라는 말을 제일 할 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "1980년대에 태어났으면 더 행복했을 것 같은 사람은?",
+      "propuesta": "1980년대에 살았으면 더 행복했을 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "플러팅하다 제일 처참하게 망할 것 같은 사람은? 오늘 운 좋으면 재도전.",
+      "propuesta": "플러팅하다 제일 처참하게 망할 것 같은 사람은? 오늘 밤 성공하면 복수할 기회를 줘."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "가장 큰 물건을 갖고 있을 것 같은 사람은?",
+      "propuesta": "자지가 제일 클 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "네 애인을 뺏어갈 것 같은 사람은?",
+      "propuesta": "친구의 애인을 뺏을 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "대화할 때 남이 말 끼어드는 걸 제일 싫어할 것 같은 사람은?",
+      "propuesta": "대화할 때 다른 사람에게 말할 틈을 전혀 안 줄 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "첫 경험이 제일 늦었을 것 같은 사람은?",
+      "propuesta": "첫 경험을 제일 늦게 할 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "바람필 것 같은 사람은?",
+      "propuesta": "바람피울 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "모임을 잡아놓고 정작 본인이 안 나올 것 같은 사람은?",
+      "propuesta": "놀러 가자고 해 놓고 막상 귀찮아할 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "유흥업소 VIP일 것 같은 사람은?",
+      "propuesta": "성매매 업소의 VIP 손님일 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "연애 중 바람필 것 같은 사람은?",
+      "propuesta": "연애 중 바람피울 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "애인한테 경제적으로 먹여 살림 받을 것 같은 사람은?",
+      "propuesta": "애인에게 경제적으로 의존할 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "겉보기엔 멀쩡한데 속으론 제일 변태일 것 같은 사람은?",
+      "propuesta": "겉보기엔 멀쩡한데 속으로는 별난 습관이 많을 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "부모가 서로 친척일 것 같은 사람은?",
+      "propuesta": "부모가 서로 남매일 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "제일 못생긴 사람이랑 섹스할 것 같은 사람은?",
+      "propuesta": "못생긴 사람이랑 섹스할 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "계획에 없던 임신을 할 것 같은 사람은?",
+      "propuesta": "계획에 없던 임신을 하거나 상대를 임신시킬 것 같은 사람은?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
