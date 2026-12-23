@@ -235,6 +235,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -11648,11 +11654,137 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: Bibin du tîm û li hember hev rawestin. Relay bikin da ku qedehên xwe xilas bikin. Tîma ku yekem xilas bike lîstikê qezenc dike",
       "propuesta": "Valar Drinkghulis: Bibin du tîm û li hember hev rawestin. Bi dorê pêşbaziyê bikin da ku qedehên xwe xilas bikin. Tîma ku yekem xilas bike lîstikê qezenc dike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- û tu bottle flip bikin. Kî yekem serkeftî bibe, yê din dide vexwarin",
+      "propuesta": "---- û tu şûşeyê di hewayê de bizivirînin. Yê yekem ku dikare şûşeyê li ser binê wê bide sekinandin, yê din dide vexwarin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Kesê ku tama muzîkê ya herî xirab heye vedixwe",
+      "propuesta": "Kesê ku zevqa wî/wê ya muzîkê herî xerab e vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Kesê ku tama muzîkê ya herî baş heye vedixwe",
+      "propuesta": "Kesê ku zevqa wî/wê ya muzîkê herî baş e vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Ji bo her notificationa nexwendî ya li telefonê xwe qurtek vexwe",
+      "propuesta": "Ji bo her agahdariya nexwendî ya li telefona xwe qurtek vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Kesê ku herî zêde flirt dike vedixwe",
+      "propuesta": "Kesê ku herî zêde dilê kesên din bi dest dixe vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Kesê ku outfitê herî biha li ber e vedixwe",
+      "propuesta": "Kesê ku cil û bergên herî biha li xwe kirine vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Kesê ku kincê hundir yê herî kêm cool li ber e vedixwe",
+      "propuesta": "Kesê ku kincê hundir ê herî xerab li xwe kiriye vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Kesê ku herî zêde tiklî dibe vedixwe",
+      "propuesta": "Kesê ku herî zêde ji kelîşandinê dikenê vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Kesê ku ex-ên herî nebedew heye vedixwe",
+      "propuesta": "Kesê ku evîndarên wî/wê yên berê herî nebedew in vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbro vedixwin",
+      "propuesta": "Kesên ku her tim di salona werzîşê de ne vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Kesên nîşana Pisces vedixwin",
+      "propuesta": "Kesên burca masiyan vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Yên ku ekrana desta wan şikestî an jî xişandin vedixwin",
+      "propuesta": "Yên ku ekrana telefona wan şikestî an xêzkirî ye vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Kesên tenê vedixwin",
+      "propuesta": "Kesên bê evîndar vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Kesê ku têkiliyek dûr hebûye vedixwe",
+      "propuesta": "Kesên ku têkiliya evînî ji dûr ve hebûye vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Kesên ku zêdetir ji 3 tattoo hene vedixwin",
+      "propuesta": "Kesên ku zêdetir ji 3 neqşên li ser laşê xwe hene vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Hemû em toast bikin ji bo vê civîna xweş",
+      "propuesta": "Hemû em qedehên xwe ji bo vê civîna xweş bilind bikin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Kesên ku çermê wan vekirî ye vedixwin",
+      "propuesta": "Kesên ku rengê çermê wan sivik e vedixwin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Paşnavê hemû lîstikvanan bêje. Ji bo her xeletî qurtek vexwe",
+      "propuesta": "Navên malbatê yên hemû lîstikvanan bêje. Ji bo her şaşiyê qurtek vexwe"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
