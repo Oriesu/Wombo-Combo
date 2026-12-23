@@ -211,6 +211,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -10224,11 +10230,389 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Kî herî zêde dibe ku dîsa bi exa xwe re bibe yek?",
       "propuesta": "Kî herî zêde dibe ku dîsa vegere ba evîndarê xwe yê berê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Tu tercîh dikî her car ku dipirçikî cinsê te biguhere yan nikarî zarokek ji cupcake-ê cuda bikî?",
+      "propuesta": "Tu tercîh dikî her car ku dişikî cinsê te biguhere yan nikarî zarokek ji kekeke biçûk cuda bikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Tu tercîh dikî salek tenê porridge bixwî yan 3 mehan her roj tiliya biçûk a lingê xwe li mobîlyayê bixî?",
+      "propuesta": "Tu tercîh dikî salek tenê aşê genim bixwî yan 3 mehan her roj tiliya biçûk a lingê xwe li mobîlyayê bixî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Tu tercîh dikî bi qezayî like li wêneyek kevn ê exa xwe bikî yan nude-eke xwe bi qezayî bişînî grupa WhatsAppê ya karê?",
+      "propuesta": "Tu tercîh dikî bi qezayî like li wêneyeke kevn a evîndarê xwe yê berê bikî yan wêneyê xwe yê tazî bi qezayî bişînî koma WhatsAppê ya karê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Tu tercîh dikî bi diranên xwe porê kesek bêmal rakî yan gorîlayek kokainxwar bi hemû hêza xwe te masturbate bike?",
+      "propuesta": "Tu tercîh dikî bi diranên xwe porê kesek bêmal rakî yan gorîlayek ku girêdayî kokaînê ye bi hemû hêza xwe bi destê xwe te bigihîne orgazmê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Tu tercîh dikî dominant bî yan submissive?",
+      "propuesta": "Tu tercîh dikî serdest bî yan teslîm bibî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Tu tercîh dikî bi torpilê karek pir baş-parê hebî lê hemû kes ji te nefret bikin, yan bi zorê zarokan xilas bikî bi pereyê pir kêm û kes karê te nas neke?",
+      "propuesta": "Tu tercîh dikî bi torpîlê karekî bi mûçeyeke pir bilind bibînî lê hemû kes ji te nefret bikin, yan bi zorê zarokên li Afrîkayê xilas bikî bi pereyê pir kêm û kes karê te nas neke?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Apocalypse-a zombi ye: tu tercîh dikî tenê bi lêlîsîna guhê wan dikarî wan bikujî, yan ew te neêrîşin bi şertê ku tu wan masturbate bikî?",
+      "propuesta": "Dawîya cîhanê ya zombiyan e: tu tercîh dikî tenê bi lîsîna guhê wan bikaribî wan bikujî, yan ew êrîşî te nekin bi şertê ku tu wan masturbasyon bikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Tu tercîh dikî salek constipation hebî yan salek diarrhea?",
+      "propuesta": "Tu tercîh dikî salek zikê te hişk be yan salek zikê te here?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Tu tercîh dikî penaltya dawî ya finala World Cupê şaş bikî yan karê te ew be ku ji zarokan re bibêjî Santa Claus bi rastî dê û bav in?",
+      "propuesta": "Tu tercîh dikî penaltîya dawî ya fînala Kûpaya Cîhanê şaş bavêjî yan karê te ew be ku ji zarokan re bibêjî Noel Baba bi rastî dê û bav in?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Tu tercîh dikî 50,000 dollar qezenc bikî yan hevala/hevalê herî baş ê te 1 milyon qezenc bike?",
+      "propuesta": "Tu tercîh dikî 1,5 milyon lîreyên Tirkî qezenc bikî yan hevala/hevalê herî baş ê te 30 milyon lîre qezenc bike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Tu tercîh dikî her hefte biçî dentist yan her meh biçî proktolog?",
+      "propuesta": "Tu tercîh dikî her hefte biçî ba bijîşkê diranan yan her meh biçî ba proktolog?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Tu tercîh dikî tiriyek mîz bikî yan ananas-ek destşoyî bikî?",
+      "propuesta": "Tu tercîh dikî tiriyek mîz bikî yan ananasek bi qûna xwe derxî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Tu tercîh dikî her car dikeni li ser xwe mîz bikî yan her car ditirsî li ser xwe destşoyî bikî?",
+      "propuesta": "Tu tercîh dikî her car dikenî li ser xwe mîz bikî yan her car ditirsî li ser xwe qeş bikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Ji bo jiyanê bataryayek pêwîst e: tu tercîh dikî tenê 4 saet charge hebe, yan charge bêdawî be lê jiyana te tenê 50 sal be?",
+      "propuesta": "Ji bo jiyanê bataryayek pêwîst e: tu tercîh dikî tenê 4 saetan bê şarjê bijî, yan şarjê te qet neqede lê jiyana te tenê 50 sal be?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Tu tercîh dikî qet dîsa alkol nevexwî yan di hemû interviewên karî yên jiyana xwe de serxweş bigihîjî?",
+      "propuesta": "Tu tercîh dikî qet dîsa alkol nevexwî yan di hemû hevdîtinên karî yên jiyana xwe de serxweş bigihîjî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Tu tercîh dikî li ser şiringek di nav cihê tijî crackê de gav bide yan hefteyek li malek okupakirinê bimînî?",
+      "propuesta": "Tu tercîh dikî lingê xwe li şiringeyekê di nav çiyayek crackê de deyî yan hefteyekê di maleke bê destûr dagirkirî de bimînî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Ma hûn dixwazin di nav deh deqeyan de heşt saetan razên, lê bi qîrîna \"Ez toster im!\" Sih deqeyên din bê rawestan, an qet ne hewce ye ku razê, lê divê her roj du saetan mîna mankenekê rûnên?",
+      "propuesta": "Tu tercîh dikî di deh deqeyan de heşt saetan razê, lê her car şiyar bibî û sî deqeyan biqîrî «Ez toster im!», yan qet ne hewce be ku razê, lê her roj du saetan wek mankenekî bêhereket bimînî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Ku hûn bixwazin hûn dikarin nexuyan bibin, lê kincên we hîn jî xuya dibin, an hûn dikarin di dîwaran re bimeşin, lê gava ku hûn wiya dikin alarmek bidin?",
+      "propuesta": "Tu tercîh dikî kengê bixwazî nedîtbar bibî, lê cilên te xuya bin, yan bikaribî ji nav dîwaran derbas bibî lê her car alarmek lê bide?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Hûn dikarin rojê carekê bi pênc deqeyan vegerin dema xwe, lê 24 saetên pêş de mirîşkek we dişopîne, an jî hûn dikarin rojê pênc deqeyan wextê rawestînin, lê bi tevahî ji porê xwe bêhêz bimînin bi vî rengî?",
+      "propuesta": "Tu tercîh dikî rojê carekê pênc deqeyan vegerî paşê, lê 24 saetên din mirîşkek li pey te be, yan rojê pênc deqeyan demê rawestînî lê hemû porê laşê te birije?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Hûn dikarin bifirin, lê tenê bi leza mirovek ku dimeşe, an jî hûn dikarin teleport bikin, lê her gav bi cilê mirîşkê xuya dikin?",
+      "propuesta": "Tu tercîh dikî bikaribî bifirî lê tenê bi leza kesekî ku dimeşe, yan bikaribî ji cihekî bilez veguhêzî cihekî din lê her car bi cilê mirîşkê xuya bibî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Her gava ku hûn dikevin odeyekê muzîka sîrkê lê dide an her gava ku hûn derdikevin her kesê amade bi rehetî li çepikan dide?",
+      "propuesta": "Tu tercîh dikî her car bikevî odeyekê muzîka sîrkê lê bide yan her car derkevî hemû kes ji rehetiyê li çepikan bidin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Ku her cara ku tu dipijikî pantorê te dikeve xwarê an jî her gava ku tu yarî dikî wekî bizinê diqîrî?",
+      "propuesta": "Tu tercîh dikî her car bipişkî pantorê te dakeve yan her car devê te bi xewê vebe wek bizinê biqîrî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Tu tercîh dikî her car patronê te diçe destşoyî tu jî biçî pê re sohbet bikî, yan piştî maçên sumoyê karê te guherandina diaperê wî be?",
+      "propuesta": "Tu tercîh dikî her car patronê te diçe destşoyî tu jî biçî pê re sohbet bikî, yan piştî maçên sumoyê karê te guherandina pêçika wî be?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Tu tercîh dikî salek her peyama dengî ku distînî ji 10 deqeyan dirêjtir be, yan her hefte wêneyek exa xwe bi partnerê nû re bibînî?",
+      "propuesta": "Tu tercîh dikî salek her peyama dengî ku distînî ji 10 deqeyan dirêjtir be, yan her hefte wêneya evîndarê xwe yê berê bi partnerê nû re bibînî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Tu tercîh dikî serokê pêş bêkêmasî ekstremîstek olî be, yan tîma neteweyî ya futbolê qet dîsa nekeve World Cupê?",
+      "propuesta": "Tu tercîh dikî serokê dewletê yê pêş radîkalekî olî be, yan tîma neteweyî ya futbolê qet dîsa nekeve Kûpaya Cîhanê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Tu tercîh dikî tenê eğlenceya cîhanê reklamên televîzyonê yên dirêj be, yan li hemû cihên giştî heavy metal bi dengê herî bilind lêxe?",
+      "propuesta": "Tu tercîh dikî tenê şahî û kêfa cîhanê reklamên televîzyonê yên firotina tiştan bin, yan li hemû cihên giştî heavy metal bi dengê herî bilind lê bide?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Tu tercîh dikî sharkek êrîşî te bike û tenê noodle-a avjeniyê ji bo parastinê hebî, yan hirçek êrîşî te bike û tenê balonên avê hebin?",
+      "propuesta": "Tu tercîh dikî masiyekî ku ji cureyê sharkê ye êrîşî te bike û tenê çubûkekî nerm ê avjeniyê ji bo parastinê hebî, yan hirçek êrîşî te bike û tenê balonên avê hebin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Ku hemî zarokên piçûk nîşanî we didin û dest bi girî dikin an ku hemî mezin we şaş dikin wekî kesek ku deyndarê wan e?",
+      "propuesta": "Tu tercîh dikî hemû zarokên biçûk bi tilî te nîşan bidin û dest bi girî bikin yan hemû kesên temenmezin te bi kesekî ku deyndarê wan e bi şaşî biguherînin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Tu tercîh dikî her car destşoyî dikî hemû kontaktên WhatsAppê agahdar bibin, yan her car seks dikî?",
+      "propuesta": "Tu tercîh dikî her car ku qeş dikî hemû kesên di WhatsAppa te de agahdar bibin, yan her car ku seks dikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Tu tercîh dikî hevala/hevalê herî baş ê te bi partnerê te û yek ji dê/bavê te re sêkesî bike, yan di şirketa ku bi hev re ava kirine de te bixapîne û te têk bibe?",
+      "propuesta": "Tu tercîh dikî hevala/hevalê herî baş ê te bi partnerê te û yek ji dê û bavê te re sêkesî bike, yan di şirketa ku we bi hev re ava kiriye de te bixapîne û te tavilê bêpere bike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Tu tercîh dikî patronê nû exa te be ku ji te nefret dike, yan kesê ku te li dibistanê bullying lê dikir û ew jî ji te nefret dike?",
+      "propuesta": "Tu tercîh dikî patronê nû evîndarê te yê berê be ku ji te nefret dike, yan kesê ku te li dibistanê zordestî lê dikir û ew jî ji te nefret dike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Tu tercîh dikî partnerê te dema seksê bigirî yan te bi fêşên pir dijwar fêş bike?",
+      "propuesta": "Tu tercîh dikî partnerê te dema seksê bigirî yan pir dijwar heqaretê li te bike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Tu tercîh dikî partnerê te her tim li ber hemû kesan ji te re bibêje 'heywana evînê ya min', yan dollê voodoo ya te hebe û dema şer dikin bikar bîne?",
+      "propuesta": "Tu tercîh dikî partnerê te her tim li ber hemû kesan ji te re bibêje 'canê min ê biçûk', yan bûkeke vûdû ya te hebe û dema hûn şer dikin wê bikar bîne?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Tu tercîh dikî partnerê te navê exa xwe tattoo kiribe û nexwaze rake, yan obsesîf be ku navê xwe li te tattoo bike?",
+      "propuesta": "Tu tercîh dikî partnerê te navê evîndarê xwe yê berê li ser laşê xwe neqiş kiribe û nexwaze rake, yan pir dixwaze ku tu navê wî/wê li laşê xwe neqiş bikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Ma hûn dixwazin ku siya we rojê sê caran hewl bide we bikuje, an jî bi xwe tûşî ziravbûna testîkan bibe?",
+      "propuesta": "Tu tercîh dikî siya te rojê sê caran hewl bide te bikuje, yan testîka te bizevire?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Tu tercîh dikî yek ji xesû/xezûrê te bi hemû canê xwe ji te nefret bike, yan bi awayek pir eşkere bi te re kişandina laşî hîs bike?",
+      "propuesta": "Tu tercîh dikî yek ji xesû an xezûrê te bi hemû canê xwe ji te nefret bike, yan bi awayekî eşkere ji aliyê laşî ve bala wî/wê bi te ve were kişandin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Tu tercîh dikî wek zarokê exa xwe dîsa ji dayik bibî yan wek kûçikê herî kêfxweş ê cîhanê?",
+      "propuesta": "Tu tercîh dikî wek zarokê evîndarê xwe yê berê dîsa ji dayik bibî yan wek kûçikê herî kêfxweş ê cîhanê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Tu tercîh dikî 6 meh girtîgeh yan bi parêzvanekî heman cinsî re seks bikî û heman roj derkevî?",
+      "propuesta": "Tu tercîh dikî 6 meh di girtîgehê de bimînî yan bihêlî nobedarê ewlehiyê yê heman cinsî bi te re seks bike û heman roj azad bibî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Tu tercîh dikî gafe/xirab-bext bî û kes nizanibe, yan hemû kes bawer bikin tu yî lê bi rastî nebî?",
+      "propuesta": "Tu tercîh dikî bedbext bî û kes nizanibe, yan hemû kes bawer bikin tu bedbext î lê bi rastî nebe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Tu tercîh dikî bibe suppository yan firçeya destşoyê?",
+      "propuesta": "Tu tercîh dikî bibî dermanekî ku ji kunê tê danîn yan firçeya destşoyê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Tu tercîh dikî tenê bi pelên daran qûna xwe paqij bikî yan hefteyê 10 saet kanalên gossip temaşe bikî?",
+      "propuesta": "Tu tercîh dikî tenê bi pelên daran qûna xwe paqij bikî yan hefteyê 10 saet kanalên gotegotan temaşe bikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Tu tercîh dikî penisek tattoo bikî yan navê exa xwe?",
+      "propuesta": "Tu tercîh dikî wêneya kîrekî li laşê xwe neqiş bikî yan navê evîndarê xwe yê berê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Tu tercîh dikî du dev hebin yan du qûn?",
+      "propuesta": "Tu tercîh dikî du devên te hebin yan du kun?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Tu tercîh dikî rûyê exa xwe hebî yan laşê exa xwe?",
+      "propuesta": "Tu tercîh dikî rûyê evîndarê xwe yê berê hebî yan laşê wî/wê?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Tu tercîh dikî her şev bi dengê pêşîka li guhê xwe razê yan her car kesek bi te re diaxive 'Baby Shark' li paşiya deng bike?",
+      "propuesta": "Tu tercîh dikî her şev bi dengê mêşhingivê li guhê xwe razê yan her car kesek bi te re diaxive 'Baby Shark' li paşiya deng lê bide?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Pêdivî ye ku meriv tenê bi gotinên pêşiyan re têkilî daynin an hemî axaftinên we bi moralek absurd bi dawî bibin?",
+      "propuesta": "Tu tercîh dikî tenê bi gotinên pêşiyan ên ku tu xwe çêdikî biaxivî yan hemû axaftinên te bi şîretek bêwate biqedin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Dema ku hûn sabûn dikin, divê hûn bi balîfek ku her gav germ e an jî bi serê serşokê ku heqaretê li we dike, razînin?",
+      "propuesta": "Tu tercîh dikî her şev li ser balîfeke germ razê yan dema xwe sabûn dikî serê duşê heqaretê li te bike?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Tu tercîh dikî her tim bi puppet-a destê biaxivî yan tenê partnerê te dollê seksî ya silikonê be?",
+      "propuesta": "Tu tercîh dikî her tim bi bûkeke destî biaxivî yan tenê partnerê te bûkeke seksî ya silikonê be?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Pêdivî ye ku di her hevpeyivînek kar de cilê dînozorê li xwe bikin an jî bi cil û bergên palyaxan li her zewacê nîşan bidin?",
+      "propuesta": "Tu tercîh dikî her car ji bo hevdîtina kar cilê dînozorê li xwe bikî yan her car biçî dawetê cilê palyaçoyê li xwe bikî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Tu tercîh dikî her tim bombus-ek wek heyv li dora te bizivire yan her car dixwazî ji malê derkevî mifteyan ji qûna hespê derxî?",
+      "propuesta": "Tu tercîh dikî her tim hingiveke mezin wek heyv li dora te bizivire yan her car dixwazî ji malê derkevî mifteyan ji kunê hespê derxî?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Tu tercîh dikî foreplaya pir xerab bi hevalên xwe re bikî yan foreplaya şahane bi kal û dapîrên xwe re?",
+      "propuesta": "Tu tercîh dikî destpêka seksê bi hevalên xwe re pir xerab be yan bi kal û dapîrên xwe re şahane be?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Tu tercîh dikî li şûna diranan porê pubic hebin yan li şûna porê pubic diran hebin?",
+      "propuesta": "Tu tercîh dikî li şûna diranan porê cihê zayendî hebin yan li şûna porê cihê zayendî diran hebin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Tu tercîh dikî di cîhanek bê porno de bijî yan di cîhanekê de ku salê carek Purge heye?",
+      "propuesta": "Tu tercîh dikî di cîhaneke bê porno de bijî yan di cîhanekê de ku salê carekê sûc ên her cureyî azad bin, wek di fîlma The Purge de?"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Tu tercîh dikî her car ji xew radibî vereşînî yan incontinence hebî?",
+      "propuesta": "Tu tercîh dikî her car ji xew radibî vereşînî yan nikaribî mîza xwe bigirî?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
