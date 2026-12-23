@@ -1,1 +1,1 @@
-game_data_en_CAROLINE_MARSHALL.json
+game_data_en_EAST_AFRICA.json
