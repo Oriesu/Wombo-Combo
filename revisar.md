@@ -107,6 +107,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -958,12 +964,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Kiyès ki gen plis chans pou l gade plis porno?",
       "propuesta": "Kiyès ki gen plis chans pou l gade plis pònografi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Benyen ak dlo frèt pandan 3 sezon fredi oswa fè 3 pwochen moun ou tonbe damou pou yo rejte w?",
+      "propuesta": "Benyen ak dlo frèt pandan 3 sezon fredi oswa 3 pwochen moun ou tonbe damou pou yo rejte w?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Bwè yon ti vè alkòl nan lonbrit yon moun ki plen plim oswa bo ak lang yon moun ki pa gen dan?",
+      "propuesta": "Bwè yon ti vè alkòl nan lonbrit yon moun ki plen pwal oswa bo ak lang yon moun ki pa gen dan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Chanje sèks chak fwa ou etènye oswa pa ka fè diferans ant yon tibebe ak yon cupcake?",
+      "propuesta": "Chanje sèks chak fwa ou etènye oswa pa ka fè diferans ant yon tibebe ak yon ti gato?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Viv ak yon moun ki pa janm sispann chante fo oswa ak yon moun ki renmen kwit manje men li kwit terib?",
+      "propuesta": "Viv ak yon moun ki pa janm sispann chante fo oswa ak yon moun ki renmen fè manje men li pa konn kwit manje ditou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Bay like pa aksidan sou yon vye foto ansyen mennaj ou oswa voye yon nude pa aksidan nan gwoup WhatsApp travay la?",
+      "propuesta": "Peze bouton 'renmen' pa aksidan sou yon vye foto ansyen mennaj ou oswa voye yon foto tèt ou toutouni pa aksidan nan gwoup WhatsApp travay la?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Rache plim kò yon moun san kay ak dan w oswa kite yon goriy sou kokayin mastibe w ak tout fòs li?",
+      "propuesta": "Rache pwal kò yon moun san kay ak dan w oswa kite yon goriy anba enfliyans kokayin mastibe w ak tout fòs li?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Genyen 50 000 dola oswa pi bon zanmi w genyen 1 milyon dola?",
+      "propuesta": "Genyen 6,5 milyon goud oswa pi bon zanmi w genyen 131 milyon goud?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Ale kay dantis chak semèn oswa kay pwoktolog chak mwa?",
+      "propuesta": "Ale kay dantis chak semèn oswa kay doktè ki espesyalize nan pwoblèm rektòm ak anis chak mwa?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Pipi sou tèt ou chak fwa ou ri oswa kaka sou tèt ou chak fwa ou pè?",
+      "propuesta": "Pipi sou ou chak fwa ou ri oswa kaka sou ou chak fwa ou pè?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Pile sou yon sereng sou yon pil crack oswa pase yon semèn nan yon kay abandone kote moun pran posesyon l?",
+      "propuesta": "Pile sou yon sereng sou yon pil krak oswa pase yon semèn nan yon kay abandone kote moun al rete san pèmisyon?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Èske ou ta pito dòmi uit èdtan nan dis minit, men reveye t'ap rele byen fò \"Mwen se yon griye!\" san rete pou trant minit kap vini yo, oswa pa janm bezwen dòmi, men gen pou kouche toujou tankou yon mannequin pou de zè de tan chak jou?",
+      "propuesta": "Dòmi uit èdtan nan dis minit sèlman, men lè w leve, rele 'Mwen se yon griyadè pen!' pandan 30 minit san rete, oswa pa janm bezwen dòmi, men oblije kanpe san bouje tankou yon manken pandan de zè chak jou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Lè w kapab vin envizib nenpòt lè ou vle, men rad ou toujou vizib, oswa ou kapab mache nan mi yo, men son yon alam lè w ap fè sa?",
+      "propuesta": "Vin envizib nenpòt lè ou vle, men rad ou toujou vizib, oswa travèse mi men fè yon alam sonnen chak fwa?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Lè ou kapab tounen nan tan senk minit yon fwa pa jou, men gen yon poul kouri dèyè ou pou pwochen 24 èdtan yo, oswa ke yo te kapab sispann tan senk minit yon jou, men yo te kite konplètman fè tout cheve nan tèt fè sa?",
+      "propuesta": "Tounen senk minit ann aryè nan tan an yon fwa pa jou, men yon poul ap kouri dèyè w pandan 24 èdtan, oswa kanpe tan pandan senk minit pa jou, men pèdi tout pwal sou kò w chak fwa?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Lè w kapab vole, men se sèlman nan vitès yon moun k ap mache, oswa lè w kapab telepòte, men toujou parèt abiye tankou yon poul?",
+      "propuesta": "Vole, men sèlman nan vitès yon moun k ap mache, oswa parèt nenpòt kote ou vle san vwayaje men toujou abiye tankou yon poul?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Ke chak fwa ou antre nan yon chanm sirk mizik jwe oswa ke chak fwa ou kite tout moun prezan bat bravo ak soulajman?",
+      "propuesta": "Chak fwa ou antre nan yon chanm, mizik sirk jwe, oswa chak fwa ou soti, tout moun bat bravo paske yo soulaje?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Ke chak fwa ou etènye pantalon ou tonbe atè oswa ke chak fwa ou baye ou rele tankou yon kabrit?",
+      "propuesta": "Chak fwa ou etènye, pantalon ou tonbe atè, oswa chak fwa ou baye, ou rele tankou yon kabrit?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Chak fwa seleksyon Ayiti fè yon gòl, moun ki pi pre w la ba w yon gwo kalòt, oswa seleksyon an pa janm kalifye pou Mondyal ankò?",
+      "propuesta": "Chak fwa seleksyon Ayiti make yon gòl, moun ki pi pre w la ba w yon gwo kalòt, oswa viv nan yon mond kote Manno Sanon te fèt an Frans epi Ayiti pa t janm make premye gòl li kont Itali nan Koup di Mond 1974 la?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Pwochen prezidan an se yon ekstrémis relijye oswa seleksyon foutbòl nasyonal la pa janm kalifye pou Mondyal ankò?",
+      "propuesta": "Pwochen chèf peyi a se yon ekstremis relijye oswa seleksyon foutbòl nasyonal la pa janm kalifye pou Mondyal ankò?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Sèl amizman nan mond lan se emisyon makèt televizyon oswa heavy metal jwe fò nan tout kote piblik?",
+      "propuesta": "Sèl amizman nan mond lan se emisyon teleacha oswa mizik metal jwe byen fò nan tout kote piblik?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Toujou chwazi liy ki pi dousman oswa toujou jwenn twalèt la okipe lè ou bezwen li?",
+      "propuesta": "Toujou chwazi liy machin oswa fil moun ki avanse pi dousman an, oswa toujou jwenn twalèt la okipe lè ou bezwen li?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Yon reken atake w epi sèl zam ou se yon noodle pisin, oswa yon lous atake w epi sèl zam ou se balon dlo?",
+      "propuesta": "Yon reken atake w epi sèl bagay ou gen pou defann tèt ou se yon tib kimen pou flote nan pisin, oswa yon lous atake w epi sèl zam ou se balon plen dlo?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Ke tout ti timoun yo lonje dwèt sou ou epi yo kòmanse kriye oswa ke tout moun ki pi gran yo konfonn ou ak yon moun ki dwe yo lajan?",
+      "propuesta": "Tout ti timoun lonje dwèt sou ou epi yo kòmanse kriye, oswa tout granmoun aje pran w pou yon moun ki dwe yo lajan?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
