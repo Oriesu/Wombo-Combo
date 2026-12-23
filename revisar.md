@@ -142,6 +142,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -195,12 +201,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "ຜັດກັນບອກຊື່ຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’. ຄຳສະແລງທົ່ວໄປນັບໄດ້ນຳ.",
       "propuesta": "ຜັດກັນເວົ້າຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’ (ສຳນວນກໍນັບໄດ້)"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "ບອກ 3 ກິດຈະກຳທາງຮ່າງກາຍທີ່ເຮັດໃນຫ້ອງໄດ້.",
+      "propuesta": "ບອກ 3 ທ່າອອກກຳລັງກາຍທີ່ເຮັດໃນຫ້ອງຂອງເຈົ້າໄດ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນ Viagra ໄດ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນວຽກຣ້າໄດ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "ບອກ 3 ໝູ່ທີ່ເຈົ້າສາມາດນັ່ງເບິ່ງ ສື່ລາມົກ ນຳໄດ້.",
+      "propuesta": "ບອກຊື່ໝູ່ 3 ຄົນທີ່ເຈົ້າສາມາດນັ່ງເບິ່ງໜັງໂປ້ນຳກັນໄດ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 14,
+      "original": "ບອກ 3 ຢ່າງຫ່ວຍໆທີ່ຢູ່ຮອບຕົວເຈົ້າ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເບິ່ງບໍ່ງາມຢູ່ຮອບຕົວເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະຊື້ໃນ ຮ້ານຂອງຫຼິ້ນທາງເພດ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະຊື້ໃນຮ້ານຂາຍຂອງຫຼິ້ນທາງເພດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອກຳລັງ ຮ່ວມເພດທາງປາກ ແລ້ວມີກິ່ນຄາວ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອກົ້ມລົງໄປໃຊ້ປາກແລ້ວໄດ້ກິ່ນຄາວປາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອຂະໜາດບໍ່ເປັນຕາປະທັບໃຈ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອຜິດຫວັງກັບຂະໜາດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຫຼັງກິນ Viagra ຫຼາຍໄປແຕ່ຄູ່ນັດຍົກເລີກ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຫຼັງກິນວຽກຣ້າຫຼາຍໄປແຕ່ຄູ່ນັດຍົກເລີກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຮັດໃນໂບດໄດ້ນອກຈາກອະທິຖານ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຮັດໃນວັດໄດ້ນອກຈາກໄຫວ້ພະ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເກັ່ງກວ່າເມື່ອ 5 ປີກ່ອນ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເມື່ອ 5 ປີກ່ອນເຈົ້າເຮັດໄດ້ດີກວ່າຕອນນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະເຮັດໃນໜັງ ສື່ລາມົກ ຂອງຕົນເອງ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະເຮັດໃນໜັງໂປ້ຂອງຕົນເອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "ບອກ 3 ຢ່າງທີ່ບໍ່ຄວນເວົ້າໃນ ເຊັກສາມຄົນ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ບໍ່ຄວນເວົ້າຕອນມີເຊັກສາມຄົນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "ບອກ 3 ຢ່າງທີ່ກຽມກ່ອນໄປ ນັດພົບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ກຽມກ່ອນໄປນັດກັບຄົນທີ່ມັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "ບອກ 3 ເຫດການທີ່ອາດເກີດໃນຫ້ອງມືດຂອງ ຜັບ.",
+      "propuesta": "ບອກ 3 ເຫດການທີ່ອາດເກີດໃນຫ້ອງມືດຂອງຜັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "ບອກ 3 ເຫດການທີ່ອາດເກີດຕອນຫຼິ້ນ Ouija ກະດານ.",
+      "propuesta": "ບອກ 3 ເຫດການທີ່ອາດເກີດຕອນຫຼິ້ນກະດານເອີ້ນວິນຍານ (Ouija)."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "ບອກ 3 ຢ່າງທີ່ອາດພັງໃນ ໄລຟ໌ ເລື່ອງຈິນຕະນາການທາງເພດ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ອາດພັງຕອນໄລຟ໌ເລື່ອງຈິນຕະນາການທາງເພດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "ບອກ 3 ຢ່າງທີ່ອາດພົບໃນຫ້ອງນ້ຳ ຜັບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ອາດພົບໃນຫ້ອງນ້ຳຂອງຜັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "ບອກ 3 ຢ່າງທີ່ຊ່ວຍຊົດເຊີຍ ອະໄວຍະວະເພດນ້ອຍຫຼາຍ ໄດ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຊ່ວຍຊົດເຊີຍອະໄວຍະວະເພດຊາຍທີ່ນ້ອຍຫຼາຍໄດ້."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
