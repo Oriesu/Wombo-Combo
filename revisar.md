@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          99
+          145
         ]
       ]
     },
@@ -1382,12 +1382,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Būtum malonaus milijonieriaus tarnas ar visiško šikniaus partneris?",
       "propuesta": "Būtum geros širdies milijonieriaus vergas ar visiško šikniaus partneris?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Būtum laimingas benamis demokratų valdomoje JAV Vidurio Vakarų valstijoje ar Hitleris likus dvejiems metams iki jo savižudybės?",
+      "propuesta": "Būtum laimingas benamis savo mieste ar Hitleris likus dvejiems metams iki jo savižudybės?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Užpakalį galėtum valytis tik medžių lapais ar kas savaitę žiūrėtum 10 valandų garsenybių paskalų laidų?",
+      "propuesta": "Šikną galėtum valytis tik medžių lapais ar kas savaitę turėtum žiūrėti 10 valandų garsenybių paskalų laidų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Galėtum šlapintis tik gulėdamas ar kaskart norėdamas sekso pildytum prašymą ir valandą praleistum valstybinėje įstaigoje?",
+      "propuesta": "Galėtum myžti tik gulėdamas ar kaskart prieš dulkindamasis turėtum užpildyti prašymą ir valandą tvarkyti reikalus pas notarą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Pasidarytum tatuiruotę ant penio ar išsitatuiruotum eks vardą?",
+      "propuesta": "Išsitatuiruotum penį ar savo eks vardą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Turite bendrauti tik per sugalvotas patarles ar visi jūsų pokalbiai baigiasi absurdišku moralu?",
+      "propuesta": "Bendrautum tik išgalvotomis patarlėmis ar kiekvieną pokalbį turėtum užbaigti absurdišku moralu?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Turite miegoti su pagalve, kuri visada šilta, arba duše su dušo galvute, kuri jus įžeidžia, kol muilinatės?",
+      "propuesta": "Miegotum su visada karšta pagalve ar praustumeisi po dušo galvute, kuri tave įžeidinėja, kol muiliniesi?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Visada kalbėtum per rankinę lėlę ar silikoninė sekso lėlė būtų vienintelis tavo partneris?",
+      "propuesta": "Visada kalbėtum per ant rankos užmaunamą lėlę ar silikoninė sekso lėlė būtų vienintelis tavo partneris?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Ar per kiekvieną darbo pokalbį turite vilkėti dinozauro kostiumą ar pasirodyti kiekvienose vestuvėse apsirengę klounu?",
+      "propuesta": "Į kiekvieną darbo pokalbį eitum vilkėdamas dinozauro kostiumą ar į visas vestuves atvyktum persirengęs klounu?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Iš nosies augtų vienas 6 cm storas nenulaužiamas plaukas ar galėtum valgyti picą tik su „Nutella“?",
+      "propuesta": "Iš nosies augtų vienas 6 cm ilgio storas, nenutraukiamas plaukas ar galėtum valgyti picą tik su „Nutella“?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Turėtum negražų veidą ir nuostabų kūną ar gražų veidą ir tragišką kūną?",
+      "propuesta": "Turėtum užpakalio baisumo veidą ir nuostabų kūną ar nuostabų veidą ir tragišką kūną?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Turėtum santykius su visišku pasitikėjimu, bet be aistros, ar beprotišką aistrą, bet jokio pasitikėjimo?",
+      "propuesta": "Turėtum santykius, kuriuose visiškai pasitikite vienas kitu, bet nėra jaudulio, ar santykius, kupinus aistros, bet be pasitikėjimo?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Turėtum tragišką preliudiją su draugais ar nuostabią preliudiją su seneliais?",
+      "propuesta": "Turėtum tragiškas glamones prieš seksą su draugais ar nuostabias glamones prieš seksą su seneliais?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Stebėtum, kaip kas nors užsiima seksu, ar leistum stebėti save?",
+      "propuesta": "Stebėtum, kaip kas nors dulkinasi, ar leistum kitiems stebėti, kaip dulkiniesi tu?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Gyventum pasaulyje be pornografijos ar pasaulyje, kuriame kartą per metus vyksta „The Purge“?",
+      "propuesta": "Gyventum pasaulyje be porno ar pasaulyje, kuriame kartą per metus vyksta „The Purge“?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Kiekvieną rytą pabudęs vemtum ar kentėtum nuo šlapimo nelaikymo?",
+      "propuesta": "Kaskart pabudęs vemtum ar negalėtum sulaikyti šlapimo arba išmatų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Išpili puodelį verdančios arbatos. Geriau ji nukristų ant naujo kompiuterio ar ant tavo genitalijų?",
+      "propuesta": "Apvertei puodelį verdančios arbatos. Norėtum, kad ji užsipiltų ant naujo kompiuterio ar ant tavo lytinių organų?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    100
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
