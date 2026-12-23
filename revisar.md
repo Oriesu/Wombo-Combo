@@ -1263,7 +1263,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 655,
       "original": "Yo nunca he tenido algo con mi mejor amigo o amiga",
-      "propuesta": "Yo nunca me he besado con mi mejor amigo o amiga"
+      "propuesta": "Yo nunca me he chapado a mi mejor amigo o amiga"
     },
     {
       "ruta": "ios/game_data_es_RIOPLATENSE.json",
@@ -2558,7 +2558,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 655,
       "original": "Yo nunca he tenido algo con mi mejor amigo o amiga",
-      "propuesta": "Yo nunca me he besado con mi mejor amigo o amiga"
+      "propuesta": "Yo nunca me he chapado a mi mejor amigo o amiga"
     },
     {
       "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
@@ -2720,6 +2720,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Ginger ale",
       "propuesta": "Gaseosa de jengibre"
+    },
+    {
+      "ruta": "ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termina todas las frases con 'picha' durante una ronda",
+      "propuesta": "Terminá todas las frases con 'boludo' durante una ronda"
     }
   ],
   "siguiente": null
