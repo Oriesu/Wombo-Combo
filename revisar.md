@@ -81,7 +81,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          39
+          139
         ]
       ]
     },
@@ -234,12 +234,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 39,
       "original": "ތްރީސަމް ކުރާއިރު ނުބުނާނެ ކަން 3 ބުނޭ",
       "propuesta": "ތިން މީހަކު ޖިންސީ ގުޅުން ހިންގާއިރު ނުބުނާނެ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "ޑޮގީ ސްޓައިލް ޖިންސީ ގުޅުން ގައި ނުބައިގޮތަށް ދިޔަ ކަން 3 ބުނޭ",
+      "propuesta": "އަތްފައިން ހުރެ ޖިންސީ ގުޅުން ހިންގާއިރު ގޯސްވެދާނެ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "ފޭޝަލް ގައި ނުބައިގޮތަށް ދިޔަ ކަން 3 ބުނޭ",
+      "propuesta": "މޫނަށް މަނި ނިކުމެލާއިރު ގޯސްވެދާނެ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "ޖިންސީ ހުވަފެން ލައިވް ސްޓްރީމް ގައި ނުބައިގޮތަށް ދިޔަ ކަން 3 ބުނޭ",
+      "propuesta": "ޖިންސީ ހިޔާލުތަކާ ބެހޭ ސީދާ ނަޝްރެއް ހިންގާއިރު ގޯސްވެދާނެ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "މައިކްރޯޕެނިސް ކަވަރުކުރުން ކުރުމުގެ ގޮތް 3 ބުނޭ",
+      "propuesta": "ފިރިހެން ހަށި ވަރަށް ކުޑަކަމުގެ ބަދަލުގައި ކުރެވޭ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "ތިބާގެ ޖިންސީ ބޭނުން އާމެދު ސުވާލު އުފެއްދާ ކަން 3 ބުނޭ",
+      "propuesta": "ތިބާގެ ޖިންސީ ރުހުންތަކާމެދު ޝައްކު އުފެއްދާ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 64,
+      "original": "ކެވޭ ބުރު ތަކެތި 3 ބުނޭ",
+      "propuesta": "ކެވޭ ވަށް ތަކެތި 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "ކްލަބް ގެ ފާޚާނާ އަށްވުރެ ވެސް ކުނި ތަކެތި 3 ބުނޭ",
+      "propuesta": "ކްލަބްގެ ފާޚާނާއާ އެއްވަރު ކިލަނބު ތަކެތި 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 76,
+      "original": "ދަތުގައި ކެއުން ބަނދުވެފައިވާ ކަމަށް މީހަކަށް ބުނާނެ ގޮތް 3 ބުނޭ",
+      "propuesta": "ދަތާދެމެދު ކާއެއްޗެއް ހިފިފައިވާކަމަށް މީހަކަށް ބުނާނެ ގޮތް 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "ބޮސް ނިޝާން ފޮރުވާނެ ގޮތް 3 ބުނޭ",
+      "propuesta": "ބޮސްކޮށް އުރައިގެން ހަދާ ނިޝާން ފޮރުވާނެ ގޮތް 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "އެންމެ ކަނާތް ސިޔާސީ އުގުރުފަންތީ މީހަކު ދެނެގަންނާނެ ޢަލާމާތް 3 ބުނޭ",
+      "propuesta": "ސިޔާސީ ކަނާތު ފަންތީގެ އެންމެ ޝިއްދަތްތެރި މީހަކު ދެނެގަންނާނެ ޢަލާމާތް 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "ފަކްބޯއި ނުވަތަ ވަރަށް ބޮޑު ފްލާޓް މީހަކު ދެނެގަންނާނެ ޢަލާމާތް 3 ބުނޭ",
+      "propuesta": "ޖިންސީ ބޭނުމަށް ގިނަ އަންހެނުންނާ ލޯބި ދައްކާ މީހަކު ދެނެގަންނާނެ ޢަލާމާތް 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "އެއްޗެއް ވަރަށް ތިރިއަށް އަށް ވަން ކަން އެނގޭނެ ޢަލާމާތް 3 ބުނޭ",
+      "propuesta": "އޭނާގެ ފިރިހެން ހަށި ފުރިހަމައަށް ތެރެވަންކަން އެނގޭނެ ޢަލާމާތް 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "ފްލާޓް ކުރާ މީހެއް ބުނެދާނެ 3 ޖުމްލަ ބުނޭ",
+      "propuesta": "އެކި މީހުންނާ ލޯބި ދައްކާ މީހެއް އާދައިގައި ބުނާ ޖުމްލަ 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "ބްލޯޖޮބް ދޭނެ ގޮތް 3 ބުނޭ",
+      "propuesta": "ފިރިހެން ހަށި އަނގައި ލާ ކުޅޭނެ ގޮތް 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "ހެނދުނު އިރެކްޝަން ހެންޑްލް ކުރާނެ ގޮތް 3 ބުނޭ",
+      "propuesta": "ހެނދުނު ކޮޅުވުން މަދުކުރާނެ ގޮތް 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "ފާޚާނާ ގައި ވާ ހިނިއަންނަ ވަގުތު 3 ބުނޭ",
+      "propuesta": "ފާޚާނާގައި އުފާވާ ވަގުތު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "ބޮލުގައިވާ އެންމެ ރަނގަޅަށް ބަންނާނެ ހާލަތު 3 ބުނޭ",
+      "propuesta": "ބޮލުގެ އިސްތަށި ބަންދެގެން ހުރުން ރަނގަޅު ހާލަތު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "ނުބައި ނަމެއް ބުނުން އެއްކަމަކުވެސް ނުވާނެ ހާލަތު 3 ބުނޭ",
+      "propuesta": "ނަން ގޯސްނުކުރަންވީ ހާލަތު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "ނަގޫ/ސެލްފީ ނަގަން ރަނގަޅު ވަގުތު 3 ބުނޭ",
+      "propuesta": "ފޭރާފައި ތިމާގެ ފޮޓޯ ނަގަން މުނާސިބު ވަގުތު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "ބޭރުގައި ފްލާޓް ކުރާ މީހެއް ހޯދަމުން ބުރުޖަހާން 3 ސަބަބު ބުނޭ",
+      "propuesta": "ލޯބިކުރެވޭ މީހެއް ހޯދުމަށް ސަވާރީގައި ބުރުޖަހަން ސަބަބު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "މިއުޒިއަމް ގައި ނަގޫ ވާން ސަބަބު 3 ބުނޭ",
+      "propuesta": "މިއުޒިއަމުގައި ފޭރާފައި ހުރުމަށް ސަބަބު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "ތިބާގެ މާމައާއި އޯޖީ ކުރާން އަޖައިބު ސަބަބު 3 ބުނޭ",
+      "propuesta": "ތިބާގެ މާމައާއި އެކި މީހުންނާ އެއްފަހަރުގައި ޖިންސީ ގުޅުން ހިންގަން ސަބަބު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "މަރުމީހާގެ ރަސްމު ގައި އިރެކްޝަން އަންނާން ސަބަބު 3 ބުނޭ",
+      "propuesta": "މަރުމީހާގެ ރަސްމުގައި ކޮޅުވާން ސަބަބު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ޕްލަމަރު ގެ ސުރުވާލު ހުޅުވުން ތެރެއަށް ލެވޭ ތަކެތި 3 ބުނޭ",
+      "propuesta": "ޕްލަމަރުގެ ސުރުވާލުގެ ފަހަތުން ފެންނަ ފަހަތުގެ ދެބައިގެ މެދަށް ލެވޭ ތަކެތި 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "G އިން ފެށޭ ޤައުމު 3 ބުނޭ",
+      "propuesta": "ގ އަކުރުން ފެށޭ ޤައުމު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Turkey އަށް ހެއަރ ޓްރާންސްޕްލާންޓް ވަރަށް ބޭނުން މީހުން 3 ބުނޭ",
+      "propuesta": "ތުރުކީއަށް އިސްތަށި ހަރުކުރަން ދާންވީ މީހުން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "ތިބާ ބާރަށް ކައްކާ އެކަމަކު މަޝްހޫރު މީހެއް ކުކް އަކު ރަހަބަލައިގެން ފޮހެލާނެ ކެއުން 3 ބުނޭ",
+      "propuesta": "ތިބާ ހަމަހަމައަށް ކައްކާ އެކަމަކު މަޝްހޫރު ކައްކާ މީހަކު ރަހަބަލައި ކުޅުޖަހާނެ ކާނާ 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "ތިބާ ވަގުތުން ‘އާނ’ ބުނާނެ ޕްރޮޕޯޒަލް 3 ބުނޭ",
+      "propuesta": "ތިބާ ވަގުތުން ‘އާނ’ ބުނާނެ ހުށަހެޅުން 3 ބުނޭ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    40
+    140
   ]
 }
 <!-- AUDIT-END -->
