@@ -498,13 +498,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_es_MX.json",
       "lista": "preferencias",
-      "indice": 47,
-      "original": "¿No volver a tener vacaciones o tener que ver una hora de la mañanera cada mañana?",
-      "propuesta": "¿No volver a tener vacaciones o tener que ver una hora de la conferencia del gobierno cada mañana?"
-    },
-    {
-      "ruta": "ios/game_data_es_MX.json",
-      "lista": "preferencias",
       "indice": 55,
       "original": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente desnudo de pelo al hacerlo?",
       "propuesta": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente sin pelo al hacerlo?"
@@ -1215,20 +1208,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 660,
       "original": "Yo nunca me he limpiado semen en las sábanas",
       "propuesta": "Yo nunca he limpiado semen de las sábanas"
-    },
-    {
-      "ruta": "ios/game_data_es_MX.json",
-      "lista": "yoNuncaFrases",
-      "indice": 718,
-      "original": "Yo nunca prefiero una buena comida al sexo",
-      "propuesta": "Yo nunca he preferido una buena comida antes que el sexo"
-    },
-    {
-      "ruta": "ios/game_data_es_MX.json",
-      "lista": "yoNuncaFrases",
-      "indice": 719,
-      "original": "Yo nunca tendría sexo con alguien de aquí",
-      "propuesta": "Yo nunca he deseado tener sexo con alguien de aquí"
     },
     {
       "ruta": "ios/game_data_es_MX.json",
@@ -2454,20 +2433,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 660,
       "original": "Yo nunca me he limpiado semen en las sábanas",
       "propuesta": "Yo nunca he limpiado semen de las sábanas"
-    },
-    {
-      "ruta": "non_ios/game_data_es_MX.json",
-      "lista": "yoNuncaFrases",
-      "indice": 718,
-      "original": "Yo nunca prefiero una buena comida al sexo",
-      "propuesta": "Yo nunca he preferido una buena comida antes que el sexo"
-    },
-    {
-      "ruta": "non_ios/game_data_es_MX.json",
-      "lista": "yoNuncaFrases",
-      "indice": 719,
-      "original": "Yo nunca tendría sexo con alguien de aquí",
-      "propuesta": "Yo nunca he deseado tener sexo con alguien de aquí"
     },
     {
       "ruta": "non_ios/game_data_es_MX.json",
