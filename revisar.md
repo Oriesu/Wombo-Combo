@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -1435,12 +1435,348 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Ambula miaba 3 ya bibi kupita bua kukuata film porno",
       "propuesta": "Amba miaba 3 ya bibi kupita bua kukuata film porno"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Ambula ba usages 3 ya vaseline",
+      "propuesta": "Amba ba usages 3 ya vaseline"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Jikija mu mushindu 3: 'Ndi musue nkafwa kumpala ya...'",
+      "propuesta": "Jikija mu mishindu 3: «Ndi musue kufua kupita...»"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Confesser malu 3 eu okotaki bukata ne wamanija kumvua regret",
+      "propuesta": "Amba malu 3 a mabibi awakakotamu ne pashishe wakadicinya."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Pesha batoli 3 ya kunua ba boules ibidi na musangu umue",
+      "propuesta": "Pesha mibelu 3 ya kuteka ba testicules bonso babidi mu mukana musangu umue."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Pesha ba excuses 3 kupwa ya kujika na secondes 2",
+      "propuesta": "Pesha ba excuses 3 pashishe pa kupeta orgasme mu secondes 2."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Pesha bua 3 ya kuenza rapide 'apa anu mpindieu'",
+      "propuesta": "Pesha malu 3 a kuenza sexe lukasa pa muaba udibu pano."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Pesha bua 3 ya kupesha mulunda webe kiss",
+      "propuesta": "Pesha malu 3 ya kupesha mulunda webe kiss"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "Pesha bua 3 ya kukuata mesu diba udi kuenza sexe",
+      "propuesta": "Pesha malu 3 a kushipa mesu diba udi kuenza sexe."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Pesha bua 3 ya kusolola na Telegram",
+      "propuesta": "Pesha malu 3 ya kusolola na Telegram"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Pesha bua 3 ya kulekela bantu bamonebe udi kuenza sexe",
+      "propuesta": "Pesha malu 3 ya kulekela bantu bamonebe udi kuenza sexe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Pesha bua 3 ya kutuma photo nebe butaka",
+      "propuesta": "Pesha malu 3 ya kutuma photo nebe butaka"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Pesha bua 3 ya kuenza topless",
+      "propuesta": "Pesha malu 3 ya kuenza topless"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Pesha bua 3 ya kuya toilette pamo na mulunda",
+      "propuesta": "Pesha malu 3 ya kuya toilette pamo na mulunda"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Pesha bua 3 ya kuteka to photos na partenaire webe na réseaux sociaux",
+      "propuesta": "Pesha malu 3 ya kuteka to photos na partenaire webe na réseaux sociaux"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "Pesha bua 3 ya kusokoka ete udi na partenaire",
+      "propuesta": "Pesha malu 3 ya kusokoka ete udi na partenaire"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "Pesha bua 3 ya kuya butaka na maison de retraite",
+      "propuesta": "Pesha malu 3 ya kuya butaka na maison de retraite"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Pesha bua 3 ya kulimbisa anyi kupesha excuse bua panne sexuelle",
+      "propuesta": "Pesha malu 3 a kulekela muntu anyi kupesha excuse biwikala pénis kayi mua kuimana to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "Pesha bua 3 ya kutobola ba capotes ya balunda nebe",
+      "propuesta": "Pesha malu 3 ya kutobola ba capotes ya balunda nebe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Pesha bua 3 ya kuenzesha navigation privée na téléphone webe",
+      "propuesta": "Pesha malu 3 ya kuenzesha navigation privée na téléphone webe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Pesha bua 3 ya kuteka sac na mutu wa muntu diba mudi kuenza sexe",
+      "propuesta": "Pesha malu 3 ya kuteka sac na mutu wa muntu diba mudi kuenza sexe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Pesha bua 3 eu libolo nebe tshidi mua kupesha wewe pasi",
+      "propuesta": "Pesha malu 3 adi mua kuenza vagin webe ukwate disama."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "Pesha bua 3 eu mukoshi nebe tshidi mua kupesha wewe pasi",
+      "propuesta": "Pesha malu 3 adi mua kuenza pénis webe ukwate disama."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Pesha bua 3 ya kukutana na ex wa mulunda webe",
+      "propuesta": "Pesha malu 3 ya kukutana na ex wa mulunda webe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "Pesha bua 3 ya kwikala na balunda ya bibi na mesu",
+      "propuesta": "Pesha malu 3 ya kwikala na balunda ya bibi na mesu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Pesha bua 3 ya kwikala na album ya photos nebe butaka",
+      "propuesta": "Pesha malu 3 ya kwikala na album ya photos nebe butaka"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "Pesha bua 3 ya kulekela note na ascenseur",
+      "propuesta": "Pesha malu 3 ya kulekela note na ascenseur"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "Pesha bua 3 ya kupingaja cadeau",
+      "propuesta": "Pesha malu 3 ya kupingaja cadeau"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Pesha bua 3 ya kusokoka mu toilette ya transport public",
+      "propuesta": "Pesha malu 3 a kusokoka mu WC wa train."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Pesha bua 3 ya kuenza sexe na transport public",
+      "propuesta": "Pesha malu 3 ya kuenza sexe na transport public"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Pesha bua 3 ya kuenza nudisme",
+      "propuesta": "Pesha malu 3 ya kuenza nudisme"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Pesha bua 3 ya kulua natshi serveur anyi serveuse mu nzubu",
+      "propuesta": "Pesha malu 3 ya kulua natshi serveur anyi serveuse mu nzubu"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "Pesha bua 3 eu mibali balataki casquette",
+      "propuesta": "Pesha malu 3 eu mibali balataki casquette"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Pesha bua 3 ya kuenza tshio to na plage",
+      "propuesta": "Pesha malu 3 ya kuenza tshio to na plage"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 219,
+      "original": "Pesha bua 3 ya kupanga bana",
+      "propuesta": "Pesha malu 3 a kuikala kayi ne bana to."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "Pesha bua 3 eu okofanda to pamo na partenaire webe",
+      "propuesta": "Pesha malu 3 eu okofanda to pamo na partenaire webe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Pesha bua 3 ya kuya na reality show pamo na partenaire webe",
+      "propuesta": "Pesha malu 3 ya kuya na reality show pamo na partenaire webe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Pesha bua 3 eu okomilakisa célibataire na reality show",
+      "propuesta": "Pesha malu 3 eu okomilakisa célibataire na reality show"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 223,
+      "original": "Pesha bua 3 ya kwikala na bana kupita 5",
+      "propuesta": "Pesha malu 3 ya kwikala na bana kupita 5"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "Pesha bua 3 ya kuenza sexe na ndeko ya partenaire webe",
+      "propuesta": "Pesha malu 3 ya kuenza sexe na ndeko ya partenaire webe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Pesha bua 3 ya kuenza sexe na tata ne muana nende, kadi Molimo Mosantu to",
+      "propuesta": "Pesha malu 3 a kuenza sexe ne tatu ne muana wende (kadi ne Nyuma Muimpe to)."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Pesha bua 3 eu okosolola kabidi na ex webe",
+      "propuesta": "Pesha malu 3 eu okosolola kabidi na ex webe"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Pesha ba réactions 3 biwikala partenaire webe wapesha wewe harnais na mukoshi ya plastique",
+      "propuesta": "Pesha ba réactions 3 biwikala partenaire webe wakupesha harnais ne pénis wa plastique."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Pesha bua ya solo 3 ya kuya gym",
+      "propuesta": "Pesha malu 3 a bulelela ya kuya gym"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Amba malu 3 eu utu wela meji diba udi kuenza besoin",
+      "propuesta": "Amba malu 3 utu wela meji padi uya ku kabine."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Amba malu ya tshiluwa 3 eu wakenza kale bikole to",
+      "propuesta": "Amba malu 3 a tshilowa awakenzela matuku aa."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Amba bintu ya solo 3 kupita panshi ya plastique eu omonaka na reality show",
+      "propuesta": "Amba bintu 3 bia bulelela kupita mabele a plastique adi utu umona mu téléréalité."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Ambula bintu 3 bidi biunvuika bile bua promesse ya 'je suis en route'",
+      "propuesta": "Amba bintu 3 bidi bijikanga lukasa kupita tshilaya tshia «ndi mu njila»."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "challenges123",
+      "indice": 237,
+      "original": "Amba malu 3 eu nebafike na wolo na lilita nebe",
+      "propuesta": "Amba malu 3 ne bafunde ne wolo pa dilongesha dia dilita diebe."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
