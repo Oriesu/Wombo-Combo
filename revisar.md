@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1501,12 +1501,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 58,
       "original": "Would you rather have your pants fall down whenever you sneeze, or scream like a goat whenever you yawn?",
       "propuesta": "Le ukatonga bika: pantalon yobe igwe kitatyi kyonso osinze, nansha ogange bu mbuji kitatyi kyonso wafungula kanwa na tulo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Le ukatonga bika: message yonso otindi ekende copie kudi ya partenaire nobe, nansha destin nobe difuku yonso ikale na hamster uno eponaka shi difuku nobe ikekala biyampe nansha bibi?",
+      "propuesta": "Le ukatonga bika: message yonso yotuma pa WhatsApp ifike monka kudi partenaire obe, nansha hamster atonge difuku dyonso shi ukapita difuku dyamuyampe nansha dibidi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Le ukatonga bika: président uno ukaiya ekale extrémiste religieux nansha équipe nationale ya football ekota monka nansha dimo na Coupe du monde?",
+      "propuesta": "Le ukatonga bika: président ulonda ekale extrémiste religieux nansha équipe nationale ya football kadikotelapo kabidi mu Coupe du monde?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Le ukatonga bika: musée kikatampe efungola exposition ya histoire ya bolingo nobe mobimba nansha ulala kweji 1 na camion ya poubelle?",
+      "propuesta": "Le ukatonga bika: Musée national de la RDC ifungule exposition ya muyuki wonso wa bolingo bobe, nansha ulale kweji umo mu camion ya bisona?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
+      "propuesta": "Le ukatonga bika: bana bonso batyetye bakulombole na minwe ne batampe kudila, nansha bantu bonso bakulu bakulanguluke bu muntu udi na dibanza dya makuta abo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Le ukatonga bika: Bantu bonso bekale bantu uno bandimaka ete ntanda idi plat nansha Bantu bonso batuna byakudya na kanwa polele?",
+      "propuesta": "Le ukatonga bika: bantu bonso betabije ete ntanda idi plat, nansha bantu bonso badye ne kanwa kafungwile?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Le ukatonga bika: contacts nobe yonso bakwata alerte kitatyi kyonso wālongele besoin, nansha bakwata kyo kitatyi kyonso osibi?",
+      "propuesta": "Le ukatonga bika: contacts yobe yonso ya WhatsApp ikwate alerte kitatyi kyonso wakunya, nansha ikwate alerte kitatyi kyonso walala na muntu?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Le ukatonga bika: mama nobe ufika masolo érotiques uno abe udi personnage principal, nansha beaux-parents nobe batula tableau nobe bolumbu na salon?",
+      "propuesta": "Le ukatonga bika: mama obe akome masolo érotiques mu abe udi personnage principal, nansha bambutwile ba partenaire obe batule tableau yobe ya bolumbu mu salon yabo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Le ukatonga bika: partenaire nobe usambakena na meilleur ami nobe nansha na muntu ya libota nobe?",
+      "propuesta": "Le ukatonga bika: partenaire obe alale na mulunda obe mutambe bonso nansha na muntu wa mu dîku dyobe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Le ukatonga bika: partenaire nobe ekale na amant umo uno usakanga, nansha ba amants ebele uno usakanga ke?",
+      "propuesta": "Le ukatonga bika: partenaire obe ekale na amant umo uswanga, nansha ba amants bavule bininge baswanga ke?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "Le ukatonga bika: mwela obe umeke kukuboma misunsa 3 difuku dyonso, nansha testicules yobe ifikame mu torsion?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Le ukatonga bika: ba pets nobe eyokana bu klaxon nansha ulonga cri ya Tarzan kitatyi kyonso udi kusuba?",
+      "propuesta": "Le ukatonga bika: ba pets bobe balile bu klaxon, nansha ogange bu Tarzan kitatyi kyonso osuba?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Le ukatonga bika: kulupuka na voisin nobe uno udi extraordinaire ke ino asukolaka ngitu ne udi na motoka, nansha kukwata ba bus ibidi, transport mukwabo ibidi mwanda wa kumona bolingo ya bumi nobe?",
+      "propuesta": "Le ukatonga bika: kwikala na bulunda bwa bolingo na voisin obe udi kitoko bininge ke ino usukulanga ne udi na motoka, nansha kukwata ba bus babidi ne ba taxis babidi mwanda wa kumona muntu oswanga kupita bonso?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Le ukatonga bika: kwikala esclave ya millionnaire ya motema biyampe nansha partenaire ya muntu bibi bya binebine?",
+      "propuesta": "Le ukatonga bika: kwikala esclave wa millionnaire wa mutshima muyampe, nansha partenaire wa muntu mubi bininge?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Le ukatonga bika: kwikala musicien kikatampe uno drogue ebebisi bya binebine, nansha musicien moyen ino na santé ya bikomo?",
+      "propuesta": "Le ukatonga bika: kwikala musicien mukatampe bebebije na drogue, nansha musicien wa pamba ino udi na bukomo bwa ngitu?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Le ukatonga bika: kwikala pampikwa-abri ya esengo na ntanda ya mosika nansha kwikala Hitler myaka 2 kumeso amiboma?",
+      "propuesta": "Le ukatonga bika: kwikala muntu ubulwa njibo ino udi na nsangaji mu ntanda mukwabo, nansha kwikala Hitler myaka 2 kumeso kwa kumiboma?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Le ukatonga bika: kukwata ngonga 3 mwanda osilisa nansha kumanija na secondes 40?",
+      "propuesta": "Le ukatonga bika: kupita ngonga 3 kumeso kwa kukwata orgasme, nansha kukwata yo mu masegonde 40?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
