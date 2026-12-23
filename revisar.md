@@ -559,13 +559,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hu.json",
       "lista": "challenges123",
-      "indice": 378,
-      "original": "Mondj 3 RTL-es műsort, amit nem neveznél trash tévének.",
-      "propuesta": "Mondj 3 valóságshow-t, amiről megvédenéd, hogy nem gagyi műsor."
-    },
-    {
-      "ruta": "ios/game_data_hu.json",
-      "lista": "challenges123",
       "indice": 390,
       "original": "Mondj 3 reakciót arra, ha valaki csak szex után közli, hogy chlamydiája van.",
       "propuesta": "Mondj 3 reakciót arra, ha valaki csak szex után közli, hogy klamídiája van."
@@ -1910,23 +1903,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hu.json",
       "lista": "impostorComunes",
-      "indice": 257,
-      "original": "Szardínia",
-      "propuesta": "Szardíniahal"
-    },
-    {
-      "ruta": "ios/game_data_hu.json",
-      "lista": "impostorComunes",
       "indice": 295,
       "original": "Cipő",
       "propuesta": "Alkalmi cipő"
-    },
-    {
-      "ruta": "ios/game_data_hu.json",
-      "lista": "impostorSimilares",
-      "indice": 74,
-      "original": "Képregényregény",
-      "propuesta": "Grafikus regény"
     },
     {
       "ruta": "ios/game_data_hu.json",
@@ -2382,13 +2361,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 373,
       "original": "Mondj 3 országot, ahol az átlagos péniszméret állítólag nagyobb.",
       "propuesta": "Mondj 3 országot, ahol a pénisz átlagos mérete állítólag meghaladja a világátlagot."
-    },
-    {
-      "ruta": "non_ios/game_data_hu.json",
-      "lista": "challenges123",
-      "indice": 378,
-      "original": "Mondj 3 RTL-es műsort, amit nem neveznél trash tévének.",
-      "propuesta": "Mondj 3 valóságshow-t, amiről megvédenéd, hogy nem gagyi műsor."
     },
     {
       "ruta": "non_ios/game_data_hu.json",
@@ -4010,23 +3982,9 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hu.json",
       "lista": "impostorComunes",
-      "indice": 257,
-      "original": "Szardínia",
-      "propuesta": "Szardíniahal"
-    },
-    {
-      "ruta": "non_ios/game_data_hu.json",
-      "lista": "impostorComunes",
       "indice": 295,
       "original": "Cipő",
       "propuesta": "Alkalmi cipő"
-    },
-    {
-      "ruta": "non_ios/game_data_hu.json",
-      "lista": "impostorSimilares",
-      "indice": 74,
-      "original": "Képregényregény",
-      "propuesta": "Grafikus regény"
     },
     {
       "ruta": "non_ios/game_data_hu.json",
@@ -4104,6 +4062,62 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Gyömbérsör",
       "propuesta": "Gyömbéres üdítő"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Mondj 3 RTL-es műsort, amit nem neveznél trash tévének.",
+      "propuesta": "Mondj 3 valóságshow-t, amiről azt állítanád, hogy nem gagyi műsor."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Hány évesen csókolóztál először?",
+      "propuesta": "Hány éves voltál, amikor először csókolóztál?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Mutasd meg a galériád utolsó 3 fotóját.",
+      "propuesta": "Mutasd meg a többieknek a telefonod galériájának 3 legutóbbi fotóját."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Tengeröböl",
+      "propuesta": "Nagy öböl"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "Képregényregény",
+      "propuesta": "Képregénykötet"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Mondj 3 RTL-es műsort, amit nem neveznél trash tévének.",
+      "propuesta": "Mondj 3 valóságshow-t, amiről azt állítanád, hogy nem gagyi műsor."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Tengeröböl",
+      "propuesta": "Nagy öböl"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "Képregényregény",
+      "propuesta": "Képregénykötet"
     }
   ],
   "siguiente": null
