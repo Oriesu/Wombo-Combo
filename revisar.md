@@ -154,7 +154,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          319
+          413
         ]
       ]
     },
@@ -1490,12 +1490,271 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 319,
       "original": "Mwahimye mapuro 3 munwerya anyu onyanyiherya.",
       "propuesta": "Mwahimye mapuro 3 munwerya anyu onaaniha elopwana anyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Mwahimye atthu 3 yaawo munrowa anyu waakhula telefone hata vaavo munipaka anyu sexo.",
+      "propuesta": "Mwahimye atthu 3 yaawo munrowa anyu waakhula telefone hata vaavo munirupihana anyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Mwahimye marepo 3 seiyo khamuniphavela anyu wiiwa mukwartu wa vakhiviru.",
+      "propuesta": "Mwahimye masu 3 seiyo khamuniphavela anyu wiiwa mu ekwatthi ya vakhiviru."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 328,
+      "original": "Mwahimye atthu 3 anivaha mate vanci ovikana mwaana a epusi.",
+      "propuesta": "Mwahimye atthu 3 anivaha mate vanci ovikana mwaana a mwalapwa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Mwahimye players 3 aniphavela sexo vanci ovikana akina vano.",
+      "propuesta": "Mwahimye atthu 3 ari othweela aniphavela orupihana vanci ovikana akina vano."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "Mwahimye surnomes 3 munrowa anyu ovaha mabere anyu.",
+      "propuesta": "Mwahimye masina 3 munrowa anyu ovaha mipeele sanyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Mwahimye mireerelo 3 sa golden shower.",
+      "propuesta": "Mwahimye mireerelo 3 sa orusiwa ni mutthu mwaha wa ntthuno."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Mwahimye itthu 3 munwerya anyu opaka evara emosa okathi wa sexo.",
+      "propuesta": "Mwahimye itthu 3 munwerya anyu opaka evara emosa okathi wa orupihana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "Mwahimye itthu 3 munipaka anyu ni otheya wuulupale.",
+      "propuesta": "Mwahimye itthu 3 munipaka anyu muttheyaka vanceene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "Mwahimye moolumo 3 munwerya anyu ohimya mu escola ni okathi wa sexo.",
+      "propuesta": "Mwahimye moolumo 3 munwerya anyu ohimya mu escola ni okathi wa orupihana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 352,
+      "original": "Mwahimye itthu 3 sooreereya wuulupale.",
+      "propuesta": "Mwahimye itthu 3 sinipwexeya moowaakuveya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "Mwahimye expressões 3 seiyo nkoko anyu ohinrowa osuwela.",
+      "propuesta": "Mwahimye moolumo 3 seiyo apiipi anyu ohinrowa osuwela."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Mwahimye inamuna 3 sa waavenya avizinho.",
+      "propuesta": "Mwahimye inamuna 3 sa waavenya atthu a mapuro a vaakhiviru anyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "Mwahimye moolumo 3 aniimakela professores ohimya.",
+      "propuesta": "Mwahimye moolumo 3 aniimakela atthu anosomiha ohimya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "Mwahimye soohiloka 3 sa opaka sexo moohapala.",
+      "propuesta": "Mwahimye soohiloka 3 sa orupihana moohapala."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Mwahimye itthu 3 sirina tamanho ntoko pênis.",
+      "propuesta": "Mwahimye itthu 3 sirina tamanho ntoko elopwana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Mwahimye ilapo 3 seiyo média ya tamanho ya pênis enli.",
+      "propuesta": "Mwahimye ilapo 3 seiyo média ya tamanho ya elopwana enivikana média ya elapo yoothene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Mwahimye atthu 3 yaawo player ori mpantta wa moono anyu onwerya awe ophavela opaka naawo itthu naughty.",
+      "propuesta": "Mwahimye atthu 3 yaawo mutthu ori mpantta wa moono wothiyana onwerya awe ophavela orupihana naawo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "Mwahimye mathowa 3 a ohiya meias mmatatani okathi wa sexo.",
+      "propuesta": "Mwahimye mathowa 3 a ohiya meias mmanawuni okathi wa orupihana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Mwahimye mathowa 3 a opaka sexo moohimya.",
+      "propuesta": "Mwahimye mathowa 3 a orupihana moohimya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Mwahimye mathowa 3 a opaka clareamento ya anus.",
+      "propuesta": "Mwahimye mathowa 3 a opaka clareamento ya nthumu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Mwahimye mathowa 3 a ohopaka sexo vathi va chuveiro.",
+      "propuesta": "Mwahimye mathowa 3 a ohirupihana vathi va chuveiro."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Mwahimye mathowa 3 a okhootta threesome.",
+      "propuesta": "Mwahimye mathowa 3 a okhootta orupihana atthu araru."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Mwahimye mathowa 3 a ohela molho va membro anyu.",
+      "propuesta": "Mwahimye mathowa 3 a ohela molho César va elopwana anyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Mwahimye mathowa 3 a opaka sexo ni maama a mpatthani anyu.",
+      "propuesta": "Mwahimye mathowa 3 a orupihana ni maai a mpatthani anyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Mwahimye marepela 3 akhala wiira mutthu onookuleelani nuumala sexo wiira orina chlamydia.",
+      "propuesta": "Mwahimye itthu 3 munipaka akhala wiira mutthu onookuleelani nuumala orupihana wiira orina clamídia."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Mwahimye mamwene 3 a khalai.",
+      "propuesta": "Mwahimye mamwene 3 a khalai a Moçambique."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Mwahimye ithoonyeryo 3 sinooniherya wiira ti vakhaani.",
+      "propuesta": "Mwahimye ithoonyeryo 3 sinooniherya wiira elopwana ti vakhaani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Mwahimye ithoonyeryo 3 sinooniherya wiira pênis ti yuulupale vanci.",
+      "propuesta": "Mwahimye ithoonyeryo 3 sinooniherya wiira elopwana ti yuulupale vanci."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Mwahimye moolumo 3 anitaphulela 'opaka sexo'.",
+      "propuesta": "Mwahimye moolumo 3 anitaphulela 'orupihana'."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Mwahimye situações 3 seiyo motokari ohireerela wookhottani.",
+      "propuesta": "Mwahimye ikathi 3 seiyo motokari ohireerela wookhottani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "Mwahimye situações 3 munrowa anyu wopa 'Weiwo nnaari!'",
+      "propuesta": "Mwahimye ikathi 3 munrowa anyu okhuwela 'Weiwo nnaari!'"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Mwahimye mireerelo 3 sa opaka sexo ni best friend anyu.",
+      "propuesta": "Mwahimye mireerelo 3 sa orupihana ni mpatthani anyu oophentiwa vanceene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Mwahimye ma-celebrity 3 aahitonko orowa mukhatteya.",
+      "propuesta": "Mwahimye atthu 3 oosuweliwa vanceene aahitonko orowa mukhatteya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Mwahimye mapuro ooreera 3 a opaka sexo owannyu.",
+      "propuesta": "Mwahimye mapuro ooreera 3 a orupihana owannyu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Mwahimye programas wala cartoons 3 sooreera mwaawenhe anyu mwaana.",
+      "propuesta": "Mwahimye programas wala desenhos animados 3 sooreera mwaawenhe anyu mwaana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "Mwahimye cidade emosa, muuchu emosa ni enama emosa sinipacerya ni letra A.",
+      "propuesta": "Mwahimye epooma emosa, yoolya ya veryani emosa ni mwaamunama mmosa sinipacerya ni letra A."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Mweetthaniwa pa party ni mwehaana okuxa itthu 3 sinipacerya ni letra yoopacerya ya nsina nanyu. Munrowa okuxa exeeni?",
+      "propuesta": "Mweetthaniwa pa festa ni mwehaana okuxa itthu 3 sinipacerya ni letra yoopacerya ya nsina nanyu. Munrowa okuxa exeeni?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    320
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
