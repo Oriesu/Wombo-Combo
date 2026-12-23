@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          109
+          145
         ]
       ]
     },
@@ -1842,12 +1842,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 107,
       "original": "تو تەرجیه دکی ببە سوپپۆستۆری یان فرچەیا دەستشۆیێ?",
       "propuesta": "تو تەرجیه دکی ببە دەرمانەکێ کو تێخن قوونێ یان فرچەیا دەستشۆیێ؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "تو تەرجیه دکی تەنێ ب پەلێن داران قوونا خوە پاقژ بکی یان هەفتەیێ 10 ساەت کانالێن گۆسسپ تەماشە بکی?",
+      "propuesta": "تو تەرجیه دکی تەنێ ب پەلێن داران قوونا خوە پاقژ بکی یان هەفتەیێ 10 ساەت کەنالێن دەربارەی گۆتەگۆتا کەسان تەماشە بکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "تو تەرجیه دکی تەنێ دەما رازایی میز بکی یان هەر جار بەری سەکسێ فۆرمەک تژی بکی ئوو ساەتەک ل ئۆفیسەک فەرمی پرۆسەدور دەرباس بکی?",
+      "propuesta": "تو تەرجیه دکی تەنێ دەما رازایی میز بکی یان هەر جار بەری سەکسێ فۆرمەکێ تەژی بکی و ساەتەک ل نووسگەها فەرمی کارێن فەرمی بکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "تو تەرجیه دکی تاتتۆۆ ل قوونا خوە بکی یان پەرجنگ ل زمانێ خوە? چما?",
+      "propuesta": "تو تەرجیه دکی تاتۆ ل قوونا خوە بکی یان پێرسینگ ل زمانێ خوە؟ چما؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "تو تەرجیه دکی پەنسەک تاتتۆۆ بکی یان ناڤێ ئەخا خوە?",
+      "propuesta": "تو تەرجیه دکی ئەندامەکێ نێرینە تاتۆ بکی یان ناڤێ هەڤژینێ خوە یێ بەرێ؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "تو تەرجیه دکی روویێ ئەخا خوە هەبی یان لاشێ ئەخا خوە?",
+      "propuesta": "تو تەرجیه دکی روویێ هەڤژینێ خوە یێ بەرێ هەبی یان لاشێ وی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Pêdivî ye ku meriv tenê bi gotinên pêşiyan re têkilî daynin an hemî axaftinên we bi moralek absurd bi dawî bibin?",
+      "propuesta": "تو تەرجیه دکی تەنێ ب مەتەلۆکێن کو تو چێدکی باخڤی، یان هەموو ئاخافتنێن تە ب ئەنجامەکا ئەخلاقی یا بێ واتە تەمام بن؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Dema ku hûn sabûn dikin, divê hûn bi balîfek ku her gav germ e an jî bi serê serşokê ku heqaretê li we dike, razînin?",
+      "propuesta": "تو تەرجیه دکی ل سەر بالیفەکێ کو هەر تم گەرم ئە رازی یان بن دوشەکێ کو دەما خوە ب سابونێ دشۆیی فێشێن تە دکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "تو تەرجیه دکی هەر تم ب پوپپەت-ئا دەستێ باخڤی یان تەنێ پارتنەرێ تە دۆللێ سەکسی یا سلکۆنێ بە?",
+      "propuesta": "تو تەرجیه دکی هەر تم ب بووکەکا دەستێ باخڤی یان تەنێ هەڤژینێ تە بووکەکا سەکسی یا سیلیکۆنێ بە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Pêdivî ye ku di her hevpeyivînek kar de cilê dînozorê li xwe bikin an jî bi cil û bergên palyaxan li her zewacê nîşan bidin?",
+      "propuesta": "تو تەرجیه دکی د هەر هەڤپەیڤینەکا کاری دە جلێ داینۆزۆرێ ل خوە بکی، یان ب جلێ دلقەکێ بچی هەر داوەتەکێ؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "تو تەرجیه دکی هەر تم بۆمبوس-ئەک وەک هەیڤ ل دۆرا تە بزڤرە یان هەر جار دخوازی ژ مالێ دەرکەڤی مفتەیان ژ قوونا هەسپێ دەرخی?",
+      "propuesta": "تو تەرجیه دکی هەر تم مێشەکا مەزن وەک هەیڤ ل دەورا تە بزڤرە یان هەر جار دخوازی ژ مالێ دەرکەڤی کلیلیان ژ قوونا هەسپێ دەرخی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "تو تەرجیه دکی دەستەک رۆبۆتی هەبی کو دزی دکە یان قوونێن کەسان دەست ددە?",
+      "propuesta": "تو تەرجیه دکی بازوویەکێ رۆبۆتی هەبی کو دزی دکە یان قوونێن کەسان دەست ددە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "تو تەرجیه دکی فۆرەپلایا پر خەراب ب هەڤالێن خوە رە بکی یان فۆرەپلایا شاهانە ب کال ئوو داپیرێن خوە رە?",
+      "propuesta": "تو تەرجیه دکی یاریێن بەری سەکسێ یێن پر خەراب ب هەڤالێن خوە رە بکی یان یاریێن شاهانە ب کال و داپیرێن خوە رە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "تو تەرجیه دکی ل شوونا درانان پۆرێ پوبج هەبن یان ل شوونا پۆرێ پوبج دران هەبن?",
+      "propuesta": "تو تەرجیه دکی ل شوونا درانان پۆرێ دەوروبەرێ ئەندامێن زایەندی هەبە یان ل شوونا وان پۆران دران هەبن؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "تو تەرجیه دکی سالەک دەستشۆیێن گرتیگەهێ پاقژ بکی یان ب خەلەتی 3 مەهان د نەخوەشخانەیا پسیکیاتریک دە گرتی بمینی?",
+      "propuesta": "تو تەرجیه دکی سالەک دەستشۆیێن گرتیگەهێ پاقژ بکی یان ب خەلەتی 3 مەهان د نەخوەشخانەیا دەروونی دە گرتی بمینی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "تو تەرجیه دکی د جیهانەک بێ پۆرنۆ دە بژی یان د جیهانەکێ دە کو سالێ جارەک پورگە هەیە?",
+      "propuesta": "تو تەرجیه دکی د جیهانەکێ بێ پۆرنۆ دە بژی یان د جیهانەکێ دە کو سالێ جارەک پاککرن وەک فیلمێ The Purge هەیە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "تو تەرجیه دکی هەر جار ژ خەو رادبی ڤەرەشینی یان ئنجۆنتنەنجە هەبی?",
+      "propuesta": "تو تەرجیه دکی هەر جار ژ خەو رادبی ڤەرەشینی یان نکاری میزێ خوە کۆنترۆل بکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "فنجانا چایا کەلی دکەڤە: تو تەرجیه دکی ل سەر لاپتۆپا نوو یا تە بکەڤە یان ل سەر ئۆرگانێن زایەندی?",
+      "propuesta": "فنجانا چایا کەلی دکەڤە: تو تەرجیه دکی ل سەر کۆمپیوتەرێ نوو یێ تە بکەڤە یان ل سەر ئەندامێن زایەندی؟"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    110
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
