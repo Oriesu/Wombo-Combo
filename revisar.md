@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -665,12 +665,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 356,
       "original": "Անվանիր 3 սեքսուալ կոստյում",
       "propuesta": "Անվանիր 3 գայթակղիչ տարազ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Անվանիր գլուխդ մաքրելու 3 ձև",
+      "propuesta": "Անվանիր մտքերդ պարզելու 3 ձև"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Անվանիր պենիսի չափ ունեցող 3 առարկա",
+      "propuesta": "Անվանիր առնանդամի չափ ունեցող 3 առարկա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Անվանիր 3 երկիր, որտեղ պենիսի միջին չափը համաշխարհային միջինից մեծ է",
+      "propuesta": "Անվանիր 3 երկիր, որտեղ, ըստ տարածված պատկերացումների, առնանդամի միջին չափը համաշխարհային միջինից մեծ է"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Անվանիր 3 հեռուստահաղորդում, որոնք «հեռուստաաղբ» չես համարում",
+      "propuesta": "Անվանիր իրական կյանքի 3 հեռուստաշոու, որոնք, քո կարծիքով, անորակ չեն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Անվանիր անուսի սպիտակեցում անելու 3 պատճառ",
+      "propuesta": "Անվանիր հետանցքի մաշկը սպիտակեցնելու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Անվանիր եռյակից հրաժարվելու 3 պատճառ",
+      "propuesta": "Անվանիր երեքով սեքսից հրաժարվելու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Անվանիր 3 նշան, որ փոքր է",
+      "propuesta": "Անվանիր 3 նշան, որ նրա առնանդամը փոքր է"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Անվանիր մահակի 3 կիրառություն",
+      "propuesta": "Անվանիր ոստիկանական մահակի 3 կիրառություն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Անվանիր մանկությանդ 3 լավագույն հաղորդումը",
+      "propuesta": "Անվանիր մանկությանդ 3 լավագույն հեռուստահաղորդումը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Անվանիր կենդանակերպի 3 ամենավատ նշանը",
+      "propuesta": "Անվանիր կենդանակերպի 3 ամենավատ նշանները"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
