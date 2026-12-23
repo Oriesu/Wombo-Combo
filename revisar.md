@@ -222,6 +222,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -19307,11 +19313,641 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 281,
       "original": "Minute 5 li alone nuu ɓe e tɔŋ da, loo time ɓe ka self decide.",
       "propuesta": "Minute 5 li alone nuu ɓe e tɔŋ da, loo tãi ɓe ka kpɔɔ decide."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, count nɔ 100, adding 4 each time. E ma finish correctly, other team loses. E ma make an error, e team loses this round da other team challenge tɛɛ e ma.",
+      "propuesta": "----, 4-by-4 count nɔ 100. E ma kpɛɛ nɔ cɛɛ fe, team gbɛtɛ loses. E ma cɛɛ, e team loses turn ŋai da team gbɛtɛ challenge tɛɛ e ma."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, e team lɛɛ pay: broken/cracked phone screen kele e team su pɔɔ kpele 1.",
+      "propuesta": "----, e team lɛɛ pay: phone screen ɓe yale loo scratch nɔ e team su kele pɔɔ kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, second 10 su country 5 bɔ ɓe dí tɔŋ letter tɔnɔ ma. E ma succeed, other team loses; e ma fail, e team loses.",
+      "propuesta": "----, second 10 su country 5 laa bɔ ɓe dí tɔŋ letter tɔnɔ ma. E ma kɛ nɛlɛɛ, team gbɛtɛ loses; e ma cɛɛ, e team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, nuu tɔnɔ e team su tɔŋ nɔ shot kpele. A ma refuse, e team loses this round.",
+      "propuesta": "----, e team su nuu tɔnɔ tɔŋ nɔ shot kpele. A ma refuse, e team loses turn ŋai."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, throw coin tɔnɔ into a glass from e head height. Try 3 e ya. E ma succeed, other team loses; all 3 fail, e team loses.",
+      "propuesta": "----, coin tɔnɔ pili kɔpu su e ŋwuŋ height ma. Try 3 e ya. E ma kɛ nɛlɛɛ, team gbɛtɛ loses. E ma cɛɛ siŋ 3 kele, e team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, e and teammate tɔnɔ ma both agree to kiss mouth ma, e team wins. Otherwise e team loses this round.",
+      "propuesta": "----, e da e team wɔ nuu tɔnɔ ma both agree nɔ ka kiss la ma, ka team wins. Ka ma pass, ka team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, minute 1 e ya nɔ opposite team wɔ clothes gɛɛ. Pulu gɔ while dí question 6 prepare outfit-ŋai pɔɔ. E ma answer 3 correct, e team win.",
+      "propuesta": "----, minute 1 e ya nɔ team gbɛtɛ wɔ seye gɛɛ. Pulu gɔ; dí marê 6 kpɛtɛ dí wɔ seye pɔɔ. E ma fâa 3 correctly, e team wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, e team lɛɛ tɔŋ: e lɛɛ e glass gbɛli loo teammate kele kpele 1. Tɔɔ e real friend-ŋai gɛ.",
+      "propuesta": "----, e team lɛɛ tɔŋ: e lɛɛ e kɔpu gbɛli loo e team wɔ nuu kele kpele 1. Tɔɔ e real barâa gɛ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----, e team lɛɛ alphabet bɔ backward, letter tɔnɔ per player. Any mistake: e team loses. All letters correct: other team loses.",
+      "propuesta": "----, e team lɛɛ alphabet bɔ pôlu-pere, letter tɔnɔ per player. E ma cɛɛ, e team loses. E ma reach A nɔ cɛɛ fe, team gbɛtɛ loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "----, e team lɛɛ silent kpɔ nɔ minute 1. Nuu ma lono, e team loses. If nobody speaks, other team loses.",
+      "propuesta": "----, e team lɛɛ lono fe nɔ minute 1. Nuu ma lono, e team loses. Nuu gbi ma lono fe, team gbɛtɛ loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "----, choose nuu tɔnɔ from opposite team, ɲɛɛ bandage. A lɛɛ identify object 3 by touch. Any mistake: that player's team loses. All correct: e team loses.",
+      "propuesta": "----, team gbɛtɛ su nuu tɔnɔ tɔŋ. A ɲɛɛ kolo, a lɛɛ mɛni 3 ɓe e tɛɛ a ma kɔlɔŋ nɔ yee ma taa. A ma cɛɛ, a team loses. A ma kɔlɔŋ 3 kele, e team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Count nɔ 3, nuu kele breath kolo. Nuu first ɓe a breath pulu: e team loses this round.",
+      "propuesta": "Count nɔ 3, nuu kɛlee breath kolo. Nuu ɓe a breath pulu file wɔ team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Team 2-ŋai take turns asking non-personal questions. First team unable to answer loses.",
+      "propuesta": "Team 2-ŋai marê ɓe fe nuu tɔnɔ pɔɔ kɛ kie ma turn pɔɔ. Team file ɓe a fe fâa kɔlɔŋ loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Team 2-ŋai take turns asking and answering personal questions. Team ɓe a shame-question kɛtɛ lɛɛ wins.",
+      "propuesta": "Team 2-ŋai marê personal kɛ kie ma da fâa tɛɛ turn pɔɔ. Team ɓe a shame-marê kɛtɛ lɛɛ wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Team of nuu ɓe a bought something online most recently loses.",
+      "propuesta": "Nuu ɓe a mɛni yã online last time wɔ team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Team ɓe nuu short kɛtɛ nɔ a su loses.",
+      "propuesta": "Team ɓe nuu height kuro-te ɓuri kaa a su loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Team kele player tɔŋ nɔ shot kpele. Pulu, glass taa upside-down, finger tɔnɔ a ma, da rotate siŋ 5. Fastest win.",
+      "propuesta": "Team kele nuu tɔnɔ tɔŋ nɔ shot kpele. Pulu, kɔpu taa upside-down têebele ma, yee-gbua tɔnɔ taa a ma da sia a yala siŋ 5. Nuu ɓe a kpɛɛ file wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Team kele nuu tɔŋ nɔ fashion walk. Worst runway performance: e team loses.",
+      "propuesta": "Team kele nuu tɔnɔ tɔŋ nɔ fashion walk. Nuu ɓe a runway performance nyɔ ɓuri wɔ team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Team kele player tɔŋ ɓe a gɔ room su. Pulu team kele mɛni 3 kulu member-ŋai body ma. Representative-ŋai ɲɛɛ bandage, minute 2 nɔ gbɛtɛ team wɔ mɛni-ŋai gɛ.",
+      "propuesta": "Team kele nuu tɔnɔ tɔŋ ɓe a gɔ lôm po su. Pulu team kele mɛni 3 kulu a own members wɔ kpono ma. Dí ɲɛɛ kolo, minute 2 dí ya nɔ team gbɛtɛ wɔ mɛni-ŋai gɛ. Team ɓe a mɛni tamaa gɛ wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Team kele smoker kɛtɛ tɔŋ. Nuu 2-ŋai kele kpele 1 warning pɔɔ.",
+      "propuesta": "Team kele nuu ɓe smoke kɛ tamaa ɓuri tɔŋ. Nuu 2 kele kpele 1 warning pɔɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Team kele player ɓe a thigh lɛlɛ ɓuri tɔŋ. Second 20 su squat tamaa kɛ.",
+      "propuesta": "Team kele nuu ɓe a thigh lɛlɛ ɓuri tɔŋ. Second 20 su squat kɛ. Nuu ɓe a squat tamaa ɓuri kɛ wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Team kele nuu tɔŋ nɔ push-up contest. Fewest push-ups: e team loses.",
+      "propuesta": "Team kele nuu tɔnɔ tɔŋ nɔ push-up contest kɛ. Nuu ɓe a push-up kɛdɛ ɓuri kɛ wɔ team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Team kele representative tɔŋ da dí glass fill. Nuu first ɓe a drink gbɛli da flip-cup succeed win.",
+      "propuesta": "Team kele nuu tɔnɔ tɔŋ da dí kɔpu fill. Nuu ɓe a drink gbɛli da flip-cup succeed file wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Team kele always-late nuu tɔnɔ tɔŋ. Dí compete nɔ dí glass-ŋai gbɛli. Nuu first ɓe a finish wins.",
+      "propuesta": "Team kele always-late nuu tɔnɔ tɔŋ. Díkîe-ni compete nɔ dí kɔpu-ŋai gbɛli. Nuu file ɓe a kpɛɛ wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Team kele nuu ɓe a ex-story dramatic kɛtɛ ya tɔŋ. Dí story kele bɔ in detail. Saddest story wins.",
+      "propuesta": "Team kele nuu ɓe a ex-story dramatic kɛtɛ ya tɔŋ. Dí kwèlèŋ kele bɔ in detail. Nuu ɓe a kwèlèŋ sad ɓuri ya wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Team kele second 30 nɔ wele tamaa write ɓe « kpele » woo nɔ a su. Fewest wele-ŋai: e team loses this round.",
+      "propuesta": "Team kele second 30 nɔ wúle tamaa pɔye ɓe «kpele» woo nɔ a su. Team ɓe wúle kɛdɛ ɓuri pɔye loses turn ŋai."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Nuu kele e zodiac sign bɔ. Team with most different signs wins.",
+      "propuesta": "Nuu kele a zodiac sign bɔ. Team ɓe sign gbɛtɛ-gbɛtɛ tamaa ɓuri ya wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Team of person with most unread messages loses.",
+      "propuesta": "Nuu ɓe unread wèlêê tamaa ɓuri ya wɔ team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Team ɓe oldest person nɔ a su wins.",
+      "propuesta": "Team ɓe nuu pɔlɔ ɓuri nɔ a su wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Team of person who slept least this week loses.",
+      "propuesta": "Nuu ɓe nyii kɛdɛ ɓuri kɛ lɔku ŋai su wɔ team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Team ɓe birthday nearest nɔ a su win.",
+      "propuesta": "Team ɓe birthday nearest nɔ a su wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Team with most total social-media followers wins.",
+      "propuesta": "Team ɓe Instagram followers total tamaa ɓuri ya wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Team with most different outfit colors wins.",
+      "propuesta": "Team ɓe seye color gbɛtɛ-gbɛtɛ tamaa ɓuri ya wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Team ɓe glass-ŋai fill ɓuri lɛɛ dí gbɛli. Teammate-ŋai pɛli díkîe-ni kpɔ.",
+      "propuesta": "Team ɓe kɔpu-ŋai fill ɓuri lɛɛ dí gbɛli. Team wɔ nuu-ŋai pɛli kie kpɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Team ɓe drink different tamaa ɓuri glass-ŋai su wins. Other team can try new drinks next time.",
+      "propuesta": "Team ɓe drink gbɛtɛ-gbɛtɛ tamaa ɓuri kɔpu-ŋai su wins. Team gbɛtɛ pɛli try new drinks next turn."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Team ɓe piercing total tamaa ɓuri win.",
+      "propuesta": "Team ɓe piercing total tamaa ɓuri ya wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Team with most ex-partners in total loses.",
+      "propuesta": "Team ɓe ex-partner total tamaa ɓuri ya loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Team ɓe member ɓe dating app installed ya tamaa ɓuri toast da kpele love pɔɔ.",
+      "propuesta": "Team ɓe nuu dating app installed ya tamaa ɓuri toast da kpele love pɔɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Team with most glasses or contact-lens wearers loses.",
+      "propuesta": "Team ɓe nuu ɓe dí eyeglasses loo contact-lens zã tamaa ɓuri loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Team with most animal tattoos loses. Equal numbers: round is a draw.",
+      "propuesta": "Team ɓe sua tattoo total tamaa ɓuri ya loses. Number-ŋai ma equal, draw."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Team ɓe nuu tɔnɔ a su tɔŋ new job recently toast a pɔɔ da kpele. Congratulations!",
+      "propuesta": "Team ɓe nuu tɔnɔ a su tɔŋ tii nina recently toast a pɔɔ da kpele. Congratulations!"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Other team writes wele 5. ----, teammate tɔnɔ tɔŋ ɓe a hum only « woof » like a dog. Minute 2 e ya to guess all wele-ŋai. E ma succeed, other team loses; otherwise e team loses.",
+      "propuesta": "Team gbɛtɛ wúle 5 pɔye. ----, e team wɔ nuu tɔnɔ tɔŋ ɓe a hum «woof» tɔnɔ abe yila. Minute 2 e ya nɔ wúle kele kɔlɔŋ. E ma kɔlɔŋ kele, team gbɛtɛ loses; otherwise e team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Other team secretly writes woo 5, each with letter 4 loo 5. ----, teammate tɔnɔ tɔŋ ɓe a draws letters in the air with e butt. Minute 2 e ya to guess all woo-ŋai. E ma succeed, other team loses; otherwise e team loses.",
+      "propuesta": "Team gbɛtɛ woo 5 pɔye secret ma, letter 4 loo 5 per woo. ----, e team wɔ nuu tɔnɔ tɔŋ ɓe a e kpála ma letter-ŋai pɔye air su. Minute 2 e ya nɔ woo kele kɔlɔŋ. E ma kɔlɔŋ kele, team gbɛtɛ loses; otherwise e team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "Team first ɓe dí drink kele gbɛli wins. Ka pɛli díkîe-ni kpɔ.",
+      "propuesta": "Team ɓe dí drink kele gbɛli file wins. Ka pɛli kie kpɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Team ɓe player cash tamaa kɛtɛ ya win.",
+      "propuesta": "Team ɓe nuu wɔ cash sɛŋ-kau tamaa kɛtɛ ya ɓɛ wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Team ɓe jeans wearer tamaa ɓuri trouser unbutton da toast comfort pɔɔ.",
+      "propuesta": "Team ɓe jeans maa-gba tamaa ɓuri bère unbutton da toast comfort pɔɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Team first ɓe object tɔnɔ gɛ ɓe a tɔŋ C ma, gbɛtɛ M ma, gbɛtɛ T ma win.",
+      "propuesta": "Team ɓe a mɛni C ma tɔŋ tɔnɔ, M ma tɔŋ tɔnɔ, da T ma tɔŋ tɔnɔ gɛ file wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Team ɓe player ɓe dí nɔ follow ex Instagram ma tamaa ɓuri win.",
+      "propuesta": "Team ɓe nuu dí ex-partner follow Instagram ma tamaa ɓuri wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Player ɓe phone storage occupied tamaa ɓuri e team win.",
+      "propuesta": "Nuu ɓe phone storage used GB tamaa ɓuri: e team wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Nuu ɓe a posted most recently on Instagram: e team loses.",
+      "propuesta": "Nuu ɓe Instagram ma photo post last tãi wɔ team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Team kele player ɓe shoe size kɛtɛ ɓuri kpele.",
+      "propuesta": "Team kele player ɓe kɔɔ-na kɔlɔ size kɛtɛ ɓuri kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Player first ɓe a house animal pet e team win. Animal fe ɓɛ, nuu ɓe a read mɛnii pet.",
+      "propuesta": "Nuu ɓe a pɛrɛ wɔ pet ma taa file, a team wins. Pet fe ɓɛ, nuu ɓe a mɛnii read ma taa."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Player ɓe a tongue ma e nose ma taa succeed e team win.",
+      "propuesta": "Nuu ɓe a a nose ma taa a ŋɛn ma, a team wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Nuu ɓe strange dream kɛtɛ kɛ week ŋai su a bɔ. E team wins.",
+      "propuesta": "Nuu ɓe strange dream kɛtɛ kɛ lɔku ŋai su, a bɔ. A team wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Nuu ɓe a travel distance long kɛtɛ nɔ ɓɛ pai drink 5 tɛɛ opposite team ma.",
+      "propuesta": "Nuu ɓe a travel distance long kɛtɛ nɔ ɓɛ pai drink 5 tɛɛ team gbɛtɛ ma."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Nuu ɓe a sex kɛ recently kɛtɛ e team win.",
+      "propuesta": "Nuu ɓe a sex kɛ most recently: e team wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Team first ɓe group selfie tɔŋ da nuu kele gesture same kɛ win.",
+      "propuesta": "Team ɓe group selfie tɔŋ file, nuu kele gesture tɔnɔ kɛ ma, wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Team first ɓe member 2 kiss mouth ma win.",
+      "propuesta": "Team ɓe a members 2 kiss la ma file wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Team first ɓe member kele hair messy kpɔ kɛ win.",
+      "propuesta": "Team ɓe a nuu kele hair messy kpɔ kɛ file wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Nuu first ɓe a cute childhood photo lɛɛ e team win.",
+      "propuesta": "Nuu ɓe a lôlon tãi wɔ cute photo show file, a team wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Nuu first ɓe makes a video call with nuu ɓe a fe ɓɛ: e team wins.",
+      "propuesta": "Nuu ɓe video call kɛ nuu ɓe a fe ɓɛ da file, a team wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Congratulations nuu wise ɓe a proposed this game! E team automatically wins this round.",
+      "propuesta": "Congratulations nuu wise ɓe Wombo Combo pèle ŋai propose! E team wins turn ŋai."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Team ɓe pet total tamaa ɓuri win.",
+      "propuesta": "Team ɓe pet total tamaa ɓuri wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Team ɓe left-handed nuu tamaa ɓuri win.",
+      "propuesta": "Team ɓe left-handed nuu tamaa ɓuri wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Team ɓe lighter tamaa ɓuri win.",
+      "propuesta": "Team ɓe lighter tamaa ɓuri wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Team ɓe member-ŋai sport variety tamaa ɓuri win.",
+      "propuesta": "Team ɓe member-ŋai sport variety tamaa ɓuri wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Team ɓe « Happy Birthday » song slow da dramatic kɛtɛ win.",
+      "propuesta": "Team ɓe «Happy Birthday» wúle too slow da dramatic ɓuri wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Team first ɓe dí line up height order ma win.",
+      "propuesta": "Team first ɓe dí line up by height wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Team ɓe song tamaa write Kpelle-region/West African artist-ŋai pɔɔ second 30 su win.",
+      "propuesta": "Team ɓe Kpelle-region loo West African artist-ŋai wɔ wúle tamaa ɓuri pɔye second 30 su wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Team ɓe song tamaa write ɓe « kpele » woo nɔ a su minute 1 su win.",
+      "propuesta": "Team ɓe wúle tamaa ɓuri pɔye ɓe «kpele» woo nɔ a su minute 1 wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Team ɓe party-song chorus tamaa song ɓe nuu kele kɔlɔŋ win.",
+      "propuesta": "Team ɓe World Cup wúle-ŋai wɔ chorus tamaa ɓuri too díkîe-ni wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Team ɓe opposite team member-ŋai wɔ family name tamaa pɛli bɔ win.",
+      "propuesta": "Team ɓe team gbɛtɛ wɔ nuu surname tamaa ɓuri bɔ wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Team ɓe watch da gbôno total tamaa ɓuri ya wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Team ɓe person outfit expensive kɛtɛ nɔ a su win.",
+      "propuesta": "Team ɓe nuu seye price kɛtɛ ɓuri ya nɔ a su wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Team first ɓe dí line up alphabet ma family-name pɔɔ win.",
+      "propuesta": "Team ɓe surname alphabet pɔɔ line-up kɛ file wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Nuu ɓe ka play Wombo Combo xoxo before nyii, ka hands gbo. Team ɓe hands tamaa ɓuri win.",
+      "propuesta": "Ka ma Wombo Combo kɛ before kpíni ŋai, ka yee-ŋai gbo. Team ɓe yee tamaa ɓuri wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Player ɓe partner nɔ same team su kpele.",
+      "propuesta": "Player ɓe a partner nɔ same team su kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "Team 2-ŋai take turns making creative insults about opposite team, no repeats. First team out of ideas loses.",
+      "propuesta": "Team 2-ŋai insult creative bɔ kie ma turn pɔɔ, repeat fe. Team file ɓe a ideas fe loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Turn pɔɔ, team kele sex position mime member tɔnɔ loo all ma. Team first ɓe a repeat loo has no new idea loses this round.",
+      "propuesta": "Turn pɔɔ, team kele sex position mime nuu member-ŋai loo all da. Team file ɓe a repeat loo has no new idea loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "Team 2-ŋai take turns giving excuses to cancel an outing. First team to repeat or run out of ideas loses.",
+      "propuesta": "Team 2-ŋai outing cancel wɔ excuse-ŋai bɔ turn pɔɔ. Team file ɓe a repeat loo a idea fe loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "For 2 rounds, teammates cannot touch each other. If two teammates touch, their team loses that round.",
+      "propuesta": "Turn 2 su, team kele wɔ nuu-ŋai fe kie ma taa. Nuu 2 team tɔnɔ su ma kie ma taa, dí team loses turn ŋai."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Nuu ɓe breakup most recently? E team loses this round da dí lɛɛ a stop nɔ ex ma write.",
+      "propuesta": "Nuu ɓe breakup most recently? A team loses turn ŋai da dí lɛɛ a stop nɔ ex ma wèlêê tɛɛ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "Nuu ɓe alarm earliest tomorrow? E team loses.",
+      "propuesta": "Nuu ɓe alarm tinaa ma file? A team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "Nuu last ɓe a toilet su li: e team loses.",
+      "propuesta": "Nuu ɓe kpó-pɛrɛ su li last tãi: a team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "Team with more members loses this round to balance numbers. Equal size: draw.",
+      "propuesta": "Team ɓe nuu tamaa ɓuri ya loses turn ŋai nɔ number-ŋai balance. Equal, draw."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "Time pai nɔ glass-ŋai fill. Team first ɓe dí glass kele fill wins.",
+      "propuesta": "Tãi pai nɔ kɔpu-ŋai fill. Team ɓe dí kɔpu kele fill file wins."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Nuu kele kpele 1 da group hug kɛ nɔ ka ɲina gɛɛ mɛni ɓe a kɛ game su nɔ game su.",
+      "propuesta": "Nuu kele kpele 1 da group hug kɛ nɔ ka ɲina gɛɛ mɛni ɓe a kɛ pèle su nɔ pèle su."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "Each nuu wearing red earns 1 point for e team. Team with fewer points loses.",
+      "propuesta": "Nuu kele ɓe kpɔlu seye maa-gba, a point 1 tɛɛ a team ma. Team ɓe point kɛdɛ ɓuri ya loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Nuu tɔnɔ team kele su ice cube kolo e closed fist su until it melts. First person to let go: e team loses.",
+      "propuesta": "Team kele wɔ nuu tɔnɔ ice cube kolo yee kolo su nɔ a seyeŋ. Nuu ɓe a lɛɛ file, a team loses."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis : ka split team 2 ɓe dí face díkîe-ni da relay race kɛ nɔ drinks gbɛli. Team first ɓe a finish win game.",
+      "propuesta": "Valar Drinkghulis: ka split team 2 ɓe dí neyen kie ma da relay race kɛ nɔ drinks gbɛli. Team ɓe a kpɛɛ file wins pèle."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
