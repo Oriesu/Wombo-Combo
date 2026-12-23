@@ -172,6 +172,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -11124,11 +11130,109 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "बूट",
       "propuesta": "पांयतणां"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "भुंयेर घालपाचो कार्पेट",
+      "propuesta": "मॅटिंग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "वीणा",
+      "propuesta": "लायर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "पावसाळी रान",
+      "propuesta": "दाट रान"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "लांब स्टॉकिंग",
+      "propuesta": "स्टॉकिंग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "घरकाम",
+      "propuesta": "गृहपाठ"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "नहापघराचें बेसिन",
+      "propuesta": "न्हाणीघराचें बेसिन"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "कॅमोमाइल चाय",
+      "propuesta": "कॅमोमाइल च्या"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "बजरीगर",
+      "propuesta": "बजरीगार"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "क्लॅम",
+      "propuesta": "क्लॅम शिंपलो"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ध्वनिमुद्रक",
+      "propuesta": "ऑडिओ रेकॉर्डर"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "मध्यंतर",
+      "propuesta": "विराम"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "हायलाइटर",
+      "propuesta": "मार्कर पेन"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "जिंजर एले",
+      "propuesta": "जिंजर एल"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "तरस",
+      "propuesta": "शृगाल"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorSimilares",
+    "non_ios",
+    "rules",
     0
   ]
 }
