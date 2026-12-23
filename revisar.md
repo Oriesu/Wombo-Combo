@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3144,11 +3156,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 717,
       "original": "מעולם לא הייתי מוכן/ה למות בשביל מישהו אחר",
       "propuesta": "בחיים לא אקריב את חיי בשביל מישהו אחר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "מפרצון",
+      "propuesta": "מפרץ קטן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "דוב",
+      "propuesta": "דוב שחור"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "הפסקת לימודים",
+      "propuesta": "הפסקה בבית הספר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "נעל",
+      "propuesta": "נעל אלגנטית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ארונית מגירות",
+      "propuesta": "שידת לילה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "אשכבה",
+      "propuesta": "שבעה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "חסילון גדול",
+      "propuesta": "סרטן נהרות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "כפפת חורף",
+      "propuesta": "כפפה בלי אצבעות נפרדות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ערפל קל",
+      "propuesta": "אד"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "הפסקת מחצית",
+      "propuesta": "הפסקה בעבודה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "אלה אטלנטית",
+      "propuesta": "מהגוני"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
