@@ -144,6 +144,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1961,12 +1967,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "فنجانا چایا کەلی دکەڤە: تو تەرجیه دکی ل سەر لاپتۆپا نوو یا تە بکەڤە یان ل سەر ئۆرگانێن زایەندی?",
       "propuesta": "فنجانا چایا کەلی دکەڤە: تو تەرجیه دکی ل سەر کۆمپیوتەرێ نوو یێ تە بکەڤە یان ل سەر ئەندامێن زایەندی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "تو ب گەلەمپەری کێ ستالک دکی?",
+      "propuesta": "تو ب گەلەمپەری کێ ل تۆڕێن جڤاکی ب نهێنی دشۆپینی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "تە قەت ل سەر ئۆرەنتاسیۆنا خوە یا سەکسی گومان کریە?",
+      "propuesta": "تە قەت ل سەر ئاراستەیا خوە یا سەکسی گومان کریە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "تە قەت وەت درەام دیتیە? چیرۆکێ ببێژە",
+      "propuesta": "تە قەت خەونەکا سەکسی دیتیە؟ چیرۆکێ ببێژە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "تە قەت ل نڤینێ گرێدایی مایی?",
+      "propuesta": "قەت تو ل نڤینێ هاتیە گرێدان؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "تە قەت د هەمان شەڤێ دە ب چەند کەسان رە ماچ/هۆۆک ئوپ کریە?",
+      "propuesta": "تە قەت د هەمان شەڤێ دە ب چەند کەسان رە ماچ کریە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "تو چ پاشناڤ ل ئۆرگانێن زایەندی یێن خوە دکی?",
+      "propuesta": "تو چ پاشناڤ ل ئەندامێن زایەندی یێن خوە دکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "سەکسا داوی یا تە چاوا بوو?",
+      "propuesta": "تێکلیێن تە یێن سەکسی یێن داوی چاوا بوون؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "تە ب چەند کەسان رە ماچ ئوو تێکلیا نێزیک کریە?",
+      "propuesta": "تە ب چەند کەسان رە ماچ کریە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "هەکە هوون ماراتۆن بەزن: کی یەکەم دگهیژە, کی ئێ نێزیکێ مرنێ ببە ئوو کی هیلە دکە?",
+      "propuesta": "هوون هەموو ماراتۆنێ دبەزن: کی یەکەم دگهیژە، کی پر مان دەرباس دبە و کی هیلە دکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "ڤەخوارنا مخەد ئا تە یا هەری هەزکری کیژان ئە?",
+      "propuesta": "ڤەخورەکا ئاڵکۆلی یا تە یا هەری هەزکری کیژان ئە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "جهێ هەری نەرەهەت کو تە مەجبوور بوو دەستشۆیی بکی کوو بوو?",
+      "propuesta": "جهێ هەری نەرەهەت کو تە مەجبوور بوو گون بکی کوو بوو؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "داتە-ئا هەری خەراب کو تە هەبوو کیژان بوو? چما?",
+      "propuesta": "هەڤدیتنا عاشقانە یا تە یا هەری خەراب کیژان بوو؟ چما؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "هەکە پشتی 100 سالان ژ دۆنێ هشیار ببی, پرسا یەکەم ئا تە چ بە?",
+      "propuesta": "هەکە پشتی 100 سالان ژ حەڵەتا قەتیسینێ هشیار ببی، پرسا یەکەم یا تە چ بە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "دوایین جار کەی بوو دەستدرێژی سێکسیت کرد؟",
+      "propuesta": "جارا داوی کەنگێ تە ماستورباسیۆن کر؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "چەند ئە کو تو ل تۆرێن جڤاکی یێن ئەخا خوە نەنێری?",
+      "propuesta": "چەند ئە کو تو ل تۆڕێن جڤاکی یێن هەڤژینێ خوە یێ بەرێ نەنێری؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "چیرۆکەک ببێژە; دکارە راست بە ئان دەرەو. لیستکڤان دڤێ تەخمین بکن.",
+      "propuesta": "چیرۆکەک دەربارەی خوە ببێژە؛ دکارە راست بە ئان دەرەو. لیستکڤان دڤێ بزانی راست ئە ئان نا."
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "ژ 1 هەتا 10, تو ژ بۆ پەرفۆرمانسا خوە یا سەکسی چەند پوان ددە خوە?",
+      "propuesta": "ژ 1 هەتا 10، تو ژ بۆ کارکردنا خوە یا سەکسی چەند پوان ددی خوە؟"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
