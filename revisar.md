@@ -84,14 +84,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          209
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Öelge kordamööda animeid.",
+      "propuesta": "Nimetage kordamööda animesarju."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Öelge kordamööda reklaamlauseid.",
+      "propuesta": "Nimetage kordamööda reklaamlauseid."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Öelge kordamööda alkoholibrände.",
+      "propuesta": "Nimetage kordamööda alkoholimarke."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Öelge kordamööda esemeid, mida võiks voodis kasutada.",
+      "propuesta": "Nimetage kordamööda esemeid, mida saaks voodis kasutada."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Meenuta eelmise 3 vooru küsimusi, lauseid või ülesandeid.",
+      "propuesta": "Meenuta viimase kolme mängukorra küsimusi, väiteid või ülesandeid."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Nimeta 3 halba laulu, mille sõnu kõik teavad.",
+      "propuesta": "Nimeta 3 sitaks halba laulu, mille sõnu kõik teavad."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nimeta 3 asja, mis on võltsimad kui Instagrami telefoniloos.",
+      "propuesta": "Nimeta 3 asja, mis on võltsimad kui Instagrami tasuta telefonide loosimised."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Nimeta 3 asja, mida kingiksid inimesele, kes sulle meeldib.",
+      "propuesta": "Nimeta 3 asja, mida kingiksid inimesele, kellega oled kohtamas käinud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "Nimeta 3 asja, mida võiksid oma tagumikku peita.",
+      "propuesta": "Nimeta 3 asja, mida võiksid oma pärakusse peita."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Nimeta 3 väljendit selle kohta, et sul on räme sitt häda.",
+      "propuesta": "Nimeta 3 väljendit selle kohta, et sul on räigelt sitahäda."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Nimeta 3 viisi, kuidas väljas tasuta juua saada.",
+      "propuesta": "Nimeta 3 viisi, kuidas peol tasuta juua saada."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nimeta 3 märki, mille järgi tunned ära mehe, kes teeskleb huvi ainult seksi pärast, või naistemehe.",
+      "propuesta": "Nimeta 3 viisi, kuidas naistemeest ära tunda."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nimeta 3 tüüpilist lauset, mida baarmen õlut kraanist lastes ütleb.",
+      "propuesta": "Nimeta 3 tüüpilist lauset, mida üks suur flirtija kasutab."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "Nimeta 3 sama suurt valet nagu „ma juba tulen“.",
+      "propuesta": "Nimeta 3 sama suurt valet nagu „ma juba hakkan tulema“."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Nimeta 3 põhjust, miks matustel kõvaks minna.",
+      "propuesta": "Nimeta 3 põhjust, miks matusebüroos kõvaks minna."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Nimeta 3 eset, mida võiksid tagumikuvahesse toppida.",
+      "propuesta": "Nimeta 3 eset, mida võiksid torumehe tagumikuvahesse pista."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nimeta 3 inimest, kes peaksid minema Türki juuksesiirdamisele.",
+      "propuesta": "Nimeta 3 inimest, kes peaksid Türgis juuksesiirdamisel käima."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nimeta 3 põhjust, miks oma Instagrami story'd kellegi eest peita.",
+      "propuesta": "Nimeta 3 põhjust, miks oma Instagrami lugusid kellegi eest peita."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nimeta 3 põhjust, miks muudaksid oma seksuaalset orientatsiooni.",
+      "propuesta": "Nimeta 3 põhjust, miks käiksid kohtamas samast soost inimesega."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Nimeta 3 testi, mille negatiivne tulemus teeb sind õnnelikuks.",
+      "propuesta": "Nimeta 3 testi, mille tulemus peaks olema negatiivne."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Nimeta 3 põhjust, miks palja ülakehaga päevitada.",
+      "propuesta": "Nimeta 3 põhjust, miks palja ülakehaga ringi käia."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    210
   ]
 }
 <!-- AUDIT-END -->
