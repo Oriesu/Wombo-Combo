@@ -234,6 +234,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          59
+        ]
       ]
     }
   },
@@ -6229,12 +6235,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 180,
       "original": "Ar žiūri pornografiją?",
       "propuesta": "Ar žiūri porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- padaro tau meilės įkandimą bet kurioje pasirinktoje vietoje arba tu geri 3 gurkšnius.",
+      "propuesta": "---- turi padaryti tau įsiurbtą mėlynę bet kurioje pasirinktoje kūno vietoje. Jei to nepadarys, tu geri 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- užpila ant tavęs indą vandens.",
+      "propuesta": "---- turi išpilti ant tavęs indą vandens."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- ir tu susikibę rankomis padarykite 5 sinchroninius pritūpimus. Kaskart leisdamiesi sakykite „oh, yes“.",
+      "propuesta": "----, ---- ir tu susikibę rankomis padarykite 5 sinchroninius pritūpimus. Kaskart leisdamiesi sakykite „o, taip“."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Vienu mauku išgerk visą savo gėrimą.",
+      "propuesta": "Šūdas: vienu mauku išgerk visą savo gėrimą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Išgerk gėrimą, priklausantį žaidėjui, kurio vardas ----.",
+      "propuesta": "Iki galo išgerk žaidėjo, kurio vardas ----, gėrimą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Jei turėjai sekso su daugiau nei 10 žmonių, gerk 3 gurkšnius.",
+      "propuesta": "Jei esi dulkinęsis su daugiau nei 10 žmonių, gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Pabučiuok tos pačios lyties žaidėją arba gerk 3 gurkšnius.",
+      "propuesta": "Pabučiuok tokios pat lyties kaip tu žaidėją arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Bučiuok nugarą žaidėjui, kurio vardas ----, ir lūpomis nupiešk bet kokią figūrą. Jei atsisakai arba neatspėja – gerk 3 gurkšnius.",
+      "propuesta": "Bučiniais piešk ką tik nori ant nugaros žaidėjo, kurio vardas ----. Jei to nedarai arba jis neatspėja, ką piešei, gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Kiekvienas žaidėjas pasirenka ingredientą, kuris turėtų būti jūsų kitame gėrime.",
+      "propuesta": "Kiekvienas žaidėjas pasirenka ingredientą, kurį reikės įdėti į kitą tavo gėrimą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Visi kiti žaidėjai po kartą tau pliaukšteli į pasirinktą kūno vietą arba už kiekvieną žaidėją išgeri po 1 gurkšnį.",
+      "propuesta": "Visi kiti žaidėjai turi po kartą tau pliaukštelėti per pasirinktą kūno vietą arba tu išgeri po 1 gurkšnį už kiekvieną iš jų."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Po pirma nuotrauka, kurią pamatai atsidaręs „Instagram“, parašyk „Damn, HOT“.",
+      "propuesta": "Po pirma nuotrauka, kurią pamatai atsidaręs „Instagram“, parašyk „Uff, kaip HOT“."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Laukinė korta! Išrink bet kurį žaidėją ir skirk jam bet kokią užduotį.",
+      "propuesta": "Džokeris! Išrink bet kurį žaidėją ir skirk jam bet kokią užduotį."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Užsimerkęs paliesk kitų pasirinktą žaidėją per užpakalį ir atspėk, kas tai, arba gerk 3 gurkšnius.",
+      "propuesta": "Užsimerkęs paliesk kitų pasirinktą žaidėją už užpakalio ir atspėk, kas tai, arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Papasakok istoriją apie save. Kiti nusprendžia, ar ji tikra. Jei dauguma atspėja – geri 2 gurkšnius. Jei ne, geria visi suklydę.",
+      "propuesta": "Papasakok istoriją apie save. Kiti žaidėjai turi atspėti, ar ji tikra, ar išgalvota. Jei dauguma atspėja, geri 2 gurkšnius. Jei ne, geria visi suklydę."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
