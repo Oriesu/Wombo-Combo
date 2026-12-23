@@ -205,6 +205,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -24162,13 +24180,5784 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 87,
       "original": "ꊿꂷꌠꎧꅝ和上ꈊ一样多的量",
       "propuesta": "ꊿꈀꐥꃅꈴꌠꈭꇬꎧꅝꀐꌠꐯꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "ꂷꂷꎺꀉ ꀋꃅꄧꌠ ꋍꂷ ꉙ；ꃅꄧꀐꌠ ꎧꅝ",
+      "propuesta": "ꋴꑌꁮꃅꆏꀋꃅꀋꋻꌠꌤꋍꑵꉉ。ꃅꋻꌠꊿꎧꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "ꉢ ꀋꃅꄧ：被ꊿꉙꄧꉢꀊꄶ太小",
+      "propuesta": "ꊿꋍꂷꑌꉠꋋꅉꀄꊭꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "ꉢ ꀋꃅꄧ：ꊿꈁꂷꉢ ꀀꂇ ꄷꉙꄧ",
+      "propuesta": "ꊿꋍꂷꑌꉢꀀꂇꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꇖꀕ ꇬ因为“太快了”被ꊿ要求慢一点",
+      "propuesta": "ꊿꋍꂷꑌꉢꃅꐳꀉꅰꌠꒉꄸꀅꌳꃅꄻꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "ꉢ ꀋꃅꄧ：把ꄆꅇ掉进马桶",
+      "propuesta": "ꉠꄆꅇꅊꁧꒉꅉꌠꐬꇬꊰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "ꉢ ꀋꃅꄧ：遇ꄧcondom破掉",
+      "propuesta": "ꉢꌬꌠꁜꆭꏣꌠꈉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "ꉢ ꀋꃅ：ꁬꋋꅉ任何ꊿꋍꂷ",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꑌꁬꏶꀋꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "ꉢ ꀋꃅ：ꁬꉢ右边的ꌩꏪꊿ",
+      "propuesta": "ꉢꉠꇀꑳꇬꐥꌠꈩꀜꊿꁬꏶꀋꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "ꉢ ꀋꃅ：因为ꊿꈁꂷ的喜好评判ꋀꊇ",
+      "propuesta": "ꉢꉻꊿꉂꌠꊵꑵꑌꌋꄉꋌꉸꀋꃅ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "ꉢ ꀉꄉꂷ ꉜꊰꅉ ꇬꄮ，ꀃꈈꁭ ꄾꄉꐥꌠ ꀋꃅ",
+      "propuesta": "ꉢꀁꇬꅊꁧꒉꅉꀋꄿꁉꄉꀋꉱ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "ꉢꀋꃅꀉꑌꃢꃅꇉꇶꌠꁉꄉ，ꇬꏭꋚꒉꀊꏀꇫꅐꇁꄷꌠꀋꉬ。",
+      "propuesta": "ꉢꒉꀉꈠꄻꌠꊵꑵꁉꄉꀱꁉ，ꋚꏀꌠꅐꇁꎭꑌꄷꉪꄉꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "当其他人已经开始新的一天时，我从来ꀋꐥ在清晨吃完早餐。",
+      "propuesta": "ꉢꌋꈊꃀꉈꏭꈩꀜꌬꄮꍬꋠ，ꊿꉻꀃꑍꇬꂾꄮꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "ꉢ ꀋꃅꄧ：ꊁꆏ搞到进police局",
+      "propuesta": "ꉢꏦꑳꊿꐥꅉꇬꑟꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "ꉢ ꀋꃅꄧ：在山里露营",
+      "propuesta": "ꉢꁧꇬꃢꈜꑳꄻꄉꐥꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "ꉢ ꀋꃅꄧ：在不知道自己接受ꑞ的情况下接受cookie。",
+      "propuesta": "ꉢꃷꁨꇬꄆꅇꉠꅇꂷꁱꄉꐥꌠꑞꉬꌠꀋꌧꄉꈈꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "我从来不看第一句话就接受条件。",
+      "propuesta": "ꉢꏦꃤꌠꇬꂾꅇꇬꑌꀋꀘꄉꈈꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "ꉢ ꀋꃅꄧ：帮ꊿꈁꂷ剃ꄧgenitals的毛",
+      "propuesta": "ꉢꉻꊿꇭꀧꉻꊿꀋꉜꄎꌠꅉꇬꑐꇖꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "ꉢ ꀋꃅꄧ：袭击ꄧpolice",
+      "propuesta": "ꉢꏦꑳꊿꋍꂷꈠꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "ꉢ ꀋꃅꄧ：在不真实的事情上添加“字面意思”。",
+      "propuesta": "ꉢꅇꏧꌠꏭ «ꅇꐯꉬ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "ꉢ ꀋꃅꄧ：关闭过任何东西，ꅊꇈ它能证明我对计算机的了解。",
+      "propuesta": "ꉢꃷꁨꏦꌤꌧꄷꄻꎭꑌꄷꉪꄉꏦꌤꋍꑵꈢꄉꀱꁉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "ꉢ ꀋꃅꄧ：赌ꄧꎆ",
+      "propuesta": "ꉢꎆꅰꃅꈩꀜꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "我从来不会仅仅因为一支球队获胜而支持它。",
+      "propuesta": "ꉢꐋꅥꊿꁥꊋꌠꒉꄸꄡꄉꋀꊇꇤꀨꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꉌꂵꃅ时grab伤ꊿꈁꂷ或被grab伤",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꄂꍦꃿꌠꀋꉬꆏꄂꍦꃿꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "ꉢ ꀋꃅꄧ：明明没ꅲ对方ꉙ话却一直点头装懂",
+      "propuesta": "ꉢꊿꅇꉉꌠꀋꈨꄉꑌꀂꏾꈎꄉꌧꌠꎴꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "在谈论一个我完全不知道的话题时，我从来ꀋꐥ点头。",
+      "propuesta": "ꉢꌧꀋꌧꌠꅇꀨꌧꈿꄮꀂꏾꈎꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꉌꂵꃅ时把partner绑起ꇁ",
+      "propuesta": "ꉢꅽꉂꌠꊿꌋꆀꂣꄮꋌꏣꄀꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "ꉢ ꀋꃅꄧ：通过增加字体大小或页边距来使作品显得更长。",
+      "propuesta": "ꉢꑘꁨꁱꌠꄾꌦꌋꀉꒉꉜꄻꎭꄉꁱꂷꀉꒉꁱꀋꉬꆏꁱꁆꀉꒉꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "ꉢ ꀋꃅꄧ：全裸ꀛꐂ",
+      "propuesta": "ꉢꀠꅪꄉꀛꐂꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "ꉢ ꀋꃅꄧ：对着镜子全裸ꀛꐂ",
+      "propuesta": "ꉢꑓꑳꂴꏯꀠꅪꄉꀛꐂꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "ꉢ ꀋꃅꄧ：趁ꊿꈁꂷ没注意ꎧꅝꄧꋍꎧ",
+      "propuesta": "ꉢꉻꊿꀋꌧꄮꋌꀞꍗꇬꄉꎧꅝꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "ꉢ ꀋꃅꄧ：一晚ꎧꅝꀉꑌ5杯调ꎧ",
+      "propuesta": "ꉢꌋꋍꉖꄯꉻꌠꎧꀞꍗꉬꂷꑎꆹꀉꑌꅝꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "ꉢ ꀋꃅꄧ：ꎧꅝꄧ火焰ꎧ",
+      "propuesta": "ꉢꄔꅑꌠꎧꀞꍗꀄꊭꌠꅝꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "ꉢ ꀋꃅꄧ：ꁬ ꃅꄧꎺꀉ讨厌的ꊿ",
+      "propuesta": "ꉢꇭꅽꌠꊿꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "ꉢ ꀋꃅꄧ：在争论中用谷歌搜索过一些东西来证明我是对的。",
+      "propuesta": "ꉢꅇꎛꄮꉢꉬꌠꉜꄻꎭꄉ Google ꇬꊵꑵꋍꑵꎹꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "ꉢ ꀋꃅꄧ：上网搜ꄧ怎么撩ꊿ",
+      "propuesta": "ꉢꃷꁨꇬꉂꌠꊿꌋꆀꈍꃅꌧꈿꎭꌠꅇꂷꎹꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "在完成一个系列之前，我从来ꀋꐥꎹ过它的结尾。",
+      "propuesta": "ꉢꄆꑳꋍꄐꋍꄐꉜꎭꌠꀋꌬꂴꆽꌐꂫꌤꎹꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "当我手里拿着手机时，我从来ꀋꐥꎹ过它。",
+      "propuesta": "ꉠꇇꇬꄆꅇꋇꄉꑌꄆꅇꎹꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "ꉢ ꀋꃅꄧ：上网搜ꄧ怎么把oral sex做得更好",
+      "propuesta": "ꉢꃷꁨꇬꈂꀸꌌꂣꃅꈻꎭꌠꅇꂷꎹꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "ꉢ ꀋꃅꄧ：ꇬonline搜ꄧꎺꀉꌠꂓ",
+      "propuesta": "ꉢ Google ꇬꉠꂓꎹꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "ꉢ ꀋꃅꄧ：在戴眼镜的ꄮꎹ过眼镜。",
+      "propuesta": "ꉢꑓꑳꈚꄉꑌꑓꑳꎹꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "ꉢ ꀋꃅꄧ：在户外ꐔ ꃅ",
+      "propuesta": "ꉢꉈꏭꐔꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꒉꃀꐔ ꃅ",
+      "propuesta": "ꉢꄄꁁꎰꆈꁆꇬꐔꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "ꉢ ꀋꃅꄧ：ꐔ ꃅ时被马桶ꒉ溅到",
+      "propuesta": "ꉢꐔꃅꄮꐔꃅꅉꒉꉢꇭꀧꇬꁌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "ꉢ ꀋꃅꄧ：计算过我ꄻꅐ通过的最低成绩，而不是努力获得好成绩。",
+      "propuesta": "ꉢꌷꌠꌐꈻꄻꀋꃅꄉꌬꎭꌠꌐꀄꊭꌠꌗꏢꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "ꉢ ꀋꃅꄧ：因为抽筋而换ꉌꂵꃅ姿势",
+      "propuesta": "ꉢꉻꊿꂣꄮꇭꀧꆽꉊꌠꒉꄸꇭꀧꐥꌠꑵꄺꀱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "ꉢ ꀋꃅꄧ：为了隐藏ꊿꈁꂷ的身份而改ꄧ通讯录里的ꂓ",
+      "propuesta": "ꉢꊿꋍꂷꉘꎭꄉꄆꅇꊿꂓꁱꌠꇬꋌꂓꄺꀱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "ꉢ ꀋꃅꄧ：改变过别人演奏的音乐，因为我认为客观上我的音乐更好。",
+      "propuesta": "ꉢꉢꌠꑵꉙꈻꄷꉪꄉꉻꊿꉙꌠꑵꉙꄺꀱꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "当我发现小组中ꀋꐥ人同意我的观点时，我从未稍微改变过我的观点。",
+      "propuesta": "ꉢꊿꁥꋋꁥꇬꊿꋍꂷꑌꉠꉪꌠꀋꈈꌠꌧꄉꉠꉪꌠꊼꇅꄺꀱꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "ꉢ ꀋꃅꄧ：更改过我的个人资料图片，ꅊꇈ特定的人能够看到它。",
+      "propuesta": "ꉢꊿꋍꂷꉜꎭꑌꄷꉪꄉꉠꃷꁨꁰꒌꄺꀱꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "ꉢ ꀋꃅꄧ：为了跟ꊿꉌꂵꃅ而取消跟ꃅꐯ的约",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꂣꎭꄉꉠꐋꀨꏤꄉꌠꊂꆹꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "ꉢ ꀋꃅꄧ：ꑵ ꉙꄧ 吉克隽逸 ꌠ ꑵ",
+      "propuesta": "ꉢ One Direction ꌠꑵꉙꉙꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "ꉢ ꀋꃅꄧ：唱过一首歌词占一半以上的歌。",
+      "propuesta": "ꉢꑵꉙꋍꑵꇬꅇꂷꆪꁁꑎꆹꀉꑌꏧꄻꄉꉙꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "ꉢ ꀋꃅꄧ：在不确切知道发生了ꑞ的情况下庆祝过某件事。",
+      "propuesta": "ꉢꃅꐛꌠꑞꉬꀋꌧꄉꑌꉌꂵꌒꄉꈩꀜꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "ꉢ ꀋꃅꄧ：吃过绝对糟糕的晚餐，因为我懒得做饭。",
+      "propuesta": "ꉢꋚꄻꀋꏾꄉꌋꈊꃀꋚꄸꀉꑌꌠꋠꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "ꉢ ꀋꃅꄧ：全裸煮东西",
+      "propuesta": "ꉢꀠꅪꄉꋠꅍꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "ꉢ ꀋꃅꄧ：破坏ꄧ公共或私ꊿ财物",
+      "propuesta": "ꉢꉻꊿꌠꀋꉬꆏꊿꈀꐥꌠꁨꇐꃅꈎꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "ꉢ ꀋꃅꄧ：吃过应用五ꇙ规则掉在地板上的东西。",
+      "propuesta": "ꉢꅇ ꉬ s ꇬꆹꃄꅉꇬꊰꌠꋚꋠꄎꄷꉪꄉꋠꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 60,
+      "original": "ꉢ ꀋꃅꄧ：从ꊿꈁꂷꃅꊭ上ꋩꄧ东西",
+      "propuesta": "ꉢꉻꊿꇭꀧꀑꇬꄉꋚꋠꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "ꉢ ꀋꃅꄧ：直接从锅里吃东西，以免洗盘子。",
+      "propuesta": "ꉢꋚꌁꄟꋌꀋꎭꄉꁍꇬꄉꋚꋠꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "ꉢ ꀋꃅꄧ：跟ꃅꐯ比较ꄧꑳꍂ或chest大小",
+      "propuesta": "ꉢꉠꁜꀋꉬꆏꀉꆂꈯꄿꉠꐋꀨꌠꌋꆀꎖꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "ꉢ ꀋꃅꄧ：跟ꊿꈁꂷ抢着追同ꊿꋍꂷ",
+      "propuesta": "ꉢꉻꊿꌋꆀꊿꋍꂷꉂꎹꄉꊋꑌꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "ꉢ ꀋꃅꄧ：集齐ꄧ一套卡牌或贴纸",
+      "propuesta": "ꉢꁱꂷꁰꒌꅑꌠꈀꐥꎹꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "ꉢ ꀋꃅꄧ：未成年ꌠꌌꄧꎧ",
+      "propuesta": "ꉢꄿꀋꐛꀋꉆꄮꎧꃼꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "ꉢ ꀋꃅꄧ：在成ꊿꌬ品店ꌠꌌꄧ东西",
+      "propuesta": "ꉢꉻꊿꂣꌠꏦꌤꊵꑵꃼꅉꇬꊵꑵꃼꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "我买运动服从来ꀋꐥ更多的目的是为了在ꏦꎫ穿而不是为了运动。",
+      "propuesta": "ꉢꎟꄜꃢꈜꎟꄜꃅꎭꀋꉬꄉꏦꎫꇬꈚꎭꄉꃼꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "ꉢ ꀋꃅꄧ：ꎧ后驾ꍮꊪ",
+      "propuesta": "ꉢꎧꑱꄉꍮꊪꇽꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "ꉢ ꀋꃅꄧ：跟着另一辆ꍮꊪ开ꍮꊪ，因为我不知道如何到达ꀊꄶ，而且当我迷路时我会惊慌失措。",
+      "propuesta": "ꉢꈜꀋꌧꄉꉻꍮꊪꊂꈹꄉꋌꆘꅝꀐꄮꏸꏦꀉꑌꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "ꉢ ꀋꃅꄧ：见ꄧꈁ衣舞者",
+      "propuesta": "ꉢꃢꈜꁌꄉꀛꐂꌠꊿꌥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "ꉢ ꀋꃅꄧ：认真数ꄧꎺꀉ跟ꈍꑋꊿhooked up",
+      "propuesta": "ꉢꊿꈍꑋꂷꌋꆀꁬꏶꀐꌠꃷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "ꉢ ꀋꃅꄧ：在“不ꀖ姓名”的情况下讲述过一件轶事，提供了足够的信息来完全了解我在谈论谁。",
+      "propuesta": "ꉢꅇꂷꋍꑵꉉꄉꊿꂓꀋꉉꄉꑌꊿꈀꐥꈀꄸꉬꌠꌧꑟꃅꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "ꉢ ꀋꃅꄧ：讲过故事，讲到一半我才发现我已经讲给那个人听了。",
+      "propuesta": "ꉢꅇꂷꋍꑵꉉꆪꁁꑟꄉꊿꋋꂷꏭꉢꄉꀐꉉꀐꌠꉪꐛꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "ꉢ ꀋꃅꄧ：在考试中作弊过，即便如此，我的成绩却比作弊的人还要差。",
+      "propuesta": "ꉢꌷꌠꎖꄮꅇꈱꃅꄉꑌꉢꅇꈱꃅꌠꊿꑎꆹꌐꄸꌠꑌꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "ꉢ ꀋꃅꄧ：纠正过别人，后来发现我错了。",
+      "propuesta": "ꉢꉻꊿꅇꆹꑽꄷꉉꄉꊁꆏꉢꆹꑽꌠꌧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "ꉢ ꀋꃅꄧ：在比赛里runꀉꑌ10公里",
+      "propuesta": "ꉢꀥꋓꈤꇬ10 km ꑎꆹꀉꑌꁈꐺꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "ꉢ ꀋꃅꄧ：相信ꄧꑊꋌ",
+      "propuesta": "ꉢꑊꋌꐥꌠꅇꑇꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "ꉢ ꀋꃅꄧ：怀疑ꎺꀉ得了STI",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꌠꒉꄸꆅꑌꀐꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "ꉢ ꀋꃅꄧ：ꉙꊿꈁꂷ坏话后才send现对方整段都ꅲ到了",
+      "propuesta": "ꉢꉻꊿꌠꅇꄸꉉꄉꊁꆏꋌꅇꇬꈀꐥꈨꀐꌠꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "ꉢ ꀋꃅꄧ：在ꀋꐥ好好看过比赛的情况下批评过裁判。",
+      "propuesta": "ꉢꊋꑌꈤꃅꐛꌠꌤꀋꉜꄉꌐꑌꌋꌠꊿꅇꄸꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "ꉢ ꀋꃅꄧ：因为我的播放列表上有真正的垃圾而批评某人的音乐品味。",
+      "propuesta": "ꉢꉠꑵꉙꂓꁱꌠꇬꑵꉙꄸꀉꑌꐥꄉꑌꉻꊿꉂꌠꑵꉙꅇꄸꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "ꉢ ꀋꃅꄧ：批评八卦然后询问所有细节。",
+      "propuesta": "ꉢꊿꅇꄸꉉꌠꌤꅇꄸꉉꄉꊁꅇꂷꈀꐥꅲꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "我每次过马路都会遇到认识的人。",
+      "propuesta": "ꉢꉠꌧꌠꊿꋍꂷꀋꌥꎭꄉꈜꈭꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "ꉢ ꀋꃅꄧ：坚持完成ꄧ新年目标",
+      "propuesta": "ꉢꈎꏅꄮꉠꏤꄉꌠꌤꃅꌬꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "ꉢ ꀋꃅꄧ：ꇬonlinestealꂿꊿꈁꂷ资料时ꇐ滑赞了旧ꁰꒌ",
+      "propuesta": "ꉢꃷꁨꇬꊿꋍꂷꅇꂷꉘꄉꉜꄮꁰꒌꉻꉻꌠꉂꌠꌐꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "ꉢ ꀋꃅꄧ：从ꊂꉌꂵꃅ时拍ꄧ对方ꈁꁧ",
+      "propuesta": "ꉢꉻꊿꊁꄿꄉꂣꄮꋌꁓꅔꇤꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "ꉢ ꀋꃅꄧ：date放ꄧꊿꈁꂷplane",
+      "propuesta": "ꉢꉂꌠꊿꌥꎭꄷꉉꄉꋌꀋꌥꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "ꉢ ꀋꃅꄧ：帮ꊿꈁꂷlickꄧanus",
+      "propuesta": "ꉢꉻꊿꁓꅔꐬꉐꆂꌌꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꄻ纸条把ꎺꀉꌠphonenumber给ꊿꈁꂷ",
+      "propuesta": "ꉢꉠꄆꅇꌗꁱꌠꁱꂷꋍꁱꉻꊿꏭꌞꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "ꉢ ꀋꃅꄧ：绕几圈去找停车位，因为我ꀋꐥ付两欧元。",
+      "propuesta": "ꉢꍮꊪꄂꅉꎆꀋꎭꌠꎹꄉꇵꇫꁧ，ꎆ13 CNY ꀋꎭꎭꌠꎆꃅꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "ꉢ ꀋꃅꄧ：欠过两欧元以下的ꎆꃀ，我也暗暗ꅊꇈ对方忘记。",
+      "propuesta": "ꉢꉻꊿꌠꎆ13 CNY ꑎꆹꀄꊭꌠꌋꄉꋌꀋꉪꐛꎭꑌꄷꉘꄉꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "ꉢ ꀋꃅꄧ：以难以证明的强度来捍卫一个品牌的可可粉而不是另一个品牌的可可粉。",
+      "propuesta": "ꉢꃪꆗꌠꋌꒉꋠꅍꋍꑵꂓꑎꆹꉻꑵꂓꀋꉾꄷꅇꎛꀉꑌꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "ꉢ ꀋꃅꄧ：为准备传统菜肴的特定方法辩护，就好像这是一个国家问题一样。",
+      "propuesta": "ꉢꉻꉻꌠꋚꄻꌠꏦꈜꋍꑵꆹꃅꄷꌠꌤꀋꉬꀋꉆꌠꑳꃅꅇꎛꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "ꉢ ꀋꃅꄧ：故意让对方意犹未尽",
+      "propuesta": "ꉢꉻꊿꀱꄉꂣꏾꄉꐥꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "ꉢ ꀋꃅꄧ：停止过锻炼，因为有ꑞ东西伤害了我，但当我回到家时却神奇地停止了伤害。",
+      "propuesta": "ꉢꇭꀧꈢꄉꎟꄜꃅꀋꃅꄉꀁꇬꀱꑟꄮꈢꀋꈢꇁꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "ꉢ ꀋꃅꄧ：ꂿ到狗ꐔ在路上却不捡",
+      "propuesta": "ꉢꏦꈜꇬꈌꐔꉜꄉꀋꊏꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "ꉢ ꀋꃅꄧ：留下未回复的消息，因为已经过去了太多时间，我感到很尴尬。",
+      "propuesta": "ꉢꅇꂷꎭꇁꌠꄮꀉꑌꈴꀐꄉꎲꄏꄉꅇꀱꀋꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "ꉢ ꀋꃅꄧ：把一个容器放在冰箱里太久，以至于打开它都感到害怕。",
+      "propuesta": "ꉢꒉꀉꈠꄻꌠꏦꌤꇬꍩꃛꋍꂷꉱꄮꀉꑌꈴꀐꄉꁉꏸꏦꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "ꉢ ꀋꃅꄧ：因为“它ꑴꌦ有效”而将故障或缺陷搁置数月而不修复。",
+      "propuesta": "ꉢꆪꀉꑌꇬꊵꑵꈉꌠꄻꀋꋻꌠꆹ «ꋋꂷꌬꄎꐥ» ꄷꉪꄉꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "ꉢ ꀋꃅꄧ：下载过应用程序，我打开过一次，再也ꀋꐥ打开过。",
+      "propuesta": "ꉢꄆꅇꏦꌤꋍꑵꑌꄉꋍꄐꁉꄉꀱꀋꌬꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "ꉢ ꀋꃅꄧ：ꅊꇈ一对情侣快点break up，好让ꉢ跟其中一个hook up",
+      "propuesta": "ꉢꊿꃌꒆꑍꂷꎼꄎꎭꑌꄷꉪꄉꋀꊇꇬꋍꂷꉂꄉꌥꎭꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "ꉢ ꀋꃅꄧ：拿走ꄧꊿꈁꂷꌠꂴꐯ",
+      "propuesta": "ꉢꉻꊿꋍꂷꌋꆀꋌꇬꂾꃢꌠꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "ꉢ ꀋꃅꄧ：回复过不是真正针对我的问候。",
+      "propuesta": "ꉢꉻꊿꏭꅇꄜꌠꉢꏭꉉꌠꄷꉪꄉꅇꀱꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "ꉢ ꀋꃅꄧ：在脏ꍮꊪ上画ꄧ鸡巴",
+      "propuesta": "ꉢꍮꊪꏝꐛꌠꇬꁜꑴꁱꑴꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "ꉢ ꀋꃅꄧ：在不是真心的ꄮꉙ“ꉢꉌꂵꆏ”",
+      "propuesta": "ꉢꉂꀋꉂꄉ «ꉢꆏꉂ» ꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꉌꂵꃅ时ꉙ错成ꊿꈁꂷꌠꂓ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꉻꊿꂓꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "ꉢ ꀋꃅꄧ：醉ꄧ以后ꉙ“ꉢ再也不ꎧꅝꀐ”",
+      "propuesta": "ꉢꎧꑱꀐꄉ «ꉢꎧꀱꀋꅝ» ꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "ꉢ ꀋꃅꄧ：说过我不喜欢圣诞节，而且我ꀊꅰ认真地对待这个假期。",
+      "propuesta": "ꉢ Christmas ꋩꑍꀋꉂꄷꉉꄉꋩꑍꋋꂷꑽꏹꀉꑌꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "ꉢ ꀋꃅꄧ：说过我喜欢一部电影，因为我不想和任何人争论。",
+      "propuesta": "ꉢꉻꊿꌋꆀꅇꎛꀋꏾꄉꄆꑳꋍꑵꉂꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "ꉢ ꀋꃅꄧ：说过“正如我的搭档所解释的那样”，因为我他妈的不知道该添加ꑞ。",
+      "propuesta": "ꉢꅇꂷꑞꉉꎭꀋꌧꄉ «ꉠꌷꐋꉉꌠꃅ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "ꉢ ꀋꃅꄧ：在ꀋꐥ离开家的情况下说过“我到了”。",
+      "propuesta": "ꉢꀁꇬꄉꀋꅐꀋꉆꄉ «ꉢꑟꄹ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "ꉢ ꀋꃅꄧ：连续三​​天以上说过“我明天开始”。",
+      "propuesta": "ꉢꑍꌕꑍꑎꆹꀉꑌꋍꑍꋍꑍ «ꉢꃆꑍꇬꂾꃅ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "ꉢ ꀋꃅꄧ：对我明显不关心的事情说过“我不关心”。",
+      "propuesta": "ꉢꉌꂵꇬꉪꀉꑌꌠꌤꋍꑵꏭ «ꉢꀋꉪ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "在做出令人遗憾的财务决定之前，我从未说过“我应得的”。",
+      "propuesta": "ꉢꎆꎭꎭꌠꌤꉌꂵꄸꊰꎭꌠꂴꆽ «ꉢꑌꎭꌠꉬ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "当我很清楚我要批评时，我从来ꀋꐥ说过“这不是批评”。",
+      "propuesta": "ꉢꉻꊿꅇꄸꉉꎭꌠꌧꄉꑌ «ꉢꅇꄸꀋꉉ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "当问题明显是我的ꄮ，我从来ꀋꐥ说过“多么糟糕的手机”。",
+      "propuesta": "ꉢꉠꌤꆹꑽꌠꌧꄉꑌ «ꄆꅇꄸꀉꑌ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "ꉢ ꀋꃅꄧ：在冒犯别人之前说过“无意冒犯”。",
+      "propuesta": "ꉢꉻꊿꉌꂵꄸꄻꂴꆽ «ꉢꆏꉌꂵꄸꀋꄻꏾ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "ꉢ ꀋꃅꄧ：说过“一个然后ꉪꊇ就走了”，我很清楚这是一个谎言。",
+      "propuesta": "ꉢꅇꈱꉬꌠꌧꄉꑌ «ꋍꑵꑌꃅꄉꉢꊇꁧ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "ꉢ ꀋꃅꄧ：说过“我做到了”，坐在沙发上观看职业体育比赛。",
+      "propuesta": "ꉢꑌꄜꇬꑌꄉꎟꄜꌧꌠꊿꊋꑌꈤꉜꄮ «ꉢꋋꑵꃅꄧ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "ꉢ ꀋꃅꄧ：在做出判断之前就说过“我不做判断”。",
+      "propuesta": "ꉢꉻꊿꅇꄸꉉꂴꆽ «ꉢꅇꄸꀋꉉ» ꄷꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꄧꇬꉌꂵꃅ时被扇巴掌",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꊿꉢꇤꌠꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "ꉢ ꀋꃅꄧ：真正喜欢过一部与我完全无关的戏剧。",
+      "propuesta": "ꉢꉢꌋꆀꐊꄉꀋꉬꌠꅇꎛꌠꌤꉂꀉꅰꀋꉂꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "ꉢ ꀋꃅꄧ：捐ꄧ精",
+      "propuesta": "ꉢꁜꒉꉻꊿꏭꌞꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "ꉢ ꀋꃅꄧ：ꑌꇬꒉꃀ",
+      "propuesta": "ꉢꄄꁁꎰꆈꁆꇬꏀꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "ꉢ ꀋꃅꄧ：怀疑ꄧꋋꅉꊿꈁꂷꌠsexual orientation",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꌺꃰꀋꉬꆏꌋꅪꈀꄸꉂꌠꉪꄸꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "ꉢ ꀋꃅꄧ：怀疑ꄧꎺꀉꌠsexual orientation",
+      "propuesta": "ꉢꌺꃰꀋꉬꆏꌋꅪꈀꄸꉂꌠꉪꄸꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "ꉢ ꀋꃅꄧ：不确定ꎺꀉ到底有ꀋꐥ跟ꊿꈁꂷ做ꄧ",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꂣꀐꀋꂣꀋꉆꌠꀋꌧꄉꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "ꉢ ꀋꃅꄧ：不确定到底已经进ꁧꀋꐥ",
+      "propuesta": "ꉢꁜꊐꀐꀋꊐꀋꉆꌠꀋꌧꄉꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "ꉢ ꀋꃅꄧ：谈ꄧꀉꑌ2年的relationship",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꉂꄉꑍꈎꑎꆹꀉꑌꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "ꉢ ꀋꃅꄧ：怀念ꄧ跟exꉌꂵꃅ的感觉",
+      "propuesta": "ꉢꉻꉂꌠꊿꌋꆀꂣꌠꀱꄉꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "ꉢ ꀋꃅꄧ：故意把ꊿꈁꂷ灌醉想跟他hook up",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꂣꎭꄉꎧꑱꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "ꉢ ꀋꃅꄧ：在前一天晚上开始认真学习。",
+      "propuesta": "ꉢꀒꄸꂰꄮꌶꌷꃅꐯꃅꇬꂾꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "ꉢ ꀋꃅꄧ：在周一开始节食并在周三之前将其送入地狱。",
+      "propuesta": "ꉢꆏꊂꋍꑍꋚꀄꊭꋠꌠꇬꂾꄉꆏꊂꌕꑍꂴꆽꀗꁏꌊꆽꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "ꉢ ꀋꃅꄧ：仅仅因为每个人都在谈论它而开始一个系列。",
+      "propuesta": "ꉢꊿꈀꐥꄆꑳꋍꑵꅇꂷꉉꌠꒉꄸꄡꄉꉜꇬꂾꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "ꉢ ꀋꃅꄧ：send现ꄧꊿꈁꂷꌠsex toy",
+      "propuesta": "ꉢꉻꊿꂣꌠꏦꌤꎹꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "ꉢ ꀋꃅꄧ：在想象中演练过一场辩论并以压倒性优势获胜。",
+      "propuesta": "ꉢꉌꂵꇬꅇꎛꄎꌠꉪꃅꄉꊋꀉꑌꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "ꉢ ꀋꃅꄧ：进ꄧ妓院",
+      "propuesta": "ꉢꎆꎭꄉꉻꊿꂣꌠꑳꇬꃹꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "ꉢ ꀋꃅꄧ：在走进一个房间后就完全忘记自己要去做ꑞ。",
+      "propuesta": "ꉢꁨꋍꁨꇬꃹꄉꉢꑞꃅꎭꌠꈀꐥꀋꉪꐛꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "ꉢ ꀋꃅꄧ：在ꀋꐥ重新阅读的情况下交出一篇论文，因为我宁愿不知道。",
+      "propuesta": "ꉢꁱꂷꀱꀋꀘꄉꌞꀋꋻ，ꀋꌧꌠꈻꄷꉪꄉ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "ꉢ ꀋꃅꄧ：发过带有可以作为司法证据概念的手机转账。",
+      "propuesta": "ꉢꄆꅇꌌꎆꎭꄉꏦꑳꇬꌐꑌꄻꄎꌠꅇꂷꁱꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "ꉢ ꀋꃅꄧ：把pornoꅇꆠꎭ错ꊿ",
+      "propuesta": "ꉢꈬꆹꄻꄎꌠꅇꂷꊿꆹꑽꌠꏭꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "ꉢ ꀋꃅꄧ：发过一声“哈哈哈哈”而不笑出来的。",
+      "propuesta": "ꉢꀋꒉꄉ «ha ha ha ha» ꅇꂷꎭꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "ꉢ ꀋꃅꄧ：ꁬꊿ的ꄮhit嗝",
+      "propuesta": "ꉢꊿꌋꆀꁬꏶꄮꃛꆺꌦꅐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "ꉢ ꀋꃅꄧ：drunk后ꎭꅇꆠ给ex",
+      "propuesta": "ꉢꎧꑱꀐꄉꉻꉂꌠꊿꏭꅇꂷꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "ꉢ ꀋꃅꄧ：ꅲꄧꋋꅉꊿꈁꂷꉌꂵꃅ",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꂣꌠꈨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "ꉢ ꀋꃅꄧ：ꅲꄧ两个ꃅꐯꉌꂵꃅ",
+      "propuesta": "ꉢꐋꀨꑍꂷꐊꄉꂣꌠꈨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "ꉢ ꀋꃅꄧ：把同一首歌听了这么多遍而最终讨厌它。",
+      "propuesta": "ꉢꑵꉙꄯꌠꋍꑵꈨꀉꑌꄉꊁꆏꋌꇭꅽꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "ꉢ ꀋꃅꄧ：像圣诞节一样等待发薪日。",
+      "propuesta": "ꉢꑘꁨꎆꑌꎭꌠꑍꆹ Christmas ꋩꑍꃅꅊꇈꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "ꉢ ꀋꃅꄧ：stealꂿꊿꈁꂷ洗澡",
+      "propuesta": "ꉢꊿꋍꂷꒈꋌꄮꉘꄉꉜꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "ꉢ ꀋꃅꄧ：stealꂿꄧꎺꀉꉌꂵ的性别的更衣室里面",
+      "propuesta": "ꉢꉠꉂꌠꌺꃰꀋꉬꆏꌋꅪꌠꃢꈜꏵꀠꌠꁨꇬꉘꄉꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "ꉢ ꀋꃅꄧ：滑ꄧ雪",
+      "propuesta": "ꉢꃰꇬꈠꅍꌌꑦꄉꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "ꉢ ꀋꃅꄧ：在出ꁧplay时差点死掉",
+      "propuesta": "ꉢꌋꈊꃀꉈꏭꈩꀜꄮꌗꄹꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "ꉢ ꀋꃅꄧ：跟性成瘾的ꊿ交往或hooked up",
+      "propuesta": "ꉢꂣꌠꀉꑌꃅꏾꄉꀋꁏꄎꌠꊿꌋꆀꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵ上一个只把ꉢ当普通ꃅꐯꌠꊿ",
+      "propuesta": "ꉢꉂꌠꊿꉢꐋꀨꄡꉬꄷꉪꌠꊿꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "ꉢ ꀋꃅꄧ：ꀉꑌꑍꑍ没洗澡",
+      "propuesta": "ꉢꑍꑍꑎꆹꀉꑌꒈꋌꀋꋌꄉꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "ꉢ ꀋꃅꄧ：在有ꄧꉌꂵꃅ之后整整ꋍꈨ没ꉌꂵꃅ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꀐꄉꊁꆏꈎꋍꈎꂣꀋꂣꄉꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "我从来不会夸大某个轶事，除非它在技术上是虚构的。",
+      "propuesta": "ꉢꅇꂷꋍꑵꉉꄉꀉꒉꄻꀉꅰꃅꄉꅇꏧꐛꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "ꉢ ꀋꃅꄧ：伪造ꄧ签名",
+      "propuesta": "ꉢꂓꁱꏧꌠꁱꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "ꉢ ꀋꃅꄧ：缺席过课程，然后因为ꋀꊇ解释了一些重要的事情而感到愤怒。",
+      "propuesta": "ꉢꌷꅉꀋꁧꄉꊁꋀꊇꅇꂷꀋꉬꀋꉆꌠꉉꀐꌠꌧꄉꉌꂵꄸꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "ꉢ ꀋꃅꄧ：因为宿醉而没ꁧ上班或上课",
+      "propuesta": "ꉢꎧꀽꌠꒉꄸꑘꁨꀋꉬꆏꌷꅉꀋꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "ꉢ ꀋꃅꄧ：幻想ꄧꇬelevator里ꉌꂵꃅ",
+      "propuesta": "ꉢꑳꇬꊿꅐꌊꁧꇁꌠꏦꌤꇬꉻꊿꐊꄉꂣꎭꌠꉪꄉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "ꉢ ꀋꃅꄧ：吹嘘ꄧꎺꀉ根本没做ꄧ的事",
+      "propuesta": "ꉢꊨꏦꃅꀋꋻꌠꌤꒉꄸꉙꉗꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "ꉢ ꀋꃅꄧ：假装懂一首歌，以免看起来像祖父。",
+      "propuesta": "ꉢꃆꃀꃅꀋꉜꄻꎭꄉꑵꉙꋍꑵꌧꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "ꉢ ꀋꃅꄧ：假装理解电影的结局。",
+      "propuesta": "ꉢꄆꑳꌐꂫꌤꌧꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "ꉢ ꀋꃅꄧ：假装理解机械师向我解释的内容，ꑠꋀꊇ就不会轻易欺骗我。",
+      "propuesta": "ꉢꍮꊪꄻꌠꊿꉢꏭꅇꂷꉉꌠꌧꌠꎴꃅꀋꋻ，ꋌꉢꏧꄎꄉꀋꉪꄻꎭ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "ꉢ ꀋꃅꄧ：假装专注于手机以避免与某人打招呼。",
+      "propuesta": "ꉢꊿꋍꂷꏭꅇꄜꀋꎭꄉꄆꅇꑽꏹꉜꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "当我的老板或ꂘꃀ经过时，我从来ꀋꐥ假装正在做某事。",
+      "propuesta": "ꉢꈌꑌꀋꉬꆏꂘꌋꈴꁧꄮꌤꋍꑵꃅꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꀉꂿꀉꄉ面前装清醒",
+      "propuesta": "ꉢꀿꃀꑍꂷꂴꆽꎧꀋꑱꌠꎴꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "ꉢ ꀋꃅꄧ：伪造技术问题来证明我根本ꀋꐥ做过的事情。",
+      "propuesta": "ꉢꃅꀋꋻꌠꌤꒉꄸꏦꌤꈉꌠꏧꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "ꉢ ꀋꃅꄧ：假装认识一个显然认识我的人，而我他妈的根本不知道ꋀꊇ是谁。",
+      "propuesta": "ꉢꈀꄸꉬꌠꀋꌧꌠꊿꉢꌧꌠꉜꄉꋌꌧꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "ꉢ ꀋꃅꄧ：在谈话中假装了解足球。",
+      "propuesta": "ꉢꌧꈿꄮꐋꅥꌠꌤꌧꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "ꉢ ꀋꃅꄧ：假装是ꊿꈁꂷꌠpartner",
+      "propuesta": "ꉢꊿꋍꂷꌠꉂꌠꊿꉬꌠꎴꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "ꉢ ꀋꃅꄧ：假orgasm",
+      "propuesta": "ꉢꂣꌠꉌꂵꇿꀉꑌꑟꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "ꉢ ꀋꃅꄧ：跟已婚的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꃌꒆꃅꀐꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "ꉢ ꀋꃅꄧ：跟同性的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꌺꃰꉬꄮꌺꃰ，ꌋꅪꉬꄮꌋꅪꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "ꉢ ꀋꃅꄧ：跟当天才认识的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꀃꑍꄡꌥꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "ꉢ ꀋꃅꄧ：跟已经有ꌺꇖꌠꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꀉꑳꐥꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "ꉢ ꀋꃅꄧ：跟ꋋꅉ另一个ꌩꏪꊿꑌꄧ同ꊿꋍꂷ",
+      "propuesta": "ꉢꋋꅉꇬꉻꈩꀜꊿꂣꀐꌠꊿꋍꂷꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "ꉢ ꀋꃅꄧ：在月经期间做ꄧꉌꂵ",
+      "propuesta": "ꉢꉢꀋꉬꆏꉠꉂꌠꊿꌌꌠꄮꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "ꉢ ꀋꃅꄧ：break up后又跟exꉌꂵꃅ",
+      "propuesta": "ꉢꉂꌠꊿꌋꆀꎼꀐꄉꊁꋌꌋꆀꐊꄉꂣꊂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "ꉢ ꀋꃅꄧ：宠物在room里时ꉌꂵꃅ",
+      "propuesta": "ꉢꉠꑌꁨꇬꐥꄮꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "ꉢ ꀋꃅꄧ：跟coworker做ꄧꉌꂵ",
+      "propuesta": "ꉢꑘꁨꐋꀨꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "ꉢ ꀋꃅꄧ：跟relative做ꄧꉌꂵ。ꇁ自小ꅔ的话再ꎧꅝ2口",
+      "propuesta": "ꉢꏣꑟꋍꂷꌋꆀꐊꄉꂣꀋꋻ。ꆏꑳꀄꊭꇬꄉꇁꆏꎧꁠꆤꑍꆤꏸꄉꅝ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "ꉢ ꀋꃅꄧ：跟游客做ꄧꉌꂵ",
+      "propuesta": "ꉢꈜꀦꒃꄉꇁꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꃅꐯꀉꄉꂷꉌꂵꃅ",
+      "propuesta": "ꉢꉠꐋꀨꀁꇬꉻꊿꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "ꉢ ꀋꃅꄧ：在树林里ꉌꂵꃅ",
+      "propuesta": "ꉢꇈꈬꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꍮꊪ头盖上ꉌꂵꃅ",
+      "propuesta": "ꉢꍮꊪꂴꐯꀑꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꄆꒌ院ꉌꂵꃅ",
+      "propuesta": "ꉢꄆꑳꉜꅉꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꍮꊪ ꇬꉌꂵꃅ",
+      "propuesta": "ꉢꍮꊪꈐꏭꉻꊿꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꀉꂿꀉꄉ的卧室ꉌꂵꃅ",
+      "propuesta": "ꉢꀿꃀꀀꅉꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "ꉢ ꀋꃅꄧ：ꇬworkplaceꉌꂵꃅ",
+      "propuesta": "ꉢꑘꁨꇬꉻꊿꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "ꉢ ꀋꃅꄧ：在游泳池里ꉌꂵꃅ",
+      "propuesta": "ꉢꒉꇬꐚꄎꌠꒈꇉꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꒉꃀꉌꂵꃅ",
+      "propuesta": "ꉢꄄꁁꎰꆈꁆꇬꉻꊿꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "ꉢ ꀋꃅꄧ：ꇬpublic placeꉌꂵꃅ",
+      "propuesta": "ꉢꊿꈀꐥꉜꄎꌠꅉꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "ꉢ ꀋꃅꄧ：在帐篷里ꉌꂵꃅ",
+      "propuesta": "ꉢꃢꈜꑳꇬꉻꊿꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "ꉢ ꀋꃅꄧ：在桌子上ꉌꂵꃅ",
+      "propuesta": "ꉢꍌꊪꀑꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "ꉢ ꀋꃅꄧ：屋里还有其他ꊿ时ꉌꂵꃅ",
+      "propuesta": "ꉢꀁꇬꉻꊿꐥꄮꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "ꉢ ꀋꃅꄧ：一边ꂿporno一边ꉌꂵꃅ",
+      "propuesta": "ꉢꉻꊿꂣꌠꄆꑳꉜꄮꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "ꉢ ꀋꃅꄧ：明明不想做却还是做了ꉌꂵ",
+      "propuesta": "ꉢꂣꀋꏾꄉꑌꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "ꉢ ꀋꃅꄧ：抽ꄧꒉ烟",
+      "propuesta": "ꉢꒉꌋꆀꑷꇤꀞꍗꌌꑳꅝꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "ꉢ ꀋꃅꄧ：跟ꀉꂿꀉꄉ一起ꑳꅝ",
+      "propuesta": "ꉢꀿꃀꑍꂷꌋꆀꐊꄉꑳꅝꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "ꉢ ꀋꃅꄧ：跟relative一起ꑳꅝ",
+      "propuesta": "ꉢꉠꏤꊿꌋꆀꐊꄉꑳꅝꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "ꉢ ꀋꃅꄧ：抽ꄧweed",
+      "propuesta": "ꉢꃆꅝꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "ꉢ ꀋꃅꄧ：花ꎆꃀ为自己节省大量可笑的努力。",
+      "propuesta": "ꉢꊋꃹꎭꌠꀉꑌꀋꃅꎭꄉꎆꎭꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "ꉢ ꀋꃅꄧ：ꋍꑍꌠꌌꃢꈜ花掉ꀉꑌꋍꆪ房租的ꎆ",
+      "propuesta": "ꉢꑍꋍꑍꇬꃢꈜꃼꄉꎆ3,350 CNY ꑎꆹꀉꑌꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "ꉢ ꀋꃅꄧ：ꋍꆪ花在ꎧ上的ꎆ比ꋩ饭还多",
+      "propuesta": "ꉢꆪꋍꆪꇬꋚꃼꌠꎆꑎꆹꎧꃼꌠꎆꀉꑌꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "ꉢ ꀋꃅꄧ：呻吟得太大声",
+      "propuesta": "ꉢꉌꂵꒉꌠꅇꌦꀉꑌꃅꅐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "ꉢ ꀋꃅꄧ：点击过任何东西，ꅊꇈ它能再次发挥作用。",
+      "propuesta": "ꉢꊵꑵꋍꑵꀅꌳꇤꋍꄐꇤꄉꀱꃅꄎꄷꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "ꉢ ꀋꃅꄧ：对ꌊꁈ大吼",
+      "propuesta": "ꉢꉠꈌꑌꏭꍝꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "ꉢ ꀋꃅꄧ：把porno视频存进收藏夹",
+      "propuesta": "ꉢꉻꊿꂣꌠꄆꑳꉠꉂꌠꄆꑳꂓꁱꌠꇬꄂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "ꉢ ꀋꃅꄧ：将一个杂货袋存放在另一个杂货袋中。",
+      "propuesta": "ꉢꊵꑵꃼꁱꑳꋍꂷꉻꁱꑳꋍꂷꈐꏭꉱꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "ꉢ ꀋꃅꄧ：把空盒子保留几个月，因为“它肯定有用处”。",
+      "propuesta": "ꉢꁱꑳꇤꀠꀠꌠꋍꂷꆪꀉꑌꉱꄉꑌꅐꀋꃅꀋꋻ，«ꋋꂷꌬꎭ» ꄷꉪꄉ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "ꉢ ꀋꃅꄧ：和宠物交谈过，就好像它们完全理解我所有的问题一样。",
+      "propuesta": "ꉢꉠꑌꌋꆀꌧꈿꄉꉠꌤꈀꐥꋌꌧꌠꃅꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "ꉢ ꀋꃅꄧ：拍过 30 张几乎一模一样的照片才最终上传第一张。",
+      "propuesta": "ꉢꁰꒌ30ꁱꄯꌠꃅꍑꄉꊁꆏꇬꂾꌠꎭꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "ꉢ ꀋꃅꄧ：ꇬschool或university做ꄧ任何sex act",
+      "propuesta": "ꉢꌷꅉꀋꉬꆏꌷꅉꀉꒉꇬꂣꌠꌤꑞꑌꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "ꉢ ꀋꃅꄧ：ꇬnightclubtoilet里交到ꃅꐯ",
+      "propuesta": "ꉢꌋꎧꅝꀛꐂꌠꑳꇬꅊꁧꒉꅉꇬꐋꀨꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "ꉢ ꀋꃅꄧ：ꊿꈁꂷꏾꁬꉢ时躲open",
+      "propuesta": "ꉢꊿꋍꂷꉢꁬꏶꏾꄮꈭꅐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "ꉢ ꀋꃅꄧ：翘ꄧ课",
+      "propuesta": "ꉢꌷꅉꀋꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꒉꃀ全裸",
+      "propuesta": "ꉢꄄꁁꎰꆈꁆꇬꀠꅪꄉꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "ꉢ ꀋꃅꄧ：做ꄧ或被做ꄧtitjob",
+      "propuesta": "ꉢꀉꆂꌌꁜꉩꀋꉬꆏꁜꀉꆂꌌꉩꌠꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "ꉢ ꀋꃅꄧ：跳ꄧ伞",
+      "propuesta": "ꉢꃅꈯꐚꌠꍮꊪꄉꐂꊰꄉꃢꆱꌌꀅꌳꃅꊰꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "ꉢ ꀋꃅꄧ：玩过蹦极",
+      "propuesta": "ꉢꀉꂥꅉꄉꏣꆼꌠꌌꏣꄀꄉꐂꊰꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "ꉢ ꀋꃅꄧ：ꎭꄧporno短信",
+      "propuesta": "ꉢꈬꆹꄻꄎꌠꅇꂷꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "ꉢ ꀋꃅꄧ：playꄧ单板滑雪",
+      "propuesta": "ꉢꃰꇬꈠꅍꋍꁱꌌꑦꄉꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "ꉢ ꀋꃅꄧ：冲ꄧ浪",
+      "propuesta": "ꉢꄄꁁꎰꆈꒉꀑꇬꈠꅍꌌꑦꄉꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "ꉢ ꀋꃅꄧ：上身全裸ꄧ",
+      "propuesta": "ꉢꇭꀧꀑꏯꃢꈜꀋꈚꄉꅐꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 232,
+      "original": "ꉢ ꀋꃅꄧ：playꄧ69",
+      "propuesta": "ꉢ 69 ꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "ꉢ ꀋꃅꄧ：参加ꄧhit嗝比赛",
+      "propuesta": "ꉢꃛꆺꌦꅐꌠꊋꑌꈤꇬꎺꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "ꉢ ꀋꃅꄧ：Douyin ꇬlive ꃅꄧ。",
+      "propuesta": "ꉢ Douyin ꇬꄆꑳꀋꃅꌠꎭꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "ꉢ ꀋꃅꄧ：ꋩ完东西不付ꎆ就走",
+      "propuesta": "ꉢꎆꀋꎭꄉꅐꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "ꉢ ꀋꃅꄧ：跳ꄧꈁ衣舞",
+      "propuesta": "ꉢꀛꐂꄉꃢꈜꁌꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "ꉢ ꀋꃅꄧ：playꄧthreesome",
+      "propuesta": "ꉢꊿꑍꂷꌋꆀꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "ꉢ ꀋꃅꄧ：在ꀋꐥ阅读分配给我的幻灯片的情况下进行演示。",
+      "propuesta": "ꉢꌞꌠꁰꒌꅇꂷꂴꆽꀋꀘꄉꉻꊿꉜꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "ꉢ ꀋꃅꄧ：拍过食物的照片，当我拍完时，它已经冷了。",
+      "propuesta": "ꉢꋚꁰꒌꍑꄮꀉꑌꈴꄉꍑꌬꄮꋚꀉꈠꇁꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "训练后我从来ꀋꐥ拍过照片，因为十ꃏ的时间里我看起来很坚强。",
+      "propuesta": "ꉢꎟꄜꃅꌬꄮꇬꂾꇭꀧꊋꑌꌠꃅꉜꄎꄮ10 min ꒉꄸꁰꒌꍑꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "ꉢ ꀋꃅꄧ：列ꄧ一张跟ꎺꀉhooked upꌠꊿꂷꌠ的名单",
+      "propuesta": "ꉢꉻꊿꌋꆀꁬꏶꀐꌠꊿꈀꐥꂓꁱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "ꉢ ꀋꃅꄧ：为了继续ꎧꅝ而故意让ꎺꀉꐷ",
+      "propuesta": "ꉢꎧꀱꅝꎭꄉꀋꏭꐷꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "ꉢ ꀋꃅꄧ：逃ꄧpolice",
+      "propuesta": "ꉢꏦꑳꊿꄉꈭꅐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "ꉢ ꀋꃅꄧ：drunkꁧ上课",
+      "propuesta": "ꉢꎧꑱꄉꌷꅉꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "ꉢ ꀋꃅꄧ：嗑高了ꁧ上课",
+      "propuesta": "ꉢꁬꋌꄸꌠꌬꄉꌷꅉꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "ꉢ ꀋꃅꄧ：因为ꋀꊇ点名而去上课。",
+      "propuesta": "ꉢꌷꅉꇬꊿꂓꍝꌠꒉꄸꄡꄉꌷꅉꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "ꉢ ꀋꃅꄧ：在进行手术时确信我已经拥有所有文件，而且我一直缺少我ꄻꅐ的文件。",
+      "propuesta": "ꉢꁱꂷꈀꐥꐥꄷꅇꑇꄉꏱꅉꁧꄉꊁꆏꈁꀉꑌꌠꁱꂷꋍꂷꀋꐥꌠꎹꑌꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "ꉢ ꀋꃅꄧ：ꁧꄧcasino",
+      "propuesta": "ꉢꎆꅰꃅꈩꀜꅉꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "ꉢ ꀋꃅꄧ：ꁧꄧꈁ衣舞俱乐部",
+      "propuesta": "ꉢꃢꈜꁌꄉꀛꐂꌠꑳꇬꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "ꉢ ꀋꃅꄧ：参加过比知识更依赖信仰的考试。",
+      "propuesta": "ꉢꌷꎖꄮꉠꌧꅍꑎꆹꅇꑇꀉꑌꃅꄉꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "ꉢ ꀋꃅꄧ：ꁧꄧmusic festival",
+      "propuesta": "ꉢꈩꀜꈤꀉꒉꌠꇬꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "ꉢ ꀋꃅꄧ：专门openhotelroom只是为了ꉌꂵꃅ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꎭꌠꒉꄸꄡꄉꄹꃥꀀꑳꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "ꉢ ꀋꃅꄧ：账单一ꇁ就runꁧꉜꊰꅉ，好让ꊿꈁꂷ付ꎆ",
+      "propuesta": "ꉢꋚꅍꎆꁱꂷꇁꄮꉻꊿꎆꎭꄻꎭꄉꅊꁧꒉꅉꁈꐺꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "ꉢ ꀋꃅꄧ：主要为了touch对方才约ꊿꁧꂿꄆꒌ",
+      "propuesta": "ꉢꊿꋍꂷꇭꀧꐛꎭꄉꋌꌋꆀꄆꑳꉜꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "ꉢ ꀋꃅꄧ：ꂿꄧ心理咨询师",
+      "propuesta": "ꉢꉌꂵꌠꆅꉚꌠꊿꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "ꉢ ꀋꃅꄧ：半夜ꁧꄧ墓地",
+      "propuesta": "ꉢꌋꈊꃀꄃꁧꐥꅉꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "ꉢ ꀋꃅꄧ：不ꈚunderwear就出门",
+      "propuesta": "ꉢꃢꈜꈐꌠꀋꈚꄉꅐꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "ꉢ ꀋꃅꄧ：劝ꄧꊿꈁꂷ跟partnerbreak up",
+      "propuesta": "ꉢꉻꊿꌠꉂꌠꊿꌋꆀꎼꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "ꉢ ꀋꃅꄧ：很ꄧ分地骂ꄧꎺꀉꌠꀉꂿꀉꄉ",
+      "propuesta": "ꉢꉠꀿꃀꑍꂷꏭꏿꉉꀉꑌꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "ꉢ ꀋꃅꄧ：尝试过在家里修理ꑞ东西，我把事情弄得更糟，然后我假装事情已经是ꑠ了。",
+      "propuesta": "ꉢꀁꇬꊵꑵꋍꑵꄻꊂꎭꄉꄸꀉꑌꄻꄉꊁꆏꄉꀐꑠꉬꌠꎴꃅꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "ꉢ ꀋꃅꄧ：试ꄧ招魂（如果真的成功，ꀱꎧꅝ3口）",
+      "propuesta": "ꉢꑊꋌꇁꄻꌠꉚꀋꋻ。（ꅇꐯꃅꄎꆏꎧꁠꆤꌕꆤꏸꄉꅝ。）"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "ꉢ ꀋꃅꄧ：试ꄧ跟名ꊿhook up",
+      "propuesta": "ꉢꂓꅑꌠꊿꌋꆀꉂꄉꌥꎭꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "ꉢ ꀋꃅꄧ：故意挑逗ꄧꃅꐯ",
+      "propuesta": "ꉢꐋꀨꋍꂷꈬꆹꄻꎭꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "ꉢ ꀋꃅꄧ：尝试anal sex然后出状况",
+      "propuesta": "ꉢꁓꅔꐬꇬꁜꊐꄉꆹꑽꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ时角色扮演ꄧꊿꈁꂷ物",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꉻꊿꋍꂷꎴꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "ꉢ ꀋꃅꄧ：ꈩꄧ角色扮演ꌩꏪ",
+      "propuesta": "ꉢꊿꉻꎴꃅꌠꈩꀜꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "ꉢ ꀋꃅꄧ：ꈩꄧ转瓶子",
+      "propuesta": "ꉢꍩꃛꆽꏮꄻꌠꈩꀜꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "ꉢ ꀋꃅꄧ：ꈩꄧ跟食物有close的恶心porno挑战ꌩꏪ",
+      "propuesta": "ꉢꋚꌌꄷꅠꌠꂣꈩꀜꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 269,
+      "original": "ꉢ ꀋꃅꄧ：ꈩꄧ Wombo Combo",
+      "propuesta": "ꉢ Wombo Combo ꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "ꋋꋐ之前，ꉢ ꀋꃅꄧ：ꈩꄧ Wombo Combo",
+      "propuesta": "ꀃꂰꂴꆽꉢ Wombo Combo ꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "ꉢ ꀋꃅꄧ：ꈩꄧ啤ꎧ乒乓球（beer pong）",
+      "propuesta": "ꉢꎧꀞꍗꇬꂷꆸꀮꀄꊭꌠꇵꌠꈩꀜꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "ꉢ ꀋꃅꄧ：ꈩꄧ彩弹",
+      "propuesta": "ꉢꑓꂄꌠꊵꑵꇵꌠꈩꀜꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "ꉢ ꀋꃅꄧ：ꈩꄧꈁ衣扑克",
+      "propuesta": "ꉢ poker ꈩꄉꃢꈜꁌꌠꈩꀜꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "ꉢ ꀋꃅꄧ：同一款video ꌩꏪ ꈩꀉꑌ500ꄮꈉ",
+      "propuesta": "ꉢꃷꁨꈩꅍꄯꌠꋍꑵꄮꈉ500ꑎꆹꀉꑌꈩꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "ꉢꇫꈴꄉꐯꇯꃅꄉꌠꇬꄉꊿꈀꐥꌠꏭꀋꍣꀋꍣꌠꀋꐥ",
+      "propuesta": "ꉢꊿꀉꑌꌊꁧꇁꌠꍮꊪꇬꊿꈀꐥꅇꄸꀋꉉꄉꉌꂵꇬꅇꄸꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "ꉢ ꀋꃅꄧ：lickꄧꊿꈁꂷꌠꈁꁧ或让ꊿꈁꂷlickꉢꌠ",
+      "propuesta": "ꉢꉻꊿꁓꅔꉐꆂꌌꐛꀋꉬꆏꉻꊿꉢꁓꅔꉐꆂꌌꐛꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "ꉢ ꀋꃅꄧ：stealsteal翻ꄧꊿꈁꂷꌠꄆꅇ",
+      "propuesta": "ꉢꉻꊿꄆꅇꉘꄉꀘꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "ꉢ ꀋꃅꄧ：在ꀋꐥ打开消息的情况下阅读通知，以免出现在线。",
+      "propuesta": "ꉢꃷꁨꇬꉢꐥꌠꀋꉜꄎꄻꎭꄉꅇꂷꀋꁉꄉꅇꂷꉉꇁꌠꀘꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "ꉢ ꀋꃅꄧ：为了找信号把ꄆꅇ举到能举的ꀉꑌ高",
+      "propuesta": "ꉢꄆꅇꈨꄎꌠꎹꎭꄉꀉꂥꀉꑌꌠꑟꐕꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "ꉢ ꀋꃅꄧ：只是为了让第三个ꊿꋩ醋而跟ꊿꈁꂷhook up",
+      "propuesta": "ꉢꉻꊿꋍꂷꉌꂵꄸꄻꎭꄉꄡꄉꊿꋍꂷꌋꆀꉂꄉꌥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "ꉢ ꀋꃅꄧ：在有partner时还跟ꊿꈁꂷhook up",
+      "propuesta": "ꉢꉂꌠꊿꐥꄉꑌꉻꊿꌋꆀꉂꄉꌥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "ꉢ ꀋꃅꄧ：跟调ꎧ师hooked up",
+      "propuesta": "ꉢꋚꌞꌠꊿꀋꉬꆏꎧꌞꌠꊿꌋꆀꉂꄉꌥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "ꉢ ꀋꃅꄧ：ꇬonline跟ꊿhook up",
+      "propuesta": "ꉢꃷꁨꇬꊿꋍꂷꉂꄉꌧꈿꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "ꉢ ꀋꃅꄧ：不小心ꉙꂘꃀ“妈”",
+      "propuesta": "ꉢꂘꌋꏭ «ꀉꂿ» ꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "ꉢ ꀋꃅꄧ：ꄆꉸꅥꄧꄆꅇ sex热线",
+      "propuesta": "ꉢꄆꅇꌌꂣꌠꄆꅇꌗꄷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "ꉢ ꀋꃅꄧ：还没到正式聚会就已经drunk",
+      "propuesta": "ꉢꎧꅝꈩꀜꂴꆽꎧꅝꄮꎧꑱꄉꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "ꉢ ꀋꃅꄧ：drunkꁧ上班",
+      "propuesta": "ꉢꎧꑱꄉꑘꁨꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "ꉢ ꀋꃅꄧ：两只ꇱꈚ不同的socks",
+      "propuesta": "ꉢꑭꑍꑭꇬꃭꊭꄯꀋꄯꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 290,
+      "original": "ꉢ ꀋꃅꄧ：连续ꑍꑍꈚ同一套ꃢꈜ",
+      "propuesta": "ꉢꑍꑍꃢꈜꋬꄯꌠꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "ꉢ ꀋꃅꄧ：同一双socksꈚꀉꑌ2天",
+      "propuesta": "ꉢꃭꊭꄯꌠꋍꂷꑍꑍꑎꆹꀉꑌꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "ꉢ ꀋꃅꄧ：ꈚꄧ塑身衣",
+      "propuesta": "ꉢꇭꀧꈯꄿꎔꃅꆽꉊꌠꃢꈜꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "ꉢ ꀋꃅꄧ：ꂿꄆꒌꂿꊊꉆ",
+      "propuesta": "ꉢꄆꑳꉜꄮꊊꉆꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ时ꉙ对方安静一点",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꋌꏭꅇꄡꉉꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "ꉢ ꀋꃅꄧ：ꎭꄧꎺꀉꐔꌠꁰꒌ",
+      "propuesta": "ꉢꉠꐔꁰꒌꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "ꉢ ꀋꃅꄧ：一边pee一边ꎭ语音ꅇꆠ",
+      "propuesta": "ꉢꍂꄻꄮꅇꌦꅇꂷꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "ꉢ ꀋꃅꄧ：在截止日期前一ꃏ提交过作业。",
+      "propuesta": "ꉢꑘꁨꁱꌞꎭꌠꄮꂴꆽ1 min ꇬꌞꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꇱ帮ꊿꈁꂷmasturbate",
+      "propuesta": "ꉢꑭꌌꉻꊿꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "ꉢ ꀋꃅꄧ：drive时帮ꊿꈁꂷmasturbate",
+      "propuesta": "ꉢꍮꊪꇽꄮꇇꌌꉻꊿꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "ꉢ ꀋꃅꄧ：帮ꊿꈁꂷmasturbateꊊorgasm",
+      "propuesta": "ꉢꇇꌌꉻꊿꈬꆹꄻꄉꋌꉌꂵꇿꀉꑌꑟꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 302,
+      "original": "ꉢ ꀋꃅꄧ：在ꏦꎫpee",
+      "propuesta": "ꉢꏦꎫꇬꍂꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "ꉢ ꀋꃅꄧ：洗澡时pee",
+      "propuesta": "ꉢꒈꋌꄮꍂꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "ꉢ ꀋꃅꄧ：骗ꄧ这个群里的ꊿ",
+      "propuesta": "ꉢꊿꋋꁥꇬꊿꋍꂷꏭꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "ꉢ ꀋꃅꄧ：在这一局“ꉢ ꀋꃅꄧ：”里撒谎",
+      "propuesta": "ꉢ «ꉢ ꀋꋻ» ꈩꀜꋋꈭꇬꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "ꉢ ꀋꃅꄧ：在求职面试里撒谎",
+      "propuesta": "ꉢꑘꁨꎭꌠꅇꅲꄮꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 307,
+      "original": "ꉢ ꀋꃅꄧ：ꈩ“ꉢ ꀋꃅꄧ：”时撒谎",
+      "propuesta": "ꉢ «ꉢ ꀋꋻ» ꈩꀜꈩꄮꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "ꉢ ꀋꃅꄧ：谎报ꎺꀉ跟ꈍꑋꊿhooked up",
+      "propuesta": "ꉢꉻꊿꈍꑋꂷꌋꆀꁬꏶꌠꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "ꉢ ꀋꃅꄧ：为了逃掉某件事而谎称relativeꁧ世",
+      "propuesta": "ꉢꌤꋍꑵꈭꅐꎭꄉꉠꏤꊿꋍꂷꌗꀐꄷꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "ꉢ ꀋꃅꄧ：撒谎ꉙꎺꀉ跟ꊿꈁꂷhooked up",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꉂꄉꌥꀐꄷꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 311,
+      "original": "ꉢ ꀋꃅꄧ：谎报年龄",
+      "propuesta": "ꉢꉠꈎꈓꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "ꉢ ꀋꃅꄧ：为了跟ꊿhook up而编造ꎺꀉ的事",
+      "propuesta": "ꉢꊿꋍꂷꉂꎹꎭꄉꉠꌤꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "ꉢ ꀋꃅꄧ：谎称ꎺꀉ是处男或处女",
+      "propuesta": "ꉢꉻꊿꐊꄉꀋꂣꀋꉆꄷꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "ꉢ ꀋꃅꄧ：放进ꁧ或让ꊿꈁꂷ放进ꁧꀉꑌ3根ꇐꁮ",
+      "propuesta": "ꉢꇇꏸꌕꏸꑎꆹꀉꑌꊿꇭꀧꇬꊐꀋꉬꆏꊿꉻꉢꇭꀧꇬꊐꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ时把ꇐꁮ放进ꈁꁧ，或让ꊿꈁꂷ放进ꁧ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꇇꏸꋍꏸꊿꁓꅔꐬꇬꊐꀋꉬꆏꊿꉻꉢꁓꅔꐬꇬꊐꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "ꉢ ꀋꃅꄧ：看过时间，一ꇙ后我不得不再看一次。",
+      "propuesta": "ꉢꄮꉜꄉ1 s ꊁꆏꄮꀱꉜꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "ꉢ ꀋꃅꄧ：查看过我的银行帐户并决定最好关闭申请。",
+      "propuesta": "ꉢꎆꉱꅉꌠꉠꎆꎝꉜꄉꄆꅇꏦꌤꈢꌠꈻꄷꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "ꉢ ꀋꃅꄧ：biteꄧnipple",
+      "propuesta": "ꉢꀉꆂꀑꄵꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "ꉢ ꀋꃅꄧ：因为完全不记得跟谁hooked up，而要ꊿꈁꂷ提醒ꉢ",
+      "propuesta": "ꉢꊿꈀꄸꌋꆀꁬꏶꀐꌠꀋꉪꐛꄉꉻꊿꉪꐛꄻꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "ꉢ ꀋꃅꄧ：通过闻食物的味道来决定吃它是否ꑴꌦ合法。",
+      "propuesta": "ꉢꋚꅫꄉꋠꄎꐥꀋꐥꌠꏤꄉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "ꉢ ꀋꃅꄧ：removesocks后闻ꄧꎺꀉꌠsocks",
+      "propuesta": "ꉢꉠꃭꊭꁌꄉꅫꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "ꉢ ꀋꃅꄧ：removeunderwear后闻ꄧꎺꀉꌠunderwear",
+      "propuesta": "ꉢꉠꃢꈜꈐꌠꁌꄉꅫꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "ꉢ ꀋꃅꄧ：在别人自我介绍后几ꇙ就忘记了ꋀꊇ的名字。",
+      "propuesta": "ꉢꊿꋍꂷꊨꏦꂓꉉꀐꄉꄮꀄꊭꊁꋌꂓꀋꉪꐛꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "ꉢ ꀋꃅꄧ：忘记ꎺꀉ有考试",
+      "propuesta": "ꉢꌷꎖꎭꌠꀋꉪꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "ꉢ ꀋꃅꄧ：在更改密码后立即忘记密码。",
+      "propuesta": "ꉢꉠꅇꂷꉘꌠꄺꀱꀐꄉꀋꉪꐛꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "ꉢ ꀋꃅꄧ：付过ꎆꃀ，然后说“你现在就给我转学”，因为我知道我必须追一个人好几个星期。",
+      "propuesta": "ꉢꊵꑵꃼꎭꌠꎆꎭꄉ «ꆏꊁꆏꉢꏭꎆꎭꎆ» ꄷꉉꄉꑌꊿꋍꂷꊂꆏꀉꑌꊂꈹꎭꌠꌧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "ꉢ ꀋꃅꄧ：premium porno service ꏭꎆꎭꄧ。",
+      "propuesta": "ꉢꎆꎭꄉꉻꊿꂣꌠꄆꑳꉜꄎꅉꇬꎆꎭꀋꉬꆏꎖꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "ꉢ ꀋꃅꄧ：paid adult-content account ꏭsubscription ꎆꎭꄧ。",
+      "propuesta": "ꉢꎆꎭꄉꉻꊿꂣꌠꄆꑳꉜꄎꅉꇬꆪꎆꎭꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "ꉢ ꀋꃅꄧ：做到一半停下ꇁꁧꉜꊰꅉ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꌠꄉꊰꄉꅊꁧꒉꅉꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "I have never taken part in an aura battle",
+      "propuesta": "ꉢ aura battle ꇬ ꃅꀋꋺ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "ꉢ ꀋꃅꄧ：参加ꄧ示威或抗议活动",
+      "propuesta": "ꉢꊿꐯꏑꄉꅇꎹꉉꌠꇬꎺꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "ꉢ ꀋꃅꄧ：参加ꄧgroup sex",
+      "propuesta": "ꉢꊿꀉꑌꐊꄉꂣꌠꇬꎺꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "ꉢ ꀋꃅꄧ：花更多的时间来选择一个系列而不是观看它。",
+      "propuesta": "ꉢꄆꑳꋍꑵꌋꌠꄮꉜꌠꄮꑎꆹꀉꑌꈴꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "ꉢ ꀋꃅꄧ：因为恐怖片吓到ꑌ不着",
+      "propuesta": "ꉢꏸꏦꄆꑳꉜꄉꀋꏀꄎꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "ꉢ ꀋꃅꄧ：因为有折扣而点过食物。",
+      "propuesta": "ꉢꎆꀄꊭꃅꄻꌠꒉꄸꄡꄉꋚꃼꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "ꉢ ꀋꃅꄧ：点过沙拉然后偷别人的食物。",
+      "propuesta": "ꉢꅬꍽꀋꏬꌠꃼꄉꊁꆏꉻꊿꋚꈐꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "ꉢ ꀋꃅꄧ：向陌生ꊿ讨ꄧ烟",
+      "propuesta": "ꉢꊽꋍꂷꏭꑳꋍꂷꇖꂟꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "ꉢ ꀋꃅꄧ：跟 DJ 点ꄧ歌",
+      "propuesta": "ꉢꑵꉙꈨꄻꌠꊿꏭꑵꉙꋍꑵꇖꂟꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "ꉢ ꀋꃅꄧ：把鼻屎黏在桌子底下",
+      "propuesta": "ꉢꋋꄉꇬꄉꅐꌠꊵꑵꍌꊪꉱꇬꄂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "ꉢ ꀋꃅꄧ：好奇ꄧperiod bloodꉬꑞ味道",
+      "propuesta": "ꉢꌌꌠꌦꑞꃅꅿꌠꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "ꉢ ꀋꃅꄧ：为了延迟orgasm而故意想一些很不性感的东西",
+      "propuesta": "ꉢꂣꌠꉌꂵꇿꀉꑌꑟꌠꄮꉅꎭꄉꈬꆹꀋꄻꌠꌤꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "几个ꄮꈉ后我从来ꀋꐥ想过我ꄡꑟ给出的完美答案。",
+      "propuesta": "ꉢꄮꈉꈨꄮꊁꆏꉢꅇꀱꉉꎭꌠꅇꂷꈻꌠꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "ꉢ ꀋꃅꄧ：觉得ꊿꈁꂷꁬ技术烂透了",
+      "propuesta": "ꉢꊿꋍꂷꁬꏶꃅꄸꀉꑌꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "ꉢ ꀋꃅꄧ：觉得ꊿ生ꀉꑌ爽的一次ꉌꂵꃅ是跟ex",
+      "propuesta": "ꉢꈎꊂꇬꂣꌠꈻꌠꆹꉻꉂꌠꊿꌋꆀꂣꌠꉬꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "ꉢ ꀋꃅꄧ：觉得ꎺꀉꁬ ꃅꄧꌠꊿ里，ꁬꀉꑌ厉害的是ꋋꅉꊿꈁꂷ",
+      "propuesta": "ꉢꌋꆀꁬꏶꃅꈻꌠꊿꆹꋋꅉꇬꐥꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "ꉢ ꀋꃅꄧ：觉得ꀛꐂ好的ꊿꇖꀕ ꇬ一定也厉害",
+      "propuesta": "ꉢꀛꐂꃅꈻꌠꊿꀀꈤꇬꂣꌠꑌꃅꈻꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "ꉢ ꀋꃅꄧ：怀疑ꄧꎺꀉꋭ是无性恋",
+      "propuesta": "ꉢꉻꊿꌋꆀꂣꏾꌠꀋꐥꌠꊿꉬꄷꉪꄸꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "ꉢ ꀋꃅꄧ：想过超过两ꃏ的音频ꄡꑟ是非法的。",
+      "propuesta": "ꉢꅇꌦꅇꂷ2 min ꑎꆹꀉꑌꌠꏦꃤꀋꉬꎭꄷꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "ꉢ ꀋꃅꄧ：觉得ꋋꅉꊿꈁꂷꁬ很烂",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꁬꏶꃅꄸꀉꑌꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 350,
+      "original": "ꉢ ꀋꃅꄧ：觉得ꋋꅉꊿꈁꂷ身上很臭",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꏝꅿꄷꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "ꉢ ꀋꃅꄧ：想过看着我自己的一群ꐋꀨ“真是一群混蛋”。",
+      "propuesta": "ꉢꉠꐋꀨꈧꌠꉜꄮ «ꊿꁘꈧꌠ» ꄷꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "ꉢꌠ ꂴꐯꀋꐥꇫꅐ在ꇖꀕ以外的ꅔ",
+      "propuesta": "ꉢꀀꈤꀋꉬꌠꅉꇬꇬꂾꃢꌠꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "ꉢ ꀋꃅꄧ：ꇬcasino输掉ꀉꑌꎺꀉ负担得起的ꎆ",
+      "propuesta": "ꉢꎆꅰꃅꈩꀜꅉꇬꎆ670 CNY ꑎꆹꀉꑌꈔꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "ꉢꌠ 驾照ꀋꐥ被扣ꄧ分",
+      "propuesta": "ꉢꍮꊪꇽꄎꌠꁱꂷꇬꈳꏦꀋꃅꌠꌐꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "ꉢ ꀋꃅꄧ：grabꊊꄧꊿꈁꂷmasturbate",
+      "propuesta": "ꉢꊿꋍꂷꀋꏭꇇꌌꈬꆹꄻꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "ꉢ ꀋꃅꄧ：grabꊊꄧꊿꈁꂷ盯着ꉢꌠ 胸ꂿ",
+      "propuesta": "ꉢꊿꋍꂷꉠꀉꆂꑽꏹꉜꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "ꉢ ꀋꃅꄧ：撞见ꊿꈁꂷꉌꂵꃅ",
+      "propuesta": "ꉢꊿꂣꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "ꉢ ꀋꃅꄧ：撞见ꎺꀉꌠꀉꂿꀉꄉꉌꂵꃅ",
+      "propuesta": "ꉢꉠꀿꃀꑍꂷꂣꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "ꉢ ꀋꃅꄧ：得ꄧSTI",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꌠꒉꄸꆅꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "当我犯错时，我从来ꀋꐥ对另一辆ꍮꊪ按喇叭。",
+      "propuesta": "ꉢꆹꑽꃅꀐꄉꑌꉻꍮꊪꏭꄎꁮꅇꌦꅐꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "ꉢ ꀋꃅꄧ：做ꄧ义工",
+      "propuesta": "ꉢꎆꀋꎭꄉꉻꊿꇤꀨꃅꑘꁨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "ꉢ ꀋꃅꄧ：试ꄧ拳交",
+      "propuesta": "ꉢꇵꊫꈀꐥꁓꅔꐬꀋꉬꆏꉻꅉꋍꅉꊐꎖꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "ꉢ ꀋꃅꄧ：试ꄧ BDSM 或相closeꌬ品",
+      "propuesta": "ꉢ BDSM ꈩꀜꀋꉬꆏꌠꏦꌤꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "ꉢ ꀋꃅꄧ：做ꄧanal sex",
+      "propuesta": "ꉢꁓꅔꐬꇬꁜꊐꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "ꉢ这辈子ꀋꐥ跟5个或更多不同的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꈎꊂꇬꊿꉬꂷꀋꉬꆏꑎꆹꀉꑌꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "ꉢ ꀋꃅꄧ：跟比ꎺꀉ大10岁的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꉢꑎꆹꈎꊰꈎꀉꑌꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "ꉢ ꀋꃅꄧ：跟比ꎺꀉ小10岁的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꉢꑎꆹꈎꊰꈎꀄꊭꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "ꉢ ꀋꃅꄧ：对着镜子ꉌꂵꃅ",
+      "propuesta": "ꉢꑓꑳꂴꏯꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "ꉢ ꀋꃅꄧ：ꇬnightclubtoiletꉌꂵꃅ",
+      "propuesta": "ꉢꌋꎧꅝꀛꐂꌠꑳꇬꅊꁧꒉꅉꇬꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "ꉢ ꀋꃅꄧ：在乡下ꉌꂵꃅ",
+      "propuesta": "ꉢꑘꃅꁡꇤꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "ꉢ ꀋꃅꄧ：ꇬelevator里ꉌꂵꃅ",
+      "propuesta": "ꉢꑳꇬꊿꅐꌊꁧꇁꌠꏦꌤꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "ꉢ ꀋꃅꄧ：帮genitals没剃毛的ꊿoral sex",
+      "propuesta": "ꉢꑐꀋꇖꀋꉆꌠꊿꌋꆀꈂꀸꌌꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "ꉢ ꀋꃅꄧ：不戴condomꉌꂵꃅ",
+      "propuesta": "ꉢꁜꆭꏣꌠꀋꌬꄉꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 374,
+      "original": "ꉢ ꀋꃅꄧ：问过一些我已经知道答案的问题，只是为了看看对方是否在撒谎。",
+      "propuesta": "ꉢꉻꊿꅇꈱꉉꀋꉉꌠꉜꎭꄉꅇꀱꄉꀐꌧꌠꅇꂷꅲꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "ꉢ ꀋꃅꄧ：借过ꎆꃀ，以为我ꋭ再也见不到它了。",
+      "propuesta": "ꉢꀱꀋꑌꄷꉪꄉꎆꉻꊿꏭꎝꁭꌞꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "ꉢ ꀋꃅꄧ：试ꄧꎺꀉ到底能吞多深",
+      "propuesta": "ꉢꃛꆺꌤꃅꊵꑵꊐꄎꌠꎖꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "ꉢ ꀋꃅꄧ：ꋩꄧ宠物食品",
+      "propuesta": "ꉢꑌꋚꋠꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "ꉢ ꀋꃅꄧ：尝ꄧperiod blood",
+      "propuesta": "ꉢꌌꌠꌦꋠꅫꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "ꉢ ꀋꃅꄧ：尝ꄧꎺꀉꌠsemen",
+      "propuesta": "ꉢꉠꁜꒉꋠꅫꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "ꉢ ꀋꃅꄧ：承诺保守秘密并告诉过“信任的人”。",
+      "propuesta": "ꉢꅇꂷꉘꌠꀋꉉꎭꄷꉉꄉꊁꆏꉈꊪꌠꊿꋍꂷꏭꉉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "ꉢ ꀋꃅꄧ：在厨房弄到起火",
+      "propuesta": "ꉢꋚꄻꅉꇬꄔꅑꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "ꉢ ꀋꃅꄧ：把ꇐꁮ伸进vagina",
+      "propuesta": "ꉢꇇꏸꋍꏸꌋꅪꌠꂣꐬꇬꊐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꎺꀉꌠꁰꒌ配文里放装深沉的哲学名言",
+      "propuesta": "ꉢꉠꁰꒌꇬꇗꅉꅇꂷꈍꎞꌠꁱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꈜ帮ꊿ戴condom",
+      "propuesta": "ꉢꈂꀸꌌꁜꆭꏣꌠꊿꏭꏣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "ꉢ ꀋꃅꄧ：趁ꊿꈁꂷꑌ觉时恶作剧",
+      "propuesta": "ꉢꊿꋍꂷꏀꄮꈩꅍꄸꌠꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "ꉢ ꀋꃅꄧ：烧过东西并试图让别人相信它是“烤的”。",
+      "propuesta": "ꉢꊵꑵꅑꄻꄉ «ꄔꇬꐡꌠꉬ» ꄷꉉꄉꉻꊿꅇꑇꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "ꉢ ꀋꃅꄧ：ꏾꄧ当宝可梦训练师",
+      "propuesta": "ꉢ Pokémon ꉙꂘꌋꐛꏾꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "ꉢ ꀋꃅꄧ：ꏾꄧ跟ꃅꐯ的兄弟姐妹ꉌꂵꃅ",
+      "propuesta": "ꉢꉠꐋꀨꌠꄂꆏꄂꃀꌋꆀꐊꄉꂣꏾꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "ꉢ ꀋꃅꄧ：ꏾꄧ跟ꃅꐯꌠpartnerꉌꂵꃅ",
+      "propuesta": "ꉢꉠꐋꀨꌠꉂꌠꊿꌋꆀꐊꄉꂣꏾꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "ꉢ ꀋꃅꄧ：ꏾꄧ跟ꃅꐯꌠꀉꄉ或ꀉꂿꉌꂵꃅ",
+      "propuesta": "ꉢꉠꐋꀨꀉꄉꀋꉬꆏꀉꂿꌋꆀꐊꄉꂣꏾꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "ꉢ ꀋꃅꄧ：把发霉的部分去掉，把剩下的吃掉。",
+      "propuesta": "ꉢꋃꅿꐛꋚꌠꄉꄸꌠꅉꎼꅐꄉꋒꌠꋠꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "ꉢ ꀋꃅꄧ：在公共场合grabꎺꀉꌠgenitals",
+      "propuesta": "ꉢꊿꈀꐥꂴꆽꉠꇭꀧꉻꊿꀋꉜꄎꌠꅉꍦꃿꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "ꉢ ꀋꃅꄧ：刮花ꄧꊿꈁꂷꌠꍮꊪ",
+      "propuesta": "ꉢꉻꊿꍮꊪꇬꍦꃿꄉꌐꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "ꉢ ꀋꃅꄧ：拒绝ꄧthreesome",
+      "propuesta": "ꉢꊿꑍꂷꌋꆀꐊꄉꂣꀋꈁꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "ꉢ ꀋꃅꄧ：被ꊿ把ꎧ泼到ꂿꐚ上",
+      "propuesta": "ꊿꋍꂷꑌꉢꑊꇬꎧꏴꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "ꉢ ꀋꃅꄧ：open派对时被neighbor投诉",
+      "propuesta": "ꉢꊿꐯꏑꎧꅝꈩꀜꄮꃷꇎꉢꏭꅇꎹꉉꌠꈨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "ꉢ ꀋꃅꄧ：被ꊿoral sexꄧ",
+      "propuesta": "ꉢꉻꊿꈂꀸꌌꉢꈬꆹꄻꌠꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "ꉢ ꀋꃅꄧ：被种ꄧ草莓",
+      "propuesta": "ꉢꁬꏶꄉꇭꀧꇬꌐꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "ꉢ ꀋꃅꄧ：一边ꌩꏪ ꈩ一边接受oral sex",
+      "propuesta": "ꉢꃷꁨꈩꅍꈩꄮꉻꊿꈂꀸꌌꉢꈬꆹꄻꌠꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꉌꂵꃅ时被扇ꄧ巴掌",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꊿꉢꇤꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "ꉢ ꀋꃅꄧ：收到过政府的来信，并且在打开信之前就认为我做错了ꑞ。",
+      "propuesta": "ꉢꏱꅉꄉꅇꁱꑌꄉꋌꁉꂴꆽꉢꌤꆹꑽꃅꀐꄷꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "ꉢ ꀋꃅꄧ：因为撩ꊿ被扇巴掌",
+      "propuesta": "ꉢꊿꋍꂷꉂꄉꌧꈿꌠꒉꄸꋌꉢꇤꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "ꉢ ꀋꃅꄧ：在别人“错误地”装满洗碗机后重新整理过它。",
+      "propuesta": "ꉢꉻꊿꋚꌁꄟꋌꌠꏦꌤꇬꋚꌁꄟꆹꑽꄉꇱꀐꌠꀱꄉꎆꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "ꉢ ꀋꃅꄧ：专门订hotelroom只为了ꉌꂵꃅ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꎭꄉꄡꄹꃥꀀꑳꇬꁨꋍꁨꎺꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "I have never breathed",
+      "propuesta": "ꉢꌗꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 409,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ时接ꄧꄆꅇ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꄆꅇꅇꀱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "ꉢ ꀋꃅꄧ：ꇬsendꊊsocial media前修ꄧꁰꒌ",
+      "propuesta": "ꉢꃷꁨꇬꁰꒌꎭꂴꆽꁰꒌꄺꀱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "ꉢ ꀋꃅꄧ：推迟去看医生/牙医，ꅷ我的ꇭꀧ明确表明谈判不再是一种选择。",
+      "propuesta": "ꉢꆅꉚꅉꀋꉬꆏꎐꆅꉚꅉꁧꎭꌠꄮꀱꄉꉱꄉꉠꇭꀧꆅꈢꀉꑌꄻꎭꌠꑟꐥꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "ꉢ ꀋꃅꄧ：stealstealꂿꄧpartner的在线状态",
+      "propuesta": "ꉢꃷꁨꇬꉠꉂꌠꊿꌐꂫꐥꀐꌠꄮꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "在发送手机转账之前，我从来ꀋꐥ仔细检查过名字，因为担心为陌生人提供资金。",
+      "propuesta": "ꉢꄆꅇꌌꎆꎭꂴꆽꊿꋍꂷꏭꎆꎭꆹꑽꎭꏦꄉꋌꂓ4 ꄐꀋꉬꆏꌕꄐꍰꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "在看到纸条之前，我从来ꀋꐥ在ꀋꐥ成为信徒的情况下祈祷过。",
+      "propuesta": "ꉢꅇꑇꌠꀋꐥꄉꑌꌷꎖꌐꑌꉜꂴꆽꈼꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 415,
+      "original": "ꉢ ꀋꃅꄧ：stealꄧꀉꂿꀉꄉꌠꎆ或东西",
+      "propuesta": "ꉢꀿꃀꑍꂷꌠꎆꀋꉬꆏꊵꑵꈐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "ꉢ ꀋꃅꄧ：stealꄧ真的很贵的东西",
+      "propuesta": "ꉢꎆ335 CNY ꑎꆹꀉꑌꎭꌠꊵꑵꈐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 417,
+      "original": "ꉢ ꀋꃅꄧ：从商店stealꄧ东西",
+      "propuesta": "ꉢꊵꑵꃼꅉꇬꊵꑵꈐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "ꉢ ꀋꃅꄧ：从nightclubstealꁧꄧ杯子",
+      "propuesta": "ꉢꌋꎧꅝꀛꐂꌠꑳꇬꀞꍗꋍꂷꈐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 419,
+      "original": "ꉢ ꀋꃅꄧ：弄坏或弄丢ꊿꈁꂷ借给ꉢꌠ 东西",
+      "propuesta": "ꉢꊿꉢꏭꎝꁭꌞꌠꊵꑵꈉꀋꉬꆏꆘꅝꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "ꉢ ꀋꃅꄧ：弄破ꄧcondom",
+      "propuesta": "ꉢꁜꆭꏣꌠꈉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "ꉢ ꀋꃅꄧ：ꌬ文字ꅇꆠ跟ꊿbreak up",
+      "propuesta": "ꉢꅇꂷꎭꄉꉠꉂꌠꊿꌋꆀꎼꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "ꉢ ꀋꃅꄧ：学会ꄧ任何一种乐器",
+      "propuesta": "ꉢꑵꉙꏦꌤꋍꑵꈷꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "ꉢ ꀋꃅꄧ：从洗衣篮拿脏ꃢꈜꅐꇁꀱꈚ",
+      "propuesta": "ꉢꃢꈜꋌꅉꁱꑳꄉꃢꈜꏝꐛꌠꎼꅐꄉꀱꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "ꉢ ꀋꃅꄧ：ꃢꈜꈚ反了还出门",
+      "propuesta": "ꉢꃢꈜꀱꅔꄉꈚꄉꀁꇬꄉꅐꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "ꉢ ꀋꃅꄧ：从ꉜꊰꅉꅐꇁ时故意摆出嫌弃ꂿꐚ，让ꊿꈁꂷ以为里面本ꇁ就很臭",
+      "propuesta": "ꉢꅊꁧꒉꅉꄉꅐꇁꄮꑊꃠꃅꄻꄉꊿꉻꊿꏝꅿꄻꀐꄷꉪꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "ꉢ ꀋꃅꄧ：离openꄧꎺꀉꌠꇐꀳ",
+      "propuesta": "ꉢꉠꃅꄷꄉꅐꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 427,
+      "original": "ꉢ ꀋꃅꄧ：上ꄧ电视",
+      "propuesta": "ꉢꒌꉜꏸꇬꅐꇁꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "ꉢ ꀋꃅꄧ：上ꄧ新闻",
+      "propuesta": "ꉢꅇꃅꇬꅐꇁꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "ꉢ ꀋꃅꄧ：跳ꄧ火堆",
+      "propuesta": "ꉢꄔꀑꇬꐂꈴꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "ꉢ ꀋꃅꄧ：和别人打过招呼，以为是别人。",
+      "propuesta": "ꉢꊿꋍꂷꉻꊿꉬꄷꉪꄉꋌꏭꅇꄜꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "ꉢ ꀋꃅꄧ：ꀛꐂ时感觉到对方erection",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꀛꐂꄮꋌꁜꊌꌠꐛꄉꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "ꉢ ꀋꃅꄧ：同情ꄧ独裁者",
+      "propuesta": "ꉢꃅꄷꋍꂷꀋꎪꄉꏦꃤꃅꌠꊥꃀꏭꉈꏠꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "ꉢ ꀋꃅꄧ：收到ꄧ死亡威胁",
+      "propuesta": "ꊿꋍꂷꑌꉢꌉꌗꄻꎭꄷꐮꇷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "ꉢ ꀋꃅꄧ：帮ꊿꈁꂷ出轨",
+      "propuesta": "ꉢꊿꋍꂷꅇꈱꄉꉻꊿꐊꄉꂣꌠꇤꀨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "ꉢ ꀋꃅꄧ：当ꄧ班代表",
+      "propuesta": "ꉢꌷꐋꁥꌠꎃꊐꊿꉬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "ꉢ ꀋꃅꄧ：被police逮捕",
+      "propuesta": "ꏦꑳꊿꉢꋇꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "ꉢ ꀋꃅꄧ：当ꄧꊿꈁꂷ的地下情ꊿ",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꉘꄉꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "ꉢ ꀋꃅꄧ：被ꇐ铐铐在ꇖꀕ ꇬ",
+      "propuesta": "ꉢꀀꈤꇬꇇꑍꇇꎸꉗꌌꏣꄀꌠꑌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "ꉢ ꀋꃅꄧ：被nightclub赶出ꁧ",
+      "propuesta": "ꉢꌋꎧꅝꀛꐂꌠꑳꇬꄉꅐꁧꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "ꉢ ꀋꃅꄧ：被public place赶出ꁧ",
+      "propuesta": "ꉢꊿꈀꐥꈩꅉꇬꄉꅐꁧꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "ꉢ ꀋꃅꄧ：出轨或被出轨",
+      "propuesta": "ꉢꉠꉂꌠꊿꏭꅇꈱꄉꉻꊿꐊꄉꂣꀋꉬꆏꋌꉢꏭꅇꈱꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "ꉢ ꀋꃅꄧ：成为nightclubꊁꆏ一个离openꌠꊿ",
+      "propuesta": "ꉢꌋꎧꅝꀛꐂꌠꑳꇬꄉꌐꂫꅐꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "ꉢ ꀋꃅꄧ：被罚ꄧ款",
+      "propuesta": "ꉢꎆꀵꎭꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "ꉢ ꀋꃅꄧ：收ꄧ超速罚单",
+      "propuesta": "ꉢꍮꊪꇽꃅꐳꀉꅰꌠꒉꄸꎆꀵꎭꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ时被ꊿꈁꂷꂿ着",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꊿꉢꉜꌠꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "ꉢ ꀋꃅꄧ：做ꄧꇐ术",
+      "propuesta": "ꉢꆅꉚꅉꇬꇭꀧꏧꉚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "ꉢ ꀋꃅꄧ：drunk被ꀉꂿꀉꄉgrabꊊ",
+      "propuesta": "ꉢꎧꑱꌠꀿꃀꑍꂷꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "ꉢ ꀋꃅꄧ：在办事时被grab包",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꊿꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "ꉢ ꀋꃅꄧ：嗑高了回ꀉꄉꂷ被ꀉꂿꀉꄉgrabꊊ",
+      "propuesta": "ꉢꁬꋌꄸꌠꌬꄉꀁꇬꀱꇁꌠꊿꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "ꉢ ꀋꃅꄧ：ꑳꅝ被ꀉꂿꀉꄉgrabꊊ",
+      "propuesta": "ꉠꀿꃀꑍꂷꉢꑳꅝꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ被岳ꀉꂿꀉꄉ或公婆grabꊊ",
+      "propuesta": "ꀀꁈꀀꃀꑍꂷꉢꉻꊿꐊꄉꂣꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "ꉢ ꀋꃅꄧ：在公open场合被ꊿ拒绝",
+      "propuesta": "ꊿꈀꐥꂴꆽꊿꋍꂷꉢꀋꈁꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "ꉢ ꀋꃅꄧ：同一个晚上被ꊿꑍꂷ或以上拒绝",
+      "propuesta": "ꌋꋍꉖꊿꑍꂷꀋꉬꆏꑎꆹꀉꑌꉢꀋꈁꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "ꉢ ꀋꃅꄧ：当ꄧsteal窥狂",
+      "propuesta": "ꉢꉻꊿꀠꅪꌠꀋꉬꆏꂣꌠꉘꄉꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "ꉢ ꀋꃅꄧ：因为某个团体的成员对我来说难以忍受而让其保持沉默。",
+      "propuesta": "ꉢꊿꁥꅇꄜꌠꅇꂷꅇꌦꈢꀋꋻ，ꊿꋀꊇꉌꂵꄸꄻꀉꑌꌠꒉꄸ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "ꉢ ꀋꃅꄧ：梦见ꎺꀉ出生在虚构世界",
+      "propuesta": "ꉢꅇꏧꌠꋧꃅꇬꒆꀐꄷꀀꂼꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "ꉢ ꀋꃅꄧ：把吹电子设备作为官方的维修方法。",
+      "propuesta": "ꉢꃷꁨꏦꌤꄻꊂꎭꄉꆳꀯꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "ꉢ ꀋꃅꄧ：怀疑ꄧꀉꂿꀉꄉ其中一方对另一方不忠",
+      "propuesta": "ꉢꀿꃀꑍꂷꇬꋍꂷꉻꊿꐊꄉꂣꀐꄷꉪꄸꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "ꉢ ꀋꃅꄧ：ꇬonlinestealsteal视奸ꄧꋋꅉꊿꈁꂷ",
+      "propuesta": "ꉢꃷꁨꇬꋋꅉꇬꊿꋍꂷꅇꂷꉘꄉꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "ꉢ ꀋꃅꄧ：ꎧꅝꌠꁰꒌ Xiaohongshu ꇬsendꄧ。",
+      "propuesta": "ꉢꎧꅝꌠꁰꒌ Xiaohongshu ꇬꎭꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "ꉢ ꀋꃅꄧ：为了让crushpartner回复，故意send东西到social media",
+      "propuesta": "ꉢꉠꉂꌠꊿꅇꀱꉉꄻꎭꄉꃷꁨꇬꅇꂷꎭꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "ꉢ ꀋꃅꄧ：上传过故事，我已经检查过好几次谁看过它。",
+      "propuesta": "ꉢꃷꁨꇬꁰꒌꎭꄉꈀꄸꉜꀐꌠꄐꀉꑌꍰꄻꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "ꉢ ꀋꃅꄧ：ꎧ精中毒",
+      "propuesta": "ꉢꎧꅝꀉꅰꄉꆅꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "ꉢ ꀋꃅꄧ：求ꄧex跟ꉢ复合",
+      "propuesta": "ꉢꉻꉂꌠꊿꏭꐊꄉꉂꊂꎭꇖꂟꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "ꉢ ꀋꃅꄧ：比吃饭花费更长的时间来分摊账单。",
+      "propuesta": "ꉢꋚꋠꌠꄮꑎꆹꎆꂱꑱꐊꉻꄉꎭꄮꀉꑌꈴꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "ꉢ ꀋꃅꄧ：犯罪记录",
+      "propuesta": "ꉢꏦꃤꄷꅠꃅꀐꌠꁱꂷꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "ꉢ ꀋꃅꄧ：嫉妒ꄧꋋꅉꊿꈁꂷ",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꉜꄉꉌꂵꄸꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "ꉢ ꀋꃅꄧ：幻想ꄧ这部ꄆꅇ的主ꊿ",
+      "propuesta": "ꉢꄆꅇꋋꂷꌠꌋꌋꆀꂣꎭꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "ꉢ ꀋꃅꄧ：对群里ꊿꈁꂷꐥꄧsexual fantasy",
+      "propuesta": "ꉢꊿꋋꁥꇬꊿꋍꂷꌋꆀꂣꎭꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "ꉢ ꀋꃅꄧ：在浏览器中打开过超过 50 个选项卡。",
+      "propuesta": "ꉢꃷꁨꅇꂷꉜꅉ50ꑎꆹꀉꑌꁉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "ꉢ ꀋꃅꄧ：ꎺꀉꐥꄧꀉꑌ15cmꌠꑳꍂ，也ꀋꐥ跟有这种尺寸的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꁜ15 cm ꑎꆹꏲꌠꐥꀋꉬꆏꑠꐥꌠꊿꌋꆀꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "ꉢ ꀋꃅꄧ：解不open胸罩",
+      "propuesta": "ꉢꀉꆂꉱꌠꃢꈜꁌꇨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "ꉢ ꀋꃅꄧ：被nightclub禁入",
+      "propuesta": "ꉢꌋꎧꅝꀛꐂꌠꑳꇬꃹꀋꄻꌠꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "ꉢ ꀋꃅꄧ：教ꄧꊿꈁꂷ，或被ꊿꈁꂷ教ꄧ，怎么解胸罩",
+      "propuesta": "ꉢꀉꆂꉱꌠꃢꈜꁌꌠꊿꏭꂘꀋꉬꆏꊿꉢꂘꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "ꉢ ꀋꃅꄧ：ꋩ太辣后急着冲ꁧꉜꊰꅉ",
+      "propuesta": "ꉢꋚꌈꀉꅰꌠꋠꀐꄉꅊꁧꒉꅉꁈꐺꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 476,
+      "original": "ꉢ ꀋꃅꄧ：被迫把ꇐ伸进马桶ꒉ里",
+      "propuesta": "ꉢꇇꐔꃅꅉꒉꇬꊐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ做到一半因为ꇢ个不停而停下ꇁ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꒉꀋꁏꄎꄉꂣꀋꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "ꉢ ꀋꃅꄧ：因为ꂴꐯꂿꄆꒌ全程在ꉌꂵꃅ，所以要再ꂿꑍꂷ",
+      "propuesta": "ꉢꇬꂾꄆꑳꉜꄮꉻꊿꐊꄉꄮꈀꐥꂣꌠꒉꄸꄆꑳꄯꌠꑍꄐꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "ꉢ ꀋꃅꄧ：因为ꂿ不懂一部ꄆꒌ而ꂿꑍꂷ",
+      "propuesta": "ꉢꄆꑳꋍꑵꌧꎭꄉꑍꄐꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "ꉢ ꀋꃅꄧ：宿醉",
+      "propuesta": "ꉢꎧꀽꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "ꉢ ꀋꃅꄧ：ꂿꐚ上沾ꄧsemen",
+      "propuesta": "ꉠꑊꇬꁜꒉꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "ꉢ ꀋꃅꄧ：跟有partnerꌠꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꉂꌠꊿꐥꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "ꉢ ꀋꃅꄧ：ꈚ着socksꉌꂵꃅ",
+      "propuesta": "ꉢꃭꊭꈚꄉꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "ꉢ ꀋꃅꄧ：跟ꃅꐯꌠrelative做ꄧꉌꂵ",
+      "propuesta": "ꉢꐋꀨꌠꏤꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "ꉢ ꀋꃅꄧ：ꈚ着角色服装ꉌꂵꃅ",
+      "propuesta": "ꉢꉻꊿꎴꃅꌠꃢꈜꈚꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 486,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꒉ里ꉌꂵꃅ",
+      "propuesta": "ꉢꒉꇬꉻꊿꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "ꉢ ꀋꃅꄧ：ꇬplane上ꉌꂵꃅ",
+      "propuesta": "ꉢꃅꈯꐚꌠꍮꊪꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "ꉢ ꀋꃅꄧ：在按摩浴缸里ꉌꂵꃅ",
+      "propuesta": "ꉢꒉꊸꌠꒈꇉꇬꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꉌꂵꃅ时把派对神曲放到neighbor都ꅲ得到",
+      "propuesta": "ꉢ reggaeton ꑵꉙꈨꄉꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "ꉢ ꀋꃅꄧ：嗑高了ꉌꂵꃅ",
+      "propuesta": "ꉢꁬꋌꄸꌠꌬꄉꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "ꉢ ꀋꃅꄧ：一边ꑳꅝ一边ꉌꂵꃅ",
+      "propuesta": "ꉢꑳꅝꄉꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "ꉢ ꀋꃅꄧ：在视频通话里ꉌꂵꃅ",
+      "propuesta": "ꉢꄆꅇꌌꁰꒌꐊꉜꄉꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "ꉢ ꀋꃅꄧ：playꄧꄆꅇ sex",
+      "propuesta": "ꉢꄆꅇꌌꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "ꉢ ꀋꃅꄧ：ꍮꊪꌤꅐ",
+      "propuesta": "ꉢꍮꊪꇽꄮꌤꆹꑽꃅꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "ꉢ ꀋꃅꄧ：嗑到ꃅꊭꀊꅰ不舒服",
+      "propuesta": "ꉢꁬꋌꄸꌠꌬꀉꅰꃅꄉꆅꈢꀉꑌꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "ꉢ ꀋꃅꄧ：在奇怪的位置被种ꄧ草莓",
+      "propuesta": "ꊿꋍꂷꑌꉢꁬꏶꄉꇭꀧꅉꉌꋲꀕꌠꇬꌐꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "ꉢ ꀋꃅꄧ：脖子以外的ꅔ被种ꄧ草莓",
+      "propuesta": "ꉢꇵꆹꀋꉬꌠꅉꇬꁬꏶꌐꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "ꉢ ꀋꃅꄧ：ꇐ里拿ꄧdildo",
+      "propuesta": "ꉢꇇꇬꁜꎴꄻꌠꂣꌠꏦꌤꋇꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꄧꃅꐯ的兄弟姐妹",
+      "propuesta": "ꉢꐋꀨꌠꄂꆏꄂꃀꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "ꉢ ꀋꃅꄧ：crushꄧꂘꃀ",
+      "propuesta": "ꉢꂘꌋꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "ꉢ ꀋꃅꄧ：ꄧ炮友",
+      "propuesta": "ꉢꐋꀨꌋꆀꃌꒆꀋꃅꄉꂣꌠꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "ꉢ ꀋꃅꄧ：想硬的ꄮ硬不起ꇁ",
+      "propuesta": "ꉢꁜꊌꏾꄮꀋꊌꄎꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "ꉢ ꀋꃅꄧ：做ꄧclose于ꋋꅉꊿꈁꂷ的春梦",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꌋꆀꂣꌠꀀꂼꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "ꉢ ꀋꃅꄧ：经历ꄧ以为ꋭ怀孕的惊吓",
+      "propuesta": "ꉢꌺꑌꀐꄷꉪꄉꏸꏦꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "ꉢ ꀋꃅꄧ：遇到过一个邻居，我通过ꋀꊇ的噪音而完全了解ꋀꊇ，但不知道ꋀꊇ的名字。",
+      "propuesta": "ꉢꃷꇎꋍꂷꂓꑎꆹꋌꅇꌦꌧꀉꑌꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "ꉢ ꀋꃅꄧ：只是为了伤害第三个ꊿ才ꁧ跟ꊿꈁꂷdate",
+      "propuesta": "ꉢꊿꉻꋍꂷꉌꂵꄸꄻꎭꄉꄡꄉꊿꋍꂷꉂꄉꌥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "ꉢ ꀋꃅꄧ：因为谁该倒垃圾而发生过同居争论。",
+      "propuesta": "ꉢꉢꌋꆀꐊꄉꐥꌠꊿꌋꆀꈀꄸꊵꑵꀋꐚꌠꎼꅐꎭꌠꅇꎛꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "ꉢ ꀋꃅꄧ：对ꂘꃀꐥꄧsexual fantasy",
+      "propuesta": "ꉢꂘꌋꌋꆀꐊꄉꂣꎭꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "ꉢ ꀋꃅꄧ：跟ꊿꅥ架",
+      "propuesta": "ꉢꊿꌋꆀꈠꐊꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "ꉢ ꀋꃅꄧ：一个播放列表的名字我会不好意思展示。",
+      "propuesta": "ꉢꑵꉙꂓꁱꌠꌠꂓꊿꏭꉜꄻꄮꎲꄏꌠꐥꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "ꉢ ꀋꃅꄧ：谈ꄧopen放式close系",
+      "propuesta": "ꉢꉂꌠꊿꌋꆀꑍꂷꉻꊿꌋꆀꉂꄎꄷꐊꄉꈁꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "ꉢ ꀋꃅꄧ：谈ꄧꀉꑌꋍꈨꌠrelationship",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꉂꄉꈎꋍꈎꑎꆹꀉꑌꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "ꉢ ꀋꃅꄧ：ꅐꁧplayꊁꆏplay到进医院",
+      "propuesta": "ꉢꌋꈊꃀꉈꏭꈩꀜꄉꊁꆏꆅꉚꅉꑟꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "ꉢ ꀋꃅꄧ：把一块橡皮擦ꌬ到完全消失",
+      "propuesta": "ꉢꁱꂷꍀꅍꋍꑵꌬꌦꋌꑟꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 515,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꉌꂵꃅ时拉ꄧꊿꈁꂷꌠꀍꑐ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꊿꌠꀍꑐꊏꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "ꉢ ꀋꃅꄧ：openplayꇢ撩ꊿ，结果效果好到超出预期",
+      "propuesta": "ꉢꈩꅍꃅꊿꋍꂷꉂꄉꌧꈿꄉꉪꌠꑎꆹꃅꐛꈻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "ꉢ ꀋꃅꄧ：弹ꄧ尤克里里",
+      "propuesta": "ꉢ ukulele ꈷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "ꉢ ꀋꃅꄧ：参加ꄧ乐队",
+      "propuesta": "ꉢꑵꉙꊿꁥꋍꁥꇬꎺꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "ꉢ ꀋꃅꄧ：碰ꄧ硬性drugs",
+      "propuesta": "ꉢꁬꋌꄸꌠꀉꑌꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "ꉢ ꀋꃅꄧ：ꋩꄧ事后避孕药",
+      "propuesta": "ꉢꂣꀐꄉꌺꀋꑌꄻꌠꁬꋌꋠꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 521,
+      "original": "ꉢ ꀋꃅꄧ：ꋩꄧViagra",
+      "propuesta": "ꉢ Viagra ꋠꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "ꉢ ꀋꃅꄧ：ꌬ咳嗽掩盖ꃷ声",
+      "propuesta": "ꉢꃷꅇꌦꉘꎭꄉꉊꈌꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "ꉢ ꀋꃅꄧ：吞ꄧsemen",
+      "propuesta": "ꉢꁜꒉꊰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "ꉢ ꀋꃅꄧ：比我认识的人更好地对待宠物。",
+      "propuesta": "ꉢꉠꌧꌠꊿꑎꆹꉠꑌꉌꂵꂄꃅꅑꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "ꉢ ꀋꃅꄧ：把ꊿꈁꂷ全身涂满巧克力",
+      "propuesta": "ꉢꊿꋍꂷꇭꀧꈀꐥꃪꆗꏴꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "ꉢ ꀋꃅꄧ：ꌬ厕纸以外的东西擦ꈁꁧ",
+      "propuesta": "ꉢꐔꃅꅉꁱꂷꀋꉬꌠꊵꑵꌌꁓꅔꋋꑻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧdating app",
+      "propuesta": "ꉢꉂꌠꊿꎹꄎꌠꄆꅇꏦꌤꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧ有味道的condom",
+      "propuesta": "ꉢꋠꅫꐥꌠꁜꆭꏣꌠꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "ꉢ ꀋꃅꄧ：为了方便stealꂿꊿꈁꂷ而戴太阳眼镜",
+      "propuesta": "ꉢꉻꊿꉘꄉꉜꎭꄉꑓꑳꆈꌠꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꇖꀕ ꇬplayꄧ冰块",
+      "propuesta": "ꉢꀀꈤꇬꒉꄃꐛꌠꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 531,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧ“不是ꆏ的问题，ꉬꉢꌠ 问题”这句break upꅇ",
+      "propuesta": "ꉢ «ꆏꀋꉬ，ꉢꉬ» ꅇꂷꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "ꉢ ꀋꃅꄧ：塞垫子让某个部位ꂿ起ꇁ更大",
+      "propuesta": "ꉢꊵꑵꋍꑵꀉꒉꃅꉜꄎꎭꄉꃢꈜꈐꏭꊵꑵꉱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "ꉢ ꀋꃅꄧ：ꈚꄧ二ꇐunderwear",
+      "propuesta": "ꉢꉻꊿꉻꈚꀐꌠꃢꈜꈐꌠꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "ꉢ ꀋꃅꄧ：MOMO ꄿꄧ。",
+      "propuesta": "ꉢ MOMO ꌬꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧꄧ期condom",
+      "propuesta": "ꉢꌬꄎꌠꄮꑟꀐꌠꁜꆭꏣꌠꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "ꉢ ꀋꃅꄧ：把condom当气球吹",
+      "propuesta": "ꉢꁜꆭꏣꌠꆱꃅꆳꀯꎼꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧꀉꂿꀉꄉꌠcondom",
+      "propuesta": "ꉢꉠꀿꃀꑍꂷꌠꁜꆭꏣꌠꋍꂷꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "ꉢ ꀋꃅꄧ：同一根卫生棉条ꌬꀉꑌ12ꄮꈉ",
+      "propuesta": "ꉢꌌꌠꌦꏣꌠꃢꈜꋍꑵꄮꈉ12ꑎꆹꀉꑌꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧ验孕棒",
+      "propuesta": "ꉢꌺꑌꀐꀋꑌꀋꉆꌠꎖꌠꏦꌤꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "ꉢ ꀋꃅꄧ：同一片卫生巾ꌬꀉꑌꋍꑍ",
+      "propuesta": "ꉢꌌꌠꌦꏣꌠꃢꈜꋍꑵꑍꋍꑍꑎꆹꀉꑌꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "ꉢ ꀋꃅꄧ：使用过旧照片，因为现在它变得更糟。",
+      "propuesta": "ꉢꁰꒌꏀꌠꇬꉢꉜꃠꀉꑌꌠꒉꄸꁰꒌꉻꉻꌠꌬꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "ꉢ ꀋꃅꄧ：用烤箱作为储藏室。",
+      "propuesta": "ꉢꋚꐡꌠꏦꌤꇬꊵꑵꉱꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "ꉢ ꀋꃅꄧ：用鞋带作为整天不活动的借口。",
+      "propuesta": "ꉢꇭꀧꈢꌠꎳꅉꃅꉉꄉꑍꋍꑍꀋꑇꉖꄉꐥꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧsex toy",
+      "propuesta": "ꉢꂣꌠꏦꌤꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "ꉢ ꀋꃅꄧ：ꌬꄧvibrator",
+      "propuesta": "ꉢꇵꋩꌠꂣꌠꏦꌤꌬꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "ꉢ ꀋꃅꄧ：使用过一个含义不完全清楚的词来试图显得更聪明。",
+      "propuesta": "ꉢꅇꃀꑌꀋꌧꄉꑌꀑꁮꌠꃅꉜꄎꄻꎭꄉꅇꂷꋍꑵꌬꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "ꉢ ꀋꃅꄧ：卖ꄧdrugs",
+      "propuesta": "ꉢꁬꋌꄸꌠꃼꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 549,
+      "original": "ꉢ ꀋꃅꄧ：ꁧꄧꀉꑌ10个ꇐꀳ",
+      "propuesta": "ꉢꃅꄷ10ꂷꑎꆹꀉꑌꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "ꉢ ꀋꃅꄧ：只是为了ꉌꂵꃅ而sit一个ꄮꈉ或更久的car",
+      "propuesta": "ꉢꂣꎭꄉꄡꄉꄮꈉꋍꄮꀋꉬꆏꑎꆹꀉꑌꈴꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "ꉢ ꀋꃅꄧ：ꂿꄧ群里任何ꊿꋍꂷ全裸",
+      "propuesta": "ꉢꊿꋋꁥꇬꊿꋍꂷꀠꅪꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "ꉢ ꀋꃅꄧ：见ꄧꀉꂿꀉꄉ其中一个嗑高了",
+      "propuesta": "ꉢꀿꃀꑍꂷꇬꋍꂷꁬꋌꄸꌠꌬꀐꌠꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "ꉢ ꀋꃅꄧ：ꂿꄧhentai",
+      "propuesta": "ꉢꏝꀪꉻꊿꂣꌠꑴꁱꄆꑳꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "ꉢ ꀋꃅꄧ：见过与传统菜肴名称不相似的东西，我认为这ꄡꑟ是一种犯罪。",
+      "propuesta": "ꉢꉻꉻꌠꋚꌠꂓꌌꄻꌠꑌꉻꉻꌠꋚꀋꉬꌠꉜꄉꄷꅠꉬꄷꉪꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "ꉢ ꀋꃅꄧ：ꂿꄧ同志porno",
+      "propuesta": "ꉢꌺꃰꌺꃰꀋꉬꆏꌋꅪꌋꅪꂣꌠꄆꑳꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "ꉢ ꀋꃅꄧ：ꂿꄧ《泰坦尼克号》",
+      "propuesta": "ꉢ Titanic ꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "ꉢ ꀋꃅꄧ：看过一部电影的摘要，因为我懒得完整地看它。",
+      "propuesta": "ꉢꄆꑳꋍꑵꈀꐥꉜꀋꏾꄉꅇꂷꀄꊭꃅꉉꌠꉜꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "ꉢ ꀋꃅꄧ：同一部ꄆꒌꂿꀉꑌ10次",
+      "propuesta": "ꉢꄆꑳꄯꌠꋍꑵ10ꄐꑎꆹꀉꑌꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 559,
+      "original": "ꉢ ꀋꃅꄧ：ꇬabroad生活ꄧ",
+      "propuesta": "ꉢꉇꄅꇬꐥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꉌꂵꌠꊿ面前ꐷꄧ",
+      "propuesta": "ꉢꉂꌠꊿꂴꆽꐷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "ꉢ ꀋꃅꄧ：ꁬ时ꐷꄧ",
+      "propuesta": "ꉢꁬꏶꄮꐷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "ꉢ ꀋꃅꄧ：ꐷꇬꃅꐯ身上或尿在ꃅꐯ身上",
+      "propuesta": "ꉢꉻꊿꇭꀧꇬꐷꀋꉬꆏꍂꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "ꉢ ꀋꃅꄧ：ꐷꇬꊿꈁꂷ身上",
+      "propuesta": "ꉢꉻꊿꇭꀧꇬꐷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "ꉢ ꀋꃅꄧ：跟ex复合",
+      "propuesta": "ꉢꉻꉂꌠꊿꌋꆀꐊꄉꉂꊂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "ꉢ ꀋꃅꄧ：anal sex后拔出ꇁsend现上面沾到脏东西",
+      "propuesta": "ꉢꁓꅔꐬꇬꂣꀐꄉꁜꎼꅐꌠꏝꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "ꉢ ꀋꃅ：跟ꉢ左边的ꌩꏪꊿFrench ꁬ",
+      "propuesta": "ꉢꉠꇀꃼꇬꐥꌠꈩꀜꊿꌋꆀꁬꏶꀋꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "ꉢ ꀋꃅꄧ：帮ꃅꐯ追到或hook upꊿꈁꂷ",
+      "propuesta": "ꉢꐋꀨꌋꆀꐊꄉꁬꏶꄎꌠꊿꎹꇤꀨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "ꉢ ꀋꃅꄧ：给ꄧꊿꈁꂷ假phonenumber",
+      "propuesta": "ꉢꊿꋍꂷꏭꄆꅇꌗꏧꌠꌞꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "ꉢ ꀋꃅꄧ：告诉ꄧ小孩，他ꀉꑌꉌꂵ的童年角色其实不存在",
+      "propuesta": "ꉢꀉꑳꋍꂷꏭꋌꉂꌠꅇꏧꌠꊿ（Santa Claus ꑳꃅ）ꐯꃅꀋꐥꄷꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "ꉢ ꀋꃅꄧ：对新partner谎报ꎺꀉ的性经验",
+      "propuesta": "ꉢꉂꌠꊿꏀꌠꏭꉢꂣꀐꌠꅇꈱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "ꉢ ꀋꃅꄧ：盯着ꋋꅉꊿꈁꂷꌠꈁꁧꂿ",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꁓꅔꑽꏹꉜꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "ꉢ ꀋꃅꄧ：biteꄧꊿꈁꂷꌠꈁꁧ",
+      "propuesta": "ꉢꉻꊿꁓꅔꄵꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "ꉢ ꀋꃅꄧ：ꏯꊿꈁꂷ隐瞒ꎺꀉꑳꅝ",
+      "propuesta": "ꉢꑳꅝꌠꉻꊿꏭꉘꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "ꉢ ꀋꃅꄧ：让ꊿꈁꂷ达到orgasm",
+      "propuesta": "ꉢꊿꋍꂷꂣꌠꉌꂵꇿꀉꑌꑟꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "ꉢ ꀋꃅꄧ：在服务员ꉙ‘慢ꌬ’时，下意识回一句‘ꆏ也是’",
+      "propuesta": "ꉢꋚꌞꌠꊿ «ꋚꂄꄡꋠ» ꄷꉉꄮ «ꆏꑌ» ꄷꅇꀱꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "ꉢ ꀋꃅꄧ：抢走ꃅꐯ正在撩的ꊿ",
+      "propuesta": "ꉢꐋꀨꉂꄉꌥꎭꌠꊿꌋꆀꉂꄉꌥꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 577,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꊿꈁꂷꐷ的ꄮ帮他grab住ꀍꑐ",
+      "propuesta": "ꉢꊿꋍꂷꐷꄮꋌꀍꑐꊏꄉꇤꀨꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "ꉢ ꀋꃅꄧ：ꊿꈁꂷpee时帮他扶着ꑳꍂ",
+      "propuesta": "ꉢꊿꋍꂷꍂꄻꄮꋌꁜꇇꋇꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "ꉢ ꀋꃅꄧ：只是为了得到某样东西而撩ꊿ",
+      "propuesta": "ꉢꊵꑵꋍꑵꑌꎭꌠꒉꄸꄡꄉꊿꋍꂷꉂꄉꌧꈿꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "ꉢ ꀋꃅꄧ：跟还是处男或处女的ꊿ做ꄧꉌꂵ",
+      "propuesta": "ꉢꉻꊿꐊꄉꀋꂣꀋꉆꌠꊿꌋꆀꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 581,
+      "original": "ꉢ ꀋꃅꄧ：同ꋍꑍ跟ꀉꑌꊿꋍꂷꉌꂵꃅ",
+      "propuesta": "ꉢꑍꋍꑍꇬꊿꋍꂷꑎꆹꀉꑌꌋꆀꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "ꉢ ꀋꃅꄧ：附近还有其他ꊿ时ꉌꂵꃅ",
+      "propuesta": "ꉢꈭꈭꇍꇍꊿꉻꐥꄮꂣꀋꋻ（ꀉꑐꑌꊉ）"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "ꉢ ꀋꃅꄧ：洗澡时ꉌꂵꃅ",
+      "propuesta": "ꉢꒈꋌꄮꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "ꉢ ꀋꃅꄧ：ꌬ传教士体位ꉌꂵꃅ",
+      "propuesta": "ꉢꊿꋍꂷꇱꄓꏀꄉꉻꊿꀑꇬꑊꐊꉜꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "ꉢ ꀋꃅꄧ：ꇬpublic transport上ꉌꂵꃅ",
+      "propuesta": "ꉢꊿꀉꑌꌊꁧꇁꌠꍮꊪꇬꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "ꉢ ꀋꃅꄧ：明明真的不想做却还是做了ꉌꂵ",
+      "propuesta": "ꉢꂣꀋꏾꄉꑌꉻꊿꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "ꉢ ꀋꃅꄧ：ꂴꐯdate就跟ꊿꉌꂵꃅ",
+      "propuesta": "ꉢꇬꂾꃢꌠꉂꄉꌥꄮꊿꋍꂷꌋꆀꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "ꉢ ꀋꃅꄧ：MOMO ꇬꌧꄧꌠꊿꌋꆀ ꉌꂵꃅꄧ。",
+      "propuesta": "ꉢ MOMO ꇬꌥꌠꊿꌋꆀꐊꄉꂣꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "ꉢ ꀋꃅꄧ：连对方ꂓ都不知道就跟他ꉌꂵꃅ",
+      "propuesta": "ꉢꋌꂓꀋꌧꄉꊿꋍꂷꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "ꉢ ꀋꃅꄧ：跟ꀉꑌ好的ꃅꐯꉌꂵꃅꄧ",
+      "propuesta": "ꉢꉠꐋꀨꈻꌠꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "ꉢ ꀋꃅꄧ：跟陌生ꊿꉌꂵꃅꄧ",
+      "propuesta": "ꉢꊽꋍꂷꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "ꉢ ꀋꃅꄧ：接受oral sex时拼命忍屁",
+      "propuesta": "ꉢꉻꊿꈂꀸꌌꉢꈬꆹꄻꄮꌧꀋꌧꄻꄉꋰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "ꉢ ꀋꃅꄧ：把ꊿꈁꂷ借给ꉢꌠ 东西留着不还",
+      "propuesta": "ꉢꊿꉢꏭꎝꁭꌞꌠꊵꑵꉱꄉꀋꀱꌞꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "ꉢ ꀋꃅꄧ：为了泡ꊿ而加入健身房",
+      "propuesta": "ꉢꊿꋍꂷꉂꎹꎭꌠꎆꃅꎟꄜꃅꅉꁧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "ꉢ ꀋꃅꄧ：去过健身房，去过的次数也不到五次。",
+      "propuesta": "ꉢꎟꄜꃅꅉꁧꎭꌠꈈꄉꉬꄐꑎꆹꀄꊭꁧꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "ꉢ ꀋꃅꄧ：后悔ꎺꀉꌠꂴꐯ给了谁",
+      "propuesta": "ꉢꉻꊿꐊꄉꇬꂾꃢꌠꂣꀐꌠꊿꒉꄸꉌꂵꄸꊰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "ꉢ ꀋꃅꄧ：后悔跟partnerbreak up",
+      "propuesta": "ꉢꉂꌠꊿꌋꆀꎼꌠꒉꄸꉌꂵꄸꊰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "ꉢ ꀋꃅꄧ：后悔ꉪꑍꎭꅐꁧ的一条ꅇꆠ。把ꄆꅇ放下，别再犯傻",
+      "propuesta": "ꉢꀃꑍꎭꀐꌠꅇꂷꋍꑵꒉꄸꉌꂵꄸꊰꀋꋻ。ꄆꅇꄉꌊꑴꅑꄡꃅ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "ꉢ ꀋꃅꄧ：后悔ꄧꎺꀉ的纹身",
+      "propuesta": "ꉢꇭꀧꇬꉠꌐꁱꀐꌠꒉꄸꉌꂵꄸꊰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "ꉢ ꀋꃅꄧ：因为跟ꊿꈁꂷ做ꄧꉌꂵ而觉得丢ꂿꐚ",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꂣꀐꌠꒉꄸꎲꄏꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꒉꃀ裸泳",
+      "propuesta": "ꉢꄄꁁꎰꆈꁆꇬꀠꅪꄉꒉꇬꐚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "ꉢ ꀋꃅꄧ：ꁬ ꃅꄧꋋꅉꊿꈁꂷ",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "ꉢ ꀋꃅꄧ：ꁬ ꃅꄧꀉꑌ好的ꃅꐯ",
+      "propuesta": "ꉢꉠꐋꀨꈻꌠꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "ꉢ ꀋꃅꄧ：拉在裤子里",
+      "propuesta": "ꉢꉠꆞꇬꐔꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "ꉢ ꀋꃅꄧ：从自行car上摔下ꇁ",
+      "propuesta": "ꉢꑭꌌꇽꌠꍮꊪꄉꊰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "ꉢ ꀋꃅꄧ：换ꄧsend色",
+      "propuesta": "ꉢꉠꀍꑐꑓꂄꄺꀱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "ꉢ ꀋꃅꄧ：一头撞上玻璃门",
+      "propuesta": "ꉢꒉꐯꑓꑳꀋꄿꇬꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "ꉢ ꀋꃅꄧ：同一晚帮ꀉꑌ两根ꑳꍂoral sex",
+      "propuesta": "ꉢꌋꋍꉖꁜꑍꂷꑎꆹꀉꑌꅿꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "ꉢ ꀋꃅꄧ：同一晚帮ꀉꑌ一个女ꊿoral sex",
+      "propuesta": "ꉢꌋꋍꉖꌋꅪꋍꂷꑎꆹꀉꑌꈂꀸꌌꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "ꉢ ꀋꃅꄧ：同时含ꀉꑌ一根ꑳꍂ",
+      "propuesta": "ꉢꐊꄉꁜꋍꂷꑎꆹꀉꑌꅿꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "ꉢ ꀋꃅꄧ：ꋩꄧ鼻屎",
+      "propuesta": "ꉢꋋꄉꇬꄉꅐꌠꊵꑵꋠꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "ꉢ ꀋꃅꄧ：隔着condom帮ꊿ吹",
+      "propuesta": "ꉢꁜꆭꏣꌠꏣꄉꁜꅿꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "ꉢ ꀋꃅꄧ：隔着有味道的condom帮ꊿ吹",
+      "propuesta": "ꉢꋠꅫꐥꌠꁜꆭꏣꌠꏣꄉꁜꅿꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "ꉢ ꀋꃅꄧ：ꌠꌌꄧporno杂志",
+      "propuesta": "ꉢꉻꊿꂣꌠꁰꒌꄯꒉꃼꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "ꉢ ꀋꃅꄧ：在没提醒对方的情况下直接orgasm",
+      "propuesta": "ꉢꉻꊿꏭꀋꉉꄉꂣꌠꉌꂵꇿꀉꑌꑟꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "ꉢ ꀋꃅꄧ：剃genitals时割伤ꎺꀉ",
+      "propuesta": "ꉢꇭꀧꉻꊿꀋꉜꄎꌠꅉꇬꑐꇖꄮꊨꏦꏧꈢꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "ꉢ ꀋꃅꄧ：openꄧ假的social media账号",
+      "propuesta": "ꉢꃷꁨꇬꂓꏧꌠꅉꁉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "ꉢ ꀋꃅꄧ：因为不愿接受真相而选择相信一个谎言",
+      "propuesta": "ꉢꅇꐯꌠꀋꈁꄉꅇꈱꌠꅇꑇꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "ꉢ ꀋꃅꄧ：做到一半才send现有ꊿꇬꂿ。猫也算",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꊿꉢꉜꌠꌧꀋꋻ。ꀉꑐꑌꊉ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "ꉢ ꀋꃅꄧ：把underwear留在ꊿꈁꂷꀉꄉꂷ",
+      "propuesta": "ꉢꉠꃢꈜꈐꌠꉻꊿꀁꇬꉱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "ꉢ ꀋꃅꄧ：醒ꇁ后不知道ꎺꀉꇬꇿ",
+      "propuesta": "ꉢꀀꄓꄉꉢꈀꅉꐥꌠꀋꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "ꉢ ꀋꃅꄧ：ꈚ角色服装ꉌꂵꃅ",
+      "propuesta": "ꉢꉻꊿꎴꃅꌠꃢꈜꈚꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "ꉢ ꀋꃅꄧ：跟ꀉꂿꀉꄉ在一起时drunk",
+      "propuesta": "ꉢꀿꃀꑍꂷꌋꆀꐊꄉꎧꑱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "ꉢ ꀋꃅꄧ：连续醉ꀉꑌ三天",
+      "propuesta": "ꉢꑍꌕꑍꑎꆹꀉꑌꑍꑍꎧꑱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "ꉢ ꀋꃅꄧ：一大早就drunk",
+      "propuesta": "ꉢꃅꄜꄮꎧꑱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "ꉢ ꀋꃅꄧ：ꊿꋍꂷdrunk",
+      "propuesta": "ꉢꊨꏦꄡꎧꑱꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "ꉢ ꀋꃅꄧ：上课时erection",
+      "propuesta": "ꉢꌷꅉꇬꁜꊌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "ꉢ ꀋꃅꄧ：同时ꉌꂵ上ꀉꑌꊿꋍꂷ",
+      "propuesta": "ꉢꐊꄉꊿꋍꂷꑎꆹꀉꑌꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "ꉢ ꀋꃅꄧ：video ꌩꏪ ꈩꊊꇨꇅꃃꋩ",
+      "propuesta": "ꉢꃷꁨꈩꅍꈩꄮꉌꂵꄸꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "ꉢ ꀋꃅꄧ：进错洞，或让ꊿꈁꂷ进错洞",
+      "propuesta": "ꉢꐬꆹꑽꌠꇬꁜꊐꀋꉬꆏꊿꉻꉢꐬꆹꑽꌠꇬꊐꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "ꉢ ꀋꃅꄧ：跟neighbor做ꄧꉌꂵ",
+      "propuesta": "ꉢꃷꇎꋍꂷꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "ꉢ ꀋꃅꄧ：从烟灰缸捡烟ꈁꁧꇁ抽",
+      "propuesta": "ꉢꑳꅝꌠꃅꃳꉱꅉꄉꑳꋒꌠꎹꑌꄉꅝꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "ꉢ ꀋꃅꄧ：masturbate时弄伤ꎺꀉ",
+      "propuesta": "ꉢꀋꏭꇇꌌꈬꆹꄻꄮꊨꏦꈢꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ时弄伤ꎺꀉ",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꊨꏦꈢꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "ꉢ ꀋꃅꄧ：masturbate完马上ꑌ觉",
+      "propuesta": "ꉢꀋꏭꇇꌌꈬꆹꄻꀐꄉꉆꐥꏀꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "ꉢ ꀋꃅꄧ：跟ex一起travel",
+      "propuesta": "ꉢꉻꉂꌠꊿꌋꆀꐊꄉꈜꀦꒃꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "ꉢ ꀋꃅꄧ：想象ꄧꋋꅉꊿꑍꂷꉌꂵꃅ",
+      "propuesta": "ꉢꋋꅉꇬꊿꑍꂷꐊꄉꂣꌠꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "ꉢ ꀋꃅꄧ：想象ꄧꃅꐯꌠꑳꍂ有多大",
+      "propuesta": "ꉢꉠꐋꀨꁜꈯꄿꈍꃅꐥꌠꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "ꉢ ꀋꃅꄧ：试ꄧ给ꎺꀉoral sex",
+      "propuesta": "ꉢꉠꁜꊨꏦꅿꎭꎖꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "ꉢ ꀋꃅꄧ：为了逃避ꉌꂵꃅ而装不舒服",
+      "propuesta": "ꉢꂣꀋꎭꄉꇭꀧꆅꈢꌠꎴꃅꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "ꉢ ꀋꃅꄧ：跟比ꎺꀉ大或小ꀉꑌ10岁的ꊿhooked up",
+      "propuesta": "ꉢꉢꑎꆹꈎꊰꈎꑎꆹꀉꑌꀋꉬꆏꀄꊭꌠꊿꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "ꉢ ꀋꃅꄧ：跟比ꎺꀉ大或小ꀉꑌ5岁的ꊿhooked up",
+      "propuesta": "ꉢꉢꑎꆹꈎꉬꈎꑎꆹꀉꑌꀋꉬꆏꀄꊭꌠꊿꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "ꉢ ꀋꃅꄧ：只是为了伤害第三个ꊿ而跟ꊿꈁꂷhook up",
+      "propuesta": "ꉢꉻꊿꋍꂷꉌꂵꄸꄻꎭꄉꄡꄉꊿꋍꂷꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "ꉢ ꀋꃅꄧ：因为太饥渴而随便跟ꊿhook up",
+      "propuesta": "ꉢꉘꇉꀋꐥꄉꊿꋍꂷꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "ꉢ ꀋꃅꄧ：因为可怜对方而跟他hook up",
+      "propuesta": "ꉢꊿꋍꂷꉈꏠꄉꋌꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "ꉢ ꀋꃅꄧ：跟ꋋꅉꊿꈁꂷhooked up",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "ꉢ ꀋꃅꄧ：跟刚ꐷ完的ꊿhooked up",
+      "propuesta": "ꉢꐷꀐꌠꊿꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "ꉢ ꀋꃅꄧ：跟ꎺꀉ不ꉌꂵꌠꊿhooked up",
+      "propuesta": "ꉢꀋꉂꌠꊿꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "ꉢ ꀋꃅꄧ：跟有partnerꌠꊿhooked up",
+      "propuesta": "ꉢꉂꌠꊿꐥꌠꊿꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "ꉢ ꀋꃅꄧ：刚跟ꊿ搞完就立刻后悔",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꁬꏶꀐꄉꉆꐥꉌꂵꄸꊰꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "ꉢ ꀋꃅꄧ：同一晚跟两个或以上不同性别的ꊿhooked up",
+      "propuesta": "ꉢꌋꋍꉖꌺꃰꌋꆀꌋꅪꑍꂷꀋꉬꆏꑎꆹꀉꑌꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "ꉢ ꀋꃅꄧ：同一晚跟ꊿꑍꂷ或以上hooked up",
+      "propuesta": "ꉢꌋꋍꉖꊿꑍꂷꀋꉬꆏꑎꆹꀉꑌꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "ꉢ ꀋꃅꄧ：同时跟ꊿꑍꂷhooked up",
+      "propuesta": "ꉢꄮꋍꄮꊿꑍꂷꌋꆀꐊꄉꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "ꉢ ꀋꃅꄧ：跟ꃅꐯhooked up的同ꊿꋍꂷhooked up",
+      "propuesta": "ꉢꉠꐋꀨꌋꆀꁬꏶꀐꌠꊿꋍꂷꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "ꉢ ꀋꃅꄧ：跟ꀉꑌ好的ꃅꐯhooked up",
+      "propuesta": "ꉢꉠꐋꀨꈻꌠꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "ꉢ ꀋꃅꄧ：跟正在读这句话的ꊿhooked up",
+      "propuesta": "ꉢꅇꇬꋋꇬꀘꌠꊿꌋꆀꁬꏶꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "ꉢ ꀋꃅꄧ：跟外国ꊿhooked up或ꉌꂵꃅꄧ",
+      "propuesta": "ꉢꉇꄅꌠꊿꌋꆀꁬꏶꀋꉬꆏꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "ꉢ ꀋꃅꄧ：跟ꃅꐯꌠexhooked up或ꉌꂵꃅꄧ",
+      "propuesta": "ꉢꉠꐋꀨꌠꉻꉂꌠꊿꌋꆀꁬꏶꀋꉬꆏꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "ꉢ ꀋꃅꄧ：擦ꈁꁧꇨꌬ力，厕纸破掉，ꇐꁮ直接碰到anus",
+      "propuesta": "ꉢꁓꅔꋋꑻꊋꑌꀉꅰꃅꄉꁱꂷꈉꄉꇇꏸꁓꅔꐬꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "ꉢ ꀋꃅꄧ：清理ꄧꇖꀕ单上的semen",
+      "propuesta": "ꉢꈈꇉꇬꁜꒉꋋꑻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "ꉢ ꀋꃅꄧ：故意从ꊿꈁꂷꀉꄉꂷ拿走东西，只为了有借口再回ꁧ",
+      "propuesta": "ꉢꉻꊿꀁꇬꄉꊵꑵꎼꅐꄉꀱꄉꁧꎭꌠꎳꅉꐥꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "ꉢ ꀋꃅꄧ：同ꋍꑍmasturbate4次",
+      "propuesta": "ꉢꑍꋍꑍꇬꀋꏭꇇꌌꈬꆹꄻꇖꄐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "ꉢ ꀋꃅꄧ：ꌬ食物masturbate",
+      "propuesta": "ꉢꋚꌌꀋꏭꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "ꉢ ꀋꃅꄧ：跟ꃅꐯ一起masturbate",
+      "propuesta": "ꉢꐋꀨꌋꆀꐊꄉꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "ꉢ ꀋꃅꄧ：ꌬ不是成ꊿꌬ品的物品masturbate",
+      "propuesta": "ꉢꂣꌠꏦꌤꀋꉬꌠꌌꀋꏭꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "ꉢ ꀋꃅꄧ：ꂿ非pornoꄆꒌ时masturbate",
+      "propuesta": "ꉢꉻꊿꂣꌠꄆꑳꀋꉬꌠꄆꑳꉜꄮꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꃅꐯꀉꄉꂷmasturbate",
+      "propuesta": "ꉢꉠꐋꀨꀁꇬꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "ꉢ ꀋꃅꄧ：上课或上班时masturbate",
+      "propuesta": "ꉢꌷꅉꇬꀋꉬꆏꑘꁨꇬꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꄆꒌ院masturbate",
+      "propuesta": "ꉢꄆꑳꉜꅉꇬꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "ꉢ ꀋꃅꄧ：ꇬꍮꊪ ꇬmasturbate",
+      "propuesta": "ꉢꍮꊪꈐꏭꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "ꉢ ꀋꃅꄧ：跟一群ꊿ一起masturbate",
+      "propuesta": "ꉢꊿꋍꁥꌋꆀꐊꄉꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "24 ꄮꈉ ꋋꈨꑭ，ꉢ masturbateꄧ",
+      "propuesta": "ꉻꄮꈉ24ꇬꉢꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "ꉢ ꀋꃅꄧ：ꇬpublic placemasturbate",
+      "propuesta": "ꉢꊿꈀꐥꉜꄎꌠꅉꇬꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "ꉢ ꀋꃅꄧ：一ꑌ醒就masturbate",
+      "propuesta": "ꉢꀀꄓꄉꉆꐥꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "ꉢ ꀋꃅꄧ：想着ꋋꅉꊿꈁꂷmasturbate",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꉪꄉꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "ꉢ ꀋꃅꄧ：因为无聊而masturbate",
+      "propuesta": "ꉢꌤꀋꐥꌠꒉꄸꀋꏭꇇꌌꈬꆹꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "ꉢ ꀋꃅꄧ：masturbate完不洗ꇐ",
+      "propuesta": "ꉢꀋꏭꇇꌌꈬꆹꄻꀐꄉꇇꀋꋌꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "ꉢ ꀋꃅꄧ：尿裤子",
+      "propuesta": "ꉢꉠꆞꇬꍂꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "ꉢ ꀋꃅꄧ：量ꄧꎺꀉꌠꑳꍂ",
+      "propuesta": "ꉢꉠꁜꈯꄿꎖꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "ꉢ ꀋꃅꄧ：把ꇐꁮ放进ꎺꀉꈁꁧ",
+      "propuesta": "ꉢꉠꁓꅔꐬꇬꇇꏸꊐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "ꉢ ꀋꃅꄧ：把不是为此设计的东西塞进ꎺꀉꃅꊭ",
+      "propuesta": "ꉢꇭꀧꈐꏭꊐꎭꄻꀋꉬꌠꊵꑵꊨꏦꇭꀧꇬꊐꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "ꉢ ꀋꃅꄧ：bite指甲",
+      "propuesta": "ꉢꉠꇇꌋꄵꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "ꉢ ꀋꃅꄧ：搬ꄧꀉꄉꂷ",
+      "propuesta": "ꉢꀁꇬꏀꌠꇬꄓꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "ꉢ ꀋꃅꄧ：忘记ꎺꀉ跟ꊿꈁꂷhooked up",
+      "propuesta": "ꉢꉻꊿꌋꆀꁬꏶꀐꌠꊿꀋꉪꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "ꉢ ꀋꃅꄧ：忘记跟ꊿꈁꂷ有约",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꏤꄉꀐꌠꀋꉪꐛꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "ꉢ ꀋꃅꄧ：弄断ꄧ牙齿",
+      "propuesta": "ꉢꉠꎐꋍꂷꇽꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "ꉢ ꀋꃅꄧ：把口香糖从ꎺꀉꈜ里传到ꊿꈁꂷꈜ里",
+      "propuesta": "ꉢꈂꀸꇬꌃꌌꊵꑵꉠꈂꀸꄉꉻꊿꈂꀸꇬꌞꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "ꉢ ꀋꃅꄧ：真的跟ꊿꅥꄧ架",
+      "propuesta": "ꉢꊿꋍꂷꌋꆀꐯꃅꈠꐊꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "ꉢ ꀋꃅꄧ：上ꉜꊰꅉ前后各称一次体重",
+      "propuesta": "ꉢꅊꁧꒉꅉꁧꂴꆽꌋꆀꊁꉠꇭꀧꎖꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "ꉢ ꀋꃅꄧ：认真考虑ꄧ跟ex复合",
+      "propuesta": "ꉢꉻꉂꌠꊿꌋꆀꐊꄉꉂꊂꎭꌠꉌꑌꃅꉪꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "ꉢ ꀋꃅꄧ：担心ꄧꎺꀉꇬsocial media能拿到ꈍꑋ赞",
+      "propuesta": "ꉢꃷꁨꇬꊿꉢꏭꉂꌠꌐꈍꑋꑌꌠꉪꄸꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "ꉢ ꀋꃅꄧ：为了藏住erection而趴着躺在ꒉꃀ",
+      "propuesta": "ꉢꁜꊌꌠꉘꎭꄉꄄꁁꎰꆈꁆꇬꂴꏯꃅꏀꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "ꉢ ꀋꃅꄧ：被困在电梯里。",
+      "propuesta": "ꉢꑳꇬꊿꅐꌊꁧꇁꌠꏦꌤꇬꎤꄉꅐꀋꄎꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ做到ꑌ着",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꏀꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "ꉢ ꀋꃅꄧ：做完ꉌꂵ还觉得不满足",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꀐꄉꉌꂵꀋꌒꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "ꉢ ꀋꃅꄧ：煮东西时烫伤ꎺꀉ",
+      "propuesta": "ꉢꋚꏬꄮꉠꇭꀧꅑꄻꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "ꉢ ꀋꃅꄧ：ꏾꄧ跟ꋋꅉꊿꈁꂷhook up",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꌋꆀꁬꏶꏾꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "ꉢ ꀋꃅꄧ：grab完ꈁꁧ后闻ꎺꀉꌠꇐꁮ",
+      "propuesta": "ꉢꁓꅔꍦꃿꄉꊁꉠꇇꏸꅫꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "ꉢ ꀋꃅꄧ：在葬礼上ꇢꅐꇁ",
+      "propuesta": "ꉢꆀꃅꄮꒉꀋꋻ。"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "ꉢ ꀋꃅꄧ：ꉌꂵꃅ时扯伤ꄧꑳꍂ下面的皮",
+      "propuesta": "ꉢꉻꊿꐊꄉꂣꄮꉠꁜꀑꉱꌠꑅꎸꈉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "ꉢ ꀋꃅꄧ：拍ꄧꎺꀉ的挑逗ꁰꒌ",
+      "propuesta": "ꉢꊨꏦꈬꆹꄻꄎꌠꁰꒌꍑꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "ꉢ ꀋꃅꄧ：被ꃅꐯ吸引ꄧ",
+      "propuesta": "ꉢꐋꀨꋍꂷꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "ꉢ ꀋꃅꄧ：被partnerꌠꃅꐯ吸引ꄧ",
+      "propuesta": "ꉢꉠꉂꌠꊿꐋꀨꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "ꉢ ꀋꃅꄧ：被relative吸引ꄧ",
+      "propuesta": "ꉢꉠꏤꊿꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "ꉢ ꀋꃅꄧ：被卡通角色吸引ꄧ",
+      "propuesta": "ꉢꑴꁱꄆꑳꇬꊿꋍꂷꉂꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "ꉢ ꀋꃅꄧ：对ꋋꅉꊿꈁꂷꌠꀉꄉ或ꀉꂿ产生ꄧ性吸引",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꀉꄉꀋꉬꆏꀉꂿꌋꆀꂣꏾꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "ꉢ ꀋꃅꄧ：跟exꉌꂵꃅꄧ",
+      "propuesta": "ꉢꉻꉂꌠꊿꌋꆀꐊꄉꂣꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "从gameopen始到ꀃꑍ，ꉢ还没hitꄧ嗝也没放ꄧ屁",
+      "propuesta": "ꈩꀜꇬꂾꄉꀃꑍꑟ，ꉢꃛꆺꌦꅐꀋꋻꌋꆀꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "ꉢ ꀋꃅꄧ：在游泳池里ꃷ ꄻ",
+      "propuesta": "ꉢꒉꇬꐚꄎꌠꒈꇉꇬꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "ꉢ ꀋꃅꄧ：一边ꋩ东西一边ꃷ ꄻ",
+      "propuesta": "ꉢꋚꋠꄮꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "ꉢ ꀋꃅꄧ：运动时ꃷ ꄻ",
+      "propuesta": "ꉢꎟꄜꃅꄮꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "ꉢ ꀋꃅꄧ：放ꄧ无声屁",
+      "propuesta": "ꉢꅇꌦꀋꐥꄉꌧꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "ꉢ ꀋꃅꄧ：ꃷ ꄻ后赖给ꊿꈁꂷ",
+      "propuesta": "ꉢꌧꀐꄉꉻꊿꏭꉉꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "ꉢ ꀋꃅꄧ：为了求职面试ꈚ得很性感",
+      "propuesta": "ꉢꑘꁨꎭꌠꅇꅲꄮꈬꆹꄻꄎꌠꃢꈜꈚꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "ꉢ ꀋꃅꄧ：ꐷꊊꎺꀉ身上",
+      "propuesta": "ꉢꊨꏦꇭꀧꇬꐷꀋꋻ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "ꉢ ꀋꃅ：跟ꋋꅉꊿꈁꂷhook up",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꑌꌋꆀꁬꏶꀋꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "ꉢ ꀋꃅ：为了另ꊿꋍꂷꁧ死",
+      "propuesta": "ꉢꉻꊿꋍꂷꎆꃅꌗꀋꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "ꉢ ꋩꅉꎆꀕꌠ ꑵꉙꄉ ꉌꂵꃅꌠ ꀋꎺ",
+      "propuesta": "ꉢꂣꌠꑎꆹꋚꑌꌠꀋꌋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "ꉢ ꋋꅉꊿꈁꂷꌋꆀ ꉌꂵꃅꌠ ꀋꎺ",
+      "propuesta": "ꉢꋋꅉꇬꊿꋍꂷꑌꌋꆀꂣꀋꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "ꉢ social media ꌬꄉ travel ꈍꃅꎆꃅꄻꌠ ꀋꃅ",
+      "propuesta": "ꉢꃷꁨꌬꄉꉠꈜꀦꒃꌠꅇꉙꉗꀋꃅ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "ꐚ",
+      "propuesta": "ꌧꅪ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "ꀵ",
+      "propuesta": "ꌧꃰ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "ꀘ",
+      "propuesta": "ꀀꃆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "ꑏꈌ",
+      "propuesta": "ꏧꄔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ꊫ",
+      "propuesta": "ꇤꌋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "ꉼ",
+      "propuesta": "ꑸꑽ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ꉘ",
+      "propuesta": "ꃱꋯ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "ꈿꄂ",
+      "propuesta": "ꌧꂓ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ꑓꁴ",
+      "propuesta": "ꏾꁒ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "ꇷꇔ",
+      "propuesta": "ꁮꌺ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "ꇇꑳ",
+      "propuesta": "ꃆꀞ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "ꑽ",
+      "propuesta": "ꃬꀮ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "ꁯꄂ",
+      "propuesta": "ꃮꁮꌺ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ꐔꂱꉧ",
+      "propuesta": "ꁮꑍꃀ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ꀀꄓ",
+      "propuesta": "ꀆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "ꀑꂪ",
+      "propuesta": "ꀊꑙ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "ꄎꁮ",
+      "propuesta": "ꁮꉴꑤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "ꃮꃀ",
+      "propuesta": "ꇈꑿ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "ꉠ",
+      "propuesta": "ꍶꁮ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "ꌵ",
+      "propuesta": "ꆿꃀ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ꆳꅣ",
+      "propuesta": "ꁯꑌ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ꆽꐬ",
+      "propuesta": "ꉌꂵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ꀍꃺꈜ",
+      "propuesta": "ꅲꇢ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ꉅ",
+      "propuesta": "ꀂꏾ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ꏍ",
+      "propuesta": "ꇇ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ꒉꐬ",
+      "propuesta": "ꑭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ꏜ",
+      "propuesta": "ꅳ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "ꀊꆨꃀ",
+      "propuesta": "ꆧꁨ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "ꅉꃴ",
+      "propuesta": "ꇇꌋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "ꇜꇜ",
+      "propuesta": "ꂱꑆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "ꄯꈌ",
+      "propuesta": "ꁧꇉ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "ꁧꎁ",
+      "propuesta": "ꀍꑐ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ꈜꏆ",
+      "propuesta": "ꊸ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ꑷ",
+      "propuesta": "ꀊꅪ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ꊒ",
+      "propuesta": "ꆈ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ꍯ",
+      "propuesta": "ꃴ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ꇇꏮ",
+      "propuesta": "ꀉꌙ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ꌗꂱ",
+      "propuesta": "ꋂꈌ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ꃜꇤ",
+      "propuesta": "ꈌꁒ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ꌳꈄ",
+      "propuesta": "ꀉꒉ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "ꆼꒆ",
+      "propuesta": "ꀊꎴ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ꊴ",
+      "propuesta": "ꀊꐯ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ꇮꑘ",
+      "propuesta": "ꀉꇖ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ꇥꉧ",
+      "propuesta": "ꆓ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "ꑆꇔ",
+      "propuesta": "ꀄꂳ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "ꒋꈾ",
+      "propuesta": "ꉌꇨ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "ꀄꊭ",
+      "propuesta": "ꏸꏦ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ꈁꏦ",
+      "propuesta": "ꌣꈚ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ꍆꁍ",
+      "propuesta": "ꂳ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ꋄꒉ",
+      "propuesta": "ꈾ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ꅲꊏ",
+      "propuesta": "ꐩ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "ꁨꆹ",
+      "propuesta": "ꀈꆧ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "ꌦꌺ",
+      "propuesta": "ꄿꀠ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ꋀꐎ",
+      "propuesta": "ꈾꆭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ꁈ",
+      "propuesta": "ꀋꆳ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "ꊪꏽ",
+      "propuesta": "ꃆꇭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "ꊢꇱ",
+      "propuesta": "ꃮꑌ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ꒆ",
+      "propuesta": "ꃬ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ꅲꁘ",
+      "propuesta": "ꁮꌧꃺ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "ꅞ",
+      "propuesta": "ꌧꅗ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "ꈢ",
+      "propuesta": "ꉸꇔ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ꑊ",
+      "propuesta": "ꊮ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ꅇꌐ",
+      "propuesta": "ꎬꆖ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ꌤꁮꃹ",
+      "propuesta": "ꊈꄲ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "ꑂꌺ",
+      "propuesta": "ꀉꃅ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "ꑅꇷ",
+      "propuesta": "ꃱꂷ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ꇰꄫ",
+      "propuesta": "ꁖꐎ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ꍹ",
+      "propuesta": "ꁁꌕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ꑳꁥ",
+      "propuesta": "ꑾꃅ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ꎴꁧ",
+      "propuesta": "ꃆꃀ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ꂣꈓ",
+      "propuesta": "ꃬꂵ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "ꇇꋍꇇꑑ",
+      "propuesta": "ꈍꌺ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ꈍꁯ",
+      "propuesta": "ꁬꃷ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ꁠ",
+      "propuesta": "ꀒ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "ꄻꁁ",
+      "propuesta": "ꀋꆪ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "ꃚ",
+      "propuesta": "ꉛꀱ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ꇗ",
+      "propuesta": "ꍶ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "ꑻꇁ",
+      "propuesta": "ꍶꃀ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "ꊈ",
+      "propuesta": "ꀍꇷ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ꈄ",
+      "propuesta": "ꁯꄸꐒꑆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ꀄꆉ",
+      "propuesta": "ꋍꃀ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ꄹꁆ",
+      "propuesta": "ꈂꏠ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "ꃝꎭ",
+      "propuesta": "ꇵꆹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ꏦꃴ",
+      "propuesta": "ꇇꏸ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ꃅꑌ",
+      "propuesta": "ꑭꏷ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ꐩꏜ",
+      "propuesta": "ꑓ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ꁦꄂ",
+      "propuesta": "ꆼꁠ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "ꐆ",
+      "propuesta": "ꎐꂷ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "ꃖ",
+      "propuesta": "ꉐꆂ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "ꇭꇬ",
+      "propuesta": "ꅲꐧ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "ꎖꅍ",
+      "propuesta": "ꌀꍣ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ꊧꈜꎭ",
+      "propuesta": "ꈜꈼ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "ꈁꆶ",
+      "propuesta": "ꀊꏂ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ꑽꏹ",
+      "propuesta": "ꐎ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ꀈꃛ",
+      "propuesta": "ꆧ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ꊾꇰ",
+      "propuesta": "ꃮꌦꅪ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ꇚ",
+      "propuesta": "ꋊꀞ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ꇮꌺ",
+      "propuesta": "ꏢ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ꅡꈭ",
+      "propuesta": "ꀄꊭꀄꑓ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ꐮꋒ",
+      "propuesta": "ꀁꎴ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ꈌꍚꉏꑻ",
+      "propuesta": "ꀁꐯ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ꉲꌩ",
+      "propuesta": "ꑾꌙ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ꑕ",
+      "propuesta": "ꇤꏦ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ꑲꌺ",
+      "propuesta": "ꒉꌤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "ꂦꇗ",
+      "propuesta": "ꉌꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ꐥ",
+      "propuesta": "ꇧꈯꏿ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ꍹꏿ",
+      "propuesta": "ꌢꎭ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ꅉꃀ",
+      "propuesta": "ꀅꌳꀅꌳ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ꂰ",
+      "propuesta": "ꌿ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "ꋍꄫ",
+      "propuesta": "ꃼ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ꈑꈥ",
+      "propuesta": "ꃴꇉ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "ꎭꈓ",
+      "propuesta": "ꀠꄬ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ꏲꌋ",
+      "propuesta": "ꈴꁱ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "ꁮꏶꅿ",
+      "propuesta": "ꆹꁘꊫꊫ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ꊢꀖ",
+      "propuesta": "ꋩꃅ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ꁊꈴ",
+      "propuesta": "ꃮꀠ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ꏦ",
+      "propuesta": "ꃬꎶ"
+    },
+    {
+      "ruta": "non_ios/game_data_ii.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ꇈꉌ",
+      "propuesta": "ꌦꐚ"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "yoNuncaFrases",
-    0
-  ],
+  "siguiente": null,
   "pendientesLinguisticos": {
     "descripcion": "El nuosu (ii_CN) presenta sustituciones de vocabulario incorrectas y mezcla sistemática de caracteres Han, inglés y silabario yi. La revisión de tramos incluye correcciones léxicas contrastadas con Ma/Walters (2008), CLDR y gramática, pero la redacción completa de muchas frases, en particular terminología sexual y tecnológica, aún no puede considerarse validada. Los índices siguientes son casos de codeswitching residual detectados en el tramo revisado; no son todos los posibles problemas de naturalidad.",
     "referencias": [
