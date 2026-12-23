@@ -2800,6 +2800,272 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "party ꇬꎺꀐ，English ꂓꌠꂴꐯꁱꌠꌋꆀꅽ English name/pinyin ꂴꐯꁱꌠꐯꌠꀋꂿꌕꑵꁯꎭ。ꑞꁯꎭ？",
       "propuesta": "ꊿꐯꏑꎧꅝꈩꀜꅉꆏꇁꄻꀐ，ꅽꂓꇁꄂꁱꂷꂴꐯꅐꌠꌋꆀꑍꌠꊵꑵꌕꑵꌊꁧꎭ。ꑞꌊꁧꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Christian church ꇬꈍꄮꃅꄉꀋꃅꎭꌠꌤꌕꑵꉙ。",
+      "propuesta": "ꁱꑳꇬꈼꀋꉬꌤꃅꄎꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "ꑟꆀꆏ自慰ꃅꌠꂿꄮꋌꏭꉙꎭꌠꅇꌕꑵꉙ",
+      "propuesta": "ꅽꀉꑐꆏꀋꏭꇇꌌꈬꆹꄻꌠꉜꄮꋌꏭꉉꎭꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 48,
+      "original": "飞机ꇬꎧꉆꄉꃅꐛꄎꌠꌤꌕꑵꉙ",
+      "propuesta": "ꃅꈯꐚꌠꍮꊪꇬꎧꑱꄮꃅꐛꄎꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "颜射ꃅꄮꀋꉆꄎꌠꌤꌕꑵꉙ",
+      "propuesta": "ꑊꇬꁜꒉꁌꄮꆹꑽꄎꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "ꆏꅽ sexuality ꏭꉌꇿꄻꌠꌤꌕꑵꉙ",
+      "propuesta": "ꆏꅽꉂꌠꌺꃰꀋꉬꆏꌋꅪꌠꌤꉪꄸꄻꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "‘口交ꆹ出轨ꀋꉬ’ ꄷꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "«ꈂꀸꌌꂣꌠꆹꉂꌠꊿꏭꅇꈱꌠꀋꉬ» ꄷꉉꎭꌠꎳꅉꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "自慰ꃅꌠꊿꂿꀐꄮꆏꉙꎭꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꆏꀋꏭꇇꌌꈬꆹꄻꌠꊿꉜꀐꄮꆏꉉꎭꌠꎳꅉꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "party ꇬ virgin ꑌꎹꄎꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꊿꐯꏑꎧꅝꈩꀜꄮꉻꊿꐊꄉꀋꂣꀋꉆꌠꊿꎹꑌꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "挡风玻璃ꉔꈈꌠꆏꀊꄮꎆꄻꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꍮꊪꂴꐯꌠꌊꑓꇬꐬꂿꀐꌠꁿꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "condom ꀉꂿꀋꂿꄎꅉꇬꎼꄎꌠꅉꌕꂷꉙ",
+      "propuesta": "ꁜꆭꏣꌠꀉꂿꀋꉜꄎꅉꇬꉘꄎꌠꅉꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "自慰ꃅꅉꀋꉬꀕꌠꌕꂷꉙ",
+      "propuesta": "ꆏꀋꏭꇇꌌꈬꆹꄻꌠꅉꉌꋲꀕꌠꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "自慰ꃅꎆꌠꄮꌕꑵꉙ",
+      "propuesta": "ꆏꀋꏭꇇꌌꈬꆹꄻꎭꌠꄮꈻꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "plumber ꏭꑠꐛꇬꎼꄎꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꒉꈜꄻꌠꊿꌠꁓꅔꈪꄙꇬꊐꄎꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "ꈜꀋꐥꀕꄉ植发ꄻꎭꌠꊿꌕꂷꂓꉙ",
+      "propuesta": "ꀍꎭꄉꀍꑐꄻꊂꎭꌠꊿꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "MOMO ꇬ next date ꄮ butter ꁯꌊꁧꌠꁈꂷꌕꑵꉙ。",
+      "propuesta": "MOMO ꇬꅽꉂꌠꊿꌥꊂꄮꀉꆂꋌꌊꁧꎭꌠꒉꄸꌕꑵꉉ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "阴茎ꌌ chocolate fountain ꇬꎼꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꅽꁜꃪꆗꋌꒉꅐꌠꅉꇬꊐꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "night-glow condom ꄿꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꌋꁨꇬꁨꌠꁜꆭꏣꌠꌬꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "lubricant ꀋꐥꀋꉆꌠꄮꌕꑵꉙ",
+      "propuesta": "ꋌꒉꌬꄻꄉꂣꎭꌠꄮꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "ꐋꀨꌠ condom ꇬꈭꌨꁶꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꅽꐋꀨꌠꁜꆭꏣꌠꇬꐬꂿꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "ꄆꅇ ꇬ incognito mode ꄿꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꄆꅇꇬꅇꂷꉘꄉꉜꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "电梯ꇬꁱꂷꎼꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꑳꇬꊿꅐꌊꁧꇁꌠꏦꌤꇬꅇꂷꁱꄂꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "公共交通厕所ꇬꎼꄉꐥꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꎷꈜꍮꊪꇬꅊꁧꒉꅉꇬꉘꄉꐥꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "公共交通ꇬꉌꂵꃅꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꊿꀉꑌꌊꁧꇁꌠꍮꊪꇬꉻꊿꐊꄉꂣꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "partner ꆏꏭ wearable dildo ꋍꂷꎆꌠꆏꆏꈍꃅꃅꌠꌕꑵꉙ",
+      "propuesta": "ꅽꉂꌠꊿꆏꏭꇭꀧꇬꏣꄀꄎꌠꁜꏧꋍꂷꌞꄮꆏꃅꎭꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "train ticket ꀋꐥꄉꎹꀐꄮꉙꄎꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꎷꈜꍮꊪꇬꎆꎭꁱꂷꀋꐥꄉꑌꉜꀐꄮꉉꎭꌠꎳꅉꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "semen stain ꎮꄻꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꁜꒉꌠꌐꋋꑻꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "condom brand ꌕꑵꉙ",
+      "propuesta": "ꁜꆭꏣꌠꂓꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "inflatable sex doll ꐥꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꊿꃅꏧꆳꀯꎼꄎꌠꂣꌠꏦꌤꐥꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "shower ꄮ自慰ꃅꌠꒆꐨꌕꑵꉙ",
+      "propuesta": "ꒈꋌꄮꆏꀋꏭꇇꌌꈬꆹꄻꌠꉾꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "cucumber ꋩꌠꀋꉬꌤꀋꉬꌕꑵꉙ",
+      "propuesta": "ꌦꈌꋠꌠꀋꉬꃅꄎꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "string theory ꑳꃅꉙꀋꄎꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꏦꀨꇗꅉꑎꆹꉉꀋꄎꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "elevator ꇬꊿꈀꐥꅇꀋꉙꌠꑳꃅꂿꉏꌠꄮꌕꑵꉙ",
+      "propuesta": "ꑳꇬꊿꅐꌊꁧꇁꌠꏦꌤꇬꊿꈀꐥꅇꀋꉉꌠꑎꆹꎲꄏꌠꄮꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "public Wi-Fi ꀋꉆꀕꌠꑳꃅꉔꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꊿꈀꐥꌬꄎꌠ Wi-Fi ꑎꆹꀉꇖꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "ꉌꂵꃅꄮ socks ꀋꈯꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꉻꊿꐊꄉꂣꄮꑭꅍꀋꁌꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Caesar salad sauce ꌌ private part ꇬꏴꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "Caesar ꋚꌠꋌꒉꅽꁜꇬꏴꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "ꉌꂵꃅꀐꌠꊁ partner ꆏꏭ chlamydia ꐥꌠꉉꄮꆏꃅꌠꌕꑵꉙ",
+      "propuesta": "ꉻꊿꐊꄉꂣꀐꄉꊁꅽꉂꌠꊿꆏꏭ chlamydia ꆅꐥꌠꉉꄮꆏꃅꎭꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "police baton ꄿꄎꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꏦꑳꊿꌠꇬꎐꌬꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "ꆏꉌꀋꊒꀕꌠ zodiac sign ꌕꑵꉙ",
+      "propuesta": "ꆏꀋꉂꌠꈎꆪꑍꌗꌐꂷꌕꑵꉉ"
     }
   ],
   "siguiente": [
