@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -10222,12 +10222,810 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 599,
       "original": "हांवें केन्नाच tattooाचो regret केलो ना",
       "propuesta": "हांवें केन्नाच टॅटूचो पश्चात्ताप करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "कोणाबरोबर sex केल्ल्याची म्हाका केन्नाच लाज दिसली ना",
+      "propuesta": "कोणाबरोबर सेक्स केल्ल्याची म्हाका केन्नाच लज दिसूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "हांवें केन्नाच nude जावून दर्यांत गेलो/गेली ना",
+      "propuesta": "हांवें केन्नाच दर्याच्या देगेर नागडें जावन न्हावंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "हांवें केन्नाच हांगाच्या कोणाक kiss केलें ना",
+      "propuesta": "हांवें केन्नाच हांगाच्या कोणाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "हांवें केन्नाच best friendाक kiss केलें ना",
+      "propuesta": "हांवें केन्नाच म्हज्या सगळ्यांत लागींच्या इश्टाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "हांवें केन्नाच pantsांत शी केली ना",
+      "propuesta": "हांवें केन्नाच पॅंटांत शी करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "हांवें केन्नाच bicycle वयल्यान पडलो/पडली ना",
+      "propuesta": "हांव केन्नाच सायकलीवयल्यान पडूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "हांवें केन्नाच hair colour बदललो ना",
+      "propuesta": "हांवें केन्नाच केंसांचो रंग बदलूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "हांवें केन्नाच glass doorाक face-first धडकलो/धडकली ना",
+      "propuesta": "हांव केन्नाच कांचेच्या दाराक धडकूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "हांवें केन्नाच एका रातीं 2 परस चड penises suck केले ना",
+      "propuesta": "हांवें केन्नाच एका रातीं 2 परस चड लिंगां चोखूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "हांवें केन्नाच एका रातीं 1 परस चड vaginas lick केल्यो ना",
+      "propuesta": "हांवें केन्नाच एका रातीं एका परस चड योनी चाटूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "हांवें केन्नाच एकाच वेळार 1 परस चड penis suck केलो ना",
+      "propuesta": "हांवें केन्नाच एकाच वेळार एका परस चड लिंगां चोखूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "हांवें केन्नाच boogers खाल्ले ना",
+      "propuesta": "हांवें केन्नाच नाकांतली घाण खावंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "हांवें केन्नाच condom घातिल्लो penis suck केलो ना",
+      "propuesta": "हांवें केन्नाच कंडोम घातिल्लें लिंग चोखूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "हांवें केन्नाच flavoured condom घातिल्लो penis suck केलो ना",
+      "propuesta": "हांवें केन्नाच चवीचो कंडोम घातिल्लें लिंग चोखूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "हांवें केन्नाच porn magazine विकत घेतली ना",
+      "propuesta": "हांवें केन्नाच पॉर्नाचें मासिक विकत घेवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "हांवें केन्नाच warning न दिवन climax केलो ना",
+      "propuesta": "हांवें केन्नाच आदीं सांगनासतना ऑर्गॅझम करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "intimate area shave करतना हांवें केन्नाच स्वताक cut केलें ना",
+      "propuesta": "गुप्तांगांचे केंस काडताना हांवें केन्नाच स्वताक कापूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "हांवें केन्नाच social mediaर fake account केलें ना",
+      "propuesta": "हांवें केन्नाच सोशल मिडियाचेर खोटें अकाउंट तयार करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "हांवें केन्नाच फकत खरें accept करपाचें नाशिल्लें म्हणून फटीचेर विस्वास दवरलो ना",
+      "propuesta": "हांवें केन्नाच फकत खरें मान्य करपाचें नाशिल्लें म्हणून फटीचेर विस्वास दवरूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "sex करतना कोण म्हाका पळयता हें हांवें केन्नाच notice केलें ना (माजर count जाता)",
+      "propuesta": "सेक्स करतना कोण म्हाका पळयता हें हांवें केन्नाच लक्षांत घेवंक ना (माजर लेगीत धरात)"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "हांवें केन्नाच दुसऱ्याच्या घरा underwear विसरून दवरलें ना",
+      "propuesta": "हांवें केन्नाच दुसऱ्याच्या घरा म्हजे भितरले कपडे विसरून दवरूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "हांवें केन्नाच sex खातीर costume वा role outfit घातलें ना",
+      "propuesta": "हांवें केन्नाच सेक्स करतना वेष घालूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "हांवें केन्नाच parentsाबरोबर drunk जालो/जाली ना",
+      "propuesta": "हांव केन्नाच आवय-बापूय बरोबर पिवन नशेंत येवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "हांवें केन्नाच सलग 3 दिसां परस चड drunk रावलो/रावली ना",
+      "propuesta": "हांव केन्नाच सलग 3 दिसांपरस चड पिवन नशेंत रावूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "हांवें केन्नाच सकाळीं-सकाळीं drunk रावलो/रावली ना",
+      "propuesta": "हांव केन्नाच सकाळीं पिवन नशेंत येवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "हांवें केन्नाच एकटें बसून drunk जालो/जाली ना",
+      "propuesta": "हांव केन्नाच एकटें बसून पिवन नशेंत येवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "classांत म्हाका केन्नाच erection जाली ना",
+      "propuesta": "वर्गांत म्हजें लिंग केन्नाच ताठ जावंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "हांवें केन्नाच video gameाक लागून खूब rage जालो/जाली ना",
+      "propuesta": "हांवें केन्नाच व्हिडिओ गेम खेळताना खूब राग करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "sex करतना हांवें केन्नाच चुकीचें hole miss केलें ना—आनी म्हज्याबरोबरय अशें जालें ना",
+      "propuesta": "सेक्स करतना हांवें केन्नाच चुकीच्या भोकांत घालूंक ना वा कोणें म्हज्याबरोबर तशें करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "हांवें केन्नाच शेजाऱ्याबरोबर sex केलो ना",
+      "propuesta": "हांवें केन्नाच शेजाऱ्याबरोबर सेक्स करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "हांवें केन्नाच ashtrayांतल्यान cigarette butt उखलून finish केली ना",
+      "propuesta": "हांवें केन्नाच राखदाणेंतल्यान सिगरेटाचो कुडको काडून ओडूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "हांवें केन्नाच masturbate करतना injured जालो/जाली ना",
+      "propuesta": "हांवें केन्नाच हस्तमैथुन करतना स्वताक दुखोवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "हांवें केन्नाच sex करतना injured जालो/जाली ना",
+      "propuesta": "हांवें केन्नाच सेक्स करतना स्वताक दुखोवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "हांवें केन्नाच masturbate करून लगेच sleep केलें ना",
+      "propuesta": "हांवें केन्नाच हस्तमैथुन करून रोखडेंच न्हिदूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "हांवें केन्नाच exाबरोबर travel केलें ना",
+      "propuesta": "हांवें केन्नाच एक्साबरोबर प्रवास करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "हांवें केन्नाच हांगाचे दोन लोक sex करतात अशें imagine केलें ना",
+      "propuesta": "हांवें केन्नाच हांगाचे दोन लोक सेक्स करतात अशें कल्पना करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "हांवें केन्नाच म्हज्या इश्टाच्या penisाचो size imagine केलो ना",
+      "propuesta": "हांवें केन्नाच म्हज्या इश्टाच्या लिंगाच्या आकाराची कल्पना करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "हांवें केन्नाच स्वताक blowjob दिवपाचो प्रयत्न केलो ना",
+      "propuesta": "हांवें केन्नाच स्वताचें लिंग चोखपाचो यत्न करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "हांवें केन्नाच sex avoid करपाखातीर sick आशिल्ल्याचें नाटक केलें ना",
+      "propuesta": "हांवें केन्नाच सेक्स टाळपाखातीर दुयेंत आशिल्ल्याचें नाटक करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "हांवें केन्नाच 10+ वर्सांचो age-gap आशिल्ल्या personाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच 10 परस चड वर्सांचो पिरायेचो फरक आशिल्ल्या मनशाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "हांवें केन्नाच 5+ वर्सांचो age-gap आशिल्ल्या personाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच 5 परस चड वर्सांचो पिरायेचो फरक आशिल्ल्या मनशाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "हांवें केन्नाच फकत तिसऱ्या personाक hurt करपाखातीर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच फकत तिसऱ्या मनशाक दुखोवपाखातीर कोणाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "हांवें केन्नाच desperationांत hookup केलो ना",
+      "propuesta": "हांवें केन्नाच हताश जावन कोणाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "हांवें केन्नाच pity म्हणून hookup केलो ना",
+      "propuesta": "हांवें केन्नाच काकुळटीन कोणाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "हांवें केन्नाच हांगाच्या कोणाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच हांगाच्या कोणाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "हांवें केन्नाच आतांच ओकारी केल्ल्या personाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच आतांच ओकारी केल्ल्या मनशाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "हांवें केन्नाच म्हाका आवडना अशा personाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच म्हाका आवडना अशा मनशाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "हांवें केन्नाच relationshipांत आशिल्ल्या personाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच नात्यांत आशिल्ल्या मनशाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "हांवें केन्नाच hookup करून लगेच regret केलो ना",
+      "propuesta": "हांवें केन्नाच कोणाक किस करून रोखडेंच पश्चात्ताप करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "हांवें केन्नाच एका रातीं वेगवेगळ्या gendersाच्या 2 वा चड लोकांबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच एका रातीं वेगवेगळ्या लिंगांच्या 2 वा चड लोकांक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "हांवें केन्नाच एका रातीं 2 वा चड लोकांबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच एका रातीं 2 वा चड लोकांक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "हांवें केन्नाच एकाच वेळार 2 लोकांबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच एकाच वेळार 2 लोकांक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "हांवें केन्नाच त्याच same personाबरोबर hookup केलो ना ज्याच्याबरोबर म्हजो इश्ट लेगीत hookup करून जाला",
+      "propuesta": "हांवें केन्नाच म्हज्या इश्टान किस केल्ल्या मनशाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "हांवें केन्नाच best friendाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच म्हज्या सगळ्यांत लागींच्या इश्टाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "हांवें केन्नाच आतां हें card वाचपी personाबरोबर hookup केलो ना",
+      "propuesta": "हांवें केन्नाच आतां हें वाचपी मनशाक किस करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "हांवें केन्नाच foreignerाबरोबर hookup वा sex केलो ना",
+      "propuesta": "हांवें केन्नाच परदेशी मनशाक किस करूं ना वा ताचे बरोबर सेक्स करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "हांवें केन्नाच friendाच्या exाबरोबर hookup वा sex केलो ना",
+      "propuesta": "हांवें केन्नाच इश्टाच्या एक्साक किस करूं ना वा ताचे बरोबर सेक्स करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "हांवें केन्नाच butt इतली जोरान पुसली ना की paper फुटून finger anusाक लागली",
+      "propuesta": "हांवें केन्नाच गांड इतली जोरान पुसूंक ना की पेपर फुटून बोट गुदद्वाराक लागलें"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "हांवें केन्नाच bedsheetावयलो semen stain धुवलो ना",
+      "propuesta": "हांवें केन्नाच चादरीवयलो वीर्याचो डाग धुवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "हांवें केन्नाच एका दिसांत 4 फावट masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच एका दिसांत 4 फावटीं हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "हांवें केन्नाच food वापरून masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच खावपाची वस्तू वापरून हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "हांवें केन्नाच friendाबरोबर masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच इश्टाबरोबर हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "हांवें केन्नाच non-sex object वापरून masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच तेखातीर तयार न केल्ली वस्तू वापरून हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "हांवें केन्नाच non-porn film पळयताना masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच पॉर्न नाशिल्लो सिनेमा पळयताना हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "हांवें केन्नाच friendाच्या घरा masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच इश्टाच्या घरा हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "हांवें केन्नाच school/college/workार masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच वर्गांत वा कामार हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "हांवें केन्नाच cinema hallांत masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच सिनेमा हॉलांत हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "हांवें केन्नाच carांत masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच गाडयेंत हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "हांवें केन्नाच हेर लोक आसतना masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच ग्रुपांत हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "हांवें फाटल्या 24 hoursांत masturbate केलें ना",
+      "propuesta": "हांवें फाटल्या 24 वरांनी हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "हांवें केन्नाच public placeांत masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच लोकां मुखार हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "हांवें केन्नाच उठताच masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच उठताच हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "हांवें केन्नाच हांगाच्या कोणाचो विचार करून masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच हांगाच्या कोणाचो विचार करून हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "हांवें केन्नाच boredomांत masturbate केलें ना",
+      "propuesta": "हांवें केन्नाच कंटाळो आयलो म्हणून हस्तमैथुन करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "हांवें केन्नाच masturbate केल्या उपरांत हात न धुता सोडले ना",
+      "propuesta": "हांवें केन्नाच हस्तमैथुन केल्या उपरांत हात न धुता रावूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "हांवें केन्नाच pantsांत लघवी केली ना",
+      "propuesta": "हांवें केन्नाच पॅंटांत लघवी करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "हांवें केन्नाच म्हजो penis measure केलो ना",
+      "propuesta": "हांवें केन्नाच म्हजें लिंग मेजूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "हांवें केन्नाच म्हज्या anusांत finger घातली ना",
+      "propuesta": "हांवें केन्नाच म्हज्या गांडींत बोट घालूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "हांवें केन्नाच nails चावले ना",
+      "propuesta": "हांवें केन्नाच नखां चावूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "हांवें केन्नाच एका घरांतल्यान दुसऱ्या घरांत shift जालो/जाली ना",
+      "propuesta": "हांव केन्नाच एका घरांतल्यान दुसऱ्या घरांत वचूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "हांवें केन्नाच ज्याच्याबरोबर hookup केलो त्या personाक विसरलो/विसरली ना",
+      "propuesta": "हांवें केन्नाच ज्या मनशाक किस केलो ताका विसरूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "हांवें केन्नाच कोणाक मेळपाचो plan विसरलो/विसरली ना",
+      "propuesta": "हांवें केन्नाच कोणाक मेळपाचो बेत विसरूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "म्हजो केन्नाच tooth फुटलो ना",
+      "propuesta": "म्हजो केन्नाच दांत मोडूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "हांवें केन्नाच chewing gum mouth-to-mouth pass केली ना",
+      "propuesta": "हांवें केन्नाच च्युइंग गम एका तोंडांतल्यान दुसऱ्या तोंडांत दिवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "हांवें केन्नाच कोणाबरोबर physical fight केली ना",
+      "propuesta": "हांवें केन्नाच कोणाबरोबर मारामारी करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "हांवें केन्नाच toiletाक वचच्या आदीं आनी उपरांत म्हजें weight मेजलें ना",
+      "propuesta": "हांवें केन्नाच संडासाक वचच्या आदीं आनी उपरांत म्हजें वजन मेजूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "हांवें केन्नाच seriously exाबरोबर परत येवपाचो विचार केलो ना",
+      "propuesta": "हांवें केन्नाच एक्साबरोबर परत येवपाचो गंभीर विचार करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "हांवें केन्नाच social media likesाच्या संख्येचेर stress घेतलो ना",
+      "propuesta": "हांवें केन्नाच सोशल मिडियाचेर कितले लाइक मेळ्ळे हाची काळजी करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "हांवें केन्नाच beachार erection लिपोवपाखातीर पोटाचेर न्हिदलो/न्हिदली ना",
+      "propuesta": "हांव केन्नाच दर्याच्या देगेर ताठ लिंग लिपोवपाखातीर पोटाचेर न्हिदूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "हांवें केन्नाच sex करतना न्हिदलो/न्हिदली ना",
+      "propuesta": "हांवें केन्नाच सेक्स करतना न्हिदूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "हांवें केन्नाच sex उपरांत unsatisfied रावलो/रावली ना",
+      "propuesta": "हांवें केन्नाच सेक्स केल्या उपरांत अतृप्त रावूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "हांवें केन्नाच हांगाच्या कोणाचेर line मारपाची इच्छा केली ना",
+      "propuesta": "हांवें केन्नाच हांगाच्या कोणाक पटोवपाची इत्सा करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "हांवें केन्नाच butt खाजोवन fingersाचो वास घेतलो ना",
+      "propuesta": "हांवें केन्नाच गांड खाजोवन बोटांचो वास घेवंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "हांवें केन्नाच funeralांत हांसलो/हांसली ना",
+      "propuesta": "हांवें केन्नाच अंत्यसंस्कारांत हांसूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "sex करतना म्हज्या penisाचो frenulum केन्नाच फुटलो ना",
+      "propuesta": "सेक्स करतना म्हज्या लिंगाची सकयलची त्वचेची पट्टी केन्नाच तुटूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "हांवें केन्नाच म्हजो explicit/nude photo काडलो ना",
+      "propuesta": "हांवें केन्नाच म्हजो उत्तेजक फोटो काडूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "हांवें केन्नाच म्हज्या friendाकडेन attracted जालो/जाली ना",
+      "propuesta": "म्हाका केन्नाच म्हज्या इश्टाकडेन ओड दिसूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "ज्या personाक date करतलों ताच्या friendाकडेन हांव केन्नाच attracted जालो/जाली ना",
+      "propuesta": "म्हज्या पार्टनाराच्या इश्टाकडेन म्हाका केन्नाच ओड दिसूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "हांवें केन्नाच relativeाकडेन attracted जालो/जाली ना",
+      "propuesta": "म्हाका केन्नाच नातलगाकडेन ओड दिसूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "हांवें केन्नाच cartoon characterाकडेन attracted जालो/जाली ना",
+      "propuesta": "म्हाका केन्नाच कार्टून पात्राकडेन ओड दिसूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "हांवें केन्नाच हांगाच्या कोणाच्या आवय वा बापायकडेन sexually attracted जालो/जाली ना",
+      "propuesta": "म्हाका केन्नाच हांगाच्या कोणाच्या आवय वा बापूय कडेन लैंगिक ओड दिसूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "हांवें केन्नाच exाबरोबर sex केलो ना",
+      "propuesta": "हांवें केन्नाच एक्साबरोबर सेक्स करूं ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "game सुरू जाल्यापसून हांवें एकदांय burp वा fart केलो ना",
+      "propuesta": "खेळ सुरू जाल्या पसून हांवें एकदांय ढेकर दिवंक ना वा पादूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "हांवें केन्नाच poolांत fart केलो ना",
+      "propuesta": "हांवें केन्नाच पोंवपाच्या तलावांत पादूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "हांवें केन्नाच खाता खाता fart केलो ना",
+      "propuesta": "हांवें केन्नाच खाता खाता पादूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "हांवें केन्नाच workout करतना fart केलो ना",
+      "propuesta": "हांवें केन्नाच व्यायाम करतना पादूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "हांवें केन्नाच silent fart केलो ना",
+      "propuesta": "हांवें केन्नाच आवाज न करता पादूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "हांवें केन्नाच fart करून blame दुसऱ्याचेर घातलो ना",
+      "propuesta": "हांवें केन्नाच पादून दोश दुसऱ्याचेर घालूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "हांवें केन्नाच job interviewाखातीर मुद्दाम sexy dress केलें ना",
+      "propuesta": "हांवें केन्नाच नोकरीच्या मुलाखतीक मुद्दाम सेक्सी कपडे घालूंक ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "हांव हांगाच्या कोणाबरोबर केन्नाच hookup करचो ना",
+      "propuesta": "हांव हांगाच्या कोणाकच किस करचो ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "हांवें केन्नाच दुसऱ्या कोणाखातीर मरपाक ready नाशिल्लो/नाशिल्ली",
+      "propuesta": "हांव दुसऱ्या कोणाखातीर केन्नाच मरचो ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "हांव केन्नाच sexापरस बरें food निवडिना",
+      "propuesta": "हांव केन्नाच सेक्सापरस बरें जेवण निवडिना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "हांव हांगाच्या कोणाबरोबर केन्नाच sex करचो ना",
+      "propuesta": "हांव हांगाच्या कोणाबरोबरच सेक्स करचो ना"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "हांव केन्नाच travel show-off करपाखातीर social media वापरिना",
+      "propuesta": "हांव केन्नाच म्हज्या प्रवासाची शेखी मिरोवपाक सोशल मिडिया वापरिना"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
