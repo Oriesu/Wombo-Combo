@@ -142,6 +142,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -1493,12 +1499,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Festiliarpusi: kina siulliulluni sinissava, kina alkoholforgiftning-eqassava, kinalu hostip siniffiani naammassissava?",
       "propuesta": "Festiliarpusi: kina siulliulluni sinissava, kina alkoholforgiftning-eqassava, kinalu festimik aaqqissuussisumik sex-eqassava?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdance",
+      "propuesta": "Breakdance qitigiuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Allat tamarmik timinni sumi nammineq toqqakkaminni ataasiarlutik kiissavaatsit. Silleqanngitsumik pinnasi",
+      "propuesta": "Allat tamarmik timinni sumi nammineq toqqakkaminni ataasiarlutik kiissavaatsit. Ingasaassisinnaanngillat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Allat tamarmik timinni sumi nammineq toqqakkaminni ataasiarlutik patissavaatsit imaluunniit pinnguartoq ataaseq pillugu squat ataaseq suliarissavaat",
+      "propuesta": "Allat tamarmik timinni sumi nammineq toqqakkaminni ataasiarlutik patissavaatsit, imaluunniit illit pinnguartoq ataaseq pillugu squat ataaseq suliarissavat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Allat tamarmik timinni sumi nammineq toqqakkaminni alussavaatsit. Silleqanngitsumik pinnasi",
+      "propuesta": "Allat tamarmik timinni sumi nammineq toqqakkaminni alussavaatsit. Ingasaassisinnaanngillat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Inoqatinut attaveqaatini profilimi assit unnuk tamaat allat toqqagaatut allanngortiguk",
+      "propuesta": "WhatsApp-imi profilimi assit unnuk tamaat allat toqqagaannik taarseruk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Inoqatinut attaveqaat ataaseq ammarlugu assimi siullermi takusanni 'Uff, HOT' allaguk",
+      "propuesta": "Instagram ammaruk assimilu siullermi takusanni 'Uff, HOT' allaguk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Niviarsiaraq perusuersariartussappattunuanni nassarlugu angallatiguk",
+      "propuesta": "Niviarsiaraq perusuersariartussappat tununni nassarlugu uterlugulu angallatiguk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Inoqatinut attaveqaatini ilisarisimanngisap siullermik saqqummertup assingi tallimat like-rikkit",
+      "propuesta": "Instagram-imi inuk tusaamasaangitsoq siullermik saqqummersoq assinginik tallimanik like-riuk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Oqaloqatigineqartut siulleq ammaruk, ilaqutariinnulluunniit eqimattamut pinnagu, asanninnermik nalunaarummik nassiussigit",
+      "propuesta": "WhatsApp-imi oqaloqatigisat siulleq ammaruk, ilaquttat gruppilluunniit pinnagit, asanninnermillu nalunaarummik nassiussigit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "---- inoqatinut attaveqaatini story-mik ilinnut saqqummiussissaaq. Pinnguarneq naammassinissaata tungaanut tassaniissaaq",
+      "propuesta": "---- Instagram-konto-nut story-mik ilissaaq. Pinnguarneq naammassinissaata tungaanut tassaniissaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Allat ilinnik qitsuttut attuutissapput, illillu miaallutit qitsuttutut nipiliussaatit",
+      "propuesta": "Allat ilinnik qitsuttut attuutissapput, illillu miaallutit qitsuttut nipiliussaatit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 76,
+      "original": "Kialuunniit talinnit meqqui arlallit nusutsigit",
+      "propuesta": "Allap talinni meqqunik arlalinnik nusussinissaa akueriuk"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
