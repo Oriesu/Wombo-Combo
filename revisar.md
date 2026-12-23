@@ -146,7 +146,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3536,11 +3573,1446 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "میلک‌شیک",
       "propuesta": "شیر و میوهٔ مخلوط"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "از حالا فلرت‌باز رسمی جمع هستی. به هر بازیکنی که خواستی چشمک بزن؛ باید با یک جملهٔ فلرت جوابت را بدهد. اگر نتاند، ۱ جرعه می‌خورد",
+      "propuesta": "از حالا عاشق‌پیشهٔ رسمی جمع هستی. به هر بازیکنی که خواستی چشمک بزن؛ او باید با یک تعریف دلنشین جوابت را بدهد. اگر نتوانست، یک جرعه بنوشد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "تو این بازی، هر کسی کم بیاره و بره سراغ بیر، دوبرابر می‌خورد",
+      "propuesta": "در این بازی هر کسی کم بیاورد و به سراغ آبجو برود، دو برابر می‌نوشد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "تو کوپیدویی: دو بازیکن را انتخاب کن که عاشق‌پیشه‌های بازی باشن. هر وقت یکی‌شون می‌خورد، اون یکی هم می‌خورد",
+      "propuesta": "تو فرشتهٔ عشق هستی: دو بازیکن را به‌عنوان جفت عاشق انتخاب کن. هر بار یکی بنوشد، دیگری هم می‌نوشد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "ادارهٔ مالیات یک عوارض جدید گذاشته: هر بازیکن یک تکه لباسش را دربیاره و تا آخر بازی بدون اون بمونه",
+      "propuesta": "ادارهٔ مالیات عوارض تازه‌ای وضع کرده است: هر بازیکن یک تکه لباسش را دربیاورد و تا آخر بازی بدون آن بماند"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "اگر امشب تو مهمانی علف هست، تا ۲ دور هر جرعه تبدیل می‌شود به یک پک. اگر نیست یا کسی نمی‌کشه، جرعه‌هاش فقط دوبرابر می‌شوند ☺️",
+      "propuesta": "اگر امشب در مهمانی حشیش هست، تا دو دور هر جرعه به یک کام دود تبدیل می‌شود. اگر نیست یا کسی نمی‌کشد، جرعه‌های او دو برابر می‌شوند ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "همه باید آخرین کلمهٔ هر جمله را تکرار کنن. جمله. برای هر اشتباه ۱ جرعه. جرعه. وقتی یکی گیلاسش را یک‌نفس تموم کرد قانون تموم می‌شود. می‌شود",
+      "propuesta": "همه باید آخرین کلمهٔ هر جمله را تکرار کنند. کنند. برای هر اشتباه یک جرعه. جرعه. وقتی یکی گیلاس پُرش را یک‌نفس تمام کرد، قانون تمام می‌شود. می‌شود"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "نوبتی اسم انیمه بگویید",
+      "propuesta": "نوبتی نام مجموعه‌های پویانمایی جاپانی را بگویید"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "نوبتی بهانه برای کنسل‌کردن بیرون‌رفتن بگویید",
+      "propuesta": "نوبتی بهانه‌ای برای لغو بیرون‌رفتن بگویید"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "نوبتی اسم برندهای نوشیدنی الکلی را بگویید",
+      "propuesta": "نوبتی نام نشان‌های تجاری نوشیدنی‌های الکلی را بگویید"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "نوبتی اسم وسیله‌هایی را بگویید که می‌شود تو تخت ازشان استفاده کرد",
+      "propuesta": "نوبتی نام وسیله‌هایی را بگویید که می‌توان در بستر از آن‌ها استفاده کرد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "نوبتی اسم پوزیشن‌های کاماسوترا را بگویید",
+      "propuesta": "نوبتی نام حالت‌های کاماسوترا را بگویید"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "نوبتی کلمه یا اصطلاح دیگه‌ای برای «نوشیدن» بگویید. اصطلاح عامیانه هم قبوله",
+      "propuesta": "نوبتی واژه یا اصطلاح دیگری برای «مشروب نوشیدن» بگویید؛ اصطلاح عامیانه هم قبول است"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "۳ تا سلبریتی بگو که به‌خاطر اون ... خیلی بزرگ‌شون معروفن",
+      "propuesta": "۳ تا آدم مشهور بگو که به‌خاطر اون ... خیلی بزرگ‌شون معروفن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "۳ تا چیز بگو که از قرعه‌کشی‌های فیکِ موبایل در اینستاگرام هم الکی‌تر باشن",
+      "propuesta": "۳ چیز نام ببر که از قرعه‌کشی‌های دروغین موبایل در شبکه‌های اجتماعی هم ساختگی‌تر باشد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "۳ تا چیز بگو که از سکس‌شاپ می‌خریدی",
+      "propuesta": "۳ چیز بگو که از دکان فروش وسایل جنسی می‌خریدی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "۳ تا کار بگو که بعد از خوردن ویاگرای زیاد و کنسل‌شدن دیتت انجام می‌دی",
+      "propuesta": "۳ کار بگو که بعد از خوردن ویاگرای زیاد و لغو شدن قرار عاشقانه‌ات انجام می‌دهی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "۳ هدیه بگو که به کسی که داری با او فلرت می‌کنی می‌دهی",
+      "propuesta": "۳ هدیه بگو که به کسی که با او رابطهٔ عاشقانه داری می‌دهی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "۳ تا چیز بگو که وسط تری‌سام اصلاً نباید گفت",
+      "propuesta": "۳ تا چیز بگو که وسط رابطهٔ جنسی سه‌نفری اصلاً نباید گفت"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "۳ تا چیز بگو که هیچ‌وقت وسط سکس به پارتنرت نمی‌گی",
+      "propuesta": "۳ تا چیز بگو که هیچ‌وقت وسط سکس به یار عاطفی‌ات نمی‌گی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "۳ تا چیزی بگو که قبل از دیت آماده می‌کنی",
+      "propuesta": "۳ تا چیزی بگو که قبل از قرار عاشقانه آماده می‌کنی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "۳ تا اتفاق بگو که ممکنه تو بخش تاریک یک کلاب بیفته",
+      "propuesta": "۳ تا اتفاق بگو که ممکنه تو بخش تاریک یک محفل شبانه بیفته"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "۳ تا چیزی بگو که موقع سکس داگی ممکنه خراب بشه",
+      "propuesta": "۳ چیز بگو که هنگام رابطهٔ جنسی چهار دست و پا ممکن است خراب شود"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "۳ تا چیزی بگو که موقع انزال روی صورت ممکنه خراب پیش بره",
+      "propuesta": "۳ تا چیزی بگو که موقع ریختن منی روی صورت ممکنه خراب پیش بره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "۳ تا چیزی بگو که ممکنه تو لایو درباره فانتزی‌های جنسی خراب بشه",
+      "propuesta": "۳ اتفاق بگو که ممکن است هنگام پخش زنده دربارهٔ خیال‌های جنسی رخ دهد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "۳ تا چیز بگو که ممکنه تو تشناب یک کلاب پیدا کنی",
+      "propuesta": "۳ تا چیز بگو که ممکنه تو تشناب یک محفل شبانه پیدا کنی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "۳ تا راه برای جبران میکروپنیس بگو",
+      "propuesta": "۳ تا راه برای جبران آلت بسیار کوچک بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "۳ تا چیز بگو که می‌شود فشارشون داد و آب‌شون را گرفت",
+      "propuesta": "۳ چیزی بگو که می‌شود آن‌ها را فشرد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "۳ تا چیز بگو که به کثیفی تشناب کلاب باشه",
+      "propuesta": "۳ تا چیز بگو که به کثیفی تشناب محفل شبانه باشه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "۳ تا فتیش جنسی بگو",
+      "propuesta": "۳ تا علاقهٔ غیرمعمول جنسی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "۳ تا راه بگو که چطور می‌تانی روی اکست رد به‌جا بذاری",
+      "propuesta": "۳ تا راه بگو که چطور می‌تانی روی یار سابقت رد به‌جا بذاری"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "۳ تا راه برای وایرال‌شدن بگو",
+      "propuesta": "۳ تا راه برای همه‌گیر شدن در شبکه‌های اجتماعی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "۳ تا راه بگو الکل را یواشکی ببری داخل کلاب",
+      "propuesta": "۳ تا راه بگو الکل را یواشکی ببری داخل محفل شبانه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "۳ تا راه برای قایم‌کردن هیکی بگو",
+      "propuesta": "۳ راه برای پنهان کردن جای مکیدن و بوسه روی پوست بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "۳ راه بگو که بفهمی یک پسر تنها برای هم‌بستر شدن خودش را عاشق نشان می‌دهد یا یک زن‌باره است",
+      "propuesta": "۳ نشانه بگو که با آن‌ها بتوانی یک زن‌باره یا عاشق‌پیشه را بشناسی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "۳ تا جملهٔ معمولیِ کسی که پشت بار آبجو می‌ریزد بگو",
+      "propuesta": "۳ جملهٔ معمول کسی را بگو که می‌خواهد دل کسی را به دست آورد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "۳ تا جمله بگو که هم تو مصاحبهٔ کاری جواب می‌ده هم تو مهمانی سکس‌توی",
+      "propuesta": "۳ تا جمله بگو که هم تو مصاحبهٔ کاری جواب می‌ده هم تو مهمانی وسایل جنسی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "۳ تا بار بگو که گذاشتی دیتت حساب کنه",
+      "propuesta": "۳ بار را یاد کن که گذاشتی کسی که با او قرار داشتی حساب را بپردازد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "۳ تا دلیل بگو که چرا تو کلاب دور می‌زنی تا کسی را برای لاس‌زدن پیدا کنی",
+      "propuesta": "۳ تا دلیل بگو که چرا تو محفل شبانه دور می‌زنی تا کسی را برای لاس‌زدن پیدا کنی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "۳ تا دلیل برای شرکت در اورجی با مادربزرگت بگو",
+      "propuesta": "۳ تا دلیل برای شرکت در رابطهٔ جنسی گروهی با مادربزرگت بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "۳ تا دلیل برای رفتن به برنامهٔ دیتینگ بگو",
+      "propuesta": "۳ دلیل برای شرکت در برنامهٔ تلویزیونی آشنایی و همسریابی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "۳ تا دلیل برای دیت‌رفتن با یک مرد ۸۵ ساله بگو",
+      "propuesta": "۳ تا دلیل برای رفتن به قرار عاشقانه با یک مرد ۸۵ ساله بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "۳ تا دلیل برای بردن کره سر دیت بعدی Tinder بگو",
+      "propuesta": "۳ دلیل برای بردن کره به قرار عاشقانهٔ بعدی‌ات با کسی که از اینترنت شناخته‌ای بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "۳ تا دلیل برای نگه‌داشتن عکس‌هات با اکست بگو",
+      "propuesta": "۳ تا دلیل برای نگه‌داشتن عکس‌هات با یار سابقت بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "۳ تا دلیل برای هایدکردن استوری‌های اینستاگرامت از یک نفر بگو",
+      "propuesta": "۳ دلیل برای پنهان کردن نوشته‌ها و عکس‌های موقت شبکه‌های اجتماعی‌ات از یک نفر بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "۳ تا دلیل برای بازکردن اکانت OnlyFans بگو",
+      "propuesta": "۳ دلیل برای ساختن حساب در یک سایت فروش محتوای ویژهٔ بزرگسالان بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "۳ تا دلیل بگو چرا OnlyFans نفر سمت چپت می‌تاند خیلی بترکونه",
+      "propuesta": "۳ دلیل بگو چرا حساب بازیکن سمت چپت در یک سایت فروش محتوای بزرگسالان می‌تواند پرطرفدار شود"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "۳ تا دلیل بگو چرا یکی سینت کرده و جواب نداده",
+      "propuesta": "۳ دلیل بگو چرا کسی پیامت را خوانده و جواب نداده است"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "۳ تا دلیل برای رفتن تو اورجی بگو",
+      "propuesta": "۳ تا دلیل برای رفتن تو رابطهٔ جنسی گروهی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "۳ تا قانون پایه برای اینکه رابطهٔ friends with benefits جواب بده بگو",
+      "propuesta": "۳ قانون اساسی برای دوام آوردن دوستی همراه با رابطهٔ جنسی بدون تعهد عاشقانه بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "۳ تا موقعیت بگو که لوبریکانت واجبه",
+      "propuesta": "۳ تا موقعیت بگو که مادهٔ لغزنده‌کننده واجبه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "۳ تا راه برای رفتن تو کلاب بدون پول‌دادن بگو",
+      "propuesta": "۳ تا راه برای رفتن تو محفل شبانه بدون پول‌دادن بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "۳ تا مدل تنبیه بگو که روشن‌ت می‌کند",
+      "propuesta": "۳ نوع تنبیه بگو که از نظر جنسی تحریک‌ات می‌کند"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "۳ تا مزیت دیت‌کردن با آدم قدکوتاه بگو",
+      "propuesta": "۳ تا مزیت رابطه داشتن با آدم قدکوتاه بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "۳ تا مزیت دیت‌کردن با یک فرد نابینا بگو",
+      "propuesta": "۳ تا مزیت رابطه داشتن با یک فرد نابینا بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "۳ تا دلیل برای تاپلس‌شدن بگو",
+      "propuesta": "۳ تا دلیل برای برهنه بودن از کمر به بالا بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "۳ تا دلیل برای پست‌نکردن عکس با پارتنرت تو شبکه‌های اجتماعی بگو",
+      "propuesta": "۳ دلیل برای منتشر نکردن عکس خودت و یارت در شبکه‌های اجتماعی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "۳ تا دلیل برای دیدن اکس دوستت بگو",
+      "propuesta": "۳ تا دلیل برای دیدن یار سابق دوستت بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "۳ تا دلیل برای زندگی‌نکردن با پارتنرت بگو",
+      "propuesta": "۳ تا دلیل برای زندگی‌نکردن با یار عاطفی‌ات بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "۳ تا دلیل برای رفتن به رئالیتی‌شو با پارتنرت بگو",
+      "propuesta": "۳ تا دلیل برای رفتن به برنامهٔ تلویزیونی واقع‌نما با یار عاطفی‌ات بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "۳ تا دلیل برای رفتن به رئالیتی‌شو و وانمودکردن به مجردبودن بگو",
+      "propuesta": "۳ تا دلیل برای رفتن به برنامهٔ تلویزیونی واقع‌نما و وانمودکردن به مجردبودن بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "۳ تا دلیل برای خوابیدن با خواهر یا برادر پارتنرت بگو",
+      "propuesta": "۳ تا دلیل برای خوابیدن با خواهر یا برادر یار عاطفی‌ات بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "۳ تا دلیل برای دوباره حرف‌زدن با اکست بگو",
+      "propuesta": "۳ تا دلیل برای دوباره حرف‌زدن با یار سابقت بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "۳ تا واکنش بگو اگر پارتنرت یک استرپ‌آن بهت هدیه بده",
+      "propuesta": "۳ واکنش بگو برای وقتی که یارت به تو آلت مصنوعی با تسمهٔ کمر هدیه می‌دهد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "۳ تا اپ ضروری برای یک آدم مجرد بگو",
+      "propuesta": "۳ تا برنامهٔ موبایل ضروری برای یک آدم مجرد بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "۳ تا چیز بگو که از سینه‌های شرکت‌کننده‌های رئالیتی‌شو «لاو آیلند» واقعی‌تر باشن",
+      "propuesta": "۳ چیز بگو که از سینه‌های مصنوعی شرکت‌کنندگان یک برنامهٔ تلویزیونی همسریابی واقعی‌تر باشند"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "۳ تا کار بگو که یک ربات از پارتنرت بهتر انجام می‌ده",
+      "propuesta": "۳ تا کار بگو که یک ربات از یار عاطفی‌ات بهتر انجام می‌ده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "۳ تا جای عالی برای دیت بگو",
+      "propuesta": "۳ تا جای عالی برای قرار عاشقانه بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "۳ تا وسیلهٔ روزمره بگو که روشن‌ت می‌کند",
+      "propuesta": "۳ وسیلهٔ روزمره بگو که از نظر جنسی تحریک‌ات می‌کند"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "۳ تا سؤال بگو که از سکس‌تراپیست می‌پرسی",
+      "propuesta": "۳ تا سؤال بگو که از متخصص امور جنسی می‌پرسی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "۳ تا مشکل دیت‌کردن با آدمی که اعتیاد جنسی دارد بگو",
+      "propuesta": "۳ تا مشکل رابطه داشتن با آدمی که اعتیاد جنسی دارد بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "۳ تا دلیل برای انتخاب دوست‌هات به‌جای پارتنرت بگو",
+      "propuesta": "۳ تا دلیل برای انتخاب دوست‌هات به‌جای یار عاطفی‌ات بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "۳ تا دلیل برای نذاشتن عکس پارتنر و بچه‌هات روی پس‌زمینه موبایل بگو",
+      "propuesta": "۳ تا دلیل برای نذاشتن عکس یار عاطفی و بچه‌هات روی پس‌زمینه موبایل بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "۳ تا دلیل برای معرفی‌نکردن پارتنرت به دوست‌هات بگو",
+      "propuesta": "۳ تا دلیل برای معرفی‌نکردن یار عاطفی‌ات به دوست‌هات بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "۳ تا دلیل برای داشتن عروسک بادی بگو",
+      "propuesta": "۳ دلیل برای داشتن عروسک جنسی بادی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "۳ تا دلیل بگو چرا پارتنرت نباید ولت کنه",
+      "propuesta": "۳ تا دلیل بگو چرا یار عاطفی‌ات نباید ولت کنه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "۳ تا پوزیشن سکس که دوست داری امتحان کنی بگو یا اداشون را دربیار",
+      "propuesta": "۳ حالت رابطهٔ جنسی را که دوست داری امتحان کنی نام ببر یا نشان بده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "۳ تا خجالت‌آورترین موقعیت ممکن تو یک دیت را تصور کن",
+      "propuesta": "۳ تا خجالت‌آورترین موقعیت ممکن تو یک قرار عاشقانه را تصور کن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "۳ تا اپ بگو که صبح به‌محض بیدارشدن ناخودآگاه باز می‌کنی",
+      "propuesta": "۳ تا برنامهٔ موبایل بگو که صبح به‌محض بیدارشدن ناخودآگاه باز می‌کنی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "۳ تا مزیت گلدن‌شاور بگو",
+      "propuesta": "۳ تا مزیت ادرار کردن روی شریک جنسی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "۳ تا چیز بگو که از دیدن رئالیتی‌شو یاد می‌گیری",
+      "propuesta": "۳ تا چیز بگو که از دیدن برنامهٔ تلویزیونی واقع‌نما یاد می‌گیری"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "۳ تا لباس یا کاستوم سکسی بگو",
+      "propuesta": "۳ تا لباس یا لباس مبدل سکسی بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "۳ تا راه آسون برای حرص‌دادن پارتنر یا دوستت بگو",
+      "propuesta": "۳ تا راه آسون برای حرص‌دادن یار عاطفی یا دوستت بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "۳ تا جملهٔ تیپیک معلم‌ها بگو",
+      "propuesta": "۳ تا جملهٔ معمول معلم‌ها بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "۳ تا دلیل بگو که چرا ممکنه کووید-۱۹ بگیری",
+      "propuesta": "۳ دلیل بگو که چرا حاضر می‌شوی به کووید-۱۹ مبتلا شوی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "۳ تا دلیل برای ردکردن تری‌سام بگو",
+      "propuesta": "۳ تا دلیل برای ردکردن رابطهٔ جنسی سه‌نفری بگو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "کی بیشتر از بقیه احتمال دارد تو یک رئالیتی‌شو مثل «بیگ برادر» که همه تو یک خانه زیر دوربین‌اند شرکت کنه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد تو یک برنامهٔ تلویزیونی واقع‌نما مثل «بیگ برادر» که همه تو یک خانه زیر دوربین‌اند شرکت کنه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "کی بیشتر از بقیه دوری از پارتنرش را سخت تحمل می‌کند؟",
+      "propuesta": "کی بیشتر از بقیه دوری از یار عاطفی‌اش را سخت تحمل می‌کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "کی بیشتر از بقیه احتمال دارد گیر لایک‌های شبکه‌های اجتماعی باشه؟",
+      "propuesta": "کی بیشتر از همه درگیر پسندیده شدن عکس‌ها و نوشته‌هایش در شبکه‌های اجتماعی است؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "کی بیشتر از بقیه احتمال دارد Hunger Games را ببره؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد مسابقات «بازی‌های گرسنگی» را ببرد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "کی بیشتر از بقیه احتمال دارد تو زندگیش بیشترین آلت را ساک زده باشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد در زندگی‌اش آلت مردان بیشتری را مکیده باشد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "کی بیشتر از بقیه احتمال دارد از اول بازی فقط ادای خوردن درآورده باشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد از آغاز بازی فقط وانمود کرده باشد که می‌نوشد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "کی بیشتر از بقیه احتمال دارد موقع فلرت کامل خراب کنه؟ اگر امشب موفق شد، حق ریمچ دارد",
+      "propuesta": "کی بیشتر از همه احتمال دارد هنگام دل‌بردن از کسی خرابکاری کند؟ اگر امشب موفق شد، حق دارد دوباره مسابقه بدهد"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "کی بیشتر از بقیه احتمال دارد پارتنر دوستش را بقاپه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد یار عاطفی دوستش را بقاپه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "کی بیشتر از بقیه احتمال دارد حرف اکسش را وسط بکشه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد حرف یار سابقش را وسط بکشه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "کی بیشتر از بقیه احتمال دارد به پارتنرش خیانت کنه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد به یار عاطفی‌اش خیانت کنه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "کی بیشتر از بقیه احتمال دارد استریپر بشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد رقصنده‌ای شود که هنگام رقص لباس‌هایش را درمی‌آورد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "کی بیشتر از بقیه احتمال دارد اندام تناسلیش را پیرسینگ کنه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد اندام تناسلی‌اش را برای انداختن حلقه سوراخ کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "کی بیشتر از بقیه احتمال دارد تولد پارتنرش را فراموش کنه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد تولد یار عاطفی‌اش را فراموش کنه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "کی بیشتر از بقیه احتمال دارد اسم کسی را که فقط یک هفته‌ست می‌شناسه تتو کنه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد نام کسی را که تنها یک هفته است می‌شناسد خال‌کوبی کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "کی بیشتر از بقیه احتمال دارد مشتری VIP روسپی‌خانه باشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد مشتری ویژه و همیشگی روسپی‌خانه باشد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "کی بیشتر از بقیه احتمال دارد خرجش را پارتنرش بده؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد خرجش را یار عاطفی‌اش بده؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "کی بیشتر از بقیه احتمال دارد sugar baby باشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد در ازای همراهی عاطفی یا جنسی با شخصی ثروتمند، از او پول و هدیه بگیرد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "کی بیشتر از بقیه احتمال دارد تو سکس ساب باشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد هنگام رابطهٔ جنسی نقش فرمان‌بردار داشته باشد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "کی بیشتر از بقیه احتمال دارد در خفا شدیداً سکس‌زده باشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد در خفا نسبت به هر چیزی وسواس داشته باشد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "کی بیشتر از بقیه احتمال دارد Squid Game را زنده بمونه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد از مسابقهٔ «بازی ماهی مرکب» جان سالم به در ببرد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "کی بیشتر از بقیه احتمال دارد عکس پست کنه و براش مهم نباشه بقیه توش افتضاح افتادن؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد عکسی را منتشر کند و برایش مهم نباشد که دیگران در عکس بد افتاده‌اند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "کی بیشتر از بقیه احتمال دارد بزرگ‌ترین دیلدو را داشته باشه؟",
+      "propuesta": "کی بیشتر از همه احتمال دارد بزرگ‌ترین آلت مصنوعی را داشته باشد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "کی بیشتر از بقیه احتمال دارد ورودش به کلاب ممنوع شده باشه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد ورودش به محفل شبانه ممنوع شده باشه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "کی بیشتر از بقیه احتمال دارد رئالیتی‌شوی خودش را داشته باشه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد برنامهٔ تلویزیونی واقع‌نمای خودش را داشته باشه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "کی بیشتر از بقیه احتمال دارد اول از پارتنرش جدا بشه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد اول از یار عاطفی‌اش جدا بشه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "کی بیشتر از بقیه احتمال دارد بره کلاب و حتی یک بار هم نرقصه؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد بره محفل شبانه و حتی یک بار هم نرقصه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "کی بیشتر از بقیه احتمال دارد با اکسش دوباره برگرده؟",
+      "propuesta": "کی بیشتر از بقیه احتمال دارد با یار سابقش دوباره برگرده؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "از ناف پشمالو شات بخوری یا با یک آدم بی‌دندون لب‌گیری کنی؟",
+      "propuesta": "از ناف پُرمو یک پیالهٔ کوچک مشروب بخوری یا با یک آدم بی‌دندان بوسهٔ زبانی بگیری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "هر بار عطسه می‌کنی جنسیتت عوض بشه یا دیگه نتانی نوزاد را از کاپ‌کیک تشخیص بدی؟",
+      "propuesta": "هر بار عطسه می‌کنی جنسیتت عوض شود یا دیگر نتوانی نوزاد را از کیک کوچک تشخیص بدهی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "فکر کنی پارتنرت بهت خیانت می‌کند ولی نکنه، یا واقعاً خیانت کنه و هیچ‌وقت نفهمی؟",
+      "propuesta": "فکر کنی یار عاطفی‌ات بهت خیانت می‌کند ولی نکنه، یا واقعاً خیانت کنه و هیچ‌وقت نفهمی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "تصادفی یک عکس قدیمی اکست را لایک کنی یا اشتباهی نودت را تو گروه کاری بفرستی؟",
+      "propuesta": "تصادفی یک عکس قدیمی یار سابقت را بپسندی یا اشتباهی عکس برهنهٔ خودت را در گروه کاری واتساپ بفرستی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "دامیننت باشی یا ساب؟",
+      "propuesta": "در رابطهٔ جنسی نقش فرمانده داشته باشی یا فرمان‌بردار باشی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "بفهمی پدر و مادرت هر آخرهفته با بیشتر از ۱۰ نفر اورجی دارند یا بفهمی BDSM کار می‌کنند؟",
+      "propuesta": "بفهمی پدر و مادرت هر آخر هفته با بیشتر از ده نفر رابطهٔ جنسی گروهی دارند، یا بفهمی از سلطه‌گری، فرمان‌برداری و بستن دست‌وپا هنگام سکس لذت می‌برند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "فقط با پارتی‌بازی یک شغل خیلی پردرآمد بگیری و همه ازت متنفر باشن، یا خودت را برای نجات بچه‌های آفریقا بکشی و تقریباً هیچ‌چیز نگیری و کسی هم تحویلت نگیره؟",
+      "propuesta": "فقط با واسطه یک کار بسیار پردرآمد بگیری و همه از تو متنفر باشند، یا برای نجات کودکان نیازمند جان بکَنی، پول ناچیزی بگیری و کسی از کارت قدرشناسی نکند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "پنالتی آخر فینال جام جهانی را خراب کنی یا شغلت این باشه که به بچه‌های کوچیک بگی بابا نوئل در واقع پدر و مادرشونه؟",
+      "propuesta": "پنالتی آخر مسابقهٔ نهایی جام جهانی را خراب کنی یا شغلت این باشد که به کودکان بگویی بابا نوئل واقعی نیست؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "۵۰ هزار یورو ببری یا بهترین دوستت یک میلیون یورو ببره؟",
+      "propuesta": "سه میلیون و ششصد هزار افغانی برنده شوی یا بهترین دوستت ۷۲ میلیون افغانی ببرد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "با صدای میکی‌ماوس حرف بزنی یا فکرهات را با صدای یک رانندهٔ کامیون ۵۰ سالهٔ سیگاری بشنوی؟",
+      "propuesta": "با صدای میکی‌ماوس حرف بزنی یا فکرهایت را با صدای یک رانندهٔ لاری ۵۰ سالهٔ سگرتی بشنوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "آیا ترجیح می دهید هشت ساعت در ده دقیقه بخوابید، اما با فریاد \"من توستر هستم!\" بدون توقف برای سی دقیقه آینده، یا هرگز نیاز به خوابیدن ندارید، اما مجبورید هر روز دو ساعت مانند یک مانکن دراز بکشید؟",
+      "propuesta": "در ده دقیقه به اندازهٔ هشت ساعت بخوابی، اما هر بار که بیدار می‌شوی تا سی دقیقه داد بزنی «من دستگاه نان برشته‌کن هستم!» یا هرگز به خواب نیاز نداشته باشی، اما هر روز دو ساعت مانند مجسمه بی‌حرکت بایستی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "اینکه می‌توانید هر زمان که بخواهید نامرئی شوید، اما لباس‌هایتان هنوز دیده می‌شوند، یا اینکه بتوانید از میان دیوارها راه بروید، اما هنگام انجام این کار زنگ خطر را به صدا در آورید؟",
+      "propuesta": "هر وقت خواستی نامرئی شوی، اما لباس‌هایت دیده شوند، یا بتوانی از دیوارها عبور کنی، ولی هر بار زنگ خطر به صدا درآید؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "اینکه بتوانید روزی یک بار پنج دقیقه به گذشته برگردید، اما جوجه در 24 ساعت آینده شما را تعقیب کند، یا بتوانید زمان را پنج دقیقه در روز متوقف کنید، اما کاملاً بدون مو باقی بمانید؟",
+      "propuesta": "روزی یک بار پنج دقیقه به گذشته برگردی، اما یک مرغ تا ۲۴ ساعت دنبالت کند، یا روزی پنج دقیقه زمان را متوقف کنی، ولی تمام موهای بدنت را از دست بدهی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "توانایی پرواز، اما فقط با سرعت یک نفر که راه می‌رود، یا توانایی دوربری کردن، اما همیشه با لباس مرغ ظاهر می‌شوید؟",
+      "propuesta": "بتوانی پرواز کنی، ولی فقط با سرعت راه رفتن انسان، یا در یک چشم به هم زدن به هرجا بروی، ولی همیشه با لباس مرغ ظاهر شوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "این که هر بار که وارد اتاق می شوید موسیقی سیرک پخش می شود یا هر بار که بیرون می روید همه حاضران با آرامش کف می زنند؟",
+      "propuesta": "هر بار وارد اتاق می‌شوی آهنگ سیرک پخش شود یا هر بار بیرون می‌روی همه از سر آسودگی کف بزنند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "هر بار تیم ملی کریکت افغانستان یک ویکت بگیره نزدیک‌ترین نفر محکم بزندت، یا راشد خان پاکستانی به دنیا می‌اومد و پاکستان جام جهانی کریکت را می‌برد؟",
+      "propuesta": "هر بار تیم ملی کریکت افغانستان یک ویکت بگیره نزدیک‌ترین نفر محکم بزندت، یا راشد خان پیار سابقتانی به دنیا می‌اومد و پیار سابقتان جام جهانی کریکت را می‌برد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "هر بار تو واتساپ پیام می‌فرستی یک کپی برای پارتنرت هم بره، یا هر روز یک همستر تصمیم بگیره روزت خوب باشه یا افتضاح؟",
+      "propuesta": "هر بار تو واتساپ پیام می‌فرستی یک کپی برای یار عاطفی‌ات هم بره، یا هر روز یک همستر تصمیم بگیره روزت خوب باشه یا افتضاح؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "یک سال فقط ویس‌های بالای ۱۰ دقیقه بگیری یا هر هفته عکس اکست با پارتنر جدیدش را ببینی؟",
+      "propuesta": "یک سال فقط پیام‌های صوتی بالای ۱۰ دقیقه بگیری یا هر هفته عکس یار سابقت را با یار جدیدش ببینی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "همیشه کندترین صف یا لاین را انتخاب کنی یا هر بار تشناب لازم داری اشغال باشه؟",
+      "propuesta": "همیشه کندترین صف یا خط حرکت موترها را انتخاب کنی یا هر بار که تشناب لازم داری اشغال باشد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "کوسه بهت حمله کنه و فقط نودل استخری برای دفاع داشته باشی، یا خرس حمله کنه و فقط بادکنک آب داشته باشی؟",
+      "propuesta": "کوسه به تو حمله کند و تنها یک لولهٔ نرم شنا برای دفاع داشته باشی، یا خرس حمله کند و تنها بادکنک‌های پر از آب در دست داشته باشی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "هر روز وقتی از کار برمی‌گردی پارتنرت بشونتت و شروع کنه به سرزنشت، یا هر سکس دهانی‌ای که می‌گیری انقدر بد باشه که درد بگیره؟",
+      "propuesta": "هر روز وقتی از کار برمی‌گردی یار عاطفی‌ات بشونتت و شروع کنه به سرزنشت، یا هر سکس دهانی‌ای که می‌گیری انقدر بد باشه که درد بگیره؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "همهٔ مخاطب‌های واتساپت هر بار که می‌رینی نوتیفیکیشن بگیرن یا هر بار که سکس می‌کنی؟",
+      "propuesta": "تمام مخاطبان واتساپت هر بار که می‌رینی خبر شوند یا هر بار که سکس می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "مادرت داستان‌های اروتیک بنویسه که شخصیت اصلیش تویی، یا خانوادهٔ پارتنرت یک نقاشی لخت ازت تو پذیرایی داشته باشن؟",
+      "propuesta": "مادرت داستان‌های اروتیک بنویسه که شخصیت اصلیش تویی، یا خانوادهٔ یار عاطفی‌ات یک نقاشی لخت ازت تو پذیرایی داشته باشن؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "بهترین دوستت با پارتنرت و یکی از والدینت تری‌سام داشته باشه یا تو کسب‌وکاری که با هم ساختید سرت کلاه بذاره و ورشکستت کنه؟",
+      "propuesta": "بهترین دوستت با یار عاطفی‌ات و یکی از والدینت رابطهٔ جنسی سه‌نفری داشته باشد، یا در کاری که با هم ساخته‌اید سرت کلاه بگذارد و ورشکستت کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "پارتنرت وسط سکس گریه کنه یا خیلی خیلی بد بهت فحش بده؟",
+      "propuesta": "یار عاطفی‌ات وسط سکس گریه کنه یا خیلی خیلی بد بهت فحش بده؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "پارتنرت با بهترین دوستت بخوابه یا با یکی از اعضای خانواده‌ات؟",
+      "propuesta": "یار عاطفی‌ات با بهترین دوستت بخوابه یا با یکی از اعضای خانواده‌ات؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "پارتنرت به‌خاطر کسی هم‌جنس تو ولت کنه یا به‌خاطر کسی با جنس مخالف؟",
+      "propuesta": "یار عاطفی‌ات به‌خاطر کسی هم‌جنس تو ولت کنه یا به‌خاطر کسی با جنس مخالف؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "پارتنرت جلوی همه همیشه صدات کنه «عشق کوچولوی من» یا یک عروسک وودو ازت داشته باشه و هر بار دعوا می‌کنید استفاده‌اش کنه؟",
+      "propuesta": "یار عاطفی‌ات جلوی همه همیشه صدات کنه «عشق کوچولوی من» یا یک عروسک وودو ازت داشته باشه و هر بار دعوا می‌کنید استفاده‌اش کنه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "پارتنرت هر بار سکس دارید یک کیسه بکشه سرت یا بعدش به عملکردت نمره بده؟",
+      "propuesta": "یار عاطفی‌ات هر بار سکس دارید یک کیسه بکشه سرت یا بعدش به عملکردت نمره بده؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "پارتنرت تتوی اسم اکسش را نگه دارد و پاکش نکنه یا وسواس داشته باشه تو اسم اون را تتو کنی؟",
+      "propuesta": "یار عاطفی‌ات تتوی اسم یار سابقش را نگه دارد و پاکش نکنه یا وسواس داشته باشه تو اسم اون را تتو کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "پارتنرت فقط یک معشوق داشته باشه که عاشقشه یا خیلی خیلی معشوق داشته باشه که هیچ‌کدوم را دوست ندارد؟",
+      "propuesta": "یار عاطفی‌ات فقط یک معشوق داشته باشه که عاشقشه یا خیلی خیلی معشوق داشته باشه که هیچ‌کدوم را دوست ندارد؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "آیا ترجیح می دهید سایه خودتان سه بار در روز شما را بکشد یا خودتان دچار پیچ خوردگی بیضه شوید؟",
+      "propuesta": "سایه‌ات روزی سه بار تلاش کند تو را بکشد یا خودت دچار پیچ‌خوردگی بیضه شوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "یکی از پدر یا مادر پارتنرت از ته دل ازت متنفر باشه یا کشش جسمی شدیدی بهت داشته باشه و کاملاً معلوم باشه؟",
+      "propuesta": "یکی از پدر یا مادر یار عاطفی‌ات از ته دل ازت متنفر باشه یا کشش جسمی شدیدی بهت داشته باشه و کاملاً معلوم باشه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "به‌عنوان بچهٔ اکست دوباره به دنیا بیای یا خوشحال‌ترین سگ دنیا؟",
+      "propuesta": "به‌عنوان بچهٔ یار سابقت دوباره به دنیا بیای یا خوشحال‌ترین سگ دنیا؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "با همسایه‌ات دیت کنی که خیلی جذاب نیست ولی تمیزه و موتر دارد، یا برای دیدن عشق زندگیت مجبور باشی دو بس، یک ریکشا و یک تاکسی سوار شی؟",
+      "propuesta": "با همسایه‌ات قرار عاشقانه داشته باشی که زیاد جذاب نیست ولی پاکیزه است و موتر دارد، یا برای دیدن عشق زندگی‌ات مجبور باشی دو بس، یک ریکشا و یک تاکسی سوار شوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "به‌اشتباه جلوی همه تو شبکه‌های اجتماعی کنسل بشی یا دیگه هیچ‌وقت سکس دهانی نگیری؟",
+      "propuesta": "به ناحق در شبکه‌های اجتماعی طرد و رسوا شوی یا دیگر هیچ‌وقت سکس دهانی نگیری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "بردهٔ یک میلیونر مهربون باشی یا پارتنر یک آدم عوضی تمام‌عیار؟",
+      "propuesta": "بردهٔ یک میلیونر مهربون باشی یا یار عاطفی یک آدم عوضی تمام‌عیار؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "موزیسین نابغه‌ای باشی که مواد نابودش کرده یا موزیسین متوسطی با سلامت کامل؟",
+      "propuesta": "موسیقی‌دانی نابغه باشی که مواد مخدر نابودش کرده یا موسیقی‌دانی معمولی با صحت کامل؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "یک بی‌خانمان خوشحال تو یک ایالت دموکرات‌نشینِ غرب میانهٔ آمریکا باشی یا هیتلر دو سال قبل خودکشی‌اش؟",
+      "propuesta": "یک بی‌خانمان خوشحال در شهر بزرگی باشی یا هیتلر دو سال پیش از خودکشی‌اش؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "فقط با برگ درخت بتانی باسنت را پاک کنی یا هفته‌ای ۱۰ ساعت کانال‌های شایعات سلبریتی‌ها را ببینی؟",
+      "propuesta": "تنها با برگ درخت بتوانی باسنت را پاک کنی یا هفته‌ای ده ساعت برنامه‌های شایعه دربارهٔ آدم‌های مشهور را تماشا کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "باسنت را تتو کنی یا زبونت را پیرسینگ؟ چرا؟",
+      "propuesta": "روی باسنت خال‌کوبی کنی یا زبانت را برای انداختن حلقه سوراخ کنی؟ چرا؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "تتوی آلت بزنی یا اسم اکست را تتو کنی؟",
+      "propuesta": "تصویر یک آلت مردانه را خال‌کوبی کنی یا نام یار سابقت را؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "صورت اکست را داشته باشی یا بدنش را؟",
+      "propuesta": "صورت یار سابقت را داشته باشی یا بدنش را؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "آیا باید منحصراً از طریق ضرب المثل های ابداع شده با هم ارتباط برقرار کنید یا اینکه تمام صحبت های شما با اخلاقی پوچ خاتمه می یابد؟",
+      "propuesta": "تنها با ضرب‌المثل‌های ساختگی حرف بزنی یا تمام گفت‌وگوهایت را با یک پند مسخره تمام کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "آیا باید با بالشی که همیشه گرم است بخوابید یا با سر دوش دوش بگیرید که در حین صابون زدن به شما توهین می کند؟",
+      "propuesta": "روی بالشی که همیشه داغ است بخوابی یا زیر دوشی حمام کنی که هنگام صابون زدن به تو توهین می‌کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "همیشه فقط با عروسک دستی حرف بزنی یا تنها پارتنرت یک عروسک جنسی سیلیکونی باشه؟",
+      "propuesta": "همیشه فقط با عروسک دستی حرف بزنی یا تنها یار عاطفی‌ات یک عروسک جنسی سیلیکونی باشه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "آیا باید در هر مصاحبه شغلی لباس دایناسور بپوشید یا با لباس یک دلقک در هر عروسی حاضر شوید؟",
+      "propuesta": "در هر مصاحبهٔ کاری لباس دایناسور بپوشی یا در هر عروسی با لباس دلقک حاضر شوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "یک زنبور درشت همیشه مثل ماه دور سرت بچرخه یا هر بار می‌خواهی بری بیرون کلید خانه‌ات را از مقعد اسب دربیاری؟",
+      "propuesta": "یک زنبور درشت همیشه مانند ماه دور تو بچرخد یا هر بار که می‌خواهی از خانه بیرون بروی کلید را از مقعد یک اسپ دربیاوری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "پارتنرت و یکی از والدینت بدن‌شون عوض می‌شود و فقط با سکس می‌شود برگردوندش. با پارتنرت در بدن والدت سکس می‌کنی یا با والدت در بدن پارتنرت؟",
+      "propuesta": "بدن یار عاطفی‌ات و یکی از والدینت جابه‌جا شود و تنها راه برگشت این باشد که با یکی از آن‌ها رابطهٔ جنسی داشته باشی. با یارت در بدن والدت سکس می‌کنی یا با والدت در بدن یارت؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "تو دنیایی بدون پورن زندگی کنی یا دنیایی که سالی یک بار Purge اتفاق می‌افته؟",
+      "propuesta": "در دنیای بدون پورن زندگی کنی یا در دنیایی که سالی یک بار هر جرمی برای یک شب آزاد باشد، مانند فیلم «پاکسازی»؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "معمولاً کی را بیشتر از همه آنلاین استاک می‌کنی؟",
+      "propuesta": "در شبکه‌های اجتماعی معمولا پنهانی دنبال خبرها و عکس‌های چه کسی می‌گردی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "تا حالا تری‌سام داشتی؟ اگر نه، بخور؛ شاید کمکت کنه بالاخره یکی داشته باشی",
+      "propuesta": "تا حال رابطهٔ جنسی سه‌نفری داشته‌ای؟ اگر نه، بنوش؛ شاید کمکت کند یکی داشته باشی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "با چند نفر تا حالا لب گرفتی یا هوک‌آپ داشتی؟",
+      "propuesta": "تا حال با چند نفر بوسهٔ عاشقانه رد و بدل کرده‌ای؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "عجیب‌ترین پوزیشنی که موقع سکس امتحان کردی چی بوده؟",
+      "propuesta": "عجیب‌ترین حالتی که هنگام رابطهٔ جنسی امتحان کردی چه بود؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "فانتزی جنسی‌ات چیه؟",
+      "propuesta": "خیال جنسی‌ات چیست؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "پوزیشن سکس موردعلاقه‌ات چیه؟ یک نمایش هم بده!",
+      "propuesta": "حالت مورد علاقه‌ات برای رابطهٔ جنسی چیست؟ آن را هم نشان بده!"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "بدترین دیتت چی بوده؟ چرا؟",
+      "propuesta": "بدترین قرار عاشقانه‌ات چه بود؟ چرا؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "۳ تا بهترین اپ موبایلت کدوما هستن؟",
+      "propuesta": "سه تا از بهترین برنامه‌های موبایلت کدام‌اند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "چند گیلاس لازم داری تا حاضر شی با ---- لب‌گیری کنی؟",
+      "propuesta": "چند گیلاس مشروب لازم داری تا حاضر شوی با ---- بوسهٔ زبانی بگیری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "چند وقته شبکه‌های اجتماعی اکست را چک نکردی؟",
+      "propuesta": "چه مدت است که شبکه‌های اجتماعی یار سابقت را ندیده‌ای؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "ویدیوی XXX کدوم بازیکن را حاضر بودی ببینی؟",
+      "propuesta": "حاضر بودی فیلم مستهجن کدام بازیکن را ببینی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "با دو نفر از آدم‌های اینجا تری‌سام می‌کنی؟",
+      "propuesta": "با دو نفر از آدم‌های اینجا رابطهٔ جنسی سه‌نفری می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "تا حالا سکس‌توی خریدی؟ چی؟",
+      "propuesta": "تا حال وسیله‌ای برای لذت جنسی خریده‌ای؟ چی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "تا حالا تو اورجی شرکت کردی؟ حاضر بودی شرکت کنی؟",
+      "propuesta": "تا حالا تو رابطهٔ جنسی گروهی شرکت کردی؟ حاضر بودی شرکت کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "تا حالا با کسی که آنلاین شناختی دیت رفتی یا قرار گذاشتی؟",
+      "propuesta": "تا حال با کسی که از اینترنت شناخته‌ای قرار عاشقانه داشته‌ای؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "تا حالا به پارتنرت خیانت کردی؟ با کی؟",
+      "propuesta": "تا حالا به یار عاطفی‌ات خیانت کردی؟ با کی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "تا حالا تو تخت پدر و مادر پارتنرت سکس داشتی؟",
+      "propuesta": "تا حالا تو تخت پدر و مادر یار عاطفی‌ات سکس داشتی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "زامبی‌ها حمله کردن: کی بانکر دارد، کی اول می‌میره و کی با زامبی سکس می‌کند؟",
+      "propuesta": "مرده‌های متحرک حمله کردند: کی پناهگاه دارد، کی اول می‌میرد و کی با یکی از آن‌ها سکس می‌کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "اگر پارتنرت با بهترین دوستت بهت خیانت کنه می‌بخشی‌ش؟",
+      "propuesta": "اگر یار عاطفی‌ات با بهترین دوستت بهت خیانت کنه می‌بخشی‌ش؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "بیشتر از همه چی روشن‌ت می‌کند؟",
+      "propuesta": "بیشتر از همه چی از نظر جنسی تحریک‌ات می‌کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "آخرین چیزی که با موبایل سرچ کردی چی بود؟",
+      "propuesta": "آخرین چیزی که در موبایلت جست‌وجو کردی چی بود؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "اگر مادرت را تو کلاب ببینی چی کار می‌کنی؟",
+      "propuesta": "اگر مادرت را تو محفل شبانه ببینی چی کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "اگر اشتباهی نودت را تو گروه کلاس یا کار بفرستی و نتانی پاکش کنی چی کار می‌کنی؟",
+      "propuesta": "اگر اشتباهی عکس برهنهٔ خودت را در گروه درسی یا کاری بفرستی و نتوانی پاکش کنی چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "اگر پارتنر خواهر یا برادرت بخواهد با تو فلرت کند، چه کار می‌کنی؟",
+      "propuesta": "اگر یار عاطفی خواهر یا برادرت بخواهد دل تو را به دست آورد، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "اگر کسی تهدیدت کنه که بزرگ‌ترین رازت را فاش می‌کنه مگر اینکه ۱۰ هزار یورو بهش بدی، چی کار می‌کنی؟",
+      "propuesta": "اگر کسی تهدیدت کند که بزرگ‌ترین رازت را فاش می‌کند مگر اینکه ۷۲۰ هزار افغانی به او بدهی، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "اگر بفهمی بی‌خبر با پسرعمو یا دخترعموی درجه‌دوت سکس داشتی چی کار می‌کنی؟",
+      "propuesta": "اگر بفهمی ندانسته با یکی از خویشاوندان هم‌نسلت که پدربزرگ یا مادربزرگ‌تان خواهر و برادرند رابطهٔ جنسی داشته‌ای، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "اگر برای استریپ‌تیز جلوی ۱۰۰ نفر ۵ هزار یورو بهت پیشنهاد کنن چی کار می‌کنی؟",
+      "propuesta": "اگر به تو ۳۶۰ هزار افغانی پیشنهاد کنند که جلوی صد نفر برقصی و لباس‌هایت را یکی‌یکی دربیاوری، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "اگر پارتنرت بخواد اسمش را تتو کنی چی کار می‌کنی؟",
+      "propuesta": "اگر یار عاطفی‌ات بخواد اسمش را خال‌کوبی کنی چی کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "اگر اولین بار خانهٔ فامیل پارتنرت بروی و تشناب‌شان را بند کنی، چه کار می‌کنی؟",
+      "propuesta": "اگر اولین بار خانهٔ فامیل یار عاطفی‌ات بروی و تشناب‌شان را بند کنی، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "کدوم قسمت بدن بیشتر روشن‌ت می‌کند؟",
+      "propuesta": "کدام بخش بدن بیشتر از همه از نظر جنسی تحریک‌ات می‌کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "نظرت دربارهٔ تری‌سام چیه؟",
+      "propuesta": "نظرت دربارهٔ رابطهٔ جنسی سه‌نفری چیه؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "برای یک میلیون یورو پارتنرت را ول می‌کنی؟",
+      "propuesta": "برای ۷۲ میلیون افغانی از یار عاطفی‌ات جدا می‌شوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "اگر اکست پورن بسازه، نگاه می‌کنی؟",
+      "propuesta": "اگر یار سابقت پورن بسازه، نگاه می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "اگر فرصت دیت‌کردن با یکی از بازیکن‌ها را داشته باشی، کی را انتخاب می‌کنی؟",
+      "propuesta": "اگر فرصت قرار عاشقانه با یکی از بازیکن‌ها را داشته باشی، کی را انتخاب می‌کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "اگر برای هر کسی که با او لب گرفته‌ای ۱۰۰ افغانی می‌گرفتی، همین حالا چه چیزی می‌توانستی بخری؟",
+      "propuesta": "اگر در ازای هر کسی که با او لب گرفته‌ای ۷۰ افغانی می‌گرفتی، همین حالا چه چیزی می‌توانستی بخری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "برای ۳۰۰ یورو سوسک می‌خوری؟ برای چه مبلغی حاضر می‌شی؟",
+      "propuesta": "برای ۲۲ هزار افغانی سوسک می‌خوری؟ در برابر چه مبلغی حاضر می‌شوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "از سکس مقعدی گیرنده لذت می‌بری؟",
+      "propuesta": "از اینکه هنگام سکس مقعدی چیزی وارد مقعدت شود لذت می‌بری؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "تا حالا با عکس اکست خودارضایی کردی؟",
+      "propuesta": "تا حالا با عکس یار سابقت خودارضایی کردی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "اگر پارتنرت بازیگر پورن باشه اذیت می‌شی؟",
+      "propuesta": "اگر یار عاطفی‌ات بازیگر پورن باشه اذیت می‌شی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "فکر سکس در فضای عمومی روشن‌ت می‌کند؟",
+      "propuesta": "آیا فکر رابطهٔ جنسی در جای عمومی تحریک‌ات می‌کند؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "برای ۵۰ هزار یورو حاضر می‌شی صورت ---- را روی بدنت تتو کنی؟",
+      "propuesta": "برای سه میلیون و ششصد هزار افغانی حاضر می‌شوی چهرهٔ ---- را روی بدنت خال‌کوبی کنی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "برای ۵۰۰ یورو حاضر می‌شی منی یک غریبه را قورت بدی؟ برای چه مبلغی حاضر می‌شی؟",
+      "propuesta": "برای ۳۶ هزار افغانی حاضر می‌شوی منی یک غریبه را قورت بدهی؟ برای چه مبلغی حاضر می‌شوی؟"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "با پارتنر یکی از دوست‌هات سکس می‌کنی؟",
+      "propuesta": "با یار عاطفی یکی از دوست‌هات سکس می‌کنی؟"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
