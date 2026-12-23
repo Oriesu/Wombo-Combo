@@ -89,14 +89,168 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "e32758b303fea166cd403c6f2ef7ce9f354e5e2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Felváltva mondjatok hagyományos ételeket a magyar nyelvterületről.",
+      "propuesta": "Felváltva mondjatok híres ételeket különböző országokból."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Felváltva mondjatok a részegség vagy másnaposság tüneteit.",
+      "propuesta": "Felváltva mondjátok a részegség vagy másnaposság tüneteit."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Felváltva mondjatok ismert focistákat a régióból.",
+      "propuesta": "Felváltva mondjatok ismert focistákat különböző országokból."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Felváltva mondjatok Simpson család-szereplőket.",
+      "propuesta": "Felváltva mondjatok szereplőket a Simpson családból."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Felváltva mondjatok szinonimákat vagy kifejezéseket arra, hogy „inni”.",
+      "propuesta": "Felváltva mondjatok más kifejezéseket arra, hogy „inni”. A szleng is számít."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Idézd fel az előző 3 kör kérdéseit, mondatait vagy feladatait.",
+      "propuesta": "Idézd fel az előző 3 játékosforduló kérdéseit, mondatait vagy feladatait."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Mondj 3 hatalmas dolgot, ami már befért a szádba.",
+      "propuesta": "Mondj 3 hatalmas dolgot, ami már befért abba a kis szádba."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Mondj 3 dolgot, ami kamuabb egy instagramos telefonnyereménynél.",
+      "propuesta": "Mondj 3 dolgot, ami kamubb egy ingyen telefont ígérő Instagram-nyereményjátéknál."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Mondj 3 okot, amiért jobb szinglinek lenni.",
+      "propuesta": "Mondj 3 okot, amiért jobb egyedülállónak lenni."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Mondj 3 dolgot, amit szexshopban vennél.",
+      "propuesta": "Mondj 3 dolgot, amit egy erotikus boltban vennél."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Mondj 3 dolgot, amit nem mondanál a párodnak szex közben.",
+      "propuesta": "Mondj 3 dolgot, amit soha nem mondanál a párodnak szex közben."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "Mondj 3 dolgot, amit el tudnál rejteni a fenekedben.",
+      "propuesta": "Mondj 3 dolgot, amit el tudnál rejteni a végbélnyílásodban."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Mondj 3 dolgot, ami Ouija-táblázás közben történhet.",
+      "propuesta": "Mondj 3 dolgot, ami egy Ouija-tábla használata közben történhet."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Mondj 3 dolgot, ami félremehet egy szexuális témájú élő közvetítésben.",
+      "propuesta": "Mondj 3 dolgot, ami félremehet egy szexuális fantáziákról szóló élő közvetítésben."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Mondj 3 dolgot, ami elbizonytalaníthat a szexualitásodban.",
+      "propuesta": "Mondj 3 dolgot, amitől megkérdőjeleznéd a szexuális irányultságodat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Mondj 3 módot, ahogy leráznál valakit.",
+      "propuesta": "Mondj 3 módot, ahogy folyton hitegetnél valakit."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Mondj 3 módot, ahogy virálissá válnál.",
+      "propuesta": "Mondj 3 módot, ahogy felkaphatna az internet."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Mondj 3 jelet, amiből felismerhető egy srác, aki csak a szex kedvéért játszik szerelmest, vagy egy nőcsábász.",
+      "propuesta": "Mondj 3 módot, ahogy felismernél egy nőcsábász srácot, aki mindenkire ráhajt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Mondj 3 módot, ahogy ideiglenesen betömnél egy lyukat a szélvédőn.",
+      "propuesta": "Mondj 3 módot, ahogy betömnél egy lyukat a szélvédőn."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Mondj 3 mondatot, amitől olyan boldog lennél, mint attól, hogy „ezt most én állom”.",
+      "propuesta": "Mondj 3 mondatot, amitől olyan boldog lennél, mint attól, hogy „a ház állja”."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    100
   ]
 }
 <!-- AUDIT-END -->
