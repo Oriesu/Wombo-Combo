@@ -112,7 +112,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          124
+          251
         ]
       ]
     },
@@ -461,12 +461,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 121,
       "original": "Send a message proposing sex to the third person in your WhatsApp list",
       "propuesta": "Send a message proposing sex to the third person in your WhatsApp chat list"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Act out a scene from a movie. The others must guess which one",
+      "propuesta": "Act out a scene from a film. The others must guess which one"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Act out a famous movie. The first person to guess it chooses the next movie",
+      "propuesta": "Act out a famous film. The first person to guess it chooses the next film"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Call the first contact whose name starts with M, except Mom, and sing 'Happy Birthday'. If you do it, choose someone to sing another song",
+      "propuesta": "Call the first contact whose name starts with M (Mum doesn't count) and sing 'Happy Birthday'. If you do it, choose someone to sing another song"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Stick your butt out for 30 seconds while the group votes on whether you have a great butt",
+      "propuesta": "Stick your arse out for 30 seconds while the group votes on whether you have a great arse"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Take your shirt off for one turn",
+      "propuesta": "Take your shirt off until your next turn"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "End every sentence with 'bro' for one round",
+      "propuesta": "End every sentence with 'mate' for one round"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Suck it: do #### burpees",
+      "propuesta": "Suck it up: do #### burpees"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    125
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
