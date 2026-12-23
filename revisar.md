@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          499
+          599
         ]
       ]
     },
@@ -2822,12 +2822,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 495,
       "original": "מעולם לא היה לי bad trip רציני מגראס",
       "propuesta": "מעולם לא הייתי כל כך מסטול/ה מגראס שהרגשתי ממש רע"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "מעולם לא היה לי שכן שהכרתי אותו בצורה מושלמת לפי הרעשים שלו אבל לא בשמו.",
+      "propuesta": "מעולם לא היה לי שכן שהכרתי את הרעשים שלו טוב יותר מאשר את שמו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "מעולם לא היה לי ויכוח על חיים משותפים מי צריך להוציא את האשפה.",
+      "propuesta": "מעולם לא רבתי עם מישהו שגרתי איתו על מי צריך להוציא את הזבל"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "מעולם לא הייתה לי להקה משלי",
+      "propuesta": "מעולם לא הייתי חבר/ה בלהקה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "מעולם לא הייתה לי אפליקציית היכרויות בטלפון",
+      "propuesta": "מעולם לא השתמשתי בטינדר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "מעולם לא השתמשתי בממריץ דגדגן",
+      "propuesta": "מעולם לא השתמשתי בצעצוע מין שיונק את הדגדגן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "מעולם לא השתמשתי בתמונה ישנה כי בימינו זה יצא גרוע יותר.",
+      "propuesta": "מעולם לא השתמשתי בתמונה ישנה כי נראיתי פחות טוב בתמונות חדשות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "מעולם לא השתמשתי בשרוכים כתירוץ לא לזוז כל היום.",
+      "propuesta": "מעולם לא השתמשתי בשרירים תפוסים כתירוץ לא לזוז כל היום"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "מעולם לא השתמשתי במילה שמשמעותה לא הייתה ברורה לגמרי בניסיון להיראות אינטליגנטי יותר.",
+      "propuesta": "מעולם לא השתמשתי במילה שלא לגמרי הבנתי כדי להישמע חכם/ה יותר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "מעולם לא ראיתי אחד ההורים שלי מסטול/ה",
+      "propuesta": "מעולם לא ראיתי את אחד ההורים שלי מסטול/ה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "מעולם לא ראיתי משהו שלא דומה לזה שנקרא בשם של מאכל מסורתי וחשבתי שזה צריך להיות פשע.",
+      "propuesta": "מעולם לא ראיתי משהו שמציגים בתור מאכל מסורתי וחשבתי שזה צריך להיחשב לפשע"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "מעולם לא ראיתי את Titanic",
+      "propuesta": "מעולם לא ראיתי את הסרט טיטניק"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "מעולם לא גם הקאתי וגם השתנתי על חבר/ה",
+      "propuesta": "מעולם לא הקאתי או השתנתי על מישהו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "בחיים לא אתנשק עם לשון עם השחקן שמשמאלי",
+      "propuesta": "בחיים לא אתמזמז עם השחקן שמשמאלי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "מעולם לא ארגנתי הכול כדי לחבר חבר/ה לסטוץ עם מישהו",
+      "propuesta": "מעולם לא עזרתי לחבר/ה למצוא מישהו להתמזמז איתו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "מעולם לא סיפרתי לילד את האמת על סנטה, פיית השיניים או משהו דומה",
+      "propuesta": "מעולם לא גיליתי לילד את האמת על פיית השיניים או דמות דומה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "מעולם לא גנבתי לחבר/ה את הסטוץ",
+      "propuesta": "מעולם לא גנבתי לחבר/ה מישהו שהוא/היא ניסה/תה להתחיל איתו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "מעולם לא עשיתי סקס כשאנשים אחרים היו ממש קרובים",
+      "propuesta": "מעולם לא עשיתי סקס כשאנשים אחרים היו ממש קרובים (גם החתול נחשב)"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "מעולם לא עשיתי סקס עם מישהו שהכרתי באפליקציית היכרויות",
+      "propuesta": "מעולם לא עשיתי סקס עם מישהו שהכרתי בטינדר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "מעולם לא שמרתי לעצמי משהו ששאלתי ממישהו כאילו הוא שלי",
+      "propuesta": "מעולם לא שמרתי לעצמי משהו שמישהו השאיל לי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "מעולם לא התחרטתי על הודעה ששלחתי היום. להניח את הטלפון ולהפסיק לעשות שטויות",
+      "propuesta": "מעולם לא התחרטתי על הודעה ששלחתי היום. תניח/י את הטלפון ותפסיק/י לעשות שטויות"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    500
+    600
   ]
 }
 <!-- AUDIT-END -->
