@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          239
+          299
         ]
       ]
     },
@@ -3401,12 +3401,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "ຂ້ອຍບໍ່ເຄີຍ ເຊັກສາມຄົນ.",
       "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີເຊັກສາມຄົນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຮັດລາຍຊື່ທຸກຄົນທີ່ເຄີຍ ມີຫຍັງກັນ ດ້ວຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເຮັດລາຍຊື່ຄົນທຸກຄົນທີ່ເຄີຍກອດຈູບນຳ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປຮຽນທັງທີ່ ເມົາຢາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປຮຽນທັງທີ່ເມົາກັນຊາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປຮຽນພຽງເພາະມີເຊັກຊື່",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປຮຽນພຽງເພາະອາຈານຈະກວດລາຍຊື່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປ ກາຊີໂນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປກາຊີໂນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປ ຄລັບເຕັ້ນຖອດເສື້ອ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປຄລັບເຕັ້ນເປື້ອງຜ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຂົ້າສອບໂດຍເພິ່ງພຣະເຈົ້າຫຼາຍກວ່າຄວາມຮູ້ຂອງຕົນເອງ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເຂົ້າສອບໂດຍຫວັງເພິ່ງໂຊກຫຼາຍກວ່າຄວາມຮູ້ຂອງຕົນເອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປ ໂຮງແຮມ ພຽງເພື່ອມີເຊັກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປໂຮງແຮມພຽງເພື່ອມີເຊັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປຫ້ອງນ້ຳຕອນບິນມາ ເພື່ອໃຫ້ຄົນອື່ນຈ່າຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປຫ້ອງນ້ຳຕອນຮອດເວລາຈ່າຍເງິນເພື່ອໃຫ້ຄົນອື່ນຈ່າຍແທນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "ຂ້ອຍບໍ່ເຄີຍພະຍາຍາມ ມີຫຍັງກັນ ກັບຄົນດັງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍລອງຈີບຄົນດັງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "ຂ້ອຍບໍ່ເຄີຍພະຍາຍາມເຮັດໃຫ້ໝູ່ ມີອາລົມທາງເພດ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍພະຍາຍາມເຮັດໃຫ້ໝູ່ມີອາລົມທາງເພດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "ຂ້ອຍບໍ່ເຄີຍລອງ ຮ່ວມເພດທາງຮູທະວານ ແລ້ວຈົບບໍ່ງາມ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍລອງມີເຊັກທາງກົ້ນແລ້ວຈົບບໍ່ດີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຫຼິ້ນເກມທ້າທາຍທາງເພດແບບສົກກະປົກທີ່ໃຊ້ອາຫານ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຫຼິ້ນເກມຄຸກກີ້ທີ່ໃຫ້ແຕ່ລະຄົນຫຼັ່ງນ້ຳອະສຸຈິໃສ່ຄຸກກີ້ແລະຄົນສຸດທ້າຍຕ້ອງກິນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຫຼິ້ນ ວິດີໂອ ເກມ ເກມດຽວເກີນ 500 ຊົ່ວໂມງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຫຼິ້ນເກມດຽວເກີນ 500 ຊົ່ວໂມງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບໃຜພຽງເພື່ອໃຫ້ອີກຄົນຫຶງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈີບໃຜພຽງເພື່ອໃຫ້ອີກຄົນຫຶງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບໃຜຕອນຂ້ອຍມີຄູ່ຮັກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈີບໃຜຕອນທີ່ຕົນເອງມີແຟນແລ້ວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບ ບາເທນເດີ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈີບຄົນເສີບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຈີບ ກັບໃຜ ອອນລາຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈີບໃຜທາງອອນລາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໂທຫາສາຍ ເຊັກທາງໂທລະສັບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໂທຫາເບີບໍລິການລົມເລື່ອງເຊັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "ຂ້ອຍບໍ່ເຄີຍສົ່ງ ຂໍ້ຄວາມສຽງ ຕອນກຳລັງຍ່ຽວ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍສົ່ງຂໍ້ຄວາມສຽງຕອນກຳລັງຍ່ຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຊ່ວຍຕົວເອງ ໃຫ້ໃຜດ້ວຍຕີນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໃຊ້ຕີນຊ່ວຍໃຫ້ໃຜເຖິງຈຸດສຸດຍອດ."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    240
+    300
   ]
 }
 <!-- AUDIT-END -->
