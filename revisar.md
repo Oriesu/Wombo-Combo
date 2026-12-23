@@ -174,7 +174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1419,12 +1419,33 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 53,
       "original": "Apskati galdu, lecot apkārt tam uz vienas kājas. Ja nesanāk, paliec tā līdz spēles beigām.",
       "propuesta": "Aplec apkārt galdam uz vienas kājas. Ja nesanāk, paliec tā līdz spēles beigām."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Izaicini ----: kliedziet “ČAAAAAU!” tik ilgi, cik spējat. Kurš pirmais apklust, zaudē.",
+      "propuesta": "Izaicini ----: velciet «ČAAAAAU!» tik ilgi, cik spējat. Kurš pirmais apklust, zaudē."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Uzzīmē pēc iespējas reālistiskāku dzimumlocekli.",
+      "propuesta": "Uzzīmē pēc iespējas reālistiskāku krānu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Vienu kārtu komentē visu, kas notiek.",
+      "propuesta": "Vienu kārtu esi spēles komentētājs: komentē visu, kas notiek."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
