@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          99
+          149
         ]
       ]
     },
@@ -2045,12 +2045,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 89,
       "original": "2 raundus tu ir priešais sėdintis žaidėjas atliekate abu iššūkius.",
       "propuesta": "2 raundus tu ir priešais sėdintis žaidėjas turite kartu atlikti visas abiem tekusias užduotis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Vieną raundą kaskart, kai ateina tavo eilė, sakyk „Aš myliu seksą“.",
+      "propuesta": "Vieną raundą kaskart, kai ateina tavo eilė, sakyk „Dievinu seksą“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Grupė pasirenka, kam parašysi „Gal susitinkam?“.",
+      "propuesta": "Grupė pasirenka, kam privačia žinute parašysi „Gal susitinkam?“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Grupė išrenka nuotrauką tavo istorijai. Palik ją iki žaidimo pabaigos.",
+      "propuesta": "Grupė išrenka nuotrauką tavo story. Palik ją iki žaidimo pabaigos."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Išrink du žmones trijų žmonių bučiniui.",
+      "propuesta": "Išsirink du žmones, su kuriais pasibučiuosi trise."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Tam, ką pasirinks ----, parašyk „Man atrodo, šiąnakt bus seksas trise“ ir tada „Oi, ne tam žmogui“.",
+      "propuesta": "Tam, ką pasirinks ----, nusiųsk žinutę „Man atrodo, šiąnakt bus seksas trise“ ir tada antrą žinutę „Oi, ne tam žmogui“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Parašyk eks: „Turiu chlamidiją“.",
+      "propuesta": "Parašyk eks: „Sergu chlamidioze“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Padaryk #### burpee.",
+      "propuesta": "Padaryk #### burpees."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Susiporuok su pasirinktu žaidėju. Vieną raundą kartu vykdykite visas jums tenkančias užduotis.",
+      "propuesta": "Susiburk į komandą su pasirinktu žaidėju. Vieną raundą kartu vykdykite visas jums tenkančias užduotis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Be rankų pantomima parodyk 3 būdus pasikasyti užpakalį.",
+      "propuesta": "Pantomima parodyk 3 būdus pasikasyti užpakalį nenaudojant rankų."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Susiremk rankomis su žaidėju, kurio vardas ----. Laimėtojas išrenka dainą, kurią pralaimėtojas turi niūniuoti.",
+      "propuesta": "Išbandykite rankų lenkimą: tu ir ----. Laimėtojas išrenka dainą, kurią pralaimėtojas turi niūniuoti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Surenk laisvojo stiliaus repo dvikovą su žaidėju, kurio vardas ----.",
+      "propuesta": "Surenk freestyle repo dvikovą su žaidėju, kurio vardas ----."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    100
+    150
   ]
 }
 <!-- AUDIT-END -->
