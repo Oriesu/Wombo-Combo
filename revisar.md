@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          84
+          169
         ]
       ]
     },
@@ -3055,12 +3055,362 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 80,
       "original": "કોઈ ખેલાડી સાથે ખરાબ જોકની હરીફાઈ કર. જે પહેલાં હસે એ હારે",
       "propuesta": "કોઈ ખેલાડી સાથે ખરાબ મજાકોની હરીફાઈ કર. જે પહેલાં હસે એ હારે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "શક્ય તેટલું વાસ્તવિક દેખાતું લિંગ દોર",
+      "propuesta": "શક્ય તેટલું વાસ્તવિક દેખાતું શિશ્ન દોર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "ફોન જોયા વગર ભારત સિવાય કોઈ એશિયાઈ દેશની રાજધાની કહો",
+      "propuesta": "ફોન જોયા વગર કિર્ગિઝસ્તાનની રાજધાનીનું નામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "આગલા 2 રાઉન્ડ તું અને સામેનો ખેલાડી એકબીજાના ચેલેન્જ પણ કરશો",
+      "propuesta": "આગલા 2 રાઉન્ડ સુધી તું અને સામેનો ખેલાડી બંનેને મળેલા બંને પડકારો કરશો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "20 સેકન્ડ સુધી બાકીના લોકો તારા પર વસ્તુઓ ફેંકી અને હળવું માર કરી શકે. ભાગી શકે, બચાવ કે છુપાવ નહીં",
+      "propuesta": "20 સેકન્ડ સુધી બાકીના લોકો તારા પર વસ્તુઓ ફેંકી શકે અને તને મારી શકે. તું ભાગી શકે છે પણ સામો માર કે સંતાઈ જવાનું નહીં"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "એક રાઉન્ડ તું અને ---- સતત એકબીજાને હગ કર્યા રાખો",
+      "propuesta": "એક રાઉન્ડ સુધી તું અને ---- એકબીજાને ભેટીને રહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "એક રાઉન્ડ તું ગેમ વર્ણનકાર છે: જે થઈ રહ્યું છે બધું વર્ણન કર",
+      "propuesta": "એક રાઉન્ડ સુધી તું રમતનો વર્ણનકાર છે: જે કંઈ થઈ રહ્યું છે એ બધું વર્ણવ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "એક રાઉન્ડ તું T-Rex છે. કોણીઓ શરીરથી દૂર ન કર",
+      "propuesta": "એક રાઉન્ડ સુધી તું ટી-રેક્સ ડાયનાસોર છે. કોણીઓ શરીરથી દૂર ન કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "એક રાઉન્ડ પોતાની સૌથી સેક્સી અવાજમાં બોલ",
+      "propuesta": "એક રાઉન્ડ સુધી પોતાના સૌથી કામુક અવાજમાં બોલ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "એક રાઉન્ડ દરેક વાક્ય «અને આ બધાને ખબર છે» પર પૂરું કર",
+      "propuesta": "એક રાઉન્ડ સુધી દરેક વાક્ય «અને આ તો મંગળ ગ્રહના લોકોને પણ ખબર છે» કહીને પૂરું કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "એક રાઉન્ડ જમણી બાજુનો ખેલાડી તને મળતી દરેક ચેલેન્જ જોરથી વાંચે",
+      "propuesta": "એક રાઉન્ડ સુધી જમણી બાજુનો ખેલાડી તને મળતા બધા પડકારો જોરથી વાંચે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "ગ્રુપ નક્કી કરશે તું કોને કિસ કરશે",
+      "propuesta": "જૂથ નક્કી કરશે તું કોને ચુંબન કરીશ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "ગ્રુપ નક્કી કરે કોને પ્રાઇવેટ મેસેજમાં «ક્યારે મળીએ છીએ?» મોકલવું",
+      "propuesta": "જૂથ નક્કી કરે કોને ખાનગી સંદેશામાં «મળવું છે?» મોકલવું"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "ગ્રુપ તારી સ્ટોરી માટે ફોટો પસંદ કરે. ગેમ પૂરી થાય ત્યાં સુધી તેને રાખ",
+      "propuesta": "જૂથ તારી સ્ટોરી માટે ફોટો પસંદ કરે. રમત પૂરી થાય ત્યાં સુધી તેને રાખ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "ગ્રુપ તારા માટે સરપ્રાઇઝ ખાવાની વસ્તુ બનાવે. આંખો બંધ કરીને તેની સુગંધ પરથી તે શું છે એ ઓળખવાનો પ્રયત્ન કર",
+      "propuesta": "જૂથ તારા માટે અણધારી ખાદ્ય વસ્તુ બનાવે. આંખો બંધ કરીને તેની સુગંધ પરથી તે શું છે એ ઓળખવાનો પ્રયત્ન કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "બાકીના લોકો તને ઇરોટિક ઉપનામ આપે. હવેથી બધાએ તને એ જ નામથી બોલાવવું",
+      "propuesta": "બાકીના લોકો તને કામુક ઉપનામ આપે. હવેથી બધાએ તને એ જ નામથી બોલાવવું"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "ત્રણ જણાના કિસ માટે બે લોકોને પસંદ કર",
+      "propuesta": "ત્રણ જણ સાથેના ચુંબન માટે બે લોકોને પસંદ કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "બે લોકોને પસંદ કર જેમણે એકબીજાને કિસ કરવાનું છે",
+      "propuesta": "એવા બે લોકોને પસંદ કર જેમણે એકબીજાને ચુંબન કરવાનું છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "કોઈ ખેલાડી પસંદ કર જે આગળના 2 રાઉન્ડ તારી જગ્યાએ ચેલેન્જ કરશે",
+      "propuesta": "કોઈ ખેલાડી પસંદ કર જે આગલા 2 રાઉન્ડ સુધી તારી જગ્યાએ પડકારો પૂરા કરશે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "ગૅલેરીની છેલ્લી 3 ફોટા બતાવ",
+      "propuesta": "ગૅલેરીના છેલ્લા 3 ફોટા બતાવ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "પોતાનું અન્ડરવેર બતાવ",
+      "propuesta": "પોતાનાં અંદરનાં કપડાં બતાવ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "---- જેને પસંદ કરે એને પહેલાં «લાગે છે આજે થ્રીસમ થવાનો છે» અને પછી «ઓહ, ખોટા માણસને મોકલી દીધું» મોકલ",
+      "propuesta": "---- જેને પસંદ કરે એને પહેલાં «લાગે છે આજે ત્રણ જણ સાથે સેક્સ થવાનો છે» અને પછી «અરે, ખોટી વ્યક્તિને મોકલી દીધું» લખીને મોકલ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "પોતાના WhatsAppના ત્રીજા સંપર્કને સેક્સનું પ્રસ્તાવ મોકલ",
+      "propuesta": "તારી વૉટ્સએપ વાતચીતની યાદીમાં ત્રીજી વ્યક્તિને સેક્સ કરવાનો પ્રસ્તાવ મોકલ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "બાકીના લોકોએ પસંદ કરેલા ખાનગી સોશિયલ મીડિયા અકાઉન્ટને ફૉલો રિક્વેસ્ટ મોકલ. ગેમ પૂરી થાય એ પહેલાં સ્વીકાર થાય તો કોઈને નકલ કરવા પસંદ કર",
+      "propuesta": "બાકીના લોકોએ પસંદ કરેલા ઇન્સ્ટાગ્રામના ખાનગી ખાતાને અનુસરવાની વિનંતી મોકલ. રમત પૂરી થાય એ પહેલાં એ સ્વીકારી લે તો કોઈને નકલ કરવા પસંદ કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "એક્સને સેલ્ફી મોકલ",
+      "propuesta": "ભૂતપૂર્વ પ્રેમીને પોતાનો ફોટો મોકલ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "ગ્રુપમાં કોઈને પસંદ કર અને પોતાની લગ્નનો અભિનય કર",
+      "propuesta": "જૂથમાં કોઈને પસંદ કર અને બંને જણ પોતાના લગ્નનો અભિનય કરો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "એક્સને લખ: «મને chlamydia છે»",
+      "propuesta": "ભૂતપૂર્વ પ્રેમીને લખ: «મને ક્લેમિડિયા છે»"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "ઓર્ગેઝમ અભિનય કર",
+      "propuesta": "જાતીય પરાકાષ્ઠાનો અભિનય કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "બોટલ અથવા એવી વસ્તુ સ્પિન કર અને જેના પર અટકે એને કિસ કર",
+      "propuesta": "બોટલ અથવા એવી જ વસ્તુને ફેરવ અને જેની તરફ એનું મોઢું અટકે એને ચુંબન કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "પોતાના આગલા વારા પહેલાં ક્યારેય પણ «GRENADE!» ચીસ પાડ. સૌથી છેલ્લો જે માથું ઢાંકે એ હારે",
+      "propuesta": "પોતાના આગલા વારા પહેલાં ગમે ત્યારે «ગ્રેનેડ!»ની ચીસ પાડ. સૌથી છેલ્લે માથું ઢાંકનાર હારે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "#### burpees કર",
+      "propuesta": "#### બર્પી કસરતો કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "નીચે પડેલા ખેલાડી ઉપર 5 પુશ-અપ્સ કર. દર વખત નીચે જતાં એને કિસ કર",
+      "propuesta": "બીજા ખેલાડીને તારી નીચે સુવડાવીને 5 પુશ-અપ કર. દર વખતે નીચે જાય ત્યારે એને ચુંબન કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "બાકીના લોકો જે ચેલેન્જ આપે એ કર",
+      "propuesta": "બાકીના લોકો જે પડકાર આપે એ પૂરો કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "તારી પસંદના ખેલાડી સાથે જોડી બનાવ. એક રાઉન્ડ તમને મળતી ચેલેન્જ સાથે મળીને કરો",
+      "propuesta": "તારી પસંદના ખેલાડી સાથે જોડી બનાવ. એક રાઉન્ડ સુધી તમને મળેલા પડકારો સાથે મળીને કરો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "હાથ વગર પાછળનો ભાગ ખંજવાળવાની 3 રીત અભિનય કર",
+      "propuesta": "હાથ વાપર્યા વિના નિતંબ ખંજવાળવાની 3 રીતનો અભિનય કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "ડાબી બાજુવાળા સાથે રોક-પેપર-સિઝર્સ રમ. હારનાર વિજેતાની પસંદની નકલ કરે",
+      "propuesta": "ડાબી બાજુવાળા સાથે પથ્થર-કાગળ-કાતર રમ. હારનાર વિજેતાની પસંદની નકલ કરે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "twerk કર!",
+      "propuesta": "નિતંબ હલાવીને ટ્વર્ક નાચ કર!"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "---- સાથે આર્મ રેસલિંગ કર. વિજેતા હારનારને ગણગણવાનું ગીત પસંદ કરે",
+      "propuesta": "---- સાથે પંજો લડાવ. વિજેતા હારનાર માટે ગણગણવાનું ગીત પસંદ કરે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "---- સાથે freestyle રૅપ બૅટલ કર",
+      "propuesta": "---- સાથે તાત્કાલિક રૅપ રચવાની હરીફાઈ કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "પહેલી મળેલી વસ્તુ પર 10 સેકન્ડ masturbation અભિનય કર",
+      "propuesta": "પહેલી મળેલી વસ્તુનું હસ્તમૈથુન કરવાનો 10 સેકન્ડ અભિનય કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "માથા પર વસ્તુનું સંતુલન જાળવીને એક સ્ક્વૉટ કર",
+      "propuesta": "માથા પર કોઈ વસ્તુનું સંતુલન જાળવીને એક ઊઠકબેઠક કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 153,
+      "original": "દરેક ખેલાડી સાથે ફોટો લઈ",
+      "propuesta": "દરેક ખેલાડી સાથે ફોટો લે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "ડબલ ચિન સેલ્ફી લઈને ક્રશને મોકલ",
+      "propuesta": "બેવડી દાઢી દેખાય એવો પોતાનો ફોટો લઈને તને ગમતી વ્યક્તિને મોકલ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "દરેક ખેલાડીની શ્વાસની વાસ કર અને સૌથી ખરાબ કોની છે કહો",
+      "propuesta": "દરેક ખેલાડીનો શ્વાસ સૂંઘ અને સૌથી ખરાબ વાસ કોની છે એ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "બિલાડી બન અને પોતાની પસંદના માણસને તને પેટ કરવા દે",
+      "propuesta": "બિલાડીનો અભિનય કર અને તું પસંદ કરે એ માલિકને તને પંપાળવા દે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "ઝોમ્બી અભિનય કર",
+      "propuesta": "ઝોમ્બીનો અભિનય કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "મરઘી અભિનય કર",
+      "propuesta": "મરઘીનો અભિનય કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "પોતાના પાછળના ભાગે થપ્પડ મારીને ગીતનો તાલ વગાડ જ્યાં સુધી કોઈ ઓળખી ન જાય",
+      "propuesta": "પોતાના નિતંબ પર થપ્પડ મારીને કોઈ ગીતનો તાલ વગાડ જ્યાં સુધી કોઈ એ ગીત ઓળખી ન લે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "જમણી બાજુનો જે પ્રાણી પસંદ કરે તેની અભિનય કર",
+      "propuesta": "જમણી બાજુનો ખેલાડી જે પ્રાણી પસંદ કરે તેનો અભિનય કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "જર્મન ઢબે ઓર્ગેઝમ અભિનય કર",
+      "propuesta": "જર્મન ભાષામાં જાતીય પરાકાષ્ઠાનો અભિનય કર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "10 સેકન્ડ freestyle રૅપ કર",
+      "propuesta": "10 સેકન્ડ સુધી તાત્કાલિક રૅપ રચીને ગા"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    85
+    170
   ]
 }
 <!-- AUDIT-END -->
