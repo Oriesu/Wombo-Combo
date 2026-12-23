@@ -152,6 +152,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1248,12 +1254,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Порно жок дүйнөдө жашайсыңбы же жылына бир жолу Purge болгон дүйнөдөбү?",
       "propuesta": "Порно жок дүйнөдө жашайсыңбы же жылына бир жолу «Сот түнү» тасмасындагыдай кылмышка тыюу жок дүйнөдөбү?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Кимди көбүнчө сталк кыласың?",
+      "propuesta": "Соцтармактан кимдин баракчасын көп жашыруун карайсың?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Эротикалык түш көрдүң беле? Айтып бер",
+      "propuesta": "Түшүңдө оргазм болуп көрдүң беле? Айтып бер"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Акыркы сексуалдык мамилең кандай болду?",
+      "propuesta": "Акыркы убактардагы сексиң кандай болуп жатат?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Эң жакшы көргөн коктейлиң кайсы?",
+      "propuesta": "Эң жакшы көргөн алкоголдук коктейлиң кайсы?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Эң жаман дейтиң кайсы болду? Эмне үчүн?",
+      "propuesta": "Эң жаман сүйүү жолугушууң кайсы болду? Эмне үчүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Сиз акыркы жолу качан мастурбация кылдыңыз?",
+      "propuesta": "Акыркы жолу качан мастурбация кылдың?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Эксиңдин соцтармагын карабай койгонуңа канча болду?",
+      "propuesta": "Мурунку сүйүктүүңдүн соцтармагын карабай койгонуңа канча болду?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
