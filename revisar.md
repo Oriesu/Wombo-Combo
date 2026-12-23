@@ -81,7 +81,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          69
+          139
         ]
       ]
     },
@@ -395,12 +395,383 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 68,
       "original": "ཁ་གི་འཁྲིག་སྤྱོད་ཁ་གཞན་འགྱོ་བ་མེན་པའི་ཁ་གསལ་གསུམ་སླབ།",
       "propuesta": "ཁ་གི་འཁྲིག་སྤྱོད་འབད་མི་འདི་རང་གི་དགའ་རོགས་ལུ་སྙིང་མེདཔ་མེན་ཟེར་སླབ་ནིའི་ཁ་གཏམ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "འཁྲིག་སྤྱོད fetish གསུམ་སླབ།",
+      "propuesta": "འཁྲིག་འདོད་སྐྱེ་བཅུག་མི་དམིགས་བསལ་གྱི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "ཐིམ་ཕུག་ནང་100 km གི་འགྲུལ་འགག་བཟོ་ཐབས་གསུམ་སླབ།",
+      "propuesta": "ཐིམ་ཕུག་གི་ལམ་གུ་སྣུམ་འཁོར་གྱི་འགྲུལ་འགག་སྦོམ་ཅིག་བཟོ་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "zipper ཕྱེ་ནུག་ཟེར་སླབ་ཐབས་གསུམ་སླབ།",
+      "propuesta": "དོརམ་གྱི་མདུན་ཁའི་ཁ་ཕྱེ་ནུག་ཟེར་སླབ་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "ex གུ་རྟགས་བཞག་ཐབས་གསུམ་སླབ།",
+      "propuesta": "དགའ་རོགས་ཧེ་མམ་གྱི་སེམས་ཁར་རྟགས་བཞག་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ཁ་ཙ་མཚན་མོའི hookup ཁྱིམ་ལས་བཏོན་ཐབས་གསུམ་སླབ།",
+      "propuesta": "ཁ་ཙ་མཚན་མོ་རང་དང་ཉལ་མི་ཁྱིམ་ལས་བཏོན་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "viral འགྱོ་ཐབས་གསུམ་སླབ།",
+      "propuesta": "ཡོངས་འབྲེལ་ཐོག་སྐད་གྲགས་མགྱོགས་པར་ཐོབ་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "nightclub ནང་ཆང་གསང་སྟེ་འབག་ཐབས་གསུམ་སླབ།",
+      "propuesta": "ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ནང་ཆང་གསང་སྟེ་འབག་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "card དང་ལག་དངུལ་མེད་དུས་སྤྲོད་ཐབས་གསུམ་སླབ།",
+      "propuesta": "དངུལ་བྱང་དང་ལག་དངུལ་མེད་དུས་དངུལ་སྤྲོད་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "player ཡང་ན fuckboy ངོ་ཤེས་ཐབས་གསུམ་སླབ།",
+      "propuesta": "བུམོ་མང་རབས་ཅིག་དང་དགའ་བའི་མི་ངོ་ཤེས་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "supermarket ལས་ཅ་ལ་རྐུ་ཐབས་གསུམ་སླབ།",
+      "propuesta": "ཚོང་ཁང་སྦོམ་ཅིག་ལས་ཅ་ལ་རྐུ་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "date གུ ངོ་ཚ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "མི་མང་རབས་ཅིག་དང་དགའ་མི་གིས་སླབ་སྲོལ་ཡོད་པའི་ཚིག་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "date གུ དགོད་བྲོ་བཟོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "«ག་ར་གི་དངུལ་སྤྲོད་ཚར་ཡི་» ཟེར་སླབ་དོ་བཟུམ་དགའ་བཅུག་མི་ཚིག་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "date གུ འདྲོག་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "ལཱ་གི་ངག་རྒྱུགས་དང་འཁྲིག་པའི་རྩེད་ཆས་སྟོན་ནིའི་སྤྲོ་སྟོན་གཉིས་ཆ་ར་ནང་སླབ་ཚུགས་པའི་ཚིག་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "date གུ མ་སླབ་ན་ལེགས་པའི་ཚིག གསུམ་སླབ།",
+      "propuesta": "སྣུམ་འཁོར་ནང་འཁྲིག་པ་འབད་བའི་དཀའ་ངལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "date གུ མ་འབད་ན་ལེགས་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "ཁྲུས་འབད་ཚུགས་པའི་ཁུ་བ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "date གུ རྫུན་སླབ་དགོ་བའི་ཁ་གསལ གསུམ་སླབ།",
+      "propuesta": "འཁྲིག་པ་འབད་ཚུགས་ནིའི་དོན་ལུ་འབད་འོང་བའི་སྨྱོ་ལཱ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "date གུ བྱོག་དགོ་བའི་རྒྱུ་མཚན གསུམ་སླབ།",
+      "propuesta": "རང་གི་ཨའི་གིས་མ་མཐོང་པར་མཚན་ཤུབས་སྦ་སའི་ས་གནས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "date གུ ཁྱོད་ལུ་དགའ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "རང་གིས་སྐྱུག་མྱོང་བའི་ས་གནས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "date གུ ཁྱོད་ལུ་ཁྲོ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "ད་རེས་མཚན་མོ་རང་གི་ཕོ་མཚན་བཙུགས་ནིའི་ས་གནས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "date གུ གསང་དགོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "རང་གི་མཚན་མ་སྤྱོད་སའི་ས་གནས་ཧ་ལས་སི་སི་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "date གུ མི་གཞན་ལུ་སླབ་ཚུགས་པའི་ཁ་གསལ གསུམ་སླབ།",
+      "propuesta": "ཁ་གིས་ཕོ་མཚན་འཇིབ་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "date གུ མི་གཞན་གྱིས་འབད་སྲིད་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "དྲོ་པ་ཕོ་མཚན་ལོང་མི་མར་ཕབ་ཐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "date གུ ཁྱོད་ཀྱིས་ཚོད་བལྟ་དགོ་མནོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "སློབ་དཔོན་གྱི་གོམས་གཤིས་ཧ་ལས་སི་སི་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "date གུ འགྱོད་པ་སྐྱེ་སྲིད་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "རང་གིས་མཐོང་མྱོང་བའི་ངོ་མཚར་ཅན་གྱི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "date གུ ཆ་རོགས་ལུ་བྱིན་ཚུགས་པའི་གྲོས་འཆར གསུམ་སླབ།",
+      "propuesta": "«ང་ད་ལྟོ་འཐོན་དོ་» ཟེར་སླབ་མི་བཟུམ་གྱི་རྫུན་སྦོམ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "nightclub ནང ངོ་ཚ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "ཆབ་གསང་ནང་སྤྲོ་བ་ཅན་གྱི་དུས་སྐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "nightclub ནང དགོད་བྲོ་བཟོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "སྐྱ་བསྡམ་བཞག་པ་ཅིན་ལེགས་པའི་དུས་སྐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "nightclub ནང འདྲོག་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "«འབྲུག་རྒྱལ་ལོ་!» ཟེར་སྐད་རྐྱབ་འོང་བའི་དུས་སྐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "nightclub ནང མ་སླབ་ན་ལེགས་པའི་ཚིག གསུམ་སླབ།",
+      "propuesta": "དགའ་མི་དང་འཕྱདཔ་ད་ཁོང་གིས་དངུལ་སྤྲོད་བཅུག་མྱོང་བའི་དུས་སྐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "nightclub ནང མ་འབད་ན་ལེགས་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "མིང་འཛོལ་ནི་རང་མི་ཉན་པའི་དུས་སྐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "nightclub ནང རྫུན་སླབ་དགོ་བའི་ཁ་གསལ གསུམ་སླབ།",
+      "propuesta": "རང་གི་མཚན་མ་སྤྱོད་ནིའི་དུས་སྐབས་ལེགས་ཤོམ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "nightclub ནང བྱོག་དགོ་བའི་རྒྱུ་མཚན གསུམ་སླབ།",
+      "propuesta": "གོ་ལ་མེད་པའི་རང་གི་པར་བཏབ་ནི་ལུ་འཚམས་པའི་དུས་སྐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "nightclub ནང ཁྱོད་ལུ་དགའ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "ཨ་ལུ་སྦེ་སྡོདཔ་ད་ངོ་ཚ་དྲགས་བཅུག་མྱོང་བའི་དུས་སྐབས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "nightclub ནང ཁྱོད་ལུ་ཁྲོ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "རང་གི་མཛུབ་མོ་འཇིབ་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "nightclub ནང གསང་དགོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "དགའ་མི་འཚོལ་ཏེ་ཕྱི་ཁར་འཁྱམས་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "nightclub ནང མི་གཞན་ལུ་སླབ་ཚུགས་པའི་ཁ་གསལ གསུམ་སླབ།",
+      "propuesta": "སྔོན་སྲོལ་ཅ་དངོས་བཤམས་སའི་ཁང་ནང་གཅེར་བུར་སྡོད་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "nightclub ནང མི་གཞན་གྱིས་འབད་སྲིད་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "དཀརཔོ་བཟོ་བའི་དུག་རྫས་འཐུང་ནི་ཟེར་སླབ་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "nightclub ནང ཁྱོད་ཀྱིས་ཚོད་བལྟ་དགོ་མནོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "རང་གི་ཨང་རྒས་དང་མི་མངམ་གཅིག་ཁར་འཁྲིག་པ་འབད་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "nightclub ནང འགྱོད་པ་སྐྱེ་སྲིད་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "རྒྱང་མཐོང་གི་འགྲན་བསྡུར་ནང་འཛུལ་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "nightclub ནང ཆ་རོགས་ལུ་བྱིན་ཚུགས་པའི་གྲོས་འཆར གསུམ་སླབ།",
+      "propuesta": "རྒྱང་མཐོང་གུ་དགའ་རོགས་འཚོལ་བའི་ལས་རིམ་ནང་འཛུལ་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "ལཱ་ཁར ངོ་ཚ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "ལཱ་ནང་ལས་བཏོན་གཏང་བའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "ལཱ་ཁར དགོད་བྲོ་བཟོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "རྐུབ་ཁུང་ནང་ཁྲག་རྩ་སྦོམ་འགྱོ་བའི་ནད་ཐོབ་པའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "ལཱ་ཁར འདྲོག་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "ལོ་85 ལང་མི་རྒསཔོ་ཅིག་དང་དགའ་སྟེ་འཕྱད་ནིའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "ལཱ་ཁར མ་སླབ་ན་ལེགས་པའི་ཚིག གསུམ་སླབ།",
+      "propuesta": "ཤི་མིའི་ཕུང་པོ་བཞག་སའི་ཁང་ནང་ཕོ་མཚན་ལོང་བའི་རྒྱུ་མཚན་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ལཱ་ཁར མ་འབད་ན་ལེགས་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "ཆུ་དུང་བཟོ་མི་སྒུར་སྡོདཔ་ད་མཐོང་བའི་རྐུབ་ཀྱི་གསེབ་ནང་བཙུགས་ཚུགས་པའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "ལཱ་ཁར རྫུན་སླབ་དགོ་བའི་ཁ་གསལ གསུམ་སླབ།",
+      "propuesta": "འཁྲིག་པ་འབད་དུས་སྤྱོད་དགོ་མནོ་བའི་ཅ་ལ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "ལཱ་ཁར བྱོག་དགོ་བའི་རྒྱུ་མཚན གསུམ་སླབ།",
+      "propuesta": "ཡི་གུ་«ག» ལས་འགོ་བཙུགས་མི་རྒྱལ་ཁབ་གསུམ་གྱི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "ལཱ་ཁར ཁྱོད་ལུ་དགའ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "རང་གིས་ཨ་རྟག་ར་འབད་བའི་སྡིག་པ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "ལཱ་ཁར ཁྱོད་ལུ་ཁྲོ་བཅུག་པའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "རང་དང་གཅིག་ཁར་འཁྲིག་པའི་གློག་བརྙན་བཏབ་ནིའི་མི་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "ལཱ་ཁར གསང་དགོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "སྐྱ་བཙུགས་པར་ཐུར་ཀི་ལུ་འགྱོ་དགོ་མི་མི་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "ལཱ་ཁར མི་གཞན་ལུ་སླབ་ཚུགས་པའི་ཁ་གསལ གསུམ་སླབ།",
+      "propuesta": "རང་གིས་ཨ་རྟག་ར་བཟོ་རུང་ཟ་ཆས་མཁས་པ་གིས་མཆིལམ་བཏབ་འོང་བའི་ཟ་ཆས་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "ལཱ་ཁར མི་གཞན་གྱིས་འབད་སྲིད་པའི་ལས གསུམ་སླབ།",
+      "propuesta": "ནམ་ཡང་«ཨིན་» ཟེར་ལན་མ་བྱིན་པའི་དྲི་བ་གསུམ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "ལཱ་ཁར ཁྱོད་ཀྱིས་ཚོད་བལྟ་དགོ་མནོ་བའི་ཅ་ལ གསུམ་སླབ།",
+      "propuesta": "དེ་འཕྲོ་ལས་«བཏུབ་» ཟེར་ལན་བྱིན་འོང་བའི་གྲོས་འཆར་གསུམ་སླབ།"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    70
+    140
   ]
 }
 <!-- AUDIT-END -->
