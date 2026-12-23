@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          419
         ]
       ]
     },
@@ -4717,12 +4717,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 356,
       "original": "Nkyalongelepo nansha dimo: kukwata muntu udi kutala panshi nami",
       "propuesta": "Nkyalongelepo nansha dimo: kukwata muntu udi kutala mabele ami."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Tshivua muanji kutuma tshianza mu mashinyi makuabu to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kulija klaxon ku motoka mukwabo kitatyi i ami wanadi na faute."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 374,
+      "original": "Tshivua muanji kuanji kuelela muntu mukuabu lukonko luvuaye mumanye lukonko luende to, kadi bua kumanya bikalaye muambe bulelela.",
+      "propuesta": "Nkyalongelepo nansha dimo: kutuna kipangujo kyanadi nyukile diandamuna dyakyo enka mwanda wa kumona shi muntu mukwabo ukambepa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Tshivua muanji kufuta makuta ne meji a ne: tshivua mua kumumona kabidi to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kudefisha makuta ne kulanguluka ete nkakayamonapo kabidi."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "Nkyalongelepo nansha dimo: natompile menstruation",
+      "propuesta": "Nkyalongelepo nansha dimo: kumeka mashi a règles."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Tshivua muanji kuakula bua kulama bualu kampanda butekete to, ne mvua muambile muntu kampanda uvuaye mueyemene.",
+      "propuesta": "Nkyalongelepo nansha dimo: kulaya kubomba mwanda wa bufyame ne kupwa kuulondolola ku muntu «wa confiance»."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "Nkyalongelepo nansha dimo: napelisa muntu na cuisine",
+      "propuesta": "Nkyalongelepo nansha dimo: kupelija mudilo mu cuisine."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Tshivua mupueshe tshintu nansha tshimue to, ne mvua anu musue kujadikila bantu bakuabu ne: tshivua tshinyanguke to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kushikisha kintu na mudilo ne kumeka kundimisha bakwabo ete kyadi enka «tosté»."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "Tshivua muanji kuumbusha tshitupa tshia tshintu tshia mufuenkenya to, ne mvua mudie tshitupa tshikuabu.",
+      "propuesta": "Nkyalongelepo nansha dimo: kufumya kitene kya byakudya kidi na moisissure ne kudya byatikala."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Nkyalongelepo nansha dimo: bazwaka ami contenu ya verre na inekenya",
+      "propuesta": "Kepasopelwapo nansha dimo byadi mu gilasi pa mpala yami."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "Tshivua muanji kupeta mukanda wa kudi mbulamatadi to, ne mvua ngela meji ne: mvua muenze bualu bubi kumpala kua kubujula.",
+      "propuesta": "Nkyalongelepo nansha dimo: kukwata mukanda wa administration ne kulanguluka ete nalonga mwanda mubi kumeso kwa kufungula wo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Tshivua muanji kulongolola tshilamba tshia tshilamba tshia tshilamba tshia mâyi panyima pa muntu mukuabu muwujikije to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kubongolola lave-vaisselle kupwa kwa muntu mukwabo kuyitondija «bibi»."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "I have never breathed",
+      "propuesta": "Nkyakwata mpema nansha dimo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Tshivua muanji kuanji kuanji kuanji kuanji kuya kudi munganga to, too ne pavua mubidi wanyi umvuija patoke ne: kuyukila ne bakuabu ki nkudi mua kuenza to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kusenda mafuku a kwenda ku munganga nansha dentiste kufika mubidi wami walombola ete nkabwelela ke."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Tshivua muanji kukonkonona dîna edi misangu isatu kumpala kua kutuma makuta ku telefone bua ditshina dia kufuta muntu undi mumanye to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kutala dijina misunsa 3 kumeso kwa kutuma makuta pa M-Pesa mwanda wa kutyina kutumina muntu wanadi nyukile ke."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Tshivua muanji kusambila kumpala kua kumona mukanda wa mu Bible to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kusambila pampikwa kwikala muntu wa lwitabijo kumeso kwa kutala note ya examen."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Nkyalongelepo nansha dimo: nayiba kintu ya valeur kutabuka 50 dollars",
+      "propuesta": "Nkyalongelepo nansha dimo: kuyiba kintu kya valeur upita 100 000 francs congolais."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    360
+    420
   ]
 }
 <!-- AUDIT-END -->
