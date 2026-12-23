@@ -188,6 +188,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -5021,12 +5051,1625 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 277,
       "original": "Tú og ---- gera eitt modeshow. Tann, sum gongur ringast, ger avbjóðingina, bólkurin velur",
       "propuesta": "Tú og ---- hava eina mótasýning. Tann, sum gongur ringast, ger avbjóðingina, bólkurin velur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, tel til 100 fýra og fýra. Klárar tú tað uttan feil, tapir hitt liðið. Gert tú feil, tapir títt lið umfarðið, og mótstøðuliðið gevur tær eina avbjóðing.",
+      "propuesta": "----, tel til 100 fýra og fýra. Klárar tú tað uttan feil, tapir hitt liðið. Gert tú feil, tapir títt lið umfarið, og mótstøðuliðið gevur tær eina avbjóðing."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, lagnan hjá tær liggur í hondunum á liðnum: drekk 1 sop fyri hvønn rivnaðan ella brotnan fartelefonsskíggja á liðnum",
+      "propuesta": "----, lagnan hjá tær liggur í hondunum á liðnum: drekk 1 sop fyri hvønn brotnan ella rispaðan fartelefonsskíggja á liðnum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, vel ein á tínum liði, sum skal taka eitt skot. Noktar viðkomandi, tapir títt lið umfarðið.",
+      "propuesta": "----, vel ein á tínum liði, sum skal taka eitt shot. Noktar viðkomandi, tapir títt lið umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, um tú og ein liðfelagi bæði vilja kyssast á munnin, vinnur lið tykkara. Velja tit at leypa um avbjóðingina, tapir lið tykkara umfarðið.",
+      "propuesta": "----, um tú og ein liðfelagi bæði vilja kyssast á munnin, vinnur lið tykkara. Velja tit at leypa um avbjóðingina, tapir lið tykkara umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, tú hevur 1 minutt at kanna klæðini hjá mótstøðuliðnum. Far síðani út, meðan tey gera 6 spurningar um tey. Svarar tú rætt upp á 3, vinnur títt lið.",
+      "propuesta": "----, tú hevur 1 minutt at kanna klæðini hjá mótstøðuliðnum. Far síðani út, meðan tey gera 6 spurningar um tey. Svarar tú rætt upp á minst 3, vinnur títt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----, títt lið skal siga stavraðið afturábak, ein bókstav fyri hvønn spælara. Ger onkur feil, tapa tit umfarðið. Koma tit til A, tapir hitt liðið.",
+      "propuesta": "----, títt lið skal siga stavraðið afturábak, ein bókstav fyri hvønn spælara. Ger onkur feil, tapa tit umfarið. Koma tit til A, tapir hitt liðið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "----, títt lið skal vera kvirt í ein minutt. Tosar onkur, tapa tit umfarðið. Tosar eingin, tapir hitt liðið.",
+      "propuesta": "----, títt lið skal vera kvirt í ein minutt. Tosar onkur, tapa tit umfarið. Tosar eingin, tapir hitt liðið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "----, vel ein spælara á hinum liðnum. Við afturlatnum eygum skal spælarin kenna 3 lutir, sum tú gevur honum, bert við at nerta við teir. Fer ein skeivt, tapir hansara lið. Kennir hann allar tríggjar, tapir títt lið.",
+      "propuesta": "----, vel ein spælara á hinum liðnum. Við afturlatnum eygum skal spælarin kenna 3 lutir, sum tú gevur viðkomandi, bert við at nerta við teir. Er nakað svar skeivt, tapir liðið hjá viðkomandi umfarið. Eru øll svar røtt, tapir títt lið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Á trý halda øll ondini. Liðið hjá tí, sum fyrst byrjar at anda aftur, tapir umfarðið.",
+      "propuesta": "Á trý halda øll ondini. Liðið hjá tí, sum fyrst byrjar at anda aftur, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Liðini skiftast um at seta hvørjum øðrum ópersónligar spurningar. Fyrsta liðið, sum ikki dugir at svara, tapir umfarðið.",
+      "propuesta": "Liðini skiftast um at seta hvørjum øðrum ópersónligar spurningar. Fyrsta liðið, sum ikki dugir at svara, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Liðini skiftast um at seta hvørjum øðrum persónligar spurningar og svara teimum. Liðið, sum setur tann mest pínliga spurningin, vinnur umfarðið.",
+      "propuesta": "Liðini skiftast um at seta hvørjum øðrum persónligar spurningar og svara teimum. Liðið, sum setur tann mest pínliga spurningin, vinnur umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Liðið hjá spælaranum, sum seinast keypti nakað á netinum, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum seinast keypti nakað á netinum, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Liðið við lægsta spælaranum tapir umfarðið.",
+      "propuesta": "Liðið við lægsta spælaranum tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Hvørt lið velur ein spælara, sum tekur eitt skot. Síðani verður glasið vent á høvdið, ein fingur settur omaná, og spælarin snurrar 5 ferðir rundan um tað. Skjótasti vinnur.",
+      "propuesta": "Hvørt lið velur ein spælara, sum tekur eitt shot. Síðani vendir spælarin glasinum á høvdið, setur ein fingur omaná og gongur 5 ferðir runt um tað. Skjótasti vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Hvørt lið velur eitt umboð til eina mótasýning. Liðið hjá spælaranum við ringasta stíli á pallinum tapir umfarðið.",
+      "propuesta": "Hvørt lið velur eitt umboð til eina mótasýning. Liðið hjá spælaranum við ringasta stíli á pallinum tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Hvørt lið velur eitt umboð, sum fer út úr rúminum. Síðani goyma liðini 3 lutir í klæðunum ella tætt við kroppin hjá liðfeløgum. Við bind fyri eygunum hava umboðini 2 minuttir at finna lutirnar hjá mótstøðuliðnum. Flest funnir vinnur.",
+      "propuesta": "Hvørt lið velur eitt umboð, sum fer út úr rúminum. Síðani goymir hvørt lið 3 lutir hjá sínum liðfeløgum. Við bind fyri eygunum hava umboðini 2 minuttir at finna lutirnar hjá mótstøðuliðnum. Liðið, sum finnur flest lutir, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Hvørt lið velur spælaran við bestu lærunum. Tey kappast í squats. Flest upp á 20 sekund vinnur.",
+      "propuesta": "Hvørt lið velur spælaran við bestu lærunum. Tey kappast í knæboyggingum. Tann, sum ger flestar upp á 20 sekund, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Hvørt lið velur eitt umboð til eina kapping í armboyggingum. Liðið hjá tí, sum ger færri armboyggingar, tapir umfarðið.",
+      "propuesta": "Hvørt lið velur eitt umboð til eina kapping í armboyggingum. Liðið hjá tí, sum ger færri armboyggingar, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Hvørt lið velur eitt umboð. Bæði fylla glasið áðrenn duellina. Tann, sum tømir glasið fyrst og klárar flip cup, vinnur.",
+      "propuesta": "Hvørt lið velur eitt umboð. Bæði fylla bikar sítt. Tann, sum fyrst tømir bikarið og fær tað at lenda á høvdinum við einum fingurslagi, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Hvørt lið hevur 30 sekund at skriva so nógvar sangir sum gjørligt við orðinum 'drekka' í heitinum ella tekstinum. Liðið við fæstum sangum tapir umfarðið.",
+      "propuesta": "Hvørt lið hevur 30 sekund at skriva so nógvar sangir sum gjørligt við orðinum 'drekka' í heitinum ella tekstinum. Liðið við fæstum sangum tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Hvørt lið drakk seinast? So drekkur tað aftur",
+      "propuesta": "Hvørt av liðunum drakk seinast? Gott. Tað drekkur aftur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Liðið hjá spælaranum við flest ólisnum boðum tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum við flest ólisnum boðum tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Liðið við elsta spælaranum vinnur umfarðið.",
+      "propuesta": "Liðið við elsta spælaranum vinnur umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Liðið hjá spælaranum, sum hevur sovið minst hesa vikuna, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum hevur sovið minst hesa vikuna, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Liðið við flest fylgjarum á sosialum miðlum tilsamans vinnur.",
+      "propuesta": "Liðið við flest fylgjarum á Instagram tilsamans vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Liðið við flest fyrrverandi makum tilsamans tapir umfarðið.",
+      "propuesta": "Liðið við flest fyrrverandi makum tilsamans tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Liðið við flest spælarum, sum hava eina datingapp installeraða, skálar og drekkur fyri kærleikanum",
+      "propuesta": "Liðið við flest spælarum, sum hava eina datingapp á telefonini, skálar og drekkur fyri kærleikanum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Liðið við flest spælarum, sum brúka brillur ella kontaktlinsur, tapir umfarðið.",
+      "propuesta": "Liðið við flest spælarum, sum brúka brillur ella kontaktlinsur, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Liðið við flest spælarum, sum nakrantíð hava lagt eitt video út á sosialar miðlar, tapir umfarðið.",
+      "propuesta": "Liðið við flest spælarum, sum hava lagt nakað út á TikTok, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Liðið við flest djóratattoo tilsamans tapir umfarðið. Er talið tað sama, endar umfarðið javnt.",
+      "propuesta": "Liðið við flest djóratattoo tilsamans tapir umfarið. Er talið tað sama, endar umfarið javnt."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Liðið við flest spælarum í jeans knappar tær upp og skálar fyri komfortinum",
+      "propuesta": "Liðið við flest spælarum í kovboybuksum knappar tær upp og skálar fyri vælveruni"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Liðið við flest spælarum, sum framvegis fylgja eksinum á sosialum miðlum, vinnur.",
+      "propuesta": "Liðið við flest spælarum, sum framvegis fylgja eksinum á Instagram, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Liðið hjá spælaranum, sum seinast legði nakað út á sosialar miðlar, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum seinast legði nakað út á Instagram, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Fyrsta liðið, sum tekur eina bólkaselfie, har øll gera sama tekin, vinnur.",
+      "propuesta": "Fyrsta liðið, sum tekur eina bólkaselfie, har øll gera somu grimasa ella rørslu, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Tillukku til snillingin, sum skeyt upp hetta spælið! Títt lið vinnur hetta umfarðið sjálvvirkandi.",
+      "propuesta": "Tillukku til snillingin, sum skeyt upp hetta spælið! Títt lið vinnur hetta umfarið sjálvvirkandi."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Liðið, sum syngur ein føðingardagssang seinast og mest dramatisk, vinnur.",
+      "propuesta": "Liðið, sum syngur ein føðingardagssang spakuligast og mest dramatiskt, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Liðið, sum kann nevna flest sangir hjá Aggrasoppum upp á 30 sekund, vinnur.",
+      "propuesta": "Liðið, sum skrivar flest sangir hjá Aggrasoppum upp á 30 sekund, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Liðið, sum kann nevna flest sangir við orðinum 'drekka' upp á 1 minutt, vinnur.",
+      "propuesta": "Liðið, sum skrivar flest sangir við orðinum 'drekka' upp á 1 minutt, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Liðið við spælaranum, sum hevur dýrasta outfit, vinnur.",
+      "propuesta": "Liðið við spælaranum, sum er í dýrastu klæðunum, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Fyrsta liðið, sum stillar seg í alfabetiskari raðfylgju eftir eftirnavni, vinnur.",
+      "propuesta": "Fyrsta liðið, sum stillar seg í bókstavarøð eftir eftirnavni, vinnur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "Liðini skiftast um at háða hvørt annað á skapandi hátt uttan at endurtaka seg. Fyrsta liðið, sum ikki hevur fleiri hugskot, tapir umfarðið.",
+      "propuesta": "Liðini skiftast um at háða hvørt annað á skapandi hátt uttan at endurtaka seg. Fyrsta liðið, sum ikki hevur fleiri hugskot, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Liðini skiftast um at vísa sexstøður við nøkrum ella øllum liðfeløgum. Fyrsta liðið, sum endurtekur eina støðu ella ikki hevur fleiri hugskot, tapir umfarðið.",
+      "propuesta": "Liðini skiftast um at vísa sexstøður við nøkrum ella øllum liðfeløgum. Fyrsta liðið, sum endurtekur eina støðu ella ikki hevur fleiri hugskot, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "Liðini skiftast um at finna umberingar fyri at avlýsa ein túr í býin. Fyrsta liðið, sum endurtekur eina umbering ella ikki hevur fleiri hugskot, tapir umfarðið.",
+      "propuesta": "Liðini skiftast um at finna umberingar fyri at avlýsa ein túr í býin. Fyrsta liðið, sum endurtekur eina umbering ella ikki hevur fleiri hugskot, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Næstu 2 umførini mugu liðfelagar ikki nerta við hvønn annan. Nerta tveir liðfelagar við hvønn annan, tapir teirra lið tað umfarðið.",
+      "propuesta": "Næstu 2 umførini mugu liðfelagar ikki nerta við hvønn annan. Nerta tveir liðfelagar við hvønn annan, tapir teirra lið tað umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Hvør gjørdi seinast tað liðugt við makan? Liðið hjá tí persóninum tapir umfarðið og skal forða viðkomandi í at skriva til eksin.",
+      "propuesta": "Hvør hevur seinast verið ígjøgnum eitt brot í einum parlagi? Liðið hjá tí persóninum tapir umfarið og skal forða viðkomandi í at skriva til eksin."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "Hvør hevur sett tíðligasta vekjaran í morgin? Liðið hjá tí spælaranum tapir umfarðið.",
+      "propuesta": "Hvør hevur sett tíðligasta vekjaran í morgin? Liðið hjá tí spælaranum tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "Liðið hjá spælaranum, sum seinast var á vesinum, tapir umfarðið.",
+      "propuesta": "Liðið hjá spælaranum, sum seinast var á vesinum, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "Um annað liðið hevur fleiri spælarar, tapir størra liðið hetta umfarðið fyri at javna fyrimunin. Eru liðini líka stór, endar umfarðið javnt.",
+      "propuesta": "Um annað liðið hevur fleiri spælarar, tapir størra liðið hetta umfarið fyri at javna fyrimunin. Eru liðini líka stór, endar umfarið javnt."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Øll drekka 1 sop og geva hvørjum øðrum eitt bólkaklemm fyri at vísa, at tað, sum hendir í spælinum, verður í spælinum",
+      "propuesta": "Øll drekka 1 sop og geva hvørjum øðrum eitt felags favntak fyri at vísa, at tað, sum hendir í spælinum, verður í spælinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "Hvør spælari, sum hevur nakað reytt á sær, fær 1 stig til sítt egna lið. Liðið við færri stigum tapir umfarðið.",
+      "propuesta": "Hvør spælari, sum hevur nakað reytt á sær, fær 1 stig til sítt egna lið. Liðið við færri stigum tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Eitt umboð úr hvørjum liði heldur einum ísterningi í knýttari hond, til hann bráðnar. Liðið hjá tí, sum fyrst sleppur, tapir umfarðið.",
+      "propuesta": "Eitt umboð úr hvørjum liði heldur einum ísterningi í knýttari hond, til hann bráðnar. Liðið hjá tí, sum fyrst sleppur, tapir umfarið."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Tú og ---- gera ein bottle flip. Tann fyrsti, sum klárar tað, fær hin at drekka",
+      "propuesta": "Tú og ---- royna at kasta eina fløsku, so hon lendir standandi. Tann fyrsti, sum klárar tað, fær hin at drekka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Tann, sum er mest desperat eftir sex, drekkur",
+      "propuesta": "Tann, sum hevur mest tørv á sex, drekkur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Tann, sum seinast gjørdi tað liðugt, drekkur",
+      "propuesta": "Tann, sum seinast hevur verið ígjøgnum eitt brot í einum parlagi, drekkur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Tann, sum altíð er við, tá onkur skýtur upp ein túr í býin, drekkur",
+      "propuesta": "Tann, sum altíð sigur ja til allar ætlanir, drekkur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Tann, sum seinast var við í einum trývegis kossi, drekkur",
+      "propuesta": "Tann, sum seinast kyssti tveir persónar í senn, drekkur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Tann, sum scorer flest, drekkur",
+      "propuesta": "Tann, sum hevur mest hepni við at koma saman við øðrum, drekkur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Tann við dýrasta outfit drekkur",
+      "propuesta": "Tann, sum er í dýrastu klæðunum, drekkur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Allir gymbros drekka",
+      "propuesta": "Øll, sum altíð eru í venjingarmiðstøðini, drekka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Tey, sum hava brotnan ella klæddan fartelefonskerm drekka",
+      "propuesta": "Øll, sum hava brotnan ella rispaðan fartelefonsskíggja, drekka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Einsamøll drekka",
+      "propuesta": "Øll, sum ikki eru í einum parlagi, drekka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Tann, sum hevur havt eitt langdistansusamband, drekkur",
+      "propuesta": "Øll, sum hava havt eitt fjarfrástøðusamband, drekka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Sig eftirnøvnini hjá øllum spælarunum. Drekk fyri hvønn feil",
+      "propuesta": "Sig eftirnøvnini hjá øllum spælarunum. Drekk 1 sop fyri hvønn feil"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "Eingin hevur nakrantíð biðið meg koyra seinni, tí eg koyrdi ov skjótt",
+      "propuesta": "Eingin hevur nakrantíð biðið meg taka tað róligari, tí eg fór ov skjótt fram"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "Eg havi ongantíð rakað intimøkið hjá einum øðrum",
+      "propuesta": "Eg havi ongantíð rakað kynshárini hjá einum øðrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "Eg havi ongantíð verið samd/ur við onkran uttan at lurta eftir, hvat viðkomandi segði",
+      "propuesta": "Eg havi ongantíð nikkað til onkran uttan at lurta eftir, hvat viðkomandi segði"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Eg havi ongantíð nikkið við í eini samrøðu um eitt evni, sum eg ikki hevði ánilsi av.",
+      "propuesta": "Eg havi ongantíð nikkað við í eini samrøðu um eitt evni, sum eg als einki visti um."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Eg havi ongantíð tikið eitt brennandi skot",
+      "propuesta": "Eg havi ongantíð drukkið eitt brennandi shot"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Eg havi ongantíð googlað, hvussu ein scorer onkran",
+      "propuesta": "Eg havi ongantíð leitað á netinum eftir ráðum um, hvussu ein leggur eftir onkrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "Eg havi ongantíð herverkað nakað",
+      "propuesta": "Eg havi ongantíð framt herverk"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Eg havi ongantíð kappast við onkran um at score sama persón",
+      "propuesta": "Eg havi ongantíð kappast við onkran um at fáa fatur á sama persóni"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Eg havi ongantíð fylt eitt heilt savnialbum",
+      "propuesta": "Eg havi ongantíð fylt eitt heilt savn við samlikortum ella klisturmerkjum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Eg havi ongantíð talt, hvussu nógvum persónum eg havi havt nakað koyrandi við",
+      "propuesta": "Eg havi ongantíð talt, hvussu nógv fólk eg havi mussað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "Eg havi ongantíð runnið meira enn 10 km í einum renningardysti",
+      "propuesta": "Eg havi ongantíð runnið meira enn 10 km í eini rennikapping"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "Eg havi ongantíð trúð upp á andar",
+      "propuesta": "Eg havi ongantíð trúð upp á spøkilsi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Eg havi ongantíð kritiserað tónleikasmakk hjá onkrum, meðan mínar egnu playlistar vóru fullar av reinum ruski.",
+      "propuesta": "Eg havi ongantíð kritiserað tónleikasmakk hjá onkrum, meðan mínir egnu spælingarlistar vóru fullir av reinum ruski."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Eg havi ongantíð av misgáum like'að eina gamla mynd, meðan eg stalkeraði onkran",
+      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúrt eftir onkrum á netinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Eg havi ongantíð ghostað eitt deit við ikki at møta upp",
+      "propuesta": "Eg havi ongantíð latið vera við at møta upp til eitt deit"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "Eg havi ongantíð lagt ein seðil við telefonnummarinum hjá mær",
+      "propuesta": "Eg havi ongantíð givið onkrum ein seðil við telefonnummarinum hjá mær"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Eg havi ongantíð koyrt fleiri rundur fyri at finna parkering bara fyri at sleppa undan at gjalda tvær evrur.",
+      "propuesta": "Eg havi ongantíð koyrt fleiri rundur fyri at finna ókeypis parkering bara fyri at sleppa undan at gjalda 15 krónur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Eg havi ongantíð skyldað minni enn tvær evrur og í loyndum vónað, at hin persónurin fór at gloyma tað.",
+      "propuesta": "Eg havi ongantíð skyldað minni enn 15 krónur og í loyndum vónað, at hin persónurin fór at gloyma tað."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "Eg havi ongantíð latið onkran vera graðan og ónøgdan",
+      "propuesta": "Eg havi ongantíð latið onkran eftir, sum vildi hava meira"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Eg havi ongantíð latið ein skaða ella feil vera órepareraðan í mánaðir, tí «tað riggar jú enn».",
+      "propuesta": "Eg havi ongantíð latið nakað brotið standa óvælt í mánaðir, tí «tað riggar jú enn»."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Eg havi ongantíð vónað, at eitt samband endaði, so eg kundi score annan av teimum",
+      "propuesta": "Eg havi ongantíð vónað, at eitt par fór hvør til sítt, so eg kundi roynt at fingið ein av teimum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Eg havi ongantíð sagt «ikki fyri at kritisera» væl vitandi, at eg júst skuldi kritisera.",
+      "propuesta": "Eg havi ongantíð sagt «ikki tí eg vil døma nakran, men...» beint áðrenn eg dømdi onkran."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "Eg havi ongantíð kjakast um hitan á aircondition.",
+      "propuesta": "Eg havi ongantíð kjakast um hitan á køliskipanini."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "Eg havi ongantíð verið óvís/ur í, um hon veruliga var inni",
+      "propuesta": "Eg havi ongantíð verið óvís/ur í, um tað veruliga var komið inn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Eg havi ongantíð gjørt onkran fullan fyri at royna at score viðkomandi",
+      "propuesta": "Eg havi ongantíð gjørt onkran fullan fyri at royna at koma saman við viðkomandi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Eg havi ongantíð funnið sexleikutoy hjá einum øðrum",
+      "propuesta": "Eg havi ongantíð funnið sexleikur hjá einum øðrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Eg havi ongantíð sent eina flyting við eini viðmerking, sum kundi verið brúkt sum prógv í rættinum.",
+      "propuesta": "Eg havi ongantíð sent eina MobilePay-flyting við eini viðmerking, sum kundi verið brúkt sum prógv í rættinum."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Eg havi ongantíð sent ein frekan boð til skeiva persón",
+      "propuesta": "Eg havi ongantíð sent eini frek boð til skeiva persónin"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Eg havi ongantíð smugkagað inn í umklæðingarrúmið hjá kyninum, eg eri tiltrekt/ur av",
+      "propuesta": "Eg havi ongantíð lúrt inn í umklæðingarrúmið hjá tí kyni, sum eg eri hugtikin av"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Eg eri ongantíð næstan deyð/ur í eini veitslu",
+      "propuesta": "Eg havi ongantíð verið um at doyggja ein túr í býin"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Eg havi ongantíð verið burtur frá undirvísing og síðani verið ill/ur um, at tey júst tann dagin lærdu okkurt týdningarmikið.",
+      "propuesta": "Eg havi ongantíð verið burtur frá undirvísing og síðani verið ill/ur um, at tey júst tann dagin greiddu frá nøkrum týdningarmiklum."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Eg eri ongantíð vorðin heima frá arbeiði ella skúla orsakað av timburmonnum",
+      "propuesta": "Eg havi ongantíð verið heima frá arbeiði ella skúla orsakað av timburmonnum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Eg havi ongantíð latið sum um eg hevði tekniskar trupulleikar fyri at forklára nakað, eg bara ikki hevði gjørt.",
+      "propuesta": "Eg havi ongantíð latið sum um eg hevði tekniskar trupulleikar fyri at greiða frá, hví eg ikki hevði gjørt nakað."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Eg havi ongantíð fake'að eina orgasmu",
+      "propuesta": "Eg havi ongantíð látist fáa orgasmu"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Eg havi ongantíð havt sex við einum skyldfólki, +2 sopar um tú ert av bygd",
+      "propuesta": "Eg havi ongantíð havt sex við einum skyldfólki. +2 sopar, um tú ert úr einum lítlum býi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "Eg havi ongantíð havt sex úti í náttúruni",
+      "propuesta": "Eg havi ongantíð havt sex í skóginum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Eg havi ongantíð brúkt meira enn 400 evrur upp á klæði á einum degi.",
+      "propuesta": "Eg havi ongantíð brúkt meira enn 3.000 krónur upp á klæði á einum degi."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "Eg havi ongantíð sloppið mær undan einum kossi",
+      "propuesta": "Eg havi ongantíð vent mær burtur, tá onkur royndi at kyssa meg"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Eg havi ongantíð baðað nakin á strondini",
+      "propuesta": "Eg havi ongantíð verið nakin á strondini"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Eg havi ongantíð sólað mær topless",
+      "propuesta": "Eg havi ongantíð gingið berbróst/ur á almennum stað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Eg havi ongantíð verið við í eini rapbattle",
+      "propuesta": "Eg havi ongantíð verið við í eini kapping um at ropa"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Eg havi ongantíð havt ein trekant",
+      "propuesta": "Eg havi ongantíð havt sex við tveimum øðrum í senn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Eg havi ongantíð hildið eina framløgu uttan at hava lisið sliduna, sum eg skuldi hava, frammanundan.",
+      "propuesta": "Eg havi ongantíð hildið eina framløgu uttan at hava lisið síðuna, sum eg skuldi leggja fram, frammanundan."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Eg havi ongantíð gjørt ein lista yvir øll, eg havi havt nakað koyrandi við",
+      "propuesta": "Eg havi ongantíð gjørt ein lista yvir øll, sum eg havi mussað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Eg havi ongantíð verið high í skúlanum ella til fyrilestur",
+      "propuesta": "Eg havi ongantíð verið ávirkað/ur av rúsevnum í skúlanum ella til fyrilestur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Eg eri ongantíð farin í biograf við onkrum bara fyri at snáva",
+      "propuesta": "Eg eri ongantíð farin í biograf við onkrum bara fyri at kunna kela við viðkomandi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "Eg havi ongantíð fornermt foreldrini bara fyri at vera ónd/ur",
+      "propuesta": "Eg havi ongantíð skeldað foreldrini grovliga"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Eg havi ongantíð roynt at score ein kendan persón",
+      "propuesta": "Eg havi ongantíð roynt at fáa fatur á einum kendum persóni"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "Eg havi ongantíð spælt spin the bottle",
+      "propuesta": "Eg havi ongantíð spælt fløskuspæl"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Eg havi ongantíð spælt keksaspælið",
+      "propuesta": "Eg havi ongantíð spælt eitt ólekkurt seksuelt dirvisspæl við mati"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "Eg hevði ongantíð spælt Wombo Combo áðrenn í dag",
+      "propuesta": "Eg hevði ongantíð spælt Wombo Combo áðrenn í kvøld"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Eg havi ongantíð spælt meira enn 500 tímar av sama spæli",
+      "propuesta": "Eg havi ongantíð spælt sama telduspæl í meira enn 500 tímar"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum bara fyri at gera ein annan jaloux",
+      "propuesta": "Eg havi ongantíð verið saman við onkrum bara fyri at gera ein annan øvundsjúkan"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Eg havi ongantíð havt nakað koyrandi við einum tænara",
+      "propuesta": "Eg havi ongantíð havt nakað koyrandi við einum tænara ella barrtænara"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Eg havi ongantíð møtt onkrum umvegis internetið fyri at snáva ella hava sex",
+      "propuesta": "Eg havi ongantíð lagt eftir onkrum á netinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Eg eri ongantíð vorðin full/ur, áðrenn veitslan yvirhøvur byrjaði",
+      "propuesta": "Eg eri ongantíð møtt/ur full/ur til upphitingina áðrenn veitsluna"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Eg havi ongantíð logið í 'Eg havi ongantíð'",
+      "propuesta": "Eg havi ongantíð logið í hesum umfarinum av 'Eg havi ongantíð'"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Eg havi ongantíð logið um, hvussu nógvum eg havi havt nakað koyrandi við",
+      "propuesta": "Eg havi ongantíð logið um, hvussu nógv fólk eg havi mussað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Eg havi ongantíð logið um meg sjálva/n fyri at score onkran",
+      "propuesta": "Eg havi ongantíð logið um meg sjálva/n fyri at fáa fatur á onkrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Eg havi ongantíð koyrt ella latið onkran koyra ein fingur upp í rassin á mær undir sex",
+      "propuesta": "Eg havi ongantíð koyrt ein fingur upp í rassin á onkrum ella fingið ein fingur upp í mín egna rass undir sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Eingin hevur nakrantíð verið noydd/ur at minna meg á, hvønn eg hevði nakað koyrandi við, tí eg ikki mintist tað",
+      "propuesta": "Eingin hevur nakrantíð verið noydd/ur at minna meg á, hvønn eg hevði mussað, tí eg ikki mintist tað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Eg havi ongantíð luktað at mati fyri at avgera, um tað framvegis var lógligt at eta hann.",
+      "propuesta": "Eg havi ongantíð luktað at mati fyri at avgera, um tað framvegis var trygt at eta hann."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Eg havi ongantíð goldið fyri okkurt og sagt «tit kunnu bara flyta mær pengarnar» væl vitandi, at eg fór at noyðast at jagstra onkran í fleiri vikur.",
+      "propuesta": "Eg havi ongantíð goldið fyri okkurt og sagt «tit kunnu bara senda mær pengarnar á MobilePay» væl vitandi, at eg fór at noyðast at jagstra fólk í fleiri vikur."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Eg havi ongantíð hugsað um óseksut ting fyri at halda longri",
+      "propuesta": "Eg havi ongantíð hugsað um óseksuell ting fyri at seinka orgasmuna"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Eg havi ongantíð mist meira enn 100 evrur í einum kasino.",
+      "propuesta": "Eg havi ongantíð tapt meira enn 750 krónur í einum kasino."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Eg havi ongantíð klórað mær í kloyvuni alment",
+      "propuesta": "Eg havi ongantíð klórað mær við kynsgøgnini á almennum stað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Eg havi ongantíð sagt nei til ein trekant",
+      "propuesta": "Eg havi ongantíð sagt nei til at hava sex við tveimum øðrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Eingin hevur nakrantíð kastað innihaldið úr einum glasi í høvdið á mær",
+      "propuesta": "Eingin hevur nakrantíð kastað ein drykk í andlitið á mær"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Eg havi ongantíð fingið ein lúsing fyri at royna at score onkran",
+      "propuesta": "Eg havi ongantíð fingið ein lúsing fyri at leggja eftir onkrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Eg havi ongantíð kannað navnið tríggjar ferðir áðrenn eina peningaflyting av ótta fyri at senda pengar til ein fremmandan.",
+      "propuesta": "Eg havi ongantíð kannað navnið tríggjar ferðir áðrenn eina MobilePay-flyting av ótta fyri at senda pengar til ein fremmandan."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Eg havi ongantíð stolið nakað, sum var meira enn 50 evrur vert.",
+      "propuesta": "Eg havi ongantíð stolið nakað, sum var meira enn 375 krónur vert."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Eg havi ongantíð oyðilagt eitt kondom",
+      "propuesta": "Eg havi ongantíð skrætt eitt kondom sundur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "Eg havi ongantíð ferðast uttanlands",
+      "propuesta": "Eg eri ongantíð farin úr mínum egna landi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Eg havi ongantíð verið tann triði persónurin í einum ótrúskaparsambandi",
+      "propuesta": "Eg havi ongantíð verið loyniligi elskarin hjá onkrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Eg eri ongantíð vorðin tikin high, tá eg kom heim",
+      "propuesta": "Eg eri ongantíð vorðin tikin ávirkað/ur av rúsevnum, tá eg kom heim"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Eg eri ongantíð vorðin tikin í at hava sex av svigerforeldrunum",
+      "propuesta": "Eg eri ongantíð vorðin tikin í at hava sex av verforeldrunum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Eg havi ongantíð verið voyeur",
+      "propuesta": "Eg havi ongantíð lúrt eftir øðrum naknum ella havandi sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Eg havi ongantíð stalkerað onkran, sum er her",
+      "propuesta": "Eg havi ongantíð njósnast eftir onkrum her á netinum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Eg havi ongantíð lagt nakað á sosialar miðlar bara fyri at fáa crushið at svara",
+      "propuesta": "Eg havi ongantíð lagt nakað út á sosialar miðlar bara fyri at fáa tann, mær dámdi, at svara"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Eg havi ongantíð havt alkoholforgiftning so álvarsama, at eg endaði í koma",
+      "propuesta": "Eg havi ongantíð fingið alkoholforgiftning"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "Eg havi ongantíð verið jaloux upp á onkran, sum er her",
+      "propuesta": "Eg havi ongantíð verið øvundsjúk/ur upp á onkran, sum er her"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Eg havi ongantíð havt sex, meðan eg var high",
+      "propuesta": "Eg havi ongantíð havt sex, meðan eg var ávirkað/ur av rúsevnum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Eg havi ongantíð havt ein vin við fyrimunum",
+      "propuesta": "Eg havi ongantíð havt ein vin, sum eg eisini havi havt sex við"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Eg havi ongantíð havt ein erotiskan dreym um onkran, sum er her",
+      "propuesta": "Eg havi ongantíð fingið útloysing í einum dreymi um onkran her"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Eg havi ongantíð hildið, at eg var við barn, uttan at vera tað",
+      "propuesta": "Eg havi ongantíð verið bangin fyri, at ein óætlað viðgonga var í umbúnað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Eg havi ongantíð havt eina playlistu við einum navni, eg hevði skammast við at vísa.",
+      "propuesta": "Eg havi ongantíð havt ein spælingarlista við einum navni, eg hevði skammast við at vísa."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Eg eri ongantíð endað/ur á sjúkrahúsinum eftir eina veitslu",
+      "propuesta": "Eg eri ongantíð endað/ur á sjúkrahúsinum eftir ein túr í býin"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Eg havi ongantíð roynt at score fyri stuttleika og fingið betri úrslit enn væntað",
+      "propuesta": "Eg havi ongantíð lagt eftir onkrum fyri stuttleika, har tað riggaði betur enn væntað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "Eg havi ongantíð smurt sjokolátu á onkran",
+      "propuesta": "Eg havi ongantíð smurt sjokolátu um allan kroppin á onkrum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Eg havi ongantíð brúkt innlegg fyri at síggja størri út",
+      "propuesta": "Eg havi ongantíð brúkt innlegg fyri at fáa ein kroppspart at síggja størri út"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Eg havi ongantíð brúkt sexleikutoy",
+      "propuesta": "Eg havi ongantíð brúkt sexleikutól"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Eg havi ongantíð sæð eitt av foreldrunum high",
+      "propuesta": "Eg havi ongantíð sæð eitt av foreldrunum ávirkað av rúsevnum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Eg havi ongantíð sæð gayporno",
+      "propuesta": "Eg havi ongantíð sæð porno við samkyndum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "Eg havi ongantíð spýtt framman fyri persóninum, eg var forelskað/ur í",
+      "propuesta": "Eg havi ongantíð spýð framman fyri persóninum, mær dámdi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Eg havi ongantíð spýð ella pissað á ein vin",
+      "propuesta": "Eg havi ongantíð spýð ella pissað á nakran annan"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "Eg havi ongantíð spýtt á ein annan",
+      "propuesta": "Eg havi ongantíð spýð á ein annan"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Eg hevði ongantíð snávað við spælaranum vinstrumegin",
+      "propuesta": "Eg hevði ongantíð mussað spælaran vinstrumegin"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Eg havi ongantíð hjálpt einum vini at score onkran",
+      "propuesta": "Eg havi ongantíð hjálpt einum vini at finna ein at mussa"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Eg havi ongantíð stolið scoreið hjá einum vini",
+      "propuesta": "Eg havi ongantíð stolið tann, sum ein vinur royndi at fáa fatur á"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Eg havi ongantíð tølt onkran bara fyri at fáa nakað",
+      "propuesta": "Eg havi ongantíð lagt eftir onkrum bara fyri at fáa nakað frá viðkomandi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Eg havi ongantíð sovið í somu song sum besti vinur mín.",
+      "propuesta": "Eg havi ongantíð havt sex við besta vini mínum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Eg havi ongantíð sovið í somu song sum ein fremmandur.",
+      "propuesta": "Eg havi ongantíð havt sex við einum fremmandum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Eg havi ongantíð meldað meg inn í fitness bara fyri at score",
+      "propuesta": "Eg havi ongantíð meldað meg inn í eina venjingarmiðstøð bara fyri at finna onkran at vera saman við"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Eg havi ongantíð teknað meg í fitness og síðani verið har færri enn fimm ferðir.",
+      "propuesta": "Eg havi ongantíð teknað meg í eini venjingarmiðstøð og síðani verið har færri enn fimm ferðir."
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Eg havi ongantíð baðað nakin í sjónum",
+      "propuesta": "Eg havi ongantíð svomið nakin við eina strond"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Eg havi ongantíð litað hárið umaftur",
+      "propuesta": "Eg havi ongantíð broytt hárlitin"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Eg havi ongantíð komið uttan at siga frá",
+      "propuesta": "Eg havi ongantíð fingið orgasmu uttan fyrst at siga hinum frá"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Eg havi ongantíð skorið meg, meðan eg rakaði intimøkið",
+      "propuesta": "Eg havi ongantíð skorið meg, meðan eg rakaði kynshárini"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Eg havi ongantíð latið meg í útklæðing undir sex",
+      "propuesta": "Eg havi ongantíð klætt meg út sum ein annar persónur undir sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Eg havi ongantíð rakt skeiva holið — ella fingið onkran at gera tað",
+      "propuesta": "Eg havi ongantíð rakt skeiva holið ella upplivað, at onkur rakti skeiva holið hjá mær"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Eg havi ongantíð runkað og síðani sovnað beinanvegin",
+      "propuesta": "Eg havi ongantíð onanerað og síðani sovnað beinanvegin"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, har aldursmunurin var meira enn 10 ár",
+      "propuesta": "Eg havi ongantíð mussað onkran, har aldursmunurin var meira enn 10 ár"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, har aldursmunurin var meira enn 5 ár",
+      "propuesta": "Eg havi ongantíð mussað onkran, har aldursmunurin var meira enn 5 ár"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum bara fyri at særa ein triðja persón",
+      "propuesta": "Eg havi ongantíð mussað onkran bara fyri at særa ein annan"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum av desperation",
+      "propuesta": "Eg havi ongantíð mussað onkran av vónloysi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum av samkenslu",
+      "propuesta": "Eg havi ongantíð mussað onkran bara tí, mær var synd í viðkomandi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, sum er her",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum er her"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, sum júst hevði spýtt",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum júst hevði spýð"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, eg í veruleikanum ikki dámdi",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum mær ikki dámdi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum, sum var í einum sambandi",
+      "propuesta": "Eg havi ongantíð mussað onkran, sum var í einum sambandi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Eg havi ongantíð havt nakað koyrandi við onkrum og angrað tað beinanvegin aftaná",
+      "propuesta": "Eg havi ongantíð mussað onkran og angrað tað beinanvegin aftaná"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Eg havi ongantíð havt nakað koyrandi við tveimum ella fleiri persónum av ymiskum kyni sama kvøld",
+      "propuesta": "Eg havi ongantíð mussað tveir ella fleiri persónar av ymiskum kyni sama kvøld"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Eg havi ongantíð havt nakað koyrandi við tveimum ella fleiri persónum sama kvøld",
+      "propuesta": "Eg havi ongantíð mussað tveir ella fleiri persónar sama kvøld"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Eg havi ongantíð havt nakað koyrandi við tveimum persónum samstundis",
+      "propuesta": "Eg havi ongantíð mussað tveir persónar í senn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Eg havi ongantíð havt nakað koyrandi við sama persóni sum ein vinur",
+      "propuesta": "Eg havi ongantíð mussað sama persón sum ein vinur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Eg havi ongantíð havt nakað koyrandi við besta vini mínum",
+      "propuesta": "Eg havi ongantíð mussað besta vin mín"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Eg havi ongantíð havt nakað koyrandi við persóninum, sum lesur hetta",
+      "propuesta": "Eg havi ongantíð mussað tann, sum lesur hetta"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Eg havi ongantíð havt nakað koyrandi við ella havt sex við onkrum úr einum øðrum landi",
+      "propuesta": "Eg havi ongantíð mussað ella havt sex við onkrum úr einum øðrum landi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Eg havi ongantíð havt nakað koyrandi við ella havt sex við eksinum hjá einum vini",
+      "propuesta": "Eg havi ongantíð mussað ella havt sex við eksinum hjá einum vini"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Eg havi ongantíð onanerað við einum luti, sum ikki var sexleikutoy",
+      "propuesta": "Eg havi ongantíð onanerað við einum luti, sum ikki var gjørdur til sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Eg havi ongantíð mátað penis hjá mær",
+      "propuesta": "Eg havi ongantíð mátað mín egna penis"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Eg havi ongantíð gloymt onkran, eg fyrr hevði nakað koyrandi við",
+      "propuesta": "Eg havi ongantíð gloymt onkran, eg havi mussað"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Eg havi ongantíð sligið eina tonn út",
+      "propuesta": "Eg havi ongantíð brotið eina tonn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Eg havi ongantíð stúrt fyri, hvussu nógv likes eg fái á sosialum miðlum",
+      "propuesta": "Eg havi ongantíð stúrt fyri, hvussu nógv dáma tað, eg leggi út á sosialar miðlar"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Eg havi ongantíð havt hug at score onkran, sum er her",
+      "propuesta": "Eg havi ongantíð havt hug at mussa onkran, sum er her"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Eg havi ongantíð rivið frenulum undir penis undir sex",
+      "propuesta": "Eg havi ongantíð rivið húðbandið undir høvdinum á kukkinum undir sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Eg havi ongantíð verið tiltrekt/ur av einum vini hjá einum, eg deitaði",
+      "propuesta": "Eg havi ongantíð verið tiltrekt/ur av einum vini hjá makanum"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Eg havi ongantíð spýtt á meg sjálva/n",
+      "propuesta": "Eg havi ongantíð spýð á meg sjálva/n"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Eg hevði ongantíð havt nakað koyrandi við onkrum her",
+      "propuesta": "Eg hevði ongantíð mussað onkran her"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "Vatnlitur",
+      "propuesta": "Vatnlitsmynd"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "Arkitektur",
+      "propuesta": "Arkitekt"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "Rúmdarfari",
+      "propuesta": "Rúmdarmaður"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "Skí",
+      "propuesta": "Skíðing"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Ljósmynd",
+      "propuesta": "Ljósmyndataka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mokkakanna",
+      "propuesta": "Mokka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bjørn",
+      "propuesta": "Svartbjørn"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Pálmatræ",
+      "propuesta": "Daddlupálmi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Skíggi",
+      "propuesta": "Filmslørift"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "Løgregla",
+      "propuesta": "Løgreglufólk"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "Ur",
+      "propuesta": "Klokka"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "Turristativ",
+      "propuesta": "Klædnatráður"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Skógvar",
+      "propuesta": "Fínskógvar"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "Djúss",
+      "propuesta": "Fruktsevja"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Trailari",
+      "propuesta": "Lastbilur við viðfestisvogni"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Skuffuskápur",
+      "propuesta": "Náttborð"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "Kanilsnúður",
+      "propuesta": "Churros"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "Snowboard",
+      "propuesta": "Kavabretti"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Heilsubúð",
+      "propuesta": "Gamalt apotek"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Stórrækja",
+      "propuesta": "Vatnkrabbi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "Ískaffi",
+      "propuesta": "Íste"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Sjávarskel",
+      "propuesta": "Kúfiskur"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "Upptøkutól",
+      "propuesta": "Ljóðupptøkutól"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korkeik",
+      "propuesta": "Mahogni"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "Dýna",
+      "propuesta": "Seingjarteppi"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Herskip",
+      "propuesta": "Skip"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "Lagkøka",
+      "propuesta": "Wienarbreyð"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Sneakers",
+      "propuesta": "Renniskógvar"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Milkshake"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
