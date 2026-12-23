@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1802,11 +1808,158 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Apes banget: lakukan #### burpee",
       "propuesta": "Apes banget: lakukan #### kali gerakan jongkok, ambil posisi telungkup dan lakukan tolakan, lalu bangkit sambil melompat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, kamu punya 1 menit mengamati pakaian tim lawan. Lalu keluar; mereka menyiapkan 6 pertanyaan tentang outfit mereka. Jawab 3 benar dan timmu menang.",
+      "propuesta": "----, kamu punya 1 menit mengamati pakaian tim lawan. Lalu keluar; mereka menyiapkan 6 pertanyaan tentang pakaian mereka. Jawab 3 dengan benar dan timmu menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Tim dari pemain yang paling baru belanja online kalah ronde ini.",
+      "propuesta": "Tim dari pemain yang paling baru belanja lewat internet kalah ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Setiap tim pilih satu wakil untuk fashion show. Pemain dengan gaya catwalk paling parah bikin timnya kalah ronde ini.",
+      "propuesta": "Setiap tim pilih satu wakil untuk peragaan busana. Pemain dengan gaya berjalan di panggung paling parah bikin timnya kalah ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Setiap tim pilih pemain dengan paha paling kuat. Mereka adu siapa paling banyak squat dalam 20 detik.",
+      "propuesta": "Setiap tim pilih pemain dengan paha paling bagus. Wakil yang paling banyak melakukan gerakan jongkok lalu berdiri dalam 20 detik membuat timnya menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Tim dari pemain dengan chat belum dibaca paling banyak kalah ronde ini.",
+      "propuesta": "Tim dari pemain dengan pesan belum dibaca paling banyak kalah ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Tim dengan total follower Instagram paling banyak menang.",
+      "propuesta": "Tim dengan total pengikut Instagram paling banyak menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Tim dengan variasi warna outfit paling banyak menang.",
+      "propuesta": "Tim dengan variasi warna pakaian paling banyak menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Tim dengan anggota yang punya aplikasi dating paling banyak kalah ronde ini.",
+      "propuesta": "Tim dengan jumlah anggota yang memasang aplikasi kencan paling banyak kalah ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Tim dengan jumlah pemain yang pernah upload di TikTok paling banyak kalah ronde ini.",
+      "propuesta": "Tim dengan jumlah pemain yang pernah mengunggah video di TikTok paling banyak kalah ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Tim pertama yang menemukan benda berawalan C, M, dan T menang.",
+      "propuesta": "Tim pertama yang menemukan masing-masing satu benda berawalan C, M, dan T menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Tim dengan pemain yang masih follow mantan di Instagram paling banyak menang.",
+      "propuesta": "Tim dengan pemain yang masih mengikuti mantan di Instagram paling banyak menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Pemain yang penyimpanan HP-nya paling penuh membuat timnya menang.",
+      "propuesta": "Pemain yang menggunakan ruang penyimpanan HP paling banyak membuat timnya menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Tim dari pemain yang paling baru upload postingan di Instagram kalah ronde ini.",
+      "propuesta": "Tim dari pemain yang paling baru mengunggah foto di Instagram kalah ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Tim pertama yang mengambil selfie grup dengan semua orang memasang ekspresi atau pose yang sama menang.",
+      "propuesta": "Tim pertama yang mengambil swafoto grup dengan semua orang memasang ekspresi atau pose yang sama menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Pemain pertama yang menunjukkan foto masa kecil yang lucu membuat timnya menang.",
+      "propuesta": "Pemain pertama yang menunjukkan foto masa kecilnya yang lucu membuat timnya menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Pemain pertama yang berhasil melakukan video call dengan orang yang nggak ada di sini membuat timnya menang.",
+      "propuesta": "Pemain pertama yang memulai panggilan video dengan orang yang nggak ada di sini membuat timnya menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Selamat buat si genius yang mengusulkan main game ini! Timmu otomatis menang ronde ini.",
+      "propuesta": "Selamat buat si jenius yang mengusulkan main permainan ini! Timmu otomatis menang ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Tim yang menyanyikan 'Happy Birthday' paling lambat dan dramatis menang.",
+      "propuesta": "Tim yang menyanyikan lagu 'Selamat Ulang Tahun' paling lambat dan dramatis menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Tim yang bisa nyanyi bersama reff lagu karaoke yang semua orang tahu paling banyak menang.",
+      "propuesta": "Tim yang bisa menyanyikan bersama bagian ulangan terbanyak dari lagu-lagu Piala Dunia menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Tim yang punya pemain dengan outfit paling mahal menang.",
+      "propuesta": "Tim yang punya pemain dengan pakaian paling mahal menang."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Pelukan grup! Apa yang terjadi di game tetap di game.",
+      "propuesta": "Pelukan bareng! Apa yang terjadi di permainan ini tetap di sini."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
