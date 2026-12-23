@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -1404,12 +1404,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 88,
       "original": "Èske ou janm fè yon rèv mouye sou yon moun ki la a?",
       "propuesta": "Èske ou janm fè yon rèv erotik sou yon moun ki la a?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Zonbi anvayi nou: ki jwè ki gen yon bunker, kiyès ki mouri an premye, epi kiyès ki fè sèks ak yon zonbi?",
+      "propuesta": "Zonbi anvayi nou: ki jwè ki gen yon abri anba tè, kiyès ki mouri an premye, epi kiyès ki fè sèks ak yon zonbi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Ki ti non ou ta renmen genyen si ou te yon vedèt porno?",
+      "propuesta": "Ki ti non ou ta renmen genyen si ou te yon vedèt nan fim pònografi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Ki laj ou te genyen lè ou bay premye bo w?",
+      "propuesta": "A ki laj ou te bo yon moun pou premye fwa?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Ki bagay ki pi anbarasan nou ta ka jwenn nan istorik rechèch ou?",
+      "propuesta": "Ki bagay ki pi anbarasan nou ta ka jwenn nan lis sa ou te chèche sou entènèt?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Kisa ou ta fè si ou dekouvri bòs ou atire avè w?",
+      "propuesta": "Kisa ou ta fè si ou dekouvri bòs ou santi yon atraksyon pou ou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Kisa ou ta fè si ou jwenn yon vibratè sou tab bò kabann manman w?",
+      "propuesta": "Kisa ou ta fè si ou jwenn yon vibratè nan ti mèb bò kabann manman w lan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Kisa ou ta fè si ou voye yon nude pa erè nan gwoup klas oswa travay epi ou pa ka efase l?",
+      "propuesta": "Kisa ou ta fè si ou voye foto tèt ou toutouni pa erè nan gwoup klas oswa travay la epi ou pa ka efase l?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Kisa ou ta fè si ou te sèks opoze a pandan yon jou?",
+      "propuesta": "Kisa ou ta fè si ou te gen sèks opoze a pandan yon jou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Kisa ou ta fè si yon moun menase pou revele pi gwo sekrè w si ou pa peye 10 000 dola?",
+      "propuesta": "Kisa ou ta fè si yon moun menase devwale pi gwo sekrè w si ou pa peye l 1,3 milyon goud?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Kisa ou ta fè si yon moun ofri w 5 000 dola pou fè yon striptease devan 100 moun?",
+      "propuesta": "Kisa ou ta fè si yon moun ofri w 650 000 goud pou w danse ap dezabiye w devan 100 moun?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Kisa ou ta fè si mennaj ou mande w tatoo non li?",
+      "propuesta": "Kisa ou ta fè si mennaj ou mande w tatwe non li?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Kisa ou ta fè si premye fwa ou ale lakay bèlparan w ou bouche twalèt la?",
+      "propuesta": "Kisa ou ta fè si ou bouche twalèt la premye fwa ou ale lakay paran mennaj ou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Kisa ou panse de sèks a twa?",
+      "propuesta": "Kisa ou panse de sèks an twa?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Kisa ---- ta pito: fini chak fraz ak yon jouman oswa rann gaz nan bouch nan chak fraz?",
+      "propuesta": "Kisa ---- ta pito: fini chak fraz ak yon jouman oswa wete gaz nan bouch li nan chak fraz?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Ki kalite porno ou renmen?",
+      "propuesta": "Ki kalite pònografi ou renmen?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Èske ou ta kite mennaj ou pou 1 milyon dola?",
+      "propuesta": "Èske ou ta kite mennaj ou pou 131 milyon goud?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Si ansyen mennaj ou te fè porno, èske ou ta gade l?",
+      "propuesta": "Si ansyen mennaj ou te fè fim pònografi, èske ou ta gade yo?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Si ou te jwenn 1 dola pou chak moun ou deja fè bagay ak li, kisa ou ta ka achte kounye a?",
+      "propuesta": "Si ou te jwenn 130 goud pou chak moun ou deja bo ak pasyon, kisa ou ta ka achte kounye a?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Èske ou ta manje yon ravèt pou 300 dola? Ki pri ki pi ba ou ta aksepte?",
+      "propuesta": "Èske ou ta manje yon ravèt pou 39 000 goud? Ki pri ki pi ba ou ta aksepte?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Èske yo janm bare w ap gade porno?",
+      "propuesta": "Èske yo janm bare w ap gade pònografi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Èske sa ta deranje w si mennaj ou te yon aktè oswa aktris porno?",
+      "propuesta": "Èske sa ta deranje w si mennaj ou te yon aktè oswa aktris nan fim pònografi?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Èske ou ta tatoo figi ---- sou kò w pou 50 000 dola?",
+      "propuesta": "Èske ou ta tatwe figi ---- sou kò w pou 6,5 milyon goud?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Èske ou gade porno?",
+      "propuesta": "Èske ou gade pònografi?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
