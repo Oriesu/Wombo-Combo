@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          264
+          324
         ]
       ]
     },
@@ -698,12 +698,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 262,
       "original": "Įvardyk 3 keiksmažodžius kita kalba.",
       "propuesta": "Įvardyk 3 įžeidimus kita kalba."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "Įvardyk 3 būdus atkeršyti po neištikimybės.",
+      "propuesta": "Įvardyk 3 būdus atkeršyti, kai partneris tau neištikimas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Įvardyk 3 kasdienius daiktus, kurie tave jaudina.",
+      "propuesta": "Įvardyk 3 kasdienius daiktus, kurie tave seksualiai jaudina."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Įvardyk 3 darbus, kurie tave seksualiai jaudina.",
+      "propuesta": "Įvardyk 3 profesijas, kurios tave verčia fantazuoti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Įvardyk 3 priežastis valgyti kieno nors kojų nagus.",
+      "propuesta": "Įvardyk 3 priežastis sugraužti kieno nors kojų nagus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Įvardyk 3 priežastis nedėti partnerio ir vaikų nuotraukos kaip telefono fono.",
+      "propuesta": "Įvardyk 3 priežastis nenustatyti partnerio ir vaikų nuotraukos kaip telefono fono."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Įvardyk 3 reikalavimus norint tapti pornografijos aktoriumi.",
+      "propuesta": "Įvardyk 3 reikalavimus, kuriuos turi atitikti porno aktorius ar aktorė."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Įvardyk 3 būdus įsinešti alkoholio į vakarėlį.",
+      "propuesta": "Įvardyk 3 būdus slapta įsinešti alkoholio į vakarėlį."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "Įvardyk 3 būdus nusirašinėti mokykloje.",
+      "propuesta": "Įvardyk 3 būdus sukčiauti mokykloje."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 294,
+      "original": "Išvardyk 3 dalykus, kuriuos gėda prisipažinti.",
+      "propuesta": "Išvardyk 3 dalykus, dėl kurių gėda prisipažinti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Sugalvok 3 paaiškinimus, jei tave užkluptų su peniu uogienės stiklainyje.",
+      "propuesta": "Sugalvok 3 paaiškinimus, jei tave užkluptų su bybiu uogienės stiklainyje."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Sugalvok 3 siaubingas išdaigas savo kambariokui.",
+      "propuesta": "Sugalvok 3 šlykščias išdaigas savo kambariokui."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Įvardyk 3 dalykus, kuriuos sau sakai pažiūrėjęs pornografiją.",
+      "propuesta": "Įvardyk 3 dalykus, kuriuos sau sakai baigęs žiūrėti porno."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Įvardyk 3 filmus, kurių norėtum pornografinės versijos.",
+      "propuesta": "Įvardyk 3 filmus, kurių norėtum porno versijos."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Įvardyk 3 žmones, kurių skambutį atsilieptum net sekso metu.",
+      "propuesta": "Įvardyk 3 žmones, kuriems atsilieptum net dulkindamasis."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    265
+    325
   ]
 }
 <!-- AUDIT-END -->
