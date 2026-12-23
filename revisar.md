@@ -228,6 +228,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -5824,11 +5830,410 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "Išpili puodelį verdančios arbatos. Geriau ji nukristų ant naujo kompiuterio ar ant tavo genitalijų?",
       "propuesta": "Apvertei puodelį verdančios arbatos. Norėtum, kad ji užsipiltų ant naujo kompiuterio ar ant tavo lytinių organų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kieno profilį dažniausiai slapta seki internete?",
+      "propuesta": "Ką dažniausiai stalkini?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Ar kada nors siuntei savo nuogų nuotraukų?",
+      "propuesta": "Ar kada nors siuntei savo nude'ų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Ar kada nors turėjai seksą trise? Jei ne – gerk. Gal tai padės pagaliau turėti.",
+      "propuesta": "Ar kada nors turėjai sekso trise? Jei ne, gerk. Gal tai padės pagaliau išbandyti."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Ar kada nors per vieną vakarą kabinaisi su keliais žmonėmis?",
+      "propuesta": "Ar kada nors per vieną vakarą bučiavaisi su keliais žmonėmis?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Kokią pravardę duotum savo genitalijoms?",
+      "propuesta": "Kokią pravardę duotum savo lytiniams organams?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Su kiek žmonių esi kabinęsis?",
+      "propuesta": "Su kiek žmonių esi bučiavęsis?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Kiek tau buvo metų pirmo sekso metu?",
+      "propuesta": "Kiek tau buvo metų, kai pirmą kartą pasimylėjai?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Koks keisčiausias pornografinis vaizdo įrašas, kurį matei?",
+      "propuesta": "Koks keisčiausias porno vaizdo įrašas, kurį matei?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Koks blogiausias dalykas, kurį padarei vaikystėje? Jei nieko rimto – gerk!",
+      "propuesta": "Kokia didžiausia išdaiga, kurią iškrėtei vaikystėje? Jei nieko rimto — gerk!"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Koks tavo mėgstamiausias kokteilis?",
+      "propuesta": "Koks tavo mėgstamiausias alkoholinis kokteilis?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Koks tavo ilgiausias laikas be miego?",
+      "propuesta": "Kiek ilgiausiai esi nemiegojęs?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Kokia nepatogiausia vieta, kurioje teko tuštintis?",
+      "propuesta": "Kokia nepatogiausia vieta, kurioje tau teko šikti?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Kada paskutinį kartą masturbavotės?",
+      "propuesta": "Kada paskutinį kartą masturbavaisi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Kiek gėrimų reikėtų, kad prancūziškai pabučiuotum žaidėją, kurio vardas ----?",
+      "propuesta": "Kiek gėrimų reikėtų, kad pabučiuotum ---- su liežuviu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Kiek laiko praėjo nuo tada, kai paskutinį kartą tikrinai eks socialinius tinklus?",
+      "propuesta": "Kiek laiko nestalkinai eks socialiniuose tinkluose?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Papasakok istoriją, kuri tau nutiko... o gal ir ne. Kiti turi atspėti, ar ji tikra. Jei atspėja – geri!",
+      "propuesta": "Papasakok istoriją, kuri tau nutiko... o gal ir ne. Kiti žaidėjai turi atspėti, ar meluoji. Jei atspėja — geri!"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Papasak, kaip praėjo paskutinis kartas, kai mylėjaisi.",
+      "propuesta": "Papasakok, kaip praėjo paskutinis kartas, kai mylėjaisi."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Kur turėjai pirmą seksą?",
+      "propuesta": "Kur pirmą kartą pasimylėjai?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Esi pavojuje ir skambini 2 žaidėjams: kas atsiliepia iškart, o kas atrašo po savaitės?",
+      "propuesta": "Esi pavojuje ir skambini 2 žaidėjams: kas atsilieptų iškart, o kas atsakytų tik po savaitės?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Ar dabar ką nors myli? Ką?",
+      "propuesta": "Ar dabar esi ką nors įsimylėjęs? Ką?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Ar sutiktum su seksu trise su dviem čia esančiais žmonėmis?",
+      "propuesta": "Ar sutiktum pasimylėti trise su dviem čia esančiais žmonėmis?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Ar kada nors tuštinaisi ne tualete? Kur?",
+      "propuesta": "Ar kada nors šikai ne tualete? Kur?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Ar kada nors nusirašinėjai per testą?",
+      "propuesta": "Ar kada nors nusirašinėjai per egzaminą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Ar kada nors girdėjai arba matei savo tėvus užsiimant seksu?",
+      "propuesta": "Ar kada nors girdėjai arba matei savo tėvus besidulkinant?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Ar kada nors ėjai į pasimatymą su žmogumi, kurį sutikai internete?",
+      "propuesta": "Ar kada nors susitikai su žmogumi, su kuriuo susipažinai internete?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Ar kada nors turėjai seksą telefonu? Jei taip – papasakok. Jei ne – gerk!",
+      "propuesta": "Ar kada nors užsiėmei seksu telefonu? Jei taip, papasakok. Jei ne — gerk!"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Puola zombiai: kuris žaidėjas turi bunkerį, kas miršta pirmas, o kas permiega su zombiu?",
+      "propuesta": "Puola zombiai: kuris žaidėjas turi bunkerį, kas miršta pirmas, o kas dulkinasi su zombiu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Koks būtų tavo pornografinis sceninis vardas?",
+      "propuesta": "Kokią pravardę pasirinktum, jei būtum porno žvaigždė?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Kuo žmonės apie tave tiki, nors tai netiesa?",
+      "propuesta": "Ką žmonės apie tave mano, nors tai netiesa?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Koks gėdingiausias dalykas, kurį rastume tavo paieškų istorijoje?",
+      "propuesta": "Koks gėdingiausias dalykas, kurį rastume tavo naršymo istorijoje?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Kas tave labiausiai jaudina?",
+      "propuesta": "Kas tave labiausiai seksualiai jaudina?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "Ką darytum, jei žaidėjas, kurio vardas ----, blogai kvepėtų?",
+      "propuesta": "Ką darytum, jei ---- smirdėtų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Ką darytum, jei kas nors grasintų paviešinti didžiausią tavo paslaptį, nebent sumokėtum 10 000 €?",
+      "propuesta": "Ką darytum, jei kas nors grasintų paviešinti didžiausią tavo paslaptį, nebent sumokėtum 9 000 €?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Ką darytum, jei tau pasakytų, kad laukiesi trynukų?",
+      "propuesta": "Ką darytum, jei tau pasakytų, kad turėsi trynukus?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Ką darytum gavęs svajonių darbą labai toli ir turėdamas viską palikti?",
+      "propuesta": "Ką darytum, jei tau pasiūlytų svajonių darbą labai toli ir dėl jo reikėtų viską palikti?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Ką darytum, jei tau pasiūlytų 5 000 € už striptizą prieš 100 žmonių?",
+      "propuesta": "Ką darytum, jei tau pasiūlytų 4 500 € už striptizą prieš 100 žmonių?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Kurio žaidėjo norėtum bent trumpam paprašyti patylėti?",
+      "propuesta": "Kurį žaidėją norėtum bent trumpam užčiaupti?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Kuri kūno dalis tave labiausiai jaudina?",
+      "propuesta": "Kuri kūno dalis tave labiausiai seksualiai jaudina?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Kas, tavo manymu, ---- pasirinktų: kiekvieną sakinį baigti įžeidimu ar kiekviename sakinyje atsirūgti? Jei neatspėsi – gerk.",
+      "propuesta": "Ką, tavo manymu, ---- pasirinktų: kiekvieną sakinį baigti įžeidimu ar kiekviename sakinyje atsirūgti? Jei neatspėsi — gerk."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Kokią pornografiją mėgsti?",
+      "propuesta": "Kokį porno mėgsti?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Kas iš žaidėjų, tavo manymu, turi didžiausią, kas mažiausią, o kas bjauriausią?",
+      "propuesta": "Kas iš žaidėjų, tavo manymu, turi didžiausią penį, kas mažiausią, o kas bjauriausią?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Ar išsiskirtum su partneriu už milijoną eurų?",
+      "propuesta": "Ar išsiskirtum su partneriu už 900 000 €?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Parodyk į žaidėją, kuris, tavo manymu, turi geriausią kūną, arba gerk 3 gurkšnius.",
+      "propuesta": "Parodyk į žaidėją, kuris, tavo manymu, turi gražiausią figūrą, arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Jei vienai dienai galėtum būti kitu žaidėju, ką pasirinktum?",
+      "propuesta": "Jei vienai dienai galėtum būti kitu žaidėju, kuo būtum?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Jei tavo eks pradėtų kurti pornografiją, ar žiūrėtum?",
+      "propuesta": "Jei tavo eks pradėtų filmuotis porno, ar žiūrėtum?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Jei už kiekvieną žmogų, su kuriuo kabinaisi, gautum po 1 €, ką dabar galėtum nusipirkti?",
+      "propuesta": "Jei už kiekvieną žmogų, su kuriuo esi bučiavęsis, gautum po 0,90 €, ką dabar galėtum nusipirkti?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Jei turėtum Guinnesso pasaulio rekordą, už ką?",
+      "propuesta": "Jei patektum į Guinnesso rekordų knygą, kokį rekordą pasiektum?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Ar suvalgytum tarakoną už 300 €? Už kokią mažiausią sumą sutiktum?",
+      "propuesta": "Ar suvalgytum tarakoną už 270 €? Už kiek sutiktum?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Ar tau patinka priimti analinį seksą?",
+      "propuesta": "Ar tau patinka, kai tave dulkina per užpakalį?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Ar kada nors tave užklupo žiūrint pornografiją?",
+      "propuesta": "Ar kada nors tave užklupo žiūrint porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Ar kada nors masturbavaisi žiūrint į eks nuotrauką?",
+      "propuesta": "Ar kada nors masturbavaisi žiūrėdamas į eks nuotrauką?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Ar tau trukdytų, jei partneris būtų pornografijos aktorius?",
+      "propuesta": "Ar tau trukdytų, jei partneris būtų porno aktorius ar aktorė?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Ar šlapiniesi duše?",
+      "propuesta": "Ar myži duše?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Ar už 50 000 € išsitatuiruotum ant savęs žmogaus, kurio vardas ----, veidą?",
+      "propuesta": "Ar už 45 000 € išsitatuiruotum ---- veidą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Ar nurytum nepažįstamo žmogaus spermą už 500 €? Už kokią mažiausią sumą sutiktum?",
+      "propuesta": "Ar nurytum nepažįstamo žmogaus spermą už 450 €? Už kokią mažiausią sumą sutiktum?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Visi einate į vakarėlį: kas užmiega pirmas, kas apsinuodija alkoholiu, o kas permiega su vakarėlio šeimininku?",
+      "propuesta": "Visi einate į vakarėlį: kas užmiega pirmas, kas prisigeria iki komos, o kas permiega su vakarėlio organizatoriumi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "Ar žiūri pornografiją?",
+      "propuesta": "Ar žiūri porno?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
