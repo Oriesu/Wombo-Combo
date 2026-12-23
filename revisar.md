@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          359
+          413
         ]
       ]
     },
@@ -653,12 +653,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 359,
       "original": "Nosauc 3 veidus, kā atvērt alu bez pudeļu attaisāmā.",
       "propuesta": "Nosauc 3 veidus, kā atvērt alus pudeli bez pudeļu attaisāmā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Nosauc 3 slapjas vietas.",
+      "propuesta": "Nosauc 3 mitras vietas."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Nosauc 3 iemeslus, kāpēc tu būtu gatavs saslimt ar Covid.",
+      "propuesta": "Nosauc 3 iemeslus, kuru dēļ tu varētu saslimt ar Covid-19."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Nosauc 3 valstis, kurās vidējais dzimumlocekļa izmērs it kā esot vislielākais.",
+      "propuesta": "Nosauc 3 valstis, kurās vidējais dzimumlocekļa izmērs it kā pārsniedz pasaules vidējo."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Nosauc 3 cilvēkus, ar kuriem cilvēks pa kreisi no tevis darītu neķītras lietas.",
+      "propuesta": "Nosauc 3 cilvēkus, ar kuriem spēlētājs pa kreisi no tevis gribētu darīt neķītras lietas."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nosauc 3 TV raidījumus vai seriālus, kurus nesauktu par televīzijas miskasti.",
+      "propuesta": "Nosauc 3 TV3 raidījumus, ko nesauktu par televīzijas miskasti."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Nosauc 3 iemeslus atteikties no trijatā.",
+      "propuesta": "Nosauc 3 iemeslus atteikties no seksa trijatā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nosauc 3 Spānijas karaļus.",
+      "propuesta": "Nosauc 3 Latvijas prezidentus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Nosauc 3 pazīmes, ka viņam ir mazs.",
+      "propuesta": "Nosauc 3 pazīmes, ka viņam ir mazs krāns."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Nosauc 3 pazīmes, ka viņam ir milzīgs.",
+      "propuesta": "Nosauc 3 pazīmes, ka viņam ir milzīgs krāns."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Nosauc 3 sinonīmus frāzei “nodarboties ar seksu”.",
+      "propuesta": "Nosauc 3 sinonīmus vārdam “drāzties”."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Nosauc 3 labākos bērnu vai jauniešu raidījumus, ko skatījies bērnībā.",
+      "propuesta": "Nosauc 3 labākos raidījumus, ko skatījies bērnībā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Nosauc savas 3 stiprākās fiziskās īpašības.",
+      "propuesta": "Nosauc savas 3 labākās fiziskās īpašības."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    360
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
