@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          119
+          145
         ]
       ]
     },
@@ -1613,12 +1613,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 115,
       "original": "Le ukatonga bika: kukwata ngonga 3 mwanda osilisa nansha kumanija na secondes 40?",
       "propuesta": "Le ukatonga bika: kupita ngonga 3 kumeso kwa kukwata orgasme, nansha kukwata yo mu masegonde 40?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Le ukatonga bika: kwikala na inekenya ya ex nobe nansha ngitu ya ex nobe?",
+      "propuesta": "Le ukatonga bika: kwikala na mpala ya ex nobe nansha mubidi wa ex nobe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Le ukatonga bika: kulala bufuku yonso na makelele ya moustique na litoyi, nansha 'Baby Shark' ebɛta na kunyuma kitatyi kyonso muntu wānene nobe?",
+      "propuesta": "Le ukatonga bika: kulala bufuku bonso ne diwi dya moustique ku ditwi dyobe, nansha kitatyi kyonso muntu usolola nobe, lwimbo lwa «Baby Shark» luyukane?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Would you rather only communicate through made-up proverbs, or have to end every conversation with an absurd moral?",
+      "propuesta": "Le ukatonga bika: kusolola enka na nkindi yowalenga abe mwine, nansha kumanija masolo onse na dilongesha dya buzoba?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Le ukatonga bika: kukwata ba draps-housses 10 difuku yonso nansha kudya biscuits 10 ya kukauka na lubanga pampikwa kutoma?",
+      "propuesta": "Le ukatonga bika: kufinda ba draps-housses 10 difuku dyonso, nansha kudya biscuits 10 ya kuyuma ku lubanga pampikwa kutoma kintu?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Would you rather sleep on an always-hot pillow, or shower under a showerhead that insults you while you wash?",
+      "propuesta": "Le ukatonga bika: kulala pa oreiller idi na kapya kitatyi kyonso, nansha kusukula ku douche wa kukufinga kitatyi wipakola savon?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
+      "propuesta": "Le ukatonga bika: kuvwala déguisement ya dinosaure ku ba entretiens d'embauche bonso, nansha kwenda ku dibala dyonso uvwele bu clown?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Le ukatonga bika: kwikala na inekenya bu masoko ino ngitu ya kukamwa, nansha inekenya ya kitoko bya binebine ino ngitu ya bibi?",
+      "propuesta": "Le ukatonga bika: kwikala na mpala bu masoko ino mubidi kitoko bininge, nansha mpala kitoko bininge ino mubidi mubi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Udi na nyongo ya kufuta: ukatonga kulomba argent kudi ya mafia nansha kukwata muntu uno uyukile ne kulomba rançon?",
+      "propuesta": "Udi na dibanza dya makuta: le ukatonga kulomba makuta ku mafia, nansha kukwata muntu oyukile ne kulomba rançon?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Osopi tasse ya thé ya muntu: ukatonga ekweya na ordinateur nobe ya sika nansha na parties génitales nobe?",
+      "propuesta": "Wamwanga tasse ya thé ya kapya bininge: le ukatonga imwangikile ordinateur yobe mipya nansha biteni byobe bya sexe?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    120
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
