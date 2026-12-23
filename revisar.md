@@ -240,6 +240,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -12906,11 +12912,396 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Waponena mu malwa: sala #### burpees",
       "propuesta": "Wadi na malwa! Longa #### burpees."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, toma gorgée 1 mwanda wa Mushani yense ya equipe nobe uno udi célibataire",
+      "propuesta": "----, toma gorgée umo mwanda wa mushani ense célibataire wa mu kibumbo kyobe."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, equipe nobe ekotambwisa destin nobe: toma mwanda wa écran ya téléphone yonso ya equipe uno ebuká to e rayé",
+      "propuesta": "----, udi mu maboko a équipe yobe: toma pa écran yonso ya téléphone ya mu équipe ibebile nansha irayé."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, tonga mushani umo wa kibumbo kyobe atome kapepo ka malwa. Shi wapela, kibumbo kyobe kikanekenibwa mu uno mukando.",
+      "propuesta": "----, tonga mushani umo wa kibumbo kyobe atome shot. Shi waboya, kibumbo kyobe kikanekenibwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, meka kwela kapeto mu bilulu bya gilasi tamba ku būla bwa mutwe wobe. Udi na misunsa 3. Shi kapeto katwela, kibumbo kikwabo kikanekenibwa. Shi wakosa misunsa yonso 3, kyobe kikanekenibwa.",
+      "propuesta": "----, meka kwela pièce de monnaie mu gilasi kufuma ku bilele bya mutwe obe. Udi na misunsa 3. Shi pièce dyatwela, kibumbo kikwabo kikanekenibwa. Shi wakosa misunsa yonso 3, kyobe kikanekenibwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, shi abe ne muntu wa mu kibumbo kyobe bonso basaka kwififya pa kanwa, kibumbo kyenu kinekenya. Shi musaka kuleka, kibumbo kyenu kikanekenibwa mu uno mukando.",
+      "propuesta": "----, shi abe ne muntu umo wa mu kibumbo kyobe musaka kupopelana pa kanwa, kibumbo kyenu kinekenya. Shi muboya, kibumbo kyenu kikanekenibwa mu uno mukando."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, udi na minute 1 ya kutala biyampe bivwalwa ya equipe mukwabo. Kunyuma, lupuka kitatyi abo babongisa bipangujo 6 mwanda wa tenues nabo.",
+      "propuesta": "----, tala biyampe bivwalwa bya kibumbo kikwabo mu muniti umo. Kupwa, lupuka, kitatyi kibumbo kikwabo kiteakanya bipangujo 6 pa bivwalwa byabo. Shi wapa malondololo 3 alumbuluke, kibumbo kyobe kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, equipe nobe itonge: abe osilisa verre nobe, to muntu yonso na equipe atoma gorgée 1. Pano mine balunda ya solo bamonanaka",
+      "propuesta": "----, équipe yobe itonge: abe manija gilasi obe, nansha mushani ense mu équipe atome gorgée umo. Pano i po pomona balunda ba bine!"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Pa kutanga 3, bantu bonso bakwate mupepe wabo. Kibumbo kya muntu wa kumpala kupema kikanekenibwa mu uno mukando.",
+      "propuesta": "Potangapo 3, bonso kwatai mpema. Kibumbo kya muntu upema wa kumpala kikanekenibwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Equipe yonso itonge mushani umo mwanda wa kutoma shot. Kupwa, utula verre na se, utula munwe mulu ne azinga kyo musunsa 5.",
+      "propuesta": "Équipe yonso itonge mushani umo atome shot. Kupwa atule gilasi kanwa ku nshi pa mesa ne atule munwe pa gilasi, azinge yo misunsa 5. Wa kumpala kumana unekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Equipe yonso itonge représentant umo ulupuka na chambre. Kunyuma, equipe umo na umo ebomba bintu 3 na ngitu ya bashani. Ba représentants, meso ikwatwe, bafwaninwe kukimba bintu ya equipe mukwabo na miniti 2.",
+      "propuesta": "Kibumbo kyonso kitonge muntu umo afume mu kisuku. Kupwa, kibumbo kyonso kibombe bintu 3 pa ngitu nansha mu bivwalwa bya bantu bakyo. Batongwe bakwatwe meso, bakimbe bintu bya kibumbo kikwabo mu miniti 2. Kibumbo kikwata bintu bivule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Equipe yonso itonge mushani uno abendaka fodya bininge. Abo ibidi batoma gorgée 1 bu avertissement",
+      "propuesta": "Équipe yonso itonge mushani ubenda fwanka kutabuka bonso. Bonso babidi batome gorgée umo bu avertissement."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Equipe yonso itonge mushani na ba cuisses ya bikomo kutabuka. Balonga duel ya squats secondes 20; uno wālongele bininge wanekenya.",
+      "propuesta": "Kibumbo kyonso kitonge mushani udi na mabaka a ngitu biyampe kutabuka. Bonso babidi balonge ba squats mu masegonde 20. Wa kulonga misunsa mivule kutabuka unekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Equipe yonso itonge représentant. Ba représentants batondisa ba verres, bamelana course ne balonga flip cup.",
+      "propuesta": "Équipe yonso itonge représentant. Ba représentants batondije ba verres babo ne batome mu duel. Wa kumpala kumanija gilasi ne kulonga flip cup unekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Kibumbo kyonso kitonge mushani udi na kitatyi kya kwikala ufika kunyima. Bashani babidi besolole pa kusilija kutoma mu bilongo byabo. Muntu wa kumpala kusilija unekenya.",
+      "propuesta": "Kibumbo kyonso kitonge mushani ufikanga kunyuma kitatyi kyonso. Babidi batome mu duel; wa kumpala kumanija gilasi wandi unekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Kibumbo kyonso kidi na masegonde 30 a kusoneka majina a ñimbo idi na kinenwa «kutoma» mu dijina nansha mu binenwa byayo. Kibumbo kisoneka ñimbo mikese kikanekenibwa.",
+      "propuesta": "Kibumbo kyonso kidi na masegonde 30 a kusoneka majina a nyimbo idi na kinenwa «kutoma» mu dijina nansha mu binenwa byayo. Kibumbo kisoneka nyimbo mikese kikanekenibwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Equipe bika emelaki pa mfulo? Itoma monka",
+      "propuesta": "Équipe bika yatomene wa mfulo? Itome kabidi!"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Equipe uno idi na mushani uno anniversaire na aye idi pabwipi kutabuka inekenya.",
+      "propuesta": "Kibumbo kya mushani udi na difuku dya kwibutwa dya pabwipi kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Equipe uno idi na ba célibataires bininge ilonga toast mwanda wa bumi biyampe",
+      "propuesta": "Équipe idi na ba célibataires bavule kutabuka ilonge toast mwanda wa bumi buyampe."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Kibumbo kidi na bantu balonda bashani bakyo pa mikalwelo ya busonge bwa bantu bavule pamo kinekenya.",
+      "propuesta": "Kibumbo kidi na bantu balonda bashani bakyo pa Instagram bavule pamo kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Equipe uno idi na ba verres uno etondi bininge esilisa kyo. Bokoki kusalisana na equipe",
+      "propuesta": "Équipe idi na ba verres batonde kutabuka imanje boisson yayo. Ubwanya kukwashangana mu équipe."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Equipe uno idi na piercings bininge inekenya.",
+      "propuesta": "Kibumbo kidi na bipaso bya piercings bivule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Equipe uno idi na bashani bininge uno badi na application ya dating na téléphone ilonga toast ne itoma mwanda wa bolingo",
+      "propuesta": "Équipe idi na bashani bavule kutabuka badi na app ya kukimba mulunda wa bolingo pa téléphone ilonge toast ne itome pa bolingo."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Kibumbo kidi na bashani bavule bātekele video pa mikalwelo ya busonge bwa bantu kikanekenibwa.",
+      "propuesta": "Kibumbo kidi na bashani bavule bātudile vidéo pa TikTok kikanekenibwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Shi equipe umo idi na mushani uno abandi mwingilo ya sika, balonga toast mwanda wa aye ne batoma. Félicitations!",
+      "propuesta": "Shi équipe idi na mushani watampa mwingilo mupya, longai toast mwanda wandi ne tomai. Félicitations!"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Kibumbo kikwabo kisoneke ñimbo 5. ----, tonga mushani wa kibumbo kyobe ambe «wouf» bwa kabwa na kwimba ñimbo. Udi na miniti 2 ya kuyuka ñimbo yonso. Shi wayuka yonso, kibumbo kikwabo kikanekenibwa; shi kebibwanepo, kyobe kikanekenibwa.",
+      "propuesta": "Kibumbo kikwabo kisoneke nyimbo 5. ----, tonga mushani wa kibumbo kyobe ambe «wouf» bu mbwa na kulula nyimbo. Udi na miniti 2 ya kutongola nyimbo yonso. Shi watongola yonso, kibumbo kikwabo kikanekenibwa; shi ke, kyobe kikanekenibwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Equipe uno idi na mushani na cash bininge kutabuka inekenya.",
+      "propuesta": "Kibumbo kya muntu udi pano na lupeto lwa mu maboko luvule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Equipe uno idi na jeans bininge elongola ba boutons ne ilonga toast mwanda wa confort",
+      "propuesta": "Équipe idi na bashani bavule bavwele jeans ifungule ba boutons ne ilonge toast pa confort."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Equipe ya kumeso kukuta kintu yatampa na C, mukwabo na M ne mukwabo na T inekenya.",
+      "propuesta": "Kibumbo kya kumpala kutana kintu kitampa na C, kikwabo na M ne kikwabo na T kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Equipe uno idi na bashani bininge uno balandaka ex nabo na réseaux sociaux inekenya.",
+      "propuesta": "Kibumbo kidi na bashani bavule bakidi balonda balunda babo ba buswe bwa kala pa Instagram kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Mushani uno téléphone na aye idi na GB bininge ya espace occupé utuma equipe na aye inekenya.",
+      "propuesta": "Mushani udi na GB ivule ya bintu mu telefone yandi unekenyesha kibumbo kyandi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Kibumbo kya muntu wātekele musapu pa mikalwelo ya busonge bwa bantu mu kitatyi kya pabwipi kutabuka kikanekenibwa.",
+      "propuesta": "Kibumbo kya muntu wātidile publication pa Instagram wa mfulo kikanekenibwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Mushani ya kumeso kukwata animal de compagnie ya njibo utuma equipe na aye inekenya. Shi nyama idi ke, bosimba muntu uno udi kutanga.",
+      "propuesta": "Mushani wa kumpala kukwata nyema ilamibwa mu njibo na lusa unekenyesha kibumbo kyandi. Shi ke nyemapo, kwatai muntu uno udi kutanga."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Mushani uno ubwanya kukwata zolo na ludimi utuma equipe na aye inekenya.",
+      "propuesta": "Mushani ubwanya kusimba zolo dyandi na ludimi unekenyesha kibumbo kyandi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Mushani uno wālongele voyage molai kutabuka mwanda wa kufika pano upana ba gorgées 5 na bashani ya equipe mukwabo",
+      "propuesta": "Mushani wālonga voyage mulampe kutabuka mwanda wa kufika pano apane ba gorgées 5 ku bashani ba équipe mukwabo."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Mushani uno wālongele sexe kala bininge ke utuma equipe na aye inekenya.",
+      "propuesta": "Mushani wālele na muntu mu kitatyi kya pabwipi kutabuka unekenyesha kibumbo kyandi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Equipe ya kumeso kukwata selfie ya groupe uno muntu yonso wālongele signe umo inekenya.",
+      "propuesta": "Kibumbo kya kumpala kukwata foto ya bantu bakyo bonso badi na kimanyikilo kimo kya ngitu kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Equipe ya kumeso kulonga ete bashani ibidi na kyo bapesana kiss na kanwa inekenya.",
+      "propuesta": "Kibumbo kya kumpala kufikisha bantu bakyo babidi ku kupopelana pa kanwa kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Equipe ya kumeso kulonga ete Bashani bonso bekale na nsuki mobulu bya binebine inekenya.",
+      "propuesta": "Kibumbo kya kumpala kulonga nsuki ya bantu bakyo bonso ikale ya kavutakanya kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Mushani ya kumeso kulakisa photo ya kitoko ya bomwana utuma equipe na aye inekenya.",
+      "propuesta": "Mushani wa kumpala kulombola foto yandi ya kitoko ya mu bwanuke unekenyesha kibumbo kyandi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Equipe uno idi na total ya ba animaux de compagnie bininge inekenya.",
+      "propuesta": "Kibumbo kidi na bungi bwa banyema balamibwa mu njibo kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Equipe uno idi na ba gauchers bininge inekenya.",
+      "propuesta": "Kibumbo kidi na bantu bavule bengidija kuboko kwa lunkuso kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Equipe uno idi na ba briquets bininge inekenya.",
+      "propuesta": "Kibumbo kidi na byuma bya kupela mudilo bivule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Equipe uno bashani na kyo balonganga mitindo ya sports bininge inekenya.",
+      "propuesta": "Kibumbo kya bashani bakaya makayo a ngitu a miswelo mivule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Equipe uno eyembi 'Joyeux anniversaire' lent ne dramatique kutabuka inekenya.",
+      "propuesta": "Kibumbo kyimba lwimbo lwa disangalalo dya difuku dya kwibutwa mu muswelo wa buneme ne panini kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Equipe uno etandi bashani na ordre ya taille noki kutabuka inekenya.",
+      "propuesta": "Kibumbo kya kumpala kutanda bantu bakyo mungya būla bwabo kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Equipe uno ibwanya kufika na notes nimbo bininge ya rumba congolaise na secondes 30 inekenya.",
+      "propuesta": "Kibumbo kisoneka nyimbo mivule ya Fally Ipupa mu masegonde 30 kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Equipe uno ibwanya kufika na notes nimbo bininge uno idi na liloba 'kutoma' na minute 1 inekenya.",
+      "propuesta": "Kibumbo kisoneka nyimbo mivule idi na kinenwa «kutoma» mu minute umo kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Equipe uno ibwanya kwimba ba refrains bininge ya ba hits africains inekenya.",
+      "propuesta": "Kibumbo kibwanya kwimba pamo bipindi bya kuzongela bya nyimbo ya rumba congolaise bivule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Equipe uno ibwanya kutanga ba noms de kisaka ya bashani ya equipe mukwabo bininge inekenya.",
+      "propuesta": "Kibumbo kibwanya kutela majina a bisaka a bashani ba kibumbo kikwabo avule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Kibumbo kidi na montres ne mpeta bivule pamo kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Equipe uno idi na mushani na tenue ya ntalo bininge kutabuka inekenya.",
+      "propuesta": "Kibumbo kya mushani udi na bivwalwa bya ntalo mikatampe kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Equipe ya kumeso kutandama na ordre alphabétique ya noms de kisaka inekenya.",
+      "propuesta": "Kibumbo kya kumpala kutanda bantu bakyo mungya bilembo bya majina abo a kisaka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Tombola kuboko shi wālongele kala kusakana Wombo Combo kumeso ya dyalelo.",
+      "propuesta": "Tombola kuboko shi wādi ukaya Wombo Combo kumeso kwa buno bufuku. Kibumbo kidi na maboko matomboke mavule kutabuka kinekenya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Le i ani wālekene na mulunda wa buswe mu kitatyi kya pabwipi kutabuka? Kibumbo kyandi kikanekenibwa, ne bashani bakyo bamupangishe kusonekela mulunda wa buswe bwa kala.",
+      "propuesta": "I ani wālekene na mulunda wa buswe mu kitatyi kya pabwipi kutabuka? Kibumbo kyandi kikanekenibwa ne kabimulekelepo kusonekela ex wandi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Banwe yonso toma gorgée 1 ne bosala câlin ya groupe mwanda wa kulakisa ete uno esalemi na jeu etikali na jeu",
+      "propuesta": "Bonso tomai gorgée umo ne miyambanai! Myanda ilongeka mu mukando ikale mu mukando."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
