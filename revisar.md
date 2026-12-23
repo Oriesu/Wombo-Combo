@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          209
+          259
         ]
       ]
     },
@@ -726,12 +726,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 208,
       "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປພົບ ແຟນເກົ່າ ຂອງໝູ່.",
       "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປພົບແຟນເກົ່າຂອງໝູ່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບມີ ອັລບັ້ມ ຮູບໂປ້.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະມີອັລບັ້ມຮູບໂປ້ຂອງຕົນເອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບປະກະດາດຂໍ້ຄວາມໄວ້ໃນລິບ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະແປະກະດາດຂໍ້ຄວາມໄວ້ໃນລິບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປຊ່ອນໃນຫ້ອງນ້ຳເທິງລົດໄຟ ຫຼື ລົດໄຟໃຕ້ດິນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປລີ້ຢູ່ຫ້ອງນ້ຳເທິງລົດໄຟ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບພາ ບາເທນເດີ ກັບບ້ານ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະພາຄົນເສີບກັບບ້ານນຳ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "ໃຫ້ 3 ເຫດຜົນທີ່ບໍ່ຄວນເຮັດມັນຢູ່ຫາດ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ບໍ່ຄວນມີເຊັກຢູ່ຫາດຊາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ລາຍການຣີອາລິຕີ ກັບແຟນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປອອກລາຍການຣີອາລິຕີກັບແຟນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ລາຍການຣີອາລິຕີ ໂດຍເຮັດເປັນຄົນໂສດ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປອອກລາຍການຣີອາລິຕີໂດຍທຳທ່າວ່າຍັງໂສດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "ໃຫ້ 3 ເຫດຜົນວ່າເປັນຫຍັງຈຶ່ງຈະນອນກັບພຣະບິດາ ແລະພຣະບຸດ (ແຕ່ບໍ່ແມ່ນພຣະວິນຍານບໍລິສຸດ)",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປນອນກັບທັງພໍ່ແລະລູກຊາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບກັບໄປຄຸຍກັບ ແຟນເກົ່າ ອີກ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະກັບໄປລົມກັບແຟນເກົ່າອີກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "ບອກ 3 ປະຕິກິລິຍາຖ້າແຟນເອົາ ດິລໂດແບບສາຍຮັດ ໃຫ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຖ້າແຟນໃຫ້ດິລໂດແບບສາຍຮັດເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "ໃຫ້ 3 ເຫດຜົນຈິງໆສຳລັບໄປ ຟິດເນສ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນແທ້ໆທີ່ຈະໄປຟິດເນສ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "ບອກ 3 ງານອະດິເລກ ຂອງຄົນລວຍ.",
+      "propuesta": "ບອກ 3 ງານອະດິເລກຂອງຄົນລວຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "ບອກ 3 ແອັບ ທີ່ຄົນໂສດຂາດບໍ່ໄດ້.",
+      "propuesta": "ບອກ 3 ແອັບທີ່ຄົນໂສດຂາດບໍ່ໄດ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "ບອກ 3 ຄອມເມັນ ທີ່ເຈົ້າຈະຂຽນໃຕ້ວິດີໂອ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ຄອມເມັນທີ່ເຈົ້າຈະຂຽນໃຕ້ຄລິບໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈິງກວ່າໜ້າເອິກທີ່ເຫັນໃນ ຣີອາລິຕີ ໂທລະພາບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ແທ້ກວ່ານົມທີ່ເຫັນໃນລາຍການຣີອາລິຕີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າກິນຫຼັງ ງານປາຕີ້ ດີໆ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າກິນຫຼັງງານປາຕີ້ມ່ວນໆ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເຮັດເວລາ ມີອາລົມທາງເພດ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເຮັດຕອນມີອາລົມທາງເພດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຫ່ວຍແຮງ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເຮັດໄດ້ຫ່ວຍຫຼາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "ບອກ 3 ຢ່າງທີ່ອາດເກີດຕອນ ຮ່ວມເພດທາງຮູທະວານ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ອາດເກີດຕອນມີເຊັກທາງກົ້ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "ບອກ 3 ຢ່າງທີ່ ຫຸ່ນຍົນ ເຮັດໄດ້ດີກວ່າແຟນຂອງເຈົ້າ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຫຸ່ນຍົນເຮັດໄດ້ດີກວ່າແຟນຂອງເຈົ້າ."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    210
+    260
   ]
 }
 <!-- AUDIT-END -->
