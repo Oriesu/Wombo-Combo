@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          239
+          283
         ]
       ]
     }
@@ -6662,12 +6662,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 239,
       "original": "Nenaudodamas rankų nurenk vieną drabužį nuo kito žaidėjo arba gerk 3 gurkšnius.",
       "propuesta": "Nenaudodamas rankų nuvilk kitam žaidėjui vieną drabužį arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Nurenk kito žaidėjo marškinėlius arba gerk 3 gurkšnius.",
+      "propuesta": "Nuvilk kitam žaidėjui marškinėlius arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Leisk kitam žaidėjui tau pliaukštelėti arba gerk 3 gurkšnius.",
+      "propuesta": "Gauk antausį nuo kito žaidėjo arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Išsirink atsitiktinę „Instagram“ istoriją ir įkelk savo kuo panašesnę versiją. Ar žmogus pastebės?",
+      "propuesta": "Išsirink atsitiktinį „Instagram“ story ir įkelk savo, kuo tiksliau jį atkartojęs. Ar žmogus pastebės?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Shit happens: išgerk visą savo gėrimą vienu mauku.",
+      "propuesta": "Sorry not sorry: išgerk visą savo gėrimą vienu mauku."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 260,
+      "original": "Visą šį raundą laikyk #### daiktų nieko nepamesdamas arba gerk 3 gurkšnius.",
+      "propuesta": "Visą šį raundą laikyk #### daiktų ir nė vieno nenumest arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "Užsidenk akis ir liesdamas veidus atpažink visus žaidėjus. Už kiekvieną klaidą – gurkšnis.",
+      "propuesta": "Užsidenk akis ir liesdamas veidus atpažink visus žaidėjus. Už kiekvieną klaidą gerk po 1 gurkšnį."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Nuniūniuok bet kokią dainą tik garsu „ka“ žaidėjui iš dešinės. Atspės – paskirk 3 gurkšnius. Neatspės – išgerk tu.",
+      "propuesta": "Nuniūniuok bet kokią dainą tik garsu „ka“ žaidėjui iš dešinės. Jei atspės, paskirk kitiems 3 gurkšnius. Jei neatspės, visus 3 išgerk pats."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Per vieną raundą slapta fotografuok kitą žaidėją. Jei nepastebės – jis geria 2 gurkšnius. Jei pastebės – geri tu.",
+      "propuesta": "Per vieną raundą slapta nufotografuok kitą žaidėją. Jei nepastebės, jis geria 2 gurkšnius. Jei pastebės, tu geri abu gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Nepasisekė: atlik #### burpių",
+      "propuesta": "Šūdas: padaryk #### burpees."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    240
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
