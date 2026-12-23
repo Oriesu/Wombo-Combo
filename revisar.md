@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2971,11 +2983,214 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Eg hevði ongantíð havt nakað koyrandi við onkrum her",
       "propuesta": "Eg hevði ongantíð mussað onkran her"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "Vatnlitur",
+      "propuesta": "Vatnlitsmynd"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "Arkitektur",
+      "propuesta": "Arkitekt"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "Rúmdarfari",
+      "propuesta": "Rúmdarmaður"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "Skí",
+      "propuesta": "Skíðing"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Ljósmynd",
+      "propuesta": "Ljósmyndataka"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mokkakanna",
+      "propuesta": "Mokka"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bjørn",
+      "propuesta": "Svartbjørn"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Pálmatræ",
+      "propuesta": "Daddlupálmi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Skíggi",
+      "propuesta": "Filmslørift"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "Løgregla",
+      "propuesta": "Løgreglufólk"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "Ur",
+      "propuesta": "Klokka"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "Turristativ",
+      "propuesta": "Klædnatráður"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Skógvar",
+      "propuesta": "Fínskógvar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "Djúss",
+      "propuesta": "Fruktsevja"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Trailari",
+      "propuesta": "Lastbilur við viðfestisvogni"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Skuffuskápur",
+      "propuesta": "Náttborð"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "Kanilsnúður",
+      "propuesta": "Churros"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "Snowboard",
+      "propuesta": "Kavabretti"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Heilsubúð",
+      "propuesta": "Gamalt apotek"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Stórrækja",
+      "propuesta": "Vatnkrabbi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "Ískaffi",
+      "propuesta": "Íste"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Sjávarskel",
+      "propuesta": "Kúfiskur"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "Upptøkutól",
+      "propuesta": "Ljóðupptøkutól"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korkeik",
+      "propuesta": "Mahogni"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "Dýna",
+      "propuesta": "Seingjarteppi"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Herskip",
+      "propuesta": "Skip"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "Lagkøka",
+      "propuesta": "Wienarbreyð"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Sneakers",
+      "propuesta": "Renniskógvar"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Milkshake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
