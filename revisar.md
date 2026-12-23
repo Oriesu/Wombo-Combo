@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -436,12 +436,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 171,
       "original": "Nosauc 3 maz ticamus elektriskās zobu birstes izmantošanas veidus.",
       "propuesta": "Nosauc 3 neparastus elektriskās zobu birstes izmantošanas veidus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Pabeidz teikumu 3 dažādos veidos: “Kādu dienu es aizgāju uz baznīcu, lai…”",
+      "propuesta": "Pabeidz teikumu 3 dažādos veidos: “Nesen aizgāju uz dievkalpojumu, lai…”"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Atzīsties 3 stulbās lietās, ko izdarīji un pēc tam nožēloji.",
+      "propuesta": "Atzīsties 3 nepatikšanās, kurās iekūlies un ko pēc tam nožēloji."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Nosauc 3 atrunas, ko pateikt bērnam, lai paskaidrotu, ka jūs netaisījāt orālo seksu, kad viņš ienāca istabā.",
+      "propuesta": "Nosauc 3 atrunas, lai pārliecinātu savu bērnu, ka brīdī, kad viņš atvēra durvis, jūs nenodarbojāties ar orālo seksu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Nosauc 3 iemeslus sauļoties bez augšdaļas.",
+      "propuesta": "Nosauc 3 iemeslus būt topless."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Nosauc 3 iemeslus nepublicēt kopīgu bildi ar savu partneri.",
+      "propuesta": "Nosauc 3 iemeslus nepublicēt sociālajos tīklos kopīgas bildes ar savu partneri."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Nosauc 3 atrunas vai skaidrojumus neveiksmīgai erekcijai.",
+      "propuesta": "Nosauc 3 iemeslus attaisnot vai piedot to, ka nav izdevusies erekcija."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Nosauc 3 iemeslus iet uz randiņu ar drauga bijušo.",
+      "propuesta": "Nosauc 3 iemeslus satikties ar drauga bijušo."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "Nosauc 3 iemeslus, kāpēc neglīti draugi ir noderīgi.",
+      "propuesta": "Nosauc 3 iemeslus, kāpēc tev būtu neglīti draugi."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "Nosauc 3 iemeslus, kāpēc vīrieši valkā cepures.",
+      "propuesta": "Nosauc 3 iemeslus, kāpēc vīrieši valkā keponus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Nosauc 3 iemeslus piedalīties realitātes šovā, kad tev nav attiecību.",
+      "propuesta": "Nosauc 3 iemeslus, kāpēc realitātes šovā sevi pieteiktu kā brīvu cilvēku."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Nosauc 3 iemeslus pārgulēt gan ar tēvu, gan dēlu, bet ne ar Svēto Garu.",
+      "propuesta": "Nosauc 3 iemeslus pārgulēt gan ar tēvu, gan dēlu (bet ne ar Svēto Garu)."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Nosauc 3 lietas, kas ilgst īsāk par priekšvēlēšanu solījumu.",
+      "propuesta": "Nosauc 3 lietas, kas ilgst īsāk par priekšvēlēšanu solījuma pildīšanu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 237,
+      "original": "Nosauc 3 lietas, ko gribētu redzēt uz sava kapakmens zelta burtiem.",
+      "propuesta": "Nosauc 3 lietas, kas zelta burtiem tiks ierakstītas uz tava kapakmens."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
