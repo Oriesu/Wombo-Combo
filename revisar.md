@@ -89,14 +89,112 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_he.json": "20cacf383b3bf3e67d250446d6416cc5eca677cc"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "בתורות, להגיד דמויות מ-The Simpsons",
+      "propuesta": "בתורות, להגיד שמות של דמויות ממשפחת סימפסון"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "לציין 3 מפורסמים שמוכרים בזכות ה... המאוד גדול שלהם...",
+      "propuesta": "לציין 3 מפורסמים שמוכרים בזכות ה... הענק שלהם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "לציין 3 דברים ענקיים שכבר נכנסו לך לפה",
+      "propuesta": "לציין 3 דברים ענקיים שכבר נכנסו לך לפה הקטן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "לציין 3 דברים יותר מזויפים מהגרלת אייפון חינם ברשתות החברתיות",
+      "propuesta": "לציין 3 דברים מזויפים יותר מהגרלה של טלפון חינם באינסטגרם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "ציין/י 3 דברים ממש קטנים שעדיין מעיפים לך את המוח",
+      "propuesta": "לציין 3 דברים ממש קטנים שעדיין מעיפים לך את המוח"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "לציין 3 דברים שפעם הגעילו אותך והיום מתים עליהם",
+      "propuesta": "לציין 3 דברים שהגעילו אותך בילדות והיום מתים עליהם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "לציין 3 מתנות שהיית נותן/ת לסטוץ",
+      "propuesta": "לציין 3 מתנות שהיית נותן/ת למישהו שאת/ה יוצא/ת איתו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "ציין/י 3 דברים שיכולים להשתבש בסקס על ארבע",
+      "propuesta": "לציין 3 דברים שיכולים להשתבש בסקס על ארבע"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "לציין 3 דברים שיכולים להשתבש בפיישל",
+      "propuesta": "לציין 3 דברים שיכולים להשתבש כשגומרים על הפנים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "לציין 3 דברים שיכולים להשתבש בלייב על פנטזיות מיניות",
+      "propuesta": "לציין 3 דברים שיכולים להשתבש בשידור חי על פנטזיות מיניות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "לציין 3 משפטים שאפשר להגיד גם ב־Gett וגם במיטה",
+      "propuesta": "לציין 3 משפטים שאפשר להגיד גם במונית וגם במיטה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "לציין 3 סיבות משכנעות למה אוראלי לא נחשב בגידה",
+      "propuesta": "לציין 3 סיבות משכנעות למה סקס אוראלי לא נחשב בגידה"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    80
   ]
 }
 <!-- AUDIT-END -->
