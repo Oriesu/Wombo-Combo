@@ -210,6 +210,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -4665,11 +4671,921 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 20,
       "original": "ຜັດກັນບອກຊື່ຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’. ຄຳສະແລງທົ່ວໄປນັບໄດ້ນຳ.",
       "propuesta": "ຜັດກັນເວົ້າຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’ (ສຳນວນກໍນັບໄດ້)"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "ບອກ 3 ກິດຈະກຳທາງຮ່າງກາຍທີ່ເຮັດໃນຫ້ອງໄດ້.",
+      "propuesta": "ບອກ 3 ທ່າອອກກຳລັງກາຍທີ່ເຮັດໃນຫ້ອງຂອງເຈົ້າໄດ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນ Viagra ໄດ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນວຽກຣ້າໄດ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "ບອກ 3 ໝູ່ທີ່ເຈົ້າສາມາດນັ່ງເບິ່ງ ສື່ລາມົກ ນຳໄດ້.",
+      "propuesta": "ບອກຊື່ໝູ່ 3 ຄົນທີ່ເຈົ້າສາມາດນັ່ງເບິ່ງໜັງໂປ້ນຳກັນໄດ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 14,
+      "original": "ບອກ 3 ຢ່າງຫ່ວຍໆທີ່ຢູ່ຮອບຕົວເຈົ້າ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເບິ່ງບໍ່ງາມຢູ່ຮອບຕົວເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະຊື້ໃນ ຮ້ານຂອງຫຼິ້ນທາງເພດ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະຊື້ໃນຮ້ານຂາຍຂອງຫຼິ້ນທາງເພດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອກຳລັງ ຮ່ວມເພດທາງປາກ ແລ້ວມີກິ່ນຄາວ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອກົ້ມລົງໄປໃຊ້ປາກແລ້ວໄດ້ກິ່ນຄາວປາ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອຂະໜາດບໍ່ເປັນຕາປະທັບໃຈ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເວົ້າເມື່ອຜິດຫວັງກັບຂະໜາດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຫຼັງກິນ Viagra ຫຼາຍໄປແຕ່ຄູ່ນັດຍົກເລີກ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຫຼັງກິນວຽກຣ້າຫຼາຍໄປແຕ່ຄູ່ນັດຍົກເລີກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຮັດໃນໂບດໄດ້ນອກຈາກອະທິຖານ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຮັດໃນວັດໄດ້ນອກຈາກໄຫວ້ພະ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເກັ່ງກວ່າເມື່ອ 5 ປີກ່ອນ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເມື່ອ 5 ປີກ່ອນເຈົ້າເຮັດໄດ້ດີກວ່າຕອນນີ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະເຮັດໃນໜັງ ສື່ລາມົກ ຂອງຕົນເອງ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຈະເຮັດໃນໜັງໂປ້ຂອງຕົນເອງ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "ບອກ 3 ຢ່າງທີ່ບໍ່ຄວນເວົ້າໃນ ເຊັກສາມຄົນ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ບໍ່ຄວນເວົ້າຕອນມີເຊັກສາມຄົນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "ບອກ 3 ຢ່າງທີ່ກຽມກ່ອນໄປ ນັດພົບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ກຽມກ່ອນໄປນັດກັບຄົນທີ່ມັກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "ບອກ 3 ເຫດການທີ່ອາດເກີດໃນຫ້ອງມືດຂອງ ຜັບ.",
+      "propuesta": "ບອກ 3 ເຫດການທີ່ອາດເກີດໃນຫ້ອງມືດຂອງຜັບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "ບອກ 3 ເຫດການທີ່ອາດເກີດຕອນຫຼິ້ນ Ouija ກະດານ.",
+      "propuesta": "ບອກ 3 ເຫດການທີ່ອາດເກີດຕອນຫຼິ້ນກະດານເອີ້ນວິນຍານ (Ouija)."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "ບອກ 3 ຢ່າງທີ່ອາດພັງໃນ ໄລຟ໌ ເລື່ອງຈິນຕະນາການທາງເພດ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ອາດພັງຕອນໄລຟ໌ເລື່ອງຈິນຕະນາການທາງເພດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "ບອກ 3 ຢ່າງທີ່ອາດພົບໃນຫ້ອງນ້ຳ ຜັບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ອາດພົບໃນຫ້ອງນ້ຳຂອງຜັບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "ບອກ 3 ຢ່າງທີ່ຊ່ວຍຊົດເຊີຍ ອະໄວຍະວະເພດນ້ອຍຫຼາຍ ໄດ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຊ່ວຍຊົດເຊີຍອະໄວຍະວະເພດຊາຍທີ່ນ້ອຍຫຼາຍໄດ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "ບອກ 3 ຢ່າງທີ່ເປື້ອນພໍໆກັບຫ້ອງນ້ຳ ຜັບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເປື້ອນພໍໆກັບຫ້ອງນ້ຳຂອງຜັບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "ໃຫ້ 3 ຂໍ້ອ້າງທີ່ຟັງຂຶ້ນວ່າ ຮ່ວມເພດທາງປາກ ບໍ່ນັບເປັນການນອກໃຈ.",
+      "propuesta": "ໃຫ້ 3 ຂໍ້ອ້າງທີ່ຟັງຂຶ້ນວ່າການມີເຊັກທາງປາກບໍ່ນັບເປັນການນອກໃຈ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "ບອກ 3 ເຟຕິຊ ທາງເພດ.",
+      "propuesta": "ບອກ 3 ລົດນິຍົມທາງເພດແບບສະເພາະ (ເຟຕິຊ)."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "ບອກ 3 ວິທີເຮັດໃຫ້ລົດຕິດ 100 km ເທິງຖະໜົນໄກສອນ ພົມວິຫານ ໃນວຽງຈັນ",
+      "propuesta": "ບອກ 3 ວິທີເຮັດໃຫ້ລົດຕິດຍາວ 100 ກິໂລແມັດ ເທິງຖະໜົນໄກສອນ ພົມວິຫານ ໃນວຽງຈັນ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "ບອກ 3 ວິທີບອກຄົນວ່າ ຊິບ ເປີດຢູ່.",
+      "propuesta": "ບອກ 3 ວິທີບອກຄົນວ່າຊິບໂສ້ງເປີດຢູ່."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "ບອກ 3 ວິທີຝາກຮອຍໄວ້ກັບ ແຟນເກົ່າ.",
+      "propuesta": "ບອກ 3 ວິທີຝາກຮອຍໄວ້ກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "ບອກ 3 ວິທີຊ່ອນຕອດ.",
+      "propuesta": "ບອກ 3 ວິທີຕົບຕາຄົນບໍ່ໃຫ້ຮູ້ວ່າເຈົ້າຕົດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ບອກ 3 ວິທີໄລ່ຄົນທີ່ ມີຫຍັງກັນ ກັນຄືນກ່ອນອອກຈາກຫ້ອງ.",
+      "propuesta": "ບອກ 3 ວິທີໃຫ້ຄົນທີ່ເຈົ້າຈີບໄດ້ເມື່ອຄືນອອກຈາກບ້ານເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "ບອກ 3 ວິທີເຮັດໃຫ້ຕົນເອງ ໄວຣັລ.",
+      "propuesta": "ບອກ 3 ວິທີເຮັດໃຫ້ຕົນເອງດັງໄວຣັລໃນໂຊຊຽວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "ບອກ 3 ວິທີຊອກຫາຄົນຍັງບໍລິສຸດໃນງານປາຕີ້.",
+      "propuesta": "ບອກ 3 ວິທີຊອກຫາຄົນທີ່ຍັງບໍ່ເຄີຍມີເຊັກໃນງານປາຕີ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "ບອກ 3 ວິທີເບິ່ງອອກວ່າໃຜເປັນ ຜູ້ຊາຍເຈົ້າຊູ້ ຫຼື ນັກຫຼິ້ນ.",
+      "propuesta": "ບອກ 3 ວິທີເບິ່ງອອກວ່າໃຜເປັນຜູ້ຊາຍເຈົ້າຊູ້ ຫຼື ມັກຫຼິ້ນກັບໃຈຜູ້ສາວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "ບອກ 3 ວິທີຮູ້ວ່າເຂົ້າໄປເລິກແລ້ວ.",
+      "propuesta": "ບອກ 3 ວິທີຮູ້ວ່າເຂົາເອົາອະໄວຍະວະເຂົ້າໄປຈົນສຸດແລ້ວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ ບາເທນເດີ ອາດເວົ້າຕອນເສີບເບຍ.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ຄົນມັກຈີບຄົນອື່ນເວົ້າເປັນປະຈຳ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ຟັງແລ້ວດີໃຈພໍໆກັບ ‘ຮ້ານລ້ຽງ’.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ຟັງແລ້ວດີໃຈພໍໆກັບ ‘ຈ່າຍໝົດແລ້ວ’."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ໃຊ້ໄດ້ທັງຕອນສຳພາດວຽກ ແລະງານ ເຊັກ-ຂອງຫຼິ້ນ.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ໃຊ້ໄດ້ທັງຕອນສຳພາດວຽກ ແລະງານສາທິດຂອງຫຼິ້ນທາງເພດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "ບອກ 3 ບ່ອນທີ່ຈະເອົາອະໄວຍະວະສ່ວນຕົວຂອງເຈົ້າໄປຄືນນີ້.",
+      "propuesta": "ບອກ 3 ບ່ອນທີ່ຈະສອດອະໄວຍະວະເພດຂອງເຈົ້າເຂົ້າໄປຄືນນີ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "ບອກ 3 ວິທີເຮັດ ອົມອະໄວຍະວະເພດ.",
+      "propuesta": "ບອກ 3 ວິທີອົມອະໄວຍະວະເພດຊາຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າຈະຕະໂກນ ‘ລາວສູ້ໆ!’ ຫຼືຄຳຮັກຊາດຄ້າຍໆກັນ.",
+      "propuesta": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າຈະຕະໂກນ ‘ລາວສູ້ໆ!’"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າປ່ອຍໃຫ້ ນັດພົບ ເປັນຄົນຈ່າຍ.",
+      "propuesta": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າປ່ອຍໃຫ້ຄົນທີ່ມານັດນຳເຈົ້າເປັນຄົນຈ່າຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບດູດນິ້ວຕົນເອງ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະດູດນິ້ວຕົນເອງ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບຍ່າງວົນໃນ ຄລັບ ເພື່ອຫາຄົນ ມີຫຍັງກັນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະຍ່າງອ້ອມຮ້ານເຫຼົ້າເພື່ອຫາຄົນໄປນອນນຳ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບດື່ມ ນ້ຳຢາຟອກຂາວ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະດື່ມນ້ຳຢາຟອກຂາວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເຂົ້າ ເຊັກເປັນກຸ່ມ ກັບແມ່ຕູ້ຂອງເຈົ້າ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະມີເຊັກເປັນກຸ່ມກັບແມ່ຕູ້ຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປລາຍການແຂ່ງຂັນໃນ ໂທລະພາບ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປລາຍການແຂ່ງຂັນໃນໂທລະທັດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ລາຍການຫາຄູ່.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປອອກລາຍການຫາຄູ່."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ນັດພົບ ກັບຜູ້ຊາຍອາຍຸ 85 ປີ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປເດດກັບຜູ້ຊາຍອາຍຸ 85 ປີ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "ບອກ 3 ຄົນທີ່ຈະຖ່າຍ ສື່ລາມົກ ນຳ.",
+      "propuesta": "ບອກ 3 ຄົນທີ່ເຈົ້າຈະຖ່າຍໜັງໂປ້ນຳ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "ບອກ 3 ການເອົາຊີວິດລອດ ຄຳທ້າທາຍ ທີ່ເຈົ້າຄິດວ່າຊະນະໄດ້.",
+      "propuesta": "ບອກ 3 ການແຂ່ງຂັນເອົາຊີວິດລອດທີ່ເຈົ້າຄິດວ່າຈະໄດ້ທີ 1."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປໂບດໂດຍໃສ່ ກາງເກງຊັ້ນໃນສາຍ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປວັດໂດຍນຸ່ງກາງເກງໃນແບບສາຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເອົາເນີຍໄປ Tinder ນັດພົບ ຄັ້ງຕໍ່ໄປ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເອົາເນີຍໄປໃນການເດດຄັ້ງຕໍ່ໄປກັບຄົນຈາກ Tinder."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບລຶບຮູບກັບ ແຟນເກົ່າ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະບໍ່ລຶບຮູບທີ່ຖ່າຍກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບຊ່ອນ Instagram ສະຕໍຣີ ຈາກຄົນໜຶ່ງ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເຊື່ອງສະຕໍຣີ Instagram ບໍ່ໃຫ້ຄົນໜຶ່ງເຫັນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເປີດ OnlyFans.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເປີດບັນຊີຂາຍເນື້ອຫາສຳລັບຜູ້ໃຫຍ່ທາງອອນລາຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປເຮັດວຽກຊົ່ວຄາວຂາຍສາຍແຂນຕາມຫາດ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປເຮັດວຽກຊົ່ວຄາວຂາຍສາຍແຂນຢູ່ແຄມແມ່ນ້ຳ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "ໃຫ້ 3 ເຫດຜົນວ່າ OnlyFans ຂອງຄົນທາງຊ້າຍຈະໄປໄດ້ສວຍ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນວ່າບັນຊີຂາຍເນື້ອຫາສຳລັບຜູ້ໃຫຍ່ຂອງຄົນທາງຊ້າຍເຈົ້າຈະດັງ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "ໃຫ້ 3 ເຫດຜົນທີ່ອາດເຮັດໃຫ້ເຈົ້າປ່ຽນໄປມັກຄົນອີກເພດໜຶ່ງ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະຄົບກັບຄົນເພດດຽວກັນກັບເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເຂົ້າ ເຊັກເປັນກຸ່ມ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເຂົ້າຮ່ວມການມີເຊັກເປັນກຸ່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "ບອກ 3 ປະຕິກິລິຍາຖ້າຖືກຈັບໄດ້ວ່ານອກໃຈ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຖ້າຖືກຈັບໄດ້ວ່ານອກໃຈ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "ບອກ 3 ກົດພື້ນຖານໃຫ້ ໝູ່ທີ່ມີເຊັກນຳກັນ ໄປລອດ.",
+      "propuesta": "ບອກ 3 ກົດພື້ນຖານທີ່ຈະເຮັດໃຫ້ການເປັນໝູ່ທີ່ມີເຊັກນຳກັນໄປລອດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "ບອກ 3 ຄຳຕອບເວລາ ບາເທນເດີ ຖາມ ‘ຮັບຫຍັງດີ?’.",
+      "propuesta": "ບອກ 3 ຄຳຕອບເວລາຄົນເສີບຖາມວ່າ ‘ຮັບຫຍັງດີ?’."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "ບອກ 3 ຊີຣີ ທີ່ຄວນມີ ລະດູການ ຕໍ່.",
+      "propuesta": "ບອກ 3 ຊີຣີທີ່ຄວນມີຊີຊັນຕໍ່ໄປ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "ບອກ 3 ສະຖານະການທີ່ ສານຫຼໍ່ລື່ນ ຈຳເປັນ.",
+      "propuesta": "ບອກ 3 ສະຖານະການທີ່ຂາດເຈວຫຼໍ່ລື່ນບໍ່ໄດ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "ບອກ 3 ວິທີເຂົ້າ ຜັບ ໂດຍບໍ່ຈ່າຍ.",
+      "propuesta": "ບອກ 3 ວິທີເຂົ້າຜັບໂດຍບໍ່ຈ່າຍເງິນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "ບອກ 3 ວິທີບໍ່ໃຫ້ປວດຫຼັງມີເຊັກ.",
+      "propuesta": "ບອກ 3 ວິທີບໍ່ໃຫ້ປວດກ້າມຊີ້ນຫຼັງມີເຊັກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "ບອກ 3 ຮູບແບບລົງໂທດທີ່ກະຕຸ້ນອາລົມເຈົ້າ.",
+      "propuesta": "ບອກ 3 ວິທີລົງໂທດທີ່ເຮັດໃຫ້ເຈົ້າມີອາລົມທາງເພດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "ບອກ 3 ຂໍ້ດີຂອງການ ນັດພົບ ກັບຄົນເຕ້ຍ.",
+      "propuesta": "ບອກ 3 ຂໍ້ດີຂອງການຄົບກັບຄົນເຕ້ຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "ບອກ 3 ຂໍ້ດີຂອງການ ນັດພົບ ກັບຄົນຕາບອດ.",
+      "propuesta": "ບອກ 3 ຂໍ້ດີຂອງການຄົບກັບຄົນຕາບອດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "ບອກ 3 ຂໍ້ດີຂອງການມີໜ້າເອິກນ້ອຍ.",
+      "propuesta": "ບອກ 3 ຂໍ້ດີຂອງການມີນົມນ້ອຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "ບອກ 3 ບ່ອນຫ່ວຍສຸດສຳລັບຖ່າຍ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ບ່ອນທີ່ຫ່ວຍທີ່ສຸດສຳລັບຖ່າຍໜັງໂປ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "ບອກ 3 ການໃຊ້ Vaseline ທີ່ສຳຄັນ",
+      "propuesta": "ບອກ 3 ວິທີໃຊ້ Vaseline ທີ່ພົບຫຼາຍທີ່ສຸດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "ຕໍ່ປະໂຫຍກນີ້ 3 ແບບ: ມື້ກ່ອນຂ້ອຍໄປໂບດເພື່ອ...",
+      "propuesta": "ຕໍ່ປະໂຫຍກນີ້ 3 ແບບ: ມື້ກ່ອນຂ້ອຍໄປວັດເພື່ອ..."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "ໃຫ້ 3 ຂໍ້ອ້າງຫຼັງຈົບໃນ 2 ວິນາທີ.",
+      "propuesta": "ບອກ 3 ຂໍ້ອ້າງຫຼັງຈາກແຕກພາຍໃນ 2 ວິນາທີ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "ໃຫ້ 3 ຂໍ້ອ້າງເພື່ອຫຼອກລູກວ່າເຈົ້າບໍ່ໄດ້ເຮັດ ຮ່ວມເພດທາງປາກ ຕອນມັນເປີດປະຕູ.",
+      "propuesta": "ບອກ 3 ຂໍ້ອ້າງໃຫ້ລູກເຊື່ອວ່າຕອນເປີດປະຕູມາ ເຈົ້າສອງຄົນບໍ່ໄດ້ມີເຊັກທາງປາກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບ ເຊັກແບບຮີບໆ ຢູ່ນີ້ດຽວນີ້.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະມີເຊັກແບບໄວໆຢູ່ນີ້ດຽວນີ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບບໍ່ໂພສຮູບກັບແຟນໃນ ໂຊຊຽວມີເດຍ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະບໍ່ລົງຮູບກັບແຟນໃນໂຊຊຽວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໃຊ້ ໂໝດທ່ອງເວັບສ່ວນຕົວ ໃນໂທລະສັບ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໃຊ້ໂໝດທ່ອງເວັບແບບສ່ວນຕົວໃນໂທລະສັບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປພົບ ແຟນເກົ່າ ຂອງໝູ່.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປພົບແຟນເກົ່າຂອງໝູ່."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບມີ ອັລບັ້ມ ຮູບໂປ້.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະມີອັລບັ້ມຮູບໂປ້ຂອງຕົນເອງ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບປະກະດາດຂໍ້ຄວາມໄວ້ໃນລິບ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະແປະກະດາດຂໍ້ຄວາມໄວ້ໃນລິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປຊ່ອນໃນຫ້ອງນ້ຳເທິງລົດໄຟ ຫຼື ລົດໄຟໃຕ້ດິນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປລີ້ຢູ່ຫ້ອງນ້ຳເທິງລົດໄຟ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບພາ ບາເທນເດີ ກັບບ້ານ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະພາຄົນເສີບກັບບ້ານນຳ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "ໃຫ້ 3 ເຫດຜົນທີ່ບໍ່ຄວນເຮັດມັນຢູ່ຫາດ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ບໍ່ຄວນມີເຊັກຢູ່ຫາດຊາຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ລາຍການຣີອາລິຕີ ກັບແຟນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປອອກລາຍການຣີອາລິຕີກັບແຟນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ລາຍການຣີອາລິຕີ ໂດຍເຮັດເປັນຄົນໂສດ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປອອກລາຍການຣີອາລິຕີໂດຍທຳທ່າວ່າຍັງໂສດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "ໃຫ້ 3 ເຫດຜົນວ່າເປັນຫຍັງຈຶ່ງຈະນອນກັບພຣະບິດາ ແລະພຣະບຸດ (ແຕ່ບໍ່ແມ່ນພຣະວິນຍານບໍລິສຸດ)",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປນອນກັບທັງພໍ່ແລະລູກຊາຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບກັບໄປຄຸຍກັບ ແຟນເກົ່າ ອີກ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະກັບໄປລົມກັບແຟນເກົ່າອີກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "ບອກ 3 ປະຕິກິລິຍາຖ້າແຟນເອົາ ດິລໂດແບບສາຍຮັດ ໃຫ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຖ້າແຟນໃຫ້ດິລໂດແບບສາຍຮັດເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "ໃຫ້ 3 ເຫດຜົນຈິງໆສຳລັບໄປ ຟິດເນສ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນແທ້ໆທີ່ຈະໄປຟິດເນສ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "ບອກ 3 ງານອະດິເລກ ຂອງຄົນລວຍ.",
+      "propuesta": "ບອກ 3 ງານອະດິເລກຂອງຄົນລວຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "ບອກ 3 ແອັບ ທີ່ຄົນໂສດຂາດບໍ່ໄດ້.",
+      "propuesta": "ບອກ 3 ແອັບທີ່ຄົນໂສດຂາດບໍ່ໄດ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "ບອກ 3 ຄອມເມັນ ທີ່ເຈົ້າຈະຂຽນໃຕ້ວິດີໂອ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ຄອມເມັນທີ່ເຈົ້າຈະຂຽນໃຕ້ຄລິບໂປ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "ບອກ 3 ຢ່າງທີ່ຈິງກວ່າໜ້າເອິກທີ່ເຫັນໃນ ຣີອາລິຕີ ໂທລະພາບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ແທ້ກວ່ານົມທີ່ເຫັນໃນລາຍການຣີອາລິຕີ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າກິນຫຼັງ ງານປາຕີ້ ດີໆ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າກິນຫຼັງງານປາຕີ້ມ່ວນໆ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເຮັດເວລາ ມີອາລົມທາງເພດ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເຮັດຕອນມີອາລົມທາງເພດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າຫ່ວຍແຮງ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເຮັດໄດ້ຫ່ວຍຫຼາຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "ບອກ 3 ຢ່າງທີ່ອາດເກີດຕອນ ຮ່ວມເພດທາງຮູທະວານ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ອາດເກີດຕອນມີເຊັກທາງກົ້ນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "ບອກ 3 ຢ່າງທີ່ ຫຸ່ນຍົນ ເຮັດໄດ້ດີກວ່າແຟນຂອງເຈົ້າ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຫຸ່ນຍົນເຮັດໄດ້ດີກວ່າແຟນຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "ບອກ 3 ບ່ອນສຸດຍອດສຳລັບ ນັດພົບ.",
+      "propuesta": "ບອກ 3 ບ່ອນສຸດຍອດສຳລັບໄປເດດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "ບອກ 3 ຊື່ ພາບຈຳ ຂອງ ງານປາຕີ້ ສາວ ຫຼື ງານປາຕີ້ ໜຸ່ມ.",
+      "propuesta": "ບອກ 3 ຊື່ທີ່ຟັງແລ້ວນຶກເຖິງໄວລຸ້ນແນວຊ່າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "ບອກ 3 ຂອງໃຊ້ປະຈຳວັນທີ່ເຮັດໃຫ້ເຈົ້າ ມີອາລົມທາງເພດ.",
+      "propuesta": "ບອກ 3 ຂອງໃຊ້ປະຈຳວັນທີ່ເຮັດໃຫ້ເຈົ້າມີອາລົມທາງເພດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "ບອກ 3 ບັນຫາຂອງການ ນັດພົບ ກັບຄົນຕິດເຊັກ.",
+      "propuesta": "ບອກ 3 ບັນຫາຂອງການຄົບກັບຄົນຕິດເຊັກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບບໍ່ເອົາຮູບແຟນແລະລູກເປັນ ພາບພື້ນຫຼັງ ໂທລະສັບ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະບໍ່ເອົາຮູບແຟນແລະລູກເປັນຮູບພື້ນຫຼັງໂທລະສັບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບມີ ເຊັກ ຕຸກກະຕາ ເປົ່າລົມ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະມີຕຸກກະຕາເປົ່າລົມສຳລັບມີເຊັກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "ບອກ 3 ເງື່ອນໄຂສຳລັບເປັນ ນັກສະແດງໜັງໂປ້.",
+      "propuesta": "ບອກ 3 ເງື່ອນໄຂຂອງການເປັນນັກສະແດງໜັງໂປ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "ບອກ 3 ຄ່າສະໝັກ ລາຍເດືອນທີ່ຂາດບໍ່ໄດ້.",
+      "propuesta": "ບອກ 3 ບໍລິການທີ່ເຈົ້າຕ້ອງສະໝັກຈ່າຍລາຍເດືອນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "ບອກ 3 ວິທີແອບເອົາເຫຼົ້າເຂົ້າ ງານປາຕີ້.",
+      "propuesta": "ບອກ 3 ວິທີແອບເອົາເຫຼົ້າເຂົ້າງານປາຕີ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "ບອກ ຫຼືສະແດງ 3 ທ່າເຊັກທີ່ຢາກລອງ.",
+      "propuesta": "ບອກ ຫຼືສະແດງ 3 ທ່າເຊັກທີ່ເຈົ້າຢາກລອງ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "ຄິດ ການແກລ້ງ ຫ່ວຍໆ 3 ຢ່າງເພື່ອແກລ້ງ ຄົນຢູ່ຫ້ອງນຳ.",
+      "propuesta": "ຄິດເລື່ອງແກ້ງແຮງໆ 3 ຢ່າງທີ່ຈະເຮັດກັບໝູ່ຮ່ວມຫ້ອງ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "ຄິດ 3 ສະຖານະການຂາຍໜ້າສຸດໆໃນ ນັດພົບ.",
+      "propuesta": "ຄິດ 3 ເລື່ອງທີ່ຂາຍໜ້າສຸດໆໃນເວລາໄປເດດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເວົ້າກັບຕົນເອງຫຼັງເບິ່ງ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເວົ້າກັບຕົນເອງຫຼັງເບິ່ງໜັງໂປ້ຈົບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "ບອກ 3 ໜັງທີ່ຢາກໃຫ້ມີ ສະບັບ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ເລື່ອງໜັງທີ່ເຈົ້າຢາກໃຫ້ມີສະບັບໜັງໂປ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "ບອກຊື່ ນັກສະແດງໜັງໂປ້ ປັດຈຸບັນ 3 ຄົນ.",
+      "propuesta": "ບອກຊື່ນັກສະແດງໜັງໂປ້ໃນປັດຈຸບັນ 3 ຄົນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "ບອກ 3 ແອັບ ທີ່ເປີດອັດຕະໂນມັດຕອນຕື່ນ.",
+      "propuesta": "ບອກ 3 ແອັບທີ່ເຈົ້າເປີດເອງຈົນຕິດນິໄສທຸກຄັ້ງທີ່ຕື່ນນອນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "ບອກ 3 ຊື່ຫຼິ້ນທີ່ຈະຕັ້ງໃຫ້ໜ້າເອິກຂອງເຈົ້າ.",
+      "propuesta": "ບອກ 3 ຊື່ຫຼິ້ນທີ່ເຈົ້າຈະຕັ້ງໃຫ້ນົມຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "ບອກ 3 ຂໍ້ດີຂອງໂກລເດັນຊາວເວີ",
+      "propuesta": "ບອກ 3 ຂໍ້ດີຂອງໂກລເດັນຊາວເວີ (ການຍ່ຽວໃສ່ກັນເພື່ອຄວາມສຸກທາງເພດ)."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "ບອກ 3 ຢ່າງທີ່ຮຽນໄດ້ຈາກ ຣີອາລິຕີ ໂທລະພາບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຮຽນຮູ້ໄດ້ຈາກການເບິ່ງລາຍການຣີອາລິຕີ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນ ໄວເບຣເຕີ ໄດ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນໄວເບຣເຕີໄດ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "ບອກ 3 ຂໍ້ເສຍຂອງການເປັນ ນັກສະແດງໜັງໂປ້.",
+      "propuesta": "ບອກ 3 ຂໍ້ເສຍຂອງການເປັນນັກສະແດງໜັງໂປ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "ບອກ 3 ຊຸດ ເຊັກຊີ.",
+      "propuesta": "ບອກ 3 ຊຸດແຟນຊີແບບເຊັກຊີ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "ບອກ 3 ອີໂມຈິ ທີ່ມີຄວາມໝາຍທາງເພດ.",
+      "propuesta": "ບອກ 3 ອີໂມຈິທີ່ສື່ຄວາມໝາຍທາງເພດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "ບອກ 3 ວິທີເຮັດກຸນແຈມື ເຮັດເອງ.",
+      "propuesta": "ບອກ 3 ວິທີເຮັດກຸນແຈມືຂຶ້ນເອງ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "ບອກ 3 ປະໂຫຍກທີ່ມັກໄດ້ຍິນໃນ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ປະໂຫຍກທີ່ມັກໄດ້ຍິນໃນໜັງໂປ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "ບອກ 3 ບ່ອນທີ່ບໍ່ຢາກພົບ ຫົວໜ້າ.",
+      "propuesta": "ບອກ 3 ບ່ອນທີ່ບໍ່ຢາກພົບຫົວໜ້າຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "ບອກ 3 ອາຊີບທີ່ມັກປາກົດໃນໜັງ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ອາຊີບທີ່ມັກເຫັນໃນໜັງໂປ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "ບອກ 3 ລາຍການຣີອາລິຕີ ທີ່ເຈົ້າຈະປົກປ້ອງວ່າ ‘ບໍ່ແມ່ນ ຂີ້ເຫຍື້ອ ໂທລະພາບ’.",
+      "propuesta": "ບອກ 3 ລາຍການຣີອາລິຕີທີ່ເຈົ້າຄິດວ່າບໍ່ແມ່ນລາຍການໄຮ້ສາລະ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບ ຟອກຂາວ ຮູທະວານ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປຟອກສີຮູທະວານໃຫ້ຂາວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບປະຕິເສດ ເຊັກສາມຄົນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະປະຕິເສດການມີເຊັກສາມຄົນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "ບອກ 3 ປະຕິກິລິຍາເມື່ອຄົນທີ່ເຈົ້າມີເຊັກນຳມາບອກວ່າຕົນມີ ຄລາມີເດຍ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດເມື່ອຄົນທີ່ເຈົ້າມີເຊັກນຳມາບອກຫຼັງມີເຊັກວ່າລາວຕິດເຊື້ອຄລາມີເດຍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "ບອກ 3 ຊີຣີ ທີ່ຢາກໄປຢູ່ໃນໂລກນັ້ນ.",
+      "propuesta": "ບອກ 3 ຊີຣີທີ່ເຈົ້າຢາກໄປຢູ່ໃນໂລກຂອງເລື່ອງນັ້ນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "ບອກ 3 ໝວດ ສື່ລາມົກ ທີ່ແປກສຸດ.",
+      "propuesta": "ບອກ 3 ໝວດໜັງໂປ້ທີ່ແປກທີ່ສຸດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "ບອກຊື່ເມືອງ 1 ແຫ່ງ ໝາກໄມ້ 1 ຢ່າງ ແລະສັດ 1 ຕົວທີ່ຂຶ້ນຕົ້ນດ້ວຍ A.",
+      "propuesta": "ບອກຊື່ເມືອງ 1 ແຫ່ງ ໝາກໄມ້ 1 ຢ່າງ ແລະສັດ 1 ຕົວທີ່ຂຶ້ນຕົ້ນດ້ວຍ ກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "ເຈົ້າຖືກເຊີນໄປ ງານປາຕີ້ ແລະຕ້ອງເອົາ 3 ຢ່າງທີ່ຂຶ້ນຕົ້ນດ້ວຍຕົວອັກສອນຕົ້ນຂອງຊື່ເຈົ້າ. ຈະເອົາຫຍັງ?",
+      "propuesta": "ເຈົ້າຖືກເຊີນໄປງານປາຕີ້ ແລະຕ້ອງເອົາ 3 ຢ່າງທີ່ຂຶ້ນຕົ້ນດ້ວຍຕົວອັກສອນຕົ້ນຂອງຊື່ເຈົ້າ. ຈະເອົາຫຍັງ?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
