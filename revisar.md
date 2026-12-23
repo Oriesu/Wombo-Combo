@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -802,12 +802,201 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 596,
       "original": "I have never regretted who I lost my virginity to",
       "propuesta": "I have never regretted the person I lost my virginity to"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "I have never eaten out more than one person in the same night",
+      "propuesta": "I have never gone down on more than one person with a vulva in the same night"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "I have never eaten a booger",
+      "propuesta": "I have never eaten a bogey"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "I have never worn a costume during sex",
+      "propuesta": "I have never dressed up in a costume while having sex"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "I have never been drunk for more than three days in a row",
+      "propuesta": "I have never got drunk more than three days in a row"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "I have never hooked up with someone more than 10 years older or younger than me",
+      "propuesta": "I have never made out with someone more than 10 years older or younger than me"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "I have never hooked up with someone more than 5 years older or younger than me",
+      "propuesta": "I have never made out with someone more than 5 years older or younger than me"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "I have never hooked up with someone just to hurt a third person",
+      "propuesta": "I have never made out with someone just to hurt someone else"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "I have never hooked up with someone out of desperation",
+      "propuesta": "I have never made out with someone out of desperation"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "I have never hooked up with someone out of pity",
+      "propuesta": "I have never made out with someone out of pity"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "I have never hooked up with someone here",
+      "propuesta": "I have never made out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "I have never hooked up with someone who had just vomited",
+      "propuesta": "I have never made out with someone who had just vomited"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "I have never hooked up with someone I did not like",
+      "propuesta": "I have never made out with someone I did not like"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "I have never hooked up with someone who was in a relationship",
+      "propuesta": "I have never made out with someone who was in a relationship"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "I have never hooked up with someone and regretted it immediately",
+      "propuesta": "I have never made out with someone and regretted it immediately"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "I have never hooked up with two or more people of different genders in one night",
+      "propuesta": "I have never made out with two or more people of different genders in one night"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "I have never hooked up with two or more people in one night",
+      "propuesta": "I have never made out with two or more people in one night"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "I have never hooked up with two people at the same time",
+      "propuesta": "I have never made out with two people at the same time"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "I have never hooked up with the same person as a friend",
+      "propuesta": "I have never made out with the same person as a friend"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "I have never hooked up with my best friend",
+      "propuesta": "I have never made out with my best mate"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "I have never hooked up with the person reading this",
+      "propuesta": "I have never made out with the person reading this"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "I have never hooked up with or slept with a foreigner",
+      "propuesta": "I have never made out with or slept with a foreigner"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "I have never hooked up with or slept with a friend's ex",
+      "propuesta": "I have never made out with or slept with a friend's ex"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "I have never forgotten someone I hooked up with",
+      "propuesta": "I have never forgotten someone I made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "I have never considered getting back with an ex",
+      "propuesta": "I have never seriously considered getting back with an ex"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "I have never burned myself while cooking",
+      "propuesta": "I have never burnt myself while cooking"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "I have never wanted to hook up with someone here",
+      "propuesta": "I have never wanted to make out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "I would never hook up with someone here",
+      "propuesta": "I would never make out with someone here"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
