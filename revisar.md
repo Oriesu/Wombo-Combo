@@ -130,6 +130,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1205,11 +1211,305 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "1ラウンド、全部の文末に「チンコ」を付けて",
       "propuesta": "1ラウンド、全部の文末に「な、相棒」を付けて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----、自分のチームの誰かとお互いに同意して唇にキスをしたら、君たちのチームが勝ち。2人がパスすることを選んだら、このラウンドは負け。",
+      "propuesta": "----、同じチームの誰かとお互いに同意して唇にキスをしたら、君たちのチームが勝ち。どちらかがパスしたらこのラウンドは負け。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "各チームは****の対決に参加する代表者を1人選びます。",
+      "propuesta": "各チームは****の対決に出る代表を1人選んで。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "各チームは30秒で、歌詞に「踊る」や「ダンス」が入っている曲をメモする。書いた曲が少ないチームがこのラウンドに負ける。",
+      "propuesta": "各チームは30秒で、歌詞に「踊る」や「ダンス」が入っている曲をできるだけ多く書き出して。書いた曲が少ないチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "この家のペットを最初になでた人のチームが勝ち。ペットがいなければ、今これを読んでる人をなでればOK。",
+      "propuesta": "この家のペットを最初になでた人のチームが勝ち。ペットがいなければ、今これを読んでる人をなでて。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "全員が同じポーズをしたチーム自撮りを最初に撮れたチームが勝ち。",
+      "propuesta": "全員が同じ表情かポーズをした集合自撮りを最初に撮れたチームが勝ち。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "チーム内の2人を最初にキスさせたチームが勝ち。",
+      "propuesta": "チーム内の2人が最初に唇にキスし合ったチームが勝ち。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "このゲームをやろうと提案した天才、おめでとう！ 君のチームがこのラウンドで自動的に勝利。",
+      "propuesta": "このゲームをやろうと提案した天才、おめでとう！ その人のチームがこのラウンドで自動的に勝利。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "一番高そうなコーデの人がいるチームが勝ち。",
+      "propuesta": "一番高価な服装の人がいるチームが勝ち。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "今夜より前にWombo Comboを遊んだことがある人は手を挙げて。手が多いチームが勝ち。",
+      "propuesta": "今夜より前にWombo Comboを遊んだことがある人は手を挙げて。手を挙げた人が多いチームが勝ち。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "両チームが交互に相手への創意工夫のある悪口を言う。同じ内容は禁止。先にネタ切れしたチームがこのラウンドに負ける。",
+      "propuesta": "両チームが交互に、工夫を凝らして相手への悪口を言う。同じ内容は禁止。先にネタ切れしたチームがこのラウンドに負ける。"
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
