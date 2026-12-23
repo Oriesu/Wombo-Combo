@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          559
+          629
         ]
       ]
     },
@@ -3842,12 +3842,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 557,
       "original": "Niekada nemačiau filmo santraukos, nes tingėjau žiūrėti jį visą.",
       "propuesta": "Niekada nežiūrėjau filmo santraukos vien todėl, kad tingėjau žiūrėti visą filmą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Man niekada neteko apvemti ar apšlapinti draugo.",
+      "propuesta": "Niekada nesu ant kito žmogaus privėmęs ar primyžęs."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Man niekada neteko po analinio sekso ištraukti nešvaraus.",
+      "propuesta": "Niekada po analinio sekso neištraukiau purvino penio."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "Man niekada neteko spoksoti į kieno nors iš čia užpakalį.",
+      "propuesta": "Niekada nenužiūrinėjau nė vieno čia esančio žmogaus užpakalio."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "Man niekada neteko laikyti kieno nors penio jam šlapinantis.",
+      "propuesta": "Niekada nelaikiau kito žmogaus penio jam myžant."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "Man niekada neteko turėti sekso su nekaltu žmogumi.",
+      "propuesta": "Niekada nesimylėjau su žmogumi, kuris iki tol nebuvo turėjęs sekso."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Man niekada neteko gailėtis žmogaus, su kuriuo praradau nekaltybę.",
+      "propuesta": "Niekada nesigailėjau, su kuo pirmą kartą pasimylėjau."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "Man niekada neteko gailėtis, kad išsiskyriau su partneriu.",
+      "propuesta": "Niekada nesigailėjau, kad išsiskyriau su partneriu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Man niekada neteko gailėtis šiandien išsiųstos žinutės. Padėk telefoną ir nustok daryti nesąmones.",
+      "propuesta": "Niekada nesigailėjau šiandien išsiųstos žinutės. Padėk telefoną ir nustok daryti nesąmones."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "Man niekada neteko gailėtis tatuiruotės.",
+      "propuesta": "Niekada nesigailėjau tatuiruotės."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Man niekada neteko apsikakoti.",
+      "propuesta": "Niekada nesu apsišikęs."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Man niekada neteko įeiti į stiklines duris.",
+      "propuesta": "Niekada nesu atsitrenkęs į stiklines duris."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Man niekada neteko per vieną naktį čiulpti daugiau nei dviejų penių.",
+      "propuesta": "Niekada per vieną naktį nečiulpiau daugiau nei dviejų bybių."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Man niekada neteko per vieną naktį daryti oralinio sekso daugiau nei vienai moteriai.",
+      "propuesta": "Niekada per vieną naktį nelaižiau daugiau nei vienos putės."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Man niekada neteko vienu metu čiulpti daugiau nei vieno penio.",
+      "propuesta": "Niekada vienu metu nečiulpiau daugiau nei vieno bybio."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Man niekada neteko čiulpti penio su uždėtu prezervatyvu.",
+      "propuesta": "Niekada nečiulpiau bybio su užmautu prezervatyvu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Man niekada neteko čiulpti penio per skonio prezervatyvą.",
+      "propuesta": "Niekada nečiulpiau bybio su skoniniu prezervatyvu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Man niekada neteko pirkti pornografinio žurnalo.",
+      "propuesta": "Niekada nepirkau porno žurnalo."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Man niekada neteko patirti orgazmo neįspėjus kito žmogaus.",
+      "propuesta": "Niekada nebaigiau neįspėjęs kito žmogaus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Man niekada neteko sekso metu vilkėti kostiumo.",
+      "propuesta": "Niekada sekso metu nebuvau persirengęs kokiu nors personažu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Man niekada neteko gerti ilgiau nei tris dienas iš eilės.",
+      "propuesta": "Niekada nesu prisigėręs daugiau nei 3 dienas iš eilės."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Man niekada neteko patirti erekcijos pamokoje ar paskaitoje.",
+      "propuesta": "Niekada man nepastovėjo per pamoką ar paskaitą."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    560
+    630
   ]
 }
 <!-- AUDIT-END -->
