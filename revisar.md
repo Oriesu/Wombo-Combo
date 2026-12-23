@@ -176,7 +176,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -2989,12 +2989,264 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 117,
       "original": "कोनो गीत शुरू करू। ---- केँ आगे गायब अछि। नहि अबैत तँ 3 घूँट",
       "propuesta": "कोनो गीत शुरू करू। ---- केँ आगाँ गेबाक अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "बाकी खेलाड़ी जे निजी Instagram अकाउंट चुनय, ओकरा फॉलो रिक्वेस्ट पठाउ। गेम खत्म होयबाक पहिने मानि लेलक तँ 3 घूँट बाँटू",
+      "propuesta": "बाकी खेलाड़ी जे निजी इंस्टाग्राम अकाउंट चुनय, ओकरा फॉलो रिक्वेस्ट पठाउ। गेम खत्म होयबाक पहिने मानि लेलक तँ केकरो चुनू जे नकल कऽ देखाबय"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "ग्रुप मे कोनो लोक केँ चुनू आ अपन शादी अभिनय करू",
+      "propuesta": "ग्रुप मे कोनो लोक केँ चुनू आ दुनू अपन बियाहक नाटक करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "ऑर्गैज़्म अभिनय करू",
+      "propuesta": "ऑर्गैज़्मक नाटक करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "10 सेकंड अपन ठाम घुमू, फेर बिनु गिराए पेय भरू। सफल भेल तँ तोहर अलावा सभ पिउ; नहि तँ तोँ",
+      "propuesta": "10 सेकंड अपना ठाम घुमू, फेर बिना पानि गिरौने एक गिलास भरबाक कोशिश करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "बोतल कि एहन चीज घुमाउ करू आ जे पर रुके ओकरा चुम्मा करू",
+      "propuesta": "बोतल वा ओहने कोनो चीज घुमाउ आ जकरा दिस इशारा करय ओकरा चुम्मा दिअ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "अपन अगिला बारी सँ पहिने कहियो सेहो «ग्रेनेड!» चिल्लाओ। सभसँ अन्तिम जे सिर बचाए ओ पिउ",
+      "propuesta": "अपन अगिला बारी सँ पहिने जखन मोन हो «ग्रेनेड!» चिल्लाउ। सभसँ आखिर मे माथा झाँपनिहार हारत"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "एक दौर विदेशी लहजा मे बाजू। मना केल कि भूल गेल तँ पिउ",
+      "propuesta": "एक दौर विदेशी लहजा मे बाजू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "एक दौर GPS नेविगेटर जेना आवाज़ मे बाजू। भूल गेल तँ 3 घूँट",
+      "propuesta": "एक दौर जीपीएस नेविगेटर सन आवाज मे बाजू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "#### बर्पी करू कि ओहि नंबरक आधा, उपर दौर कऽ, उतने घूँट पिउ",
+      "propuesta": "#### बर्पी करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "5 पुश-अपs करू",
+      "propuesta": "5 पुश-अप करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "नीचा लेटे खेलाड़ीक उपर 5 पुश-अपs करू। हर बेर नीचा जाइत ओकरा चुम्मा करू",
+      "propuesta": "एक खेलाड़ी केँ नीचा सुता कऽ ओकर ऊपर 5 पुश-अप करू। हर बेर नीचा जाइत ओकरा चुम्मा दिअ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "कोनो खेलाड़ी जोड़ी बनाउ। एक पिउ तँ दोसर सेहो पिउ",
+      "propuesta": "कोनो खेलाड़ीक संग जोड़ी बनाउ। एक दौर दुनूक चुनौती मिलि कऽ पूरा करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "बामा कात वला संग पत्थर-कागज-कैंची खेलो। हारनिहार पिउ!",
+      "propuesta": "बामा कात वला संग पत्थर-कागज-कैंची खेलू। हारनिहार केँ जीतनिहारक चुनल नकल करय पड़त"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "---- संग बाहु-कुश्ती करू। हारनिहार 3 घूँट",
+      "propuesta": "---- संग पंजा लड़ाउ। जीतनिहार एकटा गीत चुनत जे हारनिहार केँ गुनगुनाबय पड़त"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "बाकी लोक 5 शब्द दें; ओहि शब्द सँ रैप करू। ओ तय करत बच गेल कि पिअब अछि",
+      "propuesta": "बाकी लोक 5 शब्द देत; ओहि शब्द सँ रैप करू। ओ सभ तय करत जे तोरा कतेक अंक देबाक अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "सिर पर वस्तु राखि स्क्वैट करू। गिरा तँ 2 घूँट",
+      "propuesta": "माथा पर कोनो वस्तु संतुलित राखि एकटा स्क्वैट करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "पेय संग सेल्फी लिअ आ माय केँ पठाउ कि 3 घूँट",
+      "propuesta": "जतेक अजीब चीज भेटि सकय ओकर संग सेल्फी लिअ आ माय केँ पठाउ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "हर खेलाड़ीक साँस गंध करू आ सभसँ खराब केकर अछि कहू",
+      "propuesta": "हर खेलाड़ीक साँस सूँघू आ सभसँ खराब गंध केकर अछि कहू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "ग्रुप जकरा चुनय ओकर कांख सूंघो",
+      "propuesta": "ग्रुप जकरा चुनय ओकर काँख सूँघू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "ग्रुप मे कोनोक अभिनय करू। बाकी अंदाज करू; नहि कर पाएं तँ तोँ 2 घूँट",
+      "propuesta": "ग्रुप मे केकरो नकल करू आ बाकी सभ केँ अंदाज लगाबय दिअ जे केकर नकल अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "दू जानवर अभिनय करू। कोनो पहचान नहि पाबय तँ 2 घूँट",
+      "propuesta": "दू जानवरक नकल करू। ग्रुप केँ पहिचानय पड़त जे कोन जानवर अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "बिल्ली बनू आ अपन पसिनक लोक केँ तोरा पालतू करबाक दू",
+      "propuesta": "बिल्लीक नकल करू आ अपन पसिनक मालिक केँ तोरा सहलाबय दिअ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "ग्रुप जे खेलाड़ी केँ चुनय ओकर अभिनय करू। ठोस नहि हो तँ 2 घूँट",
+      "propuesta": "ग्रुप जे खेलाड़ी केँ चुनय ओकर नकल करू। बाकी खेलाड़ी तोहर अभिनय पर राय देत"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "कुकुर बनू आ फेंकी भेल चीज मुँह सँ लाकर दू",
+      "propuesta": "कुकुर बनू आ तोरा दिस फेंकल चीज मुँह सँ उठा कऽ आनू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "ज़ॉम्बी अभिनय करू",
+      "propuesta": "ज़ॉम्बीक नकल करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "मुर्गी अभिनय करू",
+      "propuesta": "मुर्गीक नकल करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "अपन पिछवाड़ा पर थप्पड़ कऽ गीतक ताल बजाओ जखन धरि कोनो अंदाज नहि करय",
+      "propuesta": "अपन पिछवाड़ा पर थप्पड़ मारि कऽ गीतक ताल बजाउ जाबत कोनो अंदाज नहि लगा लय"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "दहिना कात वला जे जानवर चुनय ओकर अभिनय करू",
+      "propuesta": "दहिना कात वला जे जानवर चुनय ओकर नकल करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "जर्मन ढंग मे ऑर्गैज़्म अभिनय करू",
+      "propuesta": "जर्मन भाषा मे ऑर्गैज़्मक नकल करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "फिल्म दृश्य अभिनय करू। कोनो अंदाज नहि करय तँ तोँ पिउ",
+      "propuesta": "फिल्मक एकटा दृश्यक नकल करू। बाकी सभ केँ अंदाज लगाबय पड़त जे कोन फिल्म अछि"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "कोनो मशहूर फिल्म अभिनय करू। पहिल सही अंदाज वला 3 घूँट बांटे",
+      "propuesta": "कोनो मशहूर फिल्मक नकल करू। पहिल सही अंदाज लगौनिहार अगिला फिल्म चुनत"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "कोनो दोस्त केँ पार्टी मे बजाउ। नहि आय तँ 3 घूँट",
+      "propuesta": "कोनो दोस्त केँ फोन कऽ पार्टी मे बजाउ। ओकरा आय लेल मनाबय के कोशिश करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "----क कोहनी चाट करू",
+      "propuesta": "---- केर कोहनी चाटू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "अपन पएर चाट करू",
+      "propuesta": "अपन पएर चाटू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "सिक्का 3 बेर उछाल करू। हर सिर पर एक कपड़ा उतारू",
+      "propuesta": "सिक्का 3 बेर उछालू। हर बेर चित आय पर एक कपड़ा उतारू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "सिक्का उछाल: सिर—एक अपन कपड़ा उतारू; पूँछ—जकर चाहू एक कपड़ा उतारू",
+      "propuesta": "सिक्का उछालू। चित आय तँ अपन एक कपड़ा उतारू; पट आय तँ जकर चाहू ओकर एक कपड़ा उतारू"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
