@@ -2073,13 +2073,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fa_IR.json",
       "lista": "yoNuncaFrases",
-      "indice": 12,
-      "original": "هیچ‌وقت کارم به کلانتری نکشیده",
-      "propuesta": "هیچ‌وقت کارم به حوزهٔ پولیس نکشیده است"
-    },
-    {
-      "ruta": "ios/game_data_fa_IR.json",
-      "lista": "yoNuncaFrases",
       "indice": 13,
       "original": "هیچ‌وقت توی کوه کمپ نزدم",
       "propuesta": "هیچ‌وقت توی کوه چادر نزدم"
@@ -2369,7 +2362,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 225,
       "original": "هیچ‌وقت تیت‌جاب ندادم یا نگرفتم",
-      "propuesta": "هیچ‌وقت آلت کسی رو بین سینه‌هام تحریک نکردم یا کسی این کار رو برای من نکرده"
+      "propuesta": "هیچ‌وقت با سینه‌هام آلت کسی رو تحریک نکردم یا کسی با سینه‌هاش آلتم رو تحریک نکرده"
     },
     {
       "ruta": "ios/game_data_fa_IR.json",
@@ -2922,7 +2915,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 520,
       "original": "هیچ‌وقت قرص اورژانسی نخورد‌م",
-      "propuesta": "هیچ‌وقت تابلیت جلوگیری اضطراری از بارداری نخورده‌ام"
+      "propuesta": "هیچ‌وقت قرص جلوگیری اضطراری از بارداری نخوردم"
     },
     {
       "ruta": "ios/game_data_fa_IR.json",
@@ -5531,13 +5524,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fa_IR.json",
       "lista": "yoNuncaFrases",
-      "indice": 12,
-      "original": "هیچ‌وقت کارم به کلانتری نکشیده",
-      "propuesta": "هیچ‌وقت کارم به حوزهٔ پولیس نکشیده است"
-    },
-    {
-      "ruta": "non_ios/game_data_fa_IR.json",
-      "lista": "yoNuncaFrases",
       "indice": 13,
       "original": "هیچ‌وقت توی کوه کمپ نزدم",
       "propuesta": "هیچ‌وقت توی کوه چادر نزدم"
@@ -5827,7 +5813,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 225,
       "original": "هیچ‌وقت تیت‌جاب ندادم یا نگرفتم",
-      "propuesta": "هیچ‌وقت آلت کسی رو بین سینه‌هام تحریک نکردم یا کسی این کار رو برای من نکرده"
+      "propuesta": "هیچ‌وقت با سینه‌هام آلت کسی رو تحریک نکردم یا کسی با سینه‌هاش آلتم رو تحریک نکرده"
     },
     {
       "ruta": "non_ios/game_data_fa_IR.json",
@@ -6387,7 +6373,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 520,
       "original": "هیچ‌وقت قرص اورژانسی نخورد‌م",
-      "propuesta": "هیچ‌وقت تابلیت جلوگیری اضطراری از بارداری نخورده‌ام"
+      "propuesta": "هیچ‌وقت قرص جلوگیری اضطراری از بارداری نخوردم"
     },
     {
       "ruta": "non_ios/game_data_fa_IR.json",
