@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -6187,11 +6224,2160 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 297,
       "original": "Kura",
       "propuesta": "Dila"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Yanzu kai ne mai kwarkwasa na ƙungiyar. Ka yi wa duk ɗan wasa ƙyafta duk lokacin da ka ga dama, shi kuma ya amsa da wata maganar kwarkwasa. Idan bai yi ba, ya sha kurɓa 1",
+      "propuesta": "Yanzu kai ne fitaccen mai neman masoya na ƙungiyar. Yi wa kowane ɗan wasa ƙyaftar ido duk lokacin da ka ga dama; sai ya yabe ka. Idan bai yi ba, ya sha kurɓa 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Sau biyu a wasan za ka iya sa wani ɗan wasa ya sha a madadinka. Sau ɗaya kuma dole ka sha a madadin wani. Idan wasan ya ƙare ba ka yi hakan ba, ka ƙarasa abin shanka gaba ɗaya",
+      "propuesta": "Sau biyu a wasan za ka iya sa wani ɗan wasa ya sha a madadinka. Sau ɗaya kuma dole ka sha a madadin wani. Idan wasan ya ƙare ba ka yi hakan ba, ka ƙarasa abin shanka gaba ɗaya sau ɗaya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Tsawon zagaye 3, ba ka yarda ka juya idan an kira ka ba. Idan ka juya, ka sha kurɓa 1",
+      "propuesta": "Tsawon zagaye 3, ba a yarda ka juya idan an kira ka ba. Idan ka juya, ka sha kurɓa 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Don zagaye biyu dole ne ku yi magana, da gangan kuna kuskuren faɗin ɗaya daga cikin ƙananan sautuna a cikin harshenku.",
+      "propuesta": "Na zagaye biyu, duk lokacin da za ka faɗi sautin «ƙ», da gangan ka faɗi «k» maimakonsa."
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Har wasan ya ƙare, duk lokacin da ka sha ka ƙara kurɓa 1. Duk lokacin da ka ba wasu abin sha, ka ninka adadin sau biyu",
+      "propuesta": "Har wasan ya ƙare, duk lokacin da ka sha ka ƙara kurɓa 1. Duk lokacin da ka ba wasu kurɓa, ka ninka adadin sau biyu"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "A wannan wasan, duk wanda ya tsorata ya koma giya mai sauƙi zai sha ninki biyu",
+      "propuesta": "A wannan wasan, duk matsoracin da ya koma shan giya irin ta biya zai sha ninki biyu"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Sauran 'yan wasan su sanya maka kaya ta hanya mafi ban dariya da rashin tsari. Ka kasance haka har wasan ya ƙare",
+      "propuesta": "Sauran 'yan wasan su sanya maka kaya ta yadda za ka fi jin rashin daɗi da kunya. Ka kasance haka har wasan ya ƙare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Zaɓi gwiwar hannu ko gwiwa. Ba ka yarda ka lanƙwasa waɗanda ka zaɓa ba har wasan ya ƙare",
+      "propuesta": "Zaɓi gwiwar hannuwa ko gwiwoyin ƙafafu. Ba a yarda ka lanƙwasa waɗanda ka zaɓa ba har wasan ya ƙare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 11,
+      "original": "Zaɓi wata kalma. Babu wanda ya yarda ya faɗe ta har wasan ya ƙare",
+      "propuesta": "Zaɓi wata kalma. Ba a yarda kowa ya faɗe ta ba har wasan ya ƙare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Kai ne Cupid: zaɓi 'yan wasa biyu su zama masoya. Idan ɗaya ya sha, ɗayan ma ya sha",
+      "propuesta": "Kai ne Cupid mai haɗa masoya: zaɓi 'yan wasa biyu su zama masoya. Idan ɗaya ya sha, ɗayan ma ya sha"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Ofishin haraji ya ƙirƙiro sabon kuɗi: kowane ɗan wasa ya cire kaya guda 1 kuma ya zauna ba tare da shi ba har wasan ya ƙare",
+      "propuesta": "Ofishin haraji ya ƙirƙiro sabon haraji: kowane ɗan wasa ya cire kaya guda 1 kuma ya zauna ba tare da shi ba har wasan ya ƙare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Babu hutu: kowa ya sha kurɓa 3",
+      "propuesta": "Babu hutu ga masu mugunta: kowa ya sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Idan akwai tabar wiwi a taron yau, tsawon zagaye 2 kowane kurɓa ya koma shaka ɗaya. Idan babu wiwi ko ɗan wasan ba ya sha taba, kurɓansa kawai ya ninku ☺️",
+      "propuesta": "Idan akwai tabar wiwi a taron yau, tsawon zagaye 2 kowane kurɓa ya koma shaƙar hayaƙi sau ɗaya. Idan babu wiwi ko ɗan wasan ba ya shan taba, adadin kurɓansa ya ninku kawai ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Idan an haife ka a watan da lambarsa ma'aurata ce, ba za ka yi amfani da hannu ɗaya ba har wasan ya ƙare. In ba haka ba, ba za ka yi amfani da hannuwanka biyu ba",
+      "propuesta": "Idan an haife ka a watan da lambarsa take rabewa gida biyu ba tare da saura ba, ba za ka yi amfani da hannu ɗaya ba har wasan ya ƙare. In ba haka ba, ba za ka yi amfani da ko ɗaya daga hannuwanka biyu ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 28,
+      "original": "Ba ka yarda ka juya idan an kira ka ba. Idan ka juya, sha kurɓa 1",
+      "propuesta": "Ba a yarda ka juya idan an kira ka ba. Idan ka juya, sha kurɓa 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Duk lokacin da wani ya ce 'Zagayen wa ne?' ko 'Nawa ne?', dole ka sha",
+      "propuesta": "Duk lokacin da wani ya ce 'Lokacin wa ne?' ko 'Lokacina ne?', dole ka sha kurɓa 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Kowa ya maimaita kalmar ƙarshe ta kowace jimla. Jimla. Kuskure ɗaya = kurɓa 1. Kuskure. A daina idan wani ya ƙarasa abin shansa gaba ɗaya. Gaba ɗaya",
+      "propuesta": "Kowa ya maimaita kalmar ƙarshe ta kowace jimla. Jimla. Sha kurɓa 1 duk lokacin da ka yi kuskure. Kuskure. A daina idan wani ya ƙarasa dukan abin shansa sau ɗaya. Ɗaya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Kai da ɗan wasan da ke gabanka ku riƙa yin ƙalubalen juna",
+      "propuesta": "Kai da ɗan wasan da ke gabanka ku riƙa yin duk ƙalubalenku biyu tare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ku bi juna kuna faɗin manyan biranen Turai",
+      "propuesta": "Ku bi juna kuna faɗin sunayen manyan biranen ƙasashen Turai (birnin tarayyar kowace ƙasa)"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Ku bi juna kuna faɗin sunayen kama-karya",
+      "propuesta": "Ku bi juna kuna faɗin sunayen masu mulkin kama-karya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Ku bi juna kuna faɗin abubuwan da maye ko buguwa bayan dare ke jawo wa",
+      "propuesta": "Ku bi juna kuna faɗin illolin buguwa da kuma na shan giya da yawa washegari"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Ku bi juna kuna faɗin uzurin fasa fita dare",
+      "propuesta": "Ku bi juna kuna faɗin uzuran fasa fita da dare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Ku bi juna kuna faɗin wasu hanyoyin cewa 'sha'. Har da kalmomin slang",
+      "propuesta": "Ku bi juna kuna faɗin wasu hanyoyin cewa 'sha', har da kalmomin da ake amfani da su a hira"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Faɗi shahararru 3 da aka san su da babban...",
+      "propuesta": "Faɗi sunayen shahararrun mutane 3 da aka san su da babban..."
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Faɗi abubuwa 3 da suka fi kyautar waya ta Instagram ta bogi zama ƙarya",
+      "propuesta": "Faɗi abubuwa 3 da suka fi tallan ƙaryar ba da waya kyauta a Instagram zama yaudara"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Ba da dalilai 3 da zama ba tare da masoyi ba ya fi",
+      "propuesta": "Faɗi dalilai 3 da suka sa zaman rashin masoyi ya fi daɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Faɗi abubuwa 3 da ka ƙi tun kana yaro amma yanzu kana so",
+      "propuesta": "Faɗi abubuwa 3 da suke ba ka ƙyama sa'ad da kake yaro amma yanzu kana son su"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Faɗi abubuwa 3 da za ka ce idan ka sauka ƙasa ka ji wari kamar kifi",
+      "propuesta": "Faɗi abubuwa 3 da za ka ce idan kana shirin yin jima'i ta baki ka ji wari kamar na kifi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "Faɗi abubuwa 3 da za ka ce idan girman ya ba ka kunya",
+      "propuesta": "Faɗi abubuwa 3 da za ka ce idan girman ya ba ka takaici"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Faɗi abubuwa 3 da suke da wuya su shiga ko su yi nasara a ƙoƙarin farko",
+      "propuesta": "Faɗi abubuwa 3 da suke da wahalar shiga a ƙoƙarin farko"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Faɗi abubuwa 3 da za su iya lalacewa yayin livestream wasa da sha'awar jima'i",
+      "propuesta": "Faɗi abubuwa 3 da za su iya lalacewa yayin watsa shirye-shirye kai tsaye game da sha'awar jima'i ta ƙirƙira"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Faɗi abubuwa 3 da za ka iya samu a bayan gidan wani gidan rawa",
+      "propuesta": "Faɗi abubuwa 3 da za ka iya samu a bandakin gidan rawa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Faɗi abubuwa 3 da za ka iya cewa a taxi da kuma a gado",
+      "propuesta": "Faɗi maganganu 3 da za ka iya yi a taksi da kuma a gado"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Faɗi abubuwa 3 da suke nuna kwaikwayo ko nuna isa kawai",
+      "propuesta": "Faɗi abubuwa 3 da ake yi kawai don nuna isa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Faɗi abubuwa 3 da za ka ji idan mahaifiyarka ta kwana da babban abokinka",
+      "propuesta": "Faɗi abubuwa 3 da za ka ji idan mahaifiyarka ta yi jima'i da babban abokinka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Faɗi abubuwa 3 da za su sa ka tambayi kanka wasa da sha'awarka ta jima'i",
+      "propuesta": "Faɗi abubuwa 3 da za su sa ka yi shakku kan irin mutanen da kake sha'awar jima'i da su"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Faɗi abubuwa 3 da suke sa fatar jikinka ta miƙe saboda tsoro ko jin daɗi",
+      "propuesta": "Faɗi abubuwa 3 da suke sa gashin jikinka ya miƙe"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "Faɗi abubuwa 3 masu datti kamar bayan gidan gidan rawa",
+      "propuesta": "Faɗi abubuwa 3 masu datti kamar bandakin gidan rawa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Ba da uzuri 3 da za su sa jima'i ta baki bai ƙidaya a matsayin cin amana ba",
+      "propuesta": "Ba da uzurai 3 masu gamsarwa na cewa jima'i ta baki ba cin amana ba ne"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Ba da bayani 3 da za ka yi idan aka kama ka kana wasa da al'aura",
+      "propuesta": "Ba da uzurai 3 da za ka bayar idan aka kama ka kana wasa da al'aura"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Faɗi hanyoyi 3 na jawo cunkoson kilomita 100 a wani babban birni",
+      "propuesta": "Faɗi hanyoyi 3 na jawo cunkoson ababen hawa na tsawon kilomita 100 a kan babbar hanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Faɗi hanyoyi 3 na sa mutumin da kuka yi ɗan soyayya da shi jiya ya bar gidanka",
+      "propuesta": "Faɗi hanyoyi 3 na sa wanda kuka yi soyayya da shi a daren jiya ya bar gidanka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Faɗi hanyoyi 3 na zama viral",
+      "propuesta": "Faɗi hanyoyi 3 na sa abin da ka wallafa ya bazu sosai a intanet"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Faɗi hanyoyi 3 na gane mai ra'ayin siyasa mai tsananin ƙarfi",
+      "propuesta": "Faɗi hanyoyi 3 na gane mai ra'ayin siyasa na matsanancin dama"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Faɗi hanyoyi 3 na gane mutumin da ke yaudarar masoya don jima'i",
+      "propuesta": "Faɗi hanyoyi 3 na gane mai yawan neman masoya ko mai nuna soyayyar ƙarya don samun jima'i"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Faɗi abubuwa 3 da mai hidimar mashaya zai iya cewa yana ba da giya",
+      "propuesta": "Faɗi maganganu 3 da mai yawan neman masoya yakan yi don jan hankalin wani"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "Faɗi ruwa iri 3 da za ka iya yin wanka a ciki",
+      "propuesta": "Faɗi abubuwa masu ruwa-ruwa iri 3 da za ka iya yin wanka a cikinsu"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Faɗi wurare 3 da za ka sa al'aurarka yau da dare",
+      "propuesta": "Faɗi wurare 3 da kake shirin saka azzakarinka yau da dare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "Faɗi wurare 3 masu ban mamaki da za a yi al'aura",
+      "propuesta": "Faɗi wurare 3 masu ban mamaki na wasa da al'aura"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Ba da dalilai 3 na shan bleach",
+      "propuesta": "Ba da dalilai 3 na shan ruwan sinadarin wanke kaya mai kashe launi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Ba da dalilai 3 na shiga orgy tare da kakarka",
+      "propuesta": "Ba da dalilai 3 na yin jima'i cikin rukuni tare da kakarka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "Ba da dalilai 3 na shiga shirin gasar TV",
+      "propuesta": "Ba da dalilai 3 na shiga shirin gasar talabijin"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Faɗi abubuwa 3 da za ka iya saka a cikin tsagin wandon mai gyaran famfo",
+      "propuesta": "Faɗi abubuwa 3 da za ka iya saka a tsagin duwawun mai gyaran famfo da yake bayyana daga wandonsa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Faɗi abinci 3 da kake dafawa amma mashahurin mai dafa abinci zai tofar da su",
+      "propuesta": "Faɗi abinci 3 da kake yawan dafawa amma Gordon Ramsay zai tofar da su"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ba da dalilai 3 na zuwa wurin ibada sanye da thong",
+      "propuesta": "Ba da dalilai 3 na zuwa wurin ibada sanye da ƙaramin wandon ciki mai siririn igiya a baya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Ba da dalilai 3 na kai man shanu zuwa fitar soyayyarka ta Tinder na gaba",
+      "propuesta": "Ba da dalilai 3 na ɗaukar man shanu a ganawar soyayya ta gaba da ka shirya ta manhajar neman masoyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Ba da dalilai 3 na saka azzakarinka cikin famfon cakulan",
+      "propuesta": "Ba da dalilai 3 na saka azzakarinka cikin maɓuɓɓugar cakulan"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Ba da dalilai 3 na ƙin lasar nono",
+      "propuesta": "Ba da dalilai 3 na ƙin lasar kan nono"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Ba da dalilai 3 na ɓoye Instagram stories ɗinka daga wani",
+      "propuesta": "Ba da dalilai 3 na ɓoye labaran ɗan lokaci na Instagram daga wani"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Ba da dalilai 3 na jin ƙamshin hannunka bayan ka sosa ɗuwawunka",
+      "propuesta": "Ba da dalilai 3 na shinshin hannunka bayan ka sosa ɗuwawunka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Ba da dalilai 3 na buɗe asusun OnlyFans",
+      "propuesta": "Ba da dalilai 3 na buɗe asusun da mutane ke biyan kuɗi don ganin hotuna ko bidiyoyin batsa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Ba da dalilai 3 na yin aikin wucin gadi na sayar da munduwa a bakin teku",
+      "propuesta": "Ba da dalilai 3 na karɓar aikin wucin gadi na sayar da munduwa a kasuwar bakin ruwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ba da dalilai 3 da asusun OnlyFans na ɗan wasan da ke hagunka zai iya yin suna sosai",
+      "propuesta": "Ba da dalilai 3 da asusun hotuna ko bidiyoyin batsa na ɗan wasan da ke hagunka zai iya samun masu biyan kuɗi da yawa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ba da dalilai 3 na ketarewa zuwa ɗaya gefen titi",
+      "propuesta": "Ba da dalilai 3 da za ka so fita soyayya da mutumin da jinsinku ɗaya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "Ba da dalilai 3 na shiga orgy",
+      "propuesta": "Ba da dalilai 3 na shiga jima'in rukuni"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Faɗi red flags 3 idan kana fara sanin wani",
+      "propuesta": "Faɗi alamun gargaɗi 3 da za su sa ka yi hattara idan kana fara sanin wani"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Faɗi dokoki 3 na asali don friends with benefits ya yi aiki",
+      "propuesta": "Faɗi ƙa'idoji 3 na asali don abokantakar da ake yin jima'i ba tare da alkawarin soyayya ba ta yi aiki"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Faɗi jerin shiri 3 da kake ganin sun cancanci ƙarin seasons",
+      "propuesta": "Faɗi shirye-shiryen talabijin 3 da kake ganin sun cancanci a ƙara musu sabbin zango"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Faɗi yanayi 3 da lubricant ya zama dole",
+      "propuesta": "Faɗi yanayi 3 da man shafawa don sauƙaƙa zamewa yayin jima'i ya zama dole"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Faɗi gwaje-gwaje 3 da kake son sakamakonsu ya fito negative",
+      "propuesta": "Faɗi gwaje-gwaje 3 da kake son sakamakonsu ya nuna babu cuta ko abin da ake nema"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Faɗi amfani 3 na igiya",
+      "propuesta": "Faɗi hanyoyi 3 na amfani da igiya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Faɗi amfani 3 da ba a saba yi da burushin haƙori na lantarki ba",
+      "propuesta": "Faɗi hanyoyi 3 da ba a saba amfani da burushin haƙora na lantarki da su ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Faɗi amfani 3 na kan shawa",
+      "propuesta": "Faɗi hanyoyi 3 na amfani da kan famfon wanka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Faɗi manyan laifuka 3 na mutumin da ke damanka",
+      "propuesta": "Faɗi munanan halaye 3 mafi girma na mutumin da ke damanka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Faɗi manyan amfani 3 na petroleum jelly",
+      "propuesta": "Faɗi manyan hanyoyi 3 na amfani da man Vaseline"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Cika wannan ta hanyoyi 3: Gara mutuwa da...",
+      "propuesta": "Cika wannan ta hanyoyi 3: Gara in mutu da in..."
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Ba da hujjoji 3 da wani mutumin da ake ɗauka mai tsarki bai kasance marar laifi sosai ba",
+      "propuesta": "Ba da hujjoji 3 da ke nuna cewa mutumin da kowa ke ɗauka mai tsarkin hali ba shi da tsarki kamar yadda ake zato"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Ba da uzuri 3 bayan ka gama cikin daƙiƙa 2",
+      "propuesta": "Ba da uzurai 3 bayan ka kai kololuwar jin daɗin jima'i cikin daƙiƙa 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Ba da dalilai 3 na yin quickie nan take a nan",
+      "propuesta": "Ba da dalilai 3 na yin jima'i na gaggawa a nan yanzu"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Ba da dalilai 3 na zama ba riga",
+      "propuesta": "Ba da dalilai 3 na yawo ba tare da rufe ɓangaren sama na jiki ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Ba da dalilai 3 na yafewa ko bayyana dalilin da azzakari bai tashi ba",
+      "propuesta": "Ba da dalilai 3 na yafewa ko bayyana dalilin da ya sa azzakari ya ƙi tashi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Ba da dalilai 3 na amfani da binciken sirri a wayarka",
+      "propuesta": "Ba da dalilai 3 na amfani da yanayin binciken intanet a ɓoye a wayarka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Ba da dalilai 3 na saka jaka a kan wani yayin jima'i",
+      "propuesta": "Ba da dalilai 3 na rufe kan wani da jaka yayin jima'i"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Ba da dalilai 3 na samun album na hotunan tsiraici",
+      "propuesta": "Ba da dalilai 3 na tara kundin hotunan tsiraici"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "Ba da dalilai 3 na barin saƙo a lif",
+      "propuesta": "Ba da dalilai 3 na barin saƙo a cikin injin ɗagawa tsakanin bene-bene"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Ba da dalilai 3 na ɓoyewa a bayan gidan jirgin ƙasa ko metro",
+      "propuesta": "Ba da dalilai 3 na ɓoyewa a bandakin jirgin ƙasa ko tashar mota"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Ba da dalilai 3 na kai mai mashaya gida",
+      "propuesta": "Ba da dalilai 3 na kai ma'aikacin mashaya gidanka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Ba da dalilai 3 na shiga shirin talabijin na zahiri tare da masoyinka",
+      "propuesta": "Ba da dalilai 3 na shiga shirin talabijin da ake nuna rayuwar mutane ta zahiri tare da masoyinka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Ba da dalilai 3 na shiga shirin talabijin na zahiri kana kwaikwayon cewa ba ka da masoyi",
+      "propuesta": "Ba da dalilai 3 na shiga shirin talabijin na rayuwar zahiri kana nuna kamar ba ka da masoyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Ba da dalilai 3 na kwanciya da uba da ɗansa a cikin dare ɗaya",
+      "propuesta": "Ba da dalilai 3 na yin jima'i da uba da ɗansa duka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Faɗi martani 3 idan masoyinka ya ba ka strap-on",
+      "propuesta": "Faɗi martani 3 idan masoyinka ya ba ka kayan jima'i mai kama da azzakari da ake ɗaurawa a ƙugu"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Faɗi hobbies 3 na masu kuɗi",
+      "propuesta": "Faɗi abubuwa 3 da masu kuɗi ke yi don nishaɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 233,
+      "original": "Faɗi wawancin abubuwa 3 da ka yi kwanan nan",
+      "propuesta": "Faɗi abubuwan wauta 3 da ka yi kwanan nan"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Faɗi abubuwa 3 da suka fi reality TV zama na gaske",
+      "propuesta": "Faɗi abubuwa 3 da suka fi nonon bogi a shirin talabijin na neman masoyi zama na gaske"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Faɗi abubuwa 3 da ka iya su da matuƙar muni",
+      "propuesta": "Faɗi abubuwa 3 da ba ka iya yi sam"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "Faɗi abubuwa 3 da mutane ke faɗa wasa da kai a bayanka",
+      "propuesta": "Faɗi maganganu 3 da mutane ke yi game da kai a bayanka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Faɗi wawancin abubuwa 3 da ka yi kana matashi",
+      "propuesta": "Faɗi abubuwan wauta 3 da ka yi kana matashi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Faɗi wurare 3 cikakku don fitar soyayya",
+      "propuesta": "Faɗi wurare 3 mafi dacewa da ganawar soyayya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Faɗi kamfanonin kwaroron roba 3",
+      "propuesta": "Faɗi sunayen kamfanonin da ke kera kwaroron roba guda 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Faɗi sunayen irin sunayen 'yan biki da ake ɗauka a matsayin na yau da kullum guda 3",
+      "propuesta": "Faɗi sunaye 3 da ake danganta su da samari ko 'yan mata masu yawan zuwa biki da nuna isa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Faɗi ayyuka 3 da suke sa ka yin fantasy",
+      "propuesta": "Faɗi sana'o'i 3 da suke sa ka yin tunanin abubuwan jima'i"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Ba da dalilai 3 na mallakar inflatable sex doll",
+      "propuesta": "Ba da dalilai 3 na mallakar ɗan tsana na jima'i da ake hura masa iska"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Faɗi subscriptions 3 na wata-wata da ba za ka iya rayuwa ba tare da su ba",
+      "propuesta": "Faɗi hidimomi 3 da kake biyan kuɗinsu kowane wata kuma ba za ka iya rayuwa ba tare da su ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Faɗi fa'idodi 3 na wasa da al'aura a shawa",
+      "propuesta": "Faɗi fa'idodi 3 na wasa da al'aura lokacin wanka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Jero manyan abubuwa 3 da ka taɓa sakawa a bakinka",
+      "propuesta": "Jero manyan abubuwa 3 da ka taɓa ci"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Ka yi tunanin mugayen prank 3 da za ka yi wa roommate ɗinka",
+      "propuesta": "Ka yi tunanin mugayen dabarun zolaya 3 da za ka yi wa wanda kuke zama a ɗaki ɗaya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Faɗi abubuwa 3 da za ka iya yi da cucumber ban da cin sa",
+      "propuesta": "Faɗi abubuwa 3 da za ka iya yi da kokwamba ban da cin ta"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Faɗi abubuwa 3 da suka fi string theory wahalar bayani",
+      "propuesta": "Faɗi abubuwa 3 da suka fi ka'idar zaruruwa ta kimiyyar lissafi wahalar bayani"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Faɗi abubuwa 3 da suka fi shiru a lif zama awkward",
+      "propuesta": "Faɗi abubuwa 3 da suka fi yin shiru a injin ɗagawa tsakanin bene-bene ba da kunya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Faɗi abubuwa 3 da aka fi iya hasashen su fiye da ƙarshen soap opera",
+      "propuesta": "Faɗi abubuwa 3 da ya fi sauƙin hasashen su fiye da ƙarshen shirin talabijin mai sassa da yawa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Faɗi skills marasa amfani 3 da kake da su amma kana alfahari da su",
+      "propuesta": "Faɗi ƙwarewa marasa amfani 3 da kake da su amma kana alfahari da su"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Faɗi wurare 3 da za ka iya jika",
+      "propuesta": "Faɗi wurare 3 da za ka iya jika azzakarinka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Faɗi sautuka 3 da ba za ka taɓa son ji daga ɗakin gaba ba",
+      "propuesta": "Faɗi sautuka 3 da ba za ka taɓa son ji daga ɗakin da ke kusa da naka ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Faɗi abokai 3 da ba za su iya fita har ƙarfe 7 na safe ba",
+      "propuesta": "Faɗi abokai 3 da ba za su iya zama a waje har ƙarfe 7 na safe ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Faɗi fa'idodi 3 na golden shawa",
+      "propuesta": "Faɗi fa'idodi 3 na yin fitsari a jikin wani don jin daɗin jima'i"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Faɗi abubuwa 3 da ka koya daga kallon reality TV",
+      "propuesta": "Faɗi abubuwa 3 da ake koya daga kallon shirye-shiryen talabijin na rayuwar zahiri"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Faɗi abubuwa 3 da kake yi fiye da abokanka",
+      "propuesta": "Faɗi abubuwa 3 da ka fi abokanka iya yi"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Faɗi abubuwa 3 da za ka yi idan ka zama jinsin da ba naka ba",
+      "propuesta": "Faɗi abubuwa 3 da za ka yi idan ka koma ɗaya jinsin na kwana ɗaya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Faɗi abubuwa 3 da za su iya maye gurbin vibrator",
+      "propuesta": "Faɗi abubuwa 3 da za su iya maye gurbin na'urar jima'i mai jijjiga"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Faɗi kaya masu mai tayar da sha'awa guda 3",
+      "propuesta": "Faɗi tufafi 3 masu tayar da sha'awar jima'i"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Faɗi emojis 3 masu ma'anar jima'i",
+      "propuesta": "Faɗi alamomin emoji 3 masu ma'anar jima'i"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Faɗi hanyoyi 3 na yin handcuffs a gida",
+      "propuesta": "Faɗi hanyoyi 3 na yin sarƙar ankwa ta ɗaure hannu a gida"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Faɗi ƙasashe 3 da matsakaicin girman azzakarinsu ya fi na duniya",
+      "propuesta": "Faɗi ƙasashe 3 da ake ganin matsakaicin girman azzakarin mazansu ya fi matsakaicin na duniya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Faɗi sassan jikinka 3 da ba ka taɓa aske su",
+      "propuesta": "Faɗi sassan jikinka 3 da ba ka taɓa aske gashin da ke kansu ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Faɗi mutane 3 da ɗan wasan da ke hagunka zai so ya yi abubuwan banza da su",
+      "propuesta": "Faɗi mutane 3 da ɗan wasan da ke hagunka zai so ya yi abubuwan jima'i da su"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Faɗi ayyuka 3 da suke yawan bayyana a fina-finan batsa",
+      "propuesta": "Faɗi sana'o'i 3 da ake yawan nunawa a fina-finan batsa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Ba da dalilai 3 na ba wani lambar waya mara kyau",
+      "propuesta": "Ba da dalilai 3 na ba wani lambar wayar ƙarya"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Ba da dalilai 3 na bleaching dubura",
+      "propuesta": "Ba da dalilai 3 na sa fatar da ke kewaye da dubura ta yi haske"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Ba da dalilai 3 na ƙin jima'i a shawa",
+      "propuesta": "Ba da dalilai 3 na ƙin yin jima'i lokacin wanka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Ba da dalilai 3 na rufe al'aurarka da Caesar dressing",
+      "propuesta": "Ba da dalilai 3 na shafa miyar salatin Caesar a azzakarinka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Ba da dalilai 3 na amfani da chastity belt",
+      "propuesta": "Ba da dalilai 3 na amfani da abin ɗaure ƙugu da ke hana yin jima'i"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Ba da dalilai 3 da ya kamata ka kwana da mahaifiyar abokinka",
+      "propuesta": "Ba da dalilai 3 da ya kamata ka yi jima'i da mahaifiyar abokinka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Faɗi jerin shiri 3 da kake son rayuwa a cikinsu",
+      "propuesta": "Faɗi jerin shirye-shiryen talabijin 3 masu sassa da yawa da kake son rayuwa a duniyarsu"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Faɗi yanayi 3 da motarka ba za ta iya lalacewa ko kaɗan ba",
+      "propuesta": "Faɗi yanayi 3 da bai kamata motarka ta lalace ko kaɗan ba"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Faɗi amfani 3 na sandar 'yan sanda",
+      "propuesta": "Faɗi hanyoyi 3 na amfani da sandar 'yan sanda"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Faɗi fa'idodi 3 na kwanciya da babban abokinka",
+      "propuesta": "Faɗi fa'idodi 3 na yin jima'i da babban abokinka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Faɗi zodiac signs 3 mafi muni",
+      "propuesta": "Faɗi alamomin taurarin haihuwa 3 mafi muni"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Wa ya fi yiwuwa ya zama ɗan rikice-rikice?",
+      "propuesta": "Wa ya fi yiwuwa ya zama wanda ba ya saurin fahimtar abin da ke faruwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Wa ya fi yiwuwa ya bayyana a shirin talabijin na zahiri?",
+      "propuesta": "Wa ya fi yiwuwa ya bayyana a shirin talabijin na rayuwar zahiri irin Big Brother?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Wa ya fi yiwuwa har yanzu yana kwana da teddy bear?",
+      "propuesta": "Wa ya fi yiwuwa har yanzu yana kwana da abin wasa na dabba da aka cika da auduga?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Wa ya fi yiwuwa ya samu aiki a circus?",
+      "propuesta": "Wa ya fi yiwuwa ya samu aikin nuna dabarun ban mamaki a wurin nishaɗi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Wa ya fi yiwuwa ya ɗauka ya fi kyau fiye da yadda yake a gaske?",
+      "propuesta": "Wa ya fi yiwuwa ya ɗauka ya fi tayar da sha'awa fiye da yadda yake a gaske?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Wa ya fi yiwuwa ya damu da alamomin so na kafafen sada zumunta fiye da kima?",
+      "propuesta": "Wa ya fi yiwuwa ya damu fiye da kima da yawan masu danna alamar so a kafafen sada zumunta?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Wa ya fi yiwuwa ya ci lottery sannan ya rasa tikitin?",
+      "propuesta": "Wa ya fi yiwuwa ya ci caca ta tikiti sannan ya rasa tikitin?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Wa ya fi yiwuwa ya lashe lambar Olympic?",
+      "propuesta": "Wa ya fi yiwuwa ya lashe lambar yabo a wasannin Olympics?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Wa ya fi yiwuwa ya lashe lambar Paralympic?",
+      "propuesta": "Wa ya fi yiwuwa ya lashe lambar yabo a wasannin Paralympics?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Wa ya fi yiwuwa ya kwanta kamar starfish yayin jima'i?",
+      "propuesta": "Wa ya fi yiwuwa ya kwanta shiru da hannuwansa da ƙafafunsa a baje kamar tauraron teku yayin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Wa ya fi yiwuwa tun farkon wasan yake kwaikwayon cewa yana sha?",
+      "propuesta": "Wa ya fi yiwuwa tun farkon wasan yake yi kamar yana sha kawai?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Wa ya fi yiwuwa ya tabargaza komai yayin kwarkwasa? Idan ya dace da wani yau, a ba shi damar sake gwadawa",
+      "propuesta": "Wa ya fi yiwuwa ya rikita komai yayin jan hankalin wanda yake so? Idan ya yi nasara yau da dare, ya samu damar sake gwadawa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Wa ya fi yiwuwa ya ɗauko jacket 'don gudun ko-ta-kwana' ko da zafin waje 30°C ne?",
+      "propuesta": "Wa ya fi yiwuwa ya ɗauko rigar sanyi don gudun ko-ta-kwana ko da zafin waje ya kai 30°C?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Wa ya fi yiwuwa baya amsa saƙonni?",
+      "propuesta": "Wa ya fi yiwuwa ba ya amsa saƙonni?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Wa ya fi yiwuwa baya barin kowa ya yi magana a hira?",
+      "propuesta": "Wa ya fi yiwuwa ba ya barin wani ya yi magana a hira?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Wa ya fi yiwuwa bai tuna komai bayan fitan dare?",
+      "propuesta": "Wa ya fi yiwuwa ba zai tuna komai ba bayan fita da dare?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Wa ya fi yiwuwa ya rasa passport a tafiya?",
+      "propuesta": "Wa ya fi yiwuwa ya rasa fasfon tafiyarsa a lokacin hutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Wa ya fi yiwuwa ya rasa budurci a mafi ƙarshen lokaci?",
+      "propuesta": "Wa ya fi yiwuwa ya zama na ƙarshe wajen yin jima'i a karon farko?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Wa ya fi yiwuwa ya ƙona calories da yawa yayin jima'i?",
+      "propuesta": "Wa ya fi yiwuwa ya fi kowa ƙona kuzarin abinci yayin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Wa ya fi yiwuwa ya yi piercing a al'aura?",
+      "propuesta": "Wa ya fi yiwuwa a huda fatar al'aurarsa don saka kayan ado?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Wa ya fi yiwuwa ya yi al'aura a bainar jama'a?",
+      "propuesta": "Wa ya fi yiwuwa ya yi wasa da al'aurarsa a bainar jama'a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Wa ya fi yiwuwa ya yi tattoo na sunan wanda ya haɗu da shi mako guda da ya wuce?",
+      "propuesta": "Wa ya fi yiwuwa ya yi zanen dindindin na sunan mutumin da ya haɗu da shi mako guda da ya wuce a jikinsa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Wa ya fi yiwuwa ya zama VIP a gidan karuwai?",
+      "propuesta": "Wa ya fi yiwuwa ya zama babban kwastoma mai gata a gidan karuwai?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Wa ya fi yiwuwa ya zama sugar baby?",
+      "propuesta": "Wa ya fi yiwuwa ya shiga soyayya da mai kuɗi domin a ɗauki nauyin rayuwarsa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Wa ya fi yiwuwa a ɓoye ya kasance mai tsananin sha'awar batsa?",
+      "propuesta": "Wa ya fi yiwuwa a ɓoye yake da tsananin damuwa da komai ya kasance yadda yake so?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Wa ya fi yiwuwa ya tsira daga Squid wasa?",
+      "propuesta": "Wa ya fi yiwuwa ya tsira daga wasan Squid Game?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Wa ya fi yiwuwa ya mallaki dildo mafi girma?",
+      "propuesta": "Wa ya fi yiwuwa ya mallaki kayan jima'i mafi girma mai kama da azzakari?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Wa ya fi yiwuwa yana da matsalar yin jima'i?",
+      "propuesta": "Wa ya fi yiwuwa ya fuskanci matsalolin iya yin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Wa ya fi yiwuwa ya samu nasa shirin talabijin na zahiri?",
+      "propuesta": "Wa ya fi yiwuwa ya samu nasa shirin talabijin na rayuwar zahiri?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Ka kwana da kare ko da mahaifinka?",
+      "propuesta": "Ka yi jima'i da kare ko da mahaifinka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Ka yi wanka da ruwan sanyi tsawon damuna 3 ko mutane 3 na gaba da za ka kamu da son su su ƙi ka?",
+      "propuesta": "Ka yi wanka da ruwan sanyi kawai na lokutan sanyi 3, ko mutane 3 na gaba da za ka kamu da soyayyarsu su ƙi ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Ka sha ruwan wurin iyo na jama'a ko ka ci croissant da aka ɗauko daga kwandon shara?",
+      "propuesta": "Ka sha ruwan wurin iyo na jama'a ko ka ci burodi mai lanƙwasa da aka ɗauko daga kwandon shara?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Duk lokacin da ka yi atishawa jinsinka ya canja, ko ka kasa bambance jariri da cupcake?",
+      "propuesta": "Duk lokacin da ka yi atishawa jinsinka ya canja, ko ka kasa bambance jariri da ƙaramin kek?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Ka ci porridge shekara ɗaya ko ka riƙa buga ƙaramin yatsan ƙafarka a kayan daki kowace rana tsawon wata 3?",
+      "propuesta": "Ka ci koko kawai shekara ɗaya ko ka riƙa buga ƙaramin yatsan ƙafarka a kayan ɗaki kowace rana tsawon wata 3?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "Ka ci salad kawai har ƙarshen rayuwarka ko ka ci naman mutum sau ɗaya?",
+      "propuesta": "Ka ci salatin ganyayyaki kawai har ƙarshen rayuwarka ko ka ci naman mutum sau ɗaya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Ka cire gashin jikin marar gida da haƙoranka, ko gorilla da cocaine ya hau kansa ya yi maka al'aura da duk ƙarfinsa?",
+      "propuesta": "Ka cire gashin jikin marar gida da haƙoranka, ko gorilla da ke cikin mayen hodar iblis ya yi maka wasa da al'aura da duk ƙarfinsa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Ka farka a boot ɗin mota ba ka san yadda ka isa ba, ko ka buɗe boot ɗinka ka ga wani yana barci a ciki?",
+      "propuesta": "Ka farka a ɗakin kaya na bayan mota ba ka san yadda ka isa wurin ba, ko ka buɗe nakan motarka ka ga wani yana barci a ciki?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Ruwa ya narkar da kai duk lokacin da ya taɓa ka, ko karnuka su riƙa ganin ka kamar abinci mai daɗi?",
+      "propuesta": "Ka narke duk lokacin da ruwan sama ya taɓa ka, ko karnuka su riƙa ganin ka kamar abinci mai daɗi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Ka gano iyayenka suna shiga orgy da mutane fiye da 10 kowane ƙarshen mako, ko ka gano suna yin BDSM?",
+      "propuesta": "Ka gano iyayenka suna shiga jima'in rukuni da mutane fiye da 10 kowane ƙarshen mako, ko ka gano suna wasannin jima'i na ɗauri, rinjaye da azaba?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Ka samu aiki mai albashi sosai saboda sanayya kawai kowa ya ƙi ka, ko ka yi aiki har ka gaji kana ceto yara da kuɗi kaɗan ba tare da yabo ba?",
+      "propuesta": "Ka samu aiki mai albashi sosai saboda sanayya kawai amma kowa ya ƙi ka, ko ka yi aiki har ka mutu kana ceto yara da kuɗi kaɗan ba tare da wani yabo ba?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Idan zombies suka mamaye duniya, a iya kashe su ne kawai ta lasar kunnensu, ko su bar ka idan ka yi musu al'aura?",
+      "propuesta": "Idan matattun da suka tashi daga kabari suka mamaye duniya, a iya kashe su kawai ta lasar kunnensu, ko su bar ka idan ka yi musu wasa da al'aurarsu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Ka yi constipation shekara 1 ko diarrhea shekara 1?",
+      "propuesta": "Ka yi shekara 1 da maƙarƙashiya ko shekara 1 da gudawa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Ka ɓata penalty na ƙarshe a final ɗin World Cup, ko aikinka ya zama gaya wa ƙananan yara cewa jarumin bukin da suka yarda da shi ba na gaske ba ne?",
+      "propuesta": "Ka ɓata bugun fanareti na ƙarshe a wasan ƙarshe na Kofin Duniya, ko aikinka ya zama gaya wa ƙananan yara cewa Santa Claus ba na gaske ba ne?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Ka ci $50,000 ko babban abokinka ya ci $1 million?",
+      "propuesta": "Ka ci kuɗin da ya kai dala dubu 50 na Amurka ko babban abokinka ya ci kwatankwacin dala miliyan 1?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "Ka ci lottery ko babban maƙiyinka ya rasa dukan kuɗinsa?",
+      "propuesta": "Ka ci caca ta tikiti ko babban maƙiyinka ya rasa dukan kuɗinsa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Ka sake duk jarrabawar secondary makaranta ko ka sake lockdown na annoba daga ranar farko?",
+      "propuesta": "Ka sake duk jarrabawar makarantar sakandare ko ka sake zaman ƙulle a gida na annobar daga ranar farko?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Ka je dentist kowane mako ko likitan dubura kowane wata?",
+      "propuesta": "Ka je likitan haƙora kowane mako ko likitan dubura kowane wata?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Ka yi fitsarin inabi ko ka yi bayan gida da abarba?",
+      "propuesta": "Ka fitar da ƙwayar inabi ta mafitsara ko abarba ta dubura?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "A haife ka mai kuɗi ka rasa komai kana shekara 50, ko a haife ka talaka ka ci lottery kana shekara 50?",
+      "propuesta": "A haife ka mai kuɗi ka rasa komai kana shekara 50, ko a haife ka talaka ka ci caca ta tikiti kana shekara 50?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Rayuwarka tana buƙatar battery: ka fi son awa 4 na battery ko battery mara ƙarewa amma ka mutu kana shekara 50?",
+      "propuesta": "Kana buƙatar batir don rayuwa: batir ɗin ya riƙa ɗaukar awa 4 kawai ko ba ya ƙarewa amma rayuwarka ta tsaya a shekara 50?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Ka kasa lanƙwasa gwiwar hannunka ko dole ka gaishe mutane da Nazi salute?",
+      "propuesta": "Ka kasa lanƙwasa gwiwar hannunka ko dole ka riƙa gaishe mutane da gaisuwar Nazi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "Kada ka sake faɗawa soyayya ko ka rasa ɗanɗano?",
+      "propuesta": "Kada ka sake faɗawa soyayya ko ka rasa jin ɗanɗanon abinci?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Kada ka sake samun hutu ko ka saurari jawabin siyasa mai awa ɗaya kowace safiya?",
+      "propuesta": "Kada ka sake samun hutu ko ka saurari jawabin Fidel Castro na awa ɗaya kowace safiya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Kada ka sake shan barasa ko ka isa duk interview na aiki cikin maye har ƙarshen rayuwarka?",
+      "propuesta": "Kada ka sake shan barasa ko ka je kowace ganawar neman aiki cikin maye har ƙarshen rayuwarka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Ka taka syringe a kan tarin crack ko ka yi mako ɗaya a ginin da aka yi watsi da shi?",
+      "propuesta": "Ka taka allura a kan tarin hodar iblis nau'in crack ko ka yi mako ɗaya a ginin da aka yi watsi da shi amma wasu mutane suna zaune cikinsa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Kuna so ku yi barci awa takwas a cikin minti goma, amma ku tashi kuna ihu \"Ni mai toaster!\" ba tsayawa na mintuna talatin masu zuwa, ko kuma baya buƙatar yin barci, amma dole ne a yi kwance kamar mannequin na sa'o'i biyu a kowace rana?",
+      "propuesta": "Ka samu barcin awa takwas cikin minti goma, amma ka tashi kana ihu 'Ni injin gasa burodi ne!' na tsawon minti talatin, ko ba ka sake buƙatar barci amma kullum sai ka tsaya cak kamar ɗan tsana na awanni biyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Samun damar zama marar ganuwa a duk lokacin da kuke so, amma tufafinku har yanzu suna bayyane, ko iya tafiya ta bango, amma ƙara ƙararrawa lokacin yin haka?",
+      "propuesta": "Ka ɓace daga gani duk lokacin da kake so amma har yanzu ana ganin tufafinka, ko ka ratsa bango amma duk lokacin da ka yi hakan sai ƙararrawa ta tashi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Samun damar komawa cikin lokaci minti biyar sau ɗaya a rana, amma kaji yana korar ka na tsawon awanni 24 masu zuwa, ko kuma iya dakatar da lokaci minti biyar a rana, amma an bar shi gaba ɗaya ba gashi yana yin haka?",
+      "propuesta": "Ka mayar da lokaci baya da minti biyar sau ɗaya a rana amma kaza ta bi ka na awanni 24, ko ka dakatar da lokaci na minti biyar kullum amma duk gashin jikinka ya zube lokacin da ka yi hakan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Da yake iya tashi, amma da gudun mutum na tafiya, ko iya teleport, amma ko da yaushe bayyana ado kamar kaza?",
+      "propuesta": "Ka iya tashi sama amma da gudun tafiyar mutum kawai, ko ka iya bayyana nan take a duk inda kake so amma kullum ka isa sanye da kayan kwaikwayon kaza?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Cewa duk lokacin da ka shiga ɗakin daki yana kunna kiɗan circus ko kuma duk lokacin da ka bar kowa ya yi tafa da jin daɗi?",
+      "propuesta": "Duk lokacin da ka shiga ɗaki a kunna kiɗan wasan nishaɗi, ko duk lokacin da ka fita kowa ya yi tafi saboda ya sami sauƙi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Cewa duk lokacin da kika yi atishawa sai wando ya fado ko kuma duk lokacin da kika yi hamma sai ki rinka ihu kamar akuya?",
+      "propuesta": "Wandonka ya faɗi duk lokacin da ka yi atishawa ko ka yi ihu kamar akuya duk lokacin da ka yi hamma?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Duk lokacin da national ƙungiyarka ya ci ƙwallo, mutumin da ya fi kusa ya buge ka sosai, ko ka rayu a duniya da Messi an haife shi Faransa kuma Faransa ta ci World Cup 2022?",
+      "propuesta": "Duk lokacin da ƙungiyar ƙwallon ƙafan ƙasarka ta ci ƙwallo, mutumin da ya fi kusa ya mare ka sosai, ko ka rayu a duniyar da aka haifi Messi a Faransa kuma Faransa ta lashe Kofin Duniya na 2022?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Kowane WhatsApp saƙo da ka aika a kwafe shi ga masoyinka, ko kowace rana hamster ne ya yanke ko ranarka za ta yi kyau ko muni?",
+      "propuesta": "A aika wa masoyinka kwafin kowane saƙon WhatsApp da ka aika, ko kowace rana wata ƙaramar dabba mai kama da bera ta zaɓi ko ranarka za ta yi kyau ko muni?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Duk lokacin da ka fita daga gida baƙi su ja ka cikin conga line, ko ka tashi kowace rana da waƙar 'YMCA'?",
+      "propuesta": "Duk lokacin da ka fita daga gida baƙi su haɗa ka da jerin masu rawa, ko ka tashi kowace rana da waƙar 'YMCA'?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Duk lokacin da shugaba ɗinka ya je bayan gida dole ka bi ka yi masa magana, ko aikinka ya zama canja diaper ɗinsa bayan sumo fight?",
+      "propuesta": "Duk lokacin da shugaban aikinka ya je bayan gida dole ka bi shi ka yi masa magana, ko aikinka ya zama canja masa kyallen fitsari bayan wasan kokawa ta sumo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Shugaban ƙasarka na gaba ya zama mai tsattsauran ra'ayin addini, ko national ƙungiyarka kada ta sake zuwa World Cup?",
+      "propuesta": "Shugaban ƙasarka na gaba ya zama mai tsattsauran ra'ayin addini, ko ƙungiyar ƙwallon ƙafan ƙasarka kada ta sake samun damar shiga Kofin Duniya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Shopping channels su zama nishaɗi kawai a duniya, ko heavy metal ya riƙa bugawa da ƙarfi a kowane wurin jama'a?",
+      "propuesta": "Shirye-shiryen tallan kayan sayarwa su zama nishaɗi kawai a duniya, ko kiɗan heavy metal ya riƙa bugawa da ƙarfi a kowane wurin jama'a?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "A samu kilo 20 na miyagun ƙwayoyi a jakarka, ko a samu gawa a boot ɗin motarka?",
+      "propuesta": "A samu kilo 20 na miyagun ƙwayoyi a jakarka, ko a samu gawa a ɗakin kaya na bayan motarka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Wani shahararren gidan kayan tarihi ya buɗe exhibition wasa da dukan rayuwar soyayyarka, ko ka yi barci a motar shara wata ɗaya?",
+      "propuesta": "Wani babban gidan baje kolin fasaha na ƙasarka ya shirya baje kolin dukan rayuwar soyayyarka, ko ka yi barci a motar shara wata ɗaya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Shark ya kai maka hari kana da pool noodle kawai don kare kanka, ko bear ya kai maka hari kana da water balloons kawai?",
+      "propuesta": "Babban kifin shark ya kai maka hari kana da sandar kumfa ta iyo kawai don kare kanka, ko beyar daji ta kai maka hari kana da balon da aka cika da ruwa kawai?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Cewa duk yara kanana suka nufo ka su fara kuka ko kuma duk manya su yi maka kuskure da wanda yake bi bashi?",
+      "propuesta": "Duk ƙaramin yaro ya nuna ka da yatsa ya fara kuka, ko duk wani dattijo ya ɗauka kai ne wanda yake bin sa bashi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Kowa ya yarda duniya flat ce, ko kowa ya riƙa tauna abinci da baki a buɗe?",
+      "propuesta": "Kowa ya yarda duniya shimfiɗa ce ba zagaye ba, ko kowa ya riƙa tauna abinci da baki a buɗe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Duk WhatsApp lambobin tuntuɓa ɗinka su samu sanarwa duk lokacin da ka yi bayan gida ko duk lokacin da ka yi jima'i?",
+      "propuesta": "Duk mutanen da kake hulɗa da su a WhatsApp su samu sanarwa duk lokacin da ka yi bayan gida, ko duk lokacin da ka yi jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Mahaifiyarka ta rubuta erotic stories da kai a matsayin babban jarumi, ko surukanka su rataya hotonka tsirara a dining room?",
+      "propuesta": "Mahaifiyarka ta rubuta labaran batsa da kai a matsayin babban jarumi, ko surukanka su rataya zanen hotonka tsirara a ɗakin cin abinci?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Mahaifiyarka ta riƙa tafiya da kai da leash ko ta ɗauke ka a hannu koyaushe?",
+      "propuesta": "Mahaifiyarka ta riƙa ja ka da igiya lokacin tafiya ko ta riƙa ɗaukar ka a hannunta koyaushe?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Babban abokinka ya yi threesome da masoyinka da ɗaya daga iyayenka, ko ya cuce ka ta kamfanin da kuka fara tare ya bar ka babu kuɗi?",
+      "propuesta": "Babban abokinka ya yi jima'i na mutum uku da masoyinka da ɗaya daga iyayenka, ko ya cuce ka ta kamfanin da kuka kafa tare ya bar ka babu kuɗi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Masoyinka ya saka jaka a kanka duk lokacin da kuke jima'i, ko bayan haka ya ba ka performance review?",
+      "propuesta": "Masoyinka ya rufe kanka da jaka duk lokacin da kuke jima'i, ko bayan kowane lokaci ya ba ka maki bisa yadda ka yi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Masoyinka ya riƙe tattoo na sunan tsohon masoyinsa ya ƙi cirewa, ko ya nace sai ka yi tattoo na sunansa?",
+      "propuesta": "Masoyinka ya riƙe zanen sunan tsohon masoyinsa a jikinsa ya ƙi cirewa, ko ya nace sai ka zana sunansa a jikinka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "Masoyinka ya kasance da lover ɗaya da yake ƙauna, ko lovers da yawa sosai da ba ya ƙauna?",
+      "propuesta": "Masoyinka ya kasance da masoyi ɗaya da yake ƙauna, ko masoya da yawa sosai da ba ya ƙauna?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Shin za ku gwammace inuwar ku ta yi ƙoƙarin kashe ku sau uku a rana, ko ku sha azabar gori da kanku?",
+      "propuesta": "Inuwarka ta yi ƙoƙarin kashe ka sau uku a rana ko ƙwayar maraininka ta murɗe ta jawo maka azaba?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Tusarka ta yi sauti kamar horn na mota, ko duk lokacin da ka yi fitsari ka yi ihu irin na Tarzan?",
+      "propuesta": "Tusarka ta yi sauti kamar ƙahon mota, ko duk lokacin da ka yi fitsari ka yi ihu irin na Tarzan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Ka fita da maƙwabcinka wanda ba shi da kyau sosai amma yana wanka kuma yana da mota, ko ka hau bas biyu, metro da jirgin ƙasa don ganin masoyin rayuwarka?",
+      "propuesta": "Ka fita soyayya da maƙwabcinka wanda ba shi da kyau sosai amma yana wanka kuma yana da mota, ko ka hau bas biyu da jiragen ƙasa biyu don ganin masoyin rayuwarka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Ka yi wata 6 a kurkuku ko ka bari security guard mai jinsinka ya yi jima'i da kai ka fita ranar nan?",
+      "propuesta": "Ka yi wata 6 a kurkuku ko ka bari mai gadin gidan yari mai jinsinka ya yi jima'i da kai ka fita ranar nan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Ka ji ana kallonka duk lokacin da ka yi bayan gida ko duk lokacin da ka yi al'aura?",
+      "propuesta": "Ka ji ana kallonka duk lokacin da ka yi bayan gida ko duk lokacin da ka yi wasa da al'aura?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "A yi maka cancel a bainar jama'a bisa kuskure, ko kada ka sake samun jima'i ta baki?",
+      "propuesta": "A ƙi hulɗa da kai a bainar jama'a bisa kuskure, ko kada ka sake samun jima'i ta baki?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Ka zama bawan millionaire mai kirki, ko masoyin cikakken ɗan iska?",
+      "propuesta": "Ka zama bawan wani mai kuɗin miliyoyi mai kirki, ko masoyin cikakken ɗan iska?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Ka zama fuskar campaign na anti-vaccine ko campaign na ƙaryata climate change?",
+      "propuesta": "Ka zama fuskar yaƙin neman hana allurar rigakafi ko yaƙin neman ƙaryata sauyin yanayi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Ka zama ƙwararren musician da drugs suka lalata gaba ɗaya, ko musician matsakaici mai cikakkiyar lafiya?",
+      "propuesta": "Ka zama ƙwararren mawaƙi da miyagun ƙwayoyi suka lalata gaba ɗaya, ko mawaƙi matsakaici mai cikakkiyar lafiya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Ka zama shugaban wata ƙungiyar bautar mutum ko shugaba na drug cartel? Bayyana dalilinka",
+      "propuesta": "Ka zama shugaban wata ƙungiyar bautar mutum ko shugaban ƙungiyar masu safarar miyagun ƙwayoyi? Bayyana dalilinka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Ka zama suppository ko burushin bayan gida?",
+      "propuesta": "Ka zama maganin da ake turawa ta dubura ko burushin bayan gida?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Ka zama marar gida mai farin ciki a wani babban birni, ko shugaban kama-karya shekaru biyu kafin mutuwarsa?",
+      "propuesta": "Ka zama marar gida mai farin ciki a wani babban birni, ko ka zama Hitler shekaru biyu kafin ya kashe kansa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Ka zama vegan ko feminist?",
+      "propuesta": "Ka zama wanda ba ya cin duk wani abinci na dabba ko mai fafutukar 'yancin mata?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Ka kasance virgin har ƙarshen rayuwa ko ka samu cancer?",
+      "propuesta": "Ka rayu har abada ba ka taɓa yin jima'i ba ko ka kamu da cutar daji?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Ka iya yin fitsari kana kwance kawai, ko duk lokacin da kake son jima'i ka cika form ka yi awa ɗaya a ofishin gwamnati?",
+      "propuesta": "Ka iya yin fitsari kana kwance kawai, ko duk lokacin da kake son jima'i sai ka cika takardar neman izini ka yi awa ɗaya a ofishin gwamnati?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Ka yi tattoo a ɗuwawunka ko piercing a harshe? Me ya sa?",
+      "propuesta": "Ka yi zanen dindindin a ɗuwawunka ko a huda harshenka don saka kayan ado? Me ya sa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Ka yi tattoo na azzakari ko sunan tsohon masoyinka?",
+      "propuesta": "Ka yi zanen azzakari a fatar jikinka ko na sunan tsohon masoyinka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Ka samu gashin wani shahararren ɗan siyasa mai ban mamaki ko girar wata shahararriyar mai zane mai kauri?",
+      "propuesta": "Ka samu gashin kan Donald Trump ko girar Frida Kahlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Kasancewar sadarwa ta musamman ta hanyar karin magana da aka ƙirƙira ko duk tattaunawar ku ta ƙare da ɗabi'a mara kyau?",
+      "propuesta": "Ka iya yin magana kawai da karin maganar da ka ƙirƙira, ko ka riƙa rufe kowace hira da wani darasi na banza?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Ka ninka fitted sheets 10 kowace rana ko ka ci crackers busassu 10 a breakfast ba tare da shan komai ba?",
+      "propuesta": "Ka ninka zanen gado mai roba a gefuna guda 10 kullum ko ka ci busassun biskit guda 10 da safe ba tare da shan komai ba?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Dole ne kuyi barci tare da matashin kai wanda ko da yaushe dumi ko shawa tare da kan shawa wanda ke zagin ku yayin da kuke sabulu?",
+      "propuesta": "Ka yi barci bisa matashin kai mai zafi koyaushe, ko ka yi wanka a ƙarƙashin famfon da ke zagin ka yayin wanka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Koyaushe ka yi magana ta hand puppet, ko silicone sex doll ta zama masoyinka kaɗai?",
+      "propuesta": "Kullum ka yi magana ta bakin ɗan tsana da ake sakawa a hannu, ko ɗan tsana na jima'i na silikoni ya zama masoyinka kaɗai?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Dole ne a saka tufafin dinosaur zuwa kowane hira na aiki ko nuna har zuwa kowane bikin aure da aka yi ado a matsayin mai zane?",
+      "propuesta": "Ka sa kayan kwaikwayon dabbar dinosaur a kowace ganawar neman aiki, ko ka je kowane bikin aure sanye da kayan mai barkwanci?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Wani babban ƙwaro ya riƙa kewaye ka kamar wata, ko duk lokacin da za ka fita sai ka ciro makullin gidanka daga duburar doki?",
+      "propuesta": "Wata babbar ƙudan zuma ta riƙa zagaya ka kamar wata, ko duk lokacin da za ka fita sai ka ciro makullin gidanka daga duburar doki?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Ka samu allergy mai tsanani ga sukari ko ga jima'i ta baki?",
+      "propuesta": "Ka samu rashin jituwa da sukari mai tsanani, ko rashin jituwa da jima'i ta baki?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Ka yi foreplay mara kyau da abokanka ko foreplay mai ban mamaki da kakanninka?",
+      "propuesta": "Ka yi munanan wasannin motsa sha'awa kafin jima'i da abokanka, ko masu matuƙar daɗi da kakanninka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "Ka yi shekara ɗaya kana tsaftace bayan gidan kurkuku, ko ka yi wata 3 a asibitin ƙwaƙwalwa bisa kuskure?",
+      "propuesta": "Ka yi aikin tsaftace bandakunan kurkuku shekara ɗaya, ko ka yi wata 3 a asibitin tabin hankali bisa kuskure?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Masoyinka da ɗaya daga iyayenka sun musanya jiki, kuma hanyar dawo da su ita ce ka yi jima'i da ɗaya. Za ka yi da masoyinka a jikin iyayenka ko iyayenka a jikin masoyinka?",
+      "propuesta": "Masoyinka da ɗaya daga iyayenka sun musanya jikinsu, kuma hanya ɗaya ta mayar da su yadda suke ita ce ka yi jima'i da ɗayansu. Za ka yi jima'i da masoyinka a jikin iyayenka ko da ɗaya daga iyayenka a jikin masoyinka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Ka kalli wani yana jima'i ko a kalle ka?",
+      "propuesta": "Ka kalli wani yana jima'i ko wani ya kalle ka kana yin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "Ka rayu da boxing gloves a hannunka ko swim fins a ƙafafunka?",
+      "propuesta": "Ka yi rayuwa da safar hannun damben hannu ko takalmin iyo mai fika a ƙafafunka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 151,
+      "original": "Ka rayu a al'ummar '1984' ko cikin cikakkiyar rashin doka?",
+      "propuesta": "Ka rayu a al'ummar labarin '1984' ko cikin cikakkiyar rashin doka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Ka rayu a duniya babu batsa ko duniya da ake ba kowa damar aikata laifi sau ɗaya a shekara?",
+      "propuesta": "Ka rayu a duniyar da babu batsa ko a duniyar da ake yi wa kowa izinin aikata laifi kwana ɗaya a shekara kamar a fim ɗin The Purge?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Wane jarumin cartoon za ka yi jima'i da shi?",
+      "propuesta": "Wane jarumin zanen barkwanci mai motsi za ka yi jima'i da shi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Wa kake yawan stalk a intanet?",
+      "propuesta": "Wane mutum kake yawan bibiyar bayanansa a intanet a ɓoye?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Ka taɓa tambayar kanka wasa da sha'awarka ta jima'i?",
+      "propuesta": "Ka taɓa yin shakku kan irin mutanen da kake sha'awar jima'i da su?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Ka taɓa yin ɗan soyayya da mutane da yawa a dare ɗaya?",
+      "propuesta": "Ka taɓa sumbatar mutane da yawa a dare ɗaya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "Kana waƙa a shawa?",
+      "propuesta": "Kana waƙa yayin wanka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "Me kake tunanin ---- yake yi a gado?",
+      "propuesta": "Yaya kake tunanin ---- yake wajen yin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Mutane nawa ka taɓa yin ɗan soyayya da su?",
+      "propuesta": "Mutane nawa ka taɓa sumbata ta soyayya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Wane artist za ka yi dare na hauka tare da shi?",
+      "propuesta": "Wane mawaƙi ko ɗan fasaha za ka so ku yi dare na hauka tare?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Dukanku kuna marathon: wa zai gama na farko, wa zai kusa fitar da huhunsa da tari, wa kuma zai yi maguɗi?",
+      "propuesta": "Dukanku kuna tseren dogon zango: wa zai gama na farko, wa zai kusa fitar da huhunsa da tari, wa kuma zai yi maguɗi?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Menene mafi yawan lokutan da kuka yi al'aura a rana?",
+      "propuesta": "Sau nawa ka fi yawan yin wasa da al'aura a rana guda?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Menene mafi tsawon lokacin da ka taɓa yi ba wanka?",
+      "propuesta": "Mene ne mafi tsawon lokacin da ka taɓa yi ba tare da wanka ba?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Menene mafi munin abin da ka yi kana yaro? Idan bai yi muni sosai ba, sha!",
+      "propuesta": "Mene ne babban abin fitina da ka yi kana yaro? Idan bai yi muni sosai ba, sha!"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Menene mixed drink da ka fi so?",
+      "propuesta": "Wane gaurayayyen abin sha ka fi so?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Menene fantasy ɗinka na jima'i?",
+      "propuesta": "Wane abu ne kake tunanin yi don jin daɗin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Menene babban laifinka?",
+      "propuesta": "Mene ne babban aibinka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Menene secret guilty pleasure ɗinka?",
+      "propuesta": "Wane abu kake jin daɗin sa a ɓoye duk da kana jin kunyarsa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Menene abu mafi dirty da ka taɓa yi a gado?",
+      "propuesta": "Mene ne abu mafi ƙazanta da ka taɓa yi yayin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Menene fitar soyayyarka mafi muni? Me ya sa?",
+      "propuesta": "Wace ganawar soyayya ce mafi muni da ka yi? Me ya sa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Yaushe ne karo na ƙarshe da kuka yi al'aura?",
+      "propuesta": "Yaushe ne karo na ƙarshe da ka yi wasa da al'aurarka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Kurɓa nawa za ka buƙata kafin ka yi sumbatar harshe da ----?",
+      "propuesta": "Gilashin abin sha nawa za ka buƙaci ka sha kafin ka yi sumbatar harshe da ----?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Gaya mana wani abu da ba mu sani wasa da kai ba ko ka sha kurɓa 2",
+      "propuesta": "Gaya mana wani abu game da kai da ba mu sani ba ko ka sha kurɓa 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Gaya mana wasa da lokacin ƙarshe da ka yi jima'i.",
+      "propuesta": "Gaya mana game da lokacin ƙarshe da ka yi jima'i."
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Faɗi ɗan wasan da za ka kwana da shi, wanda za ka aura, da wanda za ka kashe, ko ka sha kurɓa 3",
+      "propuesta": "Faɗi ɗan wasan da za ka yi jima'i da shi, wanda za ka aura, da wanda za ka kashe, ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Za ka yi threesome da mutane biyu daga nan?",
+      "propuesta": "Za ka yi jima'i na mutum uku da mutane biyu daga nan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Ka taɓa yin bayan gida a wurin da ba bayan gida ba? Ina?",
+      "propuesta": "Ka taɓa yin kashi a wurin da ba bandaki ba? Ina?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Ka taɓa shiga orgy? Za ka shiga?",
+      "propuesta": "Ka taɓa shiga jima'in rukuni? Za ka shiga?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Ka taɓa yin mafarkin jima'i wasa da wani a nan?",
+      "propuesta": "Ka taɓa yin mafarkin jima'i da ya sa maniyyi ya fito game da wani a nan?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Akwai ƙaryar da kake yawan yi wasa da kanka?",
+      "propuesta": "Akwai wata ƙarya da kake yawan faɗa game da kanka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Zombies sun mamaye: wane ɗan wasa yana da bunker, wa zai mutu na farko, wa kuma zai yi jima'i da zombie?",
+      "propuesta": "Aljanun matattu sun mamaye duniya: wane ɗan wasa yana da mafakar ƙarƙashin ƙasa, wa zai mutu na farko, wa kuma zai yi jima'i da ɗaya daga cikinsu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Za ka biya kuɗi don kwana da wani a nan? Nawa? Wa?",
+      "propuesta": "Za ka biya kuɗi don yin jima'i da wani a nan? Nawa? Da wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Nawa za a biya ka ka kashe cikakken baƙo?",
+      "propuesta": "Nawa za a biya ka don ka kashe mutumin da ba ka taɓa sani ba?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Me mutane suke yarda wasa da kai alhali ba gaskiya ba ne?",
+      "propuesta": "Me mutane suke ɗauka game da kai alhali ba gaskiya ba ne?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Shekarunka nawa lokacin sumbatarka ta farko? Sha rabin wannan adadin a kurɓa",
+      "propuesta": "Kana da shekara nawa lokacin da ka fara sumbatar wani? Sha rabin wannan adadin a kurɓa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Menene abu mafi ban mamaki da wani ya taɓa roƙon ka ka yi a gado?",
+      "propuesta": "Mene ne abu mafi ban mamaki da wani ya taɓa roƙon ka ka yi yayin jima'i?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Menene abu na farko da za ka yi idan ka ci lottery?",
+      "propuesta": "Mene ne abu na farko da za ka yi idan ka ci caca ta tikiti?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Me za ka yi idan ka samu vibrator a teburin gefen gadon mahaifiyarka?",
+      "propuesta": "Me za ka yi idan ka samu na'urar jima'i mai jijjiga a teburin gefen gadon mahaifiyarka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Me za ka yi idan ka zama jinsin da ba naka ba na kwana ɗaya?",
+      "propuesta": "Me za ka yi idan ka zama ɗaya jinsin na kwana ɗaya?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Me za ka yi idan wani ya ce zai tona babban sirrinka sai ka biya $10,000?",
+      "propuesta": "Me za ka yi idan wani ya yi barazanar tona babban sirrinka sai ka biya kuɗin da ya kai dala dubu 10 na Amurka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Me za ka yi idan ka gano cewa ba tare da sani ba ka kwana da ɗan uwanka na nesa?",
+      "propuesta": "Me za ka yi idan ka gano cewa ba tare da sani ba ka yi jima'i da ɗan uwanka na nesa, wanda kuke da kaka ɗaya a mataki na uku?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Me za ka yi idan aka ba ka $5,000 ka yi rawar tsiraici gaban mutane 100?",
+      "propuesta": "Me za ka yi idan aka ba ka kuɗin da ya kai dala dubu 5 na Amurka don ka yi rawar cire tufafi a gaban mutane 100?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Me za ka yi idan masoyinka ya ce sai ka yi tattoo na sunansa?",
+      "propuesta": "Me za ka yi idan masoyinka ya roƙe ka ka zana sunansa a jikinka har abada?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Me za ka yi idan ka fara ziyartar surukanka kuma ka toshe bayan gida ɗinsu?",
+      "propuesta": "Me za ka yi idan ka fara ziyartar surukanka kuma ka toshe bandakinsu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Wane ɗan wasa ya kamata a kulle a zoo?",
+      "propuesta": "Wane ɗan wasa ya kamata a kulle a gidan namun daji?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Me kake tunani wasa da threesome?",
+      "propuesta": "Me kake tunani game da jima'i na mutum uku?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Wane superpower za ka zaɓa?",
+      "propuesta": "Wane iko na ban mamaki za ka zaɓa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Wa ne mai hankali, wa ne hot, wa ne mai ban dariya a rukuni?",
+      "propuesta": "Wa ne mafi wayo, wa ne mafi jan hankalin jima'i, wa ne kuma mafi ban dariya a rukuni?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Za ka rabu da masoyinka saboda dala miliyan ɗaya?",
+      "propuesta": "Za ka rabu da masoyinka saboda kuɗin da ya kai dala miliyan ɗaya na Amurka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Idan dole ka buɗe shago, me zai sayar?",
+      "propuesta": "Idan dole ka buɗe shago, me za ka sayar a ciki?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Idan dole ka rayu ba tare da ɗaya daga senses biyar ba, wanne za ka zaɓa?",
+      "propuesta": "Idan dole ka rayu ba tare da ɗaya daga hanyoyin ji guda biyar ba, wanne za ka zaɓa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Idan dole ka lasa nonon ɗan wasa ɗaya, na wa?",
+      "propuesta": "Idan dole ka lasa kan nonon ɗan wasa ɗaya, na wa za ka lasa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Idan dole ka ba ɗanka kowane suna a duniya, wanne za ka zaɓa?",
+      "propuesta": "Idan dole ka sa wa ɗanka sunan wani wuri a duniya, wane wuri za ka zaɓa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Idan dole ka kwana da ɗan wasa ɗaya, wa za ka zaɓa kuma me ya sa?",
+      "propuesta": "Idan dole ka yi jima'i da ɗan wasa ɗaya, wa za ka zaɓa kuma me ya sa?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Idan ka samu $1 ga kowane mutumin da ka yi ɗan soyayya da shi, me za ka iya saya yanzu?",
+      "propuesta": "Idan ka samu kuɗin da ya kai dala ɗaya ta Amurka ga kowane mutumin da ka sumbata ta soyayya, me za ka iya saya yanzu?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Idan kana da Guinness World rikodi, na me zai zama?",
+      "propuesta": "Idan kana da bajintar da aka rubuta a littafin Guinness, ta me ce?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Za ka ci kyankyaso saboda $300? Menene mafi ƙarancin kuɗin da za ka amince?",
+      "propuesta": "Za ka ci kyankyaso saboda kuɗin da ya kai dala 300 na Amurka? Nawa za ka amince a ba ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Ka taɓa saka wani abu a ɗuwawunka?",
+      "propuesta": "Ka taɓa saka wani abu a duburarka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Kana yin fitsari a shawa?",
+      "propuesta": "Kana yin fitsari lokacin wanka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Za ka yi tattoo na fuskar ---- a jikinka saboda $50,000?",
+      "propuesta": "Za ka zana fuskar ---- a jikinka har abada saboda kuɗin da ya kai dala dubu 50 na Amurka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Za ka haɗiye maniyyin baƙo saboda $500? Menene mafi ƙarancin kuɗin da za ka amince?",
+      "propuesta": "Za ka haɗiye maniyyin mutumin da ba ka sani ba saboda kuɗin da ya kai dala 500 na Amurka? Nawa za ka amince a ba ka?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
