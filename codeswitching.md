@@ -3380,3 +3380,8 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Buscar combinaciones de palabras inglesas con auxiliares locales (`guess galaw`, `flirt galaw`, `kick out hkrum`, `hookup yu`, `hold galaw`, `reject galaw`, `turn-on shangun`, `n try yu`, `n play yu`, `drink sip`, `fake account`, `wrong person`, `whitey`, `gymbro`, `performance review`). Distinguir términos técnicos reconocibles y nombres comerciales disponibles de traducciones incompletas.
 - En Impostor, detectar las plantillas `ndai/dai` y `kaba/kaji`, `nnan/dingsa`, `hkyeng/hpraw`, `chyang/tsit` aplicadas repetidamente a un mismo sustantivo. No confundir unicidad gráfica con conceptos distintos.
+
+## Kiluba (`lu`): señales de interferencia adicionales
+
+- `Would you rather`, `I have never`, `Anyone with`, `Single people drink`, `Smokers drink`, `Pisces drink`: localizar cadenas completas, no traducir por sustitución ciega.
+- `Tshivua muanji`, `tshiyi`, `tshintu`, `tshisumbu`, `tshia`: posibles intrusiones de ciluba en kiluba; no son defectos en un catálogo ciluba. Comprobar el contexto y la variante lingüística antes de corregir. Identificar también repeticiones anómalas de una misma palabra (p. ej. `kuanji kuanji kuanji`).
