@@ -158,6 +158,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -939,12 +945,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "Viagra लेवे के चांस केकर सबसे जादे हइ?",
       "propuesta": "वियाग्रा लेवे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "3 जाड़ा तक ठंडा पानी से नहाना कि अगिला 3 लोग जेकरा से प्यार होई ऊ तोरा ठुकरा कर दे?",
+      "propuesta": "3 जाड़ा तक ठंडा पानी से नहाना कि अगिला 3 लोग जेकरा से प्यार होई ऊ तोरा ठुकरा दे?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "बाल भरल नाभि से शॉट पीना कि बिना दाँत वाला के जीभ चुम्मा देना?",
+      "propuesta": "बाल भरल नाभि से शॉट पीना कि बिना दाँत वाला के जीभ से चुम्मा देना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "केहू «कहाँ जा रहलऽ?» बोले त तुरते ऑर्गैज़्म हो जाना कि Arijit Singh के गाना बजते खुद पर उल्टी कर देना?",
+      "propuesta": "केहू «कहाँ जा रहलऽ?» बोले त तुरते ऑर्गैज़्म हो जाना कि अरिजीत सिंह के गाना बजते खुद पर उल्टी कर देना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "बिना धोखा के हमेशा लगे कि पार्टनर धोखा दे करऽ हइ कि पार्टनर सच में धोखा दे करे आउर तोरा पता नइ चले?",
+      "propuesta": "बिना धोखा के हमेशा लगे कि पार्टनर धोखा दे रहल हइ कि पार्टनर सच में धोखा दे आउ तोरा पता नइ चले?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "बारिश छूते घुल जाना कि कुकुर लोग के तोरा बहुत स्वादिष्ट लगना?",
+      "propuesta": "बारिश छूते घुल जाना कि कुकुर लोग के तू बहुत स्वादिष्ट लगना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "हावी करना कि सबमिसिव रहना?",
+      "propuesta": "हावी होना कि सबमिसिव रहना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "दुनिया कप फाइनल के आखिरी पेनल्टी चूक करना कि बच्चा लोग के नौकरी में बताना कि Santa Claus असली नइ हइ?",
+      "propuesta": "दुनिया कप फाइनल के आखिरी पेनल्टी चूकना कि नौकरी में बच्चा लोग के बताना कि सांता क्लॉज असली नइ हइ, माँ-बापे हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "₹50 लाख जीतना कि तोर सबसे नजदीकी दोस्त ₹10 करोड़ जीते?",
+      "propuesta": "₹16 लाख जीतना कि तोर सबसे नजदीकी दोस्त ₹3.25 करोड़ जीते?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "हर ऑर्गैज़्म पर «Waka Waka» चिल्लाना कि Shakira बजते ऑर्गैज़्म हो जाना?",
+      "propuesta": "हर ऑर्गैज़्म पर «वाका वाका» चिल्लाना कि शकीरा के गाना बजते ऑर्गैज़्म हो जाना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Mickey Mouse के आवाज में बोलना कि अपन हर विचार 50 बरिस के लगातार सिगरेट पीए वाला ट्रक ड्राइवर के आवाज में सुनना?",
+      "propuesta": "मिक्की माउस के आवाज में बोलना कि अपन हर विचार 50 बरिस के सिगरेट पीए वाला ट्रक ड्राइवर के आवाज में सुनना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "नाम Adolf Hitler होना कि ओकर चेहरा मिलना—मूँछ समेत?",
+      "propuesta": "नाम एडॉल्फ हिटलर होना कि ओकर चेहरा मिलना—मूँछ समेत?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "chihuahua आकार के 50 साँड़ से लड़ना कि साँड़ आकार के एक chihuahua से?",
+      "propuesta": "चिहुआहुआ कुकुर जेतना छोट 50 साँड़ से लड़ना कि साँड़ जेतना बड़का एक चिहुआहुआ से?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "आखिरी पांडा मार देना आउर केहू के पता नइ चले, कि बॉस रोज सबके सामने तोरा बेइज्जत करे?",
+      "propuesta": "आखिरी बचल पांडा सभ के मार देना आउ केहू के पता नइ चले, कि बॉस रोज सबके सामने तोरा बेइज्जत करे?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "अंगूर जेतना चीज पेशाब से निकालना कि अनानास जेतना चीज टॉयलेट से?",
+      "propuesta": "अंगूर जेतना चीज पेशाब से निकालना कि अनानास जेतना चीज पाखाना से निकालना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "हँसते पेशाब निकल जाना कि डरते टॉयलेट निकल जाना?",
+      "propuesta": "हँसते अपने पर पेशाब निकल जाना कि डरते अपने पर पाखाना निकल जाना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "1.30 m लंबा होना कि 2.40 m?",
+      "propuesta": "1.30 मीटर लंबा होना कि 2.40 मीटर?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "फेर कभी नहाना नइ कि फेर कभी हस्तमैथुन कर नइ करना?",
+      "propuesta": "फेर कभी नइ नहाना कि फेर कभी हस्तमैथुन नइ करना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "कोहनी कभी नइ मोड़ पाना कि हर सलाम में Nazi सलाम करना?",
+      "propuesta": "कोहनी कभी नइ मोड़ पाना कि हर सलाम में नाजी सलाम करना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "फेर कभी छुट्टी नइ मिलना कि रोज बिहान Fidel Castro के 1 घंटा भाषण सुनना?",
+      "propuesta": "फेर कभी छुट्टी नइ मिलना कि रोज बिहान फिदेल कास्त्रो के 1 घंटा भाषण सुनना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "क्रैक के ढेर पर सुई पर गोड़ रखना कि स्क्वैट घर में एक हफ्ता रहना?",
+      "propuesta": "क्रैक के ढेर पर पड़ल सुई पर गोड़ पड़ना कि बिना इजाजत कबजा कइल घर में एक हफ्ता रहना?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "जबो भारत छक्का मारे, सबसे नजदीक आदमी तोरा जोर से थप्पड़ मारे; कि अइसन दुनिया जहाँ Dhoni ऑस्ट्रेलिया में पैदा होलन आउर 2011 दुनिया कप ऑस्ट्रेलिया जीतलक?",
+      "propuesta": "जबो भारत छक्का मारे, सबसे नजदीक आदमी तोरा जोर से थप्पड़ मारे; कि अइसन दुनिया जहाँ धोनी ऑस्ट्रेलिया में पैदा होलन आउ 2011 दुनिया कप ऑस्ट्रेलिया जीतलक?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "अगिला प्रधानमंत्री धार्मिक कट्टरपंथी हो, कि भारत के फुटबॉल टीम फेर कभी विश्व कप खातिर क्वालिफाई नइ करे?",
+      "propuesta": "अगिला प्रधानमंत्री धार्मिक कट्टरपंथी हो, कि भारत के क्रिकेट टीम फेर कभी विश्व कप खातिर क्वालिफाई नइ करे?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "दुनिया में खाली टेलीशॉपिंग मनोरंजन बचे, कि हर सार्वजनिक जगह पूरा आवाज हेवी मेटल बजे?",
+      "propuesta": "दुनिया में खाली टेलीशॉपिंग मनोरंजन बचे, कि हर सार्वजनिक जगह पूरा आवाज में हेवी मेटल बजे?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "तोर सूटकेस में 20 kg नशा मिले कि कार के डिक्की में लाश?",
+      "propuesta": "तोर सूटकेस में 20 किलो नशीला पदार्थ मिले कि कार के डिक्की में लाश?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "बिहार संग्रहालय में तोर पूरा प्यार-जिन्दगी पर प्रदर्शनी लगे कि एक महीना कचरा ट्रक में सोना?",
+      "propuesta": "बिहार संग्रहालय में तोर पूरा प्रेम-जिनगी पर प्रदर्शनी लगे कि एक महीना कचरा ट्रक में सोना?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
