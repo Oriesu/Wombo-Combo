@@ -204,6 +204,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -4435,11 +4441,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Du kartus per žaidimą gali paprašyti kito žaidėjo atlikti užduotį už tave. Vieną kartą per žaidimą turi atlikti užduotį už kitą žaidėją. Jei žaidimas baigsis, o tu to nebūsi padaręs, kiti galės atkeršyti",
       "propuesta": "Du kartus per žaidimą gali liepti kitam žaidėjui atlikti užduotį už tave. Vieną kartą per žaidimą turi atlikti užduotį už kitą žaidėją. Jei žaidimas baigsis, o tu to nebūsi padaręs, kiti žaidėjai galės tau atkeršyti."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Iš eilės vardykite anime",
+      "propuesta": "Iš eilės vardykite anime serialus"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Iš eilės vardykite girtumo arba pagirių pasekmes",
+      "propuesta": "Iš eilės vardykite girtumo arba pagirių simptomus"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Iš eilės vardykite pasiteisinimus, kodėl atšaukiate išėjimą į miestą",
+      "propuesta": "Iš eilės vardykite pasiteisinimus, kaip išsisukti nuo susitikimo"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Iš eilės vardykite žodžio „gerti“ sinonimus ir slengo variantus",
+      "propuesta": "Iš eilės vardykite žodžio „gerti“ sinonimus (tinka ir posakiai)"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
