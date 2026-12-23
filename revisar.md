@@ -132,6 +132,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {
@@ -2159,11 +2165,1033 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "야동을 제일 많이 볼 것 같은 사람은?",
       "propuesta": "음란영화을 제일 많이 볼 것 같은 사람은?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "겨울 세 번 동안 찬물 샤워만 하기 vs 앞으로 좋아하게 될 세 사람한테 차이기?",
+      "propuesta": "겨울 세 번 동안 찬물 샤와만 하기 또는 앞으로 좋아하게 될 세 사람한테 차이기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "공공 수영장 물 마시기 vs 쓰레기통에서 주운 크루아상 먹기?",
+      "propuesta": "공공 수영장 물 마시기 또는 쓰레기통에서 주운 크루아상 먹기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "털 많은 배꼽에서 샷 마시기 vs 이 없는 사람이랑 혀입맞춤?",
+      "propuesta": "털 많은 배꼽에서 술 한 잔 마시기 또는 이가 없는 사람과 혀를 섞어 입맞춤하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "재채기할 때마다 성별 바뀌기 vs 아기랑 컵케이크를 구분 못 하기?",
+      "propuesta": "재채기할 때마다 성별 바뀌기 또는 아기랑 컵케이크를 구분 못 하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "비틀거리듯 미끄러져야만 이동 가능 vs 무조건 기어 다니기?",
+      "propuesta": "비틀거리듯 미끄러져야만 이동 가능 또는 무조건 기어 다니기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "1년 내내 매일 죽 먹기 vs 3개월 동안 매일 새끼발가락 찧기?",
+      "propuesta": "1년 내내 매일 죽 먹기 또는 3개월 동안 매일 가구에 새끼발가락 찧기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "평생 샐러드만 먹기 vs 사람 고기 한 번 먹기?",
+      "propuesta": "평생 샐러드만 먹기 또는 사람 고기 한 번 먹기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "네 반려동물을 먹기 vs 네 반려동물이 널 먹게 두기?",
+      "propuesta": "네 반려동물을 먹기 또는 네 반려동물이 널 먹게 두기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "계속 노래하지만 음치인 사람과 살기 vs 요리 좋아하지만 엄청 못하는 사람과 살기?",
+      "propuesta": "계속 노래하지만 음치인 사람과 살기 또는 요리 좋아하지만 엄청 못하는 사람과 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "누가 ‘어디 가?’라고 물을 때마다 오르가슴 느끼기 vs 샤키라 노래 나올 때마다 자기 몸에 토하기?",
+      "propuesta": "누가 ‘어디 가?’라고 물을 때마다 절정 느끼기 또는 샤키라 노래 나올 때마다 자기 몸에 토하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "애인이 안 바람펴도 항상 의심하기 vs 실제로 바람피지만 평생 모르게 살기?",
+      "propuesta": "애인이 바람을 안 피워도 항상 의심하기 또는 실제로 바람을 피우지만 모르고 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "전 애인 옛날 사진에 실수로 좋아요 누르기 vs 회사 통보문 단체대화방에 누드 사진 잘못 보내기?",
+      "propuesta": "전 애인의 옛날 사진을 보고 실수로 그 사람에게 반응을 보내기 또는 직장 동무에게 알몸 사진을 잘못 보내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "노숙자의 체모를 이로 뽑아주기 vs 코카인에 취한 고릴라에게 온 힘으로 자위받기?",
+      "propuesta": "노숙자의 체모를 이로 뽑아주기 또는 코카인에 취한 고릴라에게 온 힘으로 자위받기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "어떻게 들어갔는지 모른 채 자동차 트렁크에서 깨어나기 vs 내 차 트렁크를 열었는데 누군가 자고 있기?",
+      "propuesta": "어떻게 들어갔는지 모른 채 자동차 트렁크에서 깨어나기 또는 내 차 트렁크를 열었는데 누군가 자고 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "비 맞으면 녹아버리기 vs 개들이 널 너무 맛있어 보인다고 느끼기?",
+      "propuesta": "비 맞으면 녹아버리기 또는 개들이 널 너무 맛있어 보인다고 느끼기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "항상 지배하는 쪽 vs 항상 복종하는 쪽?",
+      "propuesta": "항상 지배하는 쪽 또는 항상 복종하는 쪽?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "인맥으로 고연봉 받고 모두에게 미움받기 vs 아이들을 돕느라 죽도록 일하지만 박봉에 인정도 못 받기?",
+      "propuesta": "인맥으로 고연봉 받고 모두에게 미움받기 또는 아이들을 돕느라 죽도록 일하지만 박봉에 인정도 못 받기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "1년 동안 변비 vs 1년 동안 설사?",
+      "propuesta": "1년 동안 변비 또는 1년 동안 설사?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "월드컵 결승 결정적 페널티킥 실축하기 vs 직업이 어린애들한테 산타가 없다고 알려주는 일?",
+      "propuesta": "월드컵 결승 결정적 페널티킥 실축하기 또는 직업이 어린애들한테 산타가 없다고 알려주는 일?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "언제든 누구와도 섹스하기 vs 언제든 뭐든 살 수 있기?",
+      "propuesta": "언제든 누구와도 성교하기 또는 언제든 뭐든 살 수 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "1억 조선원 받기 vs 베프가 20억 조선원 받기?",
+      "propuesta": "35억원 받기 또는 가장 친한 동무가 700억원 받기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "복권 당첨되기 vs 최악의 적이 전 재산 잃기?",
+      "propuesta": "복권 당첨되기 또는 최악의 적이 전 재산 잃기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "오르가슴 때마다 ‘Waka Waka’ 외치기 vs 샤키라 노래가 나올 때마다 오르가슴?",
+      "propuesta": "절정 때마다 ‘Waka Waka’ 외치기 또는 샤키라 노래가 나올 때마다 절정?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "미키마우스 목소리로 말하기 vs 내 생각이 50살 골초 트럭기사 목소리로 들리기?",
+      "propuesta": "미키마우스 목소리로 말하기 또는 내 생각이 50살 골초 트럭기사 목소리로 들리기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "고등학교 시험 전부 다시 보기 vs 코로나 봉쇄 첫날로 돌아가기?",
+      "propuesta": "고등학교 시험 전부 다시 보기 또는 코로나 봉쇄 첫날로 돌아가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "입으로만 하기 vs 손으로만 하기?",
+      "propuesta": "입으로만 하기 또는 손으로만 하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "매주 치과 가기 vs 매달 항문외과 가기?",
+      "propuesta": "매주 치과 가기 또는 매달 항문외과 가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "이름이 아돌프 히틀러이기 vs 얼굴과 콧수염이 히틀러 닮기?",
+      "propuesta": "이름이 아돌프 히틀러이기 또는 얼굴과 콧수염이 히틀러 닮기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "40살에 모든 친구보다 적게 벌기 vs 모두보다 많이 벌지만 1년에 한 번만 만나기?",
+      "propuesta": "40살에 모든 동무보다 적게 벌기 또는 모두보다 많이 벌지만 1년에 한 번만 만나기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "항상 1시간 일찍 도착 vs 항상 1시간 늦게 도착?",
+      "propuesta": "항상 1시간 일찍 도착 또는 항상 1시간 늦게 도착?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "오르가슴 때마다 울기 vs 울 때마다 오르가슴?",
+      "propuesta": "절정 때마다 울기 또는 울 때마다 절정?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "치와와 크기 소 50마리와 싸우기 vs 소 크기 치와와 한 마리와 싸우기?",
+      "propuesta": "치와와 크기 소 50마리와 싸우기 또는 소 크기 치와와 한 마리와 싸우기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "마지막 판다들을 죽이고 아무도 모르게 살기 vs 직장에서 매일 상사에게 공개 망신당하기?",
+      "propuesta": "마지막 판다들을 죽이고 아무도 모르게 살기 또는 직장에서 매일 상사에게 공개 망신당하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "입으로 소변보기 vs 엉덩이로 먹기?",
+      "propuesta": "입으로 소변보기 또는 엉덩이로 먹기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "포도알 크기로 오줌 누기 vs 파인애플 크기로 똥 싸기?",
+      "propuesta": "오줌으로 포도알 내보내기 또는 파인애플을 똥으로 내보내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "웃을 때마다 오줌 지리기 vs 무서울 때마다 똥 지리기?",
+      "propuesta": "웃을 때마다 오줌 지리기 또는 무서울 때마다 똥 지리기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "키 130cm vs 240cm?",
+      "propuesta": "키 130cm 또는 240cm?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "평생 동정/처녀로 죽기 vs 죽기 하루 전에 첫 섹스하고 평생을 낭비했다는 걸 깨닫기?",
+      "propuesta": "평생 동정/처녀로 죽기 또는 죽기 하루 전에 첫 성교하고 평생을 낭비했다는 걸 깨닫기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "아프게 죽지만 모두가 평온하게 갔다고 생각하기 vs 평온하게 죽지만 모두가 끔찍하게 고통받았다고 생각하기?",
+      "propuesta": "아프게 죽지만 모두가 평온하게 갔다고 생각하기 또는 평온하게 죽지만 모두가 끔찍하게 고통받았다고 생각하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "부자로 태어나 50살에 다 잃기 vs 가난하게 태어나 50살에 복권 당첨?",
+      "propuesta": "부자로 태어나 50살에 다 잃기 또는 가난하게 태어나 50살에 복권 당첨?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "배터리로 생존해야 한다면: 4시간짜리 배터리 vs 무한 배터리지만 50살에 죽기?",
+      "propuesta": "배터리로 생존해야 한다면: 4시간짜리 배터리 또는 무한 배터리지만 50살에 죽기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "다시는 샤워 안 하기 vs 다시는 자위 안 하기?",
+      "propuesta": "다시는 샤와 안 하기 또는 다시는 자위 안 하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "한 달 동안 같은 옷 입기 vs 한 달 동안 샤워 안 하기?",
+      "propuesta": "한 달 동안 같은 옷 입기 또는 한 달 동안 샤와 안 하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "거짓말을 절대 못 알아보기 vs 다 알아채지만 모두가 항상 너한테 거짓말하기?",
+      "propuesta": "거짓말을 절대 못 알아보기 또는 다 알아채지만 모두가 항상 너한테 거짓말하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "팔꿈치를 못 굽히기 vs 누구에게 인사할 때마다 나치식 경례하기?",
+      "propuesta": "팔꿈치를 못 굽히기 또는 누구에게 인사할 때마다 나치식 경례하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "다시는 누구도 사랑하지 못하기 vs 다시는 누구에게도 사랑받지 못하기?",
+      "propuesta": "다시는 누구도 사랑하지 못하기 또는 다시는 누구에게도 사랑받지 못하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "다시는 사랑에 빠지지 않기 vs 미각 잃기?",
+      "propuesta": "다시는 사랑에 빠지지 않기 또는 미각 잃기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "다시는 여행 못 가기 vs 매일 아침 피델 카스트로 연설 한 시간 듣기?",
+      "propuesta": "다시는 여행 못 가기 또는 매일 아침 피델 카스트로 연설 한 시간 듣기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "다시는 술 안 마시기 vs 모든 면접을 취한 채 보기?",
+      "propuesta": "다시는 술 안 마시기 또는 모든 면접을 취한 채 보기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "샤워 3시간 뒤부터 냄새나기 vs 공공장소에서만 씻을 수 있기?",
+      "propuesta": "샤와 3시간 뒤부터 냄새나기 또는 공공장소에서만 씻을 수 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "전쟁터에서 1년 vs 감옥에서 1년?",
+      "propuesta": "전쟁터에서 1년 또는 감옥에서 1년?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "1년 내내 40°C vs 1년 내내 -10°C?",
+      "propuesta": "1년 내내 40°C 또는 1년 내내 -10°C?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "마약 소굴에서 주사기 밟기 vs 점거된 폐건물에서 일주일 살기?",
+      "propuesta": "크랙 더미에 놓인 주사기를 밟기 또는 무단으로 점거된 집에서 일주일 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "10분 안에 8시간을 자고 일어나서 \"나는 토스터야!\"라고 외치며 일어나시겠습니까? 30분 동안 쉬지 않고 잠을 자지 않아도 되지만 매일 2시간 동안 마네킹처럼 가만히 누워 있어야 합니까?",
+      "propuesta": "10분 만에 8시간 동안 잔 효과를 보지만 깰 때마다 30분 동안 ‘나는 빵구이 기계야!’라고 소리치기 또는 잠이 전혀 필요 없지만 하루 2시간씩 옷 모형처럼 꼼짝 않고 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "원할 때마다 투명화될 수 있지만 옷은 여전히 ​​보이거나, 벽을 통과할 수 있지만 그렇게 하면 경보가 울리나요?",
+      "propuesta": "언제든 투명인간이 될 수 있지만 옷은 그대로 보이기 또는 벽을 통과할 수 있지만 그때마다 경보가 울리기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "하루에 한 번 5분씩 시간을 되돌릴 수 있는데 닭이 24시간 동안 쫓아다니거나, 하루에 5분씩 시간을 멈출 수 있는데 머리카락이 완전히 벗겨진 채로 있는 것?",
+      "propuesta": "하루 한 번 5분 전으로 돌아갈 수 있지만 그 뒤 24시간 동안 닭이 쫓아오기 또는 하루 5분씩 시간을 멈출 수 있지만 그때마다 온몸의 털이 다 빠지기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "날 수 있지만 사람이 걷는 속도로만 움직일 수 있다는 것, 아니면 순간이동이 가능하지만 항상 닭 옷을 입고 나타난다는 것?",
+      "propuesta": "날 수 있지만 걷는 속도로만 날기 또는 순간이동할 수 있지만 항상 닭 복장으로 나타나기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "방에 들어갈 때마다 서커스 음악이 흘러나오고, 떠날 때마다 참석한 모든 사람들이 안도의 박수를 보낸다고요?",
+      "propuesta": "방에 들어갈 때마다 교예 음악이 나오기 또는 방에서 나올 때마다 사람들이 안도하며 박수 치기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "재채기를 할 때마다 바지가 흘러내린다거나 하품을 할 때마다 염소처럼 비명을 지른다고?",
+      "propuesta": "재채기할 때마다 바지가 벗겨지기 또는 하품할 때마다 염소처럼 소리 지르기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "조선 축구대표팀이 골 넣을 때마다 가장 가까운 사람이 세게 한 대 때리기 vs 메시가 프랑스 태생이고 프랑스가 2022 월드컵 우승한 세계에서 살기?",
+      "propuesta": "조선 축구대표팀이 꼴을 넣을 때마다 가장 가까운 사람에게 한 대 세게 맞기 또는 박두익이 영국 출신이고 1966년 세계축구선수권대회에서 이딸리아가 조선을 이긴 세상에서 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "네가 보내는 모든 통보문가 애인에게 자동 전달되기 vs 매일 햄스터가 그날의 운을 정하기?",
+      "propuesta": "네가 보내는 모든 문자통보문이 애인에게도 저절로 전달되기 또는 날마다 햄스터가 네 운을 정하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "집에서 나갈 때마다 낯선 사람들에게 콩가 줄로 끌려가기 vs 매일 아침 YMCA로 깨기?",
+      "propuesta": "집에서 나갈 때마다 낯선 사람들에게 콩가 줄로 끌려가기 또는 매일 아침 YMCA로 깨기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "상사가 화장실 갈 때마다 따라가 대화하기 vs 스모선수 경기 후 기저귀 갈아주는 직업?",
+      "propuesta": "상사가 화장실 갈 때마다 따라가 대화해 주기 또는 상사가 스모 경기 끝날 때마다 기저귀 갈아주는 걸 직업으로 삼기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "1년 동안 받는 음성통보문가 전부 10분 넘기 vs 매주 전 애인과 새 애인 사진 보기?",
+      "propuesta": "1년 동안 받는 음성통보문이 전부 10분 넘기 또는 매주 전 애인과 새 애인의 사진 보기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "다음 국가수반이 종교극단주의자이기 vs 조선 축구대표팀이 영원히 월드컵 본선 못 가기?",
+      "propuesta": "다음 국가수반이 종교극단주의자이기 또는 조선 축구대표팀이 영원히 월드컵 본선 못 가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "전 세계 오락이 홈쇼핑 채널뿐이기 vs 모든 공공장소에서 헤비메탈이 최대 볼륨으로 나오기?",
+      "propuesta": "전 세계 오락이 홈쇼핑 채널뿐이기 또는 모든 공공장소에서 헤비메탈이 최대 볼륨으로 나오기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "가방에서 마약 20kg 발견되기 vs 차 트렁크에서 시체 발견되기?",
+      "propuesta": "가방에서 마약 20kg 발견되기 또는 차 트렁크에서 시체 발견되기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "모두가 널 바보라고 생각하기 vs 모두가 널 침대에서 못한다고 생각하기?",
+      "propuesta": "네가 바보라는 소문 퍼지기 또는 침대에서 못한다는 소문 퍼지기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "루브르에서 네 연애·성생활 전체를 전시하기 vs 쓰레기차에서 한 달 자기?",
+      "propuesta": "조선미술박물관에서 네 련애 이력을 다 전시하기 또는 쓰레기차에서 한 달 자기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "항상 제일 느린 줄 선택하기 vs 화장실 급할 때마다 누가 안에 있기?",
+      "propuesta": "항상 제일 느린 줄 선택하기 또는 화장실 급할 때마다 누가 안에 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "물만 마시기 vs 모든 음료에 소변 한 방울 들어가기?",
+      "propuesta": "물만 마시기 또는 모든 음료에 소변 한 방울 들어가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "상어한테 공격받는데 수영장 튜브만 무기이기 vs 곰한테 공격받는데 물풍선만 있기?",
+      "propuesta": "상어한테 공격받는데 수영용 폼 막대만으로 방어하기 또는 곰한테 공격받는데 물풍선으로만 방어하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "누가 네 몸에 오줌 싸기 vs 토하기?",
+      "propuesta": "누가 네 몸에 오줌 싸기 또는 토하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "퇴근 후 매일 애인이 불만 목록을 길게 읽어주기 vs 오럴을 받을 때마다 너무 못해서 아프기?",
+      "propuesta": "퇴근 후 매일 애인이 불만 목록을 길게 읽어주기 또는 구강성교을 받을 때마다 너무 못해서 아프기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "어린 아이들이 모두 당신을 가리키며 울기 시작하거나, 나이 많은 사람들이 당신을 돈을 빚진 사람으로 오해하는 것인가요?",
+      "propuesta": "모든 어린애가 널 가리키며 울기 또는 모든 노인이 널 자기한테 돈 빌린 사람으로 착각하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "모두가 지구가 평평하다고 믿기 vs 모두가 입 벌리고 쩝쩝거리며 먹기?",
+      "propuesta": "모두가 지구가 평평하다고 믿기 또는 모두가 입 벌리고 쩝쩝거리며 먹기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "똥 쌀 때마다 통보문 련락처 전체에 알림 가기 vs 섹스할 때마다 알림 가기?",
+      "propuesta": "똥 쌀 때마다 네 련락처의 모든 사람에게 문자 보내지기 또는 성교할 때마다 문자 보내지기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "엄마가 너를 주인공으로 야설 쓰기 vs 애인 집 식당에 네 누드 초상화 걸리기?",
+      "propuesta": "엄마가 너를 주인공으로 야설 쓰기 또는 애인 집 식당에 네 누드 초상화 걸리기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "엄마가 목줄 채워 데리고 다니기 vs 하루 종일 안고 다니기?",
+      "propuesta": "엄마가 목줄 채워 데리고 다니기 또는 하루 종일 안고 다니기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "널 싫어하는 전 애인이 새 상사가 되기 vs 학교 때 네가 괴롭혔던 사람이 상사가 되어 널 싫어하기?",
+      "propuesta": "널 싫어하는 전 애인이 새 상사가 되기 또는 학교 때 네가 괴롭혔던 사람이 상사가 되어 널 싫어하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "섹스할 때 애인이 울기 vs 섹스할 때 너한테 엄청 심하게 욕하기?",
+      "propuesta": "성교할 때 애인이 울기 또는 성교할 때 너한테 엄청 심하게 욕하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "애인이 네 베프와 자기 vs 네 가족 중 한 명과 자기?",
+      "propuesta": "애인이 네 가장 친한 동무와 자기 또는 네 가족 중 한 명과 자기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "애인이 동성에게 너를 버리기 vs 이성에게 너를 버리기?",
+      "propuesta": "애인이 동성을 만나려고 널 떠나기 또는 이성을 만나려고 널 떠나기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "애인이 사람들 앞에서 항상 널 ‘우리 애기’라고 부르기 vs 네 부두 인형을 갖고 싸울 때마다 사용하기?",
+      "propuesta": "애인이 사람들 앞에서 항상 널 ‘우리 애기’라고 부르기 또는 네 부두 인형을 갖고 싸울 때마다 사용하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "섹스할 때마다 애인이 네 머리에 봉지 씌우기 vs 끝날 때마다 점수 매기기?",
+      "propuesta": "성교할 때마다 애인이 네 머리에 봉지 씌우기 또는 끝날 때마다 점수 매기기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "애인이 전 애인 이름 문신을 절대 안 지우기 vs 네 몸에 자기 이름 문신하라고 집착하기?",
+      "propuesta": "애인이 전 애인 이름 문신을 절대 안 지우기 또는 네 몸에 자기 이름 문신하라고 집착하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "애인이 사랑하는 애인 한 명 두기 vs 사랑은 안 하지만 수많은 애인 두기?",
+      "propuesta": "애인에게 진심으로 사랑하는 내연 상대가 한 명 있기 또는 사랑하지 않는 내연 상대가 엄청 많이 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "하루에 세 번씩 자신의 그림자가 당신을 죽이려고 하거나 고환 염전을 겪게 하시겠습니까?",
+      "propuesta": "네 그림자가 하루에 세 번씩 널 죽이려고 하기 또는 고환이 꼬이기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "방귀 낄 때마다 자동차 경적 소리 나기 vs 소변볼 때마다 타잔처럼 소리 지르기?",
+      "propuesta": "방귀 낄 때마다 자동차 경적 소리 나기 또는 소변볼 때마다 타잔처럼 소리 지르기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "애인 가족 중 한 명이 널 죽도록 싫어하기 vs 너한테 성적으로 너무 끌려 티를 팍팍 내기?",
+      "propuesta": "장인·장모나 시부모 중 한 명이 널 죽도록 싫어하기 또는 너한테 성적으로 끌려 티를 팍팍 내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "전 애인의 아이로 환생하기 vs 세상에서 제일 행복한 개로 환생하기?",
+      "propuesta": "전 애인의 아이로 환생하기 또는 세상에서 제일 행복한 개로 환생하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "부모가 섹스할 때마다 알기 vs 네가 섹스할 때마다 부모가 알기?",
+      "propuesta": "부모가 성교할 때마다 알기 또는 네가 성교할 때마다 부모가 알기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "죽는 날짜 알기 vs 죽는 원인 알기?",
+      "propuesta": "죽는 날짜 알기 또는 죽는 원인 알기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "다른 사람 생각 읽기 vs 모두가 네 생각 읽기?",
+      "propuesta": "다른 사람 생각 읽기 또는 모두가 네 생각 읽기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "별로 매력 없지만 깔끔하고 차 있는 이웃과 데이트하기 vs 환승 여러 번 해서 인생의 사랑 만나러 가기?",
+      "propuesta": "별로 매력 없지만 샤와도 하고 차도 있는 이웃과 련애 상대와의 만남하기 또는 버스 두 번, 지하철, 기차를 타고 인생의 사랑을 만나러 가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "케이크 위에 앉기 vs 케이크 먹기?",
+      "propuesta": "케이크 위에 앉기 또는 케이크 먹기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "화장실 갈 때마다 누가 보는 느낌 vs 자위할 때마다 누가 보는 느낌?",
+      "propuesta": "화장실 갈 때마다 누가 보는 느낌 또는 자위할 때마다 누가 보는 느낌?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "억울하게 전 인터넷에서 캔슬당하기 vs 평생 오럴 못 받기?",
+      "propuesta": "잘못 알려진 일로 온 사람들에게 비난받기 또는 평생 구강성교를 받지 못하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "착한 백만장자의 하인 되기 vs 완전 쓰레기의 연인 되기?",
+      "propuesta": "착한 백만장자의 노예 되기 또는 완전 쓰레기의 연인 되기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "진짜 불운하지만 아무도 모르기 vs 실제론 아닌데 모두가 네가 불운하다고 믿기?",
+      "propuesta": "남에게 불운을 부르는 사람인데 아무도 모르기 또는 실제론 아닌데 모두가 네가 불운을 부른다고 믿기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "투명인간 vs 날기?",
+      "propuesta": "투명인간 또는 날기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "백신 반대 캠페인 얼굴 되기 vs 기후변화 부정 캠페인 얼굴 되기?",
+      "propuesta": "백신 반대 캠페인 얼굴 되기 또는 기후변화 부정 캠페인 얼굴 되기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "회사 전체가 싫어하지만 계속 승진하기 vs 모두가 좋아하지만 절대 승진 못하기?",
+      "propuesta": "회사 전체가 싫어하지만 계속 승진하기 또는 모두가 좋아하지만 절대 승진 못하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "일을 평범하게 하기 vs 침대에서도 평범하기?",
+      "propuesta": "일을 평범하게 하기 또는 침대에서도 평범하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "인종차별주의자 vs 동성애 혐오자?",
+      "propuesta": "인종차별주의자 또는 동성애 혐오자?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "천재 음악가지만 마약 때문에 인생 망하기 vs 평범한 음악가지만 완벽한 건강?",
+      "propuesta": "천재 음악가지만 마약 때문에 인생 망하기 또는 평범한 음악가지만 완벽한 건강?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "사이비 교주 vs 마약왕? 이유도 말해.",
+      "propuesta": "사이비 교주 또는 마약왕? 리유도 말해."
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "좌약 되기 vs 변기솔 되기?",
+      "propuesta": "좌약 되기 또는 변기솔 되기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "평양에서 행복한 노숙자 되기 vs 자살 2년 전의 히틀러 되기?",
+      "propuesta": "평양에서 행복한 노숙자 되기 또는 자살 2년 전의 히틀러 되기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "비건 vs 페미니스트?",
+      "propuesta": "완전 채식주의자 또는 녀권주의자?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "평생 동정/처녀 vs 암에 걸리기?",
+      "propuesta": "평생 동정/처녀 또는 암에 걸리기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "춤출 때만 이동 가능 vs 노래할 때만 말 가능?",
+      "propuesta": "춤출 때만 이동 가능 또는 노래할 때만 말 가능?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "소리 질러야만 말 가능 vs 속삭여야만 말 가능?",
+      "propuesta": "소리 질러야만 말 가능 또는 속삭여야만 말 가능?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "나뭇잎으로만 엉덩이 닦기 vs 매주 10시간 연예인 가십 프로그람 보기?",
+      "propuesta": "나뭇잎으로만 엉덩이를 닦기 또는 매주 10시간 유명인의 소문을 다루는 텔레비죤 프로그람 보기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "누워야만 소변 가능 vs 섹스하고 싶을 때마다 관공서에서 신청서 쓰고 한 시간 기다리기?",
+      "propuesta": "누워야만 소변 가능 또는 성교하고 싶을 때마다 관공서에서 신청서 쓰고 한 시간 기다리기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "오르가슴까지 3시간 vs 40초 만에 끝나기?",
+      "propuesta": "절정까지 3시간 또는 40초 만에 끝나기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "엉덩이에 문신 vs 혀 피어싱? 이유는?",
+      "propuesta": "엉덩이에 문신하기 또는 혀에 장식을 꿰기? 리유는?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "성기에 문신 vs 전 애인 이름 문신?",
+      "propuesta": "남성 성기 그림을 문신하기 또는 전 애인 이름을 문신하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "입 두 개 vs 항문 두 개?",
+      "propuesta": "입 두 개 또는 항문 두 개?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "도널드 트럼프 머리 vs 프리다 칼로 눈썹?",
+      "propuesta": "도널드 트럼프 머리 또는 프리다 칼로 눈썹?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "전 애인 얼굴 vs 전 애인 몸?",
+      "propuesta": "전 애인 얼굴 또는 전 애인 몸?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "항상 곧 오줌 쌀 것 같은 느낌 vs 항상 절벽에서 떨어지는 느낌?",
+      "propuesta": "항상 곧 오줌 쌀 것 같은 느낌 또는 항상 절벽에서 떨어지는 느낌?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "매일 밤 귀 옆에서 모기 소리 vs 누가 말할 때마다 Baby Shark가 배경음악?",
+      "propuesta": "매일 밤 귀 옆에서 모기 소리 또는 누가 말할 때마다 Baby Shark가 배경음악?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "꾸며낸 속담으로만 소통해야 하나요, 아니면 모든 대화가 터무니없는 교훈으로 끝나야 하나요?",
+      "propuesta": "지어낸 속담으로만 대화하기 또는 모든 대화를 터무니없는 교훈으로 끝내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "매일 고무줄 시트 10개 접기 vs 아침마다 마른 크래커 10개를 물 없이 먹기?",
+      "propuesta": "매일 고무줄 시트 10개 접기 또는 아침마다 마른 크래커 10개를 물 없이 먹기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "항상 따뜻한 베개를 베고 자야 하거나 비누칠을 하는 동안 모욕을 주는 샤워 헤드로 샤워해야 합니까?",
+      "propuesta": "항상 따뜻한 베개를 베고 자기 또는 비누칠할 때마다 샤와기가 널 모욕하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "조선을 영원히 떠나야 하기 vs 다시는 조선 밖으로 못 나가기?",
+      "propuesta": "조선을 영원히 떠나야 하기 또는 다시는 조선 밖으로 못 나가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "항상 손인형으로 대화하기 vs 실리콘 섹스돌만 평생 파트너로 두기?",
+      "propuesta": "항상 손인형으로 대화하기 또는 실리콘 성교돌만 평생 파트너로 두기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "면접 때마다 공룡 의상을 입어야 하거나 광대 복장을 하고 결혼식에 참석해야 합니까?",
+      "propuesta": "모든 면접에 공룡 복장으로 가기 또는 모든 결혼식에 광대 복장으로 가기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "거대한 벌레가 달처럼 항상 주위를 돌기 vs 외출할 때마다 말 항문에서 열쇠 꺼내기?",
+      "propuesta": "큰 호박벌이 달처럼 항상 네 주위를 돌기 또는 외출할 때마다 말 항문에서 집 열쇠 꺼내기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "도둑질하는 로봇팔 vs 남 엉덩이를 계속 만지는 로봇팔?",
+      "propuesta": "도둑질하는 로봇팔 또는 남 엉덩이를 계속 만지는 로봇팔?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "뽑을 수 없는 6cm 굵은 콧털 하나 vs 누텔라 바른 피자만 먹기?",
+      "propuesta": "뽑을 수 없는 6cm 굵은 콧털 하나 또는 누텔라 바른 피자만 먹기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "얼굴은 별로인데 몸은 완벽 vs 얼굴은 완벽인데 몸은 별로?",
+      "propuesta": "얼굴은 엉덩이처럼 못생겼지만 몸매는 완벽하기 또는 얼굴은 완벽하지만 몸매는 엉망인 상태로 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "신뢰는 가득하지만 설렘 없는 연애 vs 불타는 사랑이지만 신뢰 제로?",
+      "propuesta": "신뢰는 가득하지만 설렘 없는 련애 또는 불타는 사랑이지만 신뢰 제로?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "설탕 심한 알레르기 vs 오럴섹스 심한 알레르기?",
+      "propuesta": "설탕에 심한 알레르기가 있기 또는 구강성교에 심한 알레르기가 있기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "친구들과 최악의 전희 vs 조부모와 최고의 전희?",
+      "propuesta": "동무들과 최악의 전희 또는 조부모와 최고의 전희?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "치아 대신 음모 나기 vs 음모 대신 치아 나기?",
+      "propuesta": "치아 대신 음모 나기 또는 음모 대신 치아 나기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "평생 아기 목소리 vs 평생 노인 목소리?",
+      "propuesta": "평생 아기 목소리 또는 평생 노인 목소리?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "빚을 갚아야 한다면: 마피아에게 돈 빌리기 vs 아는 사람 납치해 몸값 받기?",
+      "propuesta": "빚을 갚아야 한다면: 마피아에게 돈 빌리기 또는 아는 사람 납치해 몸값 받기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "1년 동안 교도소 화장실 청소하기 vs 실수로 정신병원에 3개월 입원하기?",
+      "propuesta": "1년 동안 교도소 화장실 청소하기 또는 실수로 정신병원에 3개월 입원하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "다른 사람이 섹스하는 걸 보기 vs 다른 사람이 네 섹스 보기?",
+      "propuesta": "다른 사람이 성교하는 걸 보기 또는 다른 사람이 네 성교 보기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "손에 항상 복싱글러브 끼고 살기 vs 발에 항상 오리발 끼고 살기?",
+      "propuesta": "손에 항상 복싱글러브 끼고 살기 또는 발에 항상 오리발 끼고 살기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "《1984》 같은 사회에서 살기 vs 완전한 무정부 상태?",
+      "propuesta": "《1984》 같은 사회에서 살기 또는 완전한 무정부 상태?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "포르노가 없는 세계 vs 매년 한 번 퍼지 데이가 있는 세계?",
+      "propuesta": "음란영화가 없는 세계 또는 매년 한 번 퍼지 데이가 있는 세계?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "매일 일어나자마자 토하기 vs 대소변 조절 못 하기?",
+      "propuesta": "매일 일어나자마자 토하기 또는 대소변 조절 못 하기?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "끓는 차를 새 노트북에 쏟기 vs 성기에 쏟기?",
+      "propuesta": "끓는 차를 새 노트북에 쏟기 또는 성기에 쏟기?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
