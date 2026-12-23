@@ -142,6 +142,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -12224,12 +12230,201 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 182,
       "original": "Порно көресең бе?",
       "propuesta": "Порно көресің бе?"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- үстіңнен бір ыдыс суу қуйсын",
+      "propuesta": "---- үстіңе бір ыдыс су құйсын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- және сен қол усласып бір уақытта 5 сқуат істеасыз. Әр төмен түскеніңде «ох, ауа» деңлер",
+      "propuesta": "----, ---- және сен қол ұстасып, бір уақытта 5 рет отырып-тұрыңдар. Әр отырған сайын «Ох, иә!» деңдер"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- және ---- әр бірі бір жеулік тауып келеді. Бәрі араластырылады және сен жеп немесе ішіп таусйң",
+      "propuesta": "----, ----, ----, ---- және ---- әрқайсысы жеуге болатын бір зат тапсын. Бәрін араластыр да, қоспаны жеп не ішіп қой"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Топ таңлаған әнқа биле",
+      "propuesta": "Топ таңдаған әнге биле"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Бір кішкентай стақан сірке суын іш",
+      "propuesta": "Бір шот сірке суын іш"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Топдағы біреуді 5 секунд сүй",
+      "propuesta": "Топтағы біреуді 5 секунд сүй"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Қалған әр ойыншы денеңнің өзі таңдаған жерінен бір рет шапалақпен ұрсын немесе әр ойыншы үшін бір рет отырып-тұрсын",
+      "propuesta": "Қалған әр ойыншы денеңнің өзі таңдаған жерінен бір рет шапалақпен ұрсын немесе сен әр ойыншы үшін бір рет отырып-тұр"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Instagramды ашқанда шыққан бірінші суретке «Уфф, өте ХОТ» деп коммент жаз",
+      "propuesta": "Instagram-ды ашқанда шыққан бірінші фотоға «Уфф, HOT!» деп коммент жаз"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Жокер! Топдағы қалаған адамға қалаған тапсырманы бер",
+      "propuesta": "Джокер! Топтағы қалаған адамға қалаған тапсырмаңды бер"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "3-тен қосып сана, 99-ға дейін жет",
+      "propuesta": "3-тен қосып санап, 99-ға дейін жет"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Еротік түслеріңнің біреуін айып бер",
+      "propuesta": "Ылғалды эротикалық түстеріңнің біреуін айтып бер"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Өз айналаңда #### рет айнал, кейін #### метр жууыр",
+      "propuesta": "Өз айналаңда #### рет айнал, кейін #### метр жүгір"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Досларыңа кліторды қалай табыу туралы «мастер-класс» өт",
+      "propuesta": "Достарыңа клиторды қалай табу туралы мастер-класс өткіз"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Өзіңмен бір жыныстағы барлық адамды жеңіл сүй",
+      "propuesta": "Өзіңмен бір жыныстағы әр адамды ернінен жеңіл сүй"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Өзіңнен басқа жыныстағы барлық адамды жеңіл сүй",
+      "propuesta": "Қарама-қарсы жыныстағы әр адамды ернінен жеңіл сүй"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Ең үлкен жастағы ойыншыға жеңіл сүйіу бер",
+      "propuesta": "Ең үлкен ойыншыны ернінен жеңіл сүй"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "---- деген сүйіспеншілігіңді білдір",
+      "propuesta": "---- деген махаббатыңды білдір"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "---- Instagram аккаунтыңа бір сторій қойыуы керек. Ойын біткенше өшірме",
+      "propuesta": "---- Instagram аккаунтыңа бір стори жарияласын. Ойын біткенше өшірме"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "---- үстіңнен бір стакан сууық суу қуйсын",
+      "propuesta": "---- үстіңе бір стақан суық су құйсын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "Топ сені 20 секунд шымлап және қытықлап турсын немесе 30 секунд шыда. Қашып қутылыу жоқ",
+      "propuesta": "Топ сені 20 секунд шымшып, қытықтасын немесе 30 секундқа шыда. Қашып құтыла алмайсың"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Бір ойыншы сені қалағаніндей боәлдесын",
+      "propuesta": "Бір ойыншы сені қалағанынша бояндырсын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Телефоныңды ---- 30 секундқа бер, қалағанын істесін",
+      "propuesta": "Телефоныңды ---- деген ойыншыға 30 секундқа бер, қалағанын істесін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Мүмкін қадар реалістік пеніс сыз",
+      "propuesta": "Барынша шынайы көрінетін пенис суретін сал"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Қазақстанның астанасын телефонға қарамай айт",
+      "propuesta": "Қырғызстанның астанасын телефонға қарамай айт"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "2 раунд бойы сен және қарама-қарсыңдағы ойыншы екіңізге түскен тапсырмаларды бірге орынлайсыз",
+      "propuesta": "2 раунд бойы қарсы отырған ойыншы екеуің бір-біріңе түскен тапсырмаларды да орындаңдар"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "20 секунд бойы қалғанлар саған жеңіл бұйымлар атып және тійіп турыуы мүмкін. Қашыуың мүмкін, бірақ қарсы тура алмайсаң және жасырыуға болмайды",
+      "propuesta": "20 секунд бойы қалғандар саған зат лақтырып, соққылай алады. Қашуға болады, бірақ қорғануға немесе жасырынуға болмайды"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Бір раунд ең сексуал дауысың және сөйле",
+      "propuesta": "Бір раунд бойы ең сексуалды дауысыңмен сөйле"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
