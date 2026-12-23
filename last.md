@@ -1,1 +1,1 @@
-game_data_es_NORANDINO.json
+game_data_es_RIOPLATENSE.json
