@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3499,11 +3536,1362 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Susu kocok"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Mulai sekarang kamu jadi tukang gombal resmi grup. Kedip ke pemain mana pun kapan saja, dan dia harus membalas dengan gombalan. Kalau nggak, dia minum 1 teguk",
+      "propuesta": "Mulai sekarang kamu jadi tukang gombal resmi grup. Kedip ke pemain mana pun kapan saja, dan dia harus memberimu pujian. Kalau nggak, dia minum 1 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Selama permainan ini, siapa pun yang takut lalu pindah ke minuman yang lebih ringan harus minum dua kali lipat",
+      "propuesta": "Selama permainan ini, siapa pun yang ciut lalu beralih ke bir harus minum dua kali lipat"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Kamu jadi Cupid: pilih dua pemain sebagai pasangan. Kalau satu minum, yang satu lagi ikut minum",
+      "propuesta": "Kamu jadi dewa cinta: pilih dua pemain sebagai pasangan. Kalau satu minum, yang satu lagi ikut minum"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Kalau Perawan Mari-Yuana hadir malam ini, selama 2 ronde setiap tegukan berubah jadi satu isapan. Kalau dia nggak hadir atau pemainnya nggak merokok, jumlahnya cuma jadi dua kali lipat ☺️",
+      "propuesta": "Kalau ada ganja di pesta malam ini, selama 2 ronde setiap tegukan berubah jadi satu isapan. Kalau nggak ada ganja atau pemainnya nggak merokok, jumlah tegukannya jadi dua kali lipat ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Kamu dan pemain yang duduk tepat di depanmu harus ngerjain tantangan satu sama lain",
+      "propuesta": "Kamu dan pemain yang duduk tepat di depanmu harus sama-sama ngerjain kedua tantangan kalian"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Bergiliran sebut efek mabuk atau hangover",
+      "propuesta": "Bergiliran sebut efek mabuk atau gejala setelah mabuk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Bergiliran sebut board game",
+      "propuesta": "Bergiliran sebut permainan papan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Bergiliran sebut seri video game",
+      "propuesta": "Bergiliran sebut seri gim video"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Bergiliran sebut cara lain untuk bilang 'minum'. Slang juga boleh",
+      "propuesta": "Bergiliran sebut cara lain untuk bilang 'minum'. Bahasa gaul juga boleh"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Bergiliran sebut superhero",
+      "propuesta": "Bergiliran sebut pahlawan super"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Sebut 3 hal yang lebih palsu daripada giveaway HP gratis di Instagram",
+      "propuesta": "Sebut 3 hal yang lebih palsu daripada undian HP gratis di Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Sebut 3 benda yang bakal kamu beli di sex shop",
+      "propuesta": "Sebut 3 benda yang bakal kamu beli di toko perlengkapan seks"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Sebut 3 hal yang waktu kecil kamu benci tapi sekarang kamu suka",
+      "propuesta": "Sebut 3 hal yang waktu kecil bikin kamu jijik tapi sekarang kamu suka"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Sebut 3 kalimat yang kamu ucapkan saat turun ke bawah dan kecium bau amis",
+      "propuesta": "Sebut 3 kalimat yang kamu ucapkan saat mau melakukan seks oral dan tercium bau amis"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Sebut 3 kalimat saat bangun dalam keadaan hangover",
+      "propuesta": "Sebut 3 kalimat saat bangun dengan kepala pusing akibat mabuk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Sebut 3 hal yang kamu lakukan setelah minum terlalu banyak Viagra lalu teman kencanmu membatalkan",
+      "propuesta": "Sebut 3 hal yang kamu lakukan setelah minum terlalu banyak Viagra lalu teman kencanmu membatalkan kencan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Sebut 3 benda yang bakal kamu kasih ke gebetan",
+      "propuesta": "Sebut 3 benda yang bakal kamu kasih ke orang yang sedang dekat denganmu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Sebut 3 hal yang jangan diucapkan saat threesome",
+      "propuesta": "Sebut 3 hal yang jangan diucapkan saat seks bertiga"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Sebut 3 hal yang bisa terjadi di ruangan gelap saat party",
+      "propuesta": "Sebut 3 hal yang bisa terjadi di ruangan gelap klub malam"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Sebut 3 hal yang bisa kacau saat facial",
+      "propuesta": "Sebut 3 hal yang bisa kacau saat ejakulasi di wajah"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Sebut 3 hal yang bisa kacau saat live soal fantasi seksual",
+      "propuesta": "Sebut 3 hal yang bisa kacau saat siaran langsung soal fantasi seksual"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Sebut 3 benda yang bisa ditemukan di toilet klub atau tempat party",
+      "propuesta": "Sebut 3 benda yang bisa ditemukan di toilet klub malam"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 63,
+      "original": "Sebut 3 benda yang datang berpasangan",
+      "propuesta": "Sebut 3 benda yang selalu berpasangan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Sebut 3 alasan kenapa oral nggak dianggap selingkuh",
+      "propuesta": "Sebut 3 alasan masuk akal kenapa seks oral nggak dianggap selingkuh"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "Sebut 3 fetish seksual",
+      "propuesta": "Sebut 3 fetisisme seksual"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Sebut 3 cara menghancurkan pernikahan sendiri",
+      "propuesta": "Sebut 3 cara mengacaukan pesta pernikahan sendiri"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Sebut 3 cara dapat minuman gratis saat party",
+      "propuesta": "Sebut 3 cara dapat minuman gratis saat pesta"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Sebut 3 cara mengenali siapa yang masih perjaka/perawan di party",
+      "propuesta": "Sebut 3 cara mengenali siapa yang masih perjaka atau perawan di pesta"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "Sebut 3 cara menyelundupkan alkohol ke tempat yang melarangnya",
+      "propuesta": "Sebut 3 cara menyelundupkan alkohol ke dalam klub malam"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Sebut 3 kalimat yang mungkin diucapkan bartender atau pelayan minuman",
+      "propuesta": "Sebut 3 gombalan khas orang yang hobi merayu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Sebut 3 kalimat yang cocok di wawancara kerja dan di pesta sex toy",
+      "propuesta": "Sebut 3 kalimat yang cocok di wawancara kerja dan di pesta mainan seks"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Sebut 3 cara memberi blowjob",
+      "propuesta": "Sebut 3 cara mengisap penis"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Sebut 3 cara mengatasi morning wood",
+      "propuesta": "Sebut 3 cara mengatasi ereksi saat bangun tidur"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Sebut 3 alasan keliling party mencari orang buat hook up",
+      "propuesta": "Sebut 3 alasan berkeliling klub malam mencari orang buat bermesraan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Sebut 3 alasan ikut orgy bareng nenek sendiri",
+      "propuesta": "Sebut 3 alasan ikut pesta seks bareng nenek sendiri"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Sebut 3 alasan ikut reality show kencan",
+      "propuesta": "Sebut 3 alasan ikut acara televisi cari jodoh"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Sebut 3 benda yang bisa dimasukkan ke belahan bokong tukang ledeng",
+      "propuesta": "Sebut 3 benda yang bisa dimasukkan ke belahan bokong tukang ledeng yang mengintip dari balik celananya"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Sebut 3 tantangan survival yang yakin bisa kamu menangkan",
+      "propuesta": "Sebut 3 tantangan bertahan hidup yang yakin bisa kamu menangkan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Sebut 3 alasan datang ke acara keluarga cuma pakai thong",
+      "propuesta": "Sebut 3 alasan datang ke acara keluarga cuma pakai celana dalam bertali tipis"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Sebut 3 alasan menyembunyikan Instagram Story dari seseorang",
+      "propuesta": "Sebut 3 alasan menyembunyikan cerita Instagram-mu dari seseorang"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Sebut 3 alasan seseorang cuma membaca chat kamu tanpa membalas",
+      "propuesta": "Sebut 3 alasan seseorang cuma membaca pesanmu tanpa membalas"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Sebut 3 alasan menyeberang jalan",
+      "propuesta": "Sebut 3 alasan kamu mau kencan dengan orang yang berjenis kelamin sama denganmu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "Sebut 3 alasan ikut orgy",
+      "propuesta": "Sebut 3 alasan ikut pesta seks"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Sebut 3 alasan memakai kondom glow in the dark",
+      "propuesta": "Sebut 3 alasan memakai kondom yang menyala dalam gelap"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Sebut 3 serial yang menurutmu layak dapat lebih banyak season",
+      "propuesta": "Sebut 3 serial yang menurutmu layak dapat lebih banyak musim tayang"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Sebut 3 cara masuk party atau tempat hiburan tanpa bayar",
+      "propuesta": "Sebut 3 cara masuk klub malam tanpa bayar"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Sebut 3 kegunaan kepala shower",
+      "propuesta": "Sebut 3 kegunaan kepala pancuran"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Sebut 3 kegunaan utama petroleum jelly",
+      "propuesta": "Sebut 3 kegunaan utama vaselin"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Kasih 3 alasan untuk meyakinkan anak bahwa saat dia membuka pintu kamu tadi bukan lagi melakukan oral",
+      "propuesta": "Kasih 3 alasan untuk meyakinkan anakmu bahwa kalian tidak sedang melakukan seks oral saat dia membuka pintu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Kasih 3 alasan buat quickie di sini, sekarang juga",
+      "propuesta": "Kasih 3 alasan buat seks kilat di sini, sekarang juga"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Kasih 3 alasan nggak upload foto bareng pasangan di media sosial",
+      "propuesta": "Kasih 3 alasan nggak mengunggah foto bareng pasangan di media sosial"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Kasih 3 alasan memakai mode incognito di HP",
+      "propuesta": "Kasih 3 alasan memakai mode penjelajahan pribadi di HP"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Kasih 3 alasan ikut reality show bareng pasangan",
+      "propuesta": "Kasih 3 alasan ikut acara realitas bareng pasangan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Kasih 3 alasan ikut reality show sambil pura-pura jomblo",
+      "propuesta": "Kasih 3 alasan ikut acara realitas sambil pura-pura jomblo"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Kasih 3 alasan buat seks sama Bapa dan Anak (tapi bukan Roh Kudus)",
+      "propuesta": "Kasih 3 alasan buat seks sama ayah dan anaknya"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Kasih 3 alasan mulai chat lagi dengan mantan",
+      "propuesta": "Kasih 3 alasan mulai ngobrol lagi dengan mantan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Sebut 3 reaksi kalau pasangan memberimu strap-on",
+      "propuesta": "Sebut 3 reaksi kalau pasangan memberimu penis tiruan yang bisa dikenakan dengan tali pengikat"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Kasih 3 alasan yang benar-benar bikin kamu mau ke gym",
+      "propuesta": "Kasih 3 alasan yang benar-benar bikin kamu mau ke pusat kebugaran"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Sebut 3 hal yang lebih nyata daripada reality show",
+      "propuesta": "Sebut 3 hal yang lebih asli daripada payudara palsu di acara cari jodoh"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Sebut 3 makanan yang kamu cari setelah semalaman party",
+      "propuesta": "Sebut 3 makanan yang kamu cari setelah pesta seru"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Sebut 3 hal yang kamu lakukan saat horny",
+      "propuesta": "Sebut 3 hal yang kamu lakukan saat lagi terangsang"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Sebut 3 hal yang nggak akan kamu bilang ke keluarga pasangan",
+      "propuesta": "Sebut 3 hal yang nggak akan kamu bilang ke ibu mertua"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Sebut 3 hal yang lebih dipahami orang lokal daripada turis",
+      "propuesta": "Sebut 3 hal yang dilakukan orang Indonesia timur lebih baik daripada orang Indonesia barat"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "Sebut 3 hal yang bisa terjadi saat anal",
+      "propuesta": "Sebut 3 hal yang bisa terjadi saat seks anal"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Sebut 3 alasan kalau tertangkap berkendara tanpa SIM",
+      "propuesta": "Sebut 3 alasan kalau ketahuan naik kereta tanpa tiket"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Sebut 3 nama yang terdengar banget kayak anak party",
+      "propuesta": "Sebut 3 nama yang terdengar banget kayak anak tukang pesta"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Sebut 3 alasan nggak memasang foto pasangan dan anak sebagai wallpaper HP",
+      "propuesta": "Sebut 3 alasan nggak memasang foto pasangan dan anak sebagai gambar latar HP"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Sebut 3 tanda orang yang lagi chat sama kamu ingin seks",
+      "propuesta": "Sebut 3 tanda orang yang lagi ngobrol sama kamu ingin seks"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Sebut 3 cara menyelundupkan alkohol ke party tanpa ketahuan",
+      "propuesta": "Sebut 3 cara menyelundupkan alkohol ke pesta tanpa ketahuan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Sebut 3 benda terbesar yang pernah kamu masukkan ke mulut",
+      "propuesta": "Sebut 3 benda terbesar yang pernah kamu makan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Bayangkan 3 prank keterlaluan untuk teman serumah",
+      "propuesta": "Bayangkan 3 keisengan keterlaluan untuk teman serumah"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Suruh seseorang pergi sana dalam 3 bahasa berbeda",
+      "propuesta": "Usir seseorang dengan makian dalam 3 bahasa berbeda"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Sebut 3 hal yang bakal kamu lakukan kalau bisa menghilang sehari",
+      "propuesta": "Sebut 3 hal yang bakal kamu lakukan kalau bisa jadi tak terlihat sehari"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Sebut 3 hal yang lebih susah dijelaskan daripada string theory",
+      "propuesta": "Sebut 3 hal yang lebih susah dijelaskan daripada teori dawai"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Sebut 3 skill nggak berguna yang tetap kamu banggakan",
+      "propuesta": "Sebut 3 keterampilan nggak berguna yang tetap kamu banggakan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Sebut 3 tempat buat membasahinya",
+      "propuesta": "Sebut 3 tempat buat membasahi penismu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Sebut 3 teman yang nggak akan kuat party sampai jam 7 pagi",
+      "propuesta": "Sebut 3 teman yang nggak akan kuat berpesta sampai jam 7 pagi"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Sebut 3 keuntungan golden shower",
+      "propuesta": "Sebut 3 keuntungan dikencingi saat berhubungan seks"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Sebut 3 hal yang kamu pelajari dari reality show",
+      "propuesta": "Sebut 3 hal yang kamu pelajari dari acara realitas"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Sebut 3 hal yang bakal kamu lakukan kalau sehari berubah jadi gender lain",
+      "propuesta": "Sebut 3 hal yang bakal kamu lakukan kalau sehari berubah jadi lawan jenis"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Sebut 3 hal yang nggak membaik seiring usia",
+      "propuesta": "Sebut 3 hal yang justru memburuk seiring waktu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Sebut 3 hal yang bakal kamu lakukan supaya nggak kena tilang",
+      "propuesta": "Sebut 3 hal yang bakal kamu lakukan supaya nggak kena denda"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Sebut 3 tanda yang bikin kamu merasa sedang berada dalam hubungan toksik",
+      "propuesta": "Sebut 3 tanda yang bikin kamu merasa sedang berada dalam hubungan nggak sehat"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Sebut 3 negara yang rata-rata ukuran penisnya di atas rata-rata dunia",
+      "propuesta": "Sebut 3 negara yang konon punya ukuran penis rata-rata di atas rata-rata dunia"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Sebut 3 reality show yang akan kamu bela dengan bilang 'ini bukan tontonan sampah'",
+      "propuesta": "Sebut 3 acara realitas yang akan kamu bela dengan bilang 'ini bukan tontonan sampah'"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Sebut 3 alasan bleaching anus",
+      "propuesta": "Sebut 3 alasan memutihkan kulit di sekitar anus"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Sebut 3 alasan menolak threesome",
+      "propuesta": "Sebut 3 alasan menolak seks bertiga"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Sebut 3 istilah lain untuk 'seks'",
+      "propuesta": "Sebut 3 istilah lain untuk 'berhubungan seks'"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Sebut 3 jenis pesan yang akan langsung kamu read tanpa balas",
+      "propuesta": "Sebut 3 jenis pesan yang akan langsung kamu baca tanpa balas"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "Kamu diundang ke party dan harus membawa 3 benda yang huruf depannya sama dengan huruf pertama namamu. Kamu bawa apa?",
+      "propuesta": "Kamu diundang ke pesta dan harus membawa 3 benda yang huruf depannya sama dengan huruf pertama namamu. Kamu bawa apa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Siapa yang paling mungkin ikut reality show?",
+      "propuesta": "Siapa yang paling mungkin ikut acara realitas?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Siapa yang paling mungkin paling kangen pasangannya?",
+      "propuesta": "Siapa yang kira-kira paling kangen pasangannya?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Siapa yang paling mungkin terobsesi sama jumlah like di media sosial?",
+      "propuesta": "Siapa yang paling mungkin terobsesi sama jumlah tanda suka di media sosial?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Siapa yang paling mungkin paling jago di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling jago di ranjang?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Siapa yang paling mungkin paling payah di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling payah di ranjang?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Siapa yang paling mungkin paling berisik di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling berisik di ranjang?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Siapa yang paling mungkin paling jago oral?",
+      "propuesta": "Siapa yang kira-kira paling jago seks oral?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Siapa yang paling mungkin paling banyak seks minggu ini?",
+      "propuesta": "Siapa yang kira-kira paling banyak berhubungan seks minggu ini?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Siapa yang paling mungkin gagal total saat flirting? Kalau malam ini berhasil dapat gebetan, tunjuk dia lagi",
+      "propuesta": "Siapa yang paling mungkin gagal total saat merayu? Kalau malam ini berhasil dapat gebetan, dia berhak minta penilaian ulang"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Siapa yang paling mungkin nggak balas chat?",
+      "propuesta": "Siapa yang paling mungkin nggak balas pesan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Siapa yang paling mungkin paling cepat selesai di ranjang?",
+      "propuesta": "Siapa yang kira-kira paling cepat selesai di ranjang?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Siapa yang paling mungkin paling telat kehilangan keperawanan/keperjakaannya?",
+      "propuesta": "Siapa yang paling mungkin kehilangan keperawanan atau keperjakaan paling akhir?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Siapa yang paling mungkin menamai anaknya dari karakter serial, film, atau video game?",
+      "propuesta": "Siapa yang paling mungkin menamai anaknya dari karakter serial, film, atau gim video?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Siapa yang paling mungkin paling sering masturbasi?",
+      "propuesta": "Siapa yang kira-kira paling sering masturbasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Siapa yang paling mungkin paling posesif dan suka mengontrol?",
+      "propuesta": "Siapa yang kira-kira paling suka mengatur orang lain?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Siapa yang paling mungkin paling miskin?",
+      "propuesta": "Siapa yang kira-kira bakal hidup miskin?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Siapa yang paling mungkin jadi sugar baby?",
+      "propuesta": "Siapa yang paling mungkin jadi pasangan simpanan orang kaya yang lebih tua?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Siapa yang paling mungkin submissive saat seks?",
+      "propuesta": "Siapa yang paling mungkin lebih suka menurut saat seks?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Siapa yang paling mungkin kelihatan normal tapi diam-diam mesum banget?",
+      "propuesta": "Siapa yang paling mungkin diam-diam terobsesi sama segala hal?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Siapa yang paling mungkin upload foto tanpa peduli orang lain kelihatan jelek?",
+      "propuesta": "Siapa yang paling mungkin mengunggah foto ke media sosial tanpa peduli orang lain kelihatan jelek?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Siapa yang paling mungkin baru balas chat dua minggu kemudian?",
+      "propuesta": "Siapa yang paling mungkin baru balas pesan dua minggu kemudian?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Siapa yang paling mungkin punya dildo paling besar?",
+      "propuesta": "Siapa yang paling mungkin punya penis tiruan paling besar?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Siapa yang paling mungkin diblokir masuk klub malam?",
+      "propuesta": "Siapa yang paling mungkin dilarang masuk klub malam?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Siapa yang paling mungkin seks paling banyak kali dalam sehari?",
+      "propuesta": "Siapa yang kira-kira bisa berhubungan seks paling sering dalam sehari?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Siapa yang paling mungkin orang tuanya sebenarnya masih saudaraan?",
+      "propuesta": "Siapa yang paling mungkin punya orang tua yang kakak beradik?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Siapa yang paling mungkin punya reality show sendiri?",
+      "propuesta": "Siapa yang paling mungkin punya acara realitas sendiri?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Siapa yang paling mungkin paling banyak nonton porno?",
+      "propuesta": "Siapa yang kira-kira paling banyak nonton film porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Mending tidur dengan anjing atau dengan ayah sendiri?",
+      "propuesta": "Mending berhubungan seks dengan anjing atau dengan ayah sendiri?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Mending minum satu shot dari pusar berbulu atau French kiss sama orang yang nggak punya gigi?",
+      "propuesta": "Mending minum segelas kecil minuman keras dari pusar berbulu atau ciuman pakai lidah sama orang yang nggak punya gigi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Mending ganti gender setiap kali bersin atau selamanya nggak bisa membedakan bayi dan cupcake?",
+      "propuesta": "Mending berubah jenis kelamin setiap kali bersin atau selamanya nggak bisa membedakan bayi dan kue mangkuk?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Mending nggak sengaja nge-like foto lama mantan atau nggak sengaja kirim foto telanjang ke grup WhatsApp kantor?",
+      "propuesta": "Mending nggak sengaja menyukai foto lama mantan atau nggak sengaja kirim foto telanjang ke grup WhatsApp kantor?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Mending anal sama kambing tapi nggak ada yang tahu, atau nggak pernah melakukannya tapi semua orang yakin kamu pernah? Antara kita, seks ya seks...",
+      "propuesta": "Mending seks anal sama kambing tapi nggak ada yang tahu, atau nggak pernah melakukannya tapi semua orang yakin kamu pernah? Di antara kita, seks ya seks..."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Mending dominan atau submissive?",
+      "propuesta": "Mending mendominasi atau didominasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Mending tahu orang tuamu ikut orgy dengan lebih dari 10 orang setiap akhir pekan atau tahu mereka main BDSM?",
+      "propuesta": "Mending tahu orang tuamu ikut pesta seks dengan lebih dari 10 orang setiap akhir pekan atau tahu mereka melakukan permainan seksual yang melibatkan ikatan, dominasi, atau sadomasokisme?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Mending kamu menang Rp1 miliar atau sahabatmu menang Rp20 miliar?",
+      "propuesta": "Mending kamu menang Rp920 juta atau sahabatmu menang Rp18,4 miliar?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Mending selamanya cuma boleh pakai mulut atau cuma boleh pakai tangan?",
+      "propuesta": "Mending selamanya cuma boleh melakukan seks pakai mulut atau cuma pakai tangan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Mending nggak pernah liburan lagi atau dengar pidato politik satu jam setiap pagi?",
+      "propuesta": "Mending nggak pernah liburan lagi atau dengar pidato Fidel Castro satu jam setiap pagi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Apakah Anda lebih suka tidur delapan jam dalam sepuluh menit, tetapi terbangun sambil berteriak, \"Saya seorang pemanggang roti!\" tanpa henti selama tiga puluh menit berikutnya, atau tidak pernah perlu tidur, namun harus berbaring diam seperti manekin selama dua jam setiap hari?",
+      "propuesta": "Mending tidur delapan jam cuma dalam sepuluh menit tapi begitu bangun harus teriak 'Aku pemanggang roti!' tanpa henti selama 30 menit, atau nggak pernah perlu tidur tapi harus berdiri diam kayak maneken selama dua jam setiap hari?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Mampu menjadi tidak terlihat kapan pun Anda mau, namun pakaian Anda masih terlihat, atau mampu berjalan menembus dinding, namun membunyikan alarm saat melakukannya?",
+      "propuesta": "Mending bisa jadi tak terlihat kapan pun tapi pakaianmu masih kelihatan, atau bisa menembus tembok tapi setiap kali alarm berbunyi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Mampu kembali ke masa lalu lima menit sekali sehari, namun mendapati seekor ayam mengejar Anda selama 24 jam berikutnya, atau mampu menghentikan waktu lima menit sehari, namun dibiarkan telanjang sepenuhnya saat melakukan hal tersebut?",
+      "propuesta": "Mending bisa memundurkan waktu 5 menit sekali sehari tapi dikejar ayam betina selama 24 jam berikutnya, atau bisa menghentikan waktu selama 5 menit sehari tapi seluruh rambut dan bulu tubuhmu rontok setiap kali melakukannya?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Bisa terbang, tapi hanya dengan kecepatan berjalan orang, atau bisa berteleportasi, tapi selalu tampil berpakaian seperti ayam?",
+      "propuesta": "Mending bisa terbang tapi cuma secepat orang berjalan, atau bisa berpindah tempat seketika tapi selalu muncul dengan kostum ayam?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Bahwa setiap kali Anda memasuki ruangan sirkus musik diputar atau setiap kali Anda keluar semua orang yang hadir bertepuk tangan lega?",
+      "propuesta": "Mending musik sirkus diputar setiap kali kamu masuk ruangan atau semua orang bertepuk tangan lega setiap kali kamu keluar?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Bahwa setiap kali bersin celanamu jatuh atau setiap kali menguap kamu menjerit seperti kambing?",
+      "propuesta": "Mending celanamu melorot setiap kali bersin atau kamu menjerit kayak kambing setiap kali menguap?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Mending setiap keluar rumah orang asing menyeretmu ke barisan conga atau setiap bangun tidur lagu pertama yang diputar 'Macarena'?",
+      "propuesta": "Mending setiap keluar rumah orang asing menyeretmu ke barisan orang yang menari sambil berpegangan, atau setiap bangun tidur lagu pertama yang diputar 'Macarena'?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Mending tinggal di bawah pemerintahan ekstremis agama atau tim olahraga favoritmu nggak pernah juara turnamen besar lagi?",
+      "propuesta": "Mending pemimpin Indonesia berikutnya seorang ekstremis agama atau Timnas Indonesia nggak pernah lolos ke Piala Dunia lagi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Mending diserang hiu cuma berbekal pelampung kolam atau diserang beruang cuma berbekal balon air?",
+      "propuesta": "Mending diserang hiu dan cuma bisa melawan pakai pelampung busa berbentuk tabung, atau diserang beruang cuma berbekal balon air?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Mending setiap pulang kerja pasangan duduk dan mengomel panjang lebar atau setiap oral yang kamu terima selalu sangat buruk sampai sakit?",
+      "propuesta": "Mending setiap pulang kerja pasangan mendudukkanmu dan mengomel panjang lebar atau setiap seks oral yang kamu terima selalu sangat buruk sampai sakit?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Bahwa semua anak kecil menunjuk ke arah Anda dan mulai menangis atau semua orang yang lebih tua salah mengira Anda sebagai orang yang berhutang uang kepada mereka?",
+      "propuesta": "Mending semua anak kecil menunjuk kamu lalu menangis, atau semua orang lanjut usia salah mengira kamu sebagai orang yang berutang kepada mereka?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Mending sahabatmu threesome dengan pasanganmu dan salah satu orang tuamu atau dia menipu lewat perusahaan yang kalian bangun bersama sampai kamu jatuh miskin?",
+      "propuesta": "Mending sahabatmu seks bertiga dengan pasanganmu dan salah satu orang tuamu atau dia menipu lewat perusahaan yang kalian bangun bersama sampai kamu jatuh miskin?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Mending bos baru adalah mantan yang membencimu atau orang yang pernah kamu bully di sekolah dan sekarang juga membencimu?",
+      "propuesta": "Mending bos baru adalah mantan yang membencimu atau orang yang pernah kamu rundung di sekolah dan sekarang juga membencimu?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Apakah Anda lebih suka bayangan Anda sendiri yang mencoba membunuh Anda tiga kali sehari, atau menderita torsi testis sendiri?",
+      "propuesta": "Mending bayanganmu sendiri mencoba membunuhmu tiga kali sehari atau salah satu buah zakarmu terpuntir?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Mending satu anggota keluarga pasangan membencimu setengah mati atau sangat tertarik secara seksual dan terang-terangan menunjukkannya?",
+      "propuesta": "Mending salah satu mertuamu membencimu setengah mati atau sangat tertarik secara seksual padamu dan terang-terangan menunjukkannya?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Mending dipenjara 6 bulan atau seks dengan satpam berjenis kelamin sama dan boleh pulang hari itu juga?",
+      "propuesta": "Mending dipenjara 6 bulan atau membiarkan satpam yang berjenis kelamin sama denganmu berhubungan seks denganmu dan boleh pulang hari itu juga?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Mending tiba-tiba di-cancel seluruh internet padahal nggak salah atau nggak pernah menerima oral lagi?",
+      "propuesta": "Mending tiba-tiba dikucilkan semua orang di internet padahal nggak salah atau nggak pernah menerima seks oral lagi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Mending jadi pelayan jutawan baik hati atau pasangan orang superbrengsek?",
+      "propuesta": "Mending jadi budak jutawan baik hati atau pasangan orang superbrengsek?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Mending bisa menghilang atau terbang?",
+      "propuesta": "Mending bisa jadi tak terlihat atau bisa terbang?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Mending jadi supositoria atau sikat toilet?",
+      "propuesta": "Mending jadi obat yang dimasukkan lewat anus atau sikat toilet?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Mending tato di penis atau tato nama mantan?",
+      "propuesta": "Mending menato gambar penis di badanmu atau menato nama mantan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Harus berkomunikasi secara eksklusif melalui peribahasa yang diciptakan atau semua percakapan Anda berakhir dengan moral yang tidak masuk akal?",
+      "propuesta": "Mending cuma bisa berkomunikasi pakai peribahasa karangan sendiri atau setiap percakapan harus diakhiri dengan pesan moral yang nggak masuk akal?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Harus tidur dengan bantal yang selalu hangat atau mandi dengan pancuran yang menghina Anda saat sedang bersabun?",
+      "propuesta": "Mending harus tidur dengan bantal yang selalu panas atau mandi dengan pancuran yang menghina kamu saat sedang mandi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Harus mengenakan kostum dinosaurus untuk setiap wawancara kerja atau muncul di setiap pernikahan dengan berpakaian seperti badut?",
+      "propuesta": "Mending pakai kostum dinosaurus setiap wawancara kerja atau berpakaian seperti badut setiap datang ke pernikahan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Mending ada kumbang raksasa terus mengorbit kamu seperti bulan atau setiap mau keluar rumah harus mengambil kunci dari anus kuda?",
+      "propuesta": "Mending ada lebah besar terus mengelilingimu kayak bulan atau setiap mau keluar rumah harus mengambil kunci dari anus kuda?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Mending foreplay parah sama teman atau foreplay hebat sama kakek-nenek?",
+      "propuesta": "Mending bercumbu sebelum seks dengan payah sama teman atau sangat nikmat sama kakek-nenek?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Mending nonton orang seks atau membiarkan orang nonton kamu?",
+      "propuesta": "Mending nonton orang seks atau membiarkan orang nonton kamu saat seks?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "Kamu menumpahkan secangkir minuman mendidih. Mending kena laptop baru atau alat kelamin?",
+      "propuesta": "Kamu menumpahkan secangkir teh mendidih. Mending kena laptop baru atau alat kelamin?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Siapa yang paling sering kamu stalk online?",
+      "propuesta": "Siapa yang paling sering kamu kepoin diam-diam di media sosial?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Pernah threesome? Kalau belum, minum. Siapa tahu ini membantu",
+      "propuesta": "Pernah seks bertiga? Kalau belum, minum. Siapa tahu ini membantumu mengalaminya"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Pernah hook up dengan beberapa orang dalam satu malam?",
+      "propuesta": "Pernah bermesraan dengan beberapa orang dalam satu malam?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Sudah hook up dengan berapa orang?",
+      "propuesta": "Sudah bermesraan dengan berapa orang?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Berapa kali Anda paling sering melakukan masturbasi dalam sehari?",
+      "propuesta": "Rekor paling banyak kamu masturbasi berapa kali dalam sehari?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Hal paling buruk yang kamu lakukan waktu kecil apa? Kalau kurang parah, minum!",
+      "propuesta": "Hal paling nakal yang kamu lakukan waktu kecil apa? Kalau kurang parah, minum!"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Cocktail favoritmu apa?",
+      "propuesta": "Koktail favoritmu apa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Guilty pleasure rahasiamu apa?",
+      "propuesta": "Apa kesenangan rahasia yang bikin kamu malu mengakuinya?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Kapan terakhir kali Anda melakukan masturbasi?",
+      "propuesta": "Kapan terakhir kali kamu masturbasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Butuh berapa gelas sampai kamu mau French kiss ----?",
+      "propuesta": "Butuh berapa gelas sampai kamu mau ciuman pakai lidah sama ----?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Ceritakan satu kisah tentang dirimu... bisa jadi benar, bisa jadi bohong. Pemain lain harus menebak. Kalau mayoritas menebak benar, kamu minum!",
+      "propuesta": "Ceritakan satu kisah tentang dirimu... bisa jadi benar, bisa jadi bohong. Pemain lain harus menebak. Kalau mereka menebak benar, kamu minum!"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Grup akan kasih satu pertanyaan. Jawab sepenuhnya dan jujur atau minum 2 teguk",
+      "propuesta": "Grup akan kasih satu pertanyaan. Jawab dengan sejujur-jujurnya atau minum 2 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Mau threesome dengan dua orang di sini?",
+      "propuesta": "Mau seks bertiga dengan dua orang di sini?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Pernah mencium orang dengan gender yang sama?",
+      "propuesta": "Pernah mencium orang yang berjenis kelamin sama denganmu?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Pernah beli sex toy? Apa?",
+      "propuesta": "Pernah beli mainan seks? Apa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Pernah ikut orgy? Kalau belum, mau?",
+      "propuesta": "Pernah ikut pesta seks? Kalau belum, mau?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Pernah kencan dengan orang yang dikenal online?",
+      "propuesta": "Pernah kencan dengan orang yang dikenal lewat internet?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Pernah phone sex? Kalau iya, ceritakan. Kalau nggak, minum!",
+      "propuesta": "Pernah melakukan seks lewat telepon? Kalau iya, ceritakan. Kalau nggak, minum!"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Pernah seks dengan orang dengan gender yang sama?",
+      "propuesta": "Pernah seks dengan orang yang berjenis kelamin sama denganmu?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Hal paling berani yang pernah kamu lakukan di party apa?",
+      "propuesta": "Hal paling berani yang pernah kamu lakukan di pesta apa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Kalau ketemu ibumu di klub atau tempat party, apa yang kamu lakukan?",
+      "propuesta": "Kalau ketemu ibumu di klub malam, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Kalau sehari berubah jadi gender lain, apa yang kamu lakukan?",
+      "propuesta": "Kalau sehari berubah jadi lawan jenis, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Kalau pasangan saudaramu flirting sama kamu, apa yang kamu lakukan?",
+      "propuesta": "Kalau pasangan saudaramu merayu kamu, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Kalau seseorang mengancam membocorkan rahasia terbesarmu kecuali kamu bayar Rp200 juta, kamu bakal ngapain?",
+      "propuesta": "Kalau seseorang mengancam membocorkan rahasia terbesarmu kecuali kamu bayar Rp184 juta, kamu bakal ngapain?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Kalau baru sadar pernah tidur dengan sepupu jauh tanpa tahu hubungan kalian, apa yang kamu lakukan?",
+      "propuesta": "Kalau baru sadar pernah tidur dengan sepupu dua kali tanpa tahu hubungan kalian, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Kalau ditawari Rp100 juta untuk striptease di depan 100 orang, kamu mau? Kalau nggak, berapa?",
+      "propuesta": "Kalau ditawari Rp92 juta untuk menari sambil melepas pakaian di depan 100 orang, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Apa pendapatmu tentang threesome?",
+      "propuesta": "Apa pendapatmu tentang seks bertiga?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Kalau boleh punya satu superpower, kamu pilih apa?",
+      "propuesta": "Kalau boleh punya satu kekuatan super, kamu pilih apa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Siapa yang paling pintar, paling hot, dan paling lucu di grup?",
+      "propuesta": "Siapa yang paling pintar, paling seksi, dan paling lucu di grup?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Kalau dikasih uang yang bisa mengubah hidupmu, kamu mau putus dengan pasangan?",
+      "propuesta": "Kalau dikasih Rp18,4 miliar, kamu mau putus dengan pasangan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Kalau harus kencan dengan satu pemain, pilih siapa?",
+      "propuesta": "Kalau punya kesempatan kencan dengan satu pemain, pilih siapa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Kalau anakmu boleh diberi nama apa saja di dunia, pilih nama apa?",
+      "propuesta": "Kalau harus menamai anakmu dengan nama sebuah tempat di dunia, pilih tempat apa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Kalau setiap orang yang pernah kamu hook up menghasilkan uang seharga satu minuman, sekarang kamu bisa beli apa?",
+      "propuesta": "Kalau dapat Rp18.000 untuk setiap orang yang pernah bermesraan denganmu, sekarang kamu bisa beli apa?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Kalau dibayar Rp6 juta, kamu mau makan kecoa? Kalau nggak, berapa harga minimummu?",
+      "propuesta": "Kalau dibayar Rp5,5 juta, kamu mau makan kecoa? Kalau nggak, berapa harga minimummu?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Kalau dibayar Rp1 miliar, kamu mau menato wajah ---- di tubuhmu?",
+      "propuesta": "Kalau dibayar Rp920 juta, kamu mau menato wajah ---- di tubuhmu?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Kalau dibayar Rp10 juta, kamu mau menelan sperma orang asing? Kalau nggak, berapa harga minimummu?",
+      "propuesta": "Kalau dibayar Rp9,2 juta, kamu mau menelan sperma orang asing? Kalau nggak, berapa harga minimummu?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Mau seks dengan orang dengan gender yang sama?",
+      "propuesta": "Mau seks dengan orang yang berjenis kelamin sama denganmu?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Kalian pergi party bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa tidur dengan tuan rumah?",
+      "propuesta": "Kalian pergi ke pesta bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa berhubungan seks dengan tuan rumah?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
