@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -2468,12 +2468,264 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 88,
       "original": "અહીં કોઈ વિશે ઇરોટિક સપનું આવ્યો છે?",
       "propuesta": "અહીં હાજર કોઈ વ્યક્તિ વિશે ક્યારેય જાતીય સ્વપ્ન આવ્યું છે જેમાં સ્વપ્નદોષ થયો હોય?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "ક્યારેય કોઈના પગની આંગળીઓ ચૂસ્યા છે?",
+      "propuesta": "ક્યારેય કોઈના પગની આંગળીઓ ચૂસી છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "ઝોમ્બી એપોકેલિપ્સ શરૂ થઈ ગયો: કયા ખેલાડી પાસે ભૂગર્ભ આશ્રય હશે, કોણ પહેલો મરશે અને કોણ ઝોમ્બી સાથે સેક્સ કરશે?",
+      "propuesta": "ઝોમ્બીઓએ હુમલો કર્યો છે: કયા ખેલાડી પાસે ભૂગર્ભ આશ્રય હશે, કોણ પહેલું મરશે અને કોણ ઝોમ્બી સાથે સેક્સ કરશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "જો પાર્ટનર તારા બેસ્ટ ફ્રેન્ડ સાથે દગો કરે તો માફ કરશે?",
+      "propuesta": "તારો સાથી તારા સૌથી નજીકના મિત્ર સાથે દગો કરે તો એને માફ કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "કેટલા રકમ માટે કોઈ સંપૂર્ણ અજાણ્યોને મારી નાખશે?",
+      "propuesta": "કેટલી રકમ માટે તું કોઈ સાવ અજાણી વ્યક્તિને મારી નાખીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "કેટલા પૈસા માટે ભમર શેવ કરશે?",
+      "propuesta": "કેટલા પૈસા માટે તું પોતાની ભમર મૂંડાવી નાખીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "કઈ સેક્સ્યુઅલ ક્રિયા ક્યારેય ટ્રાય નહીં કરે?",
+      "propuesta": "એવી કઈ જાતીય ક્રિયા છે જે તું ક્યારેય અજમાવશે નહીં?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "પોર્ન સ્ટાર બને તો સ્ટેજ નામ શું રાખશે?",
+      "propuesta": "જો તું અશ્લીલ ફિલ્મોનો કલાકાર બને તો પોતાનું ઉપનામ શું રાખશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "પહેલી કિસ કઈ ઉંમરે થઈ હતી?",
+      "propuesta": "પહેલું ચુંબન કર્યું ત્યારે તારી ઉંમર કેટલી હતી?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "બેડમાં કરવા માટે તારી પાસે માંગવામાં આવેલી સૌથી અજીબ વસ્તુ શું હતી?",
+      "propuesta": "સેક્સ દરમિયાન તારી પાસે કરવાની માંગ કરવામાં આવી હોય એવી સૌથી વિચિત્ર બાબત કઈ હતી?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "માની પલંગની બાજુનું ટેબલ પર વાઇબ્રેટર મળે તો શું કરશે?",
+      "propuesta": "માની પથારી પાસેના ટેબલમાં વાઇબ્રેટર મળે તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "ભૂલથી નગ્ન ફોટો ક્લાસ કે કામ ગ્રુપમાં મોકલી દે અને ડિલીટ ન કરી શકે તો શું કરશે?",
+      "propuesta": "ભૂલથી પોતાનો નગ્ન ફોટો વર્ગના કે કામના જૂથમાં મોકલી દે અને એ કાઢી ન શકે તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "એક દિવસ માટે બીજા જેન્ડરનો બની જાય તો શું કરશે?",
+      "propuesta": "એક દિવસ માટે વિપરીત લિંગની વ્યક્તિ બની જાય તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "ભાઈ કે બહેનનો પાર્ટનર તારી પર લાઇન મારવા લાગે તો શું કરશે?",
+      "propuesta": "જો તારા ભાઈ કે બહેનનો સાથી તને પટાવવાનો પ્રયત્ન કરે તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "કોઈ તારો સૌથી મોટો રહસ્ય ખોલવાની ધમકી આપી ₹10 લાખ માંગે તો શું કરશે?",
+      "propuesta": "કોઈ તારું સૌથી મોટું રહસ્ય ખોલવાની ધમકી આપીને ₹10 લાખ માંગે તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "બહુ દૂર સપનું જૉબ મળે અને તેના માટે બધું છોડવું પડે તો શું કરશે?",
+      "propuesta": "દૂર ક્યાંક સપનાની નોકરી મળે અને એના માટે બધું છોડવું પડે તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 લોકો સામે સ્ટ્રિપ કરવા ₹5 લાખ મળે તો શું કરશે?",
+      "propuesta": "100 લોકો સામે કામુક રીતે કપડાં ઉતારવા માટે ₹5 લાખ મળે તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "બેસ્ટ ફ્રેન્ડ કહે કે તે તારા પ્રેમમાં છે તો શું કરશે?",
+      "propuesta": "સૌથી નજીકનો મિત્ર કહે કે એ તારા પ્રેમમાં છે તો શું કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "કયા ખેલાડીને થોડી વાર ચુપ કરાવવો ગમે?",
+      "propuesta": "કયા ખેલાડીને થોડી વાર ચૂપ કરવો ગમે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "થ્રીસમ વિશે તારો શું અભિપ્રાય છે?",
+      "propuesta": "ત્રણ જણ સાથેના સેક્સ વિશે તારો શું અભિપ્રાય છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "તારા પ્રમાણે ---- શું પસંદ કરશે: દરેક વાક્ય ગાળથી પૂરો કરવો કે દરેક વાક્ય પછી ડકાર લેવો?",
+      "propuesta": "તારા પ્રમાણે ---- શું પસંદ કરશે: દરેક વાક્ય ગાળથી પૂરું કરવું કે દરેક વાક્ય બોલતી વખતે ડકાર લેવો?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "જે કામ તું કર્યું નથી તેના માટે ધરપકડ થવી, કે જે તું કર્યું તેના માટે મિત્રને જેલ જવા દેવું?",
+      "propuesta": "જે ગુનો તું કર્યો નથી તેના માટે જેલમાં જવું કે તેં કરેલા ગુના માટે મિત્રને જેલમાં જવા દેવો?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "આ ગેમમાં કયો સવાલ આવવાથી સૌથી વધારે ડરે છે?",
+      "propuesta": "આ રમતમાં કયો સવાલ આવવાનો તને સૌથી વધારે ડર છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "બેડમાં શું સાંભળવું ગમે?",
+      "propuesta": "સેક્સ વખતે તને શું સાંભળવું ગમે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "તારા પ્રમાણે અહીં કોનો લિંગ સૌથી મોટો, સૌથી નાનો અને સૌથી બદસૂરત છે?",
+      "propuesta": "તારા પ્રમાણે અહીં કોનું શિશ્ન સૌથી મોટું, સૌથી નાનું અને સૌથી કદરૂપું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "₹10 કરોડ માટે પાર્ટનર સાથે બ્રેકઅપ કરશે?",
+      "propuesta": "₹10 કરોડ માટે તારા સાથી સાથે પ્રેમસંબંધ તોડી નાખીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "કોઈ પણ પ્રાણી પેટ બનાવી શકે તો કયું અને કેમ?",
+      "propuesta": "કોઈ પણ સાચું પ્રાણી પાલતુ તરીકે રાખી શકે તો કયું રાખીશ અને કેમ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "કોઈ પણ સેલિબ્રિટી સાથે સેક્સ કરી શકે તો કોને પસંદ કરશે?",
+      "propuesta": "કોઈ પણ પ્રસિદ્ધ વ્યક્તિ સાથે સેક્સ કરી શકે તો કોને પસંદ કરીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "અહીં કોઈ એક ખેલાડીનું નિપલ ચાટ કરવું પડે તો કોનું?",
+      "propuesta": "અહીં કોઈ એક ખેલાડીના સ્તનની ડીંટડી ચાટવી પડે તો કોની ચાટીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "બાળકને કોઈ પણ નામ આપી શકે તો શું રાખશે?",
+      "propuesta": "બાળકનું નામ દુનિયાની કોઈ જગ્યાના નામ પરથી રાખવું પડે તો કયું રાખીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "દર હૂક-અપ માટે ₹100 મળે તો અત્યારે એ પૈસાથી શું ખરીદી શકે?",
+      "propuesta": "તેં ચુંબન કર્યું હોય એવી દરેક વ્યક્તિ દીઠ ₹100 મળે તો અત્યારે એ પૈસાથી શું ખરીદી શકીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "તારો Guinness World Record હોય તો કઈ બાબતમાં હશે?",
+      "propuesta": "તારો ગિનિસ વિશ્વવિક્રમ હોય તો કઈ બાબતમાં હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "રિસીવિંગ સાઇડમાં એનલ સેક્સ ગમે છે?",
+      "propuesta": "ગુદામૈથુન મેળવવું તને ગમે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "સેક્સ દરમિયાન કોઈએ તારી પર થૂંક કર્યું છે કે તું કોઈ પર કર્યું છે?",
+      "propuesta": "સેક્સ દરમિયાન કોઈએ તારા પર થૂંક્યું છે કે તેં કોઈ પર થૂંક્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "ક્યારેય એક્સની ફોટો જોઈ માસ્ટરબેટ કર્યું છે?",
+      "propuesta": "ક્યારેય ભૂતપૂર્વ પ્રેમીનો ફોટો જોઈને હસ્તમૈથુન કર્યું છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "શાવરમાં પેશાબ કરે છે?",
+      "propuesta": "નાહતી વખતે પેશાબ કરે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "સમાન જેન્ડરના માણસ સાથે સેક્સ કરશે?",
+      "propuesta": "પોતાના જ લિંગની વ્યક્તિ સાથે સેક્સ કરીશ?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
