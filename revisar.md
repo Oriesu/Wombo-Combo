@@ -138,7 +138,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -263,12 +263,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 56,
       "original": "Таксиде да, төшөктө да айтууга боло турган 3 фразаны ата",
       "propuesta": "Яндекс Go таксисинде да, төшөктө да айтууга боло турган 3 фразаны ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "WhatsAppтагы акыркы билдирүүгө жооп бербей коюуга 3 шылтоо айт",
+      "propuesta": "Ватсаптагы акыркы билдирүүгө жооп бербей коюуга 3 шылтоо айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "100 км тыгын жаратуунун 3 жолун ата",
+      "propuesta": "Бишкектин чоң жолдорунда 100 км тыгын жаратуунун 3 жолун ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Эксиңе эсте каларлык из калтыруунун 3 жолун ата",
+      "propuesta": "Мурунку сүйүктүүңө из калтыруунун 3 жолун ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Кечээ түнкү лигиңди үйүңдөн кетирүүнүн 3 жолун ата",
+      "propuesta": "Кечээ түнү таанышкан адамыңды үйүңдөн кетирүүнүн 3 жолун ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Вирус болуп кетүүнүн 3 жолун ата",
+      "propuesta": "Интернетте вирустай тарап, таанымал болуп кетүүнүн 3 жолун ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Анын өтө терең экенин түшүнүүнүн 3 жолун ата",
+      "propuesta": "Мүчөсүн түбүнө чейин киргизгенин түшүнүүнүн 3 жолун ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Бармен айтчу 3 классикалык фразаны ата",
+      "propuesta": "Кыз-жигиттер менен таанышканды жакшы көргөн адамдын 3 типтүү сөзүн ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«Бүгүн баары бизден!» дегендей эле кубанткан 3 фразаны ата",
+      "propuesta": "«Баары төлөнүп бүткөн!» дегендей эле кубанткан 3 фразаны ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Жумуш маегинде да, секс-той презентациясында да жарай турган 3 фразаны ата",
+      "propuesta": "Жумуш маегинде да, секс оюнчуктарынын презентациясында да жарай турган 3 фразаны ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Дейтиңе эсепти төлөтүп койгон 3 учурду ата",
+      "propuesta": "Жолугушууга келген адамыңа эсепти төлөтүп койгон 3 учурду ата"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
