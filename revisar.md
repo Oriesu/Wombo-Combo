@@ -126,6 +126,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1978,12 +1984,264 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "تیمی که اعضای آن بیشترین ساعت و حلقه را در کل داشته باشند برنده می شود",
       "propuesta": "تیمی که اعضاش در مجموع ساعت مچی و انگشتر بیشتری دارن می‌بره."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "هیچ‌وقت کارم به کلانتری نکشیده",
+      "propuesta": "هیچ‌وقت کارم به حوزهٔ پولیس نکشیده است"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "هیچ‌وقت توی کوه کمپ نزدم",
+      "propuesta": "هیچ‌وقت توی کوه چادر نزدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "هیچ‌وقت پارتنرم رو موقع سکس نبستم",
+      "propuesta": "هیچ‌وقت دست‌وپای شریکم رو موقع سکس نبستم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "هیچ‌وقت شات آتیشی نخوردم",
+      "propuesta": "هیچ‌وقت یک پیالهٔ کوچک مشروب شعله‌ور ننوشیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "هیچ‌وقت وسط بحث فقط برای ثابت کردن اینکه حق با منه چیزی رو گوگل نکردم.",
+      "propuesta": "هیچ‌وقت وسط بحث فقط برای ثابت کردن اینکه حق با منه چیزی رو توی اینترنت جست‌وجو نکردم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "هیچ‌وقت توی اینترنت سرچ نکردم چطور مخ بزنم",
+      "propuesta": "هیچ‌وقت توی اینترنت دنبال راه‌های مخ زدن نگشتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "هیچ‌وقت قبل از تموم کردن یه سریال پایانش رو سرچ نکردم.",
+      "propuesta": "هیچ‌وقت قبل از تموم کردن یه سریال دنبال آخرش توی اینترنت نگشتم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "هیچ‌وقت توی اینترنت سرچ نکردم چطور سکس دهانی رو بهتر انجام بدم",
+      "propuesta": "هیچ‌وقت توی اینترنت دنبال راهی برای بهتر انجام دادن سکس دهانی نگشتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "هیچ‌وقت اسم خودم رو گوگل نکردم",
+      "propuesta": "هیچ‌وقت اسم خودم رو توی اینترنت جست‌وجو نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "هیچ‌وقت به‌خاطر گرفتگی عضله وسط سکس پوزیشن عوض نکردم",
+      "propuesta": "هیچ‌وقت به‌خاطر گرفتگی عضله وسط سکس حالت بدن عوض نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "هیچ‌وقت برنامه با دوستام رو برای سکس با یکی کنسل نکردم",
+      "propuesta": "هیچ‌وقت قرارم با دوستام رو برای سکس با یکی به هم نزدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "هیچ‌وقت آهنگ‌های One Direction رو نخوندم",
+      "propuesta": "هیچ‌وقت آهنگ‌های وان دایرکشن رو نخوندم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "هیچ‌وقت خرابکاری و وندالیسم نکردم",
+      "propuesta": "هیچ‌وقت عمداً اموال مردم یا اموال عمومی را تخریب نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "هیچ‌وقت کلکسیون استیکر یا کارت رو کامل نکردم",
+      "propuesta": "هیچ‌وقت مجموعهٔ برچسب یا کارت‌هام رو کامل نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "هیچ‌وقت از سکس‌شاپ چیزی نخریدم",
+      "propuesta": "هیچ‌وقت از فروشگاه وسایل جنسی چیزی نخریدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "هیچ‌وقت با یه استریپر از نزدیک آشنا نشدم",
+      "propuesta": "هیچ‌وقت با کسی که شغلش رقص برهنه است از نزدیک آشنا نشدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "هیچ‌وقت توی امتحان تقلب نکردم و بازم از کسی که از روش تقلب می‌کردم نمرهٔ کمتری نگرفتم.",
+      "propuesta": "هیچ‌وقت پیش نیومده توی امتحان از کسی تقلب کنم و آخرش نمره‌ام از اون کمتر بشه."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "هیچ‌وقت سلیقهٔ موسیقی کسی رو مسخره نکردم وقتی پلی‌لیست خودم پر از آشغال واقعی بوده.",
+      "propuesta": "هیچ‌وقت سلیقهٔ موسیقی کسی رو مسخره نکردم درحالی‌که فهرست آهنگ‌های خودم پر از آهنگ‌های افتضاح بوده."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "هیچ‌وقت از غیبت کردن ایراد نگرفتم و بعد همهٔ جزئیاتش رو نپرسیدم.",
+      "propuesta": "هیچ‌وقت پیش نیومده از غیبت کردن بد بگم و بعد همهٔ جزئیاتش رو بپرسم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "هیچ‌وقت برای اینکه به یه آشنا برنخورم از خیابون رد نشدم و مسیرم رو عوض نکردم.",
+      "propuesta": "هیچ‌وقت برای اینکه به یه آشنا برنخورم از عرض خیابون رد نشدم و مسیرم رو عوض نکردم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "هیچ‌وقت موقع استاک کردن یکی، عکس قدیمی‌ش رو لایک نکردم",
+      "propuesta": "هیچ‌وقت موقع سرک کشیدن توی صفحهٔ یکی، عکس قدیمیش رو پسند نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "هیچ‌وقت ریم‌جاب انجام ندادم",
+      "propuesta": "هیچ‌وقت مقعد کسی را نلیسیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "هیچ‌وقت فقط برای اینکه دو یورو پول پارک ندم چند دور دنبال جای پارک نچرخیدم.",
+      "propuesta": "هیچ‌وقت فقط برای اینکه معادل ۲ دلار پول پارک ندم چند دور دنبال جای پارک رایگان نچرخیدم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "هیچ‌وقت کمتر از دو یورو بدهکار نبودم و ته دلم امیدوار نبوده‌ام طرف یادش بره.",
+      "propuesta": "هیچ‌وقت کمتر از معادل ۲ دلار به کسی بدهکار نبودم و ته دلم امیدوار نبودم یادش بره."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "هیچ‌وقت کسی رو از نظر جنسی تشنه نگه نداشتم",
+      "propuesta": "هیچ‌وقت کسی رو مشتاق ادامهٔ رابطه نگه نداشتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "هیچ‌وقت یه اپ رو دانلود نکردم، یه بار بازش کنم و دیگه هیچ‌وقت سمتش نرم.",
+      "propuesta": "هیچ‌وقت یه برنامه رو نصب نکردم که فقط یه بار بازش کنم و دیگه سراغش نرم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "هیچ‌وقت با اینکه خوب می‌دونستم دروغه نگفتم «یکی دیگه و بعد می‌ریم».",
+      "propuesta": "هیچ‌وقت با اینکه خوب می‌دونستم دروغه نگفتم «فقط یه لیوان دیگه و بعد می‌ریم»."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "هیچ‌وقت زیادی از درامی که هیچ ربطی به من نداشته لذت نبردم.",
+      "propuesta": "هیچ‌وقت بیش از حد از دعوا و جنجالی که هیچ ربطی به من نداشت لذت نبردم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "هیچ‌وقت دلم برای سکسی که با اکس داشتم تنگ نشده",
+      "propuesta": "هیچ‌وقت دلم برای رابطهٔ جنسی با یار سابقم تنگ نشده است"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "هیچ‌وقت سکس‌توی یه نفر دیگه رو پیدا نکردم",
+      "propuesta": "هیچ‌وقت اسباب‌بازی جنسی یه نفر دیگه رو پیدا نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "هیچ‌وقت وارد یه اتاق نشدم و کامل یادم نره برای چی اومده بودم.",
+      "propuesta": "هیچ‌وقت پیش نیومده وارد یه اتاق بشم و کلاً یادم بره برای چی اومدم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "هیچ‌وقت مست به اکسم پیام ندادم",
+      "propuesta": "هیچ‌وقت مست به یار سابقم پیام ندادم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "هیچ‌وقت وانمود نکردم کاری رو انجام دادم که واقعاً انجام نداده بودم",
+      "propuesta": "هیچ‌وقت پُز کاری رو ندادم که واقعاً انجام نداده بودم"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "هیچ‌وقت الکی مشکل فنی نساختم برای توجیه کاری که اصلاً انجام نداده بودم.",
+      "propuesta": "هیچ‌وقت برای توجیه کاری که اصلاً انجام نداده بودم بهانهٔ مشکل فنی نیاوردم."
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "هیچ‌وقت وانمود نکردم پارتنر کسی‌ام",
+      "propuesta": "هیچ‌وقت وانمود نکردم یار عاطفی کسی‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "هیچ‌وقت ارگاسم الکی نکردم",
+      "propuesta": "هیچ‌وقت وانمود نکرده‌ام که به اوج لذت جنسی رسیده‌ام"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    180
   ]
 }
 <!-- AUDIT-END -->
