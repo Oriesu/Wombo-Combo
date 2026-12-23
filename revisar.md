@@ -188,6 +188,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -8094,11 +8100,697 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 31,
       "original": "ನೀನು ಮತ್ತು ನಿನ್ನ ಎದುರು ಕುಳಿತಿರುವ ಆಟಗಾರರು ಒಬ್ಬರ ಚಾಲೆಂಜ್‌ನ್ನೊಬ್ಬರು ಕೂಡ ಮಾಡಬೇಕು",
       "propuesta": "ನೀನು ಮತ್ತು ಎದುರಿಗೆ ಕುಳಿತಿರುವ ಆಟಗಾರ ಇಬ್ಬರಿಗೂ ಬರುವ ಚಾಲೆಂಜ್‌ಗಳನ್ನು ಇಬ್ಬರೂ ಮಾಡಬೇಕು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "ಎಲ್ಲರಿಗೂ ಲಿರಿಕ್ಸ್ ಗೊತ್ತಿರುವ 3 ಕೆಟ್ಟ ಹಾಡುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಎಲ್ಲರಿಗೂ ಸಾಹಿತ್ಯ ಬಾಯಿಪಾಠವಾಗಿರುವ 3 ಕೆಟ್ಟ ಹಾಡುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "ಸಾಮಾಜಿಕ ಜಾಲತಾಣದಲ್ಲಿ ಉಚಿತ iPhone ಕೊಡುವುದಾಗಿ ಹೇಳುವ ನಕಲಿ ಜಾಹೀರಾತಿಗಿಂತಲೂ ನಂಬಲಾಗದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "Instagramನಲ್ಲಿ ಮೊಬೈಲ್ ಗೆಲ್ಲಬಹುದು ಎನ್ನುವ ನಕಲಿ ಗಿವ್‌ಅವೇಗಳಿಗಿಂತಲೂ ಸುಳ್ಳಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "ಕ್ಯಾಶುವಲ್ ಸೀನ್ ಇರುವ ವ್ಯಕ್ತಿಗೆ ಕೊಡಬಹುದಾದ 3 ಗಿಫ್ಟ್‌ಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನೀನು ಫ್ಲರ್ಟ್ ಮಾಡುತ್ತಿರುವ ವ್ಯಕ್ತಿಗೆ ಕೊಡಬಹುದಾದ 3 ಉಡುಗೊರೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "ಫೇಶಿಯಲ್ ಮಾಡುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಮುಖದ ಮೇಲೆ ವೀರ್ಯ ಬೀಳಿಸುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳು ಬಗ್ಗೆ ಲೈವ್ ಸ್ಟ್ರೀಮ್ ಮಾಡುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳ ಬಗ್ಗೆ ಲೈವ್ ಸ್ಟ್ರೀಮ್ ಮಾಡುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "ಮೈಕ್ರೋಪೀನಿಸ್‌ಗೆ ಕಾಂಪೆನ್ಸೇಟ್ ಮಾಡಲು ಮಾಡಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಚಿಕ್ಕ ಶಿಶ್ನವಿರುವುದನ್ನು ಸರಿದೂಗಿಸಲು ಮಾಡಬಹುದಾದ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "ಟ್ಯಾಕ್ಸಿಯಲ್ಲೂ ಹಾಸಿಗೆಯಲ್ಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "Uberನಲ್ಲೂ ಹಾಸಿಗೆಯಲ್ಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "ಕೊನೆಯ ಮೆಸೇಜ್‌ಗೆ ಉತ್ತರಿಸದಿರಲು 3 ನೆಪಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಕೊನೆಯ WhatsApp ಮೆಸೇಜ್‌ಗೆ ಉತ್ತರಿಸದಿರಲು 3 ನೆಪಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "«ತುಂಬಾ ಜೋರಾಗಿ ಮಲಬದ್ಧತೆ ಬಂದಿದೆ» ಅನ್ನುವುದನ್ನು ಹೇಳುವ 3 ಬೇರೆ ರೀತಿಗಳನ್ನು ಹೇಳು",
+      "propuesta": "«ಈಗಲೇ ಕಕ್ಕಸ್ಸಿಗೆ ಹೋಗಬೇಕು» ಅನ್ನುವುದನ್ನು ಹೇಳುವ 3 ಬೇರೆ ರೀತಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "ಅಪಘಾತದಂತೆ ತೋರಿಸುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಪಘಾತವಾದಂತೆ ನಟಿಸುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "ಕ್ಲಬ್ ಒಳಗೆ ಮದ್ಯ ಕಳ್ಳಸಾಗಣೆ ಮಾಡುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನೈಟ್‌ಕ್ಲಬ್ ಒಳಗೆ ಕದ್ದು ಮದ್ಯ ತೆಗೆದುಕೊಂಡು ಹೋಗುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "ಬಿಯರ್ ಸುರಿಸುವ ಬಾರ್ಟೆಂಡರ್ ಹೇಳುವ 3 ಟಿಪಿಕಲ್ ಲೈನ್‌ಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಎಲ್ಲರ ಮೇಲೂ ಲೈನ್ ಹೊಡೆಯುವ ವ್ಯಕ್ತಿ ಹೇಳುವ 3 ಟಿಪಿಕಲ್ ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«ಇದು ಮನೆಯ ಕಡೆಯಿಂದ» ಎನ್ನುವುದಷ್ಟು ಖುಷಿ ಕೊಡುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "«ಎಲ್ಲದಕ್ಕೂ ದುಡ್ಡು ಕೊಟ್ಟಾಗಿದೆ» ಎನ್ನುವುದಷ್ಟು ಖುಷಿ ಕೊಡುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "85 ವರ್ಷದ ವ್ಯಕ್ತಿಯೊಂದಿಗೆ ಡೇಟ್‌ಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "85 ವರ್ಷದ ಗಂಡಸಿನೊಂದಿಗೆ ಡೇಟ್‌ಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ಪ್ಲಂಬರ್ನ ಬಟ್ ಕ್ರ್ಯಾಕ್ನಲ್ಲಿ ಸಿಕ್ಕಿಸಬಹುದಾದ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಪ್ಲಂಬರ್ ಬಗ್ಗಿದಾಗ ಪ್ಯಾಂಟ್ ಮೇಲೆ ಕಾಣುವ ಕುಂಡಿಯ ಸೀಳಿನಲ್ಲಿ ಸಿಕ್ಕಿಸಬಹುದಾದ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "ನೀನು ಫಸ್ಟ್ ಬರಬಹುದಾದ 3 ಸರ್ವೈವಲ್ ಚಾಲೆಂಜ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ನೀನು ಫಸ್ಟ್ ಬರಬಹುದಾದ 3 ಸರ್ವೈವಲ್ ಚಾಲೆಂಜ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ಮುಂದಿನ ಡೇಟಿಂಗ್ ಆ್ಯಪ್‌ನ ಭೇಟಿಗೆ ಬೆಣ್ಣೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಮುಂದಿನ Tinder ಡೇಟ್‌ಗೆ ಬೆಣ್ಣೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "ನಿನ್ನ ಸ್ಟೋರಿಗಳು ಅನ್ನು ಯಾರಿಂದಾದರೂ ಹೈಡ್ ಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ Instagram ಸ್ಟೋರಿಗಳನ್ನು ಯಾರಿಂದಾದರೂ ಹೈಡ್ ಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "ರಸ್ತೆ ದಾಟಿ ಮತ್ತೊಂದು ಬದಿಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನದೇ ಲಿಂಗದ ವ್ಯಕ್ತಿಯ ಜೊತೆ ಡೇಟ್‌ಗೆ ಹೋಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "ಚೀಟಿಂಗ್ ಮಾಡುತ್ತಾ ಸಿಕ್ಕಿಬಿದ್ದರೆ ಕೊಡುವ 3 ರಿಯಾಕ್ಷನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಚೀಟಿಂಗ್ ಮಾಡುತ್ತಾ ಸಿಕ್ಕಿಬಿದ್ದರೆ ಕೊಡುವ 3 ರಿಯಾಕ್ಷನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "ಹೊಸ ವ್ಯಕ್ತಿಯಲ್ಲಿ ಕಾಣಬಹುದಾದ 3 ಕೆಂಪು ಧ್ವಜಗಳು ಹೇಳು",
+      "propuesta": "ಹೊಸ ವ್ಯಕ್ತಿಯನ್ನು ಪರಿಚಯ ಮಾಡಿಕೊಳ್ಳುವಾಗ ಕಾಣಬಹುದಾದ 3 ರೆಡ್ ಫ್ಲ್ಯಾಗ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "ಬಾಧ್ಯತೆಯಿಲ್ಲದ ಆಪ್ತ ಸಂಬಂಧ ಸಂಬಂಧಕ್ಕೆ 3 ಮೂಲಭೂತ ನಿಯಮಗಳು ಹೇಳು",
+      "propuesta": "ಫ್ರೆಂಡ್ಸ್ ವಿತ್ ಬೆನಿಫಿಟ್ಸ್ ಸಂಬಂಧ ಚೆನ್ನಾಗಿ ನಡೆಯಲು 3 ಮೂಲಭೂತ ನಿಯಮಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "ಫಲಿತಾಂಶ ನೆಗಟಿವ್ ಬರಬೇಕಾದ 3 ಟೆಸ್ಟ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಫಲಿತಾಂಶ ನೆಗಟಿವ್ ಬರಬೇಕಾದ 3 ಟೆಸ್ಟ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "ನಿನ್ನನ್ನು ಉತ್ತೇಜಿಸುವ 3 ಶಿಕ್ಷೆಗಳು ಹೇಳು",
+      "propuesta": "ನಿನ್ನನ್ನು ಕಾಮೋದ್ರೇಕಗೊಳಿಸುವ 3 ತರಹದ ಶಿಕ್ಷೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "ಬಿಡೆಟ್‌ನ 3 ಉಪಯೋಗಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಶವರ್ ಹೆಡ್‌ನ 3 ಉಪಯೋಗಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "ಅಪ್ಪನ ಜೊತೆ ವೇಶ್ಯಾಗೃಹಗೆ ಹೋಗುವುದರ 3 ಲಾಭಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಪ್ಪನ ಜೊತೆ ವೇಶ್ಯಾಗೃಹಕ್ಕೆ ಹೋಗುವುದರ 3 ಲಾಭಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Virgin Mary ಅಷ್ಟು ಮುಗ್ಧ ಇರಲಿಕ್ಕಿಲ್ಲ ಎಂಬ 3 ವಾದಗಳನ್ನು ಕೊಡು",
+      "propuesta": "ಕನ್ಯೆ ಮೇರಿ ಅಷ್ಟು ಮುಗ್ಧಳಾಗಿರಲಿಕ್ಕಿಲ್ಲ ಎಂಬ 3 ವಾದಗಳನ್ನು ಕೊಡು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "ಎರಡೂ ವೃಷಣಗಳು ಅನ್ನು ಒಂದೇ ಸಲ ಬಾಯಿಗೆ ತೆಗೆದುಕೊಳ್ಳಲು 3 ಸಲಹೆಗಳು ಕೊಡು",
+      "propuesta": "ಎರಡೂ ವೃಷಣಗಳನ್ನು ಒಂದೇ ಸಲ ಬಾಯಿಗೆ ತೆಗೆದುಕೊಳ್ಳಲು 3 ಸಲಹೆಗಳನ್ನು ಕೊಡು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "ಮಗು ಬಾಗಿಲು ತೆರೆದಾಗ ನೋಡಿದ್ದು ಓರಲ್ ಸೆಕ್ಸ್ ಅಲ್ಲ ಎಂದು ಹೇಳಲು 3 ವಿವರಣೆಗಳು ಕೊಡು",
+      "propuesta": "ಮಗು ಬಾಗಿಲು ತೆರೆದಾಗ ನೋಡಿದ್ದು ಓರಲ್ ಸೆಕ್ಸ್ ಅಲ್ಲ ಎಂದು ನಂಬಿಸಲು 3 ನೆಪಗಳನ್ನು ಕೊಡು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "ಸಂಬಂಧ ಅನ್ನು ಮರೆಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಬಾಯ್‌ಫ್ರೆಂಡ್ ಅಥವಾ ಗರ್ಲ್‌ಫ್ರೆಂಡ್ ಇದ್ದಾರೆ ಅನ್ನೋದನ್ನು ಮರೆಮಾಡಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "ಎರೆಕ್ಷನ್ ಸಮಸ್ಯೆಗೆ 3 ನೆಪಗಳು ಹೇಳು",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಧ್ಯೆ ಎರೆಕ್ಷನ್ ಹೋದರೆ ಕೊಡಬಹುದಾದ 3 ನೆಪಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "ಸ್ನೇಹಿತರ ಕಾಂಡೋಮ್‌ಗಳುಗೆ ರಂಧ್ರ ಹಾಕಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಸ್ನೇಹಿತರ ಕಾಂಡೋಮ್‌ಗಳಿಗೆ ರಂಧ್ರ ಹಾಕಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "ನಿನ್ನ ನ್ಯೂಡ್ ಫೋಟೋಗಳುಗೆ ಆಲ್ಬಮ್ ಮಾಡಿಕೊಳ್ಳಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ನ್ಯೂಡ್ ಫೋಟೋಗಳ ಆಲ್ಬಮ್ ಮಾಡಿಕೊಳ್ಳಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "ತಂದೆ ಮತ್ತು ಮಗ ಇಬ್ಬರ ಜೊತೆಯೂ ಮಲಗಿ ಪವಿತ್ರ ಆತ್ಮ ಜೊತೆ ಮಾತ್ರ ಮಲಗದಿರಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಪ್ಪ ಮತ್ತು ಮಗ ಇಬ್ಬರ ಜೊತೆಯೂ ಮಲಗಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "ಪಾರ್ಟ್ನರ್ ನಿನಗೆ ಸ್ಟ್ರಾಪ್‌ಆನ್ ಗಿಫ್ಟ್ ಕೊಟ್ಟರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಪಾರ್ಟ್ನರ್ ನಿನಗೆ ಸ್ಟ್ರಾಪ್‌ಆನ್ ಗಿಫ್ಟ್ ಕೊಟ್ಟರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "ಶ್ರೀಮಂತರ 3 ಹವ್ಯಾಸಗಳು ಹೇಳು",
+      "propuesta": "ಶ್ರೀಮಂತರ 3 ಹವ್ಯಾಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "ಸಿಂಗಲ್ ವ್ಯಕ್ತಿಗೆ ಅಗತ್ಯವಾದ 3 ಆಪ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಸಿಂಗಲ್ ವ್ಯಕ್ತಿಗೆ ಅಗತ್ಯವಾದ 3 ಆಪ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "ಪೋರ್ನ್ ಕೆಳಗೆ ಬರೆಯಬಹುದಾದ 3 ಕಾಮೆಂಟ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್ ವಿಡಿಯೋದ ಕೆಳಗೆ ಬರೆಯಬಹುದಾದ 3 ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "ರಿಯಾಲಿಟಿ ಶೋ ಸ್ಪರ್ಧಿಗಳುರ ದೇಹಗಳುಗಿಂತಲೂ ಹೆಚ್ಚು ನಿಜವಾದ ಆಗಿರುವ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ರಿಯಾಲಿಟಿ ಶೋ ಸ್ಪರ್ಧಿಗಳ ನಕಲಿ ಸ್ತನಗಳಿಗಿಂತಲೂ ಹೆಚ್ಚು ಅಸಲಿಯಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "ಉತ್ತೇಜನೆಗೊಂಡಾಗ ಮಾಡುವ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಕಾಮೋದ್ರೇಕ ಆದಾಗ ಮಾಡುವ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "ನಿನ್ನ ಅತ್ತೆ-ಮಾವ ಅಥವಾ ಮದುವೆಯ ಮನೆಯವರಿಗೆ ಎಂದಿಗೂ ಹೇಳದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಅತ್ತೆಗೆ ಯಾವತ್ತೂ ಹೇಳದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "ಅಂತ್ಯಕ್ರಿಯೆನಲ್ಲಿ ಮಾಡಬಾರದ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಅಂತ್ಯಕ್ರಿಯೆಯಲ್ಲಿ ಮಾಡಬಾರದ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "ನಿನ್ನ ಅಜ್ಜಿ/ಅಜ್ಜ ಹೇಳುತ್ತಲೇ ಇರುವ 3 ಲೈನ್‌ಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಅಜ್ಜಿ ಯಾವಾಗಲೂ ಹೇಳುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "ಹದಿಹರೆಯನಲ್ಲಿ ನೀನು ಮಾಡಿದ 3 ಮೂರ್ಖತನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಹದಿಹರೆಯದಲ್ಲಿ ನೀನು ಮಾಡಿದ 3 ಮೂರ್ಖತನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "ನಿನ್ನ ಬೆಸ್ಟ್ ಫ್ರೆಂಡ್ ಜೊತೆ ಮಲಗಬೇಕು ಅನ್ನುವುದನ್ನು ಸುಳಿವು ಕೊಡುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಬೆಸ್ಟ್ ಫ್ರೆಂಡ್ ಜೊತೆ ಮಲಗಬೇಕು ಅನ್ನುವುದಕ್ಕೆ ಸುಳಿವು ಕೊಡುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "ನಿನ್ನ ಬಟ್ ಅನ್ನು ಬಿಗಿಯಾಗಿ ಹಿಡಿಯುವ 3 ಕ್ಷಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನೀನು ಕುಂಡಿಯನ್ನು ಬಿಗಿಯಾಗಿ ಹಿಂಡುವ 3 ಸಂದರ್ಭಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "ಶ್ರೀಮಂತ ಪಾರ್ಟಿ ಹುಡುಗಿಗೆ ಇರುವ 3 ರೂಢಿಯಾದ ಹೆಸರುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಓವರ್ ಸ್ಟೈಲ್ ತೋರಿಸುವ ಹುಡುಗ ಅಥವಾ ಹುಡುಗಿಗೆ ಸರಿಹೋಗುವ 3 ಹೆಸರುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "ಲೈಂಗಿಕ ತಜ್ಞಗೆ ಕೇಳಬಹುದಾದ 3 ಪ್ರಶ್ನೆಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲೈಂಗಿಕ ತಜ್ಞರಿಗೆ ಕೇಳಬಹುದಾದ 3 ಪ್ರಶ್ನೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "ನಿಂಫೋಮ್ಯಾನಿಯಾಕ್ ಜೊತೆ ಸಂಬಂಧ ಇರುವುದರ 3 ಸಮಸ್ಯೆಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಸೆಕ್ಸ್‌ಗೆ ವ್ಯಸನಿಯಾಗಿರುವ ವ್ಯಕ್ತಿಯ ಜೊತೆ ಡೇಟ್ ಮಾಡುವುದರ 3 ಸಮಸ್ಯೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "ನಿನಗೆ ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳು ಮೂಡಿಸುವ 3 ವೃತ್ತಿಗಳು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳನ್ನು ಮೂಡಿಸುವ 3 ವೃತ್ತಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "ಪೋರ್ನ್ ನಟ/ಆಕ್ಟ್ರೆಸ್ ಆಗಲು 3 ಅವಶ್ಯಕತೆಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್ ನಟ ಅಥವಾ ನಟಿಯಾಗಲು 3 ಅರ್ಹತೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "ಎದುರಿನ ವ್ಯಕ್ತಿ ನಿನ್ನ ಜೊತೆ ಮಲಗಲು ಬಯಸುತ್ತಿದ್ದಾರೆ ಎಂಬ 3 ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ಎದುರಿನ ವ್ಯಕ್ತಿ ನಿನ್ನ ಜೊತೆ ಮಲಗಲು ಬಯಸುತ್ತಿದ್ದಾರೆ ಎಂಬ 3 ಲಕ್ಷಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "ನಿನಗೆ ಇಲ್ಲದೆ ಕೆಲಸ ಆಗದ 3 ಮಾಸಿಕ ಸಬ್‌ಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಇಲ್ಲದೆ ಕೆಲಸ ಆಗದ 3 ಮಾಸಿಕ ಸಬ್‌ಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "ಲಾಂಗ್‌ಡಿಸ್ಟೆನ್ಸ್ ಸಂಬಂಧನ 3 ಲಾಭಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಾಂಗ್‌ಡಿಸ್ಟೆನ್ಸ್ ಸಂಬಂಧದ 3 ಲಾಭಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "ಟ್ರೈ ಮಾಡಲು ಇಷ್ಟಪಡುವ 3 ಸೆಕ್ಸ್ ಭಂಗಿಗಳು ಹೇಳು ಅಥವಾ ಮಾಡಿ ತೋರಿಸು",
+      "propuesta": "ಟ್ರೈ ಮಾಡಲು ಇಷ್ಟಪಡುವ 3 ಸೆಕ್ಸ್ ಭಂಗಿಗಳನ್ನು ಹೇಳು ಅಥವಾ ಮಾಡಿ ತೋರಿಸು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "ಜಾಮ್ ಜಾರ್‌ನಲ್ಲಿ ಲಿಂಗ ಇಟ್ಟುಕೊಂಡಿರುವಾಗ ಸಿಕ್ಕಿಬಿದ್ದರೆ ಕೊಡಬಹುದಾದ 3 ವಿವರಣೆಗಳು ಮಾಡು",
+      "propuesta": "ಜಾಮ್ ಜಾರ್‌ನಲ್ಲಿ ಲಿಂಗ ಇಟ್ಟುಕೊಂಡಿರುವಾಗ ಸಿಕ್ಕಿಬಿದ್ದರೆ ಕೊಡಬಹುದಾದ 3 ನೆಪಗಳನ್ನು ಕಲ್ಪಿಸು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "ಫ್ಲ್ಯಾಟ್‌ಮೇಟ್ ಮೇಲೆ ಮಾಡಬಹುದಾದ 3 ಕ್ರೂರ ತಮಾಷೆಗಳು ಹೇಳು",
+      "propuesta": "ಫ್ಲ್ಯಾಟ್‌ಮೇಟ್ ಮೇಲೆ ಮಾಡಬಹುದಾದ 3 ಕ್ರೂರ ತಮಾಷೆಗಳನ್ನು ಕಲ್ಪಿಸು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "3 ಬೇರೆ ಭಾಷೆಗಳಲ್ಲಿ ಯಾರಿಗಾದರೂ «ಹೋಗಿ ಸಾಯು» ಅನ್ನುವಂತೆ ಬೈದು ಹೇಳು",
+      "propuesta": "3 ಬೇರೆ ಭಾಷೆಗಳಲ್ಲಿ ಯಾರಿಗಾದರೂ 'ತೊಲಗು' ಎಂದು ಕೆಟ್ಟದಾಗಿ ಬೈಯು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "ನಿನಗೆ ಏನೂ ಗೊತ್ತಿಲ್ಲ ಎಂದು ಒಪ್ಪಿಕೊಳ್ಳದೆ ಇದ್ದದ್ದರಿಂದ ನಡೆದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಏನೋ ಒಂದು ಕೆಲಸ ಮಾಡಲು ಬರೋದಿಲ್ಲ ಎಂದು ಒಪ್ಪಿಕೊಳ್ಳದೆ ಇದ್ದದ್ದರಿಂದ ನಡೆದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "ಚಮಚವನ್ನು ತಿನ್ನುವುದಲ್ಲದೆ ಇನ್ನೇನು 3 ಕೆಲಸಕ್ಕೆ ಬಳಸಬಹುದು ಎಂದು ಹೇಳು",
+      "propuesta": "ಊಟ ಮಾಡುವುದನ್ನು ಬಿಟ್ಟು ಚಮಚವನ್ನು ಇನ್ನೇನು 3 ಕೆಲಸಕ್ಕೆ ಬಳಸಬಹುದು ಎಂದು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "ಸ್ಟ್ರಿಂಗ್ ಸಿದ್ಧಾಂತಗಿಂತಲೂ ವಿವರಿಸಲು ಕಷ್ಟವಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಸ್ಟ್ರಿಂಗ್ ಸಿದ್ಧಾಂತಕ್ಕಿಂತಲೂ ವಿವರಿಸಲು ಕಷ್ಟವಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "ಲಿಫ್ಟ್‌ನ ಮುಜುಗರದ ಮೌನಗಿಂತಲೂ ಮುಜುಗರದ ಆಗಿರುವ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಿಫ್ಟ್‌ನ ಮುಜುಗರದ ಮೌನಕ್ಕಿಂತಲೂ ಹೆಚ್ಚು ಮುಜುಗರ ಹುಟ್ಟಿಸುವ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "ಪಬ್ಲಿಕ್ ವೈಫೈಗಿಂತಲೂ ನಿಧಾನ ಆಗಿರುವ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಪಬ್ಲಿಕ್ ವೈಫೈಗಿಂತಲೂ ನಿಧಾನವಾಗಿರುವ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "ದೈನಂದಿನ ಸೋಪ್ ಎಂಡಿಂಗ್ಗಿಂತಲೂ ಊಹಿಸಬಹುದಾದ ಆಗಿರುವ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಟಿವಿ ಸೀರಿಯಲ್‌ನ ಕೊನೆಗಿಂತಲೂ ಸುಲಭವಾಗಿ ಊಹಿಸಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "ಯಾಕೆ ಗೊತ್ತಿಲ್ಲದಿದ್ದರೂ ಹೆಮ್ಮೆಪಡುವ 3 ನಿಷ್ಪ್ರಯೋಜಕ ಕೌಶಲ್ಯಗಳು ಹೇಳು",
+      "propuesta": "ಯಾಕೆ ಗೊತ್ತಿಲ್ಲದಿದ್ದರೂ ಹೆಮ್ಮೆಪಡುವ 3 ನಿಷ್ಪ್ರಯೋಜಕ ಕೌಶಲ್ಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "ಮಾನವಕುಲ ಕೆಳಕ್ಕೆ ಹೋಗುತ್ತಿದೆ ಅನ್ನಿಸುವ 3 ಆವಿಷ್ಕಾರಗಳು ಹೇಳು",
+      "propuesta": "ಮಾನವಕುಲ ಕೆಳಕ್ಕೆ ಹೋಗುತ್ತಿದೆ ಅನ್ನಿಸುವ 3 ಆವಿಷ್ಕಾರಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "ಬ್ರಶ್ ಅನ್ನು ಮುಳುಗಿಸಬಹುದಾದ 3 ಜಾಗಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಈ ಜಗತ್ತಿಗೆ ತುರ್ತಾಗಿ ಬೇಕಿರುವ 3 ಆವಿಷ್ಕಾರಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "ನೀನು ಒದ್ದೆಯಾಗಬಹುದಾದ 3 ಜಾಗಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಲಿಂಗವನ್ನು ಒದ್ದೆ ಮಾಡಬಹುದಾದ 3 ಜಾಗಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "ಬೆಳಗ್ಗೆ 7 ಗಂಟೆಯವರೆಗೆ ತಡೆಯಲಾರದ 3 ಸ್ನೇಹಿತರ ಹೆಸರು ಹೇಳು",
+      "propuesta": "ಬೆಳಗ್ಗೆ 7 ಗಂಟೆಯವರೆಗೆ ಎಚ್ಚರವಾಗಿರಲಾಗದ 3 ಸ್ನೇಹಿತರ ಹೆಸರು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "ಈಗಿನ 3 ಪೋರ್ನ್ ನಟರು/ನಟಿಯರು ಹೆಸರು ಹೇಳು",
+      "propuesta": "ಈಗಿನ 3 ಪೋರ್ನ್ ನಟ ಅಥವಾ ನಟಿಯರ ಹೆಸರು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "ಬೆಳಗ್ಗೆ ಎದ್ದ ಕೂಡಲೇ ಸ್ವಯಂವಾಗಿ ತೆರೆಯುವ 3 ಆಪ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಬೆಳಗ್ಗೆ ಎದ್ದ ಕೂಡಲೇ ನಿನಗೆ ಅರಿವಿಲ್ಲದಂತೆ ತೆರೆಯುವ 3 ಆಪ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "ನಿನ್ನ ಸ್ತನಗಳುಗೆ 3 ಅಡ್ಡಹೆಸರುಗಳು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಸ್ತನಗಳಿಗೆ 3 ಅಡ್ಡಹೆಸರುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "ರಿಯಾಲಿಟಿ ಶೋಗಳುನಿಂದ ಕಲಿಯಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ರಿಯಾಲಿಟಿ ಶೋಗಳಿಂದ ಕಲಿಯಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "ಹಣ ರಿಪ್ಲೇಸ್ ಮಾಡಲಾಗದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಹಣದಿಂದ ಬದಲಾಯಿಸಲಾಗದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "ಪೋಷಕರನ್ನು ಹುಚ್ಚರನ್ನಾಗಿಸಿದ ನಿನ್ನ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಪೋಷಕರಿಗೆ ಕೋಪ ತರಿಸಿದ ನಿನ್ನ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "ಕ್ಲಾಸ್ಲ್ಲೂ ಸೆಕ್ಸ್ ಮಾಡುವಾಗಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಕ್ಲಾಸ್‌ನಲ್ಲೂ ಸೆಕ್ಸ್ ಮಾಡುವಾಗಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "ಟಾಕ್ಸಿಕ್ ಸಂಬಂಧನ 3 ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ನಿನ್ನದು ಟಾಕ್ಸಿಕ್ ಸಂಬಂಧ ಎಂದು ಅನಿಸುವ 3 ಲಕ್ಷಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳು ಹೇಳು",
+      "propuesta": "3 ಸೆಕ್ಸಿ ಕಾಸ್ಟ್ಯೂಮ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "ಲೈಂಗಿಕ ಅರ್ಥ ಇರುವ 3 ಇಮೋಜಿಗಳು ಹೇಳು",
+      "propuesta": "ಲೈಂಗಿಕ ಅರ್ಥವಿರುವ 3 ಇಮೋಜಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "ನಿನ್ನ ಅಜ್ಜಿ/ಅಜ್ಜ ಅರ್ಥಮಾಡಿಕೊಳ್ಳದ 3 ಅಭಿವ್ಯಕ್ತಿಗಳು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ಅಜ್ಜಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "ಬಾಟಲಿ ಆರಂಭದ ಮಾತು ಇಲ್ಲದೆ ಬಿಯರ್ ತೆಗೆಯುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಓಪನರ್ ಇಲ್ಲದೆ ಬಿಯರ್ ಬಾಟಲಿ ತೆಗೆಯುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "ಶಿಕ್ಷಕ ಹೇಳುವ 3 ಟಿಪಿಕಲ್ ಲೈನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಟೀಚರ್ ಯಾವಾಗಲೂ ಹೇಳುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "ಪೋರ್ನ್ನಲ್ಲಿ ಕೇಳಿಬರುವ 3 ಟಿಪಿಕಲ್ ಲೈನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್‌ನಲ್ಲಿ ಆಗಾಗ ಕೇಳಿಬರುವ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "ಲಿಂಗದಷ್ಟು ಸೈಸ್ ಇರುವ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಕೋವಿಡ್-19 ಬರಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "ಲಿಂಗದಷ್ಟು ಸೈಸ್ ಇರುವ ಇನ್ನೂ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಿಂಗದಷ್ಟು ಸೈಸ್ ಇರುವ 3 ವಸ್ತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "ನಿನ್ನ ಲಿಂಗದ ಸೈಸ್ ಅನ್ನು ಹೆಚ್ಚಾಗಿ ಹೇಳುವ 3 ವಿಧಾನಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಿಂಗದ ಸರಾಸರಿ ಗಾತ್ರ ವಿಶ್ವದ ಸರಾಸರಿಗಿಂತ ಹೆಚ್ಚಿರುವ 3 ದೇಶಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "ಪೋರ್ನ್ನಲ್ಲಿ ಆಗಾಗ ಕಾಣಿಸುವ 3 ವೃತ್ತಿಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್ ಸಿನಿಮಾಗಳಲ್ಲಿ ಆಗಾಗ ಕಾಣಿಸುವ 3 ವೃತ್ತಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "ಜನನಾಂಗಗಳು ಮೇಲೆ Caesar ಸಾಸ್ ಹಚ್ಚಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲಿಂಗದ ಮೇಲೆ Caesar ಸಾಸ್ ಹಚ್ಚಲು 3 ಕಾರಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "ಸೆಕ್ಸ್ ನಂತರ ಎದುರಿನವರು ಅವರಿಗೆ ಕ್ಲಮೈಡಿಯಾ ಇದೆ ಎಂದರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಸೆಕ್ಸ್ ನಂತರ ಎದುರಿನವರು ತಮಗೆ ಕ್ಲಮೈಡಿಯಾ ಇದೆ ಎಂದರೆ ಕೊಡಬಹುದಾದ 3 ರಿಯಾಕ್ಷನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "ಅವನ ಲಿಂಗ ಚಿಕ್ಕದು ಎಂಬ 3 ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ಅವನ ಲಿಂಗ ಚಿಕ್ಕದು ಎಂಬ 3 ಲಕ್ಷಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "ಅವನ ಲಿಂಗ ತುಂಬಾ ದೊಡ್ಡದು ಎಂಬ 3 ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ಅವನ ಲಿಂಗ ತುಂಬಾ ದೊಡ್ಡದು ಎಂಬ 3 ಲಕ್ಷಣಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "ಓದಿದರೂ ರಿಪ್ಲೈ ಮಾಡದ 3 ತರದ ಮೆಸೇಜ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಓದಿದರೂ ರಿಪ್ಲೈ ಮಾಡದ 3 ತರಹದ ಮೆಸೇಜ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "ಪೋರ್ನ್‌ನ 3 ಅತ್ಯಂತ ವಿಚಿತ್ರ ವರ್ಗಗಳು ಹೇಳು",
+      "propuesta": "ಪೋರ್ನ್‌ನ 3 ಅತ್ಯಂತ ವಿಚಿತ್ರ ಕ್ಯಾಟಗರಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 404,
+      "original": "ದೇಹದ ನೀನು ಕಡಿಮೆ ತೊಳೆಯುವ 3 ಭಾಗಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ದೇಹದಲ್ಲಿ ನೀನು ಅತಿ ಕಡಿಮೆ ತೊಳೆಯುವ 3 ಭಾಗಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "ಬಾಲ್ಯದ 3 ಬೆಸ್ಟ್ ಟಿವಿ ಶೋಗಳು ಅಥವಾ ಕಾರ್ಟೂನ್‌ಗಳು ಹೇಳು",
+      "propuesta": "ಬಾಲ್ಯದ 3 ಬೆಸ್ಟ್ ಟಿವಿ ಶೋ ಅಥವಾ ಕಾರ್ಟೂನ್‌ಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "ನಿನಗೆ ಸಿಕ್ಕಿರುವ 3 ಅತ್ಯಂತ ಕೆಟ್ಟ ಉಡುಗೊರೆಗಳು ಹೇಳು",
+      "propuesta": "ನಿನಗೆ ಸಿಕ್ಕಿರುವ 3 ಅತ್ಯಂತ ಕೆಟ್ಟ ಉಡುಗೊರೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "ಅತ್ಯಂತ ಕೆಟ್ಟ 3 ರಾಶಿಚಕ್ರ ಲಕ್ಷಣಗಳು ಹೇಳು",
+      "propuesta": "ಅತ್ಯಂತ ಕೆಟ್ಟ 3 ರಾಶಿಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "ನಿನ್ನ ನೋಟನಲ್ಲಿ ನಿನಗೆ ಇಷ್ಟವಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನಿನ್ನ ದೇಹದಲ್ಲಿ ನಿನಗೆ ಇಷ್ಟವಾದ 3 ಭಾಗಗಳನ್ನು ಹೇಳು"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
