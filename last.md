@@ -1,1 +1,1 @@
-game_data_en_PITCAIRN_NORFOLK.json
+game_data_en_POLYNESIA.json
