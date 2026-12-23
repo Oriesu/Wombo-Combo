@@ -125,13 +125,56 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Bi dorê paytextên Ewropayê bibêjin",
+      "propuesta": "Bi dorê paytextên welatên Rojhilata Navîn bibêjin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Bi dorê cureyên çûkan bibêjin",
+      "propuesta": "Bi dorê cureyên çûçikan bibêjin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Bi dorê gotinên navdar ên serialên televîzyonê bibêjin",
+      "propuesta": "Bi dorê gotinên navdar ên rêzefîlmên komediyê bibêjin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Bi dorê peyv û gotinên ku wateya 'vexwarin' dikin bibêjin",
+      "propuesta": "Bi dorê peyv û gotinên bi heman wateya «vexwarin» bibêjin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Bi dorê superqehreman bibêjin",
+      "propuesta": "Bi dorê navên superqehremanan bibêjin"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
