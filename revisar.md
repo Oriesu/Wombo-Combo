@@ -119,6 +119,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {
@@ -1270,11 +1276,207 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 411,
       "original": "Pesa zina ya mbanza, mbuma mpi mbisi yina ke yantika na letter A",
       "propuesta": "Pesa zina ya mbanza, mbuma mpi mbisi yina ke yantika na lettre A"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Nani lenda zaba ve ata kima mosi?",
+      "propuesta": "Nani lenda vanda zoba kuluta?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Nani kele ti makuki mingi ya bo kanga yandi mpi nata yandi na kingolo-ngolo?",
+      "propuesta": "Nani lenda kangama mpi kunatama na kingolo-ngolo?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Nani lenda zinga bamvula mingi na kisanga mosi ya zelo na zelo?",
+      "propuesta": "Nani lenda zinga bamvula mingi na kisanga yina ata muntu mosi ke zingaka ve?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Banani lenda zinga diaka ti bibuti na bo na bamvula 40?",
+      "propuesta": "Nani lenda zinga kaka ti bibuti na yandi ntangu yandi ta vanda ti bamvula 40?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Nani lenda pesa nge beze ya kuluta mbote?",
+      "propuesta": "Nani lenda pesa beze ya kuluta mbote?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Banani lenda yindula nde bo kele kitoko kuluta mutindu bo kele?",
+      "propuesta": "Nani lenda yindula nde yandi kele kitoko kuluta mutindu yandi kele?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Nani lenda tuba nde, 'Mono ta nwa ve na mpimpa yai' mpi na nima kunwa malafu?",
+      "propuesta": "Nani lenda tuba nde, 'Mono ta nwa ve na mpimpa yai' mpi na nsuka kulauka malafu?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Nani lenda konda nkwelani na yandi?",
+      "propuesta": "Nani lenda wa mpasi sambu yandi kele ntama ti nkwelani na yandi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Nani vandaka na kiese mingi na bamvu 1980?",
+      "propuesta": "Nani lenda vanda na kiese mingi kana yandi zingaka na bamvula 1980?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Banani lenda landa kuyula bangiufula na ntangu bo ke tala filme to masolo?",
+      "propuesta": "Nani lenda landa kuyula bangiufula na ntangu beto ke tala filme to série?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Nani kele ti makuki mingi ya kudia mbula mingi na luzingu na yandi?",
+      "propuesta": "Nani lenda vanda muntu yina me sala sexe oral na vagin mingi kuluta na luzingu na yandi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Nani lenda vanda ti préservatif na bo?",
+      "propuesta": "Nani lenda nata préservatif ti yandi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Nani lenda tubila nkento na yandi ya ntama?",
+      "propuesta": "Nani lenda tubila ex na yandi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Nani lenda pesa mwana na yandi zina ya muntu mosi yina bo me tala na filme, na filme to na nsaka mosi ya video?",
+      "propuesta": "Nani lenda pesa mwana na yandi zina ya personnage ya série, filme to nsaka ya video?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Banani lenda soba zina na bo mpi kukwenda na insi ya nkaka?",
+      "propuesta": "Nani lenda soba zina na yandi mpi kwenda kuzinga na insi ya nkaka?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Nani lenda lala mingi na nzo-nkanda?",
+      "propuesta": "Nani lenda lala na ntangu ya cours?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Nani lenda kwikila na diambu mosi?",
+      "propuesta": "Nani lenda kwikila na mambu yonso?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Nani kele ti makuki mingi ya kudikusa na meso ya bantu?",
+      "propuesta": "Nani lenda masturber na meso ya bantu?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Nani kele ti makuki mingi ya kudikusa mbala mingi?",
+      "propuesta": "Nani lenda masturber mbala mingi kuluta?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Nani kele ti makuki ya kubaka yandi bonso mwana na yandi?",
+      "propuesta": "Nani lenda adoptama?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Banani lenda kanga bo?",
+      "propuesta": "Nani lenda kangama na police?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Banani lenda baka lusadisu ya mbongo na nkwelani na bo?",
+      "propuesta": "Nani lenda zinga na mbongo ya nkwelani na yandi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Banani lenda vanda bansukami?",
+      "propuesta": "Nani lenda vanda nsukami?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Nani lenda kuma bebe ya sukali?",
+      "propuesta": "Nani lenda kuma sugar baby?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Nani lenda tula foto kukonda kuzaba kana bantu ya nkaka ke monana mbi?",
+      "propuesta": "Nani lenda tula foto na réseaux sociaux kukonda kutala kana bantu ya nkaka ke monana mbote?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Nani lenda kutana ti bampasi ti bibuti na yandi sambu yandi kele awa na nkokila yai?",
+      "propuesta": "Nani lenda baka ndola na bibuti na yandi sambu yandi kele awa na nkokila yai?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Banani lenda vanda ti bibuti yina kele bampangi?",
+      "propuesta": "Nani lenda vanda ti bibuti yina kele bampangi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Nani lenda baka divumu ya kukonda kukana?",
+      "propuesta": "Nani lenda baka divumu ya kukonda kukana to pesa muntu ya nkaka divumu kukonda kukana?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
