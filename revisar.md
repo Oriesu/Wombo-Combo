@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2887,11 +2899,480 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 713,
       "original": "Hindi pa ako kailanman umutot tapos sinisi iba.",
       "propuesta": "Hindi pa ako kailanman umutot tapos ibinintang ito sa iba."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "Talampas sa baybayin",
+      "propuesta": "Bangin sa baybayin"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "Pintang tubig",
+      "propuesta": "Watercolor painting"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Alpombra",
+      "propuesta": "Alpombrang maliit"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "Astronauta",
+      "propuesta": "Astronaut"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Headphone",
+      "propuesta": "Headphones"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "Barko",
+      "propuesta": "Bangka"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Baterya ng sasakyan",
+      "propuesta": "Rechargeable na baterya"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "Bandana sa leeg",
+      "propuesta": "Scarf"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Susong may bahay",
+      "propuesta": "Susong panlupa"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "Aparador na may drawer",
+      "propuesta": "Kaban na may mga drawer"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "Burol na buhangin",
+      "propuesta": "Dune ng buhangin"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Eklipse",
+      "propuesta": "Solar eclipse"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "Salamin sa mukha",
+      "propuesta": "Salamin"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Litrato",
+      "propuesta": "Potograpiya"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "Biskwit",
+      "propuesta": "Cookie"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "Yelong ulan",
+      "propuesta": "Butil ng yelo mula sa ulan"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "Kiwi",
+      "propuesta": "Prutas na kiwi"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "Mailap na kuneho",
+      "propuesta": "Hare"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "Pulot-pukyutan",
+      "propuesta": "Pulot"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "Ulap na hamog",
+      "propuesta": "Makapal na hamog"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Oso",
+      "propuesta": "Itim na oso"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "Arroz caldo",
+      "propuesta": "Sinangag"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palmera",
+      "propuesta": "Punong datiles"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Screen",
+      "propuesta": "Projection screen"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Damo sa kaparangan",
+      "propuesta": "Parang na madamo"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Recess",
+      "propuesta": "Recess sa paaralan"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "Larawang-anyo",
+      "propuesta": "Portrait"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "Marker",
+      "propuesta": "Felt-tip pen"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "Kumot na manipis",
+      "propuesta": "Sapin sa kama"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Sopas",
+      "propuesta": "Sabaw"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "Bangko",
+      "propuesta": "Bangkitong walang sandalan"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "Traktora",
+      "propuesta": "Traktor"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "Klouber",
+      "propuesta": "Clover"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Sapatos",
+      "propuesta": "Pormal na sapatos"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "Bangin",
+      "propuesta": "Lambak na matarik"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "Pintang langis",
+      "propuesta": "Oil painting"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Karpet",
+      "propuesta": "Karpet na pantakip sa sahig"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Pila",
+      "propuesta": "Disposable na baterya"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Susong walang bahay",
+      "propuesta": "Slug"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Kabinet na may drawer",
+      "propuesta": "Mesa sa tabi ng kama"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "Trianggulong ruler",
+      "propuesta": "Triangle ruler"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "Pilipit",
+      "propuesta": "Churros"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "Aurora",
+      "propuesta": "Aurora borealis"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "Salaming bintana",
+      "propuesta": "Salamin na bintana"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Tindahan ng gamot",
+      "propuesta": "Botikang tradisyonal"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "Mamon",
+      "propuesta": "Muffin"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Sugpo",
+      "propuesta": "Crayfish"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "Nilaga",
+      "propuesta": "Tinola"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Mittens",
+      "propuesta": "Mitten"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "Turkey ham",
+      "propuesta": "Karne ng pabo"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Orange juice",
+      "propuesta": "Orange soda"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "Anemone",
+      "propuesta": "Sea anemone"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "Burol na lupa",
+      "propuesta": "Maliit na bundok"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Malabong hamog",
+      "propuesta": "Manipis na hamog"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Brown bear",
+      "propuesta": "Kayumangging oso"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Computer monitor"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "Manlalakbay",
+      "propuesta": "Eksplorador"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "Pantalan",
+      "propuesta": "Pier"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Breaktime",
+      "propuesta": "Break sa trabaho"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "Sariling larawan",
+      "propuesta": "Self-portrait"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Highlighter",
+      "propuesta": "Permanent marker"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "Makapal na kumot",
+      "propuesta": "Kumot"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Barkong pandigma",
+      "propuesta": "Barko"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "Torta",
+      "propuesta": "Pastry"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "Larong de-tabla",
+      "propuesta": "Board game"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Sneakers",
+      "propuesta": "Running shoes"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Milkshake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
