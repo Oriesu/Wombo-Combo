@@ -206,7 +206,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -14236,11 +14243,137 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ekaáro ni paaka",
       "propuesta": "batido"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Vano nyuwo muri flirt master a grupo. Munnwerya omwipa nittho player muniphavela anyu; owo ohaana wookhulani ni elogio ya flirt. Akhala wiira khonakhula, awurye trago 1.",
+      "propuesta": "Vano nyuwo muri mutthu oolipa wa ophavela atthu a ophenta. Munnwerya wuthipa nittho wa mutthu ori othweela muniphavela anyu; owo ohaana wookhulani ni elogia. Akhala wiira khonakhula, awurye trago 1."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Khula player athanle ntakho ntoko nickname awe. Nickname iyo sirumeeliweke mpakha jogo omala.",
+      "propuesta": "Khula mutthu athanle ntakho ntoko nsina nawe. Masina ala arumeeliweke mpaka othweela omala."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Ikhwaha piili mmwaha wa jogo munnwerya wiiriha player mukina owurya nipuro nanyu. Evara emosa nyuwo mwaahaana owurya nipuro na player mukina. Jogo emalaka muhiirenre, mmalihe copo anyu evara emosa.",
+      "propuesta": "Ikhwaha piili mmwaha wa othweela munnwerya wiiriha mutthu mukina owurya nipuro nanyu. Evara emosa nyuwo mwaahaana owurya nipuro na mutthu mukina. Othweela omalaka muhiirenre, mmalihe ekopho anyu evara emosa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "For two rounds you must speak, purposely mispronouncing one of the difficult sounds in your language.",
+      "propuesta": "Mwa rounds 2, mulavuleke mvonyaka nsu nimo noovila na nttaava nanyu moophavela."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Players akina awariheni malaya mwa enamuna yoohimwiha ni yootakhaliha. Mukhale siiso mpakha jogo omala.",
+      "propuesta": "Atthu akina awariheni malaya mwa enamuna yoohimwiha ni yootakhaliha. Mukhale siiso mpaka othweela omala."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Nyuwo muri Cupido: muthanle players piili akhale casal. Mmosa awuryaka, mukina-tho awurye.",
+      "propuesta": "Nyuwo muri Cupido: muthanle atthu anli akhale casal. Mmosa awuryaka, mukina-tho awurye."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Khula minutos 3 mwopake okathi ni nsu nulupale, mpakha grupo oluluwale rule ela wala jogo omale. Muluuwalaka, muwurye trago 1.",
+      "propuesta": "Khula minutos 3 mukhue hora ni nsu nuulupale, mpaka grupo oluluwale nlattulo nla wala othweela omale. Muluuwalaka, muwurye trago 1."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Taxe esya yoophiya: khula player avule nlaya nimosa ni ohitthikele owara mpakha jogo omala.",
+      "propuesta": "Autoridade Tributária niveka taxa esya: khula mutthu avule ekuwo emosa ni ohitthikele owara mpaka othweela omala."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Mpakha jogo omala, khuuvo onrowa casa de banho ohimalihaka copo awe.",
+      "propuesta": "Mpakha othweela omala, khuuvo onrowa exaworo ohimalihaka ekopho awe."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Players awara óculos arina imunidade mwa cards sa 'Owurya'. Aniwerya ovaha tragos aya wa akina 😎.",
+      "propuesta": "Atthu awara óculos arina imunidade mwa cartas sa 'Owurya'. Aniwerya ovaha tragos aya wa akina 😎."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Khuuvo onvara telefone, ohiya pa Wombo Combo wala omaliha challenge. Oopacerya ovara awurye tragos 3.",
+      "propuesta": "Khuuvo onvara telefone, ohiya pa Wombo Combo wala omaliha reto. Oopacerya ovara awurye tragos 3."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Muhirumeela epantte emosa ya erutthu: muthipe nittho nimosa ni muhirumeela ntata ni mwetto wa mpantta owo mpakha jogo omala.",
+      "propuesta": "Muhirumeela epantte emosa ya erutthu: muthipe nittho nimosa ni muhirumeela ntata ni nnawu wa mpantta owo mpaka othweela omala."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Mwa ordem ya turn, khula mutthu avahe player omuthanla awe trago 1.",
+      "propuesta": "Mwa ordem ya turno, khula mutthu avahe mutthu omuthanla awe trago 1."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Akhala wiira cannabis eri pa party olelo, mwa rounds 2 khula trago erantteleliweke ni puff emosa. Akhala khuuvo cannabis wala mutthu khonifuma, tragos awe sikhale wookwaha piili ☺️.",
+      "propuesta": "Akhala wiira cannabis eri pa festa olelo, mwa rounds 2 khula trago erantteleliweke ni calada emosa. Akhala khuuvo cannabis wala mutthu khonifuma, tragos awe sikhale wookwaha piili ☺️."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Musarihe copo emosa ni muhelemo seiyo muniphavela anyu. Mpakha copo eyo omala, players otheene awurye vo.",
+      "propuesta": "Musarihe ekopho emosa ni muhelemo seiyo muniphavela anyu. Mpakha ekopho eyo omala, atthu otheene awurye vo."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Players otheene ahiheryeke nuulumo nookiserya na khula fraze. Fraze. Trago 1 wa khula yoololo. Yoololo. Rule enomala vaavo mutthu onimalihaka copo yootheene evara emosa. Emosa.",
+      "propuesta": "Atthu otheene ahiheryeke nuulumo nookiserya na khula frase. Frase. Trago 1 wa khula yoovonya. Yoovonya. Nlattulo ninomala vaavo mutthu onimalihaka ekopho yootheene evara emosa. Emosa."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Nyuwo ni player okilathi ohoolo wanyu munrowa opaka challenges a mukina ni mukina.",
+      "propuesta": "Nyuwo ni mutthu okilathi ohoolo wanyu munrowa opaka retos a mukina ni mukina."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Mwa jogo, mikwaha mili munwerya omuruma player mukina opake challenge nipuro nanyu. Mukwaha mmosa munaphwanela opaka challenge nipuro na player mukina. Jogo yamala muhimpakale yeeyo, awo aniwerya ohihimya.",
+      "propuesta": "Ikwaha piili mwa othweela, munwerya omuruma mutthu mukina opake reto nipuro nanyu. Evara emosa munaphwanela opaka reto nipuro na mutthu mukina. Othweela omalaka muhimpakale yeeyo, atthu akina aniwerya wiiriha nyuwo soohiloka mwa woopacerya."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
