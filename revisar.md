@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          119
         ]
       ]
     },
@@ -2430,12 +2430,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 75,
       "original": "ໃຫ້ຄົນອື່ນລູບເຈົ້າ ໃນຂະນະທີ່ເຈົ້າ ຮ້ອງມຽວ ແລະ ຮ້ອງຄຣືໆ ຄືແມວ.",
       "propuesta": "ໃຫ້ຜູ້ຫຼິ້ນຄົນອື່ນລູບໂຕເຈົ້າ ຂະນະທີ່ເຈົ້າຮ້ອງມຽວແລະຮ້ອງຄຣືໆຄືແມວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "ເວົ້າ ຄຳລິ້ນພັນ ໜຶ່ງໃຫ້ຖືກໝົດ.",
+      "propuesta": "ເວົ້າຄຳພັນລີ້ນສັກອັນໃຫ້ຖືກໝົດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "ບອກຊື່ນະຄອນຫຼວງຂອງ Kyrgyzstan ໂດຍບໍ່ເບິ່ງໂທລະສັບ.",
+      "propuesta": "ບອກຊື່ນະຄອນຫຼວງຂອງປະເທດກີກິສຖານໂດຍບໍ່ເບິ່ງໂທລະສັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "2 ຮອບຕໍ່ໄປ ເຈົ້າກັບຜູ້ຫຼິ້ນຝັ່ງກົງຂ້າມເຮັດ ຄຳທ້າທາຍ ແທນກັນ.",
+      "propuesta": "2 ຮອບຕໍ່ໄປ ເຈົ້າກັບຜູ້ຫຼິ້ນທີ່ຢູ່ກົງກັນຂ້າມຕ້ອງເຮັດທັງສອງຄຳທ້າທາຍນຳກັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "2 ຮອບຕໍ່ໄປ ເຄື່ອນໄຫວແບບ ສະໂລໂມຊັນ.",
+      "propuesta": "2 ຮອບຕໍ່ໄປ ໃຫ້ເຮັດທຸກຢ່າງຊ້າໆຄືພາບສະໂລໂມຊັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "1 ຮອບ ເວົ້າດ້ວຍສຽງ ເຊັກຊີ ທີ່ສຸດຂອງເຈົ້າ.",
+      "propuesta": "1 ຮອບ ເວົ້າດ້ວຍສຽງເຊັກຊີທີ່ສຸດຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "1 ຮອບ ຈົບທຸກປະໂຫຍກດ້ວຍ «ແມ່ນແຕ່ຄົນຢູ່ Mars ຍັງຮູ້».",
+      "propuesta": "1 ຮອບ ຈົບທຸກປະໂຫຍກດ້ວຍ «ແມ່ນແຕ່ຄົນຢູ່ດາວອັງຄານຍັງຮູ້»."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "ກຸ່ມເລືອກຄົນທີ່ເຈົ້າຕ້ອງ DM ວ່າ «ຢາກເຈີກັນບໍ?».",
+      "propuesta": "ກຸ່ມເລືອກຄົນທີ່ເຈົ້າຕ້ອງສົ່ງຂໍ້ຄວາມສ່ວນຕົວໄປຫາວ່າ «ຢາກເຈີກັນບໍ?»."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "ຄົນອື່ນຕັ້ງຊື່ຫຼິ້ນ ວາບຫວິວ ໃຫ້ເຈົ້າ. ຈາກນີ້ໄປທຸກຄົນຕ້ອງເອີ້ນຊື່ນັ້ນ.",
+      "propuesta": "ຄົນອື່ນຕັ້ງຊື່ຫຼິ້ນແບບເຊັກຊີໃຫ້ເຈົ້າ. ຈາກນີ້ໄປທຸກຄົນຕ້ອງເອີ້ນຊື່ນັ້ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "ສະແດງ 3 ຮູບຫຼ້າສຸດໃນ ແກລເລີຣີ.",
+      "propuesta": "ໃຫ້ຄົນອື່ນເບິ່ງ 3 ຮູບຫຼ້າສຸດໃນແກລເລີຣີຂອງເຈົ້າ."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    120
   ]
 }
 <!-- AUDIT-END -->
