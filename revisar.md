@@ -114,6 +114,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -1658,11 +1664,515 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 165,
       "original": "Habang sex, may dumura na ba sa’yo o dumura ka na ba sa iba?",
       "propuesta": "Habang nakikipag-sex, may dumura na ba sa iyo o dumura ka na ba sa katalik mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "Pipili si ---- ng lugar at si ---- naman ng pose. Manatili sa pose na iyon nang isang ikot, suot ang anumang ipasuot nila sa iyo.",
+      "propuesta": "Pipili si ---- ng lugar at si ---- naman ng pose. Manatili roon sa napiling pose nang isang ikot, suot ang mga damit at palamuting pipiliin ng iba."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "Kukuha ng tig-isang puwedeng kainin o inumin sina ----, ----, ----, ---- at ----. Kailangan mong tikman ang pinagsama-sama nila.",
+      "propuesta": "Kukuha sina ----, ----, ----, ---- at ---- ng tig-isang puwedeng kainin o inumin. Kailangan mong kainin o inumin ang pinaghalong sangkap nila."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Palakpakan ang pwet ng taong pipiliin ng grupo.",
+      "propuesta": "Paluin sa puwit ang taong pipiliin ng grupo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Mag-tango kasama si ----.",
+      "propuesta": "Sumayaw ng salsa kasama si ----."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Kakagatin ng bawat ibang manlalaro ang bahagi ng katawan mo na gusto niya (huwag sobra).",
+      "propuesta": "Kakagatin ka ng bawat ibang manlalaro sa bahagi ng katawan na pipiliin niya (huwag sobra)."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Bawat ibang manlalaro ay pumalo sa iyo nang isang beses sa napiling bahagi ng katawan o gumawa ng isang squat para sa bawat manlalaro.",
+      "propuesta": "Hayaan ang bawat ibang manlalaro na paluin ka nang isang beses sa bahagi ng katawan na pipiliin niya, o ikaw ang gagawa ng tig-isang squat para sa bawat ibang manlalaro."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Bawat ibang manlalaro ay dilaan ang isang bahagi ng katawan mo na gusto niya (huwag sobra).",
+      "propuesta": "Dilaan ka ng bawat ibang manlalaro sa bahagi ng katawan na pipiliin niya (huwag sobra)."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Tuwing may babaeng pupunta sa CR, buhatin siya papunta at pabalik.",
+      "propuesta": "Tuwing may babaeng pupunta sa CR, ipasan siya papunta at pabalik."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Sabihin ang pinakanakakasakit na biro na alam mo.",
+      "propuesta": "Sabihin ang pinakanakaka-offend na biro na alam mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Sabihin ang oras tuwing 5 minuto. Kapag nakalimot ka, puwede kang asarin ng iba.",
+      "propuesta": "Sabihin ang oras tuwing 5 minuto. Kapag nakalimot ka, puwede kang murahin ng iba."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Tumayo, ipasok ang kamay sa ilalim ng tuhod at hawakan ang ilong gamit ang parehong kamay. Panatilihin ang posisyon nang 6 segundo.",
+      "propuesta": "Tumayo, ipasok ang isang kamay sa ilalim ng tuhod at hawakan ang ilong gamit ang kamay ding iyon. Panatilihin ang posisyon nang 6 segundo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Baybayin nang pabaligtad ang “kayak”. Kapag mali, uminom ng isang malaking basong tubig; kapag tama, uminom pa rin nito.",
+      "propuesta": "Baybayin nang pabaligtad ang “aba”. Kapag mali, uminom ng isang malaking basong tubig; kapag tama, uminom pa rin nito."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Mag-confess ng love kay ----.",
+      "propuesta": "Magtapat ng pag-ibig kay ----."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 72,
+      "original": "Hayaan may basagin na itlog sa ulo mo.",
+      "propuesta": "Hayaan ang isang tao na magbasag ng itlog sa ibabaw ng ulo mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Magbanggit ng bansa para sa bawat titik ng alpabeto. Ilan ang kaya mong banggitin?",
+      "propuesta": "Magbanggit ng bansang nagsisimula sa bawat titik ng alpabeto. Ilan ang kaya mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Sa susunod na 2 ikot, ikaw at ang manlalarong kaharap mo ang gagawa ng mga hamon ng isa’t isa.",
+      "propuesta": "Sa susunod na 2 ikot, ikaw at ang manlalarong kaharap mo ay parehong gagawa ng lahat ng hamong mapupunta sa inyong dalawa."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Sa 1 ikot, ikaw ang commentator. I-narrate lahat ng nangyayari.",
+      "propuesta": "Sa loob ng isang ikot, ikaw ang commentator. Isalaysay ang lahat ng nangyayari."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Sa 1 ikot, magsalita gamit pinaka-sexy mong boses.",
+      "propuesta": "Sa loob ng isang ikot, magsalita gamit ang pinakaseksi mong boses."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Ang grupo ang magde-decide kung sino ang hahalikan mo.",
+      "propuesta": "Ang grupo ang magpapasya kung sino ang hahalikan mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Pumili ng 2 tao para halikan kayong tatlo.",
+      "propuesta": "Pumili ng 2 tao para maghalikan kayong tatlo nang sabay."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Pumili ng manlalaro na magtatanggal ng 1 item mo.",
+      "propuesta": "Pumili ng manlalarong maghuhubad ng isang piraso ng damit mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Ipadala ang mensaheng “Baka makipagtalik ako sa dalawang tao ngayong gabi” tapos agad na “Ay, maling tao pala” sa taong pipiliin ni ----.",
+      "propuesta": "Ipadala ang mensaheng “Mukhang maka-threesome ako ngayong gabi” tapos agad na “Ay, maling tao pala” sa taong pipiliin ni ----."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Mag-send selfie sa ex.",
+      "propuesta": "Mag-send ng selfie sa ex mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Dumighay gamit pangalan mo.",
+      "propuesta": "Dumighay habang binibigkas ang pangalan mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "I-message ex mo na miss mo siya.",
+      "propuesta": "I-message ang ex mo na miss mo siya."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "I-message ex mo: “May chlamydia ako”.",
+      "propuesta": "I-message ang ex mo: “May chlamydia ako”."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Gayahin tunog ng orgasm.",
+      "propuesta": "Magkunwaring nag-o-orgasm."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "5 push-ups.",
+      "propuesta": "Gumawa ng 5 push-up."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Sayawin robot.",
+      "propuesta": "Sumayaw na parang robot."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "I-demo ang 3 paraan para kamutin pwet nang walang kamay.",
+      "propuesta": "Iarte ang 3 paraan para kamutin ang puwit nang walang kamay."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Bigyan ng massage si ----.",
+      "propuesta": "Masahihin si ----."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Makipagbuno sa braso kay ----. Pipili ang nanalo ng kantang dapat i-hum ng natalo.",
+      "propuesta": "Makipagbuno ng braso kay ----. Pipili ang nanalo ng kantang dapat i-hum ng natalo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Freestyle battle with ----.",
+      "propuesta": "Makipag-freestyle battle kay ----."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Kumuha ng litrato na kitang-kita ang bilbil sa baba mo at i-send sa crush.",
+      "propuesta": "Kumuha ng litrato na kitang-kita ang double chin mo at i-send sa crush mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Amuyin hininga ng lahat at sabihin sino pinakabaho.",
+      "propuesta": "Amuyin ang hininga ng lahat at sabihin kung sino ang may pinakamabahong hininga."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Amuyin kilikili ng manlalaro na pipiliin ng grupo.",
+      "propuesta": "Amuyin ang kilikili ng manlalarong pipiliin ng grupo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Gayahin isang tao sa group, hulaan ng lahat sino.",
+      "propuesta": "Gayahin ang isang tao sa grupo at pahulaan sa iba kung sino iyon."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Magpanggap na pusa at hayaang haplusin ka ng taong pipiliin mo.",
+      "propuesta": "Magpanggap na pusa at hayaang haplusin ka ng taong pipiliin mong maging amo mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Magpanggap na aso at kunin gamit ang bibig ang bagay na ihahagis.",
+      "propuesta": "Magpanggap na aso at ibalik ang bagay na ihahagis ng isang tao gamit lang ang bibig mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Gayahin zombie.",
+      "propuesta": "Gayahin ang zombie."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Gayahin chicken.",
+      "propuesta": "Gayahin ang manok."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Gumawa melody sa pagpalakpak sa sarili mong pwet hanggang may makahula.",
+      "propuesta": "Patunugin ang isang kanta sa pamamagitan ng paghampas sa sarili mong puwit hanggang may makahula."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Gayahin animal na pipiliin ng nasa kanan.",
+      "propuesta": "Gayahin ang hayop na pipiliin ng manlalaro sa kanan."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Freestyle rap sa loob ng 10 segundo.",
+      "propuesta": "Mag-freestyle rap sa loob ng 10 segundo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Makipagpalit ng pang-itaas na damit sa manlalarong kabaligtaran ang kasarian.",
+      "propuesta": "Makipagpalit ng pang-itaas na damit sa manlalarong iba ang kasarian sa iyo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Ang nasa kanan pipili ng 1 item na kailangan mong tanggalin.",
+      "propuesta": "Pipili ang manlalaro sa kanan ng isang piraso ng damit na kailangan mong hubarin."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Dilaan ang elbow ni ----.",
+      "propuesta": "Dilaan ang siko ni ----."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Dilaan balbas ng taong may pinakamalaking beard.",
+      "propuesta": "Dilaan ang balbas ng taong may pinakamakapal na balbas."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Dilaan sariling paa.",
+      "propuesta": "Dilaan ang sarili mong paa."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Maghagis ng barya nang 3 beses. Sa bawat ulo, maghubad ng isang piraso ng damit.",
+      "propuesta": "Maghagis ng barya nang 3 beses. Sa bawat heads, maghubad ng isang piraso ng damit."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Maghagis ng barya. Kapag ulo, maghubad ng isang piraso ng sarili mong damit. Kapag buntot, maghubad ng isang piraso ng damit ng manlalarong pipiliin mo.",
+      "propuesta": "Maghagis ng barya. Kapag heads, maghubad ng isang piraso ng sarili mong damit. Kapag tails, maghubad ng isang piraso ng damit ng manlalarong pipiliin mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Tumawag random at gayahin matandang nag-o-orgasm.",
+      "propuesta": "Tumawag sa isang random na tao at gayahin ang matandang nag-o-orgasm."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Tumawag sa taong hindi kilala at seryosong sabihin “Napatay na namin siya. Paano namin itatago ang katawan?”.",
+      "propuesta": "Tumawag sa isang taong hindi mo kilala at seryosong sabihin: “Napatay namin siya. Ano ang gagawin natin sa bangkay?”"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Mag-send sa kahit sino ng voice message sa Messenger na ginagaya ang orgasm sa abot ng makakaya mo.",
+      "propuesta": "Mag-send sa kahit sino ng voice message sa Messenger na kunwari ay pinakamasarap mong orgasm."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Maglagay ng kubo ng yelo sa loob ng damit at iwan hanggang matunaw.",
+      "propuesta": "Maglagay ng ice cube sa loob ng damit mo at iwan hanggang matunaw."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Ipakita ang 3 pinakahuling litrato sa gallery.",
+      "propuesta": "Ipatingin sa ibang manlalaro ang 3 pinakahuling litrato sa gallery ng cellphone mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Palakpak nonstop sa loob ng 1 ikot.",
+      "propuesta": "Pumalakpak nang tuloy-tuloy sa loob ng isang ikot."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Huwag pumikit sa loob ng 30 segundo.",
+      "propuesta": "Huwag kumurap sa loob ng 30 segundo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Isipin na namanhid ang dila mo. Maglaro nang isang ikot na nakalabas ang dila.",
+      "propuesta": "Magkunwaring namanhid ang dila mo. Maglaro nang isang ikot na nakalabas ang dila."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Humiling ng isang realistic wish. Hanggang matapos ang laro, tutulungan ka ng iba para mangyari.",
+      "propuesta": "Humiling ng isang bagay na posibleng mangyari. Hanggang matapos ang laro, susubukang tuparin ito ng iba."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Mag-propose kay ---- sa romantikong paraan.",
+      "propuesta": "Alukin ng kasal si ---- sa pinaka-romantikong paraan na kaya mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Iusli ang pwet mo sa loob ng 30 segundo para pagboto ng grupo kung maganda ito.",
+      "propuesta": "Iusli ang puwit mo sa loob ng 30 segundo habang bumoboto ang grupo kung maganda ito."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Gumapang on all fours at tumahol parang puppy.",
+      "propuesta": "Lumuhod at sumandal sa mga kamay, tapos tumahol na parang tuta."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Mag-imbento ng milkshake at ipakilala ito sa grupo na parang waiter ka.",
+      "propuesta": "Mag-imbento ng smoothie at iharap ito sa grupo na parang waiter ka."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Hubarin 1 item ng ibang manlalaro nang walang kamay.",
+      "propuesta": "Hubarin ang isang piraso ng damit ng ibang manlalaro nang walang kamay."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Maghubad ng 1 item.",
+      "propuesta": "Maghubad ng isang piraso ng damit."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Tumanggap ng isang palo/tapik mula sa ibang manlalaro.",
+      "propuesta": "Hayaan ang isang manlalaro na paluin ka nang isang beses."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Makiramay sa iba: gawin ang mga hamon ng nasa kaliwa at kanan para sa kanila.",
+      "propuesta": "Tulungan ang mga katabi mo: gawin ang mga hamon ng nasa kaliwa at kanan para sa kanila."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "I-hum ang kanta gamit lang ang “la” para hulaan ng nasa kanan. Kapag nahulaan niya, siya naman ang magha-hum.",
+      "propuesta": "I-hum ang isang kanta gamit lang ang tunog na “ka” para hulaan ng nasa kanan. Kapag nahulaan niya, siya naman ang magha-hum."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "May 8 segundo ka para dilaan ilong mo nang walang kamay.",
+      "propuesta": "May 8 segundo ka para maabot ng dila mo ang ilong mo nang hindi gumagamit ng kamay."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Mag-toss coin. Heads: halikan ang manlalaro opposite.",
+      "propuesta": "Maghagis ng barya. Kapag heads, halikan ang manlalarong kaharap mo."
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Humiga sa sahig at hayaang lampasan ka ng ibang mga manlalaro.",
+      "propuesta": "Humiga sa sahig at hayaang humakbang sa ibabaw mo ang ibang manlalaro."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
