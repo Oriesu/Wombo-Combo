@@ -184,6 +184,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -23119,11 +23125,480 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: ma mia ɖokui ɖe team eve me, mitɔtrɔ wo nɔewo ŋu eye miawɔ relay be miawu miaƒe drinkwo. Team gbãtɔ si awui la adzi game la",
       "propuesta": "Valar Drinkghulis: Ma mia ɖokui ɖe ƒuƒoƒo eve me eye mitsi tre ɖe mia nɔewo ŋkume. Ƒu du le mɔ si me miatrɔ nu be miaƒe nonowo navɔ la nu. Ƒuƒoƒo gbãtɔ si wu enu la aɖu fefe la dzi."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Wò kple ---- miawɔ bottle flip. Ame gbãtɔ si awɔe dzidzedze la ana ame bubu nano",
+      "propuesta": "---- kple wò miaƒu atukpa aɖe atrɔe be wòadze anyi le tsitre me. Ame gbãtɔ si awɔe nyuie la ana ame evelia nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Ame sia ame nalé eƒe gbɔgbɔ. Ame sia ame nano negbe ame mamlɛtɔ si agbugbɔ aɖe gbɔgbɔ o",
+      "propuesta": "Ame sia ame nalé eƒe gbɔgbɔ. Ame sia ame nano negbe ame mamlɛtɔ si agbugbɔ aɖe gbɔgbɔ o."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "No sip ####. Ame si le wò ɖusime nano sip ɖeka sue wu, esi le eƒe ɖusime nano sip ɖeka sue wu ake, eye nenema va se ɖe 0",
+      "propuesta": "No zi ####. Ame si le wò ɖusime nano zi ɖeka sue wu, esi le eƒe ɖusime nano zi ɖeka sue wu ake, nenema vaseɖe xexlẽme 0."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "No sip 2 tso glass si menye tɔwò o me",
+      "propuesta": "No zi eve tso kplu si menye tɔwò o me."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "No sip 3 ne èbu be ame aɖe le afi sia wɔ ŋkɔ vɔ̃ ŋutɔ",
+      "propuesta": "No zi etɔ̃ ne èbu be ame aɖe si le afisia la ƒe ŋkɔ vɔ̃ ŋutɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "No sip 6. Ame si le wò miame nano sip 5, ame si le eƒe miame nano sip 4, eye nenema va se ɖe 0",
+      "propuesta": "No zi ade. Ame si le wò miame nano zi atɔ̃, ame si le eƒe miame nano zi ene, nenema vaseɖe xexlẽme 0."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Ame si le addiction gã wu kple phone la nano",
+      "propuesta": "Ame si mate ŋu anɔ asitelefon manɔmee wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Ame si kpui wu la nano: nu nyuiwo dona tso package sue me",
+      "propuesta": "Ame si kpui wu la nano, bene wòatrɔ zu atike ʋeʋẽ nyui."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Ame si le competition me wu la nano",
+      "propuesta": "Ame si lɔ̃a ʋiʋli wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "Ame si ƒo nu le ga ŋu wu la nano",
+      "propuesta": "Ame si melɔ̃a ame bubu ƒe nunana o, eye wòle ga ŋu wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "Ame si ha vɔ̃ wu la nano",
+      "propuesta": "Ame si dzia ha vɔ̃ wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Ame si hiã sex vevie wu la nano",
+      "propuesta": "Ame si hiã gbɔdɔdɔ vevie wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Ame si ƒe breakup le ɣeyiɣi mamlɛtɔ wu la nano",
+      "propuesta": "Ame si kple eƒe lɔlɔ̃tɔ gble wo nɔewo le ɣeyiɣi si te ɖe fifia ŋu wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Ame si ƒe music taste vɔ̃ wu la nano",
+      "propuesta": "Ame si lɔ̃a ha gbegblẽwo wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Ame si gblɔna 'I'll be there in five minutes' ɣeyiɣi sia ɣeyiɣi la nano",
+      "propuesta": "Ame si gblɔna ɣesiaɣi be «Mava le miniti atɔ̃ me» la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Ame si lɔ̃a plan sia plan la nano",
+      "propuesta": "Ame si lɔ̃a ɖoɖo ɖe sia ɖe dzi la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Ame si ƒe music taste nyo wu la nano",
+      "propuesta": "Ame si lɔ̃a ha nyuiwo wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Ame si ƒe birthday te wu la nano",
+      "propuesta": "Ame si ƒe dzigbe te ɖe egbe ŋu wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Ame mamlɛtɔ si gbugbɔ nu kple ame si menye eƒe partner o la nano",
+      "propuesta": "Ame mamlɛtɔ si tu nu na ame si menye eƒe lɔlɔ̃tɔ o la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Ame mamlɛtɔ si ƒle condom la nano",
+      "propuesta": "Ame mamlɛtɔ si ƒle gbɔdɔdɔkotokuwo la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Ame mamlɛtɔ si ɖo text message la nano",
+      "propuesta": "Ame mamlɛtɔ si ɖo gbedeasi aɖe la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Ame mamlɛtɔ si wɔ sex le car me la nano",
+      "propuesta": "Ame mamlɛtɔ si wɔ gbɔdɔdɔ le ʋu me la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Ame mamlɛtɔ si kpɔ porn la nano",
+      "propuesta": "Ame mamlɛtɔ si kpɔ gbɔdɔdɔ ƒe sinitata la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Ame mamlɛtɔ si wɔ three-way kiss la nano",
+      "propuesta": "Ame mamlɛtɔ si tu nu na ame bubu eve ɖekae la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Ame si no aha le ŋu wu la nano",
+      "propuesta": "Ame si aha mu wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Ame si aha le eŋu sue wu la nano",
+      "propuesta": "Ame si aha mu sue wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "No sip 1 le unread notification sia notification si le wò phone dzi ta",
+      "propuesta": "No zi ɖeka le gbedeasi siwo mèxlẽ haɖe o le wò asitelefon dzi la ɖe sia ɖe ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Ame si kpɔa date geɖe wu la nano",
+      "propuesta": "Ame si léa lɔlɔ̃tɔ geɖe wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Ame si le white socks me la nano",
+      "propuesta": "Ame si do afɔwu ɣiwo la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Ame si le flip-flops me la nano",
+      "propuesta": "Ame si do afɔkpa siwo ƒe ka le afɔbidɛwo dome la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Ame si ƒe outfit xɔ asi wu la nano",
+      "propuesta": "Ame si ƒe awuwo xɔ asi wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Ame si ƒe underwear le ŋɔdzi wu la nano",
+      "propuesta": "Ame si ƒe awu gɔmeviwo vɔ̃ wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Ame si ƒe underwear le sexy wu la nano",
+      "propuesta": "Ame si ƒe awu gɔmeviwo nana lɔlɔ̃me didi dzea dzi wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Ame si nɔ sex manɔme didi wu la nano",
+      "propuesta": "Ame si nɔ gbɔdɔdɔ mawɔmawɔe ɣeyiɣi didi wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Ame si ticklish wu la nano",
+      "propuesta": "Ame si ko nu bɔbɔe wu ne woka eƒe ŋutilã la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Ame si ƒe nu le sexy wu la nano",
+      "propuesta": "Ame si ƒe nu nana lɔlɔ̃me ƒe didi dzea dzi wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Ame si ƒe exwo le ŋɔdzi wu la nano",
+      "propuesta": "Ame si ƒe lɔlɔ̃tɔ tsãwo ƒe dzedzeme vɔ̃ wu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Football fans nano",
+      "propuesta": "Ame siwo lɔ̃ fubɔl la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gym bros nano",
+      "propuesta": "Ame siwo yia ŋutilãkpekpeɖeŋu wɔƒe ɣesiaɣi la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Ame si di be yeawɔ sex egbe la nano. No sip 2 ne èbu be nu sia adzɔ vavã",
+      "propuesta": "Fefewɔla siwo di be yewoawɔ gbɔdɔdɔ egbe la nano. No zi eve ne èbu be esia adzɔ vavã."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces dzesiwo me tɔwo noa aha",
+      "propuesta": "Ame siwo ƒe ɣletivi ƒe dzesi nye tɔmelãwo la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Ame si ƒe beard ƒomevi aɖe le la nano",
+      "propuesta": "Ame si nu ƒe fu ƒomevi aɖe le si la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Ame si wɔ driving licence la nano",
+      "propuesta": "Ame si ʋukuku ƒe mɔɖeɖegbalẽ le si la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "Ame si wɔ nɔviwo la nano",
+      "propuesta": "Ame si nɔviwo le si la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Amesiwo ƒe asitelefon ƒe screen gbã alo vuvu la noa aha",
+      "propuesta": "Ame siwo ƒe asitelefon ƒe ŋkume gbã alo wòxɔ abi la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Ame si wɔ pets la nano",
+      "propuesta": "Ame siwo ƒe aƒelãwo le la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Ame si wɔ piercings la nano",
+      "propuesta": "Ame siwo ƒe ŋutilã dzi atsyɔ̃ɖonu siwo woɖo le do me la le la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Ame si wɔ tattoos la nano",
+      "propuesta": "Ame siwo ƒe ŋutilã dzi tata siwo woŋlɔ tegbee la le la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Trewo noa aha",
+      "propuesta": "Ame siwo lɔlɔ̃tɔ mele wo si o la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Ame si wɔ long-distance relationship kpɔ la nano",
+      "propuesta": "Ame siwo nɔ lɔlɔ̃me ƒe kadodo me le teƒe didiwo kpɔ la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Ame si wɔ tattoos wu 3 la nano",
+      "propuesta": "Ame siwo ƒe ŋutilã dzi tata siwo woŋlɔ tegbee la wu etɔ̃ la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Mí katã miawɔ toast na ƒuƒoƒo nyui sia",
+      "propuesta": "Mí katã míaɖe míaƒe kpluwo ɖe dzi le ƒuƒoƒo nyui sia ƒe dzidzɔ ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Le turn si gbɔna me la, ame si koa nu alo ame si na ame bubu nako nu la nano",
+      "propuesta": "Le fefe ƒe ɣeyiɣi si gbɔna me la, ame si koa nu kple ame si nana ame bubu koa nu la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Anyigba nye lava: ame mamlɛtɔ si aɖe afɔ le anyigba dzi la nawu eƒe drink",
+      "propuesta": "Anyigba la nye to ƒe akpe si dzo lém le. Ame mamlɛtɔ si aɖe afɔ le anyigba dzi la nano eƒe kplu katã."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Player siwo ƒe ɖa yibɔ la nano",
+      "propuesta": "Fefewɔla siwo ƒe taɖa yibɔ la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Ame si ƒe kilo wu 80 kg la nawu eƒe drink",
+      "propuesta": "Ame siwo ƒe kpekpeme wu 80 kg la nano woƒe nonowo katã."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "Ame si ƒe kilo le 70 kg te la nano",
+      "propuesta": "Ame siwo ƒe kpekpeme le 70 kg te la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Ame si le relationship me la nano",
+      "propuesta": "Ame siwo lɔlɔ̃tɔ le wo si la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Ame si ƒe ŋutigbalẽ ƒe amadede le keklẽ wu la nano",
+      "propuesta": "Ame siwo ƒe ŋutigbalẽ ƒe amadede le keklẽ la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Blond players nano",
+      "propuesta": "Fefewɔla siwo ƒe taɖa nye ɣiŋutɔ la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Gblɔ player sia player ƒe surname. No sip 1 le vodada sia vodada ta",
+      "propuesta": "Gblɔ fefewɔla ɖe sia ɖe ƒe ƒomeŋkɔ. No zi ɖeka le vodada ɖe sia ɖe ta."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "Gblɔ movie ɖeka ƒe ŋkɔ. Ame si mekpɔe kpɔ o la nano",
+      "propuesta": "Gblɔ sinitata ɖeka ƒe ŋkɔ. Ame si mekpɔe kpɔ o la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Ame si le high heels me la nano",
+      "propuesta": "Ame si do afɔkpa si ƒe megbe kɔ ŋutɔ la nano."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "Ne watch le wò asi la, no",
+      "propuesta": "Ne gaƒoɖokui le asiwò dzi la, no nu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "Ne rings le wò asi la, no",
+      "propuesta": "Ne asigɛwo le asiwò la, no nu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "Ne wò phone le ame ŋkume la, no",
+      "propuesta": "Ne woate ŋu akpɔ wò asitelefon la, no nu."
+    },
+    {
+      "ruta": "non_ios/game_data_ee.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Ame sia ame nano xexlẽme si wòno le round si va yi me",
+      "propuesta": "Fefewɔla ɖe sia ɖe nano zi siwo sɔ kple zi siwo wòno le fefe ƒe ɣeyiɣi si va yi me."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
