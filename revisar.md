@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -567,12 +567,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Site 3 pi gwo bagay ou janm mete nan bouch ou",
       "propuesta": "Site 3 pi gwo bagay ou janm manje"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "Site 3 bagay ou di tèt ou apre ou fin gade porno",
+      "propuesta": "Site 3 bagay ou di tèt ou apre ou fin gade pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Site 3 envansyon ki montre limanite ap desann",
+      "propuesta": "Site 3 envansyon ki montre limanite ap vin pi mal"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Site 3 kote ou ka mouye",
+      "propuesta": "Site 3 kote ou ka mouye kòk ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "Site 3 fim ou ta renmen wè nan vèsyon porno",
+      "propuesta": "Site 3 fim ou ta renmen wè nan yon vèsyon pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Site 3 moun ou ta reponn telefòn yo pandan w ap fè sèks",
+      "propuesta": "Site 3 moun ou ta reponn si yo rele w pandan w ap fè sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Site 3 aktè oswa aktris porno aktyèl",
+      "propuesta": "Site 3 aktè oswa aktris nan fim pònografi k ap travay kounye a"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Site 3 avantaj yon golden shower",
+      "propuesta": "Site 3 avantaj lè yon moun pipi sou ou pandan sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Site 3 bagay ou aprann lè w ap gade reality TV",
+      "propuesta": "Site 3 bagay ou aprann lè w ap gade emisyon reyalite"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Site 3 bagay ou ka fè pandan w ap fè sèks an menm tan",
+      "propuesta": "Site 3 bagay ou ka fè an menm tan w ap fè sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Site 3 bagay ou ta fè si ou te vin sèks opoze a",
+      "propuesta": "Site 3 bagay ou ta fè si ou te gen sèks opoze a pandan yon jou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Site 3 dezavantaj lè w se aktè oswa aktris porno",
+      "propuesta": "Site 3 dezavantaj lè w se aktè oswa aktris nan fim pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Site 3 degizman sexy",
+      "propuesta": "Site 3 degizman ki ka fè moun anvi fè sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Site 3 emoji ki gen sans seksyèl",
+      "propuesta": "Site 3 ti senbòl mesaj ki gen sans seksyèl"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Site 3 fraz tipik nan porno",
+      "propuesta": "Site 3 fraz moun konn di nan fim pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Site 3 peyi kote gwosè penis an mwayèn pi wo pase mwayèn mondyal",
+      "propuesta": "Site 3 peyi kote gwosè mwayèn penis pi gwo pase mwayèn mondyal la"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Site 3 metye ki parèt souvan nan fim porno",
+      "propuesta": "Site 3 metye ki parèt souvan nan fim pònografi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Site 3 reality show ou ta defann kòm 'sa pa fatra televizyon'",
+      "propuesta": "Site 3 emisyon reyalite ou ta defann lè yon moun di se fatra nan televizyon"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Site 3 rezon pou refize yon sèks a twa",
+      "propuesta": "Site 3 rezon pou refize fè sèks an twa"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Site 3 rezon pou kouvri pati prive w ak sòs Seza",
+      "propuesta": "Site 3 rezon pou kouvri kòk ou ak sòs salad Seza"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Site 3 rezon pou sèvi ak yon senti chastete",
+      "propuesta": "Site 3 rezon pou sèvi ak yon senti ki anpeche moun fè sèks"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Site 3 prezidan Ayiti",
+      "propuesta": "Site 3 wa oswa rèn nan diferan peyi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Site 3 siy ki montre li gen yon gwo penis anpil",
+      "propuesta": "Site 3 siy ki montre li gen yon penis ki gwo anpil"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "Site 3 moun popilè ki deja nan prizon",
+      "propuesta": "Site 3 moun popilè ki deja pase nan prizon"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Site 3 kategori porno ki pi dwòl",
+      "propuesta": "Site 3 kategori pònografi ki pi dwòl"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Site 3 pi move siy zodiac",
+      "propuesta": "Site 3 pi move siy zodyak"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Site 3 pi bon avantaj fizik ou",
+      "propuesta": "Site 3 pi bèl karakteristik fizik ou"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
