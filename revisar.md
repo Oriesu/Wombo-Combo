@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {
@@ -1674,11 +1680,263 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "Nani lenda baka divumu ya kukonda kukana?",
       "propuesta": "Nani lenda baka divumu ya kukonda kukana to pesa muntu ya nkaka divumu kukonda kukana?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Keti nge ta baka masa ya madidi na nsungi ya banvula tatu ya mpipa to bantu tatu yina nge ta zola ta buya nge?",
+      "propuesta": "Keti nge ta yobila ti masa ya madidi na nsungi ya banvula tatu ya mpipa to bantu tatu yina nge ta zola ta buya nge?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Keti nge ke sobaka nkadilu na nge ya kuvukisa nitu konso ntangu yina nge ke niokwama to nge ke zabaka ve luswaswanu yina kele na kati ya mwana ti mampa?",
+      "propuesta": "Keti nge ta soba sexe konso ntangu nge ke éternuer to nge ta zaba ve luswaswanu na kati ya bébé ti cupcake?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Keti nge ta kuma na orgasme konso ntangu muntu yula nge \"Nge ke kwenda na wapi?\", to kuluka na zulu na nge konso ntangu nkunga ya Rosalía ke bula?",
+      "propuesta": "Keti nge ta kuma na orgasme konso ntangu muntu yula nge \"Nge ke kwenda na wapi?\", to kuluka na zulu na nge konso ntangu nkunga ya Shakira ke bula?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Keti nge ta katula nsuki ya muntu ya kukonda nzo ti meno na nge, to kubika gorille yina me nwa cocaïne kudikusa nge ti ngolo na yandi yonso?",
+      "propuesta": "Keti nge ta katula nsuki ya muntu ya kukonda nzo ti meno na nge, to kubika gorille yina me nwa cocaïne kumasturber nge ti ngolo na yandi yonso?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Keti nge ta vukana ti muntu yina nge ke zola to ta sumba konso kima yina nge ta zola?",
+      "propuesta": "Keti nge ta vukisa nitu ti muntu yina nge zola konso ntangu nge zola to nge ta sumba konso kima yina nge zola konso ntangu nge zola?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Keti nge ta sala diaka ekzame na nge ya nzo-nkanda to nge ta yantika diaka kukanga bantu nzila banda kilumbu ya ntete?",
+      "propuesta": "Keti nge ta sala diaka baexamens yonso ya nzo-nkanda to nge ta yantika diaka confinement ya pandémie banda kilumbu ya ntete?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Keti nge ke vandaka ntangu yonso na ntwala to na nima ya ngunga mosi?",
+      "propuesta": "Keti nge ta kuma ntangu yonso ngunga mosi na ntwala to ngunga mosi na nima?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "Keti mono fwete vanda nda kiteso ya bametre 1,30 to bametre 2,40?",
+      "propuesta": "Keti nge ta vanda nda kiteso ya bametre 1,30 to bametre 2,40?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Keti nge ta yobila diaka ve, to ta kudikusa diaka ve?",
+      "propuesta": "Keti nge ta yobila diaka ve, to ta masturber diaka ve?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "Keti nge ke lwataka bilele ya mutindu mosi na nsungi ya ngonda mosi to nge ke tambulaka ve na masa ngonda ya mvimba?",
+      "propuesta": "Keti nge ta lwata bilele mosi kaka ngonda ya mvimba to nge ta yobila ve ngonda ya mvimba?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Keti nge takuma dyaka ve na bankinsi to tawidikila dyaka ve diskure mosi ya ngunga mosi ya Fidel Castro konso suka?",
+      "propuesta": "Keti nge ta vanda diaka ve ti vacances to konso suka nge fwete widikila discours ya ngunga mosi ya Fidel Castro?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Keti nge lenda yantika kubula nsudi ya mbi bangunga tatu na nima ya konso masa ya kuyobisa to nge fwete sala yo kaka na kisika ya bantu mingi?",
+      "propuesta": "Keti nge ta nuka mbi bangunga tatu na nima ya kuyobila to nge ta lenda yobila kaka na meso ya bantu?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Keti nge ta zola kulala bangunga nana na minuta kumi, kansi kutelama na kuboka nde \"mono kele muntu ya ke salaka mampa!\" kukonda kupema na minuta makumi tatu yina kelanda, to kuvanda ve ata fyoti na mfunu ya kulala, kansi kuvanda na mfunu ya kulala kaka bonso mannequin bangunga zole konso kilumbu?",
+      "propuesta": "Keti nge ta lala bangunga nana na minuta kumi, kansi kutelama na kuboka nde «Mono kele grille-pain!» kukonda kupema na minuta makumi tatu, to nge ta vanda ve na mfunu ya kulala kansi nge fwete telema kukonda kuningana bonso mannequin bangunga zole konso kilumbu?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Kuvanda ti makuki ya kuvutuka na ntangu minuta tanu mbala mosi na kilumbu, kansi kuvanda ti nsusu yina kelanda nge na bangunga 24 yina kelanda, to kuvanda ti makuki ya kukanga ntangu minuta tanu na kilumbu, kansi kubikala mpamba mpenza na kusalaka mutindu yina?",
+      "propuesta": "Kuvutuka na ntangu minuta tanu mbala mosi na kilumbu, kansi nsusu kulanda nge bangunga 24, to kukanga ntangu minuta tanu na kilumbu, kansi kuvidisa nsuki yonso ya nitu na nge ntangu nge ke sala yo?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Kidi konso ntangu ya nge ke kotaka na suku mosi miziki ya cirque ke bulaka to nde konso ntangu ya nge ke basikaka bantu yonso yina kele pana ke bulaka maboko sambu na kiese?",
+      "propuesta": "Keti konso ntangu nge ke kota na suku mosi miziki ya cirque ke bula, to konso ntangu nge ke basika bantu yonso ke bula maboko sambu bo me pema?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Kidi konso ntangu ya nge ke nwisa pantalon na nge ke bwa na ntoto to nde konso ntangu ya nge ke nwisa nge ke boka bonso ngulu?",
+      "propuesta": "Keti konso ntangu nge ke éternuer pantalon na nge ke bwa to konso ntangu nge ke bâiller nge ke boka bonso nkombo?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Konso ntangu yina ekipi na nge ya nsi-ntoto kebaka bapwɛ, keti muntu yina kele pene-pene na nge kenyokulaka nge ngolo, to keti nge kezinga na inza yina Messi kubutukaka na France mpi France kunungaka na Mvita ya Ntoto ya Mvimba ya 2022?",
+      "propuesta": "Konso ntangu équipe na nge ya nsi-ntoto ke tula but, muntu yina kele pene-pene na nge ta bula nge mbata ya ngolo, to kuzinga na nsi-ntoto yina Messi kubutukaka na France mpi France nungaka Coupe du monde ya 2022?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Konso ntangu ya nge ke basikaka na nzo, keti bantu ya nge me zaba ve ke nataka nge na kimvuka mosi ya bansaka ya kulutisila ntangu, to keti nge ke telamaka konso kilumbu na nzo mosi ya bo ke bingaka \"YMCA\"?",
+      "propuesta": "Konso ntangu nge ke basika na nzo bantu ya nge me zaba ve ke kotisa nge na danse conga, to konso suka nge ke telama na miziki ya \"YMCA\"?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Konso ntangu yina mfumu na nge ke kwendaka na suku, nge fwete solula ti yandi, to kisalu na nge kele kusoba bilele na bo na nima ya bitumba ya sumo?",
+      "propuesta": "Konso ntangu mfumu na nge ke kwenda na WC nge fwete solula ti yandi, to kisalu na nge kele kusoba couche na yandi na nima ya bitumba ya sumo?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Keti bansaka ya kulutisila ntangu na nsi-ntoto kele kaka na nzila ya bashoping to na bisika yonso ya bantu mingi ke taka miziki ya heavy metal?",
+      "propuesta": "Keti bansaka ya kulutisila ntangu na nsi-ntoto kele kaka téléachat to na bisika yonso ya bantu mingi miziki ya heavy metal ke bula ngolo?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Keti Louvre me kangula kisika mosi ya ke tubila luzingu na nge ya mvimba ya zola to kulala na kamio mosi ya kubebisa bima na nsungi ya ngonda mosi?",
+      "propuesta": "Keti Louvre ke kangula exposition ya luzingu na nge ya mvimba ya zola to kulala na kamio ya kubaka mvindu ngonda mosi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Keti requin ta nwanisa nge mpi nge ta vanda kaka ti churro ya piscine sambu na kuditanina, to ours ta nwanisa nge mpi nge ta vanda kaka ti ballon ya masa?",
+      "propuesta": "Keti requin ta nwanisa nge mpi nge ta vanda kaka ti frite ya piscine sambu na kuditanina, to ours ta nwanisa nge mpi nge ta vanda kaka ti ballons ya masa?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Keti bantu yonso ke kwikilaka nde ntoto kele ya bukati-kati to bo fwete dia ti munoko ya kukangula?",
+      "propuesta": "Keti bantu yonso ke kwikila nde ntoto kele plat to bantu yonso ke dia ti munoko ya kukanguka?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Keti mama na nge ke nataka nge na nsinga to ke lwatisaka nge ntangu yonso na maboko na yandi?",
+      "propuesta": "Keti mama na nge ke nata nge na nsinga to ke nata nge ntangu yonso na maboko na yandi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Keti nkwelani na nge ta binga nge \"bichito ya zola\" na meso ya bantu yonso ntangu yonso, to ta vanda ti poupée vaudou ya nge mpi kusadila yo ntangu beno ke nwana?",
+      "propuesta": "Keti nkwelani na nge ta binga nge \"mwana na mono ya zola\" na meso ya bantu yonso ntangu yonso, to ta vanda ti poupée vaudou ya nge mpi kusadila yo ntangu beno ke nwana?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Keti nge ke waka makelele ya ngolo bonso mpungi ya kamio to ke waka ndinga ya Tarzan ke bulaka konso ntangu ya nge ke sala pipi?",
+      "propuesta": "Keti bankusi na nge ta bula bonso klaxon to nge ta boka bonso Tarzan konso ntangu nge ke sala pipi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Keti nge ke zabaka ntangu yina bibuti na nge ke vukisaka nitu to nge ke zabisaka bo ntangu yina nge me vukisa nitu?",
+      "propuesta": "Keti nge ta zaba ntangu bibuti na nge ke vukisaka nitu to bo ta zaba ntangu nge ke vukisa nitu?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Keti nge lenda kwenda ti nkweno na nge yina kele ve kitoko mingi kansi yina ke tambulaka na masa mpi yina kele ti kamio, to nge lenda kota na bisi, na metro mpi na tre sambu na kumona zola ya luzingu na nge?",
+      "propuesta": "Keti nge ta vanda na zola ti mfinangani na nge yina kele kitoko mingi ve kansi ke yobila mpi kele ti motuka, to kubaka babisi zole, métro mpi train sambu na kumona zola ya luzingu na nge?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Keti bo ke talaka nge konso ntangu ya nge ke kwenda na suku to ntangu nge ke kudikusa?",
+      "propuesta": "Keti bo ke tala nge konso ntangu nge ke kwenda na WC to konso ntangu nge ke masturber?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Keti nge ta vanda na kati ya bantu yina ke nwana ti vaccine to yina ke buyaka nde mambu ya mpa ke salama na ntoto?",
+      "propuesta": "Keti nge ta vanda luse ya campagne ya kubuya vaccin to ya kubuya nde climat ke soba?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Kuvanda mfumu ya dibundu mosi to mfumu ya kimvuka mosi ya ke sadilaka bima ya ke lawusaka? Tendula mvutu na nge",
+      "propuesta": "Kuvanda mfumu ya secte to mfumu ya réseau ya kuteka drogue? Tendula mvutu na nge"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Keti nge mebaka tatu ya penis to ya zina ya bakala na nge ya ntama?",
+      "propuesta": "Keti nge ta sala tatouage ya penis to ya zina ya ex na nge?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Keti nge lenda vukisa bima 10 ya nge ke tulaka na kisika mosi konso kilumbu to kudia bisakramente 10 yina ke vandaka ya kuyuma kukonda kunwa kima mosi?",
+      "propuesta": "Keti nge fwete kanga badraps 10 konso kilumbu to kudia biscuits ya kuyuma 10 na suka kukonda kunwa kima mosi?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Keti abejorro mosi ta baluka nge bonso Ngonda ntangu yonso, to konso ntangu nge zola kubasika nge ta fwete baka clé ya nzo na anus ya mpunda?",
+      "propuesta": "Keti bourdon mosi ta baluka nge bonso Ngonda ntangu yonso, to konso ntangu nge zola kubasika nge ta fwete baka clé ya nzo na anus ya mpunda?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Keti nge ta vanda ti nsuki mosi ya bametre 0,06 ya nene mpi ya kukonda kupasuka na mbombo na nge, to ta dia pizza kaka ti Nocilla?",
+      "propuesta": "Keti nge ta vanda ti nsuki mosi ya 6 cm na mbombo na nge, ya nene mpi ya kukonda kupasuka, to nge ta dia pizza kaka ti pâte à tartiner ya chocolat?"
+    },
+    {
+      "ruta": "ios/game_data_kg.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Keti nge ta zinga na nsi-ntoto kukonda pornografi, to na nsi-ntoto yina mbala mosi na mvula kele ti Purge?",
+      "propuesta": "Keti nge ta zinga na nsi-ntoto kukonda porno, to na nsi-ntoto yina mbala mosi na mvula kele ti purge bonso filme «The Purge»?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
