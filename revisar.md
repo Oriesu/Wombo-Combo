@@ -142,6 +142,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2960,11 +2972,81 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 718,
       "original": "Non ho mai preferito una cena fantastica al sesso",
       "propuesta": "Non scelgo mai un ottimo pasto al posto del sesso"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "Batteria musicale",
+      "propuesta": "Batteria"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Orso",
+      "propuesta": "Orso nero"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "Palude",
+      "propuesta": "Stagno"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Lumaca",
+      "propuesta": "Limaccia"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "Graphic novel",
+      "propuesta": "Romanzo a fumetti"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Cassettiera",
+      "propuesta": "Comodino"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Caverna",
+      "propuesta": "Galleria sotterranea"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "Videomaker",
+      "propuesta": "Operatore video"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Televisore"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "Detective",
+      "propuesta": "Investigatore"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
