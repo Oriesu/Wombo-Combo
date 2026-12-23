@@ -54,3 +54,31 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Dogri — game_data_doi.json
 
 - `preferencias` iOS [87] y non_ios [93]: se usó `अंडकोष च मरोड़` para torsión testicular; comprobar si un hablante distingue el testículo de la bolsa escrotal con este giro sin perder comprensión coloquial.
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "vuelta": "V1",
+  "archivo": "game_data_dz.json",
+  "base": "928d80fee8f511b95741502c9361dafd4bf43563",
+  "blobs": {
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b",
+    "ios/game_data_en_world.json": "54374a27d446d8cad9cde00ab3425abe00876bbc",
+    "ios/game_data_dz.json": "8029b75f8e8ff9235d2f4a1cd6de2204d8ca1cbd",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "non_ios/game_data_dz.json": "ac3a14e7745c113eb4b4d721736d9249574430af"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
