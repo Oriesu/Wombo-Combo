@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          319
+          413
         ]
       ]
     },
@@ -725,12 +725,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 319,
       "original": "네가 젖을 수 있는 장소 3곳.",
       "propuesta": "네 자지를 적실 수 있는 장소 3곳."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "새벽 7시까지 같이 못 놀 것 같은 사람 3명.",
+      "propuesta": "아침 7시까지 못 버틸 것 같은 친구 3명."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "벗은 모습을 봤거나 보고 싶은 사람 3명.",
+      "propuesta": "벗은 모습을 봤거나 보고 싶은 친구 3명."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "독성 연애 중이라는 신호 3개.",
+      "propuesta": "해로운 연애를 하고 있다는 신호 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "야한 옷 3개.",
+      "propuesta": "야한 코스튬 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "사적인 부위에 시저 드레싱 바를 이유 3개.",
+      "propuesta": "자지에 시저 드레싱을 바를 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "서로 다른 나라의 왕이나 여왕 3명.",
+      "propuesta": "중국 역사에 등장하는 황제 3명."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "그 사람이 작다는 신호 3개.",
+      "propuesta": "그 사람의 자지가 작다는 신호 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "그 사람이 엄청 크다는 신호 3개.",
+      "propuesta": "그 사람의 자지가 엄청 크다는 신호 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "A로 시작하는 도시, 과일, 동물을 하나씩.",
+      "propuesta": "ㄱ으로 시작하는 도시, 과일, 동물을 하나씩."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    320
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
