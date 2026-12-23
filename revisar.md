@@ -114,6 +114,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -4472,11 +4484,1880 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Fof njahi hawrondiral: hol mo ɗaana arano, hol mo heɓata alcohol poisoning, kadi hol mo ɗaana e organizer?",
       "propuesta": "Fof njahi fijirde: hol mo ɗaana arano, hol mo yarata alkool haa ɗum ñawna mo, kadi hol mo ɗaana e mo hebbini fijirde?"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- foti tuutude booliwal ndiyam dow maa",
+      "propuesta": "---- foti tuutude container ndiyam dow maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- suɓo nokku, ---- suɓo darnde. Jooɗo laawol gooto ton e darnde ndee, ɓornii kadi decorii no woɓɓe mbi'i",
+      "propuesta": "---- suɓo nokku, ---- suɓo laawol jooɗagol. Jooɗo ton e laawol ngol nder doggol fijirde gootol, ɓornii kadi feewniraa no woɓɓe mbi'i"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- whisperan ma ƴamre e noppi. Jaab e daande mawnde ngam fof nana. Mo yiɗi anndude ƴamre nde yaru 5; nden whisper mo nde",
+      "propuesta": "---- haalan ma ƴamre seeɗa e noppi. Jaab e daande mawnde ngam fof nana. Mo yiɗi anndude ƴamre nde ittu coltal gootal; nden haal mo nde seeɗa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- e an ɗaaree ɓaawo-ɓaawo kadi fingee phone jokkondiral ɓalli. So fedde jaɓaay, on njaru 3 fof ɗiɗo",
+      "propuesta": "---- e an ɗaaree ɓaawo-ɓaawo kadi ñemmbon jokkondiral ɓalli e telefon. Fedde ƴeewta no on ngaɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "----, ---- e ---- fof ɓe hokku ma slap gooto. Waɗ ɓe njaru 1, 2, 3 no a yiɗi",
+      "propuesta": "----, ---- e ---- fof ɓe fiy ma laawol gootol e jungo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- e an ngaɗat squats 5 e timing gootum tawa on njogi juuɗe. Kala nde on njippi, wi'ee 'oh, eey'",
+      "propuesta": "----, ---- e an njippee kadi ummoɗon laabi 5 e sahaa gooto tawa on njogi juuɗe. Kala nde on njippi, wi'ee 'oh, eey'"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ----, ----, ---- e ---- fof ɓe ɗaɓɓa huunde nyaameteende. An foti nyaamude walla yarude ko ɓe njilli nde waɗi",
+      "propuesta": "----, ----, ----, ---- e ---- fof ɓe ɗaɓɓa huunde nyaameteende. An foti nyaamude walla yarude ko ɓe njillondiri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "Timmin yarirde ----",
+      "propuesta": "Waɗ golle garooje ɗe ---- heɓata"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Haal kuuje jowi gonɗe nder saaku jungo walla saaku ɓaawo mo woɓɓe cuɓi. Yaru 1 ngam juumre kala",
+      "propuesta": "Ƴeewto kuuje jowi gonɗe nder saak walla saak ɓaawo mo woɓɓe cuɓi. Ɓe fiy ma seeɗa caggal hoore ngam juumre kala"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Haal color kolte les fijooɗo kala. Yaru 1 ngam juumre kala; ɓe foti hollude ma ngam ƴeewtude",
+      "propuesta": "Ƴeewto no komci lesɗi fijooɗo kala mbodi. Ɓe foti hollude ma ngam ƴeewtude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 10,
+      "original": "Haal limre paɗe fijooɗo kala. Yaru 1 ngam juumre kala",
+      "propuesta": "Ƴeewto ɓamtaare paɗe fijooɗo kala. Ɓornu paɗe ɗe a ɓuri juumude ɓamtaare mum-en"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Jog breath maa sekondi 30",
+      "propuesta": "Hoto foondu sekondi 30"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Jippu e ɓernde maa kadi mawnin ---- nder laawol ndii fof",
+      "propuesta": "Jippu e koppi maa kadi mawnin ---- nder doggol fijirde ngol fof"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Fiy dote neɗɗo mo fedde suɓi",
+      "propuesta": "Fiy ɓalli caggal neɗɗo mo fedde suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Dance breakdance",
+      "propuesta": "Dillinu ɓandu maa e gimol breakdance"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Dance e laawol ɓurɗo jalɗo mo a waawi miijude",
+      "propuesta": "Dillinu ɓandu maa e laawol ɓurɗo jalɗo mo a waawi miijude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Dance Macarena",
+      "propuesta": "Dillinu ɓandu maa e Macarena"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Dance yimre Afrobeats e ----. So gooto salii, yaru 2",
+      "propuesta": "Dillinu ɓandu maa e salsa e ----"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Dance yimre nde fedde suɓi",
+      "propuesta": "Dillinu ɓandu maa e yimre nde fedde suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Yaru 2 tawa a huutortaay juuɗe. So a juumii, yaru 4 torraare",
+      "propuesta": "Yaru ndiyam laabi 2 e kaas tawa a huutortaay juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Yaru shot iwɗo e navel ---- walla yaru 3",
+      "propuesta": "Ñaam huunde iwnde e lewru reedu ----"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Yaru shot vinegar",
+      "propuesta": "Yaru kaas pamarel ndiyam vinegar"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Yaru 1 tawa a huutortaay juuɗe",
+      "propuesta": "Yaru ndiyam laawol gootol e loowdi tawa a huutortaay juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Ɓuusu gooto e fedde sekondi 5",
+      "propuesta": "Muusu hunnduko gooto e fedde e sekondi 5"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Ɓuusaade mo fedde suɓi",
+      "propuesta": "Muusu hunnduko mo fedde suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Ɓuusaade fijooɗo jokkondiral ɓalli gooto e maa",
+      "propuesta": "Muusu hunnduko fijooɗo jinsi gooto e maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Ɓuusaade ɓaawo ---- tawa a waɗa shape mo a yiɗi. So a salii walla o anndaa ko ɗum woni, yaru 3",
+      "propuesta": "Muusu ɓaawo ---- tawa a nata e hunnduko maa natal mo a yiɗi haa o annda ko ɗum woni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Each player chooses an ingredient that your next drink should contain.",
+      "propuesta": "Fijooɗo kala suɓa huunde goote nde naatata e ko a nyaamata walla yarata"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Fijooɓe woɓɓe fof ɓe ñaamu ma feere ɓandu nde ɓe cuɓi. Mo salii yaru 3; hoto ɓur keerol",
+      "propuesta": "Fijooɓe woɓɓe fof ɓe ñaamu ma feere ɓandu nde ɓe cuɓi. Hoto ɓur keerol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Fijooɓe woɓɓe fof ɓe fiy ma feere ɓandu nde ɓe cuɓi, walla an yaru 1 ngam fijooɗo kala",
+      "propuesta": "Fijooɓe woɓɓe fof ɓe fiy ma laawol gootol e jungo e feere ɓandu nde ɓe cuɓi, walla an jippu kadi ummo laawol gootol ngam fijooɗo goɗɗo kala"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Fijooɓe woɓɓe fof ɓe ɗem ma feere ɓandu nde ɓe cuɓi. Mo salii yaru 3; hoto ɓur keerol",
+      "propuesta": "Fijooɓe woɓɓe fof ɓe ɗem ma feere ɓandu nde ɓe cuɓi. Hoto ɓur keerol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Waylu foto WhatsApp maa nde yimɓe nji'ata jemma fof e foto nde woɓɓe cuɓi",
+      "propuesta": "Waylu foto maa e WhatsApp jemma fof e foto nde woɓɓe cuɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Yimbu taƴre nde yimbetee laabi ɗuuɗɗi nder yimre. So woɓɓe anndaa nde, yaru 3",
+      "propuesta": "Yimbu taƴre yimre nde yiltotoo sahaa kala. So woɓɓe anndaa nde, daro doggi fijirde ɗiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Uddu gite kadi acco goɗɗo ɓuusaade ma. Ƴeewto moy woni walla yaru 3",
+      "propuesta": "Uddu gite kadi acco goɗɗo muusu hunnduko maa. Ƴeewto moy woni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Comment 'Uff, qué HOT' e foto arano yi'eteego nde a udditi Instagram",
+      "propuesta": "Winndu 'Woy, aɗa wela sanne!' e foto arano yi'eteengo nde a udditi Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Joker! Hokku gollal caɗngal mo a yiɗi to gooto e fedde",
+      "propuesta": "Joker! Hokku golle ɗe a yiɗi to gooto e fedde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "Ƴeew no ice cubes jelu mbaawi naatde nder hunnduko maa",
+      "propuesta": "Ƴeew no ɓoggon kankamɓe ndiyam jelu mbaawi naatde nder hunnduko maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "Tawa gite maa uddi, mem dote fijooɗo mo woɓɓe cuɓi kadi ƴeewto moy woni",
+      "propuesta": "Tawa gite maa uddi, mem ɓalli caggal fijooɗo mo woɓɓe cuɓi kadi ƴeewto moy woni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Jaab story nde fedde suɓi e alaa miijo aranol",
+      "propuesta": "Jaab kabaaru ɓennotooɗo gooto e laylaytol jokkondiral e ko fedde suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Lim 3-3 haa 66. So a juumii, yaru",
+      "propuesta": "Lim tati-tati haa 99"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Fillu fija-jala ɓurɗo offense mo a anndi",
+      "propuesta": "Fillu haala fijirde ɓurɗo hoyre mo a anndi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "Fillu ko ɓuri bonude e jokkondiral ɓalli maa",
+      "propuesta": "Fillu jokkondiral ɓalli maa ɓurɗo bonude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Fillu gunndoo fijooɗo goɗɗo walla yaru 3",
+      "propuesta": "Fillan fijooɗo gonɗo e ñaamo maa sirru gooto, ɓuri moƴƴude dow fijooɗo nano maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Fillu fillayee dow maa. Woɓɓe foti suɓude goonga walla fenaande. So ɓurɓe paamii, yaru 2; so ala, juumɓe njaru",
+      "propuesta": "Fillu fillayee dow maa. Woɓɓe foti suɓude goonga walla fenaande. So ɓurɓe paamii, ɓe mbaawi ƴamde ma ƴamre. So ala, a waawi woppude ƴamre"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Fillu gooto e wet dreams maa",
+      "propuesta": "Fillu gooto e koyɗol maa jokkondiral ɓalli haa ndiyam yalta e ma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Hokku higiraaɓe maa masterclass no clitoris yiyortee",
+      "propuesta": "Hollu higiraaɓe maa e laawol feewɗo no clitoris yiyortee"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Haal sahaa kala minit 5. So a yejjitii, yaru 3",
+      "propuesta": "Haal sahaa kala hojomaaji 5. So a yejjitii, woɓɓe mbaawi hoyrude ma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Jog jungo fijooɗo gonɗo e ñaamo maa haa laawol maa warta walla yaru 4",
+      "propuesta": "Jog jungo fijooɗo gonɗo e ñaamo maa haa laawol maa warta ngam o majjaaka"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Yahu gootol sara table e koyngal gootal. So a juumii, yaru 3",
+      "propuesta": "Yahu laawol gootol sara taabal e koyngal gootal. So a juumii, heddu noon haa fijirde timma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 54,
+      "original": "Hug fijooɗo kala",
+      "propuesta": "Himmbu fijooɗo kala"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Hokku massage sekondi 15 to fijooɗo arano ittuɗo dolokke. So hay gooto waɗaay, itt dolokke maa",
+      "propuesta": "Hokku massage sekondi 15 to fijooɗo arano ittuɗo dolokke. So hay gooto waɗaay, ittu dolokke maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Ɓuusaade seɗɗa yimɓe fof jokkondiral ɓalli gooto e maa",
+      "propuesta": "Muusu hunnduko yimɓe fof jinsi gooto e maa seeɗa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Ɓuusaade seɗɗa yimɓe fof jinsi goɗɗo",
+      "propuesta": "Muusu hunnduko yimɓe fof jinsi goɗɗo seeɗa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Yiltu hoore maa sekondi 10",
+      "propuesta": "Yiltu hoore maa e sekondi 10"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Hokku likes 5 to neɗɗo arano mo yimɓe fof anndaa yi'eteego e Instagram",
+      "propuesta": "Jaɓ fotooji 5 to neɗɗo arano mo wonaa anndaaɗo yi'eteego e Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "Ɓuusaade neɗɗo ɓurɗo pamɗude duuɓi",
+      "propuesta": "Muusu hunnduko neɗɗo ɓurɗo pamɗude duuɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Hokku ɓuusaade seɗɗa to fijooɗo ɓurɗo mawɗude duuɓi",
+      "propuesta": "Muusu hunnduko fijooɗo ɓurɗo mawɗude duuɓi seeɗa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "Daro, naatnu jungo maa les knee kadi etu memde nose maa. So a waawaa jogude sekondi 6, hoto yarude laabi tati",
+      "propuesta": "Daro, naatnu jungo maa les hinere kadi mem kine maa e mum. Jog e sekondi 6"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Spell 'kayak' e ɓaawo. So a juumii, yaru kaas mawɗo ndiyam; so a feewi, yaru 3",
+      "propuesta": "Lim alkule 'ana' e ɓaawo. So a juumii, yaru kaas ndiyam; so a feewi, waɗru ɗum kadi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Haal yiɗde maa nder WhatsApp chat maa arano, wonaa ɓesngu/fedde",
+      "propuesta": "Haal yiɗde maa to neɗɗo arano e yeewtere WhatsApp maa, hoto ɓeyngu walla fedde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Acco ---- naatnu jungo mum nder yarirde maa walla yaru 4",
+      "propuesta": "Acco ---- naatnu honnduko jungo mum nder noppi maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Acco ---- post story e Instagram maa; hoto momtu haa fijirde timma",
+      "propuesta": "Acco ---- winndu kabaaru ɓennotooɗo e Instagram maa; hoto momtu ɗum haa fijirde timma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "Acco fedde pinch kadi tickle ma sekondi 20 walla sekondi 30. Walaa dogdu",
+      "propuesta": "Acco fedde ñoƴƴa kadi horla ma e sekondi 20 walla 30. Walaa dogdu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Acco goɗɗo winndu helmere e tiinde maa e lipstick; acco nde haa fijirde timma",
+      "propuesta": "Acco goɗɗo winndu helmere e tiinde maa e ndiyam boɗeeɗam feewnirɗam hunnduko; acco nde haa fijirde timma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 72,
+      "original": "Acco goɗɗo bonn egg dow hoore maa",
+      "propuesta": "Acco goɗɗo bonn ɓoccoonde dow hoore maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Acco fijooɗo goɗɗo pintal yeeso ma no o yiɗi",
+      "propuesta": "Acco fijooɗo goɗɗo feewnina yeeso maa no o yiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Hokku telefon maa to ---- sekondi 30, acco o waɗ ko o yiɗi",
+      "propuesta": "Hokku telefon maa to ---- e sekondi 30, acco o waɗ ko o yiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Acco woɓɓe mem ma tawa aɗa maow bana pusel",
+      "propuesta": "Acco woɓɓe mem ma tawa aɗa miya kadi waɗa daande seeɗa bana pusel"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Spell innde maa e ɓaawo. So a juumii, yaru",
+      "propuesta": "Lim alkule innde maa e ɓaawo. So a juumii, fuɗɗito"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "Ƴamu ---- wullude 'BEEEEREEEEE!' haa o waawi. Arano dartude yaru 3",
+      "propuesta": "Ɗaɓɓu ---- wiyde 'JAMMMM!' haa o waawi. Arano dartude fawa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Ƴamu fijooɗo mo a yiɗi jedondirde e kaaƴe, kaayit e kaasi. Mo fawi yaru 3",
+      "propuesta": "Ɗaɓɓu mo a yiɗi fijirde hayre-kaayit-cikkirgal. Mo fawi ñemmbu ko mo jaalii suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "Ƴamu fijooɗo mo a yiɗi jedondirde e fijajalaaji bonɗi. Arano jalude yaru 3",
+      "propuesta": "Ɗaɓɓu mo a yiɗi haɓre haalaaji fijirde bonɗi. Arano jalude fawa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Gollal caɗngal fijooɗo kala. Arano jalude timmin yarirde mum e gootol",
+      "propuesta": "Ɗaɓɓu fijooɗo kala. Arano jalude fawa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Gollal caɗngal mo a yiɗi staring contest. Arano blinkude yaru 3",
+      "propuesta": "Ɗaɓɓu mo a yiɗi fijirde ndaarondiral. Arano uddude gite seeɗa fawa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Haal inɗe yumma e baaba ----. Yaru 1 ngam innde juumnde kala",
+      "propuesta": "Haal inɗe yumma e baaba ----. Taf innde jalnde ngam innde juumnde kala"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Haal tongue-twister e laawol feewɗo",
+      "propuesta": "Haal haala ɗe ɗemngal waawaa wiyde law tawa a juumaani"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Haal leydi gooto ngam harfeere kala e doggol harfeeji. Yaru 1 ngam harfeere kala nde a heɓaay",
+      "propuesta": "Haal leydi gooto ngam alkul kala. Jelu a waawi heɓde?"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Natto fijooɗo mo a yiɗi! So hay gooto anndaa moy, a yaru; so ɓe anndi, fijooɗo nattaaɗo yaru",
+      "propuesta": "Natto fijooɗo mo a yiɗi! Woɓɓe foti ƴeewtaade moy woni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Haal hoore saare Kirgistan walla yaru 2. A heɓii bonannde!",
+      "propuesta": "Haal laamorde Kyrgyzstan. Hoto ndaara telefon maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Nder laabi ɗiɗi, an e fijooɗo gonɗo yeeso maa ngaɗat gollal caɗngal goɗngal kala",
+      "propuesta": "Nder doggi fijirde ɗiɗi, an e fijooɗo gonɗo yeeso maa on foti ngaɗa golleeji mon ɗiɗi fof"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Nder sekondi 20, woɓɓe mbaawi ferde ma kuuje kadi fiyude ma. A waawi dogde, amma hoto defend walla suuɗaade",
+      "propuesta": "Nder sekondi 20, woɓɓe mbaawi ferde ma kuuje kadi fiyude ma. A waawi dogde, amma hoto haɓa e maɓɓe walla suuɗaade"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Nder sekondi 20, waɗ exercise e nokku maa tawa aɗa yimba kadi fedde ferata ma kuuje, walla yaru 5",
+      "propuesta": "Nder sekondi 20, waɗ golle ɓandu e nokku maa tawa aɗa yimba kadi fedde etata ɗaɗɗinde hakkille maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Nder laabi ɗiɗi garooɗi, yahu e slow motion",
+      "propuesta": "Nder doggi fijirde ɗiɗi garooɗi, waɗ huunde kala seeɗa-seeɗa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Nder laawol gooto ---- e an on foti jooɗaade tawa on hugi walla on njaru 3 fof ɗiɗo",
+      "propuesta": "Nder doggol fijirde gootol ---- e an on foti jooɗaade tawa on himmbondiri"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Nder laawol gooto, acc jungo gooto dow shoulder fijooɗo ñaamo maa e koyngal gootal dow fijooɗo nano maa. So a itti ɗum, yaru 4",
+      "propuesta": "Nder doggol fijirde gootol, acc jungo gooto dow dongal fijooɗo ñaamo maa e koyngal gootal dow fijooɗo nano maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Nder laawol gooto an woni commentator fijirde ndee. Fillu fof ko waɗata",
+      "propuesta": "Nder doggol fijirde gootol an woni kabarunoowo. Fillu fof ko waɗata"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "Nder laawol gooto an woni T-Rex. Hoto sendu elbows maa e ɓandu",
+      "propuesta": "Nder doggol fijirde gootol an woni T-Rex. Hoto sendu doggi juuɗe maa e ɓandu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Nder laawol gooto haal e daande maa ɓurnde ɗo faale na ɓeyda",
+      "propuesta": "Nder doggol fijirde gootol haal e daande maa ɓurnde ɓeydude yiɗde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Nder laawol gooto ɓam jungo kala nde a yiɗi haalude kadi habbo permission",
+      "propuesta": "Nder doggol fijirde gootol ɓam jungo kala nde a yiɗi haalude kadi habbo yamiroore"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Nder laawol gooto whisper innde fijooɗo nano maa e laawol ɗo faale na ɓeyda kala nde o yari",
+      "propuesta": "Nder doggol fijirde gootol haal innde fijooɗo nano maa e daande belnde seeɗa kala nde o haali"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Nder laawol gooto timmin haalaaji maa fof e 'haa gooto e nokku woɗɗo duu anndi ɗum'. Yaru 1 kala nde a yejjitii",
+      "propuesta": "Nder doggol fijirde gootol timmin haalaaji maa fof e 'haa yimɓe e Mars anndi ɗum'"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Nder laawol gooto, kala nde a yari timmin e moan. So a yejjitii, yaru kadi",
+      "propuesta": "Nder doggol fijirde gootol, timmin haala kala e taƴre daande weltaare"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Nder laawol gooto, kala nde a yari wi'u: 'Mi yiɗi jokkondiral ɓalli'",
+      "propuesta": "Nder doggol fijirde gootol, kala nde laawol maa ari wi'u: 'Mi yiɗi jokkondiral ɓalli'"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "Nder laawol gooto, kala nde a foti yarude, fijooɗo gonɗo e ñaamo maa foti hokkude ma yarirde nde",
+      "propuesta": "Nder doggol fijirde gootol, fijooɗo gonɗo e ñaamo maa jannga golleeji maa fof e daande mawnde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "Nder laawol gooto, kala nde goɗɗo wi'i ma tuutu, tuutu nder booliwal gootol",
+      "propuesta": "Nder doggol fijirde gootol, kala nde goɗɗo wi'i ma tuutu, tuutu nder loowdi gootundi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Fedde suɓan mo a kissata walla yaru 3",
+      "propuesta": "Fedde suɓan mo a muusata hunnduko mum"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Fedde suɓan mo a neldata suuɗiiɗo neldaande 'En hawra?' walla yaru 3",
+      "propuesta": "Fedde suɓan mo a neldata ɓatakuru suuɗiiru 'En hawra?'"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Fedde postan foto nde ɓe yiɗi e stories maa. So a salii walla a momtii, hebbin kaas maa kadi timmin ɗum",
+      "propuesta": "Fedde suɓan foto maa ngam kabaaru ɓennotooɗo. Acc ɗum ton haa fijirde timma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Fedde hebbinan ma surprise shot. Haɓɓu gite kadi ƴeewto ko ɗum woni walla timmin yarirde maa",
+      "propuesta": "Fedde hebbinan ma nyaamdu nde a anndaa. Uddu gite kadi ƴeewto ko ɗum woni e henndu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Fijooɗo ñaamo maa suɓo limoore, nano maa suɓo harfeere. Yahu doggol inɗe yimɓe nder telefon maa, yiy harfeere nde, jippu no limoore o wi'i, kadi neldu: 'Miɗo gooto e saare. A arata?'",
+      "propuesta": "Fijooɗo ñaamo maa suɓo limgal, nano maa suɓo alkul. Uddit inɗe yimɓe e telefon maa, yiy alkul ngul, jippu no limgal ngal wi'i kadi neldu: 'Miɗo gooto e saare. A arata?'"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Woɓɓe suɓo video. So a waawi ndaarde tawa a jalaay, fof njaru; so a jalii, an yaru",
+      "propuesta": "Woɓɓe suɓo widewo. Etu ndaarde ɗum fof tawa a jalaay"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Woɓɓe suɓo hakkunde 2 e #### kuuje ɗi mbaawi joɓɓeede. Mah tower huutoraade hunnduko tan. So a juumii, yaru",
+      "propuesta": "Woɓɓe suɓo hakkunde 2 e #### kuuje ɗe mbaawi waɗeede dow woɗɗe. Mah maayre huutoraade hunnduko tan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Woɓɓe hokkan ma innde nde waɗata faale jokkondiral ɓalli. Gila jooni ɓe foti noddude ma noon",
+      "propuesta": "Woɓɓe hokkan ma innde fijirde nde ɓeydata yiɗde. Gila jooni ɓe foti noddude ma noon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Suɓo yimɓe ɗiɗo ngam three-way ɓuusaade",
+      "propuesta": "Suɓo yimɓe ɗiɗo ngam muusondirde hunnduko on tato"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Suɓo yimɓe ɗiɗo ɓe foti ɓuusaade. Mo salii yaru",
+      "propuesta": "Suɓo yimɓe ɗiɗo ɓe foti muusondirde hunnduko"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Suɓo fijooɗo gooto mo yarata walla waɗata gollal caɗngal maa ngam maa nder laabi ɗiɗi",
+      "propuesta": "Suɓo fijooɗo gooto mo waɗata golleeji maa ngam maa nder doggi fijirde ɗiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Fuɗɗo yimbude yimre. ---- foti jokkitude. So o anndaa nde, o yaru 3",
+      "propuesta": "Fuɗɗo yimbude yimre. ---- foti jokkitude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "Hollu fotooji tati sakkitiiɗi e doggol fotooji maa",
+      "propuesta": "Hollu fotooji tati sakkitiiɗi e telefon maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Hollu kolte les maa",
+      "propuesta": "Hollu comci lesɗi maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Neldu 'Ina gasa mi waɗa reewude e yimɓe tato jemma hannde' kadi 'Oops, mi juumii neɗɗo' to mo ---- suɓi",
+      "propuesta": "Neldu 'Ina gasa mi waɗa jokkondiral ɓalli e yimɓe tato jemma hannde' kadi 'Woy, mi juumii neɗɗo' to mo ---- suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Neldu neldaande proposingo jokkondiral ɓalli to neɗɗo tataɓo e chats maa sakkitiiɗi",
+      "propuesta": "Neldu ɓatakuru ƴaɓɓoore jokkondiral ɓalli to neɗɗo tataɓo e yeewte WhatsApp maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Neldu ɗaɓɓitorde jokkitde to konti Instagram suuɗiiɗo mo woɓɓe cuɓi. So o jaɓii tawo fijirde timma, sendu yarre 3",
+      "propuesta": "Neldu ƴaɓɓore rewde konte Instagram suuɗiinde nde woɓɓe cuɓi. So o jaɓii tawo fijirde timma, suɓo neɗɗo ngam ñemmbugol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Neldu selfie to ex maa",
+      "propuesta": "Neldu foto hoore maa to jiɗaaɗo maa ɓennuɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Burp innde maa",
+      "propuesta": "Cortu innde maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Suɓo gooto e fedde kadi ñemmbon wedding mon",
+      "propuesta": "Suɓo gooto e fedde kadi ñemmbon dewgal mon"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Winndu 'on laatoto grandparents' e ɓesngu fedde",
+      "propuesta": "Winndu 'on laatoto maamiraaɓe' e fedde yeewtere ɓeyngu maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Winndu ex maa kadi wi'u mo ko a missed mo",
+      "propuesta": "Winndu jiɗaaɗo maa ɓennuɗo kadi wi'u mo ko a naamnii mo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Winndu ex maa: 'Mi woodi chlamydia'",
+      "propuesta": "Winndu jiɗaaɗo maa ɓennuɗo: 'Mi woodi chlamydia'"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Fillu e jokkondiral ɓalli anecdote nde meeɗi heɓde ma",
+      "propuesta": "Fillu fillayee jokkondiral ɓalli goonga mo heɓi ma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Fing weltaare ɓurnde",
+      "propuesta": "Ñemmbu weltaare sakkitiinde jokkondiral ɓalli"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Yiltu hoore maa sekondi 10 kadi serve yarirde tawa hay huunde spill-aay. So a waawi, woɓɓe njaru; so a juumii, an yaru",
+      "propuesta": "Yiltu hoore maa e sekondi 10 kadi etu hebbinde kaas ndiyam tawa hay seɗɗa yulbaay"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "Yiltu bottle walla huunde nannduɗo kadi ɓuusaade neɗɗo mo ɗum holla",
+      "propuesta": "Yiltu butel walla huunde nanndunde kadi muusu hunnduko neɗɗo mo ɗum holla"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Wullu 'GRANADA!' sahaa kala tawo laawol maa warta. Sakkitiiɗo suddude hoore mum yaru",
+      "propuesta": "Wullu 'BOMBA!' sahaa kala tawo laawol maa warta. Sakkitiiɗo suddude hoore mum fawa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Haal tawa aɗa yimba nder laawol 1",
+      "propuesta": "Haal tawa aɗa yimba nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Haal e accent foreign nder laawol gooto. So a salii walla a yejjitii, yaru",
+      "propuesta": "Haal e daande leydi woɗndi nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Haal e daande GPS nder laawol gooto. So a yejjitii, yaru 3",
+      "propuesta": "Haal e daande kuutorgal hollirgal laawol GPS nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Waɗ #### burpees walla yaru feccere limoore oon, ɓeydu so limre nde timmaaki",
+      "propuesta": "Waɗ #### burpees (jippu dow leydi, waɗ golle juuɗe kadi diwu)"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Waɗ push-ups 5",
+      "propuesta": "Jippu ummo e juuɗe maa laabi 5"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Waɗ push-ups 5 tawa fijooɗo goɗɗo ɗaanii les maa. Ɓuusaade mo kala nde a jippi",
+      "propuesta": "Jippu ummo e juuɗe maa laabi 5 tawa fijooɗo goɗɗo ɗaanii les maa. Muusu hunnduko mum kala nde a jippi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Dance robot",
+      "propuesta": "Dillinu ɓandu maa bana robot"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Waɗ ekip e mo a yiɗi. Kala nde gooto yari, oya duu yaru",
+      "propuesta": "Waɗ fedde e fijooɗo mo a yiɗi. Nder doggol fijirde gootol, ngaɗee golleeji mon e gootum"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Mime laabi tati yaggude dote maa tawa a huutortaay juuɗe",
+      "propuesta": "Ñemmbu laabi tati yaggude ɓalli caggal maa tawa a huutortaay juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Fij kaaƴe, kaayit e kaasi e fijooɗo nano maa. Mo fawi yaru",
+      "propuesta": "Fij hayre-kaayit-cikkirgal e fijooɗo nano maa. Mo fawi ñemmbu ko mo jaalii suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Waɗ twerk!",
+      "propuesta": "Dillinu ɓalli caggal maa e gimol, twerk!"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Hokku massage to ----",
+      "propuesta": "Memmu ɓandu ---- ngam weltaare"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Waɗ arm-wrestling e ----. Mo fawi yaru 3",
+      "propuesta": "Haɓondir juuɗe e ----. Mo jaalii suɓa yimre nde mo fawi yimbata e hunnduko udditiiɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Waɗ rap e kelme jowi ɗe woɓɓe cuɓi. Ɓe suɓan ko a kisii walla a yaru",
+      "propuesta": "Yimbu rap e kelme jowi ɗe woɓɓe cuɓi. Ɓe suɓan limgal maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Waɗ jedondiral rap tawa aɗa sosude haalaaji e sahaa ɗoo e ----",
+      "propuesta": "Waɗ haɓre rap e ---- tawa on hebbinaani gime tawo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Fing waɗde weltaare e hoore mum huunde arano mo a tawi sekondi 10",
+      "propuesta": "Ñemmbu ko aɗa waɗana huunde nde a tawi arande weltaare e hoore mum sekondi 10"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Waɗ squat tawa huunde woni dow hoore maa. So ngel yani, yaru 2",
+      "propuesta": "Jippu kadi ummo laawol gootol tawa a jogii huunde dow hoore maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Natto selfie e yarirde maa kadi neldu yumma maa walla yaru 3",
+      "propuesta": "Natto foto hoore maa e huunde ɓurnde haaynude nde a waawi tawde kadi neldu ɗum yumma maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Natto foto tawa chin maa ɓeydi kadi neldu crush maa",
+      "propuesta": "Natto foto maa tawa leydi hunnduko maa ɓeydi kadi neldu ɗum neɗɗo mo a yiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Henndu breath yimɓe fof kadi haal mo henndu mum ɓuri bonude",
+      "propuesta": "Henndu henndu hunnduko yimɓe fof kadi haal mo henndu mum ɓuri bonude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Henndu armpits fijooɗo mo fedde suɓi",
+      "propuesta": "Henndu les juuɗe fijooɗo mo fedde suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Ñemmbu dabbaaji ɗiɗi. So hay gooto anndaa ɗi, yaru 2",
+      "propuesta": "Ñemmbu dabbaaji ɗiɗi. Fedde foti ƴeewta ɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Ñemmbu fijooɗo mo fedde suɓi. So woɓɓe mbi'i ko a nandaay mo, yaru 2",
+      "propuesta": "Ñemmbu fijooɗo mo fedde suɓi. Woɓɓe ƴeewta no a waɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Ñemmbu rawaandu kadi add huunde mo ɓe feri e hunnduko maa",
+      "propuesta": "Ñemmbu rawaandu kadi add huunde nde ɓe feri e hunnduko maa tan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Ñemmbu sound yimre tawa a fiyata dote maa haa goɗɗo anndi nde",
+      "propuesta": "Ñemmbu daande yimre tawa a fiyata ɓalli caggal maa haa goɗɗo anndi nde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Ñemmbu weltaare ɓurnde e German",
+      "propuesta": "Ñemmbu weltaare sakkitiinde jokkondiral ɓalli e ɗemngal Almaa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Ñemmbu scene filmu. So hay gooto anndaa, yaru",
+      "propuesta": "Ñemmbu taƴre filmu. Woɓɓe foti ƴeewta hol filmu ɗum woni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Ñemmbu filmu mo yimɓe fof anndi. Arano anndude ɗum sendu 3",
+      "propuesta": "Ñemmbu filmu anndaaɗo. Arano anndude ɗum suɓa filmu garoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Improvisu rap sekondi 10",
+      "propuesta": "Taf rap e sekondi 10"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Waylu dolokke maa e neɗɗo opposite gender",
+      "propuesta": "Waylu comci dow maa e neɗɗo jinsi goɗɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Inventu fillayee dow fijooɗo ñaamo maa",
+      "propuesta": "Taf fillayee dow fijooɗo ñaamo maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Noddu higiraaɗo hawrondiral. So o araay, yaru 3",
+      "propuesta": "Noddu higiraaɗo to fijirde. Etu jaɓnude mo arude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Ɗemu elbow ----",
+      "propuesta": "Ɗemu doggal jungo ----"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Ɗemu beard neɗɗo ɓurɗo gaasa",
+      "propuesta": "Ɗemu gaasa daade neɗɗo ɓurɗo gaasa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Feri coin laabi tati. Ittu conci gooti kala nde head yaltati",
+      "propuesta": "Feri ceede laabi tati. Ittu conci gooti kala nde yeeso ɗe yaltati"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Feri coin. Head: itt conci gooti. Tail: itt conci gooti e fijooɗo mo a yiɗi",
+      "propuesta": "Feri ceede. Yeeso: ittu conci gooti e maa. Ɓaawo: ittu conci gooti e fijooɗo mo a yiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "Janngu e daande mawnde messages fof ɗi a heɓi nder laabi tati",
+      "propuesta": "Janngu e daande mawnde ɓatakuuje fof ɗe a heɓi nder doggi fijirde tati"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Ummo kadi ñemmbu Cupido ferde arrows to fijooɓe ɗiɗo ɓe a suɓi. Ɓe foti ɓuusaade walla njaru 3",
+      "propuesta": "Ummo kadi ñemmbu malayka yiɗde ferde piile to fijooɓe ɗiɗo ɓe a suɓi. Ɓe foti muusondirde hunnduko"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Noddu neɗɗo mo a anndaa kadi ñemmbu mawɗo heɓa weltaare ɓurnde",
+      "propuesta": "Noddu neɗɗo gooto tawa a suɓaaki mo tawo kadi ñemmbu mawɗo heɓa weltaare sakkitiinde jokkondiral ɓalli"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Noddu neɗɗo mo a callii sakkitiiɗo",
+      "propuesta": "Noddu neɗɗo mo a noddi sakkitiiɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Noddu ɓesngu jeyaaɗo kadi hollu ko a pregnant walla a waɗi goɗɗo pregnant",
+      "propuesta": "Noddu neɗɗo e ɓeyngu maa kadi hollu ko a reedu walla a waɗi goɗɗo reedu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Noddu telefon e limoore nde a suɓi tawa a anndaa jom mum kadi ɗaɓɓu pizza. Jokku hay so ɓe mbi'i ko a juumii limoore",
+      "propuesta": "Noddu limgal telefon gootal tawa a suɓaaki ngal tawo kadi ƴamu pizza. Jokku hay so ɓe mbi'i ko a juumii limgal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Noddu contact arano innde mum fuɗɗi e M (yumma maa limataaka) kadi yimbu 'Happy Birthday'. So a waɗii ɗum, suɓo fijooɗo gooto timmin yarirde mum",
+      "propuesta": "Noddu neɗɗo arano innde mum fuɗɗi e M (yumma maa limataaka) kadi yimbu 'Happy Birthday'. So a waɗii ɗum, suɓo fijooɗo gooto yimba yimre woɗnde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Hebbin hunnduko maa e ndiyam walla huunde goɗɗe nde njarettee. Hoto yarude walla tuutude ɗum haa laawol maa warta",
+      "propuesta": "Hebbin hunnduko maa e ndiyam kala. Hoto yonu walla tuutu ɗam haa laawol maa warta"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Neldu audio to goɗɗo tawa a fingata weltaare ɓurnde maa ɓurɗo moƴƴude",
+      "propuesta": "Neldu ɓatakuru daande WhatsApp to goɗɗo tawa a ñemmbata weltaare maa jokkondiral ɓalli ɓurnde moƴƴude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "Jog gite maa uddii nder laawol gooto",
+      "propuesta": "Jog gite maa uddii nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Naatnu ice cube nder dolokke maa kadi acco ɗum ton haa ñila",
+      "propuesta": "Naatnu taƴre ndiyam kankamɓam nder dolokke maa kadi acco nde ton haa ñila"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Ndaardu gite ---- kadi e laawol on mbi'a haalaaji singer mon ɓurɗi moƴƴude. Arano jalude walla waasde haala yaru",
+      "propuesta": "Ndaardu gite ---- kadi gooto caggal gooto on mbi'a haalaaji rap mon ɓurɗi moƴƴude. Arano jalude walla waasde haala fawa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Ndaardu dow, waɗ card e tiinde maa kadi waɗ nde yaha hunnduko maa tawa a huutortaay juuɗe. So nde yani, yaru",
+      "propuesta": "Ndaardu dow, waɗ kaaral e tiinde maa kadi waɗ ngal yaha hunnduko maa tawa a huutortaay juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Hollu fotooji tati sakkitiiɗi e doggol fotooji maa",
+      "propuesta": "Acco woɓɓe ndaara fotooji tati sakkitiiɗi e telefon maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Hoto wiy swear word hay gooto haa laawol maa warta",
+      "propuesta": "Hoto hoyrude hay gooto haa laawol maa warta"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Hoto haalude nder laawol gooto",
+      "propuesta": "Hoto haalude nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Hoto blinkude sekondi 30",
+      "propuesta": "Hoto uddude kadi udditde gite seeɗa e sekondi 30"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Fing ko a allergic e alkool kadi ɗemngal maa puffi. Fij laawol gooto tawa ɗemngal maa woni boowal walla yaru 5",
+      "propuesta": "Ñemmbu ko ɗemngal maa heɓaay hay huunde. Fij doggol gootol tawa ɗemngal maa woni boowal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Naatnu jungo les knee maa kadi mem nose maa. Jog sekondi 10 tawa woɓɓe jalata",
+      "propuesta": "Naatnu jungo les hinere maa kadi mem kine maa. Jog sekondi 10 tawa woɓɓe jalata"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Daro nder laabi tati garooɗi",
+      "propuesta": "Daro nder doggi fijirde tati garooɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Dance ɗo faale na ɓeyda e fijooɗo ñaamo maa",
+      "propuesta": "Dillinu ɓandu maa ɓadude ɓandu fijooɗo ñaamo maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Ƴamu wish goonga. Haa fijirde timma, woɓɓe foti etude waɗde ɗum laata",
+      "propuesta": "Ƴamu ko a yiɗi ko waawi waɗde. Haa fijirde timma, woɓɓe foti etaade waɗde ɗum laata"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Ƴamu ---- kawtal e laawol ɓurɗo romantic",
+      "propuesta": "Ƴamu ---- dewgal e laawol ɓurɗo hollude yiɗde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Waɗ dote maa dow sekondi 30 ngam fedde vote ko ɓurɗo moƴƴude. So ɓe mbi'i ala, yaru 2; so eey, yaru 3",
+      "propuesta": "Yaltin ɓalli caggal maa sekondi 30 ngam fedde suɓa so ɗi moƴƴi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Jooɗo e 4 patas kadi yar ndiyam e juuɗe fijooɗo goɗɗo walla yaru 5",
+      "propuesta": "Jooɗo e juuɗe e koppi kadi ñemmbu rawaandu jarata ndiyam"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Jooɗo dow juuɗe e koyɗe maa kadi wullu bana rawaandu pamaro",
+      "propuesta": "Jooɗo e juuɗe e koppi kadi wullu bana ɓikkon rawaandu"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Jooɗo les fijooɗo kala suusɗo waɗude push-ups 5",
+      "propuesta": "Ɗaana les fijooɗo kala suusɗo jippude ummode e juuɗe laabi 5"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Jog kaas e balance dow hoore maa. So ngol yani tawo sekondi 8, yaru",
+      "propuesta": "Jog kaas mehe dow hoore maa sekondi 8 tawa ngal yanaa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Waɗ shoe gooto dow hoore maa nder laawol gooto. So ngel yani, yaru 4",
+      "propuesta": "Waɗ paɗal gootal dow hoore maa nder doggol fijirde gootol. Etu haɗde ngal yana"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Hebbin yarirde bana bartender to neɗɗo mo kaas mum ɓuri mehe",
+      "propuesta": "Taf njaram ɓiɗɗi lekki dillondiraaɗi kadi hollu ɗam fedde bana hokkoowo njaram"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Post e Instagram foto sakkitiinde e doggol fotooji maa",
+      "propuesta": "Winndu foto sakkitiinde e telefon maa e Instagram"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Heddu e kolte les kadi DOGU!",
+      "propuesta": "Heddu e kolte les maa kadi DOGU!"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Ittu dolokke maa nder laawol gooto",
+      "propuesta": "Ittu comci dow maa nder laawol gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Heɓ slap e fijooɗo goɗɗo",
+      "propuesta": "Heɓ fiyugol jungo laawol gootol e fijooɗo goɗɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Woɓɓe hokku ma taps #### e neck ɓaawo. Yarre kala nde a yari kisnan ma tap gooto",
+      "propuesta": "Ɗaɓɓu fedde waɗde yeeso jalɗo #### laabi. Etu hoto jalaade"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Hebbin kaas ---- no a yiɗi",
+      "propuesta": "Hebbin kaas ndiyam ngam ---- kadi hollu ɗam bana o woni e nokku nyaamirdu tedduɗo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Roll e leydi haa a soɓi. So ɗum yonaani, woɓɓe mbaawi wallude ma",
+      "propuesta": "Yillo e leydi haa a soɓi. So ɗum yonaani, woɓɓe mbaawi wallude ma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Laato generous: waɗ gollal caɗngal fijooɗo nano maa e ñaamo maa ngam maɓɓe",
+      "propuesta": "Wallu woɓɓe: waɗ golleeji fijooɗo nano maa e ñaamo maa ngam maɓɓe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Suɓo story nde a tawi e Instagram kadi post story ñemmbude nde no a waawi. Ɓe anndoto?",
+      "propuesta": "Suɓo kabaaru ɓennotooɗo gooto e Instagram kadi winndu maa ñemmbude ɗum no a waawi. Ɓe anndoto?"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "So a accii woɓɓe post foto kala ɓe yiɗi e jokkondiral renndo e intarneet maa, sendu yarre 10. So ala, yaru 2",
+      "propuesta": "Acco woɓɓe suɓa foto e laylaytol jokkondiral maa kadi tafa haala dow mum"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "So ɓuuɓi, itt conci gooti. So wuli, itt ɗiɗi. So a salii, yaru 3",
+      "propuesta": "So ɓuuɓi, ittu conci gooti. So wuli, ittu ɗiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "So light huɓɓii, nyif; so ɗum nyifii, huɓɓu. Acco ɗum noon nder laawol gooto",
+      "propuesta": "So fitila huɓɓii, nyif; so ɗum nyifii, huɓɓu. Acco ɗum noon nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Jooɗo dow koyɗe ---- nder laabi ɗiɗi",
+      "propuesta": "Jooɗo dow koyɗe ---- nder doggi fijirde ɗiɗi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Fing ko a woodi microphone kadi broadcast fof ko waɗata nder laawol ndii",
+      "propuesta": "Ñemmbu ko a woodi kuutorgal ɓeydirgal daande kadi fillu fof ko waɗata nder doggol ngol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Post video e TikTok tawa a yimba 'La Macarena'. Acco ɗum post haa laawol garoowo",
+      "propuesta": "Winndu widewo raɓɓo e jaaɓnirgal jokkondiral maa tawa a yimba 'La Macarena'. Acco ɗum ton haa doggol fijirde garoowo"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Ƴeewtu dow chair, fiy chest maa kadi wullu bana Tarzan",
+      "propuesta": "Daro dow jooɗorgal, fiy ɓernde maa kadi wullu bana Tarzan"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Jog kuuje #### nder laawol ndii fof tawa hay gooto yanaa",
+      "propuesta": "Jog kuuje #### nder doggol fijirde ngol fof tawa hay goote yanaa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Whisper nyalɗe yontere e noppi fijooɗo nano maa e laawol ɗo faale na ɓeyda",
+      "propuesta": "Haal nyalɗe yontere e noppi fijooɗo nano maa e daande belnde seeɗa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Whisper lebbi hitaande e noppi fijooɗo ñaamo maa e laawol ɗo faale na ɓeyda",
+      "propuesta": "Haal lebbi hitaande e noppi fijooɗo ñaamo maa e daande belnde seeɗa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Haɓɓu gite kadi ƴeewto yarirde nde fijooɗo goɗɗo hokki ma. Jokku etaade haa a anndi",
+      "propuesta": "Uddu gite kadi ƴeewto njaram ɓiɗɗi lekki ɗam fijooɗo goɗɗo hokki ma"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Haɓɓu gite kadi anndu fijooɗo kala e memde yeeso mum. Yaru ngam juumre kala",
+      "propuesta": "Haɓɓu gite kadi anndu fijooɗo kala e memde yeeso mum"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Hum yimre huutoraade 'ka' tan to fijooɗo ñaamo maa. So o anndi nde, sendu 3; so ala, yaru 3",
+      "propuesta": "Yimbu yimre huutoraade daande 'ka' tan to fijooɗo ñaamo maa. So o anndi nde, ko laawol mum yimbude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Timmin haalaaji maa fof e 'bro' nder laawol gooto. So a yejjitii, yaru!",
+      "propuesta": "Timmin haalaaji maa fof e 'higiraaɗo' nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "A woodi sekondi 8 ngam memde nose maa e ɗemngal tawa a huutortaay juuɗe",
+      "propuesta": "A woodi sekondi 8 ngam memde kine maa e ɗemngal tawa a huutortaay juuɗe"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "A woodi laabi tati ngam ferde huunde nder kaas fijooɗo ɓurɗo woɗɗude e maa walla yaru 3",
+      "propuesta": "A woodi laabi tati ngam ferde huunde nder kaas mehe gonɗo sara fijooɗo ɓurɗo woɗɗude e maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "A woodi laawol gooto ngam nattude foto fijooɗo goɗɗo tawa o anndaa. So a waawi, o yaru 2; so o tawi ma, an yaru ɗi",
+      "propuesta": "A woodi doggol fijirde gootol ngam nattude foto jalɗo e fijooɗo goɗɗo. Fedde suɓa so ɗum foti heɓde dokkal"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Feri coin. So head, ɓuusaade fijooɗo yeeso maa",
+      "propuesta": "Feri ceede. So yeeso yaltati, muusu hunnduko fijooɗo yeeso maa"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Burp e daande mawnde",
+      "propuesta": "Cortu e daande mawnde"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Yaru gootol, jog ɗum nder hunnduko kadi yimbu yimre. So hay gooto anndaa nde, tuutu ɗum kadi nder kaas maa. Ngam laawol garoowol",
+      "propuesta": "Yimbu yimre tawa a udditaay hunnduko maa. Woɓɓe foti ƴeewta hol yimre nde woni"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "An e ---- ngaɗat sit-ups sekondi 30. Mo jaalii hokku gollal caɗngal to mo fawi",
+      "propuesta": "An e ---- ummoo e ɓanndu dow sekondi 30 tawa on ɗaano leydi. Mo jaalii hokku golle to mo fawi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "An e ---- ngaɗat yaadu bana joomi colte. Mo waɗi ɓurɗo bonude waɗa gollal caɗngal mo fedde suɓi",
+      "propuesta": "An e ---- njahoree bana hollirɗe comci. Mo waɗi ɓurɗo bonude waɗa golle ɗe fedde suɓi"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Ɗaana dow leydi. ---- foti tuutude yarirde nder hunnduko maa diga hauteur ####0 cm",
+      "propuesta": "Ɗaana dow leydi. ---- foti etaade yanninde huunde leɓɓunde e loowdi mehi iwnde e dow ####0 cm"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Yahu gooto e mo a yiɗi miniti 5, walla no a miiji ɗum foti juutude",
+      "propuesta": "Yahu gooto e mo a yiɗi hojomaaji 5, walla no a miiji ɗum foti juutude"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Yahu gooto e mo fedde suɓi miniti 5",
+      "propuesta": "Yahu gooto e mo fedde suɓi hojomaaji 5"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "A naat tawde caɗeele: waɗ burpees ####",
+      "propuesta": "Jaɓ caɗeele: waɗ #### burpees (jippu dow leydi, waɗ golle juuɗe kadi diwu)"
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, a woodi miniti gooto ngam ndaarde conci oya ekip. Caggal ɗum, yaltu tuma nde ɓe kebbintoo ƴamle 6 baɗte conci maɓɓe. So a jaabii tati no feewi, ekip maa jaal.",
+      "propuesta": "----, a woodi miniti gooto ngam ndaarde conci oya ekip. Caggal ɗum, yaltu tuma nde ɓe kebbintoo ƴamle 6 baɗte conci maɓɓe. So a jaabii ko famɗi tati no feewi, ekip maa jaal."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Ekip kala woodi sekondi 30 ngam winndude inɗe gime ɗe helmere «wamude» woni. Ekip winnduɗo ɓurɗe seɗɗude jaalataa.",
+      "propuesta": "Ekip kala woodi sekondi 30 ngam winndude inɗe gime ɗe helmere «yerwaade» woni. Ekip winnduɗo ɓurɗe seɗɗude jaalataa."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Renndinee tokkooɓe jeyaaɓe ekip kala e jokkondiral renndo e intarneet. Ekip woodɗo tokkooɓe ɓurɓe ɗuuɗude jaal.",
+      "propuesta": "Renndinee tokkooɓe jeyaaɓe ekip kala e Instagram. Ekip woodɗo tokkooɓe ɓurɓe ɗuuɗude jaal."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Ekip woodɗo fijooɓe ɓurɓe ɗuuɗude ɓe lollinii huunde e TikTok jaalataa.",
+      "propuesta": "Ekip woodɗo fijooɓe ɓurɓe ɗuuɗude ɓe lollinii widewooji raɓɓe e jaaɓnirɗe jokkondiral jaalataa."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Oya ekip winndu gime jowi. ----, suɓo gooto e ekip maa ngam yimbude ɗe tawa o wi'ata «wuf» tan hono rawaanndu. A woodi miniti ɗiɗi ngam anndude ɗe fof. So a anndii ɗe fof, oya ekip jaalataa. So a anndaali ɗe fof, ekip maa jaalataa.",
+      "propuesta": "Oya ekip winndu gime jowi. ----, suɓo gooto e ekip maa ngam yimbude ɗe tawa o wi'ata «wuf» tan hono rawaandu. A woodi miniti ɗiɗi ngam anndude ɗe fof. So a anndii ɗe fof, oya ekip jaalataa. So a anndaali ɗe fof, ekip maa jaalataa."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Fijooɗo mo geɗe mooftiiɗe e telefon mum kebbini gigaaɓit ɓurɗi ɗuuɗude waɗa ekip mum jaal.",
+      "propuesta": "Fijooɗo mo geɗe mooftiiɗe e telefon mum kebbini gigaaɓayt ɓurɗi ɗuuɗude waɗa ekip mum jaal."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Ekip arano ƴettude natal jeyaaɓe mum fof tawa ɓe ngoni e waɗde maande wootere jaal.",
+      "propuesta": "Ekip arano ƴettude natal jeyaaɓe mum fof tawa ɓe ngoni e waɗde yeeso walla maande wootere jaal."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Ekip arano mo jeyaaɓe mum ɗiɗo ɓuusondiri e hunnduko jaal.",
+      "propuesta": "Ekip arano mo jeyaaɓe mum ɗiɗo ɓuusondiri e hunnduko e jaɓondiral maɓɓe jaal."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Ekip waawɗo yimbude e gootal pecce ɓurɗe ɗuuɗude ɗe yimɓe ngartirta e gime ganndaaɗe jaal.",
+      "propuesta": "Ekip waawɗo yimbude e gootal pecce ɓurɗe ɗuuɗude ɗe yimɓe ngartirta e gime ganndaaɗe e Kuppu Aduna ballal koyɗe jaal."
+    },
+    {
+      "ruta": "ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Ekip kala suɓo gooto ngam jogaade taƴre galaasi e nder jungo uddiingo haa nde yoosii. Ekip jeyɗo arano accude nde jaalataa.",
+      "propuesta": "Ekip kala suɓo gooto ngam jogaade taƴre ndiyam ɓuuɓɗam kankamɓam e nder jungo uddiingo haa nde ñili. Ekip jeyɗo arano accude nde jaalataa."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "yoNuncaFrases",
     0
   ]
 }
