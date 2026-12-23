@@ -130,6 +130,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -421,12 +427,33 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 404,
       "original": "몸에서 가장 대충 씻는 부위 3곳을 말해봐",
       "propuesta": "몸에서 가장 덜 씻는 부위 3곳을 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "가짜 강도 계획에 절대 끼우고 싶지 않은 사람은 누구야?",
+      "propuesta": "만약 강도질을 계획한다면 절대 팀에 끼우고 싶지 않은 사람은 누구야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "플러팅하다 완전히 망할 것 같은 사람은 누구야? 오늘 밤 진짜 성공하면 다시 뽑아",
+      "propuesta": "플러팅하다 완전히 망할 것 같은 사람은 누구야? 오늘 밤 진짜 성공하면 복수할 기회를 줘"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "애인이 바람피울 것 같은 사람은 누구야?",
+      "propuesta": "애인에게 바람맞을 것 같은 사람은 누구야?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
