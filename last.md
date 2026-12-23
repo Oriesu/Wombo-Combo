@@ -1,1 +1,1 @@
-game_data_en_NA.json
+game_data_en_PITCAIRN_NORFOLK.json
