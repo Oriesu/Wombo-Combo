@@ -150,6 +150,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {
@@ -1631,11 +1637,277 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 247,
       "original": "바닥에 누워. ----이/가 ####0cm 높이에서 부드러운 물건을 빈 용기에 떨어뜨려 넣어 봐",
       "propuesta": "바닥에 누워. ----에게 ####0cm 높이에서 부드러운 물건을 빈 용기에 떨어뜨려 넣게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, 10초 안에 같은 글자으로 시작하는 나라 5개를 말해. 성공하면 상대 팀이 지고, 실패하면 네 팀이 져.",
+      "propuesta": "----, 10초 안에 같은 글자로 시작하는 나라 5개를 말해. 성공하면 상대 팀이 지고, 실패하면 네 팀이 져."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, 네 팀은 영어 알파벳을 Z부터 A까지 거꾸로 말해. 한 명당 한 글자씩 말해야 해. 누가 틀리면 네 팀이 지고, A까지 성공하면 상대 팀이 져.",
+      "propuesta": "----, 네 팀은 한글 자음을 ㅎ부터 ㄱ까지 거꾸로 말해. 한 명당 한 글자씩 말해야 해. 누가 틀리면 네 팀이 지고, ㄱ까지 성공하면 상대 팀이 져."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "각 팀은 **** 경기에 참가할 대표 한 명을 선택합니다.",
+      "propuesta": "각 팀은 **** 경기에 참가할 대표 한 명을 골라."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "각 팀에 30초가 주어져. 가사에 '춤'이 들어가는 노래를 적어. 더 적게 적은 팀이 이번 라운드에서 져.",
+      "propuesta": "각 팀에 30초가 주어져. 가사에 ‘춤추다’가 들어가는 노래를 적어. 더 적게 적은 팀이 이번 라운드에서 져."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "C로 시작하는 물건 하나, M 하나, T 하나를 먼저 찾는 팀 승.",
+      "propuesta": "ㄱ, ㅁ, ㅌ으로 시작하는 물건을 하나씩 먼저 찾는 팀이 이겨."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "팀원들의 시계와 반지를 합쳐 가장 많은 팀이 승리한다",
+      "propuesta": "팀원들의 시계와 반지를 합쳐 가장 많은 팀이 이겨."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
