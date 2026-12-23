@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          629
+          720
         ]
       ]
     },
@@ -3989,12 +3989,257 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 627,
       "original": "Man niekada neteko patirti erekcijos pamokoje ar paskaitoje.",
       "propuesta": "Niekada man nepastovėjo per pamoką ar paskaitą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Man niekada neteko pataikyti arba leisti pataikyti į ne tą skylę.",
+      "propuesta": "Man niekada neteko pataikyti į ne tą skylę, ir niekas nėra taip suklydęs su manimi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Man niekada neteko turėti sekso su kaimynu.",
+      "propuesta": "Niekada nesidulkinau su kaimynu ar kaimyne."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "Man niekada neteko susižeisti sekso metu.",
+      "propuesta": "Niekada nesusižeidžiau dulkindamasis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "Man niekada neteko įsivaizduoti dviejų čia esančių žmonių užsiimant seksu.",
+      "propuesta": "Niekada neįsivaizdavau dviejų čia esančių žmonių besidulkinant."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "Man niekada neteko apsimesti blogai besijaučiančiu, kad išvengčiau sekso.",
+      "propuesta": "Niekada neišsigalvojau, kad blogai jaučiuosi, vien tam, kad nereikėtų dulkintis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Man niekada neteko kabintis su žmogumi, daugiau nei 10 metų vyresniu ar jaunesniu už mane.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi, daugiau nei 10 metų vyresniu ar jaunesniu už mane."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Man niekada neteko kabintis su žmogumi, daugiau nei 5 metais vyresniu ar jaunesniu už mane.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi, daugiau nei 5 metais vyresniu ar jaunesniu už mane."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Man niekada neteko kabintis su žmogumi vien tam, kad įskaudinčiau trečią asmenį.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi vien tam, kad įskaudinčiau trečią asmenį."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Man niekada neteko kabintis su žmogumi iš visiškos nevilties.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi iš visiškos nevilties."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Man niekada neteko kabintis su žmogumi vien iš gailesčio.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi vien iš gailesčio."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Man niekada neteko kabintis su žmogumi iš čia.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi iš čia."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Man niekada neteko kabintis su žmogumi, kuris ką tik vėmė.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi, kuris ką tik vėmė."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Man niekada neteko kabintis su žmogumi, kuris man nepatiko.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi, kuris man nepatiko."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Man niekada neteko kabintis su žmogumi, kuris buvo santykiuose.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi, kuris buvo santykiuose."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Man niekada neteko pasikabinti su žmogumi ir iškart to gailėtis.",
+      "propuesta": "Niekada nesu su kuo nors bučiavęsis ir iškart dėl to gailėjęsis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Man niekada neteko per vieną naktį kabintis su dviem ar daugiau skirtingų lyčių žmonių.",
+      "propuesta": "Man niekada neteko per vieną naktį bučiuotis su dviem ar daugiau skirtingų lyčių žmonių."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Man niekada neteko per vieną naktį kabintis su dviem ar daugiau žmonių.",
+      "propuesta": "Man niekada neteko per vieną naktį bučiuotis su dviem ar daugiau žmonių."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Man niekada neteko vienu metu kabintis su dviem žmonėmis.",
+      "propuesta": "Man niekada neteko vienu metu bučiuotis su dviem žmonėmis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Man niekada neteko kabintis su tuo pačiu žmogumi kaip mano draugas.",
+      "propuesta": "Man niekada neteko bučiuotis su tuo pačiu žmogumi kaip mano draugas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Man niekada neteko kabintis su geriausiu draugu.",
+      "propuesta": "Man niekada neteko bučiuotis su geriausiu draugu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Man niekada neteko kabintis su žmogumi, kuris dabar skaito šį tekstą.",
+      "propuesta": "Man niekada neteko bučiuotis su žmogumi, kuris dabar skaito šį tekstą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Man niekada neteko kabintis ar miegoti su užsieniečiu.",
+      "propuesta": "Niekada nesu bučiavęsis ar permiegojęs su užsieniečiu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Man niekada neteko kabintis ar miegoti su draugo eks.",
+      "propuesta": "Niekada nesu bučiavęsis ar permiegojęs su draugo eks."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Man niekada neteko taip stipriai valytis, kad plyštų tualetinis popierius ir pirštas paliestų išangę.",
+      "propuesta": "Niekada taip stipriai nevaliau šiknos, kad plyštų tualetinis popierius ir pirštas paliestų išangę."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Man niekada neteko masturbuotis žiūrint filmą, kuris nėra pornografinis.",
+      "propuesta": "Niekada nesimasturbavau žiūrėdamas ne porno filmą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "Man niekada neteko apsišlapinti.",
+      "propuesta": "Niekada nesu apsimyžęs."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Man niekada neteko pamiršti žmogaus, su kuriuo kabinausi.",
+      "propuesta": "Niekada nepamiršau žmogaus, su kuriuo esu bučiavęsis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Man niekada neteko jaudintis, kiek patiktukų gaunu socialiniuose tinkluose.",
+      "propuesta": "Niekada nesijaudinau, kiek like'ų gaunu socialiniuose tinkluose."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Man niekada neteko užmigti sekso metu.",
+      "propuesta": "Niekada neužmigau dulkindamasis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "Man niekada neteko po sekso jausti nepasitenkinimo.",
+      "propuesta": "Niekada po dulkinimosi nelikau nepatenkintas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Man niekada neteko norėti pasikabinti su kuo nors iš čia.",
+      "propuesta": "Niekada nenorėjau bučiuotis su kuo nors iš čia."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Man niekada neteko sekso metu įsiplėšti odos po peniu.",
+      "propuesta": "Niekada dulkindamasis neįplėšiau penio pasaitėlio."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Man niekada neteko miegoti su eks.",
+      "propuesta": "Niekada nesu pasidulkinęs su eks."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Niekada nesikabinčiau su žmogumi iš čia.",
+      "propuesta": "Niekada nesibučiuočiau su kuo nors iš čia."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Niekada nenaudoju socialinių tinklų vien tam, kad pasirodyčiau savo kelionėmis.",
+      "propuesta": "Niekada nenaudoju socialinių tinklų vien tam, kad pasigirčiau savo kelionėmis."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    630
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
