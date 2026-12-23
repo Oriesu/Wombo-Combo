@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          299
+          399
         ]
       ]
     },
@@ -17014,12 +17014,635 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Мен ешқашан біреуді аәлдеқларым және мастурбасіәлде істемегенмін",
       "propuesta": "Мен ешқашан біреуді аяғыммен мастурбацияламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Мен ешқашан машіна айдап турып біреуді мастурбасіәлде істемегенмін",
+      "propuesta": "Мен ешқашан көлік жүргізіп тұрып біреуді мастурбацияламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Мен ешқашан біреуді оргазмға дейін мастурбасіәлде істемегенмін",
+      "propuesta": "Мен ешқашан біреуді оргазмға дейін мастурбацияламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 302,
+      "original": "Мен ешқашан көшеде сіймегенмен",
+      "propuesta": "Мен ешқашан көшеде симегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "Мен ешқашан душда сіймегенмен",
+      "propuesta": "Мен ешқашан душта симегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "Мен ешқашан бұл топдағы біреуге өтірік айтпағанмын",
+      "propuesta": "Мен ешқашан осы топтағы біреуге өтірік айтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "Мен ешқашан жұмыс інтервйусында өтірік айтпағанмын",
+      "propuesta": "Мен ешқашан жұмысқа қабылдау сұхбатында өтірік айтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Мен ешқашан неше адам және сүйісіп-жақынласқаным туралы өтірік айтпағанмын",
+      "propuesta": "Мен ешқашан қанша адаммен сүйіскенім туралы өтірік айтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "Мен ешқашан бір нәрседен қутылыу үшін тууысқаным өлді деп өтірік айтпағанмын",
+      "propuesta": "Мен ешқашан бір істен құтылу үшін туысым қайтыс болды деп өтірік айтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Мен ешқашан біреу және сүйісіп-жақынласқаным туралы өтірік айтпағанмын",
+      "propuesta": "Мен ешқашан біреумен сүйіскенім туралы өтірік айтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Мен ешқашан біреуді іліндіріу үшін өзім туралы өтірік айтпағанмын",
+      "propuesta": "Мен ешқашан біреуді қарату үшін өзім туралы өтірік айтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Мен ешқашан пәк екенім немесе емеслігім туралы өтірік айтпағанмын",
+      "propuesta": "Мен ешқашан пәк екенім туралы өтірік айтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "Мен ешқашан ішіме 3-тен көп бармақ кіргізбегенмен немесе кіргізбеген",
+      "propuesta": "Мен ешқашан біреуге 3-тен көп саусақ кіргізбегенмін, маған да кіргізбеген"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Мен ешқашан секс уақытында анусыма бармақ кіргізбегенмен немесе кіргізбеген",
+      "propuesta": "Мен ешқашан секс кезінде біреудің анусына саусағымды кіргізбегенмін, менікіне де кіргізбеген"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Мен уақытты ешқашан қараған емеспін және бір секундтан кейін оны қайтадан қарауға тура келді.",
+      "propuesta": "Мен ешқашан сағатқа қарап, бір секундтан кейін қайта қарауға мәжбүр болмағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Мен ешқашан банктік шотыма қараған емеспін және өтінішті жабу жақсы деп шештім.",
+      "propuesta": "Мен ешқашан банк шотыма қарап, қосымшаны жаба салғаным дұрыс деп ойламағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "Мен ешқашан емшек үшін тіслемегенмен",
+      "propuesta": "Мен ешқашан емшек ұшын тістемегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Мен ешқашан кім және сүйісіп-жақынласқанымды еслей алмай, біреуден еслетіуді сорамағанман",
+      "propuesta": "Мен ешқашан кіммен сүйіскенім есіме түспей, біреуден еске салуын сұрамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Мен оны жеуге әлі де заңды ма, жоқ па деп шешу үшін ешқашан тағамның иісін сезген емеспін.",
+      "propuesta": "Мен ешқашан тамақты әлі жеуге бола ма деп иіскеп көрмегенмін."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "Мен ешқашан пайпағымды шешкеннен кейін ійіскемегенмен",
+      "propuesta": "Мен ешқашан шешкеннен кейін шұлығымды иіскемегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "Мен ешқашан ішкі кійімімді шешкеннен кейін ійіскемегенмен",
+      "propuesta": "Мен ешқашан ішкиімімді шешкеннен кейін иіскемегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "Мен біреудің атын, өзін таныстырғаннан кейін бірнеше секундтан кейін ұмытқан емеспін.",
+      "propuesta": "Мен ешқашан біреудің есімін ол танысқаннан бірнеше секунд өткен соң ұмытпағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "Мен ешқашан імтіханым бар екенін ұмытпағанман",
+      "propuesta": "Мен ешқашан емтиханым бар екенін ұмытпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Мен біреуді апталап қууым керек екенін біле тұра, ешқашан ақша төлеп, «мені қазір аударасың» деп айтқан емеспін.",
+      "propuesta": "Мен ешқашан бірдеңені төлеп, «ақшаны кейін аударасыңдар» деп алып, біреуінің соңынан апталап жүруім керек екенін білмеген емеспін."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Мен ешқашан Pornhub Преміум үшін пул төлемегенмен немесе сынап көрмегенмін",
+      "propuesta": "Мен ешқашан Pornhub Premium-ды сатып алмағанмын не қолданып көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Мен ешқашан OnlyFans жазылыуы үшін пул төлемегенмен",
+      "propuesta": "Мен ешқашан 18+ контентке арналған жабық ақылы аккаунтқа жазылу үшін ақша төлемегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Мен ешқашан сексті тоқтатып дәретханаға бармағанмын",
+      "propuesta": "Мен ешқашан сексімді тоқтатып дәретханаға бармағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "Мен ешқашан демонстрасіәлдеда қатнаспағанман",
+      "propuesta": "Мен ешқашан шеруге қатыспағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Мен ешқашан оргіәлдеда қатнаспағанман",
+      "propuesta": "Мен ешқашан оргияға қатыспағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Мен ешқашан қорқынышлы філм себеплі тüн бойы уйықламай шықпағанман",
+      "propuesta": "Мен ешқашан қорқынышты фильмнен кейін түні бойы ұйықтамай шықпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Мен ешқашан салатқа тапсырыс беріп, басқалардан тамақ ұрлаған емеспін.",
+      "propuesta": "Мен ешқашан салатқа тапсырыс беріп, кейін басқалардың тамағын алып жеп отырмағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "Мен ешқашан танымайтуғын адамнан сігарет сорамағанман",
+      "propuesta": "Мен ешқашан бейтаныс адамнан темекі сұрамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "Мен ешқашан DJ-ден ән қойыуды сорамағанман",
+      "propuesta": "Мен ешқашан диджейден ән қоюын сұрамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Мен ешқашан стол астына мурын қалдығын жабыстырмағанман",
+      "propuesta": "Мен ешқашан үстелдің астына мұрнымның боғын жапсырмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Мен ешқашан хайыз қанының дәмі қандай екенін ойлап көрмегенмін",
+      "propuesta": "Мен ешқашан етеккір қанының дәмі қандай екенін ойламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Мен ешқашан кешірек босану үшін кеуілді бузатуғын нәрселерді ойламағанман",
+      "propuesta": "Мен ешқашан кешірек бітірейін деп, қозуымды басатын нәрселерді ойламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Мен бірнеше сағаттан кейін мен беруім керек тамаша жауап туралы ешқашан ойлаған емеспін.",
+      "propuesta": "Мен ешқашан бірнеше сағат өткен соң ғана айтуым керек болған керемет жауапты ойлап таппағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Мен ешқашан өмірімдегі ең жақсы секс ексім және болған деп ойламағанман",
+      "propuesta": "Мен ешқашан өмірімдегі ең керемет секс бұрынғы сүйіктіммен болды деп ойламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "Мен ешқашан ең жақсы сүйіскен адамым бұл жердегілердің бірі деп ойламағанман",
+      "propuesta": "Мен ешқашан ең жақсы сүйісетін адам мұндағы біреу деп ойламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "Мен ешқашан жақсы билесе, сексті де жақсы істейді деп ойламағанман",
+      "propuesta": "Мен ешқашан жақсы билейтін адам сексте де жақсы деп ойламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Мен екі минуттан асатын аудионы заңсыз деп ешқашан ойлаған емеспін.",
+      "propuesta": "Мен ешқашан екі минуттан ұзақ аудио хабарламаға тыйым салу керек деп ойламағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "Мен ешқашан бұл жердегілердің бірі өте жаман сүйіседі деп ойламағанман",
+      "propuesta": "Мен ешқашан мұндағы біреу өте нашар сүйіседі деп ойламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 350,
+      "original": "Мен ешқашан бұл жердегілердің бірі жаман ійіс шығарады деп ойламағанман",
+      "propuesta": "Мен ешқашан мұндағы біреуден жаман иіс шығады деп ойламағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Мен өзімнің достарыма қарап, «не деген сұмдық» деп ойлаған емеспін.",
+      "propuesta": "Мен ешқашан өз достарыма қарап, «мынау бір топ ақымақ қой» деп ойламағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "Мен ешқашан пәклығымды төсектен басқа жерде жоғалтпағанман",
+      "propuesta": "Мен ешқашан пәктігімді төсектен басқа жерде жоғалтпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Мен ешқашан казінода 150 доллардан көп утқызбағанман",
+      "propuesta": "Мен ешқашан казинода 70 мың теңгеден артық ұтылмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Мен ешқашан жол әрекеті қағидасын бұзғаным үшін жіддій жарыма немесе жаза алмағанмын",
+      "propuesta": "Мен ешқашан жол ережесін бұзғаным үшін ауыр айыппұл не жаза алмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "Мен ешқашан біреуді мастурбасіәлде істеп жатқанда устап алмағанмын",
+      "propuesta": "Мен ешқашан біреуді мастурбация жасап жатқанда ұстап алмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "Мен ешқашан біреуді көкірегіме тікіліп турғанда устап алмағанмын",
+      "propuesta": "Мен ешқашан біреуді кеудеме қадалып қарап тұрғанда ұстап алмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "Мен ешқашан біреуді секс істеп жатқанда устап алмағанмын",
+      "propuesta": "Мен ешқашан біреуді секс жасап жатқанда ұстап алмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "Мен ешқашан ата-анамды секс істеп жатқанда устап алмағанмын",
+      "propuesta": "Мен ешқашан ата-анамды секс жасап жатқанда көріп қалмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Мен ешқашан жыныстық жол және жуғатуғын інфексіәлде жуқтырмағанман",
+      "propuesta": "Мен ешқашан жыныстық жолмен жұғатын инфекция жұқтырмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Мен бұзған кезде ешқашан басқа көлікке сигнал берген емеспін.",
+      "propuesta": "Мен ешқашан көлік жүргізіп, өзім қателескенде басқа көлікке сигнал бермегенмін."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "Мен ешқашан волонтйорлық жұмыс істемегенмін",
+      "propuesta": "Мен ешқашан ерікті болып жұмыс істемегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Мен ешқашан фістінг істемегенмін",
+      "propuesta": "Мен ешқашан фистинг жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Мен ешқашан BDSM істемегенмін немесе оған тійіслі бұйымларды қолданбағанмын",
+      "propuesta": "Мен ешқашан BDSM-мен айналыспағанмын не оған арналған заттарды қолданбағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "Мен ешқашан анал секс істемегенмін",
+      "propuesta": "Мен ешқашан анал секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "Мен ешқашан өмірім бойы 5 немесе оннан көп адам және секс істемегенмін",
+      "propuesta": "Мен ешқашан өмірімде 5 не одан көп адаммен секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "Мен ешқашан меннен 10 жас үлкен адам және секс істемегенмін",
+      "propuesta": "Мен ешқашан өзімнен 10 жас үлкен адаммен секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "Мен ешқашан меннен 10 жас кіші адам және секс істемегенмін",
+      "propuesta": "Мен ешқашан өзімнен 10 жас кіші адаммен секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "Мен ешқашан айна алдында секс істемегенмін",
+      "propuesta": "Мен ешқашан айна алдында секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Мен ешқашан түнгі клуб дәретханасында секс істемегенмін",
+      "propuesta": "Мен ешқашан түнгі клубтың дәретханасында секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "Мен ешқашан дала немесе ауыл жерінде секс істемегенмін",
+      "propuesta": "Мен ешқашан далада секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "Мен ешқашан ліфте секс істемегенмін",
+      "propuesta": "Мен ешқашан лифтіде секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Мен ешқашан інтім жерлері қырылмаған адамға орал секс істемегенмін",
+      "propuesta": "Мен ешқашан интим жерін қырмаған адамға орал секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "Мен ешқашан презерватівсіз секс істемегенмін",
+      "propuesta": "Мен ешқашан презервативсіз секс жасамағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Мен оны енді ешқашан көрмейтін шығармын деп ешқашан қарызға алған емеспін.",
+      "propuesta": "Мен ешқашан ақшамды қайтара алмайтын шығармын деп тұрып, біреуге қарызға ақша бермегенмін."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Мен ешқашан бір нәрсені қаншаға дейін жута алатуғынымды сынап көрмегенмін",
+      "propuesta": "Мен ешқашан бір затты тамағыма қаншалықты терең кіргізе алатынымды сынап көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 377,
+      "original": "Мен ешқашан кокаін сынап көрмегенмін",
+      "propuesta": "Мен ешқашан кокаин қолданып көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "Мен ешқашан хайуан азығын татып көрмегенмін",
+      "propuesta": "Мен ешқашан жануарларға арналған жемнің дәмін татып көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "Мен ешқашан хайыз қанын татып көрмегенмін",
+      "propuesta": "Мен ешқашан етеккір қанының дәмін татып көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "Мен ешқашан өз спермамды татып көрмегенмін",
+      "propuesta": "Мен ешқашан өз шәуетімнің дәмін татып көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Мен ешқашан псіходелік замаррық сынап көрмегенмін",
+      "propuesta": "Мен ешқашан галлюциногендік саңырауқұлақ қолданып көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "Мен ешқашан күшлі наркотік сынап көрмегенмін",
+      "propuesta": "Мен ешқашан ауыр есірткі қолданып көрмегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Мен ешқашан құпия сақтауға уәде беріп, оны «сенімді» адамға айтқан емеспін.",
+      "propuesta": "Мен ешқашан құпияны сақтауға уәде беріп, кейін оны «сенімді» адамға айтып қоймағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "Мен ешқашан асханада өрт шығарып жібермегенмен",
+      "propuesta": "Мен ешқашан асүйде өрт шығарып алмағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "Мен ешқашан вагінаға бармақ кіргізбегенмен",
+      "propuesta": "Мен ешқашан қынапқа саусақ кіргізбегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "Мен ешқашан суретлеріме філософіәлделық сөз жазбағанман",
+      "propuesta": "Мен ешқашан суреттеріме философиялық сөздер жазбағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "Мен ешқашан презерватівті аузым және кійгізбегенмен",
+      "propuesta": "Мен ешқашан презервативті аузыммен кигізбегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "Мен ешқашан уйықлап атырған адамға прікол үшін тиісіп кетпегенмен",
+      "propuesta": "Мен ешқашан ұйықтап жатқан адамға қалжыңдап тиіспегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Мен ешқашан бірдеңені өртеп көрмедім және басқаларды «тост» деп сендіруге тырыстым.",
+      "propuesta": "Мен ешқашан бір тамақты күйдіріп алып, басқаларды «жай ғана қуырылған» деп сендіруге тырыспағанмын."
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Мен ешқашан Pokémon тренері болуды қәлемегенмен",
+      "propuesta": "Мен ешқашан Pokémon жаттықтырушысы болғым келмеген"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Мен ешқашан досымның аға-інісі немесе апа-сіңлісі және секс жасауды қәлемегенмен",
+      "propuesta": "Мен ешқашан досымның аға-інісі не әпке-сіңлісімен секс жасағым келмеген"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Мен ешқашан досымның жубі және секс жасауды қәлемегенмен",
+      "propuesta": "Мен ешқашан досымның сүйіктісімен секс жасағым келмеген"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Мен ешқашан досымның ата-анасының бірі және секс жасауды қәлемегенмен",
+      "propuesta": "Мен ешқашан досымның әкесі не анасымен секс жасағым келмеген"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Мен ешқашан інтім жерімді адамлар алдында қасымағанман",
+      "propuesta": "Мен ешқашан интим жерімді жұрт алдында қасымағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "Мен ешқашан біреудің машінасын сызбағанман",
+      "propuesta": "Мен ешқашан біреудің көлігін сызып кетпегенмін"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Мен ешқашан үшліктен бас тартпағанман",
+      "propuesta": "Мен ешқашан үшеулеп секс жасаудан бас тартпағанмын"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Бетімге ешқашан стакандағы ішімлікті шашпаған",
+      "propuesta": "Менің бетіме ешқашан стақандағы ішімдікті шашпаған"
+    },
+    {
+      "ruta": "ios/game_data_kk_KZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "Мен ешқашан отырыс себеплі қоңсылардан шағым алмағанмын",
+      "propuesta": "Мен ешқашан кеш өткізгенім үшін көршілерден шағым естімегенмін"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    300
+    400
   ]
 }
 <!-- AUDIT-END -->
