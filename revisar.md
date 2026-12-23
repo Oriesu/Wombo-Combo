@@ -191,7 +191,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          91
+          194
         ]
       ]
     }
@@ -5089,12 +5089,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 91,
       "original": "Tantang ---- teriak 'MIIINUUUM!' selama mungkin. Yang berhenti duluan minum 3 teguk",
       "propuesta": "Tantang ---- teriak 'BIIIR!' selama mungkin. Yang berhenti duluan minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Ucapkan satu tongue twister dengan sempurna atau minum 3 teguk",
+      "propuesta": "Ucapkan satu kalimat yang sulit dilafalkan dengan lancar tanpa salah atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Sebut satu negara untuk setiap huruf alfabet. Minum 1 teguk untuk setiap huruf yang gagal",
+      "propuesta": "Sebut satu negara yang namanya diawali setiap huruf alfabet. Minum 1 teguk untuk setiap huruf yang gagal"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Gambar salah satu pemain! Kalau nggak ada yang bisa menebak, kamu minum. Kalau ketebak, pemain yang kamu gambar aman",
+      "propuesta": "Gambar salah satu pemain! Kalau nggak ada yang bisa menebak, kamu minum. Kalau ketebak, pemain yang kamu gambar harus minum"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Apa ibu kota Maluku Utara? Kalau salah, minum 2 teguk. Jangan ngaku jago geografi",
+      "propuesta": "Sebut ibu kota Kirgizstan atau minum 2 teguk. Apes!"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Selama 2 ronde, kamu dan pemain di depanmu saling mengerjakan tantangan masing-masing",
+      "propuesta": "Selama 2 ronde, kamu dan pemain di depanmu harus sama-sama mengerjakan kedua tantangan kalian"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Selama 2 ronde berikutnya, bergeraklah hanya seperti dalam adegan gerak lambat atau minum 3 teguk.",
+      "propuesta": "Selama 2 ronde berikutnya, bergerak dan bicara seperti dalam adegan gerak lambat atau minum 3 teguk."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Selama satu ronde kamu dan ---- harus terus berpelukan atau kalian berdua minum 3 teguk",
+      "propuesta": "Selama satu ronde kamu dan ---- harus terus berpelukan atau kalian berdua masing-masing minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Selama satu ronde, taruh satu tangan di bahu pemain di kanan dan satu kaki di atas pemain di kiri. Kalau lepas, minum 4 teguk",
+      "propuesta": "Selama satu ronde, taruh satu tangan di bahu pemain di kanan dan satu kaki di atas pemain di kiri. Kalau nggak melakukannya atau melepaskan tangan atau kaki, minum 4 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Selama satu ronde, setiap kali kamu harus minum, pemain di kanan harus menyuapi kamu minum",
+      "propuesta": "Selama satu ronde, setiap kali kamu harus minum, pemain di kanan harus memberikan minumanmu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Grup pilih siapa yang harus kamu DM 'Mau ketemu?' atau minum 3 teguk",
+      "propuesta": "Grup pilih siapa yang harus kamu kirimi pesan pribadi 'Mau ketemu?' atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Grup memilih foto apa pun untuk di-upload ke story-mu. Kalau menolak atau menghapus, penuhi gelas lalu habiskan",
+      "propuesta": "Grup memilih foto apa pun untuk diunggah sebagai cerita di media sosialmu. Kalau menolak atau menghapusnya, penuhi gelas lalu habiskan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Grup membuat satu shot kejutan. Tutup mata dan tebak isinya atau habiskan minumanmu",
+      "propuesta": "Grup membuat segelas kecil minuman keras kejutan. Tutup mata dan tebak isinya atau habiskan minumanmu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Pemain lain pilih video. Kalau kamu bisa nonton tanpa ketawa, semua orang lain minum; kalau ketawa, kamu minum",
+      "propuesta": "Pemain lain pilih video. Kalau kamu bisa nonton sampai habis tanpa ketawa, semua orang lain minum; kalau ketawa, kamu minum"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Kirim 'Kayaknya malam ini aku bakal threesome' lalu 'Oops, salah orang' ke orang yang dipilih ----, atau minum 3 teguk",
+      "propuesta": "Kirim 'Kayaknya malam ini aku bakal seks bertiga' lalu 'Waduh, salah orang' ke orang yang dipilih ----, atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Kirim pesan WhatsApp ngajak seks ke orang ketiga di daftar chat terbaru atau minum 3 teguk",
+      "propuesta": "Kirim pesan WhatsApp ngajak seks ke orang ketiga di daftar percakapanmu atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Kirim follow request ke akun Instagram private pilihan pemain lain. Kalau diterima sebelum permainan selesai, kasih 3 teguk ke pemain lain",
+      "propuesta": "Kirim permintaan mengikuti akun Instagram pribadi pilihan pemain lain. Kalau diterima sebelum permainan selesai, bagikan 3 teguk ke pemain lain"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Kirim selfie ke mantan atau minum 3 teguk",
+      "propuesta": "Kirim swafoto ke mantan atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Chat mantan dan bilang kamu kangen atau minum 3 teguk",
+      "propuesta": "Kirim pesan ke mantan dan bilang kamu kangen atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Chat mantan: 'Aku kena klamidia' atau minum 3 teguk",
+      "propuesta": "Kirim pesan ke mantan: 'Aku kena klamidia' atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Lakukan #### burpee atau minum setengah angka itu dalam tegukan, dibulatkan ke atas",
+      "propuesta": "Lakukan #### kali gerakan jongkok, ambil posisi telungkup dan lakukan tolakan, lalu bangkit sambil melompat, atau minum setengah angka itu dalam tegukan, dibulatkan ke atas"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Lakukan 5 push-up atau minum 3 teguk",
+      "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Lakukan 5 push-up dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun",
+      "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup, dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Twerk!",
+      "propuesta": "Joget sambil menggoyangkan bokong!"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Freestyle battle dengan ----",
+      "propuesta": "Adu rap spontan dengan ----"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Squat sambil menyeimbangkan benda di kepala. Kalau jatuh, minum 2 teguk",
+      "propuesta": "Jongkok lalu berdiri sambil menyeimbangkan benda di kepala. Kalau jatuh, minum 2 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Selfie bareng minumanmu lalu kirim ke ibu atau minum 3 teguk",
+      "propuesta": "Ambil swafoto bareng minumanmu lalu kirim ke ibu atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Ambil foto double chin lalu kirim ke crush atau minum 3 teguk",
+      "propuesta": "Ambil foto dirimu sampai kelihatan dagu berlipat lalu kirim ke gebetan atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Tirukan suara orgasme dengan aksen Jerman",
+      "propuesta": "Tirukan orgasme dalam bahasa Jerman"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Freestyle rap selama 10 detik",
+      "propuesta": "Buat rap spontan selama 10 detik"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Tukar atasan dengan pemain dengan gender berbeda atau minum 3 teguk",
+      "propuesta": "Tukar atasan dengan pemain yang berjenis kelamin berbeda atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Ajak satu teman datang ke party. Kalau dia nggak datang, minum 3 teguk",
+      "propuesta": "Ajak satu teman datang ke pesta. Kalau dia nggak datang, minum 3 teguk"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    92
+    195
   ]
 }
 <!-- AUDIT-END -->
