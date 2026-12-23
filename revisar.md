@@ -160,6 +160,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -3216,11 +3222,949 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "ߌ ߥߋߟߋߟߋߣߊ ߔߊߙߕߦ ߘߏߏ ߟߊ, ߌ ߞߊ ߞߊߣ ߞߊ ߝߋߢ߭ ߛߊߓߊ ߕߊ ߡߌߣߣߎ ߕߏߏ ߓߋ ߘߊߡߌߣߋ ߌ ߕߏߏ ߝߏߟߏߏ ߟߊ. ߌ ߓߋ ߡߎߣ ߕߊ?",
       "propuesta": "ߌ ߥߋߟߋߟߋߣߊ ߛߋߟߌ ߘߏ߫ ߟߊ߫߸ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߝߋ߲ ߛߓߊ߬ ߕߊ ߡߍ߲ ߠߎ߬ ߕߐ߮ ߓߍ߫ ߘߊߡߌ߬ߣߍ߬ ߌ ߕߐ߮ ߟߊ߫ ߟߋߕߙߊ ߝߟߐ ߟߊ߫. ߌ ߓߍ߫ ߡߎ߲ ߕߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߤߊߞߌߟߌ ߓߏ ߦߏߙߏ ߟߊ ߘߏߏߣߌߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߤߊߞߟߌ ߓߏ ߦߏߙߏ ߟߊ߫ ߘߏ߯ߣߌ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߌߘߣߊߔߔߋߙߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߌߣߋ ߞߊ߬ ߕߊ߯ ߣߌ߫ ߊ߬ ߦߋ߫ ߝߊ߲ߞߊ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߡߏߏ ߝߏߟߏߏ ߦߋ ߡߌߣ ߌ ߓߋ ߥߋߟߋ ߞߊ ߛߎ ߘߏߏ ߕߎߣߎߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߡߐ߱ ߝߟߐ ߦߋ߫ ߡߌ߲߬ ߌ ߓߍ߫ ߥߋߟߋ ߞߊ߬ ߛߎ ߘߏ߫ ߕߎߣߎ߲߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߏ ߓߙߊߞ߫ߎߊߜ߭ߋ ߤߊߞߌߟߌߟߊ ߘߏߏ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߏ ߓߙߊߞߊߜ߭ߋ ߤߊߞߌߟߌߟߊ ߘߏ߫ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߡߏߏ ߟߊߓߊߢ߭ ߦߋ ߡߌߣ ߣߊ ߌ ߓߋ ߌ ߘߋߣ ߓߌߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߡߐ߱ ߟߊߓߊ߲ ߦߋ߫ ߡߌ߲߬ ߣߊ߬ ߌ ߓߍ߫ ߌ ߘߋ߲ ߓߌߟߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߙߌߡߋ ߞߋ ߛߏߗߌߊߟ ߡߋߘߌߊ ߞߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߦߋ߬ߙߋ ߖߌߙߊ ߞߊ߬ ߓߏ߲ ߌ߲ߕߍߙߣߍߕߌ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߊߣ ߛߊߏߎߟߋߙ ߞߏߛߋߓߋ ߓߌ ߛߎ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߊ߲߫ ߘߟߐ߬ߡߌ߲߬ߠߊ ߓߊ߯ߞߋ ߓߌ߬ ߛߎ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߊߣ ߞߊߛߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߊ߲߫ ߞߊߛߏ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߊߣ ߗߊߡߊߣ ߢߋߣߊߡߊߦߊ ߞߋ ߞߎߣߜ߭ߏ ߘߌߣߜ߭ߌߙߊ ߘߏߏ ߞߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߊ߲ ߗߊߡߊ߲ ߢߋߣߊߡߊߦߊ ߞߍ߫ ߞߎ߲ߜ߭ߏ ߘߌ߲ߜ߭ߌߙߊ ߘߏ߫ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߊߊ ߙߋߊߟߌߕߦ TV ߋߡߌߛߛߌߏߣ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߊ߯ Big Brother ߙߋߊߟߌߕߦ ߕߝ߭ ߕߏߟߏ߲ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߌߣߏߏ ߝߏߟߏߏ ߣߌ ߔߋߟߎߗߋ ߦߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߌߣߐ߮ ߝߟߐ ߣߌ߫ ߔߋߟߎߗߤߋ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߌߜ߭ߌ ߊ ߓߊߊߟߎ ߝߋ ߤߊߟߌ ߛߊߣ 40 ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߌ߯ ߊ߬ ߣߊ߫ ߣߌ߫ ߊ߬ ߝߊ߬ ߝߍ߬ ߤߊߟߌ߬ ߛߊ߲ 40 ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߘߏߟߏ ߡߌߣ ߞߊߓߌߣߌ ߛߏߜ߭ߏߡߊߘߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߘߟߐ߬ ߡߌ߲߬ ߞߊߓߌߣߌ ߛߏߜ߭ߏߡߊߘߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߎߡߓߎ ߞߊ ߢߌ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߲ߓߎ߫ ߞߊ߬ ߢߌ ߞߐߛߓߍ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߏߓߌߟߌ ߓߏߟߌ ߞߊ ߖߎߜ߭ߎ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߏߓߌߟߌ ߓߏߟߌ ߞߊ߬ ߖߎߜߎ ߞߐߛߓߍ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߊߊߙߊ ߛߏߕߏ ߗߌߙߞ߫ߎߋ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߊ߯ߙߊ ߛߐ߬ߘߐ߲߬ ߗߌߙߞߋ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߤߊߞߌߟߌ ߞߏ ߊ ߞߊ ߖߏߟߌ ߞߊ ߕߋߡߋ ߊ ߕߌߢߋߦߊ ߞߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߤߊߞߟߌ ߞߏ߫ ߊ߬ ߢߊ߲ߘߌߦߊߕߊ ߞߊ߬ ߕߋߡߋ ߊ߬ ߕߎ߬ߢߊߦߊ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߣߋߜ߭ߋߛߌߙߊߣ ߝߏ ߡߌߣ ߓߋ ߡߏߏ ߛߌ ߟߊߝߋߟߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߦߟߍߘߌߦߊ ߞߎߡߊ ߝߐ߫ ߒߞߊ߬ ߡߐ߱ ߛߌ߫ ߡߊ߫ ߦߟߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߎߣߎߣ ߔߊߙߕߦ ߗߋߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߎߣߎ߲߫ ߛߋߟߌ ߗߋߡߊ ߛߎ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߏ « ߓߌ ߛߎ ߒ ߕߋ ߡߌߣ » ߞߊ ߓߊߣ ߛߊߏߎߟߋߙ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߐ߫ « ߓߌ߬ ߛߎ ߒ ߕߍ߫ ߡߍ߲ » ߞߊ߬ ߓߊ߲߫ ߘߟߐ߬ߡߌ߲߬ߠߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߏ « ߒ ߕߋ ߙߊߗߌߛߕ ߦߋ, ߣߞߊ… »?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߐ߫ « ߒ ߕߍ߫ ߙߊߗߌߛߕ ߦߋ߫߸ ߒߞߊ߬… »؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߘߌߢߋ ߡߊߙߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߘߌߢߋ ߡߊߙߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߔߊߙߕߣߋߙ ߦߏߙߏ ߖߊߣߦߊ ߕߏߙߏ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߦߏߙߏ ߖߊ߲ߦߊ ߕߏߙߏ ߞߐߛߓߍ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߏ ߖߏߟߌ ߦߋ ߤߊߟߌ ߛߊߣ 70 ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߟߊ߫ ߖߏߟߌ ߦߋ߫ ߤߊߟߌ߬ ߛߊ߲ 70 ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߟߌߞߋߛ ߤߊߞߌߟߌ ߕߊ ߞߏߛߋߓߋ ߛߏߗߌߊߟ ߡߋߘߌߊ ߞߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߟߌߞߋߛ ߤߊߞߟߌ ߕߊ ߞߐߛߓߍ ߛߏߗߌߊߟ ߡߋߘߌߊ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߞ߭ ߞߋ ߓߌ ߛߎ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߓߌ߬ ߛߎ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߢߌ ߞߏߛߋߓߋ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߊ߬ ߢߌ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߗߊߕߊߛߕߙߏߔߤߋ ߦߋ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߊ߬ ߖߎߜߎ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߎߣ ߞߊ ߣߦߊߜ߭ߊߡߌ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ ߘߋߣߡߌߛߋߣ ߕߎߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߎ߲ ߞߊ߬ ߣߦߊߜ߭ߊߡߌ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬ ߘߋ߲ߡߌߛߋ߲ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߎߣ ߣߌߛߏߣߘߌߦߊ ߛߏߕߏ ߞߊ ߗߊ ߛߊߣ 80ߥ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߎ߲ ߣߌߛߏ߲ߘߌߦߊ ߛߐ߬ߘߐ߲߬ ߞߊ߬ ߗߊ ߛߊ߲ 80ߥ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߟߏߕߏ ߜ߭ߊߜ߭ߣߋߙ ߞߊ ߕߌߗߞߋߕ ߕߎߣߎߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߟߏߕߋߙߌߥߏ ߛߋ߫ ߞߊ߬ ߕߌߞߋߕߌ ߕߎߣߎ߲߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ Hunger Games ߜ߭ߊߜ߭ߣߋߙ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ Hunger Games ߕߎߟߏ߲ߏ ߛߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߋߘߊߌߟߟߋ ߏߟߦߡߔߌߞ߫ߎߋ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߋߘߊߌߟߟߋ ߏߟߦߡߔߌߞߋ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߋߘߊߌߟߟߋ ߔߊߙߊߟߦߡߔߌߞ߫ߎߋ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߋߘߊߌߟߟߋ ߔߊߙߊߟߦߡߔߌߞߋ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߏ ߞߏߟߏߣߞߏߟߏߣ ߌ ߞߏ ߋߕߏߌߟߋ ߘߋ ߡߋߙ ߛߋߞ߭ ߕߎߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߟߊ߯ ߌ ߞߏ߫ ߋߕߏߌߟߋ ߘߋ ߡߋߙ߸ ߊ߬ ߡߊ߫ ߡߊߜ߭ߊ߸ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߊߣߞߊߣ ߗߊߡߊߣ ߓߏ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߊ߲ߞߊ߲ ߗߊߡߊ߲ ߓߏ ߟߊߝߋ߲ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߢߌ ߞߏߛߋߓߋ ߛߋߞ߭ߋ ߏߙߊߟ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߢߌ ߞߐߛߓߍ ߛߋߞߛߋ ߏߙߊߟ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߢߌߣߌߣߞߊߟߌߟߎ ߞߋ ߝߌߟߡ ߥߊߟߌߡߊ ߛߋߙߌߋ ߟߊߖߋ ߕߎߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߢߌ߬ߣߌ߲߬ߞߊ߬ߟߌ ߟߎ߬ ߞߍ߫ ߝߌߟߡߎ ߥߟߊ߫ ߛߋߙߌߋ ߟߊߖߍ߫ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߢߌߣߌߣߞߊߟߌ ߣߊߟߏߡߊ ߞߏߛߋߓߋ ߞߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߢߌ߬ߣߌ߲߬ߞߊߟߌ ߣߊߟߏߡߊ ߞߐߛߓߍ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝ߭ߊߜ߭ߌߣߊ ߗߊߡߊߣ ߦߊߟߊߦߊߟߊ ߊ ߢߋߣߊߡߊߦߊ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߌ߬ߍ ߟߎ߬ ߛߌߦߊ߯ߡߊ ߣߋߥ߫ ߊ߬ ߢߋߣߊߡߊߦߊ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߔߋߣߌߛ ߗߊߡߊߣ ߛߎߗߋߙ ߊ ߢߋߣߊߡߊߦߊ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߖߊߞߊߙߏ߯ߟߎ ߛߌߦߊ߯ߡߊ ߡߊߛߎ߬ߛߎ߬ ߊ߬ ߢߋߣߊߡߊߦߊ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߌߣ ߞߋ ߞߏ ߊ ߓߋ ߡߌߣ ߞߊߓߌߣߌ ߕߎߟߏߢ߭ ߘߊߡߌߣߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߌ߲߬ ߞߍ߫ ߞߏ߫ ߊ߬ ߓߍ߫ ߡߌ߲߬ ߞߊߓߌߣߌ ߕߏߟߏ߲ ߘߊߡߌ߬ߣߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߞ߭ ߞߋ ߞߊ ߗߊ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ ߣߌߣ ߘߏߜ߭ߏߞߎߣ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߊ߬ ߗߊ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬ ߣߌ߲ ߟߐ߯ߕߍ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߊߛߎߡߊ ߓߌߟߊ ߗߎߌߛߌߣߋ ߟߊ ߘߎߡߎߣߌ ߟߊߓߋߣ ߕߎߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߊߛߎߡߊ ߓߌߟߊ ߗߎߌߛߌߣߋ ߟߊ߫ ߘߊߥߎ߲ߠߌ߲ ߟߊߓߋ߲ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߞߊ ߘߙߊߜ߭ߎߋ ߕߌߢߋ ߓߋߋ ߟߊ? ߣߌ ߊ ߦߋ ߔߟߊߣ ߛߏߕߏ ߓߌ ߛߎ, ߊ ߓߋ ߙߋߝ߭ߊߣߗߋ ߛߏߕߏ",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߟߌ߫ ߞߐߛߓߍ ߣߌ߫ ߊ߬ ߓߍ߫ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߢߌߣߌ߲ߠߌ߲ ߟߊ߫؟ ߣߌ߫ ߊ߬ ߦߋ߫ ߡߐ߱ ߛߐ߬ߘߐ߲߬ ߓߌ߬ ߛߎ߸ ߊ߬ ߓߍ߫ ߙߋߝ߭ߊ߲ߗߤߋ ߛߐ߬ߘߐ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߏߣߦߊ ߓߋߟߋߓߋߟߋ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߓߋߟߋߓߋߟߋ ߛߐ߬ߘߐ߲߬ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߏ ߞߏ ߊ ߕߋ ߝߋ ߞߊ ߓߏ, ߞߊ ߓߊߣ ߞߊ ߊ ߡߊ ߝߋ ߞߊ ߛߋߜ߭ߌߣ ߛߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߐ߫ ߞߏ߫ ߊ߬ ߕߍ߫ ߝߍ߬ ߞߊ߬ ߓߏ߸ ߞߊ߬ ߓߊ߲߫ ߞߊ߬ ߊ߬ ߡߊ߫ ߝߍ߬ ߞߊ߬ ߛߋ߲߬ ߛߏ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߙߏߡߔߋߙߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߖߊ߲ߝߊ߯ ߛߐ߬ߘߐ߲߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߌ ߕߋߙߌ ߔߊߙߕߣߋߙ ߕߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߕߋߙߌ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߕߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝ߭ߋߛߕߋ ߕߊ « ߞߊ ߞߋ ߞߏ » ߤߊߟߌ ߛߊߣߕߌߜ߭ߙߊߘߋ 30 ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝ߭ߋߛߕߋ ߕߊ « ߞߊ߬ ߞߍ߫ ߞߏ߫ » ߤߊߟߌ߬ ߛߊ߲ߕߌߜ߭ߙߊߘߋ 30 ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߗߏߣߘߏߡ ߛߏߕߏ ߊ ߝߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߏ߲ߘߏߡߏ߯ ߛߐ߬ߘߐ߲߬ ߊ߬ ߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߏߏ ߘߏߏ ߝߊߜ߭ߊ ߊߗߗߌߘߋߣߕ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߝߊߜ߭ߊ ߊߗߗߌߘߋ߲ߕ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߎߡߊ ߊ ߋߞ߭ ߞߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߎߡߊ ߊ߬ ߋߞߛ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߊ ߝߏߟߏߏ ߖ߭ߏߡߓߌߋ ߊߔߏߗߊߟߦߔߛߋ ߕߎߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߊ ߝߟߐ ߖ߭ߏߡߓߌߋ ߊߔߏߗߊߟߦߔߛߋ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߊ ߝߏߟߏߏ ߤߏߚߋߎߙ ߝߌߟߡ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߊ ߝߟߐ ߤߏߙߙߋߎߙ ߝߌߟߡߎ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߊ ߣߊߟߏߡߊ ߓߊߊߙߊߞߋߟߌ ߘߏߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߊ ߣߊߟߏߡߊ ߓߊ߯ߙߊߞߍߟߌ ߘߏ߫ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߊ ߝ߭ߌߙߜ߭ߌߣ ߦߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߊ ߣߌ߫ ߊ߬ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߏߔߔߏ ߥߋߙߋ ߡߊߞߏ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߏߔߔߏ ߥߋߙߋ ߡߊߞߏ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߏߌߋ ߞߎߙߊ ߡߊߞߏ ߛߏߕߏ ߖߏߏߣߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߏߌߋ ߞߎߙߊ ߡߊߞߏ ߛߐ߬ߘߐ߲߬ ߖߏ߯ߣߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߋߛߛߊߜ߭ߋߟߎ ߖߊߊߓߌ ߓߊߟߌ ߕߎߡߊ ߓߋߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߋߛߛߊߜ߭ߋߟߎ ߖߋ߬ߓߌ߬ ߓߊߟߌ ߕߎߡߊ ߓߍ߯؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߏߏ ߛߌ ߓߌߟߊ ߞߎߡߊ ߟߊ ߗߏߣߝ߭ߋߙߛߊߕߌߏߣ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߐ߱ ߟߎ߬ ߓߊߟߌ ߞߎߡߊ ߟߊ߫ ߞߎߡߊߞߋߟߌ ߗߋߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߥߊߊߕߌ ߛߎߙߎߣ ߞߏߛߋߓߋ ߞߋ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߟߐ߯ߕߍ ߛߎߙߎ߲ ߞߐߛߓߍ ߞߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߏ ߎߣߘߋߙߥߋߊߙ ߕߋ ߊ ߟߊ ߛߌߛߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߟߊ߫ ߝߊߣߏ ߕߍ߫ ߊ߬ ߟߊ߫ ߛߌߛߍ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߋߢ߭ ߛߌ ߤߊߞߌߟߌ ߕߋ ߔߊߙߕߦ ߞߏߏߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߋ߲ ߛߌ߫ ߤߊߞߟߌ ߕߍ߫ ߛߋߟߌ ߞߐߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߎߙߎ ߓߊߟߌ ߊߓߊߘߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߎߙߎ ߓߊߟߌ ߤߓߊߘߊ߲߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߕߋߟߋߝߏߣߏߏ ߕߎߣߎߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߣߍ߰ߖߟߎ ߕߎߣߎ߲߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߔߊߛߛߋߔߏߙߕ ߕߎߣߎߣ ߝ߭ߏߦߊߜ߭ߋ ߕߎߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߔߊߛߛߋߔߏߙߕ ߕߎߣߎ߲߫ ߝ߭ߏߦߊߜ߭ߋ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߡߏߏ ߟߊߓߊߢ߭ ߦߋ ߡߌߣ ߝ߭ߌߙߜ߭ߌߣߌߕߦ ߓߋ ߓߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߝߟߐ ߞߍ߫ ߞߊ߬ ߓߊ߲߫ ߞߏ߯ ߞߊ߬ ߖߊ߲ߦߊ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߔߊߙߕߣߋߙ ߕߙߏߡߔߋߙ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߖߊ߲ߝߊ߯؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߙߌߋ, ߝߌߟߡ ߥߊߟߌߡߊ ߝ߭ߌߘߋߏ ߜ߭ߊߡߋ ߔߋߙߛߏߣߣߊߜ߭ߋ ߕߏߏ ߘߌ ߊ ߘߋߣ ߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߋߙߌߋ߸ ߝߌߟߡߎ ߥߟߊ߫ ߝ߭ߌߘߋߏߖߏߜ߭ߏ ߞߣߐ߫ ߡߐ߱ ߕߐ߮ ߘߌ ߊ߬ ߘߋ߲ ߡߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߏ ߞߏ ߊߣ ߞߊ ߓߏ, ߞߊ ߏ ߞߏߏߟߊ ߊ ߡߊ ߝߋ ߞߊ ߥߎߟߌ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߐ߫ ߞߏ߫ ߊ߲ ߞߊ߬ ߓߏ߸ ߞߊ߬ ߏ ߞߐߝߍ߬ ߊ߬ ߡߊ߫ ߝߍ߬ ߞߊ߬ ߟߐ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߗߊߟߏߙߌߋ ߗߊߡߊߣ ߖߋߣߌ ߛߋߞ߭ ߞߋߟߌ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߗߊߟߏߙߌߋ ߗߊߡߊ߲ ߖߋߣߌ ߛߎ߬ߛߎ߬ߟߌ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߗߏߣߘߏߡ ߞߌߟߌߢ߭ ߓߊߊߙߊ ߞߋ ߞߏߞߎߙߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߏ߲ߘߏߡߏ߯ ߞߋߟߋ߲ ߓߊ߯ߙߊ ߞߍ߫ ߞߏߞߎߙߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߞ߭ ߞߋ ߡߏߏ ߘߏߏ ߝߊ ߥߊߟߌߡߊ ߓߊ ߝߋ ߦߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߡߐ߱ ߘߏ߫ ߝߊ ߥߟߊ߫ ߓߊ ߝߍ߬ ߦߊ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߏߣ ߔߟߊߣ ߏ ߔߟߊߣ ߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߏ߲ ߔߟߊ߲ ߏ ߔߟߊ߲ ߡߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߕߏߏ ߦߋߟߋߡߊ ߞߊ ߕߊߊ ߛߌߜ߭ߌ ߖߊߡߊߣߊ ߥߋߙߋ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߕߐ߮ ߡߊߝߊ߬ߟߋ߲߬ ߞߊ߬ ߕߊ߯ ߛߌ߯ ߖߡߊ߬ߣߊ ߥߋߙߋ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߎߙߎ ߝߏߟߏߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߎߙߎ ߝߟߐ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߋߢ߭ ߓߋߋ ߓߌߟߊ ߞߊ ߕߊߊ ߘߌߢߋ-ߓߊߕߏ ߢߋߣߊߡߊߦߊ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߡߏ߲ߖߊ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߛߕߙߌߔ-ߕߋߊߛߋߎߙ ߥߊߟߌߡߊ ߛߕߙߌߔ-ߕߋߊߛߋߎߛߋ ߦߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߛߕߙߌߔ-ߕߋߊߛߋߎߙ ߥߟߊ߫ ߛߕߙߌߔ-ߕߋߊߛߋߎߛߋ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߝߌߣߌ ߓߏ ߖߊߡߊ ߢߊߊ ߣߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߝߌߣߌ ߓߏ ߖߊߡߊ ߢߊ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߌߣߏߏ ߗߟߊߛߛߋ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߌߣߐ߮ ߗߟߊߛߛߋ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߕߋߙߌ ߦߋ ߣߌ ߡߏߏ ߡߌߣ ߊ ߡߊ ߟߏߢ߭ ߝߏߟߏߏ ߔߊߙߕߦ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߕߋߙߌ ߦߋ߫ ߣߌ߫ ߡߐ߱ ߡߍ߲ ߊ߬ ߡߊ߫ ߟߐ߲߫ ߝߟߐ ߛߋߟߌ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߏߏ ߓߏ ߘߌߢߋ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߐ߮ ߓߏ ߘߌߢߋ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߣߊߝߏߟߏߓߊ ߛߏߕߏ ߗߊߛߌߣߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߣߊߝߏߟߏߓߊ ߛߐ߬ߘߐ߲߬ ߗߊߛߌߣߏ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߔߌߋߙߗߌߣߜ߭ ߞߋ ߊ ߔߙߌߝ߭ߊߕߋ ߔߊߙߕߛ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߔߌߋߙߗߌ߲ߜ߭ ߞߍ߫ ߊ߬ ߝߊ߬ߘߌ ߜ߭ߎ߲ߘߏ ߦߏߙߏ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߗߏߣߘߏߡߟߎ ߓߌߟߊ ߎ ߘߊߕߋ ߕߋߡߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߏ߲ߘߏߡߏߟߎ ߓߌߟߊ ߊ߬ߟߎ߬ ߟߐ߯ߕߍ ߕߋߡߋ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߜ߭ߎߣߘߏ ߘߏߏ ߝߏ ߣߌ ߊ ߡߊ ߊ ߝߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߜ߭ߎ߲ߘߏ ߘߏ߫ ߝߐ߫ ߣߌ߫ ߊ߬ ߡߊ߫ ߊ߬ ߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߋߋ ߟߊߝߌߢߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߍ߯ ߟߊߝߌߢߋ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߊߛߕߎߙߓߊߕߌߏߣ ߞߋ ߖߊߡߊ ߢߊߊ ߣߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߞߍ߫ ߖߊߡߊ ߢߊ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߊߛߕߎߙߓߊߕߌߏߣ ߞߋ ߕߎߡߊ ߗߊߡߊߣ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߞߍ߫ ߕߎߡߊ ߗߊߡߊ߲ ߞߐߛߓߍ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߘߏߣ ߞߋߟߋ ߘߏߏ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߘߏ߲ ߞߋߟߋ ߘߏ߫ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߏߏߟߎ ߓߊߣߜ߭ߋߕߌߟߋ ߢߌߣߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߐ߱ ߟߎ߬ ߓߊ߲ߜ߭ߋߕߌߟߋ ߢߌߣߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߔߊߙߕߣߋߙ ߓߊߣߜ߭ߋߕߌߟߋ ߢߌߣߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߓߊ߲ߜ߭ߋߕߌߟߋ ߢߌߣߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߎߣߓߊߟߌ ߞߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߎ߲ߓߊߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߣߋߜ߭ߋ ߦߏߙߏ ߖߎߜ߭ߎ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߣߋߜ߭ߋ ߦߏߙߏ ߖߎߜߎ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߏߏ ߡߌߣ ߊ ߦߋ ߛߊߣ ߘߏߜ߭ߏߞߎߣ ߞߌߟߌߢ߭ ߘߏߙߏߢ߭ ߢߊߊ ߊ ߕߏߏ ߕߊߕߏߎߋߙ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߊ߬ ߦߋ߫ ߛߊ߲ ߟߐ߯ߕߍ ߞߋߟߋ߲ ߘߐߙߐ߲߫ ߢߊ ߊ߬ ߕߐ߮ ߕߊߕߎߋߙ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߊߙߕ ߓߏ ߞߊ ߏ ߓߊߟߌ ߝߏ ߛߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߏ߬ߕߋ ߓߏ ߞߊ߬ ߏ ߓߊߟߌ ߝߐ߫ ߛߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߜ߭ߌߣ ߛߏ ߝߏߟߏߏ ߓߌ ߛߎ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߋ߲߬ ߛߏ ߝߟߐ ߓߌ߬ ߛߎ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߎߣ ߊߘߏߔߕߋߙߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߎ߲ ߊߘߏߔߕߋߙߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߓߏߙߘߋߟ ߗߟߌߋߣߕ ߝ߭ߌߔ ߦߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߓߏߙߘߋߟ ߗߟߌߋ߲ߕ ߝ߭ߌߔ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߏߣߕߙߏߟ ߞߋ ߓߋߋ ߞߊߣ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߡߊߙߊ ߞߐߛߓߍ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߌߣߋ ߔߏߟߌߗߋ ߓߏߟߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߡߌߣߋ ߔߏߟߌߗߋ ߓߏߟߏ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߡߏߏ ߝߏߟߏߏ ߦߋ ߡߌߣ ߘߌߣߘߌߣߜ߭ߏߟߎ ߓߋ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߡߐ߱ ߝߟߐ ߦߋ߫ ߡߌ߲߬ ߘߋ߲ߡߌߛߍ߲ ߠߎ߬ ߓߍ߫ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߌߣߝߌߘߋߟߋ ߞߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߖߊ߲ߝߊ߯؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߔߊߙߕߣߋߙ ߕߏ ߊ ߓߋ ߊ ߛߊߙߊ ߓߋߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߟߊ߫ ߊ߬ ߓߍ߫ ߊ߬ ߛߙߊ߬ ߓߍ߯؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝߊߊߣߕߊߣߦߊ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߝߊ߲߯ߕߊ߲ߦߊ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߎߡߓߎ ߘߏߏ ߞߊ ߢߌ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߎ߲ ߡߊߝߊ߬ߟߋ߲߬ ߞߊ߬ ߛߎ߲ߓߎ߫ ߓߊߟߌ ߣߌ߫ ߡߐ߱ ߟߊߝߌߕߊ ߊ߬ ߛߎ߲ߓߎ߫ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߞߋ ߛߎߜ߭ߊߙ ߓߊߓߦ ߦߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߞߍ߫ ߛߎߜ߭ߊߙ ߓߊߓߦ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߏߎߡߌߛ ߞߋ ߛߋߞ߭ ߕߎߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎߡߌߛ ߞߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߞ߭ ߤߊߞߌߟߌ ߕߊ ߜ߭ߎߣߘߏ ߟߊ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߯ߘߏ߯ ߞߊߓߊߞߏߡߊ ߛߐ߬ߘߐ߲߬ ߜ߭ߎ߲ߘߏ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ Squid Game ߢߋߣߊߡߊߦߊ ߓߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ Squid Game ߢߋߣߊߡߊߦߊ ߓߏ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߔߤߏߕߏ ߓߌߟߊ ߛߏߗߌߊߟ ߡߋߘߌߊ ߞߊߣ ߣߌ ߊ ߡߊ ߤߊߞߌߟߌ ߞߋ ߡߏߏ ߕߏߏߟߎ ߓߋ ߣߦߊߜ߭ߊߡߌ ߊ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߖߌ߬ߦߊ߬ߓߍ ߓߌߟߊ ߌ߲ߕߍߙߣߍߕߌ ߞߊ߲߬ ߣߌ߫ ߊ߬ ߡߊ߫ ߤߊߞߟߌ ߞߍ߫ ߡߐ߱ ߕߏ߯ߟߎ ߢߊ ߓߍ߫ ߊ߬ ߞߣߐ߫ ߗߏ߮ ߡߌ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߓߊߊߟߎ ߞߊ ߊ ߘߌߡߌ ߓߊߙߌߛߊ ߊ ߓߋ ߦߊߣ ߓߌ ߛߎ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߣߊ߫ ߣߌ߫ ߊ߬ ߝߊ߬ ߕߏߢߏߟߌ ߛߐ߬ߘߐ߲߬ ߓߊߏ߬ ߊ߬ ߓߍ߫ ߦߊ߲ ߓߌ߬ ߛߎ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߘߏߜ߭ߏߞߎߣ ߝߌߟߊ ߞߋ ߞߊ ߡߋߛߛߊߜ߭ߋ ߖߊߊߓߌ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߟߐ߯ߕߍ ߝߌ߬ߟߊ߬ ߞߍ߫ ߞߊ߬ ߡߋߛߛߊߜ߭ߋ ߖߋ߬ߓߌ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߌ ߘߋߡߋ ߣߌ ߌ ߓߋ ߝߏߏߣߏ ߕߏߌߟߋߕ ߞߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߌ ߘߋߡߋ ߣߌ߫ ߌ ߓߍ߫ ߝߏ߯ߣߏ ߢߍ߲߮ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߜ߭ߏߘߋ ߓߋߟߋߓߋߟߋ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߜ߭ߏߘߋ ߓߋߟߋߓߋߟߋ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߗߟߎߓ ߘߏߣߣߌ ߘߊߝߊ ߊ ߡߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߘߌߛߗߏ ߘߏ߲ߣߌ ߘߊߝߊ ߊ߬ ߡߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߞ߭ ߞߋ ߛߌߢߊߊ ߗߊߡߊߣ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ ߕߌߟߋ ߞߌߟߌߢ߭ ߞߏߣߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߛߋ߲߬ߧߊ߫ ߗߊߡߊ߲ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬ ߕߋߟߋ ߞߋߟߋ߲ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߔߏߌߟ ߔߎߓߌߋߣ ߗߊߡߊߣ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߔߏߌߟ ߔߎߓߌߋ߲ ߗߊߡߊ߲ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߖߏߟߌ ߞߏߏ ߓߋߟߋߓߋߟߋ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߖߎ ߢߌߡߊ ߛߐ߬ߘߐ߲߬ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߊߡߊ ߡߌߣߣߎ ߦߋ ߓߊߟߌߡߊߞߋ ߣߌ ߓߊߟߌߡߊߡߎߛߏ ߦߋ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߣߊ߫ ߣߌ߫ ߝߊ߬ ߡߍ߲ ߠߎ߬ ߦߋ߫ ߓߊߟߌߡߊߞߋ ߣߌ߫ ߓߊߟߌߡߊߡߎߛߏ ߦߋ߫ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߡߎߛߌߞ߫ߎߋ ߜ߭ߏߎߕ ߖߎߜ߭ߎ ߛߏߕߏ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߘߐ߲߬ߞߟߌ ߖߎߜߎ ߞߊߣߎ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߔߋߙߝߏߙߡߊߣߗߋ ߛߋߞ߭ߎߋߟߟߋ ߜ߭ߋߟߋߦߊ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߔߋߙߝߏߙߡߊ߲ߗߋ ߛߋߞߛߎߋߟߟߋ ߜ߭ߋߟߋߦߊ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߡߌߣ ߊ ߓ'ߊ ߟߊߖߋ ߣߦߊߜ߭ߊߡߌ ߦߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߣߌ߫ ߡߐ߱ ߡߍ߲ ߊ߬ ߓ'ߊ߬ ߟߊߖߍ߫ ߣߦߊߜ߭ߊߡߌ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߞ߭ ߞߋ ߕߋߊߗߋߙ ߝߋ ߥߊߟߊߛߊ ߣߏߕߋ ߢߎߡߊ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߊ߬ ߞߊ߬ߙߊ߲߬ߡߐ߮ ߟߊ߫ ߥߊߟߊߛߊ ߣߏߕߋ ߢߌߡߊ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߜ߭ߙߏߛߛߋߛߛߋ ߡߌߣ ߊ ߡߊ ߝߋ ߛߏߕߏ ߥߊߟߌߡߊ ߞߊ ߡߏߏ ߘߏߏ ߞߋ ߞߏߣߏߡߊ ߣߌ ߊ ߡߊ ߝߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߜ߭ߙߏߛߛߋߛߛߋ ߡߍ߲ ߊ߬ ߡߊ߫ ߝߍ߬ ߛߐ߬ߘߐ߲߬ ߥߟߊ߫ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߞߍ߫ ߞߏߣߏߡߊ ߣߌ߫ ߊ߬ ߡߊ߫ ߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߦߋߙߋ ߞߊ ߙߋߊߟߌߕߦ TV ߋߡߌߛߛߌߏߣ ߛߏߕߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߦߋ߬ߙߋ ߞߊ߬ ߙߋߊߟߌߕߦ ߕߝ߭ ߋߡߌߛߛߌߏ߲ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߊ ߔߊߙߕߣߋߙ ߓߌߟߊ ߝߏߟߏߏ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߓߌߟߊ ߝߟߐ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߔߊߙߕߦ ߓߊߣ ߝߏߏߣߏߟߌ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߋߟߌ ߓߊ߲߫ ߝߏ߯ߣߏߟߌ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߝ߭ߌߊߜ߭ߙߊ ߕߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ Viagra ߕߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߓߊߊߙߊ ߞߋ ߝߏߙߏߓߊ ߟߊ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߓߊ߯ߙߊ ߞߍ߫ ߝߏߙߏߓߊ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߕߊߊ ߗߟߎߓ ߟߊ ߞߊ ߘߊߣߛߋ ߞߋ ߛߌߢߊߊ ߛߌ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߕߊ߯ ߘߌߛߗߏ ߟߊ߫ ߞߊ߬ ߘߐ߲ ߛߋ߲߬ߧߊ߫ ߛߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߔߏߙߣߏ ߗߊߡߊߣ ߟߊߖߋ ߞߏߛߋߓߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߔߏߙߣߏ ߗߊߡߊ߲ ߟߊߖߍ߫ ߞߐߛߓߍ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "ߖߎߡߊߊ ߘߋ ߞߊ ߕߋߟߌ ߞߊ ߛߋߜ߭ߌߣ ߊ ߋߞ߭ ߝߋ?",
+      "propuesta": "ߖߎߡߊ߯ ߘߋ ߞߊ߬ ߕߋߟߌ ߞߊ߬ ߛߋ߲߬ ߊ߬ ߋߞߛ ߝߍ߬؟"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
