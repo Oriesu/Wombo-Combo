@@ -74,13 +74,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ animewo ƒe ŋkɔ",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, nɔnɔmetata siniwo ƒe ŋkɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ West Africa ƒe dukɔwo ƒe dugãwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, Afrika Ɣetoɖoƒe ƒe dukɔwo ƒe fiaduwo ƒe ŋkɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ nuɖuɖu alo street food siwo xɔ ŋkɔ le Ewe nutome, abe akple kple fetridetsi ene",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, Eʋedukɔ ƒe nutome nuɖuɖuwo ƒe ŋkɔ, abe akple kple fetridetsi ene."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ dictators",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, dziɖula gbɔdzrɔ̃wo ƒe ŋkɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ nu siwo dzɔna ne ame no aha geɖe alo hangover",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, nu siwo dzɔna le ahanono geɖe megbe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ advertising sloganwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, asitsanuwo ƒe dzadzraɖoɖo nyawo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ xevi ƒomeviwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, xevi ƒomeviwo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ susu siwo nàtsɔ agblɔ be mèyi outing alo party o",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, susu siwo miaɖe afia be miaɖe mɔzɔzɔ aɖe ɖa."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ SpongeBob SquarePants ƒe nya siwo xɔ ŋkɔ",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, SpongeBob SquarePants ƒe nya siwo xɔ ŋkɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ footballer siwo xɔ ŋkɔ le West Africa",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, fubɔlfoƒola siwo xɔ ŋkɔ le Afrika Ɣetoɖoƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ hadzidzi ƒe nuwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, haƒoƒonuwo ƒe ŋkɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ board gamewo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, fefe siwo woƒoa le kplɔ̃ dzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ alcohol brandwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, aha ƒomevi siwo woɖo ŋkɔ ɖe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ nu siwo woate ŋu azã le aba dzi",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, nu siwo woate ŋu azã le aba dzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ West Africa ƒe dukɔwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, Afrika Ɣetoɖoƒe ƒe dukɔwo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ dukɔwo le alphabet ƒe ɖoɖo me",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, dukɔwo ƒe ŋkɔwo le ŋɔŋlɔdzesiwo ƒe ɖoɖo nu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ The Simpsons ƒe characterwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, The Simpsons me nɔnɔmetatawo ƒe ŋkɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ Asia ƒe nuɖuɖu siwo xɔ ŋkɔ",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, Asia ƒe nutome nuɖuɖuwo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ Kama Sutra ƒe positionwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, Kama Sutra me gbɔdɔdɔ ƒe nɔnɔme vovovowo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ mɔ bubu siwo woate ŋu agblɔ 'no aha'. Slang hã xɔ",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, mɔ vovovo siwo woato agblɔ «no aha»; nyagbɔgblɔ siaa xɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ superhero siwo xɔ ŋkɔ",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, ŋusẽtɔ siwo xɔ ŋkɔ le nɔnɔmetatawo me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Le tour ƒe ɖoɖo me, miagblɔ film ƒe villainwo",
+      "propuesta": "Mina miagblɔ, ame ɖeka megbe ame bubu, vɔ̃wɔla siwo le sinitatawo me."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
