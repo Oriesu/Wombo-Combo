@@ -168,7 +168,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -1364,12 +1364,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "---- के जीभ चुम्मा देवे खातिर कतेक पेय चाही?",
       "propuesta": "---- के जीभ से चुम्मा देवे खातिर कतेक ड्रिंक पीए पड़तउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "जेतना नशा कोशिश कइले हउ सबके नाम बोलऽ।",
+      "propuesta": "आज तक जेतना नशीला पदार्थ आजमइले हउ, सबके नाम बोलऽ।"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "अपन लिंग के केहू के चुम्मा कइले हउ?",
+      "propuesta": "अपन जइसन लिंग वाला केहू के चुम्मा कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "टॉयलेट के अलावा कहीं टॉयलेट कइले हउ? कहाँ?",
+      "propuesta": "टॉयलेट के अलावा कहीं पाखाना कइले हउ? कहाँ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "कभी गुदा चाटना देलऽ कि लेलऽ हउ?",
+      "propuesta": "कभी केहू के गांड़ चटले हउ कि केहू तोर गांड़ चटलके हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "कभी परीक्षा में धोखा कइले हउ?",
+      "propuesta": "कभी परीक्षा में नकल कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "कभी पार्टनर के धोखा दे कइले हउ? केकरा साथ?",
+      "propuesta": "कभी पार्टनर के धोखा देले हउ? केकरा साथ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "अपन लिंग के केहू के साथ सेक्स कइले हउ?",
+      "propuesta": "अपन जइसन लिंग वाला केहू के साथ सेक्स कइले हउ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "एहिजा के केहू पर यौन सपना भइल हइ?",
+      "propuesta": "एहिजा के केहू के बारे में कामुक सपना आके नींद में चरमसुख मिलल हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "पार्टनर तोर सबसे नजदीकी दोस्त के साथ धोखा दे करे त माफ करबऽ?",
+      "propuesta": "पार्टनर तोर सबसे नजदीकी दोस्त के साथ धोखा देवे त माफ करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "तोर इतिहास में सबसे शर्मनाक का मिल सकऽ हइ?",
+      "propuesta": "तोर ब्राउजिंग हिस्ट्री में सबसे शर्मनाक का मिल सकऽ हइ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "पता चले बॉस तोरा पसंद करऽ हइ त का करबऽ?",
+      "propuesta": "पता चले कि बॉस तोरा पर फिदा हइ त का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "गलती से क्लास/काम ग्रुप में नग्न भेज देबऽ आउर हटाव नइ कर पइबऽ त का करबऽ?",
+      "propuesta": "गलती से क्लास कि काम के ग्रुप में नंगा फोटो भेज देबऽ आउ मिटा नइ पइबऽ त का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "तोर भाई/बहिन के पार्टनर तोरा फ्लर्ट करे त का करबऽ?",
+      "propuesta": "तोर भाई कि बहिन के पार्टनर तोरा पटावे के कोसिस करे त का करबऽ?"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "अपन माँ-बाप में से एक के दोसरा के धोखा दे करते पकड़बऽ त का करबऽ?",
+      "propuesta": "अपन माँ-बाप में से एक के दोसरा के धोखा देते पकड़बऽ त का करबऽ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
