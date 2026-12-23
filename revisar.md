@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2057,11 +2094,697 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Tu es désormais le flirt officiel du groupe. Fais un clin d'œil à la personne de ton choix : elle doit te répondre par un compliment. Sinon, elle boit 1 gorgée",
+      "propuesta": "Tu es désormais le dragueur ou la dragueuse officielle du groupe. Fais un clin d'œil à la personne de ton choix quand tu veux : elle doit te répondre par un compliment. Sinon, elle boit 1 gorgée"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Pendant deux tours, vous devez parler en prononçant tous les R comme un R espagnol fort.",
+      "propuesta": "Pendant 2 tours, prononce tous les R en les roulant comme en espagnol."
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Pendant cette partie, quiconque passe à la bière par peur boit le double",
+      "propuesta": "Pendant cette partie, les petits joueurs qui passent à la bière boivent le double"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Personne ne touche à son téléphone, sauf pour jouer à Wombo Combo ou relever un défi. La première personne qui le fait boit 3 gorgées",
+      "propuesta": "Personne ne touche à son téléphone, sauf pour jouer à Wombo Combo ou relever un défi. La première personne qui enfreint la règle boit 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Prépare un verre avec ce que tu veux dedans. Tant qu'il n'est pas vide, tout le monde boit dans ce même verre",
+      "propuesta": "Verse une boisson dans un verre et ajoute ce que tu veux dedans. Tant qu'il n'est pas vide, tout le monde boit dans ce même verre"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Toi et la personne en face de toi devez relever les défis l'un de l'autre",
+      "propuesta": "Toi et la personne en face de toi devez tous les deux relever chacun de vos deux défis"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "À tour de rôle, citez des anime",
+      "propuesta": "À tour de rôle, citez des séries d'animation japonaises"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Cite 3 choses que tu ferais après avoir pris trop de Viagra si ton rendez-vous annulait",
+      "propuesta": "Cite 3 choses que tu ferais si la personne avec qui tu as rendez-vous annulait après que tu as pris trop de Viagra"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Cite 3 choses qui peuvent se passer dans la backroom d'un club",
+      "propuesta": "Cite 3 choses qui peuvent se passer dans la chambre noire d'une boîte de nuit"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Cite 3 choses qui peuvent mal tourner pendant une faciale",
+      "propuesta": "Cite 3 choses qui peuvent mal tourner pendant une éjaculation faciale"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Cite 3 excuses pour ne pas répondre au dernier WhatsApp",
+      "propuesta": "Cite 3 excuses pour ne pas répondre au dernier message WhatsApp reçu"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme tromper",
+      "propuesta": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme une infidélité"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Cite 3 phrases qu'un serveur pourrait dire en servant une bière",
+      "propuesta": "Cite 3 phrases typiques d'un gros dragueur au bar"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée sex-toys",
+      "propuesta": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée de vente de sextoys"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Cite 3 endroits où tu comptes mettre tes parties intimes ce soir",
+      "propuesta": "Cite 3 endroits où tu comptes mettre ton pénis ce soir"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Cite 3 fois où tu as laissé ton rendez-vous payer",
+      "propuesta": "Cite 3 fois où tu as laissé la personne avec qui tu avais rendez-vous payer"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Cite 3 raisons de te lécher le doigt",
+      "propuesta": "Cite 3 raisons de te sucer le doigt"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Cite 3 raisons de supprimer les photos avec ton ex",
+      "propuesta": "Cite 3 raisons de garder les photos avec ton ex"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Cite 3 raisons d'ouvrir un compte OnlyFans",
+      "propuesta": "Cite 3 raisons d'ouvrir un compte payant pour publier des contenus coquins"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Cite 3 raisons pour lesquelles le compte OnlyFans de la personne à ta gauche aurait beaucoup de potentiel",
+      "propuesta": "Cite 3 raisons pour lesquelles le compte de contenus coquins payants de la personne à ta gauche aurait beaucoup de potentiel"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cite 3 raisons de changer de trottoir en voyant quelqu'un arriver",
+      "propuesta": "Cite 3 raisons qui te feraient sortir avec quelqu'un du même sexe que toi"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Complète de 3 façons : L'autre jour, je suis allé à une réunion de famille pour...",
+      "propuesta": "Complète de 3 façons : L'autre jour, je suis allé dans un lieu de culte pour…"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Donne 3 raisons de communiquer sur une appli de messagerie",
+      "propuesta": "Donne 3 raisons de communiquer sur Telegram"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Donne 3 raisons de faire du topless",
+      "propuesta": "Donne 3 raisons de te mettre seins nus"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Donne 3 raisons de coucher avec deux personnes de la même famille",
+      "propuesta": "Donne 3 raisons de coucher avec le père et le fils"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Dis 3 choses plus vraies qu'une téléréalité",
+      "propuesta": "Dis 3 choses plus vraies que les faux seins dans une émission de téléréalité de rencontres"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Dis 3 façons de quitter un endroit sans payer l'addition",
+      "propuesta": "Dis 3 façons de quitter un restaurant sans payer l'addition"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Dis 3 prénoms stéréotypés de gros fêtard ou grosse fêtarde",
+      "propuesta": "Dis 3 prénoms qu'on associe aux fêtards et aux fêtardes"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Énumère les 3 plus grosses choses que tu as déjà mises dans ta bouche",
+      "propuesta": "Énumère les 3 plus grosses choses que tu as déjà mangées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Cite 3 choses plus prévisibles que la fin d'une telenovela",
+      "propuesta": "Cite 3 choses plus prévisibles que la fin d'un feuilleton"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Cite 3 endroits où tu peux la mouiller",
+      "propuesta": "Cite 3 endroits où tu peux mouiller ta bite"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Cite 3 amis incapables de tenir éveillés jusqu'à 7 heures du matin",
+      "propuesta": "Cite 3 amis incapables de faire la fête jusqu'à 7 heures du matin"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Nomme 3 raisons pour lesquelles tu accepterais volontiers de rester enfermé chez toi pendant une semaine",
+      "propuesta": "Nomme 3 raisons pour lesquelles tu accepterais d'attraper le Covid-19"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Nomme 3 raisons de recouvrir tes parties intimes de sauce César",
+      "propuesta": "Nomme 3 raisons de recouvrir ton pénis de sauce César"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Qui est le plus susceptible de s'ennuyer de son ou sa partenaire ?",
+      "propuesta": "Qui est le plus susceptible de souffrir de l'absence de son ou sa partenaire ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Qui est le plus susceptible de devenir obsédé par les likes sur les réseaux sociaux ?",
+      "propuesta": "Qui est le plus susceptible de devenir obsédé par les mentions « J'aime » sur les réseaux sociaux ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Qui est le plus susceptible de tenir très peu de temps au lit ?",
+      "propuesta": "Qui est le plus susceptible de jouir en quelques secondes au lit ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Qui est le plus susceptible de ne pas porter de sous-vêtements ?",
+      "propuesta": "Qui est le plus susceptible de ne pas porter de sous-vêtements en ce moment ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Qui est le plus susceptible de devenir religieuse ?",
+      "propuesta": "Qui est le plus susceptible de tout quitter pour une vie religieuse ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Qui est le plus susceptible d'être un sugar baby ?",
+      "propuesta": "Qui est le plus susceptible de sortir avec quelqu'un de riche en échange d'argent ou de cadeaux ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Qui est le plus susceptible d'être secrètement pervers ?",
+      "propuesta": "Qui est le plus susceptible d'être secrètement obsessionnel à propos de tout ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Qui est le plus susceptible de t'aider pendant que tu serres les toilettes dans tes bras ? Cet ange peut offrir sa gorgée s'il le souhaite",
+      "propuesta": "Qui est le plus susceptible de t'aider pendant que tu vomis aux toilettes ? Cet ange peut donner sa gorgée à quelqu'un d'autre s'il le souhaite"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Qui est le plus susceptible d'avoir le plus gros dildo ?",
+      "propuesta": "Qui est le plus susceptible d'avoir le plus gros gode ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Qui est le plus susceptible d'avoir des problèmes de dysfonction sexuelle ?",
+      "propuesta": "Qui est le plus susceptible d'avoir des problèmes de performance sexuelle ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Qui est le plus susceptible d'avoir une grossesse non désirée ?",
+      "propuesta": "Qui est le plus susceptible d'avoir une grossesse non désirée ou de mettre quelqu'un enceinte sans le vouloir ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Liker par accident une vieille photo de ton ex ou envoyer sans le vouloir une nude dans le groupe WhatsApp du travail ?",
+      "propuesta": "Mettre un « J'aime » par accident sur une vieille photo de ton ex ou envoyer sans le vouloir une photo de toi à poil dans le groupe WhatsApp du travail ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Faire du sexe anal avec une chèvre sans que personne ne le sache ou ne pas le faire mais que tout le monde soit persuadé du contraire ? Entre nous, du sexe reste du sexe...",
+      "propuesta": "Faire du sexe anal avec une chèvre sans que personne ne le sache ou ne rien faire mais que tout le monde soit persuadé que tu l'as fait ? Entre nous, du sexe reste du sexe..."
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Gagner une somme qui change ta vie ou voir ton meilleur ami gagner vingt fois plus ?",
+      "propuesta": "Gagner 9 millions de FDJ ou voir ton meilleur ami gagner 180 millions de FDJ ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Repasser tous tes examens du secondaire ou recommencer entièrement ta dernière année d'études depuis le premier jour ?",
+      "propuesta": "Repasser tous tes examens du secondaire ou recommencer le confinement de la pandémie depuis le premier jour ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Ne plus jamais avoir de vacances ou écouter un discours politique d'une heure chaque matin ?",
+      "propuesta": "Ne plus jamais avoir de vacances ou écouter un discours de Fidel Castro d'une heure chaque matin ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Marcher sur une seringue posée sur une montagne de crack ou passer une semaine dans une maison abandonnée ?",
+      "propuesta": "Marcher sur une seringue posée sur une montagne de crack ou passer une semaine dans un bâtiment abandonné squatté ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Préféreriez-vous dormir huit heures en dix minutes, mais vous réveiller en criant « Je suis un grille-pain ! » non-stop pendant les trente prochaines minutes, ou ne jamais avoir besoin de dormir, mais devoir rester allongé comme un mannequin pendant deux heures chaque jour ?",
+      "propuesta": "Dormir huit heures en dix minutes, mais te réveiller en criant « Je suis un grille-pain ! » pendant les trente minutes suivantes, ou ne plus jamais avoir besoin de dormir, mais devoir rester debout, immobile comme un mannequin, pendant deux heures chaque jour ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Pouvoir devenir invisible quand vous le souhaitez, mais vos vêtements restent visibles, ou pouvoir traverser les murs, mais déclencher une alarme en le faisant ?",
+      "propuesta": "Pouvoir devenir invisible quand tu le souhaites, mais tes vêtements restent visibles, ou pouvoir traverser les murs en déclenchant une alarme à chaque fois ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Être capable de remonter le temps cinq minutes une fois par jour, mais se laisser poursuivre par un poulet pendant les 24 heures suivantes, ou être capable d'arrêter le temps cinq minutes par jour, tout en restant complètement nu ?",
+      "propuesta": "Pouvoir remonter le temps de cinq minutes une fois par jour, mais te faire poursuivre par une poule pendant les 24 heures suivantes, ou pouvoir arrêter le temps cinq minutes par jour, mais perdre tous tes poils et tes cheveux à chaque fois ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Qu'à chaque fois que vous entrez dans une pièce, une musique de cirque retentit ou qu'à chaque fois que vous en sortez, toutes les personnes présentes applaudissent avec soulagement ?",
+      "propuesta": "Qu'une musique de cirque retentisse chaque fois que tu entres dans une pièce ou que tout le monde applaudisse de soulagement chaque fois que tu en sors ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Recevoir un gros coup de la personne la plus proche chaque fois que la sélection de Djibouti marque, ou voir ton plus grand rival sportif gagner tous les grands tournois ?",
+      "propuesta": "Recevoir une grosse claque de la personne la plus proche chaque fois que la sélection de Djibouti marque, ou vivre dans un monde où ton équipe rivale gagne tous les grands tournois ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Que chaque message que tu envoies arrive aussi à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?",
+      "propuesta": "Que chaque message WhatsApp que tu envoies arrive aussi à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Que des inconnus t'embarquent dans une conga chaque fois que tu sors de chez toi, ou te réveiller chaque jour avec « YMCA » ?",
+      "propuesta": "Que des inconnus t'entraînent dans une chenille chaque fois que tu sors de chez toi, ou te réveiller chaque jour avec « YMCA » ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Pendant un an, que chaque message vocal reçu dure plus de 10 minutes ou voir chaque semaine une photo de ton ex avec sa nouvelle personne ?",
+      "propuesta": "Pendant un an, que chaque message vocal reçu dure plus de 10 minutes ou voir chaque semaine une photo de ton ex avec son nouveau ou sa nouvelle partenaire ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Que le prochain dirigeant politique soit un extrémiste religieux ou que la sélection de Djibouti ne se qualifie plus jamais pour un grand tournoi ?",
+      "propuesta": "Que le prochain dirigeant de ton pays soit un extrémiste religieux ou que la sélection de Djibouti ne se qualifie plus jamais pour un grand tournoi ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Qu'un grand musée inaugure une exposition sur toute ta vie amoureuse ou dormir un mois dans un camion-poubelle ?",
+      "propuesta": "Qu'un grand musée d'art de ton pays inaugure une exposition sur toute ta vie amoureuse ou dormir un mois dans un camion-poubelle ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Que tous les petits enfants vous montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées vous prennent pour quelqu'un qui leur doit de l'argent ?",
+      "propuesta": "Que tous les petits enfants te montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées te prennent pour quelqu'un qui leur doit de l'argent ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents exposent un portrait de toi nu dans leur salon ?",
+      "propuesta": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents exposent un portrait de toi nu dans leur salle à manger ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Préféreriez-vous que votre propre ombre essaie de vous tuer trois fois par jour, ou que vous subissiez vous-même une torsion testiculaire ?",
+      "propuesta": "Que ta propre ombre essaie de te tuer trois fois par jour ou subir une torsion testiculaire ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Passer six mois en prison ou laisser un agent de sécurité du même genre que toi coucher avec toi et sortir le jour même ?",
+      "propuesta": "Passer six mois en prison ou laisser un gardien du même sexe que toi coucher avec toi et sortir le jour même ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Être publiquement cancel par erreur ou ne plus jamais recevoir de sexe oral ?",
+      "propuesta": "Te faire lyncher sur les réseaux à tort ou ne plus jamais recevoir de sexe oral ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Être le serviteur d'un millionnaire gentil ou le partenaire d'une personne totalement insupportable ?",
+      "propuesta": "Être l'esclave d'un millionnaire gentil ou le ou la partenaire d'un énorme connard ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Devoir communiquer exclusivement à travers des proverbes inventés ou voir toutes vos conversations se terminer par une morale absurde ?",
+      "propuesta": "Ne pouvoir communiquer qu'avec des proverbes inventés ou devoir terminer chacune de tes conversations par une morale absurde ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Devoir dormir avec un oreiller toujours chaud ou se doucher avec un pommeau de douche qui vous insulte pendant que vous vous savonnez ?",
+      "propuesta": "Dormir avec un oreiller toujours chaud ou te doucher avec un pommeau de douche qui t'insulte pendant que tu te savonnes ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Devoir quitter Djibouti pour toujours ou ne plus jamais pouvoir quitter le pays ?",
+      "propuesta": "Devoir quitter ton pays pour toujours ou ne plus jamais pouvoir en sortir ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Avoir un poil épais, incassable et long de 6 cm qui pousse dans ton nez ou ne pouvoir manger que de la pizza au Nutella ?",
+      "propuesta": "Avoir un poil épais et incassable de 6 cm qui pousse dans ton nez ou ne pouvoir manger que de la pizza à la pâte à tartiner au chocolat ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Qui stalkes-tu le plus souvent sur Internet ?",
+      "propuesta": "De qui scrutes-tu le plus souvent les profils sur Internet ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "As-tu déjà fait un rêve érotique ? Raconte",
+      "propuesta": "As-tu déjà eu un orgasme en dormant ? Raconte"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Combien de fois vous êtes-vous masturbé dans une journée ?",
+      "propuesta": "Combien de fois au maximum t'es-tu masturbé en une journée ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Quel est ton mélange alcoolisé préféré ?",
+      "propuesta": "Quel est ton cocktail préféré ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "À quand remonte la dernière fois que vous vous êtes masturbé ?",
+      "propuesta": "À quand remonte la dernière fois que tu t'es masturbé ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "As-tu déjà embrassé quelqu'un du même genre que toi ?",
+      "propuesta": "As-tu déjà embrassé quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "As-tu déjà acheté un sex-toy ? Lequel ?",
+      "propuesta": "As-tu déjà acheté un sextoy ? Lequel ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "As-tu déjà participé à une orgie ? Tu le ferais ?",
+      "propuesta": "As-tu déjà participé à une orgie ? Tu le referais ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "As-tu déjà eu du sexe au téléphone ? Si oui, raconte. Sinon, bois !",
+      "propuesta": "As-tu déjà fait l'amour au téléphone ? Si oui, raconte. Sinon, bois !"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "As-tu déjà couché avec quelqu'un du même genre que toi ?",
+      "propuesta": "As-tu déjà couché avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "As-tu déjà fait un rêve érotique avec quelqu'un qui est ici ?",
+      "propuesta": "As-tu déjà eu un orgasme en dormant en rêvant de quelqu'un qui est ici ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Pardonnerais-tu à ton ou ta partenaire de te tromper avec ton meilleur ami ?",
+      "propuesta": "Pardonnerais-tu à ton ou ta partenaire de t'avoir trompé avec ton meilleur ami ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Que ferais-tu si tu envoyais une nude par erreur dans le groupe de classe ou du travail et que tu ne pouvais pas la supprimer ?",
+      "propuesta": "Que ferais-tu si tu envoyais par erreur une photo de toi à poil dans le groupe de classe ou du travail et que tu ne pouvais pas la supprimer ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Que ferais-tu si tu étais du genre opposé pendant une journée ?",
+      "propuesta": "Que ferais-tu si tu étais du sexe opposé pendant une journée ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Que ferais-tu si quelqu'un menaçait de révéler ton plus grand secret à moins que tu lui donnes une somme d'argent qui changerait ta vie ?",
+      "propuesta": "Que ferais-tu si quelqu'un menaçait de révéler ton plus grand secret à moins que tu lui donnes 1 800 000 FDJ ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Que ferais-tu si tu découvrais qu'à ton insu tu avais couché avec un cousin issu de germain ?",
+      "propuesta": "Que ferais-tu si tu découvrais qu'à ton insu tu avais couché avec un cousin issu de germains ou une cousine issue de germains ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Que ferais-tu si on t'offrait un mois de salaire pour faire un strip-tease devant 100 personnes ?",
+      "propuesta": "Que ferais-tu si on t'offrait 900 000 FDJ pour faire un strip-tease devant 100 personnes ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Qui est l'intelligent, le beau et le drôle du groupe ?",
+      "propuesta": "Qui est le plus intelligent, le plus beau et le plus drôle du groupe ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Quitterais-tu ton ou ta partenaire pour une somme d'argent qui changerait ta vie ?",
+      "propuesta": "Quitterais-tu ton ou ta partenaire pour 180 millions de FDJ ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Montre la personne qui, selon toi, a le plus beau corps ou bois 3 gorgées",
+      "propuesta": "Montre du doigt la personne qui, selon toi, a le plus beau corps ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Si tu devais donner à ton enfant n'importe quel prénom au monde, lequel choisirais-tu ?",
+      "propuesta": "Si tu devais donner à ton enfant le nom d'un endroit dans le monde, lequel choisirais-tu ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Si tu recevais le prix d'une boisson pour chaque personne avec qui tu as pécho, qu'est-ce que tu pourrais acheter maintenant ?",
+      "propuesta": "Si tu recevais 200 FDJ pour chaque personne avec qui tu as pécho, qu'est-ce que tu pourrais acheter maintenant ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Mangerais-tu un cafard pour une semaine de salaire ? Quelle est la somme minimale que tu accepterais ?",
+      "propuesta": "Mangerais-tu un cafard pour 50 000 FDJ ? Quelle est la somme minimale que tu accepterais ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Aimes-tu recevoir du sexe anal ?",
+      "propuesta": "Aimes-tu recevoir une pénétration anale ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Te ferais-tu tatouer le visage de ---- pour un an de salaire ?",
+      "propuesta": "Te ferais-tu tatouer le visage de ---- pour 9 millions de FDJ ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Avalerais-tu le sperme d'un inconnu pour une semaine de salaire ? Quelle est la somme minimale que tu accepterais ?",
+      "propuesta": "Avalerais-tu le sperme d'un inconnu pour 90 000 FDJ ? Quelle est la somme minimale que tu accepterais ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Coucherais-tu avec quelqu'un du même genre que toi ?",
+      "propuesta": "Coucherais-tu avec quelqu'un du même sexe que toi ?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
