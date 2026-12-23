@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          184
+          242
         ]
       ]
     }
@@ -12430,12 +12430,306 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 184,
       "original": "Iula scène umo ya film. Shi Kutupu muntu nansha umo uyukile, toma",
       "propuesta": "Mekola scène imo ya film. Shi kutupu muntu utongola biyampe, toma!"
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Iula film célèbre. Muntu ya kumeso kuyuka upana ba gorgées 3",
+      "propuesta": "Mekola film muyukane. Muntu utongola wa kumpala apane ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Bobongola chemise nobe na ya muntu ya genre mukwabo, to toma ba gorgées 3",
+      "propuesta": "Shintululanganai chemise na muntu wa sexe mukwabo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Languluka lisolo mwanda wa mushani ya mutamba nobe ya mwana-mulume, to toma ba gorgées 3",
+      "propuesta": "Lenga muyuki wa bubela padi mushani udi ku lumu lobe lwa balume nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Ita mulunda umo aye na soirée. Shi aye ke, toma ba gorgées 3",
+      "propuesta": "Bikila mulunda umo ku fête. Shi kayapo, toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Muntu ya kuboko nobe ya mwana-mulume watonga kivwalwa umo uno okolongola",
+      "propuesta": "Mushani udi ku lumu lobe lwa balume atonge kivwalwa kyokafumya."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Lemola barbe ya muntu uno udi na barbe bininge kutabuka, to toma ba gorgées 3",
+      "propuesta": "Lembola barbe ya muntu udi na barbe mukatampe kutabuka nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Lemola lokolo nobe, to toma ba gorgées 3",
+      "propuesta": "Lembola lukolo lobe nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Ela argent ya coin musunsa 3. Talula kivwalwa umo kitatyi kyonso face yalupuka",
+      "propuesta": "Ela pièce de monnaie mu diulu misunsa 3. Fumya kivwalwa kimo kitatyi face yafuma."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Tanga na diwi bikomo ba messages yonso uno ikaiya Mu ba tours 3, to toma ba gorgées 3",
+      "propuesta": "Tanga na diwi dikatampe ba messages bonso bafika kudi abe mu ba tours basatu nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Telemá ne mekola Cupidon udi kwela ba flèches na bashani ibidi uno watonga. Bafwaninwe kupesana kiss to kutoma ba gorgées 3",
+      "propuesta": "Imana ne mekolé Cupidon udi kwela ba flèches ku bashani babidi botonga. Bafwaninwe kupopelana nansha kutoma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Ita muntu ya hasard ne mekola mobange udi kukwata orgasme, to toma ba gorgées 5",
+      "propuesta": "Bikila muntu wa hasard ne mekola muntu mukulu udi kukwata orgasme nansha toma ba gorgées 5."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Ita muntu uno wālongele na aye appel ya mfulo, to toma ba gorgées 3",
+      "propuesta": "Bikila muntu wosolola nandi pa téléphone wa mfulo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Ita muntu uyukile ke ne nena sérieux: 'Tosili kuboma aye. Tokosala bika na cadavre?', to toma ba gorgées 3",
+      "propuesta": "Bikila muntu oyukile ke ne nena na sérieux «Twakumuboma kala. Le tukalonga bika na cadavre?» nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Ita muntu ya kisaka ne ndimisa aye ete udi na zemi to wapa muntu zemi, to toma ba gorgées 5",
+      "propuesta": "Bikila muntu wa mu dîku dyobe ne mulombole ete udi na difu nansha wapana muntu difu, nansha toma ba gorgées 5."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Ita contact ya kumeso uno yatampa na M, talula Mama, ne yembela aye 'Joyeux anniversaire'. Shi wālongele kyo, tonga mushani umo umanija verre na aye",
+      "propuesta": "Bikila contact wa kumpala utamba na M (mama ke) ne mwimbile «Joyeux anniversaire». Shi walonga kyo, tonga mushani akamanije gilasi wandi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Tuma audio na messagerie na muntu umo ne mekola orgasme nobe ya biyampe kutabuka",
+      "propuesta": "Tuma audio ya WhatsApp ku muntu umo ne mekolá orgasme yobe ya biyampe kutabuka."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Tuma photo sexy na ----",
+      "propuesta": "Tuma photo sexy pa WhatsApp ku ----."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Kwata meso tour mobimba, to toma ba gorgées 3",
+      "propuesta": "Shinda meso tour mobimba nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mimique! Mekola kinenwa uno mwanda bakwabo balanga: kulamuka na érection",
+      "propuesta": "Mimique! Mekola kinenwa kino mwanda bakwabo batongole: kulamuka na goro udi wimane."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Mimique! Mekola kinenwa uno mwanda bakwabo balanga: kulembola testicule",
+      "propuesta": "Mimique! Mekola kinenwa kino mwanda bakwabo batongole: kulembola testicule."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mimique! Mekola kinenwa uno mwanda bakwabo balanga: kulata capote",
+      "propuesta": "Mimique! Mekola kinenwa kino mwanda bakwabo batongole: kuvwala capote."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Talana na meso na ---- ne, muntu na muntu, boloba ba binenwa ya rumba to ndombolo ya séduction. Muntu ya kumeso kuseka to kubulwa idée atoma",
+      "propuesta": "Talanganai mu meso na ---- ne nena muntu ense pa tour yandi binenwa bya rumba nansha ndombolo bya séduction. Useka nansha ukosa wa kumpala atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Talá mulu, tula carte na front ne salá ete ekóma na kanwa pampikwa maboko. Shi yapona, toma",
+      "propuesta": "Tala ku diulu; tula carte pa mpala ne fikija yo mu kanwa pampikwa maboko. Shi yawa, toma."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Swá masoko ya muntu uno abendaka abe bininge, to toma ba gorgées 3",
+      "propuesta": "Luma misoko ya muntu okusekesha mu bolingo kutabuka bonso nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Kunena lifinga nansha umo ke kufika tour nobe ikaiya, to toma ba gorgées 3",
+      "propuesta": "Kunenapo nansha difinga dimo ke kufika tour yobe ijoke nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Kunena ke tour mobimba, to toma ba gorgées 3",
+      "propuesta": "Kunenapo ke tour mobimba nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Kututa liso ke secondes 30, to toma ba gorgées 2",
+      "propuesta": "Kutukuta meso ke masegonde 30 nansha toma ba gorgées 2."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Bu udi allergique na malwa ne ludimi nobe evimbi: jouer tour umo na ludimi libanda, to toma ba gorgées 5",
+      "propuesta": "Udi bu muntu udi allergique ku masanga ne ludimi lobe lwavimba. Shana tour umo na ludimi luya panja nansha toma ba gorgées 5."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Tikala kutelema Mu ba tours 3 uno ikaiya, to toma ba gorgées 3",
+      "propuesta": "Tikala wimana mu ba tours basatu balondapo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Vina ndombolo très proche na mushani ya mutamba nobe ya mwana-mulume, to toma ba gorgées 3",
+      "propuesta": "Vina ndombolo pabwipi ne mushani udi ku lumu lwa balume nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Lomba ---- libala mu muswelo romantique, to toma ba gorgées 3",
+      "propuesta": "Lomba ---- dibala mu muswelo wa bolingo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Telemisa masoko secondes 30 mwanda groupe epesa vote shi udi na masoko kitoko. Shi ke, toma ba gorgées 2; shi ee, toma 3",
+      "propuesta": "Tombola misoko yobe masegonde 30 mwanda groupe ipane vote shi misoko yobe idi kitoko. Shi ke, toma ba gorgées 2; shi ee, toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Twela na quatre pattes ne toma mema uno mushani wapa abe na maboko na aye, to toma ba gorgées 5",
+      "propuesta": "Imana pa maboko ne mafukameno ne toma mema akupane mushani mu maboko andi nansha toma ba gorgées 5."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Twela na quatre pattes ne ganga bu mbwa",
+      "propuesta": "Imana pa maboko ne mafukameno ne lila bu mbwa."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Tula verre mulu ya mutwe. Shi yapona kumeso secondes 8, toma",
+      "propuesta": "Tula gilasi pa mutwe obe. Shi wawa kumeso kwa masegonde 8, toma."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Tula sapato mulu ya mutwe tour umo. Shi yapona, toma ba gorgées 4",
+      "propuesta": "Tula sapato pa mutwe tour umo. Shi yawa, toma ba gorgées 4."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Tula na réseau social photo ya mfulo uno idi na galerie nobe",
+      "propuesta": "Tula photo ya mfulo mu galerie yobe pa Instagram."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "Tikala na sous-vêtements ne NYEMA! to toma ba gorgées 3",
+      "propuesta": "Tikala mu sous-vêtements ne NYEMA! Nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Talula kivwalwa ya mushani mukwabo pampikwa kwingidija maboko, to toma ba gorgées 3",
+      "propuesta": "Fumya kivwalwa kya mushani mukwabo pampikwa maboko nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Talula chemise ya mushani mukwabo, to toma ba gorgées 3",
+      "propuesta": "Fumya chemise ya mushani mukwabo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Talula chemise nobe tour umo, to toma ba gorgées 3",
+      "propuesta": "Fumya chemise yobe tour umo nansha toma ba gorgées 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Talula kivwalwa umo, to toma ba gorgées 3",
+      "propuesta": "Fumya kivwalwa kimo nansha toma ba gorgées 3."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    185
+    243
   ]
 }
 <!-- AUDIT-END -->
