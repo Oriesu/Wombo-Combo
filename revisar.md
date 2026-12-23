@@ -159,7 +159,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          199
+          251
         ]
       ]
     },
@@ -2615,12 +2615,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 198,
       "original": "Wek ku alerjiya alkolê te heye û zimanê te werimî ye; yek dor bi zimanê derve lîze yan 5 qurt vexwe",
       "propuesta": "Xeyal bike zimanê te bêhîs bûye. Yek dor bi zimanê xwe yê derve bilîze"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "30 saniyeyan qûna xwe derxe da ku kom deng bide qûna te baş e an na. Heke nebaş e 2 qurt, heke baş e 3 qurt vexwe",
+      "propuesta": "30 saniyeyan qûna xwe ber bi jor bide da ku kom deng bide ka qûna te pir xweşik e"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Li ser çar dest û lingan bibe û ava ku lîstikvanek bi destên xwe dide te vexwe yan 5 qurt vexwe",
+      "propuesta": "Li ser çar dest û lingan bibe û kûçikekî ku av vedixwe teqlîd bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Bikeve bin lîstikvanê ku cesaret dike 5 push-up bike",
+      "propuesta": "Bikeve bin lîstikvanê ku cesaret dike 5 şinav bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Qedehek li serê xwe dayne; heke berî 8 saniyeyan bikeve, vexwe",
+      "propuesta": "Qedeheke vala li serê xwe dayne û 8 saniyeyan di balansê de bihêle"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Yek dor pêlavek li serê xwe dayne. Heke bikeve, 4 qurt vexwe",
+      "propuesta": "Yek dor pêlavekê li serê xwe dayne û hewl bide ku nekeve"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Ji kesê ku qedeha wî/wê herî vala ye re wek bartender vexwarinek amade bike",
+      "propuesta": "Vexwarineke ji fêkiyên tevlihev ji xwe çêbike û wek garson ji komê re pêşkêş bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Wêneyê dawî yê gallerya xwe li tora civakî parve bike",
+      "propuesta": "Wêneyê dawî yê galeriya xwe li Instagramê parve bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Ji lîstikvanên din #### şapikên piştserî bistîne; her qurtek ku vedixwî yek ji wan kêm dike",
+      "propuesta": "Ji komê bixwaze #### rûyên henekdar çêbikin. Hewl bide nekenî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Qedeha ---- çawa bixwazî tijî bike",
+      "propuesta": "Qedeheke avê ji ---- re amade bike û wek ku li restoranteke luks î, pêşkêş bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Storyek random li tora civakî hilbijêre û storyek qasî ku dikarî mîna wê çêbike. Ma ê fêm bikin?",
+      "propuesta": "Storyeke tesadufî li Instagramê hilbijêre û storyeke qasî ku dikarî mîna wê çêbike. Ma wê fêm bikin?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Heke bihêlî lîstikvanên din her wêneyek li torên civakî yên te parve bikin, dikarî 10 qurt belav bikî. Heke na, 2 qurt vexwe",
+      "propuesta": "Bihêle lîstikvanên din wêneyekî ji torên civakî yên te hilbijêrin û nivîsek ji bo bin wêneyê çêbikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Heke sar e cilek derxe; heke germ e du cilan derxe. Heke nekî, 3 qurt vexwe",
+      "propuesta": "Heke sar e cilek ji xwe derxe; heke germ e du cilan derxe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Vîdyoyek li tora civakî parve bike ku 'Macarena' dibêjî. Heta dora pêş nehêle jê bibe",
+      "propuesta": "Vîdyoyekê li TikTokê parve bike ku 'Macarena' dibêjî. Heta dora pêş vîdyoyê jê nebe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Çavên xwe bigire û vexwarina ku lîstikvanek dide te texmîn bike. Heta rast bibêjî dubare bike",
+      "propuesta": "Çavên xwe veşêre û texmîn bike ka lîstikvanek ava kîjan fêkiyê dide te"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Çavên xwe bigire û bi destdana rûyê wan texmîn bike her lîstikvan kî ye. Ji bo her xeletiyê vexwe",
+      "propuesta": "Çavên xwe veşêre û bi destdana rûyê wan texmîn bike her lîstikvan kî ye"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Stranek ku bixwazî tenê bi dengê 'ka' ji cîranê li rastê xwe re hum bike. Heke texmîn bike, 3 qurt belav bike; heke na, tu 3an vexwe",
+      "propuesta": "Straneke ku bixwazî tenê bi dengê 'ka' ji cîranê li rastê xwe re bêje. Heke texmîn bike, dor tê wî/wê ku stranekê bêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Di yek dorê de hemû hevokên xwe bi 'kuro' biqedîne. Heke ji bîr bikî, vexwe",
+      "propuesta": "Di yek dorê de hemû hevokên xwe bi 'kuro' biqedîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Sê hewl te hene ku tiştek têxî qedeha lîstikvanê herî dûr ji te; heke nekare, 3 qurt vexwe",
+      "propuesta": "Sê hewlên te hene ku tiştekî bavêjî qedeheke vala li kêleka lîstikvanê herî dûr ji te"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Yek dor te heye ku bê ku lîstikvanek fêm bike wêneyên wî/wê bigirî. Heke bikî, ew 2 qurt vedixwe; heke fêm bike, tu vedixwî",
+      "propuesta": "Yek dor te heye ku bi lîstikvanekî re wêneyekî henekdar bigirî. Kom biryar dide ka hêjayî xelatekê ye"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Eruktasyonek pir dengdar bike",
+      "propuesta": "Bi dengekî pir bilind bigêre"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Qurtek vexwe, di devê xwe de bigire û stranek bibêje. Heke kes stranê nas neke, dîsa tûf bike nav qedeha xwe. Ji bo carek din",
+      "propuesta": "Bêyî ku lêvên xwe ji hev vekî stranekê bêje. Yên din divê texmîn bikin kîjan e"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Tu û ---- 30 saniyeyan sit-up bikin. Yê ku qezenc dike meydanek dide yê din",
+      "propuesta": "Tu û ---- 30 saniyeyan werzîşa zikê bikin. Yê ku biqezence meydanekê dide yê din"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Tu û ---- fashion show bikin. Yê ku xerabtir dike meydana ku kom hilbijêre dike",
+      "propuesta": "Tu û ---- wek modelan pêşandana modayê bikin. Yê ku xerabtir dike meydana ku kom hilbijêre dike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Li erdê razê; ---- divê ji bilindahiya ####0 cm vexwarinê birijîne devê te",
+      "propuesta": "Li erdê razê; ---- divê hewl bide tiştekî nerm ji bilindahiya ####0 cm bavêje qapeke vala"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    200
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
