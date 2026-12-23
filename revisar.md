@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1477,11 +1483,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "Sumuka tuwing paggising o mawalan ng control sa ihi/dumi?",
       "propuesta": "Sumuka tuwing paggising o hindi mapigilan ang pag-ihi o pagdumi?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Sino ang binoto mo sa pinakahuling pambansang halalan?",
+      "propuesta": "Anong partido ang binoto mo sa huling halalan?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "May nakalandian ka na bang higit sa isang tao sa iisang gabi?",
+      "propuesta": "Nakipaghalikan ka na ba sa higit sa isang tao sa iisang gabi?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Ilang tao na ang nakalandian mo?",
+      "propuesta": "Ilang tao na ang nakahalikan mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Kung puwede kang pumili ng isang artista para sa isang gabing mainit na pakikipagtalik na walang kasunod na relasyon, sino?",
+      "propuesta": "Sinong artista ang gusto mong makasama sa isang ligaw na gabi?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Kung tatakbo ng marathon ang grupo: sino ang mauuna, sino ang halos mamamatay, at sino ang mandadaya?",
+      "propuesta": "Tatakbo kayong lahat ng marathon: sino ang mauuna sa finish line, sino ang halos maubusan ng hininga, at sino ang mandadaya?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Saan ang pinakahindi angkop na lugar na kinailangan mong dumumi?",
+      "propuesta": "Saan ang pinakaabala o pinakahindi komportableng lugar na kinailangan mong dumumi?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Saan ang pinakahindi angkop na lugar na naka-sex mo?",
+      "propuesta": "Saan ang pinakahindi komportableng lugar na nakipag-sex ka?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Ilang lagok ang kailangan mong inumin bago mo i-French kiss si ----?",
+      "propuesta": "Ilang inumin ang kailangan mo bago mo halikan nang may dila si ----?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Sinong manlalaro ang gusto mong makita sa XXX video?",
+      "propuesta": "Sinong manlalaro ang gusto mong panoorin sa isang XXX video?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Nakarinig o nakakita ka na ba sa mga magulang mo habang nagse-sex sila?",
+      "propuesta": "Nakarinig o nakakita ka na ba ng mga magulang mo habang nagse-sex sila?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "May nagawa ka na bang lasing na pinagsisihan mo?",
+      "propuesta": "May nagawa ka na ba habang lasing na pinagsisihan mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Nakasali ka na ba sa orgy? Kung hindi, gusto mo bang subukan?",
+      "propuesta": "Nakasali ka na ba sa orgy? Kung hindi pa, gusto mo bang subukan?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Naka-sex ka ba nang higit 2 beses nitong nakaraang linggo?",
+      "propuesta": "Nakipag-sex ka ba nang higit sa 2 beses nitong nakaraang linggo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Nakasipsip ka na ba ng paa?",
+      "propuesta": "Nakasipsip ka na ba ng paa ng ibang tao?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Ano ang pinaka-nakakahiya na nangyari sa’yo habang sex?",
+      "propuesta": "Ano ang pinakanakakahiyang nangyari sa iyo habang nakikipag-sex?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Kung magiging ibang kasarian ka sa loob ng isang araw, ano ang gagawin mo?",
+      "propuesta": "Kung magiging kabaligtaran ng kasarian mo ang kasarian mo sa loob ng isang araw, ano ang gagawin mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Kung landi-in ka ng jowa ng kapatid mo, anong gagawin mo?",
+      "propuesta": "Kung landiin ka ng jowa ng kapatid mo, anong gagawin mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Kung malaman mong hindi mo sinasadyang nakatalik dati ang malayong kamag-anak mo, anong gagawin mo?",
+      "propuesta": "Kung malaman mong hindi mo sinasadyang nakatalik dati ang second cousin mo, anong gagawin mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Kung hilingin ng jowa mo na ipa-tattoo mo pangalan nila, anong gagawin mo?",
+      "propuesta": "Kung hilingin ng jowa mo na ipa-tattoo mo ang pangalan niya, anong gagawin mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Ano sa tingin mo ang pipiliin ni ----: tapusin bawat pangungusap sa mura o dumighay sa bawat pangungusap?",
+      "propuesta": "Ano sa tingin mo ang pipiliin ni ----: tapusin ang bawat pangungusap sa insulto o dumighay sa bawat pangungusap?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Sa grupo, sino ang tingin mong may pinakamalaki, pinakamaliit, at pinakakakaibang ari?",
+      "propuesta": "Sa grupo, sino sa tingin mo ang may pinakamalaki, pinakamaliit, at pinakapangit na ari?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Kung puwede mong bigyan ang anak mo ng kahit anong pangalan, ano?",
+      "propuesta": "Kung kailangan mong ipangalan ang anak mo sa isang lugar sa mundo, anong pangalan ang pipiliin mo?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Kung makakakuha ka ng ₱50 sa bawat taong nakalandian mo, ano ang mabibili mo ngayon?",
+      "propuesta": "Kung makakakuha ka ng ₱50 sa bawat taong nakahalikan mo, ano ang mabibili mo ngayon?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Gusto mo bang ikaw ang pasukan sa pakikipagtalik sa puwit?",
+      "propuesta": "Gusto mo bang ikaw ang tumatanggap ng anal sex?"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Habang sex, may dumura na ba sa’yo o dumura ka na ba sa iba?",
+      "propuesta": "Habang nakikipag-sex, may dumura na ba sa iyo o dumura ka na ba sa katalik mo?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
