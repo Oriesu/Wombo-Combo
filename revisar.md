@@ -130,6 +130,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -818,12 +824,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 87,
       "original": "Kina sumilluunniit upperinninnerpaava? Pinnguartoq taanna pingasoriarluni imissaaq. Narrujuummat tamarmik pingasut imissavai; taamaanngippat ataasiinnaq",
       "propuesta": "Kina sumilluunniit upperinninnerpaava? Pinnguartoq taanna pingasoriarluni imissaaq. Upperippagu pingasoriarluni imertissiuk. Upperinngippagu ataasiarluni imissaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Kialuunniit qalasianit meqqulimmit shot-imik imissaviuk imaluunniit kiguteqanngitsoq kunissaviuk?",
+      "propuesta": "Kialuunniit qalasianit meqqulimmit shot-imik imissaviuk imaluunniit kiguteqanngitsoq oqqannik atuisarlutit kunissaviuk?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Najuutsillutit suiaassutsit allanngortassava imaluunniit meeraq cupcake-lu immikkoortissinnaassanngilatit?",
+      "propuesta": "Tangajortarnerit tamaasa suiaassutsit allanngortassava imaluunniit meeraq cupcake-lu immikkoortissinnaassanngilatit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Tamatigut siggukku ingerlaassavit imaluunniit sisamanik nallattuaannassavit?",
+      "propuesta": "Tamatigut quasarlutit pisuttassavit imaluunniit sisamanik nallattuaannassavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Kinaluunniit 'Sumukarpit?' aperippat orgasmiussavit imaluunniit Tarrap erinarsuutaa aallartinneqaangat imminut qitserfigissavit?",
+      "propuesta": "Kinaluunniit 'Sumukarpit?' aperippat orgasmiussavit imaluunniit Tarrap erinarsuutaa appinneqaraangat imminut meriassavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Biilip usisarfiani iterput qanoq tassunga pisimanerlutit nalullugu imaluunniit nammineq biilip usisarfia ammarukku inuk tassani sinittoq nassaarissaviuk?",
+      "propuesta": "Biilip usisarfiani iterivit qanoq tassunga pisimanerlutit nalullugu imaluunniit nammineq biilip usisarfia ammarukku inuk tassani sinittoq nassaarissaviuk?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Ukiup ataatsip ingerlanerani naarlussimassavit imaluunniit ukiup ataatsip ingerlanerani diarré-eqassavit?",
+      "propuesta": "Ukioq ataaseq anarsinnaanatit imaluunniit ukioq ataaseq diarré-eqarlutit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "40-nik ukioqaleruit ikinngutitit tamarmik sinnerlugit aningaasarsiaqarnerussappat imaluunniit amerlanerpaanik aningaasarsiaqassavit kisianni ukiumut ataasiarluniinnaq ikinngutitit takusinnaassallugit?",
+      "propuesta": "40-nik ukioqaleruit ikinngutivinnit aningaasarsiaqarnerpaajunat aningaasarsiaqarnerpaajunngitsuunnginnissat, imaluunniit aningaasarsiaqarnerpaassavit kisianni ukiumut ataasiarluniinnaq takusinnaassallugit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Chihuahua-t angissusillit 50-it akiorlugit nersussuit akiorlugit imaluunniit nersoq angissusilik chihuahua ataaseq?",
+      "propuesta": "Nersussuit angutivissat Chihuahua-tut angissusillit 50-it akiorsinnaassavigit imaluunniit Chihuahua ataaseq nersussuartut angissusilik?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Crack-ip qaava qaqqatut annertutigisoq meqqummik tullarlugu imaluunniit sapaatip akunnera ataaseq illumi qimanneqarsimasumi ilisarisimanngisannik ulikkaartumik?",
+      "propuesta": "Crack-ip qaqqatut annertutigisup iluani kapuut tullassaviuk imaluunniit sapaatip akunnera ataaseq illumi akuerineqarani najugarineqartumiissavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Minutsit qulit ingerlaneranni akunnerit arfinillit sinilluarsinnaavit, kisiannili \"I'm a toaster!\" non-stop minutsit 30-t tulliuttut, imaluunniit sinilluarnissaq pisariaqartinneqanngitsoq, kisianni ullut tamaasa akunnerni marlunni mannequin-itut suli salluni?",
+      "propuesta": "Minutsit qulit ingerlaneranni akunnerit arfineq-pingasut sinissavit, kisianni iteruit «Tassaavunga toastiliuut!» minutsit 30-t suaartaatigiuassaviuk, imaluunniit sinittariaqassanngilatit, kisianni ullut tamaasa akunnerni marlunni mannequin-itut aalarnak inissisimassavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Piumasat malillugit takuneqarsinnaajunnaarsinnaaneq, kisianni atisat suli takuneqarsinnaapput, imaluunniit illup iluani ingerlasinnaaneq, kisianni taamaaliornermi alarmik nipilersorsinnaaneq?",
+      "propuesta": "Piumasat malillugit takuneqarsinnaajunnaarsinnaassavit, kisianni atisat suli takuneqarsinnaallutik, imaluunniit iikkat aqqusaarlugit ingerlasinnaassavit, kisianni taamaaliornermi alarmi nipilersussalluni?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Ullormut ataasiaannarluni minutsinik pingasunik piffissap ingerlanerani uteqqissinnaaneq, kisiannili akunnerni 24-ni tulliuttuni kukkuneqarsimalluni, imaluunniit ullormut minutsinik pingasunik piffissaq unitsisinnaallugu, kisiannili taamaaliornermi tamakkiisumik nukiit atorlugit qimagussorneqarsinnaalluni?",
+      "propuesta": "Ullormut ataasiarlutit minutsinik tallimanik piffissamut kingumut utersinnaassavit, kisianni kukkukuup akunnerni 24-ni malersussavaatit, imaluunniit ullormut minutsini tallimani piffissaq unitsisinnaassaviuk, kisianni taamaalioraangavit timivit meqqui tamarmik peerutissapput?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Timmisartuussisinnaaneq, kisianni inuup ingerlaarnerata sukkassusianik kisimi, imaluunniit teleportersinnaaneq, kisiannili kukkuneqartutut atisalersorsimalluni takussaasarneq?",
+      "propuesta": "Timmisinnaassavit, kisianni inuup pisuttup sukkassusaa kisiat atorlugu, imaluunniit teleporterisinnaassavit, kisianni tamatigut kukkukuutut atisalersorsimallutit takkuttassavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Tassa inissiamut isertarnerit tamaasa cirkusimik nipilersortoqartartoq imaluunniit anisarnerit tamaasa peqataasut tamarmik oqiliallutik applaudertarmata?",
+      "propuesta": "Inimut isernerit tamaasa cirkusip nipilersuutai tusaaneqassappat imaluunniit anisarnerit tamaasa inuit tamarmik oqiliallutik ersaattaassappat?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Tassa qisuariaatit tamaasa qarliit allamut nakkartartut imaluunniit qisuariaatit tamaasa gedetut qisuariarlutit?",
+      "propuesta": "Tangajortarnerit tamaasa qarliit nakkartassappat imaluunniit equivutit tamaasa savaasatut suaartassavit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Nassiussatit tamaasa aappavit assilinerinik pissarsiarissavai imaluunniit hamsterip ullaakkut tamaasa ulloq nuannersuunersoq imaluunniit ajorluinnarnersoq aalajangertassavaa?",
+      "propuesta": "WhatsApp-imi nassiussatit tamaasa aappavit aamma pissarsiarissavai imaluunniit hamsterip ullaakkut tamaasa ulloq nuannersuunersoq imaluunniit ajorluinnarnersoq aalajangertassavaa?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Meeqqat mikisut tamarmik ilinnut peqquserlullutik qiarpalulertarmata imaluunniit utoqqaat tamarmik aningaasanik akiligassaqartutut kukkusarpaat?",
+      "propuesta": "Meeqqat mikisut tamarmik ilinnut tikkuarlutik qialertassappat imaluunniit utoqqaat tamarmik aningaasanik akiitsortulittut paatsoortassavaatsit?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Attaveqarfippit allattorsimaffiani kikkut tamarmik anartaraangavit imaluunniit sex-eqaraangavit nalunaarummik pissarsisassappat?",
+      "propuesta": "WhatsApp-imi attaveqarfippit allattorsimaffiani kikkut tamarmik anartaraangavit imaluunniit sex-eqaraangavit nalunaarummik pissarsisassappat?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
