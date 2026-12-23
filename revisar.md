@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          279
         ]
       ]
     },
@@ -673,12 +673,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "3 tişt bibêje ku dema tu têkçûyî/seksî hîs dikî dikî",
       "propuesta": "3 tişt bibêje ku dema ku şehweta te rabe dikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "3 tişt bibêje ku dema li destşoyê yî dikarî bikî",
+      "propuesta": "3 tişt bibêje ku dema ku tu di destşoyê de qeşmerê xwe vala dikî, dikarî bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "3 cihên exchange-a xwendekaran bibêje ku tu dizanî li wir zêdetir seks bikî",
+      "propuesta": "3 cih bibêje ku ji bo bernameya guhartina xwendekaran biçî û dizanî li wir zêdetir seks bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "3 rojên salê bibêje ku tu dizanî xwe naşoyî",
+      "propuesta": "3 rojên salê bibêje ku tu dizanî duş nagirî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "3 cihên bêkêmasî ji bo date-ê bibêje",
+      "propuesta": "3 cihên herî baş ji bo hevdîtineke evînî bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "3 nav bibêje ku vibe-a 'bad boy/bad girl' didin",
+      "propuesta": "3 nav bibêje ku mirov bi wan ciwanên bêedeb û xwepêşandan tîne bîra xwe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "3 tiştên rojane bibêje ku te seksî dikin",
+      "propuesta": "3 tiştên rojane bibêje ku şehweta te radikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "3 peyv bibêje ku tu carî têkiliya wan bi hev re tune",
+      "propuesta": "3 peyv bibêje ku tu têkiliya wan bi hev re tune ye"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "3 pirsgirêkên derketina bi kesekî nymphomaniac re bibêje",
+      "propuesta": "3 pirsgirêkên derketina bi kesekî ku girêdayî seksê ye re bibêje"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    280
   ]
 }
 <!-- AUDIT-END -->
