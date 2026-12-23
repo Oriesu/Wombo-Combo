@@ -16529,6 +16529,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 137,
       "original": "ऊन का मिटन",
       "propuesta": "बिना अलग उँगलियों वाला ऊनी दस्ताना"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "तुमने पहली बार किस उम्र में किस किया था?",
+      "propuesta": "तुम्हारा पहला चुंबन किस उम्र में हुआ था?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "तुमने पहली बार किस उम्र में किस किया था? उस उम्र को आधा करो और उतने घूंट पियो",
+      "propuesta": "पहली बार किसी को चूमा तो तुम्हारी उम्र कितनी थी? उस उम्र को आधा करो और उतने घूँट पियो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "गैलरी की आखिरी 3 फोटो दिखाओ",
+      "propuesta": "बाकी खिलाड़ियों को अपने फोन की गैलरी की आखिरी 3 तस्वीरें देखने दो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "retos",
+      "indice": 263,
+      "original": "एक राउंड आंखें बंद रखो",
+      "propuesta": "एक दौर आँखों पर पट्टी बाँधे रखो"
     }
   ],
   "siguiente": null
