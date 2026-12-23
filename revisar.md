@@ -180,7 +180,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          175
+          283
         ]
       ]
     }
@@ -1669,12 +1669,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 169,
       "original": "Take a selfie with your drink and send it to your mother or drink 3 sips",
       "propuesta": "Take a selfie with your drink and send it to your mum or drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Look ---- in the eyes and take turns saying your best reggaeton lyrics. The first to laugh or get stuck drinks",
+      "propuesta": "Look ---- in the eyes and take turns saying your best lines from rappers. The first to laugh or get stuck drinks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Balance a glass on your head. If it falls before 8 seconds, drink",
+      "propuesta": "Balance a glass on your head. If it falls within 8 seconds, drink"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Take your shirt off for one turn or drink 3 sips",
+      "propuesta": "Take your shirt off until your next turn or drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Sip happens: finish your drink in one go",
+      "propuesta": "Sorry, not sorry: finish your drink in one go"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "End every sentence with 'bro' for one round. If you forget, drink!",
+      "propuesta": "End every sentence with 'mate' for one round. If you forget, drink!"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Take a sip, keep it in your mouth and sing a song. If nobody recognises it, spit it back into your glass. Maybe next time",
+      "propuesta": "Take a sip, keep it in your mouth and sing a song. If nobody recognises it, spit it back into your glass for later"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Suck it: do #### burpees",
+      "propuesta": "Suck it up: do #### burpees"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    176
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
