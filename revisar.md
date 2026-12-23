@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          319
         ]
       ]
     },
@@ -683,12 +683,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 234,
       "original": "리얼리티TV보다 더 현실적인 것 3개.",
       "propuesta": "연애 리얼리티쇼 출연자들의 가슴보다 더 진짜 같은 것 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "연변 사람이 다른 지역 사람보다 잘한다고 우길 수 있는 것 3개.",
+      "propuesta": "연변 사람들이 다른 지역 사람들보다 더 잘하는 것 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "유학 가면 섹스를 더 많이 할 것 같은 나라 3개.",
+      "propuesta": "교환학생으로 가면 섹스를 더 많이 할 것 같은 곳 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "바람맞고 복수하는 방법 3개.",
+      "propuesta": "애인이 바람피웠을 때 복수하는 방법 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "전형적인 파티광 이름 3개.",
+      "propuesta": "날라리에게 어울릴 법한 이름 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "절대 아무 결과도 없다는 걸 안다면 할 일 3개.",
+      "propuesta": "무슨 짓을 해도 아무 불이익이 없다면 할 일 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "네가 젖을 수 있는 장소 3곳.",
+      "propuesta": "네 자지를 적실 수 있는 장소 3곳."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    320
   ]
 }
 <!-- AUDIT-END -->
