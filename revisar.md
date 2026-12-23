@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          539
         ]
       ]
     },
@@ -4906,12 +4906,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 479,
       "original": "Nkyalongelepo nansha dimo: nafwaninwe kutala film musunsa ibidi mwanda nayuka kyo",
       "propuesta": "Nkyalongelepo nansha dimo: kutala film misunsa ibidi mwanda wa kuyuka yo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "Nkyalongelepo nansha dimo: kukwata sperme na inekenya",
+      "propuesta": "Nkyalongelepo nansha dimo: kwikala na sperme pa mpala yami."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Nkyalongelepo nansha dimo: kulonga sexe kitatyi nadi high",
+      "propuesta": "Nkyalongelepo nansha dimo: kulala na muntu kitatyi nadi mubende cannabis."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Nkyalongelepo nansha dimo: kukwata panne sexuelle",
+      "propuesta": "Nkyalongelepo nansha dimo: kukwata panne d'érection."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Tshivua muanji kupeta muntu uvua pabuipi nanyi uvua mumanyike bimpe bua mudiye umvua dîyi to, kadi bua dîna diende to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kwikala na voisin wanadi nyukile na mayi andi, ino nadi nyukile dijina dyandi ke."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Tshivua muanji kuelakana bua kumanya muntu uvua ne bua kuambula bintu bia kushipa nabi to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kuswana mu njibo padi muntu ufwaninwe kufumya bisona."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Tshivua muanji kupeta liste wa bantu bavua ne bundu bua kufila dîna diende to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kwikala na playlist idi na dijina dyankwatshija bumvu dyakulombola."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Nkyalongelepo nansha dimo: namanija soirée na hôpital",
+      "propuesta": "Nkyalongelepo nansha dimo: kumana fête kwisanga mu hôpital."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Nkyalongelepo nansha dimo: kumanija gomme umo kufika ekóma kintu",
+      "propuesta": "Nkyalongelepo nansha dimo: kumana kwingidija gomme à effacer kufika kabwela patupu."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "Tshivua muenzele nyama wa buana malu bimpe kupita muntu kampanda undi mumanye to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kubatela nyama ya compagnie biyampe kupita muntu wanadi nyukile."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Nkyalongelepo nansha dimo: naingidija lunettes de soleil mwanda wa kutala muntu na kwifyama",
+      "propuesta": "Nkyalongelepo nansha dimo: kwingidija lunettes de soleil mwanda wa kutala muntu mu bufyame."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    540
   ]
 }
 <!-- AUDIT-END -->
