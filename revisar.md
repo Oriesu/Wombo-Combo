@@ -174,7 +174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -1440,12 +1440,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 95,
       "original": "Vienu kārtu komentē visu, kas notiek.",
       "propuesta": "Vienu kārtu esi spēles komentētājs: komentē visu, kas notiek."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "---- izvēlas cilvēku. Nosūti šim cilvēkam “Man šķiet, ka šovakar būšu trijatā” un uzreiz pēc tam “Ups, nepareizais cilvēks”.",
+      "propuesta": "---- izvēlas cilvēku. Nosūti šim cilvēkam «Man šķiet, ka šovakar man būs sekss trijatā» un uzreiz pēc tam «Ups, nepareizais cilvēks»."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Nosūti trešajam cilvēkam savā WhatsApp sarakstā: “Vai mēs pārgulētu?”.",
+      "propuesta": "Nosūti trešajam cilvēkam savā WhatsApp sarakstā ziņu ar piedāvājumu pārgulēt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Parādi 3 veidus, kā pakasīt dibenu, neizmantojot rokas.",
+      "propuesta": "Ar pantomīmu parādi 3 veidus, kā pakasīt dibenu, neizmantojot rokas."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "10 sekundes ar pirmo priekšmetu, kas pagadās, atdarini rokas darbiņu.",
+      "propuesta": "10 sekundes imitē masturbēšanu ar pirmo priekšmetu, kas pagadās."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Atdarini vācu orgasmu.",
+      "propuesta": "Atdarini orgasmu vācu valodā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Met monētu. Ģerbonis: novelc vienu apģērba gabalu. Cipars: liec paša izvēlētam spēlētājam novilkt vienu.",
+      "propuesta": "Met monētu. Ģerbonis: novelc vienu apģērba gabalu. Cipars: novelc vienu apģērba gabalu paša izvēlētam spēlētājam."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    120
+    180
   ]
 }
 <!-- AUDIT-END -->
