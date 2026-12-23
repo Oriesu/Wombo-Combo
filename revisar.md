@@ -88,7 +88,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          224
+          413
         ]
       ]
     },
@@ -192,12 +192,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 208,
       "original": "Give 3 reasons to meet your friend's ex",
       "propuesta": "Give 3 reasons to meet up with your friend's ex"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Give 3 reasons to sleep with both the father and the son, but not the Holy Spirit",
+      "propuesta": "Give 3 reasons to sleep with both the father and the son"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Name 3 things your grandmother always says",
+      "propuesta": "Name 3 phrases your grandmother always says"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Name 3 moments when you squeeze your arse",
+      "propuesta": "Name 3 moments when you clench your arse cheeks"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Name 3 reasons you might catch COVID-19",
+      "propuesta": "Name 3 reasons you'd be willing to catch COVID-19"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    225
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
