@@ -224,6 +224,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -15977,11 +15983,347 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Mweetthaniwa pa party ni mwehaana okuxa itthu 3 sinipacerya ni letra yoopacerya ya nsina nanyu. Munrowa okuxa exeeni?",
       "propuesta": "Mweetthaniwa pa festa ni mwehaana okuxa itthu 3 sinipacerya ni letra yoopacerya ya nsina nanyu. Munrowa okuxa exeeni?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Ti pani onwerya okiidnapariwa ovikana akina?",
+      "propuesta": "Ti pani onwerya ovaryiwa ni okuxiwa moohiphavela ovikana akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Ti pani munrowa anyu wiitthana akhala wiira munithuneya ovaha cadáver opuro?",
+      "propuesta": "Ti pani munrowa anyu wiitthana akhala wiira munithuneya ohiyererya murutthu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Ti pani onwerya okhala aapacerya owurya voosiisu?",
+      "propuesta": "Ti pani onwerya owurya niipha vasiisu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Ti pani onwerya obeijar saana ovikana akina?",
+      "propuesta": "Ti pani onwerya ophootana saana ovikana akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Ti pani oni-drive vootakhala ovikana akina?",
+      "propuesta": "Ti pani oniendesha motokari vootakhala ovikana akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Ti pani onwerya otikhiniha olimala pa party?",
+      "propuesta": "Ti pani onwerya orimeela ohiyu wa festa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Ti pani onwerya omukwela vanci parceiro awe?",
+      "propuesta": "Ti pani onwerya omusuwela ohikhala ni parceiro awe vanci?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Ti pani onwerya opaka sexo olelo ohiyu?",
+      "propuesta": "Ti pani onwerya orupihana olelo ohiyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Ti pani onwerya opaka sexo saana ovikana akina?",
+      "propuesta": "Ti pani onwerya orupihana saana ovikana akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Ti pani onwerya opaka sexo vootakhala ovikana akina?",
+      "propuesta": "Ti pani onwerya orupihana vootakhala ovikana akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Ti pani onwerya oxintta lotaria nto oluluwala bilhete?",
+      "propuesta": "Ti pani onwerya oxintta lotaria nto orimeeliwa bilhete?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Ti pani onwerya oxintta Hunger Games?",
+      "propuesta": "Ti pani onwerya oxintta Os Jogos da Fome?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Ti pani onwerya okhala ntoko estrela-do-mar okathi wa sexo?",
+      "propuesta": "Ti pani onwerya orupa ntoko estrela-do-mar moohisukuma okathi wa orupihana?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Ti pani onvara makelele vanci va bed?",
+      "propuesta": "Ti pani onipaka nikhuwelo vanci va olili?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Ti pani onwerya okhala aalamba vaginas sinceene ovikana akina mookumini mwawe?",
+      "propuesta": "Ti pani onwerya okhala oolata manyoko manceene ovikana akina mookumini mwawe?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Ti pani onwerya okhala aapaka fellation sinceene ovikana akina mookumini mwawe?",
+      "propuesta": "Ti pani onwerya okhala oophoola ilopwana sinceene ovikana akina mookumini mwawe?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Ti pani onwerya okhala opaka ntoko oniwurya okhuma jogo opacerya?",
+      "propuesta": "Ti pani onwerya okhala opaka ntoko oniwurya okhuma othweela opacerya?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Ti pani aapaka sexo vanci ovikana akina esumana ela?",
+      "propuesta": "Ti pani aarupihanne vanci ovikana akina esumana ela?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ti pani onwerya ohonona sootheene okathi oniflirt awe? Akhala wiira olelo oniphwanya, onivahiwa revanche.",
+      "propuesta": "Ti pani onwerya ohonona sootheene okathi onimphavela awe mutthu a ophenta? Akhala wiira olelo oniphwanya, onivahiwa revanche."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Ti pani onwerya ohimphavela orowa party nto nuumala-vo okhootta otthika owannya?",
+      "propuesta": "Ti pani onwerya ohimphavela orowa festa nto nuumala-vo okhootta otthika owannya?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Ti pani onwerya okhwa virgin?",
+      "propuesta": "Ti pani onwerya okhwa ohinatthi orupihana ni mutthu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Ti pani onithuneya drink ekina vano?",
+      "propuesta": "Ti pani onithuneya ekopho ekina ya niipha vano?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Ti pani onimala moowaakuveya va bed?",
+      "propuesta": "Ti pani onimala moowaakuveya va olili?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Ti pani onrowa oluluwala sootheene nuumala party ya olelo?",
+      "propuesta": "Ti pani onrowa oluluwala sootheene nuumala festa ya olelo?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Ti pani onrowa olukunya telefone?",
+      "propuesta": "Ti pani onrowa orimeeliwa telefone?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Ti pani onrowa olukunya passaporte mmukwahani?",
+      "propuesta": "Ti pani onrowa orimeeliwa passaporte mmukwahani?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Ti pani onwerya othannya virgindade moohipisa ovikana akina?",
+      "propuesta": "Ti pani onwerya orupihana emaara yoopacerya oohipisa ovikana akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Ti pani onivaha plano ya orowa party nto yena paahi aletiwa?",
+      "propuesta": "Ti pani onivaha plano ya orowa festa nto yena paahi aletiwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Ti pani onipaha calories sinceene okathi wa sexo?",
+      "propuesta": "Ti pani onipaha calorias sinceene okathi wa orupihana?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Ti pani onwerya opaka sexo ni maama wala paapa a mutthu ori va?",
+      "propuesta": "Ti pani onwerya orupihana ni maai wala paapa a mutthu ori va?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Ti pani onwerya okhala best friend a stranger nuumala ohiyu wa party?",
+      "propuesta": "Ti pani onwerya okhala mpatthani a mutthu aanhimusuwela awe nuumala ohiyu wa festa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Ti pani onwerya ohiya preservativos awe iphiya expiry?",
+      "propuesta": "Ti pani onwerya ohiya preservativos awe ivira okathi wa orumeeliwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Ti pani onikupali etthu yotheene? Player owo awurye tragos 3. Akhala wiira ookupali-tho ela, awurye sootheene 3; akhala ahiye, trago 1 paahi.",
+      "propuesta": "Ti pani onikupali etthu yotheene? Mutthu owo awurye tragos 3. Akhala wiira ookupali-tho ela, awurye sootheene 3; akhala ahiye, trago 1 paahi."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Ti pani onwerya opaka pet nto ohimya wiira kahiyo yena?",
+      "propuesta": "Ti pani onwerya okumiha epheyo nthumuni nto ohimya wiira kahiyo yena?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Ti pani onwerya okhala control freak mu relação?",
+      "propuesta": "Ti pani onwerya ophavela olamulela parceiro awe ikathi sootheene?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Ti pani ori campeão a ovirikaniha kiss okathi wookiserya?",
+      "propuesta": "Ti pani onwerya ovirikaniha muru okathi mutthu mukina oniphavela omuphootana?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Ti pani onisiveliwa okhala submisso okathi wa sexo?",
+      "propuesta": "Ti pani onisiveliwa okhala submisso okathi wa orupihana?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ti pani ori kinky mwa siri?",
+      "propuesta": "Ti pani onipaka itthu sootikhiniha vanceene oohisuweliwa ni atthu akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Ti pani asitiithi awe anrowa onanariwa vanci mwaha woowi ori va olelo ohiyu?",
+      "propuesta": "Ti pani asitiithi awe anrowa omutheliha mwaha woowi ori va olelo ohiyu?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Ti pani onrowa wookhaliheryani okathi mutapikaka movarenle sanita? Anju owo onwerya ovaha trago awe wa mutthu mukina.",
+      "propuesta": "Ti pani onrowa wookhaliheryani okathi mutapikaka movarenle sanita? Mutthu owo onwerya ovaha trago awe wa mutthu mukina."
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Ti pani onwerya okhoottiwa okela mu club?",
+      "propuesta": "Ti pani onwerya okhoottiwa okela mu discoteca?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Ti pani onwerya opaka sexo ikhwaha sinceene nihiku nimosa?",
+      "propuesta": "Ti pani onwerya orupihana ikhwaha sinceene nihiku nimosa?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Ti pani orina mathako ooreera ovikana akina?",
+      "propuesta": "Ti pani orina nikhuttu nooreera ovikana akina?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Ti pani asitiithi awe anivaha vibe ya okhala ana munna ni muroko?",
+      "propuesta": "Ti pani asitiithi awe ankhalana ntoko munna ni muroko?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Ti pani onwerya opaka sexo ni mutthu ohireera oweha?",
+      "propuesta": "Ti pani onwerya orupihana ni mutthu ohireera oweha?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Ti pani onwerya opaka sexo ni professor wira ophwanye notas ooreera?",
+      "propuesta": "Ti pani onwerya orupihana ni professor wira ophwanye notas ooreera?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Ti pani onwerya ophwanya gravidez ohilokiheriwe?",
+      "propuesta": "Ti pani onwerya ophwanya erukulu eehiphaveliwe wala omwiiriha mutthu mukina omira erukulu moohilokiherya?"
+    },
+    {
+      "ruta": "non_ios/game_data_makhuwa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Ti pani onwerya orowa club nto ohivina?",
+      "propuesta": "Ti pani onwerya orowa discoteca nto ohivina?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
