@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -4108,11 +4145,1467 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 284,
       "original": "լրագիր",
       "propuesta": "շաբաթաթերթ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Այսուհետ անունդ «Դեբիլ» է։ Ով քեզ անունով չդիմի, անհարգալից լինելու համար մեկ կում է խմում",
+      "propuesta": "Այսուհետ անունդ «Ապուշ» է։ Ով քեզ անունով չդիմի, անհարգալից լինելու համար մեկ կում է խմում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Հիմա դու գայթակղիչն ես։ Երբ ուզես՝ աչքով արա որևէ խաղացողի, իսկ նա պետք է քեզ կոմպլիմենտ ասի։ Եթե չանի՝ մեկ կում է խմում",
+      "propuesta": "Հիմա դու խմբի պաշտոնական սիրամոլն ես։ Երբ ուզես՝ աչքով արա որևէ խաղացողի, իսկ նա պետք է քեզ հաճոյախոսություն ասի։ Եթե չանի՝ մեկ կում է խմում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "3 ռաունդ ոչ ոք չի կարող շրջվել, երբ իրեն կանչում են։ Շրջվեց՝ մեկ կում",
+      "propuesta": "3 խաղափուլ քեզ կանչելիս չպետք է շրջվես։ Շրջվեցիր՝ մեկ կում խմիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Երկու ռաունդ շարունակ բոլոր «ռ»-երը արտասանիր որպես «ր»։",
+      "propuesta": "Երկու խաղափուլ շարունակ բոլոր «ռ»-երը արտասանիր որպես «ր»։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "ՊԵԿ-ը լրացուցիչ տուրք է պահանջում․ յուրաքանչյուր խաղացող մինչև խաղի վերջը հանում է մեկ հագուստ։",
+      "propuesta": "Հարկային մարմինը լրացուցիչ տուրք է պահանջում․ յուրաքանչյուր խաղացող հանում է մեկ հագուստ և առանց դրա մնում մինչև խաղի վերջը։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Ակնոց կրողները «Խմիր» վանդակներից իմունիտետ ունեն 😎։ Իրենց հասած կումերը կարող են բաժանել մյուսներին",
+      "propuesta": "Ակնոց կրողները պաշտպանված են «Խմիր» վանդակներից 😎։ Իրենց հասած կումերը կարող են բաժանել մյուսներին"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "Հաջորդ 2 ռաունդների ընթացքում քո աչքերին նայող խաղացողները պետք է իրենց հանդգնության համար մեկ կում խմեն",
+      "propuesta": "Հաջորդ 2 խաղափուլերի ընթացքում քո աչքերին նայող խաղացողները պետք է իրենց հանդգնության համար մեկ կում խմեն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Եթե այս երեկույթին ներկա է Կույս Մարի-Խուանան, 2 ռաունդ կումերը վերածվում են քաշերի։ Եթե չկա կամ խաղացողը չի ծխում՝ պարզապես կրկնապատկվում են ☺️",
+      "propuesta": "Եթե այս խնջույքին մարիխուանա կա, հաջորդ 2 խաղափուլում կումերը վերածվում են քաշերի։ Եթե չկա կամ խաղացողը չի ծխում՝ նրա կումերը պարզապես կրկնապատկվում են ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 27,
+      "original": "Մեկ ռաունդի ընթացքում կարող ես միայն ներքև նայել",
+      "propuesta": "Մեկ խաղափուլի ընթացքում կարող ես միայն ներքև նայել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Բոլոր խաղացողները պետք է կրկնեն ամեն նախադասության վերջին բառը։ Բառը։ Սխալի համար՝ 1 կում։ Կում։ Խաղը կանգնում է, երբ որևէ մեկը լիքը բաժակը միանգամից է դատարկում։ Դատարկում",
+      "propuesta": "Բոլոր խաղացողները պետք է կրկնեն ամեն նախադասության վերջին բառը։ Բառը։ Սխալի համար՝ 1 կում։ Կում։ Կանոնը դադարում է գործել, երբ որևէ մեկը լիքը բաժակը միանգամից է դատարկում։ Դատարկում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Հերթով դուրս գալը չեղարկելու արդարացումներ ասեք",
+      "propuesta": "Հերթով գիշերային ժամանցը չեղարկելու արդարացումներ ասեք"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Հերթով «Կարգին հաղորդում»-ից հայտնի արտահայտություններ ասեք",
+      "propuesta": "Հերթով «Կարգին հաղորդումից» հայտնի արտահայտություններ ասեք"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Հերթով ալկոհոլի բրենդներ անվանեք",
+      "propuesta": "Հերթով ալկոհոլային խմիչքների ապրանքանիշեր անվանեք"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Հերթով «խմել» բառի հոմանիշներ ասեք (արտահայտություններն էլ են հաշվում)",
+      "propuesta": "Հերթով «խմել» բառի հոմանիշներ ասեք (ժարգոնային արտահայտություններն էլ են հաշվում)"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 3,
+      "original": "Ասա 3 անցք, որի մեջ արդեն ոտքդ մտցրել ես",
+      "propuesta": "Ասա 3 անցք, որոնց մեջ արդեն ոտքդ մտցրել ես"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "Ասա 3 հսկայական բան, որոնք արդեն մտել են քո փոքրիկ բերանը",
+      "propuesta": "Ասա 3 հսկայական բան, որոնք արդեն տեղավորվել են քո փոքրիկ բերանում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Ասա 3 շատ փոքր բան, որ քեզ զարմացնում է",
+      "propuesta": "Ասա 3 շատ փոքր բան, որոնք դեռ զարմացնում են քեզ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Ասա 3 պատճառ, թե ինչու միայնակ լինելն ավելի լավ է",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու առանց զուգընկերոջ լինելն ավելի լավ է"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Ասա 3 բան, որոնց համար արժեր ռիսկի գնալ",
+      "propuesta": "Ասա 3 բան, որոնց համար ժամանակին պետք է ռիսկի գնայիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Ասա 3 բան, որ կգնեիր սեքս-շոփից",
+      "propuesta": "Ասա 3 բան, որ կգնեիր սեռական պարագաների խանութից"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "Ասա 3 բան, որ կասեիր, եթե անցքը շփոթեր",
+      "propuesta": "Ասա 3 բան, որ կասեիր, եթե զուգընկերդ անցքերը շփոթեր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Ասա 3 բան, որ կնվիրեիր քո սիրախաղին",
+      "propuesta": "Ասա 3 բան, որ կնվիրեիր նրան, ում հետ հանդիպում ես"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Ասա 3 բան, որ չպետք է ասել եռյակի ժամանակ",
+      "propuesta": "Ասա 3 բան, որ չպետք է ասել երեքով սեքսի ժամանակ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Ասա 3 բան, որ կարող է սխալ գնալ չորեքթաթ սեքս անելիս",
+      "propuesta": "Ասա 3 բան, որ կարող է սխալ ընթանալ չորեքթաթ սեքս անելիս"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Ասա 3 բան, որ կարող է սխալ գնալ դեմքին սերմնաժայթքելու ժամանակ",
+      "propuesta": "Ասա 3 բան, որ կարող է սխալ ընթանալ դեմքին սերմնաժայթքելու ժամանակ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Ասա 3 բան, որ կարող է սխալ գնալ սեքսուալ ֆանտազիաների մասին ուղիղ եթեր անելիս",
+      "propuesta": "Ասա 3 բան, որ կարող է սխալ ընթանալ սեռական երևակայությունների մասին ուղիղ եթերի ժամանակ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Ասա 3 բան, որով կարելի է փոխհատուցել միկրոպենիսը",
+      "propuesta": "Ասա 3 բան, որ կարող ես անել չափազանց փոքր առնանդամը փոխհատուցելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Ասա 3 բան, որ մաքուր ցուցադրականություն են",
+      "propuesta": "Ասա 3 բան, որ մարդիկ անում են զուտ ցուցադրելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Ասա 3 բան, որ ստիպում է կասկածել քո սեքսուալությանը",
+      "propuesta": "Ասա 3 բան, որոնք կստիպեին քեզ կասկածել քո սեռական կողմնորոշմանը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 62,
+      "original": "Ասա 3 բան, որ կյանքից հոգնեցնում է",
+      "propuesta": "Ասա 3 բան, որոնք ապրելու ցանկությունդ կորցնել են տալիս"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Ասա 3 արդարացում՝ վերջին WhatsApp հաղորդագրությանը չպատասխանելու համար։",
+      "propuesta": "Ասա 3 արդարացում՝ վերջին հաղորդագրությանը չպատասխանելու համար։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Ասա 3 պատճառ, թե ինչու օրալ սեքսը պարտադիր չի նշանակում դավաճանություն",
+      "propuesta": "Ասա 3 համոզիչ պատճառ, թե ինչու բերանային սեքսը չի համարվում դավաճանություն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Ասա 3 ձև՝ ասելու, որ շտապ ուզում ես զուգարան",
+      "propuesta": "Ասա 3 ձև՝ ասելու, որ շատ շտապ պետք է կղես"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Ասա Երևանի Մյասնիկյան պողոտայում 100 կմ խցանում ստեղծելու 3 ձև։",
+      "propuesta": "Ասա 3 ձև՝ բանուկ մայրուղու վրա 100 կմ երկարությամբ խցանում առաջացնելու համար։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Ասա վիրալ դառնալու 3 ձև",
+      "propuesta": "Ասա համացանցում արագ տարածվելու 3 ձև"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Ասա համբույրի հետքը թաքցնելու 3 ձև",
+      "propuesta": "Ասա ծծելուց մնացած հետքը թաքցնելու 3 ձև"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Ասա դիմապակու անցքը փակելու 3 ձև",
+      "propuesta": "Ասա դիմապակու անցքը փակելու 3 եղանակ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Ասա մեկին կպցնողի 3 տիպիկ արտահայտություն",
+      "propuesta": "Ասա 3 տիպիկ արտահայտություն, որոնցով սիրամոլը ծանոթանում է մարդկանց հետ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Ասա 3 արտահայտություն, որ քեզ այնքան կուրախացնեն, որքան «ամեն ինչ վճարված է» լսելը",
+      "propuesta": "Ասա 3 արտահայտություն, որ քեզ այնքան կուրախացնեն, որքան «հաստատության հաշվին է» լսելը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Ասա 3 արտահայտություն, որ կարելի է ասել և՛ աշխատանքի հարցազրույցում, և՛ սեքս-թոյերի երեկույթում",
+      "propuesta": "Ասա 3 արտահայտություն, որ կարելի է ասել և՛ աշխատանքի հարցազրույցում, և՛ սեռական խաղալիքների երեկույթում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Ասա ուսուցիչների 3 սովորություն",
+      "propuesta": "Ասա 3 նյարդայնացնող սովորություն, որ ունեն ուսուցիչները"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Ասա 3 դեպք, երբ թողել ես, որ ժամադրությանդ մյուս մարդը վճարի",
+      "propuesta": "Ասա 3 դեպք, երբ թողել ես, որ ժամադրության ժամանակ դիմացինդ վճարի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Ասա մերկ լուսանկար անելու 3 հարմար պահ",
+      "propuesta": "Ասա ինքդ քեզ մերկ լուսանկարելու 3 հարմար պահ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Ասա 3 պատճառ՝ քաղաքով պտտվելու ու մեկի հետ կապվելու համար",
+      "propuesta": "Ասա 3 պատճառ՝ գիշերային ակումբում պտտվելու և սիրախաղի համար մեկին գտնելու"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "Ասա ժավել խմելու 3 պատճառ",
+      "propuesta": "Ասա սպիտակեցնող հեղուկ խմելու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Ասա 3 առարկա, որ կարող ես մտցնել «ջրմուղագործի խնայատուփը»",
+      "propuesta": "Ասա 3 առարկա, որ կարող ես խցկել ջրմուղագործի՝ տաբատից երևացող հետույքի արանքը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Ասա 3 ուտեստ, որ միշտ պատրաստում ես, բայց հայտնի շեֆ-խոհարարը համտեսելուն պես կթքեր",
+      "propuesta": "Ասա 3 ուտեստ, որ միշտ պատրաստում ես, բայց Գորդոն Ռամզին համտեսելուն պես կթքեր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Ասա 3 վատություն, որ նույնքան դաժան է, որքան զուգարանում հասկանալը, որ թուղթ չկա",
+      "propuesta": "Ասա 3 բան, որոնք նույնքան ահավոր են, որքան կղելուց հետո հասկանալը, որ զուգարանի թուղթ չկա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ասա եկեղեցի թոնգով գնալու 3 պատճառ",
+      "propuesta": "Ասա եկեղեցի զոլավոր նեղ ներքնաշորով գնալու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Ասա Tinder-ի հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։",
+      "propuesta": "Ասա ծանոթությունների հավելվածով կազմակերպած հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Ասա պենիսը շոկոլադե շատրվանի մեջ մտցնելու 3 պատճառ",
+      "propuesta": "Ասա առնանդամդ շոկոլադե շատրվանի մեջ մտցնելու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Ասա նախկինիդ հետ լուսանկարները ջնջելու 3 պատճառ",
+      "propuesta": "Ասա նախկինիդ հետ ունեցած լուսանկարները չջնջելու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Ասա 3 պատճառ՝ Instagram-ի սթորիներդ մեկից թաքցնելու համար։",
+      "propuesta": "Ասա 3 պատճառ՝ սոցցանցում ժամանակավոր հրապարակումներդ մեկից թաքցնելու համար։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը մեծ պոտենցիալ կունենար։",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը կարող էր մեծ հաջողություն ունենալ։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ասա 3 պատճառ, թե ինչու փողոցի մյուս կողմը կանցնեիր",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու քո սեռի ներկայացուցչի հետ ժամադրության կգնայիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Ասա 3 ռեդ ֆլագ, երբ նոր մեկի հետ ես ծանոթանում",
+      "propuesta": "Ասա 3 նախազգուշացնող նշան, երբ նոր մեկի հետ ես ծանոթանում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Ասա 3 իրավիճակ, երբ լուբրիկանտը պարտադիր է",
+      "propuesta": "Ասա 3 իրավիճակ, երբ քսայուղն անհրաժեշտ է"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Ասա հորդ հետ բորդել գնալու 3 առավելություն",
+      "propuesta": "Ասա հորդ հետ հասարակաց տուն գնալու 3 առավելություն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Խոստովանիր 3 պատմություն, որի մեջ ընկել ես ու հետո փոշմանել",
+      "propuesta": "Խոստովանիր 3 անհաջող արարք, որոնց մեջ խճճվել ես ու հետո փոշմանել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Տուր 3 խորհուրդ՝ երկու գնդակն էլ միաժամանակ բերանդ վերցնելու համար",
+      "propuesta": "Տուր 3 խորհուրդ՝ երկու ամորձին էլ միաժամանակ բերանդ վերցնելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Տուր 3 արդարացում՝ երեխայիդ համոզելու համար, որ դուռը բացելիս դուք օրալ սեքս չէիք անում",
+      "propuesta": "Տուր 3 արդարացում՝ երեխայիդ համոզելու համար, որ իր կողմից դուռը բացելու պահին դուք բերանային սեքս չէիք անում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Տուր թոփլես անելու 3 պատճառ",
+      "propuesta": "Տուր կիսամերկ՝ կուրծքը բաց թողնելու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Տուր 3 պատճառ՝ հեռախոսում ինկոգնիտո ռեժիմ միացնելու համար",
+      "propuesta": "Տուր 3 պատճառ՝ հեռախոսով գաղտնի զննման ռեժիմն օգտագործելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Տուր նուդիզմ անելու 3 պատճառ",
+      "propuesta": "Տուր հանրային վայրում մերկանալու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Տուր 3 պատճառ՝ լողափում դա չանելու համար",
+      "propuesta": "Տուր 3 պատճառ՝ լողափում սեքս չանելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Տուր 3 պատճառ՝ զուգընկերոջդ հետ ռեալիթի շոու գնալու համար",
+      "propuesta": "Տուր 3 պատճառ՝ զուգընկերոջդ հետ իրական կյանքի հեռուստաշոուի մասնակցելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Տուր 3 պատճառ՝ ռեալիթի շոուին որպես «ազատ» ներկայանալու համար",
+      "propuesta": "Տուր 3 պատճառ՝ իրական կյանքի հեռուստաշոուին իբր առանց զուգընկերոջ ներկայանալու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Ասա 3 արձագանք, երբ զուգընկերդ քեզ ստրապոն է նվիրում",
+      "propuesta": "Ասա 3 արձագանք, երբ զուգընկերդ քեզ ամրագոտիով արհեստական առնանդամ է նվիրում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Ասա հարուստների 3 հոբբի",
+      "propuesta": "Ասա հարուստների 3 նախասիրություն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Ասա միայնակ մարդու համար պարտադիր 3 հավելված",
+      "propuesta": "Ասա առանց զուգընկերոջ ապրող մարդու համար պարտադիր 3 հավելված"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Ասա 3 բան, որ ռեալիթի շոուների «բնական» տեսքից էլ իրական են",
+      "propuesta": "Ասա 3 բան, որոնք ավելի իրական են, քան ծանոթությունների հեռուստաշոուներում արհեստական կրծքերը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Ասա 3 բան, որ սոցցանցային թրենդից էլ քիչ է տևում",
+      "propuesta": "Ասա 3 բան, որոնք ավելի քիչ են տևում, քան հայտնիների ամուսնությունը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Ասա 3 բան, որ ռոբոտը զուգընկերոջդից ավելի լավ կանի",
+      "propuesta": "Ասա 3 բան, որ ռոբոտը զուգընկերոջիցդ ավելի լավ կանի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Ասա պահպանակի 3 բրենդ",
+      "propuesta": "Ասա պահպանակի 3 ապրանքանիշ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "Ասա 3 հարց, որ կտայիր սեքսոլոգին",
+      "propuesta": "Ասա 3 հարց, որ կտայիր սեռաբանի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Ասա նիմֆոմանի հետ հանդիպելու 3 խնդիր",
+      "propuesta": "Ասա սեքսից կախվածություն ունեցող մարդու հետ հանդիպելու 3 խնդիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Ասա մեկի ոտքի եղունգները կրծելու 3 պատճառ",
+      "propuesta": "Ասա մեկի ոտքի եղունգներն ուտելու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "Ասա 3 պատճառ՝ ընկերներիդ զուգընկերոջդից վեր դասելու համար",
+      "propuesta": "Ասա 3 պատճառ՝ ընկերներիդ զուգընկերոջիցդ վեր դասելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Ասա քեֆի մեջ ալկոհոլ գաղտնի մտցնելու 3 ձև",
+      "propuesta": "Ասա խնջույք ալկոհոլ գաղտնի մտցնելու 3 ձև"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Ասա կամ ցույց տուր 3 դիրք, որ կուզեիր փորձել",
+      "propuesta": "Ասա կամ ցույց տուր 3 սեքսի դիրք, որ կուզեիր փորձել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Պատկերացրու 3 բան, որ կարող է պատահել մեկ տարվա սեքսուալ ժուժկալությունից հետո",
+      "propuesta": "Պատկերացրու 3 բան, որ կարող է պատահել մեկ տարի առանց սեքսի մնալուց հետո"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Պատկերացրու 3 բացատրություն, եթե քեզ բռնեն՝ պենիսդ մուրաբայի բանկայի մեջ",
+      "propuesta": "Պատկերացրու 3 բացատրություն, եթե քեզ բռնեն՝ առնանդամդ մուրաբայի տարայի մեջ մտցրած"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Ասա 3 բան, որ վերելակի լռությունից էլ անհարմար է",
+      "propuesta": "Ասա 3 բան, որոնք վերելակում տիրող լռությունից ավելի անհարմար են"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Ասա 3 բան, որ սերիալի վերջաբանից էլ կանխատեսելի է",
+      "propuesta": "Ասա 3 բան, որոնք սերիալի կանխատեսելի վերջաբանից էլ կանխատեսելի են"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Ասա 3 տեղ, որտեղ կարող ես այն թրջել",
+      "propuesta": "Ասա 3 տեղ, որտեղ կարող ես անդամդ թրջել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Ասա 3 ընկեր, որոնք մինչև առավոտյան 7-ը չեն դիմանա",
+      "propuesta": "Ասա 3 ընկեր, որոնք դրսում մինչև առավոտյան 7-ը չեն դիմանա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Անվանիր 3 բան, որ սովորում ես ռեալիթի շոու նայելով",
+      "propuesta": "Անվանիր 3 բան, որ սովորում ես իրական կյանքի հեռուստաշոուներ նայելով"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Անվանիր 3 բան, որ անում ես, երբ հասկանում ես՝ շատ փակ է",
+      "propuesta": "Անվանիր 3 բան, որ անում ես, երբ հասկանում ես՝ շատ նեղ է"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Անվանիր 3 բան, որ անում ես, երբ իմանում ես, որ քեզ խաբել են",
+      "propuesta": "Անվանիր 3 բան, որ անում ես, երբ իմանում ես, որ քեզ դավաճանել են"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Անվանիր 3 սեքսուալ կոստյում",
+      "propuesta": "Անվանիր 3 գայթակղիչ տարազ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "Անվանիր գլուխդ մաքրելու 3 ձև",
+      "propuesta": "Անվանիր մտքերդ պարզելու 3 ձև"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "Անվանիր պենիսի չափ ունեցող 3 առարկա",
+      "propuesta": "Անվանիր առնանդամի չափ ունեցող 3 առարկա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Անվանիր 3 երկիր, որտեղ պենիսի միջին չափը համաշխարհային միջինից մեծ է",
+      "propuesta": "Անվանիր 3 երկիր, որտեղ, ըստ տարածված պատկերացումների, առնանդամի միջին չափը համաշխարհային միջինից մեծ է"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Անվանիր 3 հեռուստահաղորդում, որոնք «հեռուստաաղբ» չես համարում",
+      "propuesta": "Անվանիր իրական կյանքի 3 հեռուստաշոու, որոնք, քո կարծիքով, անորակ չեն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Անվանիր անուսի սպիտակեցում անելու 3 պատճառ",
+      "propuesta": "Անվանիր հետանցքի մաշկը սպիտակեցնելու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Անվանիր եռյակից հրաժարվելու 3 պատճառ",
+      "propuesta": "Անվանիր երեքով սեքսից հրաժարվելու 3 պատճառ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Անվանիր 3 նշան, որ փոքր է",
+      "propuesta": "Անվանիր 3 նշան, որ նրա առնանդամը փոքր է"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Անվանիր մահակի 3 կիրառություն",
+      "propuesta": "Անվանիր ոստիկանական մահակի 3 կիրառություն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "Անվանիր մանկությանդ 3 լավագույն հաղորդումը",
+      "propuesta": "Անվանիր մանկությանդ 3 լավագույն հեռուստահաղորդումը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Անվանիր կենդանակերպի 3 ամենավատ նշանը",
+      "propuesta": "Անվանիր կենդանակերպի 3 ամենավատ նշանները"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ո՞ւմ մասին ավելի շուտ կասեիր, որ մի պտուտակ պակաս ունի",
+      "propuesta": "Ո՞վ է ամենահավանականը, որ մի քիչ անտեղյակ լինի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Ո՞վ ավելի շուտ այս գիշեր լրիվ կջարդվի հարբածությունից",
+      "propuesta": "Ո՞վ ավելի շուտ այս գիշեր լրիվ կհարբի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ո՞վ ավելի շուտ ռեալիթի շոուում կհայտնվի",
+      "propuesta": "Ո՞վ ավելի շուտ իրական կյանքի հեռուստաշոուում կհայտնվի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Ո՞վ ավելի շուտ աշխարհը կգրավի",
+      "propuesta": "Ո՞վ ավելի շուտ կղեկավարի ամբողջ աշխարհը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Ո՞վ է ամենաշատը տարված սոցցանցերի լայքերով",
+      "propuesta": "Ո՞վ է ամենաշատը տարված սոցցանցերում հավանումներ հավաքելով"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Ո՞վ է ամենալավ օրալ սեքսն անում",
+      "propuesta": "Ո՞վ է ամենալավը բերանային սեքս անում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Ո՞վ է կյանքում ամենաշատ պենիս ծծել",
+      "propuesta": "Ո՞վ է կյանքում ամենաշատ անդամ ծծել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ո՞վ ավելի շուտ սիրախաղ անելիս ամեն ինչ կփչացնի։ Եթե այս գիշեր հաջողի՝ ռևանշի իրավունք ունի",
+      "propuesta": "Ո՞վ ավելի շուտ սիրախաղ անելիս ամեն ինչ կփչացնի։ Եթե այս գիշեր հաջողի՝ նորից փորձելու իրավունք ունի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Ո՞վ ավելի շուտ առաջինը կմեռնի զոմբի ապոկալիպսիսի ժամանակ",
+      "propuesta": "Ո՞վ ավելի շուտ առաջինը կմեռնի զոմբիների հարձակման ժամանակ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Ո՞վ ավելի շուտ արձակուրդում անձնագիրը կկորցնի",
+      "propuesta": "Ո՞վ ավելի շուտ արձակուրդի ժամանակ անձնագիրը կկորցնի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Ո՞վ ավելի շուտ երեխային սերիալի, ֆիլմի կամ խաղի կերպարի անուն կտա",
+      "propuesta": "Ո՞վ ավելի շուտ երեխային սերիալի, ֆիլմի կամ տեսախաղի կերպարի անուն կտա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Ո՞վ ավելի շուտ ստրիպտիզ պարող կդառնա",
+      "propuesta": "Ո՞վ ավելի շուտ մերկապարող կդառնա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Ո՞վ ավելի շուտ կազինոյում կհարստանա",
+      "propuesta": "Ո՞վ ավելի շուտ խաղատանը կհարստանա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Ո՞վ ավելի շուտ սեռական օրգանների պիրսինգ կանի",
+      "propuesta": "Ո՞վ ավելի շուտ սեռական օրգանները կծակի զարդ կրելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Ո՞ւմ պահպանակներն են ամենաշուտը ժամկետանց դառնալու",
+      "propuesta": "Ո՞վ ավելի շուտ թույլ կտա, որ իր պահպանակների ժամկետը լրանա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Ո՞վ ավելի շուտ ամեն ինչի կհավատա։ Այդ խաղացողը 3 կում է խմում։ Եթե հավատաց՝ թող երեքն էլ խմի, եթե չանցավ՝ միայն 1",
+      "propuesta": "Ո՞վ ավելի շուտ ամեն ինչի կհավատա։ Այդ խաղացողը 3 կում է խմում։ Եթե սրան էլ հավատա՝ թող բոլոր երեքը խմի, իսկ եթե չհավատա՝ միայն 1"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Ո՞վ ավելի շուտ բորդելի VIP հաճախորդ կլինի",
+      "propuesta": "Ո՞վ ավելի շուտ հասարակաց տան պատվավոր հաճախորդ կլինի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Ո՞վ ավելի շուտ պրոֆեսիոնալ ձևով կխուսափի համբույրից",
+      "propuesta": "Ո՞վ ավելի շուտ համբույրից խուսափելու վարպետ կդառնա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Ո՞վ ավելի շուտ շուգար բեյբի կլինի",
+      "propuesta": "Ո՞ւմ ավելի շուտ հարուստ ու տարիքով զուգընկերը կպահի իր հաշվին"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ո՞վ է գաղտնի ամենամոլագարը",
+      "propuesta": "Ո՞վ է ամենահավանականը, որ գաղտնի ամեն ինչով չափազանց տարված լինի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Ո՞վ ավելի շուտ կդիմանա «Squid Game»-ին",
+      "propuesta": "Ո՞վ ավելի շուտ ողջ կմնա «Կաղամարի խաղում»"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Ո՞ւմ մոտ է ամենամեծ դիլդոն",
+      "propuesta": "Ո՞ւմ մոտ է ամենամեծ արհեստական առնանդամը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Ո՞վ ավելի շուտ մեկ օրում ամենաշատ սեքսը կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ մեկ օրում ամենաշատ անգամ սեքս կանի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Ո՞ւմ մոտ է ամենաշատ ցայլքի մազը",
+      "propuesta": "Ո՞ւմ ցայլքի մազերն են ամենաշատը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Ո՞վ ավելի շուտ էրեկցիայի խնդիր կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ սեռական կարողության խնդիրներ կունենա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Ո՞վ ավելի շուտ անցանկալի հղիություն կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ չպլանավորված հղիություն կունենա կամ պատահաբար կհղիացնի մեկին"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Ո՞վ ավելի շուտ սեփական ռեալիթի շոուն կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ սեփական իրական կյանքի հեռուստաշոուն կունենա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Ո՞վ ավելի շուտ ֆերմայում կաշխատի",
+      "propuesta": "Ո՞վ ավելի շուտ գյուղատնտեսական տնտեսությունում կաշխատի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Ո՞վ ավելի շուտ նորից կմիանա նախկինին",
+      "propuesta": "Ո՞վ ավելի շուտ նորից հարաբերություններ կհաստատի նախկինի հետ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Կնախընտրեի՞ր մազոտ պորտից շոթ խմել, թե առանց ատամների մեկին լեզվով համբուրել",
+      "propuesta": "Կնախընտրեի՞ր մազոտ պորտից մի փոքր բաժակ թունդ խմիչք խմել, թե առանց ատամների մեկին լեզվով համբուրել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Կնախընտրեի՞ր ամեն փռշտալուց սեռդ փոխվի, թե չկարողանաս տարբերել երեխային քափքեյքից",
+      "propuesta": "Կնախընտրեի՞ր ամեն փռշտալուց սեռդ փոխվի, թե չկարողանաս տարբերել երեխային փոքրիկ կեքսից"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "Կնախընտրեի՞ր ուտել քո կենդանուն, թե թողնել, որ կենդանին քեզ ուտի",
+      "propuesta": "Կնախընտրեի՞ր ուտել քո ընտանի կենդանուն, թե թողնել, որ նա քեզ ուտի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Կնախընտրեի՞ր պատահաբար լայքել նախկինիդ հին լուսանկարը, թե պատահաբար մերկ լուսանկար ուղարկել աշխատանքի WhatsApp խմբին։",
+      "propuesta": "Կնախընտրեի՞ր պատահաբար հավանել նախկինիդ հին լուսանկարը, թե պատահաբար մերկ լուսանկար ուղարկել աշխատանքի խմբային զրույցին։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Կնախընտրեի՞ր դոմինանտ լինել, թե ենթարկվող",
+      "propuesta": "Կնախընտրեի՞ր գերիշխել, թե ենթարկվել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Կնախընտրեի՞ր իմանալ, որ ծնողներդ ամեն շաբաթ 10-ից ավելի հոգով օրգիա են անում, թե զբաղվում են BDSM-ով",
+      "propuesta": "Կնախընտրեի՞ր իմանալ, որ ծնողներդ ամեն հանգստյան օրերին 10-ից ավելի հոգով օրգիա են անում, թե զբաղվում են կապկպելու, գերիշխելու և սադոմազոխիստական խաղերով"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Զոմբի ապոկալիպսիս է․ կնախընտրեի՞ր նրանց միայն ականջը լիզելով սպանել, թե քեզ չհարձակվեն՝ եթե նրանց ձեռնաշարժություն անես",
+      "propuesta": "Զոմբիների հարձակում է սկսվել․ կնախընտրեի՞ր նրանց միայն ականջը լիզելով սպանել, թե նրանք քեզ վրա չհարձակվեին, եթե ձեռքով գրգռեիր նրանց"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Կնախընտրեի՞ր ինքդ մեծ գումար շահել, թե լավագույն ընկերդ՝ 20 անգամ ավելի շատ",
+      "propuesta": "Կնախընտրեի՞ր ինքդ 18 միլիոն դրամ շահել, թե լավագույն ընկերդ՝ 360 միլիոն դրամ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Կնախընտրեի՞ր ամեն օրգազմից «Waka Waka» բղավել, թե ամեն Shakira լսելիս օրգազմ ապրել",
+      "propuesta": "Կնախընտրեի՞ր ամեն օրգազմի ժամանակ «Waka Waka» բղավել, թե ամեն անգամ Շակիրայի երգ լսելիս օրգազմ ապրել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Կնախընտրեի՞ր Mickey Mouse-ի ձայնով խոսել, թե մտքերդ լսել 50-ամյա ծխող բեռնատարի վարորդի ձայնով",
+      "propuesta": "Կնախընտրեի՞ր Միկի Մաուսի ձայնով խոսել, թե մտքերդ լսել 50-ամյա ծխող բեռնատարի վարորդի ձայնով"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Կնախընտրեի՞ր ամեն շաբաթ ատամնաբույժ գնալ, թե ամեն ամիս պրոկտոլոգի",
+      "propuesta": "Կնախընտրեի՞ր ամեն շաբաթ ատամնաբույժի գնալ, թե ամեն ամիս հետանցքի բժշկի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Կնախընտրեի՞ր անունդ Adolf Hitler լիներ, թե նրա դեմքն ունենայիր՝ բեղերով հանդերձ",
+      "propuesta": "Կնախընտրեի՞ր անունդ Ադոլֆ Հիտլեր լիներ, թե նրա դեմքն ունենայիր՝ բեղերով հանդերձ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "Կնախընտրեի՞ր այլևս արձակուրդ չունենալ, թե ամեն առավոտ մեկ ժամ Fidel Castro-ի ելույթ լսել",
+      "propuesta": "Կնախընտրեի՞ր այլևս արձակուրդ չունենալ, թե ամեն առավոտ մեկ ժամ Ֆիդել Կաստրոյի ելույթ լսել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Կնախընտրեի՞ր crack-ի կույտի մեջ ներարկիչի վրա կանգնել, թե մեկ շաբաթ ապրել սկվոտում",
+      "propuesta": "Կնախընտրեի՞ր կրեկի կույտի մեջ ներարկիչի վրա ոտք դնել, թե մեկ շաբաթ ապրել ինքնակամ զբաղեցված լքված շենքում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Կցանկանայի՞ք տասը րոպեում ութ ժամ քնել, բայց արթնանաք «Ես հացի հաց եմ» գոռալով։ անընդմեջ հաջորդ երեսուն րոպենե՞րը, թե՞ երբեք քնելու կարիք չունե՞ք, բայց ամեն օր երկու ժամ մանեկենի պես անշարժ պառկեք:",
+      "propuesta": "Կնախընտրեի՞ր տասը րոպեում ութ ժամվա չափ քնել, բայց արթնանալուց հետո կես ժամ անընդմեջ գոռալ «Ես հաց բովող սարք եմ», թե ընդհանրապես քնելու կարիք չունենալ, բայց ամեն օր երկու ժամ ցուցափեղկի մանեկենի պես անշարժ կանգնել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Կարողանալ անտեսանելի դառնալ, երբ ուզում ես, բայց քո հագուստը դեռ տեսանելի է, թե՞ կարող ես քայլել պատերի միջով, բայց դա անելիս ահազանգ հնչեցնել:",
+      "propuesta": "Կնախընտրեի՞ր ցանկացած պահի անտեսանելի դառնալ, բայց հագուստդ տեսանելի մնար, թե պատերի միջով անցնել, բայց ամեն անգամ ահազանգ հնչեր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Կարո՞ղ եք օրը մեկ անգամ հինգ րոպե հետ գնալ ժամանակը, բայց հավը հետապնդում է ձեզ հաջորդ 24 ժամվա ընթացքում, կամ կարող եք դադարեցնել ժամանակը օրական հինգ րոպե, բայց դա անելով մազից ամբողջովին մերկ մնալը:",
+      "propuesta": "Կնախընտրեի՞ր օրը մեկ անգամ ժամանակը հինգ րոպե հետ տալ, բայց հաջորդ 24 ժամում քեզ հավ հետապնդեր, թե օրական հինգ րոպեով կանգնեցնել ժամանակը, բայց այդ պահին մարմնիդ բոլոր մազերը թափվեին"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Կարողանա՞լ թռչել, բայց միայն քայլող մարդու արագությամբ, թե՞ կարողանալ տելեպորտ, բայց միշտ հավի պես հագնված երևալ։",
+      "propuesta": "Կնախընտրեի՞ր կարողանալ թռչել, բայց միայն քայլելու արագությամբ, թե ակնթարթորեն հայտնվել ցանկացած վայրում, բայց միշտ հավի տարազով"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Որ ամեն անգամ սենյակ մտնելիս կրկեսային երաժշտություն է հնչում, թե՞ ամեն անգամ, երբ դուրս ես գալիս, բոլոր ներկաները թեթևացած ծափահարում են:",
+      "propuesta": "Կնախընտրեի՞ր ամեն անգամ սենյակ մտնելիս կրկեսային երաժշտություն հնչեր, թե ամեն անգամ դուրս գալիս բոլոր ներկաները թեթևացած ծափահարեին"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Որ ամեն անգամ փռշտալիս շալվարդ ընկնում է, թե՞ ամեն անգամ հորանջելիս այծի պես գոռում ես։",
+      "propuesta": "Կնախընտրեի՞ր ամեն փռշտալուց շալվարդ ընկներ, թե ամեն հորանջելիս այծի պես գոռայիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Կնախընտրեի՞ր WhatsApp-ով ուղարկած յուրաքանչյուր հաղորդագրության պատճենը հասնի զուգընկերոջդ, թե ամեն օր քո օրը որոշի մի համստեր՝ լավ կլինի, թե վատ։",
+      "propuesta": "Կնախընտրեի՞ր ուղարկածդ յուրաքանչյուր հաղորդագրության պատճենը հասնի զուգընկերոջդ, թե ամեն օր քո օրը որոշի մի համստեր՝ լավ կլինի, թե վատ։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Կնախընտրեի՞ր տնից ամեն դուրս գալիս քեզ conga-ի մեջ քաշեն, թե ամեն առավոտ «Քոչարի»-ով արթնանաս",
+      "propuesta": "Կնախընտրեի՞ր տնից ամեն դուրս գալիս անծանոթները քեզ շղթայաձև պարի մեջ քաշեն, թե ամեն առավոտ «Քոչարի»-ով արթնանաս"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Կնախընտրեի՞ր աշխարհի միակ զվարճանքը հեռուստախանութը լինի, թե բոլոր հանրային վայրերում ամբողջ ձայնով heavy metal հնչի",
+      "propuesta": "Կնախընտրեի՞ր աշխարհի միակ զվարճանքը հեռուստախանութների հաղորդումները լինեն, թե բոլոր հանրային վայրերում ամբողջ ձայնով ծանր մետալ հնչի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Կնախընտրեի՞ր միշտ ամենադանդաղ շարքն ընտրել, թե ամեն անգամ զուգարանը զբաղված լինի հենց երբ քեզ պետք է",
+      "propuesta": "Կնախընտրեի՞ր միշտ ամենադանդաղ շարքը կամ երթևեկության գոտին ընտրել, թե ամեն անգամ զուգարանը զբաղված լինի հենց երբ քեզ պետք է"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Կնախընտրեի՞ր ամեն օր աշխատանքից տուն գալուց զուգընկերդ նստեցնի ու բողոքների ցուցակ կարդա, թե ամեն օրալ սեքս այնքան վատ անեն, որ ցավա",
+      "propuesta": "Կնախընտրեի՞ր ամեն օր աշխատանքից տուն գալուց զուգընկերդ նստեցնի ու բողոքների ցուցակ կարդա, թե ամեն անգամ բերանային սեքսն այնքան վատ լինի, որ ցավի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Որ բոլոր փոքրիկները մատնացույց են անում ձեզ և սկսում լաց լինել, թե՞ բոլոր տարեցները ձեզ շփոթում են նրանով, ով իրենց փող է պարտք:",
+      "propuesta": "Կնախընտրեի՞ր բոլոր փոքր երեխաները մատով ցույց տան քեզ ու սկսեն լաց լինել, թե բոլոր տարեցները քեզ շփոթեն իրենց պարտք ունեցող մարդու հետ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Կնախընտրեի՞ր բոլորը հարթԵրկիրական լինեն, թե բոլորը բաց բերանով ծամեն",
+      "propuesta": "Կնախընտրեի՞ր բոլորը հավատան, որ Երկիրը հարթ է, թե բոլորը բաց բերանով ծամեն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Կնախընտրեի՞ր WhatsApp-ի բոլոր կոնտակտներիդ ծանուցում գնա ամեն անգամ, երբ կղում ես, թե ամեն անգամ, երբ սեքս ես անում։",
+      "propuesta": "Կնախընտրեի՞ր հաղորդագրությունների հավելվածի բոլոր ծանոթներիդ ծանուցում գնա ամեն անգամ, երբ կղում ես, թե ամեն անգամ, երբ սեքս ես անում։"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Կնախընտրեի՞ր լավագույն ընկերդ եռյակ անի զուգընկերոջդ ու ծնողներիցդ մեկի հետ, թե ձեր միասին հիմնած բիզնեսից քեզ խաբի ու սնանկացնի",
+      "propuesta": "Կնախընտրեի՞ր լավագույն ընկերդ երեքով սեքս անի զուգընկերոջդ ու ծնողներիցդ մեկի հետ, թե ձեր միասին հիմնած ընկերությունում քեզ խաբի ու սնանկացնի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Կնախընտրեի՞ր զուգընկերդ մարդկանց մոտ անընդհատ քեզ «սիրունիկ ճիճու» ասի, թե քո voodoo տիկնիկն ունենա ու վեճերի ժամանակ օգտագործի",
+      "propuesta": "Կնախընտրեի՞ր զուգընկերդ մարդկանց մոտ անընդհատ քեզ «իմ սիրուն բզեզ» ասի, թե քո վուդու տիկնիկն ունենա ու վեճերի ժամանակ օգտագործի"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Կցանկանայի՞ք, որ ձեր սեփական ստվերը օրական երեք անգամ փորձի սպանել ձեզ, թե՞ ինքներդ ամորձիների ոլորում կրել:",
+      "propuesta": "Կնախընտրեի՞ր սեփական ստվերդ օրական երեք անգամ փորձեր քեզ սպանել, թե ամորձուդ ոլորում ունենայիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Կնախընտրեի՞ր, որ տռոցներդ մեքենայի ազդանշանի պես հնչեն, թե ամեն միզելիս Tarzan-ի ձայն հանես",
+      "propuesta": "Կնախընտրեի՞ր, որ տռոցներդ մեքենայի ազդանշանի պես հնչեն, թե ամեն միզելիս Տարզանի պես գոռաս"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Կնախընտրեի՞ր վերամարմնավորվել նախկինիդ երեխայի մեջ, թե աշխարհի ամենաերջանիկ շան",
+      "propuesta": "Կնախընտրեի՞ր վերածնվել որպես նախկինիդ երեխա, թե որպես աշխարհի ամենաերջանիկ շուն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Կնախընտրեի՞ր 6 ամիս բանտ նստել, թե նույն սեռի անվտանգության աշխատակիցը քեզ հետ սեքս անի ու նույն օրը դուրս գաս",
+      "propuesta": "Կնախընտրեի՞ր 6 ամիս բանտ նստել, թե թույլ տալ, որ քո սեռի անվտանգության աշխատակիցը քեզ հետ սեքս անի ու նույն օրը դուրս գաս"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Կնախընտրեի՞ր սխալմամբ հանրային քենսելինգի ենթարկվել, թե այլևս երբեք օրալ սեքս չստանալ",
+      "propuesta": "Կնախընտրեի՞ր սխալմամբ հանրային պարսավանքի ու մերժման արժանանալ, թե այլևս երբեք բերանային սեքս չստանալ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Կնախընտրեի՞ր աղանդի գուրու լինել, թե թմրանյութերի ցանցի ղեկավար։ Հիմնավորիր",
+      "propuesta": "Կնախընտրեի՞ր աղանդի առաջնորդ լինել, թե թմրանյութերի ցանցի ղեկավար։ Հիմնավորիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Կնախընտրեի՞ր երջանիկ անտուն լինել շատ բարեկեցիկ երկրում, թե Հիտլեր լինել ինքնասպանությունից 2 տարի առաջ",
+      "propuesta": "Կնախընտրեի՞ր երջանիկ անտուն լինել մեծ քաղաքում, թե Հիտլեր լինել ինքնասպանությունից 2 տարի առաջ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Կնախընտրեի՞ր միայն պառկած միզել, թե ամեն սեքսից առաջ ձևաթուղթ լրացնել ու մեկ ժամանոց նոտարական գործ անել",
+      "propuesta": "Կնախընտրեի՞ր միայն պառկած միզել, թե ամեն սեքսից առաջ ձևաթուղթ լրացնել ու մեկ ժամ անցկացնել պետական հիմնարկում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Կնախընտրեի՞ր պենիս դաջել, թե նախկինիդ անունը",
+      "propuesta": "Կնախընտրեի՞ր առնանդամի պատկեր դաջել, թե նախկինիդ անունը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Կնախընտրեի՞ր անընդհատ զգալ, որ վրադ միզում ես, թե որ անդունդից ընկնում ես",
+      "propuesta": "Կնախընտրեի՞ր անընդհատ զգալ, որ ուր որ է վրադ կմիզես, թե որ անդունդ ես ընկնում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Պետք է շփվե՞լ բացառապես հորինված ասացվածքների միջոցով, թե՞ բոլոր խոսակցություններն ավարտվում են անհեթեթ բարոյականությամբ։",
+      "propuesta": "Կնախընտրեի՞ր խոսել միայն հորինված ասացվածքներով, թե ամեն խոսակցություն ավարտել անհեթեթ խրատով"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Կնախընտրեի՞ր ամեն օր 10 սավան ծալել, թե նախաճաշին 10 չոր գաթա ուտել՝ առանց ոչինչ խմելու",
+      "propuesta": "Կնախընտրեի՞ր ամեն օր 10 ռետինեզր սավան ծալել, թե նախաճաշին 10 շատ չոր գաթա ուտել՝ առանց ոչինչ խմելու"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Պետք է քնել միշտ տաք բարձով կամ ցնցուղով ցնցուղով, որը վիրավորում է ձեզ մինչ դուք օճառ եք անում:",
+      "propuesta": "Կնախընտրեի՞ր միշտ տաք բարձի վրա քնել, թե լոգանք ընդունել այնպիսի ցնցուղի տակ, որը լողանալիս քեզ վիրավորում է"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Պետք է դինոզավրի զգեստ հագնե՞լ ամեն աշխատանքային հարցազրույցի ժամանակ, թե՞ ծաղրածուի հագուստով ներկայանալ յուրաքանչյուր հարսանիքի:",
+      "propuesta": "Կնախընտրեի՞ր ամեն աշխատանքի հարցազրույցի գնալ դինոզավրի տարազով, թե ամեն հարսանիքի ներկայանալ ծաղրածուի հագուստով"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Կնախընտրեի՞ր ամբողջ օրը մի իշամեղու լուսնի պես շուրջդ պտտվի, թե ամեն տնից դուրս գալիս բանալիներդ ձիու անուսից հանես",
+      "propuesta": "Կնախընտրեի՞ր ամբողջ օրը մի իշամեղու լուսնի պես շուրջդ պտտվի, թե ամեն տնից դուրս գալիս բանալիներդ ձիու հետանցքից հանես"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Կնախընտրեի՞ր գողացող ռոբոտ-ձեռք ունենալ, թե հետույք շոյող ռոբոտ-ձեռք",
+      "propuesta": "Կնախընտրեի՞ր գողացող ռոբոտ-ձեռք ունենալ, թե մարդկանց հետույքը բռնող ռոբոտ-ձեռք"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Կնախընտրեի՞ր սարսափելի ալերգիա ունենալ շաքարից, թե օրալ սեքսից",
+      "propuesta": "Կնախընտրեի՞ր սարսափելի ալերգիա ունենալ շաքարից, թե բերանային սեքսից"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Կնախընտրեի՞ր ապրել առանց պոռնոյի աշխարհում, թե աշխարհում, որտեղ տարին մեկ անգամ «մաքրում» է լինում",
+      "propuesta": "Կնախընտրեի՞ր ապրել առանց պոռնոյի աշխարհում, թե աշխարհում, որտեղ տարին մեկ անգամ «Մաքրում» ֆիլմի պես բոլոր հանցագործությունները թույլատրվում են"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Ո՞ւմ ես սովորաբար ստալք անում",
+      "propuesta": "Ո՞ւմ սոցցանցերին ես սովորաբար գաղտնի հետևում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Երբևէ կասկածե՞լ ես քո սեքսուալության վրա",
+      "propuesta": "Երբևէ կասկածե՞լ ես քո սեռական կողմնորոշմանը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Երբևէ եռյակ արե՞լ ես։ Եթե ոչ՝ խմիր, սա կօգնի, որ մի օր անես",
+      "propuesta": "Երբևէ երեքով սեքս արե՞լ ես։ Եթե ոչ՝ խմիր, գուցե սա օգնի, որ մի օր անես"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Երբևէ նույն գիշեր մի քանի մարդու հետ համբուրվե՞լ կամ կապվե՞լ ես",
+      "propuesta": "Երբևէ նույն գիշեր մի քանի մարդու հետ կրքոտ համբուրվե՞լ ես"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Քանի՞ մարդու հետ ես համբուրվել կամ կապվել",
+      "propuesta": "Քանի՞ մարդու հետ ես կրքոտ համբուրվել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Օրվա ընթացքում ո՞րն է ամենից շատ ձեռնաշարժությամբ զբաղվել:",
+      "propuesta": "Առավելագույնը քանի՞ անգամ ես մեկ օրում ձեռնաշարժություն արել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Ո՞րն է քո սիրելի խառը ալկոհոլային խմիչքը",
+      "propuesta": "Ո՞րն է քո սիրելի ալկոհոլային կոկտեյլը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Մեկ օրում ձեռնաշարժության քո ռեկորդը ո՞րն է",
+      "propuesta": "Ո՞րն է մեկ օրում ձեռնաշարժություն անելու քո անձնական առավելագույն թիվը"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Ո՞րն է քո գաղտնի կախվածությունը կամ վատ սովորությունը",
+      "propuesta": "Ո՞ր գաղտնի հաճույքդ ես ամաչում խոստովանել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Ե՞րբ եք վերջին անգամ զբաղվել ձեռնաշարժությամբ:",
+      "propuesta": "Վերջին անգամ ե՞րբ ես ձեռնաշարժություն արել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Այստեղից երկու մարդու հետ եռյակ կանեի՞ր",
+      "propuesta": "Այստեղից երկու մարդու հետ երեքով սեքս կանեի՞ր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Երբևէ անիլինգուս արե՞լ ես կամ քեզ արե՞լ են",
+      "propuesta": "Երբևէ մեկի հետանցքը լիզե՞լ ես կամ քոնը լիզե՞լ են"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Երբևէ սեքս-թոյ գնե՞լ ես։ Ի՞նչ",
+      "propuesta": "Երբևէ սեռական խաղալիք գնե՞լ ես։ Ինչպիսի՞ն"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Երբևէ քննությունից արտագրե՞լ ես",
+      "propuesta": "Երբևէ քննության ժամանակ արտագրե՞լ ես"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Երբևէ հանդիպե՞լ ես մեկի հետ, ում ինտերնետով ես ճանաչել",
+      "propuesta": "Երբևէ ժամադրության գնացե՞լ ես մեկի հետ, ում հետ ծանոթացել ես համացանցում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Երբևէ դավաճանե՞լ ես։ Ո՞ւմ հետ",
+      "propuesta": "Երբևէ դավաճանե՞լ ես զուգընկերոջդ։ Ո՞ւմ հետ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Զոմբիները հարձակվել են․ ո՞ր խաղացողն ունի բունկեր, ո՞վ է առաջինը մեռնում, իսկ ո՞վ է զոմբիի հետ սեքս անում",
+      "propuesta": "Զոմբիները հարձակվել են․ ո՞ր խաղացողն ունի ապաստարան, ո՞վ է առաջինը մեռնում, իսկ ո՞վ է զոմբիի հետ սեքս անում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Բրաուզերիդ պատմության մեջ ո՞րն է ամենաամոթալի բանը, որ կարող ենք գտնել",
+      "propuesta": "Համացանցային որոնումներիդ պատմության մեջ ո՞րն է ամենաամոթալի բանը, որ կարող ենք գտնել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Ի՞նչ կանեիր, եթե մորդ մահճակալի կողքի սեղանին վիբրատոր գտնեիր",
+      "propuesta": "Ի՞նչ կանեիր, եթե մորդ անկողնու կողքի պահարանում վիբրատոր գտնեիր"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Ի՞նչ կանեիր, եթե շանտաժ անեին՝ ամենամեծ գաղտնիքդ պատմելու սպառնալիքով, եթե մեկ տարվա աշխատավարձ չտաս",
+      "propuesta": "Ի՞նչ կանեիր, եթե շանտաժ անեին՝ սպառնալով պատմել ամենամեծ գաղտնիքդ, եթե 3,6 միլիոն դրամ չտաս"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Ի՞նչ կանեիր, եթե կես տարվա աշխատավարձ առաջարկեին 100 մարդու առաջ ստրիպտիզ անելու համար",
+      "propuesta": "Ի՞նչ կանեիր, եթե 1,8 միլիոն դրամ առաջարկեին 100 մարդու առաջ մերկապար պարելու համար"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Ի՞նչ ես մտածում եռյակների մասին",
+      "propuesta": "Ի՞նչ ես մտածում երեքով սեքսի մասին"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Այս խաղում ո՞ր հարցից ես վախենում",
+      "propuesta": "Այս խաղում ո՞ր հարցի հայտնվելուց ես ամենաշատը վախենում"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Ի՞նչ գերհզորություն կուզեիր ունենալ",
+      "propuesta": "Ի՞նչ գերբնական կարողություն կուզեիր ունենալ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Կթողնեի՞ր զուգընկերոջդ կյանք փոխող գումարի դիմաց",
+      "propuesta": "Կբաժանվեի՞ր զուգընկերոջիցդ 360 միլիոն դրամի դիմաց"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Եթե յուրաքանչյուր մարդու համար, ում հետ կապվել ես, 1 եվրո ստանայիր, հիմա ի՞նչ կարող էիր գնել",
+      "propuesta": "Եթե յուրաքանչյուր մարդու համար, ում հետ կրքոտ համբուրվել ես, 360 դրամ ստանայիր, հիմա ի՞նչ կարող էիր գնել"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Եթե Guinness-ի ռեկորդ ունենայիր, ինչի՞ համար կլիներ",
+      "propuesta": "Եթե Գինեսի համաշխարհային ռեկորդ ունենայիր, ինչի՞ համար կլիներ"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Մեկ շաբաթվա աշխատավարձի դիմաց ուտիճ կուտեի՞ր։ Իսկ իրականում որքա՞ն փողի դիմաց",
+      "propuesta": "110 հազար դրամի դիմաց ուտիճ կուտեի՞ր։ Իսկ որքա՞ն փողի դիմաց կանեիր դա"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Երկու տարվա աշխատավարձի դիմաց այս խաղացողի դեմքը մարմնիդ վրա կդաջեի՞ր՝ ----",
+      "propuesta": "18 միլիոն դրամի դիմաց այս խաղացողի դեմքը մարմնիդ վրա կդաջեի՞ր՝ ----"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Մեկ ամսվա աշխատավարձի դիմաց անծանոթի սերմնահեղուկը կուլ կտայի՞ր։ Իսկ որքա՞ն գումարի դիմաց",
+      "propuesta": "180 հազար դրամի դիմաց անծանոթի սերմնահեղուկը կուլ կտայի՞ր։ Իսկ որքա՞ն գումարի դիմաց"
+    },
+    {
+      "ruta": "non_ios/game_data_hy.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Քեֆի եք գնում․ ո՞վ է առաջինը քնում, ո՞ւմ է ալկոհոլային կոմա լինում, իսկ ո՞վ է քնում կազմակերպչի հետ",
+      "propuesta": "Քեֆի եք գնում․ ո՞վ է առաջինը քնում, ո՞վ է ալկոհոլից թունավորվում, իսկ ո՞վ է սեքս անում կազմակերպչի հետ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
