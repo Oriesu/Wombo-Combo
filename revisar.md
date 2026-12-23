@@ -89,14 +89,210 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Youn apre lòt, site manje ayisyen",
+      "propuesta": "Youn apre lòt, site manje popilè nan plizyè peyi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Youn apre lòt, site pwovèb ayisyen",
+      "propuesta": "Youn apre lòt, site eslogan piblisite"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Youn apre lòt, site bagay ou ka sèvi avè l nan kabann",
+      "propuesta": "Youn apre lòt, site bagay ou ka sèvi avèk yo nan kabann"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Youn apre lòt, site manje tipik ann Azi",
+      "propuesta": "Youn apre lòt, site manje tradisyonèl ann Azi"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Youn apre lòt, site lòt fason pou di 'bwè'. Mo lari yo konte",
+      "propuesta": "Youn apre lòt, site lòt fason pou di 'bwè'. Mo jagon yo konte"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Site 3 altènativ pou Viagra",
+      "propuesta": "Site 3 lòt bagay ki ka ranplase Viagra"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Site 3 zanmi ou ta ka gade porno avèk yo",
+      "propuesta": "Site 3 zanmi ou ta ka gade pònografi avèk yo"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Site 3 bagay ki pi fo pase yon tiraj telefòn gratis sou Instagram",
+      "propuesta": "Site 3 bagay ki pi fo pase yon konkou sou Instagram pou genyen yon telefòn gratis"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Site 3 bagay ou ta achte nan yon sex shop",
+      "propuesta": "Site 3 bagay ou ta achte nan yon boutik jwèt seksyèl"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Site 3 bagay ou te rayi lè w te timoun men ou renmen kounye a",
+      "propuesta": "Site 3 bagay ki te bay ou degoutans lè w te timoun, men ou renmen yo kounye a"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Site 3 bagay ki difisil pou antre depi premye eseye a",
+      "propuesta": "Site 3 bagay ki difisil pou mete anndan depi premye tantativ la"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Site 3 bagay ou ta fè nan pwòp fim porno pa w",
+      "propuesta": "Site 3 bagay ou ta fè nan pwòp fim pònografi pa w"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "Site 3 bagay ou ta di chat ou lè li bare w ap mastibe",
+      "propuesta": "Site 3 bagay ou ta di chat ou lè li kenbe w ap mastibe"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Site 3 bagay ou ta bay yon moun ou ap soti avè l",
+      "propuesta": "Site 3 bagay ou ta bay yon moun w ap frekante"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Site 3 bagay ou pa dwe di pandan yon sèks a twa",
+      "propuesta": "Site 3 bagay ou pa dwe di lè w ap fè sèks an twa"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Site 3 bagay ki ka rive nan chanm nwa yon klèb",
+      "propuesta": "Site 3 bagay ki ka rive nan yon chanm fènwa nan yon klèb"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Site 3 bagay ki ka rive pandan n ap jwe Ouija",
+      "propuesta": "Site 3 bagay ki ka rive lè w ap sèvi ak yon planch Ouija"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Site 3 bagay ki ka mal pase pandan yon livestream sou fantazi seksyèl",
+      "propuesta": "Site 3 bagay ki ka mal pase pandan yon emisyon an dirèk sou imajinasyon seksyèl"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Site 3 bagay ou ka fè pou konpanse yon mikwopenis",
+      "propuesta": "Site 3 bagay ou ka fè pou konpanse yon penis ki piti anpil"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "Site 3 bagay ou ka peze pou fè ji soti ladan yo",
+      "propuesta": "Site 3 bagay ou ka peze"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Site 3 bagay ki se fè wè sèlman",
+      "propuesta": "Site 3 bagay moun fè jis pou fè wè"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Site 3 bagay ki ta fè w poze tèt ou kesyon sou seksyalite w",
+      "propuesta": "Site 3 bagay ki ta fè w gen dout sou oryantasyon seksyèl ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Site 3 bagay ki fè po w leve",
+      "propuesta": "Site 3 bagay ki fè po w fè chèdepoul"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Site 3 fason pou rekonèt yon moun k ap jwe ak santiman moun",
+      "propuesta": "Site 3 fason pou rekonèt yon gason k ap kouri dèyè tout moun pou l sedui yo"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Site 3 bagay yon bamann ka di pandan l ap sèvi yon byè",
+      "propuesta": "Site 3 fraz yon moun ki renmen flète konn itilize pou sedui lòt moun"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Site 3 fraz ki ta fè w kontan menm jan ak lè w tande 'Se kay la k ap peye'",
+      "propuesta": "Site 3 fraz ki ta fè w kontan menm jan ak lè w tande 'Se sou kont restoran an'"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    100
   ]
 }
 <!-- AUDIT-END -->
