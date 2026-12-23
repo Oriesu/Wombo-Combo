@@ -154,7 +154,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          99
+          145
         ]
       ]
     },
@@ -1889,12 +1889,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 97,
       "original": "Okopona nini: ko cancel yo na public mpo na erreur to kozwa lisusu sexe oral ata mokolo moko te?",
       "propuesta": "Okopona nini: bato nyonso baboya yo na public na erreur to kozwa lisusu sexe oral ata mokolo moko te?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Okopona nini: kozala invisible to kokoka kopumbwa?",
+      "propuesta": "Okopona nini: kozala moto oyo amonanaka te to kokoka kopumbwa?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Okopona nini: kozala moto oyo bato nyonso bayina na mosala kasi azali kaka komata, to moto oyo bato nyonso balingaka kasi akendaka liboso te?",
+      "propuesta": "Okopona nini: kozala moto oyo bato nyonso bayina na mosala kasi azali kaka komata, to moto oyo bato nyonso balingaka kasi akendaka liboso te mokolo moko?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Okopona nini: kozala sans-abri ya esengo na mboka ya mosika to kozala Hitler mibu 2 liboso amiboma?",
+      "propuesta": "Okopona nini: kozala moto azangi ndako kasi azali na esengo na mboka ya démocratie to kozala Hitler mibu 2 liboso amiboma?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Okopona nini: kozala vierge bomoi mobimba to kozwa cancer?",
+      "propuesta": "Okopona nini: kozanga kosiba bomoi mobimba to kozwa cancer?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Okopona nini: kosuba kaka olali to, mbala nyonso olingi kosiba, kotondisa formulaire mpe kosala démarche ya ngonga 1 na bureau?",
+      "propuesta": "Okopona nini: kosuba kaka ntango olali to, mbala nyonso olingi kosiba, kotondisa formulaire mpe kosala démarche ya ngonga 1 epai ya notaire?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Okopona nini: kozwa ngonga 3 mpo osilisa to kosilisa na secondes 40?",
+      "propuesta": "Okopona nini: kozwa orgasme nsima ya ngonga 3 to kozwa yango na secondes 40?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Okopona nini: koyoka ntango nyonso lokola osengeli kosuba to lokola ozali kokweya na libanga ya monene?",
+      "propuesta": "Okopona nini: koyoka ntango nyonso lokola osengeli kosuba to lokola ozali kokweya na libulu ya mozindo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Kozala na mposa ya kosolola kaka na nzela ya masese oyo babimisi to kosala ete masolo na yo nyonso esuka na bizaleli malamu ya bozoba?",
+      "propuesta": "Okopona nini: kosolola kaka na masese oyo osali yo moko, to masolo na yo nyonso esuka na liteya ya bozoba?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Okopona nini: kokanga ba draps-housses 10 mokolo nyonso to kolia biscuits 10 ya kokauka na tongo sans komela?",
+      "propuesta": "Okopona nini: kogumba ba draps-housses 10 mokolo nyonso to kolia biscuits 10 ya kokauka na tongo kozanga komela eloko moko?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Il faut kolala na oreiller oyo ezalaka toujours chaud to douche na tête ya douche oyo efingaka yo tango ozali ko savon?",
+      "propuesta": "Okopona nini: kolala butu nyonso na oreiller ya moto to kosukola na pommeau de douche oyo efingaka yo ntango ozali kopakola savon?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Esengeli kolata elamba ya dinosaure na interview nionso ya mosala to kolakisa na libala nionso kolata lokola clown?",
+      "propuesta": "Okopona nini: kolata costume ya dinosaure na entretien ya mosala nyonso to kokende na fête nyonso ya libala olati lokola clown?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Okopona nini: abeille monene ezingaka yo lokola sanza ntango nyonso, to kobimisa bafungola ya ndako na anus ya mpunda mbala nyonso olingi kobima?",
+      "propuesta": "Okopona nini: nyoi monene ezinga yo lokola sanza ntango nyonso to kobimisa bafungola ya ndako na libulu ya masoko ya mpunda mbala nyonso olingi kobima?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Okopona nini: relation etondi na confiance kasi émotion te, to relation etondi na passion kasi confiance te?",
+      "propuesta": "Okopona nini: relation etondi na bondimi kasi na esengo te, to relation etondi na posa makasi kasi bondimi ezali te?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Okopona nini: kobika na mokili sans porno to mokili oyo mbala moko na mobu Purge esalemaka?",
+      "propuesta": "Okopona nini: kobika na mokili kozanga porno to mokili oyo mobeko epekisaka bato kosala mabe te mbala moko na mobu lokola na film The Purge?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Okopona nini: kosanza mbala nyonso olamuki to kozala na incontinence?",
+      "propuesta": "Okopona nini: kosanza mbala nyonso olamuki to kokoka kokanga masuba na yo te?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    100
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
