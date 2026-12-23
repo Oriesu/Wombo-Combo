@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          177
         ]
       ]
     },
@@ -2177,12 +2177,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 118,
       "original": "هەکە پارتنەرێ خوشک/برایێ تە ب تە رە فلرت بکە, چ دکی?",
       "propuesta": "هەکە هەڤژینێ خوشک ئان برایێ تە ب تە رە فلرت بکە، چ دکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "هەکە کەسەک ب ئەشکەرەکرنا سıڕا تە یا هەری مەزن تە شانتاژ بکە ئوو 10,000 دۆللار بخوازە, چ دکی?",
+      "propuesta": "هەکە کەسەک ب ئەشکەرەکرنا نهێنییا تە یا هەری مەزن تە شانتاژ بکە و 5,000 دۆللار بخوازە، چ دکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "هەکە ژ تە بخوازن ل بەر 100 کەسان سترپتەاسە بکی ژ بۆ 5,000 دۆللار, چ دکی?",
+      "propuesta": "هەکە ژ تە بخوازن ل بەر 100 کەسان سترینپتیز بکە ژ بۆ 2,500 دۆللار، چ دکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "هەکە پارتنەرێ تە بخوازە ناڤێ وی/وێ تاتتۆۆ بکی, چ دکی?",
+      "propuesta": "هەکە هەڤژینێ تە بخوازە ناڤێ وی ل خوە تاتۆ بکی، چ دکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "کیژان لیستکڤان دڤێ د زۆۆ دە وەرە گرتن?",
+      "propuesta": "کیژان لیستکڤان دڤێ ل باخچەیا هەیوانان وەرە گرتن؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "کیژان بەشێ لاشێ تە هەری زێدە تە سەکسی دکە?",
+      "propuesta": "کیژان بەشێ لاشێ تە حەزا سەکسێ هەری زێدە د تە دە دەرئێخە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "ل گۆری تە ---- کیژان تەرجیه دکە: هەر هەڤۆک ب فێشەکێ بقەدینە یان د هەر هەڤۆکێ دە ئەروکتاسیۆن بکە?",
+      "propuesta": "ل گۆری تە ---- کیژان تەرجیه دکە: هەر هەڤۆک ب فێشەکێ تەمام بکە یان د هەر هەڤۆکێ دە قەرپەکێ بکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "هەکە سوپەرپۆوەر-ئەک تە هەبوو, چ بوو?",
+      "propuesta": "هەکە هێزەکا خارقەلوادە تە هەبوو، چ بوو؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "ل گۆری تە ژ ناڤ لیستکڤانان کێ یا هەری مەزن, هەری بچووک ئوو هەری نەبەدەو هەیە?",
+      "propuesta": "ل گۆری تە ژ ناڤ لیستکڤانان کێ ئەندامێ نێرینە یێ هەری مەزن، هەری بچووک و هەری نەبەدەو هەیە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "تو ژ بۆ 1 ملیۆن دۆللار ژ پارتنەرێ خوە ڤەقەتی?",
+      "propuesta": "تو ژ بۆ 500,000 دۆللار ژ هەڤژینێ خوە ڤەقەتی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "هەکە دکاری بێ ئەنجام ژ پاترۆنێ خوە رە هەر تشتی ببێژی, چ دبێژی?",
+      "propuesta": "هەکە دکاری بێ ئەنجام ژ سەرۆکێ خوە یێ کار رە هەر تشتی ببێژی، چ دبێژی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "هەکە ئەخا تە پۆرنۆ بکە, تو تەماشە دکی?",
+      "propuesta": "هەکە هەڤژینێ تە یێ بەرێ پۆرنۆ بکە، تو تەماشە دکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "هەکە دکاری ب یەک ژ لیستکڤانان داتە بکی, ب کێ رە?",
+      "propuesta": "هەکە دکاری ب یەک ژ لیستکڤانان رە هەڤدیتنەکا عاشقانە بکی، ب کێ رە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "هەکە دڤێ نپپلە-ئێ یەک ژ لیستکڤانان لێلیسی, کێ هلبژێری?",
+      "propuesta": "هەکە دڤێ سەرێ پێسیرا یەک ژ لیستکڤانان لێلیسی، کێ هلبژێری؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "هەکە ژ بۆ هەر کەسێ کو تە پێ رە ماچ/هۆۆک ئوپ کریە 1 دۆللار تە هەبوو, نها چ دکاری بکری?",
+      "propuesta": "هەکە ژ بۆ هەر کەسێ تە پێ رە ماچ کریە 50 سەنتێن دۆللار تە هەبوونا، نها چ دکاری بکڕی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "تو ژ بۆ 300 دۆللار جۆجکرۆاجه-ئەک بخوی? ب چەند پەرەیی?",
+      "propuesta": "تو ژ بۆ 150 دۆللار سوسکەک بخوی؟ ب چەند پارە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "تە قەت ب وێنەیەک ئەخا خوە ماستورباسیۆن کریە?",
+      "propuesta": "تە قەت ب وێنەیا هەڤژینێ خوە یێ بەرێ ماستورباسیۆن کریە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "هەکە پارتنەرێ تە ئاکتۆر/ئاکتریسا پۆرنۆ بوویا, تو ئاجز دبوویی?",
+      "propuesta": "هەکە هەڤژینێ تە ئاکتۆر ئان ئاکتریسا پۆرنۆ بوویا، تو ئاجز دبوویی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "سەکسا ل جهێ گشتی تە سەکسی دکە?",
+      "propuesta": "سەکسا ل جهێ گشتی حەزا سەکسێ د تە دە دەرئێخە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "تو ژ بۆ 50,000 دۆللار روویێ ---- تاتتۆۆ بکی?",
+      "propuesta": "تو ژ بۆ 25,000 دۆللار روویێ ---- تاتۆ بکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "تو ب پارتنەرێ یەک ژ هەڤالێن خوە رە سەکس بکی?",
+      "propuesta": "تو ب هەڤژینێ یەک ژ هەڤالێن خوە رە سەکس بکی؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "سıڕەک تە هەیە کو کەس نزانبە?",
+      "propuesta": "نهێنیەک تە هەیە کو کەس نزانبە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "هوون دچن پارتیەکێ: کی یەکەم رادزێ, کی دبە جۆما ئالکۆلێ ئوو کی ب ئۆرگانیزاتۆرێ پارتیێ رە سەکس دکە?",
+      "propuesta": "هوون دچن پارتیەکێ: کی یەکەم دزێ، کی دکەڤە کۆمایا ئالکۆلێ و کی ب ئامادەکەرێ پارتیێ رە سەکس دکە؟"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
