@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -1257,12 +1257,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 82,
       "original": "Pernah seks dengan orang dengan gender yang sama?",
       "propuesta": "Pernah seks dengan orang yang berjenis kelamin sama denganmu?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Hal paling berani yang pernah kamu lakukan di party apa?",
+      "propuesta": "Hal paling berani yang pernah kamu lakukan di pesta apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Kalau ketemu ibumu di klub atau tempat party, apa yang kamu lakukan?",
+      "propuesta": "Kalau ketemu ibumu di klub malam, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Kalau sehari berubah jadi gender lain, apa yang kamu lakukan?",
+      "propuesta": "Kalau sehari berubah jadi lawan jenis, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Kalau pasangan saudaramu flirting sama kamu, apa yang kamu lakukan?",
+      "propuesta": "Kalau pasangan saudaramu merayu kamu, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Kalau seseorang mengancam membocorkan rahasia terbesarmu kecuali kamu bayar Rp200 juta, kamu bakal ngapain?",
+      "propuesta": "Kalau seseorang mengancam membocorkan rahasia terbesarmu kecuali kamu bayar Rp184 juta, kamu bakal ngapain?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Kalau baru sadar pernah tidur dengan sepupu jauh tanpa tahu hubungan kalian, apa yang kamu lakukan?",
+      "propuesta": "Kalau baru sadar pernah tidur dengan sepupu dua kali tanpa tahu hubungan kalian, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Kalau ditawari Rp100 juta untuk striptease di depan 100 orang, kamu mau? Kalau nggak, berapa?",
+      "propuesta": "Kalau ditawari Rp92 juta untuk menari sambil melepas pakaian di depan 100 orang, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Apa pendapatmu tentang threesome?",
+      "propuesta": "Apa pendapatmu tentang seks bertiga?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Kalau boleh punya satu superpower, kamu pilih apa?",
+      "propuesta": "Kalau boleh punya satu kekuatan super, kamu pilih apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Siapa yang paling pintar, paling hot, dan paling lucu di grup?",
+      "propuesta": "Siapa yang paling pintar, paling seksi, dan paling lucu di grup?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Kalau dikasih uang yang bisa mengubah hidupmu, kamu mau putus dengan pasangan?",
+      "propuesta": "Kalau dikasih Rp18,4 miliar, kamu mau putus dengan pasangan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Kalau harus kencan dengan satu pemain, pilih siapa?",
+      "propuesta": "Kalau punya kesempatan kencan dengan satu pemain, pilih siapa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Kalau anakmu boleh diberi nama apa saja di dunia, pilih nama apa?",
+      "propuesta": "Kalau harus menamai anakmu dengan nama sebuah tempat di dunia, pilih tempat apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Kalau setiap orang yang pernah kamu hook up menghasilkan uang seharga satu minuman, sekarang kamu bisa beli apa?",
+      "propuesta": "Kalau dapat Rp18.000 untuk setiap orang yang pernah bermesraan denganmu, sekarang kamu bisa beli apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Kalau dibayar Rp6 juta, kamu mau makan kecoa? Kalau nggak, berapa harga minimummu?",
+      "propuesta": "Kalau dibayar Rp5,5 juta, kamu mau makan kecoa? Kalau nggak, berapa harga minimummu?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Kalau dibayar Rp1 miliar, kamu mau menato wajah ---- di tubuhmu?",
+      "propuesta": "Kalau dibayar Rp920 juta, kamu mau menato wajah ---- di tubuhmu?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Mau seks dengan orang dengan gender yang sama?",
+      "propuesta": "Mau seks dengan orang yang berjenis kelamin sama denganmu?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Kalian pergi party bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa tidur dengan tuan rumah?",
+      "propuesta": "Kalian pergi ke pesta bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa berhubungan seks dengan tuan rumah?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
