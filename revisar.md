@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -490,11 +496,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 144,
       "original": "Kas oksendaksid pigem iga kord ärgates või oleksid pidamatu?",
       "propuesta": "Kas oksendaksid pigem iga kord ärgates või kannataksid pidamatuse all?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Mis on suurim arv kordi, mil oled ühe päeva jooksul masturbeerinud?",
+      "propuesta": "Mitu korda oled kõige rohkem ühe päeva jooksul masturbeerinud?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Mitu korda oled ühe päeva jooksul kõige rohkem masturbeerinud?",
+      "propuesta": "Mis on su ühe päeva masturbeerimisrekord?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Mis oleks su esimene küsimus, kui ärkaksid pärast 100 aastat külmutatuna?",
+      "propuesta": "Mis oleks su esimene küsimus, kui ärkaksid pärast sajandit külmutatuna?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Räägi enda kohta üks lugu, mis võib olla tõsi või väljamõeldis. Teised arvavad.",
+      "propuesta": "Räägi enda kohta üks lugu, mis võib olla tõsi või väljamõeldis. Teised peavad ära arvama, kas see on tõsi."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Kas oled kunagi seksiga seotud eseme ostnud? Millise?",
+      "propuesta": "Kas oled kunagi sekslelusid ostnud? Milliseid?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Kui vanalt said oma esimese suudluse?",
+      "propuesta": "Kui vana olid, kui esimest korda kedagi suudlesid?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Mida teeksid, kui lamaksid öösel voodis ja kuuleksid, et keegi murdis majja sisse?",
+      "propuesta": "Mida teeksid, kui lamaksid öösel voodis ja kuuleksid, et keegi varastab su kodus asju?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Kas läheksid pigem ise süütuna vangi või laseksid sõbral minna vangi millegi eest, mida sina tegid?",
+      "propuesta": "Kas läheksid pigem ise vangi millegi eest, mida sa ei teinud, või laseksid sõbral vangi minna millegi eest, mida sina tegid?"
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Kui läheksid 3 päevaks üksikule saarele, millise mängija kaasa võtaksid?",
+      "propuesta": "Kui jääksid kolmeks päevaks üksikule saarele lõksu, millise mängija kaasa võtaksid?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
