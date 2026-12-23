@@ -182,6 +182,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -18812,12 +18848,10347 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Fof njahi hawrondiral: hol mo ɗaana arano, hol mo heɓata alcohol poisoning, kadi hol mo ɗaana e organizer?",
       "propuesta": "Fof njahi fijirde: hol mo ɗaana arano, hol mo yarata alkool haa ɗum ñawna mo, kadi hol mo ɗaana e mo hebbini fijirde?"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- foti waɗde hickey to o yiɗi e maa walla an yaru 3",
+      "propuesta": "Acco ---- waɗ ma maande muusugol e feere ɓandu nde o suɓi. So ɗum waɗaaka, an yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- foti tuutude booliwal ndiyam dow maa",
+      "propuesta": "---- foti tuutude container ndiyam dow maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- suɓo nokku, ---- suɓo darnde. Jooɗo laawol gooto ton e darnde ndee, ɓornii kadi decorii no woɓɓe mbi'i, walla yaru 4",
+      "propuesta": "---- suɓo nokku, ---- suɓo laawol jooɗagol. Jooɗo ton e laawol ngol nder doggol fijirde gootol, ɓornii kadi feewniraa no woɓɓe mbi'i, walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- whisperan ma ƴamre e noppi. Jaab e daande mawnde ngam fof nana. Mo yiɗi anndude ƴamre nde yaru 5; nden whisper mo nde",
+      "propuesta": "---- haalan ma ƴamre seeɗa e noppi. Jaab e daande mawnde ngam fof nana. Mo yiɗi anndude ƴamre nde yaru 5; nden haal mo nde seeɗa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- e an ɗaaree ɓaawo-ɓaawo kadi fingee phone jokkondiral ɓalli. So fedde jaɓaay, on njaru 3 fof ɗiɗo",
+      "propuesta": "---- e an ɗaaree ɓaawo-ɓaawo kadi ñemmbon jokkondiral ɓalli e telefon. So fedde jaɓaay, on njaru 3 fof ɗiɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- e ---- fof ɓe hokku ma slap gooto. Waɗ ɓe njaru 1, 2, 3 no a yiɗi",
+      "propuesta": "----, ---- e ---- fof ɓe fiy ma laawol gootol e jungo. Waɗ ɓe njaru 1, 2 walla 3 no a yiɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- e an ngaɗat squats 5 e timing gootum tawa on njogi juuɗe. Kala nde on njippi, wi'ee 'oh, eey'",
+      "propuesta": "----, ---- e an njippee kadi ummoɗon laabi 5 e sahaa gooto tawa on njogi juuɗe. Kala nde on njippi, wi'ee 'oh, eey'"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----, ----, ----, ---- e ---- fof ɓe ɗaɓɓa huunde nyaameteende. An foti nyaamude walla yarude ko ɓe njilli nde waɗi",
+      "propuesta": "----, ----, ----, ---- e ---- fof ɓe ɗaɓɓa huunde nyaameteende. An foti nyaamude walla yarude ko ɓe njillondiri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Bottoms up: timmin yarirde maa e gootol",
+      "propuesta": "Yaru: timmin yarirde maa e gootol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Haal kuuje jowi gonɗe nder saaku jungo walla saaku ɓaawo mo woɓɓe cuɓi. Yaru 1 ngam juumre kala",
+      "propuesta": "Ƴeewto kuuje jowi gonɗe nder saak walla saak ɓaawo mo woɓɓe cuɓi. Yaru 1 ngam juumre kala"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Haal color kolte les fijooɗo kala. Yaru 1 ngam juumre kala; ɓe foti hollude ma ngam ƴeewtude",
+      "propuesta": "Ƴeewto no kolte les fijooɗo kala mbodi. Yaru 1 ngam juumre kala; ɓe foti hollude ma ngam ƴeewtude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Haal limre paɗe fijooɗo kala. Yaru 1 ngam juumre kala",
+      "propuesta": "Ƴeewto ɓamtaare paɗe fijooɗo kala. Yaru 1 ngam juumre kala"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Jog breath maa sekondi 30 walla yaru 2",
+      "propuesta": "Hoto foondu sekondi 30 walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Jippu e ɓernde maa kadi mawnin ---- nder laawol ndii fof walla yaru 4",
+      "propuesta": "Jippu e koppi maa kadi mawnin ---- nder doggol fijirde ngol fof walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Fiy dote neɗɗo mo fedde suɓi walla yaru 3",
+      "propuesta": "Fiy ɓalli caggal neɗɗo mo fedde suɓi walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Dance breakdance walla yaru 2",
+      "propuesta": "Dillinu ɓandu maa e gimol breakdance walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Dance e laawol ɓurɗo jalɗo mo a waawi miijude walla yaru 3",
+      "propuesta": "Dillinu ɓandu maa e laawol ɓurɗo jalɗo mo a waawi miijude walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Dance Macarena walla yaru 2",
+      "propuesta": "Dillinu ɓandu maa e Macarena walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Dance yimre Afrobeats e ----. So gooto salii, yaru 2",
+      "propuesta": "Dillinu ɓandu maa e tango e ----. Mo salii yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Dance yimre nde fedde suɓi",
+      "propuesta": "Dillinu ɓandu maa e yimre nde fedde suɓi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 22,
+      "original": "Yaru 1 e nose walla 5 e hunnduko",
+      "propuesta": "Yaru 1 e kine walla 5 e hunnduko"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Yaru 2 tawa a huutortaay juuɗe. So a juumii, yaru 4 torraare",
+      "propuesta": "Yaru 2 tawa a huutortaay juuɗe. So a juumii, yaru 4 ngam lepte"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Yaru 3 so a meeɗi reewude e yimɓe ɓurɓe 10",
+      "propuesta": "Yaru 3 so a meeɗi waɗude jokkondiral ɓalli e yimɓe ɓurɓe 10"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Yaru 3, ngam a komo",
+      "propuesta": "Yaru 3, neɗɗo mo alaa hakkille"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Yaru no kaasiiji mehe woni dow table nii",
+      "propuesta": "Yaru no kaasiiji mehe woni dow taabal nii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Yaru shot iwɗo e navel ---- walla yaru 3",
+      "propuesta": "Yaru kaas pamarel njaram iwɗam e lewru reedu ---- walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Yaru shot vinegar",
+      "propuesta": "Yaru kaas pamarel ndiyam vinegar"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Ɓuusu gooto e fedde sekondi 5",
+      "propuesta": "Muusu hunnduko gooto e fedde e sekondi 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Ɓuusaade mo fedde suɓi walla yaru 4",
+      "propuesta": "Muusu mo fedde suɓi walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Ɓuusaade fijooɗo jokkondiral ɓalli gooto e maa walla yaru 3",
+      "propuesta": "Muusu hunnduko fijooɗo jinsi gooto e maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Ɓuusaade ɓaawo ---- tawa a waɗa shape mo a yiɗi. So a salii walla o anndaa ko ɗum woni, yaru 3",
+      "propuesta": "Muusu ɓaawo ---- tawa a nata e hunnduko maa natal mo a yiɗi. So a salii walla o anndaa ko ɗum woni, yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Each player chooses an ingredient that your next drink should contain.",
+      "propuesta": "Fijooɗo kala suɓa huunde goote nde naatata e yarirde maa garoore"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Fijooɓe woɓɓe fof ɓe fiy ma feere ɓandu nde ɓe cuɓi, walla an yaru 1 ngam fijooɗo kala",
+      "propuesta": "Fijooɓe woɓɓe fof ɓe fiy ma laawol gootol e jungo e feere ɓandu nde ɓe cuɓi, walla an yaru 1 ngam fijooɗo goɗɗo kala"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Waylu foto WhatsApp maa nde yimɓe nji'ata jemma fof e foto nde woɓɓe cuɓi walla yaru 4",
+      "propuesta": "Waylu foto maa e WhatsApp jemma fof e foto nde woɓɓe cuɓi walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Yimbu taƴre nde yimbetee laabi ɗuuɗɗi nder yimre. So woɓɓe anndaa nde, yaru 3",
+      "propuesta": "Yimbu taƴre yimre nde yiltotoo sahaa kala. So woɓɓe anndaa nde, yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "Muus honnduko maa e laawol ɗo faale na ɓeyda",
+      "propuesta": "Muus honnduko maa e laawol ɓeydowol yiɗde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Uddu gite kadi acco goɗɗo ɓuusaade ma. Ƴeewto moy woni walla yaru 3",
+      "propuesta": "Uddu gite kadi acco goɗɗo muusu hunnduko maa. Ƴeewto moy woni walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Comment 'Uff, qué HOT' e foto arano yi'eteego nde a udditi Instagram",
+      "propuesta": "Winndu 'Woy, aɗa wela sanne!' e foto arano yi'eteengo nde a udditi Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Joker! Hokku gollal caɗngal mo a yiɗi to gooto e fedde",
+      "propuesta": "Joker! Hokku golle ɗe a yiɗi to gooto e fedde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Ƴeew no ice cubes jelu mbaawi naatde nder hunnduko maa walla yaru 3",
+      "propuesta": "Ƴeew no ɓoggon kankamɓe ndiyam jelu mbaawi naatde nder hunnduko maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Tawa gite maa uddi, mem dote fijooɗo mo woɓɓe cuɓi kadi ƴeewto moy woni walla yaru 3",
+      "propuesta": "Tawa gite maa uddi, mem ɓalli caggal fijooɗo mo woɓɓe cuɓi kadi ƴeewto moy woni walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Jaab story nde fedde suɓi e alaa miijo aranol walla yaru 3",
+      "propuesta": "Jaab kabaaru ɓennotooɗo gooto e jokkondiral renndo e intarneet e ko fedde suɓi walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Kala nde debbo yiɗi yahde taarodde, roond mo e ɓaawo maa haa ton kadi wartu e mum, walla yaru 3",
+      "propuesta": "Kala nde debbo yiɗi yahde taarodde, roond mo e ɓaawo maa haa ton kadi wartu e mum walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Fillu fija-jala ɓurɗo offense mo a anndi walla yaru 2",
+      "propuesta": "Fillu haala fijirde ɓurɗo hoyre mo a anndi walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Fillu ko ɓuri bonude e jokkondiral ɓalli maa walla yaru 5",
+      "propuesta": "Fillu jokkondiral ɓalli maa ɓurɗo bonude walla yaru 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Fillu gunndoo fijooɗo goɗɗo walla yaru 3",
+      "propuesta": "Fillu sirru fijooɗo goɗɗo walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Fillu gooto e wet dreams maa",
+      "propuesta": "Fillu gooto e koyɗol maa jokkondiral ɓalli haa ndiyam yalta e ma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Hokku higiraaɓe maa masterclass no clitoris yiyortee",
+      "propuesta": "Hollu higiraaɓe maa e laawol feewɗo no clitoris yiyortee"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "Yahu gootol sara table e koyngal gootal. So a juumii, yaru 3",
+      "propuesta": "Yahu laawol gootol sara taabal e koyngal gootal. So a juumii, yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Hug fijooɗo kala walla yaru 2",
+      "propuesta": "Himmbu fijooɗo kala walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Ɓuusaade fijooɗo kala to o wi'i. Ngam neɗɗo kala mo a salii, itt conci gooti",
+      "propuesta": "Muusu fijooɗo kala to o wi'i. Ngam neɗɗo kala mo a salii, ittu conci gooti"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Hokku massage sekondi 15 to fijooɗo arano ittuɗo dolokke. So hay gooto waɗaay, itt dolokke maa",
+      "propuesta": "Hokku massage sekondi 15 to fijooɗo arano ittuɗo dolokke. So hay gooto waɗaay, ittu dolokke maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Ɓuusaade seɗɗa yimɓe fof jokkondiral ɓalli gooto e maa walla yaru 3",
+      "propuesta": "Muusu hunnduko yimɓe fof jinsi gooto e maa seeɗa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Ɓuusaade seɗɗa yimɓe fof jinsi goɗɗo walla yaru 3",
+      "propuesta": "Muusu hunnduko yimɓe fof jinsi goɗɗo seeɗa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Hokku likes 5 to neɗɗo arano mo yimɓe fof anndaa yi'eteego e Instagram walla yaru 3",
+      "propuesta": "Jaɓ fotooji 5 to neɗɗo arano mo wonaa anndaaɗo yi'eteego e Instagram walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 72,
+      "original": "Ɓuusaade neɗɗo ɓurɗo pamɗude duuɓi walla yaru 3",
+      "propuesta": "Muusu hunnduko neɗɗo ɓurɗo pamɗude duuɓi walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Hokku ɓuusaade seɗɗa to fijooɗo ɓurɗo mawɗude duuɓi",
+      "propuesta": "Muusu hunnduko fijooɗo ɓurɗo mawɗude duuɓi seeɗa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Daro, naatnu jungo maa les knee kadi etu memde nose maa. So a waawaa jogude sekondi 6, hoto yarude laabi tati",
+      "propuesta": "Daro, naatnu jungo maa les hinere kadi etu memde kine maa. So a waawaa jogude sekondi 6, hoto yarude doggi fijirde tati"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Spell 'kayak' e ɓaawo. So a juumii, yaru kaas mawɗo ndiyam; so a feewi, yaru 3",
+      "propuesta": "Lim alkule 'ana' e ɓaawo. So a juumii, yaru kaas mawɗo ndiyam; so a feewi, yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Haal yiɗde maa nder WhatsApp chat maa arano, wonaa ɓesngu/fedde, walla yaru 4",
+      "propuesta": "Haal yiɗde maa to neɗɗo arano e yeewtere WhatsApp maa, hoto ɓeyngu walla fedde, walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Acco ---- post story e Instagram maa; hoto momtu haa fijirde timma",
+      "propuesta": "Acco ---- winndu kabaaru ɓennotooɗo e Instagram maa; hoto momtu ɗum haa fijirde timma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Acco ---- jog dote maa sekondi 7. So gooto salii, yaru 3",
+      "propuesta": "Acco ---- jog ɓalli caggal maa sekondi 7. Mo salii yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Acco fedde pinch kadi tickle ma sekondi 20 walla sekondi 30. Walaa dogdu",
+      "propuesta": "Acco fedde ñoƴƴa kadi horla ma e sekondi 20 walla 30. Walaa dogdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Acco goɗɗo winndu helmere e tiinde maa e lipstick; acco nde haa fijirde timma walla yaru 4",
+      "propuesta": "Acco goɗɗo winndu helmere e tiinde maa e ndiyam boɗeeɗam feewnirɗam hunnduko; acco nde haa fijirde timma walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Acco goɗɗo bonn egg dow hoore maa walla yaru 3",
+      "propuesta": "Acco goɗɗo bonn ɓoccoonde dow hoore maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Acco fijooɗo goɗɗo pintal yeeso ma no o yiɗi",
+      "propuesta": "Acco fijooɗo goɗɗo feewnina yeeso maa no o yiɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "Hokku telefon maa to ---- sekondi 30, acco o waɗ ko o yiɗi walla yaru 4",
+      "propuesta": "Hokku telefon maa to ---- e sekondi 30, acco o waɗ ko o yiɗi walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Acco woɓɓe mem ma tawa aɗa maow bana pusel walla yaru 3",
+      "propuesta": "Acco woɓɓe mem ma tawa aɗa miya kadi waɗa daande seeɗa bana pusel walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Spell innde maa e ɓaawo. So a juumii, yaru",
+      "propuesta": "Lim alkule innde maa e ɓaawo. So a juumii, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Ƴamu ---- wullude 'BEEEEREEEEE!' haa o waawi. Arano dartude yaru 3",
+      "propuesta": "Ɗaɓɓu ---- wullude 'BIIIIIR!' haa o waawi. Arano dartude yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Ƴamu fijooɗo mo a yiɗi jedondirde e kaaƴe, kaayit e kaasi. Mo fawi yaru 3",
+      "propuesta": "Ɗaɓɓu mo a yiɗi fijirde hayre-kaayit-cikkirgal. Mo fawi yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Ƴamu fijooɗo mo a yiɗi jedondirde e fijajalaaji bonɗi. Arano jalude yaru 3",
+      "propuesta": "Ɗaɓɓu mo a yiɗi haɓre haalaaji fijirde bonɗi. Arano jalude yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Gollal caɗngal fijooɗo kala. Arano jalude timmin yarirde mum e gootol",
+      "propuesta": "Ɗaɓɓu fijooɗo kala. Arano jalude timmin yarirde mum e gootol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Gollal caɗngal mo a yiɗi staring contest. Arano blinkude yaru 3",
+      "propuesta": "Ɗaɓɓu mo a yiɗi fijirde ndaarondiral. Arano uddude gite seeɗa yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Haal tongue-twister e laawol feewɗo walla yaru 3",
+      "propuesta": "Haal haala ɗe ɗemngal waawaa wiyde law tawa a juumaani walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Haal leydi gooto ngam harfeere kala e doggol harfeeji. Yaru 1 ngam harfeere kala nde a heɓaay",
+      "propuesta": "Haal leydi gooto ngam alkul kala. Yaru 1 ngam alkul kala ngul a heɓaay"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Natto fijooɗo mo a yiɗi! So hay gooto anndaa moy, a yaru; so ɓe anndi, fijooɗo nattaaɗo yaru",
+      "propuesta": "Natto fijooɗo mo a yiɗi! So hay gooto anndaa moy, an yaru; so ɓe anndi, fijooɗo mo a natto oo yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Haal hoore saare Kirgistan walla yaru 2. A heɓii bonannde!",
+      "propuesta": "Haal laamorde Kyrgyzstan walla yaru 2. Ko ɗum lepte maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Nder laabi ɗiɗi, an e fijooɗo gonɗo yeeso maa ngaɗat gollal caɗngal goɗngal kala",
+      "propuesta": "Nder doggi fijirde ɗiɗi, an e fijooɗo gonɗo yeeso maa on foti ngaɗa golleeji mon ɗiɗi fof"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "Nder sekondi 20, woɓɓe mbaawi ferde ma kuuje kadi fiyude ma. A waawi dogde, amma hoto defend walla suuɗaade",
+      "propuesta": "Nder sekondi 20, woɓɓe mbaawi ferde ma kuuje kadi fiyude ma. A waawi dogde, amma hoto haɓa e maɓɓe walla suuɗaade"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "Nder sekondi 20, waɗ exercise e nokku maa tawa aɗa yimba kadi fedde ferata ma kuuje, walla yaru 5",
+      "propuesta": "Nder sekondi 20, waɗ golle ɓandu e nokku maa tawa aɗa yimba kadi fedde ferata ma kuuje, walla yaru 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Nder laabi ɗiɗi garooɗi, yahu e slow motion walla yaru 3",
+      "propuesta": "Nder doggi fijirde ɗiɗi garooɗi, waɗ huunde kala seeɗa-seeɗa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Nder laawol gooto ---- e an on foti jooɗaade tawa on hugi walla on njaru 3 fof ɗiɗo",
+      "propuesta": "Nder doggol fijirde gootol ---- e an on foti himmbondirde, walla on njaru 3 fof ɗiɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Nder laawol gooto, acc jungo gooto dow shoulder fijooɗo ñaamo maa e koyngal gootal dow fijooɗo nano maa. So a itti ɗum, yaru 4",
+      "propuesta": "Nder doggol fijirde gootol, acc jungo gooto dow dongal fijooɗo ñaamo maa e koyngal gootal dow fijooɗo nano maa. So a waɗaay ɗum walla a itti hay gooto, yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Nder laawol gooto an woni commentator fijirde ndee. Fillu fof ko waɗata walla yaru 2",
+      "propuesta": "Nder doggol fijirde gootol an woni kabarunoowo. Fillu fof ko waɗata walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Nder laawol gooto an woni T-Rex. Hoto sendu elbows maa e ɓandu walla yaru 3",
+      "propuesta": "Nder doggol fijirde gootol an woni T-Rex. Hoto sendu doggi juuɗe maa e ɓandu walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Nder laawol gooto haal e daande maa ɓurnde ɗo faale na ɓeyda",
+      "propuesta": "Nder doggol fijirde gootol haal e daande maa ɓurnde ɓeydude yiɗde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Nder laawol gooto ɓam jungo kala nde a yiɗi haalude kadi habbo permission walla yaru 3",
+      "propuesta": "Nder doggol fijirde gootol ɓam jungo kala nde a yiɗi haalude kadi habbo yamiroore walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Nder laawol gooto whisper innde fijooɗo nano maa e laawol ɗo faale na ɓeyda kala nde o yari",
+      "propuesta": "Nder doggol fijirde gootol haal innde fijooɗo nano maa e daande belnde seeɗa kala nde o yari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Nder laawol gooto timmin haalaaji maa fof e 'haa gooto e nokku woɗɗo duu anndi ɗum'. Yaru 1 kala nde a yejjitii",
+      "propuesta": "Nder doggol fijirde gootol timmin haalaaji maa fof e 'haa yimɓe e Mars anndi ɗum'. Yaru 1 kala nde a yejjitii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Nder laawol gooto, kala nde a yari timmin e moan. So a yejjitii, yaru kadi",
+      "propuesta": "Nder doggol fijirde gootol, kala nde a yari timmin e taƴre daande weltaare. So a yejjitii, yaru kadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Nder laawol gooto, kala nde a yari wi'u: 'Mi yiɗi jokkondiral ɓalli'",
+      "propuesta": "Nder doggol fijirde gootol, kala nde a yari wi'u: 'Mi yiɗi jokkondiral ɓalli'"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Nder laawol gooto, kala nde a foti yarude, fijooɗo gonɗo e ñaamo maa foti hokkude ma yarirde nde",
+      "propuesta": "Nder doggol fijirde gootol, kala nde a foti yarude, fijooɗo gonɗo e ñaamo maa foti hokkude ma yarirde nde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Nder laawol gooto, kala nde goɗɗo wi'i ma tuutu, tuutu nder booliwal gootol",
+      "propuesta": "Nder doggol fijirde gootol, kala nde goɗɗo wi'i ma tuutu, tuutu nder loowdi gootundi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "Fedde suɓan mo a kissata walla yaru 3",
+      "propuesta": "Fedde suɓan mo a muusata hunnduko mum walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Fedde suɓan mo a neldata suuɗiiɗo neldaande 'En hawra?' walla yaru 3",
+      "propuesta": "Fedde suɓan mo a neldata ɓatakuru suuɗiiru 'En hawra?' walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Fedde suɓan mo a ñemmbata e jokkondiral ɓalli darnde e mum walla yaru 3",
+      "propuesta": "Fedde suɓan neɗɗo e laawol jokkondiral ɓalli mo on ñemmbata walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Fedde postan foto nde ɓe yiɗi e stories maa. So a salii walla a momtii, hebbin kaas maa kadi timmin ɗum",
+      "propuesta": "Fedde winndan foto nde ɓe yiɗi e kabaruuji maa ɓennotooɗi. So a salii walla a momtii, hebbin kaas maa kadi timmin ɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Fedde hebbinan ma surprise shot. Haɓɓu gite kadi ƴeewto ko ɗum woni walla timmin yarirde maa",
+      "propuesta": "Fedde hebbinan ma kaas pamarel njaram ɗam a anndaa. Haɓɓu gite kadi ƴeewto ko ɗum woni walla timmin yarirde maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Fijooɗo ñaamo maa suɓo limoore, nano maa suɓo harfeere. Yahu doggol inɗe yimɓe nder telefon maa, yiy harfeere nde, jippu no limoore o wi'i, kadi neldu: 'Miɗo gooto e saare. A arata?'",
+      "propuesta": "Fijooɗo ñaamo maa suɓo limgal, nano maa suɓo alkul. Uddit inɗe yimɓe e telefon maa, yiy alkul ngul, jippu no limgal ngal wi'i kadi neldu: 'Miɗo gooto e saare. A arata?'"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Woɓɓe suɓo video. So a waawi ndaarde tawa a jalaay, fof njaru; so a jalii, an yaru",
+      "propuesta": "Woɓɓe suɓo widewo. So a waawi ndaarde ɗum fof tawa a jalaay, woɓɓe fof njaru; so a jalii, an yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Woɓɓe suɓo hakkunde 2 e #### kuuje ɗi mbaawi joɓɓeede. Mah tower huutoraade hunnduko tan. So a juumii, yaru",
+      "propuesta": "Woɓɓe suɓo hakkunde 2 e #### kuuje ɗe mbaawi waɗeede dow woɗɗe. Mah maayre huutoraade hunnduko tan. So a juumii, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Woɓɓe hokkan ma innde nde waɗata faale jokkondiral ɓalli. Gila jooni ɓe foti noddude ma noon",
+      "propuesta": "Woɓɓe hokkan ma innde fijirde nde ɓeydata yiɗde. Gila jooni ɓe foti noddude ma noon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Suɓo yimɓe ɗiɗo ngam three-way ɓuusaade",
+      "propuesta": "Suɓo yimɓe ɗiɗo ngam muusondirde hunnduko on tato"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Suɓo yimɓe ɗiɗo ɓe foti ɓuusaade. Mo salii yaru",
+      "propuesta": "Suɓo yimɓe ɗiɗo ɓe foti muusondirde hunnduko. Mo salii yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "Suɓo fijooɗo gooto mo yarata walla waɗata gollal caɗngal maa ngam maa nder laabi ɗiɗi",
+      "propuesta": "Suɓo fijooɗo gooto mo yarata walla waɗata golleeji maa ngam maa nder doggi fijirde ɗiɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "Hollu fotooji tati sakkitiiɗi e doggol fotooji maa walla yaru 3",
+      "propuesta": "Hollu fotooji tati sakkitiiɗi e telefon maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Hollu kolte les maa",
+      "propuesta": "Hollu comci lesɗi maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Neldu 'Ina gasa mi waɗa reewude e yimɓe tato jemma hannde' kadi 'Oops, mi juumii neɗɗo' to mo ---- suɓi, walla yaru 3",
+      "propuesta": "Neldu 'Ina gasa mi waɗa jokkondiral ɓalli e yimɓe tato jemma hannde' kadi 'Woy, mi juumii neɗɗo' to mo ---- suɓi, walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Neldu neldaande proposingo jokkondiral ɓalli to neɗɗo tataɓo e chats maa sakkitiiɗi walla yaru 3",
+      "propuesta": "Neldu ɓatakuru ƴaɓɓoore jokkondiral ɓalli to neɗɗo tataɓo e yeewte WhatsApp maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Neldu ɗaɓɓitorde jokkitde to konti Instagram suuɗiiɗo mo woɓɓe cuɓi. So o jaɓii tawo fijirde timma, sendu yarre 3",
+      "propuesta": "Neldu ƴaɓɓore rewde konte Instagram suuɗiinde nde woɓɓe cuɓi. So o jaɓii tawo fijirde timma, sendu yarre 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Neldu selfie to ex maa walla yaru 3",
+      "propuesta": "Neldu foto hoore maa to jiɗaaɗo maa ɓennuɗo walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Burp innde maa walla yaru 2",
+      "propuesta": "Cortu innde maa walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Suɓo huunde kadi huutoro ɗum ngam sensual dance walla yaru 3",
+      "propuesta": "Suɓo huunde kadi huutoro nde ngam dillinde ɓandu e laawol ɓeydowol yiɗde walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Suɓo gooto e fedde kadi ñemmbon wedding mon walla yaru 3",
+      "propuesta": "Suɓo gooto e fedde kadi ñemmbon dewgal mon walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "Winndu 'on laatoto grandparents' e ɓesngu fedde",
+      "propuesta": "Winndu 'on laatoto maamiraaɓe' e fedde yeewtere ɓeyngu maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Winndu ex maa kadi wi'u mo ko a missed mo walla yaru 3",
+      "propuesta": "Winndu jiɗaaɗo maa ɓennuɗo kadi wi'u mo ko a naamnii mo walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Winndu ex maa: 'Mi woodi chlamydia' walla yaru 3",
+      "propuesta": "Winndu jiɗaaɗo maa ɓennuɗo: 'Mi woodi chlamydia' walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Excite fijooɗo ñaamo maa nder sekondi 10",
+      "propuesta": "Ɓeydu yiɗde jokkondiral ɓalli fijooɗo ñaamo maa nder sekondi 10"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Fillu e jokkondiral ɓalli anecdote nde meeɗi heɓde ma walla yaru 3",
+      "propuesta": "Fillu fillayee jokkondiral ɓalli goonga mo heɓi ma walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Fing weltaare ɓurnde walla yaru 3",
+      "propuesta": "Ñemmbu weltaare sakkitiinde jokkondiral ɓalli walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Yiltu hoore maa sekondi 10 kadi serve yarirde tawa hay huunde spill-aay. So a waawi, woɓɓe njaru; so a juumii, an yaru",
+      "propuesta": "Yiltu hoore maa sekondi 10 kadi hebbin kaas njaram tawa hay seɗɗa yulbaay. So a waawi, woɓɓe fof njaru; so a juumii, an yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Yiltu bottle walla huunde nannduɗo kadi ɓuusaade neɗɗo mo ɗum holla walla yaru 3",
+      "propuesta": "Yiltu butel walla huunde nanndunde kadi muusu hunnduko neɗɗo mo ɗum holla walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Yiltu bottle walla huunde nannduɗo. Yaru no neɗɗo mo ɗum holla wi'i nii",
+      "propuesta": "Yiltu butel walla huunde nanndunde. Yaru no neɗɗo mo ɗum holla wi'i nii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Wullu 'GRANADA!' sahaa kala tawo laawol maa warta. Sakkitiiɗo suddude hoore mum yaru",
+      "propuesta": "Wullu 'BOMBA!' sahaa kala tawo laawol maa warta. Sakkitiiɗo suddude hoore mum yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Haal tawa aɗa yimba nder laawol 1 walla yaru 3",
+      "propuesta": "Haal tawa aɗa yimba nder doggol fijirde gootol walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Haal e accent foreign nder laawol gooto. So a salii walla a yejjitii, yaru",
+      "propuesta": "Haal e daande leydi woɗndi nder doggol fijirde gootol. So a salii walla a yejjitii, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 153,
+      "original": "Haal e daande GPS nder laawol gooto. So a yejjitii, yaru 3",
+      "propuesta": "Haal e daande kuutorgal hollirgal laawol GPS nder doggol fijirde gootol. So a yejjitii, yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Waɗ #### burpees walla yaru feccere limoore oon, ɓeydu so limre nde timmaaki",
+      "propuesta": "Waɗ #### burpees (jippu dow leydi, waɗ golle juuɗe kadi diwu) walla yaru feccere limgal ngal, ɓeydu haa limgal timmungal garowal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Waɗ push-ups 5 walla yaru 3",
+      "propuesta": "Jippu ummo e juuɗe maa laabi 5 walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Waɗ push-ups 5 tawa fijooɗo goɗɗo ɗaanii les maa. Ɓuusaade mo kala nde a jippi",
+      "propuesta": "Jippu ummo e juuɗe maa laabi 5 tawa fijooɗo goɗɗo ɗaanii les maa. Muusu hunnduko mum kala nde a jippi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Dance robot walla yaru 3",
+      "propuesta": "Dillinu ɓandu maa bana robot walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Waɗ gollal caɗngal mo woɓɓe hokki ma walla yaru 3",
+      "propuesta": "Waɗ golle ɗe woɓɓe hokki ma walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Mime laabi tati yaggude dote maa tawa a huutortaay juuɗe",
+      "propuesta": "Ñemmbu laabi tati yaggude ɓalli caggal maa tawa a huutortaay juuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "Fij kaaƴe, kaayit e kaasi e fijooɗo nano maa. Mo fawi yaru",
+      "propuesta": "Fij hayre-kaayit-cikkirgal e fijooɗo nano maa. Mo fawi yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Waɗ twerk!",
+      "propuesta": "Dillinu ɓalli caggal maa e gimol, twerk!"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Waɗ arm-wrestling e ----. Mo fawi yaru 3",
+      "propuesta": "Haɓondir juuɗe e ----. Mo fawi yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "Waɗ rap e kelme jowi ɗe woɓɓe cuɓi. Ɓe suɓan ko a kisii walla a yaru",
+      "propuesta": "Yimbu rap e kelme jowi ɗe woɓɓe cuɓi. Ɓe suɓan ko a kisii walla a yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Waɗ jedondiral rap tawa aɗa sosude haalaaji e sahaa ɗoo e ----",
+      "propuesta": "Waɗ haɓre rap e ---- tawa on hebbinaani gime tawo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Fing waɗde weltaare e hoore mum huunde arano mo a tawi sekondi 10",
+      "propuesta": "Ñemmbu ko aɗa waɗana huunde nde a tawi arande weltaare e hoore mum sekondi 10"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Waɗ squat tawa huunde woni dow hoore maa. So ngel yani, yaru 2",
+      "propuesta": "Jippu kadi ummo laawol gootol tawa a jogii huunde dow hoore maa. So nde yani, yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Natto selfie e yarirde maa kadi neldu yumma maa walla yaru 3",
+      "propuesta": "Natto foto hoore maa e yarirde maa kadi neldu ɗum yumma maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Natto foto tawa chin maa ɓeydi kadi neldu crush maa walla yaru 3",
+      "propuesta": "Natto foto maa tawa leydi hunnduko maa ɓeydi kadi neldu ɗum neɗɗo mo a yiɗi walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Henndu breath yimɓe fof kadi haal mo henndu mum ɓuri bonude walla yaru 3",
+      "propuesta": "Henndu henndu hunnduko yimɓe fof kadi haal mo henndu mum ɓuri bonude walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Henndu armpits fijooɗo mo fedde suɓi",
+      "propuesta": "Henndu les juuɗe fijooɗo mo fedde suɓi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Ñemmbu rawaandu kadi add huunde mo ɓe feri e hunnduko maa walla yaru 3",
+      "propuesta": "Ñemmbu rawaandu kadi add huunde nde ɓe feri e hunnduko maa tan walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Ñemmbu sound yimre tawa a fiyata dote maa haa goɗɗo anndi nde walla yaru 3",
+      "propuesta": "Ñemmbu daande yimre tawa a fiyata ɓalli caggal maa haa goɗɗo anndi nde walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Ñemmbu weltaare ɓurnde e German",
+      "propuesta": "Ñemmbu weltaare sakkitiinde jokkondiral ɓalli e ɗemngal Almaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Ñemmbu scene filmu. So hay gooto anndaa, yaru",
+      "propuesta": "Ñemmbu taƴre filmu. So hay gooto anndaa, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Ñemmbu filmu mo yimɓe fof anndi. Arano anndude ɗum sendu 3",
+      "propuesta": "Ñemmbu filmu anndaaɗo. Arano anndude ɗum sendu 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Improvisu rap sekondi 10",
+      "propuesta": "Taf rap e sekondi 10"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Waylu dolokke maa e neɗɗo opposite gender walla yaru 3",
+      "propuesta": "Waylu comci dow maa e neɗɗo jinsi goɗɗo walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Ñemmbu e jokkondiral ɓalli darnde maa ɓurɗo welde e ---- walla yaru 3",
+      "propuesta": "Ñemmbu laawol jokkondiral ɓalli maa ɓurɗo welde e ---- walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "Sos fillayee 'Little Red Riding Hood' tawa ena hollita faale jokkondiral ɓalli. Fijooɓe suɓan ko a yarata",
+      "propuesta": "Taf fillayee 'Suka debbo jogiiɗo manto boɗeero' e laawol jokkondiral yiɗde. Fijooɓe suɓan ko a kisii walla a yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "Inventu fillayee dow fijooɗo ñaamo maa walla yaru 3",
+      "propuesta": "Taf fillayee dow fijooɗo ñaamo maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Noddu higiraaɗo hawrondiral. So o araay, yaru 3",
+      "propuesta": "Noddu higiraaɗo to fijirde. So o araay, yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Ɗemu elbow ----",
+      "propuesta": "Ɗemu doggal jungo ----"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Ɗemu beard neɗɗo ɓurɗo gaasa walla yaru 3",
+      "propuesta": "Ɗemu gaasa daade neɗɗo ɓurɗo gaasa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Feri coin laabi tati. Ittu conci gooti kala nde head yaltati",
+      "propuesta": "Feri ceede laabi tati. Ittu conci gooti kala nde yeeso ɗe yaltati"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Feri coin. Head: itt conci gooti. Tail: itt conci gooti e fijooɗo mo a yiɗi",
+      "propuesta": "Feri ceede. Yeeso: ittu conci gooti e maa. Ɓaawo: ittu conci gooti e fijooɗo mo a yiɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Feri ceede lecci. So ɗoore maɓɓe feññii, yaru 4. So yeeso feññii, yaru 5. A heɓii bonannde!",
+      "propuesta": "Feri ceede. Ɓaawo: yaru 4. Yeeso: yaru 5. Ko ɗum lepte maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Janngu e daande mawnde messages fof ɗi a heɓi nder laabi tati walla yaru 3",
+      "propuesta": "Janngu e daande mawnde ɓatakuuje fof ɗe a heɓi nder doggi fijirde tati walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Ummo kadi ñemmbu Cupido ferde arrows to fijooɓe ɗiɗo ɓe a suɓi. Ɓe foti ɓuusaade walla njaru 3",
+      "propuesta": "Ummo kadi ñemmbu malayka yiɗde ferde piile to fijooɓe ɗiɗo ɓe a suɓi. Ɓe foti muusondirde hunnduko walla kala yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Noddu neɗɗo mo a anndaa kadi ñemmbu mawɗo heɓa weltaare ɓurnde walla yaru 5",
+      "propuesta": "Noddu neɗɗo gooto tawa a suɓaaki mo tawo kadi ñemmbu mawɗo heɓa weltaare sakkitiinde jokkondiral ɓalli walla yaru 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Noddu neɗɗo mo a callii sakkitiiɗo walla yaru 3",
+      "propuesta": "Noddu neɗɗo mo a noddi sakkitiiɗo walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Noddu ɓesngu jeyaaɗo kadi hollu ko a pregnant walla a waɗi goɗɗo pregnant, walla yaru 5",
+      "propuesta": "Noddu neɗɗo e ɓeyngu maa kadi hollu ko a reedu walla a waɗi goɗɗo reedu, walla yaru 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Noddu telefon e limoore nde a suɓi tawa a anndaa jom mum kadi ɗaɓɓu pizza. Jokku hay so ɓe mbi'i ko a juumii limoore",
+      "propuesta": "Noddu limgal telefon gootal tawa a suɓaaki ngal tawo kadi ƴamu pizza. Jokku hay so ɓe mbi'i ko a juumii limgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Noddu contact arano innde mum fuɗɗi e M (yumma maa limataaka) kadi yimbu 'Happy Birthday'. So a waɗii ɗum, suɓo fijooɗo gooto timmin yarirde mum",
+      "propuesta": "Noddu neɗɗo arano innde mum fuɗɗi e M (yumma maa limataaka) kadi yimbu 'Happy Birthday'. So a waɗii ɗum, suɓo fijooɗo gooto timmin yarirde mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Hebbin hunnduko maa e ndiyam walla huunde goɗɗe nde njarettee. Hoto yarude walla tuutude ɗum haa laawol maa warta",
+      "propuesta": "Hebbin hunnduko maa e ndiyam kala. Hoto yonu walla tuutu ɗam haa laawol maa warta"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Neldu audio to goɗɗo tawa a fingata weltaare ɓurnde maa ɓurɗo moƴƴude",
+      "propuesta": "Neldu ɓatakuru daande WhatsApp to goɗɗo tawa a ñemmbata weltaare maa jokkondiral ɓalli ɓurnde moƴƴude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Neldu foto spicy to ---- e messaging app maa utama",
+      "propuesta": "Neldu foto ɓeydowo yiɗde jokkondiral ɓalli to ---- e WhatsApp"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Jog gite maa uddii nder laawol gooto walla yaru 3",
+      "propuesta": "Jog gite maa uddii nder doggol fijirde gootol walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Naatnu ice cube nder dolokke maa kadi acco ɗum ton haa ñila",
+      "propuesta": "Naatnu taƴre ndiyam kankamɓam nder dolokke maa kadi acco nde ton haa ñila"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Ñemmbu! Waɗ woɓɓe annda: finude tawa lacol darrii",
+      "propuesta": "Ñemmbu ngam woɓɓe annda: finude e lacol ummiiɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Ñemmbu! Waɗ woɓɓe annda: ɗemude foɗɗere",
+      "propuesta": "Ñemmbu ngam woɓɓe annda: ɗemude foɗɗere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mímica! Waɗ woɓɓe annda: ɓornude kapoote",
+      "propuesta": "Ñemmbu ngam woɓɓe annda: ɓornude kapoote"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Ndaardu gite ---- kadi e laawol on mbi'a haalaaji singer mon ɓurɗi moƴƴude. Arano jalude walla waasde haala yaru",
+      "propuesta": "Ndaardu gite ---- kadi gooto caggal gooto on mbi'a haalaaji rap mon ɓurɗi moƴƴude. Arano jalude walla waasde haala yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Ndaardu dow, waɗ card e tiinde maa kadi waɗ nde yaha hunnduko maa tawa a huutortaay juuɗe. So nde yani, yaru",
+      "propuesta": "Ndaardu dow, waɗ kaaral e tiinde maa kadi waɗ ngal yaha hunnduko maa tawa a huutortaay juuɗe. So ngal yani, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Ñaamu dote neɗɗo mo a ɓuri heɓde faale e mum walla yaru 3",
+      "propuesta": "Ñaamu ɓalli caggal neɗɗo mo a ɓuri yiɗude walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Hollu fotooji tati sakkitiiɗi e doggol fotooji maa",
+      "propuesta": "Acco woɓɓe ndaara fotooji tati sakkitiiɗi e telefon maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Hoto wiy swear word hay gooto haa laawol maa warta walla yaru 3",
+      "propuesta": "Hoto hoyrude hay gooto haa laawol maa warta walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Hoto haalude nder laawol gooto walla yaru 3",
+      "propuesta": "Hoto haalude nder doggol fijirde gootol walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Hoto blinkude sekondi 30 walla yaru 2",
+      "propuesta": "Hoto uddude kadi udditde gite seeɗa sekondi 30 walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Fing ko a allergic e alkool kadi ɗemngal maa puffi. Fij laawol gooto tawa ɗemngal maa woni boowal walla yaru 5",
+      "propuesta": "Ñemmbu ko ɓandu maa salii alkool haa ɗemngal maa puufi. Fij doggol gootol tawa ɗemngal maa woni boowal walla yaru 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Ɗemu neck gooto e fedde",
+      "propuesta": "Ɗemu daande gooto e fedde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "Naatnu jungo les knee maa kadi mem nose maa. Jog sekondi 10 tawa woɓɓe jalata",
+      "propuesta": "Naatnu jungo les hinere maa kadi mem kine maa. Jog sekondi 10 tawa woɓɓe jalata"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Daro nder laabi tati garooɗi walla yaru 3",
+      "propuesta": "Daro nder doggi fijirde tati garooɗi walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Dance ɗo faale na ɓeyda e fijooɗo ñaamo maa walla yaru 3",
+      "propuesta": "Dillinu ɓandu maa ɓadude ɓandu fijooɗo ñaamo maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Ƴamu wish goonga. Haa fijirde timma, woɓɓe foti etude waɗde ɗum laata",
+      "propuesta": "Ƴamu ko a yiɗi ko waawi waɗde. Haa fijirde timma, woɓɓe foti etaade waɗde ɗum laata"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Ƴamu ---- kawtal e laawol ɓurɗo romantic walla yaru 3",
+      "propuesta": "Ƴamu ---- dewgal e laawol ɓurɗo hollude yiɗde walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Waɗ dote maa dow sekondi 30 ngam fedde vote ko ɓurɗo moƴƴude. So ɓe mbi'i ala, yaru 2; so eey, yaru 3",
+      "propuesta": "Yaltin ɓalli caggal maa sekondi 30 ngam fedde suɓa so ɗi moƴƴi. So ɓe mbi'i ala, yaru 2; so eey, yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Jooɗo e 4 patas kadi yar ndiyam e juuɗe fijooɗo goɗɗo walla yaru 5",
+      "propuesta": "Jooɗo e juuɗe e koppi kadi yar ndiyam e juuɗe fijooɗo goɗɗo walla yaru 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Jooɗo dow juuɗe e koyɗe maa kadi wullu bana rawaandu pamaro",
+      "propuesta": "Jooɗo e juuɗe e koppi kadi wullu bana ɓikkon rawaandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Jooɗo les fijooɗo kala suusɗo waɗude push-ups 5",
+      "propuesta": "Ɗaana les fijooɗo kala suusɗo jippude ummode e juuɗe laabi 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Jog kaas e balance dow hoore maa. So ngol yani tawo sekondi 8, yaru",
+      "propuesta": "Jog kaas dow hoore maa tawa ngal yanaa. So ngal yani tawo sekondi 8, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Waɗ shoe gooto dow hoore maa nder laawol gooto. So ngel yani, yaru 4",
+      "propuesta": "Waɗ paɗal gootal dow hoore maa nder doggol fijirde gootol. So ngal yani, yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Hebbin yarirde bana bartender to neɗɗo mo kaas mum ɓuri mehe",
+      "propuesta": "Hebbin yarirde bana hokkoowo njaram to neɗɗo mo kaas mum ɓuri mehe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Post e Instagram foto sakkitiinde e doggol fotooji maa",
+      "propuesta": "Winndu foto sakkitiinde e telefon maa e Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "Heddu e kolte les kadi DOGU! walla yaru 3",
+      "propuesta": "Heddu e kolte les maa kadi DOGU! walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Ittu dolokke maa nder laawol gooto walla yaru 3",
+      "propuesta": "Ittu dolokke maa haa laawol maa warta walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Ittu conci gooti e laawol ɗo faale na ɓeyda walla yaru 3",
+      "propuesta": "Ittu conci gooti e laawol ɓeydowol yiɗde walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Heɓ slap e fijooɗo goɗɗo walla yaru 3",
+      "propuesta": "Heɓ fiyugol jungo laawol gootol e fijooɗo goɗɗo walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Woɓɓe hokku ma taps #### e neck ɓaawo. Yarre kala nde a yari kisnan ma tap gooto",
+      "propuesta": "Woɓɓe fiy ma #### laabi seeɗa e caggal hoore. Yarre kala nde a yari ittan fiyugol gootol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Roll e leydi haa a soɓi. So ɗum yonaani, woɓɓe mbaawi wallude ma",
+      "propuesta": "Yillo e leydi haa a soɓi. So ɗum yonaani, woɓɓe mbaawi wallude ma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Laato generous: yar no fijooɓe ɗiɗo garooɓe njari nii",
+      "propuesta": "Wallu woɓɓe: yar no fijooɓe ɗiɗo garooɓe njari nii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Laato generous: waɗ gollal caɗngal fijooɗo nano maa e ñaamo maa ngam maɓɓe walla yaru 4",
+      "propuesta": "Wallu woɓɓe: waɗ golleeji fijooɗo nano maa e ñaamo maa ngam maɓɓe walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Suɓo story nde a tawi e Instagram kadi post story ñemmbude nde no a waawi. Ɓe anndoto?",
+      "propuesta": "Suɓo kabaaru ɓennotooɗo gooto e Instagram kadi winndu maa ñemmbude ɗum no a waawi. Ɓe anndoto?"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "So a accii woɓɓe post foto kala ɓe yiɗi e jokkondiral renndo e intarneet maa, sendu yarre 10. So ala, yaru 2",
+      "propuesta": "So a accii woɓɓe winnda foto kala ɓe yiɗi e jokkondiral renndo e intarneet maa, sendu yarre 10. So ala, yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 254,
+      "original": "So light huɓɓii, nyif; so ɗum nyifii, huɓɓu. Acco ɗum noon nder laawol gooto",
+      "propuesta": "So fitila huɓɓii, nyif; so ɗum nyifii, huɓɓu. Acco ɗum noon nder doggol fijirde gootol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 255,
+      "original": "Jooɗo dow koyɗe ---- nder laabi ɗiɗi walla yaru 4",
+      "propuesta": "Jooɗo dow koyɗe ---- nder doggi fijirde ɗiɗi walla yaru 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "Fing ko a woodi microphone kadi broadcast fof ko waɗata nder laawol ndii",
+      "propuesta": "Ñemmbu ko a woodi kuutorgal ɓeydirgal daande kadi fillu fof ko waɗata nder doggol ngol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Sorry not sorry: timmin yarirde maa e gootol",
+      "propuesta": "Mi yurminaaki ma: timmin yarirde maa e gootol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Post video e TikTok tawa a yimba 'La Macarena'. Acco ɗum post haa laawol garoowo",
+      "propuesta": "Winndu widewo raɓɓo e jaaɓnirgal jokkondiral maa tawa a yimba 'La Macarena'. Acco ɗum ton haa doggol fijirde garoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 259,
+      "original": "Ƴeewtu dow chair, fiy chest maa kadi wullu bana Tarzan",
+      "propuesta": "Daro dow jooɗorgal, fiy ɓernde maa kadi wullu bana Tarzan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 260,
+      "original": "Jog kuuje #### nder laawol ndii fof tawa hay gooto yanaa walla yaru 3",
+      "propuesta": "Jog kuuje #### nder doggol fijirde ngol fof tawa hay goote yanaa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Whisper nyalɗe yontere e noppi fijooɗo nano maa e laawol ɗo faale na ɓeyda walla yaru 3",
+      "propuesta": "Haal nyalɗe yontere e noppi fijooɗo nano maa e daande belnde seeɗa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Whisper lebbi hitaande e noppi fijooɗo ñaamo maa e laawol ɗo faale na ɓeyda walla yaru 3",
+      "propuesta": "Haal lebbi hitaande e noppi fijooɗo ñaamo maa e daande belnde seeɗa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Hum yimre huutoraade 'ka' tan to fijooɗo ñaamo maa. So o anndi nde, sendu 3; so ala, yaru 3",
+      "propuesta": "Yimbu yimre huutoraade daande 'ka' tan to fijooɗo ñaamo maa. So o anndi nde, sendu 3; so ala, an yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Timmin haalaaji maa fof e 'bro' nder laawol gooto. So a yejjitii, yaru!",
+      "propuesta": "Timmin haalaaji maa fof e 'higiraaɗo' nder doggol fijirde gootol. So a yejjitii, yaru!"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 268,
+      "original": "A woodi sekondi 8 ngam memde nose maa e ɗemngal tawa a huutortaay juuɗe",
+      "propuesta": "A woodi sekondi 8 ngam memde kine maa e ɗemngal tawa a huutortaay juuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "A woodi laawol gooto ngam nattude foto fijooɗo goɗɗo tawa o anndaa. So a waawi, o yaru 2; so o tawi ma, an yaru ɗi",
+      "propuesta": "A woodi doggol fijirde gootol ngam nattude fotooji fijooɗo goɗɗo tawa o anndaa. So a waawi, o yaru 2; so o tawi ma, an yaru ɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "Feri coin. So head, ɓuusaade fijooɗo yeeso maa walla yaru 3",
+      "propuesta": "Feri ceede. So yeeso yaltati, muusu hunnduko fijooɗo yeeso maa walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 273,
+      "original": "Burp e daande mawnde walla yaru 2",
+      "propuesta": "Cortu e daande mawnde walla yaru 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "Mem dote yimɓe fof e fedde walla yaru 3",
+      "propuesta": "Mem ɓalli caggal yimɓe fof e fedde walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "An e ---- ngaɗat sit-ups sekondi 30. Mo jaalii hokku gollal caɗngal to mo fawi",
+      "propuesta": "An e ---- ummoo e ɓanndu dow sekondi 30 tawa on ɗaano leydi. Mo jaalii hokku golle to mo fawi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "An e ---- ngaɗat yaadu bana joomi colte. Mo waɗi ɓurɗo bonude waɗa gollal caɗngal mo fedde suɓi",
+      "propuesta": "An e ---- njahoree bana hollirɗe comci. Mo waɗi ɓurɗo bonude waɗa golle ɗe fedde suɓi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 278,
+      "original": "Ɗaana dow leydi. ---- foti tuutude yarirde nder hunnduko maa diga hauteur ####0 cm",
+      "propuesta": "Ɗaana dow leydi. ---- foti tuutude yarirde nder hunnduko maa iwnde e dow ####0 cm"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "Yahu taarodde, natto foto provocative kadi neldu to ----",
+      "propuesta": "Yahu taarodde, natto foto maa ɓeydowo yiɗde jokkondiral ɓalli kadi neldu to ----"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 281,
+      "original": "Yahu gooto e mo a yiɗi miniti 5, walla no a miiji ɗum foti juutude",
+      "propuesta": "Yahu gooto e mo a yiɗi hojomaaji 5, walla no a miiji ɗum foti juutude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 282,
+      "original": "Yahu gooto e mo fedde suɓi miniti 5 walla yaru 3",
+      "propuesta": "Yahu gooto e mo fedde suɓi hojomaaji 5 walla yaru 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "A naat tawde caɗeele: waɗ burpees ####",
+      "propuesta": "Jaɓ caɗeele: waɗ #### burpees (jippu dow leydi, waɗ golle juuɗe kadi diwu)"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, yaru 1 ngam fijooɗo kala mo alaa jiɗaaɗo e ekip maa",
+      "propuesta": "----, yaru 1 ngam neɗɗo kala mo alaa jiɗaaɗo e ekip maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, a riippii e ekip maa: yaru 1 ngam telefon screen broken/cracked kala e ekip maa",
+      "propuesta": "----, a riippii e ekip maa: yaru 1 ngam yeeso telefon helngo walla jogiingo maande kala e ekip maa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, suɓo gooto e ekip maa ngam yarude shot. So o salii, ekip maa jaalataa ndee laawol.",
+      "propuesta": "----, suɓo gooto e ekip maa ngam yarude kaas pamarel njaram. So o salii, ekip maa jaalataa ndee laawol."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, a woodi minute gooto ngam ndaarde conci oya ekip. Nden yaltu tawa ɓe hebbina ƴamle 6. So a jaabii 3, ekip maa jaal.",
+      "propuesta": "----, a woodi miniti gooto ngam ndaarde conci oya ekip. Nden yaltu tawa ɓe hebbina ƴamle 6 baɗte conci maɓɓe. So a jaabii ko famɗi 3 no feewi, ekip maa jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Ekip kala suɓo gooto ngam shot. Caggal mum o waylu kaas les, waɗ finger dow mum kadi yiltu laabi 5. Mo timmini arano jaal.",
+      "propuesta": "Ekip kala suɓo gooto ngam yarude kaas pamarel njaram. Caggal mum o waylu kaas les, waɗ honnduko jungo dow mum kadi yiila ngal laabi 5. Mo timmini arano jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
+      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Ekip kala suɓo gooto yalta suudu. Nden ekip kala suuɗa kuuje 3 e ɓalli jeyaaɓe mum. Representatives haɓɓii gite woodi miniti 2 ngam yiytude kuuje ekip goɗɗo.",
+      "propuesta": "Ekip kala suɓo gooto yalta suudu. Nden ekip kala suuɗa kuuje 3 e ɓalli jeyaaɓe mum. Ɓe cuɓaaɓe, gite maɓɓe kaɓɓaaɗe, ngoodi miniti ɗiɗi ngam yiytude kuuje oya ekip. Ekip yiytuɗo ɓurɗe ɗuuɗude jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Ekip kala suɓo smoker mum ɓurɗo mawɗude. Ɓe ɗiɗo njaru 1 ngam warning",
+      "propuesta": "Ekip kala suɓo neɗɗo mo ɓuri ƴuɓude tabaa. Ɓe ɗiɗo njaru 1 ngam tintineede"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Ekip kala suɓo fijooɗo woodɗo thighs ɓurɗi moƴƴude. Ɓe ɓurondira squats nder sekondi 20.",
+      "propuesta": "Ekip kala suɓo fijooɗo mo busal makko ɓuri moƴƴude. Ɓe ɗiɗo cuɓaaɓe njippa ɓalli mum-en e kooyɗe kadi ummoo. Mo waɗi ɗum laabi ɓurɗi ɗuuɗude e sekondi 20 jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Ekip kala suɓo neɗɗo mo suɓaama kadi ɓe hebbina kaasiiji. Arano timminde yarirde kadi waɗa flip cup jaal.",
+      "propuesta": "Ekip kala suɓo gooto kadi ɓe hebbina kaasiiji mum-en. Arano timminde yarirde mum kadi fiya kaas ngal laawol gootol, ngal wayloo e henndu kadi sabbii e hunnduko mum, jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Ekip woodɗo fijooɗo ñalawma jibinannde mum ɓuri ɓadude jaal.",
+      "propuesta": "Ekip jeyɗo fijooɗo mo ñalawma jibinannde makko ɓuri ɓadaade jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Ekip woodɗo yimɓe ɓe ngalaa jiɗaaɗo ɓurɓe ɗuuɗude waɗa taroyre ngam nguurndam moƴƴam",
+      "propuesta": "Ekip woodɗo yimɓe ɓe ngalaa jiɗaaɗo ɓurɓe ɗuuɗude yaru ngam teddingol nguurndam moƴƴam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Renndinee tokkooɓe jeyaaɓe ekip kala e jokkondiral renndo e intarneet. Ekip woodɗo tokkooɓe ɓurɓe ɗuuɗude jaal.",
+      "propuesta": "Renndinee tokkooɓe jeyaaɓe ekip kala e Instagram. Ekip woodɗo tokkooɓe ɓurɓe ɗuuɗude jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Ekip woodɗo piercings ɓurɗi ɗuuɗude jaal.",
+      "propuesta": "Ekip jeyaaɓe mum ngoodi gudde ɓalli ngam cuɗi ɓurɗe ɗuuɗude jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Ekip woodɗo jeyaaɓe ɓurɓe ɗuuɗude ɓe app ngam heɓde jiɗaaɗo woni e telefon mum-en waɗa taroyre kadi yaru ngam yiɗde",
+      "propuesta": "Ekip woodɗo fijooɓe ɓurɓe ɗuuɗude ɓe jaaɓnirgal ɗaɓɓirde jiɗaaɗo woni e telefon mum-en yaru ngam teddingol yiɗde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ekip woodɗo fijooɓe ɓurɓe ɗuuɗude ɓe lollinii huunde e TikTok jaalataa.",
+      "propuesta": "Ekip woodɗo fijooɓe ɓurɓe ɗuuɗude ɓe lollinii widewooji raɓɓe e jaaɓnirɗe jokkondiral jaalataa."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Ekip woodɗo gooto fuɗɗo golle keso ko ɓooyaani waɗa taroyre ngam makko kadi yaru. Iskin!",
+      "propuesta": "Ekip woodɗo gooto fuɗɗo golle kese ko ɓooyaani yaru ngam teddingol mum. Iskin!"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Oya ekip winndu gime jowi. ----, suɓo gooto e ekip maa ngam yimbude ɗe tawa o wi'ata «woof» tan hono rawaanndu. A woodi miniti ɗiɗi ngam anndude ɗe fof. So a anndii ɗe fof, oya ekip jaalataa. So a anndaali ɗe fof, ekip maa jaalataa.",
+      "propuesta": "Oya ekip winndu gime jowi. ----, suɓo gooto e ekip maa ngam yimbude ɗe tawa o wi'ata «wuf» tan hono rawaandu. A woodi miniti ɗiɗi ngam anndude ɗe fof. So a anndii ɗe fof, oya ekip jaalataa. So a anndaali ɗe fof, ekip maa jaalataa."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Ekip woodɗo fijooɗo cash ɓurɗo ɗuuɗude jaal.",
+      "propuesta": "Ekip jeyɗo fijooɗo jogiiɗo ceede ɓurɗe ɗuuɗude e juuɗe mum jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Ekip woodɗo pantalonji jin ɓurɗi ɗuuɗude uddit ɗi kadi waɗa taroyre ngam newaare",
+      "propuesta": "Ekip ɓorniiɗo pantalonji jin ɓurɗi ɗuuɗude uddita tappitirɗe majji kadi yaru ngam weltaare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Ekip arano heɓude huunde C, goɗɗo M, goɗɗo T jaal.",
+      "propuesta": "Ekip arano yiytude huunde nde innde mum fuɗɗortoo C, woɗnde M, woɗnde T, jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Ekip woodɗo fijooɓe ɓurɓe tokkuɓe ex mum-en e Instagram jaal.",
+      "propuesta": "Ekip jeyɗo fijooɓe ɓurɓe ɗuuɗude ɓe ngoni e tokkude yiɗaaɓe mum-en ɓe ɓe ceerti e Instagram jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Fijooɗo woodɗo storage telefon ɓurɗo heewude waɗa ekip mum jaal.",
+      "propuesta": "Fijooɗo mo geɗe mooftiiɗe e telefon mum kebbini gigaaɓayt ɓurɗi ɗuuɗude waɗa ekip mum jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Fijooɗo mo limre paɗe mum ɓuri mawɗude e ekip kala yaru",
+      "propuesta": "Fijooɗo mo ɓamtaare paɗe mum ɓuri mawɗude e ekip kala yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Fijooɗo arano memde pet saare waɗa ekip mum jaal. So pet walaa, mem mo ɗon jannga.",
+      "propuesta": "Fijooɗo arano memde jawdi cuuɗi ndin e newaare waɗa ekip mum jaal. So jawdi walaa, memee mo woni e janngude."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Fijooɗo waawɗo memde nose mum e ɗemngal waɗa ekip mum jaal.",
+      "propuesta": "Fijooɗo waawɗo memde kine mum e ɗemngal mum waɗa ekip mum jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Fijooɗo traveluɗo ɓurɗo woɗɗude ngam arude ɗoo sendu yarre 5 hakkunde oya ekip",
+      "propuesta": "Fijooɗo iwɗo nokku ɓurɗo woɗɗude ngam arude ɗoo sendu yarre 5 to oya ekip"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Fijooɗo waɗɗo jokkondiral ɓalli ɓurɗo sakkude waɗa ekip mum jaal.",
+      "propuesta": "Fijooɗo sakkitiiɗo waɗde jokkondiral ɓalli e goɗɗo waɗa ekip makko jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Ekip arano nattude fedde selfie tawa fof ngaɗi maande gootum jaal.",
+      "propuesta": "Ekip arano ƴettude natal jeyaaɓe mum fof tawa ɓe ngoni e waɗde yeeso walla maande wootere jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Ekip arano waɗde jeyaaɓe ɗiɗo ɓuusaade e hunnduko jaal.",
+      "propuesta": "Ekip arano mo jeyaaɓe mum ɗiɗo ɓuusondiri e hunnduko e jaɓondiral maɓɓe jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Ekip arano waɗde jeyaaɓe mum fof gaasa mum-en ɓurɗe jiiɓude jaal.",
+      "propuesta": "Ekip arano mo sukundu jeyaaɓe mum kala jiiɓii haa timmi jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Fijooɗo arano hollude cute childhood photo waɗa ekip mum jaal.",
+      "propuesta": "Fijooɗo arano hollude natal makko belngal nde o wonnoo suka jaaldata ekip makko."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Ekip woodɗo pets ɓurɗi ɗuuɗude jaal.",
+      "propuesta": "Ekip jeyaaɓe mum ngoodi jawdi cuuɗi ɓurndi ɗuuɗude jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Ekip woodɗo left-handed ɓurɓe ɗuuɗude jaal.",
+      "propuesta": "Ekip woodɗo yimɓe ɓurɓe ɗuuɗude ɓe kuutortoo jungo nano jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Ekip woodɗo lighters ɓurɗi ɗuuɗude jaal.",
+      "propuesta": "Ekip woodɗo kuutorɗe huɓɓinirɗe yiite ɓurɗe ɗuuɗude jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Ekip jeyaaɓe mum ngaɗata sports ɓurɗi seertude jaal.",
+      "propuesta": "Ekip jeyaaɓe mum ngaɗata fijuuji semmbe ɓurɗi seertude jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Ekip yimbuɗo 'Happy Birthday' ɓurɗo leelde e drama jaal.",
+      "propuesta": "Ekip ɓurɗo leelde e hollude mettuɗe tuma yimbude yimre ñalawma jibinannde jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Ekip laawɗo lineup dow height law jaal.",
+      "propuesta": "Ekip arano dartinde jeyaaɓe mum e doggol toowal mum-en jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Ekip waawɗo winndude gime Burna Boy ɓurɗe ɗuuɗude nder sekondi 30 jaal.",
+      "propuesta": "Ekip winnduɗo inɗe gime Burna Boy ɓurɗe ɗuuɗude e nder sekondi 30 jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Ekip waawɗo winndude gime ɗe ngoodi 'yarude' ɓurɗe ɗuuɗude nder minute 1 jaal.",
+      "propuesta": "Ekip winnduɗo gime ɓurɗe ɗuuɗude ɗe helmere «yarude» woni e nder miniti gooto jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Ekip waawɗo yimbude choruses hawrondiral songs anndaaɗe ɓurɗe ɗuuɗude jaal.",
+      "propuesta": "Ekip waawɗo yimbude e gootal pecce ɓurɗe ɗuuɗude ɗe yimɓe ngartirta e gime ganndaaɗe e Kuppu Aduna ballal koyɗe jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Ekip waawɗo inndude surnames players oya ekip ɓurɗe ɗuuɗude jaal.",
+      "propuesta": "Ekip waawɗo inndude yettooje fijooɓe oya ekip ɓurɗe ɗuuɗude jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Kippu mo terɗe mum ɓuri heewde waktuuji e cirƴam e nder keewal ina heɓa",
+      "propuesta": "Ekip jeyaaɓe mum ngoodi waktuuji juuɗe e korle ɓurɗi ɗuuɗude fof e gootal jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Ekip woodɗo jeyaaɗo outfit mum ɓuri caɗe jaal.",
+      "propuesta": "Ekip jeyɗo fijooɗo mo njoɓdi conci mum ɓuri mahalde jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Ekip arano lined alphabetically dow surname jaal.",
+      "propuesta": "Ekip arano dartinde jeyaaɓe mum e doggol harfeeji yettooje mum-en jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Ɓam jungo so a meeɗi fijude Wombo Combo tawo jemma hannde. Ekip woodɗo juuɗe ɓamɗe ɓurɗe ɗuuɗude jaal.",
+      "propuesta": "Ɓam jungo so a meeɗi fijude Wombo Combo tawo jemma hannde. Ekip woodɗo juuɗe ɓamɗe ɓurɗe ɗuuɗe jaal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Fijooɓe jiɗaaɗo mum-en woni e ekip mum-en njaru",
+      "propuesta": "Fijooɓe yiɗaaɓe mum-en woni e ekip mum-en njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Fof yaree 1 kadi hug fedde ngam hollude ko fijirde ndee woni ɗoo tan",
+      "propuesta": "Fof yaree 1 kadi himmbondiree ngam hollude ko waɗi e fijirde heddoto e fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Ekip kala suɓo gooto ngam jogaade taƴre galaasi e nder jungo uddiingo haa nde yoosii. Ekip jeyɗo arano accude nde jaalataa.",
+      "propuesta": "Ekip kala suɓo gooto ngam jogaade taƴre ndiyam ɓuuɓɗam kankamɓam e nder jungo uddiingo haa nde ñili. Ekip jeyɗo arano accude nde jaalataa."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: sendon e ekip ɗiɗi yeesondirɗi kadi ngaɗon jedondiral yaadu e laawol ngam timminde njaraan. Ekip arano timminde jaal fijirde",
+      "propuesta": "Valar Drinkghulis (fof foti yarude): sendon e ekip ɗiɗi yeesondirɗi kadi fijooɓe kala timmina yarirde mum gooto caggal gooto. Ekip arano timminde jaal fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- e an ngaɗon bottle flip. Arano heɓude ɗum waɗa oya yaru",
+      "propuesta": "---- e an eton yiltinde butel e henndu kadi ɗum yana tawa ɗum darii. Arano heɓude ɗum waɗa oya yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Fof jogee breath. Fof njaru si wonaa sakkitiiɗo foofude",
+      "propuesta": "Fof hoto foofee. Fof njaru si wonaa sakkitiiɗo foofude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Neɗɗo ɓurɗo daɓɓude yaru: kuuje moƴƴe ina ngarda e ɓamtaare pamare",
+      "propuesta": "Neɗɗo ɓurɗo raɓɓude yaru: kuuje moƴƴe ina ngarda e ɓamtaare pamare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "Neɗɗo ɓurɗo stingy yaru",
+      "propuesta": "Neɗɗo ɓurɗo haɓɓude ceede yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Mo ɓuri desperate ngam jokkondiral ɓalli yaru",
+      "propuesta": "Mo ɓuri soklude jokkondiral ɓalli sanne yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Mo breakup mum ɓuri sakkude yaru",
+      "propuesta": "Mo sakkitii seertude e jiɗaaɗo mum yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Mo music taste mum ɓuri bonude yaru",
+      "propuesta": "Mo suɓata gime ɓurɗe bonude yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Mo naatata plan kala yaru",
+      "propuesta": "Mo jaɓata suɓaande yaltugol kala yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Mo music taste mum ɓuri moƴƴude yaru",
+      "propuesta": "Mo suɓata gime ɓurɗe moƴƴude yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Neɗɗo sakkitiiɗo ɓuusaade goɗɗo mo wonaa jiɗaaɗo mum yaru",
+      "propuesta": "Neɗɗo sakkitiiɗo muusde hunnduko goɗɗo mo wonaa jiɗaaɗo mum yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Neɗɗo sakkitiiɗo soodude kapootji yaru",
+      "propuesta": "Neɗɗo sakkitiiɗo soodude kaɓɓirɗe lacol yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Neɗɗo sakkitiiɗo neldu neldaande yaru",
+      "propuesta": "Neɗɗo sakkitiiɗo neldu ɓatakuru winnditaandu yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Neɗɗo sakkitiiɗo reewude e moto yaru",
+      "propuesta": "Neɗɗo sakkitiiɗo waɗude jokkondiral ɓalli e oto yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Neɗɗo sakkitiiɗo waɗude three-way ɓuusaade yaru",
+      "propuesta": "Neɗɗo sakkitiiɗo muusondirde hunnduko e yimɓe tato yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Neɗɗo ɓurɗo manndilugol yaru",
+      "propuesta": "Neɗɗo ɓurɗo manngugol alkool yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Neɗɗo ɓurɗo seɗɗude manndilugol yaru",
+      "propuesta": "Neɗɗo ɓurɗo seɗɗude manngugol alkool yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Yaru 1 ngam notification unread kala e telefon maa",
+      "propuesta": "Yaru 1 ngam tintinol kala e telefon maa ngol a janngaay"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Mo ligata ɓurɗo ɗuuɗude yaru",
+      "propuesta": "Mo ɓuri heɓde yiɗde yimɓe yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Mo ɓorni flip-flops yaru",
+      "propuesta": "Mo ɓorni paɗe hakkunde honɗe koyɗe yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Mo outfit mum ɓuri caɗe yaru",
+      "propuesta": "Mo njoɓdi conci mum ɓuri mahalde yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Mo kolte les mum ɓuri ɗo faale na ɓeyda yaru",
+      "propuesta": "Mo kolte les mum ɓuri ɓeydude yiɗde yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Mo ɓuri ticklish yaru",
+      "propuesta": "Mo ɓuri jalde so ɓe horli mo yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Mo hunnduko mum ɓuri ɗo faale na ɓeyda yaru",
+      "propuesta": "Mo hunnduko mum ɓuri ɓeydude yiɗde yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Mo ex mum-en ɓuri bonude yeeso yaru",
+      "propuesta": "Mo yiɗaaɓe mum ɓennuɓe ɓuri bonude yeeso yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Football fans fof njaru",
+      "propuesta": "Yiɗɓe ballal koyɗe fof njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Simmeeji ina njara",
+      "propuesta": "Ƴuɓooɓe tabaa fof njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbros fof njaru",
+      "propuesta": "Yimɓe jaaɓɓe suudu fijirde ɓandu fof njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Yimɓe maande Pisces ina njara",
+      "propuesta": "Yimɓe maande hoodere Liɗɗi njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Yimɓe woodɓe beard kala iri njaru",
+      "propuesta": "Yimɓe woodɓe gaasa daade kala iri njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Yimɓe woodɓe driving licence njaru",
+      "propuesta": "Yimɓe woodɓe yamiroore doginde oto njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Yimɓe woodɓe curly hair njaru",
+      "propuesta": "Yimɓe woodɓe gaasa jiiɓɗe njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "Yimɓe woodɓe siblings njaru",
+      "propuesta": "Yimɓe woodɓe banndiraaɓe njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Ɓeen jogiiɓe ekran mobiil ɓuuɓɗo walla ɓuuɓɗo ina njara",
+      "propuesta": "Yimɓe woodɓe yeeso telefon helngo walla jogiingo maande njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Yimɓe woodɓe pets njaru",
+      "propuesta": "Yimɓe woodɓe jawdi cuuɗi njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Yimɓe woodɓe piercings njaru",
+      "propuesta": "Yimɓe woodɓe gudde ɓalli ngam cuɗi njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Yimɓe woodɓe tattoos njaru",
+      "propuesta": "Yimɓe woodɓe nataali winndinaaɗi e ɓandu njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Yimɓe cehilaaɓe ina njara",
+      "propuesta": "Yimɓe ɓe ngalaa jiɗaaɗo njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Mo meeɗi long-distance jokkondiral yaru",
+      "propuesta": "Mo meeɗi jokkondiral yiɗde e neɗɗo gonɗo nokku woɗɗo yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "Yimɓe woodɓe tattoos ɓurɗi 3 njaru",
+      "propuesta": "Yimɓe woodɓe nataali winndinaaɗi e ɓandu ɓurɗi 3 njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "En fof toast ngam hawrude moƴƴude ndee",
+      "propuesta": "En fof yaree ngam teddingol hawrude moƴƴude ndee"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Nder laawol garoowo, jalɓe e waɗɓe goɗɗo jala njaru",
+      "propuesta": "Nder laawol garoowol, jalɓe e waɗɓe goɗɗo jala njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Leydi ko lava: neɗɗo sakkitiiɗo ɓamtaade dow huunde timmin yarirde mum",
+      "propuesta": "Leydi ko ndiyam yiite: neɗɗo sakkitiiɗo ɓamtaade dow huunde timmin yarirde mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Yimɓe meeɗuɓe sunburn mawɗo njaru",
+      "propuesta": "Yimɓe woodɓe nguru daneeɗo njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Blondɓe njaru",
+      "propuesta": "Yimɓe woodɓe gaasa ɓurɗi laaɓude bana gaasa blond njaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Haal surnames fijooɓe fof. Yaru 1 ngam juumre kala",
+      "propuesta": "Haal yettooje fijooɓe fof. Yaru 1 ngam juumre kala"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Mo ɓorni heels yaru",
+      "propuesta": "Mo ɓorni paɗe ɓaawo toowɗo yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "So a ɓorni watch, yaru",
+      "propuesta": "So a ɓorni waktu jungo, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "So a ɓorni rings, yaru",
+      "propuesta": "So a ɓorni korle, yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Fijooɓe fof njaru no ɓe njari nder laawol ɓennuɗo nii",
+      "propuesta": "Fijooɓe fof njaru no ɓe njari nder doggol fijirde ɓennuɗo nii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "E laawol, gooto kala haal huunde nde o meeɗaay waɗude. Fijooɓe ɓe meeɗi waɗude ɗum njaru",
+      "propuesta": "Gooto caggal gooto, gooto kala haal huunde nde o meeɗaay waɗude. Kala mo waɗi nde yaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "Kapoote am meeɗaay fusde",
+      "propuesta": "Condom am meeɗaay fusde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "Mi kissataa gooto e yimɓe gonɓe ɗoo",
+      "propuesta": "Mi muusataa hunnduko gooto e yimɓe gonɓe ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "Mi kissataa fijooɗo gonɗo e ñaamo am",
+      "propuesta": "Mi muusataa hunnduko fijooɗo gonɗo e ñaamo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "Mi kritikataako yimɓe ngam ko ɓe yiɗi",
+      "propuesta": "Mi ñaawataako yimɓe ngam ko ɓe yiɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "Mi accataako damal taarodde udditii so mi woni saare",
+      "propuesta": "Mi accataako damal taarodde udditaama so mi woni saare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Mi meeɗaay udditde frijider laabi ɗuuɗɗi tawa miɗo ɗamina nyaamdu hesere feeña.",
+      "propuesta": "Mi meeɗaay udditde firsideer laabi keewɗi, tawa miɗo sikki ko nyaamdu hesundu feeñata."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Mi meeɗaay nyaamude nyaamdu subaka haa waktuuji yimɓe goɗɗe puɗɗii golle maɓɓe.",
+      "propuesta": "Mi meeɗaay tawude miɗo fummude puff-puff e subaka, tawa woɓɓe ngoni e fuɗɗude ñalawma maɓɓe."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "Mi meeɗaay timmude e police station",
+      "propuesta": "Mi meeɗaay tawude miɗo woni e komisaraya polisi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "Mi meeɗaay campude e horgo",
+      "propuesta": "Mi meeɗaay ɗaanaade e suudu leppaaɗo e fello"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Mi meeɗaay jaɓude cookies e intarneet tawa mi anndaa hay seɗɗa ko mi jaɓi.",
+      "propuesta": "Mi meeɗaay jaɓde kukis e internet, tawa mi anndaa hay huunde fii ko mi jaɓi."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "Mi meeɗaay jaɓude ɗaɓɓitorde huutorgol tawa mi taraali hay haala arano.",
+      "propuesta": "Mi meeɗaay jaɓde sarɗiiji, tawa mi taraani hay konngol aranol."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "Mi meeɗaay shave suuɗiiɗo parts goɗɗo",
+      "propuesta": "Mi meeɗaay femmbude terɗe cuuɗeteeɗe goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "Mi meeɗaay fiude police",
+      "propuesta": "Mi meeɗaay fiyude poliisiijo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Mi meeɗaay wiyde 'ko goonga-goonga' e huunde nde wonaa goonga.",
+      "propuesta": "Mi meeɗaay ɓeydude «helmere e helmere» e haala tawa ɗum wonaa goonga so a faami ɗum helmere e helmere."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Mi meeɗaay uddude kaɓirgal kadi udditde ngal ngam hollude ko mi anndi ordinateer.",
+      "propuesta": "Mi meeɗaay ñifirde huunde kadi huɓɓirde nde, tawa miɗo sikki ɗum hollata wonde mi anndi fii karallaagal ordinateer."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "Mi meeɗaay betude ceede",
+      "propuesta": "Mi meeɗaay waɗde ceede e fijirde jaalugol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "Mi meeɗaay wallude ekip tan sabu ko ɓe njalatan.",
+      "propuesta": "Mi meeɗaay yiɗude fedde fijirde tan sabu nde ina gaña."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "Mi meeɗaay scratchude goɗɗo walla ɓe scratchi kam nde min ngoni e jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay ŋaañude goɗɗo walla ɓe ŋaañi kam nde min ngoni e jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "Mi meeɗaay nodude hoore am eey to goɗɗo tawa mi nanaani ko oɗon wi'a",
+      "propuesta": "Mi meeɗaay dimmbude hoore am eey to goɗɗo tawa mi nanaani ko o wi'a."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Mi meeɗaay duŋude hoore am nder jeewte dow huunde nde mi anndaa hay seɗɗa.",
+      "propuesta": "Mi meeɗaay dimmbude hoore am eey nde ɓe yeewtata fii huunde nde mi anndaa hay huunde e mum."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Mi meeɗaay mawninde harfeeji walla kaddi kaayit ngam golle janngirde am mbaɗa bana juutɗe.",
+      "propuesta": "Mi meeɗaay ɓeydude mawneeki alkule walla yaajinde nokkuuji ɗi binndi alaa e sara hello, ngam winndannde golle am yi'ete no ɓuri juutde."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "Mi meeɗaay dance nude",
+      "propuesta": "Mi meeɗaay amude tawa mi alaa conci."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "Mi meeɗaay dance nude yeeso mirror",
+      "propuesta": "Mi meeɗaay amude tawa mi alaa conci yeeso ndaarorgal."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Mi meeɗaay yarude mixed njaraan ɓurɗi 5 nder jemma gooto",
+      "propuesta": "Mi meeɗaay yarude njaram dillondiram ɓurɗum 5 nder jemma gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Mi meeɗaay yarude shot huɓɓuɗo yiite",
+      "propuesta": "Mi meeɗaay yarude kaas pamarel njaram huɓɓuɗam yiite"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "Mi meeɗaay kissude goɗɗo woodɗo braces",
+      "propuesta": "Mi meeɗaay muusde hunnduko goɗɗo woodɗo kaɓirɗe ñiiƴe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "Mi meeɗaay kissude goɗɗo mo mi wanyi",
+      "propuesta": "Mi meeɗaay muusde hunnduko goɗɗo mo mi wanyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "Mi meeɗaay ɗaɓɓude huunde e Google hakkunde yeddondiral tan ngam hollude ko miɗo e goonga.",
+      "propuesta": "Mi meeɗaay tewtude huunde e Google e hakkunde yeewtere tan ngam hollude ko mi wi'i ko goonga."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Mi meeɗaay searchude internet conseils ngam ligde",
+      "propuesta": "Mi meeɗaay tewtude e internet laabi ngam gaajaade."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Mi meeɗaay ƴeewtaade timmal seerii hade mi timminude ndaarde ɗum.",
+      "propuesta": "Mi meeɗaay tewtude no seerii timmirta hade mi timminde nde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Mi meeɗaay ɗaɓɓude telefon am tawa miɗo jogii ɗum e jungo am.",
+      "propuesta": "mi meeɗaay tefude telefon am tawa mi jogii ɗum e junngo am."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "Mi meeɗaay searchude internet no jokkondiral ɓalli e hunnduko moƴƴirta",
+      "propuesta": "Mi meeɗaay tewtude e laylaytol laabi ngam waɗde jokkondiral ɓalli e hunnduko no ɓuri moƴƴude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "Mi meeɗaay searchude innde am e Google",
+      "propuesta": "Mi meeɗaay tewtude innde am e Google"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Mi meeɗaay ɗaɓɓude lunetji am tawa ɗi ngoni e yeeso am.",
+      "propuesta": "Mi meeɗaay tewtude linetti am tawa mi ɓorni ɗi."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "Mi meeɗaay caccude kadi ndiyam taarodde splashi kam",
+      "propuesta": "Mi meeɗaay caccude kadi ndiyam caccirdu pisti kam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Mi meeɗaay limde note pamare nde mi sokli ngam ɓennude jarrabuyee nde mi foti etude heɓde note moƴƴo.",
+      "propuesta": "Mi meeɗaay limde note ɓurnde famɗude nde mi sokli ngam paasude ndartal, tawa mi etaaki heɓde note moƴƴere."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "Mi meeɗaay waylude darnde nder jokkondiral ɓalli sabu cramp",
+      "propuesta": "Mi meeɗaay waylude laawol jokkondiral ɓalli sabu muusɗe ɓandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "Mi meeɗaay waylude innde contact ngam suuɗude moy woni",
+      "propuesta": "Mi meeɗaay waylude innde neɗɗo e telefon am ngam suuɗude moy woni"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Mi meeɗaay waylude gimi ɗi goɗɗo suɓi sabu mi miijii ko gimi am ɓuri moƴƴude.",
+      "propuesta": "Mi meeɗaay waylude muusik nde goɗɗo waɗi sabu mi sikki muusik am ko ɓurnde moƴƴude e goonga."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Mi meeɗaay waylude miijo am seɗɗa nde mi anndi ko hay gooto e fedde ndee jaɓaa miijo am.",
+      "propuesta": "Mi meeɗaay waylude miijo am seeɗa nde mi faami hay gooto e fedde ndee jaɓataa miijo am."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Mi meeɗaay waylude foto profil am tawa miɗo ɗamina neɗɗo gooto yi'a ɗum.",
+      "propuesta": "Mi meeɗaay waylude foto profil am tawa miɗo sikki goɗɗo gooto yi'ata nde."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "Mi meeɗaay cancel plans e higiraaɓe am ngam reewude e goɗɗo",
+      "propuesta": "Mi meeɗaay woppude ko mi miiji e higiraaɓe am ngam waɗude jokkondiral ɓalli e goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "Mi meeɗaay yimbude yimre tawa miɗo sosude ko ɓuri feccere kelme mum.",
+      "propuesta": "Mi meeɗaay yimɓude gime tawa mi tagii kelme mum ɓurɗe feccere."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "Mi meeɗaay waɗde weltaare dow huunde tawa mi anndaa ko waɗi.",
+      "propuesta": "Mi meeɗaay mawninde huunde tawa mi anndaa tigi ko waɗi."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Mi meeɗaay celebreate gol mo ɓaawo mum limataa",
+      "propuesta": "Mi meeɗaay mawninde gol mo ɓaawo mum limataa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Mi meeɗaay nyaamude nyaamdu bonɗu sanne e hiirnde sabu miɗo salii defude.",
+      "propuesta": "Mi meeɗaay ñaamde nyaamdu bonndu sanne ngam hiraande sabu mi hoyfii defude."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "Mi meeɗaay defude tawa mi tawa ɓornitaaki",
+      "propuesta": "Mi meeɗaay defude tawa mi alaa conci."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "Mi meeɗaay bonnude jawdi yimɓe e laawol haɗaaɗo",
+      "propuesta": "Mi meeɗaay bonnude jawdi yimɓe e anniya"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Mi meeɗaay nyaamude huunde nde yani e leydi sabu mi huutorii laawol sekondi jowi.",
+      "propuesta": "Mi meeɗaay ñaamde huunde nde yani dow leydi, mi huutori sariya sekondi jowi."
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "Mi meeɗaay nyaamude e paanel defirgal tan ngam mi waasa lootude plate.",
+      "propuesta": "Mi meeɗaay nyaamude e paanel defirgal tan ngam mi waasa lootude leƴƴere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Mi meeɗaay yottinde lacol walla breasts am e ɗi higiraaɓe am",
+      "propuesta": "Mi meeɗaay yerondirde lacol walla ɓerɗe am e ɗi higiraaɓe am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Mi meeɗaay compete e goɗɗo ngam ligde neɗɗo gooto",
+      "propuesta": "Mi meeɗaay haɓondirde e goɗɗo ngam ɗaɓɓude yiɗde neɗɗo gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Mi meeɗaay timminde collection cards walla stickers",
+      "propuesta": "Mi meeɗaay timminde mooftirde kaaralji fijirde walla nate ɗaɗɗirɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "Mi meeɗaay soodude alkool tawa mi minor",
+      "propuesta": "Mi meeɗaay soodude alkool tawa mi heɓaay duuɓi 18"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Mi meeɗaay soodude huunde e dukaan kuutorgol jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay soodude huunde e nokku yeeyirdu kuutorɗe jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Mi meeɗaay soodude colte sport tawa mi yiɗi ɓornude ɗe e laawol ɓuri fijude sport.",
+      "propuesta": "Mi meeɗaay soodude conci fijirde ɓandu tawa mi yiɗi ɓornude ɗi e laawol ɓuri fijude e majji"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "Mi meeɗaay doginde moto tawa mi yari alkool ɗuuɗɗum",
+      "propuesta": "Mi meeɗaay doginde oto tawa mi manngi alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Mi meeɗaay doginde moto tawa miɗo rewata moto goɗɗo sabu mi anndaa laawol, kadi mi huli nde mi majjini ɗum.",
+      "propuesta": "Mi meeɗaay doginde oto tawa miɗo rewata oto goɗɗo sabu mi anndaa laawol, kadi mi huli nde mi majjini ɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Mi meeɗaay anndude stripper personally",
+      "propuesta": "Mi meeɗaay anndude neɗɗo gollotooɗo dillude ɓandu tawa o itta comci mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Mi meeɗaay limude yimɓe ɓe mi meeɗi jokkondiral ɓalli ko juutataa e mum-en",
+      "propuesta": "Mi meeɗaay limude yimɓe ɓe mi meeɗi muusondirde hunnduko e mum-en"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Mi meeɗaay wujjude jaabawol e jarrabuyee kadi heɓude note ɓurɗe bonude note neɗɗo mo mi ƴeewti.",
+      "propuesta": "Mi meeɗaay wujjude jaabawol e ƴeewndorde kadi heɓude limgal bonngal ɓuri ngol neɗɗo mo mi ƴeewi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "Mi meeɗaay dogude ɓurɗum 10 km nder race",
+      "propuesta": "Mi meeɗaay dogude ɓurɗum 10 km e doggol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "Mi meeɗaay hoolaade spirits",
+      "propuesta": "Mi meeɗaay hoolaade ginnaji"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "Mi meeɗaay miijude ko mi heɓi STI",
+      "propuesta": "Mi meeɗaay miijude ko mi heɓi ñawu jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "Mi meeɗaay kritikude goɗɗo kadi anndude ɓaawo ko o nani conversation fof",
+      "propuesta": "Mi meeɗaay felde goɗɗo kadi anndude ɓaawo ko o nani haala fof"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "Mi meeɗaay ɗaɓɓude laawol goɗngol ngam mi waasa hawrude e neɗɗo mo mi anndi.",
+      "propuesta": "Mi meeɗaay ɓennude laawol e bannge goɗngel ngam mi waasa hawrude e neɗɗo mo mi anndi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "Mi meeɗaay timminde New Year resolution",
+      "propuesta": "Mi meeɗaay timminde ko mi fodaani hoore am e fuɗɗoode hitaande hesere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Mi meeɗaay hokkude like foto nayewol nde miɗo stalk goɗɗo",
+      "propuesta": "Mi meeɗaay jaɓde foto nayewol tuma nde miɗo ndaara kabaruuji goɗɗo e laylaytol e suuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "Mi meeɗaay fiyude dote goɗɗo nde min ngoni e doggy darnde",
+      "propuesta": "Mi meeɗaay fiyude ɓalli caggal goɗɗo nde min ngoni e jokkondiral ɓalli e caggal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Mi meeɗaay hokkude rimming",
+      "propuesta": "Mi meeɗaay ɗemude fuudo neɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "Mi meeɗaay hokkude note woodnde phone limoore am",
+      "propuesta": "Mi meeɗaay hokkude ɓatakuru jogiindu limgal telefon am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Mi meeɗaay waawde jillude laabi ɗuuɗɗi ngam heɓde nokku dartorgo moto sabu mi salii yoɓude ceede pamɗe.",
+      "propuesta": "Mi meeɗaay jillude laabi ɗuuɗɗi ngam heɓde nokku dartorgo oto tawa yoɓeede alaa sabu mi salii yoɓude ceede fotde e 2 dola Amerik"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Mi meeɗaay ɗoowde ceede seɗɗa e neɗɗo kadi miɗo ɗamina e sirru ko o yejjitan ɗe.",
+      "propuesta": "Mi meeɗaay woodude ñamaande ɓurnde seɗɗude ceede fotde e 2 dola Amerik kadi miɗo ɗamina e sirru ko o yejjitan ɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Mi meeɗaay jedondirde dow ColaCao e Nesquik e semmbe ɓurnde no ɗum foti.",
+      "propuesta": "Mi meeɗaay yeddondirde dow inɗe leydiire kakao e semmbe ɓurnde ko ɗum foti"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Mi meeɗaay jedondirde dow no tortilla foti defireede, e albasal walla alaa albasal, bana ko ɗum fannu laamu.",
+      "propuesta": "Mi meeɗaay yeddondirde dow no nyaamdu aada leydi foti defireede bana ko ɗum fannu laamu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Mi meeɗaay dartinde sport sabu huunde muusi am nde muusɗe ɗen majji tawa mi wartii suudu.",
+      "propuesta": "Mi meeɗaay dartinde fijirde ɓandu sabu huunde muusi am nde muusɗe ɗen majji tawa mi wartii suudu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "Mi meeɗaay accude dog shit e laawol tawa mi lootaa",
+      "propuesta": "Mi meeɗaay accude cacca rawaandu e laawol tawa mi lootaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Mi meeɗaay aawtaade app, udditde ngal laawol gootol kadi mi udditaay ngal kadi.",
+      "propuesta": "Mi meeɗaay aawtaade jaaɓnirgal telefon, udditde ngal laawol gootol kadi mi udditaay ngal kadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Mi meeɗaay yiɗude jokkondiral goɗɗo seerta ngam mi ligda gooto e ɓe",
+      "propuesta": "Mi meeɗaay yiɗude ɓe yiɗondirɓe ɗiɗo seerta ngam mi ɗaɓɓa gooto e ɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Mi meeɗaay laatude neɗɗo arano mo goɗɗo waɗi e mum jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay laatude neɗɗo arano mo goɗɗo waɗi jokkondiral ɓalli e mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "Mi meeɗaay nattude lacol dow moto dirty",
+      "propuesta": "Mi meeɗaay nattude lacol dow oto soɓɓo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "Mi meeɗaay wiyde innde neɗɗo goɗɗo nde miɗo reewa",
+      "propuesta": "Mi meeɗaay wiyde innde neɗɗo goɗɗo nde miɗo waɗa jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "Mi meeɗaay wiyde 'mi yarataa kadi' ɓaawo mi yari alkool ɗuuɗɗum",
+      "propuesta": "Mi meeɗaay wiyde 'mi yarataa alkool kadi' ɓaawo manngugol alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Mi meeɗaay wiyde ko mi yiɗaa ayyeere Kirismas kadi mi fawtii sanne e ayyeere ndee.",
+      "propuesta": "Mi meeɗaay wiyde ko mi yiɗaa juulde kadi mi fawtii sanne e ñalɗe fowtugol ndeen"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Mi meeɗaay wiyde 'mi meeɗii waɗde ɗum' nde miɗo ndaara sport mawɗo e sofa.",
+      "propuesta": "Mi meeɗaay wiyde 'mi meeɗii waɗde ɗum' nde miɗo ndaara fijirde ɓandu mawnde tawa mi jooɗii dow jooɗorgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Mi meeɗaay donate sperm",
+      "propuesta": "Mi meeɗaay hokkude maniyyu ngam wallude goɗɗo heɓde ɓiɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "Mi meeɗaay sikkude e jokkondiral ɓalli orientation gooto e ɗoo",
+      "propuesta": "Mi meeɗaay sikkude ɓe gooto e ɗoo yiɗi jokkondirde ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "Mi meeɗaay sikkude e jokkondiral ɓalli orientation am",
+      "propuesta": "Mi meeɗaay sikkude ɓe miin mi yiɗi jokkondirde ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "Mi meeɗaay sikkude ko mi meeɗi reewude e goɗɗo",
+      "propuesta": "Mi meeɗaay sikkude ko mi meeɗi waɗude jokkondiral ɓalli e goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "Mi meeɗaay jooɗaade nder jokkondiral ɓurɗo duuɓi 2",
+      "propuesta": "Mi meeɗaay jooɗaade nder jokkondiral yiɗde ɓurɗo duuɓi 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Mi meeɗaay naamnude jokkondiral ɓalli e ex jiɗaaɗo",
+      "propuesta": "Mi meeɗaay naamnude jokkondiral ɓalli e jiɗaaɗo am ɓennuɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "Mi meeɗaay fuɗɗude janngude e goonga tan jemma nde wonaa ɓaawo jarrabuyee.",
+      "propuesta": "Mi meeɗaay fuɗɗude janngude e goonga jemma hade jarrabuyee tan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Mi meeɗaay yiytude kuutorgol jokkondiral ɓalli goɗɗo",
+      "propuesta": "Mi meeɗaay yiytude kuutorɗe jokkondiral ɓalli goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "Mi meeɗaay naatde brothel",
+      "propuesta": "Mi meeɗaay naatde suudu ɓe njeeyata jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Mi meeɗaay neldu e jokkondiral ɓalli neldaande to neɗɗo mo wonaa",
+      "propuesta": "Mi meeɗaay neldu ɓatakuru jokkondiral ɓalli to neɗɗo mo wonaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "Mi meeɗaay burpude nde miɗo ɓuusaade goɗɗo",
+      "propuesta": "Mi meeɗaay cortude nde miɗo muusa hunnduko goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Mi meeɗaay winndude ex am tawa mi yari alkool ɗuuɗɗum",
+      "propuesta": "Mi meeɗaay winndude jiɗaaɗo am ɓennuɗo tawa mi manngi alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "Mi meeɗaay nanude gooto e ɗoo reewa",
+      "propuesta": "Mi meeɗaay nanude gooto e ɗoo waɗa jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Mi meeɗaay ɗaminaade nyalawma yoɓugol am bana ayyeere Kirismas.",
+      "propuesta": "Mi meeɗaay ɗaminaade nyalawma yoɓugol am bana ñalawma juulde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "Mi meeɗaay spyude goɗɗo nder lootal",
+      "propuesta": "Mi meeɗaay ndaarde goɗɗo e suuɗe nde oɗon loota"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Mi meeɗaay spyude nder changing room gender mo mi attracted e mum",
+      "propuesta": "Mi meeɗaay ndaarde e suuɗe nder suudu waylitirde comci yimɓe jinsi mo mi yiɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Mi meeɗaay ɓadude maayde nder jemma hawrondiral",
+      "propuesta": "Mi meeɗaay ɓadude maayde nder jemma fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Mi meeɗaay jooɗaade e neɗɗo neɗɗo mo faale jokkondiral ɓalli ɓuri heddude",
+      "propuesta": "Mi meeɗaay jooɗaade e neɗɗo mo waawaa woppude ɗaɓɓude jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Mi meeɗaay wonude e friendzone",
+      "propuesta": "Mi meeɗaay yiɗude neɗɗo mo yiyata kam bana higiraaɗo tan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "Mi meeɗaay jooɗaade hitaande goote tawa walaa jokkondiral ɓalli caggal mi meeɗii jokkondiral ɓalli tawo",
+      "propuesta": "Mi meeɗaay jooɗaade hitaande goote tawa walaa jokkondiral ɓalli caggal mi meeɗii ɗum tawo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "Mi meeɗaay falsifude signature",
+      "propuesta": "Mi meeɗaay fenaade e maande juuɗe winndol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Mi meeɗaay waasde golle walla janngirdu ngam hangover",
+      "propuesta": "Mi meeɗaay waasde golle walla janngirde ngam ñawu ɓaawo yarude alkool ɗuuɗɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "Mi meeɗaay fantasize reewude nder lift",
+      "propuesta": "Mi meeɗaay miijude yiɗde waɗude jokkondiral ɓalli nder kuutorgal ƴawtirgal e suudu mawɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "Mi meeɗaay boastude huunde nde mi waɗaay",
+      "propuesta": "Mi meeɗaay mawnitorde hoore am dow huunde nde mi waɗaay"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "Mi meeɗaay fingude ko mi sober yeeso yumma e baaba am",
+      "propuesta": "Mi meeɗaay ñemmbude ko mi manngaani yeeso yumma e baaba am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Mi meeɗaay fenaade ko kuutorɗe tekniki am ngollataa ngam mi waasa hollude golle nde mi waɗaali.",
+      "propuesta": "Mi meeɗaay fenaade ko kuutorɗe am ngollataa ngam suuɗude golle nde mi waɗaali"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "Mi meeɗaay ñemmbude ko mi anndi futbal nder jeewte.",
+      "propuesta": "Mi meeɗaay ñemmbude ko mi anndi ballal koyɗe nder jeewte"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Mi meeɗaay fingude ko mi jiɗaaɗo goɗɗo",
+      "propuesta": "Mi meeɗaay ñemmbude ko mi jiɗaaɗo goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Mi meeɗaay fingude weltaare ɓurnde",
+      "propuesta": "Mi meeɗaay ñemmbude weltaare sakkitiinde jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "Mi meeɗaay reewude e neɗɗo kawtiiɗo",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo resiiɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "Mi meeɗaay reewude e neɗɗo jokkondiral ɓalli gooto e am",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo jinsi gooto e am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "Mi meeɗaay reewude e neɗɗo mo mi anndi nyalawma oon tan",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo mo mi anndi nyalawma oon tan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "Mi meeɗaay reewude e neɗɗo woodɗo sukaaɓe",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo woodɗo sukaaɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "Mi meeɗaay reewude e neɗɗo gooto mo fijooɗo goɗɗo meeɗi waɗude e mum",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo gooto mo fijooɗo goɗɗo meeɗi waɗude e mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Mi meeɗaay reewude nder menstruation",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nde miin walla jiɗaaɗo am woni e ndiyam lewru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "Mi meeɗaay reewude e ex am caggal min seerti",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e jiɗaaɗo am ɓennuɗo caggal min seerti"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Mi meeɗaay reewude tawa pet am woni e suudu",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa dabba saare am woni e suudu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "Mi meeɗaay reewude e coworker",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e gollodiiɗo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Mi meeɗaay reewude e ɓesngu jeyaaɗo. +2 so a iwi nokku pamaro ɗo fof anndondiri",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e ɓesngu jeyaaɗo. +2 yarre so a iwi wuro pamaro"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "Mi meeɗaay reewude e tourist",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e yilloowo leyɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "Mi meeɗaay reewude e saare higiraaɗo",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e saare higiraaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "Mi meeɗaay reewude nder ladde",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder ladde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "Mi meeɗaay reewude dow bonnet moto",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli dow daɗal oto yeeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "Mi meeɗaay reewude nder cinema",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder suudu ndaarirde filmji"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "Mi meeɗaay reewude nder moto",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder moto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "Mi meeɗaay reewude nder suudu yumma e baaba am",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder suudu ɗaanirde yumma e baaba am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "Mi meeɗaay reewude e golle",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e golle"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "Mi meeɗaay reewude nder piscine",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder ndiyam lootirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "Mi meeɗaay reewude e daande baharu",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e daande baharu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "Mi meeɗaay reewude nder nokku jamaa",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder nokku yimɓe fof"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "Mi meeɗaay reewude nder tent",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder suudu leppaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "Mi meeɗaay reewude dow table",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli dow taabal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "Mi meeɗaay reewude tawa neɗɗo goɗɗo woni saare",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa neɗɗo goɗɗo woni saare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "Mi meeɗaay reewude tawa miɗo ndaara porno",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa miɗo ndaara porno"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "Mi meeɗaay reewude tawa mi yiɗaa ɗum",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa mi yiɗaa ɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Mi meeɗaay smoking shisha",
+      "propuesta": "Mi meeɗaay ƴuɓude tabaa e šiša"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "Mi meeɗaay smoking e yumma e baaba am",
+      "propuesta": "Mi meeɗaay ƴuɓude tabaa e yumma e baaba am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "Mi meeɗaay smoking e ɓesngu jeyaaɗo",
+      "propuesta": "Mi meeɗaay ƴuɓude tabaa e neɗɗo e ɓeyngu am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "Mi meeɗaay smoking marijuana",
+      "propuesta": "Mi meeɗaay ƴuɓude marijuana"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Mi meeɗaay huutoraade ceede conci nyalawma gooto ɓurɗe rent lewru gooto",
+      "propuesta": "Mi meeɗaay huutoraade ceede conci nyalawma gooto ɓurɗe ceede fotde e 500 dola Amerik"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "Mi meeɗaay moanude e daande mawnde sanne nder jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay wullude e daande mawnde sanne nder jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "Mi meeɗaay wullude hooreejo golle am",
+      "propuesta": "Mi meeɗaay wullude ɓamɗo am e golle"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "Mi meeɗaay mooftude video porno e doggol ko mi yiɗi",
+      "propuesta": "Mi meeɗaay mooftude widewo porno e kuuje ɗe mi ɓuri yiɗude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "Mi meeɗaay waɗude huunde e jokkondiral ɓalli e secondary lekkol walla university",
+      "propuesta": "Mi meeɗaay waɗude huunde jokkondiral ɓalli e janngirde walla jaami'a"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "Mi meeɗaay heɓude higiraaɓe nder taarodde club",
+      "propuesta": "Mi meeɗaay heɓude higiraaɓe nder taarodde e nokku fijirde jemma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "Mi meeɗaay yaltude laawol nde goɗɗo etii kissude kam",
+      "propuesta": "Mi meeɗaay dogde nde goɗɗo etii muusde hunnduko am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "Mi meeɗaay waasde janngirdu tawa mi alaa permission",
+      "propuesta": "Mi meeɗaay waasde yahde janngirde tawa mi alaa yamiroore"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Mi meeɗaay nudism e daande baharu",
+      "propuesta": "Mi meeɗaay yahaade e daande baharu tawa mi ɓornaaki hay huunde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Mi meeɗaay waɗude walla heɓude titjob",
+      "propuesta": "Mi meeɗaay dillinde lacol goɗɗo hakkunde ɓerɗe am walla goɗɗo waɗa ɗum e lacol am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "Mi meeɗaay skydiving",
+      "propuesta": "Mi meeɗaay diwde iwde e laana ndiwoowa e kuutorgal leefnirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Mi meeɗaay diwde dow juɓɓinirgal ngal ɓe haɓɓata neɗɗo kadi o diwata les.",
+      "propuesta": "Mi meeɗaay diwde e dow nokku toowɗo tawa ɓe kaɓɓi kam e ɓoggol dillotoongol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Mi meeɗaay sexting",
+      "propuesta": "Mi meeɗaay neldondirde ɓatakuuje jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Mi meeɗaay snowboarding",
+      "propuesta": "Mi meeɗaay yahde dow alluwal e ɓuuɓri daneeji les fello"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "Mi meeɗaay surfing",
+      "propuesta": "Mi meeɗaay yahde dow alluwal e balluje ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Mi meeɗaay topless",
+      "propuesta": "Mi meeɗaay yahde tawa ɓerɗe am ɓornaaka"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Mi meeɗaay naatde burping contest",
+      "propuesta": "Mi meeɗaay naatde hawrondiral cortugol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Mi meeɗaay waɗude live e Twitch",
+      "propuesta": "Mi meeɗaay hollude ko miɗo waɗa e sahaa gooto e Twitch"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "Mi meeɗaay yaltude tawa mi yoɓaay bill",
+      "propuesta": "Mi meeɗaay yaltude nokku tawa mi yoɓaay ko mi foti"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Mi meeɗaay striptease",
+      "propuesta": "Mi meeɗaay dillude ɓandu kadi ittude colte am yeeso yimɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Mi meeɗaay reewude e yimɓe tato",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e yimɓe tato"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Mi meeɗaay waɗde foto ɓaawo sport sabu e miniti sappo mi yi'inoo ko miɗo semmbe.",
+      "propuesta": "Mi meeɗaay waɗde foto ɓaawo golle ɓandu sabu e hojomaaji sappo mi yi'inoo ko miɗo semmbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Mi meeɗaay waɗude list yimɓe fof ɓe mi meeɗi jokkondiral ɓalli ko juutataa e mum-en",
+      "propuesta": "Mi meeɗaay winndude inɗe yimɓe fof ɓe mi meeɗi muusondirde hunnduko e mum-en"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "Mi meeɗaay provoke yuwude ngam jokku yarude",
+      "propuesta": "Mi meeɗaay waɗde mi yuwi e anniya ngam jokku yarude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "Mi meeɗaay dogde police",
+      "propuesta": "Mi meeɗaay dogde polis"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "Mi meeɗaay yahde janngirdu tawa mi yari alkool ɗuuɗɗum",
+      "propuesta": "Mi meeɗaay yahde janngirde tawa mi manngi alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Mi meeɗaay yahde janngirdu tawa mi huutorii geɗe ɗi mbaylata hakkille",
+      "propuesta": "Mi meeɗaay yahde janngirde tawa kuuje njamndi njahii e hoore am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "Mi meeɗaay yahde strip club",
+      "propuesta": "Mi meeɗaay yahde suudu ɓe ndillinta ɓandu kadi ɓe itta comci yeeso yimɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "Mi meeɗaay yahde festival",
+      "propuesta": "Mi meeɗaay yahde juulde gime mawnde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "Mi meeɗaay yahde hotel ngam jokkondiral ɓalli tan",
+      "propuesta": "Mi meeɗaay yahde otel ngam jokkondiral ɓalli tan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "Mi meeɗaay yahde taarodde nde bill wari ngam goɗɗo yoɓa",
+      "propuesta": "Mi meeɗaay yahde taarodde nde ceede nyaamdu ƴamtee ngam goɗɗo yoɓa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Mi meeɗaay yahde cinema e goɗɗo mainly ngam memde mo",
+      "propuesta": "Mi meeɗaay yahde ndaarde filmu e goɗɗo tan ngam memde mo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "Mi meeɗaay yahde psychologist",
+      "propuesta": "Mi meeɗaay yahde doktoor hakkille"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "Mi meeɗaay yahde cemetery jemma",
+      "propuesta": "Mi meeɗaay yahde yenaande jemma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Mi meeɗaay influence goɗɗo ngam seertude e jiɗaaɗo mum",
+      "propuesta": "Mi meeɗaay waɗde goɗɗo seerta e jiɗaaɗo mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "Mi meeɗaay insultude yumma e baaba am e goonga",
+      "propuesta": "Mi meeɗaay hoyrude yumma e baaba am e goonga"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Mi meeɗaay etude noddude spirit. +3 so ɗum gollii",
+      "propuesta": "Mi meeɗaay etude noddude ginnol. +3 yarre so ɗum gollii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Mi meeɗaay etude ligde neɗɗo mo yimɓe fof anndi",
+      "propuesta": "Mi meeɗaay etude ɗaɓɓude yiɗde neɗɗo anndaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "Mi meeɗaay etude excite higiraaɗo",
+      "propuesta": "Mi meeɗaay etude ɓeydude yiɗde jokkondiral ɓalli e higiraaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "Mi meeɗaay etude jokkondiral ɓalli e gaawol ɓaawo kadi ɗum boni",
+      "propuesta": "Mi meeɗaay etude jokkondiral ɓalli e fuudo kadi ɗum boni"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Mi meeɗaay fijude role-playing/RPG game",
+      "propuesta": "Mi meeɗaay fijude fijirde nde a laatata neɗɗo miijaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "Mi meeɗaay fijude spin the bottle",
+      "propuesta": "Mi meeɗaay fijude fijirde yiltude butel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Mi meeɗaay fijude e jokkondiral ɓalli disgusting nyaamdu gollal caɗngal",
+      "propuesta": "Mi meeɗaay fijude fijirde jokkondiral ɓalli soɓɓere jogiinde nyaamdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "Mi meeɗaay fijude beer pong",
+      "propuesta": "Mi meeɗaay fijude yerugol ballal tokoosel e kaasaaji biir"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "Mi meeɗaay fijude paintball",
+      "propuesta": "Mi meeɗaay fijude fijirde ferde balluje penta"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Mi meeɗaay fijude strip poker",
+      "propuesta": "Mi meeɗaay fijude poker tawa ɓe itta comci"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Mi meeɗaay fijude fijirde widewoo gooto sa'aaji ɓurɗe 500",
+      "propuesta": "Mi meeɗaay fijude fijirde ordinater goote sa'aaji ɓurɗi 500"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Mi meeɗaay ñaawde yimɓe fof nder hakkille am tawa miɗo yaara e taranspooru jamaa.",
+      "propuesta": "Mi meeɗaay ñaawde yimɓe fof nder hakkille am tawa miɗo yaara e laana jamaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "Mi meeɗaay ɗemude dote walla ɓe ɗemi am",
+      "propuesta": "Mi meeɗaay ɗemude fuudo goɗɗo walla ɓe ɗemi fuudo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "Mi meeɗaay ɓamde telefon am dow sanne ngam ɗaɓɓude network",
+      "propuesta": "Mi meeɗaay ɓamde telefon am dow sanne ngam heɓde daande laylaytol telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Mi meeɗaay jokkondiral ɓalli ko juutataa e goɗɗo ngam waɗde oya jealousy",
+      "propuesta": "Mi meeɗaay waɗde yiɗde e goɗɗo ngam waɗde oya njañtude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Mi meeɗaay jokkondiral ɓalli ko juutataa e goɗɗo tawa mi woodi jiɗaaɗo",
+      "propuesta": "Mi meeɗaay waɗde yiɗde e goɗɗo tawa mi woodi jiɗaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Mi meeɗaay liggude waiter",
+      "propuesta": "Mi meeɗaay waɗde yiɗde e hokkoowo nyaamdu walla njaram"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Mi meeɗaay noddude janginoowo debbo 'yumma'",
+      "propuesta": "Mi meeɗaay noddude ekkitinoowo debbo 'yumma'"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Mi meeɗaay noddude limoore telefon nde ɓe huutortoo ngam haalaaji jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay noddude limgal telefon ngam jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Mi meeɗaay yettude pre-hawrondiral tawa mi yari alkool ɗuuɗɗum",
+      "propuesta": "Mi meeɗaay yettude fijirde tawo jemma tawa mi manngi alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "Mi meeɗaay yettude golle tawa mi yari alkool ɗuuɗɗum",
+      "propuesta": "Mi meeɗaay yettude golle tawa mi manngi alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Mi meeɗaay ɓornude braces",
+      "propuesta": "Mi meeɗaay ɓornude kaɓirɗe ñiiƴe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "Mi meeɗaay ɓornude waist trainer/faja",
+      "propuesta": "Mi meeɗaay ɓornude comci ɗi ñoƴƴata ɓandu ngam feewninde no ɗum yi'etee"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "Mi meeɗaay neldu audio nde miɗo pisude",
+      "propuesta": "Mi meeɗaay neldu ɓatakuru daande nde miɗo pisude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am goɗɗo e koyɗe am",
+      "propuesta": "Mi meeɗaay waɗande goɗɗo weltaare e koyɗe am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am goɗɗo nde miɗo dogina moto",
+      "propuesta": "Mi meeɗaay waɗande goɗɗo weltaare nde miɗo dogina oto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am goɗɗo haa o timmini",
+      "propuesta": "Mi meeɗaay waɗande goɗɗo weltaare e jungo am haa o timmini"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "Mi meeɗaay pisude nder lootal",
+      "propuesta": "Mi meeɗaay pisude nde miɗo loota"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Mi meeɗaay fenaade nder fijirde 'Mi meeɗaay' ndee",
+      "propuesta": "Mi meeɗaay fenaade nder doggol fijirde 'Mi meeɗaay' ngol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "Mi meeɗaay fenaade nder hawrondiral ƴamle golle",
+      "propuesta": "Mi meeɗaay fenaade nder ƴamle heɓde golle"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Mi meeɗaay fenaade dow no yimɓe jelu mi meeɗi jokkondiral ɓalli ko juutataa e mum-en",
+      "propuesta": "Mi meeɗaay fenaade dow no yimɓe jelu mi meeɗi muusondirde hunnduko e mum-en"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "Mi meeɗaay fenaade dow maayde ɓesngu jeyaaɗo ngam dogde huunde",
+      "propuesta": "Mi meeɗaay fenaade dow maayde neɗɗo e ɓeyngu am ngam dogde huunde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Mi meeɗaay fenaade ko mi meeɗi jokkondiral ɓalli ko juutataa e goɗɗo",
+      "propuesta": "Mi meeɗaay fenaade ko mi meeɗi muusde hunnduko goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Mi meeɗaay fenaade ko mi meeɗaa reewude",
+      "propuesta": "Mi meeɗaay fenaade ko mi meeɗaay jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "Mi meeɗaay naatnude walla heɓude ɓe naatni fingers ɓurɗe tati",
+      "propuesta": "Mi meeɗaay naatnude walla heɓude ɓe naatni konɗe juuɗe ɓurɗe tati"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Mi meeɗaay naatnude walla heɓude finger nder dote nder jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay naatnude walla heɓude ɓe naatni honnduko jungo e fuudo nder jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Mi meeɗaay ndaarde konti banki am kadi mi miijii ko ɓuri moƴƴude ko uddude app ngal.",
+      "propuesta": "Mi meeɗaay ndaarde konte banki am kadi mi miijii ko ɓuri moƴƴude ko uddude jaaɓnirgal banki ngal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "Mi meeɗaay ñaamude nipple",
+      "propuesta": "Mi meeɗaay ñaamude hoore ɓernde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Mi meeɗaay soklude goɗɗo siftina kam mo mi meeɗi jokkondiral ɓalli ko juutataa e mum sabu mi siiftoraani",
+      "propuesta": "Mi meeɗaay soklude goɗɗo siftina kam mo mi meeɗi muusondirde hunnduko e mum sabu mi siiftoraani"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "Mi meeɗaay henndude kolte les am ɓaawo ittude ɗum",
+      "propuesta": "Mi meeɗaay henndude kolte les am ɓaawo ittude ɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "Mi meeɗaay yejjitde ko mi woodi jarrabuyee",
+      "propuesta": "Mi meeɗaay yejjitde ko mi woodi ƴeewndorde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Mi meeɗaay yoɓude huunde kadi wiyde 'on neldu ceede maa jooni' tawa mi anndi ko mi foti ɗaɓɓude ɗe lewruuji.",
+      "propuesta": "Mi meeɗaay yoɓude huunde kadi wiyde 'on neldu ceede am caggal ɗum' tawa mi anndi ko mi foti ɗaɓɓude ɗe yontere ɗuuɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Mi meeɗaay yoɓude ceede ngam jokkude konti OnlyFans",
+      "propuesta": "Mi meeɗaay yoɓude ceede ngam rewde konte OnlyFans"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Mi meeɗaay dartude jokkondiral ɓalli ngam yahde taarodde",
+      "propuesta": "Mi meeɗaay dartinde jokkondiral ɓalli ngam yahde taarodde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Mi meeɗaa tawtoreede hare aura",
+      "propuesta": "Mi meeɗaay naatde fijirde suɓoore mo ɓuri welde yimɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "Mi meeɗaay naatde manifestation/protest",
+      "propuesta": "Mi meeɗaay naatde yaltugol ngam hollude salagol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "Mi meeɗaay naatde orgy",
+      "propuesta": "Mi meeɗaay naatde jokkondiral ɓalli yimɓe ɗuuɗɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Mi meeɗaay jooɗaade jemma fof tawa mi ɗaanaay ngam filmu hulɓiniiɗo",
+      "propuesta": "Mi meeɗaay jooɗaade jemma fof tawa mi ɗaanaay ngam filmu kulol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Mi meeɗaay ɗaɓɓude salat kadi mi suɓii nyaamdu yimɓe goɗɗe.",
+      "propuesta": "Mi meeɗaay ɗaɓɓude salat kadi mi wujji nyaamdu yimɓe goɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "Mi meeɗaay ƴamde cigarette to stranger",
+      "propuesta": "Mi meeɗaay ƴamde tabaa to neɗɗo mo mi anndaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Mi meeɗaay takkude mucus les table",
+      "propuesta": "Mi meeɗaay takkude denɗal kine les taabal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Mi meeɗaay miijude no menstrual blood ɗakka",
+      "propuesta": "Mi meeɗaay miijude no ndiyam lewru ɗakka"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Mi meeɗaay miijude kuuje ɗe njippinta faale ngam leeltinde weltaare ɓurnde",
+      "propuesta": "Mi meeɗaay miijude kuuje ɗe ɓeydataa yiɗde ngam leeltinde weltaare sakkitiinde jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "Mi meeɗaay miijude ko goɗɗo kissata bonnoo",
+      "propuesta": "Mi meeɗaay miijude ko goɗɗo muusata hunnduko bonnoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Mi meeɗaay miijude ko jokkondiral ɓalli am ɓurɗo moƴƴude nder nguurndam woni e ex am",
+      "propuesta": "Mi meeɗaay miijude ko jokkondiral ɓalli am ɓurɗo moƴƴude nder nguurndam woni e jiɗaaɗo am ɓennuɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "Mi meeɗaay miijude ko neɗɗo kissuɗo kam ɓurɗo moƴƴude woni ɗoo",
+      "propuesta": "Mi meeɗaay miijude ko neɗɗo muusuɗo hunnduko am ɓurɗo moƴƴude woni ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "Mi meeɗaay miijude ko mi alaa faale jokkondiral ɓalli e yimɓe",
+      "propuesta": "Mi meeɗaay miijude ko mi waawi wonude neɗɗo mo alaa yiɗde jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "Mi meeɗaay miijude ko gooto e ɗoo kissata bonnoo",
+      "propuesta": "Mi meeɗaay miijude ko gooto e ɗoo muusata hunnduko bonnoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "Mi meeɗaay majjinde virginity nder nokku mo wonaa leeso",
+      "propuesta": "Mi meeɗaay waɗde jokkondiral ɓalli laawol aranol nder nokku mo wonaa leeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Mi meeɗaay majjinde e casino ceede ɓurɗe ko mi waawi lossude",
+      "propuesta": "Mi meeɗaay majjinde e kasinno ceede ɓurɗe ceede fotde e 100 dola Amerik"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Mi meeɗaay heɓude traffic penalty",
+      "propuesta": "Mi meeɗaay heɓude ittugol poñeeji e yamiroore doginde oto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "Mi meeɗaay tawde goɗɗo waɗde weltaare e hoore mum",
+      "propuesta": "Mi meeɗaay tawde goɗɗo waɗa waɗde weltaare e hoore am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "Mi meeɗaay tawde goɗɗo ndaara breasts am",
+      "propuesta": "Mi meeɗaay tawde goɗɗo ndaara ɓerɗe am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "Mi meeɗaay tawde goɗɗo reewa",
+      "propuesta": "Mi meeɗaay tawde goɗɗo waɗa jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Mi meeɗaay heɓude STI",
+      "propuesta": "Mi meeɗaay heɓude ñawu jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Mi meeɗaay ɓuufude honk moto am dow moto goɗɗo tawa ko miin bonni laawol.",
+      "propuesta": "Mi meeɗaay ɓuufude tintinol oto am dow oto goɗɗo tawa ko miin bonni laawol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "Mi meeɗaay waɗude volunteer work",
+      "propuesta": "Mi meeɗaay waɗude golle wallitorde tawa mi yoɓetaake"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Mi meeɗaay fisting",
+      "propuesta": "Mi meeɗaay etaade naatnude jungo timmungo e jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Mi meeɗaay BDSM walla huutoraade kuuje mum",
+      "propuesta": "Mi meeɗaay etaade jokkondiral ɓalli e haɓɓugol, ɗowugol e ɗoftaare walla huutoraade kuutorɗe mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "Mi meeɗaay jokkondiral ɓalli e gaawol ɓaawo",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e fuudo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "Mi meeɗaay reewude e yimɓe 5 walla ɓurɓe e nguurndam am",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e yimɓe 5 walla ɓurɓe e nguurndam am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "Mi meeɗaay reewude e neɗɗo ɓurɗo am duuɓi 10",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo ɓurɗo am duuɓi 10"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "Mi meeɗaay reewude e neɗɗo les am duuɓi 10",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo les am duuɓi 10"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "Mi meeɗaay reewude yeeso mirror",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli yeeso ndaarorgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Mi meeɗaay reewude nder taarodde club",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder taarodde e nokku fijirde jemma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "Mi meeɗaay reewude e ngesa",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e ngesa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "Mi meeɗaay reewude nder lift",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder kuutorgal ƴawtirgal e suudu mawɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Mi meeɗaay hokkude jokkondiral ɓalli e hunnduko to neɗɗo mo shave-aay",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e hunnduko e neɗɗo mo ittaay gaasa ɓandu mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "Mi meeɗaay reewude tawa kapoote walaa",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa kapoote walaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Mi meeɗaay etaade no luggi mi waawi swallow huunde",
+      "propuesta": "Mi meeɗaay etaade no luggi mi waawi yonude huunde e daande am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "Mi meeɗaay etaade pet nyaamdu",
+      "propuesta": "Mi meeɗaay meeɗde nyaamdu dabba saare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "Mi meeɗaay etaade menstrual blood",
+      "propuesta": "Mi meeɗaay meeɗde ndiyam lewru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "Mi meeɗaay etaade maniyyu am",
+      "propuesta": "Mi meeɗaay meeɗde maniyyu am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "Mi meeɗaay etaade psychedelic mushrooms",
+      "propuesta": "Mi meeɗaay etaade ɓeɓɓe ɗe waylata hakkille"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "Mi meeɗaay etaade hard drug",
+      "propuesta": "Mi meeɗaay etaade kuuje njamndi semmbiɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "Mi meeɗaay huɓɓinde yiite nder kitchen",
+      "propuesta": "Mi meeɗaay huɓɓinde yiite nder suudu defirdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "Mi meeɗaay naatnude finger nder vagina",
+      "propuesta": "Mi meeɗaay naatnude honnduko jungo e farji"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "Mi meeɗaay waɗude philosophical quotes e fotooji am",
+      "propuesta": "Mi meeɗaay waɗude haalaaji hakkille e fotooji am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "Mi meeɗaay waɗude prank bonɗo to goɗɗo nde o ɗaanii",
+      "propuesta": "Mi meeɗaay waɗde golle fijirde bonɗe to goɗɗo nde o ɗaanii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "Mi meeɗaay yiɗude laatude Pokémon trainer",
+      "propuesta": "Mi meeɗaay yiɗude laatude ekkitinoowo Pokémon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Mi meeɗaay yiɗude reewude e brother/sister higiraaɗo",
+      "propuesta": "Mi meeɗaay yiɗude waɗude jokkondiral ɓalli e banndu higiraaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Mi meeɗaay yiɗude reewude e jiɗaaɗo higiraaɗo",
+      "propuesta": "Mi meeɗaay yiɗude waɗude jokkondiral ɓalli e jiɗaaɗo higiraaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Mi meeɗaay yiɗude reewude e father/mother higiraaɗo",
+      "propuesta": "Mi meeɗaay yiɗude waɗude jokkondiral ɓalli e baaba walla yumma higiraaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "Mi meeɗaay yaggude suuɗiiɗo parts am yeeso yimɓe",
+      "propuesta": "Mi meeɗaay yaggude lacol walla farji am yeeso yimɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "Mi meeɗaay scratchude moto goɗɗo",
+      "propuesta": "Mi meeɗaay waɗde maande e oto goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Mi meeɗaay salaade reewude e yimɓe tato",
+      "propuesta": "Mi meeɗaay salaade jokkondiral ɓalli yimɓe tato"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "Mi meeɗaay heɓude complaints neighbors nder hawrondiral",
+      "propuesta": "Mi meeɗaay heɓude ŋulɗe hoɗdiiɓe sara am nder fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Mi meeɗaay heɓude hickey",
+      "propuesta": "Mi meeɗaay heɓude maande muusugol ɓandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "Mi meeɗaay heɓude jokkondiral ɓalli e hunnduko nde miɗo fija videojuegos",
+      "propuesta": "Mi meeɗaay heɓude jokkondiral ɓalli e hunnduko nde miɗo fija e ordinater"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "Mi meeɗaay heɓude slap nder jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay ɓe fiy kam e jungo nder jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Mi meeɗaay heɓude slap sabu miɗo ligde goɗɗo",
+      "propuesta": "Mi meeɗaay ɓe fiy kam e jungo sabu miɗo ɗaɓɓude yiɗde goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Mi meeɗaay juɓɓitde masina lootorɗo plate ɓaawo goɗɗo juɓɓinii ɗum no mi yiɗaa.",
+      "propuesta": "Mi meeɗaay juɓɓitde masiŋ lootirgal leƴƴe ɓaawo goɗɗo juɓɓinii ɗum no mi yiɗaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "Mi meeɗaay reserve hotel room ngam jokkondiral ɓalli tan",
+      "propuesta": "Mi meeɗaay suɓaade suudu otel ngam jokkondiral ɓalli tan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "Mi meeɗaa foofde",
+      "propuesta": "Mi meeɗaay foofde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 409,
+      "original": "Mi meeɗaay jaabude call nder jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay jaabude noddaango telefon nder jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "Mi meeɗaay editude foto tawo mi postii jokkondiral renndo e intarneet",
+      "propuesta": "Mi meeɗaay waylude foto tawo mi lollina ɗum e jokkondiral renndo e intarneet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Mi meeɗaay ƴeewtude last seen jiɗaaɗo am",
+      "propuesta": "Mi meeɗaay ƴeewtude sahaa sakkitiiɗo jiɗaaɗo am naatde e jaaɓnirgal yeewtere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Mi meeɗaay ƴeewtaade innde neɗɗo laabi tati hade mi neldu ceede e telefon ngam mi waasa juumde.",
+      "propuesta": "Mi meeɗaay ƴeewtaade innde neɗɗo laabi tati hade mi neldu ceede e telefon ngam mi waasa neldude ɗe to neɗɗo mo mi anndaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Mi meeɗaay toraade Alla tawa mi alaa goonga e mum hade mi yi'ude note jarrabuyee.",
+      "propuesta": "Mi meeɗaay toraade Alla tawa mi hoolaaki mo hade mi yi'ude limgal ƴeewndorde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Mi meeɗaay wujjude huunde woodnde value mawɗo",
+      "propuesta": "Mi meeɗaay wujjude huunde woodnde njoɓdi ɓurndi ceede fotde e 50 dola Amerik"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 417,
+      "original": "Mi meeɗaay wujjude e bitiki",
+      "propuesta": "Mi meeɗaay wujjude e nokku yeeyirdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "Mi meeɗaay wujjude kaas e club",
+      "propuesta": "Mi meeɗaay wujjude kaas e nokku fijirde jemma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 419,
+      "original": "Mi meeɗaay bonnude walla majjinde huunde nde ɓe lendii kam",
+      "propuesta": "Mi meeɗaay bonnude walla majjinde huunde nde ɓe hokki kam ngam mi huutoo nde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "Mi meeɗaay timminde jokkondiral e text neldaande",
+      "propuesta": "Mi meeɗaay timminde jokkondiral yiɗde e ɓatakuru winnditaandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "Mi meeɗaay waawde fijude instrument music",
+      "propuesta": "Mi meeɗaay waawde fijude kuutorgal gime"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "Mi meeɗaay ittude conci e basket dirty laundry ngam ɓornude ɗi kadi",
+      "propuesta": "Mi meeɗaay ittude conci nder loowdi conci soɓɓi ngam ɓornude ɗi kadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "Mi meeɗaay yaltude saare tawa conci am ngoni wrong side",
+      "propuesta": "Mi meeɗaay yaltude saare tawa conci am ɓornaama e ɓaawo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "Mi meeɗaay yaltude taarodde e face disgust ngam ɓe miija ko henndu bonɗu wonnoo ton tawo",
+      "propuesta": "Mi meeɗaay yaltude taarodde tawa mi holli yeeso soɓɓo ngam ɓe miija ko henndu bonɗu wonnoo ton tawo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "Mi meeɗaay yaltude e news",
+      "propuesta": "Mi meeɗaay yi'eede e kabaruuji"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "Mi meeɗaay diwude dow bonfire",
+      "propuesta": "Mi meeɗaay diwude dow yiite"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "Mi meeɗaay nanude lacol daruɗo goɗɗo nde min ngoni e diwal",
+      "propuesta": "Mi meeɗaay nanude ummugol lacol goɗɗo nde min ngoni e dillugol ɓandu e gimol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "Mi meeɗaay nanude sympathy ngam dictator",
+      "propuesta": "Mi meeɗaay yurmude laamɗo doolowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Mi meeɗaay heɓude death threat",
+      "propuesta": "Mi meeɗaay heɓude kulnugol warugol am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Mi meeɗaay wallude goɗɗo waɗude janfa nder jokkondiral e jiɗaaɗo mum",
+      "propuesta": "Mi meeɗaay wallude goɗɗo janfade jiɗaaɗo mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Mi meeɗaay laatude neɗɗo mo janngooɓe cuɓi ngam ardude fedde maɓɓe",
+      "propuesta": "Mi meeɗaay laatude ɗowooɗo janngooɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "Mi meeɗaay arrested by police",
+      "propuesta": "Mi meeɗaay nangeede e juuɗe polis"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Mi meeɗaay laatude jiɗaaɗo suuɗiiɗo neɗɗo goɗɗo",
+      "propuesta": "Mi meeɗaay laatude jiɗaaɗo goɗɗo e suuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "Mi meeɗaay handcuffed to bed",
+      "propuesta": "Mi meeɗaay kaɓɓeede e leeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "Mi meeɗaay expelled e club",
+      "propuesta": "Mi meeɗaay riiweede e nokku fijirde jemma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "Mi meeɗaay riiweede e nokku ɗo jamaa naatata",
+      "propuesta": "Mi meeɗaay riiweede e nokku yimɓe fof"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Mi meeɗaay laatude janfiiɗo walla jiɗaaɗo am janfiiɗo e am",
+      "propuesta": "Mi meeɗaay janfade jiɗaaɗo am walla jiɗaaɗo am janfii kam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "Mi meeɗaay laatude neɗɗo sakkitiiɗo yaltude club",
+      "propuesta": "Mi meeɗaay laatude neɗɗo sakkitiiɗo yaltude nokku fijirde jemma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "Mi meeɗaay heɓude fine",
+      "propuesta": "Mi meeɗaay heɓude lepte ceede"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "Mi meeɗaay heɓude speeding fine",
+      "propuesta": "Mi meeɗaay yoɓude lepte ngam doginde oto jaawngol sanne"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "Mi meeɗaay ɓe ndaara kam nde miɗo reewa",
+      "propuesta": "Mi meeɗaay ɓe ndaara kam nde miɗo waɗa jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "Mi meeɗaay surgery",
+      "propuesta": "Mi meeɗaay taƴeede e suudu cellal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "Mi meeɗaay yumma e baaba am tawde kam tawa mi yari alkool ɗuuɗɗum",
+      "propuesta": "Mi meeɗaay yumma e baaba am tawde kam tawa mi manngi alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "Mi meeɗaay ɓe tawde kam nder jokkondiral ɓalli act",
+      "propuesta": "Mi meeɗaay ɓe tawde kam e golle nde miɗo waɗa e suuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Mi meeɗaay ɓe tawde kam miɗo warta saare tawa mi huutorii geɗe ɗi mbaylata hakkille",
+      "propuesta": "Mi meeɗaay ɓe tawde kam miɗo warta saare tawa kuuje njamndi njahii e hoore am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "Mi meeɗaay yumma e baaba am tawde kam miɗo smoke",
+      "propuesta": "Mi meeɗaay yumma e baaba am tawde kam miɗo ƴuɓa tabaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Mi meeɗaay in-laws am tawde kam miɗo reewa",
+      "propuesta": "Mi meeɗaay yumma e baaba jiɗaaɗo am tawde kam miɗo waɗa jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "Mi meeɗaay rejecteede yeeso yimɓe",
+      "propuesta": "Mi meeɗaay neɗɗo sala kam yeeso yimɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "Mi meeɗaay rejecteede e yimɓe ɗiɗo walla ɓurɓe nder jemma gooto",
+      "propuesta": "Mi meeɗaay yimɓe ɗiɗo walla ɓurɓe sali kam nder jemma gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Mi meeɗaay laatude voyeur",
+      "propuesta": "Mi meeɗaay ndaarde ɓandu suuɗiiɗo goɗɗo walla jokkondiral ɓalli mum e suuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Mi meeɗaay koyɗude ko mi rimaa nder fictional world",
+      "propuesta": "Mi meeɗaay miijude ko mi rimaa nder aduna miijaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "Mi meeɗaay suspectude ko gooto e yumma e baaba am janfiiɗo e oya",
+      "propuesta": "Mi meeɗaay sikkude ko gooto e yumma e baaba am janfii oya"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Mi meeɗaay stalkude gooto e ɗoo",
+      "propuesta": "Mi meeɗaay ndaarde gooto e ɗoo e laylaytol e suuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Mi meeɗaay postude foto yarirde nde miɗo yara e jokkondiral renndo e intarneet",
+      "propuesta": "Mi meeɗaay lollinde foto yarirde am e Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Mi meeɗaay postude huunde e jokkondiral renndo e intarneet tan ngam crush am jaaba",
+      "propuesta": "Mi meeɗaay lollinde huunde e jokkondiral renndo e intarneet tan ngam neɗɗo mo mi yiɗi jaaba kam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Mi meeɗaay waɗde story e intarneet kadi mi ƴeewtii laabi ɗuuɗɗi ko moy yi'ii nde.",
+      "propuesta": "Mi meeɗaay lollinde kabaaru ɓennotooɗo e laylaytol kadi mi ƴeewtii laabi ɗuuɗɗi ko moy yi'ii ɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Mi meeɗaay heɓude alcohol poisoning",
+      "propuesta": "Mi meeɗaay heɓude ñawu mawɗo sabu alkool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "Mi meeɗaay tori ex am o warta e am",
+      "propuesta": "Mi meeɗaay tori jiɗaaɗo am ɓennuɗo o warta e am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "Mi meeɗaay woodude criminal record",
+      "propuesta": "Mi meeɗaay woodude binndi lepte kasu e innde am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "Mi meeɗaay jealous e gooto e ɗoo",
+      "propuesta": "Mi meeɗaay ñaŋtaade gooto e ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "Mi meeɗaay fantasize dow jom telefon oo",
+      "propuesta": "Mi meeɗaay miijude jokkondiral ɓalli dow jom telefon oo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "Mi meeɗaay miijooji e jokkondiral ɓalli dow gooto e fedde",
+      "propuesta": "Mi meeɗaay miijude jokkondiral ɓalli dow gooto e fedde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "Mi meeɗaay heɓude problem udditde bra",
+      "propuesta": "Mi meeɗaay heɓude caɗeele udditde coltal ɓerɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "Mi meeɗaay harameede naatde club",
+      "propuesta": "Mi meeɗaay harameede naatde nokku fijirde jemma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Mi meeɗaay foti ekkitinde goɗɗo walla ɓe ekkitini kam no bra udditirtee",
+      "propuesta": "Mi meeɗaay foti ekkitinde goɗɗo walla ɓe ekkitini kam no coltal ɓerɗe udditirtee"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "Mi meeɗaay foti dogde taarodde ɓaawo nyaamude spicy sanne",
+      "propuesta": "Mi meeɗaay foti dogde taarodde ɓaawo nyaamude nyaamdu kaɗɗundu sanne"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "Mi meeɗaay dartude jokkondiral ɓalli sabu mi waawaa dartude jalde",
+      "propuesta": "Mi meeɗaay dartinde jokkondiral ɓalli sabu mi waawaa dartude jalde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "Mi meeɗaay ndaarde filmu gooto laabi ɗiɗi sabu arano mi reewi nder mum",
+      "propuesta": "Mi meeɗaay ndaarde filmu gooto laabi ɗiɗi sabu arano mi waɗi jokkondiral ɓalli nder mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Mi meeɗaay heɓude hangover",
+      "propuesta": "Mi meeɗaay heɓude ñawu ɓaawo yarude alkool ɗuuɗɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "Mi meeɗaay reewude e neɗɗo woodɗo jiɗaaɗo",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo woodɗo jiɗaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "Mi meeɗaay reewude tawa mi ɓorni kolte koyɗe",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa mi ɓorni kolte koyɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "Mi meeɗaay reewude e ɓesngu jeyaaɗo higiraaɗo",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo e ɓeyngu higiraaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "Mi meeɗaay reewude tawa mi ɓorni costume",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa mi ɓorni comci ñemmbugol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 486,
+      "original": "Mi meeɗaay reewude nder ndiyam",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "Mi meeɗaay reewude nder avion",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder laana ndiwoowa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "Mi meeɗaay reewude nder jacuzzi",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nder jacuzzi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Mi meeɗaay reewude tawa miɗo nana Afrobeats",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa miɗo nana Afrobeats"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Mi meeɗaay reewude tawa mi huutorii geɗe ɗi mbaylata hakkille",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa kuuje njamndi njahii e hoore am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "Mi meeɗaay reewude tawa miɗo smoke",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa miɗo ƴuɓa tabaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "Mi meeɗaay reewude e video call",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e noddaango telefon tawa min nji'ondira"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "Mi meeɗaay waɗude phone jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "Mi meeɗaay heɓude karambol moto",
+      "propuesta": "Mi meeɗaay heɓude haɗɗere oto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Mi meeɗaay huutoraade geɗe ɗi mbaylata hakkille haa mi nani bonnoo sanne",
+      "propuesta": "Mi meeɗaay huutoraade kuuje njamndi haa mi ñawni sanne"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Mi meeɗaay heɓude hickey e nokku haayniiɗo",
+      "propuesta": "Mi meeɗaay heɓude maande muusugol ɓandu e nokku haayniiɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Mi meeɗaay heɓude hickey e feere ɓandu nde wonaa neck",
+      "propuesta": "Mi meeɗaay heɓude maande muusugol e feere ɓandu nde wonaa daande"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Mi meeɗaay jogude dildo e juuɗe am",
+      "propuesta": "Mi meeɗaay jogude lacol fewndo e juuɗe am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Mi meeɗaay woodude crush e brother/sister higiraaɗo",
+      "propuesta": "Mi meeɗaay yiɗude banndu higiraaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Mi meeɗaay woodude crush e janginoowo",
+      "propuesta": "Mi meeɗaay yiɗude ekkitinoowo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Mi meeɗaay woodude higiraaɗo mo min mbaɗi jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay woodude higiraaɗo mo min mbaɗi jokkondiral ɓalli tawa min jiɗondiraaki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Mi meeɗaay waasde heɓde lacol daruɗo nde mi soklii ɗum",
+      "propuesta": "Mi meeɗaay waasde waawde umminde lacol nde mi yiɗi ɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Mi meeɗaay heɓude wet dream e gooto e ɗoo",
+      "propuesta": "Mi meeɗaay heɓude koyɗol jokkondiral ɓalli dow gooto e ɗoo haa ndiyam yalta e ma"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Mi meeɗaay heɓude pregnancy scare",
+      "propuesta": "Mi meeɗaay hulde heɓugol reedu nde mi yiɗaay"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "Mi meeɗaay miijo e jokkondiral ɓalli e janginoowo",
+      "propuesta": "Mi meeɗaay miijude jokkondiral ɓalli e ekkitinoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "Mi meeɗaay fight",
+      "propuesta": "Mi meeɗaay naatde haɓre"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "Mi meeɗaay open jokkondiral",
+      "propuesta": "Mi meeɗaay woodude jiɗaaɗo mo jaɓi en mbaɗa yiɗde e yimɓe goɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "Mi meeɗaay jokkondiral ɓurɗo hitaande goote juutude",
+      "propuesta": "Mi meeɗaay woodude jokkondiral yiɗde ɓurɗo hitaande goote juutude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Mi meeɗaay timmude hospital ɓaawo jemma hawrondiral",
+      "propuesta": "Mi meeɗaay timmude e suudu cellal ɓaawo jemma fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Mi meeɗaay huutoraade eraser haa ngol timmi",
+      "propuesta": "Mi meeɗaay huutoraade momtirgal krayoŋ haa ngal timmi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Mi meeɗaay flirtude e fija-jala kadi ɗum yahi ɓur ko mi miijinoo moƴƴude",
+      "propuesta": "Mi meeɗaay ɗaɓɓude yiɗde goɗɗo ngam fijirde kadi ɗum yahi ɓur ko mi miijinoo moƴƴude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Mi meeɗaay wonude jeyaaɗo music fedde",
+      "propuesta": "Mi meeɗaay wonude jeyaaɗo e fedde yimɓooɓe gime"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "Mi meeɗaay huutoraade geɗe tiiɗɗe ɗi mbaylata hakkille",
+      "propuesta": "Mi meeɗaay huutoraade kuuje njamndi semmbiɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "Mi meeɗaay yarude morning-after pill",
+      "propuesta": "Mi meeɗaay yarude lekki haɗoowo reedu ɓaawo jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "Mi meeɗaay uhude ngam suuɗude pet",
+      "propuesta": "Mi meeɗaay uhude ngam suuɗude peddal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "Mi meeɗaay moofude maniyyu",
+      "propuesta": "Mi meeɗaay yonude maniyyu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "Mi meeɗaay ñifude neɗɗo chocolate",
+      "propuesta": "Mi meeɗaay suddude ɓandu neɗɗo e sokola"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "Mi meeɗaay huutoraade huunde goɗɗe ɗum wonaa kaayit momtirɗo ngam laɓɓinde dote am",
+      "propuesta": "Mi meeɗaay huutoraade huunde goɗɗe ɗum wonaa kaayit momtirɗo ngam laɓɓinde fuudo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Mi meeɗaay huutoraade app ngam heɓde jiɗaaɗo",
+      "propuesta": "Mi meeɗaay huutoraade jaaɓnirgal ɗaɓɓirde jiɗaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "Mi meeɗaay huutoraade kapootji ɓe ɓeydiiɗe dakkal",
+      "propuesta": "Mi meeɗaay huutoraade kaɓɓirɗe lacol ɗe ɓe ɓeydii dakkal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Mi meeɗaay huutoraade lunettes du soleil ngam ndaarde neɗɗo tawa o anndaa",
+      "propuesta": "Mi meeɗaay huutoraade linetti naange ngam ndaarde neɗɗo tawa o anndaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "Mi meeɗaay huutoraade ice nder leeso",
+      "propuesta": "Mi meeɗaay huutoraade ndiyam kankamɓam nder leeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Mi meeɗaay huutoraade padding ngam huunde yiyude ɓurnde mawnude",
+      "propuesta": "Mi meeɗaay huutoraade kuuje kebbinirɗe ngam huunde yiyude ɓurnde mawnude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "Mi meeɗaay ɓoorude kolte les second-hand",
+      "propuesta": "Mi meeɗaay ɓornude kolte les ɗi goɗɗo ɓornoo tawo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "Mi meeɗaay huutoraade kapoote ɓennuɗo hawrondiral yiɗde mum",
+      "propuesta": "Mi meeɗaay huutoraade kaɓɓirgal lacol ngal sahaa mum timmi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "Mi meeɗaay huutoraade kapoote no balloon",
+      "propuesta": "Mi meeɗaay huutoraade kaɓɓirgal lacol bana ballon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "Mi meeɗaay huutoraade gooto e kapootji jinnaaɓe am",
+      "propuesta": "Mi meeɗaay huutoraade gootal e kaɓɓirɗe lacol yumma e baaba am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Mi meeɗaay huutoraade clitoral sucker",
+      "propuesta": "Mi meeɗaay huutoraade kuutorgal muusirgal clitoris"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "Mi meeɗaay huutoraade tampon ɓurɗo sa'aaji 12",
+      "propuesta": "Mi meeɗaay huutoraade tampon ɓurɗum sa'aaji 12"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Mi meeɗaay huutoraade pregnancy test",
+      "propuesta": "Mi meeɗaay huutoraade kuutorgal ƴeewtirgal reedu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "Mi meeɗaay huutoraade pad gooto ɓurɗo ñalawma gooto",
+      "propuesta": "Mi meeɗaay huutoraade kolte les keeriiɗi lewru gooti ɓurɗi ñalawma gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Mi meeɗaay huutoraade muusɗe sport ngam wiyde ko mi waawaa dimmude yontere fof.",
+      "propuesta": "Mi meeɗaay huutoraade muusɗe ɓandu ɓaawo golle ɓandu ngam wiyde ko mi waawaa dillude ñalawma fof"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Mi meeɗaay huutoraade jokkondiral ɓalli toy",
+      "propuesta": "Mi meeɗaay huutoraade kuutorgal jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "Mi meeɗaay huutoraade vibrator",
+      "propuesta": "Mi meeɗaay huutoraade kuutorgal dillotoongal jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "Mi meeɗaay selde geɗe ɗi mbaylata hakkille",
+      "propuesta": "Mi meeɗaay yeeyde kuuje njamndi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "Mi meeɗaay yahude hour gooto walla ɓurɗum tan ngam reewude",
+      "propuesta": "Mi meeɗaay yahude waktu gooto walla ɓurɗum tan ngam waɗude jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Mi meeɗaay yi'ude gooto e jinnaaɓe am o huutorii geɗe ɗi mbaylata hakkille",
+      "propuesta": "Mi meeɗaay yi'ude gooto e yumma e baaba am tawa kuuje njamndi njahii e hoore mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "Mi meeɗaay yi'ude gay porno",
+      "propuesta": "Mi meeɗaay ndaarde porno jokkondiral ɓalli yimɓe jinsi gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "Mi meeɗaay yuwude nde miɗo ɓuuɓa neɗɗo",
+      "propuesta": "Mi meeɗaay yuwude nde miɗo muusa hunnduko neɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "Mi meeɗaay artude e ex am",
+      "propuesta": "Mi meeɗaay artude e jiɗaaɗo am ɓennuɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Mi meeɗaay ittude ɗum tawi ɗum tunnii caggal jokkondiral ɓalli e gaawol ɓaawo",
+      "propuesta": "Mi meeɗaay ittude lacol am tawa ɗum soɓɓi caggal jokkondiral ɓalli e fuudo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Mi ɓuuɓataa fijooɗo nano am e hunuko",
+      "propuesta": "Mi muusataa hunnduko fijooɗo nano am e laawol juutngol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Mi meeɗaay wallude higiraaɗo am heɓude neɗɗo o liggotoo",
+      "propuesta": "Mi meeɗaay wallude higiraaɗo am heɓude neɗɗo mo o muusata hunnduko mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "Mi meeɗaay hokkude neɗɗo numero telefon fewre",
+      "propuesta": "Mi meeɗaay hokkude neɗɗo limgal telefon fewngal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Mi meeɗaay haalande ɓinngel ko neɗɗo mo o ngooli o woodi woodaani goonga",
+      "propuesta": "Mi meeɗaay haalande ɓinngel goonga dow neɗɗo miijaaɗo mo o ngooli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "Mi meeɗaay fenaade jiɗaaɗo hesere dow ko mi meeɗi waɗde e jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay fenaade jiɗaaɗo keso dow ko mi meeɗi e jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "Mi meeɗaay ndaarde ɓernde gooto e ɓe ngoni ɗoo",
+      "propuesta": "Mi meeɗaay ndaarde ɓalli caggal gooto e ɓe ngoni ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "Mi meeɗaay ñaamude ɓernde neɗɗo",
+      "propuesta": "Mi meeɗaay ñaamude ɓalli caggal neɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "Mi meeɗaay suuɗude e neɗɗo wonde miɗo smoke",
+      "propuesta": "Mi meeɗaay suuɗude e neɗɗo wonde miɗo ƴuɓa tabaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "Mi meeɗaay waɗande neɗɗo weltaare ɓurnde",
+      "propuesta": "Mi meeɗaay waɗande neɗɗo weltaare sakkitiinde jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "Mi meeɗaay jaabaade 'aan kadi' nde waiter wi'i 'nyaamu e jam'",
+      "propuesta": "Mi meeɗaay jaabaade 'aan kadi' nde hokkoowo nyaamdu wi'i 'nyaamu e jam'"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo higiraaɗo am woni liggude e mum",
+      "propuesta": "Mi meeɗaay waɗde yiɗde e neɗɗo mo higiraaɗo am woni ɗaɓɓude ngam yiɗde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "Mi meeɗaay jogude lacol neɗɗo nde oɗon pisude",
+      "propuesta": "Mi meeɗaay jogude lacol neɗɗo nde oɗon pisa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Mi meeɗaay flirt e neɗɗo tan ngam heɓude huunde",
+      "propuesta": "Mi meeɗaay ɗaɓɓude yiɗde neɗɗo tan ngam heɓude huunde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "Mi meeɗaay reewude e neɗɗo mo meeɗaa reewude tawo",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e neɗɗo mo meeɗaay jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 581,
+      "original": "Mi meeɗaay reewude e yimɓe ɓurɓe gooto ñande wootere",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e yimɓe ɓurɓe gooto ñande wootere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Mi meeɗaay reewude tawa yimɓe goɗɓe ɓadake",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa yimɓe woɓɓe ɓadii (pusel kadi limetee)"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "Mi meeɗaay reewude nder lootal",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli nde miɗo loota"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "Mi meeɗaay reewude e missionary darnde",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa gooto ɗaanii e ɓaawo mum, oya woni dow mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "Mi meeɗaay reewude nder taranspooru jamaa",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e laana njahdu yimɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Mi meeɗaay reewude tawa mi yiɗaani ɗum goonga",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli tawa mi yiɗaani ɗum goonga"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "Mi meeɗaay fowtude e neɗɗo ɓe mi heɓi e app ngam heɓde jiɗaaɗo",
+      "propuesta": "Mi meeɗaay fowtude e neɗɗo mo mi heɓi e Tinder"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Mi meeɗaay ɗaanaade e higiraaɗo ɓurɗo ɓadude am",
+      "propuesta": "Mi meeɗaay ɗaanaade e higiraaɗo am ɓurɗo ɓadude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Mi meeɗaay ɗaanaade e stranger",
+      "propuesta": "Mi meeɗaay ɗaanaade e neɗɗo mo mi anndaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Mi meeɗaay munude pet nde ɓe ngoni waɗande kam jokkondiral ɓalli e hunnduko",
+      "propuesta": "Mi meeɗaay munude peddal nde ɓe ngoni waɗande kam jokkondiral ɓalli e hunnduko"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Mi meeɗaay winnditaade gym ngam liggude",
+      "propuesta": "Mi meeɗaay winnditaade suudu fijirde ɓandu ngam ɗaɓɓude yiɗde goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Mi meeɗaay winnditaade e suudu sport kadi mi yahaay ɗon hay laabi jowi.",
+      "propuesta": "Mi meeɗaay winnditaade e suudu fijirde ɓandu kadi mi yahaay ɗon hay laabi jowi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Mi meeɗaay nimsaade neɗɗo ɓe mi majjini virginity am e mum",
+      "propuesta": "Mi meeɗaay nimsaade neɗɗo mo mi waɗi jokkondiral ɓalli e mum laawol aranol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "Mi meeɗaay nimsaade seertude e jiɗaaɗo",
+      "propuesta": "Mi meeɗaay nimsaade seertude e jiɗaaɗo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Mi meeɗaay nimsaade neldaande ɓe mi neldi hannde. Woppu telefon maa, woppu waɗude kaŋko",
+      "propuesta": "Mi meeɗaay nimsaade ɓatakuru ndu mi neldi hannde. Woppu telefon maa, hoto waɗude ko alaa hakkille"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "Mi meeɗaay nimsaade tattoo",
+      "propuesta": "Mi meeɗaay nimsaade natal winndinaaɗo e ɓandu am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "Mi meeɗaay semtude ngam mi reewi e neɗɗo",
+      "propuesta": "Mi meeɗaay semtude ngam mi waɗi jokkondiral ɓalli e neɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "Mi meeɗaay ɓuuɓude gooto e ɓe ngoni ɗoo",
+      "propuesta": "Mi meeɗaay muusde gooto e ɓe ngoni ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Mi meeɗaay ɓuuɓude higiraaɗo ɓurɗo ɓadude am",
+      "propuesta": "Mi meeɗaay muusde higiraaɗo am ɓurɗo ɓadude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Mi meeɗaay waɗude poop dow hoore am",
+      "propuesta": "Mi meeɗaay caccude dow hoore am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Mi meeɗaay waylude colour sukundu am",
+      "propuesta": "Mi meeɗaay waylude goobol sukundu am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Mi meeɗaay fefude e dammbugal glass",
+      "propuesta": "Mi meeɗaay fefude e dammbugal galaas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Mi meeɗaay waɗande jokkondiral ɓalli e hunnduko penises ɓurɗe ɗiɗi jemma gooto",
+      "propuesta": "Mi meeɗaay muusde lacol ɓurɗi ɗiɗi jemma gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Mi meeɗaay waɗande jokkondiral ɓalli e hunnduko rewɓe ɓurɓe gooto jemma gooto",
+      "propuesta": "Mi meeɗaay ɗemude farji ɓurɗi gooto jemma gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Mi meeɗaay waɗande jokkondiral ɓalli e hunnduko penises ɓurɗe gooto e sahaa gooto",
+      "propuesta": "Mi meeɗaay muusde lacol ɓurɗo gooto e sahaa gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Mi meeɗaay nyaamude mucus am",
+      "propuesta": "Mi meeɗaay nyaamude denɗal kine am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Mi meeɗaay waɗande jokkondiral ɓalli e hunnduko lacol tawa kapoote woni dow mum",
+      "propuesta": "Mi meeɗaay muusde lacol tawa kaɓirgal woni e mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Mi meeɗaay waɗande jokkondiral ɓalli e hunnduko lacol tawa flavored kapoote woni dow mum",
+      "propuesta": "Mi meeɗaay muusde lacol tawa kaɓirgal jogiingal dakkal woni e mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Mi meeɗaay soodude porno magazine",
+      "propuesta": "Mi meeɗaay soodude deftere fotooji porno"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Mi meeɗaay heɓude weltaare ɓurnde tawa mi haalanaani neɗɗo goɗɗo",
+      "propuesta": "Mi meeɗaay heɓude weltaare sakkitiinde jokkondiral ɓalli tawa mi haalanaani neɗɗo goɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Mi meeɗaay taƴude hoore am nde miɗo depilate suuɗiiɗo parts am",
+      "propuesta": "Mi meeɗaay taƴude hoore am nde miɗo itta gaasa lacol walla farji am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Mi meeɗaay sosude konti fenaande e jokkondiral renndo e intarneet",
+      "propuesta": "Mi meeɗaay sosude konte fewnde e jokkondiral renndo e intarneet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Mi meeɗaay faamude neɗɗo ndaarii kam nde miɗo reewa. Pussel kadi limtee",
+      "propuesta": "Mi meeɗaay faamude neɗɗo ndaarii kam nde miɗo waɗa jokkondiral ɓalli. Pusel kadi limetee"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Mi meeɗaay ɓoorude costume nde miɗo reewa",
+      "propuesta": "Mi meeɗaay ɓornude comci neɗɗo miijaaɗo nde miɗo waɗa jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Mi meeɗaay wonude mandi ñalɗi tati deggondirɗi",
+      "propuesta": "Mi meeɗaay manngugol alkool ñalɗe nay walla ɓurɗe tokkuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Mi meeɗaay heɓude lacol daruɗo nder janngirdu",
+      "propuesta": "Mi meeɗaay heɓude ummugol lacol nder janngirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Mi meeɗaay tikkude sabu video game",
+      "propuesta": "Mi meeɗaay tikkude sabu fijirde ordinater"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Mi meeɗaay juumude hole, walla ɓe juumi e am",
+      "propuesta": "Mi meeɗaay juumude caalol, walla ɓe juumi e am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Mi meeɗaay reewude e neighbor",
+      "propuesta": "Mi meeɗaay waɗude jokkondiral ɓalli e hoɗdiiɗo sara am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Mi meeɗaay smoke cigarette dote iwde e ashtray",
+      "propuesta": "Mi meeɗaay ƴuɓude taƴre tabaa iwnde e loowdi asngal tabaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "Mi meeɗaay nawnaade hoore am nde miɗo waɗde weltaare e hoore mum",
+      "propuesta": "Mi meeɗaay nawnaade hoore am nde miɗo waɗa weltaare e hoore am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Mi meeɗaay yahude travel e ex am",
+      "propuesta": "Mi meeɗaay yahde yahdu e jiɗaaɗo am ɓennuɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "Mi meeɗaay miijaade yimɓe ɗiɗo e ɗoo ɓe ngoni reewude",
+      "propuesta": "Mi meeɗaay miijaade yimɓe ɗiɗo e ɗoo ɓe ngoni waɗude jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "Mi meeɗaay miijaade size lacol higiraaɗo am",
+      "propuesta": "Mi meeɗaay miijaade ɓamtaare lacol higiraaɗo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Mi meeɗaay etude waɗande hoore am jokkondiral ɓalli e hunnduko",
+      "propuesta": "Mi meeɗaay etude muusde lacol am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo mo hakkunde amen ɓuri duuɓi 10",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo mo hakkunde amen ɓuri duuɓi 10"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo mo hakkunde amen ɓuri duuɓi 5",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo mo hakkunde amen ɓuri duuɓi 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo tan ngam nawnaade neɗɗo tataɓo",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo tan ngam nawnaade neɗɗo tataɓo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo sabu mi desperate",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo sabu mi tampi ɗaɓɓude jiɗaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo sabu yurmeende",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo sabu yurmeende"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e gooto e ɓe ngoni ɗoo",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e laawol juutngol e gooto e ɓe ngoni ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo jooni tan yuwi",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo jooni tan yuwi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo ɓe mi yiɗaani",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo mo mi yiɗaani"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo tawi o woodi jiɗaaɗo",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo tawi o woodi jiɗaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo kisa mi nimsi ɗoon e ɗoon",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo kisa mi nimsi ɗoon e ɗoon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e yimɓe ɗiɗo walla ɓurɓe, genders ceertuɗe, jemma gooto",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e yimɓe ɗiɗo walla ɓurɓe, jinsiiji ceertuɗi, jemma gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e yimɓe ɗiɗo walla ɓurɓe jemma gooto",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e yimɓe ɗiɗo walla ɓurɓe jemma gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e yimɓe ɗiɗo e sahaa gooto",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e yimɓe ɗiɗo e sahaa gooto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo higiraaɗo am kadi jokkondiral ɓalli ko juutataa e mum",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo mo higiraaɗo am kadi muusondiri hunnduko e mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e higiraaɗo ɓurɗo ɓadude am",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e laawol juutngol e higiraaɗo am ɓurɗo ɓadude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa e neɗɗo janngata ɗum ɗoo",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo janngata ɗum ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa walla fowtude e neɗɗo iwɗo leydi goɗndi",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e neɗɗo iwɗo leydi goɗndi, mi meeɗaay fowtude e mum kadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Mi meeɗaay waɗde jokkondiral ɓalli ko juutataa walla fowtude e ex higiraaɗo am",
+      "propuesta": "Mi meeɗaay muusondirde hunnduko e jiɗaaɗo higiraaɗo am ɓennuɗo, mi meeɗaay fowtude e mum kadi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Mi meeɗaay laɓɓinde ɓernde am sembe haa paper taƴi, feere am memi anus am",
+      "propuesta": "Mi meeɗaay laɓɓinde fuudo am e semmbe haa kaayit taƴi, honnduko jungo am memi fuudo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am nder janngirdu walla golle",
+      "propuesta": "Mi meeɗaay waɗde weltaare e hoore am nder janngirde walla golle"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am nder cinema",
+      "propuesta": "Mi meeɗaay waɗde weltaare e hoore am nder suudu ndaarirde filmji"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am nder car",
+      "propuesta": "Mi meeɗaay waɗde weltaare e hoore am nder oto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am e nokku jamaa",
+      "propuesta": "Mi meeɗaay waɗde weltaare e hoore am e nokku yimɓe fof"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Mi meeɗaay waɗde weltaare e hoore am kisa mi lawaani juuɗe am",
+      "propuesta": "Mi meeɗaay waɗde weltaare e hoore am kisa mi lootaay juuɗe am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Mi meeɗaay etude size lacol am",
+      "propuesta": "Mi meeɗaay ɓetude ɓamtaare lacol am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "Mi meeɗaay naatnude feere nder anus am",
+      "propuesta": "Mi meeɗaay naatnude honnduko jungo nder fuudo am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "Mi meeɗaay naatnude huunde ɗum waɗaaka ngam ɗum",
+      "propuesta": "Mi meeɗaay naatnude huunde nde waɗaaka ngam ɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "Mi meeɗaay ñaamude nails am",
+      "propuesta": "Mi meeɗaay ñaamude ficce am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Mi meeɗaay yejjitude neɗɗo ɓe mi jokkondiral ɓalli ko juutataa e mum",
+      "propuesta": "Mi meeɗaay yejjitde neɗɗo mo mi muusondiri hunnduko e mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Mi meeɗaay yejjitude wonde mi woodi appointment e neɗɗo",
+      "propuesta": "Mi meeɗaay yejjitde wonde mi woodi hawrondiral e neɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Mi meeɗaay waɗude exchange chewing gum iwde e hunuko am yahde e hunuko neɗɗo",
+      "propuesta": "Mi meeɗaay waylondirde chewing-gum iwde e hunnduko am yahde e hunnduko neɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Mi meeɗaay miijaade e goonga artude e ex am",
+      "propuesta": "Mi meeɗaay miijaade e goonga artude e jiɗaaɗo am ɓennuɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Mi meeɗaay hulude limooje likes ɗe mi heɓata e jokkondiral renndo e intarneet",
+      "propuesta": "Mi meeɗaay hulude limgal jaɓɓe ɗe mi heɓata e jokkondiral renndo e intarneet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Mi meeɗaay heddude nder ɓamtaare suudu tawa mi waawaa yaltude.",
+      "propuesta": "Mi meeɗaay heddude nder kuutorgal ƴawtirgal e suudu mawɗo tawa mi waawaa yaltude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Mi meeɗaay ɗaanude nder jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay ɗaanaade nder jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Mi meeɗaay yiɗude jokkondiral ɓalli ko juutataa e gooto e ɓe ngoni ɗoo",
+      "propuesta": "Mi meeɗaay yiɗude muusondirde hunnduko e gooto e ɓe ngoni ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Mi meeɗaay nyaamude ɓernde am kisa mi hummi peɗe am",
+      "propuesta": "Mi meeɗaay yaggude ɓalli caggal am kisa mi henndi honɗe juuɗe am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Mi meeɗaay helude frenulum am nder jokkondiral ɓalli",
+      "propuesta": "Mi meeɗaay helude nguru les hoore lacol am nder jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Mi meeɗaay waɗude provocative photo",
+      "propuesta": "Mi meeɗaay waɗude foto hoore am ɓeydowo faale jokkondiral ɓalli"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Mi meeɗaay yiɗude neɗɗo e kartun",
+      "propuesta": "Mi meeɗaay yiɗude neɗɗo e filmu nataali"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Mi meeɗaay yiɗude e laawol jokkondiral ɓalli baaba walla neene gooto e ɓe ngoni ɗoo",
+      "propuesta": "Mi meeɗaay yiɗude jokkondiral ɓalli e baaba walla yumma gooto e ɓe ngoni ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Mi meeɗaay fowtude e ex am",
+      "propuesta": "Mi meeɗaay fowtude e jiɗaaɗo am ɓennuɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Mi hummiiko burp walla pet gila fijirde ndee fuɗɗii",
+      "propuesta": "Mi cortaani walla peddii gila fijirde ndee fuɗɗii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Mi meeɗaay pet nder pool",
+      "propuesta": "Mi meeɗaay peddude nder ndiyam lootirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Mi meeɗaay pet nde miɗo nyaama",
+      "propuesta": "Mi meeɗaay peddude nde miɗo nyaama"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Mi meeɗaay pet nde miɗo exercise",
+      "propuesta": "Mi meeɗaay peddude nde miɗo waɗa golle ɓandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Mi meeɗaay pet deƴƴuɗo",
+      "propuesta": "Mi meeɗaay peddude e deƴƴere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Mi meeɗaay pet kisa mi waɗi no ko neɗɗo goɗɗo waɗi ɗum",
+      "propuesta": "Mi meeɗaay peddude kisa mi waɗi no ko neɗɗo goɗɗo waɗi ɗum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Mi suɓataako colte ɗe mbaɗata faale e yiɗde am ngam hawrondiral ƴamle golle",
+      "propuesta": "Mi meeɗaay suɓaade comci ɗi ɓeydata yiɗde e anniya ngam ƴamle heɓde golle"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Mi yiɗataa waɗde jokkondiral ɓalli ko juutataa e gooto e ɗoo",
+      "propuesta": "Mi muusondirtaa hunnduko e gooto e ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Mi yiɗataa reewude e gooto e ɗoo",
+      "propuesta": "Mi yiɗataa waɗude jokkondiral ɓalli e gooto e ɗoo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Mi huutorataako jokkondiral renndo e intarneet ngam mawninde travel photos am",
+      "propuesta": "Mi huutorataako jokkondiral renndo e intarneet ngam mawnitorde hoore am dow yahdu am"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "suudu",
+      "propuesta": "benggaare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "taabal",
+      "propuesta": "manto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "deftere",
+      "propuesta": "hayre toownde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "karambol",
+      "propuesta": "akordeon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "lekkol",
+      "propuesta": "fijooɗo filmu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "gatal",
+      "propuesta": "penta ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "dolokke",
+      "propuesta": "ADN"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "saaku",
+      "propuesta": "ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "laɓi",
+      "propuesta": "foolde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "pileeti",
+      "propuesta": "albaccel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "kuyer",
+      "propuesta": "taapi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "kuri",
+      "propuesta": "jaaɓnirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "tande",
+      "propuesta": "giisoore"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "nagge",
+      "propuesta": "arp"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "baalii",
+      "propuesta": "mahoowo suudu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "mboddi",
+      "propuesta": "hayre bahari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "leggal",
+      "propuesta": "maaro"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "bantara",
+      "propuesta": "masiŋ muusirgal mbuɓɓi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "basalle",
+      "propuesta": "ɗiwotooɗo asamaan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "kaaba",
+      "propuesta": "ganndo koode"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "maaro",
+      "propuesta": "fijirde doggol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "kosan",
+      "propuesta": "atom"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "bireedi",
+      "propuesta": "kuutorɗe nanirde noppi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "kaccu",
+      "propuesta": "bis"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "jakatu",
+      "propuesta": "ndaw"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "salaadi",
+      "propuesta": "laana ndiwoowa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "lanɗan",
+      "propuesta": "bakteri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "maafe",
+      "propuesta": "cikkitaare bahari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "ndiyan",
+      "propuesta": "dillinowo ɓandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "piya",
+      "propuesta": "bale"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "powabar",
+      "propuesta": "ballal juuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "taku",
+      "propuesta": "laana tokoosa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "liƴƴi",
+      "propuesta": "tummbude"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "maafe suppu",
+      "propuesta": "batiri ruttinirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "saare",
+      "propuesta": "beesbol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ombugol",
+      "propuesta": "suudu defte"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "yahugol",
+      "propuesta": "welo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ñaamugol",
+      "propuesta": "nyifnoowo yiite"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "addugol",
+      "propuesta": "ladde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "jangugol",
+      "propuesta": "botte toowɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "suudu am",
+      "propuesta": "boks"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "suudu amen",
+      "propuesta": "taalal daande"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "Miɗo yiɗi suudu",
+      "propuesta": "puccu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "Miɗo jogii suudu",
+      "propuesta": "kaktus"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "baafal am",
+      "propuesta": "kafe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "baafal amen",
+      "propuesta": "comci koyɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "Miɗo yiɗi baafal",
+      "propuesta": "leeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "Miɗo jogii baafal",
+      "propuesta": "doonyorgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "taabal am",
+      "propuesta": "masiŋ nataangal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "taabal amen",
+      "propuesta": "oto roondirɗo jawdi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "Miɗo yiɗi taabal",
+      "propuesta": "tiširt"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "Miɗo jogii taabal",
+      "propuesta": "kaaraɓ"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "jullere am",
+      "propuesta": "kanguru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "jullere amen",
+      "propuesta": "laana joofirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "Miɗo yiɗi jullere",
+      "propuesta": "kapusino"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Miɗo jogii jullere",
+      "propuesta": "jamhoonyoldu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "deftere am",
+      "propuesta": "baaylo leɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "deftere amen",
+      "propuesta": "ndiyam yanɗam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "Miɗo yiɗi deftere",
+      "propuesta": "suudu haɓre"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "Miɗo jogii deftere",
+      "propuesta": "sokola"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "kayee am",
+      "propuesta": "sokola wulɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "kayee amen",
+      "propuesta": "manto toɓo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "Miɗo yiɗi kayee",
+      "propuesta": "fijirde welo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "Miɗo jogii kayee",
+      "propuesta": "lewla"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "karambol am",
+      "propuesta": "sinema"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "karambol amen",
+      "propuesta": "ɓoggol taƴre"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "Miɗo yiɗi karambol",
+      "propuesta": "janngirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "Miɗo jogii karambol",
+      "propuesta": "oto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "lakre am",
+      "propuesta": "defotooɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "lakre amen",
+      "propuesta": "kokonat"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "Miɗo yiɗi lakre",
+      "propuesta": "fusee asamaan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "Miɗo jogii lakre",
+      "propuesta": "kuseŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "lekkol am",
+      "propuesta": "kola"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "lekkol amen",
+      "propuesta": "lekkol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "Miɗo yiɗi lekkol",
+      "propuesta": "deftere nataali"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "Miɗo jogii lekkol",
+      "propuesta": "komod"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "tablo am",
+      "propuesta": "kompa nataangal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "tablo amen",
+      "propuesta": "hawrondiral gime"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "Miɗo yiɗi tablo",
+      "propuesta": "masiŋ fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "Miɗo jogii tablo",
+      "propuesta": "helmere sirre"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "gatal am",
+      "propuesta": "ɓatakuru laylaytol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "gatal amen",
+      "propuesta": "ridewo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "Miɗo yiɗi gatal",
+      "propuesta": "kroket"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "Miɗo jogii gatal",
+      "propuesta": "kayee"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "wudere am",
+      "propuesta": "kuddu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "wudere amen",
+      "propuesta": "waawre kaaƴe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "Miɗo yiɗi wudere",
+      "propuesta": "ñalawma jibinannde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "Miɗo jogii wudere",
+      "propuesta": "dolfen"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "dolokke am",
+      "propuesta": "doktoor ñiiƴe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "dolokke amen",
+      "propuesta": "jeeri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "Miɗo yiɗi dolokke",
+      "propuesta": "salminde yaltugol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "Miɗo jogii dolokke",
+      "propuesta": "diksiyoneer"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "paɗal am",
+      "propuesta": "diplom"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "paɗal amen",
+      "propuesta": "puff-puff"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "Miɗo yiɗi paɗal",
+      "propuesta": "daraagon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "Miɗo jogii paɗal",
+      "propuesta": "droon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "saaku am",
+      "propuesta": "lootirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "saaku amen",
+      "propuesta": "tuddu njaareendi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Miɗo yiɗi saaku",
+      "propuesta": "naange niɓɓere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "Miɗo jogii saaku",
+      "propuesta": "nyiiwa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "jiifa am",
+      "propuesta": "salat"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "jiifa amen",
+      "propuesta": "ƴawugol kaaƴe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "Miɗo yiɗi jiifa",
+      "propuesta": "yaare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "Miɗo jogii jiifa",
+      "propuesta": "taabal winndirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "laɓi am",
+      "propuesta": "haɓre kaafahi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "laɓi amen",
+      "propuesta": "spageti"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "Miɗo yiɗi laɓi",
+      "propuesta": "ndaarorgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "Miɗo jogii laɓi",
+      "propuesta": "skii"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "furseeti am",
+      "propuesta": "dartorde laana njoorndi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "furseeti amen",
+      "propuesta": "stadiyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "Miɗo yiɗi furseeti",
+      "propuesta": "kaɓirgal defte"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "Miɗo jogii furseeti",
+      "propuesta": "ƴeewndorde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "pileeti am",
+      "propuesta": "ginnol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "pileeti amen",
+      "propuesta": "suudu lekki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "Miɗo yiɗi pileeti",
+      "propuesta": "nokku fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "Miɗo jogii pileeti",
+      "propuesta": "flamingo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "taasi am",
+      "propuesta": "flaan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "taasi amen",
+      "propuesta": "fuluut"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Miɗo yiɗi taasi",
+      "propuesta": "natal foto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "Miɗo jogii taasi",
+      "propuesta": "nattoowo foto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "kuyer am",
+      "propuesta": "lootirgal defirdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "kuyer amen",
+      "propuesta": "fereez"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "Miɗo yiɗi kuyer",
+      "propuesta": "janaaza"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "Miɗo jogii kuyer",
+      "propuesta": "wan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "siyon am",
+      "propuesta": "ballal koyɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "siyon amen",
+      "propuesta": "biskit"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "Miɗo yiɗi siyon",
+      "propuesta": "gertogal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Miɗo jogii siyon",
+      "propuesta": "širimp"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "kuri am",
+      "propuesta": "muusuuru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "kuri amen",
+      "propuesta": "maafe tamaati"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "Miɗo yiɗi kuri",
+      "propuesta": "suudu fijirde ɓandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "Miɗo jogii kuri",
+      "propuesta": "ɓuuɓri ndiyam dillotoori"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "hurgo am",
+      "propuesta": "timmal janngugol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "hurgo amen",
+      "propuesta": "ndiyam sukuru kankamɓam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "Miɗo yiɗi hurgo",
+      "propuesta": "toɓo kankamɓo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "Miɗo jogii hurgo",
+      "propuesta": "robine"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "tande am",
+      "propuesta": "come"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "tande amen",
+      "propuesta": "comci juuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "Miɗo yiɗi tande",
+      "propuesta": "gitar"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "Miɗo jogii tande",
+      "propuesta": "amburger"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "galle am",
+      "propuesta": "krem ɓuuɓɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "galle amen",
+      "propuesta": "mbaam maayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "Miɗo yiɗi galle",
+      "propuesta": "oki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "Miɗo jogii galle",
+      "propuesta": "korondollu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "nagge am",
+      "propuesta": "foorno"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "nagge amen",
+      "propuesta": "lopitaal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "Miɗo yiɗi nagge",
+      "propuesta": "otel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "Miɗo jogii nagge",
+      "propuesta": "ayman"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "mbeewa am",
+      "propuesta": "enprimante"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "mbeewa amen",
+      "propuesta": "ataaya haako"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "Miɗo yiɗi mbeewa",
+      "propuesta": "leydi hakkunde maayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "Miɗo jogii mbeewa",
+      "propuesta": "baabirɗo ladde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "baalii am",
+      "propuesta": "teew nagge"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "baalii amen",
+      "propuesta": "remooɗo puɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "Miɗo yiɗi baalii",
+      "propuesta": "jiraf"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "Miɗo jogii baalii",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "gerto am",
+      "propuesta": "ñaawoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "gerto amen",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "Miɗo yiɗi gerto",
+      "propuesta": "laboratoor"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "Miɗo jogii gerto",
+      "propuesta": "fitila"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "mboddi am",
+      "propuesta": "krayoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "mboddi amen",
+      "propuesta": "masiŋ lootirde conci"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "Miɗo yiɗi mboddi",
+      "propuesta": "kosam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "Miɗo jogii mboddi",
+      "propuesta": "laddeeru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "bareeru am",
+      "propuesta": "deftere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "bareeru amen",
+      "propuesta": "wojere ladde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "Miɗo yiɗi bareeru",
+      "propuesta": "leemburu haaɗɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Miɗo jogii bareeru",
+      "propuesta": "ndiyam leemburu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "leggal am",
+      "propuesta": "toɓo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "leggal amen",
+      "propuesta": "ceegaaru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "Miɗo yiɗi leggal",
+      "propuesta": "cootu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "Miɗo jogii leggal",
+      "propuesta": "lewru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "buruure am",
+      "propuesta": "pom"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "buruure amen",
+      "propuesta": "kaart leydi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "Miɗo yiɗi buruure",
+      "propuesta": "dabidabiwal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "Miɗo jogii buruure",
+      "propuesta": "doktoor"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "bantara am",
+      "propuesta": "meduus"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "bantara amen",
+      "propuesta": "musel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "Miɗo yiɗi bantara",
+      "propuesta": "melon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "Miɗo jogii bantara",
+      "propuesta": "keele USB"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "putee am",
+      "propuesta": "luumo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "putee amen",
+      "propuesta": "kuutorgal nanndirgal daande"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "Miɗo yiɗi putee",
+      "propuesta": "mikroskop"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "Miɗo jogii putee",
+      "propuesta": "juuri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "basalle am",
+      "propuesta": "saak ɓaawo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "basalle amen",
+      "propuesta": "moka"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Miɗo yiɗi basalle",
+      "propuesta": "sketbord"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "Miɗo jogii basalle",
+      "propuesta": "fello"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "tamaati am",
+      "propuesta": "ɓowngu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "tamaati amen",
+      "propuesta": "telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "Miɗo yiɗi tamaati",
+      "propuesta": "wilwilndu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "Miɗo jogii tamaati",
+      "propuesta": "suudu jiyeyaaɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "kaaba am",
+      "propuesta": "leemunne"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "kaaba amen",
+      "propuesta": "lootugol e ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "Miɗo yiɗi kaaba",
+      "propuesta": "laana asamaan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "Miɗo jogii kaaba",
+      "propuesta": "Kirismas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "lacciri am",
+      "propuesta": "frijideer"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "lacciri amen",
+      "propuesta": "niɓɓere henndu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "Miɗo yiɗi lacciri",
+      "propuesta": "neej"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "Miɗo jogii lacciri",
+      "propuesta": "oseyan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "maaro am",
+      "propuesta": "opera"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "maaro amen",
+      "propuesta": "ordinater"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Miɗo yiɗi maaro",
+      "propuesta": "urs baleeru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "Miɗo jogii maaro",
+      "propuesta": "maaro e nebban"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "ñiiri am",
+      "propuesta": "dateehi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "ñiiri amen",
+      "propuesta": "buuru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "Miɗo yiɗi ñiiri",
+      "propuesta": "nokku defirdu buroodu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "Miɗo jogii ñiiri",
+      "propuesta": "defotooɗo buroodu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "kosan am",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "kosan amen",
+      "propuesta": "parda hollirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "Miɗo yiɗi kosan",
+      "propuesta": "pantoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "Miɗo jogii kosan",
+      "propuesta": "lowre ndiyam e puɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ɓiraadan am",
+      "propuesta": "parku"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "ɓiraadan amen",
+      "propuesta": "pompiteeri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "Miɗo yiɗi ɓiraadan",
+      "propuesta": "cuɗi noppi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "Miɗo jogii ɓiraadan",
+      "propuesta": "konkomber"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "bireedi am",
+      "propuesta": "kabarunoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "bireedi amen",
+      "propuesta": "rawaandu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "Miɗo yiɗi bireedi",
+      "propuesta": "liingu klown"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "Miɗo jogii bireedi",
+      "propuesta": "piyano"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "sukkar am",
+      "propuesta": "pinguŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "sukkar amen",
+      "propuesta": "pin"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "Miɗo yiɗi sukkar",
+      "propuesta": "pentotooɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "Miɗo jogii sukkar",
+      "propuesta": "gujjo bahari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "kaccu am",
+      "propuesta": "tablo baleewo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "kaccu amen",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "Miɗo yiɗi kaccu",
+      "propuesta": "planeta"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "Miɗo jogii kaccu",
+      "propuesta": "banaana"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "leemune am",
+      "propuesta": "sera maayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "leemune amen",
+      "propuesta": "jaaynde wuro"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "Miɗo yiɗi leemune",
+      "propuesta": "polis"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Miɗo jogii leemune",
+      "propuesta": "leydi huɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "jakatu am",
+      "propuesta": "ekkitinoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "jakatu amen",
+      "propuesta": "damal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "Miɗo yiɗi jakatu",
+      "propuesta": "port"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "Miɗo jogii jakatu",
+      "propuesta": "kibel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "kobokobo am",
+      "propuesta": "oktopus"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "kobokobo amen",
+      "propuesta": "kaɓirgal jungo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "Miɗo yiɗi kobokobo",
+      "propuesta": "fromaas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "Miɗo jogii kobokobo",
+      "propuesta": "ɗaɗol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "salaadi am",
+      "propuesta": "suri ordinater"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "salaadi amen",
+      "propuesta": "fowtugol janngirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "Miɗo yiɗi salaadi",
+      "propuesta": "regil"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "Miɗo jogii salaadi",
+      "propuesta": "montre"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "suu am",
+      "propuesta": "nokku nyaamirdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "suu amen",
+      "propuesta": "natal yeeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "Miɗo yiɗi suu",
+      "propuesta": "laamɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "Miɗo jogii suu",
+      "propuesta": "maayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "lanɗan am",
+      "propuesta": "šeenu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "lanɗan amen",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "Miɗo yiɗi lanɗan",
+      "propuesta": "roos"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "Miɗo jogii lanɗan",
+      "propuesta": "stilo feltir"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ñamaku am",
+      "propuesta": "router"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "ñamaku amen",
+      "propuesta": "ragbi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "Miɗo yiɗi ñamaku",
+      "propuesta": "dara leeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "Miɗo jogii ñamaku",
+      "propuesta": "sosis"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "maafe am",
+      "propuesta": "salmon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "maafe amen",
+      "propuesta": "sardin"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "Miɗo yiɗi maafe",
+      "propuesta": "paanel defirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "Miɗo jogii maafe",
+      "propuesta": "aawdi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "teew am",
+      "propuesta": "sofa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "teew amen",
+      "propuesta": "hat"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Miɗo yiɗi teew",
+      "propuesta": "suppu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "Miɗo jogii teew",
+      "propuesta": "laana les ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ndiyan am",
+      "propuesta": "jogiiɗo doole keeriiɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ndiyan amen",
+      "propuesta": "surf"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "Miɗo yiɗi ndiyan",
+      "propuesta": "suši"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "Miɗo jogii ndiyan",
+      "propuesta": "jullere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "neɓɓan am",
+      "propuesta": "tako"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "neɓɓan amen",
+      "propuesta": "keeki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "Miɗo yiɗi neɓɓan",
+      "propuesta": "taksi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Miɗo jogii neɓɓan",
+      "propuesta": "laana ɓoggol dow"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "piya am",
+      "propuesta": "ɓoggol comci"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "piya amen",
+      "propuesta": "tenis"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "Miɗo yiɗi piya",
+      "propuesta": "ɓetirgal nguleeki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "Miɗo jogii piya",
+      "propuesta": "jawdi suudiidi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "buudi am",
+      "propuesta": "šark"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "buudi amen",
+      "propuesta": "tamaati"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "Miɗo yiɗi buudi",
+      "propuesta": "ndiyam tonik"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "Miɗo jogii buudi",
+      "propuesta": "omlet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "powabar am",
+      "propuesta": "kunkiriire"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "powabar amen",
+      "propuesta": "trakteer"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "Miɗo yiɗi powabar",
+      "propuesta": "trefel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "Miɗo jogii powabar",
+      "propuesta": "laana njoorndi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "tiga am",
+      "propuesta": "trompet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "tiga amen",
+      "propuesta": "inabi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "Miɗo yiɗi tiga",
+      "propuesta": "nagge"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "Miɗo jogii tiga",
+      "propuesta": "laana leppi henndu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "taku am",
+      "propuesta": "henorde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "taku amen",
+      "propuesta": "dolokke"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "Miɗo yiɗi taku",
+      "propuesta": "doktoor kulle"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "Miɗo jogii taku",
+      "propuesta": "fijirde ordinater"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "boofo am",
+      "propuesta": "wiyolon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "boofo amen",
+      "propuesta": "fello yiite"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "Miɗo yiɗi boofo",
+      "propuesta": "karot"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Miɗo jogii boofo",
+      "propuesta": "paɗe tedduɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "liƴƴi am",
+      "propuesta": "nokku kulle"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "liƴƴi amen",
+      "propuesta": "junkuuru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "Miɗo yiɗi liƴƴi",
+      "propuesta": "paɗe leɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "Miɗo jogii liƴƴi",
+      "propuesta": "ndiyam ɓiɗɗi lekki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "baafal",
+      "propuesta": "njabbattu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "jullere",
+      "propuesta": "wese"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "kayee",
+      "propuesta": "lowre luggunde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "lakre",
+      "propuesta": "armoonika"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "tablo",
+      "propuesta": "yimmoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "wudere",
+      "propuesta": "penta nebban"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "paɗal",
+      "propuesta": "kromosom"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "jiifa",
+      "propuesta": "ndiyam gas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "furseeti",
+      "propuesta": "foondu ndiwtotoondu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "taasi",
+      "propuesta": "albasal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "siyon",
+      "propuesta": "daago"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "hurgo",
+      "propuesta": "lowre laylaytol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "galle",
+      "propuesta": "amster"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "mbeewa",
+      "propuesta": "liir"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "gerto",
+      "propuesta": "injeniyer"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "bareeru",
+      "propuesta": "koray"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "buruure",
+      "propuesta": "makkaroni"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "putee",
+      "propuesta": "suurirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "tamaati",
+      "propuesta": "doginoowo laana ndiwoowa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "lacciri",
+      "propuesta": "ganndo henndu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ñiiri",
+      "propuesta": "maraton"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ɓiraadan",
+      "propuesta": "molekul"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "sukkar",
+      "propuesta": "mbowtorde daande"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "leemune",
+      "propuesta": "tramway"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "kobokobo",
+      "propuesta": "emu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "suu",
+      "propuesta": "elikopter"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "ñamaku",
+      "propuesta": "wirus"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "teew",
+      "propuesta": "golfu bahari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "neɓɓan",
+      "propuesta": "jimnast"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "buudi",
+      "propuesta": "dillugol ɓandu jooni"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "tiga",
+      "propuesta": "volley"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "boofo",
+      "propuesta": "yot"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "maafe haako",
+      "propuesta": "kuutorɗe fiyirɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "maafe tiga",
+      "propuesta": "batiri laawol gootol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "wuro",
+      "propuesta": "kriket"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "udditugol",
+      "propuesta": "nokku yeeyirdu defte"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "arugol",
+      "propuesta": "skuter"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "yarugol",
+      "propuesta": "kisnoowo ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "jonnugol",
+      "propuesta": "ladde keewɗe leɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "jannugol",
+      "propuesta": "botte pamɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "suudu maa",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "suudu mon",
+      "propuesta": "karawat"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "Miɗo faala suudu",
+      "propuesta": "araawa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "Mi yi'ii suudu",
+      "propuesta": "alowe wera"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "baafal maa",
+      "propuesta": "ataaya"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "baafal mon",
+      "propuesta": "comci juutɗi koyɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "Miɗo faala baafal",
+      "propuesta": "saaka ɗaanirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "Mi yi'ii baafal",
+      "propuesta": "huutooru"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "taabal maa",
+      "propuesta": "linetti woɗɗitirɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "taabal mon",
+      "propuesta": "oto roondirɗo jogitorde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "Miɗo faala taabal",
+      "propuesta": "polo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "Mi yi'ii taabal",
+      "propuesta": "lobooster"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "jullere maa",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "jullere mon",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "Miɗo faala jullere",
+      "propuesta": "kafe e kosam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Mi yi'ii jullere",
+      "propuesta": "ulel alaa suudu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "deftere maa",
+      "propuesta": "mahoowo kaɓirɗe leɗɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "deftere mon",
+      "propuesta": "ɓulniraande"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "Miɗo faala deftere",
+      "propuesta": "saare laamɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "Mi yi'ii deftere",
+      "propuesta": "bonbon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "kayee maa",
+      "propuesta": "leydiire kakao"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "kayee mon",
+      "propuesta": "parasol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "Miɗo faala kayee",
+      "propuesta": "fijirde tati"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "Mi yi'ii kayee",
+      "propuesta": "kooba"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "karambol maa",
+      "propuesta": "teaatir"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "karambol mon",
+      "propuesta": "ɓoggi dow kace"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "Miɗo faala karambol",
+      "propuesta": "hawrondiral janngugol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "Mi yi'ii karambol",
+      "propuesta": "moto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "lakre maa",
+      "propuesta": "hokkoowo nyaamdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "lakre mon",
+      "propuesta": "awokado"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "Miɗo faala lakre",
+      "propuesta": "sondi asamaan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "Mi yi'ii lakre",
+      "propuesta": "hooreerde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "lekkol maa",
+      "propuesta": "limonada gas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "lekkol mon",
+      "propuesta": "jaami'a"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "Miɗo faala lekkol",
+      "propuesta": "fillayee nataali"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Mi yi'ii lekkol",
+      "propuesta": "taabal sara leeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "tablo maa",
+      "propuesta": "ekeer"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "tablo mon",
+      "propuesta": "juulde mawnde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Miɗo faala tablo",
+      "propuesta": "kuutorgal ɗowirgal fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "Mi yi'ii tablo",
+      "propuesta": "limgal PIN"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "gatal maa",
+      "propuesta": "ɓatakuru telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "gatal mon",
+      "propuesta": "stor"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Miɗo faala gatal",
+      "propuesta": "fataya"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "Mi yi'ii gatal",
+      "propuesta": "deftere sahaa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "wudere maa",
+      "propuesta": "furseeti"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "wudere mon",
+      "propuesta": "suudu kaaƴe tokoosu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "Miɗo faala wudere",
+      "propuesta": "dewgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "Mi yi'ii wudere",
+      "propuesta": "baleen"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "dolokke maa",
+      "propuesta": "feewnitoowo ñiiƴe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "dolokke mon",
+      "propuesta": "ladde huɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "Miɗo faala dolokke",
+      "propuesta": "jaɓɓugol ñaari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "Mi yi'ii dolokke",
+      "propuesta": "deftere ganndal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "paɗal maa",
+      "propuesta": "seedamfaagu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "paɗal mon",
+      "propuesta": "šuros"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "Miɗo faala paɗal",
+      "propuesta": "dinosaur"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "Mi yi'ii paɗal",
+      "propuesta": "robot laaɓnirɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "saaku maa",
+      "propuesta": "bañwaal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "saaku mon",
+      "propuesta": "oasis"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "Miɗo faala saaku",
+      "propuesta": "jayngol asamaan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "Mi yi'ii saaku",
+      "propuesta": "rinoseros"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "jiifa maa",
+      "propuesta": "haako wuɗɗinaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "jiifa mon",
+      "propuesta": "yahdu e fello"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "Miɗo faala jiifa",
+      "propuesta": "caycaydowal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "Mi yi'ii jiifa",
+      "propuesta": "taabal nyaamirgal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "laɓi maa",
+      "propuesta": "ferde paɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "laɓi mon",
+      "propuesta": "paasta tokoosa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "Miɗo faala laɓi",
+      "propuesta": "galaas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "Mi yi'ii laɓi",
+      "propuesta": "alluwal ɓuuɓri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "furseeti maa",
+      "propuesta": "dartorde laana ndiwoowa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "furseeti mon",
+      "propuesta": "suudu fijirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "Miɗo faala furseeti",
+      "propuesta": "kaɓirgal conci"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "Mi yi'ii furseeti",
+      "propuesta": "golle janngirde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "pileeti maa",
+      "propuesta": "mayɗo ummiiɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "pileeti mon",
+      "propuesta": "nokku yeeyirdu lekki aada"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Miɗo faala pileeti",
+      "propuesta": "luumo laawol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "Mi yi'ii pileeti",
+      "propuesta": "coodal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "taasi maa",
+      "propuesta": "krem ñaamdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "taasi mon",
+      "propuesta": "klarinet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "Miɗo faala taasi",
+      "propuesta": "natal juuɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "Mi yi'ii taasi",
+      "propuesta": "nattoowo filmu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "kuyer maa",
+      "propuesta": "lootirgal yeeso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "kuyer mon",
+      "propuesta": "framboos"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Miɗo faala kuyer",
+      "propuesta": "hawrondiral siftorgol mayɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "Mi yi'ii kuyer",
+      "propuesta": "pikup"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "siyon maa",
+      "propuesta": "basket"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "siyon mon",
+      "propuesta": "mufin"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "Miɗo faala siyon",
+      "propuesta": "baata"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Mi yi'ii siyon",
+      "propuesta": "kaaraɓ maayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "kuri maa",
+      "propuesta": "tiger"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "kuri mon",
+      "propuesta": "maafe kaccu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "Miɗo faala kuri",
+      "propuesta": "nokku fijuuji semmbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "Mi yi'ii kuri",
+      "propuesta": "fello ndiyam kankamɓam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "hurgo maa",
+      "propuesta": "hokkugol dokke teddungal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "hurgo mon",
+      "propuesta": "ataaya ɓuuɓɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "Miɗo faala hurgo",
+      "propuesta": "ɓuuɓri dow leydi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "Mi yi'ii hurgo",
+      "propuesta": "tuuyoo ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "tande maa",
+      "propuesta": "faral"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "tande mon",
+      "propuesta": "coltal jungo haa honɗe goote"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "Miɗo faala tande",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "Mi yi'ii tande",
+      "propuesta": "hotdog"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "galle maa",
+      "propuesta": "sorbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "galle mon",
+      "propuesta": "eda"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "Miɗo faala galle",
+      "propuesta": "lakros"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "Mi yi'ii galle",
+      "propuesta": "ngangaawu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "nagge maa",
+      "propuesta": "mikrowaaw"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "nagge mon",
+      "propuesta": "suudu cellal pamarel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "Miɗo faala nagge",
+      "propuesta": "suudu hoɗorɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "Mi yi'ii nagge",
+      "propuesta": "ayman elektriki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "mbeewa maa",
+      "propuesta": "skaneer"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "mbeewa mon",
+      "propuesta": "ataaya kamomil"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "Miɗo faala mbeewa",
+      "propuesta": "leydi naatndi e maayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "Mi yi'ii mbeewa",
+      "propuesta": "baabirɗo saare"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "baalii maa",
+      "propuesta": "teew kolokolo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "baalii mon",
+      "propuesta": "demoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "Miɗo faala baalii",
+      "propuesta": "allumbaana"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "Mi yi'ii baalii",
+      "propuesta": "taekwondo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "gerto maa",
+      "propuesta": "awoka"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "gerto mon",
+      "propuesta": "mangoro"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "Miɗo faala gerto",
+      "propuesta": "suudu ndaarirde koode"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "Mi yi'ii gerto",
+      "propuesta": "lantern"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "mboddi maa",
+      "propuesta": "stilo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "mboddi mon",
+      "propuesta": "masiŋ lootirde leƴƴe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "Miɗo faala mboddi",
+      "propuesta": "ɗaaniiɗam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "Mi yi'ii mboddi",
+      "propuesta": "cirgu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "bareeru maa",
+      "propuesta": "jaŋngirde kabaruuji"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "bareeru mon",
+      "propuesta": "wojere cuuɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "Miɗo faala bareeru",
+      "propuesta": "limet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Mi yi'ii bareeru",
+      "propuesta": "ndiyam leemu gas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "leggal maa",
+      "propuesta": "henndu toɓo mawɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "leggal mon",
+      "propuesta": "peruš"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "Miɗo faala leggal",
+      "propuesta": "borborngal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "Mi yi'ii leggal",
+      "propuesta": "naange"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "buruure maa",
+      "propuesta": "poar"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "buruure mon",
+      "propuesta": "kompa laawol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "Miɗo faala buruure",
+      "propuesta": "battal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "Mi yi'ii buruure",
+      "propuesta": "wallitoowo doktoor"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "bantara maa",
+      "propuesta": "anemon bahari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "bantara mon",
+      "propuesta": "alhaali"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "Miɗo faala bantara",
+      "propuesta": "kankame"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "Mi yi'ii bantara",
+      "propuesta": "disk dur"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "putee maa",
+      "propuesta": "suupermarše"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "putee mon",
+      "propuesta": "kuutorgal mooftirgal daande"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "Miɗo faala putee",
+      "propuesta": "teleskop"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "Mi yi'ii putee",
+      "propuesta": "konfitir"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "basalle maa",
+      "propuesta": "waliisa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "basalle mon",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "Miɗo faala basalle",
+      "propuesta": "paɗe rool"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "Mi yi'ii basalle",
+      "propuesta": "tuddu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "tamaati maa",
+      "propuesta": "buubu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "tamaati mon",
+      "propuesta": "montre smart"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "Miɗo faala tamaati",
+      "propuesta": "juuriire"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "Mi yi'ii tamaati",
+      "propuesta": "suudu nataali"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "kaaba maa",
+      "propuesta": "mandarin"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "kaaba mon",
+      "propuesta": "njippugol les ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "Miɗo faala kaaba",
+      "propuesta": "satelit"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "Mi yi'ii kaaba",
+      "propuesta": "hitaande hesere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "lacciri maa",
+      "propuesta": "konjelatoor"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "lacciri mon",
+      "propuesta": "ɓuuɓri henndu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "Miɗo faala lacciri",
+      "propuesta": "ndiyam kankamɓam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "Mi yi'ii lacciri",
+      "propuesta": "bahari"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "maaro maa",
+      "propuesta": "muzikal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "maaro mon",
+      "propuesta": "tablet"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Miɗo faala maaro",
+      "propuesta": "urs boɗeeɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "Mi yi'ii maaro",
+      "propuesta": "risoto"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ñiiri maa",
+      "propuesta": "kokonathi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ñiiri mon",
+      "propuesta": "buuru wuɗɗinaaɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "Miɗo faala ñiiri",
+      "propuesta": "nokku yeeyirdu keeki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "Mi yi'ii ñiiri",
+      "propuesta": "defotooɗo keeki"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "kosan maa",
+      "propuesta": "urs daneejo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "kosan mon",
+      "propuesta": "yeeso ordinater"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "Miɗo faala kosan",
+      "propuesta": "jin"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "Mi yi'ii kosan",
+      "propuesta": "leydi ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ɓiraadan maa",
+      "propuesta": "sardiŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ɓiraadan mon",
+      "propuesta": "bantara"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "Miɗo faala ɓiraadan",
+      "propuesta": "horɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "Mi yi'ii ɓiraadan",
+      "propuesta": "zukini"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "bireedi maa",
+      "propuesta": "binndoowo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "bireedi mon",
+      "propuesta": "luwuu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "Miɗo faala bireedi",
+      "propuesta": "liingu puufotooɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Mi yi'ii bireedi",
+      "propuesta": "klavir gime"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "sukkar maa",
+      "propuesta": "pafin"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "sukkar mon",
+      "propuesta": "sapin"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "Miɗo faala sukkar",
+      "propuesta": "nattotooɗo hayre"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "Mi yi'ii sukkar",
+      "propuesta": "yilloowo aduna"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "kaccu maa",
+      "propuesta": "projektor"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "kaccu mon",
+      "propuesta": "kalzone"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "Miɗo faala kaccu",
+      "propuesta": "hoodere"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "Mi yi'ii kaccu",
+      "propuesta": "anaana"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "leemune maa",
+      "propuesta": "lootirde ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "leemune mon",
+      "propuesta": "laawol mawngol wuro"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "Miɗo faala leemune",
+      "propuesta": "yiyloowo goonga"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "Mi yi'ii leemune",
+      "propuesta": "ngesa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "jakatu maa",
+      "propuesta": "janngooɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "jakatu mon",
+      "propuesta": "damal mawngal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "Miɗo faala jakatu",
+      "propuesta": "dartorde laana e sera maayo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "Mi yi'ii jakatu",
+      "propuesta": "ɓellellu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "kobokobo maa",
+      "propuesta": "kalmar"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "kobokobo mon",
+      "propuesta": "kaɓirgal daande"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "Miɗo faala kobokobo",
+      "propuesta": "nebban kosam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "Mi yi'ii kobokobo",
+      "propuesta": "calɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "salaadi maa",
+      "propuesta": "taapal suri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "salaadi mon",
+      "propuesta": "fowtugol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "Miɗo faala salaadi",
+      "propuesta": "raportor"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "Mi yi'ii salaadi",
+      "propuesta": "kronometir"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "suu maa",
+      "propuesta": "nokku yarirde kafe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "suu mon",
+      "propuesta": "natal hoore mum"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "Miɗo faala suu",
+      "propuesta": "lamɗo laamɓe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "Mi yi'ii suu",
+      "propuesta": "weendu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "lanɗan maa",
+      "propuesta": "kaayasedra"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "lanɗan mon",
+      "propuesta": "neɗɗo iwɗo e asamaan"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "Miɗo faala lanɗan",
+      "propuesta": "tilip"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Mi yi'ii lanɗan",
+      "propuesta": "marker mawɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ñamaku maa",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ñamaku mon",
+      "propuesta": "ballal Amerik"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "Miɗo faala ñamaku",
+      "propuesta": "bernde sudditirnde"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "Mi yi'ii ñamaku",
+      "propuesta": "šoriso"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "maafe maa",
+      "propuesta": "ton"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "maafe mon",
+      "propuesta": "anšowa"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "Miɗo faala maafe",
+      "propuesta": "faandu defirdu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "Mi yi'ii maafe",
+      "propuesta": "fuɗngo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "teew maa",
+      "propuesta": "faatey"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "teew mon",
+      "propuesta": "meetel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "Miɗo faala teew",
+      "propuesta": "suppu krem"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Mi yi'ii teew",
+      "propuesta": "laana mawɗo"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ndiyan maa",
+      "propuesta": "bonɗo filmu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ndiyan mon",
+      "propuesta": "surf henndu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "Miɗo faala ndiyan",
+      "propuesta": "sašimi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "Mi yi'ii ndiyan",
+      "propuesta": "siyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "neɓɓan maa",
+      "propuesta": "burito"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "neɓɓan mon",
+      "propuesta": "patiseri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Miɗo faala neɓɓan",
+      "propuesta": "oto noddirteeɗo e telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "Mi yi'ii neɓɓan",
+      "propuesta": "laana ɓoggol les"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "piya maa",
+      "propuesta": "kaɓirgal comci"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "piya mon",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "Miɗo faala piya",
+      "propuesta": "ɓetirgal semmbe henndu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "Mi yi'ii piya",
+      "propuesta": "kaɓirgal kaŋŋe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "buudi maa",
+      "propuesta": "ray"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "buudi mon",
+      "propuesta": "tattase"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Miɗo faala buudi",
+      "propuesta": "njaraŋ ñamaku gas"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "Mi yi'ii buudi",
+      "propuesta": "boofooje dillondiraaɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "powabar maa",
+      "propuesta": "noora"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "powabar mon",
+      "propuesta": "masiŋ gasirgal leydi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "Miɗo faala powabar",
+      "propuesta": "fujeer"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "Mi yi'ii powabar",
+      "propuesta": "metro"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "tiga maa",
+      "propuesta": "saksofoon"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "tiga mon",
+      "propuesta": "šeeri"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "Miɗo faala tiga",
+      "propuesta": "mbaalu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "Mi yi'ii tiga",
+      "propuesta": "laana ɗiɗi jokkondiraaɗi"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "taku maa",
+      "propuesta": "balkoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "taku mon",
+      "propuesta": "jup"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "Miɗo faala taku",
+      "propuesta": "ganndo nguurndam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "Mi yi'ii taku",
+      "propuesta": "fijirde taabal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "boofo maa",
+      "propuesta": "wiyolonseel"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "boofo mon",
+      "propuesta": "ndiyam wulɗam puufotooɗam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "Miɗo faala boofo",
+      "propuesta": "kaccu"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Mi yi'ii boofo",
+      "propuesta": "paɗe doggol"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "liƴƴi maa",
+      "propuesta": "suudu liɗɗi ndiyam"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "liƴƴi mon",
+      "propuesta": "gaydoombal"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "Miɗo faala liƴƴi",
+      "propuesta": "paɗe udditiiɗe"
+    },
+    {
+      "ruta": "non_ios/game_data_ff_WEST.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Mi yi'ii liƴƴi",
+      "propuesta": "kosam dillondiram"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "retos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
