@@ -242,6 +242,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -17115,11 +17121,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "ئەز قەت ب کەسەکی ل ڤر رە هۆۆک ئوپ ناکم",
       "propuesta": "ئەز قەت ب کەسەکی ل ڤر رە ماچ ناکەم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "دایک",
+      "propuesta": "مێشا هنگڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "برا",
+      "propuesta": "پالتۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "کور",
+      "propuesta": "کەنارا زنارێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "داپیر",
+      "propuesta": "ئەکۆردیۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "مێر",
+      "propuesta": "شانۆڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "زارۆک",
+      "propuesta": "وێنەیا ب ئاڤێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "مامۆستە",
+      "propuesta": "دی ئێن ئەی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "بژیشک",
+      "propuesta": "ئاڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "هەڤال",
+      "propuesta": "هەلوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "پادیشاه",
+      "propuesta": "سیر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "مالبات",
+      "propuesta": "قالی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "مێڤاندار",
+      "propuesta": "ئەپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "ئاپ",
+      "propuesta": "شکیڤر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "خال",
+      "propuesta": "هارپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "لاو",
+      "propuesta": "ئاڤاهیساز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "شاگرت",
+      "propuesta": "کێلا مەرجانێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "کارکەر",
+      "propuesta": "برنج"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "سە",
+      "propuesta": "جاروویا کارەبایی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "چێلەک",
+      "propuesta": "گەشتیارێ ئاسمانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "می",
+      "propuesta": "زانایێ ئەستێران"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "هەسپ",
+      "propuesta": "وەرزشا ئەتلەتیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "مریشک",
+      "propuesta": "ئاتۆم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "وەردەک",
+      "propuesta": "گوهەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "گور",
+      "propuesta": "ئۆتۆبووس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "شێر",
+      "propuesta": "شوترمرغ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "کەڤۆک",
+      "propuesta": "بالافر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "هرچ",
+      "propuesta": "باکتری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "پەز",
+      "propuesta": "خەلیج"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "مەیموون",
+      "propuesta": "رەقسڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "زەبرا",
+      "propuesta": "بالە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "نەهنگ",
+      "propuesta": "هاندبال"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "مار",
+      "propuesta": "کەشتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "مێش",
+      "propuesta": "دەهۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "هێلین",
+      "propuesta": "باتاریا گەورە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "رۆژ",
+      "propuesta": "بێسبۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ستێر",
+      "propuesta": "پرتووکخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "ئەرد",
+      "propuesta": "بسیکلەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ئاگر",
+      "propuesta": "ئاگرکوژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "با",
+      "propuesta": "دارستان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "باران",
+      "propuesta": "بوت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "چیا",
+      "propuesta": "بۆکس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "چەم",
+      "propuesta": "شال"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "بەهر",
+      "propuesta": "هەسپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "چۆل",
+      "propuesta": "کاکتوس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ئەور",
+      "propuesta": "قەهوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "ئەردهەژ",
+      "propuesta": "گۆرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "خز",
+      "propuesta": "نڤین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "کەڤر",
+      "propuesta": "بوقەلەمون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "گراڤ",
+      "propuesta": "کامەرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "دەشت",
+      "propuesta": "کامیۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "دار",
+      "propuesta": "تی شرت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "کولیلک",
+      "propuesta": "کەڤژال"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "فێکی",
+      "propuesta": "کانگورو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "پەلێ دارێ",
+      "propuesta": "کانوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "تاڤ",
+      "propuesta": "کاپوچینو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "هاڤین",
+      "propuesta": "گوهشەیتان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "بهار",
+      "propuesta": "نەجار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "سبەه",
+      "propuesta": "ئاڤشار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "ئیرۆ",
+      "propuesta": "قەلە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "یەکشەم",
+      "propuesta": "چکۆلاتا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "سێشەم",
+      "propuesta": "چکۆلاتایا گەرم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "پێنجشەم",
+      "propuesta": "چاکەتا بارانێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "شەمی",
+      "propuesta": "بیسکلیتسواری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "ئادار",
+      "propuesta": "کزک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "گولان",
+      "propuesta": "سینەما"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "تیرمەه",
+      "propuesta": "کەمەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "رەزبەر",
+      "propuesta": "دەرس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "سەرماوەز",
+      "propuesta": "ئەرەبە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ساەت",
+      "propuesta": "ئاشپێژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "چرکە",
+      "propuesta": "گوزێ هندێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "سال",
+      "propuesta": "مووشەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "بەری",
+      "propuesta": "بالش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "دەستپێک",
+      "propuesta": "کۆلا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "خانی",
+      "propuesta": "دبستان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "دەری",
+      "propuesta": "کۆمیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ئۆدە",
+      "propuesta": "کۆمۆد"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "مێز",
+      "propuesta": "پەرگار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "نڤین",
+      "propuesta": "کۆنسەرت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "لامپە",
+      "propuesta": "کۆنسۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "دیوار",
+      "propuesta": "پەیڤا نهێنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "بنی",
+      "propuesta": "ئیمەیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "دەرنجە",
+      "propuesta": "پەردە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "بالکۆن",
+      "propuesta": "کوببە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "کلیت",
+      "propuesta": "دەفتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "نەینک",
+      "propuesta": "کەڤچی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "سابوون",
+      "propuesta": "ئەشکەفت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "خاولی",
+      "propuesta": "رۆژبوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "ئامان",
+      "propuesta": "دەلفین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "کەڤچی",
+      "propuesta": "بژیشکێ درانان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "کێر",
+      "propuesta": "چۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "قەدەه",
+      "propuesta": "خواحافیز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "سارنج",
+      "propuesta": "فەرهەنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "قوتی",
+      "propuesta": "دیپلۆما"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "پەردە",
+      "propuesta": "دۆنات"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "دووش",
+      "propuesta": "ئەژدیها"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "فراخێ زبلێ",
+      "propuesta": "درۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "دەستشۆ",
+      "propuesta": "دوش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "فراقشۆک",
+      "propuesta": "گرێ لمێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "پرتووک",
+      "propuesta": "گیرانا هەیڤێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "قەلەم",
+      "propuesta": "فیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "کاخەز",
+      "propuesta": "سالاتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "دبستان",
+      "propuesta": "چیاگەڕی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "دەرس",
+      "propuesta": "دووپشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "زمان",
+      "propuesta": "ماسەیا کارێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "پرس",
+      "propuesta": "شمشێرلیستن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "زانین",
+      "propuesta": "سپاغێتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "فەرهەنگ",
+      "propuesta": "نەینک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "خوەندن",
+      "propuesta": "سکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "چیرۆک",
+      "propuesta": "ستاسیۆنا ترەنێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "رۆژنامە",
+      "propuesta": "ستادیووم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "زانست",
+      "propuesta": "رەفا پرتووکان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ماتەماتیک",
+      "propuesta": "ئەزموون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "کیمیا",
+      "propuesta": "روه"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "دیرۆک",
+      "propuesta": "دەرمانخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "وێژە",
+      "propuesta": "فێرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "چاپخانە",
+      "propuesta": "فلامینگۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "شیرۆڤە",
+      "propuesta": "فلان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "کامەرا",
+      "propuesta": "فلوت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "دەنگ",
+      "propuesta": "فۆتۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "ستران",
+      "propuesta": "وێنەگەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "دەف",
+      "propuesta": "دەستشۆیا مەتبەخێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "ئەربانە",
+      "propuesta": "تووفرەنگی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "هونەرمەند",
+      "propuesta": "جەنازە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "سینەما",
+      "propuesta": "ڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "شیرۆڤەکار",
+      "propuesta": "فوتبۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "نان",
+      "propuesta": "بیسکۆڤیت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "شیر",
+      "propuesta": "مریشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "روون",
+      "propuesta": "میگو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "شەکر",
+      "propuesta": "پسیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "بیبەر",
+      "propuesta": "شۆربا خیارێ یا سار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "سێڤ",
+      "propuesta": "جیم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "مووز",
+      "propuesta": "بەفرا قەتیسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "لەیموون",
+      "propuesta": "قەداندنا زانینگەهێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "تری",
+      "propuesta": "بەستەنییا جەمەدێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "خۆخ",
+      "propuesta": "تەرزە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "ئالووچە",
+      "propuesta": "موسلۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "زەبەش",
+      "propuesta": "چرچرک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "خیار",
+      "propuesta": "دەستک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "کارتۆل",
+      "propuesta": "گیتار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "پیڤاز",
+      "propuesta": "هامبورگەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "کەلەم",
+      "propuesta": "بەستەنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "برنج",
+      "propuesta": "هەسپێ چەمێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "شۆربا",
+      "propuesta": "هۆکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "گۆشت",
+      "propuesta": "مێروو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "گۆشتێ مریشکێ",
+      "propuesta": "فرن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "قەهوە",
+      "propuesta": "نەخوەشخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "ئاڤێ فێکیان",
+      "propuesta": "هۆتەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "شەراب",
+      "propuesta": "ئاسنڕاکێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "پاستە",
+      "propuesta": "پرینتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "پیززا",
+      "propuesta": "چایا گیایان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "گووز",
+      "propuesta": "گراڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "هێژیر",
+      "propuesta": "خەزیرێ کەڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "گەنم",
+      "propuesta": "گۆشتێ گوسالێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "فاسوولی",
+      "propuesta": "باغەڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "شیڤا سبەهێ",
+      "propuesta": "زرافە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "تاشتێ",
+      "propuesta": "جودۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "گۆشتێ پژاندی",
+      "propuesta": "دادوەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "ترش",
+      "propuesta": "کیوی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "تیژ",
+      "propuesta": "تاقیگەه"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "گەرم",
+      "propuesta": "لامپە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "جل",
+      "propuesta": "قەلەمێ رەصاص"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "سۆل",
+      "propuesta": "جلشۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "کراس",
+      "propuesta": "شیر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "شاپک",
+      "propuesta": "شێر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "دەستک",
+      "propuesta": "پرتووک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "چانتایێ رێویتیێ",
+      "propuesta": "کێڤریشکا کەڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "کەمەر",
+      "propuesta": "لەیموون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "گەردانی",
+      "propuesta": "ئاڤا لەیموونێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "بیهنخوەش",
+      "propuesta": "باران"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "بەرچاڤک",
+      "propuesta": "تۆتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "پەموو",
+      "propuesta": "مێشا شەڤێ یا رووناک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "قوماش",
+      "propuesta": "هەیڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "دوگمە",
+      "propuesta": "سێڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "جەینک",
+      "propuesta": "نەخشە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "شالوار",
+      "propuesta": "پەرپەرۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "جلێن زڤستانێ",
+      "propuesta": "بژیشک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "پێلاڤ",
+      "propuesta": "ماسیا جیلی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ئەرەبە",
+      "propuesta": "مەسل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ترەن",
+      "propuesta": "قاوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "بالافر",
+      "propuesta": "یو ئێس بی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "کەشتی",
+      "propuesta": "بازار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "بسیکلەت",
+      "propuesta": "مایکرۆفۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "رێ",
+      "propuesta": "میکرۆسکۆپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "باژار",
+      "propuesta": "هنگڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "دکان",
+      "propuesta": "جانتا پشتێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "بانک",
+      "propuesta": "مۆکا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "کارخانە",
+      "propuesta": "سکەیت بۆرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "نەخوەشخانە",
+      "propuesta": "چیا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ستاسیۆن",
+      "propuesta": "پێشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "پر",
+      "propuesta": "تەلەفۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "پارک",
+      "propuesta": "شەپەڕک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "بەندەر",
+      "propuesta": "مۆزە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "هۆتەل",
+      "propuesta": "پۆرتەقال"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "قەهوەخانە",
+      "propuesta": "ئاڤژەنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "دادگەه",
+      "propuesta": "کەشتییا ئاسمانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "پۆلیس",
+      "propuesta": "جەژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ئاگرکوژ",
+      "propuesta": "سەلاجە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "دادوەر",
+      "propuesta": "مژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "وێنەکار",
+      "propuesta": "بەفر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "سترانبێژ",
+      "propuesta": "ئۆکیانووس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "جۆتکار",
+      "propuesta": "ئۆپەرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "ئاژۆکار",
+      "propuesta": "کۆمپیوتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "هەمشیرە",
+      "propuesta": "هرچ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "ئاڤاهیکار",
+      "propuesta": "پلاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "خوارنچێکەر",
+      "propuesta": "دارا خورما"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "رێبەر",
+      "propuesta": "نان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "رۆژهلات",
+      "propuesta": "نانپێژخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "باکور",
+      "propuesta": "نانپێژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "باژارێ مەزن",
+      "propuesta": "پاندا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "شەقام",
+      "propuesta": "ئێکران"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "فوتبۆل",
+      "propuesta": "پانتۆلۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ڤۆلەیبۆل",
+      "propuesta": "باتلاق"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ئاڤژەنی",
+      "propuesta": "پارک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "گۆگ",
+      "propuesta": "کارتۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "سەرکەفتن",
+      "propuesta": "گوهار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "تیم",
+      "propuesta": "خیار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ستادیووم",
+      "propuesta": "رۆژنامەڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "مادالیا",
+      "propuesta": "کووچک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "بۆکس",
+      "propuesta": "ماسیا کلۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "شەترەنج",
+      "propuesta": "پیانۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ماراتۆن",
+      "propuesta": "پەنگوین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "کاراتە",
+      "propuesta": "دارێ بەرۆژک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "بادمنتۆن",
+      "propuesta": "نیوشتەکار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "دەست",
+      "propuesta": "دزیوانێ دەریایێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "سەر",
+      "propuesta": "تەختەرەش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "چاڤ",
+      "propuesta": "پیزا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "دفن",
+      "propuesta": "هەسارە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "لێڤ",
+      "propuesta": "مووز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "تلی",
+      "propuesta": "پەراڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "پۆر",
+      "propuesta": "مەیدان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "دل",
+      "propuesta": "پۆلیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "خوین",
+      "propuesta": "چیمەن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "پشت",
+      "propuesta": "مامۆستە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "مل",
+      "propuesta": "دەری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "چۆک",
+      "propuesta": "بەندەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "جان",
+      "propuesta": "کێچ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "تەندورستی",
+      "propuesta": "هەشتپێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ئێش",
+      "propuesta": "بازن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "سپی",
+      "propuesta": "پەنیر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "سۆر",
+      "propuesta": "رەه"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "کەسک",
+      "propuesta": "مشکێ کۆمپیوتەرێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "زێر",
+      "propuesta": "بەتلانەیا دەرسێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "هەسن",
+      "propuesta": "خطکێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "مس",
+      "propuesta": "دەمژمێر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "خراب",
+      "propuesta": "رەستوران"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "مەزن",
+      "propuesta": "پۆرترێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "درێژ",
+      "propuesta": "پادیشاه"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "بلند",
+      "propuesta": "چەم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "زوو",
+      "propuesta": "دارا بەلۆتێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "نوو",
+      "propuesta": "رۆبۆت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "هەسان",
+      "propuesta": "گول"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ڤەکری",
+      "propuesta": "مارکەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "نێزیک",
+      "propuesta": "راوتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "راست",
+      "propuesta": "راگبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "پێش",
+      "propuesta": "چارشەف"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "ژۆر",
+      "propuesta": "سۆسیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "یەکەم",
+      "propuesta": "ماسیا سالمۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "بهێز",
+      "propuesta": "ماسیا ساردین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "ژیر",
+      "propuesta": "تاڤە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "دەولەمەند",
+      "propuesta": "تۆڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "جوان",
+      "propuesta": "قەنەفە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "بێدەنگ",
+      "propuesta": "کڵاو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "زێدە",
+      "propuesta": "شۆربا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ئەرێ",
+      "propuesta": "ژێردەریایی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "یەک",
+      "propuesta": "پاڵەوانێ سوپەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "سێ",
+      "propuesta": "سورف"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "پێنج",
+      "propuesta": "سوشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "هەفت",
+      "propuesta": "کورسییا بێ پشت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "نەه",
+      "propuesta": "شاورما"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "سەد",
+      "propuesta": "کێک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "کەتن",
+      "propuesta": "تەکسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "سەدەم",
+      "propuesta": "تەلەفەریک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ماف",
+      "propuesta": "چەرخا وشککرنا جلان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "قانوون",
+      "propuesta": "تەنیس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "هکوومەت",
+      "propuesta": "ترمۆمەتر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "سەرۆک",
+      "propuesta": "گەنجینە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "هلبژارتن",
+      "propuesta": "شارک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "گەل",
+      "propuesta": "پامیدۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "پایتەخت",
+      "propuesta": "تۆنیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "کۆچبەر",
+      "propuesta": "ئۆملەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "رابردوو",
+      "propuesta": "کوسیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "نها",
+      "propuesta": "تراکتۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "نێرین",
+      "propuesta": "سێپەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "گۆتووبێژ",
+      "propuesta": "ترەن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ترس",
+      "propuesta": "ترۆمپەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "ئاشتی",
+      "propuesta": "تری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "راستی",
+      "propuesta": "چێلەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "هێڤی",
+      "propuesta": "کەشتییا بادبان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "ئەڤین",
+      "propuesta": "پەنجەرە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "کەن",
+      "propuesta": "فستان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "باشی",
+      "propuesta": "بژیشکێ هەیوانان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "باوەری",
+      "propuesta": "لیستکا ڤیدیۆیێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "خوەستن",
+      "propuesta": "ڤیۆلین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "چوون",
+      "propuesta": "ڤۆلکان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "فرۆتن",
+      "propuesta": "گزێر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "دان",
+      "propuesta": "پێلاڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ڤەکرن",
+      "propuesta": "باخچەیا هەیوانان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "دەستپێکرن",
+      "propuesta": "رۆڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ژدایکبوون",
+      "propuesta": "سۆلێ دارین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "دیتن",
+      "propuesta": "ئاڤێ فێکیان"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
