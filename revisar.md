@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          79
+          179
         ]
       ]
     },
@@ -718,12 +718,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 78,
       "original": "Találkoztál már olyannal, akit az interneten ismertél meg?",
       "propuesta": "Randiztál már olyannal, akit az interneten ismertél meg?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Nyaltad már valakinek a lábát?",
+      "propuesta": "Szopogattad már valakinek a lábujjait?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Mit tennél, ha azzal zsarolnának, hogy elmondják a legnagyobb titkodat, ha nem fizetsz nekik 4 millió forintot?",
+      "propuesta": "Mit tennél, ha azzal zsarolnának, hogy elmondják a legnagyobb titkodat, ha nem fizetsz nekik 3,4 millió forintot?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Mit tennél, ha 2 millió forintért sztriptízt kellene adnod 100 ember előtt?",
+      "propuesta": "Mit tennél, ha 1,7 millió forintot ajánlanának azért, hogy sztriptízt adj 100 ember előtt?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Szakítanál a pároddal 1 millió dollárért?",
+      "propuesta": "Szakítanál a pároddal 340 millió forintért?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ha minden ember után, akivel valaha kavartál, kapnál 400 forintot, mit tudnál most megvenni?",
+      "propuesta": "Ha minden ember után, akivel valaha csókolóztál, kapnál 340 forintot, mit tudnál most megvenni?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Megennél egy csótányt 120 000 forintért? Mennyiért tennéd meg?",
+      "propuesta": "Megennél egy csótányt 100 000 forintért? Mennyiért tennéd meg?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Köptetek már egymásra szex közben?",
+      "propuesta": "Köpött már rád valaki, vagy köptél már rá valakire szex közben?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Dugtál már fel magadnak valamit?",
+      "propuesta": "Dugtál már fel valamit a fenekedbe?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Magadra tetováltatnád ---- arcát 20 millió forintért?",
+      "propuesta": "Magadra tetováltatnád ---- arcát 17 millió forintért?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    80
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
