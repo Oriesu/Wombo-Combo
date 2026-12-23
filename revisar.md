@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -749,11 +755,214 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "Site 3 pi bon avantaj fizik ou",
       "propuesta": "Site 3 pi bèl karakteristik fizik ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Kiyès ki gen plis chans pou l pa konprann anyen fasil?",
+      "propuesta": "Kiyès ki gen plis chans pou l pa fin konprann sa k ap pase?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Kiyès ki gen plis chans pou l fini sou nèt aswè a?",
+      "propuesta": "Kiyès ki gen plis chans pou l vin sou nèt aswè a?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Kiyès ki gen plis chans pou l siviv plizyè ane sou yon zile dezè?",
+      "propuesta": "Kiyès ki gen plis chans pou l siviv plizyè ane sou yon zile san moun?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Kiyès ki gen plis chans pou l parèt nan Big Brother?",
+      "propuesta": "Kiyès ki gen plis chans pou l parèt nan yon emisyon reyalite tankou Big Brother?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Kiyès ki gen plis chans pou l toujou dòmi ak yon jwèt pelich?",
+      "propuesta": "Kiyès ki gen plis chans pou l toujou dòmi ak yon nounous?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Kiyès ki gen plis chans pou l panse li pi sexy pase jan li ye vre a?",
+      "propuesta": "Kiyès ki gen plis chans pou l panse li pi bèl pase jan li ye vre a?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Kiyès ki gen plis chans pou l di 'Mwen pap bwè aswè a' epi fini sou?",
+      "propuesta": "Kiyès ki gen plis chans pou l di 'Mwen p ap bwè aswè a' epi fini sou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Kiyès ki gen plis chans pou l di 'Mwen pa rasis, men...' ?",
+      "propuesta": "Kiyès ki gen plis chans pou l di 'Mwen pa rasis, men...'?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Kiyès ki gen plis chans pou l sonje mennaj li anpil?",
+      "propuesta": "Kiyès ki gen plis chans pou mennaj li manke l anpil?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Kiyès ki gen plis chans pou l toujou sexy a 70 an?",
+      "propuesta": "Kiyès ki gen plis chans pou l pi atiran pase tout moun lè li gen 70 an?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kiyès ki gen plis chans pou l obsede ak like sou rezo sosyal?",
+      "propuesta": "Kiyès ki gen plis chans pou l obsede ak kantite moun ki renmen piblikasyon li sou rezo sosyal?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Kiyès ki gen plis chans pou l te fè plis sèks oral sou fanm nan lavi li?",
+      "propuesta": "Kiyès ki gen plis chans pou l te niche plis vajen nan lavi li?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Kiyès ki gen plis chans pou l te fè plis sèks oral sou gason nan lavi li?",
+      "propuesta": "Kiyès ki gen plis chans pou l te souse plis kòk nan lavi li?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Kiyès ki gen plis chans pou l sèvi ak yon kapòt ankò?",
+      "propuesta": "Kiyès ki gen plis chans pou l sèvi ankò ak yon kapòt li deja itilize?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Kiyès ki gen plis chans pou l vin stripper?",
+      "propuesta": "Kiyès ki gen plis chans pou l vin yon moun ki dezabiye l pandan l ap danse pou lajan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Kiyès ki gen plis chans pou l fè piercing nan pati jenital li?",
+      "propuesta": "Kiyès ki gen plis chans pou l pèse pati jenital li pou mete bijou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Kiyès ki gen plis chans pou kapòt li ekspire?",
+      "propuesta": "Kiyès ki gen plis chans pou l kite dat kapòt li yo pase?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Kiyès ki gen plis chans pou l tatoo non yon moun li fèk konnen depi yon semèn?",
+      "propuesta": "Kiyès ki gen plis chans pou l tatwe non yon moun li fèk konnen depi yon semèn?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Kiyès ki gen plis chans pou l adopte?",
+      "propuesta": "Kiyès ki gen plis chans pou yo te adopte l?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Kiyès ki gen plis chans pou l twò kontwolè?",
+      "propuesta": "Kiyès ki gen plis chans pou l vle kontwole tout bagay?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kiyès ki gen plis chans pou l yon sugar baby?",
+      "propuesta": "Kiyès ki gen plis chans pou l gen yon mennaj rich k ap okipe l pou lajan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kiyès ki gen plis chans pou l yon gwo pervè an kachèt?",
+      "propuesta": "Kiyès ki gen plis chans pou l obsede ak tout bagay an kachèt?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kiyès ki gen plis chans pou l poste yon foto san l pa pran swen si lòt moun yo soti mal?",
+      "propuesta": "Kiyès ki gen plis chans pou l mete yon foto sou rezo sosyal san l pa pran swen si lòt moun yo mal parèt?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Kiyès ki gen plis chans pou paran li mete l nan pwoblèm paske li la aswè a?",
+      "propuesta": "Kiyès ki gen plis chans pou l pran nan bouch paran l paske li la aswè a?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Kiyès ki gen plis chans pou l posede pi gwo dildo a?",
+      "propuesta": "Kiyès ki gen plis chans pou l posede pi gwo fo penis la?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Kiyès ki gen plis chans pou l gen plis plim nan pati prive?",
+      "propuesta": "Kiyès ki gen plis chans pou l gen plis pwal nan pati prive l?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kiyès ki gen plis chans pou l gen yon gwosès li pa t planifye?",
+      "propuesta": "Kiyès ki gen plis chans pou l ansent san l pa t planifye sa, oswa pou l ansent yon lòt moun pa aksidan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kiyès ki gen plis chans pou l gen pwòp reality show pa li?",
+      "propuesta": "Kiyès ki gen plis chans pou l gen pwòp emisyon reyalite pa li?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Kiyès ki gen plis chans pou l gade plis porno?",
+      "propuesta": "Kiyès ki gen plis chans pou l gade plis pònografi?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
