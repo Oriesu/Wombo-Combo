@@ -192,6 +192,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          141
+        ]
       ]
     }
   },
@@ -9148,12 +9154,313 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Partyge keldińler: kim birinshi uyıqlap qaladı, kim alkogolden esinen tanadı hám kim party iyesi menen jatadı?",
       "propuesta": "Bárińiz otırısqa keldińler: kim birinshi uyıqlap qaladı, kim alkogolden záhárlenedi hám kim otırıs iyesi menen jatadı?"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- deneńdegi tańlaǵan jerine zasos qılsın yamasa 3 jutım ish",
+      "propuesta": "---- deneńniń ózi tańlaǵan jerine súyiwden iz qaldırsın. Qaldırmasa, sen 3 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- hám ---- hár biri saǵan bir shapalaqtan uradı. Keyin qálegenińe qaray olarǵa 1, 2 yamasa 3 jutımdan ber",
+      "propuesta": "----, ---- hám ---- hár biri saǵan bir shapalaqtan uradı. Keyin óz qálewińshe hár birewine 1, 2 yamasa 3 jutımdan ishtir"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- hám sen qol uslasıp bir waqıtta 5 squat qılasız. Hár tómen túskenińde «oh, awa» deńler",
+      "propuesta": "----, ---- hám sen qol uslasıp bir waqıtta 5 ret otırıp-turasız. Hár tómen túskenińizde «oh, awa» deńler"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----, ----, ----, ---- hám ---- hár biri bir jewlik tawıp keledi. Bári aralastırıladı hám sen jep yamasa iship tawsasań",
+      "propuesta": "----, ----, ----, ---- hám ---- hár biri jewge bolatuǵın bir nárse tawıp keledi. Bári aralastırıladı, sen aralaspanı jep yamasa iship tawsatıwıń kerek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Qalǵanlar tańlaǵan sumka yamasa ryukzak ishindegi 5 nárseni tabıwǵa urın. Hár qáte ushın ish",
+      "propuesta": "Qalǵanlar tańlaǵan sumka yamasa ryukzak ishindegi 5 nárseni tabıwǵa urın. Hár qáte ushın 1 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Hár bir oyınshınıń ishki kiyiminiń reńin tap. Hár qáte ushın ish. Tekseriw ushın kórsetiwleri kerek",
+      "propuesta": "Hár bir oyınshınıń ishki kiyiminiń reńin tap. Hár qáte ushın 1 jutım ish. Tekseriw ushın kórsetiwleri kerek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Hár bir oyınshınıń ayaq kiyim ólshemin tap. Hár qáte ushın ish",
+      "propuesta": "Hár bir oyınshınıń ayaq kiyim ólshemin tap. Hár qáte ushın 1 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "30 sekund demıńdi uslap tur yamasa 2 jutım ish",
+      "propuesta": "30 sekund demińdi uslap tur yamasa 2 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "Pútkil raund dawamında ---- aldında dizelep kompliment ayt yamasa 4 jutım ish",
+      "propuesta": "Pútkil raund dawamında dizelep turıp ---- ti maqta yamasa 4 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Qolsız 2 jutım ish. Qıla almasań, jáne 4 jutım jaza",
+      "propuesta": "Qollarıńdı isletpey 2 jutım ish. Qıla almasań, jaza retinde 4 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Bir shot sirke ish",
+      "propuesta": "Bir kishkene stakan sirke ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Har bir o'yinchi keyingi ichimlikni o'z ichiga olishi kerak bo'lgan ingredientni tanlaydi.",
+      "propuesta": "Hár oyınshı seniń keyingi ishimligińe qosılatuǵın bir quramdı tańlaydı."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerinen bir ret tisleydi. Bas tartqan hár kim 3 jutım ishedi — shegaradan aspaw joq",
+      "propuesta": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerinen bir ret tisleydi. Bas tartqan hár kim 3 jutım ishedi. Shegaradan aspańlar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerine bir shapalaq uradı. Bas tartqan hár oyınshı ushın sen 1 jutım ish",
+      "propuesta": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerine bir shapalaq uradı, yamasa sen hár bir basqa oyınshı ushın 1 jutım ish."
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerin bir ret jalaydı. Bas tartqan hár kim 3 jutım ishedi — shegaradan aspaw joq",
+      "propuesta": "Hár bir basqa oyınshı deneńniń ózi tańlaǵan jerin jalaydı. Bas tartqan hár kim 3 jutım ishedi. Shegaradan aspańlar"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Instagramdı ashqanda shıqqan birinshi súwretke «Uff, óte HOT» dep komment jaz",
+      "propuesta": "Instagramdı ashqanda shıqqan birinshi súwretke «Uff, qanday seksual!» dep pikir jaz"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Tosattan bir storiyaga topar aytqan gáp penen juwap ber yamasa 3 jutım ish",
+      "propuesta": "Tosattan tańlaǵan qısqa múddetli járiyalawǵa topar aytqan gáp penen juwap ber yamasa 3 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Bir qız hájetxanaǵa barmaqshı bolsa, barıp kelgenshe iyıǵıńda kóterip bar yamasa 3 jutım ish",
+      "propuesta": "Bir qız hájetxanaǵa barmaqshı bolsa, arqańa mindirip alıp bar hám alıp qayt yamasa 3 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Biletuǵın eń haqaretli prikolıńdı ayt yamasa 2 jutım ish",
+      "propuesta": "Biletuǵın eń haqaretli házilińdi ayt yamasa 2 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Eń jaman jınıslıq tájiriybeńdi ayıp ber yamasa 5 jutım ish",
+      "propuesta": "Eń jaman jınıslıq tájiriybeńdi aytıp ber yamasa 5 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Óziń haqqında bir waqıya ayt. Qalǵanlar shın yamasa ótirik ekenin tańlaydı. Kópshilik tapsa, 2 jutım ish; tapa almasa, olar ishedi",
+      "propuesta": "Óziń haqqında bir waqıya ayt. Qalǵanlar onıń shın yamasa ótirik ekenin tapsın. Kópshilik tapsa, sen 2 jutım ish; bolmasa, qáte tapqanlar ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Erotik túslerińniń birewin ayıp ber",
+      "propuesta": "Orgazm bolǵan erotik túslerińniń birewin aytıp ber"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Doslarıńa klitordı qalay tabıw haqqında «master-klass» ót",
+      "propuesta": "Doslarıńa klitordı qalay tabıwdı úyret"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Instagramda shıqqan birinshi belgili emes adamnıń 5 postına layk bas yamasa 3 jutım ish",
+      "propuesta": "Instagramda shıqqan birinshi tanımalı emes adamnıń 5 súwretin unat yamasa 3 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "«kayak» sózin kerisine háriplep ayt. Qıla almasań bir úlken stakan suw ish; qıla alsań, 3 jutım ish",
+      "propuesta": "«ata» sózin kerisine háriplep ayt. Qıla almasań bir stakan suw ish; qıla alsań, 3 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "---- Instagram akkauntıńa bir storiy qoyıwı kerek. Oyın pitkenshe óshirme",
+      "propuesta": "---- Instagramdaǵı jeke betińe bir qısqa múddetli súwret járiyalasın. Oyın pitkenshe óshirme"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "---- 7 sekund artıńdı uslasın. Birewiń qarsı bolsań, 3 jutım ish",
+      "propuesta": "---- 7 sekund artıńdı uslasın. Kim bas tartsa, sol 3 jutım ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Topar seni 20 sekund shımlap hám qıtıqlap tursın yamasa 30 sekund shıda. Qashıp qutılıw joq",
+      "propuesta": "Topar seni 20 sekund shımlap hám qıtıqlap tursın yamasa 30 sekund solay etsin. Qashıp qutılıw joq"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Qálegen oyınshını jaman prikollar dueline shaqır. Birinshi kúlgende 3 jutım ishedi",
+      "propuesta": "Qálegen oyınshını jaman háziller jarısına shaqır. Birinshi kúlgen 3 jutım ishedi"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Qálegen oyınshını kúlmew dueline shaqır. Birinshi kúlgende bokalın birden tawsaydı",
+      "propuesta": "Qálegen oyınshını kúlmew jarısına shaqır. Birinshi kúlgen bokalın birden tawsatadı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "2 raund dawamında sen hám qarama-qarsıńdaǵı oyınshı ekińizge túsken tapsırmalardı birge orınlaysız",
+      "propuesta": "2 raund dawamında sen de, qarama-qarsıńdaǵı oyınshı da ekińizge túsken hár eki tapsırmanı orınlaysız"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "20 sekund dawamında qalǵanlar saǵan jeńil buyımlar atıp hám tiyip turıwı múmkin. Qashıwıń múmkin, biraq qarsı tura almaysań hám jasırıwǵa bolmaydı",
+      "propuesta": "20 sekund dawamında qalǵanlar saǵan buyımlar atıp, urıwı múmkin. Qasha alasań, biraq juwap retinde urıwǵa yamasa jasırınıwǵa bolmaydı"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Bir raund oń qosnıńnıń iyıǵında qolıń, shep qosnıńa ayaǵıń tiyip tursın. Qaǵıyda buzılsa 4 jutım ish",
+      "propuesta": "Bir raund oń qosnıńnıń iyıǵında qolıń, shep qosnıńa ayaǵıń tiyip tursın. Qılmasań yamasa birewin alıp qoysań, 4 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Bir raund oyınnıń kommentatorısan: bolıp atırǵan bárin túsindirip bar yamasa 2 jutım ish",
+      "propuesta": "Bir raund oyınnıń túsindiriwshisiseń: bolıp atırǵan bárin aytıp bar yamasa 2 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Bir raund hár gápińdi «bunı Nókiste de biledi» dep juwmaqlap tur. Umıtqan hár saparı 1 jutım ish",
+      "propuesta": "Bir raund hár gápińdi «bunı Marsta da biledi» dep juwmaqlap tur. Umıtqan hár saparı 1 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Bir raund dawamında birew «túkir» dese, bir ıdısqa túkiriwiń kerek",
+      "propuesta": "Bir raund dawamında birew «túkir» dese, hár saparı bir ıdısqa túkiriwiń kerek"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Topar kimge DM arqalı «Kórisemiz be?» dep jazıwıńdı tańlaydı yamasa 3 jutım ish",
+      "propuesta": "Topar kimge jeke xabarda «Kórisemiz be?» dep jazıwıńdı tańlaydı yamasa 3 jutım ish"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Topar tańlaǵan súwretti storiyaga qoyadı. Bas tartsań yamasa óshirseń, bokalıńdı toltırıp aqırına shekem ish",
+      "propuesta": "Topar ózi tańlaǵan súwretti seniń qısqa múddetli járiyalawıńa qoyadı. Bas tartsań yamasa óshirseń, bokalıńdı toltırıp birden tawsat"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Ońıńdaǵı oyınshı san, shepińdegi hárip tańlaydı. Kontaktlardan sol háripti izle, tańlanǵan san kadar tómengi túsip, sol adamǵa «Úyde jalǵızban. Keleseń be?» dep jaz",
+      "propuesta": "Ońıńdaǵı oyınshı san, shepińdegi hárip tańlaydı. Kontaktlardan sol háripten baslanǵan attı tap, tańlanǵan sanǵa shekem tómen sanap, sol adamǵa «Úyde jalǵızban. Keleseń be?» dep jaz"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Qalǵanlar video tańlaydı. Kúlmeý kórip shıqsań, hámme ishedi; kúlip qoysań, óziń isheseń",
+      "propuesta": "Qalǵanlar video tańlaydı. Kúlmey aqırına shekem kórseń, basqa hámmesi ishedi; kúlip qoysań, óziń isheseń"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Úsh adamlıq súyisiw ushın eki adam tańla",
+      "propuesta": "Eki adam tańla hám úshew bolıp súyisińler"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Qalǵanlar tańlaǵan jabıq Instagram akkauntına follow request jiber. Oyın pitkenshe qabıl etse, 3 jutım tarqatasań",
+      "propuesta": "Qalǵanlar tańlaǵan jabıq Instagram betine jazılıw ushın soraw jiber. Oyın pitkenshe qabıl etse, 3 jutım tarqatasań"
+    },
+    {
+      "ruta": "non_ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Exińe selfi jiber yamasa 3 jutım ish",
+      "propuesta": "Burınǵı súyiklińe ózińniń súwretińdi jiber yamasa 3 jutım ish"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    142
   ]
 }
 <!-- AUDIT-END -->
