@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          209
+          309
         ]
       ]
     },
@@ -446,12 +446,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 208,
       "original": "Dosıńnıń exi menen ushırasıwǵa 3 sebep ayt",
       "propuesta": "Dosıńnıń burınǵı súyiklisi menen ushırasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Qala elektrichkasınıń hájetxanasında jasırınıwǵa 3 sebep ayt",
+      "propuesta": "Poyız yamasa metro hájetxanasında jasırınıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nudizm menen shuǵıllanıwǵa 3 sebep ayt",
+      "propuesta": "Jámiyetlik jerde jalańash júriwge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Ofitsianttı úyge alıp ketiwge 3 sebep ayt",
+      "propuesta": "Barmendi úyge alıp ketiwge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Jupıń menen reality-shouǵa barıwǵa 3 sebep ayt",
+      "propuesta": "Jupıń menen haqıyqıy turmıs haqqında telekórsetiwge qatnasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Reality-shouǵa ózińdi boydaq dep kórsetip barıwǵa 3 sebep ayt",
+      "propuesta": "Ózińdi boydaq dep kórsetip, haqıyqıy turmıs haqqında telekórsetiwge qatnasıwǵa 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Exiń menen jáne sóylesiwge 3 sebep ayt",
+      "propuesta": "Burınǵı súyikliń menen jáne sóylesiwge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Jupıń saǵan strap-on sawǵa etse kórsetetuǵın 3 reaktsiyańdı ayt",
+      "propuesta": "Jupıń saǵan belge taǵılatuǵın jasalma jınıslıq aǵzanı sawǵa etse kórsetetuǵın 3 reaktsiyańdı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Baylarǵa tán 3 hobbidi ayt",
+      "propuesta": "Bay adamlarǵa tán bos waqıtta shuǵıllanatuǵın 3 isti ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Boydaq adamǵa kerek 3 app-tı ayt",
+      "propuesta": "Boydaq adamǵa kerek 3 mobil qosımshanı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Porno videoǵa jazatuǵın 3 kommentti ayt",
+      "propuesta": "Porno videonıń astına jazatuǵın 3 pikirińdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Reality-shoulardaǵı silikon kókireklerden de «shınıraq» 3 nárseni ayt",
+      "propuesta": "Tanısıw haqqında telekórsetiwdegi jasalma kókireklerden de shın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Jaqsı partyden keyin jeytuǵın 3 nárseńdi ayt",
+      "propuesta": "Jaqsı otırıstan keyin jeytuǵın 3 nárseńdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Óte qısqa dawam etetuǵın 3 nárseni ayt",
+      "propuesta": "Tanımalı adamnıń nekesinen de qısqa dawam etetuǵın 3 nárseni ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Student almastırıw menen barıp, kóp seks boların aldınnan biletuǵın 3 qalanı ayt",
+      "propuesta": "Oqıwshılar almasımı menen barıp, kóbirek seks qılatuǵınıńdı biletuǵın 3 jerdi ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Máhalledegi «bezori»ge kelisetuǵın 3 attı ayt",
+      "propuesta": "Otırıslardı jaqsı kóretuǵın qız yamasa jigitke stereotip boyınsha sáykes keletuǵın 3 attı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Nimfoman adam menen júriwdiń 3 mashqalasın ayt",
+      "propuesta": "Sekske ǵárezli adam menen júriwdiń 3 mashqalasın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Birewdiń ayaq tırnaǵın tislewge 3 sebep ayt",
+      "propuesta": "Birewdiń ayaq tırnaqların jewge 3 sebep ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Ómirińde kerek bolǵan 3 aylıq obunanı ayt",
+      "propuesta": "Onsız jasay almaytuǵın 3 aylıq jazılıwıńdı ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Partyge alkogoldı bildirmey alıp kiriwdiń 3 usılın ayt",
+      "propuesta": "Otırısqa alkogoldı bildirmey alıp kiriwdiń 3 usılın ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Sınap kórgiń keletuǵın 3 pozanı ayt yamasa kórset",
+      "propuesta": "Sınap kórgiń keletuǵın 3 jınıslıq pozanı ayt yamasa kórset"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Kvartiralasıńa qılıwǵa bolatuǵın 3 jaman prikoldı oylap tap",
+      "propuesta": "Birge turatuǵın adamıńa qılıwǵa bolatuǵın 3 jaman házildi oylap tap"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    210
+    310
   ]
 }
 <!-- AUDIT-END -->
