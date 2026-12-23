@@ -202,6 +202,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -7471,11 +7477,564 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 20,
       "original": "Кезек менен «ичүү» деген маанидеги сөздөрдү же сөз айкаштарын атагыла",
       "propuesta": "Кезек менен «ичүү» дегендин синонимдерин атагыла (сөз айкаштары да жарайт)"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Viagraнын ордуна жүрө турган 3 нерсени ата",
+      "propuesta": "Виагранын ордуна жүрө турган 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Өзүнүн чоң... менен белгилүү 3 атактууну ата",
+      "propuesta": "Өзүнүн чоң...у менен белгилүү 3 атактууну ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagramдагы «телефон утуп ал» деген розыгрыштан да жасалма 3 нерсени ата",
+      "propuesta": "Инстаграмдагы «телефон утуп ал» деген ойнотмо акциядан да жасалма 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Барса болмок деп кийин өкүнгөн 3 тобокелди ата",
+      "propuesta": "Тобокел кылбай койгонуңа өкүнгөн 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Viagraны ашыкча ичип алып, дейтиң отмена болгондо кыла турган 3 нерсени ата",
+      "propuesta": "Виаграны ашыкча ичип алып, жолугушууң болбой калганда кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Чиркөөдө же башка ибадатканада дуба кылуудан башка кыла турган 3 нерсени ата",
+      "propuesta": "Мечитте же башка ибадатканада дуба кылуудан башка кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "Дейттин алдында даярдай турган 3 нерсени ата",
+      "propuesta": "Сүйүү жолугушуусунун алдында даярдай турган 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Ouija ойноп жатканда боло турган 3 нерсени ата",
+      "propuesta": "Рух чакырган Уижанын тактасы менен ойногондо боло турган 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Фейшл учурунда туура эмес кетиши мүмкүн болгон 3 нерсени ата",
+      "propuesta": "Бетке сперма чачканда туура эмес кетиши мүмкүн болгон 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Микропенисти компенсациялаш үчүн кыла турган 3 нерсени ата",
+      "propuesta": "Микропенистин ордун толтуруш үчүн кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Таксиде да, төшөктө да айтууга боло турган 3 фразаны ата",
+      "propuesta": "Яндекс Go таксисинде да, төшөктө да айтууга боло турган 3 фразаны ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "WhatsAppтагы акыркы билдирүүгө жооп бербей коюуга 3 шылтоо айт",
+      "propuesta": "Ватсаптагы акыркы билдирүүгө жооп бербей коюуга 3 шылтоо айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "100 км тыгын жаратуунун 3 жолун ата",
+      "propuesta": "Бишкектин чоң жолдорунда 100 км тыгын жаратуунун 3 жолун ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Эксиңе эсте каларлык из калтыруунун 3 жолун ата",
+      "propuesta": "Мурунку сүйүктүүңө из калтыруунун 3 жолун ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Кечээ түнкү лигиңди үйүңдөн кетирүүнүн 3 жолун ата",
+      "propuesta": "Кечээ түнү таанышкан адамыңды үйүңдөн кетирүүнүн 3 жолун ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "Вирус болуп кетүүнүн 3 жолун ата",
+      "propuesta": "Интернетте вирустай тарап, таанымал болуп кетүүнүн 3 жолун ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Анын өтө терең экенин түшүнүүнүн 3 жолун ата",
+      "propuesta": "Мүчөсүн түбүнө чейин киргизгенин түшүнүүнүн 3 жолун ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Бармен айтчу 3 классикалык фразаны ата",
+      "propuesta": "Кыз-жигиттер менен таанышканды жакшы көргөн адамдын 3 типтүү сөзүн ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "«Бүгүн баары бизден!» дегендей эле кубанткан 3 фразаны ата",
+      "propuesta": "«Баары төлөнүп бүткөн!» дегендей эле кубанткан 3 фразаны ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Жумуш маегинде да, секс-той презентациясында да жарай турган 3 фразаны ата",
+      "propuesta": "Жумуш маегинде да, секс оюнчуктарынын презентациясында да жарай турган 3 фразаны ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Дейтиңе эсепти төлөтүп койгон 3 учурду ата",
+      "propuesta": "Жолугушууга келген адамыңа эсепти төлөтүп койгон 3 учурду ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Кечинде жөн эле эл көрүп, өзүн көрсөтүп айланып жүргөнгө 3 себеп ата",
+      "propuesta": "Кечеде таанышып, секс кылууга адам издегени айланып келүүнүн 3 себебин ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Дейтинг-шоуга барганга 3 себеп ата",
+      "propuesta": "Таанышуу телешоусуна барганга 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "85 жаштагы киши менен дейтке барганга 3 себеп ата",
+      "propuesta": "85 жаштагы киши менен сүйүү жолугушуусуна барганга 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "«Сантехниктин копилкасына» сала ала турган 3 буюмду ата",
+      "propuesta": "Сантехник эңкейгенде көрүнгөн жамбаш жаракасына сала ала турган 3 буюмду ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Чач трансплантациясына барышы керек болгон 3 адамды ата",
+      "propuesta": "Түркияга чач эктиргени барышы керек болгон 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ибадатканага стринг менен барганга 3 себеп ата",
+      "propuesta": "Мечитке стринг менен барганга 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Кийинки Tinder дейтиңе май алып барганга 3 себеп ата",
+      "propuesta": "Тиндерден таанышкан адамың менен кийинки жолугушууга сары май алып барганга 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Эксиң менен түшкөн сүрөттөрдү өчүрүүгө 3 себеп ата",
+      "propuesta": "Мурунку сүйүктүүң менен түшкөн сүрөттөрдү өчүрбөгөнгө 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Instagram сторилериңди бирөөдөн жашырганга 3 себеп ата",
+      "propuesta": "Инстаграмдагы сторилериңди бирөөдөн жашырганга 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans аккаунтун ачканга 3 себеп ата",
+      "propuesta": "Ачык сексуалдык контентке арналган акы төлөнүүчү аккаунт ачканга 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Сол жагыңдагы оюнчунун OnlyFans'ы жакшы кетишине 3 себеп ата",
+      "propuesta": "Сол жагыңдагы оюнчунун акы төлөнүүчү эротикалык контент аккаунту популярдуу болушуна 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Сени «seen» кылып, жооп бербей койгонунун 3 себебин ата",
+      "propuesta": "Билдирүүңдү окуп, жооп бербей койгонунун 3 себебин ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Көчөнүн аркы бетине өтүп кетүүгө 3 себеп ата",
+      "propuesta": "Өзүң менен бир жыныстагы адам менен сүйлөшүп жүрүүгө 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Жаңы таанышып жаткан адамдагы 3 red flag'ды ата",
+      "propuesta": "Жаңы таанышып жаткан адамдагы 3 кооптуу белгини (ред флагды) ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Friends with benefits мамилеси иштеши үчүн 3 негизги эреже айт",
+      "propuesta": "Секс үчүн гана жолугуп жүргөн досуң менен мамилең жакшы болушу үчүн 3 эреже айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Атаң менен стрип-клубга баруунун 3 артыкчылыгын ата",
+      "propuesta": "Атаң менен сойкуканага баруунун 3 артыкчылыгын ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "3 түрдүү улант: «Бир күнү ибадатканага бардым, анткени...»",
+      "propuesta": "3 түрдүү улант: «Бир күнү мечитке бардым, ... үчүн»"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Эки шарды бир убакта оозго батырууга 3 кеңеш бер",
+      "propuesta": "Эки энди бир убакта оозго батырууга 3 кеңеш бер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Жылаңач сүрөт жөнөткөнгө 3 себеп айт",
+      "propuesta": "Өзүңдүн жылаңач сүрөтүңдү жөнөткөнгө 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Досуңдун экси менен дейтке барганга 3 себеп айт",
+      "propuesta": "Досуңдун мурунку сүйүктүүсү менен жолукканга 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Өнөктөшүң менен reality show'го катышканга 3 себеп айт",
+      "propuesta": "Өнөктөшүң менен реалити-шоуго катышканга 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Reality show'го өзүңдү бойдок деп көрсөтүп катышканга 3 себеп айт",
+      "propuesta": "Реалити-шоуго өзүңдү бойдок деп көрсөтүп катышканга 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Атасы менен да, баласы менен да жатканыңдын 3 себебин айт — бирок Ыйык Рух менен эмес",
+      "propuesta": "Атасы менен да, баласы менен да жатканыңа 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Эксиң менен кайра сүйлөшө баштаганга 3 себеп айт",
+      "propuesta": "Мурунку сүйүктүүң менен кайра сүйлөшө баштаганга 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Өнөктөшүң сага strap-on бергенде кыла турган 3 реакцияны айт",
+      "propuesta": "Өнөктөшүң сага белге тагылчу жасалма пенис (страпон) бергенде кыла турган 3 реакцияны айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Reality TVдеги эмчектерден да чыныгы 3 нерсени айт",
+      "propuesta": "Реалити-шоудогу эмчектерден да чыныгы 3 нерсени айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Козуп турганда кылган 3 нерсеңди айт",
+      "propuesta": "Сексуалдык жактан козуп турганда кылган 3 нерсеңди айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Студенттик алмашууга барып, секс көбүрөөк болот деп ойлогон 3 жерди ата",
+      "propuesta": "Студенттик алмашууга барып, секс көбүрөөк болоруна ишенген 3 жерди ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Жуунбай коюшуң мүмкүн болгон жылдагы 3 күндү ата",
+      "propuesta": "Душ кабыл албай турганыңды алдын ала билген жылдын 3 күнүн ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Дейт үчүн идеалдуу 3 жерди айт",
+      "propuesta": "Сүйүү жолугушуусу үчүн эң ылайыктуу 3 жерди айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Bad boy/bad girl вайбы бар 3 атты айт",
+      "propuesta": "Көчөдө өзүн кыйын көрсөткөн, понтчул кызга же жигитке жарашкан 3 атты айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Күнүмдүк жашоодогу сени козгогон 3 нерсени айт",
+      "propuesta": "Күнүмдүк жашоодогу сени сексуалдык жактан козгогон 3 буюмду айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Нимфоман адам менен сүйлөшүүнүн 3 көйгөйүн айт",
+      "propuesta": "Секске көз каранды адам менен сүйлөшүп жүрүүнүн 3 көйгөйүн айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Өнөктөшүң менен балдарыңды телефон обоюна койбогонго 3 себеп айт",
+      "propuesta": "Өнөктөшүң менен балдарыңдын сүрөтүн телефондун экранына койбогонго 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Жашооңдо сөзсүз керек болгон 3 айлык жазылууну ата",
+      "propuesta": "Жашооңдо сөзсүз керек болгон, ай сайын акы төлөнүүчү 3 жазылууну ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Жумушта баарын талкалап салуунун 3 экстремалдуу жолун элестет",
+      "propuesta": "Жумушта баарын аябай бузуп алуунун 3 экстремалдуу жолун элестет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Roommate'иңе кыла турган 3 жаман тамашаңды элестет",
+      "propuesta": "Бирге батирде жашаган адамыңа кыла турган 3 жаман жорукту элестет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Дейтте боло турган эң уят 3 кырдаалды элестет",
+      "propuesta": "Сүйүү жолугушуусунда боло турган эң уят 3 кырдаалды элестет"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Бирөөнү 3 башка тилде тозокко жөнөт",
+      "propuesta": "Бирөөнү 3 башка тилде сөгүп, ары жөнөт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Стринг теориясынан да түшүндүрүүгө кыйын 3 нерсени айт",
+      "propuesta": "Кылдар теориясынан да түшүндүрүүгө кыйын 3 нерсени айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Адамзат кайда бара жатканын көрсөткөн 3 ойлоп табууну ата",
+      "propuesta": "Адамзаттын деградациясын көрсөткөн 3 ойлоп табууну ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Аны суулата ала турган 3 жерди ата",
+      "propuesta": "Мүчөңдү суулата ала турган 3 жерди ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden shower'дун 3 пайдасын ата",
+      "propuesta": "Алтын жамгырдын (заара менен жуунуунун) 3 пайдасын ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Reality show көрүп үйрөнгөн 3 нерсени ата",
+      "propuesta": "Реалити-шоу көрүп үйрөнгөн 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Бир күнгө башка жыныска айланып калсаң кыла турган 3 нерсени ата",
+      "propuesta": "Башка жыныска айланып калсаң кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Убакыт өткөн сайын жакшы болбой турган 3 нерсени ата",
+      "propuesta": "Убакыт өткөн сайын баркы кетчү 3 нерсени ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Ачкычсыз пиво ачуунун 3 жолун ата",
+      "propuesta": "Бөтөлкө ачкычсыз пиво ачуунун 3 жолун ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Covid-19ду атайын жуктуруп алгың келгендей 3 себеп ойлоп тап",
+      "propuesta": "Ковид-19ду атайын жуктуруп алгың келгендей 3 себеп ойлоп тап"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Орточо пенис өлчөмү чоң деп айтылган 3 өлкөнү ата",
+      "propuesta": "Пенистин орточо узундугу дүйнөлүк орточо көрсөткүчтөн жогору болгон 3 өлкөнү ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Сол жагыңдагы оюнчу «ыплас иштерди» кылгысы келген 3 адамды ата",
+      "propuesta": "Сол жагыңдагы оюнчу кимдер менен «ыплас иштерди» кылгысы келерин айт: 3 адамды ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Сенин оюңча «трэш ТВ» эмес 3 телеберүүнү ата",
+      "propuesta": "Сенин оюңча сапатсыз, маанисиз шоу болбогон 3 телеберүүнү ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Аналдык агартуу жасатканга 3 себеп ата",
+      "propuesta": "Анустун айланасын агартып алууга 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Мүчөңө Caesar соусун сүйкөгөнгө 3 абсурд себеп ата",
+      "propuesta": "Мүчөңө «Цезарь» соусун сүйкөгөнгө 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Тазалык курун колдонгонго 3 себеп ата",
+      "propuesta": "Жыныстык катнашка жол бербеген тазалык курун колдонгонго 3 себеп ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Досуңдун апасы менен жатышың керек деген 3 абсурд себеп айт",
+      "propuesta": "Досуңдун апасы менен жатышың керек деген 3 себеп айт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Аныкы кичинекей экенин көрсөткөн 3 белгини ата",
+      "propuesta": "Пениси кичинекей экенин көрсөткөн 3 белгини ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Аныкы аябай чоң экенин көрсөткөн 3 белгини ата",
+      "propuesta": "Пениси аябай чоң экенин көрсөткөн 3 белгини ата"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Алып туруп «seen» кылып коё турган 3 түрдүү билдирүүнү ата",
+      "propuesta": "Окуп туруп жооп бербей коё турган 3 түрдүү билдирүүнү ата"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
