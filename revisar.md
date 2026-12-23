@@ -126,6 +126,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3161,11 +3173,130 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Ποτέ δεν χρησιμοποιώ τα social για να κάνω επίδειξη με τα ταξίδια μου.",
       "propuesta": "Ποτέ δεν χρησιμοποιώ τα κοινωνικά δίκτυα για να κάνω επίδειξη με τα ταξίδια μου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "Τύμπανο",
+      "propuesta": "Ντραμς"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Συσσωρευτής",
+      "propuesta": "Επαναφορτιζόμενη μπαταρία"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "Γεμιστά",
+      "propuesta": "Σπανακόρυζο"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Διάλειμμα",
+      "propuesta": "Σχολικό διάλειμμα"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Μπαταρία",
+      "propuesta": "Μπαταρία μιας χρήσης"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "Διαστημικός ανιχνευτής",
+      "propuesta": "Διαστημικό σκάφος εξερεύνησης"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Σπήλαιο",
+      "propuesta": "Βραχοσπηλιά"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "Τραπεζαρία",
+      "propuesta": "Τραπέζι φαγητού"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Αγρυπνία",
+      "propuesta": "Ολονυχτία για νεκρό"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Γάντι με ένα δάχτυλο",
+      "propuesta": "Γάντι χωρίς χωριστά δάχτυλα"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "Ντολμαδάκια",
+      "propuesta": "Λαχανόρυζο"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "Φρυγανιά",
+      "propuesta": "Ψημένο ψωμί"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Αρμόνιο",
+      "propuesta": "Ηλεκτρονικό πληκτροφόρο"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "Επιφάνεια ποντικιού",
+      "propuesta": "Πατάκι ποντικιού"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "Χωριάτικο λουκάνικο",
+      "propuesta": "Πικάντικο λουκάνικο"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Μισθωμένο αυτοκίνητο",
+      "propuesta": "Αυτοκίνητο με σοφέρ"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "Οδοντωτός σιδηρόδρομος",
+      "propuesta": "Κεκλιμένος σιδηρόδρομος"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
