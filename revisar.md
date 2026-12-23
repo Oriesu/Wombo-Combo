@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -12132,11 +12144,200 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Anaghị m eji social media show off trips m",
       "propuesta": "Anaghị m eji mgbasa ozi mmekọrịta mmadụ etu ọnụ banyere njem m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "ite",
+      "propuesta": "ite esi nri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "mikrofon",
+      "propuesta": "igwe okwu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "igwe kwụ otu ebe",
+      "propuesta": "ịnyịnya igwe"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "onye na-agụ egwú",
+      "propuesta": "onye na-akpọ ngwa egwu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "lemon",
+      "propuesta": "lemọn"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "belt",
+      "propuesta": "eriri ukwu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "ákwà mmiri",
+      "propuesta": "uwe igwu mmiri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "nrite",
+      "propuesta": "iko mmeri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "ọnụọgụ",
+      "propuesta": "ọnụọgụ nkewa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "ịhụ n'anya",
+      "propuesta": "ịdị mma n’obi"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "anụ ọhịa",
+      "propuesta": "nkịta ọhịa ukwu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ubi",
+      "propuesta": "ubi akwụkwọ nri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "kichin",
+      "propuesta": "ụlọ esi nri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "pan",
+      "propuesta": "ite eghe nri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "fọk",
+      "propuesta": "fọkụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "ọkà okwu",
+      "propuesta": "igwe na-ebuli ụda"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "ekwenti ụlọ",
+      "propuesta": "ekwentị ụlọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "okada",
+      "propuesta": "ọgba tum tum"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "anụ ahụ mmadụ",
+      "propuesta": "anụ dị n’okpuru akpụkpọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "mandarin",
+      "propuesta": "oroma nta"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "tai",
+      "propuesta": "eriri olu uwe"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "uwe mmiri",
+      "propuesta": "uwe mkpuchi mmiri ozuzo"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "bọọlụ basketball",
+      "propuesta": "bọọlụ nkata"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "volleyball",
+      "propuesta": "bọọlụ a na-akụ n’elu ụgbụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "medal",
+      "propuesta": "nrite"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "nọmba",
+      "propuesta": "ọnụọgụ ntụpọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ịkpọ asị",
+      "propuesta": "obi ọjọọ"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
