@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          92
+          179
         ]
       ]
     },
@@ -5400,12 +5400,600 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 92,
       "original": "Zombie ni wa sai: gara wa hta bunker nga, gara wa shawng si na, gara wa zombie hte yup na?",
       "propuesta": "Zombie ni shang wa sai: gara wa kaw makoi nga mai ai ga kata hkrung nga, gara wa shawng si na, gara wa zombie hte sex galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Past moment langai de bai wa na gumhpraw jaw na? Gara law, gara moment hte hpa majaw?",
+      "propuesta": "Moi na aten langai de bai wa lu na gumhpraw jaw na i? Kade jaw na, gara aten, hte hpa majaw?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Na partner gaw na best friend hte cheat galaw yang forgive galaw na?",
+      "propuesta": "Na tsawra ai wa gaw na grau tsawra ai manang hte makoi sex galaw yang mara n da ai hku nga na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Completely stranger langai hpe sat na gumhpraw gara law ra na?",
+      "propuesta": "Nang n chye ai masha langai hpe sat na gumhpraw kade ra na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Na eyebrow yawng shave galaw kau na gumhpraw gara law hkap na?",
+      "propuesta": "Na myi ntsa hpun yawng dat kau na gumhpraw kade hkap na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Gara sexual act hpe hpa ten mung n try na ngu nang myit ai?",
+      "propuesta": "Sex galaw ai lam kaw na gara lam hpe hpa ten mung n chyam na ngu nang myit ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Porno star rai yang na stage name gaw hpa rai na?",
+      "propuesta": "Porno sumla la ai mying kaba wa rai yang na mying kaga gaw hpa rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "People nang a lam hpa hpe wrong hku myit ai?",
+      "propuesta": "Masha ni nang a lam hpa hpe teng n rai ai hku kam ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Shawng kiss galaw ai ten gara age rai?",
+      "propuesta": "Shawng lang n-gup hte chyup ai aten nang gara ning rai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Party hta nang galaw sai boldest hpan gaw hpa?",
+      "propuesta": "Pyaw ai poi kaw nang galaw yu sai grau hkrit n nga ai lam gaw hpa?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Public hta nang galaw sai gra disgusting ai hpan gaw hpa?",
+      "propuesta": "Masha ni a shawng kaw nang galaw yu sai grau n-gup hkru kau mayu shangun ai lam gaw hpa?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Drunk rai ai ten nang galaw sai most embarrassing hpan gaw hpa?",
+      "propuesta": "Charu nang ai aten nang galaw yu sai grau shara hkum lu ai lam gaw hpa?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Bed hta wa mi nang hpe san sai gra strange ai hpan gaw hpa?",
+      "propuesta": "Yup hkum kaw masha langai nang hpe galaw shangun ai grau hpa n rai ai lam gaw hpa?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Na browser history hta anhte tam lu na gra embarrassing ai hpan gaw hpa?",
+      "propuesta": "Na internet tam ai labau kaw anhte mu lu na grau shara hkum lu ai hpan gaw hpa?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Sex aten nang hpe byin sai most embarrassing event gaw hpa?",
+      "propuesta": "Sex aten nang hpe byin yu sai grau shara hkum lu ai lam gaw hpa?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Lottery win yang shawng hpa galaw na?",
+      "propuesta": "Lottery awng yang shawng hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Hpa gaw nang hpe grau turn-on shangun ai?",
+      "propuesta": "Hpa gaw nang hpe sex myit grau shanglawt shangun ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Recently nang lagu sai hpang jahtum hpan gaw hpa? Gara hku galaw sai?",
+      "propuesta": "Nang hpang jahtum lagu sai hpan gaw hpa? Gara hku galaw sai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Na phone hta hpang jahtum search galaw sai hpan gaw hpa?",
+      "propuesta": "Na phone kaw hpang jahtum tam sai hpan gaw hpa?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "---- smell bad pru yang hpa galaw na?",
+      "propuesta": "---- kaw nam hpu pru yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Na boss nang hpe like ai hpe chye yang hpa galaw na?",
+      "propuesta": "Na bungli up ai wa nang hpe sex hku ra ai hpe chye yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Opposite-house neighbor gaw shana shagu nang hpe yu nga ai hpe chye yang hpa galaw na?",
+      "propuesta": "Lam a kaga maga na nta masha gaw shana shagu nang hpe yu nga ai hpe chye yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Na nu a bedside drawer hta vibrator mu yang hpa galaw na?",
+      "propuesta": "Na nu a yup hkum kaw na hpan da ai lawng hta vibrator mu yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Na nu hpe nightclub hta mu yang hpa galaw na?",
+      "propuesta": "Na nu hpe shana ginsup shara kaw mu yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Nude photo hpe mistake hte class shing n rai work Telegram group hta send kau nna delete n lu yang hpa galaw na?",
+      "propuesta": "Na hkum bu n bu ai sumla shut nna jawng shing n rai bungli Telegram hpungde jaw kau nna bai n kau lu yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Shana bed hta nga ai ten thief nta shang wa ai hpe na yang hpa galaw na?",
+      "propuesta": "Shana yup hkum kaw nga ai aten lagu ai wa na nta shang nna lagu nga ai hpe na yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Shani langai opposite sex rai wa yang hpa galaw na?",
+      "propuesta": "Shani langai la rai ai wa num de, num rai ai wa la de galai wa yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Na sibling a partner gaw nang hpe flirt galaw yang hpa galaw na?",
+      "propuesta": "Na kanau a tsawra ai wa gaw nang hpe tsawra lam tam yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Na nu-wa langai gaw kaga langai hpe cheat galaw nga ai hta caught rai yang hpa galaw na?",
+      "propuesta": "Na nu-wa langai gaw kaga langai hpe makoi sex galaw nga ai hpe mu mat yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Na biggest secret hpe reveal na ngu threat galaw nna $15,000 hpyi yang hpa galaw na?",
+      "propuesta": "Na grau kaba ai makoi da ai lam hpe tsun kau na ngu hkrit shangun nna 50 000 000 kyat hpyi yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Nang hta triplet kasha byin na ngu tsun yang hpa galaw na?",
+      "propuesta": "Nang kaw kasha masum langai lang shangai na ngu tsun yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "N chye shi ai hta distant relative hte yup sai hpe chye wa yang hpa galaw na?",
+      "propuesta": "N chye ai hku na tsan ai kanau hte sex galaw yu sai hpe chye wa yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Na dream job gaw gra tsan ai place hta nga nna sa na matu yawng kau ra yang hpa galaw na?",
+      "propuesta": "Na mayu dik ai bungli gaw grai tsan ai shara kaw nga nna sa na matu hpa ni yawng kau ra yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Person 100 a shawng striptease galaw na $7,500 jaw yang hpa galaw na?",
+      "propuesta": "Masha 100 a shawng striptease galaw na 25 000 000 kyat jaw yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Na best friend gaw nang hpe like ai ngu confess galaw yang hpa galaw na?",
+      "propuesta": "Na grau tsawra ai manang gaw nang hpe tsawra ai ngu tsun dan yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Na partner gaw shi a mying tattoo galaw na ngu san yang hpa galaw na?",
+      "propuesta": "Na tsawra ai wa gaw shi a mying tattoo galaw na ngu san yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "In-law ni a nta shawng lang sa nna toilet hpe clog galaw yang hpa galaw na?",
+      "propuesta": "Mayu ni a nta shawng lang sa nna toilet hpe hku hkum mat yang hpa galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Gara player gaw nsen yawm hku nga yang grau kaja na?",
+      "propuesta": "Gara ginsup ai wa gaw teng hkunghkring ga n tsun ai hku nga yang grau kaja na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Gara player hpe zoo hta lock da ging ai?",
+      "propuesta": "Gara ginsup ai wa hpe dusat ni hpe hkum da ai shara kaw hkum da ging ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Na hkum a gara part gaw nang hpe gra turn-on shangun ai?",
+      "propuesta": "Na hkum hkring a gara shara gaw nang hpe sex myit grau shanglawt shangun ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Kaga ni hpe save galaw na ndai kaw gara wa hpe sacrifice galaw na?",
+      "propuesta": "Kaga ni hpe hkye la na ndai kaw gara wa hpe ap jaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Threesome a lam nang hpa myit ai?",
+      "propuesta": "Masha masum rau sex galaw ai a lam nang hpa myit ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "---- gaw gara hpe lata na: sentence shagu hpe insult hte ngut na, shing n rai sentence shagu lapran belch galaw na?",
+      "propuesta": "---- gaw gara hpe lata na: ga yan shagu hpe ga hkrap hte ngut na, shing n rai ga yan shagu lapran n-gup kaw na nbung pru na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Nang n galaw ai crime matu prison shang na kaja, shing n rai nang galaw ai crime matu na friend prison shang na kaja?",
+      "propuesta": "Nang n galaw ai mara matu hkring hku shang na, shing n rai nang galaw ai mara matu na manang hkring hku shang na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Ndai game hta gara question hkrum na hpe nang hkrit ai?",
+      "propuesta": "Ndai ginsup kaw gara ga san pru na hpe nang hkrit ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Gara superpower hpe mayu ai?",
+      "propuesta": "Masha ni n galaw lu ai n-gun langai hpe lata lu yang gara n-gun lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Bed hta nang hpe hpa ngu tsun ai hpe like ai?",
+      "propuesta": "Yup hkum kaw nang hpe hpa ngu tsun ai hpe nang ra ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Gara hpan porno hpe nang like ai?",
+      "propuesta": "Gara amyu porno hpe nang ra ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Player ni hta gara wa a private part biggest, smallest hte strangest rai na ngu nang myit ai?",
+      "propuesta": "Ginsup ai wa ni kaw gara wa a penis grau kaba, grau kaji, hte grau n tsawm ai rai na ngu nang myit ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Group hta gara wa smartest, gara wa most attractive, hte gara wa funniest rai ai?",
+      "propuesta": "Hpung kaw gara wa grau chye, gara wa grau tsawm, hte gara wa grau ngwi shangun chye ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "$1 million matu na partner hte breakup galaw na?",
+      "propuesta": "5 000 000 000 kyat matu na tsawra ai wa hte daw hka mat na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Best body nga ai ngu nang myit ai player hpe pointing galaw u",
+      "propuesta": "Hkum hkring grau tsawm ai ngu nang myit ai ginsup ai wa hpe madun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Car hpa rai tim mari lu yang gara hpan mari na?",
+      "propuesta": "Mawda hpa rai tim mari lu yang gara hpan mari na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Consequence n nga ai hku na boss hpe hpa rai tim tsun lu yang hpa tsun na?",
+      "propuesta": "Hpa mung n byin ai hku na bungli up ai wa hpe hpa rai tim tsun lu yang hpa tsun na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Shani langai player hpa rai tim rai lu yang gara wa rai mayu ai?",
+      "propuesta": "Shani langai ginsup ai wa langai a hkum hkring rai lu yang gara wa tai mayu ai?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Existing animal hpa rai tim pet hku da lu yang gara hpan hte hpa majaw?",
+      "propuesta": "Dusat hpa rai tim na nta kaw rawt jaw lu yang gara dusat hpe lata na, hpa majaw?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Celebrity hpa rai tim sex galaw lu yang gara wa hpe lata na?",
+      "propuesta": "Mying kaba ai masha hpa rai tim sex galaw lu yang gara wa hpe lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Life yawng dish langai sha sha ra yang hpa lata na?",
+      "propuesta": "Asak tup lusha langai sha sha ra yang hpa lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Deserted island hta shani 3 nga ra yang gara player hpe rau la sa na?",
+      "propuesta": "Masha n nga ai panglai kap kaw shani 3 nga ra yang gara ginsup ai wa hpe rau la sa na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Na ex porno la yang yu na?",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa porno sumla la yang yu na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Player langai hte date galaw lu yang gara wa hpe lata na?",
+      "propuesta": "Ginsup ai wa langai hte tsawra lam nga lu yang gara wa hpe lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Shop hpaw ra yang hpa dut na?",
+      "propuesta": "Hpan dut shara hpaw ra yang hpa dut na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Sense 5 hta langai n nga ai hku nga ra yang gara hpe kau na?",
+      "propuesta": "Hkum hkring hkam sha chye ai lam 5 hta langai sum ra yang gara lam hpe lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Illegal hku gumhpraw tam ra yang gara hku galaw na?",
+      "propuesta": "Tara n bung ai hku gumhpraw tam ra yang gara hku galaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Player langai a nipple hpe lick ra yang gara wa hpe lata na?",
+      "propuesta": "Ginsup ai wa langai a nu hpe hta lick ra yang gara wa hpe lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Na kasha hpe world a place langai a mying jaw ra yang gara mying jaw na?",
+      "propuesta": "Na kasha hpe mungkan na shara langai a mying jaw ra yang gara mying jaw na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Player langai hte yup ra yang gara wa hte hpa majaw lata na?",
+      "propuesta": "Ginsup ai wa langai hte sex galaw ra yang gara wa hte hpa majaw lata na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Nang kiss shing n rai hookup galaw sai person shagu matu $1 lu yang ya hpa mari lu na?",
+      "propuesta": "Nang n-gup hte chyup yu sai masha shagu matu 5 000 kyat lu yang ya hpa mari lu na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Guinness record nga yang hpa matu rai na?",
+      "propuesta": "Guinness record lu yang hpa lam matu rai na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "$500 matu cockroach sha na? Gara law jaw yang hkap na?",
+      "propuesta": "1 500 000 kyat matu cockroach sha na i? Kade jaw yang hkap na?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Anal sex hpe like ai?",
+      "propuesta": "Dang hku hte sex hkam la ai hpe nang ra ai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Sex aten nang wa mi a hkum hta spit galaw yu sai, shing n rai wa mi nang hpe spit galaw yu sai?",
+      "propuesta": "Sex aten nang masha langai a hkum hta n-gup hka taw yu sai shing n rai masha langai nang hpe taw yu sai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "School kaw na expelled rai yu sai?",
+      "propuesta": "Jawng kaw na shachyut hkam yu sai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Porno yu nga ai hta caught rai yu sai?",
+      "propuesta": "Porno yu nga ai hpe masha langai mu yu sai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Na anus hta hpan langai bang yu sai?",
+      "propuesta": "Na dang hku hta hpan langai bang yu sai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Na ex a photo yu nna masturbate galaw yu sai?",
+      "propuesta": "Moi nang hte tsawra lai wa sai wa a sumla yu nna masturbate galaw yu sai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Na partner porno actor shing n rai actress rai yang nang objection nga na?",
+      "propuesta": "Na tsawra ai wa gaw porno sumla la ai wa rai yang nang n ra ai nga na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Toilet kaw na n pru shi ai shawng always lata wash galaw ai?",
+      "propuesta": "Toilet kaw na n pru shi ai shawng aten shagu lata hka su ai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Shower hta pee galaw ai?",
+      "propuesta": "Hka su nga ai aten chyaw hka chya ai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Public hta sex galaw ai gaw nang hpe turn-on shangun ai?",
+      "propuesta": "Masha yawng nga ai shara kaw sex galaw ai gaw nang hpe sex myit shanglawt shangun ai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "$75,000 matu ---- a face hpe tattoo galaw na?",
+      "propuesta": "250 000 000 kyat matu ---- a man hkrang hpe tattoo galaw na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Na friend langai a partner hte sex galaw na?",
+      "propuesta": "Na manang langai a tsawra ai wa hte sex galaw na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Na same sex person hte sex galaw na?",
+      "propuesta": "Nang hte la num bung ai masha hte sex galaw na i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Wa mi mung n chye ai secret nga ai?",
+      "propuesta": "Kadai mung n chye ai makoi da ai lam nga ai i?"
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Party du sai: gara wa shawng yup na, gara wa alcohol majaw blackout rai na, hte gara wa host hte yup na?",
+      "propuesta": "Yawng pyaw ai poi kaw du sai: gara wa shawng yup na, gara wa charu majaw grai machyi na, hte gara wa poi galaw ai nta madwa hte sex galaw na?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    93
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
