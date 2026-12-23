@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -1522,12 +1522,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 67,
       "original": "Biarkan ---- upload story dari akun Instagram-mu. Jangan hapus sampai permainan selesai",
       "propuesta": "Biarkan ---- mengunggah cerita dari akun Instagram-mu. Jangan hapus sampai permainan selesai"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Ucapkan satu tongue twister dengan sempurna",
+      "propuesta": "Ucapkan satu kalimat yang sulit dilafalkan dengan lancar tanpa salah"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Sebut satu negara untuk setiap huruf alfabet. Berapa banyak yang bisa kamu sebut?",
+      "propuesta": "Sebut satu negara yang namanya diawali setiap huruf alfabet. Berapa banyak yang bisa kamu sebut?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Apa ibu kota Maluku Utara? Jangan lihat HP",
+      "propuesta": "Sebut ibu kota Kirgizstan tanpa melihat HP"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Selama 2 ronde, kamu dan pemain di depanmu saling mengerjakan tantangan masing-masing",
+      "propuesta": "Selama 2 ronde, kamu dan pemain di depanmu harus sama-sama mengerjakan kedua tantangan kalian"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Selama 2 ronde berikutnya, bergeraklah hanya seperti dalam adegan gerak lambat.",
+      "propuesta": "Selama 2 ronde berikutnya, bergerak dan bicara seperti dalam adegan gerak lambat."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Grup pilih siapa yang akan kamu DM 'Mau ketemu?'",
+      "propuesta": "Grup pilih siapa yang akan kamu kirimi pesan pribadi 'Mau ketemu?'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Grup memilih foto untuk story-mu. Biarkan foto itu sampai permainan selesai",
+      "propuesta": "Grup memilih foto untuk cerita di media sosialmu. Biarkan foto itu sampai permainan selesai"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Kirim 'Kayaknya malam ini aku bakal threesome' lalu 'Oops, salah orang' ke orang yang dipilih ----",
+      "propuesta": "Kirim 'Kayaknya malam ini aku bakal seks bertiga' lalu 'Waduh, salah orang' ke orang yang dipilih ----"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Kirim pesan WhatsApp ngajak seks ke orang ketiga di daftar chat terbaru",
+      "propuesta": "Kirim pesan WhatsApp ngajak seks ke orang ketiga di daftar percakapanmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Kirim follow request ke akun Instagram private pilihan pemain lain. Kalau diterima sebelum permainan selesai, pilih seseorang untuk menirukan sesuatu atau seseorang",
+      "propuesta": "Kirim permintaan mengikuti akun Instagram pribadi pilihan pemain lain. Kalau diterima sebelum permainan selesai, pilih seseorang untuk menirukan sesuatu atau seseorang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Kirim selfie ke mantan",
+      "propuesta": "Kirim swafoto ke mantan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Chat mantan dan bilang kamu kangen",
+      "propuesta": "Kirim pesan ke mantan dan bilang kamu kangen"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Chat mantan: 'Aku kena klamidia'",
+      "propuesta": "Kirim pesan ke mantan: 'Aku kena klamidia'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Lakukan #### burpee",
+      "propuesta": "Lakukan #### kali gerakan jongkok, ambil posisi telungkup dan lakukan tolakan, lalu bangkit sambil melompat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Lakukan 5 push-up",
+      "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Lakukan 5 push-up dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun",
+      "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup, dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerk!",
+      "propuesta": "Joget sambil menggoyangkan bokong!"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Freestyle battle dengan ----",
+      "propuesta": "Adu rap spontan dengan ----"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Squat sambil menyeimbangkan benda di kepala",
+      "propuesta": "Jongkok lalu berdiri sambil menyeimbangkan benda di kepala"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Selfie bareng benda paling aneh yang kamu temukan lalu kirim ke ibu",
+      "propuesta": "Ambil swafoto bareng benda paling aneh yang kamu temukan lalu kirim ke ibu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Ambil foto double chin lalu kirim ke crush",
+      "propuesta": "Ambil foto dirimu sampai kelihatan dagu berlipat lalu kirim ke gebetan"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
