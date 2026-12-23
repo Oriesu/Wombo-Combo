@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -2539,12 +2545,341 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "उबलती चाय/पानी का मग गिर रहा है: नए लैपटॉप पर गिरने देना या अपने जननांग पर?",
       "propuesta": "उबलती चाय का कप गिर रहा है: नए कंप्यूटर पर गिरने देना या अपने जननांगों पर?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "किस उम्र में वर्जिनिटी खोई और किसके साथ?",
+      "propuesta": "पहली बार सेक्स किस उम्र में और किसके साथ किया था?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "किसकी प्रोफाइल सबसे ज़्यादा स्टॉक करते हो?",
+      "propuesta": "किसकी ऑनलाइन प्रोफ़ाइल की सबसे ज़्यादा टोह लेते हो?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "क्या कभी अपनी सेक्सुअलिटी पर डाउट हुआ है?",
+      "propuesta": "क्या कभी अपने यौन रुझान पर शक हुआ है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "क्या कभी अपनी न्यूड फोटो भेजी हैं?",
+      "propuesta": "क्या कभी अपनी नग्न तस्वीरें भेजी हैं?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "क्या कभी इरॉटिक ड्रीम आया है? बताओ",
+      "propuesta": "क्या कभी कोई कामुक सपना आया है? बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "क्या कभी तुम्हें बेड से बांधा गया है?",
+      "propuesta": "क्या कभी किसी ने तुम्हें बिस्तर से बाँधा है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "क्या कभी एक ही रात में कई लोगों के साथ हुक-अप किया है?",
+      "propuesta": "क्या कभी एक ही रात में कई लोगों के साथ गले लगकर चुंबन लिया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "क्या कभी रेस्टोरेंट/बार से बिना पे किए निकले हो?",
+      "propuesta": "क्या कभी बिल चुकाए बिना निकले हो?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "अपने जननांग को क्या निकनेम दोगे?",
+      "propuesta": "अपने जननांग को क्या उपनाम दोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "तुम्हारा पिछला सेक्स कैसा था?",
+      "propuesta": "तुम्हारे हाल के यौन अनुभव कैसे रहे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "कितने लोगों के साथ हुक-अप किया है?",
+      "propuesta": "कितने लोगों के साथ गले लगकर चुंबन लिए हैं?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "किस आर्टिस्ट के साथ एक वाइल्ड नाइट बिताना चाहोगे?",
+      "propuesta": "किस कलाकार के साथ एक मस्ती भरी रात बिताना चाहोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "किस सेलिब्रिटी के साथ सेक्स करना चाहोगे?",
+      "propuesta": "किस मशहूर हस्ती के साथ सेक्स करना चाहोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "ज़िंदगी का बेस्ट सेक्स किसके साथ था? बताओ!",
+      "propuesta": "ज़िंदगी का सबसे अच्छा सेक्स किसके साथ था? बताओ!"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "तुम सब मैराथन दौड़ रहे हो: कौन फर्स्ट आएगा, कौन फेफड़े बाहर निकाल देगा, और कौन चीटिंग करेगा?",
+      "propuesta": "तुम सब मैराथन दौड़ रहे हो: कौन पहले आएगा, किसका दम निकल जाएगा और कौन बेईमानी करेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "आपने एक दिन में सबसे अधिक बार क्या हस्तमैथुन किया है?",
+      "propuesta": "एक दिन में सबसे ज़्यादा कितनी बार हस्तमैथुन किया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "सबसे खराब जगह कौन सी है जहां मास्टर्बेट किया है?",
+      "propuesta": "सबसे खराब जगह कौन सी है जहाँ हस्तमैथुन किया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "सेक्स में ट्राय की हुई सबसे अजीब पोज़िशन कौन सी है?",
+      "propuesta": "सेक्स के दौरान आज़माई हुई सबसे अजीब मुद्रा कौन सी है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "तुम्हारा फेवरेट ड्रिंक क्या है?",
+      "propuesta": "तुम्हारा पसंदीदा कॉकटेल कौन सा है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "तुम्हारी सेक्सुअल फैंटेसी क्या है?",
+      "propuesta": "तुम्हारी यौन कल्पना क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "एक दिन में सबसे ज़्यादा कितनी बार मास्टर्बेट किया है?",
+      "propuesta": "एक दिन में हस्तमैथुन करने का तुम्हारा रिकॉर्ड क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "तुम्हारी सीक्रेट बैड हैबिट क्या है?",
+      "propuesta": "कौन-सा ऐसा शौक है जिसे छिपाते हो क्योंकि उसके बारे में शर्म आती है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "सबसे इनकन्वीनियंट जगह कौन सी है जहां पॉटी करनी पड़ी?",
+      "propuesta": "सबसे असुविधाजनक जगह कौन सी थी जहाँ पॉटी करनी पड़ी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "सबसे इनकन्वीनियंट जगह कौन सी है जहां सेक्स किया?",
+      "propuesta": "सबसे असुविधाजनक जगह कौन सी थी जहाँ सेक्स किया?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "बिस्तर में किया हुआ सबसे ग्रोस काम क्या है?",
+      "propuesta": "बिस्तर में किया हुआ सबसे गंदा काम क्या है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "ज़िंदगी का सबसे एम्बैरसिंग मोमेंट क्या था?",
+      "propuesta": "ज़िंदगी का सबसे शर्मनाक पल कौन सा था?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "तुम्हारे फोन के 3 बेस्ट ऐप्स कौन से हैं?",
+      "propuesta": "तुम्हारे फोन के 3 सबसे अच्छे ऐप कौन से हैं?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "आखिरी बार आपने कब हस्तमैथुन किया था?",
+      "propuesta": "आखिरी बार हस्तमैथुन कब किया था?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "---- को जीभ किस करने के लिए तुम्हें कितना पीना पड़ेगा?",
+      "propuesta": "---- को जीभ वाला चुंबन देने के लिए तुम्हें कितनी शराब पीनी पड़ेगी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "वर्जिनिटी खोने के बाद सबसे लंबा कितना समय बिना सेक्स के रहे?",
+      "propuesta": "पहली बार सेक्स करने के बाद सबसे लंबा कितना समय बिना सेक्स के रहे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "एक कहानी सुनाओ जो तुम्हारे साथ हुई थी... या शायद नहीं। बाकी लोग गेस करेंगे सच है या झूठ।",
+      "propuesta": "एक कहानी सुनाओ जो तुम्हारे साथ हुई थी... या शायद नहीं। बाकी लोग अंदाज़ा लगाएंगे कि सच है या झूठ।"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "किस गाने के पूरे लिरिक्स तुम्हें याद हैं?",
+      "propuesta": "किस गाने के पूरे बोल तुम्हें याद हैं?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "1 से 10 तक बिस्तर में खुद को कितने मार्क्स दोगे?",
+      "propuesta": "1 से 10 तक बिस्तर में खुद को कितने अंक दोगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "ग्रुप तुम्हें एक सवाल पूछेगा। पूरी ईमानदारी से जवाब दो",
+      "propuesta": "बाकी खिलाड़ी तुमसे एक सवाल पूछेंगे। पूरी ईमानदारी से जवाब दो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "अब तक ट्राय किए सारे ड्रग्स बताओ।",
+      "propuesta": "अब तक आज़माए सारे नशीले पदार्थ बताओ।"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "साल 2040 है: कौन अमीर है, कौन उड़ता कार चला रहा है और कौन पुल के नीचे रहता है?",
+      "propuesta": "साल 2040 है: कौन अमीर है, कौन उड़ती कार चला रहा है और कौन पुल के नीचे रहता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "तुम खतरे में हो और सिर्फ दो खिलाड़ी को कॉल कर सकते हो: कौन तुरंत उठाएगा और कौन एक हफ्ते बाद?",
+      "propuesta": "तुम खतरे में हो और दो खिलाड़ियों को फोन करते हो: कौन तुरंत उठाएगा और कौन एक हफ्ते बाद जवाब देगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "क्या कभी सेम जेंडर के इंसान को किस किया है?",
+      "propuesta": "क्या कभी अपने ही लिंग के व्यक्ति को चूमा है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "क्या कभी किसी का गुदा लिक किया है या किसी ने तुम्हारा?",
+      "propuesta": "क्या कभी किसी की गुदा चाटी है या किसी ने तुम्हारी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "क्या कभी टेस्ट या एग्ज़ाम में चीटिंग की है?",
+      "propuesta": "क्या कभी परीक्षा में नकल की है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "क्या ड्रंक होकर कभी ऐसा कुछ किया जिस पर बाद में पछतावा हुआ?",
+      "propuesta": "क्या नशे में कभी ऐसा कुछ किया जिस पर बाद में पछतावा हुआ?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "क्या कभी चीट किया है? किसके साथ?",
+      "propuesta": "क्या कभी पार्टनर से बेवफ़ाई की है? किसके साथ?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "क्या कभी सेम जेंडर के इंसान के साथ सेक्स किया है?",
+      "propuesta": "क्या कभी अपने ही लिंग के इंसान के साथ सेक्स किया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "क्या कभी माता-पिता के बेड पर सेक्स किया है?",
+      "propuesta": "क्या कभी माता-पिता के बिस्तर पर सेक्स किया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "क्या कभी पार्टनर के माता-पिता के बेड पर सेक्स किया है?",
+      "propuesta": "क्या कभी पार्टनर के माता-पिता के बिस्तर पर सेक्स किया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "क्या कभी पब्लिक प्लेस में सेक्स किया है?",
+      "propuesta": "क्या कभी सार्वजनिक जगह पर सेक्स किया है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "क्या यहां किसी के बारे में इरॉटिक ड्रीम आया है?",
+      "propuesta": "क्या यहाँ किसी के बारे में कामुक सपना आया है?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
