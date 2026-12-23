@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          134
+          177
         ]
       ]
     },
@@ -2137,12 +2137,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "ເຈົ້າຄິດວ່າ ---- ຈະເລືອກຫຍັງ: ລົງທ້າຍທຸກປະໂຫຍກດ້ວຍຄຳດ່າ ຫຼື ເອີ້ກ ທຸກປະໂຫຍກ?",
       "propuesta": "ເຈົ້າຄິດວ່າ ---- ຈະເລືອກຫຍັງ: ລົງທ້າຍທຸກປະໂຫຍກດ້ວຍຄຳດ່າ ຫຼືເອີ້ກໃນທຸກປະໂຫຍກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "ເຈົ້າຈະເລືອກ ພະລັງພິເສດ ຫຍັງ?",
+      "propuesta": "ເຈົ້າຢາກມີພະລັງພິເສດຫຍັງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "ເຈົ້າມັກ ສື່ລາມົກ ແນວໃດ?",
+      "propuesta": "ເຈົ້າມັກເບິ່ງໜັງໂປ້ແນວໃດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "ໃນກຸ່ມ ໃຜສະຫຼາດ, ໃຜ ເຊັກຊີ ແລະໃຜຕະຫຼົກ?",
+      "propuesta": "ໃນກຸ່ມນີ້ ໃຜສະຫຼາດ, ໃຜໜ້າຕາດີ ແລະໃຜຕະຫຼົກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "ເຈົ້າຈະເລີກກັບຄູ່ຮັກເພື່ອ 20,000,000,000₭ ບໍ?",
+      "propuesta": "ເຈົ້າຈະເລີກກັບແຟນເພື່ອ 10,000,000,000 ກີບບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "ຖ້າເວົ້າຫຍັງກັບ ຫົວໜ້າ ກໍໄດ້ໂດຍບໍ່ມີຜົນຕາມມາ ຈະເວົ້າຫຍັງ?",
+      "propuesta": "ຖ້າເວົ້າຫຍັງກັບຫົວໜ້າກໍໄດ້ໂດຍບໍ່ມີຜົນຕາມມາ ເຈົ້າຈະເວົ້າຫຍັງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "ຖ້າ ແຟນເກົ່າ ຂອງເຈົ້າໄປຖ່າຍ ສື່ລາມົກ ເຈົ້າຈະເບິ່ງບໍ?",
+      "propuesta": "ຖ້າແຟນເກົ່າຂອງເຈົ້າໄປຖ່າຍໜັງໂປ້ ເຈົ້າຈະເບິ່ງບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "ຖ້າໄດ້ ນັດພົບ ກັບຜູ້ຫຼິ້ນຄົນໜຶ່ງ ຈະເລືອກໃຜ?",
+      "propuesta": "ຖ້າໄດ້ໄປເດດກັບຜູ້ຫຼິ້ນຄົນໜຶ່ງ ເຈົ້າຈະເລືອກໃຜ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "ຖ້າໄດ້ 20,000₭ ສຳລັບທຸກຄົນທີ່ເຈົ້າເຄີຍ ມີຫຍັງກັນ ດ້ວຍ ຕອນນີ້ຊື້ຫຍັງໄດ້?",
+      "propuesta": "ຖ້າໄດ້ 10,000 ກີບຕໍ່ຄົນທຸກຄົນທີ່ເຈົ້າເຄີຍກອດຈູບນຳ ຕອນນີ້ເຈົ້າຈະຊື້ຫຍັງໄດ້?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "ຖ້າເຈົ້າມີ Guinness World ສະຖິຕິ ອັນໜຶ່ງ ຈະເປັນສະຖິຕິຫຍັງ?",
+      "propuesta": "ຖ້າເຈົ້າມີສະຖິຕິໂລກ Guinness ອັນໜຶ່ງ ຈະເປັນສະຖິຕິຫຍັງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "ເຈົ້າຍອມກິນແມງສາບ 1 ໂຕເພື່ອ 6,000,000₭ ບໍ? ລາຄາຕ່ຳສຸດທີ່ຈະຍອມແມ່ນເທົ່າໃດ?",
+      "propuesta": "ເຈົ້າຍອມກິນແມງສາບ 1 ໂຕເພື່ອ 3,000,000 ກີບບໍ? ຈັກກີບຈຶ່ງຈະຍອມ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "ເຈົ້າມັກຮັບ ຮ່ວມເພດທາງຮູທະວານ ບໍ?",
+      "propuesta": "ເຈົ້າມັກໃຫ້ຄົນອື່ນມີເຊັກກັບເຈົ້າທາງກົ້ນບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "ເຈົ້າເຄີຍຖືກຈັບໄດ້ຕອນເບິ່ງ ສື່ລາມົກ ບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍຖືກຈັບໄດ້ຕອນເບິ່ງໜັງໂປ້ບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "ເຈົ້າເຄີຍຊ່ວຍຕົນເອງໂດຍເບິ່ງຮູບ ແຟນເກົ່າ ບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍຊ່ວຍຕົວເອງຕອນເບິ່ງຮູບແຟນເກົ່າບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "ຖ້າຄູ່ຮັກເຈົ້າເປັນ ນັກສະແດງໜັງໂປ້ ເຈົ້າຈະມີບັນຫາບໍ?",
+      "propuesta": "ເຈົ້າຈະມີບັນຫາບໍຖ້າແຟນເປັນນັກສະແດງໜັງໂປ້?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "ການມີເຊັກໃນທີ່ສາທາລະນະເຮັດໃຫ້ເຈົ້າ ມີອາລົມທາງເພດ ບໍ?",
+      "propuesta": "ການມີເຊັກໃນທີ່ສາທາລະນະເຮັດໃຫ້ເຈົ້າມີອາລົມບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "ເຈົ້າຍອມສັກໜ້າ ---- ໃສ່ຮ່າງກາຍເພື່ອ 1,000,000,000₭ ບໍ?",
+      "propuesta": "ເຈົ້າຍອມສັກໜ້າຂອງ ---- ໃສ່ຮ່າງກາຍເພື່ອ 500,000,000 ກີບບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "ທຸກຄົນໄປ ງານປາຕີ້: ໃຜຫຼັບກ່ອນ, ໃຜເຫຼົ້າເປັນພິດ, ແລະໃຜນອນກັບເຈົ້າຂອງບ້ານ?",
+      "propuesta": "ຖ້າທຸກຄົນໄປງານປາຕີ້: ໃຜຫຼັບກ່ອນ, ໃຜເມົາຈົນໝົດສະຕິ ແລະໃຜຈະໄປນອນກັບຄົນຈັດງານ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "ເຈົ້າເບິ່ງ ສື່ລາມົກ ບໍ?",
+      "propuesta": "ເຈົ້າເບິ່ງໜັງໂປ້ບໍ?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    135
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
