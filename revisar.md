@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          659
+          720
         ]
       ]
     },
@@ -3302,12 +3302,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 648,
       "original": "싫어하는 사람과 훅업한 적 없어.",
       "propuesta": "마음에 들지 않는 사람과 훅업한 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "그 용도로 만들어지지 않은 물건을 몸 안에 넣어본 적 없어.",
+      "propuesta": "그런 용도로 만든 게 아닌 물건을 몸 안에 넣어본 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "나는 엘리베이터에 갇힌 적이 없습니다.",
+      "propuesta": "엘리베이터에 갇힌 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "섹스 중 성기 머리 아래쪽의 포피끈, 즉 소대가 찢어진 적 없어.",
+      "propuesta": "섹스 중 성기의 포피소대가 찢어진 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "취업면접에 야하게 입고 간 적 없어.",
+      "propuesta": "취업 면접에 야하게 입고 간 적 없어."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    660
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
