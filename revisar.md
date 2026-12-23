@@ -184,6 +184,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -4234,11 +4240,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Niekada nenaudoju socialinių tinklų vien tam, kad pasirodyčiau savo kelionėmis.",
       "propuesta": "Niekada nenaudoju socialinių tinklų vien tam, kad pasigirčiau savo kelionėmis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "Uola",
+      "propuesta": "Status skardis"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "Šaltas vaisių gėrimas",
+      "propuesta": "Gėrimas su smulkintu ledu"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "Limonadas",
+      "propuesta": "Citrinų limonadas"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Moka kavinukas",
+      "propuesta": "Moka kava"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "Pelė",
+      "propuesta": "Kompiuterio pelė"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "Takas",
+      "propuesta": "Taco"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
