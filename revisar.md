@@ -161,6 +161,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -2783,12 +2789,33 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 247,
       "original": "Li erdê razê; ---- divê ji bilindahiya ####0 cm vexwarinê birijîne devê te",
       "propuesta": "Li erdê razê; ---- divê hewl bide tiştekî nerm ji bilindahiya ####0 cm bavêje qapeke vala"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Her tîm ji bo pêşbaziya xwe ji erdê hildanê nûnerekî hilbijêre. Tîma lîstikvanê ku herî kêm xwe ji erdê hilde vê dorê winda dike.",
+      "propuesta": "Her tîm ji bo pêşbaziya şinavan nûnerekî hilbijêre. Tîma lîstikvanê ku herî kêm şinav bike vê dorê winda dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Her tîmek 30 çirk hene. Navên stranên ku peyva «govend» di gotinên wan de heye binivîsin. Tîma ku navên kêmtir stranan binivîse vê dorê winda dike.",
+      "propuesta": "Her tîm 30 çirk hene. Navên stranên ku peyva «reqs» di gotinên wan de heye binivîsin. Tîma ku navên kêmtir stranan binivîse vê dorê winda dike."
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Tîma ku lîstikvanên tenê tê de zêdetir in vê dorê winda dike.",
+      "propuesta": "Tîma ku lîstikvanên bê evîndar tê de zêdetir in vê dorê winda dike."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
