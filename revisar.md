@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          319
         ]
       ]
     },
@@ -1694,12 +1694,502 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 239,
       "original": "ꆏꀋꏦꀋꐛꀕꌠꌤꌕꑵꉙ",
       "propuesta": "ꆏꃅꀋꇮꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "ꀉꂿꀉꄉꉌꂵꃅꌠꉌꌦꄮꆏꃅꎭꌠꌤꌕꑵꉙ",
+      "propuesta": "ꀿꃀꑍꂷꂣꌠꈨꄮꆏꃅꎭꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "岳母/婆婆ꏭꈍꄮꑌꀋꉙꎭꌠꅇꌕꑵꉙ",
+      "propuesta": "ꀀꃀꏭꈍꄮꑌꀋꉉꎭꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 242,
+      "original": "ꊿꈨꆏꊁꄿꈴꄉꉙꎭꌠꅇꌕꑵꉙ",
+      "propuesta": "ꆏꊁꄿꈴꄉꊿꉉꎭꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "ꅉꀕꃅꊿꑌꌧ，tourist ꀋꌧꌠꌤꌕꑵꉙ",
+      "propuesta": "ꒈꂪꌠꊿꃅꌠꆹꒈꃶꌠꊿꑎꆹꈻꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 244,
+      "original": "ꆏꈨꄠꎆꃅꐥꎭꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꆏꏀꌠꈻꄎꌠꎆꃅꈁꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "funeral ꇬꀋꃅꎭꌠꌤꌕꑵꉙ",
+      "propuesta": "ꆀꃅꄮꀋꃅꎭꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "肛交ꃅꄮꃅꐛꄎꌠꌤꌕꑵꉙ",
+      "propuesta": "ꁓꅔꐬꇬꁜꊐꄮꃅꐛꄎꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 247,
+      "original": "ꈎꄎꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꏧꄎꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "ꐚꄮꑌꃅꄎꌠꌤꌕꑵꉙ",
+      "propuesta": "ꐔꃅꄮꑌꃅꄎꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "ꉌꂵꃅꂴꆽ pillow ꂵꇬꎼꄉꊂꇬꅐꁧꄎꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꉻꊿꐊꄉꂣꌠꂴꆽꀑꈑꇬꉱꄉꂣꄮꀖꅐꄎꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 250,
+      "original": "ꆏꎼꌧꀕꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꆏꉘꌧꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 251,
+      "original": "ꆏꐯꇯꅽꊂꀨꁯꐥꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꆏꍅꃅꅽꀋꏯꌊꁧꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 252,
+      "original": "ꆏꉌꀋꊒꄻꌠꌤꌕꑵꉙ",
+      "propuesta": "ꆏꉌꂵꄸꄻꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "robot ꌠ partner ꑳꃅꃅꎆꌠꌤꌕꑵꉙ",
+      "propuesta": "ꏦꌤꊿꃅꀕꌠꋍꂷꃅꌠꆹꅽꉂꌠꊿꃅꌠꑎꆹꈻꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "留学ꁧꄉ ꉌꂵꃅ ꀉꑌꐥꄎꌠꅉꌕꂷꉙ",
+      "propuesta": "ꉇꄅꌶꌷꁧꄉꉻꊿꐊꄉꂣꌠꀉꑌꃅꄎꌠꃅꄷꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "ꈎꋍꈭꇬꆏꒉꀋꈯꌠꑍꌕꄮꉙ",
+      "propuesta": "ꈎꋍꈎꇬꆏꒈꋌꀋꋌꌠꑍꌕꑍꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 257,
+      "original": "ꊿꅽꀀꅉꇬꄉꇱꄻꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꊿꅽꀁꇬꄉꅐꁧꄻꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "ꀋꎆꎭꄉꋩꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꍫꍪꋠꀐꄉꎆꀋꎭꄉꁈꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "ꅽꀉꃀꐯꇯꉙꌠꅇꌕꑵꉙ",
+      "propuesta": "ꅽꀊꂵꍅꃅꉉꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "teenager ꄮꆏꃅꀐꌠꀋꉆꀕꌠꌤꌕꑵꉙ",
+      "propuesta": "ꆏꄿꏀꄮꃅꆹꑽꉌꑽꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 262,
+      "original": "ꉙꐯꇯꋍꑵꃅꅇꀋꌦꌕꑵꉙ",
+      "propuesta": "ꅇꉙꉻꉻꃅꏿꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "凌晨4点ꄮꆏꑌꄎꌠꅉꌕꂷꉙ",
+      "propuesta": "ꃅꄜꄮ 4 ꄮꆏꐥꄎꌠꅉꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "perfect date ꅉꌕꂷꉙ",
+      "propuesta": "ꆏꉂꌠꊿꌋꆀꌥꌠꅉꈻꌠꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 265,
+      "original": "尸体ꄻꄎꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꂿꎼꅐꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "ꅽꐋꀨꉪꏭ ‘ꉢꆏꌋꆀꉌꂵꃅꎭ’ ꄷꉙꄎꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꅽꐋꀨꈻꌠꏭ «ꉢꆏꌋꆀꐊꄉꂣꏾ» ꄷꉉꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "出轨ꃅꅐꀐꄉꌊ revenge ꃅꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꅽꉂꌠꊿꉻꊿꐊꄉꂣꀐꄉꆏꄍꇁꃅꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 269,
+      "original": "ꃅꏦꌠꃪꒉꌕꂷꂓꉙ",
+      "propuesta": "ꋧꃅꇬꄄꁁꎰꆈꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "ꆏꌦꃀꂵꁴꄻꌠꄮꌕꑵꉙ",
+      "propuesta": "ꆏꁓꅔꑍꁁꆽꉊꌠꄮꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "party animal ꃅꂿꌠꂓꌕꑵꉙ",
+      "propuesta": "ꌋꎧꅝꀛꐂꈩꀜꉂꀉꑌꌠꌺꃰꌋꆀꌋꅪꈧꌠꂓꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "ꆏꉌꂵꃅꄻꌠꐯꇯꄿꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꆏꈬꆹꄻꌠꍅꃅꌬꌠꊵꑵꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "ꅇꏣꐯꇯꀋꐥꌠꅇꌕꑵꉙ",
+      "propuesta": "ꅇꃀꑌꐊꄉꀋꑌꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 274,
+      "original": "ꆏꀉꑌꐛꎭꌠꄿꌠꌕꑵꉙ",
+      "propuesta": "ꅽꇭꀧꇬꀉꒉꄻꎭꏾꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "sexologist ꏭꆏꅇꎼꎭꌠꌕꑵꉙ",
+      "propuesta": "ꉻꊿꐊꄉꂣꌠꌤꌧꌠꊿꏭꆏꅲꎭꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "sex addict ꌋꆀ date ꃅꄮꀋꉆꄎꌠꌤꌕꑵꉙ",
+      "propuesta": "ꂣꌠꀉꑌꃅꏾꄉꀋꁏꄎꌠꊿꌋꆀꉂꄉꌥꄮꌤꄸꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "ꆏ sexual fantasy ꐛꄻꌠꌤꃅꂓꌕꑵꉙ",
+      "propuesta": "ꆏꉻꊿꐊꄉꂣꌠꉪꄻꌠꑘꁨꌕꑵꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "ꊿꈁꂷꇇꁨꁮꎸꋩꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꊿꋍꂷꑭꌋꋠꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "ꐋꀨꎺꄉ partner ꀋꎺꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꅽꐋꀨꎺꄉꅽꉂꌠꊿꀋꎺꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "partner ꌋꆀꌺꇖꌠ ꁰꒌ ꀋꄻꌌ ꄆꅇ wallpaper ꀋꄻꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꅽꉂꌠꊿꌋꆀꀉꑳꌠꁰꒌꄆꅇꌠꉜꅉꇬꀋꄂꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "partner ꐋꀨꏭꀋꌧꄻꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꅽꉂꌠꊿꐋꀨꏭꀋꌧꄻꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "partner ꆏꌋꆀꀋꄀꎭꌠꁈꂷꌕꑵꉙ",
+      "propuesta": "ꅽꉂꌠꊿꆏꌋꆀꐊꄉꎼꀋꎭꌠꒉꄸꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "porno actor ꐛꎭꌠꄜꄻꌕꑵꉙ",
+      "propuesta": "ꉻꊿꂣꌠꄆꑳꇬꎴꃅꌠꊿꄻꎭꌠꈁꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "ꆏꌋꆀꅇꉉꌠꊿꆏꌋꆀ ꉌꂵꃅꎭꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꆏꌋꆀꌧꈿꌠꊿꆏꌋꆀꐊꄉꂣꏾꌠꑌꌧꄎꌠꌐꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "sleep ꃅꏦꄻꌠꆹꎆꐨꀉꑌꐥꌠꄮꌕꑵꉙ",
+      "propuesta": "ꏀꌠꎴꃅꌠꈻꌠꄮꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "ꆏꀋꐥꀋꉆꌠ monthly subscription ꌕꑵꉙ",
+      "propuesta": "ꆪꂱꑱꎆꎭꌠꏦꌤꆏꀋꌬꀋꐥꀋꉆꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "ꎧꎼꄉ party ꃅꅐꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꎧꉘꄉꊿꐯꏑꎧꅝꈩꀜꅉꇬꌊꁧꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "school ꇬ作弊ꃅꌠꏦꈜꌕꑵꉙ",
+      "propuesta": "ꌷꅉꇬꅇꈱꃅꄉꌷꄎꌠꏦꈜꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "ꋌꄉꀉꑌꐥꌠꒆꐨꌕꑵꉙ",
+      "propuesta": "ꋋꄉꀉꒉꌠꐥꌠꉾꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "long-distance relationship ꌠꒆꐨꌕꑵꉙ",
+      "propuesta": "ꆏꌋꆀꅽꉂꌠꊿꈜꀉꑌꇬꐥꄉꉂꌠꉾꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "ꆏꏦꃅꎭꌠ sex position ꌕꑵꉙꈍꄮ mimic ꃅꄡ",
+      "propuesta": "ꆏꉻꊿꐊꄉꂣꏾꌠꑵꌕꑵꉉꀋꉬꆏꎴꃅꄡ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 294,
+      "original": "ꉙꄮꂿꉏꌠꌤꌕꑵꁱ",
+      "propuesta": "ꆏꄷꉉꄮꎲꄏꌠꌤꌕꑵꁱ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "ꅽꂔꇬꎼꀐꌠꀉꑌꀋꂿꌕꑵꁱ",
+      "propuesta": "ꆏꈂꀸꇬꋠꀐꌠꊵꑵꀉꒉꌠꌕꑵꁱ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "ꉪꌋꆀ body ꂷꇬꄮꆏꃅꎭꌠꌤꌕꑵꉌꊒ",
+      "propuesta": "ꉪꑍꂷꇭꀧꏵꀠꄮꆏꃅꎭꌠꌤꌕꑵꉪ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "ꆏ70ꈎꐥꄮꑌꃅꄎꌠꌤꌕꑵꉌꊒ",
+      "propuesta": "ꆏ70ꈎꐥꄮꑌꃅꄎꌠꌤꌕꑵꉪ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "ꈎꋍꂷ ꉌꂵꃅ ꀋꃅꌠꊁꇬꃅꐛꄎꌠꌤꌕꑵꉌꊒ",
+      "propuesta": "ꈎꋍꈎꉻꊿꐊꄉꀋꂣꀋꉆꌠꊁꇬꃅꐛꄎꌠꌤꌕꑵꉪ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "work ꇬꀋꉆꄎꌠꏦꈜꌕꑵꉌꊒ",
+      "propuesta": "ꑘꁨꇬꆏꃅꆹꑽꀉꒉꃅꄎꌠꏦꈜꌕꑵꉪ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "roommate ꏭꀋꐚꀕꌠ prank ꌕꑵꉌꊒ",
+      "propuesta": "ꆏꌋꆀꐊꄉꀁꇬꐥꌠꊿꏭꈩꅍꄸꌠꌕꑵꃅꎭꌠꉪ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "date ꄮꂿꉏꌠꄮꌕꑵꉌꊒ",
+      "propuesta": "ꆏꉂꌠꊿꌋꆀꌥꄮꎲꄏꀉꒉꌠꄮꌕꑵꉪ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "‘禁止进入’ ꁱꂷꎼꎭꌠꅉꌕꂷꉙ",
+      "propuesta": "«ꃹꄡꀋꉆ» ꅇꂷꁱꄂꎭꌠꅉꌕꂷꂓꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "ꉙꐯꇯꌕꑵꃅꊿꏭ ‘ꁧꄡ!’ ꄷꉙ",
+      "propuesta": "ꅇꉙꉻꉻꌕꑵꃅꊿꏭ «ꁈꐺꄡ!» ꄷꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "ꆏꑓꀋꂿꌠꋍꑍꐥꄎꇬꑞꃅꌠꌕꑵꉙ",
+      "propuesta": "ꊿꆏꉜꀋꄎꌠꋍꑍꐥꄮꆏꃅꎭꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "ꆏꄮꀋꈴꄻꄎꇬꑞꃅꌠꌕꑵꉙ",
+      "propuesta": "ꆏꄮꀋꈴꄻꄎꇬꃅꎭꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "ꆏꌧꄉꏦꊁꀋꐥꄷꌠꇬꑞꃅꌠꌕꑵꉙ",
+      "propuesta": "ꆏꃅꌠꊂꐨꑞꑌꀋꐥꄷꌧꄮꆏꃅꎭꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 308,
+      "original": "ꆏꀋꃅꌧꌠꀋꉬꄷꉉꌊꆹꃅꐛꀐꌠꌤꌕꑵꉙ",
+      "propuesta": "ꆏꃅꀋꌧꌠꀋꉉꈁꌠꒉꄸꃅꐛꀐꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "spoon ꋩꅉꀋꉬꌤꀋꉬꌕꑵꉙ",
+      "propuesta": "ꇷꍹꌌꋠꅍꋠꌠꀋꉬꌤꃅꄎꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "soap opera ꑌꅐꌠꑳꃅꑌꎹꎆꌠꀋꂿꌕꑵꉙ",
+      "propuesta": "ꒌꉜꏸꇬꉜꌠꄆꑳꋍꄐꋍꄐꌌꉜꌠꌐꂫꑳꃅꌧꄉꈻꌠꌤꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "porno ꂿꀐꌠꊁꅽꀋꄿꉙꎭꌠꅇꌕꑵꉙ",
+      "propuesta": "ꉻꊿꂣꌠꄆꑳꉜꀐꄉꅽꀋꏭꉉꎭꌠꅇꂷꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "ꌤꀋꐚꀕꇬꆏꉌꄐꌠ skill ꌕꑵꉙ",
+      "propuesta": "ꆏꃅꌧꌠꀋꐚꄉꑌꆏꉌꂵꂄꌠꄐꅍꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "ꊿꐥꌠꏜꄻꌠꑌꌧꄎꌠ invention ꌕꑵꉙ",
+      "propuesta": "ꐧꇁꃰꊿꌠꌤꄸꐛꇁꌠꑌꌧꄻꌠꏦꌤꄻꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "ꋋꃅꇓꈓꀋꃅꎭꌠ invention ꌕꑵꉙ",
+      "propuesta": "ꋧꃅꀋꃅꈊꃅꎷꅐꈁꌠꏦꌤꄻꌠꌕꑵꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "ꆏꅽꀋꄿꒉꄻꄎꌠꅉꌕꂷꉙ",
+      "propuesta": "ꆏꅽꁜꅫꄻꄎꌠꅉꌕꂷꂓꉉ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    320
   ]
 }
 <!-- AUDIT-END -->
