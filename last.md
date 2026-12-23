@@ -1,1 +1,1 @@
-game_data_en_SOUTHERN_AFRICA.json
+game_data_en_SOUTH_AFRICA.json
