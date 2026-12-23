@@ -206,6 +206,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -14965,11 +14971,32 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Misangu ibidi mu jeu, udi mua kuenza bua munayi mukuabu enze défi muaba webe. Musangu umue udi ne bua kuenza défi muaba wa munayi mukuabu. Bu jeu ijika kuyi muenze nanku, badi mua kukupingajila",
       "propuesta": "Misangu ibidi mu tshisakana, udi mua kutuma munayi mukuabu enze défi pa muaba webe. Musangu umue, udi ne bua kuenza défi wa munayi mukuabu. Biwikala tshisakana tshijike kuyi muenze nanku to, banayi bakuabu badi mua kukupingajila."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Mu musangu, ambayi ba excuses bua kuannuler sortie",
+      "propuesta": "Mu musangu, ambayi malu adi mua kuambibwa bua kuleja ne: katuena mua kuya kutambuka ne bakuetu to."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Mu musangu, ambayi bintu eu tshidi mua kusalelama na bulalu",
+      "propuesta": "Mu musangu, ambayi bintu bidi mua kusalelama mu bulalu."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Mu musangu, ambayi mushindu wa kuakula 'kunua'",
+      "propuesta": "Mu musangu, ambayi mishindu mishilangane ya kuamba «kunua» (meyi makuabo adi atabibua)."
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
