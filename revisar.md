@@ -163,6 +163,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -2516,6 +2522,321 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "ruta": "ios/game_data_kg.json",
       "lista": "verdades",
       "indice": 176,
+      "original": "Keti nge ta vukana ti muntu mosi ya kikanda na nge?",
+      "propuesta": "Keti nge ta vukisa nitu ti muntu mosi ya sexe mosi ti nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Inki parti nge ponaka na nsoba ya me luta?",
+      "propuesta": "Inki parti nge ponaka na baélections ya me luta?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Nge ke landaka bantu ya nki mutindu na nzila ya Internet?",
+      "propuesta": "Nani nge ke stalker mbala mingi na Internet?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Beno yonso ke baka ntinu na marathon: Nani me manisa ntete, nani me fwa mbasi, mpi nani me kusa?",
+      "propuesta": "Beno yonso ke baka ntinu na marathon: Nani ke kuma ntete, nani ke lemba ngolo, mpi nani ke kusa?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Inki kele kisika ya kuluta mbi yina nge me kudikusaka?",
+      "propuesta": "Inki kele kisika ya kuluta mbi yina nge me masturber?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Inki kele malafu ya nge kezolaka mingi?",
+      "propuesta": "Inki cocktail nge ke zolaka kuluta?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Inki kele mpusa na nge ya kuvukisa nitu?",
+      "propuesta": "Inki kele fantasme sexuel na nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Inki kele record na nge ya kudikusa na kilumbu mosi?",
+      "propuesta": "Inki kele record na nge ya masturbation na kilumbu mosi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Inki kele baprograme tatu ya kuluta mbote na telefone na nge?",
+      "propuesta": "Inki kele baapp tatu ya kuluta mbote na telefone na nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Nkia ntangwa yansuka wavanga e nsaka za vukana?",
+      "propuesta": "Inki vandaka mbala ya nsuka ya nge masturbaka?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Beto kele na mvu 2040: nani kele mvwama, nani ke tambusa kamio yina ke pumbukaka, mpi nani ke zingaka na nsi ya zulu ya kibaka?",
+      "propuesta": "Beto kele na mvu 2040: nani kele mvwama, nani ke tambusa motuka yina ke pumbukaka, mpi nani ke zingaka na nsi ya pont?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Keti nge me vukisaka dezia nitu ti muntu mosi ya kikanda na nge?",
+      "propuesta": "Keti nge me vukisaka dezia nitu ti muntu mosi ya sexe mosi ti nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Keti nge ta futa sambu na kuvutuka na ntangu ya ntama? Na nki ntangu mpi sambu na nki?",
+      "propuesta": "Keti nge ta futa sambu na kuvutuka na ntangu ya ntama? Mbongo ikwa, na nki ntangu mpi sambu na nki?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Keti nge ta lolula nkwelani na nge sambu yandi yekulaka nge ti nduku na nge ya ngolo?",
+      "propuesta": "Keti nge ta lolula nkwelani na nge kana yandi me kusa nge na nduku na nge ya kuluta mbote?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Inki zina ya nsoni nge zolaka kuvanda ti yo kana nge vandaka muntu ya ke salaka bifwanisu ya kingolo-ngolo?",
+      "propuesta": "Inki zina ya nsoni nge zolaka kuvanda ti yo kana nge vandaka star ya porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Nge vandaka ti bamvula ikwa ntangu nge pesaka beze na nge ya ntete? Nwa ndambu ya ntalu yina",
+      "propuesta": "Nge vandaka ti bamvula ikwa ntangu nge pesaka beze na nge ya ntete? Nwa malafu mbala kiteso ya ndambu ya ntalu yina"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Inki kima ya kuluta kikesa nge me salaka ntete ve na feti mosi?",
+      "propuesta": "Inki kima ya kuluta kikesa nge me salaka dezia na feti mosi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Inki kima ya mbi nge me salaka ntete ve na meso ya bantu?",
+      "propuesta": "Inki kima ya kuluta mbi nge me salaka dezia na meso ya bantu?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Inki kima ya nsoni beto monaka na disolo na nge ya bansosa?",
+      "propuesta": "Inki kima ya kuluta nsoni beto lenda mona na historique ya recherches na nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "Inki nge ta sala kana----ke waka nsudi ya mbi?",
+      "propuesta": "Inki nge ta sala kana ---- ke waka nsudi ya mbi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Inki nge ta sala kana nge mona mama na nge na nzo mosi ya kulutisila ntangu?",
+      "propuesta": "Inki nge ta sala kana nge mona mama na nge na discothèque?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Inki nge ta sala kana nge tindaka na kintulumukina foto mosi ya kinkonga na nzo-nkanda to na kimvuka yina nge ke salaka kisalu kansi nge lenda katula yo ve?",
+      "propuesta": "Inki nge ta sala kana nge tinda nude na kintulumukina na groupe ya classe to ya kisalu kansi nge lenda katula yo ve?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Inki nge ta sala kana nge kele bakala to nkento mosi sambu na kilumbu mosi?",
+      "propuesta": "Inki nge ta sala kana sexe na nge me soba na sexe ya nkaka sambu na kilumbu mosi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Inki nge ta sala kana muntu mosi me pesa nge boma ya kuzabisa nge kinsweki na nge ya kuluta nene kana nge me pesa yandi ve badolare 10 000?",
+      "propuesta": "Inki nge ta sala kana muntu mosi me pesa nge boma nde yandi ta zabisa bantu kinsweki na nge ya kuluta nene kana nge me pesa yandi ve badolare 10 000?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Inki nge zolaka kusala kana muntu mosi kuzabisa nge nde nge kele ti bana tatu?",
+      "propuesta": "Inki nge zolaka kusala kana muntu mosi kuzabisa nge nde nge ta buta bana tatu mbala mosi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Inki nge ta sala kana nge zaba nde nge lalaka ti mpangi na nge ya nkento ya zole kukonda kuzaba yo?",
+      "propuesta": "Inki nge ta sala kana nge zaba nde nge lalaka ti cousin to cousine na nge ya degré ya zole kukonda kuzaba yo?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Inki nge ta sala kana nge me baka kisalu yina nge ke zolaka kusala ntama mpi nge me yambula mambu yonso?",
+      "propuesta": "Inki nge ta sala kana bo pesa nge kisalu ya ndosi na nge na kisika ya ntama mingi mpi nge fwete yambula mambu yonso sambu na kwenda kuna?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Inki nge ta sala kana bo pesa nge 5 000€ sambu na kusala striptease na meso ya bantu 100?",
+      "propuesta": "Inki nge ta sala kana bo pesa nge badolare 5 000 sambu na kusala striptease na meso ya bantu 100?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Inki nsadi nge ta zola nde yandi vanda pima sambu na mwa ntangu?",
+      "propuesta": "Inki muntu ya nsaka nge ta zola nde yandi vanda pima sambu na mwa ntangu?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Inki nge keyindula sambu na bantu tatu?",
+      "propuesta": "Inki nge ke yindula sambu na sexe ya bantu tatu?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Keti nge ta zola nde bo kanga nge sambu na kima mosi yina nge salaka ve to nde nduku na nge kukwenda na boloko sambu na diambu mosi yina yandi salaka?",
+      "propuesta": "Keti nge ta zola nde bo kanga nge sambu na kima mosi yina nge salaka ve to nde nduku na nge kukwenda na boloko sambu na diambu mosi yina nge salaka?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Tula dikebi na muntu yina nge ke yindula nde yandi kele ti nitu ya mbote to nwa malafu tatu",
+      "propuesta": "Songisa nsapi na muntu yina nge ke yindula nde yandi kele ti nitu ya kuluta kitoko to nwa malafu mbala tatu"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Kana nge lenda sumba kamio mosi buna, inki nge ta pona?",
+      "propuesta": "Kana nge lenda sumba motuka ya nge zola, inki nge ta pona?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Kana nge lenda vanda na kati ya bansaka ya nkaka sambu na kilumbu mosi, nge ta vanda nani?",
+      "propuesta": "Kana nge lenda kuma mosi ya bantu ya nkaka ya nsaka sambu na kilumbu mosi, nge ta vanda nani?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Kana nge bikala na kisanga bilumbu tatu, nki nsadi nge ta nata ti nge?",
+      "propuesta": "Kana nge bikala na kisanga bilumbu tatu, nki muntu ya nsaka nge ta nata ti nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Kana bakala na nge ya ntama vandaka kusala bifwanisu ya mansoni, keti nge zolaka kutala yo?",
+      "propuesta": "Kana ex na nge vandaka kusala porno, keti nge zolaka kutala yo?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Kana nge vandaka ti dibaku ya kukutana ti nsadi mosi, nani yandi zolaka kuvanda?",
+      "propuesta": "Kana nge vandaka ti dibaku ya kuvanda na zola ti muntu mosi ya nsaka, nani nge ta pona?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Kana nge fwete pesa mwana na nge zina mosi buna na nsi-ntoto, nge ta pona inki?",
+      "propuesta": "Kana nge fwete pesa mwana na nge zina ya kisika mosi na nsi-ntoto, nge ta pona inki?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Kana nge kele ti disque ya nsi-ntoto ya Guinness, yo zolaka kuvanda sambu na nki?",
+      "propuesta": "Kana nge kele ti record mondial ya Guinness, yo zolaka kuvanda sambu na nki?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Keti nge ta dia cafard sambu na 300€? Na ntalu ikwa?",
+      "propuesta": "Keti nge ta dia cafard sambu na 700 000 francs congolais? Na ntalu ikwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Keti nge ke zolaka kuvukisa nitu na anus?",
+      "propuesta": "Keti nge ke zola nde bo kotisa penis na anus na nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Keti nge me salaka mansoni ti foto ya ex na nge?",
+      "propuesta": "Keti nge me masturber dezia ti foto ya ex na nge?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Keti nge ke yobaka maboko ntangu yonso na ntwala ya kubasika na suku?",
+      "propuesta": "Keti nge ke yobaka maboko ntangu yonso na ntwala ya kubasika na WC?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Keti nge ta sala tattoo ya ilungi ya----sambu na 50 000€?",
+      "propuesta": "Keti nge ta sala tatouage ya ilungi ya ---- sambu na badolare 50 000?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Keti nge ta mina semen ya muntu ya nge me zaba ve sambu na 500€? Na ntalu ikwa?",
+      "propuesta": "Keti nge ta mina sperme ya muntu ya nge me zaba ve sambu na badolare 500? Na ntalu ikwa?"
+    },
+    {
+      "ruta": "non_ios/game_data_kg.json",
+      "lista": "verdades",
+      "indice": 179,
       "original": "Keti nge ta vukana ti muntu mosi ya kikanda na nge?",
       "propuesta": "Keti nge ta vukisa nitu ti muntu mosi ya sexe mosi ti nge?"
     }
