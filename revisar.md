@@ -230,6 +230,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -12070,11 +12076,130 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "ಟ್ರಾವೆಲ್ ಶೋಆಫ್ ಮಾಡಲು ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ನಾನು ಯಾವತ್ತೂ ಯೂಸ್ ಮಾಡುವುದಿಲ್ಲ",
       "propuesta": "ನನ್ನ ಟ್ರಿಪ್‌ಗಳ ಬಗ್ಗೆ ಶೋ-ಆಫ್ ಮಾಡಲು ಸೋಶಿಯಲ್ ಮೀಡಿಯಾ ಬಳಸುವುದಿಲ್ಲ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "ಅತಿ ಚಿಕ್ಕ ಆಟಗಾರ ಕುಡಿಯಲಿ—ಚಿಕ್ಕ ಪ್ಯಾಕೆಟ್, ದೊಡ್ಡ ಧಮಾಕಾ",
+      "propuesta": "ಅತಿ ಕುಳ್ಳಗಿರುವ ಆಟಗಾರ ಕುಡಿಯಲಿ, ಪರ್ಫ್ಯೂಮ್ ಆಗಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "ಅತಿ ದೊಡ್ಡ ಜೂಜುಗಾರ ಕುಡಿಯಲಿ",
+      "propuesta": "ಎಲ್ಲರಿಗಿಂತ ಹೆಚ್ಚು ಸ್ಪರ್ಧಾತ್ಮಕ ಆಟಗಾರ ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "ತಮ್ಮ ಪಾರ್ಟ್‌ನರ್ ಹೊರತು ಬೇರೆ ಯಾರನ್ನಾದರೂ ಅತಿ ಇತ್ತೀಚೆಗೆ ಕಿಸ್ ಮಾಡಿದವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ತಮ್ಮ ಪಾರ್ಟ್ನರ್ ಅಲ್ಲದ ಬೇರೆಯವರಿಗೆ ಕೊನೆಯದಾಗಿ ಕಿಸ್ ಮಾಡಿದವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "ಅತಿ ಇತ್ತೀಚೆಗೆ ಕಾಂಡೋಮ್‌ಗಳು ಖರೀದಿಸಿದವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಕೊನೆಯದಾಗಿ ಕಾಂಡೋಮ್ ಖರೀದಿಸಿದವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "ಬಿಳಿ ಕಾಲುಚೀಲಗಳು ಹಾಕಿರುವವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಬಿಳಿ ಸಾಕ್ಸ್ ಹಾಕಿರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "ಚಪ್ಪಲಿಗಳು/ಚಪ್ಪಲಿಗಳು ಹಾಕಿರುವವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಫ್ಲಿಪ್‌ಫ್ಲಾಪ್ ಚಪ್ಪಲಿ ಹಾಕಿರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "ಅತಿ ಭಯಾನಕ ಎಕ್ಸ್‌ಗಳು ಇರುವವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಅತಿ ಕುರೂಪ ಎಕ್ಸ್‌ಗಳು ಇರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "ಧೂಮಪಾನಿಗಳು ಕುಡಿಯುತ್ತಾರೆ",
+      "propuesta": "ಸಿಗರೇಟ್ ಸೇದುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "ಜಿಮ್ ವಿಚಿತ್ರರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಜಿಮ್ ಪ್ರಿಯರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "ಮೀನ ರಾಶಿಯ ಜನರು ಪಾನೀಯ",
+      "propuesta": "ಮೀನ ರಾಶಿಯವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "ಮುಖದಲ್ಲಿ ಯಾವುದಾದರೂ ಫೇಶಿಯಲ್ ಕೂದಲು ಇರುವವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಯಾವುದೇ ತರಹದ ಗಡ್ಡ ಇರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "ಒಡೆದ ಅಥವಾ ಗೀಚಿದ ಮೊಬೈಲ್ ಪರದೆಯ ಪಾನೀಯವನ್ನು ಹೊಂದಿರುವವರು",
+      "propuesta": "ಒಡೆದ ಅಥವಾ ಗೀರು ಬಿದ್ದ ಮೊಬೈಲ್ ಸ್ಕ್ರೀನ್ ಇರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "ಒಂಟಿ ಜನರು ಕುಡಿಯುತ್ತಾರೆ",
+      "propuesta": "ಸಿಂಗಲ್ ಆಗಿರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "ಹೆಸರಿನಲ್ಲಿ «ಆ» ಇರುವವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಹೆಸರಿನಲ್ಲಿ «ಎ» ಸ್ವರ ಇರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "ಹೆಸರಿನಲ್ಲಿ «ಈ» ಇರುವವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಹೆಸರಿನಲ್ಲಿ «ಒ» ಸ್ವರ ಇರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "ಈಗ ಸಂಬಂಧನಲ್ಲಿ ಇರುವವರು ಕುಡಿಯಲಿ",
+      "propuesta": "ಈಗ ಪಾರ್ಟ್ನರ್ ಇರುವವರು ಕುಡಿಯಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "ಎಲ್ಲಾ ಆಟಗಾರರುನ ಉಪನಾಮಗಳು ಹೇಳು. ಪ್ರತೀ ತಪ್ಪಿಗೆ 1 ಸಿಪ್",
+      "propuesta": "ಎಲ್ಲ ಆಟಗಾರರ ಕುಲನಾಮಗಳನ್ನು ಹೇಳು. ಪ್ರತಿ ತಪ್ಪಿಗೆ 1 ಸಿಪ್ ಕುಡಿ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "impostorComunes",
     0
   ]
 }
