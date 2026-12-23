@@ -89,13 +89,209 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "À tour de rôle, nommez des anime",
+      "propuesta": "À tour de rôle, nommez des séries d'animation japonaises"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Nomme 3 choses que tu fais après avoir pris trop de Viagra quand ton rendez-vous annule",
+      "propuesta": "Nomme 3 choses que tu fais quand la personne avec qui tu as rendez-vous annule après que tu as pris trop de Viagra"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Nomme 3 cadeaux que tu offrirais à quelqu'un que tu cruises",
+      "propuesta": "Nomme 3 cadeaux que tu offrirais à quelqu'un que tu fréquentes"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nomme 3 choses qui peuvent se passer dans la backroom d'un club",
+      "propuesta": "Nomme 3 choses qui peuvent se passer dans la salle sombre d'un club"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Nomme 3 trucs qui peuvent mal tourner pendant une faciale",
+      "propuesta": "Nomme 3 trucs qui peuvent mal tourner pendant une éjaculation faciale"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Nomme 3 excuses pour ne pas répondre au dernier message que tu as reçu",
+      "propuesta": "Nomme 3 excuses pour ne pas répondre au dernier message WhatsApp que tu as reçu"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Nomme 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme tromper",
+      "propuesta": "Nomme 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme une infidélité"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Nomme 3 façons de laisser une trace dans la vie de ton ex",
+      "propuesta": "Nomme 3 façons de laisser une marque sur ton ex"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Nomme 3 signes qui montrent qu'il ou elle aime aller très profond",
+      "propuesta": "Nomme 3 signes qui montrent que c'est rentré très profond"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Nomme 3 phrases qui te rendent aussi heureux que « c'est ma tournée ! »",
+      "propuesta": "Nomme 3 phrases qui te rendent aussi heureux que « C'est la maison qui paie ! »"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Nomme 3 folies que tu serais capable de faire pour du très bon sexe",
+      "propuesta": "Nomme 3 folies que tu serais capable de faire juste pour fourrer"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Nomme 3 fois où tu as laissé ton rendez-vous payer",
+      "propuesta": "Nomme 3 fois où tu as laissé la personne avec qui tu avais rendez-vous payer"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Nomme 3 raisons de te lécher le doigt",
+      "propuesta": "Nomme 3 raisons de te sucer le doigt"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nomme 3 personnes qui devraient aller faire une greffe de cheveux en Turquie",
+      "propuesta": "Nomme 3 personnes qui auraient bien besoin d'une greffe de cheveux"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Nomme 3 raisons d'accepter une job temporaire à vendre des bracelets dans une zone touristique",
+      "propuesta": "Nomme 3 raisons d'accepter une job temporaire à vendre des bracelets dans un marché au bord de l'eau"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nomme 3 raisons de changer de trottoir en voyant quelqu'un arriver",
+      "propuesta": "Nomme 3 raisons qui te feraient sortir avec quelqu'un du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Donne 3 raisons de faire du topless",
+      "propuesta": "Donne 3 raisons de te mettre seins nus"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Donne 3 raisons de coucher avec le père et le fils, mais pas avec le Saint-Esprit",
+      "propuesta": "Donne 3 raisons de coucher avec le père et le fils (mais pas avec le Saint-Esprit)"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Dis 3 choses plus vraies que les histoires d'amour dans une émission de téléréalité",
+      "propuesta": "Dis 3 choses plus vraies que les faux seins dans une émission de téléréalité de rencontres"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Dis 3 façons de partir sans payer",
+      "propuesta": "Dis 3 façons de quitter un restaurant sans payer"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Dis 3 prénoms qui font vraiment douchebag",
+      "propuesta": "Dis 3 prénoms qu'on associe aux fêtards et aux fêtardes"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Dis 3 problèmes à sortir avec une personne nymphomane",
+      "propuesta": "Dis 3 problèmes à sortir avec une personne accro au sexe"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Dis ou mime 3 positions que tu aimerais essayer",
+      "propuesta": "Dis ou mime 3 positions sexuelles que tu aimerais essayer"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nomme 3 endroits où tu peux la mouiller",
+      "propuesta": "Nomme 3 endroits où tu peux mouiller ta queue"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Nomme 3 choses que tu ferais si tu devenais du genre opposé",
+      "propuesta": "Nomme 3 choses que tu ferais si tu devenais du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_CA.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nomme 3 personnalités politiques francophones",
+      "propuesta": "Nomme 3 rois ou reines de pays différents"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "quienMasProbableFrases",
     0
   ]
 }
