@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          339
+          413
         ]
       ]
     },
@@ -791,12 +791,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 337,
       "original": "Faɗi abubuwa 3 da ka koya daga kallon reality TV",
       "propuesta": "Faɗi abubuwa 3 da ake koya daga kallon shirye-shiryen talabijin na rayuwar zahiri"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 342,
+      "original": "Faɗi abubuwa 3 da kake yi fiye da abokanka",
+      "propuesta": "Faɗi abubuwa 3 da ka fi abokanka iya yi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Faɗi abubuwa 3 da za ka yi idan ka zama jinsin da ba naka ba",
+      "propuesta": "Faɗi abubuwa 3 da za ka yi idan ka koma ɗaya jinsin na kwana ɗaya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "Faɗi abubuwa 3 da za su iya maye gurbin vibrator",
+      "propuesta": "Faɗi abubuwa 3 da za su iya maye gurbin na'urar jima'i mai jijjiga"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Faɗi kaya masu mai tayar da sha'awa guda 3",
+      "propuesta": "Faɗi tufafi 3 masu tayar da sha'awar jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Faɗi emojis 3 masu ma'anar jima'i",
+      "propuesta": "Faɗi alamomin emoji 3 masu ma'anar jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Faɗi hanyoyi 3 na yin handcuffs a gida",
+      "propuesta": "Faɗi hanyoyi 3 na yin sarƙar ankwa ta ɗaure hannu a gida"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Faɗi ƙasashe 3 da matsakaicin girman azzakarinsu ya fi na duniya",
+      "propuesta": "Faɗi ƙasashe 3 da ake ganin matsakaicin girman azzakarin mazansu ya fi matsakaicin na duniya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Faɗi sassan jikinka 3 da ba ka taɓa aske su",
+      "propuesta": "Faɗi sassan jikinka 3 da ba ka taɓa aske gashin da ke kansu ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "Faɗi mutane 3 da ɗan wasan da ke hagunka zai so ya yi abubuwan banza da su",
+      "propuesta": "Faɗi mutane 3 da ɗan wasan da ke hagunka zai so ya yi abubuwan jima'i da su"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "Faɗi ayyuka 3 da suke yawan bayyana a fina-finan batsa",
+      "propuesta": "Faɗi sana'o'i 3 da ake yawan nunawa a fina-finan batsa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "Ba da dalilai 3 na ba wani lambar waya mara kyau",
+      "propuesta": "Ba da dalilai 3 na ba wani lambar wayar ƙarya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "Ba da dalilai 3 na bleaching dubura",
+      "propuesta": "Ba da dalilai 3 na sa fatar da ke kewaye da dubura ta yi haske"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Ba da dalilai 3 na ƙin jima'i a shawa",
+      "propuesta": "Ba da dalilai 3 na ƙin yin jima'i lokacin wanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Ba da dalilai 3 na rufe al'aurarka da Caesar dressing",
+      "propuesta": "Ba da dalilai 3 na shafa miyar salatin Caesar a azzakarinka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "Ba da dalilai 3 na amfani da chastity belt",
+      "propuesta": "Ba da dalilai 3 na amfani da abin ɗaure ƙugu da ke hana yin jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Ba da dalilai 3 da ya kamata ka kwana da mahaifiyar abokinka",
+      "propuesta": "Ba da dalilai 3 da ya kamata ka yi jima'i da mahaifiyar abokinka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Faɗi jerin shiri 3 da kake son rayuwa a cikinsu",
+      "propuesta": "Faɗi jerin shirye-shiryen talabijin 3 masu sassa da yawa da kake son rayuwa a duniyarsu"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "Faɗi yanayi 3 da motarka ba za ta iya lalacewa ko kaɗan ba",
+      "propuesta": "Faɗi yanayi 3 da bai kamata motarka ta lalace ko kaɗan ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "Faɗi amfani 3 na sandar 'yan sanda",
+      "propuesta": "Faɗi hanyoyi 3 na amfani da sandar 'yan sanda"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Faɗi fa'idodi 3 na kwanciya da babban abokinka",
+      "propuesta": "Faɗi fa'idodi 3 na yin jima'i da babban abokinka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "Faɗi zodiac signs 3 mafi muni",
+      "propuesta": "Faɗi alamomin taurarin haihuwa 3 mafi muni"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    340
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
