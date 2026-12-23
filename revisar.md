@@ -227,6 +227,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -19158,11 +19164,445 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: دۄن team مَنٛز تقسیم گژھِو، اَکھ اَکِس برونٛہہ، تہٕ drinks ختم کرنہٕ خٲطرٕ relay race کَرِو۔ گوڈٕ ختم کرن وٲلۍ team game زِیٖتِ",
       "propuesta": "Valar Drinkghulis: دۄن ٹیمَن مَنٛز تقسیم گژھِو، اَکھ اَکِس برونٛہہ کھڑا گژھِو تہٕ باری باری گلاس ختم کرنُک مقابلہٕ کَرِو۔ گوڈٕ ختم کرن وٲلۍ ٹیم گیم ژِنہِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- تہٕ ژٕ bottle flip کَرِو۔ گوڈٕ کامیاب گژھن وول بیٚیِس چاون دِی",
+      "propuesta": "---- تہٕ ژٕ بوتل ہواہَس مَنٛز پلٹاوِتھ کھڑی کرنُک مقابلہٕ کَرِو۔ گوڈٕ کامیاب گژھن وول بیٚیِس چاون دِی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "ساروٕے زیادٕ phone addict شخص چَیِہ",
+      "propuesta": "ساروٕے زیادٕ فونُک عادی شخص چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "ساروٕے نٔنۍ قد شخص چَیِہ: نٔنۍ چیز چھِ cute",
+      "propuesta": "ساروٕے لوٚکُٹ قد شخص چَیِہ، یُتھ سُہ عطر بناوِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "ساروٕے competitive شخص چَیِہ",
+      "propuesta": "ساروٕے زیادٕ مقابلہٕ کرن وول شخص چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "sex خٲطرٕ ساروٕے desperate شخص چَیِہ",
+      "propuesta": "سیکس خٲطرٕ ساروٕے بے قرار شخص چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "یَس ساروٕے حالَس مَنٛز breakup گومُت آسِہ سُہ چَیِہ",
+      "propuesta": "یَس رشتہٕ ساروٕے حالَس مَنٛز ٹوٚٹ آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "ساروٕے خراب music taste وول چَیِہ",
+      "propuesta": "موسیقی ہُنٛد ساروٕے خراب ذوق وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "یُس ہمیشہ «5 minute مَنٛز آوُس» وَنِ سُہ چَیِہ",
+      "propuesta": "یُس ہمیشہ «5 منٹَن مَنٛز آوُس» وَنِ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "ہر plan کُن «ہاں» وَنن وول چَیِہ",
+      "propuesta": "ہر پروگرامَس کُن «ہاں» وَنن وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "ساروٕے اچھُ music taste وول چَیِہ",
+      "propuesta": "موسیقی ہُنٛد ساروٕے اچھُ ذوق وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "یَس birthday ساروٕے نٔزدیک آسِہ سُہ چَیِہ",
+      "propuesta": "یَمۍ سُنٛد زٲژ دۄہ ساروٕے نٔزدیک آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "آخری شخص یَس پننِس partner بغیر بیٚیِس kiss کرمُت آسِہ سُہ چَیِہ",
+      "propuesta": "آخری شخص یَمۍ پننِس ساتھی علاوہ بیٚیِس چُمہٕ دیُتھ آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "آخری شخص یَس condom خریٖد کرمُت آسِہ سُہ چَیِہ",
+      "propuesta": "آخری شخص یَمۍ کنڈوم خریٖد کرمُت آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "آخری شخص یَس message سوزمُت آسِہ سُہ چَیِہ",
+      "propuesta": "آخری شخص یَمۍ پیغام سوزمُت آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "آخری شخص یَس car مَنٛز sex گومُت آسِہ سُہ چَیِہ",
+      "propuesta": "آخری شخص یَمِس گاڑی مَنٛز سیکس گومُت آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "آخری شخص یَس porn وُچھمُت آسِہ سُہ چَیِہ",
+      "propuesta": "آخری شخص یَمۍ پورن وُچھمُت آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "آخری شخص یَس three-way kiss کرمُت آسِہ سُہ چَیِہ",
+      "propuesta": "آخری شخص یَمۍ تریہِ آدمیُن ہُنٛد چُمہٕ کرمُت آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "ساروٕے drunk شخص چَیِہ",
+      "propuesta": "ساروٕے زیادٕ نشہٕ مَنٛز شخص چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "ساروٕے کم drunk شخص چَیِہ",
+      "propuesta": "ساروٕے کم نشہٕ مَنٛز شخص چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "phone مَنٛز ہر unread notification خٲطرٕ 1 گھوٗنٛٹ چَو",
+      "propuesta": "فونَس مَنٛز ہر اَن پٔرمٕژ اطلاع خٲطرٕ 1 گھوٗنٛٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "ساروٕے زیادٕ flirt کرن وول چَیِہ",
+      "propuesta": "ساروٕے زیادٕ فلرٹ کرن وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "یَس white socks پہنمٕژ آسن سُہ چَیِہ",
+      "propuesta": "یَمِس سفید جرابہٕ لٔگِتھ آسن سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "یَس flip-flop پہنمٕژ آسن سُہ چَیِہ",
+      "propuesta": "یَمِس چپل پہنمٕژ آسن سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "ساروٕے بدصورت underwear وول چَیِہ",
+      "propuesta": "ساروٕے بدصورت اندرہٕ کپڑٕ وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "ساروٕے sexy underwear وول چَیِہ",
+      "propuesta": "ساروٕے جنسی کشش وٲلۍ اندرہٕ کپڑٕ وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "یَس ساروٕے لمبہٕ وقت sex نہٕ گومُت آسِہ سُہ چَیِہ",
+      "propuesta": "یَمِس ساروٕے لمبہٕ وقت سیکس نہٕ گومُت آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "ساروٕے ticklish شخص چَیِہ",
+      "propuesta": "یَمِس ساروٕے زیادٕ گُدگُدی لگِ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "ساروٕے sexy بوٚٹھ وول چَیِہ",
+      "propuesta": "ساروٕے جنسی کشش وول بوٚٹھ وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "ساروٕے بٔڈ forehead وول چَیِہ",
+      "propuesta": "ساروٕے بٔڈ ماتھ وول چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "یَس ساروٕے بدصورت ex چھِ تِمُن وول چَیِہ",
+      "propuesta": "یَمِس ساروٕے بدصورت پرانۍ ساتھی چھِ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "football fan چَیِن",
+      "propuesta": "فٹ بالُکۍ شوقین چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "سگریٹ چاون وٲلۍ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "gymbro چَیِن",
+      "propuesta": "جمَکۍ شوقین چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "یِم اَز sex یژھان چھِ تِم چَیِن۔ اگر واقعی chance چھُ سمجھان تہٕ 2 گھوٗنٛٹ",
+      "propuesta": "یِم اَز سیکس یژھان چھِ تِم چَیِن۔ اگر واقعی امکان چھُ سمجھان تہٕ 2 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "حوت برجُکۍ لوگ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "یِمَن کٲنٛز تہِ beard چھِ تِم چَیِن",
+      "propuesta": "یِمَن کٲنٛز تہِ دٲر چھِ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "یِمَن driving licence چھُ تِم چَیِن",
+      "propuesta": "یِمَن گاڑی چلاونُک لائسنس چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "یِمَن curly hair چھِ تِم چَیِن",
+      "propuesta": "یِمَن گھنگریالے بال چھِ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "یِمَن فونُک سکرین ژٕٹمُت یا کھروٚچمُت چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "یِمَن pet چھِ تِم چَیِن",
+      "propuesta": "یِمَن پٲلۍ مَتۍ جاناوار چھِ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "یِمَن piercing چھِ تِم چَیِن",
+      "propuesta": "یِمَن زیٖور لاگنہٕ خٲطرٕ جسمَس پٮ۪ٹھ سوراخ چھِ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "یِمَن tattoo چھِ تِم چَیِن",
+      "propuesta": "یِمَن ٹیٹو چھِ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "بنا دِلبَر لوگ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "یَس کَدہِ long-distance relationship ٲسمٕژ آسِہ سُہ چَیِہ",
+      "propuesta": "یَمِس کَدہِ دوٗر روزن وٲلِس ساتھی سۭتۍ رشتہٕ اوس سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "یِمَن 3 کھۄتہٕ زیادٕ tattoo چھِ تِم چَیِن",
+      "propuesta": "یِمَن 3 کھۄتہٕ زیادٕ ٹیٹو چھِ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "یِمَن ناوَس مَنٛز A چھُ تِم چَیِن",
+      "propuesta": "یِمَن ناوَس مَنٛز ا چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "یِمَن ناوَس مَنٛز E چھُ تِم چَیِن",
+      "propuesta": "یِمَن ناوَس مَنٛز م چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "یِمَن ناوَس مَنٛز I چھُ تِم چَیِن",
+      "propuesta": "یِمَن ناوَس مَنٛز ی چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "یِمَن ناوَس مَنٛز O چھُ تِم چَیِن",
+      "propuesta": "یِمَن ناوَس مَنٛز ر چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "یِمَن ناوَس مَنٛز U چھُ تِم چَیِن",
+      "propuesta": "یِمَن ناوَس مَنٛز و چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "یِم اچھِ gathering خٲطرٕ سارِے toast کَرِو",
+      "propuesta": "یِم اچھِ محفلِ خٲطرٕ سارِے جام تُلِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "floor lava چھُ: آخری شخص یُس کُنہِ چیز پٮ۪ٹھ چڑھِ سُہ پنُن گلاس ختم کَرِ",
+      "propuesta": "زمین پٮ۪ٹھ لاوا چھُ: آخری شخص یُس کُنہِ چیز پٮ۪ٹھ چڑھِ سُہ پنُن گلاس ختم کَرِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "dark hair وٲلۍ چَیِن",
+      "propuesta": "سیاہ بال وٲلۍ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "relationship مَنٛز یِم چھِ تِم چَیِن",
+      "propuesta": "یِمَن ساتھی چھُ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "یِمَن کَدہِ سخت sunburn گومُت چھُ تِم چَیِن",
+      "propuesta": "صاف رنگہٕ وٲلۍ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "blonde hair وٲلۍ چَیِن",
+      "propuesta": "سۄنہٕ رنگُکۍ بال وٲلۍ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "سارنٕے کھِلاڑین ہٕنٛد surname وَن۔ ہر غلطی پٮ۪ٹھ 1 گھوٗنٛٹ",
+      "propuesta": "سارنٕے کھِلاڑین ہِنٛدۍ خاندٲنی ناوٕ وَن۔ ہر غلطی پٮ۪ٹھ 1 گھوٗنٛٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "اَکھ film ناوٕ وَن۔ یِمَن نہٕ وُچھمٕژ آسِہ تِم چَیِن",
+      "propuesta": "اَکھ فلمُک ناوٕ وَن۔ یِمَن نہٕ وُچھمٕژ آسِہ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "یُس heels پہنمٕژ آسِہ سُہ چَیِہ",
+      "propuesta": "یُس اوچۍ ایڑی وٲلۍ جوتہٕ پہنمٕتۍ آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "اگر watch پہنمٕژ چھِ تہٕ چَو",
+      "propuesta": "اگر گھڑی لٔگِتھ چھِ تہٕ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "اگر ring پہنمٕژ چھِ تہٕ چَو",
+      "propuesta": "اگر اَنگوٹھۍ چھِ تہٕ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "اگر phone visible چھُ تہٕ چَو",
+      "propuesta": "اگر فون نظرِ یِوان چھُ تہٕ چَو"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
