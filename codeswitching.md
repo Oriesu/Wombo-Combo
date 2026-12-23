@@ -3355,3 +3355,7 @@ Revisar el contexto, especialmente en formas con prefijos o sufijos locales (`ng
 ## Mezclas de escritura detectadas en nuosu (ii)
 
 - Buscar secuencias Han en frases de lenguas escritas principalmente en otro alfabeto (salvo nombres propios o préstamos establecidos). En yi, también detectar híbridos concatenados: `photosend`, `pourdrink`, `cupdrink`, `drinkpour`, `removetop`, `photomasturbate`, `nightclubtoilet`, `stealsteal`, `hit嗝`. No corregir automáticamente las marcas oficiales accesibles en el mercado correspondiente.
+
+## Transliteraciones coloquiales detectadas en georgiano
+
+Buscar también equivalentes fonéticos y flexionados, sin reemplazo mecánico. Ejemplos corregidos: `ფართი` (party), `რენდომ` (random), `სთორი` (story), `ფეიქ ექაუნთი` (fake account), `ქრაში` (crush), `რედ ფლეგი` (red flag), `ბენეფიტი` (benefit), `სქილი` (skill), `რუმმეითი` (roommate), `ფეილდება` (fail), `რემატჩი` (rematch), `დარეჯექტოს` (reject), `დაქენსელონ` (cancel), `ჯიმბროები` (gym bros), `ნოუთები` (notes), `პრე-ფართი` (pre-party), `სთოლქვა` (stalking). No confundir con préstamos establecidos, abreviaturas o marcas legítimas disponibles en el público del bloque.
