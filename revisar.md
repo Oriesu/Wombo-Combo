@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          119
+          159
         ]
       ]
     },
@@ -460,12 +460,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 115,
       "original": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າປ່ອຍໃຫ້ ນັດພົບ ເປັນຄົນຈ່າຍ.",
       "propuesta": "ບອກ 3 ຊ່ວງເວລາທີ່ເຈົ້າປ່ອຍໃຫ້ຄົນທີ່ມານັດນຳເຈົ້າເປັນຄົນຈ່າຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບດູດນິ້ວຕົນເອງ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະດູດນິ້ວຕົນເອງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບຍ່າງວົນໃນ ຄລັບ ເພື່ອຫາຄົນ ມີຫຍັງກັນ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະຍ່າງອ້ອມຮ້ານເຫຼົ້າເພື່ອຫາຄົນໄປນອນນຳ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບດື່ມ ນ້ຳຢາຟອກຂາວ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະດື່ມນ້ຳຢາຟອກຂາວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເຂົ້າ ເຊັກເປັນກຸ່ມ ກັບແມ່ຕູ້ຂອງເຈົ້າ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະມີເຊັກເປັນກຸ່ມກັບແມ່ຕູ້ຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປລາຍການແຂ່ງຂັນໃນ ໂທລະພາບ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປລາຍການແຂ່ງຂັນໃນໂທລະທັດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ລາຍການຫາຄູ່.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປອອກລາຍການຫາຄູ່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປ ນັດພົບ ກັບຜູ້ຊາຍອາຍຸ 85 ປີ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປເດດກັບຜູ້ຊາຍອາຍຸ 85 ປີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "ບອກ 3 ຄົນທີ່ຈະຖ່າຍ ສື່ລາມົກ ນຳ.",
+      "propuesta": "ບອກ 3 ຄົນທີ່ເຈົ້າຈະຖ່າຍໜັງໂປ້ນຳ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "ບອກ 3 ການເອົາຊີວິດລອດ ຄຳທ້າທາຍ ທີ່ເຈົ້າຄິດວ່າຊະນະໄດ້.",
+      "propuesta": "ບອກ 3 ການແຂ່ງຂັນເອົາຊີວິດລອດທີ່ເຈົ້າຄິດວ່າຈະໄດ້ທີ 1."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປໂບດໂດຍໃສ່ ກາງເກງຊັ້ນໃນສາຍ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປວັດໂດຍນຸ່ງກາງເກງໃນແບບສາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເອົາເນີຍໄປ Tinder ນັດພົບ ຄັ້ງຕໍ່ໄປ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເອົາເນີຍໄປໃນການເດດຄັ້ງຕໍ່ໄປກັບຄົນຈາກ Tinder."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບລຶບຮູບກັບ ແຟນເກົ່າ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະບໍ່ລຶບຮູບທີ່ຖ່າຍກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບຊ່ອນ Instagram ສະຕໍຣີ ຈາກຄົນໜຶ່ງ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເຊື່ອງສະຕໍຣີ Instagram ບໍ່ໃຫ້ຄົນໜຶ່ງເຫັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເປີດ OnlyFans.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເປີດບັນຊີຂາຍເນື້ອຫາສຳລັບຜູ້ໃຫຍ່ທາງອອນລາຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບໄປເຮັດວຽກຊົ່ວຄາວຂາຍສາຍແຂນຕາມຫາດ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະໄປເຮັດວຽກຊົ່ວຄາວຂາຍສາຍແຂນຢູ່ແຄມແມ່ນ້ຳ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "ໃຫ້ 3 ເຫດຜົນວ່າ OnlyFans ຂອງຄົນທາງຊ້າຍຈະໄປໄດ້ສວຍ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນວ່າບັນຊີຂາຍເນື້ອຫາສຳລັບຜູ້ໃຫຍ່ຂອງຄົນທາງຊ້າຍເຈົ້າຈະດັງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "ໃຫ້ 3 ເຫດຜົນທີ່ອາດເຮັດໃຫ້ເຈົ້າປ່ຽນໄປມັກຄົນອີກເພດໜຶ່ງ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະຄົບກັບຄົນເພດດຽວກັນກັບເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "ໃຫ້ 3 ເຫດຜົນສຳລັບເຂົ້າ ເຊັກເປັນກຸ່ມ.",
+      "propuesta": "ບອກ 3 ເຫດຜົນທີ່ຈະເຂົ້າຮ່ວມການມີເຊັກເປັນກຸ່ມ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "ບອກ 3 ປະຕິກິລິຍາຖ້າຖືກຈັບໄດ້ວ່ານອກໃຈ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຈະເຮັດຖ້າຖືກຈັບໄດ້ວ່ານອກໃຈ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "ບອກ 3 ກົດພື້ນຖານໃຫ້ ໝູ່ທີ່ມີເຊັກນຳກັນ ໄປລອດ.",
+      "propuesta": "ບອກ 3 ກົດພື້ນຖານທີ່ຈະເຮັດໃຫ້ການເປັນໝູ່ທີ່ມີເຊັກນຳກັນໄປລອດ."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    120
+    160
   ]
 }
 <!-- AUDIT-END -->
