@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1013,12 +1019,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "ספל תה או מים רותחים נופל: לתת לו ליפול על הלפטופ החדש או על איברי המין?",
       "propuesta": "כוס תה רותח נשפכת. מה עדיף: שתישפך על המחשב החדש שלך או על איברי המין שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "למי הצבעת בבחירות האחרונות?",
+      "propuesta": "לאיזו מפלגה הצבעת בבחירות האחרונות?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "של מי הפרופיל שאת/ה הכי עושה לו סטוקינג?",
+      "propuesta": "אחרי הפרופיל של מי את/ה עוקב/ת באובססיביות?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "אי פעם שלחת ניודים שלך?",
+      "propuesta": "אי פעם שלחת תמונות עירום שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "אי פעם היה לך חלום אירוטי? לספר",
+      "propuesta": "אי פעם היה לך חלום רטוב? לספר עליו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "אי פעם היה לך הוקאפ עם כמה אנשים באותו לילה?",
+      "propuesta": "אי פעם התמזמזת עם כמה אנשים באותו לילה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "עם כמה אנשים היה לך הוקאפ?",
+      "propuesta": "עם כמה אנשים התמזמזת?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "כולכם רצים מרתון: מי מגיע ראשון, מי מקיא את הריאות ומי מרמה?",
+      "propuesta": "כולכם רצים מרתון: מי מגיע ראשון, מי כמעט משתעל את הריאות החוצה ומי מרמה?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "מה הדבר הכי גרוע שעשית בילדות?",
+      "propuesta": "מה מעשה הקונדס הכי חמור שעשית בילדות?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "מה המשקה האהוב עליך?",
+      "propuesta": "מה הקוקטייל האהוב עליך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "מה ההרגל הרע הסודי שלך?",
+      "propuesta": "מה התענוג הסודי שלך שקצת מביך אותך להודות בו?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "כמה היית צריך/ה לשתות כדי להתנשק עם ---- עם לשון?",
+      "propuesta": "כמה משקאות היית צריך/ה לשתות כדי להתנשק עם ---- עם לשון?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "כמה זמן עבר מאז שבדקת את הפרופיל של האקס/ית?",
+      "propuesta": "כמה זמן עבר מאז שבדקת את הרשתות החברתיות של האקס/ית?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "של איזה שחקן כאן היית רוצה לראות סרטון XXX?",
+      "propuesta": "של איזה שחקן/ית כאן היית רוצה לראות סרטון פורנו?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "אי פעם התנשקת עם מישהו מאותו מגדר?",
+      "propuesta": "אי פעם התנשקת עם מישהו או מישהי מאותו המין שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "אי פעם עשית משהו כששתית ואחר כך ממש התחרטת?",
+      "propuesta": "אי פעם עשית משהו כשהיית שיכור/ה ואחר כך התחרטת עליו?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "אי פעם עשית סקס עם מישהו מאותו מגדר?",
+      "propuesta": "אי פעם עשית סקס עם מישהו או מישהי מאותו המין שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "אי פעם היה לך חלום אירוטי על מישהו שנמצא כאן?",
+      "propuesta": "אי פעם היה לך חלום רטוב על מישהו שנמצא כאן?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
