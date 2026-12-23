@@ -1,1 +1,1 @@
-game_data_en_SAMOA.json
+game_data_en_SE_ASIA.json
