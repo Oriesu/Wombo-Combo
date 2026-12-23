@@ -168,7 +168,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          79
+          145
         ]
       ]
     },
@@ -2519,12 +2519,257 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "I b'a fe i boss kura ka ke i ex min be i koniya walima moo min i tun be harceler kalan yoro la niŋ o fana be i koniya?",
       "propuesta": "I b'a fe i kuntii kura ka ke i ex min be i koniya walima moo min i tun be tooro kalan yoro la niŋ o fana be i koniya?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "I b'a fe i partner ka kasi sex tuma walima a ka i toño kosebe?",
+      "propuesta": "I b'a fe i kanuntee ka kasi same tuma walima a ka i toño kosebe?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "I b'a fe i partner ka sex ke i teri ñuma fe walima i denbaya moo doo fe?",
+      "propuesta": "I b'a fe i kanuntee ka same i teri ñuma la walima i denbaya moo doo la?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "I b'a fe i partner ka i bila sexe kiliŋ moo doo la walima sexe were moo doo la?",
+      "propuesta": "I b'a fe i kanuntee ka i bila sexe kiliŋ moo doo la walima sexe were moo doo la?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "I b'a fe i partner ka i wele « n ka dusukun » jama ñaa na tuma bee walima a ka poupée vaudou soto i cogo la ka a baara ke ni ali be kele?",
+      "propuesta": "I b'a fe i kanuntee ka i wele « n ka dusukun » jama ñaa na tuma bee walima a ka poupée vaudou soto i cogo la ka a baara ke ni ali be kele?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "I b'a fe i partner ka sac don i kun na sex bee tuma walima a ka performance évaluation ke sex bee koola?",
+      "propuesta": "I b'a fe i kanuntee ka saakoo don i kuŋ na same bee tuma walima a ka i ñaamayandi cogo jaate same bee koola?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "I b'a fe i partner ka a ex too tatouage to a fari la ka a boli bali walima a ka ke obsédé ye ko i ka a too tatouer?",
+      "propuesta": "I b'a fe i kanuntee ka a ex too tatouage to a fari la ka a boli bali walima a ka ke obsédé ye ko i ka a too tatouer?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "I b'a fe i partner ka amant kiliŋ soto min a b'a kanu walima amant caman minnu a t'u kanu?",
+      "propuesta": "I b'a fe i kanuntee ka amant kiliŋ soto min a b'a kanu walima amant caman minnu a t'u kanu?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "I b'a fe i jaa ka je ka i faga siñaa saba tile bee walima i jakaroo kesolu ka munu ka i dimi?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "I b'a fe i fart mankan ka ke i ko klaxon walima i ka Tarzan peren ke pisser bee tuma?",
+      "propuesta": "I b'a fe i ka fuusoo mankan ka ke i ko klaxon walima i ka Tarzan peren ke suwo bee tuma?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "I b'a fe i beau-parent kiliŋ ka i koniya ni a dusukun bee ye walima a ka i fe kosebe ka o jira jeya la?",
+      "propuesta": "I b'a fe i bitankewo walima i bitanmusoo ka i koniya ni a jusoo bee ye walima a ka i fe kosebe ka o jira jeya la?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "I b'a fe ka loŋ waati min i baalu be sex ke walima u ka loŋ waati min i be sex ke?",
+      "propuesta": "I b'a fe ka loŋ waati min i baa ni i faa be same walima u ka loŋ waati min i be same?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "I b'a fe ka hakili ko moo be i laje toilet bee tuma walima masturbation bee tuma?",
+      "propuesta": "I b'a fe ka hakili ko moo be i juubee kabinee taa bee tuma walima masturbation bee tuma?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "I b'a fe ka ke millionnaire moo ñuma ka jumaa ye walima ka ke naloma belebele doo partner ye?",
+      "propuesta": "I b'a fe ka ke millionnaire moo ñuma ka jumaa ye walima ka ke naloma belebele doo kanuntee ye?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "I b'a fe ka ke secte gourou ye walima narcotrafic social media kuntigi ye? I ka i jaabi ñefo",
+      "propuesta": "I b'a fe ka ke secte kuntii ye walima drogue feerelaalu la kuntii ye? I ka i jaabi ñefo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "I b'a fe ka ke suppositoire ye walima toilet brosse ye?",
+      "propuesta": "I b'a fe ka ke suppositoire ye walima kabinee ka brosse ye?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "I b'a fe ka to virgin ye i ñenamaya bee walima ka cancer soto?",
+      "propuesta": "I b'a fe kana same i ñenamaya bee kono walima ka cancer soto?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "I b'a fe ka kuma doroŋ ni peren ye walima ka kuma doroŋ ni whisper ye?",
+      "propuesta": "I b'a fe ka kuma doroŋ i be peren walima ka kuma doroŋ ni i ka kaŋo ka doogon?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "I b'a fe ka i koo saniya doroŋ ni yiri furalu ye walima ka reality TV ni potins laje lere 10 dogokun kono?",
+      "propuesta": "I b'a fe ka i juwo saniya doroŋ ni yiri furalu ye walima ka televizyon la potins laje lere 10 dogokun kono?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "I b'a fe ka pisser doroŋ i dalen walima ka formulaire dafa ka lere kiliŋ ke administration la ni i b'a fe ka sex ke o siñaa?",
+      "propuesta": "I b'a fe ka suwo ke doroŋ i dalen walima ka formulaire dafa ka lere kiliŋ ke administration la ni i lafita same la o siñaa?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "I b'a fe ka tatouage ke i koo la walima ka langue piercing ke? Mun na?",
+      "propuesta": "I b'a fe ka tatouage ke i juwo la walima ka i neŋo piercing ke? Mun na?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "I b'a fe ka pénis tatouer walima i ex too tatouer?",
+      "propuesta": "I b'a fe ka jakaroo tatouer walima i ex too tatouer?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "I b'a fe ka da fila soto walima anus fila?",
+      "propuesta": "I b'a fe ka da fila soto walima juudaa fila?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "I b'a fe ka Trump kunsigi soto walima i jamana politicien doo ka sourcillu?",
+      "propuesta": "I b'a fe ka Trump kunsigoo soto walima Alpha Condé ka ña siigolu?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "I b'a fe ka pisser mako soto tuma bee walima ka hakili ko i be ben fala sanfe?",
+      "propuesta": "I b'a fe ka suwo mako soto tuma bee walima ka hakili ko i be ben faraŋo sanfe?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Would you rather only communicate through made-up proverbs, or have to end every conversation with an absurd moral?",
+      "propuesta": "I b'a fe ka kuma doroŋ ni i y'a ma taaliolu dada walima i ka diyamu bee ka ban ni ladili naloma ye?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Would you rather sleep on an always-hot pillow, or shower under a showerhead that insults you while you wash?",
+      "propuesta": "I b'a fe ka sinoo kunsilanŋo min ka kandi tuma bee kaŋ, walima ka i ko douche kono min be i toño ni i be safoo ke i fari kaŋ?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "I b'a fe ka kuma tuma bee ni marionnette doo be i bolo walima i partner kiliŋ doroŋ ka poupée sexuelle silicone ye?",
+      "propuesta": "I b'a fe ka kuma tuma bee ni marionnette doo be i bolo walima i kanuntee kiliŋ doroŋ ka poupée sexuelle silicone ye?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
+      "propuesta": "I b'a fe ka dinosaure finiolu don baara la ñininkali bee la walima ka se furusiri bee la i be clown finiolu don?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "I b'a fe bourdon doo ka munu i lamini i ko kalo tuma bee walima i ka i so clef bo so anus kono ni i b'a fe ka bo o siñaa?",
+      "propuesta": "I b'a fe bourdon doo ka munu i lamini i ko kalo tuma bee walima i ka i so kililoo bo soo juudaa kono ni i b'a fe ka bo o siñaa?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "I b'a fe ka bolo robotique kleptomane soto walima bolo min be moolu koo maga?",
+      "propuesta": "I b'a fe ka bulu robotique soto min be feŋolu suutaa walima buloo min be moolu juwolu maga?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "I b'a fe ka kun nyagami soto nka fari ka di kosebe walima ñaa joli kosebe nka fari ka jugu?",
+      "propuesta": "I b'a fe ka ñadaa soto i ko juwo nka fari ka di kosebe walima ñaa joli kosebe nka fari ka jugu?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "I ka juru be i kan: i b'a fe ka wari juru ta mafia la walima ka moo min i loŋ kidnap ka rançon ñini?",
+      "propuesta": "I ka juru be i kaŋ: i b'a fe ka kodoo juru ta mafia la walima ka moo min i loŋ mine ka taa ni a ye ka rançon ñini?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "I b'a fe ka prison toiletlu saniya san kiliŋ walima ka datugu hôpital psychiatrique la filili la kalo saba?",
+      "propuesta": "I b'a fe ka kaso la kabinee olu saniya san kiliŋ walima ka datugu hôpital psychiatrique la filili la kalo saba?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "I b'a fe ka moo doo sex laje walima moo ka i laje ni i be sex ke?",
+      "propuesta": "I b'a fe ka moo doo juubee a be same la walima moo ka i juubee ni i be same?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Ni thé kalan tasse benna, i b'a fe a ka ben i ordinateur kura kan walima i private parts kan?",
+      "propuesta": "Ni thé konden kopoo benna, i b'a fe a ka ben i ordinateur kura kaŋ walima i fari gundo yoro kaŋ?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    80
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
