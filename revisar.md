@@ -241,6 +241,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
       ]
     }
   },
@@ -11780,11 +11786,1999 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 81,
       "original": "Paşnavê hemû lîstikvanan bêje. Ji bo her xeletî qurtek vexwe",
       "propuesta": "Navên malbatê yên hemû lîstikvanan bêje. Ji bo her şaşiyê qurtek vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Min çu carî ji bo taştê serê sibê di wextê ku mirovên din dest bi rojê kiribûn xwarina xwe nexwaribû.",
+      "propuesta": "Min qet taştê xwe bi nanê şîrîn ê sorandî nexwariye di demekê de ku kesên din nû dest bi roja xwe kiribûn."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Min çu carî çerezan qebûl nekir bêyî ku fikra herî piçûk a tiştê ku min qebûl dikir.",
+      "propuesta": "Min qet cookie-yên malperê bêyî ku bizanim çi qebûl dikim qebûl nekirine."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "Min qet şert û merc qebûl nekiriye ku hevoka yekem jî bixwînim.",
+      "propuesta": "Min qet şert û merc bêyî ku heta hevoka yekem bixwînim qebûl nekirine."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Min tu carî \"biwêj\" li tiştekî ku bi rastî ne rast bû lê zêde nekir.",
+      "propuesta": "Min qet li ser tiştekî ku bi maneya rasteqîn ne rast bû negotiye «bi rastî»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Min tu carî tiştek nexistiye û hêvî dikim ku ew ê îspat bike ku ez bi komputeran dizanim.",
+      "propuesta": "Min qet amûrek nekujandiye û dîsa venekiriye bi hêviya ku nîşan bidim ez ji komputeran fêm dikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "Min qet pere li ser betê nexistiye",
+      "propuesta": "Min qet pere li ser encama pêşbaziyekê danenaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Di dema sohbetekê de li ser mijarek ku min qet fikra min jê tunebû serê xwe netewand.",
+      "propuesta": "Min qet di sohbeteke li ser mijarekê ku min tiştek jê nedizanî de serê xwe nehejandiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Min tu carî mezinahiya tîpan an marjînal zêde nekiriye da ku xebatek dirêjtir xuya bike.",
+      "propuesta": "Min qet mezinahiya tîpan an qeraxên rûpelê mezin nekiriye da ku nivîseke karê min dirêjtir xuya bike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "Min qet kesekî bi brace maç nekiriye",
+      "propuesta": "Min qet kesekî ku telên diranan li diranên wî/wê bûn maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Min qet li internetê negerriyaye ka çawa flirt bikim",
+      "propuesta": "Min qet li internetê negeriyaye ka çawa dilê kesekî bi dest bixim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Berî ku ez biqedînim qet li dawiya rêzefîlmê geriyam.",
+      "propuesta": "Berî ku serialekê biqedînim qet li dawîya wê negeriyam."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "Min qet li internetê negerriyaye ka çawa oral seks baştir bikim",
+      "propuesta": "Min qet li internetê negeriyaye ka çawa seksa bi dev baştir bikim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Min tu carî li şûşeyan negeriyaye.",
+      "propuesta": "Min qet dema berçavkên min li çavên min bûn li wan negeriyaye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Min çu carî hesab nekiriye ku ez di şûna ku ez notek baş bistînim hewce bikim ku ez kîjan nota herî kêm derbas bikim.",
+      "propuesta": "Min qet hesab nekiriye ka ji bo derbasbûna îmtîhanê kîjan nota herî kêm pêwîst e, li şûna hewldana ji bo noteke baş."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "Min qet navê contactekî neguherandiye da ku nasnameya wî/wê veşêrim",
+      "propuesta": "Min qet navê kesekî di lîsteya telefonê de neguherandiye da ku nasnameya wî/wê veşêrim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Dema ku min dît ku kesek di komê de bi min re razî nebû, min qet ramana xwe neguherand.",
+      "propuesta": "Min qet dema min fêm kir ku kesek di komê de bi min re razî nîne, ramana xwe hinekî neguherandiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "Min qet stranek negotiye ku ji nîvê gotinan zêdetir be.",
+      "propuesta": "Min qet stranek nestiraye û ji nîvê gotinên wê zêdetir ji xwe çênekirine."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Min tu carî ji bo şîvê tiştek bêkêmasî nedît ji ber ku ez ji xwarinê pir tembel bûm.",
+      "propuesta": "Min qet ji ber ku dilê min aşpêjî nexwestiye şîveke pir xerab nexwariye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Min çu carî tiştek ku ketibû erdê bi pêkanîna qaîdeya pênc duyemîn nexwariye.",
+      "propuesta": "Min qet tiştekî ku ketibû erdê li gorî qaîdeya pênc çirkeyan nexwariye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "Min tu carî rasterast ji tenûrê nexwariye da ku neçim şûşê.",
+      "propuesta": "Min qet rasterast ji tawayê nexwariye da ku ne mecbûr bim sifreyekê bişom."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Min qet ji bo flirtkirina kesekî bi kesekî din re pêşbazî nekiriye",
+      "propuesta": "Min qet ji bo bidestxistina dilê kesekî bi kesekî din re pêşbazî nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Min qet koleksiyonek stickeran temam nekiriye",
+      "propuesta": "Min qet koleksiyona wêneyên pêvekirî temam nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Min çu carî cil û bergên werzîşê kirî bi mebesta lixwekirina wan li kolanan ji werzîşê wêdetir nekirin.",
+      "propuesta": "Min qet cil û bergên werzîşê nekirîne ji bo ku zêdetir li kolanan li xwe bikim ne ji bo werzîşê."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Min qet jimara kesên ku pê re hook up kirine nehesibandiye",
+      "propuesta": "Min qet hejmara kesên ku min maç kirine nehesibandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Min tu carî anekdotek \"bêyî ku navan bidim\" negotiye ku têra agahdariya ku ez baş bizanim qala kê dikim.",
+      "propuesta": "Min qet çîrokek «bêyî gotina navan» negotiye lê ewqas agahî nedaye ku hemû kes bizanin qala kê dikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Min tu carî di îmtîhanekê de xapandin û heta wê demê jî min ji kesê ku ez jê re dixapandim notek xerabtir girtim.",
+      "propuesta": "Min qet di îmtîhanekê de kopya nekiriye û dîsa ji kesê ku min jê kopya kir nota xerabtir negirtiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "Min qet bi ruh û hayalet bawer nekiriye",
+      "propuesta": "Min qet bi ruhên miriyan bawer nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "Min qet negeriyaye ku min nexweşiyek cinsî girtiye",
+      "propuesta": "Min qet bawer nekiriye ku min nexweşiyeke ku bi seksê tê veguhastin girtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "Min qet li kesekî qise xirab nekiriye û paşê fêm nekiriye ku hemû axaftin bihîstiye",
+      "propuesta": "Min qet rexne li kesekî nekiriye û paşê fêm nekiriye ku wî/wê hemû axaftin bihîstiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Min tu carî tama muzîkê ya kesek rexne nekir ku di lîsteyên xwe yên lîstikê de zibilên rastîn hene.",
+      "propuesta": "Min qet zevqa muzîkê ya kesekî rexne nekiriye dema ku stranên bêqîmet di playlistên min de hene."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "Min tu carî ji kolanê derbaz nekiriye bêyî ku ez bi kesekî ku ez nas dikim rakim.",
+      "propuesta": "Min qet ji kolanê derbas nebûye da ku bi kesekî ku nas dikim re rast neyêm."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Min qet dema stalkkirina kesekî bi xeletî like li wêneyekî kevn nedaye",
+      "propuesta": "Min qet dema bi dizî hesabê kesekî dişopand bi xeletî like li wêneyekî kevn nedaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Min qet kesek li dateyekê li bendê nehêlaye û neçûye",
+      "propuesta": "Min qet kesekî li hevdîtineke evînî li bendê nehêlaye û neçûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Min qet rimming nekiriye",
+      "propuesta": "Min qet kunê kesekî nelîsiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Ji ber ku min du euro nedaye ez qet carî neçûm dora xwe ku parkkirinê bibînim.",
+      "propuesta": "Min qet çend caran li cihê parkê negeriyaye ji ber ku min nedixwest 60 lîre bidim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Min qet ji du euro kêmtir deyndar nekiriye û min bi dizî hêvî kiriye ku yê din wê ji bîr bike.",
+      "propuesta": "Min qet ji 60 lîre kêmtir deyndarê kesekî nebûye û bi dizî hêvî nekiriye ku ew ji bîr bike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Min tu carî yek marqeyek toza kakaoyê li ser yeka din bi tundîyek ku rewakirina wê dijwar e parastiye.",
+      "propuesta": "Min qet markayeke toza kakaoyê li hember ya din bi tundiyeke ku ravekirina wê dijwar e neparastiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Min tu carî rêyek taybetî ya amadekirina xwarinek kevneşopî wekî ku ew meseleya dewletê be neparêzî.",
+      "propuesta": "Min qet awayekî çêkirina menemenê, bi pîvaz an bê pîvaz, wek meseleyeke dewletê neparastiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Min tu carî dest ji werzîşê berneda ji ber ku tiştek min êşand ku gava ez vegeriyam malê bi efsûnî dev ji êşê berda.",
+      "propuesta": "Min qet dev ji werzîşê bernedaye ji ber êşeke ku gava vegeriyam malê bi awayekî ecêb winda bû."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Min tu carî konteynir di sarincê de ewqas dirêj nehiştiye ku vekirina wê tirsnak bû.",
+      "propuesta": "Min qet qutiyeke xwarinê di sarincê de ewqas dirêj nehêlaye ku ji vekirina wê bitirsim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Min tu carî xeletiyek an xeletiyek bi mehan nehiştiye ji ber ku \"ew hîn jî dixebite.\"",
+      "propuesta": "Min qet tiştekî xerabûyî bi mehan bê tamîr nehêlaye ji ber ku «ew hîn jî dixebite»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Min tu carî serîlêdanek daxistiye, min carekê vekiriye û carek din vekiriye.",
+      "propuesta": "Min qet sepanek danexistiye, carekê venekiriye û careke din jî venekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Min qet nexwestiye têkiliyek biqede da ku ez bi yek ji wan flirt bikim",
+      "propuesta": "Min qet nexwestiye têkiliyek biqede da ku ez dilê yek ji wan bi dest bixim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Min qet bîkariya kesekî negirtiye",
+      "propuesta": "Min qet bi kesekî re ku cara yekem a wî/wê bû seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Min çu carî negot ku ez ji Sersalê hez nakim û paşê min betlaneyên pir ciddî girt.",
+      "propuesta": "Min qet negotiye ku ez ji Noelê hez nakim û paşê cejn pir cidî negirtiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Min çu carî negot \"wekî hevjînê min diyar kir\" ji ber ku min nizanibû ku ez çi lê zêde bikim.",
+      "propuesta": "Min qet negotiye «wek hevalê min rave kir» ji ber ku min qet nedizanî çi lê zêde bikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Min tu carî negot \"ez eleqedar nakim\" li ser tiştek ku min eşkere eleqedar nekir.",
+      "propuesta": "Min qet li ser tiştekî ku ji min re girîng bû negotiye «ji min re ferq nake»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Min çu carî negot \"Ez wê heq dikim\" rast berî ku biryarek darayî ya poşman bikim.",
+      "propuesta": "Min qet tam berî biryareke darayî ya pir xerab negotiye «Ez hêjayî vê me»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Dema ku min pir eşkere bû ku ez ê rexne bikim, min qet negot \"ne rexnekirin e\".",
+      "propuesta": "Min qet negotiye «Ne ji bo rexnekirinê ye» dema ku min baş dizanî ez ê rexne bikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Gava ku pirsgirêk eşkere ya min bû, min çu carî negot \"telefona desta çi şêt e\".",
+      "propuesta": "Min qet negotiye «çi telefonê qirêj e» dema pirsgirêk bi eşkere ji min bû."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Min tu carî berî ku kesek aciz bikim negotiye \"bê sûc\".",
+      "propuesta": "Min qet tam berî ku heqaretê li kesekî bikim negotiye «nexweş nebe»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Min çu carî negot \"min ew kir\" temaşekirina werzîşên profesyonel ji ser text.",
+      "propuesta": "Min qet ji ser textê temaşeyî werzîşa profesyonel nekiriye û negotiye «min ew jî dikir»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "Min qet berî dadkirinê negotiye \"Ez dadbar nakim\".",
+      "propuesta": "Min qet tam berî ku kesekî darizînim negotiye «Ez kesan nadarizînim»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "Min tu carî li ser germahiya hewayê nîqaş nekir.",
+      "propuesta": "Min qet li ser germahiya klîmayê nîqaş nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Min qet sperm donate nekiriye",
+      "propuesta": "Min qet spermê xwe nexşandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Min qet sexa bi ex-ekî re bîr nekiriye",
+      "propuesta": "Min qet bêriya seksa bi evîndarê xwe yê berê re nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Min qet kesek serxweş nekiriye da ku pê re flirt bikim",
+      "propuesta": "Min qet kesek serxweş nekiriye da ku dilê wî/wê bi dest bixim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "Min şeva berê bi giranî dest bi xwendinê nekir.",
+      "propuesta": "Min qet şeva berî îmtîhanê nû bi cidî dest bi xwendinê nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Min qet seks toyên kesekî din nedîtiye",
+      "propuesta": "Min qet pêlîstokên seksî yên kesekî din nedîtine"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Min tu carî di xeyala xwe de argumanek dubare nekir û bi şikestî bi ser ket.",
+      "propuesta": "Min qet nîqaşek di xeyala xwe de temrîn nekiriye û bi serkeftineke mezin tê de bi ser neketiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "Min tu carî kaxezek bêyî xwendina wê nedaye destê xwe ji ber ku min tercîh kir ku ez nezanim.",
+      "propuesta": "Min qet karê xwe bêyî dîsa xwendinê radest nekiriye ji ber ku min tercîh kir nedizanim çi tê de ye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Min tu carî veguherînek mobîl bi têgînek ku dikare wekî delîlên dadrêsî were bikar anîn neşand.",
+      "propuesta": "Min qet pere bi veguhestina bankê neşandiye bi notekê ku dikare wek delîla dadgehê were bikaranîn."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "Min qet dema maçkirinê nerûtiye",
+      "propuesta": "Min qet dema kesekî maç dikir negêriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Min qet serxweş ji ex-a xwe re peyam neşandiye",
+      "propuesta": "Min qet dema serxweş bûm ji evîndarê xwe yê berê re peyam neşandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "Min tu carî ew çend caran guh nedaye heman stranê ku min jê nefret kir.",
+      "propuesta": "Min qet heman stran ewqas caran guhdar nekiriye ku di dawiyê de nefret jê bikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Ez tu carî li benda roja mûçeyê ne mîna ku ew Sersal be.",
+      "propuesta": "Min qet li benda roja mûçeya xwe wek ku cejna Sersalê be nemaye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Min qet li changing rooma kesên ku min dikişînin necasûsiye",
+      "propuesta": "Min qet di odeyên cilguherînê yên cinsê ku bala min dikişîne de casûsî nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Min qet di partyekê de nêzîkî mirinê nebûye",
+      "propuesta": "Min qet di şahiyekê de nêzîkî mirinê nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Min qet bi seks addict-ekî re nebûye",
+      "propuesta": "Min qet bi kesekî ku girêdayî seksê ye re nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Min çu carî anekdotek mezin nekiriye heya ku ew ji hêla teknîkî ve xeyal bû.",
+      "propuesta": "Min qet çîrokek ewqas zêde mezin nekiriye ku di rastiyê de êdî bû çîrokeke ji xwe çêkirî."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Min tu carî ji dersê derneket û paşê hêrs bûm ji ber ku wan tiştek girîng rave kir.",
+      "propuesta": "Min qet dersê nehiştiye û paşê ji ber ku wan tiştekî girîng rave kir hêrs nebûye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Min qet ji ber hangoverê ji kar an dersê neketiye",
+      "propuesta": "Min qet ji ber serêş û nexweşiya piştî serxweşiyê ji karê an dersê nemaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "Min qet fantazî nekiriye ku di liftê de seks bikim",
+      "propuesta": "Min qet fantazî nekiriye ku di asansorê de seks bikim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Ji bo ku nebim wek bapîrekî, min qet xwe spartiye stranekê.",
+      "propuesta": "Min qet xwe nîşan nedaye ku stranekê nas dikim da ku wek bapîrekî xuya nebim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Min çu carî xwe negot ku dawiya fîlimek fêm kir.",
+      "propuesta": "Min qet xwe nîşan nedaye ku dawîya fîlmekê fêm kir."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Min çu carî xwe negot ku fêm kir ku mekanîkek ji min re çi rave dike da ku nexuya ku ew bi hêsanî min xapandin.",
+      "propuesta": "Min qet xwe nîşan nedaye ku tiştên mekanîkê rave dikir fêm kirine da ku ew nefikire ku dikare bi hêsanî min bixapîne."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "Min çu carî xwe nexistiye ku ez bala xwe didim ser têlefona xwe da ku silavê nekim kesek.",
+      "propuesta": "Min qet xwe nîşan nedaye ku bala min li telefona min e da ku ne mecbûr bim silavê bidim kesekî."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Dema ku şefê min an mamosteyê min derbas dibû, min qet îdia nekir ku ez tiştekî dikim.",
+      "propuesta": "Min qet dema patron an mamosteyê min derbas dibû xwe nîşan nedaye ku ez tiştekî dikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Min tu carî îdia nekir ku ez yekî ku bi eşkere min nas dikim nas dikim û min nizanibû ew kî ne.",
+      "propuesta": "Min qet xwe nîşan nedaye ku kesekî ku min nas dikir nas dikim, lê qet nedizanîm ew kî ye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "Min di dema danûstendinê de çu carî negot ku ez di derbarê futbolê de dizanim.",
+      "propuesta": "Min qet di nav sohbetekê de xwe nîşan nedaye ku ji futbolê fêm dikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "Min qet piştî veqetînê bi ex-a xwe re seks nekiriye",
+      "propuesta": "Min qet piştî veqetînê bi evîndarê xwe yê berê re seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Min qet bi heywanê xwe li ber çavan seks nekiriye",
+      "propuesta": "Min qet dema heywanê mala min li ber min bû seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Min qet bi kesek ji malbata xwe re seks nekiriye; heke ji gundekî yî +2 qurt",
+      "propuesta": "Min qet bi kesekî ji malbata xwe re seks nekiriye; heke tu ji gundekî an bajarokekî biçûk î +2 qurt"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "Min qet li ser kapota otomobîlekê seks nekiriye",
+      "propuesta": "Min qet li ser kapota erebeyekê seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Min qet hookah nekişandiye",
+      "propuesta": "Min qet nargîle nekişandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Min tu carî drav xerc nekiriye da ku xwe ji hewildanek bêaqil xilas bikim.",
+      "propuesta": "Min qet pere xerç nekiriye da ku xwe ji hewldaneke pir biçûk xilas bikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Min qet di rojekê de ji 400 euro zêdetir ji bo kincan xerç nekiriye",
+      "propuesta": "Min qet di rojekê de ji 12 hezar lîreyên Tirkî zêdetir ji bo cil û bergan xerç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "Min çu carî tiştek nexistiye ku hêvî dikim ku ew dîsa bixebite.",
+      "propuesta": "Min qet bi sivikî li tiştekî nedaye bi hêviya ku ew dîsa bixebite."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Min tu carî tûrikek kirêt di hundurê çenteyek din a firavînê de nexistiye.",
+      "propuesta": "Min qet çenteyeke BİMê di hundirê çenteyeke din a BİMê de nehêlaye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Min çu carî 30 wêneyên wekhev ên pratîkî negirtine da ku dawî li barkirina ya yekem bigirim.",
+      "propuesta": "Min qet 30 wêneyên hema hema wekhev negirtine û di dawiyê de ya yekem parve nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "Min qet li tuwaleta clubê hevalên nû peyda nekiriye",
+      "propuesta": "Min qet li destşoya dîskoyê hevalên nû peyda nekirine"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Min qet titjob nekiriye û kesî jî ji min re nekiriye",
+      "propuesta": "Min qet kîrê kesekî di nav her du memikên xwe de nelivandiye û kesî jî wisa ji min re nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "Min qet parachuting nekiriye",
+      "propuesta": "Min qet bi paraşûtê nebazdaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Min çu carî jumpinga bungee nekiriye",
+      "propuesta": "Min qet bungee jumping nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "Min qet pêşbaziya nerûtinê nekiriye",
+      "propuesta": "Min qet pêşbaziya gêrbûnê nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Min qet li platformeke weşanê weşana zindî nekiriye",
+      "propuesta": "Min qet li Twitchê weşana zindî nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "Min qet threesome nekiriye",
+      "propuesta": "Min qet sêkesî nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Min çu carî bêyî ku slayda ku ji min re hatî tayînkirin xwendibe, pêşkêşiyek nekiriye.",
+      "propuesta": "Min qet pêşkêşiyek nekiriye bêyî ku slayda ku dor a min bû berê bixwînim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Min çu carî wêneyek xwarinê nekişand û gava min kişandina wê qedand jixwe sar bû.",
+      "propuesta": "Min qet wêneyê xwarinê negirtiye heta ku xwarin berî ku min wêneyê biqedîne sar bibe."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Min tu carî piştî perwerdehiyê wêneyek nekişand ji ber ku bi deh deqeyan xuya bû ku ez bi hêz bûm.",
+      "propuesta": "Min qet piştî werzîşê wêneyê xwe negirtiye ji ber ku deh deqeyan laşê min xurt xuya dikir."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Min qet lîsteya kesên ku pê re hook up kirine çênekiriye",
+      "propuesta": "Min qet lîsteya kesên ku min maç kirine çênekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "Min qet bi qesdî veneqetiye da ku bikaribim vexwarinê bidomînim",
+      "propuesta": "Min qet bi qesdî nevereşandiye da ku bikaribim vexwarina alkolê bidomînim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "Min qet high çûye dersê",
+      "propuesta": "Min qet bi bandora marihuanayê neçûye dersê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "Ez çu carî neçûm dersê tenê ji ber ku wan banga roll girt.",
+      "propuesta": "Min qet tenê ji ber ku mamoste navên xwendekaran dixwendin neçûye dersê."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "Ez tu carî neçûm prosedurekê bikim ku ez bawer bikim ku hemî kaxezên min hene û min tam kaxeza ku min hewce dike winda kiriye.",
+      "propuesta": "Min qet ji bo karekî fermî neçûye ofîsê bi baweriya ku hemû kaxezên min hene û tam kaxeza ku pêwîst bû kêm nebûye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Ez tu carî neçûm îmtîhanê ji zanînê zêdetir bi baweriyê ve girêdayî ye.",
+      "propuesta": "Min qet neçûye îmtîhanê û zêdetir bi hêvî û baweriyê ve girêdayî nebûye ne bi zanîna xwe."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "Min qet bi qesdî dê û bavê xwe heqaret nekiriye",
+      "propuesta": "Min qet bi qesdî heqaretê li dê û bavê xwe nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Min çu carî hewl nedaye ku tiştek li malê sererast bikim, min ew xirabtir kir û dûv re min îspat kir ku jixwe wusa bû.",
+      "propuesta": "Min qet hewl nedaye tiştekî li malê rast bikim û wê xerabtir nekiriye û paşê xwe nîşan nedaye ku jixwe wisa bû."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Min qet hewl nedaye ruh an hayaletek gazî bike (+3 qurt heke hat)",
+      "propuesta": "Min qet hewl nedaye ruhê miriyekî gazî bikim (+3 qurt heke serkeftî bûm)"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Min qet hewl nedaye bi kesekî navdar re flirt bikim",
+      "propuesta": "Min qet hewl nedaye dilê kesekî navdar bi dest bixim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "Min qet hewl nedaye hevalekî xwe horny bikim",
+      "propuesta": "Min qet hewl nedaye şehweta hevalekî xwe rabikim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "Min qet hewl nedaye anal seks bikim û ew xerab derket",
+      "propuesta": "Min qet hewl nedaye seksa anal bikim û ew xerab derneketiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "Min qet di dema seksê de karakterek roleplay nekiriye",
+      "propuesta": "Min qet di dema seksê de rola karakterekî nelîstiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Min qet lîstikên role-playing/RPG nelîstiye",
+      "propuesta": "Min qet lîstikên rolê (RPG) nelîstine"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Min qet lîstika 'biskuvît' nelîstiye",
+      "propuesta": "Min qet lîstika biskuvîtê ya ku mirov spermê xwe li ser biskuvîtê dirijînin nelîstiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Min tu carî bi bêdengî her kes li ser veguhestina gelemperî dadbar nekir.",
+      "propuesta": "Min qet bi bêdengî hemû kesên di veguhestina giştî de nedarizandine."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "Min qet dema signal tune bû telefonê xwe heta herî bilind ranekiriye",
+      "propuesta": "Min qet dema tora telefonê negirtî telefonê xwe heta herî bilind ranekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Min qet bi kesekî re flirt nekiriye da ku kesekî din hesûd bikim",
+      "propuesta": "Min qet dilê kesekî bi dest nexistiye da ku kesekî din hesûd bikim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Min qet dema partnerê min hebû bi kesekî din re flirt nekiriye",
+      "propuesta": "Min qet dema partnerê min hebû dilê kesekî din bi dest nexistiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Min qet bi garson-ekî re flirt nekiriye û pê re neçûye",
+      "propuesta": "Min qet dilê garson-ekî bi dest nexistiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Min qet serhêl flirt nekiriye",
+      "propuesta": "Min qet li internetê dilê kesekî bi dest nexistiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Min qet serxweş negihîştiye pre-partyekê",
+      "propuesta": "Min qet serxweş negihîştiye civîna berî şahiyê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Min qet brace li diranên xwe nekiriye",
+      "propuesta": "Min qet telên rastkirina diranan li diranên xwe nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "Min tu carî sandwîçek ku di nav foyla aluminyûmê de hatî pêçandî ji hêla diya min ve di temenek bê maf de hatî amadekirin, neanî.",
+      "propuesta": "Min qet di temenekî ku êdî ne maqûl e de sandwîça ku diya min amade kiribû û di kaxeza alumînyûmê de pêçabû bi xwe re nebiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "Min qet wêneyê qezaya xwe ya mezin neşandiye",
+      "propuesta": "Min qet wêneyê qeşê xwe neşandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "Min qet dema mîz dikir audio neşandiye",
+      "propuesta": "Min qet dema mîz dikir peyameke dengî neşandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Min qet kesek bi lingên xwe masturbate nekiriye",
+      "propuesta": "Min qet bi lingên xwe kesekî masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Min qet dema otomobîl diajot kesek masturbate nekiriye",
+      "propuesta": "Min qet dema erebe diajot kesekî masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Min qet kesek heta orgazmê masturbate nekiriye",
+      "propuesta": "Min qet kesekî din bi masturbasyonê negihandiye orgazmê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Min qet li ser jimara kesên ku pê re hook up kirine derew nekiriye",
+      "propuesta": "Min qet li ser hejmara kesên ku min maç kirine derew nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Min qet li ser hook up-a bi kesekî re derew nekiriye",
+      "propuesta": "Min qet derew nekiriye ku min kesekî maç kiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Min qet ji bo flirtkirina kesekî li ser xwe derew nekiriye",
+      "propuesta": "Min qet ji bo bidestxistina dilê kesekî li ser xwe derew nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "Min qet li ser bîkariya xwe derew nekiriye",
+      "propuesta": "Min qet li ser bakîretiya xwe derew nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "Min çu carî li wê demê nenihêrî û saniyeyek şûnda neçar ma ku careke din lê binihêrim.",
+      "propuesta": "Min qet li demjimêrê nenêriye û piştî çirkeyekê neçar nebûye dîsa lê binêrim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "Min çu carî li hesabê xwe yê bankê nenihêrî û biryar da ku çêtir e ku serîlêdanê bigire.",
+      "propuesta": "Min qet li hesabê xwe yê bankê nenêriye û biryar nedaye ku baştir e sepanê bigirim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "Min qet memikek negeziriye",
+      "propuesta": "Min qet serê memikê negezandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Min qet hewce nekiriye ku kesek bîra min bîne min bi kê re hook up kiriye ji ber ku min ji bîr kiribû",
+      "propuesta": "Min qet hewce nekiriye kesek bîne bîra min ka min kê maç kiribû ji ber ku min ji bîr kiribû"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Min çu carî bîhn nedaye xwarinê ku ez biryar bidim gelo xwarina wê hîn jî qanûnî bû.",
+      "propuesta": "Min qet xwarin bîhn nekiriye da ku biryar bidim ka hîn xwarina wê qanûnî ye an na."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Min çu carî tiştek neda û got \"tu ê niha min veguhezînî\" ji ber ku dizanibû ku ez ê bi hefteyan kesek bişopînim.",
+      "propuesta": "Min qet pereyê tiştekî nedaye û negotiye «paşê pereyan bişînin hesabê min» dema dizanibû ku ez ê bi hefteyan li pey kesekî bigerim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Min qet ji bo Pornhub Premium pere nedaye û neceribandiye",
+      "propuesta": "Min qet pere ji bo abonetiya sîteyeke pornoyê nedaye û neceribandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "Min qet abonetiya OnlyFans nedaye",
+      "propuesta": "Min qet pere ji bo abonetiya naveroka erotîk nedaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "Min tu carî ji temaşekirina rêzefilmê zêdetir wext xerc nekiriye.",
+      "propuesta": "Min qet ji temaşekirina serialekê zêdetir dem ji bo hilbijartina wê xerç nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "Min çu carî xwarin nedaye tenê ji ber ku dakêşiyek hebû.",
+      "propuesta": "Min qet tenê ji ber ku erzantir bû xwarin siparîş nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "Min tu carî seletek nedaye û dûv re xwarin ji kesên din nediziye.",
+      "propuesta": "Min qet salata siparîş nekiriye û paşê ji xwarina kesên din nediziye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "Min qet mukus li bin maseyekê neçespandiye",
+      "propuesta": "Min qet mûza pozê xwe li bin maseyekê neçespandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Min qet ji bo derengtir orgazm bûyînê li tiştên ku moodê dikujin nefikiriye",
+      "propuesta": "Min qet ji bo derengtir orgazm bûyînê li tiştên ku şehwetê dikujin nefikiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "Min qet nefikiriye ku sexa herî baş a jiyana min bi ex-a min re bû",
+      "propuesta": "Min qet nefikiriye ku seksa herî baş a jiyana min bi evîndarê min ê berê re bû"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Min tu carî nefikirî ku dengek ji du deqeyan bêtir neqanûnî be.",
+      "propuesta": "Min qet nefikiriye ku peyameke dengî ya ji du deqeyan dirêjtir divê neqanûnî be."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Min çu carî nefikirîbû ku \"çi komek şeqil\" li koma hevalên xwe dinêre.",
+      "propuesta": "Min qet li koma hevalên xwe nenêriye û nefikiriye «çi komeke bêaqil e»."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "Min qet bîkariya xwe li cihê din ji bilî nivînê winda nekiriye",
+      "propuesta": "Min qet bakîretiya xwe li cihê din ji bilî nivînê winda nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Min qet li casino ji 100 euro zêdetir winda nekiriye",
+      "propuesta": "Min qet li gazînoyê ji 3 hezar lîreyên Tirkî zêdetir winda nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "Min qet kesek dema masturbate dikir negirtiye",
+      "propuesta": "Min qet kesek dema masturbasyon dikir negirtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "Min qet nexweşiyek cinsî negirtiye",
+      "propuesta": "Min qet nexweşiyeke ku bi seksê derbas dibe negirtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Min tu carî li otomobîlek din nexistiye dema ku ez dişewitim.",
+      "propuesta": "Min qet li erebeyeke din neborandiye dema ku bi rastî şaşî ya min bû."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "Min qet li tuwaleta clubê seks nekiriye",
+      "propuesta": "Min qet li destşoya dîskoyê seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "Min qet di liftê de seks nekiriye",
+      "propuesta": "Min qet di asansorê de seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Min qet ji kesekî ku shave nekiribû re oral seks nekiriye",
+      "propuesta": "Min qet ji kesekî ku porê cihê xwe yê zayendî netiraşibû re seksa bi dev nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Min tu carî soz nedaye ku ez sirê bihêlim û ji yekî \"bawermend\" re nebêjim.",
+      "propuesta": "Min qet soz nedaye ku razekê veşêrim û paşê ji kesekî «bawerbar» re negotiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Min tu carî tiştek neşewitand û min hewl neda ku yên din razî bikim ku ew \"toast\" bû.",
+      "propuesta": "Min qet xwarinek neşewitandiye û hewl nedaye kesên din razî bikim ku tenê «sorkirî» ye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Min qet threesome red nekiriye",
+      "propuesta": "Min qet sêkesî red nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "Min qet ji cîranan ji ber partyekê gilî negirtiye",
+      "propuesta": "Min qet ji cîranan ji ber şahiyekê gilî negirtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Min qet hickey negirtiye",
+      "propuesta": "Min qet şopa mijandina stûyê negirtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Min qet ji ber flirtkirina kesekî lêdan nexwariye",
+      "propuesta": "Min qet ji ber hewldana bidestxistina dilê kesekî şapik nexwariye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Piştî ku yekî din ew \"şaş\" tijî kir, min tu carî firaxşûştinê ji nû ve organîze nekir.",
+      "propuesta": "Min qet piştî ku kesekî din makîneya firaxşûştinê «şaş» dagirt ji nû ve rêz nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "Min qet odeya hotelê tenê ji bo seksê rezerv nekiriye",
+      "propuesta": "Min qet odeya hotelê tenê ji bo seksê veqetandî negirtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "Min qet wêneyek ku li torên civakî parve kiriye edit nekiriye",
+      "propuesta": "Min qet wêneyekî ku li torên civakî parve kiribû sererast nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Min tu carî çûna cem bijîjk / diranan dereng nexist heya ku laşê min eşkere neke ku muzakere êdî ne vebijarkek bû.",
+      "propuesta": "Min qet çûna cem bijîşk an bijîşkê diranan taloq nekiriye heta ku laşê min eşkere kir ku êdî rêya din tune."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Min qet last-seen-a partnerê xwe kontrol nekiriye",
+      "propuesta": "Min qet kontrol nekiriye ku partnerê min cara dawî kengê online bû"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Berî ku ez veguheztinek mobîl bişînim ji ber tirsa fînansekirina xerîbek, min çu carî navê sê-kontrol nekir.",
+      "propuesta": "Min qet berî veguhestina pereyan sê caran nav kontrol nekiriye ji tirsa ku pere ji kesekî nenas re bişînim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Min çu carî bêyî ku ez bibînim nimêj nimêj nekiriye.",
+      "propuesta": "Min qet bêyî baweriya olî, tam berî ku nota îmtîhanê bibînim dua nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Min qet tiştekî ku ji 50 euro zêdetir nirx hebû nediziye",
+      "propuesta": "Min qet tiştekî ku ji 1500 lîreyên Tirkî zêdetir nirx hebû nediziye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "Min qet ji clubê qedehek nediziye",
+      "propuesta": "Min qet ji dîskoyê qedehek nediziye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Min qet amante nebûye",
+      "propuesta": "Min qet evîndarê veşartî yê kesekî nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "Min qet ji clubê nehatime derxistin",
+      "propuesta": "Min qet ji klûba şevê nehatime derxistin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "Min qet kesê herî dawî ku ji clubê derdikeve nebûye",
+      "propuesta": "Min qet kesê dawî ku ji dîskoyê derdikeve nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "Min qet emeliyat nebûye",
+      "propuesta": "Ez qet nehatime emeliyatkirin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Min qet dema high vegeriyam malê nehatime girtin",
+      "propuesta": "Min qet dema bi bandora marihuanayê vegeriyam malê nehatime girtin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "Min qet xewn nedîtiye ku di cîhanek fictional de ji dayik bûme",
+      "propuesta": "Min qet xewn nedîtiye ku di cîhaneke xeyalî de ji dayik bûme"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Min çu carî li ser amûrek elektronîkî wekî rêbazek tamîrkirina fermî nexistiye.",
+      "propuesta": "Min qet wek rêbaza fermî ya tamîrkirinê nefes li amûrekî elektronîkî nekiriye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Min qet kesek ji yên li vir stalk nekiriye",
+      "propuesta": "Min qet bi dizî hesabên torên civakî yên kesekî li vir neşopandine"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Min qet wêneyê vexwarina xwe li tora civakî parve nekiriye",
+      "propuesta": "Min qet wêneyê vexwarina xwe li Instagramê parve nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Min qet li torên civakî tiştek parve nekiriye tenê da ku crush-a min bersiv bide",
+      "propuesta": "Min qet li torên civakî tiştek parve nekiriye tenê da ku kesê ku ez jê hez dikim bersiv bide"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Min qet çîrokek barkir û min çend caran kontrol kir ku kê ew dîtiye.",
+      "propuesta": "Min qet storyek parve nekiriye û çend caran kontrol nekiriye ka kê ew dîtiye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "Min qet ji ex-a xwe lava nekiriye ku vegere",
+      "propuesta": "Min qet ji evîndarê xwe yê berê lava nekiriye ku vegere"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Min tu carî ji xwarina xwe dirêjtir nekiriye ku fatûreyek parve bikim.",
+      "propuesta": "Min qet ji bo parvekirina hesabê xwarinê zêdetir dem nexercandiye ji bo xwarina wê."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Min di gerokê de ji 50 tabloyan zêdetir venekiriye.",
+      "propuesta": "Min qet di geroka internetê de ji 50 rûpelan zêdetir vekirî nehêlaye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "Min qet di vekirina bra de problem nekiriye",
+      "propuesta": "Min qet di vekirina memikbendê de pirsgirêk nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "Min qet ji clubekê qedexeya ketinê negirtiye",
+      "propuesta": "Min qet ji dîskoyekê qedexeya ketinê negirtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Min qet nehewce bûye ku kesek nîşanî min bide bra çawa tê vekirin an ez nîşanî kesekî bidim",
+      "propuesta": "Min qet nehewce bûye ku kesek nîşanî min bide memikbend çawa tê vekirin an ez nîşanî kesekî bidim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Min qet hangover nebûye",
+      "propuesta": "Min qet roja piştî vexwarina zêde ya alkolê nexweşî û serêş nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Min qet high seks nekiriye",
+      "propuesta": "Min qet bi bandora marihuanayê seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "Min qet bi vîdyocallê seks nekiriye",
+      "propuesta": "Min qet bi telefonkirina vîdyoyê seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "Min qet phone seks nekiriye",
+      "propuesta": "Min qet seksa telefonê nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Min qet blackout ji giyayê marijuana nebûye",
+      "propuesta": "Min qet ji ber kişandina marihuanayê zirav nebûye û serê min negiriyaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Min qet hickey li cihê ecêb nebûye",
+      "propuesta": "Min qet şopa mijandina laşê xwe li cihekî ecêb nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Min qet hickey li cihê din ji bilî stûyê nebûye",
+      "propuesta": "Min qet şopa mijandina laş ji bilî stûyê li cihekî din nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Min qet crush li xwişk an birayê hevalekî nebûye",
+      "propuesta": "Min qet dilê xwe nedaye xwişk an birayê hevalekî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Min qet crush li mamosteyekî nebûye",
+      "propuesta": "Min qet dilê xwe nedaye mamosteyekî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Min qet friend-with-benefits nebûye",
+      "propuesta": "Min qet hevalekî ku tenê ji bo seksê bi hev re bûn nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Min qet xewna erotîk bi kesekî li vir re nedîtiye",
+      "propuesta": "Min qet xewneke şil bi kesekî li vir re nedîtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Tu carî cîranekî min tunebû ku min bi dengên wan baş nas kir lê ne bi navê wî.",
+      "propuesta": "Qet cîranekî min nebûye ku min ew ji dengên wî/wê baş nas dikir lê navê wî/wê nedizanî."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "Min qet dateyek nekiriye tenê da ku kesekî din aciz bikim",
+      "propuesta": "Min qet tenê ji bo ku dilê kesekî din biêşînim neçûye hevdîtineke evînî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Min tu carî nîqaşa hevjîniyê li ser wê yekê çênebû ku kî çopê derxe.",
+      "propuesta": "Min qet bi kesên hevmalê xwe re nîqaş nekiriye ka kî divê çopê derxe."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Tu carî lîsteyek lîstika min tunebû ku ez şerm bikim ku navê wî nîşan bidim.",
+      "propuesta": "Qet playlisteke min nebûye ku ez ji nîşandana navê wê şerm bikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Min qet piştî partyê li nexweşxaneyê bi dawî nekiriye",
+      "propuesta": "Min qet piştî derketina şahiyê li nexweşxaneyê bi dawî nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Min qet wek henek flirt nekiriye û paşê ji ya min hêvî dikir baştir derneketiye",
+      "propuesta": "Min qet wek henek hewl nedaye dilê kesekî bi dest bixim û paşê ji ya ku hêvî dikir baştir serneketiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "Min tu carî ji yekî ku ez nas dikim çêtir derman nekiriye heywanek.",
+      "propuesta": "Min qet bi heywanê mala xwe ji kesekî ku nas dikim baştir tevnegeriyaye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "Min qet laşê kesekî bi çîkolatayê neşemitandiye",
+      "propuesta": "Min qet laşê kesekî bi çîkolatayê nepêçandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Min qet appên datingê bikar neaniye",
+      "propuesta": "Min qet sepanên ji bo hevdîtinên evînî bikar neanîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Min qet padding bikar neaniye",
+      "propuesta": "Min qet tiştê tijîkirinê di cilê hundir de bikar neaniye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Min qet Tinder nebûye",
+      "propuesta": "Min qet Tinder bikar neaniye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Min qet clitoral suction toy bikar neaniye",
+      "propuesta": "Min qet amûra mijandina klîtorîsê bikar neaniye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "Min qet padek menstruasyonê ji rojekê zêdetir bikar neaniye",
+      "propuesta": "Min qet pêçika adetê ji rojekê zêdetir bikar neaniye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Ji bo ku ez tevahiya rojê tevnegerim, min tu carî teliyên pêlavan wekî hincet bikar neanî.",
+      "propuesta": "Min qet êşa masûlên piştî werzîşê wek behane bikar neaniye da ku hemû rojê nelivim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Min qet seks toy bikar neaniye",
+      "propuesta": "Min qet pêlîstokeke seksî bikar neaniye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Min qet yek ji dê an bavê xwe high nedîtiye",
+      "propuesta": "Min qet yek ji dê an bavê xwe di bin bandora madeyên hişbir de nedîtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Min qet tiştek ku neşibiya wê bi navê xwarinek kevneşopî tê gotin nedîtiye û min fikir kir ku divê ev sûc be.",
+      "propuesta": "Min qet nedîtiye ku kesek ji xwarineke ku qet naşibihe kebabê re dibêje «kebab» û min nefikiriye ev divê sûc be."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Min qet kurtefîlmek nedîtiye ji ber ku ez pir tembel bûm ku ez bi tevahî lê temaşe bikim.",
+      "propuesta": "Min qet kurteya fîlmekê nedîtiye ji ber ku dilê min nedixwest hemûyê temaşe bikim."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Min qet li ser hevalekî veneqetiye an mîz nekiriye",
+      "propuesta": "Min qet li ser kesekî veneqetiye an mîz nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "Min qet bi ex-a xwe re venegeriya",
+      "propuesta": "Min qet venegeriyaye ba evîndarê xwe yê berê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Min qet ji hevalekî re hook-up peyda nekiriye",
+      "propuesta": "Min qet ji bo hevalekî kesek peyda nekiriye ku pê re maç bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Min qet ji zarokekî re razê Santa Claus, periya diranan an tiştekî mîna wan eşkere nekiriye",
+      "propuesta": "Min qet ji zarokekî re razê Noel Baba an periya diranan eşkere nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Min qet hook-up-a hevalekî ji destê wî/wê negirtiye",
+      "propuesta": "Min qet kesê ku hevalê min pê re dilxweş bû ji destê wî/wê negirtiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Min qet ji bo bi destxistina tiştekî bi qesdî sexy/flirty tevnageriyaye",
+      "propuesta": "Min qet ji bo bidestxistina tiştekî bi qesdî bi kesekî re wek evîndar tevnegeriyaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "Min qet bi kesekî ku bîkar bû re seks nekiriye",
+      "propuesta": "Min qet bi kesekî ku bakir bû re seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "Min qet di dateya yekem de bi kesekî re nexewtiye",
+      "propuesta": "Min qet di hevdîtina evînî ya yekem de bi kesekî re seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Min qet tenê ji bo flirtkirinê qeydê gymê nekiriye",
+      "propuesta": "Min qet tenê ji bo bidestxistina dilê kesekî xwe li salona werzîşê tomar nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Ez qet neçûm salonê û ji pênc caran kêmtir çûm.",
+      "propuesta": "Min qet xwe li salona werzîşê tomar nekiriye û ji pênc caran kêmtir neçûye."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Min qet poşman nebûye ku bîkariya xwe bi kê re winda kir",
+      "propuesta": "Min qet poşman nebûye ku bakîretiya xwe bi kê re winda kir"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "Min qet ji tattoo-yekê poşman nebûye",
+      "propuesta": "Min qet ji neqşa li ser laşê xwe poşman nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Min qet mukusa pozê xwe nexwariye",
+      "propuesta": "Min qet mûza pozê xwe nexwariye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Min qet di dersê de ereksiyon negirtiye",
+      "propuesta": "Kîrê min qet di dersê de ranebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Min qet qûntara cixareyê ji ashtrayê nekişandiye",
+      "propuesta": "Min qet qûntara cixareyê ji qutiya cemedê ya cixareyan nekişandiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "Min qet dema masturbate dikir xwe birîndar nekiriye",
+      "propuesta": "Min qet dema masturbasyon dikir xwe birîndar nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Min qet 'Vladimir' nekiriye: masturbate bike û rasterast raze",
+      "propuesta": "Min qet masturbasyon nekiriye û rasterast paşê nerazaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Min qet bi ex-a xwe re neçûye seferê",
+      "propuesta": "Min qet bi evîndarê xwe yê berê re neçûye seferê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Min qet bi kesekî ku ji min 10 salan zêdetir cudahiya temenê hebû re hook up nekiriye",
+      "propuesta": "Min qet bi kesekî ku ji min 10 salan zêdetir cudahiya temenê hebû re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Min qet bi kesekî ku ji min 5 salan zêdetir cudahiya temenê hebû re hook up nekiriye",
+      "propuesta": "Min qet bi kesekî ku ji min 5 salan zêdetir cudahiya temenê hebû re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Min qet bi kesekî re hook up nekiriye tenê da ku kesekî sêyem aciz bikim",
+      "propuesta": "Min qet bi kesekî re maç nekiriye tenê da ku kesekî sêyem aciz bikim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Min qet ji bêçaretiyê bi kesekî re hook up nekiriye",
+      "propuesta": "Min qet ji bêçaretiyê bi kesekî re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Min qet ji dilovanîyê bi kesekî re hook up nekiriye",
+      "propuesta": "Min qet ji dilovanîyê bi kesekî re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Min qet bi kesekî li vir re hook up nekiriye",
+      "propuesta": "Min qet bi kesekî li vir re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Min qet bi kesekî ku nû veneqetîbû re hook up nekiriye",
+      "propuesta": "Min qet bi kesekî ku nû veneqetîbû re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Min qet bi kesekî ku ji min nehatibû xweş re hook up nekiriye",
+      "propuesta": "Min qet bi kesekî ku ji min nehatibû xweş re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Min qet bi kesekî ku partnerê wî/wê hebû re hook up nekiriye",
+      "propuesta": "Min qet bi kesekî ku partnerê wî/wê hebû re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Min qet bi kesekî re hook up nekiriye û rasterast pişt re poşman nebûye",
+      "propuesta": "Min qet bi kesekî re maç nekiriye û rasterast pişt re poşman nebûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Min qet di heman şevê de bi du an zêdetir kesên ji zayendên cuda re hook up nekiriye",
+      "propuesta": "Min qet di heman şevê de bi du an zêdetir kesên ji zayendên cuda re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Min qet di heman şevê de bi du an zêdetir kesan re hook up nekiriye",
+      "propuesta": "Min qet di heman şevê de bi du an zêdetir kesan re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Min qet di heman demê de bi du kesan re hook up nekiriye",
+      "propuesta": "Min qet di heman demê de bi du kesan re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Min qet bi heman kesî re ku hevalekî min jî pê re hook up kiribû hook up nekiriye",
+      "propuesta": "Min qet bi heman kesî re ku hevalekî min jî maç kiribû hook up nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Min qet bi hevalê xwe yê herî baş re hook up nekiriye",
+      "propuesta": "Min qet bi hevalê xwe yê herî baş re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Min qet bi kesê ku vê dixwîne re hook up nekiriye",
+      "propuesta": "Min qet bi kesê ku vê dixwîne re maç nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Min qet bi kesekî biyanî re hook up an seks nekiriye",
+      "propuesta": "Min qet bi kesekî biyanî re maç an seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Min qet bi ex-a hevalekî re hook up an seks nekiriye",
+      "propuesta": "Min qet bi evîndarê berê yê hevalekî re maç an seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Min qet qûna xwe ewqas bi zorî paqij nekiriye ku kaxez bişikê û tiliya min bigihîje anusê",
+      "propuesta": "Min qet qûna xwe ewqas bi zorî paqij nekiriye ku kaxez biqete û tiliya min bigihîje kunê min"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "Min qet di heman rojê de 4 caran masturbate nekiriye",
+      "propuesta": "Min qet di heman rojê de 4 caran masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "Min qet bi xwarinê masturbate nekiriye",
+      "propuesta": "Min qet bi xwarinê masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Min qet bi hevalekî re masturbate nekiriye",
+      "propuesta": "Min qet bi hevalekî re masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Min qet bi tiştekî bêcan masturbate nekiriye",
+      "propuesta": "Min qet bi tiştekî ku ji bo masturbasyonê nehatibû çêkirin masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Min qet bi fîlmek ku porn nebû masturbate nekiriye",
+      "propuesta": "Min qet bi fîlmek ku porn nebû masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Min qet li mala hevalekî masturbate nekiriye",
+      "propuesta": "Min qet li mala hevalekî masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Min qet di dersê an li kar masturbate nekiriye",
+      "propuesta": "Min qet di dersê an li kar masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Min qet li sînemayê masturbate nekiriye",
+      "propuesta": "Min qet li sînemayê masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Min qet di otomobîlê de masturbate nekiriye",
+      "propuesta": "Min qet di otomobîlê de masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Min qet bi komî masturbate nekiriye",
+      "propuesta": "Min qet bi komî masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Min qet di 24 saetên dawî de masturbate nekiriye",
+      "propuesta": "Min qet di 24 saetên dawî de masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Min qet li cihê giştî masturbate nekiriye",
+      "propuesta": "Min qet li cihê giştî masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Min qet rasterast piştî şiyarbûnê masturbate nekiriye",
+      "propuesta": "Min qet rasterast piştî şiyarbûnê masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Min qet dema li kesekî li vir difikirî masturbate nekiriye",
+      "propuesta": "Min qet dema li kesekî li vir difikirî masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Min qet ji bêkarî masturbate nekiriye",
+      "propuesta": "Min qet ji bêkarî masturbasyon nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Min qet masturbate nekiriye û paşê destên xwe neşûştiye",
+      "propuesta": "Min qet masturbasyon nekiriye û paşê destên xwe neşûştiye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Min qet penisê xwe nepeyvandiye",
+      "propuesta": "Min qet dirêjahiya penisê xwe nepîvaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Min qet kesekî ku pê re hook up kiribû ji bîr nekiriye",
+      "propuesta": "Min qet kesekî ku min maç kiribû ji bîr nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Min qet chewing gum bi kesekî re dev bi dev parve nekiriye",
+      "propuesta": "Min qet benîşt bi kesekî re dev bi dev parve nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Min qet berî û piştî çûna tuwaletê xwe nepeyvandiye",
+      "propuesta": "Min qet berî û piştî çûna destşoyê giraniya xwe nepîvaye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Min qet venefikiriye ku bi ex-ekî re vegerim",
+      "propuesta": "Min qet nefikiriye ku vegerim ba evîndarê xwe yê berê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Min qet nexwestiye bi kesekî li vir re hook up bikim",
+      "propuesta": "Min qet nexwestiye kesekî li vir maç bikim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Min qet ji hevalekî re kişandin hest nekiriye",
+      "propuesta": "Min qet bala xwe bi hevalekî xwe ve kişandî hîs nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Min qet ji hevalê partnerê xwe re kişandin hest nekiriye",
+      "propuesta": "Min qet ji aliyê hevalekî partnerê xwe ve bala xwe kişandî hîs nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Min qet ji kesekî ji malbata xwe re kişandin hest nekiriye",
+      "propuesta": "Min qet ji aliyê kesekî ji malbata xwe ve bala xwe kişandî hîs nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Min qet ji karakterek kartonî re kişandin hest nekiriye",
+      "propuesta": "Min qet ji aliyê karakterekî kartonê ve bala xwe kişandî hîs nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Min qet bi ex-a xwe re seks nekiriye",
+      "propuesta": "Min qet bi evîndarê xwe yê berê re seks nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Min qet ji destpêka lîstikê ve nerûtiye an fis nekiriye",
+      "propuesta": "Min qet ji destpêka lîstikê ve negêriye an fis nekiriye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Ez qet bi kesekî li vir re hook up nakim",
+      "propuesta": "Ez qet kesekî li vir maç nakim"
     }
   ],
   "siguiente": [
     "non_ios",
-    "yoNuncaFrases",
+    "impostorComunes",
     0
   ]
 }
