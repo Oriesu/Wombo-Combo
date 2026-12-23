@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          499
         ]
       ]
     },
@@ -2696,12 +2696,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 394,
       "original": "מעולם לא הסרתי חלק עובש ואכלתי את השאר.",
       "propuesta": "מעולם לא הסרתי את החלק העובש מהאוכל ואכלתי את השאר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "מעולם לא קיבלתי מכתב מהמינהל והנחתי שעשיתי משהו לא בסדר לפני שפתחתי אותו.",
+      "propuesta": "מעולם לא קיבלתי מכתב מרשות ממשלתית וחשבתי שעשיתי משהו לא בסדר עוד לפני שפתחתי אותו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "מעולם לא ארגנתי מדיח כלים מחדש לאחר שמישהו אחר מילא אותו \"לא נכון\".",
+      "propuesta": "מעולם לא סידרתי מחדש את המדיח אחרי שמישהו אחר מילא אותו \"לא נכון\""
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "מעולם לא בדקתי last seen של מישהו שיצאתי איתו",
+      "propuesta": "מעולם לא בדקתי מתי בן/בת הזוג שלי התחברו לאחרונה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "מעולם לא בדקתי טריפל את השם לפני שליחת העברה ניידת מחשש למימון זר.",
+      "propuesta": "מעולם לא בדקתי שלוש פעמים את שם הנמען לפני שהעברתי כסף בביט, מחשש שאשלם לאדם זר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "מעולם לא התפללתי בלי להיות מאמין רגע לפני שראיתי פתק.",
+      "propuesta": "מעולם לא התפללתי רגע לפני שבדקתי את הציון במבחן למרות שאיני דתי/ה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "מעולם לא גנבתי משהו ששווה יותר מ-200 ₪",
+      "propuesta": "מעולם לא גנבתי משהו ששווה יותר מ-170 ₪"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 419,
+      "original": "מעולם לא שברתי או איבדתי משהו ששאלתי ממישהו",
+      "propuesta": "מעולם לא שברתי או איבדתי משהו שמישהו השאיל לי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "מעולם לא קרעתי קונדום בכוונה",
+      "propuesta": "מעולם לא נקרע לי קונדום"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "מעולם לא בירכתי מישהו שחשב שזה מישהו אחר.",
+      "propuesta": "מעולם לא אמרתי שלום למישהו כי חשבתי שהוא מישהו אחר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "מעולם לא אהבתי דיקטטור כלשהו",
+      "propuesta": "מעולם לא חשתי אהדה לדיקטטור כלשהו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "מעולם לא חיפיתי על בגידה של מישהו",
+      "propuesta": "מעולם לא עזרתי למישהו לבגוד בבן/בת זוגו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "מעולם לא עוכבתי בידי המשטרה",
+      "propuesta": "מעולם לא נעצרתי על ידי המשטרה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "מעולם לא השתקתי קבוצה כי חבריה נראו לי בלתי נסבלים.",
+      "propuesta": "מעולם לא השתקתי קבוצת צ'אט כי האנשים בה היו בלתי נסבלים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "מעולם לא עשיתי סטוקינג למישהו שנמצא כאן",
+      "propuesta": "מעולם לא חיטטתי ברשתות החברתיות של מישהו שנמצא כאן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "מעולם לא העליתי לרשת תמונה של המשקה שלי",
+      "propuesta": "מעולם לא העליתי לאינסטגרם תמונה של המשקה שלי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "מעולם לא העליתי סיפור ובדקתי כמה פעמים מי ראה אותו.",
+      "propuesta": "מעולם לא העליתי סטורי ובדקתי כמה פעמים מי צפה בו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "מעולם לא הגעתי לתרדמת אלכוהול",
+      "propuesta": "מעולם לא סבלתי מהרעלת אלכוהול"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "מעולם לא היה לי bad trip רציני מגראס",
+      "propuesta": "מעולם לא הייתי כל כך מסטול/ה מגראס שהרגשתי ממש רע"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    500
   ]
 }
 <!-- AUDIT-END -->
