@@ -166,6 +166,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           177
         ]
+      ],
+      "retos": [
+        [
+          0,
+          49
+        ]
       ]
     },
     "non_ios": {}
@@ -1892,12 +1898,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "Ar žiūri pornografiją?",
       "propuesta": "Ar žiūri porno?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- užpila ant tavęs indą vandens.",
+      "propuesta": "---- turi išpilti ant tavęs indą vandens."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- ir tu susikibę rankomis padarykite 5 sinchroninius pritūpimus. Kaskart leisdamiesi sakykite „oh, yes“.",
+      "propuesta": "----, ---- ir tu susikibę rankomis padarykite 5 sinchroninius pritūpimus. Kaskart leisdamiesi sakykite „o, taip“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Pabučiuok tos pačios lyties žaidėją.",
+      "propuesta": "Pabučiuok tokios pat lyties kaip tu žaidėją."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Visi kiti žaidėjai po kartą tau pliaukšteli į pasirinktą kūno vietą arba padaro po vieną pritūpimą už kiekvieną žaidėją.",
+      "propuesta": "Visi kiti žaidėjai turi po kartą tau pliaukštelėti per pasirinktą kūno vietą arba tu turi padaryti po vieną pritūpimą už kiekvieną iš jų."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Po pirma nuotrauka, kurią pamatai atsidaręs „Instagram“, parašyk „Damn, HOT“.",
+      "propuesta": "Po pirma nuotrauka, kurią pamatai atsidaręs „Instagram“, parašyk „Uff, kaip HOT“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Laukinė korta! Išrink bet kurį žaidėją ir skirk jam bet kokią užduotį.",
+      "propuesta": "Džokeris! Išrink bet kurį žaidėją ir skirk jam bet kokią užduotį."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "Užsimerkęs paliesk kitų pasirinktą žaidėją per užpakalį ir atspėk, kas tai.",
+      "propuesta": "Užsimerkęs paliesk kitų pasirinktą žaidėją už užpakalio ir atspėk, kas tai."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Papasakok istoriją apie save. Kiti nusprendžia, ar ji tikra, ar išgalvota. Jei dauguma atspėja, gali tau užduoti klausimą. Jei ne, gali praleisti vieną klausimą.",
+      "propuesta": "Papasakok istoriją apie save. Kiti žaidėjai turi atspėti, ar ji tikra, ar išgalvota. Jei dauguma atspėja, gali tau užduoti klausimą. Jei ne, gali praleisti vieną klausimą."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    50
   ]
 }
 <!-- AUDIT-END -->
