@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          419
+          479
         ]
       ]
     },
@@ -4829,12 +4829,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 416,
       "original": "Nkyalongelepo nansha dimo: nayiba kintu ya valeur kutabuka 50 dollars",
       "propuesta": "Nkyalongelepo nansha dimo: kuyiba kintu kya valeur upita 100 000 francs congolais."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "Nkyalongelepo nansha dimo: kukwata bivwalwa na panier ya salité mwanda navwala monka",
+      "propuesta": "Nkyalongelepo nansha dimo: kufumya kivwalwa mu panier ya bivwalwa bya salité mwanda wa kukivwala kabidi."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "Nkyalongelepo nansha dimo: nalupuka toilette na kulonga ba gestes mwanda natula faute ya nyama bibi na muntu mukwabo",
+      "propuesta": "Nkyalongelepo nansha dimo: kufuma mu WC ne kulonga gestes bu muntu mukwabo waleka mununka mubi mwanda wa kuleka bantu bangela faute."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "Nkyalongelepo nansha dimo: napumbwa mulu ya muntu ya camp",
+      "propuesta": "Nkyalongelepo nansha dimo: kupumbuka pa mudilo wa camp."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "Tshivua muelele muntu muoyo bua kumumona bu muntu mukuabu to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kupana muntu mbote ne kulanguluka ete i muntu mukwabo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Tshivua muanji kunyanga tshisumbu tshia bantu bualu tshivua mua kutshimuna bantu ba mu tshisumbu atshi to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kutula groupe mute mwanda wanadi kebabwanya kwikala na bantu ba groupe wana ke."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Tshivua muanji kupua tshiamu tshia elektronike mu maboko bu mushindu wa kuambuluishangana to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kupepa mu appareil électronique bu muswelo wa kuyilongolola."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Nkyalongelepo nansha dimo: kutula photo ya verre uno nadi kutoma na réseau social",
+      "propuesta": "Nkyalongelepo nansha dimo: kutula pa Instagram photo ya gilasi wa masanga wanadi kutoma."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Tshivua mufunde muyuki nansha umue to, ne mvua mutete kumanya bavua bamumone misangu ya bungi.",
+      "propuesta": "Nkyalongelepo nansha dimo: kutula story ne kutala misunsa mivule i nani uyimwene."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Tshivua muanji kukanda makuta bikole kupita mu dinua to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kupita kitatyi kilampe pa kukabanya facture kupita kitatyi kya kudya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Tshivua muanji kuikala ne mabue a bungi a bungi a bungi mu browser to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kwikala na ba onglets bavule kupita 50 bafungwile mu navigateur."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "Nkyalongelepo nansha dimo: nafwaninwe kutala film musunsa ibidi mwanda nayuka kyo",
+      "propuesta": "Nkyalongelepo nansha dimo: kutala film misunsa ibidi mwanda wa kuyuka yo."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    420
+    480
   ]
 }
 <!-- AUDIT-END -->
