@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          251
         ]
       ]
     },
@@ -906,12 +906,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "Készíts magadról szándékosan tokás fotót, és küldd el a crushodnak.",
       "propuesta": "Készíts magadról szándékosan tokás fotót, és küldd el annak, aki tetszik neked."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Utánozz egy német orgazmust.",
+      "propuesta": "Utánozz egy orgazmust németül."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Dobj fel egy érmét. Fejnél vegyél le egy ruhadarabot; írásnál vetess le egyet valakivel, akit választasz.",
+      "propuesta": "Dobj fel egy érmét. Fejnél vegyél le magadról egy ruhadarabot; írásnál vegyél le egyet egy általad választott játékosról."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Nézzetek egymás szemébe ---- játékossal, és felváltva mondjátok a legjobb reggaetonos dumáitokat. Aki előbb nevet vagy kifogy az ötletekből, veszít.",
+      "propuesta": "Nézzetek egymás szemébe ---- játékossal, és felváltva idézzetek a legjobb rapszövegeitekből. Aki előbb nevet vagy kifogy az ötletekből, veszít."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Suttogd a hét napjait szexi hangon a tőled balra ülő játékos fülébe",
+      "propuesta": "Suttogd a hét napjait szexi hangon a tőled balra ülő játékos fülébe."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Suttogd az év hónapjait szexi hangon a tőled jobbra ülő játékos fülébe",
+      "propuesta": "Suttogd az év hónapjait szexi hangon a tőled jobbra ülő játékos fülébe."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Egy körön át minden mondatodat fejezd be azzal, hogy „bazdmeg”.",
+      "propuesta": "Egy körön át minden mondatodat fejezd be azzal, hogy „tesó”."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Megszívtad: csinálj #### négyütemű fekvőtámaszt",
+      "propuesta": "Megszívtad: csinálj #### négyütemű fekvőtámaszt."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    160
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
