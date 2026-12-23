@@ -206,6 +206,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -10625,11 +10631,585 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "끓는 차를 새 노트북에 쏟기 vs 성기에 쏟기?",
       "propuesta": "끓는 차를 새 노트북에 쏟기 또는 성기에 쏟기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "어떤 만화 캐릭터와 섹스하고 싶어?",
+      "propuesta": "어떤 만화 캐릭터와 성교하고 싶어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "가장 최근 선거에서 누구에게 표를 주었어?",
+      "propuesta": "가장 최근 선거에서 어느 후보에게 표를 주었어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "누드 사진을 보내본 적 있어?",
+      "propuesta": "알몸 사진을 보내본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "쓰리섬 해본 적 있어? 없다면 마셔. 기회가 생길지도 모르잖아.",
+      "propuesta": "세 사람이 함께 성교한 적 있어? 없다면 마셔. 용기가 생길지도 모르잖아."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "하룻밤에 두 명 이상과 훅업한 적 있어?",
+      "propuesta": "하루밤에 여러 사람과 입맞춤하거나 진한 애정행위를 한 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "지금까지 몇 명과 섹스해봤어?",
+      "propuesta": "지금까지 몇 명과 성교해봤어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "지금까지 몇 명과 훅업해봤어?",
+      "propuesta": "지금까지 몇 명과 입맞춤하거나 진한 애정행위를 해 봤어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "첫 섹스는 몇 살 때 했어?",
+      "propuesta": "첫 성교는 몇 살 때 했어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "미친 하룻밤을 보낼 연예인 한 명을 고른다면?",
+      "propuesta": "어느 가수나 배우와 미친 하룻밤을 보내고 싶어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "첫 입맞춤는 몇 살 때?",
+      "propuesta": "첫 입맞춤은 몇 살 때 했어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "연예인 한 명과 섹스할 수 있다면 누구?",
+      "propuesta": "연예인 한 명과 성교할 수 있다면 누구?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "최고의 성적 경험은 누구와였어? 풀어봐!",
+      "propuesta": "인생 최고의 성교는 누구와 했을 때였어? 얘기해 봐!"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "우리끼리 마라톤하면 누가 1등, 누가 거의 죽고, 누가 반칙할까?",
+      "propuesta": "우리 모두 마라톤을 뛴다면 누가 1등이고, 누가 숨 넘어갈 지경이 되고, 누가 반칙할까?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "섹스해본 곳 중 제일 이상한 데는?",
+      "propuesta": "성교해본 곳 중 제일 이상한 데는?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "하루에 가장 많이 자위한 횟수는 몇 번입니까?",
+      "propuesta": "하루에 가장 많이 자위한 횟수는 몇 번이야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "본 야동 중 제일 이상했던 건?",
+      "propuesta": "본 음란영화 중 제일 이상했던 건?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "가장 좋아하는 체위는? 직접 설명하거나 보여줘!",
+      "propuesta": "제일 좋아하는 성교 자세는? 직접 보여 줘!"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "제일 곤란한 곳에서 똥 싸야 했던 적은?",
+      "propuesta": "똥을 싸야 했던 곳 중 가장 곤란했던 곳은 어디야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "제일 불편한 곳에서 섹스한 적은?",
+      "propuesta": "성교했던 곳 중 가장 불편했던 곳은 어디야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "최악의 데이트는 어땠어? 왜?",
+      "propuesta": "최악의 련애 상대와의 만남는 어땠어? 왜?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "마지막으로 자위한 게 언제였나요?",
+      "propuesta": "마지막으로 자위한 게 언제야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "마지막으로 섹스한 게 언제야?",
+      "propuesta": "마지막으로 성교한 게 언제야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "----와 혀입맞춤하려면 몇 모금 마셔야 가능해?",
+      "propuesta": "----에게 혀를 섞어 입맞춤하려면 술 몇 잔을 마셔야겠어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "첫 경험 이후 가장 오래 섹스 안 한 기간은?",
+      "propuesta": "첫 경험 이후 가장 오래 성교 안 한 기간은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "전 애인 교제망을 마지막으로 몰래 본 지 얼마나 됐어?",
+      "propuesta": "전 애인의 새 사진을 본 지 얼마나 되였어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "가장 최근 섹스에 대해 말해봐.",
+      "propuesta": "가장 최근 성교에 대해 말해봐."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "어떤 참가자를 XXX 영상에서 보고 싶어?",
+      "propuesta": "어느 참가자가 나오는 음란영화를 보고 싶어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "첫 섹스는 어디서 했어?",
+      "propuesta": "첫 성교는 어디서 했어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "그룹이 질문 하나 할 거야. 완전히 솔직하게 답하거나 2모금.",
+      "propuesta": "다른 사람들이 질문 하나 할 거야. 완전히 솔직하게 답하거나 2모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "여기 두 사람과 쓰리섬 할 수 있어?",
+      "propuesta": "여기 있는 두 사람과 함께 성교할 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "섹스토이 사본 적 있어? 뭐?",
+      "propuesta": "성인용품을 사 본 적 있어? 무엇을?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "부모가 섹스하는 걸 듣거나 본 적 있어?",
+      "propuesta": "부모가 성교하는 걸 듣거나 본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "오르지에 참가해본 적 있어? 없다면 해보고 싶어?",
+      "propuesta": "집단 성교에 참가해 본 적 있어? 해 보고 싶어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "온라인에서 만난 사람과 데이트해본 적 있어?",
+      "propuesta": "콤퓨터망이나 문자통보문을 통해 알게 된 사람과 만나 본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "바람핀 적 있어? 누구와?",
+      "propuesta": "바람피운 적 있어? 누구와?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "폰섹스 해본 적 있어? 했으면 얘기해. 아니면 마셔!",
+      "propuesta": "전화를 통한 성교를 해본 적 있어? 했으면 얘기해. 아니면 마셔!"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "동성과 섹스해본 적 있어?",
+      "propuesta": "동성과 성교해본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "여기 있는 사람과 섹스해본 적 있어?",
+      "propuesta": "여기 있는 사람과 성교해본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "부모 침대에서 섹스해본 적 있어?",
+      "propuesta": "부모 침대에서 성교해본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "애인 부모 침대에서 섹스해본 적 있어?",
+      "propuesta": "애인 부모 침대에서 성교해본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "지난 일주일에 섹스 2번 넘게 했어?",
+      "propuesta": "지난 일주일에 성교 2번 넘게 했어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "공공장소에서 섹스해본 적 있어?",
+      "propuesta": "공공장소에서 성교해본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "여기 누군가에 대한 몽정해본 적 있어?",
+      "propuesta": "여기 있는 누군가가 나오는 야한 꿈을 꾸다가 몽정한 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "여기서 섹스하고 싶은 사람 있어?",
+      "propuesta": "여기서 성교하고 싶은 사람 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "자기소개할 때 자주 하는 거짓말 있어?",
+      "propuesta": "자신에 대해 자주 하는 거짓말이 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "좀비가 온다면 누가 벙커를 갖고 있고, 누가 먼저 죽고, 누가 좀비와 섹스할까?",
+      "propuesta": "좀비가 온다면 누가 벙커를 갖고 있고, 누가 먼저 죽고, 누가 좀비와 성교할까?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "애인이 네 베프와 바람피면 용서할 수 있어?",
+      "propuesta": "애인이 네 가장 친한 동무와 바람피면 용서할 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "포르노 배우라면 예명은?",
+      "propuesta": "음란영화 배우라면 예명은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "첫 입맞춤는 몇 살 때? 그 나이의 절반만큼 마셔, 올림.",
+      "propuesta": "첫 입맞춤은 몇 살 때 했어? 그 나이의 절반만큼 모금 수를 정해서 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "파티에서 해본 가장 대담한 짓은?",
+      "propuesta": "모임에서 해본 가장 대담한 짓은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "섹스 중 가장 창피했던 일은?",
+      "propuesta": "성교 중 가장 창피했던 일은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "엄마 침대 옆 서랍에서 바이브레이터 찾으면?",
+      "propuesta": "엄마 침대 옆 서랍에서 진동식 성인용품 찾으면?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "누드 사진을 학교나 회사 단톡에 잘못 보내고 삭제도 못 한다면?",
+      "propuesta": "알몸 사진을 학교나 회사 단톡에 잘못 보내고 삭제도 못 한다면?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "부모 중 한 명이 바람피는 걸 목격하면?",
+      "propuesta": "부모 중 한 명이 바람피우는 걸 목격하면?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "누군가 네 가장 큰 비밀을 폭로하겠다며 1천만 조선원을 요구하면?",
+      "propuesta": "누군가 네 가장 큰 비밀을 폭로하겠다며 7억원을 요구하면?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "예전에 실수로 먼 친척과 잤다는 걸 알게 되면?",
+      "propuesta": "모르고 육촌과 잤다는 걸 나중에 알게 되면?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "100명 앞에서 탈의무용을 하면 500만 조선원을 준다면 할래?",
+      "propuesta": "100명 앞에서 탈의무용을 하면 3억 5천만원을 주겠다고 하면 어떻게 할래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "베프가 널 사랑한다고 고백하면?",
+      "propuesta": "가장 친한 동무가 널 사랑한다고 고백하면?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "쓰리섬에 대해 어떻게 생각해?",
+      "propuesta": "세 사람이 함께 성교하는 것에 대해 어떻게 생각해?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "----는 뭘 고를 것 같아: 모든 문장을 욕으로 끝내기 vs 매 문장마다 트림하기? 틀리면 마셔.",
+      "propuesta": "----에게 물어 봐. 모든 문장을 욕으로 끝내기와 매 문장마다 트림하기 중 무엇을 고를 것 같아? 틀리면 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "안 한 일로 네가 감옥 가기 vs 네가 한 일 때문에 친구가 감옥 가기?",
+      "propuesta": "안 한 일로 네가 감옥 가기 vs 네가 한 일 때문에 동무가 감옥 가기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "좋아하는 포르노 장르는?",
+      "propuesta": "좋아하는 음란영화 장르는?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "여기서 누가 제일 크고, 제일 작고, 제일 못생겼을 것 같아?",
+      "propuesta": "여기서 누가 성기가 제일 크고, 제일 작고, 제일 못생겼을 것 같아?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "여기서 제일 똑똑한 사람, 핫한 사람, 웃긴 사람은?",
+      "propuesta": "여기서 제일 똑똑한 사람, 매력적인 사람, 웃기는 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "애인과 헤어지면 10억 조선원을 준다면 헤어질래?",
+      "propuesta": "애인과 헤어지면 700억원을 준다면 헤어질래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "아무 연예인과 섹스할 수 있다면 누구?",
+      "propuesta": "아무 연예인과 성교할 수 있다면 누구?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "전 애인이 포르노를 찍었다면 볼 거야?",
+      "propuesta": "전 애인이 음란영화를 찍었다면 볼 거야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "여기 한 명과 데이트할 기회가 있다면 누구?",
+      "propuesta": "여기 있는 사람 중 한 명과 사귈 기회가 있다면 누구와 사귈래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "아이 이름을 세상 아무 이름으로 지어야 한다면?",
+      "propuesta": "아이 이름을 세계 어딘가의 지명으로 지어야 한다면 어떤 이름을 고를래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "가볍게 관계를 맺은 사람 한 명당 2천 조선원을 받는다면 지금 뭘 살 수 있어?",
+      "propuesta": "지금까지 입맞춤하거나 진한 애정행위를 한 사람 한 명당 7만원을 받는다면 지금 뭘 살 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "바퀴벌레를 먹으면 30만 조선원. 할래? 최소 얼마면 가능?",
+      "propuesta": "바퀴벌레를 2천만원에 먹을래? 얼마면 먹겠어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "애널을 받는 걸 좋아해?",
+      "propuesta": "항문에 삽입당하는 걸 좋아해?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "섹스 중 누가 네게 침 뱉거나 네가 뱉어본 적 있어?",
+      "propuesta": "성교 중 누가 네게 침 뱉거나 네가 뱉어본 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "야동 보다가 들킨 적 있어?",
+      "propuesta": "음란영화 보다가 들킨 적 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "애인이 포르노 배우라면 문제야?",
+      "propuesta": "애인이 음란영화 배우라면 문제야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "공공장소 섹스가 흥분돼?",
+      "propuesta": "공공장소 성교가 흥분돼?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "---- 얼굴을 몸에 문신하면 2천만 조선원. 할래?",
+      "propuesta": "35억원을 준다면 ----의 얼굴을 몸에 문신할래?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "낯선 사람 정액을 삼키면 20만 조선원. 최소 얼마면 가능?",
+      "propuesta": "3천500만원을 준다면 낯선 사람의 정액을 삼킬래? 얼마면 할 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "친구 애인과 섹스할 수 있어?",
+      "propuesta": "동무 애인과 성교할 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "동성과 섹스할 수 있어?",
+      "propuesta": "동성과 성교할 수 있어?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "우리 다 파티 가면 누가 먼저 자고, 누가 알코올중독으로 쓰러지고, 누가 집주인과 잘까?",
+      "propuesta": "우리 다 모임에 가면 누가 먼저 자고, 누가 급성 알코올 중독으로 혼수상태에 빠지고, 누가 모임 주최자와 잘까?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "verdades",
+      "indice": 182,
+      "original": "야동 봐?",
+      "propuesta": "음란영화 봐?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
