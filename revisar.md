@@ -230,7 +230,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          185
+          242
         ]
       ]
     }
@@ -9062,12 +9062,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 184,
       "original": "Фильмден бир сценаны туурап бер. Эч ким таппаса, ич!",
       "propuesta": "Фильмден бир көрүнүштү туурап бер. Эч ким таппаса, ич!"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Сага акыркы чалган адамга чал же 3 ууртам ич",
+      "propuesta": "Акыркы жолу телефон аркылуу сүйлөшкөн адамыңа чал же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "WhatsAppтан бирөөгө эң мыкты оргазмыңды туурап voice message жөнөт",
+      "propuesta": "Ватсаптан бирөөгө эң мыкты оргазмыңды туурап үн билдирүүсүн жөнөт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "---- WhatsApp аркылуу ысык сүрөт жөнөт",
+      "propuesta": "---- Ватсап аркылуу сексуалдуу сүрөт жөнөт"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Оң жагыңдагы оюнчу менен perreo/twerk бийле же 3 ууртам ич",
+      "propuesta": "Оң жагыңдагы оюнчу менен жамбашыңарды тийгизип реггетон бийлегиле же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Реалдуу бир тилек айт. Оюн бүткөнгө чейин калгандар аны аткарганга аракет кылышат",
+      "propuesta": "Реалдуу бир тилек айт. Оюн бүткөнгө чейин калгандар аны аткарышы керек"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "---- романтикалуу түрдө үйлөнүү сунушун жаса же 3 ууртам ич",
+      "propuesta": "---- романтикалуу түрдө үйлөнүү сунушун айт же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "5 отжимание кылууга батынган оюнчунун астына жат",
+      "propuesta": "5 жолу колго таянып, жерден өйдө түртүлүп көнүгүү жасоого батынган оюнчунун астына жат"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Стаканы эң бош адамга бармендей болуп ичимдик даярдап бер",
+      "propuesta": "Стаканында ичимдик эң аз калган адамга бармендей болуп ичимдик даярдап бер"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Галереяңдагы акыркы сүрөттү Instagramга жүктө",
+      "propuesta": "Галереяңдагы акыркы сүрөттү Инстаграмга жүктө"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    186
+    243
   ]
 }
 <!-- AUDIT-END -->
