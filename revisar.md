@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          189
+          279
         ]
       ]
     },
@@ -2901,12 +2901,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 180,
       "original": "हम कभी अपन लिंग के आदमी के साथ सेक्स नइ कइले ही",
       "propuesta": "हम कभी अपन जइसन लिंग वाला केहू के साथ सेक्स नइ कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "हम कभी तैराकी पूल में सेक्स नइ कइले ही",
+      "propuesta": "हम कभी स्विमिंग पूल में सेक्स नइ कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "हम कभी माँ-बाप के साथ धूम्रपान नइ कइले ही",
+      "propuesta": "हम कभी माँ-बाप के साथ सिगरेट नइ पियले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "हम कभी परिवार के केहू साथ धूम्रपान नइ कइले ही",
+      "propuesta": "हम कभी परिवार के केहू साथ सिगरेट नइ पियले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "हम कभी बहुत थोड़ा मेहनत बचावे खातिर बेहिसाब पैसा नइ खर्च कइले ही",
+      "propuesta": "हम कभी नाममात्र के मेहनत से बचे खातिर पैसा नइ खर्च कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "हम कभी एक दिन में कपड़ा पर ₹40,000 से जादे नइ उड़इले ही",
+      "propuesta": "हम कभी एक दिन में कपड़ा पर ₹13,000 से जादे नइ उड़इले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "हम कभी किराना के थैला के भीतर अउर किराना के थैला जमा नइ कइले ही",
+      "propuesta": "हम कभी रिलायंस स्मार्ट के थैला के भीतर रिलायंस स्मार्ट के दोसरा थैला नइ रखले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "हम कभी चुम्मा से बचावे वाला कोबरा हिले नइ कइले ही",
+      "propuesta": "हम कभी आखिरी पल मुँह घुमाके चुम्मा देवे से नइ बचले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "हम कभी समुद्र किनारा पर नग्नतावाद नइ कइले ही",
+      "propuesta": "हम कभी समुद्र किनारा पर नंगा नइ घूमले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "हम कभी टिटजॉब नइ देले ही आउर ना लेल ही",
+      "propuesta": "हम कभी छाती के बीच लिंग रगड़के सेक्स नइ कइले ही, ना हमरा साथ अइसन भइल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "हम कभी ऊपरी कपड़ा बिना नइ भइले ही",
+      "propuesta": "हम कभी कमर से ऊपर बिना कपड़ा के नइ रहल ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "हम कभी Twitch पर लाइव नइ कइलिअइ",
+      "propuesta": "हम कभी ट्विच पर लाइव नइ कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "हम कभी जे लोग के साथ हुकअप भइल, ओकर सूची नइ बनइले ही",
+      "propuesta": "हम कभी जे लोग के साथ चुम्मा-चाटी भइल, ओकर सूची नइ बनइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "हम कभी क्लास में नशा में होके नइ गेल ही",
+      "propuesta": "हम कभी क्लास में शराब पीके नशा में नइ गेल ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "हम कभी क्लास में नशा में होके नइ गेल ही",
+      "propuesta": "हम कभी क्लास में गाँजा पीके नशा में नइ गेल ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "हम कभी ज्ञान से जादे भगवान पर भरोसा करके परीक्षा देवे नइ गेल ही",
+      "propuesta": "हम कभी ज्ञान से जादे आस्था पर भरोसा करके परीक्षा देवे नइ गेल ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "हम कभी एनल सेक्स कोशिश करके बीच में नाकाम नइ भइले ही",
+      "propuesta": "हम कभी एनल सेक्स के कोशिश करके नाकाम नइ भइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "हम कभी गंदा «बिस्कुट वाला» सेक्स खेल नइ खेलले ही",
+      "propuesta": "हम कभी वीर्य वाला «बिस्कुट के खेल» नइ खेलले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "हम कभी सार्वजनिक यातायात में मन ही मन सबके जज नइ कइले ही",
+      "propuesta": "हम कभी बस-ट्रेन में मन ही मन सबके जज नइ कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "हम कभी केहू के फोन चुपके से नइ पढ़ले ही",
+      "propuesta": "हम कभी केहू के फोन के मेसेज चुपके से नइ पढ़ले ही"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    190
+    280
   ]
 }
 <!-- AUDIT-END -->
