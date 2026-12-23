@@ -89,14 +89,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "e32758b303fea166cd403c6f2ef7ce9f354e5e2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          219
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "À tour de rôle, citez des anime",
+      "propuesta": "À tour de rôle, citez des séries d'animation japonaises"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Cite 3 choses plus bidon que les concours douteux pour gagner un téléphone sur les réseaux",
+      "propuesta": "Cite 3 choses plus bidon qu'un concours Instagram pour gagner un téléphone"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Cite 3 choses que tu fais après avoir pris trop de Viagra quand ton rendez-vous annule",
+      "propuesta": "Cite 3 choses que tu fais quand la personne avec qui tu as rendez-vous annule après que tu as pris trop de Viagra"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Cite 3 choses qu'on peut faire dans un lieu de culte à part prier",
+      "propuesta": "Cite 3 choses qu'on peut faire dans une église à part prier"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Cite 3 choses qui peuvent se passer dans la backroom d'un club",
+      "propuesta": "Cite 3 choses qui peuvent se passer dans la chambre noire d'une boîte de nuit"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Cite 3 choses qui peuvent mal tourner pendant une faciale",
+      "propuesta": "Cite 3 choses qui peuvent mal tourner pendant une éjaculation faciale"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Cite 3 excuses pour ne pas répondre au dernier message reçu",
+      "propuesta": "Cite 3 excuses pour ne pas répondre au dernier message WhatsApp reçu"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme tromper",
+      "propuesta": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme une infidélité"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Cite 3 signes qui montrent qu'il ou elle aime aller très profond",
+      "propuesta": "Cite 3 signes qui montrent que c'est rentré très profond"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Cite 3 phrases qui te rendent aussi heureux que « c'est ma tournée ! »",
+      "propuesta": "Cite 3 phrases qui te rendent aussi heureux que « C'est offert par la maison ! »"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée sex-toys",
+      "propuesta": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée de vente de sextoys"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Cite 3 fois où tu as laissé ton rendez-vous payer",
+      "propuesta": "Cite 3 fois où tu as laissé la personne avec qui tu avais rendez-vous payer"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Cite 3 raisons de te lécher le doigt",
+      "propuesta": "Cite 3 raisons de te sucer le doigt"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Cite 3 raisons de faire un tour juste pour trouver un plan cul",
+      "propuesta": "Cite 3 raisons de faire le tour d'une boîte de nuit juste pour trouver un plan cul"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Cite 3 personnes qui devraient changer complètement de coiffure",
+      "propuesta": "Cite 3 personnes qui auraient bien besoin d'une greffe de cheveux"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Cite 3 raisons d'aller dans un lieu de culte en string",
+      "propuesta": "Cite 3 raisons d'aller à l'église en string"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Cite 3 raisons d’accepter un petit boulot temporaire sur un marché ou près de la plage",
+      "propuesta": "Cite 3 raisons de prendre un petit boulot de vente de bracelets sur un marché au bord de l'eau"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cite 3 raisons de changer de trottoir en voyant quelqu'un arriver",
+      "propuesta": "Cite 3 raisons qui te feraient sortir avec quelqu'un du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Complète de 3 façons : L'autre jour, je suis allé dans un lieu de culte pour…",
+      "propuesta": "Complète de 3 façons : L'autre jour, je suis allé à l'église pour…"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Donne 3 raisons de faire du topless",
+      "propuesta": "Donne 3 raisons de te mettre seins nus"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Donne 3 raisons de te cacher dans les toilettes d'une gare routière",
+      "propuesta": "Donne 3 raisons de te cacher dans les toilettes d'un bus ou d'un bateau-bus"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    220
   ]
 }
 <!-- AUDIT-END -->
