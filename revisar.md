@@ -191,7 +191,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          194
+          283
         ]
       ]
     }
@@ -5845,12 +5845,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 189,
       "original": "Envante istwa 'Ti Chaperon Wouj Erotique'. Jwè yo deside si ou bwè oswa non",
       "propuesta": "Envante istwa 'Ti fi ak kapichon wouj la, vèsyon erotik'. Jwè yo deside si ou bwè oswa non"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Leve epi pran pòz Kipidon ap tire flèch sou de jwè ou chwazi. Yo dwe bo oswa bwè 3 gòje",
+      "propuesta": "Leve epi pran pòz Kipidon ap tire flèch imajinè sou de jwè ou chwazi. Yo dwe bo youn lòt oswa yo chak bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Rele yon nimewo o aza epi kòmande yon pizza. Kontinye ensiste menm lè yo di w ou rele move nimewo a",
+      "propuesta": "Rele yon nimewo o aza epi kòmande yon pitza. Kontinye ensiste menm lè yo di w ou rele move nimewo a"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Gade ---- nan je epi youn apre lòt bay pi bon fraz rap kreyòl nou. Premye moun ki ri oswa ki pa jwenn anyen ankò bwè",
+      "propuesta": "Gade ---- nan je epi youn apre lòt site pi bon pawòl chante rap kreyòl nou konnen. Premye moun ki ri oswa ki bloke bwè"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Montre 3 dènye foto nan galri w",
+      "propuesta": "Kite lòt jwè yo gade 3 dènye foto nan galri telefòn ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Pa joure jouk pwochen tou pa w oswa bwè 3 gòje",
+      "propuesta": "Pa di okenn move mo jouk pwochen tou pa w oswa bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Fè yon swè ki reyalis. Jouk jwèt la fini, lòt jwè yo dwe fè l rive vre",
+      "propuesta": "Fè yon swè ki ka reyalize. Jouk jwèt la fini, lòt jwè yo dwe eseye fè l rive vre"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Mande ---- maryaj fason ki pi romantik ou kapab oswa bwè 3 gòje",
+      "propuesta": "Mande ---- maryaj fason ki pi amoure ou kapab oswa bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Kouche anba nenpòt jwè ki gen kouraj fè 5 push-up",
+      "propuesta": "Kouche anba nenpòt jwè ki gen kouraj fè 5 ponp"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Poste dènye foto nan galri w sou Instagram",
+      "propuesta": "Mete dènye foto nan galri w sou Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Retire yon rad yon fason sexy oswa bwè 3 gòje",
+      "propuesta": "Retire yon rad yon fason seduisan oswa bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Chwazi yon story Instagram o aza epi poste pwòp story pa w pandan w ap kopye l pi pre posib. Èske yo pral remake?",
+      "propuesta": "Chwazi yon piblikasyon tanporè sou Instagram o aza, epi mete youn pa w ki pi sanble avè l posib. Èske yo pral remake?"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "Si ou kite lòt jwè yo poste nenpòt foto yo vle sou rezo sosyal ou, bay 10 gòje. Sinon, bwè 2",
+      "propuesta": "Si ou kite lòt jwè yo mete nenpòt foto yo vle sou rezo sosyal ou, bay 10 gòje. Sinon, bwè 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Pa gen diskisyon: fini bwason w yon sèl kou",
+      "propuesta": "Eskize m... oswa pito non! Fini bwason w yon sèl kou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Poste yon videyo TikTok kote w ap chante 'Macarena'. Kite l la jouk pwochen wonn nan",
+      "propuesta": "Mete yon videyo sou TikTok kote w ap chante 'Macarena'. Kite l la jouk pwochen wonn nan"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Chichote jou nan semèn nan nan zòrèy jwè ki sou bò gòch ou a ak yon vwa sexy, sinon bwè 3 ti gòje",
+      "propuesta": "Chichote non jou nan semèn nan nan zòrèy jwè ki sou bò gòch ou a ak yon vwa seduisan, sinon bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Chichote mwa yo nan ane a nan zòrèy jwè ki sou bò dwat ou a ak yon vwa sexy, sinon bwè 3 ti gòje",
+      "propuesta": "Chichote mwa nan ane a nan zòrèy jwè ki sou bò dwat ou a ak yon vwa seduisan, sinon bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Fini chak fraz ak 'bro' pandan yon wonn. Si ou bliye, bwè!",
+      "propuesta": "Fini chak fraz ak 'frè m' pandan yon wonn. Si ou bliye, bwè!"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "Ou gen twa eseye pou voye yon objè nan vè jwè ki pi lwen an oswa bwè 3 gòje",
+      "propuesta": "Ou gen twa tantativ pou voye yon objè nan vè jwè ki pi lwen w lan oswa bwè 3 gòje"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Pran yon gòje, kenbe l nan bouch ou epi chante yon mizik. Si pèsonn pa rekonèt li, krache l tounen nan vè w. Petèt pwochen fwa",
+      "propuesta": "Pran yon gòje, kenbe l nan bouch ou san vale epi chante yon mizik. Si pèsonn pa rekonèt li, krache l tounen nan vè w pou pita"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "Ou menm ak ---- fè abdomino pandan 30 segonn. Moun ki genyen an bay moun ki pèdi a yon defi",
+      "propuesta": "Ou menm ak ---- fè egzèsis pou vant (kouche epi leve kò nou) pandan 30 segonn. Moun ki genyen an bay moun ki pèdi a yon defi"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 279,
+      "original": "Kouche atè epi kite lòt jwè yo pase sou ou",
+      "propuesta": "Kouche atè epi kite lòt jwè yo pase anlè w san yo pa pile sou ou"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "Ale twalèt, pran yon foto pwovokan epi voye l bay ----",
+      "propuesta": "Ale twalèt, pran yon foto pwovokan tèt ou epi voye l bay ----"
+    },
+    {
+      "ruta": "non_ios/game_data_ht.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Ou nan kaka: fè #### burpees",
+      "propuesta": "Ou nan kaka: fè #### bèpi (desann atè, fè ponp, leve epi sote)"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    195
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
