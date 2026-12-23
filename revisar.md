@@ -218,6 +218,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -17574,11 +17580,347 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Babikila wewe ku soirée ne udi ne bua kulua ne bintu 3 bidi bituadija ne lettre wa kumpala wa dina diebe. Neulue ne tshinyi?",
       "propuesta": "Bakubikila ku fête, udi ne bua kulua ne bintu 3 bidi bituadija ne lettre wa kumpala wa dîna diebe. Neulue ne tshinyi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Nganyi udi mua kukangama na kidnapping kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kukuatshibua ne kutualibua ku bukole kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Nganyi udi mua kuumela bidimu na île déserte kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupitshisha bidimu pa île kayi ne bantu kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Nganyi udi mua kwikala kidi kulaala na peluche kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala utshidi ulala ne peluche kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Nganyi udi mua kushikama kidi na baledi bende na bidimu 40 kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala utshidi usomba ne baledi bende padi ne bidimu 40?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Nganyi udi mua kuikala umane kutuadija kunua malwa ku dinda kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kunua masanga ku dinda kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Nganyi udi mua kupesha kiss bimpe kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupesha kiss bimpe kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Nganyi udi mua kukumba motoka bibi kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kukumba motoka bibi kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Nganyi udi mua kulimwa na bufuku ya soirée kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kujimina mu butuku bua fête kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Nganyi udi mua kupanga partenaire nende kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kumvua bulanda bua partenaire wende udi kule kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Nganyi udi mua kuenza sexe bimpe kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuenza sexe bimpe kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Nganyi udi mua kuenza sexe bibi kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuenza sexe bibi kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Nganyi udi mua kwikala na esengo kupita biwikala uvua kubika na ba années 80 kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne disanka dia bungi kupita biwikala uvua ne muoyo mu années 80?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Nganyi udi mua kuenza loterie ne kujimija ticket kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kutshimuna loterie ne kujimija billet kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Nganyi udi mua kuenza Hunger Games kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kutshimuna «Hunger Games» kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Nganyi udi mua kuenza médaille olympique kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kutshimuna médaille olympique kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Nganyi udi mua kuenza médaille paralympique kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kutshimuna médaille paralympique kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Nganyi udi mua kuenza sexe oral bimpe kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuenza sexe oral bimpe kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Nganyi udi mua kwikala wamana kulécher malibolo bikole kupita na muoyo nende kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuenza cunnilingus ku bakaji ba bungi kupita bakuabu mu muoyo wende?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Nganyi udi mua kwikala udi kuenza bu wakanua tuadija jeu ebandaki kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kudileja bu muntu udi unua katshia ntuadijilu wa tshisakana kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Nganyi udi mua kwikala wenza sexe bikole kupita na poso eu kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuenza sexe misangu ya bungi mu lumingu elu kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Nganyi udi mua kupelisa nzubu na muntu diba udi kulamba kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kutuma kapia kateme mu nzubu padi ulamba kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Nganyi udi mua kubebisa yonso diba udi ko draguer? Biwikala waseka lelu, udi na droit ya revanche",
+      "propuesta": "Nganyi udi mua kubebisha malu onso padi udi ko draguer? Biwikala watshimuna lelu butuku, udi ne droit ya revanche."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Nganyi udi mua kwikala na eu ya tshinene kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne pénis munene kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Nganyi udi mua kulua natshi veste 'biwikala bualu' nansha température tshidi 30°C kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kulua ne veste «anyi nekapange» nansha padi 30 °C?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Nganyi udi mua kwikala na besoin ya foie ya sika noki kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kukengela foie mupya lukasa kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Nganyi udi mua kupingaja messages to kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kubenga kuandamuna messages kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Nganyi udi mua kubala nansha umue kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala kayi mua kusela anyi kuselama nansha musangu umue to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Nganyi udi mua kuenzesha capote umue musangu ibidi kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuenzesha capote umue misangu ibidi kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Nganyi udi mua kushintulula dina ne kuya kushikama na buloba mukuabu kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kushintulula dîna diende ne kusomba mu ditunga dikuabu kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Nganyi udi mua kubala kumpala kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kusela anyi kuselama kumpala kua bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Nganyi udi mua kufika mulunda wa muntu mmumanye to na bufuku ya soirée kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala mulunda wa muntu udiye kayi mumanye to mu butuku bua fête?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Nganyi udi mua kulekela ba capotes nende yajika date kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kulekela ba capotes bende kupita date ya expiration?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Nganyi udi mua kubimisa secret na kupanga kumanya kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuamba bualu busokoka kayi mumanye to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Nganyi udi mua kuitaba yonso? Munayi wana anue gorgées 3. Biwikala witaba ne, leka anue tshio. Biwikala wakakanga piège to, anue anu 1",
+      "propuesta": "Nganyi udi mua kuitaba bionso? Munayi au anue ba gorgées 3. Biwikala witaba bualu ebu pende, muleka anue onso 3. Biwikala kabumuitabuja to, anue gorgée umue anu."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Nganyi udi mua kuteka pet ne kuitaba to ete tshidi yeye kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kwela musha ne kubenga kwitaba ne: ngwende?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "Nganyi udi mua kupingamu nzubu kumpala lelu kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupingana ku nzubu kumpala kua bakuabu lelu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Nganyi udi mua kwikala premier na kukuata bana kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne bana kumpala kua bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Nganyi udi mua kubatelama na argent ya partenaire nende kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kusomba ne makuta a partenaire wende kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Nganyi udi mua kubika na Squid Game kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupanda mu «Squid Game» kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Nganyi udi mua kupesha baledi bende kanda bualu udi apa lelu na bufuku kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kunyokibua kudi baledi bende bualu udi apa lelu butuku?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Nganyi udi mua kukuata poso ibidi kumpala ya kuzongisela wewe message kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupitshisha milungu ibidi kumpala kua kukuandamuna message?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Nganyi udi mua kusalisa wewe diba wakakanga toilette bualu udi kusanza? Anzelu wana udi mua kupesha gorgée nende biwikala udi musue",
+      "propuesta": "Nganyi udi mua kukuambuluisha padi ukuata WC ne usanza? Muanjelu au udi mua kupesha gorgée wende kudi muntu mukuabu biwikala udi musue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Nganyi udi mua kwikala na dildo tshinene kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kwikala na dildo tshinene kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Nganyi udi mua kwikala na matshi ya muimpe kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne matako mimpe kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Nganyi udi mua kwikala na goût ya musique ya bibi kupita kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kwikala na goût ya musique ya bibi kupita bakuabu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Nganyi udi mua kukuata grossesse eu alingaki to kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kuikala ne difu divuaye kayi musue to, anyi kupesha muntu difu kayi mulongolole to?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Nganyi udi mua kujika lelu na bufuku udi kusanza kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kumana butuku bua lelu usanza?"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Nganyi udi mua kuzongana na ex nende kupita bakuabu?",
+      "propuesta": "Nganyi udi mua kupingana kudi ex wende kupita bakuabu?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
