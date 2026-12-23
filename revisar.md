@@ -145,6 +145,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -10054,11 +10066,4204 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Ur sqedceɣ ara réseaux sociaux iwakken ad fuxxeɣ s voyages-iw.",
       "propuesta": "Ur sqedceɣ ara iẓeḍwan inmettiyen iwakken ad fuxxeɣ s yisefra-iw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "axxam",
+      "propuesta": "tizizwit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "adlis",
+      "propuesta": "abalṭun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "aselkim",
+      "propuesta": "tiɣilt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "afus",
+      "propuesta": "tisegnit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "aqerru",
+      "propuesta": "acteur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "imi",
+      "propuesta": "tugna s waman"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "aqjun",
+      "propuesta": "idammen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "ayaziḍ",
+      "propuesta": "aman"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "azger",
+      "propuesta": "igider"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "ikerri",
+      "propuesta": "tiskert"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "aɣyul",
+      "propuesta": "tafrikt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "aslem",
+      "propuesta": "asnas"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "azrem",
+      "propuesta": "aɣerda"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "amrar",
+      "propuesta": "aẓawan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "aɣrum",
+      "propuesta": "amsuddes n lebni"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "ayefki",
+      "propuesta": "lmerǧan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "tisent",
+      "propuesta": "rruz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "ajeǧǧig",
+      "propuesta": "aspirateur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "ifer",
+      "propuesta": "astronaute"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "amud",
+      "propuesta": "amusnaw n yitran"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "asif",
+      "propuesta": "tazzla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "ugelmim",
+      "propuesta": "uzzal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "ageffur",
+      "propuesta": "ameẓẓuɣ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "adfel",
+      "propuesta": "ṭṭubis"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "times",
+      "propuesta": "ibellirej"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "igenni",
+      "propuesta": "tayyart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ayyur",
+      "propuesta": "tawla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "abrid",
+      "propuesta": "lgolf"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "aẓru",
+      "propuesta": "acennay"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "abeḥri",
+      "propuesta": "tameɣra n ccḍeḥ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "tamurt",
+      "propuesta": "handball"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "argaz",
+      "propuesta": "aɣerrabu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "aqcic",
+      "propuesta": "abendayer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ameddakʷel",
+      "propuesta": "batterie"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "amezruy",
+      "propuesta": "azal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "isem",
+      "propuesta": "tamkarḍit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "amɣar",
+      "propuesta": "bicyclette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "taɣenjawt",
+      "propuesta": "pompier"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "amger",
+      "propuesta": "tizgi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "iɣs",
+      "propuesta": "arkas"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "axxam-iw",
+      "propuesta": "boxe"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "axxam-nneɣ",
+      "propuesta": "timeḥremt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "axxam-is",
+      "propuesta": "aɛudiw"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "axxam-agi",
+      "propuesta": "akermus"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "taburt-iw",
+      "propuesta": "lqahwa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "taburt-nneɣ",
+      "propuesta": "aqacir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "taburt-is",
+      "propuesta": "asrir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "taburt-agi",
+      "propuesta": "tazermemmut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "adlis-iw",
+      "propuesta": "appareil photo"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "adlis-nneɣ",
+      "propuesta": "camion"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "adlis-is",
+      "propuesta": "tricot"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "adlis-agi",
+      "propuesta": "tifiraɛqest"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "tabrat-iw",
+      "propuesta": "lfil"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "tabrat-nneɣ",
+      "propuesta": "afus"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "tabrat-is",
+      "propuesta": "cappuccino"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "tabrat-agi",
+      "propuesta": "aɣlal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "aselkim-iw",
+      "propuesta": "aneǧǧar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "aselkim-nneɣ",
+      "propuesta": "aɣbalu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "aselkim-is",
+      "propuesta": "taɣremt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "aselkim-agi",
+      "propuesta": "tacaklaṭ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "tasarut-iw",
+      "propuesta": "cacao"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "tasarut-nneɣ",
+      "propuesta": "akebbuḍ n waman"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "tasarut-is",
+      "propuesta": "tikli"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "tasarut-agi",
+      "propuesta": "ikerri"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "afus-iw",
+      "propuesta": "cinéma"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "afus-nneɣ",
+      "propuesta": "aggus"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "afus-is",
+      "propuesta": "tamsirt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "afus-agi",
+      "propuesta": "takerrust"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "aḍar-iw",
+      "propuesta": "anewwaḍ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "aḍar-nneɣ",
+      "propuesta": "ananas"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "aḍar-is",
+      "propuesta": "igenni"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "aḍar-agi",
+      "propuesta": "lmaṭla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "aqerru-iw",
+      "propuesta": "gazuz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "aqerru-nneɣ",
+      "propuesta": "aɣerbaz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "aqerru-is",
+      "propuesta": "tamacahut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "aqerru-agi",
+      "propuesta": "ttirwar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "tiṭ-iw",
+      "propuesta": "lmus"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "tiṭ-nneɣ",
+      "propuesta": "tameɣra n taddart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "tiṭ-is",
+      "propuesta": "console"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "tiṭ-agi",
+      "propuesta": "awal uffir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "imi-iw",
+      "propuesta": "email"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "imi-nneɣ",
+      "propuesta": "acṭiḍ n ṭṭaq"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "imi-is",
+      "propuesta": "bourek"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "imi-agi",
+      "propuesta": "akarrus"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "iles-iw",
+      "propuesta": "taɣenjawt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "iles-nneɣ",
+      "propuesta": "ifri"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "iles-is",
+      "propuesta": "as n tlalit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "iles-agi",
+      "propuesta": "dauphin"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "aqjun-iw",
+      "propuesta": "ṭṭbib n tuɣmas"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "aqjun-nneɣ",
+      "propuesta": "teniri"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "aqjun-is",
+      "propuesta": "ansuf"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "aqjun-agi",
+      "propuesta": "asegzawal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "amcic-iw",
+      "propuesta": "diplôme"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "amcic-nneɣ",
+      "propuesta": "sfenǧ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "amcic-is",
+      "propuesta": "lǧenn n tmucuha"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "amcic-agi",
+      "propuesta": "drone"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "ayaziḍ-iw",
+      "propuesta": "tazulixt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "ayaziḍ-nneɣ",
+      "propuesta": "taɣart n yijdi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "ayaziḍ-is",
+      "propuesta": "éclipse n yiṭij"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "ayaziḍ-agi",
+      "propuesta": "aḥelluf"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "tamellalt-iw",
+      "propuesta": "salade"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "tamellalt-nneɣ",
+      "propuesta": "talin n wedrar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "tamellalt-is",
+      "propuesta": "tiɣiṛdemt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "tamellalt-agi",
+      "propuesta": "ṭṭabla n uxeddim"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "azger-iw",
+      "propuesta": "escrime"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "azger-nneɣ",
+      "propuesta": "spaghetti"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "azger-is",
+      "propuesta": "lemri"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "azger-agi",
+      "propuesta": "tagrest"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "tafunast-iw",
+      "propuesta": "gare"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "tafunast-nneɣ",
+      "propuesta": "annar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "tafunast-is",
+      "propuesta": "asekni"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "tafunast-agi",
+      "propuesta": "akayad"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ikerri-iw",
+      "propuesta": "lǧenn"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ikerri-nneɣ",
+      "propuesta": "tafrant n ddwa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ikerri-is",
+      "propuesta": "aswaq"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ikerri-agi",
+      "propuesta": "ṭikkuk"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "alɣem-iw",
+      "propuesta": "tamellalt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "alɣem-nneɣ",
+      "propuesta": "taɣect"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "alɣem-is",
+      "propuesta": "tugna"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "alɣem-agi",
+      "propuesta": "amṭṭaf n tugniwin"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "aɣyul-iw",
+      "propuesta": "lavabo"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "aɣyul-nneɣ",
+      "propuesta": "tazart tazegzawt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "aɣyul-is",
+      "propuesta": "lǧenaza"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "aɣyul-agi",
+      "propuesta": "fourgon"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "aserdun-iw",
+      "propuesta": "ddabex"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "aserdun-nneɣ",
+      "propuesta": "biscuit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "aserdun-is",
+      "propuesta": "tayaziṭ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "aserdun-agi",
+      "propuesta": "tifiraɛqest n lebḥer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "aslem-iw",
+      "propuesta": "amcic"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "aslem-nneɣ",
+      "propuesta": "lbuyun n ṭṭumaṭic"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "aslem-is",
+      "propuesta": "tamazirt n waddal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "aslem-agi",
+      "propuesta": "glacier"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "afrux-iw",
+      "propuesta": "diplôme n lbac"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "afrux-nneɣ",
+      "propuesta": "jus glacé"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "afrux-is",
+      "propuesta": "aburd"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "afrux-agi",
+      "propuesta": "tuyau"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "azrem-iw",
+      "propuesta": "ajrad"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "azrem-nneɣ",
+      "propuesta": "aḍaḍ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "azrem-is",
+      "propuesta": "guitare"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "azrem-agi",
+      "propuesta": "hamburger"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "uccen-iw",
+      "propuesta": "azɣal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "uccen-nneɣ",
+      "propuesta": "aɛjmi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "uccen-is",
+      "propuesta": "afud"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "uccen-agi",
+      "propuesta": "akured"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "amrar-iw",
+      "propuesta": "afurnu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "amrar-nneɣ",
+      "propuesta": "clinique"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "amrar-is",
+      "propuesta": "asensu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "amrar-agi",
+      "propuesta": "uzzal n lefran"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "aɛekkaz-iw",
+      "propuesta": "imprimante"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "aɛekkaz-nneɣ",
+      "propuesta": "nneɛneɛ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "aɛekkaz-is",
+      "propuesta": "tigzirt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "aɛekkaz-agi",
+      "propuesta": "inisi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "aɣrum-iw",
+      "propuesta": "dinde"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "aɣrum-nneɣ",
+      "propuesta": "anaxdam n lǧnan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "aɣrum-is",
+      "propuesta": "alɣem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "aɣrum-agi",
+      "propuesta": "abeqqa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "aksum-iw",
+      "propuesta": "lqaḍi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "aksum-nneɣ",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "aksum-is",
+      "propuesta": "laboratoire"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "aksum-agi",
+      "propuesta": "tafat"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ayefki-iw",
+      "propuesta": "aqelmun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ayefki-nneɣ",
+      "propuesta": "tamacint n tarda n iceṭṭiḍen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ayefki-is",
+      "propuesta": "ayefki"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ayefki-agi",
+      "propuesta": "tasedda"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "tament-iw",
+      "propuesta": "adlis"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "tament-nneɣ",
+      "propuesta": "awtul"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "tament-is",
+      "propuesta": "limun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "tament-agi",
+      "propuesta": "tazart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "tisent-iw",
+      "propuesta": "ageffur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "tisent-nneɣ",
+      "propuesta": "iẓiwci"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "tisent-is",
+      "propuesta": "aḥaǧiw"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "tisent-agi",
+      "propuesta": "ayyur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "seksu-iw",
+      "propuesta": "tteffaḥ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "seksu-nneɣ",
+      "propuesta": "takarḍa n tmurt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "seksu-is",
+      "propuesta": "afekrun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "seksu-agi",
+      "propuesta": "ṭṭbib"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "ajeǧǧig-iw",
+      "propuesta": "taɣma"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ajeǧǧig-nneɣ",
+      "propuesta": "tasa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ajeǧǧig-is",
+      "propuesta": "tafeqqust"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "ajeǧǧig-agi",
+      "propuesta": "clé USB"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "aseklu-iw",
+      "propuesta": "ssuq"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "aseklu-nneɣ",
+      "propuesta": "microphone"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "aseklu-is",
+      "propuesta": "microscope"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "aseklu-agi",
+      "propuesta": "tament"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ifer-iw",
+      "propuesta": "acekkaṛ n uɛrur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "ifer-nneɣ",
+      "propuesta": "lfeṭur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ifer-is",
+      "propuesta": "aɣil"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "ifer-agi",
+      "propuesta": "adrar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "aẓar-iw",
+      "propuesta": "tizitt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "aẓar-nneɣ",
+      "propuesta": "tilifun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "aẓar-is",
+      "propuesta": "bururu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "aẓar-agi",
+      "propuesta": "musée"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "amud-iw",
+      "propuesta": "tabanant"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "amud-nneɣ",
+      "propuesta": "aɛum"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "amud-is",
+      "propuesta": "itri n igenni"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "amud-agi",
+      "propuesta": "Yennayer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "akal-iw",
+      "propuesta": "frigider"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "akal-nneɣ",
+      "propuesta": "agu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "akal-is",
+      "propuesta": "adfel"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "akal-agi",
+      "propuesta": "lebḥer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "asif-iw",
+      "propuesta": "tameɣra n uẓawan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "asif-nneɣ",
+      "propuesta": "aselkim"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "asif-is",
+      "propuesta": "aqerruy"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "asif-agi",
+      "propuesta": "rruz s lxeḍra"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "adrar-iw",
+      "propuesta": "tazdayt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "adrar-nneɣ",
+      "propuesta": "aɣrum"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "adrar-is",
+      "propuesta": "lkuca"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "adrar-agi",
+      "propuesta": "axeddam n weɣrum"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ugelmim-iw",
+      "propuesta": "aqcic"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ugelmim-nneɣ",
+      "propuesta": "écran n projection"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ugelmim-is",
+      "propuesta": "aserwal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ugelmim-agi",
+      "propuesta": "akal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "lebḥar-iw",
+      "propuesta": "parc"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "lebḥar-nneɣ",
+      "propuesta": "lbaṭaṭa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "lebḥar-is",
+      "propuesta": "tamenguct"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "lebḥar-agi",
+      "propuesta": "lxiḍer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ageffur-iw",
+      "propuesta": "anaɣmas"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "ageffur-nneɣ",
+      "propuesta": "aqjun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "ageffur-is",
+      "propuesta": "aslem n lebḥer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "ageffur-agi",
+      "propuesta": "piano"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "asigna-iw",
+      "propuesta": "itbir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "asigna-nneɣ",
+      "propuesta": "azemmur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "asigna-is",
+      "propuesta": "peintre"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "asigna-agi",
+      "propuesta": "amakkar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "adfel-iw",
+      "propuesta": "tafelwit taberkant"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "adfel-nneɣ",
+      "propuesta": "calzone"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "adfel-is",
+      "propuesta": "planète"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "adfel-agi",
+      "propuesta": "lberquq"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "agris-iw",
+      "propuesta": "plage"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "agris-nneɣ",
+      "propuesta": "tajmaɛt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "agris-is",
+      "propuesta": "police"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "agris-agi",
+      "propuesta": "lexla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "abbu-iw",
+      "propuesta": "aselmad"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "abbu-nneɣ",
+      "propuesta": "tabburt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "abbu-is",
+      "propuesta": "lmina"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "abbu-agi",
+      "propuesta": "tilkit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "igenni-iw",
+      "propuesta": "aslem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "igenni-nneɣ",
+      "propuesta": "ameqyas"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "igenni-is",
+      "propuesta": "takemmart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "igenni-agi",
+      "propuesta": "aẓar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "itri-iw",
+      "propuesta": "tasarut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "itri-nneɣ",
+      "propuesta": "recréation"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "itri-is",
+      "propuesta": "lmisṭar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "itri-agi",
+      "propuesta": "saɛa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ayyur-iw",
+      "propuesta": "restaurant"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "ayyur-nneɣ",
+      "propuesta": "tugna n wudem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "ayyur-is",
+      "propuesta": "agellid"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "ayyur-agi",
+      "propuesta": "asif"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "iṭij-iw",
+      "propuesta": "aẓru"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "iṭij-nneɣ",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "iṭij-is",
+      "propuesta": "ajeǧǧig"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "iṭij-agi",
+      "propuesta": "feutre"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "abrid-iw",
+      "propuesta": "routeur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "abrid-nneɣ",
+      "propuesta": "tennis"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "abrid-is",
+      "propuesta": "lidra"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "abrid-agi",
+      "propuesta": "merguez"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "taddart-iw",
+      "propuesta": "aksum n uzger"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "taddart-nneɣ",
+      "propuesta": "sardine"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "taddart-is",
+      "propuesta": "taqedduḥt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "taddart-agi",
+      "propuesta": "amud"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "aẓru-iw",
+      "propuesta": "axxam n tɣimit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "aẓru-nneɣ",
+      "propuesta": "acuf"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "aẓru-is",
+      "propuesta": "ccorba"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "aẓru-agi",
+      "propuesta": "sous-marin"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ijdi-iw",
+      "propuesta": "amɣiwel n tmacahut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ijdi-nneɣ",
+      "propuesta": "surf"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ijdi-is",
+      "propuesta": "trida"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ijdi-agi",
+      "propuesta": "tabure"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "tamurt-iw",
+      "propuesta": "maḥǧuba"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "tamurt-nneɣ",
+      "propuesta": "lḥelwa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "tamurt-is",
+      "propuesta": "taxi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "tamurt-agi",
+      "propuesta": "téléphérique"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "tamdint-iw",
+      "propuesta": "amrar n iceṭṭiḍen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "tamdint-nneɣ",
+      "propuesta": "argaz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "tamdint-is",
+      "propuesta": "ssaɛa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "tamdint-agi",
+      "propuesta": "agerruj"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "taɣenjawt-iw",
+      "propuesta": "azrem n yilel"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "taɣenjawt-nneɣ",
+      "propuesta": "ṭṭumaṭic"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "taɣenjawt-is",
+      "propuesta": "tissit s gaz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "taɣenjawt-agi",
+      "propuesta": "omelette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "afenǧal-iw",
+      "propuesta": "azrem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "afenǧal-nneɣ",
+      "propuesta": "amger"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "afenǧal-is",
+      "propuesta": "ifer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "afenǧal-agi",
+      "propuesta": "train"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "amger-iw",
+      "propuesta": "amrar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "amger-nneɣ",
+      "propuesta": "abakur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "amger-is",
+      "propuesta": "tafunast"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "amger-agi",
+      "propuesta": "voilier"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "imɣi-iw",
+      "propuesta": "ṭṭaq"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "imɣi-nneɣ",
+      "propuesta": "taqendurt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "imɣi-is",
+      "propuesta": "ṭṭbib n yiɣersiwen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "imɣi-agi",
+      "propuesta": "urar n uselkim"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "iɣs-iw",
+      "propuesta": "violon"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "iɣs-nneɣ",
+      "propuesta": "times"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "iɣs-is",
+      "propuesta": "leɛdes"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "iɣs-agi",
+      "propuesta": "asebbaḍ n waddal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "aglim-iw",
+      "propuesta": "taddart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "aglim-nneɣ",
+      "propuesta": "iziṛdi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "aglim-is",
+      "propuesta": "tafunart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "aglim-agi",
+      "propuesta": "tissit n tazart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "taburt",
+      "propuesta": "aṛẓaẓ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "tabrat",
+      "propuesta": "akeṭṭan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "tasarut",
+      "propuesta": "iɣzer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "aḍar",
+      "propuesta": "timqestin"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "tiṭ",
+      "propuesta": "réalisateur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "iles",
+      "propuesta": "tugna s zzit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "amcic",
+      "propuesta": "iɣes"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "tamellalt",
+      "propuesta": "aman s gaz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "tafunast",
+      "propuesta": "faucon"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "alɣem",
+      "propuesta": "tibṣelt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "aserdun",
+      "propuesta": "aḥṣir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "afrux",
+      "propuesta": "asmel n Internet"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "uccen",
+      "propuesta": "lapin n wexxam"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "aɛekkaz",
+      "propuesta": "ccna"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "aksum",
+      "propuesta": "amhandes"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "tament",
+      "propuesta": "aẓru n lebḥer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "aseklu",
+      "propuesta": "amessal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "aẓar",
+      "propuesta": "pilote"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "akal",
+      "propuesta": "amusnaw n tegnawt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "adrar",
+      "propuesta": "anneggez"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "lebḥar",
+      "propuesta": "nneqṛa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "asigna",
+      "propuesta": "tiṭ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "agris",
+      "propuesta": "tramway"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "abbu",
+      "propuesta": "tifirellest"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "itri",
+      "propuesta": "hélicoptère"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "iṭij",
+      "propuesta": "tusut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "taddart",
+      "propuesta": "port"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "ijdi",
+      "propuesta": "aceṭṭaḥ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "agu",
+      "propuesta": "tameɣra n ccna"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "tamdint",
+      "propuesta": "volleyball"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "tameṭṭut",
+      "propuesta": "feluka"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "taqcict",
+      "propuesta": "derbouka"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "tamdeddakelt",
+      "propuesta": "pile"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "aseggas",
+      "propuesta": "ssuma"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "awal",
+      "propuesta": "tanezzut n yidlisen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "tamɣart",
+      "propuesta": "trottinette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "afenǧal",
+      "propuesta": "amsellek n yimɣerqen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "imɣi",
+      "propuesta": "jungle"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "aglim",
+      "propuesta": "acifuḍ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "axxam-ik",
+      "propuesta": "karaté"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "axxam-nnwen",
+      "propuesta": "takrabat"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "axxam-nsen",
+      "propuesta": "aɣyul"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "axxam-inna",
+      "propuesta": "aloe vera"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "taburt-ik",
+      "propuesta": "ettay"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "taburt-nnwen",
+      "propuesta": "collants"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "taburt-nsen",
+      "propuesta": "hamac"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "taburt-inna",
+      "propuesta": "caméléon"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "adlis-ik",
+      "propuesta": "jumelles"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "adlis-nnwen",
+      "propuesta": "remorque"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "adlis-nsen",
+      "propuesta": "tabluzt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "adlis-inna",
+      "propuesta": "homard"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "tabrat-ik",
+      "propuesta": "taɣzalt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "tabrat-nnwen",
+      "propuesta": "aḍar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "tabrat-nsen",
+      "propuesta": "lqahwa s uyefki"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "tabrat-inna",
+      "propuesta": "limace"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "aselkim-ik",
+      "propuesta": "axerraz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "aselkim-nnwen",
+      "propuesta": "tala"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "aselkim-nsen",
+      "propuesta": "lqeṣr"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "aselkim-inna",
+      "propuesta": "bonbon"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "tasarut-ik",
+      "propuesta": "tissit n cklat"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "tasarut-nnwen",
+      "propuesta": "parapluie"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "tasarut-nsen",
+      "propuesta": "tazzla n udrar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "tasarut-inna",
+      "propuesta": "taɣaṭ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "afus-ik",
+      "propuesta": "théâtre"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "afus-nnwen",
+      "propuesta": "bretelles"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "afus-nsen",
+      "propuesta": "taneɣrit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "afus-inna",
+      "propuesta": "moto"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "aḍar-ik",
+      "propuesta": "serveur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "aḍar-nnwen",
+      "propuesta": "avocat"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "aḍar-nsen",
+      "propuesta": "lǧew"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "aḍar-inna",
+      "propuesta": "taseddart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "aqerru-ik",
+      "propuesta": "limonade"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "aqerru-nnwen",
+      "propuesta": "tasdawit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "aqerru-nsen",
+      "propuesta": "tamedyazt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "aqerru-inna",
+      "propuesta": "ṭṭabla n yidis n usrir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "tiṭ-ik",
+      "propuesta": "aḍebsi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "tiṭ-nnwen",
+      "propuesta": "festival"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "tiṭ-nsen",
+      "propuesta": "manette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "tiṭ-inna",
+      "propuesta": "tangalt PIN"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "imi-ik",
+      "propuesta": "izen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "imi-nnwen",
+      "propuesta": "store"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "imi-nsen",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "imi-inna",
+      "propuesta": "lkaɣeḍ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "iles-ik",
+      "propuesta": "tafurcet"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "iles-nnwen",
+      "propuesta": "anu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "iles-nsen",
+      "propuesta": "tameɣra n zwaǧ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "iles-inna",
+      "propuesta": "baleine"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "aqjun-ik",
+      "propuesta": "orthodontiste"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "aqjun-nnwen",
+      "propuesta": "tamazirt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "aqjun-nsen",
+      "propuesta": "ar tufat"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "aqjun-inna",
+      "propuesta": "encyclopédie"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "amcic-ik",
+      "propuesta": "takerḍa n uselmed"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "amcic-nnwen",
+      "propuesta": "baghrir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "amcic-nsen",
+      "propuesta": "aɣersiw n tmucuha"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "amcic-inna",
+      "propuesta": "robot aspirateur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "ayaziḍ-ik",
+      "propuesta": "taxxamt n wučči"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "ayaziḍ-nnwen",
+      "propuesta": "oasis"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "ayaziḍ-nsen",
+      "propuesta": "éclipse n waggur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "ayaziḍ-inna",
+      "propuesta": "ilef"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "tamellalt-ik",
+      "propuesta": "lxeḍra"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "tamellalt-nnwen",
+      "propuesta": "tikli n lexla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "tamellalt-nsen",
+      "propuesta": "tissist"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "tamellalt-inna",
+      "propuesta": "ṭṭabla n wučči"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "azger-ik",
+      "propuesta": "tir à l'arc"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "azger-nnwen",
+      "propuesta": "macaroni"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "azger-nsen",
+      "propuesta": "zzǧaǧ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "azger-inna",
+      "propuesta": "amwan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "tafunast-ik",
+      "propuesta": "anafag"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "tafunast-nnwen",
+      "propuesta": "salle de sport"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "tafunast-nsen",
+      "propuesta": "lplakar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "tafunast-inna",
+      "propuesta": "axeddim n wexxam"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ikerri-ik",
+      "propuesta": "zombie"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ikerri-nnwen",
+      "propuesta": "ddwa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ikerri-nsen",
+      "propuesta": "ssuq n lḥay"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ikerri-inna",
+      "propuesta": "amergu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "alɣem-ik",
+      "propuesta": "ayefki s ssekkar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "alɣem-nnwen",
+      "propuesta": "ṣṣut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "alɣem-nsen",
+      "propuesta": "unuɣ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "alɣem-inna",
+      "propuesta": "cameraman"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "aɣyul-ik",
+      "propuesta": "rrubini"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "aɣyul-nnwen",
+      "propuesta": "tizurin tizegzawin"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "aɣyul-nsen",
+      "propuesta": "taẓallit ɣef lmeǧǧet"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "aɣyul-inna",
+      "propuesta": "camionnette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "aserdun-ik",
+      "propuesta": "basketball"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "aserdun-nnwen",
+      "propuesta": "gâteau sec"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "aserdun-nsen",
+      "propuesta": "akanar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "aserdun-inna",
+      "propuesta": "crevette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "aslem-ik",
+      "propuesta": "izem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "aslem-nnwen",
+      "propuesta": "lbuyun n lxeḍra"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "aslem-nsen",
+      "propuesta": "amkan n tmenyilt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "aslem-inna",
+      "propuesta": "iceberg"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "afrux-ik",
+      "propuesta": "diplôme n tseddawit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "afrux-nnwen",
+      "propuesta": "atay asemmaḍ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "afrux-nsen",
+      "propuesta": "usem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "afrux-inna",
+      "propuesta": "lḥebel n waman"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "azrem-ik",
+      "propuesta": "taweṭṭuft"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "azrem-nnwen",
+      "propuesta": "iccer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "azrem-nsen",
+      "propuesta": "mandole"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "azrem-inna",
+      "propuesta": "sandwich"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "uccen-ik",
+      "propuesta": "asemmaḍ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "uccen-nnwen",
+      "propuesta": "aqelwac"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "uccen-nsen",
+      "propuesta": "tiɣmert"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "uccen-inna",
+      "propuesta": "lbeqq"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "amrar-ik",
+      "propuesta": "micro-ondes"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "amrar-nnwen",
+      "propuesta": "dispensaire"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "amrar-nsen",
+      "propuesta": "asensu n yilemẓiyen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "amrar-inna",
+      "propuesta": "aimant"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "aɛekkaz-ik",
+      "propuesta": "scanner"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "aɛekkaz-nnwen",
+      "propuesta": "camomille"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "aɛekkaz-nsen",
+      "propuesta": "tama n tmurt deg lebḥer"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "aɛekkaz-inna",
+      "propuesta": "aruy"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "aɣrum-ik",
+      "propuesta": "tabrikt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "aɣrum-nnwen",
+      "propuesta": "afellaḥ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "aɣrum-nsen",
+      "propuesta": "aɣyul n lexla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "aɣrum-inna",
+      "propuesta": "lḍerba s uḍar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "aksum-ik",
+      "propuesta": "avocat n lmaḥkama"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "aksum-nnwen",
+      "propuesta": "mangue"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "aksum-nsen",
+      "propuesta": "observatoire"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "aksum-inna",
+      "propuesta": "lampa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ayefki-ik",
+      "propuesta": "tacacit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ayefki-nnwen",
+      "propuesta": "tamacint n tarda n lewɛi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ayefki-nsen",
+      "propuesta": "yaourt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ayefki-inna",
+      "propuesta": "tigre"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "tament-ik",
+      "propuesta": "tasɣunt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "tament-nnwen",
+      "propuesta": "lièvre"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "tament-nsen",
+      "propuesta": "tčina"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "tament-inna",
+      "propuesta": "tizurin"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "tisent-ik",
+      "propuesta": "amruǧ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "tisent-nnwen",
+      "propuesta": "abuḥeddad"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "tisent-nsen",
+      "propuesta": "ajeḥmum"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "tisent-inna",
+      "propuesta": "iṭij"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "seksu-ik",
+      "propuesta": "tifirest"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "seksu-nnwen",
+      "propuesta": "passeport"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "seksu-nsen",
+      "propuesta": "amqerqur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "seksu-inna",
+      "propuesta": "infirmier"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "ajeǧǧig-ik",
+      "propuesta": "tayet"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ajeǧǧig-nnwen",
+      "propuesta": "ul"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ajeǧǧig-nsen",
+      "propuesta": "tadellaɛt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "ajeǧǧig-inna",
+      "propuesta": "disque dur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "aseklu-ik",
+      "propuesta": "supermarché"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "aseklu-nnwen",
+      "propuesta": "enregistreur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "aseklu-nsen",
+      "propuesta": "télescope"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "aseklu-inna",
+      "propuesta": "confiture"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ifer-ik",
+      "propuesta": "valise"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ifer-nnwen",
+      "propuesta": "imensi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ifer-nsen",
+      "propuesta": "aɛrur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "ifer-inna",
+      "propuesta": "tawrirt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "aẓar-ik",
+      "propuesta": "izi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "aẓar-nnwen",
+      "propuesta": "montre connectée"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "aẓar-nsen",
+      "propuesta": "aqquṛ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "aẓar-inna",
+      "propuesta": "galerie"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "amud-ik",
+      "propuesta": "tiyni"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "amud-nnwen",
+      "propuesta": "aɣeṭṭas"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "amud-nsen",
+      "propuesta": "satellite"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "amud-inna",
+      "propuesta": "lɛid"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "akal-ik",
+      "propuesta": "congélateur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "akal-nnwen",
+      "propuesta": "aḍu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "akal-nsen",
+      "propuesta": "agris"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "akal-inna",
+      "propuesta": "agelmim"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "asif-ik",
+      "propuesta": "tameɣra n umezgun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "asif-nnwen",
+      "propuesta": "tablette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "asif-nsen",
+      "propuesta": "udem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "asif-inna",
+      "propuesta": "rruz s aksum"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "adrar-ik",
+      "propuesta": "tazemmurt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "adrar-nnwen",
+      "propuesta": "lxebz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "adrar-nsen",
+      "propuesta": "tanezzut n leḥlu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "adrar-inna",
+      "propuesta": "axeddam n lḥelwa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ugelmim-ik",
+      "propuesta": "taqcict"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ugelmim-nnwen",
+      "propuesta": "écran n uselkim"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ugelmim-nsen",
+      "propuesta": "jean"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ugelmim-inna",
+      "propuesta": "allaɣ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "lebḥar-ik",
+      "propuesta": "lǧnan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "lebḥar-nnwen",
+      "propuesta": "tixeṣṣart"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "lebḥar-nsen",
+      "propuesta": "taxatemt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "lebḥar-inna",
+      "propuesta": "courgette"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ageffur-ik",
+      "propuesta": "amyaru"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ageffur-nnwen",
+      "propuesta": "uccen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "ageffur-nsen",
+      "propuesta": "aslem n wasif"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ageffur-inna",
+      "propuesta": "clavier"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "asigna-ik",
+      "propuesta": "asekkur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "asigna-nnwen",
+      "propuesta": "taferna"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "asigna-nsen",
+      "propuesta": "sculpteur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "asigna-inna",
+      "propuesta": "pirate"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "adfel-ik",
+      "propuesta": "projecteur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "adfel-nnwen",
+      "propuesta": "tarte salée"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "adfel-nsen",
+      "propuesta": "itri"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "adfel-inna",
+      "propuesta": "lxux"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "agris-ik",
+      "propuesta": "piscine"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "agris-nnwen",
+      "propuesta": "abrid ameqqran"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "agris-nsen",
+      "propuesta": "détective"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "agris-inna",
+      "propuesta": "iger"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "abbu-ik",
+      "propuesta": "anelmad"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "abbu-nnwen",
+      "propuesta": "tawwurt n uɣrab"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "abbu-nsen",
+      "propuesta": "quai"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "abbu-inna",
+      "propuesta": "tique"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "igenni-ik",
+      "propuesta": "calamar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "igenni-nnwen",
+      "propuesta": "azrar"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "igenni-nsen",
+      "propuesta": "udi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "igenni-inna",
+      "propuesta": "afurk"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "itri-ik",
+      "propuesta": "assekkil"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "itri-nnwen",
+      "propuesta": "tagnit n rest"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "itri-nsen",
+      "propuesta": "rapporteur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "itri-inna",
+      "propuesta": "chronomètre"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ayyur-ik",
+      "propuesta": "lqahwa n medden"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ayyur-nnwen",
+      "propuesta": "tugna n yiman"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "ayyur-nsen",
+      "propuesta": "sulṭan"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ayyur-inna",
+      "propuesta": "targa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "iṭij-ik",
+      "propuesta": "ijdi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "iṭij-nnwen",
+      "propuesta": "amdan n umaḍal-nniḍen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "iṭij-nsen",
+      "propuesta": "tawarda"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "iṭij-inna",
+      "propuesta": "marqueur"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "abrid-ik",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "abrid-nnwen",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "abrid-nsen",
+      "propuesta": "tafrikt n teḍuṭ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "abrid-inna",
+      "propuesta": "saucisse"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "taddart-ik",
+      "propuesta": "aksum n ikerri"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "taddart-nnwen",
+      "propuesta": "anchois"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "taddart-nsen",
+      "propuesta": "taseksut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "taddart-inna",
+      "propuesta": "imɣi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "aẓru-ik",
+      "propuesta": "asensi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "aẓru-nnwen",
+      "propuesta": "taɛekkawt"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "aẓru-nsen",
+      "propuesta": "ḥrira"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "aẓru-inna",
+      "propuesta": "bateau n uɛebbi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ijdi-ik",
+      "propuesta": "amcum n tmacahut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ijdi-nnwen",
+      "propuesta": "windsurf"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ijdi-nsen",
+      "propuesta": "rechta"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ijdi-inna",
+      "propuesta": "akursi"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "tamurt-ik",
+      "propuesta": "msemen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "tamurt-nnwen",
+      "propuesta": "tarte"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "tamurt-nsen",
+      "propuesta": "bus n tɣiwant"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "tamurt-inna",
+      "propuesta": "funiculaire"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "tamdint-ik",
+      "propuesta": "cintre"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "tamdint-nnwen",
+      "propuesta": "tameṭṭut"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "tamdint-nsen",
+      "propuesta": "dqiqa"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "tamdint-inna",
+      "propuesta": "asɣun"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "taɣenjawt-ik",
+      "propuesta": "requin"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "taɣenjawt-nnwen",
+      "propuesta": "lfelfel"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "taɣenjawt-nsen",
+      "propuesta": "tissit n skinǧbir"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "taɣenjawt-inna",
+      "propuesta": "timellalin tixwal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "afenǧal-ik",
+      "propuesta": "crocodile"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "afenǧal-nnwen",
+      "propuesta": "taqabact"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "afenǧal-nsen",
+      "propuesta": "aseklu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "afenǧal-inna",
+      "propuesta": "métro"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "amger-ik",
+      "propuesta": "aɛekkaz"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "amger-nnwen",
+      "propuesta": "tazart taqqurant"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "amger-nsen",
+      "propuesta": "azger"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "amger-inna",
+      "propuesta": "catamaran"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "imɣi-ik",
+      "propuesta": "sṭeḥ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "imɣi-nnwen",
+      "propuesta": "ajlal"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "imɣi-nsen",
+      "propuesta": "amusnaw n tudert"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "imɣi-inna",
+      "propuesta": "urar n ṭṭabla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "iɣs-ik",
+      "propuesta": "violoncelle"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "iɣs-nnwen",
+      "propuesta": "abbu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "iɣs-nsen",
+      "propuesta": "lḥemmeẓ"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "iɣs-inna",
+      "propuesta": "asebbaḍ n ubrid"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "aglim-ik",
+      "propuesta": "tamdint"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "aglim-nnwen",
+      "propuesta": "ibki"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "aglim-nsen",
+      "propuesta": "asburru"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "aglim-inna",
+      "propuesta": "jus"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
