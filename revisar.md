@@ -194,6 +194,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -10725,11 +10731,1005 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 21,
       "original": "ب دۆرێ سوپەرقەهرەمان ببێژن",
       "propuesta": "ب دۆرێ ناڤێن پاڵەوانێن سوپەر ببێژن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "3 پرس, گۆتن ئان مەیدانێن 3 دۆرێن داوی ب بیر بینە",
+      "propuesta": "3 پرس، گۆتن ئان ئەرکێن 3 دۆرێن داوی ب بیر بینە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "3 هەرەکەتێن لاشی ببێژە کو دکاری د ئۆدەیا خوە دە بکی",
+      "propuesta": "3 چاڵاکیێن جەستەیی ببێژە کو دکاری د ئۆدەیا خوە دە بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 11,
+      "original": "3 تشتێن سپی ئوو شۆر ببێژە",
+      "propuesta": "3 تشتێن سپی و شۆر ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "3 تشتێن قەشەنگ/خوەش ببێژە کو دکارن ل سالۆنا بەدەویێ بقەومن",
+      "propuesta": "3 تشتێن کەنۆک ببێژە کو دکارن ل سالۆنا جوانیێ ل تە بێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "3 تشت ببێژە کو ژ چەکلشێن تەلەفۆنێ یێن دەرەوین ئێن ئنستاگرامێ ژی دەرەوینتر ئن",
+      "propuesta": "3 تشت ببێژە کو ژ قرعەکێشێن تەلەفۆنێ یێن دەرەوین ل ئنستاگرامێ ژی دەرەوینتر نە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "3 تشتێن بچووک ببێژە کو تە شاش دکن",
+      "propuesta": "3 تشتێن بچووک ببێژە کو تە ھەیران دکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "3 سەدەم ببێژە کو سنگلە بوون باشتر ئە",
+      "propuesta": "3 سەدەم ببێژە کو بێ هاڤژین ژیان باشتر ئە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 20,
+      "original": "3 تشت ببێژە کو تو تو جاری ژ بۆ وان پەرە نادی",
+      "propuesta": "3 تشت ببێژە کو تو چ جار ژ بۆ وان پەرە نادی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "3 تشت ببێژە کو دڤێ تە ژ بۆ وان رسک گرتبا",
+      "propuesta": "3 تشت ببێژە کو دڤێ تە ژ بۆ وان مەترسی قەبوول کربا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "3 تشت ببێژە کو تو ژ سەکس سهۆپێ بکری",
+      "propuesta": "3 تشت ببێژە کو تو ژ دوکانا کەرەستەیێن سەکسی بکڕی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "3 تشت ببێژە کو د زارۆکتیێ دە تە ژ وان کەرهی ئوو نها ژ وان هەز دکی",
+      "propuesta": "3 تشت ببێژە کو د زارۆکتیێ دە تە ژ وان قەرف دکر و نها ژ وان هەز دکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "3 تشت ببێژە کو هەکە کونێ شاش بکە تو دبێژی",
+      "propuesta": "3 تشت ببێژە کو هەکە ئەو کونێ شاش هەلبژێرە تو دبێژی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "3 تشت ببێژە کو پشتی زێدە ڤاگرا خوارنێ ئوو بەتالکرنا داتە-ئێ بکی",
+      "propuesta": "3 تشت ببێژە کو پشتی زێدە ڤیاگرا خوارنێ و هەلوەشاندنا هەڤدیتنا تە بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "3 تشت ببێژە کو دەما سەکسێ دڤێ ژ پارتنەرێ خوە رە نەبێژی",
+      "propuesta": "3 تشت ببێژە کو دەما سەکسێ دڤێ ژ هەڤژینێ خوە رە نەبێژی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "3 تشت ببێژە کو بەری داتە-ئێ ئامادە دکی",
+      "propuesta": "3 تشت ببێژە کو بەری هەڤدیتنەکا عاشقانە ئامادە دکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "3 تشت ببێژە کو د فاجالەکێ دە دکارن شاش بچن",
+      "propuesta": "3 تشت ببێژە کو دەما منی ل روویێ کەسەکی دڕژە، دکارن شاش بچن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "3 تشت ببێژە کو د لڤەسترەاما فانتازیێن سەکسی دە دکارن شاش بچن",
+      "propuesta": "3 تشت ببێژە کو د وەشانا راستەوخۆ دەربارەی خەیالێن سەکسی دە دکارن شاش بچن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "3 تشت ببێژە کو دکاری ژ بۆ تەلافیکرنا مجرۆپەنسێ بکی",
+      "propuesta": "3 تشت ببێژە کو دکاری ژ بۆ قەرەبووکرنا ئەندامەکێ نێرینە یێ گەلەک بچووک بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "3 تشت ببێژە کو دکارن وەرن پێچاندن ئوو ئاڤا وان وەرە دەرخستن",
+      "propuesta": "3 تشت ببێژە کو دکارن وەرن گوشاندن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "3 تشت ببێژە کو هەم د ئوبەرێ دە هەم ژی ل نڤینێ دکاری ببێژی",
+      "propuesta": "3 تشت ببێژە کو هەم د تەکسیێ دە هەم ژی ل نڤینێ دکاری ببێژی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "3 تشت ببێژە کو هەکە دیا تە ب هەڤالا/هەڤالێ هەری باش ئێ تە رە سەکس بکە, تو هیس بکی",
+      "propuesta": "3 هەست ببێژە کو هەکە دایا تە ب هەڤالێ تە یێ هەری باش رە سەکس بکە، تو هیس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "3 تشت ببێژە کو تە ل سەر ئۆرەنتاسیۆنا خوە یا سەکسی دخە گومانێ",
+      "propuesta": "3 تشت ببێژە کو تە ل سەر ئاراستەیا خوە یا سەکسی دخەن گومانێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 64,
+      "original": "3 تشتێن گرۆڤەر ئوو خوارنێ ببێژە",
+      "propuesta": "3 تشتێن گرۆڤەر یێن خوارنێ ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "3 باهانە یێن ماقوول ببێژە کو سەکسا دەڤکی وەک خیانەت نەیێ هەسباندن",
+      "propuesta": "3 باهانەیێن ماقوول ببێژە کو سەکسا دەڤکی وەک خیانەت نەیێ هەژمارتن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "3 گۆتن ببێژە کو واتەیا 'ئەز ئێ خوە بکم' دکن",
+      "propuesta": "3 گۆتن ببێژە ژ بۆ گۆتنا کو تو گون دکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "3 رێ ببێژە کو ل ئۆتۆبانەکێ ترافیکا 100 کم چێکی",
+      "propuesta": "3 رێ ببێژە کو ل رێکا مەزن قەرەبالغا ترافیکێ یا 100 کم چێکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "3 رێ ببێژە کو تو دکاری ل ئەخا خوە شۆپ بهێلی",
+      "propuesta": "3 رێ ببێژە کو تو دکاری ل هەڤژینێ خوە یێ بەرێ شۆپ بهێلی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "3 رێ ببێژە کو ڤرال ببی",
+      "propuesta": "3 رێ ببێژە کو ل تۆڕێن جڤاکی زۆر ب باڤ ببە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "3 رێیێن دایینا پەرە ببێژە دەما نە کارت هەیە نە ژی جاسه",
+      "propuesta": "3 رێیێن دایینا پەرە ببێژە دەما نە کارت هەیە نە ژی پارێ نەقد"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "3 رێ ببێژە کو فوجکبۆی/ئان ژنبازەکی ناس بکی",
+      "propuesta": "3 رێ ببێژە کو فاکبۆی ئان ژنبازەکی ناس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "3 رێ ببێژە کو بزانی ئەو پر کوور ئە",
+      "propuesta": "3 رێ ببێژە کو بزانی وی ئەندامێ خوە تا داوی تێخستیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "3 گۆتنێن بارتەندەرێ ببێژە",
+      "propuesta": "3 گۆتنێن باوە یێن ژنبازەکی ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "3 هەڤۆک ببێژە کو تە ب قاسی 'ئیرۆ هەموو ل سەر هەسابێ مالێ یە' کێفخوەش بکن",
+      "propuesta": "3 هەڤۆک ببێژە کو تە ب قاسی «هەموو هاتیە داین» کێفخوەش بکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "3 هەڤۆک ببێژە کو هەم د هەڤپەیڤینا کاری دە هەم ژی د پارتیەک سەکس-تۆی دە راست تێن",
+      "propuesta": "3 هەڤۆک ببێژە کو هەم د هەڤپەیڤینا کاری دە هەم ژی د پارتییا یاریچێن سەکسی دە راست تێن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "3 جه ببێژە کو تو ئیشەڤ ئۆرگانێ خوە تێخی هوندر",
+      "propuesta": "3 جه ببێژە کو تو ئیشەڤ ئەندامێ خوە یێ نێرینە تێخی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "3 ئاوایێن بلۆوژۆبێ ببێژە",
+      "propuesta": "3 رێیێن کرا سەکسا دەڤکی ب ئەندامێ نێرینە ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "3 دەم ببێژە کو تە هشت داتە-ئا تە هەسابێ بدە",
+      "propuesta": "3 دەم ببێژە کو تە هشت کەسێ هەڤدیتنا تە هەسابێ بدە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "3 سەدەم ببێژە کو تو تەنێ ژ بۆ تەماشەکرنێ ل دەردۆرا ناڤەندا شەڤێ بگەری",
+      "propuesta": "3 سەدەم ببێژە کو تو د پارتیێ دە بگەری تەنێ ژ بۆ دیتنا هەڤالەکێ سەکسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "3 سەدەمێن پووچ ببێژە کو کەسەک ئۆرگیەک ب داپیرا خوە رە بکە",
+      "propuesta": "3 سەدەم ببێژە کو کەسەک ئۆرگیەک ب داپیرا خوە رە بکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "3 سەدەم ببێژە کو تو بچی بەرنامەیەک داتە-ئێ",
+      "propuesta": "3 سەدەم ببێژە کو تو بچی بەرنامەیەکا هەڤدیتنێن عاشقانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "3 سەدەم ببێژە کو تو ب زلامەکی 85 سالی رە داتە بکی",
+      "propuesta": "3 سەدەم ببێژە کو تو ب زلامەکی 85 سالی رە هەڤدیتنەک عاشقانە بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "3 تشت ببێژە کو دکاری تێخی ناڤ قولا 'پلومبەر'ئێ",
+      "propuesta": "3 تشت ببێژە کو دکاری تێخی ناڤ شکاڤا قوونا چێکەرێ بۆریان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "3 کەس ببێژە کو دڤێ بچن ترانسپلانتاسیۆنا پۆرێ",
+      "propuesta": "3 کەس ببێژە کو دڤێ بچن تورکیێ ژ بۆ چاندنا پۆرێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "3 خوارن ببێژە کو تو تم چێدکی لێ ئاشپێژەکی پرۆفەسیۆنەل ب دیتنا وان تووف بکە",
+      "propuesta": "3 خوارن ببێژە کو تو تم چێدکی لێ ئاشپێژەکێ پیشەیی ب دیتنا وان تووف بکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "3 سەدەم ببێژە کو تو د داتە-ئا تندەرێ یا پێش دە روون ب خوە رە ببی",
+      "propuesta": "3 سەدەم ببێژە کو تو د هەڤدیتنا خوە یا داهاتوو ژ ئەپەکا هەڤدیتنێ دە کرە ب خوە رە ببی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "3 سەدەمێن پووچ ببێژە کو پەنسێ خوە تێخی چەشمەیا چکۆلاتا",
+      "propuesta": "3 سەدەم ببێژە کو ئەندامێ خوە یێ نێرینە تێخی چەشمەیا چکۆلاتا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "3 سەدەم ببێژە کو وێنەیێن ب ئەخا خوە رە ژێ ببی",
+      "propuesta": "3 سەدەم ببێژە کو وێنەیێن ب هەڤژینێ خوە یێ بەرێ رە ژێ نەببی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "3 سەدەم ببێژە کو نپپلە-ئێ نەلەلیسی",
+      "propuesta": "3 سەدەم ببێژە کو سەرێ پێسیرێ نەلەلیسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "3 سەدەم ببێژە کو هەسابەک OnlyFans ڤەکی",
+      "propuesta": "3 سەدەم ببێژە کو هەسابەک ل پلاتفۆرمەکا ناڤەرۆکا سەکسی ژ بۆ مەزنان ڤەکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "3 سەدەم ببێژە کو کارێ دەمکی یێ فرۆتنا بلەزکێن ل جهێن گەشتێ قەبوول بکی",
+      "propuesta": "3 سەدەم ببێژە کو کارێ دەمکی یێ فرۆتنا بلەزکێن ل کەنارا دەریایێ قەبوول بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "3 سەدەم ببێژە کو OnlyFans-ئا لیستکڤانێ ل چەپێ تە دکارە پر سەرکەفتی بە",
+      "propuesta": "3 سەدەم ببێژە کو هەسابێ ناڤەرۆکا سەکسی یێ لیستکڤانێ ل چەپێ تە دکارە پر سەرکەفتی بە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "3 سەدەم ببێژە کو تو بچی ئالیێ دن ئێ کۆلانێ",
+      "propuesta": "3 سەدەم ببێژە کو تو ب کەسەکی هەمان رەگەزێ خوە رە دەرکەڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "3 رەاکسیۆن ببێژە هەکە د خیانەتێ دە تە بگرن",
+      "propuesta": "3 کاردانەوە ببێژە هەکە د خیانەتێ دە تە بگرن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "3 رەد فلاگ ببێژە دەما تو ب کەسەکی نوو ناس دبی",
+      "propuesta": "3 نیشانێن مەترسیێ ببێژە دەما تو ب کەسەکی نوو ناس دبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "3 قایدەیێن بنگەهین ببێژە کو هەڤالتیا سەکسی بێ گرێدان بخەبتە",
+      "propuesta": "3 رێسایێن بنگەهین ببێژە کو هەڤالتیا سەکسی بێ گرێدان بخەبتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "3 رەوش ببێژە کو لووبریکانت دڤێ هەبە",
+      "propuesta": "3 رەوش ببێژە کو مادەیا شلکەرێ سەکسی دڤێ هەبە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "3 تەکنیک ببێژە کو پەنس مەزن ببە",
+      "propuesta": "3 رێ ببێژە کو ئەندامێ نێرینە مەزن ببە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "3 تەکنیک ببێژە کو پشتی سەکسێ ماسوولێن تە نەێشن",
+      "propuesta": "3 رێ ببێژە کو پشتی سەکسێ ماسولکێن تە نەێشن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "3 تەست ببێژە کو دڤێ ئەنجاما وان نەگاتیف بە",
+      "propuesta": "3 ئەزموونێن تەندروستی ببێژە کو دڤێ ئەنجاما وان نەرێنی بە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "3 کارانینێن نەاسایی یێن فرچەیا درانان ئا ئەلەکتریکی ببێژە",
+      "propuesta": "3 کارانینێن نە ئاسایی یێن فرچەیا درانان یا کارەبایی ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "3 ئاڤانتاژ ببێژە کو ب باڤێ خوە رە بچی کلووبەک سەکسی",
+      "propuesta": "3 مفا ببێژە کو ب باڤێ خوە رە بچی مالا فحوشێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "3 ئاڤانتاژ ببێژە کو ب کەسەکی کورت رە دەرکەڤە",
+      "propuesta": "3 مفا ببێژە کو ب کەسەکی کورت رە دەرکەڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "3 ئاڤانتاژ ببێژە کو ب کەسەکی کۆر رە دەرکەڤە",
+      "propuesta": "3 مفا ببێژە کو ب کەسەکی نابینا رە دەرکەڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "3 ئاڤانتاژ ببێژە کو پێسیرێن بچووک هەبن",
+      "propuesta": "3 مفا ببێژە کو پێسیرێن بچووک هەبن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "3 ئارگوومان بدە کو مەریەما پیرۆز ئەوقاس ژی 'پاک' نەبوو",
+      "propuesta": "3 بەڵگە بدە کو مەریەما پیرۆز ئەوقاس ژی «پاکدامەن» نەبوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "3 شیرەت بدە ژ بۆ کو هەر دو تۆپان د هەمان دەمێ دە تێخی دەڤێ خوە",
+      "propuesta": "3 شیرەت بدە ژ بۆ کو هەر دو گۆیێن نێرینە د هەمان دەمێ دە تێخی دەڤێ خوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "3 باهانە بدە پشتی کو د 2 سانیەیان دە هاتی",
+      "propuesta": "3 باهانە بدە پشتی کو د 2 سانیەیان دە منی ژ تە هات"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "3 سەدەم بدە کو وێنەیێن ب پارتنەرێ خوە رە ل تۆرێن جڤاکی پارڤە نەکی",
+      "propuesta": "3 سەدەم بدە کو وێنەیێن ب هەڤژینێ خوە رە ل تۆڕێن جڤاکی پارڤە نەکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "3 سەدەم بدە کو ڤەشێری کو پارتنەرێ تە هەیە",
+      "propuesta": "3 سەدەم بدە کو ڤەشێری کو هەڤژینێ تە هەیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "3 سەدەم بدە کو گاتلازگۆ/ئەرەکسیۆنا کو تێک دچە ببۆرینی ئان ژێ رە باهانە ببینی",
+      "propuesta": "3 سەدەم بدە ژ بۆ ببۆراندنا ئەرەکسیۆنەکا کو تێک چوو ئان ژێ رە باهانە ببینی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "3 سەدەم بدە کو برۆوسەرا تایبەت ل تەلەفۆنێ خوە بکار بینی",
+      "propuesta": "3 سەدەم بدە کو ل تەلەفۆنێ خوە ب شێوەیێ نهێنی ل ئنتەرنێتێ بگەری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "3 سەدەم بدە کو پەنسێ تە بێشە",
+      "propuesta": "3 سەدەم بدە کو ئەندامێ تە یێ نێرینە بێشە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "3 سەدەم بدە کو ب ئەخا هەڤالا/هەڤالێ خوە رە داتە بکی",
+      "propuesta": "3 سەدەم بدە کو ب هەڤژینێ بەرێ یێ هەڤالێ خوە رە هەڤدیتنەک عاشقانە بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "3 سەدەم بدە کو نودیزم بکی",
+      "propuesta": "3 سەدەم بدە کو تازی بگەری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "3 سەدەم بدە کو تو ب پارتنەرێ خوە رە نەژی",
+      "propuesta": "3 سەدەم بدە کو تو ب هەڤژینێ خوە رە نەژی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "3 سەدەم بدە کو ب پارتنەرێ خوە رە بەشداری رەالتی سهۆوەکێ ببی",
+      "propuesta": "3 سەدەم بدە کو ب هەڤژینێ خوە رە بەشداری بەرنامەیەکا رەالیتی ببی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "3 سەدەم بدە کو د رەالتی سهۆوەکێ دە خوە سنگلە نیشان بدی",
+      "propuesta": "3 سەدەم بدە کو د بەرنامەیەکا رەالیتی دە خوە بێ هەڤژین نیشان بدی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "3 سەدەم بدە کو ب خوشک/برایێ پارتنەرێ خوە رە سەکس بکی",
+      "propuesta": "3 سەدەم بدە کو ب خوشک ئان برایێ هەڤژینێ خوە رە سەکس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "3 سەدەم بدە کو هەم ب باڤ هەم ب کور رە سەکس بکی (لێ نە ب روهێ پیرۆز)",
+      "propuesta": "3 سەدەم بدە کو هەم ب باڤ هەم ب کور رە سەکس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "3 سەدەم بدە کو دیسا ب ئەخا خوە رە باخڤی",
+      "propuesta": "3 سەدەم بدە کو دیسا ب هەڤژینێ خوە یێ بەرێ رە باخڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "3 رەاکسیۆن بدە دەما پارتنەرێ تە ستراپ-ئۆن ددە تە",
+      "propuesta": "3 کاردانەوە بدە دەما هەڤژینێ تە ئەندامەکێ نێرینە یێ دەستکرد ب پشتێن بەستنێ وەک دیاری ددە تە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "3 سەدەمێن راستین ببێژە ژ بۆ چوونا گیمێ",
+      "propuesta": "3 سەدەمێن راستین ببێژە ژ بۆ چوونا سالۆنا وەرزشێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "3 ئاپپ ببێژە کو ژ بۆ کەسەکی سنگلە پێویست ئن",
+      "propuesta": "3 ئاپپ ببێژە کو ژ بۆ کەسەکێ بێ هەڤژین پێویست نە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "3 تشت ببێژە کو دەما دەستشۆیی دکی ل وان دفکری",
+      "propuesta": "3 تشت ببێژە کو دەما تو گون دکی ل وان دفکری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "3 تشت ببێژە کو ژ پێسیرێن د رەالتی TV دە ژی راستتر ئن",
+      "propuesta": "3 تشت ببێژە کو ژ پێسیرێن د بەرنامەیێن رەالیتی یێن تەلەڤیزیۆنێ دە ژی راستتر نە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "3 تشت ببێژە کو دەما تو تێکچوویی/سەکسی هیس دکی دکی",
+      "propuesta": "3 تشت ببێژە کو دەما تو حەزا سەکسێ دکی، دکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 244,
+      "original": "3 تشت ببێژە کو ژ بۆ خەونەک باش پێویست ئن",
+      "propuesta": "3 تشت ببێژە کو ژ بۆ خەوتنەکا باش پێویست نە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "3 تشت ببێژە کو دەما ل دەستشۆیێ یی دکاری بکی",
+      "propuesta": "3 تشت ببێژە کو دەما تو گون دکی دکاری بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "3 تشت ببێژە کو رۆبۆتەک ژ پارتنەرێ تە باشتر دکە",
+      "propuesta": "3 تشت ببێژە کو رۆبۆتەک ژ هەڤژینێ تە باشتر دکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "3 جهێن ئەخجهانگە-ئا خوەندەکاران ببێژە کو تو دزانی ل ور زێدەتر سەکس بکی",
+      "propuesta": "3 جهێن گەشتا خوەندەکاران ببێژە کو تو دزانی ل وێرێ زێدەتر سەکس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "3 رێ ببێژە کو لەکەیا سپەرمێ پاقژ بکی",
+      "propuesta": "3 رێ ببێژە کو لەکەیا منیێ پاقژ بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "3 جهێن بێکێماسی ژ بۆ داتە-ئێ ببێژە",
+      "propuesta": "3 جهێن هەری باش ژ بۆ هەڤدیتنەکا عاشقانە ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "3 ناڤ ببێژە کو ڤبە-ئا 'باد بۆی/باد گرل' ددن",
+      "propuesta": "3 ناڤ ببێژە کو مرۆڤ وان ب گنجێن خوە نیشاندەر رە گرێ ددە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "3 تشتێن رۆژانە ببێژە کو تە سەکسی دکن",
+      "propuesta": "3 تشتێن رۆژانە ببێژە کو حەزا سەکسێ د تە دە دەرئێخن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "3 پەیڤ ببێژە کو تو جاری تێکلیا وان ب هەڤ رە تونە",
+      "propuesta": "3 پەیڤ ببێژە کو چ تێکلیا وان ب هەڤ رە تونە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "3 پرس ببێژە کو ژ سەکسۆلۆگەکی بپرسی",
+      "propuesta": "3 پرس ببێژە کو ژ پسپۆرەکێ تەندروستیا سەکسی بپرسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "3 پرسگرێکێن دەرکەتنا ب کەسەکی نیمپهۆماناج رە ببێژە",
+      "propuesta": "3 پرسگرێکێن دەرکەتنا ب کەسەکی کو ب سەکسێ ڤە گرێدایە ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "3 سەدەم ببێژە کو هەڤالێن خوە ل سەر پارتنەرێ خوە هلبژێری",
+      "propuesta": "3 سەدەم ببێژە کو هەڤالێن خوە ل سەر هەڤژینێ خوە هلبژێری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "3 سەدەم ببێژە کو پارتنەر ئوو زارۆکێن خوە وەک باجکگرۆوندا تەلەفۆنێ نەخە",
+      "propuesta": "3 سەدەم ببێژە کو وێنەیا هەڤژین و زارۆکێن خوە وەک پاشبنەمایێ تەلەفۆنێ نەخە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "3 سەدەم ببێژە کو پارتنەرێ خوە ب هەڤالێن خوە ناس نەکی",
+      "propuesta": "3 سەدەم ببێژە کو هەڤژینێ خوە ب هەڤالێن خوە ناس نەکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "3 سەدەم ببێژە کو دۆللێ ئنفلاتابلە هەبن",
+      "propuesta": "3 سەدەم ببێژە کو بووکەکا سەکسی یا کو ب هەوایێ تەژی دبە هەبە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "3 سەدەم ببێژە کو پارتنەرێ تە دڤێ ژ تە ڤەقەتە نەکە",
+      "propuesta": "3 سەدەم ببێژە کو هەڤژینێ تە دڤێ ژ تە ڤەقەتە نەکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "3 ئاڤانتاژێن ماستورباسیۆنا بن دوشێ ببێژە",
+      "propuesta": "3 مفایێن ماستورباسیۆنا بن دوشێ ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "3 ئاڤانتاژ ببێژە کو پۆزێ پر مەزن هەبن",
+      "propuesta": "3 مفا ببێژە کو پۆزەکێ زۆر مەزن هەبە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "3 ئاڤانتاژێن تێکلیا دوور ببێژە",
+      "propuesta": "3 مفایێن تێکلیا دوور ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "3 پۆزیسیۆن ببێژە ئان تەقلید بکە کو دخوازی بجەربینی",
+      "propuesta": "3 پۆزیسیۆنێن سەکسی ببێژە ئان تەقلید بکە کو دخوازی بجەربینی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "خەیال بکە 3 راڤەکرن هەکە پەنسێ تە د کاڤانۆزەک رەچەلێ دە بگرن",
+      "propuesta": "خەیال بکە 3 راڤەکرن هەکە ئەندامێ تە یێ نێرینە د کاڤانۆزەک رەچەلێ دە بگرن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "خەیال بکە 3 ئاوایێن ئەکسترەم کو د کار دە هەر تشت خەراب بکی",
+      "propuesta": "خەیال بکە 3 رێیێن زۆر توند کو ل کار هەر تشتێ خەراب بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "خەیال بکە 3 بەلا کو ژ رۆۆمماتە-ئا خوە رە بکی",
+      "propuesta": "خەیال بکە 3 تشتێن خەراب کو ژ هەڤمالێ خوە رە بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "خەیال بکە 3 رەوشێن هەری شەرمدار د داتە-ئێ دە",
+      "propuesta": "خەیال بکە 3 رەوشێن هەری شەرمدار د هەڤدیتنەکا عاشقانە دە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "3 جه نیشان بدە کو دڤێ تابەلایا 'کەتن قەدەخە یە' هەبە",
+      "propuesta": "3 جه نیشان بدە کو دڤێ نیشانا «کەتن قەدەخە یە» هەبە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "3 تشت ببێژە کو راڤەکرنا وان ژ تەۆریا سترنگێ ژی دژوارتر ئە",
+      "propuesta": "3 تشت ببێژە کو راڤەکرنا وان ژ تەۆریا رێسان ژی دژوارتر ئە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "3 تشت ببێژە کو ژ Wi-فیا گشتی ژی هێدیتر ئن",
+      "propuesta": "3 تشت ببێژە کو ژ WiFi-یا گشتی ژی هێدیتر نە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "3 تشت ببێژە کو ژ داویا تەلەنۆڤەلێ ژی پێشبینبار ئن",
+      "propuesta": "3 تشت ببێژە کو ژ داویا زنجیرەیەکا دراما ژی پێشبینی کرنا وان ئاسانتر ئە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "3 ئیجاد ببێژە کو جیهان ب لەز پێویستی پێ هەیە",
+      "propuesta": "3 ئیجاد ببێژە کو مە د ڤێ جیهانێ دە ب لەز پێویستی پێ هەیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "3 کەس ببێژە کو دەما سەکسێ ژی دکاری تەلەفۆنا وان ڤەبکی",
+      "propuesta": "3 کەس ببێژە کو دەما سەکسێ ژی دکاری بەرسڤا تەلەفۆنا وان بدی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "3 فەیدەیێن گۆلدەن سهۆوەر ببێژە",
+      "propuesta": "3 مفایێن میزکرنا ل سەر کەسەکی ژ بۆ کێفا سەکسی ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "3 تشت ببێژە کو ژ رەالتی سهۆوان فێر دبی",
+      "propuesta": "3 تشت ببێژە کو ژ بەرنامەیێن رەالیتی فێر دبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "3 تشت ببێژە کو هەکە ببە جنسێ دژبەر بکی",
+      "propuesta": "3 تشت ببێژە کو هەکە ببە رەگەزێ دژبەر بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "3 تشت ببێژە کو دکارن جهێ ڤبراتۆرێ بگرن",
+      "propuesta": "3 تشت ببێژە کو دکارن جهێ ڤیبراتۆرێ بگرن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "3 تشت ببێژە کو تە دکن هیس بکی د تێکلیەک تۆکسیک دە یی",
+      "propuesta": "3 تشت ببێژە کو تە دکەن هیس بکی د تێکلیەکا زیانبار دە یی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 جلێن ماسکەبالێ یێن سەکسی ببێژە",
+      "propuesta": "3 جلێن وێنەگوهارتنێ یێن سەکسی ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "3 ئەمۆژ ببێژە کو واتەیا سەکسی هەنە",
+      "propuesta": "3 ئیمۆجی ببێژە کو واتەیا سەکسی هەنە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "3 رێ ببێژە کو بێ ڤەکرنا شووشەیێ بیرایەک ڤەکی",
+      "propuesta": "3 رێ ببێژە کو شووشەیەکا بیرایێ بێ ڤەکەرێ شووشەیێ ڤەکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "3 رێ ببێژە کو ب هێسانی پارتنەر ئان هەڤالێ خوە هێرس بکی",
+      "propuesta": "3 رێ ببێژە کو ب هێسانی هەڤژین ئان هەڤالێ خوە هێرس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "3 جه ببێژە کو قەت ناخوازی پاترۆنێ خوە ل ور ببینی",
+      "propuesta": "3 جه ببێژە کو قەت ناخوازی سەرۆکێ خوە یێ کار ل وێرێ ببینی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "3 تشت ببێژە کو قاسێ پەنسەکی نە",
+      "propuesta": "3 تشت ببێژە کو قاسێ ئەندامەکێ نێرینە نە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "3 وەلات ببێژە کو تێ گۆتن ناڤینییا مەزناهیا پەنسێ ل وان بلند ئە",
+      "propuesta": "3 وەلات ببێژە کو ناڤینیا مەزناهیا ئەندامێ نێرینە ل وان ژ ناڤینیا جیهانێ بلندتر ئە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "3 بەرنامەیێن تەلەڤیزیۆنێ ببێژە کو ل گۆری تە 'تراسه TV' نینن",
+      "propuesta": "3 بەرنامەیێن تەلەڤیزیۆنێ ببێژە کو ل گۆری تە بێکەڵک نینن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "3 سەدەم ببێژە کو ئانال بلەاجهنگ بکی",
+      "propuesta": "3 سەدەم ببێژە کو دەوروبەرێ قوونا خوە سپی بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "3 سەدەمێن پووچ ببێژە کو ئۆرگانێ خوە ب سۆسێ جاەسارێ بخەملینی",
+      "propuesta": "3 سەدەم ببێژە کو ئەندامێ خوە یێ نێرینە ب سۆسا سیزارێ بسۆری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "3 سەدەم ببێژە کو کەمەرا پاکیتی/جهاستتی بەلت بکار بینی",
+      "propuesta": "3 سەدەم ببێژە کو پشتەکا پاراستنا پاکدامەنیێ بکار بینی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "3 سەدەمێن پووچ ببێژە کو ب دیا هەڤالا/هەڤالێ خوە رە سەکس بکی",
+      "propuesta": "3 سەدەم ببێژە کو ب دیا هەڤالێ خوە رە سەکس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "3 رەاکسیۆن ببێژە دەما پشتی سەکسێ ژ تە رە دبێژە کلامیدیا هەیە",
+      "propuesta": "3 کاردانەوە ببێژە دەما کەسەک پشتی سەکسێ ژ تە رە دبێژە کلامیدیا وی هەیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 نیشان ببێژە کو پەنسێ وی بچووک ئە",
+      "propuesta": "3 نیشان ببێژە کو ئەندامێ وی یێ نێرینە بچووک ئە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "3 نیشان ببێژە کو پەنسێ وی پر مەزن ئە",
+      "propuesta": "3 نیشان ببێژە کو ئەندامێ وی یێ نێرینە پر مەزن ئە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "3 جورەیێن پەیامان ببێژە کو دستینی ئوو تەنێ 'سەەن' دهێلی",
+      "propuesta": "3 جورێن پەیامان ببێژە کو دستینی، دخوێنی و بەرسڤ نادی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "3 ئاڤانتاژ ببێژە کو ب هەڤالا/هەڤالێ هەری باش ئێ خوە رە رازێ",
+      "propuesta": "3 مفا ببێژە کو ب هەڤالێ خوە یێ هەری باش رە سەکس بکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 401,
+      "original": "3 ئاڤانتاژ ببێژە کو ژ 18 سالی بچووکتر بی",
+      "propuesta": "3 مفا ببێژە کو ژ 18 سالی بچووکتر بی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "3 کاتەگۆریێن پۆرنۆیێ یێن هەری ئەجێب ببێژە",
+      "propuesta": "3 جورێن پۆرنۆیێ یێن هەری ئەجێب ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "3 نیشانێن زۆداجێ یێن هەری خەراب ببێژە",
+      "propuesta": "3 بورجێن هەری خەراب ببێژە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "3 تایبەتمەندیێن لاشی یێن خوە یێن هەری باش ببێژە",
+      "propuesta": "3 تایبەتمەندیێن جەستەیی یێن خوە یێن هەری باش ببێژە"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
