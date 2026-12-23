@@ -89,13 +89,306 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "À tour de rôle, citez des anime",
+      "propuesta": "À tour de rôle, citez des séries d'animation japonaises"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Cite 3 choses que tu ferais après avoir pris trop de Viagra si ton rendez-vous annulait",
+      "propuesta": "Cite 3 choses que tu ferais si la personne avec qui tu as rendez-vous annulait après que tu as pris trop de Viagra"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Cite 3 choses qui peuvent se passer dans la backroom d'un club",
+      "propuesta": "Cite 3 choses qui peuvent se passer dans la chambre noire d'une boîte de nuit"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Cite 3 choses qui peuvent mal tourner pendant une faciale",
+      "propuesta": "Cite 3 choses qui peuvent mal tourner pendant une éjaculation faciale"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Cite 3 excuses pour ne pas répondre au dernier WhatsApp",
+      "propuesta": "Cite 3 excuses pour ne pas répondre au dernier message WhatsApp reçu"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme tromper",
+      "propuesta": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme une infidélité"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Cite 3 phrases qu'un serveur pourrait dire en servant une bière",
+      "propuesta": "Cite 3 phrases typiques d'un gros dragueur au bar"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée sex-toys",
+      "propuesta": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée de vente de sextoys"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Cite 3 endroits où tu comptes mettre tes parties intimes ce soir",
+      "propuesta": "Cite 3 endroits où tu comptes mettre ton pénis ce soir"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Cite 3 fois où tu as laissé ton rendez-vous payer",
+      "propuesta": "Cite 3 fois où tu as laissé la personne avec qui tu avais rendez-vous payer"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Cite 3 raisons de te lécher le doigt",
+      "propuesta": "Cite 3 raisons de te sucer le doigt"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Cite 3 raisons de supprimer les photos avec ton ex",
+      "propuesta": "Cite 3 raisons de garder les photos avec ton ex"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Cite 3 raisons d'ouvrir un compte OnlyFans",
+      "propuesta": "Cite 3 raisons d'ouvrir un compte payant pour publier des contenus coquins"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Cite 3 raisons pour lesquelles le compte OnlyFans de la personne à ta gauche aurait beaucoup de potentiel",
+      "propuesta": "Cite 3 raisons pour lesquelles le compte de contenus coquins payants de la personne à ta gauche aurait beaucoup de potentiel"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cite 3 raisons de changer de trottoir en voyant quelqu'un arriver",
+      "propuesta": "Cite 3 raisons qui te feraient sortir avec quelqu'un du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Complète de 3 façons : L'autre jour, je suis allé à une réunion de famille pour...",
+      "propuesta": "Complète de 3 façons : L'autre jour, je suis allé dans un lieu de culte pour…"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Donne 3 raisons de communiquer sur une appli de messagerie",
+      "propuesta": "Donne 3 raisons de communiquer sur Telegram"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Donne 3 raisons de faire du topless",
+      "propuesta": "Donne 3 raisons de te mettre seins nus"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Donne 3 raisons de coucher avec deux personnes de la même famille",
+      "propuesta": "Donne 3 raisons de coucher avec le père et le fils"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Dis 3 choses plus vraies qu'une téléréalité",
+      "propuesta": "Dis 3 choses plus vraies que les faux seins dans une émission de téléréalité de rencontres"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Dis 3 façons de quitter un endroit sans payer l'addition",
+      "propuesta": "Dis 3 façons de quitter un restaurant sans payer l'addition"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Dis 3 prénoms stéréotypés de gros fêtard ou grosse fêtarde",
+      "propuesta": "Dis 3 prénoms qu'on associe aux fêtards et aux fêtardes"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Énumère les 3 plus grosses choses que tu as déjà mises dans ta bouche",
+      "propuesta": "Énumère les 3 plus grosses choses que tu as déjà mangées"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Cite 3 choses plus prévisibles que la fin d'une telenovela",
+      "propuesta": "Cite 3 choses plus prévisibles que la fin d'un feuilleton"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Cite 3 endroits où tu peux la mouiller",
+      "propuesta": "Cite 3 endroits où tu peux mouiller ta bite"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Cite 3 amis incapables de tenir éveillés jusqu'à 7 heures du matin",
+      "propuesta": "Cite 3 amis incapables de faire la fête jusqu'à 7 heures du matin"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Nomme 3 raisons pour lesquelles tu accepterais volontiers de rester enfermé chez toi pendant une semaine",
+      "propuesta": "Nomme 3 raisons pour lesquelles tu accepterais d'attraper le Covid-19"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Nomme 3 raisons de recouvrir tes parties intimes de sauce César",
+      "propuesta": "Nomme 3 raisons de recouvrir ton pénis de sauce César"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Qui est le plus susceptible de s'ennuyer de son ou sa partenaire ?",
+      "propuesta": "Qui est le plus susceptible de souffrir de l'absence de son ou sa partenaire ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Qui est le plus susceptible de devenir obsédé par les likes sur les réseaux sociaux ?",
+      "propuesta": "Qui est le plus susceptible de devenir obsédé par les mentions « J'aime » sur les réseaux sociaux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Qui est le plus susceptible de tenir très peu de temps au lit ?",
+      "propuesta": "Qui est le plus susceptible de jouir en quelques secondes au lit ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Qui est le plus susceptible de ne pas porter de sous-vêtements ?",
+      "propuesta": "Qui est le plus susceptible de ne pas porter de sous-vêtements en ce moment ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Qui est le plus susceptible de devenir religieuse ?",
+      "propuesta": "Qui est le plus susceptible de tout quitter pour une vie religieuse ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Qui est le plus susceptible d'être un sugar baby ?",
+      "propuesta": "Qui est le plus susceptible de sortir avec quelqu'un de riche en échange d'argent ou de cadeaux ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Qui est le plus susceptible d'être secrètement pervers ?",
+      "propuesta": "Qui est le plus susceptible d'être secrètement obsessionnel à propos de tout ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Qui est le plus susceptible de t'aider pendant que tu serres les toilettes dans tes bras ?",
+      "propuesta": "Qui est le plus susceptible de t'aider pendant que tu vomis aux toilettes ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Qui est le plus susceptible d'avoir le plus gros dildo ?",
+      "propuesta": "Qui est le plus susceptible d'avoir le plus gros gode ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Qui est le plus susceptible d'avoir des problèmes de dysfonction sexuelle ?",
+      "propuesta": "Qui est le plus susceptible d'avoir des problèmes de performance sexuelle ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_DJ.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Qui est le plus susceptible d'avoir une grossesse non désirée ?",
+      "propuesta": "Qui est le plus susceptible d'avoir une grossesse non désirée ou de mettre quelqu'un enceinte sans le vouloir ?"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "preferencias",
     0
   ]
 }
