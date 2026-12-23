@@ -188,6 +188,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -3817,12 +3847,1261 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Paska mäihä: tee #### burpeeta",
       "propuesta": "Ei auta valittaa: tee #### yleisliikettä (burpeeta)"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, kohtalosi on joukkueesi käsissä: ota 1 hörppy jokaista joukkueesi haljennutta tai rikkinäistä puhelimen näyttöä kohti",
+      "propuesta": "----, kohtalosi on joukkueesi käsissä: ota 1 hörppy jokaista joukkueesi rikkinäistä tai naarmuista puhelimen näyttöä kohti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, sinulla on 1 minuutti aikaa tutkia vastustajajoukkueen vaatteita. Mene sitten ulos, kun he keksivät niistä 6 kysymystä. Jos vastaat oikein kolmeen, joukkueesi voittaa.",
+      "propuesta": "----, sinulla on minuutti aikaa tutkia vastustajajoukkueen vaatteita. Poistu sitten huoneesta, kun he keksivät niistä 6 kysymystä. Jos vastaat oikein vähintään kolmeen, joukkueesi voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "----, joukkueesi pitää olla täysin hiljaa 1 minuutin ajan. Jos joku puhuu, joukkueesi häviää kierroksen. Jos kaikki ovat hiljaa, vastustajajoukkue häviää.",
+      "propuesta": "----, joukkueesi pitää pysyä täysin hiljaa minuutin ajan. Jos joku puhuu, joukkueesi häviää kierroksen. Jos kaikki ovat hiljaa, vastustajajoukkue häviää."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Molemmat joukkueet valitsevat pelaajan, joka ottaa shotin. Sen jälkeen pelaaja kääntää lasin ylösalaisin, laittaa sormen sen päälle ja pyörii 5 kertaa lasin ympäri. Nopein voittaa.",
+      "propuesta": "Molemmat joukkueet valitsevat pelaajan, joka ottaa shotin. Sen jälkeen pelaaja kääntää lasin ylösalaisin, laittaa sormen sen päälle ja kiertää lasin 5 kertaa. Nopeamman pelaajan joukkue voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Kumpikin joukkue valitsee edustajan muotinäytökseen. Huonoimman catwalk-tyylin esittäneen pelaajan joukkue häviää kierroksen.",
+      "propuesta": "Kumpikin joukkue valitsee edustajan muotinäytökseen. Huonoimmin näytöslavalla kävelevän pelaajan joukkue häviää kierroksen."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Molemmat joukkueet valitsevat edustajan, joka poistuu huoneesta. Sen jälkeen joukkueet piilottavat 3 esinettä joukkuetovereidensa vaatteisiin tai aivan kehon lähelle. Silmät sidottuina edustajilla on 2 minuuttia aikaa löytää vastustajan esineet. Eniten löytänyt voittaa.",
+      "propuesta": "Kumpikin joukkue valitsee edustajan, joka poistuu huoneesta. Sen jälkeen joukkueet piilottavat 3 esinettä omien jäsentensä vaatteisiin tai keholle. Silmät sidottuina edustajilla on 2 minuuttia aikaa löytää vastustajan esineet. Eniten esineitä löytänyt joukkue voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Molemmat joukkueet valitsevat pelaajan, jolla on vahvimmat reidet. He kilpailevat kyykyissä. Eniten 20 sekunnissa tehnyt voittaa.",
+      "propuesta": "Kumpikin joukkue valitsee pelaajan, jolla on parhaat reidet. Edustajat kilpailevat kyykyissä. Eniten kyykkyjä 20 sekunnissa tehnyt voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Molemmat joukkueet valitsevat edustajan. Molemmat täyttävät lasinsa ennen kaksintaistelua. Se, joka tyhjentää lasin ensin ja onnistuu flip cupissa, voittaa.",
+      "propuesta": "Molemmat joukkueet valitsevat edustajan ja nämä täyttävät mukinsa. Se, joka tyhjentää mukinsa ja saa sen ensimmäisenä yhdellä sormennäpäytyksellä ylösalaisin, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Joukkue, jolla on yhteensä eniten Instagram-seuraajia, voittaa.",
+      "propuesta": "Valitkaa kaikille yhteinen somepalvelu. Joukkue, jonka jäsenillä on siellä yhteensä eniten seuraajia, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Joukkue, jossa useampi pelaaja on joskus julkaissut TikTokissa, häviää kierroksen.",
+      "propuesta": "Joukkue, jonka pelaajista useimmat ovat joskus julkaisseet videon lyhytvideopalvelussa, häviää kierroksen."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Joukkue, jossa useampi seuraa edelleen eksäänsä Instagramissa, voittaa.",
+      "propuesta": "Valitkaa kaikille yhteinen somepalvelu. Joukkue, jonka pelaajista useimmat seuraavat siellä edelleen eksäänsä, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Viimeksi Instagramissa julkaisseen pelaajan joukkue häviää kierroksen.",
+      "propuesta": "Valitkaa kaikille yhteinen somepalvelu. Viimeksi siellä julkaisseen pelaajan joukkue häviää kierroksen."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Ensimmäinen, joka onnistuu silittämään talossa olevaa lemmikkiä, tuo joukkueelleen voiton. Jos lemmikkiä ei ole, hän voi silittää lukijaa.",
+      "propuesta": "Ensimmäinen pelaaja, joka silittää talossa olevaa lemmikkiä, tuo joukkueelleen voiton. Jos lemmikkiä ei ole, silitä tätä ääneen lukevaa henkilöä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Ensimmäinen joukkue, joka ottaa ryhmäselfien, jossa kaikki tekevät saman eleen tai ilmeen, voittaa.",
+      "propuesta": "Ensimmäinen joukkue, joka ottaa itsestään ryhmäkuvan, jossa kaikki tekevät saman eleen tai ilmeen, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Ensimmäinen joukkue, joka saa kaksi omaa pelaajaansa suutelemaan suulle, voittaa.",
+      "propuesta": "Ensimmäinen joukkue, jonka kaksi pelaajaa suutelee toisiaan suulle yhteisestä suostumuksesta, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Joukkue, joka osaa nimetä eniten Käärijän biisejä 30 sekunnissa, voittaa.",
+      "propuesta": "Joukkue, joka kirjoittaa 30 sekunnissa eniten Käärijän kappaleiden nimiä, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Joukkue, joka osaa nimetä minuutissa eniten kappaleita, joiden nimessä tai sanoissa on sana ”juoda”, voittaa.",
+      "propuesta": "Joukkue, joka kirjoittaa minuutissa muistiin eniten kappaleita, joiden nimessä tai sanoissa esiintyy sana ”juoda”, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Joukkue, joka pystyy yhdessä laulamaan eniten Euroviisu-kappaleiden kertosäkeitä, voittaa.",
+      "propuesta": "Joukkue, joka pystyy yhdessä laulamaan eniten jalkapallon MM-kisakappaleiden kertosäkeitä, voittaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: jakautukaa kahteen vastakkain olevaan joukkueeseen ja pitäkää viesti, jossa juomat tyhjennetään vuorotellen. Ensimmäisenä valmis joukkue voittaa pelin",
+      "propuesta": "Valar Drinkghulis: asettukaa joukkueittain vastakkain ja pitäkää viestikisa, jossa juomat tyhjennetään vuorotellen. Ensimmäisenä valmis joukkue voittaa pelin"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Sinä ja ---- teette bottle flipin. Ensimmäisenä onnistuva laittaa toisen juomaan",
+      "propuesta": "Sinä ja ---- heitätte pulloa niin, että se laskeutuu pystyyn. Ensimmäisenä onnistuva määrää toisen juomaan"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "Pihimpi juo",
+      "propuesta": "Pihein juo"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Valkoiset sukat jalassa oleva juo",
+      "propuesta": "Kaikki, joilla on valkoiset sukat jalassa, juovat"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Kalat juovat",
+      "propuesta": "Kaikki horoskooppimerkiltään kalat juovat"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Se, joka on ollut kaukosuhteessa, juo",
+      "propuesta": "Kaikki kaukosuhteessa olleet juovat"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "The floor is lonkero: se, joka viimeisenä lopettaa lattian koskettamisen, tyhjentää lasinsa",
+      "propuesta": "Lattia on laavaa: viimeinen, jonka jalat irtoavat lattiasta, tyhjentää lasinsa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Kaikki brunetit juovat",
+      "propuesta": "Kaikki tummahiuksiset juovat"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "En ole koskaan kokenut kondomin rikkoutumista",
+      "propuesta": "Kondomini ei ole koskaan revennyt kesken seksin"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "En ole koskaan avannut jääkaappia useita kertoja odottamassa uuden ruoan ilmestymistä.",
+      "propuesta": "En ole koskaan avannut jääkaappia monta kertaa putkeen siinä toivossa, että sinne olisi ilmestynyt uutta ruokaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "En ole koskaan päätynyt syömään aamiaista aikaisin aamulla, kun muut ihmiset olivat jo aloittamassa päivää.",
+      "propuesta": "En ole koskaan päättänyt baari-iltaa syömällä aamupalaa silloin, kun muut ovat vasta aloittamassa päiväänsä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "En ole koskaan päättänyt iltaa poliisiasemalle",
+      "propuesta": "En ole koskaan päätynyt poliisiasemalle"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "En ole koskaan kytkenyt mitään pois päältä ja päälle toivoen, että se todistaisi, että tiedän tietokoneista.",
+      "propuesta": "En ole koskaan sammuttanut ja käynnistänyt laitetta uudelleen siinä toivossa, että se todistaisi minun ymmärtävän jotain tietokoneista."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "En ole koskaan lisännyt kirjasinkokoa tai marginaaleja saadakseni työn näyttämään pidemmältä.",
+      "propuesta": "En ole koskaan suurentanut fonttikokoa tai leventänyt marginaaleja saadakseni työn näyttämään pidemmältä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "En ole koskaan etsinyt sarjan loppua ennen kuin sain sen valmiiksi.",
+      "propuesta": "En ole koskaan etsinyt sarjan loppuratkaisua netistä ennen kuin olin katsonut sarjan loppuun."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "En ole koskaan etsinyt laseja käyttäessäni niitä.",
+      "propuesta": "En ole koskaan etsinyt silmälasejani, vaikka ne olivat päässäni."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "En ole koskaan muuttanut kontaktin nimeä piilottaakseni, kuka hän oikeasti oli",
+      "propuesta": "En ole koskaan vaihtanut yhteystiedoissa jonkun nimeä piilottaakseni, kuka hän on."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "En ole koskaan vandalisoinut mitään",
+      "propuesta": "En ole koskaan tahallani vahingoittanut toisten tai yhteistä omaisuutta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "En ole koskaan syönyt mitään, mikä oli pudonnut lattialle viiden sekunnin säännön mukaan.",
+      "propuesta": "En ole koskaan syönyt lattialle pudonnutta ruokaa viiden sekunnin sääntöön vedoten."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "En ole koskaan täyttänyt kokonaan keräilyalbumia",
+      "propuesta": "En ole koskaan kerännyt kokonaista keräilykortti- tai tarrakokoelmaa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "En ole koskaan ajanut toista autoa perässä, koska minulla ei ollut aavistustakaan kuinka sinne pääsee ja menin paniikkiin, kun menetin sen.",
+      "propuesta": "En ole koskaan seurannut toista autoa, koska en tiennyt reittiä, ja panikoinut kadotettuani sen näkyvistä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "En ole koskaan laskenut, kuinka monen ihmisen kanssa olen säätänyt",
+      "propuesta": "En ole koskaan laskenut, kuinka monen ihmisen kanssa olen pussaillut"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "En ole koskaan vahingossa tykännyt vanhasta kuvasta stalkatessani jotakuta",
+      "propuesta": "En ole koskaan tykännyt vahingossa vanhasta kuvasta, kun olen selaillut salaa jonkun someprofiilia"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "En ole koskaan läimäyttänyt ketään pepulle doggyssa",
+      "propuesta": "En ole koskaan läimäyttänyt ketään pepulle harrastaessamme seksiä takaapäin"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "En ole koskaan ghostannut deittiä jättämällä menemättä paikalle",
+      "propuesta": "En ole koskaan jättänyt saapumatta sovituille treffeille"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "En ole koskaan puolustanut yhtä kaakaojauhemerkkiä toisten edelle vaikeasti perusteltavalla intensiteetillä.",
+      "propuesta": "En ole koskaan puolustanut yhtä kaakaojauhemerkkiä toista vastaan aivan suhteettoman ponnekkaasti."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "En ole koskaan puolustanut erityistä tapaa valmistaa perinteistä ruokaa ikään kuin se olisi valtiokysymys.",
+      "propuesta": "En ole koskaan väitellyt jonkin perinneruoan oikeasta valmistustavasta kuin kyse olisi valtakunnan asiasta."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "En ole koskaan jättänyt astiaa jääkaapissa niin pitkäksi aikaa, että sen avaaminen oli pelottavaa.",
+      "propuesta": "En ole koskaan jättänyt ruokarasiaa jääkaappiin niin pitkäksi aikaa, että sen avaaminen pelotti."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "En ole koskaan sanonut \"ansaitsen sen\" juuri ennen valitettavan taloudellisen päätöksen tekemistä.",
+      "propuesta": "En ole koskaan sanonut ”olen ansainnut tämän” juuri ennen kehnoa rahapäätöstä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "En ole koskaan sanonut «ei millään pahalla, mutta...» tietäen hyvin, että aion arvostella.",
+      "propuesta": "En ole koskaan sanonut ”en haluaisi arvostella”, vaikka tiesin, että aion juuri arvostella."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "En ole koskaan aloittanut opiskelua vakavasti edellisenä iltana.",
+      "propuesta": "En ole koskaan alkanut lukea kokeeseen tosissani vasta edellisenä iltana."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "En ole koskaan aloittanut dieettiä maanantaina ja lähettänyt sen helvettiin ennen keskiviikkoa.",
+      "propuesta": "En ole koskaan aloittanut laihdutuskuuria maanantaina ja luopunut siitä ennen keskiviikkoa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "En ole koskaan aloittanut sarjaa vain siksi, että kaikki puhuivat siitä.",
+      "propuesta": "En ole koskaan alkanut katsoa sarjaa vain siksi, että kaikki puhuivat siitä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "En ole koskaan luovuttanut paperia lukematta sitä uudelleen, koska en halunnut tietää.",
+      "propuesta": "En ole koskaan palauttanut tehtävää lukematta sitä uudelleen vain siksi, etten halunnut tietää, mitä siinä luki."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "En ole koskaan lähettänyt MobilePay-siirtoa viestillä, jota voisi käyttää todisteena oikeudessa.",
+      "propuesta": "En ole koskaan lähettänyt rahansiirtoa sellaisella viestillä, jota voisi käyttää todisteena oikeudessa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "En ole koskaan päätynyt friendzonelle",
+      "propuesta": "En ole koskaan ihastunut ihmiseen, joka piti minua pelkkänä kaverina"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "En ole koskaan jäänyt pois tunnilta ja sitten ollut raivoissani, koska he selittivät jotain tärkeää.",
+      "propuesta": "En ole koskaan lintsannut tunnilta ja sitten suuttunut siitä, että siellä opetettiin juuri jotain tärkeää."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "En ole koskaan feikannut orgasmia",
+      "propuesta": "En ole koskaan teeskennellyt orgasmia"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "En ole koskaan harrastanut seksiä sukulaisen kanssa. +2 hörppyä, jos olet maalta",
+      "propuesta": "En ole koskaan harrastanut seksiä sukulaisen kanssa. +2 hörppyä, jos olet pieneltä paikkakunnalta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "En ole koskaan harrastanut seksiä luonnossa",
+      "propuesta": "En ole koskaan harrastanut seksiä metsässä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "En ole koskaan uinut alasti rannalla",
+      "propuesta": "En ole koskaan ollut rannalla täysin alasti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "En ole koskaan antanut tai saanut tissiseksiä",
+      "propuesta": "En ole koskaan antanut tai saanut seksiä, jossa penistä hierotaan rintojen välissä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "En ole koskaan sekstaillut",
+      "propuesta": "En ole koskaan lähetellyt seksuaalisia viestejä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "En ole koskaan ottanut aurinkoa yläosattomissa",
+      "propuesta": "En ole koskaan ollut julkisesti yläosattomissa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "En ole koskaan striimannut Twitchissä",
+      "propuesta": "En ole koskaan lähettänyt suoraa videolähetystä verkossa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "En ole koskaan tehnyt listaa kaikista, joiden kanssa olen säätänyt",
+      "propuesta": "En ole koskaan tehnyt listaa kaikista, joiden kanssa olen pussaillut"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "En ole koskaan mennyt tunnille vain siksi, että siellä otettiin läsnäolo.",
+      "propuesta": "En ole koskaan mennyt tunnille vain läsnäolotarkastuksen takia."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "En ole koskaan mennyt kokeeseen luottaen enemmän hyvään tuuriin kuin osaamiseeni.",
+      "propuesta": "En ole koskaan mennyt kokeeseen luottaen enemmän tuuriin ja rukouksiin kuin osaamiseeni."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "En ole koskaan loukannut vanhempiani tahallani vain ollakseni ilkeä",
+      "propuesta": "En ole koskaan solvannut vanhempiani todella pahasti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "En ole koskaan yrittänyt kutsua kummitusta. +3 hörppyä, jos se toimi",
+      "propuesta": "En ole koskaan yrittänyt kutsua henkeä. +3 hörppyä, jos se onnistui"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "En ole koskaan pelannut keksipeliä",
+      "propuesta": "En ole koskaan pelannut ällöttävää ruokaan liittyvää seksuaalista haastepeliä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "En ollut koskaan pelannut Wombo Comboa ennen tätä päivää",
+      "propuesta": "En ollut koskaan pelannut Wombo Comboa ennen tätä iltaa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "En ole koskaan pelannut beer pongia",
+      "propuesta": "En ole koskaan pelannut olutpongia"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "En ole koskaan pelannut paintballia",
+      "propuesta": "En ole koskaan pelannut värikuulapeliä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "En ole koskaan pelannut samaa peliä yli 500 tuntia",
+      "propuesta": "En ole koskaan pelannut samaa videopeliä yli 500 tuntia"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "En ole koskaan säätänyt jonkun kanssa vain tehdäkseni kolmannen ihmisen mustasukkaiseksi",
+      "propuesta": "En ole koskaan iskenyt jotakuta vain tehdäkseni kolmannen ihmisen mustasukkaiseksi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "En ole koskaan säätänyt jonkun kanssa ollessani itse parisuhteessa",
+      "propuesta": "En ole koskaan iskenyt jotakuta ollessani itse parisuhteessa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "En ole koskaan säätänyt tarjoilijan kanssa",
+      "propuesta": "En ole koskaan iskenyt tarjoilijaa tai baarimikkoa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "En ole koskaan saavuttanut uudenvuodenaaton lähtölaskentaa suuni vielä täynnä ruokaa.",
+      "propuesta": "En ole koskaan kutsunut opettajaa vahingossa äidiksi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "En ole koskaan kulkenut epäilyttävän vanhana äidin tekemä voileipä alumiinifolioon käärittynä mukana.",
+      "propuesta": "En ole koskaan ottanut evääksi äitini folioon käärimää voileipää enää iässä, jossa se nolotti minua."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "En ole koskaan valehdellut ”En ole koskaan” -pelissä",
+      "propuesta": "En ole koskaan valehdellut tämän ”En ole koskaan” -pelin kierroksen aikana"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "En ole koskaan valehdellut siitä, kuinka monen ihmisen kanssa olen säätänyt",
+      "propuesta": "En ole koskaan valehdellut siitä, kuinka monen ihmisen kanssa olen pussaillut"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "En ole koskaan valehdellut perheenjäsenen kuolleen päästäkseni jostain tilanteesta",
+      "propuesta": "En ole koskaan valehdellut läheisen kuolleen välttääkseni jonkin tilanteen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "En ole koskaan valehdellut säätäneeni jonkun kanssa, vaikka en oikeasti ollut",
+      "propuesta": "En ole koskaan valehdellut siitä, olenko pussaillut jonkun kanssa vai en"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "En ole koskaan ottanut tai antanut jonkun työntää sisään yli 3 sormea",
+      "propuesta": "En ole koskaan työntänyt yli kolmea sormea jonkun sisään tai antanut työntää niitä sisääni"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "En ole koskaan työntänyt tai antanut jonkun työntää sormea perseeseeni seksin aikana",
+      "propuesta": "En ole koskaan työntänyt sormea jonkun perseeseen tai antanut jonkun työntää sormea omaani seksin aikana"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Kenenkään ei ole koskaan tarvinnut muistuttaa minua siitä, kenen kanssa säädin, koska en itse muistanut",
+      "propuesta": "Kenenkään ei ole koskaan tarvinnut muistuttaa minua siitä, kenen kanssa pussailin, koska en itse muistanut"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "En ole koskaan haistanut ruokaa päättääkseni, onko sen syöminen edelleen laillista.",
+      "propuesta": "En ole koskaan haistanut ruokaa päätelläkseni, onko se vielä turvallista syödä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "En ole koskaan maksanut jotain ja sanonut «maksakaa mulle MobilePaylla» tietäen, että joutuisin muistuttelemaan jotakuta viikkokausia.",
+      "propuesta": "En ole koskaan maksanut jotain ja sanonut ”siirtäkää osuutensa mulle myöhemmin” tietäen, että joutuisin muistuttelemaan viikkokausia."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "En ole koskaan maksanut Pornhub Premiumista tai kokeillut sitä",
+      "propuesta": "En ole koskaan maksanut pornosivuston maksullisesta versiosta tai kokeillut sitä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "En ole koskaan maksanut OnlyFans-tilauksesta",
+      "propuesta": "En ole koskaan maksanut aikuisviihdesisällöntuottajan sivun tilauksesta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "En ole koskaan osallistunut aurataisteluun",
+      "propuesta": "En ole koskaan osallistunut kisaan siitä, kenellä on eniten karismaa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "En ole koskaan ajatellut jonkun täällä olevan suutelevan todella huonosti",
+      "propuesta": "En ole koskaan ajatellut, että joku täällä olevista suutelee todella huonosti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 350,
+      "original": "En ole koskaan ajatellut jonkun täällä olevan haisevan pahalta",
+      "propuesta": "En ole koskaan ajatellut, että joku täällä olevista haisee pahalta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "En ole koskaan saanut ajokieltoa tai muuta seuraamusta ajamisesta",
+      "propuesta": "En ole koskaan saanut liikennerikkomusmerkintää ajokorttiini"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "En ole koskaan antanut suuseksiä ihmiselle, joka ei ollut sheivannut",
+      "propuesta": "En ole koskaan antanut suuseksiä ihmiselle, joka ei ollut ajanut intiimialueensa karvoja"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "En ole koskaan lainannut rahaa ajatellen, etten näkisi sitä enää koskaan.",
+      "propuesta": "En ole koskaan antanut jollekulle lainaksi rahaa ajatellen, etten todennäköisesti saisi sitä enää takaisin."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "En ole koskaan laittanut kondomia päälle suulla",
+      "propuesta": "En ole koskaan laittanut kondomia toisen penikseen suullani"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "En ole koskaan saanut lasin sisältöä kasvoilleni",
+      "propuesta": "Kukaan ei ole koskaan heittänyt juomaansa kasvoilleni"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "En ole koskaan järjestänyt astianpesukonetta uudelleen sen jälkeen, kun joku muu on täyttänyt sen \"väärin\".",
+      "propuesta": "En ole koskaan järjestellyt astianpesukoneessa olevia astioita uudelleen sen jälkeen, kun joku muu oli täyttänyt koneen ”väärin”."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "En ole koskaan lykännyt lääkäriin/hammaslääkäriin käyntiä ennen kuin kehoni on tehnyt selväksi, että neuvotteleminen ei ole enää vaihtoehto.",
+      "propuesta": "En ole koskaan lykännyt lääkärissä tai hammaslääkärissä käyntiä niin pitkään, että kehoni teki selväksi, ettei enää ollut varaa viivytellä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "En ole koskaan tarkistanut nimeä kolme kertaa ennen MobilePay-siirtoa, koska pelkäsin lähettäväni rahaa tuntemattomalle.",
+      "propuesta": "En ole koskaan tarkistanut nimeä kolme kertaa ennen rahansiirtoa, koska pelkäsin lähettäväni rahaa tuntemattomalle."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "En ole koskaan kokenut kondomin rikkoutuvan",
+      "propuesta": "En ole koskaan rikkonut kondomia itse"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "En ole koskaan ollut kolmas osapuoli salasuhteessa",
+      "propuesta": "En ole koskaan ollut kenenkään salainen rakastaja"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "En ole koskaan saanut liikennesakkoa",
+      "propuesta": "En ole koskaan saanut ylinopeussakkoa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "En ole koskaan jäänyt kiinni seksin aikana",
+      "propuesta": "En ole koskaan harrastanut seksiä jonkun katsellessa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "En ole koskaan jäänyt kiinni kesken seksin",
+      "propuesta": "En ole koskaan jäänyt kiinni itse teosta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "Minua ei ole koskaan torjuttu kahden tai useamman ihmisen toimesta samana iltana",
+      "propuesta": "Minua ei ole koskaan torjunut kaksi tai useampi ihminen saman illan aikana"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "En ole koskaan ollut voyeur",
+      "propuesta": "En ole koskaan tirkistellyt ketään seksuaalisessa tarkoituksessa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "En ole koskaan stalkannut ketään täällä olevaa",
+      "propuesta": "En ole koskaan tutkinut salaa kenenkään täällä olevan someprofiilia"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "En ole koskaan julkaissut kuvaa juomastani Instagramissa",
+      "propuesta": "En ole koskaan julkaissut kuvaa juomastani somessa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "En ole koskaan julkaissut stooria ja tarkistanut monta kertaa, ketkä olivat nähneet sen.",
+      "propuesta": "En ole koskaan julkaissut somessa tarinaa ja tarkistanut useita kertoja, ketkä olivat nähneet sen."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "En ole koskaan saanut niin vakavaa alkoholimyrkytystä, että olisin joutunut koomaan",
+      "propuesta": "En ole koskaan saanut alkoholimyrkytystä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "En ole koskaan joutunut katsomaan samaa elokuvaa kahdesti, koska harrastin seksiä koko ensimmäisen näytöksen ajan",
+      "propuesta": "En ole koskaan joutunut katsomaan samaa elokuvaa kahdesti, koska vietin suurimman osan ensimmäisestä katselukerrasta harrastamalla seksiä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "En ole koskaan saanut todella huonoa kannabiskokemusta",
+      "propuesta": "En ole koskaan mennyt niin pilveen, että olisin voinut todella pahoin"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "En ole koskaan ollut rakastunut kaverin sisarukseen",
+      "propuesta": "En ole koskaan ihastunut kaverin sisarukseen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "En ole koskaan ollut rakastunut opettajaan",
+      "propuesta": "En ole koskaan ihastunut opettajaan"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "En ole koskaan nähnyt eroottista unta jostakusta täällä olevasta",
+      "propuesta": "En ole koskaan nähnyt märkää unta jostakusta täällä olevasta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Minulla ei ole koskaan ollut avoliittokiistaa siitä, kenen pitäisi viedä roskat.",
+      "propuesta": "En ole koskaan riidellyt samassa kodissa asuvan kanssa siitä, kenen pitäisi viedä roskat."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "En ole koskaan kohdellut lemmikkiä paremmin kuin ketään tuttuani.",
+      "propuesta": "En ole koskaan kohdellut lemmikkiä paremmin kuin joitakin tuntemiani ihmisiä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Minulla ei ole koskaan ollut Tinderiä",
+      "propuesta": "En ole koskaan sopinut treffejä deittisovelluksen kautta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "En ole koskaan käyttänyt vanhaa kuvaa siksi, että näytän nykyään siinä vertailussa huonommalta.",
+      "propuesta": "En ole koskaan julkaissut vanhaa kuvaa vain siksi, että näytän uudemmissa kuvissa huonommalta."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "En ole koskaan käyttänyt sanaa, jonka merkitys ei ollut täysin selvä yrittäessäni näyttää älykkäämmältä.",
+      "propuesta": "En ole koskaan käyttänyt sanaa, jonka merkitystä en täysin ymmärtänyt, vain vaikuttaakseni älykkäämmältä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "En ole koskaan nähnyt yhteenvetoa elokuvasta, koska olin liian laiska katsomaan sitä kokonaisuudessaan.",
+      "propuesta": "En ole koskaan katsonut elokuvasta tiivistelmää vain siksi, että olin liian laiska katsomaan koko elokuvaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "En ikinä säätäisi vasemmalla olevan pelaajan kanssa",
+      "propuesta": "En ikinä pussailisi vasemmalla olevan pelaajan kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "En ole koskaan harrastanut seksiä Tinderissä tapaamani ihmisen kanssa",
+      "propuesta": "En ole koskaan harrastanut seksiä deittisovelluksessa tapaamani ihmisen kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "En ole koskaan nukkunut samassa sängyssä parhaan kaverini kanssa",
+      "propuesta": "En ole koskaan harrastanut seksiä parhaan kaverini kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "En ole koskaan nukkunut samassa sängyssä tuntemattoman kanssa",
+      "propuesta": "En ole koskaan harrastanut seksiä tuntemattoman ihmisen kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "En ole koskaan viiltänyt itseäni sheivatessani intiimialuetta",
+      "propuesta": "En ole koskaan viiltänyt itseäni poistaessani intiimialueen karvoja"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "En ole koskaan luonut feikkiprofiilia someen",
+      "propuesta": "En ole koskaan luonut valeprofiilia someen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "En ole koskaan ollut humalassa yli kolmea päivää putkeen",
+      "propuesta": "En ole koskaan ollut humalassa vähintään neljänä päivänä peräkkäin"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "En ole koskaan säätänyt jonkun kanssa, jonka kanssa ikäeroa oli yli 10 vuotta",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa, jonka kanssa ikäeroa oli yli 10 vuotta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "En ole koskaan säätänyt jonkun kanssa, jonka kanssa ikäeroa oli yli 5 vuotta",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa, jonka kanssa ikäeroa oli yli 5 vuotta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "En ole koskaan säätänyt jonkun kanssa vain satuttaakseni kolmatta ihmistä",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa vain satuttaakseni kolmatta ihmistä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "En ole koskaan säätänyt jonkun kanssa epätoivosta",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa epätoivosta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "En ole koskaan säätänyt jonkun kanssa säälistä",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa säälistä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "En ole koskaan säätänyt jonkun täällä olevan kanssa",
+      "propuesta": "En ole koskaan pussaillut jonkun täällä olevan kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "En ole koskaan säätänyt jonkun kanssa, joka oli juuri oksentanut",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa, joka oli juuri oksentanut"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "En ole koskaan säätänyt jonkun kanssa, josta en oikeasti pitänyt",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa, josta en oikeasti pitänyt"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "En ole koskaan säätänyt parisuhteessa olevan kanssa",
+      "propuesta": "En ole koskaan pussaillut parisuhteessa olevan kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "En ole koskaan säätänyt jonkun kanssa ja katunut sitä heti sen jälkeen",
+      "propuesta": "En ole koskaan pussaillut jonkun kanssa ja katunut sitä heti sen jälkeen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "En ole koskaan säätänyt kahden tai useamman eri sukupuolta olevan kanssa saman illan aikana",
+      "propuesta": "En ole koskaan pussaillut kahden tai useamman eri sukupuolta olevan kanssa saman illan aikana"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "En ole koskaan säätänyt kahden tai useamman ihmisen kanssa saman illan aikana",
+      "propuesta": "En ole koskaan pussaillut kahden tai useamman ihmisen kanssa saman illan aikana"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "En ole koskaan säätänyt kahden ihmisen kanssa samaan aikaan",
+      "propuesta": "En ole koskaan pussaillut kahden ihmisen kanssa samaan aikaan"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "En ole koskaan säätänyt saman ihmisen kanssa kuin kaverini",
+      "propuesta": "En ole koskaan pussaillut saman ihmisen kanssa kuin kaverini"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "En ole koskaan säätänyt parhaan kaverini kanssa",
+      "propuesta": "En ole koskaan pussaillut parhaan kaverini kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "En ole koskaan säätänyt tämän tekstin lukijan kanssa",
+      "propuesta": "En ole koskaan pussaillut tämän tekstin lukijan kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "En ole koskaan säätänyt tai harrastanut seksiä toisesta maasta olevan kanssa",
+      "propuesta": "En ole koskaan pussaillut enkä harrastanut seksiä toisesta maasta olevan ihmisen kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "En ole koskaan säätänyt tai harrastanut seksiä kaverin eksän kanssa",
+      "propuesta": "En ole koskaan pussaillut enkä harrastanut seksiä kaverin eksän kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "En ole koskaan masturboinut elottomalla esineellä",
+      "propuesta": "En ole koskaan masturboinut esineellä, jota ei ollut tarkoitettu siihen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "En ole koskaan halunnut iskeä ketään täällä olevaa",
+      "propuesta": "En ole koskaan halunnut pussailla kenenkään täällä olevan kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "En ole koskaan repäissyt peniksen frenulumia seksin aikana",
+      "propuesta": "En ole koskaan repäissyt terskan alla olevaa ihopoimua (frenulumia) seksin aikana"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "En ole koskaan pukeutunut tarkoituksella tavallista seksikkäämmin työhaastatteluun",
+      "propuesta": "En ole koskaan pukeutunut tarkoituksella seksikkäästi työhaastatteluun"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "En ikinä säätäisi kenenkään täällä olevan kanssa",
+      "propuesta": "En ikinä pussailisi kenenkään täällä olevan kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "Laiva",
+      "propuesta": "Vene"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "Rapu",
+      "propuesta": "Taskurapu"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "Lihapyörykkä",
+      "propuesta": "Kroketti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "Markkinat",
+      "propuesta": "Huvipuisto"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Valokuva",
+      "propuesta": "Valokuvaus"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "Sirkka",
+      "propuesta": "Kenttäsirkka"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mutteripannu",
+      "propuesta": "Mokkakahvi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Karhu",
+      "propuesta": "Mustakarhu"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palmu",
+      "propuesta": "Taatelipalmu"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Näyttö",
+      "propuesta": "Valkokangas"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "Hiiri",
+      "propuesta": "Tietokonehiiri"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "Pyykkiteline",
+      "propuesta": "Pyykkinaru"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Kenkä",
+      "propuesta": "Juhlakengät"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "Haukka",
+      "propuesta": "Jalohaukka"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Poukama",
+      "propuesta": "Merenlahti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Sukkahousu",
+      "propuesta": "Reisisukka"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Laatikosto",
+      "propuesta": "Yöpöytä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "Kuvaaja",
+      "propuesta": "Elokuvaaja"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Tiikerirapu",
+      "propuesta": "Jokirapu"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korkkitammi",
+      "propuesta": "Mahonki"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Korostuskynä",
+      "propuesta": "Korostustussi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Sotalaiva",
+      "propuesta": "Laiva"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Kuljettajallinen vuokra-auto",
+      "propuesta": "Sovelluksella tilattu kyyti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "Funikulaari",
+      "propuesta": "Kiskoköysirata"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Inkivääriolut",
+      "propuesta": "Inkiväärilimonaadi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Lenkkitossu",
+      "propuesta": "Lenkkikengät"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Pirtelö"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
