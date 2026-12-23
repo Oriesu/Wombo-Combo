@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          439
+          519
         ]
       ]
     },
@@ -3328,12 +3328,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 438,
       "original": "हम कभी बिछावन से हथकड़ी नइ भइले ही",
       "propuesta": "हमरा कभी बिछावन से हथकड़ी लगाके नइ बाँधल गेल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "हम कभी धोखा दे नइ कइले ही आउर ना हमरा साथ धोखा भइल हइ",
+      "propuesta": "हम कभी पार्टनर के धोखा नइ देले ही, ना हमरा साथ बेवफाई भइल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "हम कभी सेक्स करत केहू के देखत नइ पकड़ले ही",
+      "propuesta": "हमरा कभी केहू सेक्स करत घड़ी नइ देखलक हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "हमरा माँ-बाप कभी नशा में हालत में नइ पकड़लक हइ",
+      "propuesta": "हमरा माँ-बाप कभी शराब के नशा में नइ पकड़लक हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "हम कभी नशा में होके घर आवते नइ पकड़ाइल ही",
+      "propuesta": "हम कभी गाँजा पीके घर आवत नइ पकड़ाइल ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "हम कभी सार्वजनिक में ठुकरा नइ भइले ही",
+      "propuesta": "हमरा कभी सबके सामने नइ ठुकरावल गेल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "हम कभी एके रात में दू कि जादे लोग से ठुकरा नइ भइले ही",
+      "propuesta": "हमरा कभी एके रात में दू कि ओकरा से जादे लोग नइ ठुकरइलक हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "हम कभी एहिजा मौजूद केहू के पीछा कर नइ कइले ही",
+      "propuesta": "हम कभी एहिजा मौजूद केहू के सोशल मीडिया पर चुपके से पीछा नइ कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "हम कभी Instagram पर अपन पी रहल पेय के फोटो नइ डाललिअइ",
+      "propuesta": "हम कभी इंस्टाग्राम पर अपन ड्रिंक के फोटो नइ डालले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "हमरा कभी शराब से बेहोशी/कोमा नइ भइल हइ",
+      "propuesta": "हम कभी शराब पीके कोमा में नइ गेल ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "हम कभी 15 cm से जादे पेनिस वाला आदमी नइ रहल ही आउर ना अइसन आदमी के साथ सेक्स कइले ही",
+      "propuesta": "हमर कभी 15 सेंटीमीटर से जादे लमहर लिंग नइ रहल हइ, ना अइसन केहू के साथ सेक्स कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "हम कभी नशा में हालत में सेक्स नइ कइले ही",
+      "propuesta": "हम कभी गाँजा पीके नशा में सेक्स नइ कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "हम कभी वीडियो फोन पर सेक्स नइ कइले ही",
+      "propuesta": "हम कभी वीडियो कॉल पर सेक्स नइ कइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "हम कभी दोस्त के भाई/बहिन पर क्रश नइ कइले ही",
+      "propuesta": "हमरा कभी दोस्त के भाई कि बहिन पर क्रश नइ भइल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "हम कभी शिक्षक पर क्रश नइ कइले ही",
+      "propuesta": "हमरा कभी शिक्षक पर क्रश नइ भइल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "हमरा कभी इरेक्शन नाकाम नइ भइल हइ",
+      "propuesta": "हमर लिंग कभी सेक्स के घड़ी खड़ा होवे में नाकाम नइ भइल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "हमरा कभी एहिजा मौजूद केहू पर यौन सपना नइ भइल हइ",
+      "propuesta": "हमरा कभी एहिजा मौजूद केहू के बारे में कामुक सपना आके नींद में चरमसुख नइ मिलल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "हमर कभी अइसन पड़ोसी नइ रहल हइ जेकर नाम से जादे ओकर आवाज से पहचानत रही",
+      "propuesta": "हमर कभी अइसन पड़ोसी नइ रहल हइ जेकर नाम नइ जानत रही बाकिर ओकर आवाज से एकदम पहिचानत रही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "हम कभी खाली दोसरा आदमी के दर्द करे खातिर डेट पर नइ गेल ही",
+      "propuesta": "हम कभी खाली दोसरा आदमी के दुख पहुँचावे खातिर डेट पर नइ गेल ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "हम कभी संगीत बैंड में नइ रहल ही",
+      "propuesta": "हम कभी संगीत बैंड में बाजा नइ बजइले ही"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "हम कभी कठिन नशा नइ लेल ही",
+      "propuesta": "हम कभी भारी नशीला पदार्थ नइ लेले ही"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    440
+    520
   ]
 }
 <!-- AUDIT-END -->
