@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          319
+          399
         ]
       ]
     },
@@ -3193,12 +3193,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 319,
       "original": "Ես երբեք կարիք չեմ ունեցել, որ ինձ հիշեցնեն՝ ում հետ էի կապվել, որովհետև չէի հիշում",
       "propuesta": "Ես երբեք չեմ մոռացել, թե ում հետ եմ կրքոտ համբուրվել, այնպես որ ստիպված լինեին ինձ հիշեցնել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Ես երբեք ուտելիքի հոտ չեմ զգացել, որպեսզի որոշեմ, թե արդյոք այն դեռ օրինական է ուտել:",
+      "propuesta": "Ես երբեք ուտելիքը չեմ հոտոտել՝ հասկանալու համար, թե արդյոք այն դեռ անվտանգ է ուտել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "Ես երբեք սեքսը չեմ կանգնեցրել զուգարան գնալու համար",
+      "propuesta": "Ես երբեք սեքսը չեմ ընդհատել զուգարան գնալու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Ես երբեք չեմ մասնակցել աուրայի ճակատամարտի",
+      "propuesta": "Ես երբեք չեմ մասնակցել աուրաների մրցույթի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Ես երբեք չեմ մտածել, թե ինչ կլինի, եթե դաշտանային արյուն համտեսեմ",
+      "propuesta": "Ես երբեք չեմ մտածել, թե ինչ համ ունի դաշտանային արյունը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "Ես երբեք չեմ մտածել ժամեր անց կատարյալ պատասխանի մասին, որը ես պետք է տայի:",
+      "propuesta": "Ես երբեք ժամեր անց չեմ հիշել այն կատարյալ պատասխանը, որը պետք է տայի։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "Երբեք չեմ մտածել, թե «ի՜նչ ապուշներ» են նայում իմ ընկերների խմբին։",
+      "propuesta": "Ես երբեք ընկերներիս խմբին նայելիս չեմ մտածել՝ «այ քեզ ապուշների խումբ»։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "Ես երբեք կազինոյում 100 եվրոյից ավելի չեմ կորցրել",
+      "propuesta": "Ես երբեք խաղատանը 36 հազար դրամից ավելի չեմ կորցրել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Ես երբեք այլ մեքենայի ձայն չեմ տվել, երբ ես էի պտտվում:",
+      "propuesta": "Ես երբեք ուրիշ մեքենայի ազդանշան չեմ տվել, երբ հենց ես էի սխալ վարել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Ես երբեք ֆիստինգ չեմ արել",
+      "propuesta": "Ես երբեք բռունցքով ներթափանցում չեմ փորձել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "Ես երբեք սադոմազոխիզմ չեմ փորձել կամ դրա հետ կապված իրեր չեմ օգտագործել",
+      "propuesta": "Ես երբեք կապկպելու, գերիշխելու և սադոմազոխիստական խաղեր չեմ փորձել կամ դրանց պարագաներ օգտագործել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "Ես երբեք դաշտում սեքս չեմ արել",
+      "propuesta": "Ես երբեք գյուղական վայրում սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Ես երբեք չսափրված մարդու օրալ սեքս չեմ արել",
+      "propuesta": "Ես երբեք չսափրված մարդու բերանային սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "Ես երբեք պարտքով փող չեմ տվել՝ մտածելով, որ երևի այլևս չեմ տեսնի:",
+      "propuesta": "Ես երբեք պարտքով փող չեմ տվել՝ մտածելով, որ երևի այն այլևս չեմ ստանա։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Ես երբեք չեմ փորձել պարզել, թե ինչքան խոր կարող եմ ինչ-որ բան կուլ տալ",
+      "propuesta": "Ես երբեք չեմ փորձել պարզել, թե որքան խոր կարող եմ ինչ-որ բան մտցնել կոկորդիս մեջ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "Ես երբեք չեմ խոստացել գաղտնիք պահել և ասել «վստահելի» մեկին։",
+      "propuesta": "Ես երբեք չեմ խոստացել գաղտնիք պահել ու հետո պատմել մեկին, ում «վստահում եմ»։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Ես երբեք չեմ այրել ինչ-որ բան և փորձել եմ համոզել ուրիշներին, որ դա «կենաց է»:",
+      "propuesta": "Ես երբեք ինչ-որ բան չեմ այրել ու փորձել համոզել մյուսներին, որ այն «պարզապես բովվել է»։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "Բորբոսնած մասը երբեք չեմ հանել, մնացածը չեմ կերել։",
+      "propuesta": "Ես երբեք բորբոսնած մասը չեմ հեռացրել ու մնացածը կերել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "Ես երբեք եռյակ սեքսից չեմ հրաժարվել",
+      "propuesta": "Ես երբեք երեքով սեքսից չեմ հրաժարվել"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    320
+    400
   ]
 }
 <!-- AUDIT-END -->
