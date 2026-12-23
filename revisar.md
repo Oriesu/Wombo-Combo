@@ -229,6 +229,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -11453,11 +11459,200 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 277,
       "original": "Tu û ---- fashion show bikin. Yê ku xerabtir dike meydana ku kom hilbijêre dike",
       "propuesta": "Tu û ---- wek modelan pêşandana modayê bikin. Yê ku xerabtir dike meydana ku kom hilbijêre dike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, ji bo her endamê tîma xwe yê single qurtek vexwe",
+      "propuesta": "----, ji bo her endamê tîma xwe yê bê evîndar qurtek vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, deqeyek heye ku baş li kincên tîma din binêrî. Paşê derkeve dema ku ew 6 pirs li ser outfitên xwe amade dikin. Heke 3 bersiv rast bin, tîma te qezenc dike.",
+      "propuesta": "----, deqeyekê baş li cilên tîma din binêre. Piştre ji odeyê derkeve da ku li ser cilên xwe şeş pirs amade bikin. Heke tu sê bersivên rast bidî, tîma te bi ser dikeve."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Her tîm nûnerek hilbijêre ku ji odeyê derkeve. Piştî derketina wan, her tîm 3 tişt li ser laşê hin endaman veşêre. Nûner bi çavên girêdayî di 2 deqeyan de divê tiştên tîma din bibînin.",
+      "propuesta": "Her tîm nûnerekî hilbijêre ku ji odeyê derkeve. Piştî ku nûner derketin, bila her tîm sê tişt li nav cilên endamên xwe veşêre. Bila nûner çavên xwe girê bidin û di du deqeyan de tiştên tîma din bigerin. Tîma ku zêdetir tiştan bibîne bi ser dikeve."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Her tîm lîstikvanê bi ranên herî xurt wek nûner hilbijêre. Di 20 çirkeyan de squat bikin.",
+      "propuesta": "Her tîm lîstikvanê bi ranên herî xurt hilbijêre. Nûner di bîst çirkeyan de rûnin û rabin. Yê ku herî zêde caran rûne û rabe bi ser dikeve."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Her tîm ji bo pêşbaziya xwe ji erdê hildanê nûnerekî hilbijêre. Tîma lîstikvanê ku herî kêm xwe ji erdê hilde vê dorê winda dike.",
+      "propuesta": "Her tîm ji bo pêşbaziya şinavan nûnerekî hilbijêre. Tîma lîstikvanê ku herî kêm şinav bike vê dorê winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Her tîm nûnerek hilbijêre. Nûner berî pêşbaziyê qedehên xwe tijî bikin. Kî yekem qedehê xwe xilas bike û flip-cupê serkeftî bike qezenc dike.",
+      "propuesta": "Her tîm nûnerekî hilbijêre. Nûner berî pêşbaziyê qedehên xwe tijî bikin. Kî yekem qedehê xwe xilas bike û bi lêdana tiliyê qedehê di hewayê de bizivirîne ku berevajî li ser masê bikeve, qezenc dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Tîma ku zêdetir kesên single heye ji bo jiyana xweş toast dike",
+      "propuesta": "Tîma ku zêdetir kesên bê evîndar heye bi bilindkirina qedehan ji bo jiyana xweş vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Hejmara şopînerên hemû lîstikvanên her tîmê li torên civakî li hev zêde bikin. Tîma ku şopînerên wê zêdetir in bi ser dikeve.",
+      "propuesta": "Hejmara şopînerên Instagramê yên hemû lîstikvanên her tîmê li hev zêde bikin. Tîma ku şopînerên wê zêdetir in bi ser dikeve."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Tîma ku zêdetir endamên wê li telefonê appa datingê hene ji bo evînê toast dike û vedixwe",
+      "propuesta": "Tîma ku zêdetir endamên wê li telefonê sepaneke hevdîtinên evînî hene ji bo evînê qedehên xwe bilind dike û vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Tîma ku zêdetir lîstikvanên wê li platformek vîdyoyên kurt tiştek parve kirine vê dorê winda dike.",
+      "propuesta": "Tîma ku zêdetir lîstikvanên wê li TikTokê vîdyo parve kirine vê dorê winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Bila tîma din navên pênc stranan binivîse. ----, endamekî ji tîma xwe hilbijêre ku awaza stranan tenê bi dengê 'haw haw' yê kûçikê bêje. Du deqe hene ku her pêncan texmîn bikî. Heke her pêncan bibînî, tîma din winda dike. Heke na, tîma te winda dike.",
+      "propuesta": "Tîma din pênc stranan dinivîse. ----, yekî ji tîma xwe hilbijêre ku awazên stranan tenê bi «hew hew» wek kûçikan derxe. Du deqe hene ku tu her pêncan texmîn bikî. Heke her pêncan bizanibî, tîma din winda dike. Heke na, tîma te winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Tîma din bi dizî pênc peyvên çar an pênc tîpî dinivîse. ----, yekî ji tîma xwe hilbijêre ku bi quna xwe tîpan di hewayê de xêz bike. Du deqe hene ku tu van peyvan bibînî. Heke her pêncan bibînî, tîma din winda dike. Heke na, tîma te winda dike.",
+      "propuesta": "Tîma din bi dizî pênc peyvên çar an pênc tîpî dinivîse. ----, yekî ji tîma xwe hilbijêre ku bi qûna xwe tîpan di hewayê de xêz bike. Du deqe hene ku tu van peyvan texmîn bikî. Heke her pêncan texmîn bikî, tîma din winda dike. Heke na, tîma te winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Tîma ku zêdetir pantolonên jeans li ber endamên wê ne wan vekin û ji bo rehetî toast bikin",
+      "propuesta": "Tîma ku zêdetir pantolonên kot li ber endamên wê ne, bila wan vekin û ji bo rehetiyê qedehên xwe bilind bikin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Tîma ku zêdetir lîstikvanên wê hîn ex-a xwe li torên civakî dişopînin qezenc dike.",
+      "propuesta": "Tîma ku zêdetir lîstikvanên wê hîn evîndarê xwe yê berê li Instagramê dişopînin qezenc dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Tîma lîstikvanê ku herî dawî li toreke civakî tiştek parve kiriye vê dorê winda dike.",
+      "propuesta": "Tîma kesê ku herî dawî li Instagramê tiştek parve kir vê dorê winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Lîstikvanê ku yekem heywanê malê nerm bike tîma xwe dide qezenc. Heke heywan tune be, kesê ku vê dixwîne jî qebûl e.",
+      "propuesta": "Lîstikvanê ku yekem heywanê malê bi destê xwe naz bike tîma xwe dide qezenc. Heke heywan tune be, kesê ku vê dixwîne jî qebûl e."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Tîma ku yekem du endamên xwe bide hevdu bi devê bibînin qezenc dike.",
+      "propuesta": "Tîma ku yekem du endamên xwe bide hevdu li ser lêvan maç bikin qezenc dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Pîroz be li jîniyê ku pêşniyar kir vê lîstikê bikin! Tîma te vê dorê rasterast bi ser dikeve.",
+      "propuesta": "Pîroz be ji kesê jîr re ku got em vê lîstikê bilîzin! Tîma te vê dorê yekser bi ser dikeve."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Tîma ku di 30 çirkeyan de di notan de zêdetir stranên hunermendekî navdar binivîse qezenc dike.",
+      "propuesta": "Tîma ku di 30 çirkeyan de di notan de zêdetir stranên hunermendekî navdar binivîse bi ser dikeve."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Tîma ku bi hev re zêdetir refrenên stranên navdar bistirê qezenc dike.",
+      "propuesta": "Tîma ku bi hev re zêdetir refrenên stranên Eurovîzyonê bistirê qezenc dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Tîma ku zêdetir paşnavên lîstikvanên tîma din nav bide qezenc dike.",
+      "propuesta": "Tîma ku zêdetir navên malbatê yên lîstikvanên tîma din bibêje qezenc dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Tîma ku endamê bi outfitê herî biha heye qezenc dike.",
+      "propuesta": "Tîma ku endamê bi cil û bergên herî biha heye qezenc dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "Tîm bi dorê bi awayekî afirîner heqaretê li hev bikin. Gotinên berê dubare nekin. Tîma ku berî yên din nikare tiştekî nû bibêje vê dorê winda dike.",
+      "propuesta": "Tîm bi dorê hevûdu bi gotinên nû tinaz dikin. Gotina berê dubare nekin. Tîma ku berî yên din nikare tiştekî nû bibêje vê dorê winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Her tîm bi dorê bi hin an hemû endamên xwe 'pozîsyonek seksê' temsîl bike. Tîma ku berî yên din dubare bike an fikreke nû nebîne vê dorê winda dike.",
+      "propuesta": "Her tîm bi dorê bi hin an hemû endamên xwe pozîsyoneke seksê teqlîd bike. Tîma ku berî yên din dubare bike an fikreke nû nebîne vê dorê winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Di du doran de bila lîstikvanên heman tîmê destê xwe nedin hev. Heke du lîstikvan destê xwe bidin hev, tîma wan wê dorê winda dike.",
+      "propuesta": "Di du doran de bila lîstikvanên heman tîmê hevdu nedin dest. Heke du lîstikvan hevdu bidin dest, tîma wan wê dorê winda dike."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Kî herî dawî ji hezkiriya xwe veqetiyaye? Tîma wî vê dorê winda dike û divê nehêle ku ew ji hezkiriya xwe ya berê re peyamekê bişîne.",
+      "propuesta": "Kî herî dawî ji evîndarê xwe veqetiyaye? Tîma wî/wê vê dorê winda dike û divê nehêle ku ew ji evîndarê xwe yê berê re peyamekê bişîne."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: Bibin du tîm û li hember hev rawestin. Relay bikin da ku qedehên xwe xilas bikin. Tîma ku yekem xilas bike lîstikê qezenc dike",
+      "propuesta": "Valar Drinkghulis: Bibin du tîm û li hember hev rawestin. Bi dorê pêşbaziyê bikin da ku qedehên xwe xilas bikin. Tîma ku yekem xilas bike lîstikê qezenc dike"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
