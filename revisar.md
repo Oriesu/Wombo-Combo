@@ -174,6 +174,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -5645,12 +5651,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Udi mu lutatu: enza #### burpees",
       "propuesta": "Udi mu lutatu! Enza #### burpees."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, bala kino 100 na 4 na 4. Biwikala waseka kayi ne faute, equipe mukuabu tshijimija tour eu; biwikala to, equipe nebe tshijimija tour eu",
+      "propuesta": "----, bala too ne ku 100, bakila 4 musangu yonso. Biwikala wakosa, tshisumbu tshiebe tshijimija tour eu. Biwikala wafika ku 100 kayi ukosa to, tshisumbu tshikuabu tshijimija."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, na secondes 10 amba matunga 5 eu yatuadija na lettre umue. Biwikala waseka, equipe mukuabu tshijimija tour eu; biwikala to, webe tshijimija tour eu",
+      "propuesta": "----, amba mena a matunga 5 atuadija ne lettre umue mu secondes 10. Biwikala wakumbaja, tshisumbu tshikuabu tshijimija; biwikala to, tshiebe tshijimija."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, meka kuela coin na verre uta na hauteur ya mutu. Udi na ba essais 3. Biwikala waseka, equipe mukuabu tshijimija tour eu; biwikala to, webe tshijimija tour eu",
+      "propuesta": "----, tshisha kwela pièce de monnaie mu verre kumuka ku bula bua mutu webe. Udi ne ba essais 3. Biwikala wabuelesha pièce, tshisumbu tshikuabu tshijimija. Biwikala wakosa misangu yonso 3, tshiebe tshijimija."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, biwikala wewe ne munayi wa equipe nebe nuenu babidi nudi basue kupeshana kiss na mukana, equipe nebe tshitshimuna. Biwikala nwasungula kupita, equipe nebe tshijimija tour eu.",
+      "propuesta": "----, biwikala wewe ne munayi umue wa mu tshisumbu tshiebe benu babidi nudi basue kutuana mishiku pa mukana, tshisumbu tshienu tshitshimuna. Biwikala nuenu mubenge, nutshimunyibua tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, equipe nebe tshidi ne bua kuakula alphabet na kunyima kayi ne faute, lettre umue na munayi. Biwikala muntu wakosa, equipe nebe tshijimija tour eu; biwikala nudi batshimune, equipe mukuabu tshijimija tour eu",
+      "propuesta": "----, tshisumbu tshiebe tshiambe alphabet kumuka ku ndekelu, lettre umue ku munayi. Biwikala muntu ukosa, tshisumbu tshienu tshijimija. Biwikala nufika ku lettre A, tshisumbu tshikuabu tshijimija."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, kanga mesu wa munayi umue wa equipe mukuabu. Udi ne bua kumanya bintu 3 eu wapesha yeye. Biwikala wakosa tshintu tshimue, equipe nende tshijimija tour eu. Biwikala wamanya bintu bisatu, equipe nebe tshijimija tour eu.",
+      "propuesta": "----, sungula munayi umue wa tshisumbu tshikuabu. Ne mesu majike, atongolole bintu 3 biudi umupesha pa kubikuata. Biwikala wakosa tshintu tshimue, tshisumbu tshiende tshijimija. Biwikala watongolola bionso 3, tshiebe tshijimija."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "Ba equipes ibidi badikonka nkonko eu tshidi personnel to. Equipe wa kumpala eu umanye réponse to tshijimija tour eu",
+      "propuesta": "Misangu ne misangu, bisumbu bibidi bikonkonkangana nkonko idi kayi personnel to. Tshisumbu tshia kumpala tshidi katshi mumanye diandamuna to tshijimija tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "Ba equipes ibidi badikonka nkonko personnels. Equipe eu wakonke nkonko ya inconfortable kupita tshiseka. Nkonko tshidi ne bua kukuata biyano",
+      "propuesta": "Misangu ne misangu, bisumbu bibidi bikonkonkangana nkonko ya personnel ne biandamune. Tshisumbu tshidi tshikonkela lukonko lua bundu bunene kupita tshitshimuna."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Equipe eu tshidi na munayi eu asombaki tshintu na Internet kale bikole to tshijimija tour eu",
+      "propuesta": "Tshisumbu tshia munayi wakasumba tshintu pa internet wa ndekelu tshijimija tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Equipe eu tshidi na munayi ya mokuse kupita tshijimija tour eu",
+      "propuesta": "Tshisumbu tshia munayi wa bula bukese kupita tshijimija tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Equipe yonso isungule représentant bua défilé ya mode. Udi udi na style ya bibi kupita utuma equipe nende tshijimija tour eu",
+      "propuesta": "Tshisumbu tshionso tshisungule représentant bua défilé de mode. Udi ne style mubi kupita pa podium ushisha tshisumbu tshiende tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Equipe yonso isungule représentant umue ulupuka na chambre. Kunyima, equipe umue na umue ebomba bintu 3 na mubidi wa banayi. Ba représentants, mesu ikwatwe, badi ne bua kukeba bintu wa equipe mukuabu na miniti 2. Equipe eu wapeta bintu bikole utshimuna.",
+      "propuesta": "Tshisumbu tshionso tshisungule représentant upatuke mu tshisuku. Pashishe, tshisumbu tshionso tshibombe bintu 3 pa mibidi ya bantu ba mu tshisumbu. Ba représentants bafinikibue mesu, bakebe bintu bia tshisumbu tshikuabu minite 2. Tshisumbu tshidi tshipeta bintu bia bungi kupita tshitshimuna."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Equipe yonso isungule munayi na ba cuisses ya bikole kupita. Benza duel ya squats secondes 20; eu wakenza bikole waseka.",
+      "propuesta": "Tshisumbu tshionso tshisungule munayi udi ne ba cuisses bimpe kupita. Babidi batembangane mu ba squats mu masegonde 20. Udi wenza squats ya bungi kupita utshimuna."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Equipe yonso isungule représentant bua concours ya pompes. Udi wakenza pompes kakese utuma equipe nende tshijimija tour eu",
+      "propuesta": "Tshisumbu tshionso tshisungule représentant bua concours ya pompes. Munayi udi wenza pompes mikese kupita ushisha tshisumbu tshiende tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Equipe yonso isungule munayi eu udi na muyuki ya dramatique kupita na ex. Bayebisa na détails; muyuki ya mawa kupita tshiseka",
+      "propuesta": "Tshisumbu tshionso tshisungule munayi udi ne muyuki wa bulanda kupita bua ex wende. Batongibua babidi balondolole miyuki yabu ne détails. Muntu udi ne muyuki wa bulanda kupita utshimuna."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Equipe yonso tshidi na secondes 30 ya kufika na notes musambu bikole eu tshidi na diyi 'kuja'. Equipe eu tshifika kakese tshijimija tour eu",
+      "propuesta": "Tshisumbu tshionso tshidi ne masegonde 30 bua kufunda mena a misambu idi ne dîyi «kuja maja». Tshisumbu tshidi tshifunda misambu mikese kupita tshijimija tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Munayi yonso anena signe du zodiaque nende. Equipe eu tshidi na ba signes mushindu mu mushindu bikole tshiseka",
+      "propuesta": "Munayi yonso ambe signe wende wa zodiac. Tshisumbu tshidi ne ba signes mishilangane ya bungi kupita tshitshimuna."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Equipe eu tshidi na munayi ya dituku bikole kupita tshiseka",
+      "propuesta": "Tshisumbu tshia munayi udi ne bidimu bia bungi kupita tshitshimuna."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Equipe eu tshidi na munayi eu alalaki kakese kupita na poso eu tshijimija tour eu",
+      "propuesta": "Tshisumbu tshia munayi wakalala dîba dikese kupita mu lumingu elu tshijimija tour eu."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Equipe eu tshidi na munayi eu anniversaire nende tshidi pabuipi kupita tshiseka.",
+      "propuesta": "Tshisumbu tshia muntu udi ne anniversaire pabuipi kupita tshitshimuna."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
