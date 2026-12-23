@@ -248,7 +248,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          242
+          283
         ]
       ]
     }
@@ -18579,12 +18579,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "To underwear la niŋ BOLI! walima minni saba min",
       "propuesta": "To fanoo la niŋ BOLI! Walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Solidarité ke ka moo min be i numasenfe ni kininfe ka défilu ke u no na, walima minni naani min",
+      "propuesta": "Moo min be i numasenfe ni kininfe ka défilu ke u noo na, walima minni naani min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Story doo sugandi hasard la ka imitation min be ben a ma ka ca bee publier. A tigi bena a loŋ wa?",
+      "propuesta": "Story doo sugandi hasard la Instagram kaŋ ka imitation min be ben a ma ka ca bee publier. A tigi bena a loŋ wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Sababu te: i koppo ban kiliŋ na",
+      "propuesta": "Sorry not sorry: i kopoo ban kiliŋ na."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Video publier social media doo kan i be donkili min group ye sugandi fo. A ka to fo i tour nata",
+      "propuesta": "Video publier TikTok kaŋ i be « La Macarena » donkiloo fo. A ka to fo i tour nata."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 259,
+      "original": "Korota chaise kan, i kono gosi ka Tarzan peren",
+      "propuesta": "Korota siiralaŋo kaŋ, i disoo gosi ka Tarzan peren."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 264,
+      "original": "I ñaa siri ka minni min tuloŋkeelaa doo di i ma diviner. Segin fo i donna",
+      "propuesta": "I ñaa siri ka minni min tuloŋkeelaa doo di i ma loŋ. Segin fo i donna."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "I ñaa siri ka tuloŋkeelaa bee diviner ni i be u ñaa maga. Minni kiliŋ min filili bee la",
+      "propuesta": "I ñaa siri ka tuloŋkeelaa bee loŋ ni i be u ñadaa maga. Minni kiliŋ min filili bee la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Donkili min i b'a fe humming ke ni « ka » mankan doroŋ ye moo min be i kininfe ma. Ni a donna, minni saba tila. Ni ayi, i ka u min",
+      "propuesta": "Donkili min i b'a fe fo ni « ka » mankaŋo doroŋ ye moo min be i kininfe ma. Ni a donna, minni saba tila. Ni ayi, i ka u min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "I ka kuma bee labaŋ ni « pénis » ye tour kiliŋ. Ni i ñinera, min!",
+      "propuesta": "I ka kuma bee labaŋ ni « jakaroo » ye tour kiliŋ. Ni i ñinera, min!"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Tour kiliŋ be i bolo ka tuloŋkeelaa doo photolu ta ni a ma loŋ. Ni i sera, a be minni fila min. Ni a ye i ye, i be u min",
+      "propuesta": "Tour kiliŋ be i bulu ka tuloŋkeelaa doo fotolu ta ni a ma loŋ. Ni i sera, a be minni fila min. Ni a ye i je, i be u min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "Pièce doo fili. Face: moo min be i ñefe sumbu. Ni o te, minni saba min",
+      "propuesta": "Pièce doo fili. Face: moo min be i ñefe sumbu walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "I yere fili duguma ka jege min bora ji kono imiter ka « MAGIKAAAARP » peren, walima minni saba min",
+      "propuesta": "I yere fili duguma ka jee min bora ji kono sanka ka « MAGIKAAAARP » peren, walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "Group moo bee koo maga walima minni saba min",
+      "propuesta": "Tuloŋkeelaa bee juwo maga walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "I ni ---- abdos ke sekondi 30. Min gagner, o be défi doo di min filira ma",
+      "propuesta": "I ni ---- abdos ke sekondi 30. Seelaa ka défi doo di min filira ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "Taa toilet la, sexy photo ta ka a ci ---- ma",
+      "propuesta": "Taa kabinee to, foto sexy ta ka a ci ---- ma."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    243
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
