@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          419
+          489
         ]
       ]
     },
@@ -3569,12 +3569,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 416,
       "original": "Man niekada neteko pavogti daikto, verto daugiau nei 50 €.",
       "propuesta": "Man niekada neteko pavogti daikto, verto daugiau nei 45 €."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "Man niekada neteko išeiti iš tualeto su pasišlykštėjusia veido išraiška, kad visi manytų, jog kvapas ten jau buvo.",
+      "propuesta": "Niekada išėjęs iš tualeto nesivaipiau taip, lyg ten būtų prasmirdę nuo kažko kito, kad niekas nesuprastų, jog tai mano darbas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "Man niekada neteko užjausti diktatoriaus.",
+      "propuesta": "Niekada nejaučiau simpatijos diktatoriui."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Man niekada neteko padėti žmogui išduoti partnerį.",
+      "propuesta": "Niekada nepadėjau žmogui būti neištikimam savo partneriui."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "Man niekada neteko būti slapta kieno nors meile.",
+      "propuesta": "Niekada nebuvau kieno nors meilužis ar meilužė."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "Manęs niekada nėra užklupę pačiame veiksme.",
+      "propuesta": "Manęs niekada nėra užklupę pačiame įkarštyje."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Manęs niekada nėra užklupę grįžtant namo apsvaigus nuo narkotikų.",
+      "propuesta": "Manęs niekada nėra pagavę grįžus namo apsinešus nuo kanapių."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "Uošviai niekada nėra manęs užklupę sekso metu.",
+      "propuesta": "Uošviai niekada nėra manęs užklupę besidulkinant."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Niekada nenutildžiau grupės, nes jos nariai man atrodė nepakeliami.",
+      "propuesta": "Niekada neišjungiau grupės pokalbio pranešimų, nes jos nariai man atrodė nepakenčiami."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Niekada nepūčiau elektroninio įrenginio kaip oficialaus remonto būdo.",
+      "propuesta": "Niekada nepūčiau į elektroninį prietaisą, lyg tai būtų oficialus būdas jį sutaisyti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Man niekada neteko slapta sekti ko nors iš čia internete.",
+      "propuesta": "Niekada nestalkinau nė vieno čia esančio žmogaus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Niekada neįkėliau istorijos ir kelis kartus tikrinau, kas ją matė.",
+      "propuesta": "Niekada neįkėliau story ir paskui kelis kartus netikrinau, kas jį peržiūrėjo."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Man niekada neteko apsinuodyti alkoholiu.",
+      "propuesta": "Niekada nebuvau prisigėręs iki alkoholinės komos."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Niekada nereikėjo ilgiau dalinti sąskaitą nei valgyti.",
+      "propuesta": "Niekada sąskaitos dalyboms negaišau ilgiau nei valgymui."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "Man niekada neteko fantazuoti apie šio telefono savininką.",
+      "propuesta": "Niekada neturėjau seksualinių fantazijų apie šio telefono savininką."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Man niekada neteko turėti arba būti su žmogumi, kurio penis ilgesnis nei 15 cm.",
+      "propuesta": "Niekada neturėjau ilgesnio nei 15 cm penio ir nebuvau su žmogumi, kuris tokį turi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Man niekada neteko nei mokyti ką nors atsegti liemenėlę, nei prašyti, kad kas nors pamokytų mane.",
+      "propuesta": "Niekada nieko nemokiau atsegti liemenėlės ir niekada manęs nereikėjo to mokyti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "Man niekada neteko tą patį filmą žiūrėti antrą kartą, nes pirmą kartą visą laiką užsiiminėjau seksu.",
+      "propuesta": "Niekada neteko to paties filmo žiūrėti antrą kartą, nes pirmą kartą dulkinomės."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "Man niekada neteko turėti sekso su kojinėmis.",
+      "propuesta": "Niekada neturėjau sekso su užmautomis kojinėmis."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "Man niekada neteko turėti sekso su kostiumu.",
+      "propuesta": "Niekada nesimylėjau persirengęs kokiu nors personažu."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    420
+    490
   ]
 }
 <!-- AUDIT-END -->
