@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -614,11 +620,165 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 131,
       "original": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec de la pâte à tartiner au chocolat ?",
       "propuesta": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec du Nutella ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Qui stalkes-tu le plus souvent ?",
+      "propuesta": "De qui scrutes-tu le plus souvent les profils sur Internet ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "T'as déjà fait un rêve érotique ? Raconte",
+      "propuesta": "T'as déjà eu un orgasme en dormant ? Raconte"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Combien de fois vous êtes-vous masturbé dans une journée ?",
+      "propuesta": "Combien de fois au maximum t'es-tu masturbé en une journée ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Quelle est ta boisson alcoolisée préférée ?",
+      "propuesta": "Quel est ton cocktail préféré ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "À quand remonte la dernière fois que vous vous êtes masturbé ?",
+      "propuesta": "À quand remonte la dernière fois que tu t'es masturbé ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "T'as déjà embrassé quelqu'un du même genre que toi ?",
+      "propuesta": "T'as déjà embrassé quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "T'as déjà acheté un sex-toy ? Lequel ?",
+      "propuesta": "T'as déjà acheté un sextoy ? Lequel ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "T'as déjà rencontré quelqu'un connu sur Internet ?",
+      "propuesta": "T'as déjà eu un rendez-vous amoureux avec quelqu'un rencontré sur Internet ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "T'as déjà eu du sexe au téléphone ? Si oui, raconte.",
+      "propuesta": "T'as déjà fait l'amour au téléphone ? Si oui, raconte."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "T'as déjà couché avec quelqu'un du même genre que toi ?",
+      "propuesta": "T'as déjà couché avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "T'as déjà fait un rêve érotique avec quelqu'un ici ?",
+      "propuesta": "T'as déjà eu un orgasme en dormant en rêvant de quelqu'un ici ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Tu ferais quoi si tu envoyais par erreur un nude dans le groupe de ta classe ou du travail et que tu pouvais pas le supprimer ?",
+      "propuesta": "Tu ferais quoi si tu envoyais par erreur une photo de toi à poil dans le groupe de ta classe ou du travail et que tu pouvais pas la supprimer ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Tu ferais quoi si tu étais du genre opposé pendant une journée ?",
+      "propuesta": "Tu ferais quoi si tu étais du sexe opposé pendant une journée ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Tu ferais quoi si quelqu'un te faisait chanter en menaçant de révéler ton plus gros secret si tu lui donnais une grosse somme d'argent ?",
+      "propuesta": "Tu ferais quoi si quelqu'un te menaçait de révéler ton plus gros secret à moins que tu lui verses 10 000 € ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Tu ferais quoi si tu découvrais que tu as couché sans le savoir avec un cousin ou une cousine éloignée ?",
+      "propuesta": "Tu ferais quoi si tu découvrais que tu as couché sans le savoir avec un cousin issu de germains ou une cousine issue de germains ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Tu ferais quoi si on te proposait une grosse somme pour faire un strip-tease devant 100 personnes ?",
+      "propuesta": "Tu ferais quoi si on te proposait 5 000 € pour faire un strip-tease devant 100 personnes ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Parmi les joueurs, qui penses-tu avoir la plus grosse, la plus petite et la plus moche ?",
+      "propuesta": "Parmi les joueurs, qui a selon toi la plus grosse, la plus petite et la plus moche ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Tu quitterais ton ou ta partenaire pour une fortune ?",
+      "propuesta": "Tu quitterais ton ou ta partenaire pour 1 million d'euros ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Tu mangerais un cafard pour de l'argent ? Et pour combien exactement ?",
+      "propuesta": "Tu mangerais un cafard pour 300 € ? Et pour combien exactement ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Tu aimes te faire prendre par derrière ?",
+      "propuesta": "Tu aimes recevoir une pénétration anale ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Tu te ferais tatouer le visage de ---- pour une grosse somme ?",
+      "propuesta": "Tu te ferais tatouer le visage de ---- pour 50 000 € ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Tu coucherais avec quelqu'un du même genre que toi ?",
+      "propuesta": "Tu coucherais avec quelqu'un du même sexe que toi ?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
