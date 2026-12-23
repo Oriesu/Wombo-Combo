@@ -146,6 +146,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -199,12 +205,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 19,
       "original": "बारी-बारी «पीए» के अलग-अलग चलताऊ शब्द बोलऽ। अभिव्यक्ति भी चलेतइ",
       "propuesta": "बारी-बारी «पीए» के पर्यायवाची शब्द बोलऽ। मुहावरा भी चलतइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "पिछला 3 बारी के सवाल, लाइन कि चुनौती याद करके बोलऽ",
+      "propuesta": "पिछला 3 बारी के सवाल, बात कि चुनौती याद करके बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 3,
+      "original": "3 जगह बतावऽ जहाँ तोर गोड़ घुस चुकल हइ",
+      "propuesta": "3 छेद बतावऽ जेकरा में तोर गोड़ घुस चुकल हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "ब्यूटी सैलून में हो सके वाला 3 मजेदार घटना बतावऽ",
+      "propuesta": "ब्यूटी पार्लर में तोरा साथ हो सके वाला 3 मजेदार बात बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "सार्वजनिक में तोरा साथ हो सके वाला 3 बेइज्जती वाला घटना बतावऽ",
+      "propuesta": "सबके सामने तोरा साथ हो सके वाला 3 बेइज्जती के बात बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "सेक्स शॉप से खरीदे लायक 3 चीज बतावऽ",
+      "propuesta": "सेक्स टॉय के दुकान से खरीदे लायक 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "नीचे जाके मछरी जइसन गंध आवे त 3 बात का बोलबऽ",
+      "propuesta": "ओरल सेक्स खातिर नीचे गेलऽ आउ मछरी जइसन गंध आए, त 3 बात का बोलबऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "बहुत Viagra खा लेलऽ आउर डेट रद्द हो गेल त 3 काम का करबऽ",
+      "propuesta": "बहुत वियाग्रा ले लेलऽ आउ डेट रद्द हो गेल, त 3 काम का करबऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "बिल्ली तोरा हस्तमैथुन कर करते देख ले त ओकरा से 3 बात का बोलबऽ",
+      "propuesta": "बिल्ली तोरा हस्तमैथुन करत देख ले त ओकरा से 3 बात का बोलबऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "फेशियल करत 3 चीज का गड़बड़ हो सके हइ",
+      "propuesta": "चेहरा पर वीर्य गिरावे वाला यौन क्रिया में 3 चीज का गड़बड़ हो सके हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "यौन लाइव स्ट्रीम करते 3 चीज का गड़बड़ हो सके हइ",
+      "propuesta": "अपन यौन कल्पना पर लाइव वीडियो करत 3 चीज का गड़बड़ हो सके हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "माइक्रोपेनिस भरपाई करे के 3 तरीका बतावऽ",
+      "propuesta": "बहुत छोट लिंग के कमी पूरा करे के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "बहुत जोर से टॉयलेट लागल हइ—ई कहे के 3 तरीका बतावऽ",
+      "propuesta": "जोर से पाखाना लागल हइ—ई कहे के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "पटना के बेली रोड पर 100 km के ट्रैफिक जाम लगावे के 3 तरीका बोलऽ",
+      "propuesta": "पटना के बेली रोड पर 100 किलोमीटर के जाम लगावे के 3 तरीका बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "एक्स पर अपन निशान छोड़े के 3 तरीका बतावऽ",
+      "propuesta": "अपन पुरान प्रेमी कि प्रेमिका के देह पर निशान छोड़े के 3 तरीका बतावऽ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
