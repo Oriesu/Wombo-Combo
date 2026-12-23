@@ -84,13 +84,293 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "e32758b303fea166cd403c6f2ef7ce9f354e5e2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Luetelkaa vuorotellen suomalaisia räppäreitä tai rap-ryhmiä",
+      "propuesta": "Luetelkaa vuorotellen tunnettuja lausahduksia Simpsoneista"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Sanokaa vuorotellen eri sanoja ”juomiselle”",
+      "propuesta": "Keksikää vuorotellen synonyymeja juomiselle. Slangisanatkin käyvät."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "Nimeä 3 fyysistä asiaa, joita voit tehdä omassa huoneessasi",
+      "propuesta": "Nimeä 3 liikunnallista asiaa, joita voit tehdä omassa huoneessasi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nimeä 3 asiaa, jotka ovat feikimpiä kuin Instagramin iPhone-arvonta",
+      "propuesta": "Nimeä 3 asiaa, jotka ovat epäaidompia kuin somessa järjestetty ilmaisen puhelimen arvonta"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Nimeä 3 asiaa, jotka tekisit otettuasi liikaa Viagraa ja deitin peruttua",
+      "propuesta": "Nimeä 3 asiaa, jotka tekisit otettuasi liikaa Viagraa ja treffikumppanisi peruttua treffit"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nimeä 3 asiaa, joita voi tapahtua yökerhon darkroomissa",
+      "propuesta": "Nimeä 3 asiaa, joita voi tapahtua yökerhon pimeässä seksihuoneessa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Nimeä 3 asiaa, jotka voivat mennä pieleen seksifantasioita käsittelevässä livelähetyksessä",
+      "propuesta": "Nimeä 3 asiaa, jotka voivat mennä pieleen seksifantasioita käsittelevässä suorassa lähetyksessä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Nimeä 3 asiaa, jotka voi sanoa sekä Uberissa että sängyssä",
+      "propuesta": "Nimeä 3 asiaa, jotka voi sanoa sekä taksissa että sängyssä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Nimeä 3 asiaa, joita ihmiset postaavat someen vain näyttääkseen muille",
+      "propuesta": "Nimeä 3 asiaa, jotka ovat pelkkää leuhkimista"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Nimeä 3 tekosyytä sille, ettet vastannut viimeisimpään WhatsApp-viestiin",
+      "propuesta": "Nimeä 3 tekosyytä sille, ettet vastannut viimeisimpään viestisovelluksessa saamaasi viestiin"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Nimeä 3 tapaa tunnistaa taantumuksellinen tyyppi",
+      "propuesta": "Nimeä 3 tapaa tunnistaa äärioikeistolainen"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nimeä 3 tyypillistä asiaa, joita oluthanaa käyttävä baarimikko voisi sanoa",
+      "propuesta": "Nimeä 3 iskurepliikkiä, joita kova flirttailija voisi käyttää"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Nimeä 3 hetkeä, jolloin huutaisit ”Torille!”",
+      "propuesta": "Nimeä 3 hetkeä, jolloin huutaisit ”Torille!” tai muun isänmaallisen huudahduksen"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Nimeä 3 syytä ottaa voita mukaan seuraaville Tinder-treffeille",
+      "propuesta": "Nimeä 3 syytä ottaa voita mukaan seuraaville treffisovelluksen kautta sovituille treffeille"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nimeä 3 syytä poistaa kuvat eksäsi kanssa",
+      "propuesta": "Nimeä 3 syytä olla poistamatta yhteisiä kuvianne eksäsi kanssa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nimeä 3 syytä piilottaa Instagram-stoorisi joltain ihmiseltä",
+      "propuesta": "Nimeä 3 syytä piilottaa someen julkaisemasi tarinat joltain ihmiseltä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nimeä 3 syytä, joiden vuoksi vaihtaisit seksuaalista suuntautumistasi",
+      "propuesta": "Nimeä 3 syytä, joiden vuoksi lähtisit treffeille samaa sukupuolta olevan kanssa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nimeä 3 punaista lippua, kun tutustut johonkuhun",
+      "propuesta": "Nimeä 3 varoitusmerkkiä, joihin kiinnität huomiota tutustuessasi johonkuhun"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Anna 3 syytä kirjoittaa Telegramissa",
+      "propuesta": "Anna 3 syytä käyttää pikaviestisovellusta tavallisten tekstiviestien sijaan"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Anna 3 syytä olla julkaisematta kuvia kumppanistasi somessa",
+      "propuesta": "Anna 3 syytä olla julkaisematta somessa kuvia, joissa olette yhdessä kumppanisi kanssa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Anna 3 syytä selitellä erektio-ongelmia",
+      "propuesta": "Anna 3 syytä hyväksyä tai selittää erektio-ongelmat"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Anna 3 syytä piiloutua junan tai bussin vessaan",
+      "propuesta": "Anna 3 syytä piiloutua junan tai metron vessaan"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Anna 3 syytä olla nudisti",
+      "propuesta": "Anna 3 syytä kulkea alasti julkisella paikalla"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Anna 3 syytä panna sekä isää että poikaa, mutta ei Pyhää Henkeä",
+      "propuesta": "Anna 3 syytä panna sekä isää että poikaa (mutta ei Pyhää Henkeä)"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Nimeä 3 reaktiota siihen, että kumppanisi antaa sinulle strap-onin",
+      "propuesta": "Nimeä 3 reaktiota siihen, että kumppanisi antaa sinulle valjasdildon"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nimeä 3 asiaa, jotka ovat aidompia kuin rinnat Temptation Island Suomessa",
+      "propuesta": "Nimeä 3 asiaa, jotka ovat aidompia kuin Temptation Islandin osallistujien tekorinnat"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Nimeä 3 Erasmus-kohdetta, joissa tiedät saavasi enemmän seksiä",
+      "propuesta": "Nimeä 3 opiskelijavaihtokohdetta, joissa tiedät saavasi enemmän seksiä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Nimeä 3 päivää vuodessa, jolloin tiedät ettet käy suihkussa",
+      "propuesta": "Nimeä 3 päivää vuodessa, jolloin tiedät, ettet käy suihkussa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "Nimeä 3 paikkaa, joista meidät todennäköisimmin löytäisi sinut neljältä aamuyöllä",
+      "propuesta": "Nimeä 3 paikkaa, joista sinut todennäköisimmin löytäisi neljältä aamuyöllä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Nimeä 3 suurinta asiaa, jotka sinulla on koskaan ollut suussasi",
+      "propuesta": "Nimeä 3 suurinta asiaa, jotka olet koskaan syönyt"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nimeä 3 paikkaa, joissa voit kastella sen",
+      "propuesta": "Nimeä 3 paikkaa, joissa voisit kastella kullisi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Nimeä 3 hyötyä golden showerista",
+      "propuesta": "Nimeä 3 hyötyä kultaisesta suihkusta eli pisuleikistä"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Nimeä 3 merkkiä siitä, että olet toksisessa suhteessa",
+      "propuesta": "Nimeä 3 merkkiä siitä, että olet vahingollisessa parisuhteessa"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Nimeä 3 kehonosaa, joita et ikinä sheivaa",
+      "propuesta": "Nimeä 3 kehonosaa, joista et koskaan aja karvoja"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nimeä 3 Nelosen ohjelmaa, jotka eivät ole roska-TV:tä",
+      "propuesta": "Nimeä 3 tosi-tv-ohjelmaa, joita puolustaisit väittämällä, etteivät ne ole roskatelevisiota"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Nimeä 3 syytä levittää Caesar-kastiketta intiimialueelle",
+      "propuesta": "Nimeä 3 syytä levittää Caesar-kastiketta kullillesi"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Nimeä 3 reaktiota siihen, että toinen kertoo saaneensa klamydian vasta sen jälkeen kun olette harrastaneet seksiä",
+      "propuesta": "Nimeä 3 reaktiota siihen, että toinen kertoo vasta seksin jälkeen, että hänellä on klamydia"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nimeä 3 Suomen presidenttiä",
+      "propuesta": "Nimeä 3 eri maiden kuningasta tai kuningatarta"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "quienMasProbableFrases",
     0
   ]
 }
