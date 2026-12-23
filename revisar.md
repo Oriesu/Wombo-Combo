@@ -84,6 +84,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -116,12 +122,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 9,
       "original": "Με τη σειρά λέτε γνωστούς ποδοσφαιριστές από ντόπιες ομάδες.",
       "propuesta": "Με τη σειρά λέτε Έλληνες ποδοσφαιριστές."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Θυμήσου τις ερωτήσεις, φράσεις ή δοκιμασίες των προηγούμενων 3 γύρων.",
+      "propuesta": "Θυμήσου τις ερωτήσεις, τις φράσεις ή τις δοκιμασίες των τελευταίων 3 γύρων."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Πες 3 χάλια τραγούδια που όλοι ξέρουν τους στίχους.",
+      "propuesta": "Πες 3 χάλια τραγούδια που όλοι ξέρουν απ’ έξω."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Πες 3 λόγους που το να είσαι single είναι καλύτερο.",
+      "propuesta": "Πες 3 λόγους που είναι καλύτερα να μην έχεις σχέση."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Πες 3 πράγματα που λες μόλις ξυπνήσεις με hangover.",
+      "propuesta": "Πες 3 πράγματα που λες όταν ξυπνάς την επομένη με χανγκόβερ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 42,
+      "original": "Πες 3 πράγματα που δεν μπορείς να κάνεις με κλειστά φώτα.",
+      "propuesta": "Πες 3 πράγματα που δεν μπορείς να κάνεις με σβηστά φώτα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "Πες 3 πράγματα που θα μπορούσες να κρύψεις στον κώλο σου.",
+      "propuesta": "Πες 3 πράγματα που θα μπορούσες να κρύψεις στον πρωκτό σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Πες 3 πράγματα που μπορεί να συμβούν σε dark room κλαμπ.",
+      "propuesta": "Πες 3 πράγματα που μπορεί να συμβούν στο σκοτεινό δωμάτιο ενός κλαμπ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Πες 3 πράγματα που μπορεί να πάνε στραβά στο doggy style.",
+      "propuesta": "Πες 3 πράγματα που μπορεί να πάνε στραβά όταν κάνεις σεξ στα τέσσερα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Πες 3 πράγματα που μπορεί να πάνε στραβά σε live για σεξουαλικές φαντασιώσεις.",
+      "propuesta": "Πες 3 πράγματα που μπορεί να πάνε στραβά σε ζωντανή μετάδοση για σεξουαλικές φαντασιώσεις."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Πες 3 πράγματα που μπορείς να πεις σε ταξί και στο κρεβάτι.",
+      "propuesta": "Πες 3 πράγματα που μπορείς να πεις σε ταξί της Uber και στο κρεβάτι."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Πες 3 πράγματα που θα ένιωθες αν η μάνα σου έκανε σεξ με τον/την καλύτερό/ή σου φίλο/η.",
+      "propuesta": "Πες 3 πράγματα που θα ένιωθες αν η μάνα σου έκανε σεξ με τον κολλητό ή την κολλητή σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Πες 3 εκφράσεις για το «με έχει κόψει».",
+      "propuesta": "Πες 3 εκφράσεις για το «χέζομαι πάνω μου»."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Πες 3 τρόπους να καταστρέψεις τον γάμο σου.",
+      "propuesta": "Πες 3 τρόπους να καταστρέψεις τη μέρα του γάμου σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Πες 3 τρόπους να αποφεύγεις κάποιον που σε κυνηγάει.",
+      "propuesta": "Πες 3 τρόπους να ξεφορτωθείς κάποιον με δικαιολογίες."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "Πες 3 τρόπους να ανοίξεις τον πρωκτό σου.",
+      "propuesta": "Πες 3 τρόπους να διαστείλεις τον πρωκτό σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Πες 3 τρόπους να κάνεις το άτομο με το οποίο φασώθηκες χθες το βράδυ να φύγει επιτέλους από το σπίτι σου.",
+      "propuesta": "Πες 3 τρόπους να κάνεις το άτομο με το οποίο φασώθηκες χθες βράδυ να φύγει από το σπίτι σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Πες 3 τρόπους να εντοπίσεις τον/την παρθένο/α της παρέας.",
+      "propuesta": "Πες 3 τρόπους να εντοπίσεις ποιος ή ποια είναι παρθένος στην παρέα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Πες 3 σημάδια ότι κάποιος προσποιείται τον ερωτευμένο μόνο για το σεξ ή ότι είναι γυναικάς.",
+      "propuesta": "Πες 3 σημάδια ότι κάποιος το παίζει ερωτευμένος μόνο για το σεξ ή ότι είναι γυναικάς."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Πες 3 τρόπους να καταλάβεις ότι το έχει βαθιά.",
+      "propuesta": "Πες 3 τρόπους να καταλάβεις ότι σου την έχει βάλει μέχρι τέρμα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Πες 3 φράσεις που σε κάνουν τόσο χαρούμενο/η όσο το «απόψε κερνάω εγώ».",
+      "propuesta": "Πες 3 φράσεις που σε κάνουν τόσο χαρούμενο ή χαρούμενη όσο το «όλα κερασμένα»."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Πες 3 φράσεις που ταιριάζουν και σε συνέντευξη για δουλειά και σε παρουσίαση sex toys.",
+      "propuesta": "Πες 3 φράσεις που ταιριάζουν και σε συνέντευξη για δουλειά και σε παρουσίαση ερωτικών βοηθημάτων."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
