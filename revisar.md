@@ -136,13 +136,35 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Mu tour, telai ba excuses mwanda wa kuannuler sortie",
+      "propuesta": "Mu tour, telai myanda ibwanya kunenwa mwanda wa kuleka kwenda na ba mulunda."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Mu tour, telai muswelo wa kunena 'kutoma'",
+      "propuesta": "Mu tour, telai miswelo mishilashilangane ya kunena «kutoma» (mineneno nayo idi miyampe)."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
