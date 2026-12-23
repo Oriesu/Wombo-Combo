@@ -136,6 +136,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          119
+        ]
       ]
     },
     "non_ios": {}
@@ -1904,12 +1910,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 105,
       "original": "Eki raund dawamında bir komandadaǵı oyınshılar bir-birine qol tiygizbesin. Eki oyınshı bir-birine tiygizse, olardıń komandası sol raundta jeńiledi.",
       "propuesta": "Eki raund dawamında bir komandadaǵı oyınshılar bir-birine tiymesin. Eki oyınshı bir-birine tiyse, olardıń komandası sol raundta jeńiledi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "Gezek penen hesh qashan qılmaǵan bir nárseńizdi aytıń.",
+      "propuesta": "Gezek penen hesh qashan qılmaǵan bir nárseńizdi aytıń. Kim onı qılǵan bolsa, qolın kótersin"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Men hech qachon muzlatgichni bir necha marta ochmaganman va yangi ovqat paydo bo'lishini kutganman.",
+      "propuesta": "Men hesh qashan jańa awqat payda bolar dep úmitlenip, muzlatqıshtı qayta-qayta ashpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Erta tongda boshqa odamlar kunni boshlagan paytda men hech qachon nonushta qilishni tugatmaganman.",
+      "propuesta": "Men hesh qashan basqalar óz kúnin baslap atırǵanda keshki seyildi azanǵı awqat penen juwmaqlamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Men hech qachon cookie-fayllarni qabul qilganim haqida zarracha tasavvurga ega bo'lmagan holda qabul qilmaganman.",
+      "propuesta": "Men hesh qashan nege razı bolıp atırǵanımdı bilmey turıp, sayt cookie faylların qabıl etpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "Men hech qachon birinchi jumlani o'qimasdan shartlarni qabul qilmaganman.",
+      "propuesta": "Men hesh qashan birinshi gápti de oqımay turıp, shártlerge razı bolmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Men hech qachon to'g'ri bo'lmagan narsaga \"so'zma-so'z\" qo'shmaganman.",
+      "propuesta": "Men hesh qashan sózbe-sóz tuwrı bolmaǵan gápke «sózbe-sóz» dep qospaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Men hech qachon biror narsani o'chirmaganman va bu mening kompyuterlar haqida bilishimni isbotlaydi deb umid qilganman.",
+      "propuesta": "Men hesh qashan kompyuterdı biletuǵınımdı kórsetiw ushın bir nárseni óshirip, qayta jaǵıp kórmegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "Men hech qachon jamoani faqat g'alaba qozongani uchun qo'llab-quvvatlamaganman.",
+      "propuesta": "Men hesh qashan tek jeńip atırǵanı ushın bir komandanı qollap-quwatlamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Men hech qachon tasavvurga ega bo'lmagan mavzu bo'yicha suhbat davomida boshimni qimirlatib qo'ymaganman.",
+      "propuesta": "Men hesh qashan ulıwma túsinbeytuǵın tema haqqındaǵı sáwbet waqtında basımdı iymegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Asar uzoqroq ko'rinishi uchun men hech qachon shrift hajmini yoki chetlarini oshirmaganman.",
+      "propuesta": "Men hesh qashan jumısım uzınıraq kórinsin dep háriplerdi yamasa bet shetlerin úlkeytpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "Men haqligimni isbotlash uchun hech qachon janjal o'rtasida biror narsani Google'da qidirmaganman.",
+      "propuesta": "Men hesh qashan ózimniń haqlı ekenimdi dálillew ushın tartıs ortasında Google-dan bir nárse izlemegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Men hech qachon seriyani tugatmasdan oxirini qidirmaganman.",
+      "propuesta": "Men hesh qashan serialdı aqırına shekem kórmey turıp, qanday pitkenin izlemegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Men qo'limda bo'lgan mobil telefonimni hech qachon qidirmaganman.",
+      "propuesta": "Men hesh qashan telefonım qolımda turǵanda onı izlemegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Men hech qachon ko'zoynak taqib yurmaganman.",
+      "propuesta": "Men hesh qashan kózáynegim taǵılıp turǵanda onı izlemegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Men hech qachon yaxshi baho olish o'rniga qaysi minimal ballni topshirishim kerakligini hisoblab chiqmaganman.",
+      "propuesta": "Men hesh qashan jaqsı baha alıwǵa urınıw ornına, ótiw ushın eń az neshe bal kerek ekenin esaplamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Men boshqa birov ijro etgan musiqani hech qachon o'zgartirmaganman, chunki men o'zimnikini ob'ektiv ravishda yaxshiroq deb bildim.",
+      "propuesta": "Men hesh qashan ózimniki jaqsıraq dep oylap, basqa adamnıń muzıkasın almastırmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Guruhdagi hech kim men bilan rozi emasligini bilib, men o'z fikrimni hech qachon o'zgartirmaganman.",
+      "propuesta": "Men hesh qashan toparda hesh kim men menen kelispeytuǵının bilip, pikirimdi biraz ózgertpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Men profil rasmimni hech qachon o'zgartirmaganman va kimdir uni ko'rishini kutganman.",
+      "propuesta": "Men hesh qashan belgili bir adam kórer dep úmitlenip, profil súwretimdi almastırmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "Men hech qachon matnning yarmidan ko'pini tashkil etadigan qo'shiq aytmaganman.",
+      "propuesta": "Men hesh qashan sózleriniń yarımınan kóbiregin ózim oylap tawıp, qosıq aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "Men hech qachon nima bo'lganini aniq bilmasdan nishonlaganim yo'q.",
+      "propuesta": "Men hesh qashan ne bolǵanın anıq bilmey turıp, bayramlamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Men hech qachon kechki ovqat uchun juda achinarli narsaga ega bo'lmaganman, chunki men pishirishga juda dangasa edim.",
+      "propuesta": "Men hesh qashan awqat pisiriwge erinip, keshki awqatqa óte jaman bir nárse jemegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Men hech qachon besh soniya qoidasini qo'llagan holda erga yiqilgan narsani yemaganman.",
+      "propuesta": "Men hesh qashan «bes sekund qaǵıydası»na súyenip, jerge túsken awqattı jemegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "Tovoq yuvmaslik uchun men hech qachon tovadan to'g'ridan-to'g'ri ovqatlanmadim.",
+      "propuesta": "Men hesh qashan tarelkanı juwmaw ushın awqattı qazannan tuwrı jemegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Men hesh qashan sex-shoptan nárse satıp almaǵanman",
+      "propuesta": "Men hesh qashan jınıslıq oyınshıqlar dúkanınan hesh nárse satıp almaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Men hech qachon sport kiyimini sport o'ynashdan ko'ra ko'chada kiyish niyatida sotib olmaganman.",
+      "propuesta": "Men hesh qashan sport kiyimin sport ushın emes, kóshede kiyiw ushın satıp almaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Men hech qachon boshqa mashina ortidan haydamaganman, chunki u erga qanday borishni bilmasdim va uni yo'qotib qo'yganimda vahimaga tushdim.",
+      "propuesta": "Men hesh qashan joldı bilmegenim ushın basqa mashınaǵa erip, onı joǵaltıp alǵanda abıdırap qalmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Men hech qachon \"ismlarsiz\" latifani aytmaganman, kim haqida gapirayotganimni juda yaxshi bilish uchun etarli ma'lumot.",
+      "propuesta": "Men hesh qashan atlardı atamay turıp, aytqan tafsilatlarımdan hámme kim haqqında gáp ketip atırǵanın biletuǵın waqıyanı aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Men hech qachon hikoya qilmaganman va yarim yo'lda buni o'sha odamga aytib berganimni tushundim.",
+      "propuesta": "Men hesh qashan waqıya aytıp atırǵanda, bul adamǵa onı burın aytıp bergenimdi sezbegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Men hech qachon imtihonda aldamaganman va hatto o'zimni aldagan odamdan ham yomonroq baho olganman.",
+      "propuesta": "Men hesh qashan imtixanda kóshirip, kóshirgen adamımnan da tómen baha almaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "Men hech qachon kimnidir tuzatmaganman va keyin noto'g'ri ekanligimni aniqladim.",
+      "propuesta": "Men hesh qashan birewdiń qátesin dúzetip, keyin ózimniń qáteleskenimdi bilmegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "O'yinni yaxshi ko'rmay turib, hech qachon hakamni tanqid qilmaganman.",
+      "propuesta": "Men hesh qashan ne bolǵanın jaqsı kórmey turıp, sport hákimin sınamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Men hech qachon pleylistlarimda haqiqiy axlat bo'lib, birovning musiqiy didini tanqid qilmaganman.",
+      "propuesta": "Men hesh qashan ózimniń qosıqlar dizimim jaman qosıqlarǵa tolı bolsa da, birewdiń muzıka talǵamın sınamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "Men hech qachon g'iybatni tanqid qilmaganman va keyin barcha tafsilotlarni so'ramaganman.",
+      "propuesta": "Men hesh qashan ósekti sınap, keyin onıń barlıq tafsilatların soramaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "Men hech qachon ko'chani kesib o'tmaganman, o'zim bilgan odamga duch kelmadim.",
+      "propuesta": "Men hesh qashan tanıs adam menen ushıraspaw ushın kóshe arqalı ótpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Men hesh qashan birewdi stalk qılıp turıp eski súwretine tosattan layk baspaǵanman",
+      "propuesta": "Men hesh qashan internette birewdi jasırın baqlap turıp, eski súwretin tosattan unatpaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "Men hesh qashan doggy pozasında birewdiń artına shapalaq urmaǵanman",
+      "propuesta": "Men hesh qashan arttan seks qılǵanda birewdiń artına shapalaq urmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Men hesh qashan rimming qılmaǵanman",
+      "propuesta": "Men hesh qashan birewdiń anusın jalamaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Men hech qachon to'xtash joyini topish uchun bir necha marta aylanmadim, chunki men ikki evro to'lamaganman.",
+      "propuesta": "Men hesh qashan 2 dollarǵa teń puldı tólemew ushın tegin mashına qoyatuǵın jer izlep aylanbaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Men hech qachon ikki evrodan kam qarz bo'lmaganman va boshqa odam buni unutadi deb yashirincha umid qilganman.",
+      "propuesta": "Men hesh qashan birewge 2 dollardan az qarız bolıp, ol umıtar dep jasırın úmitlenbegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Men hech qachon bir tovar kakao kukunini boshqasiga nisbatan himoya qilmaganman, uni oqlash qiyin.",
+      "propuesta": "Men hesh qashan bir kakao brendin basqasınan artıq dep kerekten tıs qorǵamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Men hech qachon an'anaviy taom tayyorlashning o'ziga xos usulini himoya qilmaganman, chunki bu davlat masalasidir.",
+      "propuesta": "Men hesh qashan palawdı pisiriw usılın mámleketlik másele sıyaqlı qorǵamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Men hech qachon mashq qilishni to'xtatganim yo'q, chunki uyga kelganimda sehrli tarzda og'riydigan narsa meni xafa qildi.",
+      "propuesta": "Men hesh qashan denemniń bir jeri awırıp shınıǵıwdı toqtatıp, úyge jetkende sol awırıwdıń ózinen-ózi joǵalǵanın kórmegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "Men hech qachon xabarni javobsiz qoldirmaganman, chunki juda ko'p vaqt o'tdi va men xijolat bo'ldim.",
+      "propuesta": "Men hesh qashan óte kóp waqıt ótip ketip, uyalǵanım ushın xabarǵa juwap bermey qoymaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Men hech qachon muzlatgichda shunchalik uzoq vaqt davomida idish qoldirmaganman, uni ochish qo'rqinchli edi.",
+      "propuesta": "Men hesh qashan muzlatqıshta bir ıdıstı ashıwǵa qorqatuǵın dárejede uzaq waqıt qaldırmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Men hech qachon xato yoki nuqsonni bir necha oy davomida tuzatmagan holda qoldirmadim, chunki \"u hali ham ishlaydi\".",
+      "propuesta": "Men hesh qashan «ele islep tur» dep buzılǵan bir nárseni aylar boyı ońlamay qaldırmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Men hech qachon dasturni yuklab olmaganman, uni bir marta ochganman va boshqa hech qachon ochmaganman.",
+      "propuesta": "Men hesh qashan qosımshanı júklep, bir ret ashıp, keyin ulıwma isletpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Men hech qachon menga aytilmagan salomni qaytarmaganman.",
+      "propuesta": "Men hesh qashan basqa adamǵa sálem bergen birewge tosattan juwap qaytarmaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Men hech qachon Rojdestvoni yoqtirmasligimni aytmaganman va keyin bayramlarni jiddiy qabul qilganman.",
+      "propuesta": "Men hesh qashan Jańa jıldı unatpayman dep aytıp, keyin bayramǵa óte jiddiy tayarlanbaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "Men hech qachon filmni yoqtiraman deb aytmaganman, chunki men hech kim bilan bahslashmoqchi emasman.",
+      "propuesta": "Men hesh qashan birew menen tartıspaw ushın filmdi unattım dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Men hech qachon \"sherizim tushuntirganidek\" demaganman, chunki nima qo'shishni bilmasdim.",
+      "propuesta": "Men hesh qashan jáne ne aytıwdı bilmegenim ushın «klaslasım túsindirgendey» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Men hech qachon uydan chiqmasdan turib “kelaman” demaganman.",
+      "propuesta": "Men hesh qashan ele úyden shıqpay turıp «jetip qaldım» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "Ketma-ket uch kundan ortiq “ertaga boshlayman” demadim.",
+      "propuesta": "Men hesh qashan izbe-iz úsh kúnnen artıq «erteń baslayman» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Men hech qachon o'zimni qiziqtirmagan narsa haqida \"Menga ahamiyat bermayman\" demaganman.",
+      "propuesta": "Men hesh qashan óte qızıǵatuǵın nársem haqqında «maǵan bári bir» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Men hech qachon afsuslanarli moliyaviy qaror qabul qilishdan oldin \"men bunga loyiqman\" demaganman.",
+      "propuesta": "Men hesh qashan keyin ókinetuǵın aqsha jumsaw aldınan «men buǵan ılayıqpan» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Men tanqid qilmoqchi ekanligimni aniq bilganimda, hech qachon \"tanqid qilish uchun emas\" demaganman.",
+      "propuesta": "Men hesh qashan birewdi sınaw aldınan «sınamaqshı emespen, biraq...» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "Men hech qachon soliqlarimga hech qanday aloqasi bo'lmagan narsa uchun \"shuning uchun soliq to'layman\" demaganman.",
+      "propuesta": "Men hesh qashan salıqlarımǵa baylanısı bolmaǵan nárse haqqında «sonıń ushın salıq tóleymen» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Muammo aniq meniki bo'lganida, men hech qachon \"qanday axloqsiz mobil telefon\" demaganman.",
+      "propuesta": "Men hesh qashan qáte ózimnen bolǵanda «qanday jaman telefon» dep aytpaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Men hech qachon kimnidir xafa qilishdan oldin \"hafa emas\" demaganman.",
+      "propuesta": "Men hesh qashan birewdi renjitiw aldınan «renjime» dep aytpaǵanman."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    120
   ]
 }
 <!-- AUDIT-END -->
