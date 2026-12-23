@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -11053,12 +11053,768 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 599,
       "original": "Ngai tattoo hta hpa ten mung n hkyen yu shi ai",
       "propuesta": "Ngai galoi mung tattoo galaw ai a lam myit maji n yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Ngai beach hta n hpun ai sha hpa ten mung n swim yu shi ai",
+      "propuesta": "Ngai galoi mung panglai yan kaw bu n bu ai hku hka n shang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "Ngai ndai kaw nga ai wa mi hpe hpa ten mung n kiss yu shi ai",
+      "propuesta": "Ngai galoi mung ndai kaw nga ai masha langai hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Ngai nga a grai hkrak manang hpe hpa ten mung n kiss yu shi ai",
+      "propuesta": "Ngai galoi mung nye a grau tsawra ai manang hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Ngai pants hta hpa ten mung n poop yu shi ai",
+      "propuesta": "Ngai galoi mung nye a labu kaw n hkyi yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Ngai nga a kara color hpe hpa ten mung n galai yu shi ai",
+      "propuesta": "Ngai galoi mung nye a kara nsam n galai yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Ngai glass door hte hpa ten mung n hkrum yu shi ai",
+      "propuesta": "Ngai galoi mung myi hman shingran hte n hkrum yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Ngai shana langai hta penis lahkawng hta grau hpe oral sex hpa ten mung n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung shana langai kaw penis lahkawng hta grau hpe n chyup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Ngai shana langai hta vulva langai hta grau hpe oral sex hpa ten mung n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung shana langai kaw num langai hta grau hpe n-gup hte sex n galaw ya yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Ngai ten langai hta penis langai hta grau hpe oral sex hpa ten mung n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung aten langai kaw penis langai hta grau hpe n chyup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Ngai nose dirt hpa ten mung n sha yu shi ai",
+      "propuesta": "Ngai galoi mung lutsin kata kaw na hpan hkyak ni n sha yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Ngai condom hpun da ai penis hpe oral sex hpa ten mung n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung condom hpun da ai penis hpe n chyup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Ngai flavor condom hpun da ai penis hpe oral sex hpa ten mung n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung nam nga ai condom hpun da ai penis hpe n chyup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Ngai porn magazine hpa ten mung n mari yu shi ai",
+      "propuesta": "Ngai galoi mung porno laika buk n mari yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Ngai n tsun da ai sha hpa ten mung n orgasm yu shi ai",
+      "propuesta": "Ngai galoi mung kaga wa hpe shawng n tsun da ai sha orgasm n lu yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Ngai intimate area shave galaw nga yang hpa ten mung n htu yu shi ai",
+      "propuesta": "Ngai galoi mung sex hkum shara na hpun dat kau nga ai ten tinang hkum hpe n dat yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Ngai social media hta fake account hpa ten mung n hpaw yu shi ai",
+      "propuesta": "Ngai galoi mung internet kaw masu ai mying hte account n hpaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Ngai sex galaw nga yang wa mi yu nga ai hpe hpa ten mung n mu yu shi ai. Cat mung hti ai",
+      "propuesta": "Ngai galoi mung sex galaw nga yang masha langai yu nga ai hpe n chye yu shi ai. Lanyau mung hti ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "Ngai underwear hpe wa mi a nta hta hpa ten mung n malap da yu shi ai",
+      "propuesta": "Ngai galoi mung kata bu hpun hpe masha langai a nta kaw n da yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "Ngai gara kaw rai nga ai n chye ai sha hpa ten mung n hkraw yu shi ai",
+      "propuesta": "Ngai galoi mung gara kaw nga ai n chye ai hku n rawt yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Ngai costume hpun nna hpa ten mung n sex galaw yu shi ai",
+      "propuesta": "Ngai galoi mung kaga hkrang hte bu hpun nna sex n galaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "Ngai kanu kawa hte rau nga yang hpa ten mung n pyaw yu shi ai",
+      "propuesta": "Ngai galoi mung nu-wa ni hte rau nga yang charu n nang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Ngai three days hta grau matut hpa ten mung n pyaw yu shi ai",
+      "propuesta": "Ngai galoi mung shani masum hta grau matut charu n nang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "Ngai shawng nhtoi hta hpa ten mung n pyaw yu shi ai",
+      "propuesta": "Ngai galoi mung shani hkying charu n nang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "Ngai ngai hkrai hpa ten mung n pyaw yu shi ai",
+      "propuesta": "Ngai galoi mung ngai hkrai charu n nang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Ngai class hta hpa ten mung n erection nga yu shi ai",
+      "propuesta": "Ngai galoi mung jawng kaw penis n rawt yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Video game majaw ngai hpa ten mung n pawt yu shi ai",
+      "propuesta": "Ngai galoi mung video ginsup nga ai majaw n pawt yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Ngai hole hpe hpa ten mung n hkyen yu shi ai, nga a partner mung n hkyen yu shi ai",
+      "propuesta": "Ngai galoi mung sex aten hku shut de n bang yu shi ai, ngai hte nga ai wa mung hku shut de n bang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Ngai neighbor hte hpa ten mung n sex galaw yu shi ai",
+      "propuesta": "Ngai galoi mung n kau na nta masha hte sex n galaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Ngai ashtray kaw na cigarette butt hpe hpa ten mung n hkaw yu shi ai",
+      "propuesta": "Ngai galoi mung wan hka hpan kaw na cigarette a hpang jahtum hpan n mawn yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Ngai «masturbate langai galaw nna yup» hpa ten mung n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung masturbate galaw ngut ai hte n yup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Ngai ex hte hpa ten mung n trip sa yu shi ai",
+      "propuesta": "Ngai galoi mung moi nga yu ai tsawra ai wa hte shara kaga de n sa yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "Ngai ndai kaw nga ai wa lahkawng sex galaw nga ai hpe hpa ten mung n myit yu shi ai",
+      "propuesta": "Ngai galoi mung ndai kaw nga ai masha lahkawng shada sex galaw ai lam n myit shawn yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "Ngai manang a penis grau kaba ai lam hpe hpa ten mung n myit yu shi ai",
+      "propuesta": "Ngai galoi mung manang a penis kade kaba ai lam n myit shawn yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Ngai nga a penis hpe oral sex galaw na hpa ten mung n shakut yu shi ai",
+      "propuesta": "Ngai galoi mung nye a penis hpe chyup na n shakut yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "Ngai sex n galaw na matu «ngai n mai nga ai» ngu hpa ten mung n yam hpa yu shi ai",
+      "propuesta": "Ngai galoi mung sex n galaw na matu «Ngai machyi nga ai» ngu ga masu n tsun yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Ngai hte age 10 years hta grau shai ai wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung ngai hta ning 10 hta grau kaba shing n rai kaji ai masha hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Ngai hte age 5 years hta grau shai ai wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung ngai hta ning 5 hta grau kaba shing n rai kaji ai masha hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Ngai third person hpe jealous shangun na matu wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung kaga masha hpe myit machyi shangun na matu sha masha langai hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Ngai hopeless rai ai majaw wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung myit mada lam n nga ai majaw sha masha langai hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Ngai wa mi hpe makawp ai majaw hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung masha langai hpe myit nami ai majaw sha shi hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Ngai ndai kaw nga ai wa mi hte hpa ten mung n romantic hkrum yu shi ai",
+      "propuesta": "Ngai galoi mung ndai kaw nga ai masha langai hte tsawra myit hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Ngai shawn ngut ai wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung n-gup kaw na lusha hkru kau ngut ai masha hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Ngai n ra sharawng ai wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung ngai n ra ai masha langai hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Ngai partner nga ai wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung tsawra ai wa nga ai masha langai hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Ngai wa mi hte kiss galaw ngut jang hpa ten mung n hkyen yu shi ai",
+      "propuesta": "Ngai galoi mung masha langai hte n-gup hta pup ngut ai hte myit maji n yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Ngai shana langai hta gender shai ai wa lahkawng shing n rai grau hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung shana langai kaw la num n bung ai masha lahkawng shing n rai grau law hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Ngai shana langai hta wa lahkawng shing n rai grau hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung shana langai kaw masha lahkawng shing n rai grau law hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Ngai ten langai hta wa lahkawng hte hpa ten mung n kiss yu shi ai",
+      "propuesta": "Ngai galoi mung aten langai kaw masha lahkawng hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Ngai manang hookup galaw yu ai wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung nye a manang hte n-gup hta pup yu sai masha hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Ngai nga a grai hkrak manang hte hpa ten mung n romantic hkrum yu shi ai",
+      "propuesta": "Ngai galoi mung nye a grau tsawra ai manang hte tsawra myit hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Ngai ya ndai hpe hti nga ai wa mi hte hpa ten mung n hookup yu shi ai",
+      "propuesta": "Ngai galoi mung ndai laika hti nga ai masha hte n-gup hta n pup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Ngai foreigner hte hpa ten mung n hookup yu shi ai, n rai yang sex n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung kaga mungdan na masha hte n-gup hta n pup yu shi ai shing n rai sex n galaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Ngai manang a ex hte hpa ten mung n hookup yu shi ai, n rai yang sex n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung manang hte tsawra lai wa sai wa hte n-gup hta n pup yu shi ai shing n rai sex n galaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Ngai nga a hpang hpe grai hkam nna wipe galaw ai kaw paper hki mat nna nga a lagaw anus hpe hpa ten mung n hkrum yu shi ai",
+      "propuesta": "Ngai galoi mung nye a shingdaw hpe grai hkrat ai hte toilet laika hki mat nna nye a lata n-dau hpe dang hku hta n hkra yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Ngai nga a sperma hpe bedsheet hta hpa ten mung n shap yu shi ai",
+      "propuesta": "Ngai galoi mung yup hkum kaw na semen hpe n shatsawm yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "Ngai bai sa na yam hpa nga na matu wa mi a nta kaw na hpa hpa hpa ten mung n la wa yu shi ai",
+      "propuesta": "Ngai galoi mung dai nta kaw bai sa na dawng nga hkra masha langai a nta kaw na hpan langai n la wa yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Ngai n hkrung ai hpa hte hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung sex matu galaw da ai n rai ai hpan hte n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Ngai porn n rai ai movie hpe yu nna hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung porno n rai ai sumla ga yu nga ai ten n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Ngai class shing n rai work hta hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung jawng shing n rai bungli kaw n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Ngai cinema hta hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung sumla ga yu ai nta kaw n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Ngai car hta hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung mawda kaw n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Ngai group hte hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung hpung hte rau n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Ngai last 24 hours laman hta hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai hpang jahtum hkying hkum 24 laman galoi mung n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Ngai public place hta hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung masha yawng nga ai shara kaw n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Ngai hkraw jang hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung rawt ai hte ahkyak sha n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Ngai bored rai ai majaw hpa ten mung n masturbate yu shi ai",
+      "propuesta": "Ngai galoi mung galaw na hpa mung n nga ai majaw sha n masturbate yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Ngai masturbate galaw ngut jang nga a lata hpe hpa ten mung n nsen yu shi ai",
+      "propuesta": "Ngai galoi mung masturbate galaw ngut ai hpang lata hka n su ai lam n galaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "Ngai nga a ntsa hpa ten mung n si yu shi ai",
+      "propuesta": "Ngai galoi mung nye a hkum ntsa kaw jit n chyi yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Ngai nga a penis hpe hpa ten mung n measure yu shi ai",
+      "propuesta": "Ngai galoi mung nye a penis galu lam n sawn yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "Ngai nga a anus hta lagaw hpa ten mung n bang yu shi ai",
+      "propuesta": "Ngai galoi mung nye a dang hku hta lata n-dau n bang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "Ngai dai a matu n rai ai hpa hpe nga a hkum kaw hpa ten mung n bang yu shi ai",
+      "propuesta": "Ngai galoi mung dai matu galaw da ai n rai ai hpan hpe nye a hkum kata de n bang yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "Ngai nga a lagaw nhtoi hpe hpa ten mung n sha yu shi ai",
+      "propuesta": "Ngai galoi mung nye a lata nhtau hpe n hkrap yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Ngai kaga nta de hpa ten mung n htawt yu shi ai",
+      "propuesta": "Ngai galoi mung nta nnan de n galai sa yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Ngai hookup galaw ai wa mi hpe hpa ten mung n malap kau yu shi ai",
+      "propuesta": "Ngai galoi mung ngai hte n-gup hta pup yu sai masha hpe n malap kau yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Ngai wa mi hte date hkrum na da ai hpe hpa ten mung n malap yu shi ai",
+      "propuesta": "Ngai galoi mung kaga masha langai hte hkrum na da ai hpe n malap kau yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Ngai nga a sa hpe hpa ten mung n kawp yu shi ai",
+      "propuesta": "Ngai galoi mung nye a wa langai n hkyek yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Ngai chewing gum hpe wa mi hte mouth-to-mouth hpa ten mung n jaw yu shi ai",
+      "propuesta": "Ngai galoi mung chewing gum hpe nye a n-gup kaw na kaga masha a n-gup kata de n jaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Ngai wa mi hte hpa ten mung n hpaung yu shi ai",
+      "propuesta": "Ngai galoi mung masha langai hte lata hte n gasat yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Ngai toilet de wa ai shawng hte hpang hpa ten mung n scale ntsa n daw yu shi ai",
+      "propuesta": "Ngai galoi mung toilet de sa ai shawng hte hpang tinang a n-gun hpan n da hti yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Ngai ex hte bai hkrum na lam hpe hpa ten mung n myit yu shi ai",
+      "propuesta": "Ngai galoi mung moi nga yu ai tsawra ai wa hte bai rau nga na lam teng sha n myit shawn yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Ngai social media like number hta hpa ten mung n worry yu shi ai",
+      "propuesta": "Ngai galoi mung internet kaw ngai hpe ra ai masat jaw ai masha ni a zat kaw myit hkrit n nga yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "Ngai beach hta erection hpe makoi na matu belly ntsa hpa ten mung n yup yu shi ai",
+      "propuesta": "Ngai galoi mung panglai yan kaw penis rawt ai hpe makoi na matu kan ntsa kaw n yup yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Ngai gaw elevator hta galoi mung n shang yu ai.",
+      "propuesta": "Ngai galoi mung elevator kaw pat da ai lam n hkrum yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "Ngai sex hpang hpa ten mung n hpring tsawm ai hku n hkam yu shi ai",
+      "propuesta": "Ngai galoi mung sex hpang myit n hpring tsawm ai lam n hkam yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Ngai shat hkra nga yang hpa ten mung n hkri yu shi ai",
+      "propuesta": "Ngai galoi mung shat gap nga yang wan hte n hkri yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Ngai ndai kaw nga ai wa mi hte kiss galaw na hpa ten mung n ra sharawng yu shi ai",
+      "propuesta": "Ngai galoi mung ndai kaw nga ai masha langai hte n-gup hta pup mayu ai ngu n myit yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Ngai nga a hpang hpe hpa ten mung n hkru nna lagaw hpe nnam yu shi ai",
+      "propuesta": "Ngai galoi mung nye a shingdaw hpe hkrat ngut nna lata n-dau ni hpe n nam yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "Ngai funeral hta hpa ten mung n mang yu shi ai",
+      "propuesta": "Ngai galoi mung si ai masha hpe lup shaman ai aten n ngwi yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Ngai sex galaw nga yang frenulum hpe hpa ten mung n hki yu shi ai",
+      "propuesta": "Ngai galoi mung sex galaw nga ai ten frenulum (penis baw npu na agyi) hpe n hki yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Ngai provocative photo hpa ten mung n la yu shi ai",
+      "propuesta": "Ngai galoi mung tinang a sex myit shangun ai sumla n la yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Ngai manang hta sexual shing n rai romantic interest hpa ten mung n hkam yu shi ai",
+      "propuesta": "Ngai galoi mung manang langai hpe tsawra myit shing n rai sex myit n rawng yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Ngai partner a manang hta hpa ten mung n ra sharawng yu shi ai",
+      "propuesta": "Ngai galoi mung nye a tsawra ai wa a manang hpe tsawra myit shing n rai sex myit n rawng yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Ngai relative hta sexual interest hpa ten mung n hkam yu shi ai",
+      "propuesta": "Ngai galoi mung chyinghka masha langai hpe sex myit n rawng yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Ngai cartoon character hta sexual interest hpa ten mung n hkam yu shi ai",
+      "propuesta": "Ngai galoi mung cartoon kaw na masha langai hpe sex myit n rawng yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Ngai ndai kaw nga ai wa mi a kawa shing n rai kanu hta sexual interest hpa ten mung n hkam yu shi ai",
+      "propuesta": "Ngai galoi mung ndai kaw nga ai masha langai a nu shing n rai wa hpe sex myit n rawng yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Ngai ex hte hpa ten mung n sex galaw yu shi ai",
+      "propuesta": "Ngai galoi mung moi nga yu ai tsawra ai wa hte sex n galaw yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Game hpaw ai hpang ngai hpa ten mung n burp ai, fart ai n galaw yu shi ai",
+      "propuesta": "Ndai ginsup hpang ai kaw nna ngai galoi mung n-gup kaw na nbung n shapraw yu ai, n hpyet yu ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Ngai swimming pool hta hpa ten mung n fart yu shi ai",
+      "propuesta": "Ngai galoi mung hka shang ai hka nawng kaw n hpyet yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Ngai shat sha nga yang hpa ten mung n fart yu shi ai",
+      "propuesta": "Ngai galoi mung shat sha nga yang n hpyet yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Ngai exercise galaw nga yang hpa ten mung n fart yu shi ai",
+      "propuesta": "Ngai galoi mung hkum hkring n-gun jaw nga ai ten n hpyet yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Ngai sound n nga ai fart hpa ten mung n galaw yu shi ai",
+      "propuesta": "Ngai galoi mung nsen n pru ai hku n hpyet yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Ngai fart galaw nna hpa ten mung n wa mi hpe mara n shagun yu shi ai",
+      "propuesta": "Ngai galoi mung hpyet ngut nna masha kaga wa hpe mara n shagun yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Ngai job interview a matu sexy hku hpa ten mung n hpun yu shi ai",
+      "propuesta": "Ngai galoi mung bungli lu na ga san ga htai matu sex myit shangun ai bu hpun n bu yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Ngai nga a ntsa hpa ten mung n shawn yu shi ai",
+      "propuesta": "Ngai galoi mung nye a hkum ntsa kaw lusha n hkru kau yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Ngai ndai kaw nga ai wa mi hte hpa ten mung hookup n galaw na",
+      "propuesta": "Ngai ndai kaw nga ai masha langai hte galoi mung tsawra myit hte n-gup hta n pup na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Ngai sex hta grau hpa ten mung sweet shat hpe n lata ai",
+      "propuesta": "Ngai galoi mung sex hta grau nna kaja ai lusha hpe n lata ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Ngai ndai kaw nga ai wa mi hte hpa ten mung sex n galaw na",
+      "propuesta": "Ngai ndai kaw nga ai masha langai hte galoi mung sex n galaw na."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Ngai nga a travel lam hpe brag galaw na matu social media hpa ten mung n jai lang ai",
+      "propuesta": "Ngai nye a hkawm sa ai lam ni hpe tinang hpe kaba shangun na matu internet kaw galoi mung n shadang da ai."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
