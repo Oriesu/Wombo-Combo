@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          239
+          359
         ]
       ]
     },
@@ -634,12 +634,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 227,
       "original": "I have never done bungee jumping",
       "propuesta": "I have never been bungy jumping"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "I have never tried to fix something at home, I have made it worse and then I have pretended that it was already like that.",
+      "propuesta": "I have never tried to fix something at home, made it worse, then pretended it was already like that."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "Never have I ever played beer pong",
+      "propuesta": "I have never played beer pong"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "I have never arrived drunk at a pre-party",
+      "propuesta": "I have never turned up drunk to pre-drinks"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "I have never brought a sandwich wrapped in aluminium foil prepared by my mother at an unjustifiable age.",
+      "propuesta": "I have never taken a sandwich my mum wrapped in aluminium foil to school or work when I was far too old for that."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "I have never lied during this Never Have I Ever",
+      "propuesta": "I have never lied in this round of Never Have I Ever"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "I have never stuck a booger under a table",
+      "propuesta": "I have never stuck a bogey under a table"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "I have never received demerit points on my driver licence",
+      "propuesta": "I have never had demerit points added to my driving record"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    240
+    360
   ]
 }
 <!-- AUDIT-END -->
