@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          279
+          324
         ]
       ]
     },
@@ -729,12 +729,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 276,
       "original": "3 pirsgirêkên derketina bi kesekî nymphomaniac re bibêje",
       "propuesta": "3 pirsgirêkên derketina bi kesekî ku girêdayî seksê ye re bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "3 sedem bibêje ku partner û zarokên xwe wek backgrounda telefonê nexe",
+      "propuesta": "3 sedem bibêje ku wêneya partner û zarokên xwe neynî ser paşxaneya telefona xwe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "3 sedem bibêje ku dollê inflatable hebin",
+      "propuesta": "3 sedem bibêje ku bûkeke pûfkirî hebin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "3 sedem bibêje ku partnerê te divê ji te veqete neke",
+      "propuesta": "3 sedem bibêje ku partnerê te divê ji te veneqete"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "3 teknîk bibêje ku alkolê bi veşartî têxî partyê",
+      "propuesta": "3 rê bibêje ku alkolê bi veşartî bibî şahiyê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "3 avantajên masturbasyona bin duşê bibêje",
+      "propuesta": "3 feydeyên masturbasyona bin duşê bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "3 avantaj bibêje ku pozê pir mezin hebin",
+      "propuesta": "3 feyde bibêje ku pozê te pir mezin be"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "3 avantajên têkiliya dûr bibêje",
+      "propuesta": "3 feydeyên têkiliya ji dûr ve bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Xeyal bike 3 bela ku ji roommate-a xwe re bikî",
+      "propuesta": "Xeyal bike 3 tiştên xerab ku bi hevalê xwe yê hevmalê bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Xeyal bike 3 rewşên herî şermdar di date-ê de",
+      "propuesta": "Xeyal bike 3 rewşên herî şermdar di hevdîtineke evînî de"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "3 tişt bibêje ku ravekirina wan ji teoriya stringê jî dijwartir e",
+      "propuesta": "3 tişt bibêje ku ravekirina wan ji teoriya têlan jî dijwartir e"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "3 îcad bibêje ku nîşan didin mirovahî daketiye",
+      "propuesta": "3 îcad bibêje ku daketina mirovahiyê nîşan didin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "3 cih bibêje ku dikarî wê şil bikî",
+      "propuesta": "3 cih bibêje ku dikarî kîrê xwe li wir şil bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "3 kes bibêje ku dema seksê jî dikarî telefona wan vebikî",
+      "propuesta": "3 kes bibêje ku dema seksê jî dikarî bersiva telefona wan bidî"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    280
+    325
   ]
 }
 <!-- AUDIT-END -->
