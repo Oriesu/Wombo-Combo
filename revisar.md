@@ -1127,13 +1127,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "non_ios/game_data_es_GQ.json",
-      "lista": "beber",
-      "indice": 59,
-      "original": "Beben los que tengan la pantalla del móvil rota o rayada",
-      "propuesta": "Toman los que tengan la pantalla del celular rota o rayada"
-    },
-    {
-      "ruta": "non_ios/game_data_es_GQ.json",
       "lista": "yoNuncaFrases",
       "indice": 71,
       "original": "Yo nunca he conocido a un/a stripper",
@@ -1292,6 +1285,27 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 719,
       "original": "Yo nunca tendría sexo con alguien de aquí",
       "propuesta": "Yo nunca he deseado tener sexo con alguien de aquí"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Baila tango con ----.",
+      "propuesta": "Baila kizomba con ----."
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Durante una ronda termina todas tus frases con 'y esto lo saben hasta en la China popular'",
+      "propuesta": "Durante una ronda termina todas tus frases con 'y esto lo sabe hasta alguien en Annobón'"
+    },
+    {
+      "ruta": "ios/game_data_es_GQ.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termina todas las frases con 'picha' durante una ronda",
+      "propuesta": "Termina todas tus frases con 'polla' durante una ronda"
     }
   ],
   "siguiente": null
