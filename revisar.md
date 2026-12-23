@@ -115,9 +115,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -10745,11 +10770,683 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "मैं travel दी photos पायै show off करने आस्तै social media नेईं इस्तेमाल करदा",
       "propuesta": "मैं कदें अपने सफर दियां फोटोआं पाइयै दिखावा करने आस्तै समाजी मीडिया नेईं इस्तेमाल करदा।"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "हार्प",
+      "propuesta": "हारमोनियम"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "प्रवाल भित्ति",
+      "propuesta": "समुंदरी प्रवाल चट्टान"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "निक्की खाड़ी",
+      "propuesta": "समुंदरी खाड़ी"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ड्रम सेट",
+      "propuesta": "ढोल"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "फेर चार्ज होने आह्ली बैटरी",
+      "propuesta": "रीचार्ज होने आह्ली बैटरी"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "साइकिल",
+      "propuesta": "सैकल"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "तत्ते चॉकलेट दा प्याला",
+      "propuesta": "गरम चॉकलेट"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "दराजां आह्ली संदूकड़ी",
+      "propuesta": "दराजां आह्ली मेज"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "ड्राइंग कंपास",
+      "propuesta": "परकार"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "दांतां दा डाक्टर",
+      "propuesta": "दंदें दा डाक्टर"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "शॉवर",
+      "propuesta": "नहाने दा फव्वारा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "शीशा",
+      "propuesta": "आईना"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "निक्का झींगा",
+      "propuesta": "केंचुआ"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "जड़ी बूटी दी चाह्",
+      "propuesta": "काढ़ा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "घना कोहरा",
+      "propuesta": "कोहरा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "भालू",
+      "propuesta": "काला भालू"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "स्क्रीन",
+      "propuesta": "टीवी दी स्क्रीन"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "टोपी",
+      "propuesta": "फैल्ट दी टोपी"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "माउथ ऑर्गन",
+      "propuesta": "हारमोनिका"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ट्राम",
+      "propuesta": "मिनी बस"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "बड्डी खाड़ी",
+      "propuesta": "जलडमरूमध्य"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "तालवाद्य",
+      "propuesta": "तबला"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "इक बारी बरतने आह्ली बैटरी",
+      "propuesta": "सूखा सैल"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "तैराकी दा रक्षक",
+      "propuesta": "पानी च जान बचाने आह्ला"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "बरखा आह्ला जंगल",
+      "propuesta": "घना बरसाती जंगल"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "कोको दा पेय",
+      "propuesta": "कोको दूध"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "सस्पेंडर",
+      "propuesta": "पतलून दे पट्टे"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "सेट स्क्वायर",
+      "propuesta": "त्रिकोणी पटरी"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "निक्की कंदरा",
+      "propuesta": "सुरंग"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "दांत सीधे करने दा माहिर",
+      "propuesta": "दंद सीधे करने दा माहिर"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "रोबोट वैक्यूम",
+      "propuesta": "सफाई करने आह्ला रोबोट"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "बंद खेल भवन",
+      "propuesta": "बंद खेढ भवन"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "बड्डा झींगा",
+      "propuesta": "जोंक"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ऊन दा मिटन",
+      "propuesta": "बिना बक्खरी उंगलियें दा दस्ताना"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "कागजी निंबू",
+      "propuesta": "मौसंबी"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "क्लैम",
+      "propuesta": "शंख"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "हलकी धुंध",
+      "propuesta": "धुआं"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "मॉनिटर",
+      "propuesta": "कंप्यूटर मॉनिटर"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "गीली जमीन",
+      "propuesta": "नदी दा डेल्टा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "आराम दा वेला",
+      "propuesta": "काम दी छुट्टी"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "सदाबहार बलूत",
+      "propuesta": "अखरोट दा बूह्टा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "कैप",
+      "propuesta": "बेसबॉल कैप"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "गाढ़ा सूप",
+      "propuesta": "दाल"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "क्रीम केक",
+      "propuesta": "कपकेक"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "किराए दी निजी गड्डी",
+      "propuesta": "ऑटो रिक्शा"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "फ्यूनिक्युलर",
+      "propuesta": "पहाड़ी रेल"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "पैडल टेनिस",
+      "propuesta": "बैडमिंटन"
+    },
+    {
+      "ruta": "ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "जिंजर एले",
+      "propuesta": "अदरक दा सोडा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "हार्प",
+      "propuesta": "हारमोनियम"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "प्रवाल भित्ति",
+      "propuesta": "समुंदरी प्रवाल चट्टान"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "निक्की खाड़ी",
+      "propuesta": "समुंदरी खाड़ी"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ड्रम सेट",
+      "propuesta": "ढोल"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "फेर चार्ज होने आह्ली बैटरी",
+      "propuesta": "रीचार्ज होने आह्ली बैटरी"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "साइकिल",
+      "propuesta": "सैकल"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "तत्ते चॉकलेट दा प्याला",
+      "propuesta": "गरम चॉकलेट"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "दराजां आह्ली संदूकड़ी",
+      "propuesta": "दराजां आह्ली मेज"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "ड्राइंग कंपास",
+      "propuesta": "परकार"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "दांतां दा डाक्टर",
+      "propuesta": "दंदें दा डाक्टर"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "शॉवर",
+      "propuesta": "नहाने दा फव्वारा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "शीशा",
+      "propuesta": "आईना"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "निक्का झींगा",
+      "propuesta": "केंचुआ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "जड़ी बूटी दी चाह्",
+      "propuesta": "काढ़ा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "घना कोहरा",
+      "propuesta": "कोहरा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "भालू",
+      "propuesta": "काला भालू"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "स्क्रीन",
+      "propuesta": "टीवी दी स्क्रीन"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "टोपी",
+      "propuesta": "फैल्ट दी टोपी"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "माउथ ऑर्गन",
+      "propuesta": "हारमोनिका"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ट्राम",
+      "propuesta": "मिनी बस"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "बड्डी खाड़ी",
+      "propuesta": "जलडमरूमध्य"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "तालवाद्य",
+      "propuesta": "तबला"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "इक बारी बरतने आह्ली बैटरी",
+      "propuesta": "सूखा सैल"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "तैराकी दा रक्षक",
+      "propuesta": "पानी च जान बचाने आह्ला"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "बरखा आह्ला जंगल",
+      "propuesta": "घना बरसाती जंगल"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "कोको दा पेय",
+      "propuesta": "कोको दूध"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "सस्पेंडर",
+      "propuesta": "पतलून दे पट्टे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "सेट स्क्वायर",
+      "propuesta": "त्रिकोणी पटरी"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "निक्की कंदरा",
+      "propuesta": "सुरंग"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "दांत सीधे करने दा माहिर",
+      "propuesta": "दंद सीधे करने दा माहिर"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "रोबोट वैक्यूम",
+      "propuesta": "सफाई करने आह्ला रोबोट"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "बंद खेल भवन",
+      "propuesta": "बंद खेढ भवन"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "बड्डा झींगा",
+      "propuesta": "जोंक"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ऊन दा मिटन",
+      "propuesta": "बिना बक्खरी उंगलियें दा दस्ताना"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "कागजी निंबू",
+      "propuesta": "मौसंबी"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "क्लैम",
+      "propuesta": "शंख"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "हलकी धुंध",
+      "propuesta": "धुआं"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "मॉनिटर",
+      "propuesta": "कंप्यूटर मॉनिटर"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "गीली जमीन",
+      "propuesta": "नदी दा डेल्टा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "आराम दा वेला",
+      "propuesta": "काम दी छुट्टी"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "सदाबहार बलूत",
+      "propuesta": "अखरोट दा बूह्टा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "कैप",
+      "propuesta": "बेसबॉल कैप"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "गाढ़ा सूप",
+      "propuesta": "दाल"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "क्रीम केक",
+      "propuesta": "कपकेक"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "किराए दी निजी गड्डी",
+      "propuesta": "ऑटो रिक्शा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "फ्यूनिक्युलर",
+      "propuesta": "पहाड़ी रेल"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "पैडल टेनिस",
+      "propuesta": "बैडमिंटन"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "जिंजर एले",
+      "propuesta": "अदरक दा सोडा"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
