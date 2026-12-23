@@ -701,7 +701,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 310,
       "original": "ސަމުސާ ކެއުމަށް ބޭނުންކުރުމާ ނުލާ ކުރެވޭ ކަން 3 ބުނޭ",
-      "propuesta": "ސަމްސާ ކެއުމަށް ބޭނުންކުރުން ފިޔަވައި ކުރެވޭ ކަން 3 ބުނޭ"
+      "propuesta": "ސަމުސާ ކެއުމަށް ބޭނުންކުރުން ފިޔަވައި ކުރެވޭ ކަން 3 ބުނޭ"
     },
     {
       "ruta": "ios/game_data_dv.json",
@@ -5370,7 +5370,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorSimilares",
       "indice": 82,
       "original": "ކަލޭމެންގެ މަސްވެރި",
-      "propuesta": "ސަމުސާ"
+      "propuesta": "ބަޖިޔާ"
     },
     {
       "ruta": "ios/game_data_dv.json",
