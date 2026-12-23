@@ -142,6 +142,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3534,11 +3546,4211 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Men hesh qashan sayaxatlarım menen maqtanıw ushın social tarmaqlardı isletpeymen",
       "propuesta": "Men hesh qashan sayaxatlarım menen maqtanıw ushın sociallıq tarmaqlardı isletpeymen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ana",
+      "propuesta": "pal hárresi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "erkek",
+      "propuesta": "palto"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "bala",
+      "propuesta": "tik jar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "balıq",
+      "propuesta": "akkordeon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "iyt",
+      "propuesta": "aktyor"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "jılan",
+      "propuesta": "akvarel"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "aǵash",
+      "propuesta": "DNK"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "tuqım",
+      "propuesta": "suw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "tamır",
+      "propuesta": "búrkit"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "teri",
+      "propuesta": "sarǵımsaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "qan",
+      "propuesta": "gilem"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "bas",
+      "propuesta": "mobil qosımsha"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "qulaq",
+      "propuesta": "tiyin"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "murın",
+      "propuesta": "arfa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "tis",
+      "propuesta": "arxitektor"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "qol",
+      "propuesta": "rif"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "qarın",
+      "propuesta": "gúrish"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "moyın",
+      "propuesta": "shań sorǵısh"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "kún",
+      "propuesta": "kosmonavt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "bult",
+      "propuesta": "astronom"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "úlken alma",
+      "propuesta": "jeńil atletika"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "jańa alma",
+      "propuesta": "atom"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "aq alma",
+      "propuesta": "qulaqshın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "jaqsı alma",
+      "propuesta": "avtobus"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "bul alma",
+      "propuesta": "túyequs"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "úlken altın",
+      "propuesta": "samolyot"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "jańa altın",
+      "propuesta": "bakteriya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "aq altın",
+      "propuesta": "qoltıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "jaqsı altın",
+      "propuesta": "biyshi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "bul altın",
+      "propuesta": "balet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "úlken ayaq",
+      "propuesta": "qol tobı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "jańa ayaq",
+      "propuesta": "qayıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "aq ayaq",
+      "propuesta": "baraban"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "jaqsı ayaq",
+      "propuesta": "akkumulyator"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "bul ayaq",
+      "propuesta": "beysbol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "úlken barmaq",
+      "propuesta": "kitapxana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "jańa barmaq",
+      "propuesta": "velosiped"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "aq barmaq",
+      "propuesta": "órt óshiriwshi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "jaqsı barmaq",
+      "propuesta": "toǵay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "bul barmaq",
+      "propuesta": "etik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "úlken bas",
+      "propuesta": "boks"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "jańa bas",
+      "propuesta": "sharf"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "aq bas",
+      "propuesta": "at"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "jaqsı bas",
+      "propuesta": "kaktus"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "bul bas",
+      "propuesta": "kofe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "úlken bet",
+      "propuesta": "paypaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "jańa bet",
+      "propuesta": "tósek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "aq bet",
+      "propuesta": "xameleon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "jaqsı bet",
+      "propuesta": "fotoapparat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "bul bet",
+      "propuesta": "júk mashınası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "úlken bult",
+      "propuesta": "futbolka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "jańa bult",
+      "propuesta": "krab"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "aq bult",
+      "propuesta": "kenguru"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "jaqsı bult",
+      "propuesta": "kanoe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "bul bult",
+      "propuesta": "kapuchino"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "úlken eshek",
+      "propuesta": "shilli qurt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "jańa eshek",
+      "propuesta": "aǵash ustası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "aq eshek",
+      "propuesta": "sarqırama"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "jaqsı eshek",
+      "propuesta": "qala qorǵanı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "bul eshek",
+      "propuesta": "shokolad"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "úlken gesirtke",
+      "propuesta": "ıssı shokolad"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "jańa gesirtke",
+      "propuesta": "jawınlıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "aq gesirtke",
+      "propuesta": "velosiped jarısı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "jaqsı gesirtke",
+      "propuesta": "kiyik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "bul gesirtke",
+      "propuesta": "kino"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "úlken haywan",
+      "propuesta": "belbew"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "jańa haywan",
+      "propuesta": "sabaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "aq haywan",
+      "propuesta": "mashına"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "jaqsı haywan",
+      "propuesta": "aspaz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "bul haywan",
+      "propuesta": "kokos"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "úlken iyne",
+      "propuesta": "raketa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "jańa iyne",
+      "propuesta": "jumsaq tósenish"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "aq iyne",
+      "propuesta": "kola"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "jaqsı iyne",
+      "propuesta": "mektep"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "bul iyne",
+      "propuesta": "komiks"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "úlken iyt",
+      "propuesta": "tartpalı shkaf"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "jańa iyt",
+      "propuesta": "tsirkul"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "aq iyt",
+      "propuesta": "kontsert"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "jaqsı iyt",
+      "propuesta": "oyın konsolı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "bul iyt",
+      "propuesta": "parol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "úlken jawın",
+      "propuesta": "elektron xat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "jańa jawın",
+      "propuesta": "perde"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "aq jawın",
+      "propuesta": "kotlet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "jaqsı jawın",
+      "propuesta": "dápter"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "bul jawın",
+      "propuesta": "qasıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "úlken juldız",
+      "propuesta": "úńgir"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "jańa juldız",
+      "propuesta": "tuwılǵan kún"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "aq juldız",
+      "propuesta": "delfin"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "jaqsı juldız",
+      "propuesta": "tis shıpakeri"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "bul juldız",
+      "propuesta": "shól"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "úlken kendir",
+      "propuesta": "xoshlasıw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "jańa kendir",
+      "propuesta": "sózlik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "aq kendir",
+      "propuesta": "diplom"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "jaqsı kendir",
+      "propuesta": "ponchik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "bul kendir",
+      "propuesta": "aydahar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "úlken kitap",
+      "propuesta": "dron"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "jańa kitap",
+      "propuesta": "dush"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "aq kitap",
+      "propuesta": "qum tóbe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "jaqsı kitap",
+      "propuesta": "kún tutılıwı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "bul kitap",
+      "propuesta": "pil"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "úlken kól",
+      "propuesta": "salat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "jańa kól",
+      "propuesta": "tawǵa shıǵıw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "aq kól",
+      "propuesta": "shayan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "jaqsı kól",
+      "propuesta": "jazıw stolı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "bul kól",
+      "propuesta": "qılıshlasıw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "úlken kóz",
+      "propuesta": "spagetti"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "jańa kóz",
+      "propuesta": "ayna"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "aq kóz",
+      "propuesta": "shańǵı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "jaqsı kóz",
+      "propuesta": "temir jol vokzalı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "bul kóz",
+      "propuesta": "stadion"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "úlken kún",
+      "propuesta": "kitap tekshesi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "jańa kún",
+      "propuesta": "imtixan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "aq kún",
+      "propuesta": "arwaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "jaqsı kún",
+      "propuesta": "dárıxana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "bul kún",
+      "propuesta": "jarmarka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "úlken maqala",
+      "propuesta": "flamingo"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "jańa maqala",
+      "propuesta": "puding"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "aq maqala",
+      "propuesta": "fleyta"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "jaqsı maqala",
+      "propuesta": "fotografiya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "bul maqala",
+      "propuesta": "fotograf"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "úlken murın",
+      "propuesta": "asxana rakovinası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "jańa murın",
+      "propuesta": "qulpinay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "aq murın",
+      "propuesta": "jerlew"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "jaqsı murın",
+      "propuesta": "furgon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "bul murın",
+      "propuesta": "futbol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "úlken muz",
+      "propuesta": "pechenye"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "jańa muz",
+      "propuesta": "tawıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "aq muz",
+      "propuesta": "krevetka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "jaqsı muz",
+      "propuesta": "pıshıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "bul muz",
+      "propuesta": "pomidor sorpası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "úlken okean",
+      "propuesta": "sport zalı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "jańa okean",
+      "propuesta": "muzlıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "aq okean",
+      "propuesta": "oqıwdı pitiriw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "jaqsı okean",
+      "propuesta": "muzlı shire"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "bul okean",
+      "propuesta": "burshaq jawın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "úlken oq",
+      "propuesta": "suw kranı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "jańa oq",
+      "propuesta": "shırıldawıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "aq oq",
+      "propuesta": "qolǵap"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "jaqsı oq",
+      "propuesta": "gitara"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "bul oq",
+      "propuesta": "gamburger"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "úlken ot",
+      "propuesta": "balmuzdaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "jańa ot",
+      "propuesta": "begemot"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "aq ot",
+      "propuesta": "xokkey"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "jaqsı ot",
+      "propuesta": "qumırsqa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "bul ot",
+      "propuesta": "pech"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "úlken pil",
+      "propuesta": "awırıwxana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "jańa pil",
+      "propuesta": "miymanxana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "aq pil",
+      "propuesta": "magnit"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "jaqsı pil",
+      "propuesta": "printer"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "bul pil",
+      "propuesta": "shóp shayı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "úlken planeta",
+      "propuesta": "ataw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "jańa planeta",
+      "propuesta": "jabayı dońız"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "aq planeta",
+      "propuesta": "vetçina"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "jaqsı planeta",
+      "propuesta": "baǵman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "bul planeta",
+      "propuesta": "jiraf"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "úlken pomidor",
+      "propuesta": "dzyudo"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "jańa pomidor",
+      "propuesta": "sudya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "aq pomidor",
+      "propuesta": "kivi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "jaqsı pomidor",
+      "propuesta": "laboratoriya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "bul pomidor",
+      "propuesta": "lampa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "úlken pıshaq",
+      "propuesta": "qálem"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "jańa pıshaq",
+      "propuesta": "kir juwıw mashınası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "aq pıshaq",
+      "propuesta": "sút"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "jaqsı pıshaq",
+      "propuesta": "arıslan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "bul pıshaq",
+      "propuesta": "kitap"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "úlken qan",
+      "propuesta": "qoyan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "jańa qan",
+      "propuesta": "limon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "aq qan",
+      "propuesta": "limonad"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "jaqsı qan",
+      "propuesta": "jawın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "bul qan",
+      "propuesta": "totıqus"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "úlken qant",
+      "propuesta": "jarıq beretuǵın qońız"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "jańa qant",
+      "propuesta": "ay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "aq qant",
+      "propuesta": "alma"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "jaqsı qant",
+      "propuesta": "karta"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "bul qant",
+      "propuesta": "gúbelek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "úlken qar",
+      "propuesta": "shıpaker"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "jańa qar",
+      "propuesta": "meduza"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "aq qar",
+      "propuesta": "midiya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "jaqsı qar",
+      "propuesta": "qawın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "bul qar",
+      "propuesta": "fleshka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "úlken qasıq",
+      "propuesta": "bazar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "jańa qasıq",
+      "propuesta": "mikrofon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "aq qasıq",
+      "propuesta": "mikroskop"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "jaqsı qasıq",
+      "propuesta": "pal"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "bul qasıq",
+      "propuesta": "ryukzak"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "úlken qol",
+      "propuesta": "mokko"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "jańa qol",
+      "propuesta": "skeytbord"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "aq qol",
+      "propuesta": "taw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "jaqsı qol",
+      "propuesta": "masa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "bul qol",
+      "propuesta": "telefon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "úlken qulaq",
+      "propuesta": "yarqanat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "jańa qulaq",
+      "propuesta": "muzey"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "aq qulaq",
+      "propuesta": "apelsin"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "jaqsı qulaq",
+      "propuesta": "júziw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "bul qulaq",
+      "propuesta": "kosmos kemesi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "úlken qum",
+      "propuesta": "Rojdestvo"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "jańa qum",
+      "propuesta": "muzlatqısh"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "aq qum",
+      "propuesta": "tuman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "jaqsı qum",
+      "propuesta": "qar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "bul qum",
+      "propuesta": "okean"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "úlken qurt",
+      "propuesta": "opera"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "jańa qurt",
+      "propuesta": "kompyuter"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "aq qurt",
+      "propuesta": "qara ayıw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "jaqsı qurt",
+      "propuesta": "palaw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "bul qurt",
+      "propuesta": "qurma palması"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "úlken qus",
+      "propuesta": "nan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "jańa qus",
+      "propuesta": "nanbayxana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "aq qus",
+      "propuesta": "nanbay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "jaqsı qus",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "bul qus",
+      "propuesta": "proyektor ekranı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "úlken qıyar",
+      "propuesta": "shim"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "jańa qıyar",
+      "propuesta": "batpaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "aq qıyar",
+      "propuesta": "park"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "jaqsı qıyar",
+      "propuesta": "kartoshka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "bul qıyar",
+      "propuesta": "sırǵa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "úlken sabın",
+      "propuesta": "qıyar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "jańa sabın",
+      "propuesta": "jurnalist"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "aq sabın",
+      "propuesta": "iyt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "jaqsı sabın",
+      "propuesta": "kloun balıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "bul sabın",
+      "propuesta": "pianino"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "úlken samal",
+      "propuesta": "pingvin"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "jańa samal",
+      "propuesta": "qaraǵay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "aq samal",
+      "propuesta": "súwretshi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "jaqsı samal",
+      "propuesta": "teńiz qaraqshısı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "bul samal",
+      "propuesta": "taxta"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "úlken saqal",
+      "propuesta": "pitsa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "jańa saqal",
+      "propuesta": "planeta"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "aq saqal",
+      "propuesta": "banan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "jaqsı saqal",
+      "propuesta": "plyaj"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "bul saqal",
+      "propuesta": "maydan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "úlken saray",
+      "propuesta": "policiya xızmetkeri"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "jańa saray",
+      "propuesta": "otlaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "aq saray",
+      "propuesta": "muǵallim"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "jaqsı saray",
+      "propuesta": "esik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "bul saray",
+      "propuesta": "port"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "úlken sarımsaq",
+      "propuesta": "búrge"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "jańa sarımsaq",
+      "propuesta": "segizayaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "aq sarımsaq",
+      "propuesta": "bilezik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "jaqsı sarımsaq",
+      "propuesta": "pishlaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "bul sarımsaq",
+      "propuesta": "tamır"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "úlken sham",
+      "propuesta": "tıshqan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "jańa sham",
+      "propuesta": "sabaq aralıǵı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "aq sham",
+      "propuesta": "sızǵısh"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "jaqsı sham",
+      "propuesta": "saat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "bul sham",
+      "propuesta": "restoran"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "úlken suw",
+      "propuesta": "portret"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "jańa suw",
+      "propuesta": "patsha"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "aq suw",
+      "propuesta": "dárya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "jaqsı suw",
+      "propuesta": "eman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "bul suw",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "úlken sıyır",
+      "propuesta": "raushan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "jańa sıyır",
+      "propuesta": "flomaster"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "aq sıyır",
+      "propuesta": "router"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "jaqsı sıyır",
+      "propuesta": "regbi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "bul sıyır",
+      "propuesta": "jayma"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "úlken tamshı",
+      "propuesta": "kolbasa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "jańa tamshı",
+      "propuesta": "losos"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "aq tamshı",
+      "propuesta": "sardina"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "jaqsı tamshı",
+      "propuesta": "taba"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "bul tamshı",
+      "propuesta": "tuqım"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "úlken taw",
+      "propuesta": "divan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "jańa taw",
+      "propuesta": "qalpaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "aq taw",
+      "propuesta": "sorpa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "jaqsı taw",
+      "propuesta": "suw astı kemesi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "bul taw",
+      "propuesta": "superqaharman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "úlken temir",
+      "propuesta": "serfing"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "jańa temir",
+      "propuesta": "sushi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "aq temir",
+      "propuesta": "taburetka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "jaqsı temir",
+      "propuesta": "tako"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "bul temir",
+      "propuesta": "tort"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "úlken terek",
+      "propuesta": "taksi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "jańa terek",
+      "propuesta": "aspa jol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "aq terek",
+      "propuesta": "kir arqanı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "jaqsı terek",
+      "propuesta": "tennis"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "bul terek",
+      "propuesta": "termometr"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "úlken teri",
+      "propuesta": "ǵáziyne"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "jańa teri",
+      "propuesta": "akula"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "aq teri",
+      "propuesta": "pomidor"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "jaqsı teri",
+      "propuesta": "tonik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "bul teri",
+      "propuesta": "omlet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "úlken teńiz",
+      "propuesta": "tasbaqa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "jańa teńiz",
+      "propuesta": "traktor"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "aq teńiz",
+      "propuesta": "bede"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "jaqsı teńiz",
+      "propuesta": "poyezd"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "bul teńiz",
+      "propuesta": "truba"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "úlken til",
+      "propuesta": "júzim"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "jańa til",
+      "propuesta": "sıyır"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "aq til",
+      "propuesta": "jelkenli qayıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "jaqsı til",
+      "propuesta": "tereze"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "bul til",
+      "propuesta": "kóylek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "úlken tırnaq",
+      "propuesta": "veterinar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "jańa tırnaq",
+      "propuesta": "videooyın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "aq tırnaq",
+      "propuesta": "skripka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "jaqsı tırnaq",
+      "propuesta": "vulkan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "bul tırnaq",
+      "propuesta": "geshir"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "úlken vertolyot",
+      "propuesta": "tufli"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "jańa vertolyot",
+      "propuesta": "haywanat baǵı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "aq vertolyot",
+      "propuesta": "túlki"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "jaqsı vertolyot",
+      "propuesta": "sabo"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "bul vertolyot",
+      "propuesta": "shire"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ata",
+      "propuesta": "jabayı hárre"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "hayal",
+      "propuesta": "kurtka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "kisi",
+      "propuesta": "say"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "qus",
+      "propuesta": "awız garmoshkası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "eshek",
+      "propuesta": "qosıqshı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "qurt",
+      "propuesta": "maylı boyaw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "gúl",
+      "propuesta": "xromosoma"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "japıraq",
+      "propuesta": "gazlı suw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "qabıq",
+      "propuesta": "lashın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "súyek",
+      "propuesta": "piyaz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "júrek",
+      "propuesta": "tósenish"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ayaq",
+      "propuesta": "veb-sayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "kóz",
+      "propuesta": "xomyak"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "awız",
+      "propuesta": "lira"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "til",
+      "propuesta": "injener"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "tırnaq",
+      "propuesta": "marjan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ishek",
+      "propuesta": "makaron"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "arqa",
+      "propuesta": "sıpırǵı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ay",
+      "propuesta": "ushıwshı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "jawın",
+      "propuesta": "meteorolog"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "kishkene alma",
+      "propuesta": "marafon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "eski alma",
+      "propuesta": "molekula"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "qara alma",
+      "propuesta": "dawıs kolonkası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "jaman alma",
+      "propuesta": "tramvay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "sol alma",
+      "propuesta": "emu"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "kishkene altın",
+      "propuesta": "vertolyot"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "eski altın",
+      "propuesta": "virus"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "qara altın",
+      "propuesta": "kórfez"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "jaman altın",
+      "propuesta": "gimnast"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "sol altın",
+      "propuesta": "zamanaǵóy biy"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "kishkene ayaq",
+      "propuesta": "voleybol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "eski ayaq",
+      "propuesta": "yaxta"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "qara ayaq",
+      "propuesta": "saz urǵısh"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "jaman ayaq",
+      "propuesta": "batareyka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "sol ayaq",
+      "propuesta": "kriket"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "kishkene barmaq",
+      "propuesta": "kitap dúkanı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "eski barmaq",
+      "propuesta": "samokat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "qara barmaq",
+      "propuesta": "qutqarıwshı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "jaman barmaq",
+      "propuesta": "tropikalıq toǵay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "sol barmaq",
+      "propuesta": "qısqa etik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "kishkene bas",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "eski bas",
+      "propuesta": "galstuk"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "qara bas",
+      "propuesta": "eshek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "jaman bas",
+      "propuesta": "aloe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "sol bas",
+      "propuesta": "shay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "kishkene bet",
+      "propuesta": "shulıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "eski bet",
+      "propuesta": "asılma tósek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "qara bet",
+      "propuesta": "iguana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "jaman bet",
+      "propuesta": "binokl"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "sol bet",
+      "propuesta": "tirkemeli júk mashınası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "kishkene bult",
+      "propuesta": "polo kóylegi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "eski bult",
+      "propuesta": "omar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "qara bult",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "jaman bult",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "sol bult",
+      "propuesta": "latte"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "kishkene eshek",
+      "propuesta": "qabıqsız shilli qurt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "eski eshek",
+      "propuesta": "mebel ustası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "qara eshek",
+      "propuesta": "bulaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "jaman eshek",
+      "propuesta": "saray"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "sol eshek",
+      "propuesta": "konfet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "kishkene gesirtke",
+      "propuesta": "kakao"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "eski gesirtke",
+      "propuesta": "qol shatırı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "qara gesirtke",
+      "propuesta": "triatlon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "jaman gesirtke",
+      "propuesta": "arqa buǵısı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "sol gesirtke",
+      "propuesta": "teatr"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "kishkene haywan",
+      "propuesta": "aspa belbew"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "eski haywan",
+      "propuesta": "seminar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "qara haywan",
+      "propuesta": "mototsikl"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "jaman haywan",
+      "propuesta": "ofitsiant"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "sol haywan",
+      "propuesta": "avokado"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "kishkene iyne",
+      "propuesta": "kosmos zondı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "eski iyne",
+      "propuesta": "jastıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "qara iyne",
+      "propuesta": "limon gazlı ishimligi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "jaman iyne",
+      "propuesta": "universitet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "sol iyne",
+      "propuesta": "súwretli roman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "kishkene iyt",
+      "propuesta": "tósek janındaǵı stol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "eski iyt",
+      "propuesta": "úshmúyeshli sızǵısh"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "qara iyt",
+      "propuesta": "festival"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "jaman iyt",
+      "propuesta": "oyın pulti"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "sol iyt",
+      "propuesta": "PIN kod"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "kishkene jawın",
+      "propuesta": "xabar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "eski jawın",
+      "propuesta": "jalyuzi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "qara jawın",
+      "propuesta": "bálish"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "jaman jawın",
+      "propuesta": "kúndelik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "sol jawın",
+      "propuesta": "shánishqi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "kishkene juldız",
+      "propuesta": "tas úńgiri"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "eski juldız",
+      "propuesta": "toy"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "qara juldız",
+      "propuesta": "kit"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "jaman juldız",
+      "propuesta": "ortodont"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "sol juldız",
+      "propuesta": "savanna"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "kishkene kendir",
+      "propuesta": "sálemlesiw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "eski kendir",
+      "propuesta": "entsiklopediya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "qara kendir",
+      "propuesta": "sertifikat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "jaman kendir",
+      "propuesta": "churros"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "sol kendir",
+      "propuesta": "dinozavr"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "kishkene kitap",
+      "propuesta": "robot shań sorǵısh"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "eski kitap",
+      "propuesta": "vanna"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "qara kitap",
+      "propuesta": "oazis"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "jaman kitap",
+      "propuesta": "arqa polyus jarıǵı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "sol kitap",
+      "propuesta": "múyiztumsıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "kishkene kól",
+      "propuesta": "pisirilgen kókónis"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "eski kól",
+      "propuesta": "piyada seyil"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "qara kól",
+      "propuesta": "órmekshi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "jaman kól",
+      "propuesta": "awqatlanıw stolı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "sol kól",
+      "propuesta": "oq-jay atıw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "kishkene kóz",
+      "propuesta": "kespe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "eski kóz",
+      "propuesta": "shiyshe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "qara kóz",
+      "propuesta": "snoubord"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "jaman kóz",
+      "propuesta": "aeroport"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "sol kóz",
+      "propuesta": "arena"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "kishkene kún",
+      "propuesta": "kiyim shkafı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "eski kún",
+      "propuesta": "úy tapsırması"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "qara kún",
+      "propuesta": "zombi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "jaman kún",
+      "propuesta": "dárı-dármaq dúkanı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "sol kún",
+      "propuesta": "kóshe bazarı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "kishkene maqala",
+      "propuesta": "qutan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "eski maqala",
+      "propuesta": "qaymaq kremi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "qara maqala",
+      "propuesta": "klarnet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "jaman maqala",
+      "propuesta": "illyustratsiya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "sol maqala",
+      "propuesta": "operator"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "kishkene murın",
+      "propuesta": "juwınıw rakovinası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "eski murın",
+      "propuesta": "malina"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "qara murın",
+      "propuesta": "janaza"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "jaman murın",
+      "propuesta": "pikap"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "sol murın",
+      "propuesta": "basketbol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "kishkene muz",
+      "propuesta": "keks"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "eski muz",
+      "propuesta": "úyrek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "qara muz",
+      "propuesta": "suw shayanı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "jaman muz",
+      "propuesta": "jolbarıs"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "sol muz",
+      "propuesta": "asqabaq sorpası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "kishkene okean",
+      "propuesta": "sport orayı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "eski okean",
+      "propuesta": "aysberg"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "qara okean",
+      "propuesta": "sıylıqlaw máresimi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "jaman okean",
+      "propuesta": "muzlı shay"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "sol okean",
+      "propuesta": "qıraw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "kishkene oq",
+      "propuesta": "shlang"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "eski oq",
+      "propuesta": "shegirtke"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "qara oq",
+      "propuesta": "barmaqsız qolǵap"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "jaman oq",
+      "propuesta": "ukulele"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "sol oq",
+      "propuesta": "xot-dog"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "kishkene ot",
+      "propuesta": "sorbet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "eski ot",
+      "propuesta": "buyvol"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "qara ot",
+      "propuesta": "lakross"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "jaman ot",
+      "propuesta": "termit"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "sol ot",
+      "propuesta": "mikrotolqınlı pech"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "kishkene pil",
+      "propuesta": "poliklinika"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "eski pil",
+      "propuesta": "xostel"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "qara pil",
+      "propuesta": "elektromagnit"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "jaman pil",
+      "propuesta": "skaner"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "sol pil",
+      "propuesta": "romashka shayı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "kishkene planeta",
+      "propuesta": "yarım ataw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "eski planeta",
+      "propuesta": "dońız"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "qara planeta",
+      "propuesta": "kúrketawıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "jaman planeta",
+      "propuesta": "diyqan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "sol planeta",
+      "propuesta": "zebra"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "kishkene pomidor",
+      "propuesta": "taekvondo"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "eski pomidor",
+      "propuesta": "advokat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "qara pomidor",
+      "propuesta": "mango"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "jaman pomidor",
+      "propuesta": "observatoriya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "sol pomidor",
+      "propuesta": "fonar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "kishkene pıshaq",
+      "propuesta": "ruchka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "eski pıshaq",
+      "propuesta": "ıdıs juwıw mashınası"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "qara pıshaq",
+      "propuesta": "yogurt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "jaman pıshaq",
+      "propuesta": "leopard"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "sol pıshaq",
+      "propuesta": "jurnal"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "kishkene qan",
+      "propuesta": "úy qoyanı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "eski qan",
+      "propuesta": "laym"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "qara qan",
+      "propuesta": "apelsin gazlı ishimligi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "jaman qan",
+      "propuesta": "dawıl"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "sol qan",
+      "propuesta": "tolqınlı totıqus"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "kishkene qant",
+      "propuesta": "qońız"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "eski qant",
+      "propuesta": "quyash"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "qara qant",
+      "propuesta": "almurt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "jaman qant",
+      "propuesta": "kompas"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "sol qant",
+      "propuesta": "iynelik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "kishkene qar",
+      "propuesta": "meditsina miyirbike"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "eski qar",
+      "propuesta": "aktiniya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "qara qar",
+      "propuesta": "mollyusk"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "jaman qar",
+      "propuesta": "ǵarbız"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "sol qar",
+      "propuesta": "qattı disk"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "kishkene qasıq",
+      "propuesta": "supermarket"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "eski qasıq",
+      "propuesta": "diktofon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "qara qasıq",
+      "propuesta": "teleskop"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "jaman qasıq",
+      "propuesta": "murabba"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "sol qasıq",
+      "propuesta": "chamodan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "kishkene qol",
+      "propuesta": "espresso"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "eski qol",
+      "propuesta": "rolikli konki"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "qara qol",
+      "propuesta": "tóbe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "jaman qol",
+      "propuesta": "shıbın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "sol qol",
+      "propuesta": "aqıllı saat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "kishkene qulaq",
+      "propuesta": "úki"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "eski qulaq",
+      "propuesta": "galereya"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "qara qulaq",
+      "propuesta": "mandarin"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "jaman qulaq",
+      "propuesta": "suwǵa súńgiw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "sol qulaq",
+      "propuesta": "jasalma joldas"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "kishkene qum",
+      "propuesta": "Jańa jıl"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "eski qum",
+      "propuesta": "muzxana"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "qara qum",
+      "propuesta": "jeńil tuman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "jaman qum",
+      "propuesta": "muz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "sol qum",
+      "propuesta": "teńiz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "kishkene qurt",
+      "propuesta": "myuzikl"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "eski qurt",
+      "propuesta": "planshet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "qara qurt",
+      "propuesta": "qońır ayıw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "jaman qurt",
+      "propuesta": "rizotto"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "sol qurt",
+      "propuesta": "kokos palması"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "kishkene qus",
+      "propuesta": "tost"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "eski qus",
+      "propuesta": "tort dúkanı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "qara qus",
+      "propuesta": "konditer"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "jaman qus",
+      "propuesta": "aq ayıw"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "sol qus",
+      "propuesta": "monitor"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "kishkene qıyar",
+      "propuesta": "jinsı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "eski qıyar",
+      "propuesta": "sazlıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "qara qıyar",
+      "propuesta": "baǵ"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "jaman qıyar",
+      "propuesta": "tátli kartoshka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "sol qıyar",
+      "propuesta": "júzik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "kishkene sabın",
+      "propuesta": "kabachok"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "eski sabın",
+      "propuesta": "jazıwshı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "qara sabın",
+      "propuesta": "qasqır"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "jaman sabın",
+      "propuesta": "shar balıq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "sol sabın",
+      "propuesta": "sintezator"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "kishkene samal",
+      "propuesta": "tupik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "eski samal",
+      "propuesta": "shırsha"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "qara samal",
+      "propuesta": "músinshi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "jaman samal",
+      "propuesta": "izertlewshi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "sol samal",
+      "propuesta": "proyektor"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "kishkene saqal",
+      "propuesta": "kaltzone"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "eski saqal",
+      "propuesta": "juldız"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "qara saqal",
+      "propuesta": "ananas"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "jaman saqal",
+      "propuesta": "basseyn"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "sol saqal",
+      "propuesta": "prospekt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "kishkene saray",
+      "propuesta": "detektiv"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "eski saray",
+      "propuesta": "dala"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "qara saray",
+      "propuesta": "oqıwshı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "jaman saray",
+      "propuesta": "dárwaza"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "sol saray",
+      "propuesta": "pristan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "kishkene sarımsaq",
+      "propuesta": "kene"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "eski sarımsaq",
+      "propuesta": "kalmar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "qara sarımsaq",
+      "propuesta": "monshaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "jaman sarımsaq",
+      "propuesta": "sarı may"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "sol sarımsaq",
+      "propuesta": "shaqa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "kishkene sham",
+      "propuesta": "tıshqan tósenishi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "eski sham",
+      "propuesta": "dem alıs"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "qara sham",
+      "propuesta": "transportir"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "jaman sham",
+      "propuesta": "sekundomer"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "sol sham",
+      "propuesta": "kafe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "kishkene suw",
+      "propuesta": "avtoportret"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "eski suw",
+      "propuesta": "imperator"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "qara suw",
+      "propuesta": "kól"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "jaman suw",
+      "propuesta": "qızıl aǵash"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "sol suw",
+      "propuesta": "basqa planeta turǵını"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "kishkene sıyır",
+      "propuesta": "lála"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "eski sıyır",
+      "propuesta": "marker"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "qara sıyır",
+      "propuesta": "modem"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "jaman sıyır",
+      "propuesta": "Amerika futbolı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "sol sıyır",
+      "propuesta": "kórpe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "kishkene tamshı",
+      "propuesta": "ashshı kolbasa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "eski tamshı",
+      "propuesta": "tunets"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "qara tamshı",
+      "propuesta": "anchous"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "jaman tamshı",
+      "propuesta": "qazan"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "sol tamshı",
+      "propuesta": "náwshe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "kishkene taw",
+      "propuesta": "kreslo"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "eski taw",
+      "propuesta": "kepka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "qara taw",
+      "propuesta": "krem sorpa"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "jaman taw",
+      "propuesta": "keme"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "sol taw",
+      "propuesta": "jawız qaharman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "kishkene temir",
+      "propuesta": "vindserfing"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "eski temir",
+      "propuesta": "sashimi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "qara temir",
+      "propuesta": "stul"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "jaman temir",
+      "propuesta": "burrito"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "sol temir",
+      "propuesta": "pirojnoe"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "kishkene terek",
+      "propuesta": "buyırtpalı mashına"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "eski terek",
+      "propuesta": "funikulyor"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "qara terek",
+      "propuesta": "kiyim ilgishi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "jaman terek",
+      "propuesta": "padel"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "sol terek",
+      "propuesta": "barometr"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "kishkene teri",
+      "propuesta": "jawhar"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "eski teri",
+      "propuesta": "skat"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "qara teri",
+      "propuesta": "bolgar burıshı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "jaman teri",
+      "propuesta": "zanjabil limonadı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "sol teri",
+      "propuesta": "quwırılǵan máyek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "kishkene teńiz",
+      "propuesta": "krokodil"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "eski teńiz",
+      "propuesta": "ekskavator"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "qara teńiz",
+      "propuesta": "paporotnik"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "jaman teńiz",
+      "propuesta": "metro"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "sol teńiz",
+      "propuesta": "saksofon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "kishkene til",
+      "propuesta": "shıye"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "eski til",
+      "propuesta": "qoy"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "qara til",
+      "propuesta": "katamaran"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "jaman til",
+      "propuesta": "balkon"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "sol til",
+      "propuesta": "yubka"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "kishkene tırnaq",
+      "propuesta": "biolog"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "eski tırnaq",
+      "propuesta": "stol oyını"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "qara tırnaq",
+      "propuesta": "violonchel"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "jaman tırnaq",
+      "propuesta": "geyzer"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "sol tırnaq",
+      "propuesta": "asqabaq"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "kishkene vertolyot",
+      "propuesta": "sport ayaq kiyimi"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "eski vertolyot",
+      "propuesta": "akvarium"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "qara vertolyot",
+      "propuesta": "shakal"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "jaman vertolyot",
+      "propuesta": "sandal"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "sol vertolyot",
+      "propuesta": "sútli kokteyl"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
