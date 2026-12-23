@@ -89,14 +89,259 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_gu.json": "e89c4349d9551aa5d0d8a9df546161d2f54855a5"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "વારા પ્રમાણે બહાર જવાનો પ્લાન કૅન્સલ કરવાના બહાના કહો",
+      "propuesta": "વારા પ્રમાણે બહાર ફરવા જવાનું રદ કરવાના બહાનાં કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "વારા પ્રમાણે «તારક મહેતા કા ઉલ્ટા ચશ્મા»ના જાણીતા ડાયલોગ બોલો",
+      "propuesta": "વારા પ્રમાણે «તારક મહેતા કા ઉલ્ટા ચશ્મા»ના જાણીતા સંવાદો બોલો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "વારા પ્રમાણે બોર્ડ ગેમ્સનાં નામ બોલો",
+      "propuesta": "વારા પ્રમાણે પાટિયા પર રમાતી રમતોનાં નામ બોલો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "વારા પ્રમાણે એવી વસ્તુઓ કહો જે બેડમાં વાપરી શકાય",
+      "propuesta": "વારા પ્રમાણે પથારીમાં વાપરી શકાય એવી વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "વારા પ્રમાણે «The Simpsons»નાં પાત્રોનાં નામ બોલો",
+      "propuesta": "વારા પ્રમાણે «ધ સિમ્પસન્સ»નાં પાત્રોનાં નામ બોલો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "વારા પ્રમાણે Kamasutraની પોઝિશન્સનાં નામ બોલો",
+      "propuesta": "વારા પ્રમાણે કામસૂત્રનાં આસનોનાં નામ બોલો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "વારા પ્રમાણે «પીવું» કહેવાની જુદી જુદી રીતો અથવા સ્લૅન્ગ બોલો",
+      "propuesta": "વારા પ્રમાણે «પીવું» કહેવાની જુદી જુદી રીતો કે બોલચાલના શબ્દો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "પાછલા 3 વારમાં આવેલા સવાલો, વાતો અથવા ચેલેન્જ યાદ કરીને કહો",
+      "propuesta": "પાછલા 3 વારમાં આવેલા સવાલો, વાતો કે પડકારો યાદ કરીને કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "એવી 3 વસ્તુઓ કહો જેમાં હાથની જરૂર પડતી નથી",
+      "propuesta": "એવી 3 પ્રવૃત્તિઓ કહો જેમાં હાથની જરૂર પડતી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "ખાવાની 3 વસ્તુઓ કહો જેઓથી માહોલ ગરમ કરી શકાય",
+      "propuesta": "માહોલ ગરમ કરવા વાપરી શકાય એવી 3 ખાદ્ય વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Viagraના 3 વિકલ્પો કહો",
+      "propuesta": "વાયગ્રાના 3 વિકલ્પો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "3 પ્રાણીઓ કહો જેમની નકલ તું બેડમાં કરી શકે. કરીને બતાવ",
+      "propuesta": "3 પ્રાણીઓ કહો જેમની નકલ તું પથારીમાં કરી શકે. નકલ કરીને બતાવ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "પોતાના બહુ મોટા... માટે જાણીતી 3 સેલિબ્રિટીના નામ કહો",
+      "propuesta": "પોતાના બહુ મોટા... માટે જાણીતી 3 પ્રસિદ્ધ વ્યક્તિઓનાં નામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "3 બહુ મોટી વસ્તુઓ કહો જે તારા મોઢામાં જઈ ચૂકી છે",
+      "propuesta": "તારા નાનકડા મોઢામાં જઈ ચૂકી હોય એવી 3 બહુ મોટી વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "સૌંદર્ય સલૂનમાં તારી સાથે થઈ શકે એવી 3 મજેદાર વસ્તુઓ કહો",
+      "propuesta": "સૌંદર્ય પ્રસાધન કેન્દ્રમાં તારી સાથે બની શકે એવી 3 રમૂજી ઘટનાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "નીચે જતાં માછલી જેવી વાસ આવે તો કહેવાની 3 વાતો કહો",
+      "propuesta": "મુખમૈથુન કરતી વખતે માછલી જેવી ગંધ આવે તો કહેવા જેવી 3 વાતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "જો બહુ વધારે Viagra લઈ લીધી અને ડેટ કૅન્સલ થઈ ગઈ તો કરવા જેવી 3 વસ્તુઓ કહો",
+      "propuesta": "જો તું વધારે પડતી વાયગ્રા લઈ લે અને મુલાકાત રદ થઈ જાય તો કરવા જેવાં 3 કામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "બિલાડી તને માસ્ટરબેટ કરતાં પકડી લે તો એને કહેવાની 3 વાતો કહો",
+      "propuesta": "તારી બિલાડી તને હસ્તમૈથુન કરતાં જોઈ જાય તો એને કહેવા જેવી 3 વાતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "જેની સાથે ફક્ત કૅઝ્યુઅલ સંબંધ ચાલે છે એને આપવાના 3 ભેટો કહો",
+      "propuesta": "જેની સાથે તારો અનૌપચારિક પ્રેમસંબંધ છે એને આપવા જેવી 3 ભેટો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "થ્રીસમ દરમિયાન ન કહેવાની 3 વાતો કહો",
+      "propuesta": "ત્રણ જણ સાથે સેક્સ કરતી વખતે ન કહેવા જેવી 3 વાતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Ouija બોર્ડ રમતાં થઈ શકે એવી 3 વસ્તુઓ કહો",
+      "propuesta": "ઊઇજા બોર્ડ વડે આત્મા બોલાવતી વખતે બની શકે એવી 3 ઘટનાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "ફેશિયલ દરમિયાન ખોટું જઈ શકે એવી 3 વસ્તુઓ કહો",
+      "propuesta": "ચહેરા પર વીર્યસ્ખલન કરતી વખતે ખોટું જઈ શકે એવી 3 બાબતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "સેક્સ્યુઅલ ફૅન્ટસીઓ પર લાઇવ સ્ટ્રીમ કરતાં ખોટું જઈ શકે એવી 3 વસ્તુઓ કહો",
+      "propuesta": "જાતીય કલ્પનાઓ વિશે જીવંત પ્રસારણ કરતી વખતે ખોટું જઈ શકે એવી 3 બાબતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "micropenisની કમી પૂરી કરવા માટેની 3 વસ્તુઓ કહો",
+      "propuesta": "બહુ નાનું શિશ્ન હોય તો એની કમી પૂરી કરવા માટેનાં 3 કામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "3 વાતો કહો જે Uberમાં પણ અને બેડમાં પણ કહી શકાય",
+      "propuesta": "3 વાતો કહો જે ટૅક્સીમાં પણ અને પથારીમાં પણ કહી શકાય"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "જો તારી મા તારા બેસ્ટ ફ્રેન્ડ સાથે સૂઈ જાય તો તને થાય એવી 3 લાગણીઓ કહો",
+      "propuesta": "જો તારી મા તારા સૌથી નજીકના મિત્ર સાથે સૂઈ જાય તો તને થાય એવી 3 લાગણીઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "3 વસ્તુઓ કહો જે તને પોતાની સેક્સ્યુઅલિટી વિશે શંકા કરાવે",
+      "propuesta": "પોતાના જાતીય આકર્ષણ વિશે તને શંકા કરાવે એવી 3 બાબતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "છેલ્લા WhatsAppનો જવાબ ન આપવા માટેના 3 બહાના કહો",
+      "propuesta": "વૉટ્સએપ પર આવેલા છેલ્લા સંદેશાનો જવાબ ન આપવાનાં 3 બહાનાં કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "માસ્ટરબેટ કરતાં પકડાઈ જાઓ તો આપવાની 3 સફાઈ કહો",
+      "propuesta": "હસ્તમૈથુન કરતાં પકડાઈ જાઓ તો આપવાની 3 સફાઈ આપો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "«બહુ જોરથી પોટ્ટી આવી છે» કહેવાની 3 રીત કહો",
+      "propuesta": "«મને બહુ જોરથી હાજત લાગી છે» કહેવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "3 સેક્સ્યુઅલ ફેટિશ કહો",
+      "propuesta": "3 અસામાન્ય જાતીય રુચિઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "પોતાનું લગ્ન બગાડવાની 3 રીત કહો",
+      "propuesta": "પોતાનાં લગ્ન બગાડવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "પાર્ટીમાં મફત ડ્રિંક્સ મેળવવાની 3 રીત કહો",
+      "propuesta": "પાર્ટીમાં મફત પીણાં મેળવવાની 3 રીત કહો"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    80
   ]
 }
 <!-- AUDIT-END -->
