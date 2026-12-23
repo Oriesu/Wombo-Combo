@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          479
         ]
       ]
     },
@@ -683,12 +683,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 354,
       "original": "I have never received demerit points on my driver licence",
       "propuesta": "I have never had demerit points added to my driving record"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "I have never honked at another car when I was the one screwing up.",
+      "propuesta": "I have never beeped the horn at another driver when I was the one stuffing up."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "I have never tested how far I could swallow something",
+      "propuesta": "I have never tested how deep I could get something down my throat"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "I have never promised to keep a secret and told it to someone \"trusted.\"",
+      "propuesta": "I have never promised to keep a secret and then told someone I trusted."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "I have never burned something and tried to convince others that it was \"toasted.\"",
+      "propuesta": "I have never burnt something and tried to convince others it was just toasted."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "I have never delayed going to the doctor/dentist until my body has made it clear that negotiating was no longer an option.",
+      "propuesta": "I have never put off going to the doctor or dentist until my body made it clear that negotiating was no longer an option."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "I have never prayed despite not being religious right before checking a mark.",
+      "propuesta": "I have never prayed just before checking my exam mark despite not being religious."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "I have never left a toilet making a disgusted face so people would think the bad smell was already there",
+      "propuesta": "I have never left the toilet looking disgusted so people would think someone else had left the bad smell."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "I have never been a class representative",
+      "propuesta": "I have never been the class rep"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "I have never received a speeding ticket",
+      "propuesta": "I have never been fined for speeding"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "I have never had more than 50 tabs open in the browser.",
+      "propuesta": "I have never had more than 50 browser tabs open."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    360
+    480
   ]
 }
 <!-- AUDIT-END -->
