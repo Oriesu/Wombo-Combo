@@ -482,13 +482,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hr.json",
       "lista": "challenges123",
-      "indice": 158,
-      "original": "Navedi 3 red flagova kada upoznaješ nekoga",
-      "propuesta": "Navedi 3 znakova za uzbunu kada upoznaješ nekoga"
-    },
-    {
-      "ruta": "ios/game_data_hr.json",
-      "lista": "challenges123",
       "indice": 174,
       "original": "Navedi 3 prednosti zabavljanja s niskom osobom",
       "propuesta": "Navedi 3 prednosti veze s niskom osobom"
@@ -611,13 +604,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 256,
       "original": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku ili prijevozu bez karte",
       "propuesta": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku bez karte"
-    },
-    {
-      "ruta": "ios/game_data_hr.json",
-      "lista": "challenges123",
-      "indice": 272,
-      "original": "Navedi 3 svakodnevna predmeta koja te pale",
-      "propuesta": "Navedi 3 svakodnevna predmeta koji te pale"
     },
     {
       "ruta": "ios/game_data_hr.json",
@@ -1633,13 +1619,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 16,
       "original": "Pleši Macarenu",
       "propuesta": "Pleši makarenu"
-    },
-    {
-      "ruta": "ios/game_data_hr.json",
-      "lista": "retos",
-      "indice": 17,
-      "original": "Pleši tango sa ----.",
-      "propuesta": "Pleši salsu s ----."
     },
     {
       "ruta": "ios/game_data_hr.json",
@@ -3961,13 +3940,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_hr.json",
       "lista": "impostorSimilares",
-      "indice": 136,
-      "original": "Skakavac",
-      "propuesta": "Zrikavac"
-    },
-    {
-      "ruta": "ios/game_data_hr.json",
-      "lista": "impostorSimilares",
       "indice": 233,
       "original": "Kapija",
       "propuesta": "Dvorišna vrata"
@@ -4006,13 +3978,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Tenisica",
       "propuesta": "Tenisica za trčanje"
-    },
-    {
-      "ruta": "ios/game_data_hr.json",
-      "lista": "impostorSimilares",
-      "indice": 299,
-      "original": "Frappé",
-      "propuesta": "Mliječni shake"
     },
     {
       "ruta": "non_ios/game_data_hr.json",
@@ -4332,13 +4297,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hr.json",
       "lista": "challenges123",
-      "indice": 158,
-      "original": "Navedi 3 red flagova kada upoznaješ nekoga",
-      "propuesta": "Navedi 3 znakova za uzbunu kada upoznaješ nekoga"
-    },
-    {
-      "ruta": "non_ios/game_data_hr.json",
-      "lista": "challenges123",
       "indice": 174,
       "original": "Navedi 3 prednosti zabavljanja s niskom osobom",
       "propuesta": "Navedi 3 prednosti veze s niskom osobom"
@@ -4461,13 +4419,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 256,
       "original": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku ili prijevozu bez karte",
       "propuesta": "Navedi 3 izgovora koja koristiš kad te uhvate u vlaku bez karte"
-    },
-    {
-      "ruta": "non_ios/game_data_hr.json",
-      "lista": "challenges123",
-      "indice": 272,
-      "original": "Navedi 3 svakodnevna predmeta koja te pale",
-      "propuesta": "Navedi 3 svakodnevna predmeta koji te pale"
     },
     {
       "ruta": "non_ios/game_data_hr.json",
@@ -8224,13 +8175,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_hr.json",
       "lista": "impostorSimilares",
-      "indice": 136,
-      "original": "Skakavac",
-      "propuesta": "Zrikavac"
-    },
-    {
-      "ruta": "non_ios/game_data_hr.json",
-      "lista": "impostorSimilares",
       "indice": 233,
       "original": "Kapija",
       "propuesta": "Dvorišna vrata"
@@ -8271,11 +8215,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "propuesta": "Tenisica za trčanje"
     },
     {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Navedi 3 red flagova kada upoznaješ nekoga",
+      "propuesta": "Navedi 3 znaka za uzbunu kada upoznaješ nekoga"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Navedi 3 svakodnevna predmeta koja te pale",
+      "propuesta": "Navedi 3 svakodnevna predmeta koja te uzbuđuju"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Pleši tango sa ----.",
+      "propuesta": "Pleši tango s ----."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Napravi #### burpeeja",
+      "propuesta": "Napravi #### marinaca"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "Cvrčak",
+      "propuesta": "Zrikavac"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "Lacrosse",
+      "propuesta": "Lakros"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Frappé",
+      "propuesta": "Mliječni frape"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Navedi 3 red flagova kada upoznaješ nekoga",
+      "propuesta": "Navedi 3 znaka za uzbunu kada upoznaješ nekoga"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Navedi 3 svakodnevna predmeta koja te pale",
+      "propuesta": "Navedi 3 svakodnevna predmeta koja te uzbuđuju"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "Cvrčak",
+      "propuesta": "Zrikavac"
+    },
+    {
+      "ruta": "non_ios/game_data_hr.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "Lacrosse",
+      "propuesta": "Lakros"
+    },
+    {
       "ruta": "non_ios/game_data_hr.json",
       "lista": "impostorSimilares",
       "indice": 299,
       "original": "Frappé",
-      "propuesta": "Mliječni shake"
+      "propuesta": "Mliječni frape"
     }
   ],
   "siguiente": null
