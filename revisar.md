@@ -138,7 +138,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          359
         ]
       ]
     },
@@ -578,12 +578,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 287,
       "original": "Жашооңдо сөзсүз керек болгон 3 айлык жазылууну ата",
       "propuesta": "Жашооңдо сөзсүз керек болгон, ай сайын акы төлөнүүчү 3 жазылууну ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Жумушта баарын талкалап салуунун 3 экстремалдуу жолун элестет",
+      "propuesta": "Жумушта баарын аябай бузуп алуунун 3 экстремалдуу жолун элестет"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Roommate'иңе кыла турган 3 жаман тамашаңды элестет",
+      "propuesta": "Бирге батирде жашаган адамыңа кыла турган 3 жаман жорукту элестет"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Дейтте боло турган эң уят 3 кырдаалды элестет",
+      "propuesta": "Сүйүү жолугушуусунда боло турган эң уят 3 кырдаалды элестет"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Бирөөнү 3 башка тилде тозокко жөнөт",
+      "propuesta": "Бирөөнү 3 башка тилде сөгүп, ары жөнөт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Стринг теориясынан да түшүндүрүүгө кыйын 3 нерсени айт",
+      "propuesta": "Кылдар теориясынан да түшүндүрүүгө кыйын 3 нерсени айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "Адамзат кайда бара жатканын көрсөткөн 3 ойлоп табууну ата",
+      "propuesta": "Адамзаттын деградациясын көрсөткөн 3 ойлоп табууну ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Аны суулата ала турган 3 жерди ата",
+      "propuesta": "Мүчөңдү суулата ала турган 3 жерди ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Golden shower'дун 3 пайдасын ата",
+      "propuesta": "Алтын жамгырдын (заара менен жуунуунун) 3 пайдасын ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Reality show көрүп үйрөнгөн 3 нерсени ата",
+      "propuesta": "Реалити-шоу көрүп үйрөнгөн 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Бир күнгө башка жыныска айланып калсаң кыла турган 3 нерсени ата",
+      "propuesta": "Башка жыныска айланып калсаң кыла турган 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "Убакыт өткөн сайын жакшы болбой турган 3 нерсени ата",
+      "propuesta": "Убакыт өткөн сайын баркы кетчү 3 нерсени ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "Ачкычсыз пиво ачуунун 3 жолун ата",
+      "propuesta": "Бөтөлкө ачкычсыз пиво ачуунун 3 жолун ата"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    300
+    360
   ]
 }
 <!-- AUDIT-END -->
