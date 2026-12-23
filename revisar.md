@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -735,12 +741,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 408,
       "original": "Անվանիր կենդանակերպի 3 ամենավատ նշանը",
       "propuesta": "Անվանիր կենդանակերպի 3 ամենավատ նշանները"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ո՞ւմ մասին ավելի շուտ կասեիր, որ մի պտուտակ պակաս ունի",
+      "propuesta": "Ո՞վ է ամենահավանականը, որ մի քիչ անտեղյակ լինի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Ո՞վ ավելի շուտ այս գիշեր լրիվ կջարդվի հարբածությունից",
+      "propuesta": "Ո՞վ ավելի շուտ այս գիշեր լրիվ կհարբի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ո՞վ ավելի շուտ ռեալիթի շոուում կհայտնվի",
+      "propuesta": "Ո՞վ ավելի շուտ իրական կյանքի հեռուստաշոուում կհայտնվի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Ո՞վ ավելի շուտ աշխարհը կգրավի",
+      "propuesta": "Ո՞վ ավելի շուտ կղեկավարի ամբողջ աշխարհը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Ո՞վ է ամենաշատը տարված սոցցանցերի լայքերով",
+      "propuesta": "Ո՞վ է ամենաշատը տարված սոցցանցերում հավանումներ հավաքելով"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Ո՞վ է ամենալավ օրալ սեքսն անում",
+      "propuesta": "Ո՞վ է ամենալավը բերանային սեքս անում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Ո՞վ է կյանքում ամենաշատ պենիս ծծել",
+      "propuesta": "Ո՞վ է կյանքում ամենաշատ անդամ ծծել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ո՞վ ավելի շուտ սիրախաղ անելիս ամեն ինչ կփչացնի։ Եթե այս գիշեր հաջողի՝ ռևանշի իրավունք ունի",
+      "propuesta": "Ո՞վ ավելի շուտ սիրախաղ անելիս ամեն ինչ կփչացնի։ Եթե այս գիշեր հաջողի՝ նորից փորձելու իրավունք ունի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Ո՞վ ավելի շուտ առաջինը կմեռնի զոմբի ապոկալիպսիսի ժամանակ",
+      "propuesta": "Ո՞վ ավելի շուտ առաջինը կմեռնի զոմբիների հարձակման ժամանակ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Ո՞վ ավելի շուտ արձակուրդում անձնագիրը կկորցնի",
+      "propuesta": "Ո՞վ ավելի շուտ արձակուրդի ժամանակ անձնագիրը կկորցնի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Ո՞վ ավելի շուտ երեխային սերիալի, ֆիլմի կամ խաղի կերպարի անուն կտա",
+      "propuesta": "Ո՞վ ավելի շուտ երեխային սերիալի, ֆիլմի կամ տեսախաղի կերպարի անուն կտա"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
