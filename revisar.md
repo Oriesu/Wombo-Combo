@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          559
         ]
       ]
     },
@@ -3487,12 +3487,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 470,
       "original": "Ես երբեք չեմ ունեցել ավելի քան 50 ներդիր բաց բրաուզերում:",
       "propuesta": "Ես երբեք համացանցային դիտարկիչում միաժամանակ 50-ից ավելի բաց ներդիր չեմ ունեցել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "Ես երբեք որևէ կերպար հագած սեքս չեմ արել",
+      "propuesta": "Ես երբեք տարազ հագած սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Ես երբեք կանեփից այնքան վատ չեմ զգացել, որ գունատվել եմ",
+      "propuesta": "Ես երբեք թմրանյութի ազդեցության տակ այնքան վատ չեմ զգացել, որ լուրջ վատթարանայի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Ես երբեք անսովոր տեղում համբույրի հետք չեմ ունեցել",
+      "propuesta": "Ես երբեք անսովոր տեղում ծծելուց մնացած հետք չեմ ունեցել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Ես երբեք պարանոցից բացի ուրիշ տեղ համբույրի հետք չեմ ունեցել",
+      "propuesta": "Ես երբեք պարանոցից բացի ուրիշ տեղ ծծելուց մնացած հետք չեմ ունեցել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Ես երբեք դիլդո ձեռքիս չեմ պահել",
+      "propuesta": "Ես երբեք արհեստական առնանդամ ձեռքիս չեմ պահել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Ես երբեք ընկերոջս եղբոր կամ քրոջ վրա քրաշ չեմ ունեցել",
+      "propuesta": "Ես երբեք չեմ սիրահարվել ընկերոջս եղբորը կամ քրոջը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Ես երբեք ուսուցչի վրա քրաշ չեմ ունեցել",
+      "propuesta": "Ես երբեք չեմ սիրահարվել ուսուցչիս"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Ես երբեք առանց պարտավորությունների սեքսուալ հարաբերություն չեմ ունեցել",
+      "propuesta": "Ես երբեք ընկեր չեմ ունեցել, ում հետ նաև սեքս եմ արել առանց սիրային պարտավորությունների"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Ես երբեք հղիության վախ չեմ ունեցել",
+      "propuesta": "Ես երբեք չեմ վախեցել, որ կարող է չպլանավորված հղիություն եղած լինել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Ես երբեք չեմ ունեցել հարևան, ում ես հիանալի ճանաչեի ձայներով, բայց ոչ անունով:",
+      "propuesta": "Ես երբեք հարևան չեմ ունեցել, ում ձայներն ավելի լավ ճանաչեի, քան անունը։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Երբեք չեմ ունեցել համակեցության վիճաբանություն, թե ով պետք է հանի աղբը։",
+      "propuesta": "Ես երբեք ինձ հետ ապրող մարդու հետ չեմ վիճել, թե ով պետք է աղբը թափի։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Ես երբեք այնպիսի դեպք չեմ ունեցել, որ կատակով ֆլիրտ անեմ ու վերջում սպասածիցս ավելի լավ ստացվի",
+      "propuesta": "Ես երբեք կատակով սիրախաղ չեմ արել ու սպասածիցս ավելի մեծ հաջողության հասել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "Ես երբեք երաժշտական խումբ չեմ ունեցել",
+      "propuesta": "Ես երբեք երաժշտական խմբի անդամ չեմ եղել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "Ես երբեք ավելի լավ չեմ վարվել ընտանի կենդանու հետ, քան իմ ծանոթներից մեկը:",
+      "propuesta": "Ես երբեք ընտանի կենդանու հետ ավելի լավ չեմ վարվել, քան ծանոթներիցս որևէ մեկի հետ։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Ես երբեք Tinder չեմ օգտագործել։",
+      "propuesta": "Ես երբեք Տինդեր չեմ օգտագործել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Ես երբեք կլիտորի վակուումային սեքս-խաղալիք չեմ օգտագործել",
+      "propuesta": "Ես երբեք ծլիկը ներծծմամբ գրգռող սեռական խաղալիք չեմ օգտագործել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "Ես երբեք չեմ օգտագործել հին լուսանկար, քանի որ մեր օրերում այն ​​ավելի վատ է ստացվել։",
+      "propuesta": "Ես երբեք հին լուսանկար չեմ օգտագործել, որովհետև նորերում ավելի վատ տեսք ունեի։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Ես երբեք չեմ օգտագործել կոշիկի կապերը որպես պատրվակ ամբողջ օրը չշարժվելու համար։",
+      "propuesta": "Ես երբեք մկանային ցավը որպես պատրվակ չեմ օգտագործել ամբողջ օրը չշարժվելու համար։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "Ես երբեք սեքս-խաղալիք չեմ օգտագործել",
+      "propuesta": "Ես երբեք սեռական խաղալիք չեմ օգտագործել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Ես երբեք չեմ տեսել մի բան, որը նման չէ ավանդական ուտեստի անունով, և կարծում եմ, որ դա պետք է հանցագործություն լինի։",
+      "propuesta": "Ես երբեք ավանդական ուտեստի անվան տակ այնպիսի բան չեմ տեսել, որ մտածեմ՝ սա պետք է հանցագործություն համարվի։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Ես երբեք չեմ տեսել ֆիլմի ամփոփում, քանի որ շատ ծույլ էի դիտել այն ամբողջությամբ։",
+      "propuesta": "Ես երբեք ֆիլմի ամփոփումը չեմ նայել միայն այն պատճառով, որ ծուլանում էի այն ամբողջությամբ դիտել։"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    560
   ]
 }
 <!-- AUDIT-END -->
