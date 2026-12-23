@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          319
+          399
         ]
       ]
     },
@@ -3043,12 +3043,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 317,
       "original": "ನಾನು ನನ್ನ ಬ್ಯಾಂಕ್ ಖಾತೆಯನ್ನು ನೋಡಿಲ್ಲ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಮುಚ್ಚುವುದು ಉತ್ತಮ ಎಂದು ನಿರ್ಧರಿಸಿದೆ.",
       "propuesta": "ಬ್ಯಾಂಕ್ ಬ್ಯಾಲೆನ್ಸ್ ನೋಡಿ ಆಪ್ ಮುಚ್ಚುವುದೇ ಒಳ್ಳೆಯದು ಅಂತ ನಿರ್ಧರಿಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "ಅದನ್ನು ತಿನ್ನಲು ಇನ್ನೂ ಕಾನೂನುಬದ್ಧವಾಗಿದೆಯೇ ಎಂದು ನಿರ್ಧರಿಸಲು ನಾನು ಎಂದಿಗೂ ಆಹಾರವನ್ನು ವಾಸನೆ ಮಾಡಿಲ್ಲ.",
+      "propuesta": "ಆಹಾರ ಇನ್ನೂ ತಿನ್ನುವಂತಿದೆಯೇ ಅಂತ ವಾಸನೆ ನೋಡಿ ನಿರ್ಧರಿಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "ಕಾಲುಚೀಲಗಳು ತೆಗೆದು ಅವುಗಳ ವಾಸನೆ ನಾನು ಎಂದಿಗೂ ನೋಡಿಲ್ಲ",
+      "propuesta": "ಸಾಕ್ಸ್ ತೆಗೆದ ಮೇಲೆ ಅದರ ವಾಸನೆ ನೋಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "ಅಂಡರ್‌ವೇರ್ ತೆಗೆದು ಅದರ ವಾಸನೆ ನಾನು ಎಂದಿಗೂ ನೋಡಿಲ್ಲ",
+      "propuesta": "ನನ್ನ ಪ್ಯಾಂಟಿ ತೆಗೆದ ಮೇಲೆ ಅದರ ವಾಸನೆ ನೋಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "ನಾನು ಯಾರನ್ನಾದರೂ ವಾರಗಟ್ಟಲೆ ಹಿಂಬಾಲಿಸಬೇಕು ಎಂದು ತಿಳಿದಿದ್ದರೂ ನಾನು ಏನನ್ನೂ ಪಾವತಿಸಿಲ್ಲ ಮತ್ತು \"ನೀವು ಈಗ ನನ್ನನ್ನು ವರ್ಗಾಯಿಸುತ್ತೀರಿ\" ಎಂದು ಹೇಳಿದರು.",
+      "propuesta": "«ಆಮೇಲೆ UPI ಮಾಡಿಬಿಡಿ» ಅಂತ ಹಣ ಕೊಟ್ಟು, ಅದನ್ನು ವಾಪಸ್ ಪಡೆಯಲು ವಾರಗಟ್ಟಲೆ ಹಿಂದೆ ಬೀಳಬೇಕಾಗುತ್ತದೆ ಅಂತ ಗೊತ್ತಿದ್ದರೂ ಹಾಗೆ ಮಾಡಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "ನಾನು ಸೆಳವು ಯುದ್ಧದಲ್ಲಿ ಭಾಗವಹಿಸಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಆರಾ ಬ್ಯಾಟಲ್‌ನಲ್ಲಿ ಭಾಗವಹಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "ಧಾರಾವಾಹಿಯನ್ನು ನೋಡುವುದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಸಮಯವನ್ನು ನಾನು ಎಂದಿಗೂ ಆಯ್ಕೆ ಮಾಡಿಲ್ಲ.",
+      "propuesta": "ಒಂದು ಸೀರಿಸ್ ನೋಡುವುದಕ್ಕಿಂತ ಅದನ್ನು ಆಯ್ಕೆ ಮಾಡಲೇ ಹೆಚ್ಚು ಸಮಯ ಕಳೆದಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "ನಾನು ಎಂದಿಗೂ ಸಲಾಡ್ ಅನ್ನು ಆರ್ಡರ್ ಮಾಡಿಲ್ಲ ಮತ್ತು ನಂತರ ಇತರರಿಂದ ಆಹಾರವನ್ನು ಕದ್ದಿಲ್ಲ.",
+      "propuesta": "ಸಲಾಡ್ ಆರ್ಡರ್ ಮಾಡಿ ನಂತರ ಬೇರೆಯವರ ಊಟ ಕದ್ದು ತಿಂದಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "ಮೂಗಿನ ಕಸ ಅನ್ನು ಟೇಬಲ್ ಕೆಳಗೆ ನಾನು ಎಂದಿಗೂ ಅಂಟಿಸಿಲ್ಲ",
+      "propuesta": "ಮೂಗಿನ ಕಸವನ್ನು ಟೇಬಲ್ ಕೆಳಗೆ ಅಂಟಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "ಋತುಚಕ್ರದ ರಕ್ತನ ರುಚಿ ಹೇಗಿರಬಹುದು ಎಂದು ನಾನು ಎಂದಿಗೂ ಯೋಚಿಸಿಲ್ಲ",
+      "propuesta": "ಪೀರಿಯಡ್ಸ್ ರಕ್ತದ ರುಚಿ ಹೇಗಿರಬಹುದು ಅಂತ ಯೋಚಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "ನಾನು ನೀಡಬೇಕಾದ ಪರಿಪೂರ್ಣ ಉತ್ತರದ ಬಗ್ಗೆ ಗಂಟೆಗಳ ನಂತರ ನಾನು ಎಂದಿಗೂ ಯೋಚಿಸಲಿಲ್ಲ.",
+      "propuesta": "ಹೇಳಬೇಕಾಗಿದ್ದ ಪರ್ಫೆಕ್ಟ್ ಉತ್ತರ ಗಂಟೆಗಳ ನಂತರ ನೆನಪಿಗೆ ಬಂದಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "ಎರಡು ನಿಮಿಷಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಆಡಿಯೋ ಅಕ್ರಮವಾಗಬೇಕು ಎಂದು ನಾನು ಎಂದಿಗೂ ಯೋಚಿಸಿಲ್ಲ.",
+      "propuesta": "ಎರಡು ನಿಮಿಷಕ್ಕಿಂತ ಉದ್ದದ ವಾಯ್ಸ್ ನೋಟ್‌ಗಳನ್ನು ನಿಷೇಧಿಸಬೇಕು ಅಂತ ಯೋಚಿಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "ನನ್ನದೇ ಗೆಳೆಯರ ಗುಂಪನ್ನು ನೋಡಿ \"ಏನು ಕತ್ತೆಗಳ ಗೊಂಚಲು\" ಅಂತ ಯಾವತ್ತೂ ಯೋಚಿಸಿರಲಿಲ್ಲ.",
+      "propuesta": "ನನ್ನದೇ ಫ್ರೆಂಡ್ಸ್ ಗ್ರೂಪ್ ನೋಡಿ «ಎಂಥ ದಡ್ಡರ ಗುಂಪು!» ಅಂತ ಯೋಚಿಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "ಯಾರಾದರೂ ನನ್ನ ಸ್ತನಗಳು ನೋಡುವುದನ್ನು ನಾನು ಎಂದಿಗೂ ಹಿಡಿದಿಲ್ಲ",
+      "propuesta": "ಯಾರಾದರೂ ನನ್ನ ಸ್ತನಗಳನ್ನು ನೋಡುತ್ತಿರುವುದನ್ನು ಹಿಡಿದಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "ನಾನು ಸ್ಕ್ರೂ ಮಾಡುವವನಾಗಿದ್ದಾಗ ನಾನು ಇನ್ನೊಂದು ಕಾರಿಗೆ ಹಾರ್ನ್ ಮಾಡಿಲ್ಲ.",
+      "propuesta": "ತಪ್ಪು ನನ್ನದೇ ಆಗಿದ್ದರೂ ಬೇರೆ ಕಾರಿಗೆ ಹಾರ್ನ್ ಹೊಡೆದಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "ನಾನು ಎಂದಿಗೂ ಬಿಡಿಎಸ್‌ಎಂ ಮಾಡಿಲ್ಲ ಮತ್ತು ಅದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಆಟಿಕೆಗಳು ಬಳಸಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಸ್ಯಾಡೊಮ್ಯಾಸೊಕಿಸಂ ಮಾಡಿಲ್ಲ ಅಥವಾ ಅದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಆಟಿಕೆಗಳನ್ನು ಬಳಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "ಕ್ಷೌರ ಮಾಡದ ಇಂಟಿಮೇಟ್ ಕೂದಲು ಇರುವ ವ್ಯಕ್ತಿಗೆ ನಾನು ಎಂದಿಗೂ ಓರಲ್ ಸೆಕ್ಸ್ ಕೊಟ್ಟಿಲ್ಲ",
+      "propuesta": "ಜನನಾಂಗದ ಕೂದಲು ತೆಗೆಯದ ವ್ಯಕ್ತಿಗೆ ಓರಲ್ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "ನಾನು ಅದನ್ನು ಎಂದಿಗೂ ನೋಡುವುದಿಲ್ಲ ಎಂದು ಯೋಚಿಸಿ ನಾನು ಎಂದಿಗೂ ಹಣವನ್ನು ಸಾಲವಾಗಿ ನೀಡಿಲ್ಲ.",
+      "propuesta": "ಕೊಟ್ಟ ದುಡ್ಡು ಬಹುಶಃ ವಾಪಸ್ ಬರಲ್ಲ ಅಂತ ಗೊತ್ತಿದ್ದರೂ ಸಾಲ ಕೊಟ್ಟಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "ಏನಾದರೂ ವಸ್ತುವನ್ನು ಎಷ್ಟು ಆಳವಾದ ನುಂಗಬಹುದು ಎಂದು ನಾನು ಎಂದಿಗೂ ಟೆಸ್ಟ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಏನಾದರೂ ವಸ್ತುವನ್ನು ಬಾಯಿಯೊಳಗೆ ಎಷ್ಟು ಆಳಕ್ಕೆ ತೆಗೆದುಕೊಳ್ಳಬಹುದು ಎಂದು ಟ್ರೈ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "ಭ್ರಮೆ ಉಂಟುಮಾಡುವ ಅಣಬೆಗಳು ನಾನು ಎಂದಿಗೂ ಟ್ರೈ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಭ್ರಮೆ ಉಂಟುಮಾಡುವ ಮ್ಯಾಜಿಕ್ ಮಶ್ರೂಮ್‌ಗಳನ್ನು ಟ್ರೈ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "ಹಾರ್ಡ್ ಮಾದಕವಸ್ತುಗಳು ನಾನು ಎಂದಿಗೂ ಟ್ರೈ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ನಾನು ಎಂದಿಗೂ ಹಾರ್ಡ್ ಡ್ರಗ್ಸ್ ಟ್ರೈ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "ಯೋನಿನಲ್ಲಿ ಬೆರಳು ನಾನು ಎಂದಿಗೂ ಹಾಕಿಲ್ಲ",
+      "propuesta": "ಯೋನಿಯೊಳಗೆ ಬೆರಳು ಹಾಕಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "ನಾನು ಯಾವುದನ್ನಾದರೂ ಸುಟ್ಟುಹಾಕಿಲ್ಲ ಮತ್ತು ಅದು \"ಸುಟ್ಟ\" ಎಂದು ಇತರರಿಗೆ ಮನವರಿಕೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿದೆ.",
+      "propuesta": "ಏನಾದರೂ ಸುಟ್ಟುಹಾಕಿ ಅದನ್ನು «ಕ್ರಿಸ್ಪಿಯಾಗಿ ಟೋಸ್ಟ್ ಮಾಡಿದ್ದೀನಿ» ಅಂತ ಬೇರೆಯವರನ್ನು ನಂಬಿಸಲು ಪ್ರಯತ್ನಿಸಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "ನಾನು ಯಾವತ್ತೂ ಅಚ್ಚಾದ ಭಾಗವನ್ನು ತೆಗೆದು ಉಳಿದದ್ದನ್ನು ತಿಂದಿಲ್ಲ.",
+      "propuesta": "ಬೂಷ್ಟು ಹಿಡಿದ ಭಾಗವನ್ನು ತೆಗೆದು ಉಳಿದ ಆಹಾರ ತಿಂದಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "ಪಬ್ಲಿಕ್ನಲ್ಲಿ ಇಂಟಿಮೇಟ್ ಭಾಗಗಳು ಅನ್ನು ನಾನು ಎಂದಿಗೂ ಕೆರೆದುಕೊಂಡಿಲ್ಲ",
+      "propuesta": "ಪಬ್ಲಿಕ್‌ನಲ್ಲಿ ನನ್ನ ಖಾಸಗಿ ಅಂಗಗಳನ್ನು ಕೆರೆದುಕೊಂಡಿಲ್ಲ"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    320
+    400
   ]
 }
 <!-- AUDIT-END -->
