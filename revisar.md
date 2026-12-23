@@ -119,7 +119,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          79
+          145
         ]
       ]
     },
@@ -2736,12 +2736,376 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "Tferneḍ chef-ik amaynut ad yili ex-ik i k-ikerhen, neɣ yiwen i k-ittɛeḍḍin deg lycée u mazal ikreh-ik?",
       "propuesta": "Tferneḍ amuqran n uxeddim-ik amaynut ad yili d win yid-k yellan zik i k-ikerhen, neɣ yiwen i tesseḥcemeḍ deg uɣerbaz i k-ikerhen daɣen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Tferneḍ partenaire-ik ad iru deg sex, neɣ ad k-isubb s waṭas?",
+      "propuesta": "Tferneḍ win yid-k deg tayri ad iru deg wassaɣ n tuzzuft, neɣ ad k-isubb s waṭas, s tidet aṭas?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Tferneḍ partenaire-ik ad iḍes d aḥbib-ik ameqran, neɣ d yiwen seg twacult-ik?",
+      "propuesta": "Tferneḍ win yid-k deg tayri ad yeṭṭes akked umeddukel-ik aqerrab akk, neɣ akked yiwen seg twacult-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Tferneḍ partenaire-ik ad k-yeǧǧ ɣef yiwen n yiwet n sex-is, neɣ ɣef yiwen n sex-nniḍen?",
+      "propuesta": "Tferneḍ win yid-k deg tayri ad k-yeǧǧ ɣef yiwen n ljins-is, neɣ ɣef yiwen n ljins-nniḍen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Tferneḍ partenaire-ik zdat medden ad k-yessemlal dima «animal-iw», neɣ ad yesɛu poupée vaudou n kečč u ad tt-yesseqdec deg yal cwal?",
+      "propuesta": "Tferneḍ win yid-k deg tayri zdat medden ad k-yini dima «aḥbib-iw ameẓẓyan», neɣ ad yesɛu poupée vaudou i k-icuban u ad tt-yessemres deg yal cwal?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Tferneḍ yal sex partenaire-ik ad k-yerr sac ɣef uqerru, neɣ mbaɛd ad ifak ad k-yefk note n «performance»?",
+      "propuesta": "Tferneḍ deg yal assaɣ n tuzzuft win yid-k ad k-yerr tacekkart ɣef uqerru, neɣ mbaɛd ad k-yefk azal n wamek i txedmeḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Tferneḍ partenaire-ik ad yesɛu tatouage n yisem n ex-is u ad yugi ad t-ikkes, neɣ ad k-yessuter s obsession ad txedmeḍ tatouage n yisem-is?",
+      "propuesta": "Tferneḍ win yid-k deg tayri ad yesɛu ccḍa n yisem n win yid-s yellan zik u ad yugi ad t-ikkes, neɣ ad k-yessuter dima ad terreḍ isem-is ɣef tfekka-k?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Tferneḍ partenaire-ik ad yesɛu yiwen amant i iḥemmel, neɣ aṭas n yimants ur iḥemmel ara?",
+      "propuesta": "Tferneḍ win yid-k deg tayri ad yesɛu yiwen n umeddukel n tayri i iḥemmel, neɣ aṭas n yimdukal n tayri ur iḥemmel ara?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "Tferneḍ tili-k ad teɛreḍ ad k-tenɣ kraḍ n tikkal deg wass, neɣ ad tesɛuḍ torsion testiculaire?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Yal ma tserḥeḍ gaz ad d-yeffeɣ ṣṣut n klaxon, neɣ yal ma teṣṣiḍ ad tɛeyyeḍ am Tarzan?",
+      "propuesta": "Tferneḍ yal ma terḍeḍ ad d-yeffeɣ ṣṣut n klaxon n tomobil, neɣ yal ma tbecceḍ ad tɛeyyeḍ am Tarzan?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Tferneḍ yiwen seg beaux-parents ad k-ikreh s tidet, neɣ ad yesɛu attraction sexuelle ɣur-k d tameqqrant u tban aṭas?",
+      "propuesta": "Tferneḍ yiwen seg imawlan n win yid-k deg tayri ad k-ikreh s tidet, neɣ ad k-iḥemmel aṭas deg tuzzuft u ad d-yettban waya?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Tferneḍ ad d-tlalḍ d mmi-s n ex-ik, neɣ ad d-tlalḍ d aqjun i yellan d amellal n ddunit?",
+      "propuesta": "Tferneḍ ad d-tlaleḍ d mmi-s n win yid-k yellan zik, neɣ ad d-tlaleḍ d aqjun iferḥen ugar deg ddunit?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "Tferneḍ ad tessineḍ melmi i xeddmen imawlan-ik sex, neɣ nitni ad ssinen melmi i txeddmeḍ kečč?",
+      "propuesta": "Tferneḍ ad tessineḍ melmi i xeddmen imawlan-ik assaɣ n tuzzuft, neɣ nitni ad ssinen melmi i txeddmeḍ kečč?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Tferneḍ voisin ur nelli d beau aṭas maca netta propre u yesɛa tomobil, neɣ l'amour n tudert-ik maca ilaq ad tbeddleḍ 2 bus, métro d train iwakken ad t-twaliḍ?",
+      "propuesta": "Tferneḍ ad tiliḍ deg tayri akked lǧar-ik ur nelli d acebḥan aṭas maca yettḥemmil iman-is u yesɛa tomobil, neɣ ad tebeddleḍ sin n bus, metro d ltran iwakken ad twaliḍ win tḥemmleḍ ugar deg tudert-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Tferneḍ yal ma tkecmeḍ toilette ad tḥusseḍ yiwen yettwalik, neɣ yal ma tmasturbiḍ?",
+      "propuesta": "Tferneḍ yal ma tkecmeḍ tazeqfaɣt ad tḥusseḍ yiwen yettwali-k, neɣ yal ma tmasturbiḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Tferneḍ ad tettcancel-iḍ deg réseaux sociaux ɣef tuccḍa, neɣ ur txeddmeḍ ara oral sex i lebda?",
+      "propuesta": "Tferneḍ s tuccḍa medden ad k-ṭṭixxiren deg iẓeḍwan inmettiyen, neɣ werǧin ur k-xeddmen ara assaɣ n tuzzuft s uqemmum?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Tferneḍ ad tiliḍ d esclave n milliardaire yelhan, neɣ partenaire n yiwen d dirit aṭas?",
+      "propuesta": "Tferneḍ ad tiliḍ d akli n umdan amerkanti yelhan yesɛan amileyyun, neɣ ad tiliḍ deg tayri akked yiwen d diri aṭas?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "Tferneḍ ad txedɛeḍ ur yezri ḥedd, neɣ ur txeddɛeḍ ara maca akk medden ad ḥesben txedɛeḍ?",
+      "propuesta": "Tferneḍ ad d-tawiḍ zher diri war ma yezra ḥedd, neɣ ur d-tettawiḍ ara zher diri maca medden akk ɣilen tettawiḍ-t?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Tferneḍ ad tiliḍ invisible, neɣ ad tferreḍ?",
+      "propuesta": "Tferneḍ ad tiliḍ ur k-yettwali ḥedd, neɣ ad tizmireḍ ad tafgeḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Tferneḍ deg service akk k-ttkarhen maca dima tettaliḍ deg grade, neɣ akk k-ḥemmlen maca ur tettaliḍ ara?",
+      "propuesta": "Tferneḍ deg uxeddim medden akk ad k-ttkarhen maca yal tikkelt tettaliḍ deg lqedd n uxeddim, neɣ medden akk ad k-ḥemmlen maca ur tettaliḍ ara?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Tferneḍ ad tiliḍ moyen deg carrière, neɣ deg lit?",
+      "propuesta": "Tferneḍ ad tiliḍ d alemmas deg uxeddim-ik, neɣ d alemmas deg wussu?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Tferneḍ musicien génial maca drogue texser-it, neɣ musicien moyen maca santé-is parfaite?",
+      "propuesta": "Tferneḍ ad tiliḍ d ameskar n ccna igerrzen maca drogue texser-it, neɣ d ameskar n ccna alemmas maca tazmert-ik d lɛali aṭas?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Tferneḍ ad tɛišeḍ d sans-abri meɛna d amellal, neɣ ad tiliḍ Hitler sin yiseggasen uqbel ad yemmet?",
+      "propuesta": "Tferneḍ ad tzedɣeḍ war axxam deg temdint tameqqrant maca d win iferḥen, neɣ ad tiliḍ Hitler sin n yiseggasen uqbel ad yenɣ iman-is?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Tferneḍ ad teqqimeḍ vierge i lebda, neɣ ad tesɛuḍ cancer?",
+      "propuesta": "Tferneḍ ad tiliḍ tudert-ik akk war assaɣ n tuzzuft, neɣ ad tesɛuḍ cancer?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "Tferneḍ ad teddud kan s tnezzayt, neɣ ad tmeslayeḍ kan s uɣenna?",
+      "propuesta": "Tferneḍ ad tedduḍ kan tettṛeqqiṣeḍ, neɣ ad tmeslayeḍ kan s uɣenna?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Tferneḍ ad tmeslayeḍ kan s leɛyaḍ, neɣ kan s whisper?",
+      "propuesta": "Tferneḍ ad tmeslayeḍ kan s leɛyaḍ, neɣ kan s yimeslayen imectuḥen deg umeẓẓuɣ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Tferneḍ ad tessewḍ iɣes-ik kan s yifer n useklu, neɣ yal semaine 10 heures n émission gossip?",
+      "propuesta": "Tferneḍ ad tseffdeḍ aqerqur-ik kan s yifer n useklu, neɣ yal ddurt 10 n tsaɛtin n wahil n tilibizyu ɣef tburjit n yimdanen yettwassnen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Tferneḍ ad teṣṣiḍ kan d akken teṭṭseḍ, neɣ uqbel yal sex ad tɛemreḍ saɛa n formulaire notarial d papiers officiels?",
+      "propuesta": "Tferneḍ ad tbecceḍ kan mi teṭṭseḍ, neɣ yal ma tebɣiḍ assaɣ n tuzzuft ad tɛemreḍ yiwen n usuter u ad teqqimeḍ saɛa deg umkan n unabaḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Tferneḍ 3 heures iwakken ad tawḍeḍ orgasme, neɣ 40 secondes?",
+      "propuesta": "Tferneḍ ad taweḍ ɣer orgasme deffir 3 n tsaɛtin, neɣ deffir 40 n tasinin?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Tferneḍ tatouage ɣef derrière, neɣ piercing deg yiles? Acuɣer?",
+      "propuesta": "Tferneḍ ccḍa ɣef uqerqur, neɣ piercing deg yiles? Acuɣer?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Tferneḍ tatouage n penis, neɣ yisem n ex-ik?",
+      "propuesta": "Tferneḍ ccḍa n tugna n uzuf, neɣ n yisem n win yid-k yellan zik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Tferneḍ udem n ex-ik, neɣ tafekka-s?",
+      "propuesta": "Tferneḍ udem n win yid-k yellan zik, neɣ tafekka-s?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Tferneḍ dima ad tḥusseḍ tebɣiḍ ad teṣṣiḍ, neɣ dima ad tḥusseḍ teɣliḍ seg falaise?",
+      "propuesta": "Tferneḍ dima ad tḥusseḍ tebɣiḍ ad tbecceḍ ɣef yiman-ik, neɣ dima ad tḥusseḍ teɣliḍ seg yidis n udrar?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Tferneḍ yal iḍ mosquito ad izzizel deg umeẓẓuɣ-ik, neɣ yal ma yiwen yemmeslay ad d-yekker «Baby Shark» deg fond?",
+      "propuesta": "Tferneḍ yal iḍ amṣis ad izzizel deg umeẓẓuɣ-ik, neɣ yal ma yiwen yemmeslay yid-k ad d-yekker ccna «Baby Shark»?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Would you rather only communicate through made-up proverbs, or have to end every conversation with an absurd moral?",
+      "propuesta": "Tferneḍ ad temmeslayeḍ kan s yinzan i d-tesnulfaḍ, neɣ yal ameslay ilaq ad t-tfakkeḍ s yiwet n temsalt ur nesɛi anamek?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Tferneḍ yal ass ad tḍebbreḍ 10 draps-housses, neɣ ad teččeḍ 10 biscuits secs deg petit-déjeuner bla lqahwa wala aman?",
+      "propuesta": "Tferneḍ yal ass ad tḍebbreḍ 10 n draps-housses, neɣ ad teččeḍ 10 n biscuits iqquren di lemriḥ n ṣṣbeḥ war ma teswiḍ kra?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Would you rather sleep on an always-hot pillow, or shower under a showerhead that insults you while you wash?",
+      "propuesta": "Tferneḍ ad teṭṭseḍ ɣef tsunḍut iḥman dima, neɣ ad tessirdeḍ iman-ik ddaw n uqerru n ddic ara k-isubben mi ara tessirdeḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Tferneḍ ad k-suffɣen seg tmurt, neɣ ur teffɣeḍ ara seg-s i lebda?",
+      "propuesta": "Tferneḍ ad k-ssuffɣen seg tmurt-ik i lebda, neɣ ad k-ḥebsen ad teffɣeḍ seg-s tudert-ik akk?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Tferneḍ dima ad tmeslayeḍ s marionnette n ufus, neɣ partenaire-ik kan ad yili poupée sexuelle en silicone?",
+      "propuesta": "Tferneḍ dima ad tmeslayeḍ s tṣunḍut n ufus i yettbanen am umdan, neɣ win ara yilin yid-k kan deg tayri ad yili d poupée sexuelle n silicone?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Would you rather wear a dinosaur costume to every job interview, or show up dressed as a clown at every wedding?",
+      "propuesta": "Tferneḍ ad telseḍ aselkim n dinozavr ɣer yal ameslay n usuter n uxeddim, neɣ ad truh s uselkim n clown ɣer yal tameɣra n zwaǧ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Tferneḍ arraw n uzrem yiwen ad izzi ɣer-k dima am waggur ɣer lqaɛa, neɣ yal ma teffɣeḍ seg uxxam ad tawiḍ tasarut seg anus n uɛudi?",
+      "propuesta": "Tferneḍ yiwen n ubugqes ad izzi ɣur-k dima am waggur ɣer lqaɛa, neɣ yal ma teffɣeḍ seg uxxam ad d-tawiḍ tasarut-ik seg usekkun n uɛudi?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Tferneḍ afus robot iḥemmel ad yaker, neɣ afus robot i yttwali dima ifassen n medden ɣer derrière-nsen?",
+      "propuesta": "Tferneḍ afus n robot i yettakren tiɣawsiwin, neɣ afus n robot i yetplusen aqerqur n medden dima?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Tferneḍ yiwen n ucebbub 6 cm deg yimi n unẓad-ik ur yezmir ara ad yekkes, neɣ pizza kan s pâte à tartiner chocolat?",
+      "propuesta": "Tferneḍ yiwen n unẓad azuran 6 cm deg wanzaren-ik ur yezmir ara ad yerreẓ, neɣ pizza kan s crème n ccukulata?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Tferneḍ udem am derrière maca tafekka parfaite, neɣ udem très beau maca tafekka dirit?",
+      "propuesta": "Tferneḍ udem am uqerqur maca tafekka igerrzen, neɣ udem icebḥen aṭas maca tafekka diri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Tferneḍ relation pleine de confiance maca bla passion, neɣ pleine de passion maca bla confiance?",
+      "propuesta": "Tferneḍ assaɣ n tayri yeččur d laman maca war lebɣi, neɣ assaɣ yeččur d lebɣi maca war laman?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Tferneḍ préliminaires horribles d yimdukal-ik, neɣ préliminaires incroyables d jeddi-k neɣ setti-k?",
+      "propuesta": "Tferneḍ tigawin n tuzzuft uqbel assaɣ diri akked yimdukal-ik, neɣ tigawin uqbel assaɣ igerrzen akked jeddi-k d setti-k?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Tferneḍ tuɣmas deg umkan n pubis, neɣ pubis deg umkan n tuɣmas?",
+      "propuesta": "Tferneḍ ccɛer n usekkun deg umkan n tuɣmas, neɣ tuɣmas deg umkan n ccɛer n usekkun?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Tferneḍ ṣṣut n bébé i lebda, neɣ ṣṣut n umɣar?",
+      "propuesta": "Tferneḍ ṣṣut n uqcic ameẓẓyan i lebda, neɣ ṣṣut n umɣar i lebda?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Tferneḍ aseggas ad tzedigeḍ toilettes n prison, neɣ 3 wayyuren deg hôpital psychiatrique s erreur?",
+      "propuesta": "Tferneḍ aseggas ad tessezdegeḍ tizeqfaɣtin n lḥebs, neɣ 3 n wayyuren deg usensu n yimuḍan n uqerru s tuccḍa?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Tferneḍ ad twaliḍ medden xeddmen sex, neɣ nitni ad k-walin kečč?",
+      "propuesta": "Tferneḍ ad twaliḍ yiwen ixeddem assaɣ n tuzzuft, neɣ yiwen ad k-iwali kečč?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Tferneḍ ad tɛišeḍ deg société n «1984», neɣ deg anarchie totale?",
+      "propuesta": "Tferneḍ ad tzedɣeḍ deg tmetti n «1984», neɣ deg ddunit war anabaḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Tferneḍ yal ma d-takiḍ ad terriḍ, neɣ incontinence urinaire?",
+      "propuesta": "Tferneḍ yal ma d-takiḍ ad terreḍ, neɣ ur tzemreḍ ara ad tḥebseḍ ibeccan-ik?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Tferneḍ ma tesselqeḍ atay iḥman: ɣef ordinateur amaynut, neɣ ɣef parties intimes-ik?",
+      "propuesta": "Tefsiḍ-d lkas n watay iḥman: tferneḍ ad yeɣli ɣef uselkim-ik amaynut, neɣ ɣef uzuf-ik?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    80
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
