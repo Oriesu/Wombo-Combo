@@ -71,13 +71,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_dz.json": "ac3a14e7745c113eb4b4d721736d9249574430af"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "རེས་མོ་བཞིན་དུ་anime གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཇ་པཱན་གྱི་པར་རིས་འགུལ་བརྙན་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "རེས་མོ་བཞིན་དུ་ཡུ་རོབ་ཀྱི་རྒྱལ་ས གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཡུ་རོབ་ཀྱི་རྒྱལ་ས་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "རེས་མོ་བཞིན་དུ་རྒྱལ་ཁབ་སོ་སོའི་ཟ་ཆས་སྐད་གྲགས་ཅན གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་འབྲུག་གི་ཟ་ཆས་སྐད་གྲགས་ཅན་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "རེས་མོ་བཞིན་དུ་སྲིད་དབང་གཅིག་བསྡུས་པ གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་སྲིད་དབང་གཅིག་བསྡུས་པ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "རེས་མོ་བཞིན་དུ་ཆང་རྒྱགས་པ་དང hangover གི་རྟགས གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཆང་གིས་བཟི་བའི་སྐབས་དང་ནངས་པ་གི་ན་ཚའི་རྟགས་ཚུ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "རེས་མོ་བཞིན་དུ་ཚོང་བསྒྲགས་ཀྱི slogan གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཚོང་བསྒྲགས་ཀྱི་ཚིག་ཐུང་སྙན་གྲགས་ཅན་ཚུ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "རེས་མོ་བཞིན་དུ་བྱ་རིགས གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་བྱ་རིགས་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "རེས་མོ་བཞིན་དུ་ཕྱི་ཁར་མ་འགྱོ་ནིའི་ཁ་གསལ གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཕྱི་ཁར་འགྱོ་ནི་ཆ་མེད་གཏང་ནིའི་ཁ་གཏམ་ཚུ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "རེས་མོ་བཞིན་དུ་SpongeBob SquarePants གི་སྐད་གྲགས་ཚིག གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་SpongeBob SquarePants གི་ཚིག་སྐད་གྲགས་ཅན་ཚུ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "རེས་མོ་བཞིན་དུ་རྒྱལ་ཁབ་སོ་སོའི་རྐང་རྩེད་པ་སྐད་གྲགས་ཅན གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་རྒྱལ་ཁབ་སོ་སོའི་རྐང་རྩེདཔ་སྐད་གྲགས་ཅན་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "རེས་མོ་བཞིན་དུ་རོལ་ཆ གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་རོལ་ཆ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "རེས་མོ་བཞིན་དུ་board game གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཅོག་ཙེ་གུ་རྩེ་བའི་རྩེདམོ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "རེས་མོ་བཞིན་དུ་ཆང་གི་ཚོང་རྟགས གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཆང་གི་ཚོང་རྟགས་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "རེས་མོ་བཞིན་དུ་ཉལ་ཁྲི་གུ་སྤྱོད་ཚུགས་པའི་ཅ་ལ གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཉལ་ཁྲི་གུ་སྤྱོད་ཚུགས་པའི་ཅ་ལ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "རེས་མོ་བཞིན་དུ་ལྷོ་ཨ་མེ་རི་ཀའི་རྒྱལ་ཁབ གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ལྷོ་ཨ་མེ་རི་ཀའི་རྒྱལ་ཁབ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "རེས་མོ་བཞིན་དུ་ཡི་གུའི་གོ་རིམ་ནང་རྒྱལ་ཁབ གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཡི་གུའི་གོ་རིམ་ནང་རྒྱལ་ཁབ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "རེས་མོ་བཞིན་དུ་The Simpsons གི་མི་སྣ གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་The Simpsons གི་མི་སྣ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "རེས་མོ་བཞིན་དུ་ཨེ་ཤི་ཡའི་ཟ་ཆས གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ཨེ་ཤི་ཡའི་སྲོལ་རྒྱུན་ཟ་ཆས་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "རེས་མོ་བཞིན་དུ་Kama Sutra གི་ལུས་སྟངས གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་Kama Sutra གི་འཁྲིག་པའི་ལུས་སྟངས་ཚུ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "རེས་མོ་བཞིན་དུ་'འཐུང' ཟེར་ནིའི་ཐབས་གཞན གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་«འཐུང་» ཟེར་མི་དང་དོན་འདྲ་བའི་ཚིག་དང་ཁ་གཏམ་ཚུ་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "རེས་མོ་བཞིན་དུ་superhero གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་ནུས་པ་ངོ་མཚར་ཅན་གྱི་དཔའ་བོ་ཚུ་གི་མིང་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "རེས་མོ་བཞིན་དུ་གློག་བརྙན་གྱི་མི་ངན གི་མིང་སླབ",
+      "propuesta": "རེས་མོ་བཞིན་དུ་གློག་བརྙན་གྱི་མི་ངན་ཚུ་གི་མིང་སླབ།"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
