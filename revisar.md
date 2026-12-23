@@ -180,6 +180,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -4895,11 +4901,102 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 250,
       "original": "Mukhale meekha minutos 5 ni mutthu aathanliwe ni grupo, wala muwurye 3.",
       "propuesta": "Mukhale meekha minutos 5 ni mutthu aathanliwe ni grupo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, vakhala wira nyuwo ni mutthu mmosa a nikhuuru nanyu muniphavela obeijana va milomo, nikhuuru nanyu ninxintta. Mwaphavela ohiya, nanyu ninxinttiwa mwa ekwaha ela.",
+      "propuesta": "----, vakhala wira nyuwo ni mutthu mmosa a nikhuuru nanyu muniphavela ophootana va iyano, nikhuuru nanyu ninxintta. Mwaphavela ohiya, nanyu ninxinttiwa mwa ekwaha ela."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Khula nikhuuru nithanle mutthu mmosa, ni nihele kaalisini emosa vameza, mulomo waya vathi. Mutthu mmosa ni mmosa ahele munwe va kaalisini, aazungule ikwaha 5. Ole onimala oopacerya onnxintta.",
+      "propuesta": "Khula nikhuuru nithanle mutthu mmosa, ni nihele ekopho emosa vameza, eyano yaya vathi. Mutthu mmosa ni mmosa ahele munwe va ekopho, aazungule ikwaha 5. Ole onimala oopacerya onnxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Khula nikhuuru nithanle mutthu ori ni mathako ooreera vanceene. Awo anli apake agachamentos mu sekundu 20. Ole onipaka sinceene vanceene onnxintta.",
+      "propuesta": "Khula nikhuuru nithanle mutthu ori ni mapeko ooreera vanceene. Awo anli apake agachamentos mu sekundu 20. Ole onipaka sinceene vanceene onnxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Khula nikhuuru nithanle mutthu mmosa, ni nihele kaalisini ya plástico ehina etthu omuhiya va mpantta wa meza. Ole onipacerya okhumela kaalisini ekhotoloke murimani ni ekhale mulomo vathi onnxintta.",
+      "propuesta": "Khula nikhuuru nithanle mutthu mmosa, ni nihele ekopho ya plástico ehina etthu omuhiya va mpantta wa meza. Ole onipacerya okhumela ekopho ekhotoloke murimani ni ekhale eyano vathi onnxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Nikhuuru nikina nlepe moovitheya masu 5 a malettera 4-5. ----, muthanle mutthu mmosa a nikhuuru nanyu wira alepe malettera murimani orumeelaka mathako. Muna minutos 2 wira musuwele masu ootheene. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa.",
+      "propuesta": "Nikhuuru nikina nlepe moovitheya moolumo 5 a malettera 4-5. ----, muthanle mutthu mmosa a nikhuuru nanyu wira alepe malettera orumeelaka nikhuttu. Muna minutos 2 wira musuwele moolumo otheene. Mwaaweryaka, nikhuuru nikina ninxinttiwa. Muhiiweryaka, nanyu ninxinttiwa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Nikhuuru na mutthu aavenhe ehapari mu Instagram okathi woohipisa vanceene ninxinttiwa.",
+      "propuesta": "Nikhuuru na mutthu aavenhe foto wala vídeo mu Instagram okathi woohipisa vanceene ninxinttiwa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Mutthu oonkhale ni mutthu a ophenta mwa oraruwa okathi woohipisa vanceene oniiriha nikhuuru nawe oxintta.",
+      "propuesta": "Mutthu orupihanne okathi woohipisa vanceene oniiriha nikhuuru nawe oxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Nikhuuru noopacerya weererya atthu anli a nikhuuru obeijana va milomo ninxintta.",
+      "propuesta": "Nikhuuru noopacerya weererya atthu anli a nikhuuru ophootana va iyano ninxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Nikhuuru nikhalana atthu anceene anirumeela ntata na nlokho ninxintta.",
+      "propuesta": "Nikhuuru nikhalana atthu anceene anirumeela ntata na moono wothiyana ninxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Nikhuuru ninilepa masina a isipo sinceene sa aniipa a mpantta wa ota wa Moçambique mu sekundu 30 ninxintta.",
+      "propuesta": "Nikhuuru ninilepa masina a isipo sinceene sa Mr Bow mu sekundu 30 ninxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Nikhuuru niniwerya wiipa vamosa refrões sinceene sa isipo soothanliwa sa Moçambique ni Afrika ninxintta.",
+      "propuesta": "Nikhuuru niniwerya wiipa vamosa refrões sinceene sa isipo sa Eurovisão ninxintta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Nikhuuru na mutthu oronwe o banheiro voomalela ninxinttiwa.",
+      "propuesta": "Nikhuuru na mutthu oronwe exaworo voomalela ninxinttiwa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Mwaarathane atthu ootheene! Itthu sinipakiwa mutthayoni sinikhala mutthayoni.",
+      "propuesta": "Mwaakhupaarelane atthu ootheene! Itthu sinipakiwa mutthayoni sinikhala mutthayoni."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
