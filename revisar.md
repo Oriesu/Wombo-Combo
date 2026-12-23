@@ -188,7 +188,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "impostorComunes": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -6753,12 +6753,712 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 199,
       "original": "muntu ne mema",
       "propuesta": "Océan"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "mukaji ne mwana",
+      "propuesta": "Opéra"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "mukaji ne matwi",
+      "propuesta": "Ordinateur"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "mukaji ne mfúmu",
+      "propuesta": "Ours"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "mukaji ne kutwi",
+      "propuesta": "Riz aux fruits de mer"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "mukaji ne mema",
+      "propuesta": "Mukoma"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "dibele ne matwi",
+      "propuesta": "Mbolo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "dibele ne meno",
+      "propuesta": "Boulangerie"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "dibele ne maboko",
+      "propuesta": "Mulongi wa mbolo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "dibele ne byadi",
+      "propuesta": "Panda"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "dibele ne maulu",
+      "propuesta": "Écran"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "mema ne matwi",
+      "propuesta": "Pantalon"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "mema ne mutoto",
+      "propuesta": "Mukupo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "mema ne dibwe",
+      "propuesta": "Parc"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "mema ne ngulube",
+      "propuesta": "Pomme de terre"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "mema ne noni",
+      "propuesta": "Kinjangala"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "mutoto ne mema",
+      "propuesta": "Concombre"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "mutoto ne matwi",
+      "propuesta": "Journaliste"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "mutoto ne dibwe",
+      "propuesta": "Mbwa"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "mutoto ne ngulube",
+      "propuesta": "Poisson-clown"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "mutoto ne noni",
+      "propuesta": "Piano"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "mvula ne matwi",
+      "propuesta": "Manchot"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "mvula ne mutoto",
+      "propuesta": "Pin"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "mvula ne dibwe",
+      "propuesta": "Peintre"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "mvula ne ngulube",
+      "propuesta": "Pirate"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "mvula ne noni",
+      "propuesta": "Tableau"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "dibwe ne mema",
+      "propuesta": "Pizza"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "dibwe ne mutoto",
+      "propuesta": "Planète"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "dibwe ne matwi",
+      "propuesta": "Dikonde"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "dibwe ne ngulube",
+      "propuesta": "Plage"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "dibwe ne noni",
+      "propuesta": "Place publique"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "bufuku ne mema",
+      "propuesta": "Policier"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "bufuku ne matwi",
+      "propuesta": "Prairie"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "bufuku ne dibwe",
+      "propuesta": "Professeur"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "bufuku ne ngulube",
+      "propuesta": "Kinjilo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "bufuku ne noni",
+      "propuesta": "Port"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "ngulube ne matwi",
+      "propuesta": "Luwadiwadi"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ngulube ne ntambo",
+      "propuesta": "Poulpe"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ngulube ne mema",
+      "propuesta": "Kiuma kya kuboko"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ngulube ne mútyi",
+      "propuesta": "Fromage"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ngulube ne kamwé",
+      "propuesta": "Mushiashi"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "nyoka ne matwi",
+      "propuesta": "Souris ya ordinateur"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "nyoka ne ntambo",
+      "propuesta": "Récréation"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "nyoka ne mema",
+      "propuesta": "Règle"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "nyoka ne mútyi",
+      "propuesta": "Montre"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "nyoka ne kamwé",
+      "propuesta": "Restaurant"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "mabele ne matwi",
+      "propuesta": "Portrait"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "mabele ne mwana",
+      "propuesta": "Mulopwe"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "mabele ne mukaji",
+      "propuesta": "Mukola"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "mabele ne ngulube",
+      "propuesta": "Chêne"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "mabele ne mútyi",
+      "propuesta": "Robot"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "mulópwe ne mwana",
+      "propuesta": "Rose"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "mulópwe ne matwi",
+      "propuesta": "Feutre"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "mulópwe ne mfúmu",
+      "propuesta": "Routeur"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "mulópwe ne kutwi",
+      "propuesta": "Rugby"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "mulópwe ne mema",
+      "propuesta": "Drap"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "umbévu ne mwana",
+      "propuesta": "Saucisse"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "umbévu ne mukaji",
+      "propuesta": "Saumon"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "umbévu ne matwi",
+      "propuesta": "Sardine"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "umbévu ne kutwi",
+      "propuesta": "Poêle"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "umbévu ne mema",
+      "propuesta": "Mbuto"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "mfúmu ne mwana",
+      "propuesta": "Canapé"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "mfúmu ne mukaji",
+      "propuesta": "Komfwila"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "mfúmu ne matwi",
+      "propuesta": "Soupe"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "mfúmu ne kutwi",
+      "propuesta": "Sous-marin"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "mfúmu ne mema",
+      "propuesta": "Super-héros"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ntambo ne ngulube",
+      "propuesta": "Surf"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ntambo ne matwi",
+      "propuesta": "Sushi"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ntambo ne mema",
+      "propuesta": "Tabouret"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ntambo ne mútyi",
+      "propuesta": "Taco"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "ntambo ne kamwé",
+      "propuesta": "Tarte"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "noni ne ngulube",
+      "propuesta": "Taxi"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "noni ne matwi",
+      "propuesta": "Téléphérique"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "noni ne mema",
+      "propuesta": "Étendoir"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "noni ne mútyi",
+      "propuesta": "Tennis"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "noni ne kamwé",
+      "propuesta": "Thermomètre"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "mútyi ne mema",
+      "propuesta": "Trésor"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "mútyi ne mutoto",
+      "propuesta": "Requin"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "mútyi ne matwi",
+      "propuesta": "Tomate"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "mútyi ne ngulube",
+      "propuesta": "Tonic"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "mútyi ne noni",
+      "propuesta": "Omelette"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "kíntu ne ngábo",
+      "propuesta": "Nkofu"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "kíntu ne matwi",
+      "propuesta": "Tracteur"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "kíntu ne mútyi",
+      "propuesta": "Trèfle"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "kíntu ne mema",
+      "propuesta": "Train"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "kíntu ne mwana",
+      "propuesta": "Trompette"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "kípona ne matwi",
+      "propuesta": "Raisin"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "kípona ne kíntu",
+      "propuesta": "Ngombe wa mukaji"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "kípona ne mútyi",
+      "propuesta": "Voilier"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "kípona ne mema",
+      "propuesta": "Dilisha"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "kípona ne mwana",
+      "propuesta": "Robe"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "kamwé ne ngulube",
+      "propuesta": "Vétérinaire"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "kamwé ne ntambo",
+      "propuesta": "Jeu vidéo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "kamwé ne mema",
+      "propuesta": "Violon"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "kamwé ne mútyi",
+      "propuesta": "Volcan"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "kamwé ne matwi",
+      "propuesta": "Carotte"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ngábo ne matwi",
+      "propuesta": "Kilato"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ngábo ne kíntu",
+      "propuesta": "Zoo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "ngábo ne mútyi",
+      "propuesta": "Renard"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ngábo ne mema",
+      "propuesta": "Sabot"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ngábo ne mwana",
+      "propuesta": "Jus ya mbuma"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
-    200
+    "impostorSimilares",
+    0
   ]
 }
 <!-- AUDIT-END -->
