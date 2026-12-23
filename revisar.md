@@ -106,6 +106,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -733,11 +739,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Partyge shaqırıwdı hám atıńnıń birinshi háribi menen baslanatuǵın 3 nárse alıp barıwıń kerek. Ne alıp barasań?",
       "propuesta": "Seni otırısqa shaqırdı, atıńnıń birinshi háribinen baslanatuǵın 3 nárse alıp barıwıń kerek. Ne alıp barasań?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Gipotetikalıq urlıqqa kimdi hesh qashan qospas ediń?",
+      "propuesta": "Oylap tabılǵan urlıq rejesine kimdi hesh qashan qospas ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Social tarmaqlarda kim eń kóp kóz-kóz etedi?",
+      "propuesta": "Sociallıq tarmaqlarda kim eń kóp ózin kóz-kóz etedi?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Kim reality-shouǵa shıǵıwı múmkin?",
+      "propuesta": "Kim haqıyqıy turmıs haqqında «Big Brother» sıyaqlı telekórsetiwge qatnasıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Kim prikol aytıp, hesh kimdi kúldire almaydı?",
+      "propuesta": "Kim házil aytıp, hesh kimdi kúldire almaydı?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Kim party waqtında joǵalıp ketiwi múmkin?",
+      "propuesta": "Kim keshki otırıs waqtında joǵalıp ketiwi múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Kim dúnyanı iyelewı múmkin?",
+      "propuesta": "Kim dúnyanı basqarıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kim social tarmaqlardaǵı layklarǵa eń kóp berilip ketedi?",
+      "propuesta": "Kim sociallıq tarmaqlardaǵı unatıw belgilerine eń kóp berilip ketedi?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Kim «Hunger Games»te jeńiwi múmkin?",
+      "propuesta": "Kim «Ashlıq oyınları»nda jeńip shıǵıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Kim tanısıwda eń tez uyatqa qaladı? Eger búgin jolı bolsa, revanj alıwǵa haqılı",
+      "propuesta": "Kim tanısıwda eń tez uyatqa qaladı? Eger búgin jolı bolsa, jáne bir márte sınap kóriwge haqılı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Kim partyge shıǵıwǵa erinip, shıqqannan keyin úyine qaytqısı kelmey qalıwı múmkin?",
+      "propuesta": "Kim kewil ashıwǵa shıǵıwǵa erinip, shıqqannan keyin úyine qaytqısı kelmey qalıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Kim exin hár gáptiń arasına tıǵıwı múmkin?",
+      "propuesta": "Kim burınǵı súyiklisin eń kóp eske aladı?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Kim bokira halda óliwi múmkin?",
+      "propuesta": "Kim hesh qashan seks qılmastan ólip ketiwi múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Kim partyden keyin hesh nárseni esley almay qalıwı múmkin?",
+      "propuesta": "Kim keshki otırıstan keyin hesh nárseni esley almay qalıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Kim bokiralıǵın eń kesh joǵaltıwı múmkin?",
+      "propuesta": "Kim birinshi seksti eń kesh qılıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Kim partyge shıǵıwdı ózi usınıp, keyin ózi erinip qalıwı múmkin?",
+      "propuesta": "Kim keshki seyilge shıǵıwdı ózi usınıp, keyin ózi erinip qalıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Kim partyde tanımaytuǵın adam menen dárhal doslasıp ketiwi múmkin?",
+      "propuesta": "Kim keshki otırısta tanımaytuǵın adam menen dárhal doslasıp ketiwi múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Kim jupın eń kóp kontrol etedi?",
+      "propuesta": "Kim basqalardı eń kóp basqarıwǵa tırısadı?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kim sugar baby bolıwı múmkin?",
+      "propuesta": "Kim pul yamasa sawǵa ushın bay adam menen qatnas jasawı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kim jasırın obsesiv manyak bolıwı múmkin?",
+      "propuesta": "Kim jasırın túrde hár nársege óte berilip ketiwi múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Kim «Squid Game»nen tiri shıǵıwı múmkin?",
+      "propuesta": "Kim «Kalmar oyını»nan tiri shıǵıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kim basqalar súwrette jaman shıqqanına qaramay, onı social tarmaqqa sala beriwı múmkin?",
+      "propuesta": "Kim basqalar súwrette jaman shıqqanına qaramay, onı sociallıq tarmaqqa sala beriwi múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Kimniń ata-anası bir-birine tuwısqan bolıwı múmkin?",
+      "propuesta": "Kimniń ata-anası aǵa-qarındas bolıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kimde rejelestirilmegen júklilik bolıwı múmkin?",
+      "propuesta": "Kim tosattan júkli bolıp qalıwı yamasa birewdi tosattan júkli etip qoyıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Kimniń óz reality-shouwı bolıwı múmkin?",
+      "propuesta": "Kimniń óz turmısı haqqında telekórsetiwi bolıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Kim exine qaytıwı múmkin?",
+      "propuesta": "Kim burınǵı súyiklisine qaytıwı múmkin?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
