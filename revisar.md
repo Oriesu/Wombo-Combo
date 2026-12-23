@@ -128,13 +128,63 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Кезек менен Европанын борбор шаарларын атагыла",
+      "propuesta": "Кезек менен Азия өлкөлөрүнүн борбор шаарларын атагыла"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Кезек менен мас болгондун же эртеси баш оорунун кесепеттерин атагыла",
+      "propuesta": "Кезек менен мас болуунун же похмельенин терс таасирлерин атагыла"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Кезек менен жолугушууну жокко чыгарганга шылтоолорду айткыла",
+      "propuesta": "Кезек менен сейилдөөгө же отурушуга барбай калуунун шылтоолорун атагыла"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Кезек менен белгилүү сериалдардагы культ фразаларды атагыла",
+      "propuesta": "Кезек менен белгилүү сериалдардагы эсте калган сөздөрдү айткыла"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Кезек менен The Simpsons каармандарын атагыла",
+      "propuesta": "Кезек менен «Симпсондордун» каармандарын атагыла"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Кезек менен «ичүү» деген маанидеги сөздөрдү же сөз айкаштарын атагыла",
+      "propuesta": "Кезек менен «ичүү» дегендин синонимдерин атагыла (сөз айкаштары да жарайт)"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
