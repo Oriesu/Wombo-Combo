@@ -1,1 +1,1 @@
-game_data_ku_Arab_LEVANT.json
+game_data_ku_KURMANJI.json
