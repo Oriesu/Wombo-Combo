@@ -182,6 +182,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
       ]
     }
   },
@@ -5015,11 +5021,739 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 167,
       "original": "Habang sex, may dumura na ba sa’yo o dumura ka na ba sa iba?",
       "propuesta": "Habang nakikipag-sex, may dumura na ba sa iyo o dumura ka na ba sa katalik mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "Gagawa si ---- ng hickey kahit saan niya gusto sa’yo, o 3 lagok ka.",
+      "propuesta": "Hayaan si ---- na bigyan ka ng tsikinini sa kahit anong parte ng katawan na pipiliin niya. Kung hindi ito gagawin, ikaw ang iinom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "Pipili si ---- ng lugar at si ---- naman ng pose. Manatili sa pose na iyon nang isang ikot, suot ang anumang ipasuot nila sa iyo, o uminom ng apat na lagok.",
+      "propuesta": "Pipili si ---- ng lugar at si ---- naman ng pose. Manatili roon sa napiling pose nang isang ikot, suot ang mga damit at palamuting pipiliin ng iba, o uminom ng 4 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "Ikaw at si ---- ay tumalikod sa isa’t isa at magkunwaring nakikipag-phone sex. Kung hindi ito aprubahan ng grupo, pareho kayong iinom ng 3 lagok.",
+      "propuesta": "Ikaw at si ---- ay magtalikuran at magkunwaring nakikipag-phone sex. Kung hindi nagustuhan ng grupo, iinom kayo ng tig-3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "Bibigyan ka nina ----, ---- at ---- ng tig-iisang mahinang tapik. Pumili ng 1, 2 o 3 lagok na kapalit para sa bawat isa.",
+      "propuesta": "Bibigyan ka nina ----, ---- at ---- ng tig-iisang sampal. Papainumin mo ang bawat isa ng 1, 2 o 3 lagok, ayon sa gusto mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "Kukuha ng tig-isang puwedeng kainin o inumin sina ----, ----, ----, ---- at ----. Kailangan mong tikman ang pinagsama-sama nila.",
+      "propuesta": "Kukuha sina ----, ----, ----, ---- at ---- ng tig-isang puwedeng kainin o inumin. Kailangan mong kainin o inumin ang pinaghalong sangkap nila."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Magkano ang 27×6? Mali sagot: 2 lagok.",
+      "propuesta": "Magkano ang 27×6? Kapag mali ang sagot, uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Palakpakan ang pwet ng taong pipiliin ng grupo o 3 lagok.",
+      "propuesta": "Paluin sa puwit ang taong pipiliin ng grupo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Mag-tango kasama si ----. Kapag tumanggi ang isa, 2 lagok.",
+      "propuesta": "Mag-tango kasama si ----. Ang sinumang tumanggi ay iinom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Halikan ang likod ni ---- at gumuhit gamit ang bibig ng kahit anong hugis. Kapag tumanggi o hindi mahulaan, 3 lagok.",
+      "propuesta": "Halikan ang likod ni ---- at gumuhit gamit ang bibig ng kahit anong hugis. Kung tatanggi ka o hindi niya mahulaan ito, uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Ang bawat manlalaro ay pipili ng isang sangkap na dapat maglaman ng iyong susunod na inumin.",
+      "propuesta": "Pipili ang bawat manlalaro ng isang sangkap na kailangang ihalo sa susunod mong inumin."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Bawat ibang manlalaro pumalo sa’yo nang isang beses sa kahit anong body part, o uminom ka ng 1 lagok per manlalaro.",
+      "propuesta": "Hayaan ang bawat ibang manlalaro na paluin ka nang isang beses sa bahagi ng katawan na pipiliin niya, o ikaw ang iinom ng tig-isang lagok para sa bawat ibang manlalaro."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Bawat ibang manlalaro dilaan ang isang body part mo na gusto nila. Tumanggi sila, 3 lagok. Huwag OA.",
+      "propuesta": "Dilaan ka ng bawat ibang manlalaro sa bahagi ng katawan na pipiliin niya. Ang sinumang tumanggi ay iinom ng 3 lagok. Huwag sobra."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Pikit ka at hayaan may humalik sa’yo. Hulaan kung sino; mali, 3 lagok.",
+      "propuesta": "Pumikit at hayaang may humalik sa iyo. Hulaan kung sino iyon o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "Pikit, hawakan ang pwet ng taong pipiliin ng grupo at hulaan kung sino. Mali, 3 lagok.",
+      "propuesta": "Pumikit, hawakan ang puwit ng manlalarong pipiliin ng grupo at hulaan kung sino iyon, o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Tuwing may babaeng pupunta sa CR, buhatin siya papunta at pabalik, o 3 lagok.",
+      "propuesta": "Tuwing may babaeng pupunta sa CR, ipasan siya papunta at pabalik o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Sabihin ang pinakanakakasakit na biro na alam mo o 2 lagok.",
+      "propuesta": "Sabihin ang pinakanakaka-offend na biro na alam mo o uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Magkuwento tungkol sa sarili. Huhulaan ng iba kung totoo o gawa-gawa. Kapag tama ang nakararami, uminom ng 2 lagok; kapag mali, sila ang iinom.",
+      "propuesta": "Magkuwento tungkol sa sarili mo. Huhulaan ng iba kung totoo o gawa-gawa. Kapag tama ang nakararami, uminom ng 2 lagok; kung hindi, iinom ang lahat ng nagkamali."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "Halikan bawat manlalaro sa lugar na hihilingin nila. Bawat taong tanggihan mo, magtanggal ng 1 item.",
+      "propuesta": "Halikan ang bawat manlalaro sa parte ng katawan na pipiliin niya. Sa bawat taong tatanggihan mo, maghubad ng isang piraso ng damit."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Tumayo, ipasok ang kamay sa ilalim ng tuhod at subukang hawakan ang ilong gamit ang parehong kamay. Kapag kaya mo nang 6 segundo, ligtas ka sa mga parusa sa susunod na 3 ikot.",
+      "propuesta": "Tumayo, ipasok ang isang kamay sa ilalim ng tuhod at subukang hawakan ang ilong gamit ang kamay ding iyon. Kung hindi mo mapanatili ito nang 6 segundo, huwag uminom sa susunod na 3 ikot."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Baybayin nang pabaligtad ang “kayak”. Kapag mali, uminom ng isang basong tubig; kapag tama, uminom ng 3 lagok.",
+      "propuesta": "Baybayin nang pabaligtad ang “aba”. Kapag mali, uminom ng isang buong basong tubig; kapag tama, uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 76,
+      "original": "Mag-confess ng love kay ---- o 3 lagok.",
+      "propuesta": "Magtapat ng pag-ibig kay ---- o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Hayaan si ---- na pisilin ang puwit mo sa loob ng 7 segundo. Kapag tumanggi ang isa, uminom ng 3 lagok.",
+      "propuesta": "Hayaan si ---- na pisilin ang puwit mo sa loob ng 7 segundo. Ang sinumang tumanggi ay iinom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "Hayaan may basagin na itlog sa ulo mo o 3 lagok.",
+      "propuesta": "Hayaan ang isang tao na magbasag ng itlog sa ibabaw ng ulo mo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Sabihin ang iyong unang pangalan nang pabaligtad. Kapag mali, uminom.",
+      "propuesta": "Baybayin ang pangalan mo nang pabaligtad. Kapag mali, uminom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 94,
+      "original": "Hamunin ang kahit sino. Unang tumawa, ubusin ang inumin.",
+      "propuesta": "Hamunin ang kahit sino. Kailangang ubusin nang isang lagukan ng unang tumawa ang inumin niya."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Hamunin ang kahit sino sa patagalan ng titigan. Unang pumikit, 3 lagok.",
+      "propuesta": "Hamunin ang kahit sino sa patagalan ng titigan. Unang kumurap, inom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Gumuhit ng kahit sinong manlalaro! Kapag walang nakahula, inom ka. Kapag nahulaan, ligtas sa parusa ang taong ginuhit.",
+      "propuesta": "Gumuhit ng kahit sinong manlalaro! Kapag walang nakakilala, inom ka. Kapag may nakakilala, ang manlalarong iginuhit mo ang iinom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Sabihin capital ng Kyrgyzstan o 2 lagok. Good luck.",
+      "propuesta": "Sabihin ang kabisera ng Kyrgyzstan o uminom ng 2 lagok. Lagot ka!"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Sa susunod na 2 ikot, ikaw at ang manlalarong kaharap mo ang gagawa ng mga hamon ng isa’t isa.",
+      "propuesta": "Sa susunod na 2 ikot, ikaw at ang manlalarong kaharap mo ay parehong gagawa ng lahat ng hamong mapupunta sa inyong dalawa."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Sa 1 ikot, ilagay isang kamay sa balikat ng nasa kanan at isang paa nakadikit sa nasa kaliwa. Kapag nahiwalay, 4 lagok.",
+      "propuesta": "Sa loob ng isang ikot, ilagay ang isang kamay sa balikat ng nasa kanan at isang paa sa ibabaw ng nasa kaliwa. Kung ayaw mo o kung inalis mo ang kamay o paa, uminom ng 4 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Sa 1 ikot, ikaw ang commentator. I-narrate lahat ng nangyayari o 2 lagok.",
+      "propuesta": "Sa loob ng isang ikot, ikaw ang commentator. Isalaysay ang lahat ng nangyayari o uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Sa 1 ikot, magsalita gamit pinaka-sexy mong boses.",
+      "propuesta": "Sa loob ng isang ikot, magsalita gamit ang pinakaseksi mong boses."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Sa 1 ikot, tuwing iinom ang nasa kaliwa, ibulong pangalan nila nang sexy.",
+      "propuesta": "Sa loob ng isang ikot, tuwing iinom ang manlalaro sa kaliwa, ibulong ang pangalan niya nang sexy."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 118,
+      "original": "Ang grupo ang magde-decide kung sino hahalikan mo, o 3 lagok.",
+      "propuesta": "Ang grupo ang magpapasya kung sino ang hahalikan mo o uminom ka ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Gagawa ang grupo ng isang sorpresang shot. Magpiring at hulaan kung ano ito; kapag mali, ubusin.",
+      "propuesta": "Gagawa ang grupo ng isang sorpresang shot. Magpiring at hulaan kung ano iyon o ubusin ang inumin mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Pipili ang iba ng 2 hanggang #### bagay na puwedeng ipatong. Gumawa ng tore gamit bibig lang; kapag pumalpak, iinom ka.",
+      "propuesta": "Pipili ang iba ng 2 hanggang #### bagay na puwedeng ipatong. Gumawa ng tore gamit ang bibig lang; kapag pumalpak, iinom ka."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Pumili ng 2 tao para halikan kayong tatlo.",
+      "propuesta": "Pumili ng 2 tao para maghalikan kayong tatlo nang sabay."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Pumili ng manlalaro na magtatanggal ng 1 item mo o 3 lagok.",
+      "propuesta": "Pumili ng manlalarong maghuhubad ng isang piraso ng damit mo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Magsimula kumanta. Kailangang ituloy ni ----. Kapag hindi alam song, 3 lagok.",
+      "propuesta": "Magsimulang kumanta. Kailangang ituloy ni ----. Kapag hindi niya alam ang kanta, iinom siya ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "Ipadala ang mensaheng “Baka makipagtalik ako sa dalawang tao ngayong gabi” tapos agad na “Ay, maling tao pala” sa taong pipiliin ni ----, o 3 lagok.",
+      "propuesta": "Ipadala ang mensaheng “Mukhang maka-threesome ako ngayong gabi” tapos agad na “Ay, maling tao pala” sa taong pipiliin ni ----, o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Mag-send selfie sa ex o 3 lagok.",
+      "propuesta": "Mag-send ng selfie sa ex mo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Dumighay gamit pangalan mo o 2 lagok.",
+      "propuesta": "Dumighay habang binibigkas ang pangalan mo o uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "I-message ex mo na miss mo siya o 3 lagok.",
+      "propuesta": "I-message ang ex mo na miss mo siya o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "I-message ex mo: “May chlamydia ako” o 3 lagok.",
+      "propuesta": "I-message ang ex mo: “May chlamydia ako” o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Subukang pukawin ang nasa kanan sa loob ng 10 segundo.",
+      "propuesta": "Pukawin ang seksuwal na pagnanasa ng manlalaro sa kanan mo sa loob ng 10 segundo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Gayahin tunog ng orgasm o 3 lagok.",
+      "propuesta": "Magkunwaring nag-o-orgasm o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "5 push-ups o 3 lagok.",
+      "propuesta": "Gumawa ng 5 push-up o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "Sayawin robot o 3 lagok.",
+      "propuesta": "Sumayaw na parang robot o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "I-demo ang 3 paraan para kamutin pwet nang walang kamay.",
+      "propuesta": "Iarte ang 3 paraan para kamutin ang puwit nang walang kamay."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "Bigyan ng massage si ---- o 3 lagok.",
+      "propuesta": "Masahihin si ---- o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Arm wrestle with ----. Talo, 3 lagok.",
+      "propuesta": "Makipagbuno ng braso kay ----. Ang matatalo ay iinom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Freestyle battle with ----.",
+      "propuesta": "Makipag-freestyle battle kay ----."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Kumuha ng litrato na kitang-kita ang bilbil sa baba mo at i-send sa crush, o 3 lagok.",
+      "propuesta": "Kumuha ng litrato na kitang-kita ang double chin mo at i-send sa crush mo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Amuyin hininga ng lahat at sabihin sino pinakabaho, o 3 lagok.",
+      "propuesta": "Amuyin ang hininga ng lahat at sabihin kung sino ang may pinakamabahong hininga o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "Amuyin kilikili ng manlalaro na pipiliin ng grupo.",
+      "propuesta": "Amuyin ang kilikili ng manlalarong pipiliin ng grupo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Gayahin isang tao sa group, hulaan ng lahat sino, o 2 lagok.",
+      "propuesta": "Gayahin ang isang tao sa grupo at pahulaan sa iba kung sino iyon o uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "Magpanggap na pusa at hayaang haplusin ka ng taong pipiliin mo.",
+      "propuesta": "Magpanggap na pusa at hayaang haplusin ka ng taong pipiliin mong maging amo mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Magpanggap na aso at kunin gamit ang bibig ang bagay na ihahagis, o 3 lagok.",
+      "propuesta": "Magpanggap na aso at ibalik ang bagay na ihahagis ng isang tao gamit lang ang bibig mo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "Gayahin zombie o 2 lagok.",
+      "propuesta": "Gayahin ang zombie o uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Gayahin chicken o 2 lagok.",
+      "propuesta": "Gayahin ang manok o uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Gumawa melody sa pagpalakpak sa sarili mong pwet hanggang may makahula, o 3 lagok.",
+      "propuesta": "Patunugin ang isang kanta sa pamamagitan ng paghampas sa sarili mong puwit hanggang may makahula o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Gayahin animal na pipiliin ng nasa kanan.",
+      "propuesta": "Gayahin ang hayop na pipiliin ng manlalaro sa kanan."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "I-act out movie scene. Kapag walang nakahula, inom!",
+      "propuesta": "Isadula ang isang eksena sa pelikula. Kapag walang makahula, inom!"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Freestyle rap sa loob ng 10 segundo.",
+      "propuesta": "Mag-freestyle rap sa loob ng 10 segundo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Makipagpalit ng pang-itaas na damit sa manlalarong kabaligtaran ang kasarian o uminom ng 3 lagok.",
+      "propuesta": "Makipagpalit ng pang-itaas na damit sa manlalarong iba ang kasarian sa iyo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Ang nasa kanan pipili ng 1 item na kailangan mong tanggalin.",
+      "propuesta": "Pipili ang manlalaro sa kanan ng isang piraso ng damit na kailangan mong hubarin."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "Dilaan ang elbow ni ----.",
+      "propuesta": "Dilaan ang siko ni ----."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "Dilaan balbas ng taong may pinakamalaking beard o 3 lagok.",
+      "propuesta": "Dilaan ang balbas ng taong may pinakamakapal na balbas o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Dilaan sariling paa o 3 lagok.",
+      "propuesta": "Dilaan ang sarili mong paa o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Maghagis ng barya nang 3 beses. Sa bawat ulo, maghubad ng isang piraso ng damit.",
+      "propuesta": "Maghagis ng barya nang 3 beses. Sa bawat heads, maghubad ng isang piraso ng damit."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Maghagis ng barya. Kapag ulo, maghubad ng isang piraso ng sarili mong damit. Kapag buntot, maghubad ng isang piraso ng damit ng manlalarong pipiliin mo.",
+      "propuesta": "Maghagis ng barya. Kapag heads, maghubad ng isang piraso ng sarili mong damit. Kapag tails, maghubad ng isang piraso ng damit ng manlalarong pipiliin mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Maghagis ng barya. Kung buntot, 4 lagok; kung ulo, 5 lagok. Talong-talo ka talaga.",
+      "propuesta": "Maghagis ng barya. Kapag tails, uminom ng 4 lagok. Kapag heads, 5 lagok. Malas mo!"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Tumayo, magpanggap na Cupid at magkunwaring panain ang 2 taong pipiliin mo. Kailangan nilang maghalikan o 3 lagok.",
+      "propuesta": "Tumayo, magpanggap na Cupid at magkunwaring panain ang 2 manlalarong pipiliin mo. Kailangan nilang maghalikan o uminom ng tig-3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Tumawag random at gayahin matandang nag-o-orgasm o 5 lagok.",
+      "propuesta": "Tumawag sa isang random na tao at gayahin ang matandang nag-o-orgasm o uminom ng 5 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Tumawag sa taong hindi kilala at seryosong sabihin “Napatay na namin siya. Paano namin itatago ang katawan?”, o 3 lagok.",
+      "propuesta": "Tumawag sa isang taong hindi mo kilala at seryosong sabihin: “Napatay namin siya. Ano ang gagawin natin sa bangkay?” o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Mag-send sa kahit sino ng voice message sa Messenger na ginagaya ang orgasm sa abot ng makakaya mo.",
+      "propuesta": "Mag-send sa kahit sino ng voice message sa Messenger na kunwari ay pinakamasarap mong orgasm."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Maglagay ng kubo ng yelo sa loob ng damit at iwan hanggang matunaw.",
+      "propuesta": "Maglagay ng ice cube sa loob ng damit mo at iwan hanggang matunaw."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "I-act out para hulaan: paggising na may erection.",
+      "propuesta": "Iarte ito para hulaan ng iba: paggising na may matigas na ari."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "I-act out para hulaan: pagdila sa balls.",
+      "propuesta": "Iarte ito para hulaan ng iba: pagdila sa bayag."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "I-act out para hulaan: pagsuot ng condom.",
+      "propuesta": "Iarte ito para hulaan ng iba: pagsuot ng condom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Ipakita ang 3 pinakahuling litrato sa gallery.",
+      "propuesta": "Ipatingin sa ibang manlalaro ang 3 pinakahuling litrato sa gallery ng cellphone mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Palakpak nonstop sa loob ng 1 ikot.",
+      "propuesta": "Pumalakpak nang tuloy-tuloy sa loob ng isang ikot."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Huwag pumikit sa loob ng 30 segundo o 2 lagok.",
+      "propuesta": "Huwag kumurap sa loob ng 30 segundo o uminom ng 2 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Humiling ng isang realistic wish. Hanggang matapos ang laro, tutulungan ka ng iba para mangyari.",
+      "propuesta": "Humiling ng isang bagay na posibleng mangyari. Hanggang matapos ang laro, susubukang tuparin ito ng iba."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Mag-propose kay ---- sa romantikong paraan o 3 lagok.",
+      "propuesta": "Alukin ng kasal si ---- sa pinaka-romantikong paraan na kaya mo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "I-present pwet mo sa loob ng 30 segundo para i-rate ng grupo. Pangit: 2 lagok. Maganda: 3.",
+      "propuesta": "Iusli ang puwit mo sa loob ng 30 segundo habang bumoboto ang grupo kung maganda ito. Kung hindi, 2 lagok; kung oo, 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Gumapang on all fours at tumahol parang puppy.",
+      "propuesta": "Lumuhod at sumandal sa mga kamay, tapos tumahol na parang tuta."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Hubarin 1 item ng ibang manlalaro nang walang kamay o 3 lagok.",
+      "propuesta": "Hubarin ang isang piraso ng damit ng ibang manlalaro nang walang kamay o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Hubarin ang pang-itaas mong damit sa loob ng isang turno o 3 lagok.",
+      "propuesta": "Hubarin ang pang-itaas mong damit hanggang sa susunod mong turn o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Maghubad ng 1 item o 3 lagok.",
+      "propuesta": "Maghubad ng isang piraso ng damit o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Maghubad ng 1 item nang sexy o 3 lagok.",
+      "propuesta": "Maghubad ng isang piraso ng damit nang sexy o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Tatapikin ka nang mahina sa likod ng ulo nang #### beses. Bawas isang tapik sa bawat lagok na iinumin mo.",
+      "propuesta": "Bibigyan ka ng ibang manlalaro ng #### mahinang batok. Bawat lagok na iinumin mo ay magbabawas ng isang batok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Mag-pour alcohol sa baso mo sa loob ng 2 segundo.",
+      "propuesta": "Magsalin ng alak sa baso mo sa loob ng 2 segundo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Makiramay sa iba: gawin ang mga hamon ng nasa kaliwa at kanan para sa kanila o 4 lagok.",
+      "propuesta": "Tulungan ang mga katabi mo: gawin ang mga hamon ng nasa kaliwa at kanan para sa kanila o uminom ng 4 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Kung malamig, tanggal 1 item. Kung mainit, tanggal 2. Refuse: 3 lagok.",
+      "propuesta": "Kung malamig, maghubad ng isang piraso ng damit. Kung mainit, dalawa. Kung tatanggi ka, uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Lagok happens: ubusin ang inumin nang isang lagukan.",
+      "propuesta": "Sorry, pero hindi talaga ako nagsisisi: ubusin ang inumin mo nang isang lagukan."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "Magpiring at kilalanin ang lahat ng manlalaro sa pamamagitan ng paghawak sa mukha nila. Bawat mali, 1 lagok.",
+      "propuesta": "Magpiring at kilalanin ang lahat ng manlalaro sa pamamagitan ng paghipo sa mukha nila. Bawat maling hula, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "I-hum ang kanta gamit lang “la” para hulaan ng nasa kanan. Tama: mamigay ng 3 lagok. Mali: ikaw 3.",
+      "propuesta": "I-hum ang isang kanta gamit lang ang tunog na “ka” para hulaan ng nasa kanan. Kapag tama siya, mamigay ng 3 lagok. Kapag mali, ikaw ang iinom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 268,
+      "original": "May 8 segundo ka para dilaan ilong mo nang walang kamay.",
+      "propuesta": "May 8 segundo ka para maabot ng dila mo ang ilong mo nang hindi gumagamit ng kamay."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "May 1 ikot ka para kumuha ng litrato ng ibang manlalaro nang hindi niya napapansin. Kapag nagtagumpay ka, sila 2 lagok. Mahuli ka: ikaw 2.",
+      "propuesta": "May isang ikot ka para kumuha ng mga litrato ng ibang manlalaro nang hindi niya napapansin. Kapag nagtagumpay ka, siya ang iinom ng 2 lagok. Kapag nahuli ka, ikaw ang iinom ng mga iyon."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "Mag-toss coin. Heads: halikan ang manlalaro opposite o 3 lagok.",
+      "propuesta": "Maghagis ng barya. Kapag heads, halikan ang manlalarong kaharap mo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "Hawakan pwet ng lahat sa grupo o 3 lagok.",
+      "propuesta": "Hawakan ang puwit ng lahat sa grupo o uminom ng 3 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Uminom ng isang lagok, panatilihin sa bibig at kumanta. Kung walang makahula, ibalik ang inumin sa baso. Mas suwerte sa susunod!",
+      "propuesta": "Kumuha ng isang lagok, panatilihin ito sa bibig at kumanta. Kung walang makahula, iluwa muli ang inumin sa baso para sa susunod."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "retos",
+      "indice": 279,
+      "original": "Humiga sa sahig at hayaang lampasan ka ng ibang mga manlalaro.",
+      "propuesta": "Humiga sa sahig at hayaang humakbang sa ibabaw mo ang ibang manlalaro."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
+    "equipos",
     0
   ]
 }
