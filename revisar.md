@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          639
+          720
         ]
       ]
     },
@@ -3739,12 +3739,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 639,
       "original": "Ես երբեք չեմ փորձել սեփական պենիսս ծծել",
       "propuesta": "Ես երբեք չեմ փորձել սեփական առնանդամս ծծել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Ես երբեք ինձնից 10 տարուց ավելի տարիքային տարբերությամբ մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք ինձնից 10 տարուց ավելի մեծ կամ փոքր մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Ես երբեք ինձնից 5 տարուց ավելի տարիքային տարբերությամբ մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք ինձնից 5 տարուց ավելի մեծ կամ փոքր մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Ես երբեք մեկի հետ բան չեմ ունեցել՝ երրորդ մարդուն ցավեցնելու համար",
+      "propuesta": "Ես երբեք մեկի հետ կրքոտ չեմ համբուրվել՝ երրորդ մարդուն ցավեցնելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Ես երբեք հուսահատությունից մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք հուսահատությունից մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Ես երբեք խղճահարությունից մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք խղճահարությունից մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Ես երբեք այստեղ գտնվող մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք այստեղ գտնվող մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Ես երբեք հենց նոր փսխած մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք հենց նոր փսխած մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Ես երբեք ինձ դուր չեկած մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք ինձ դուր չեկած մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Ես երբեք հարաբերությունների մեջ գտնվող մեկի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք հարաբերությունների մեջ գտնվող մեկի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Ես երբեք մեկի հետ բան չեմ ունեցել ու անմիջապես հետո զղջացել",
+      "propuesta": "Ես երբեք մեկի հետ կրքոտ չեմ համբուրվել ու անմիջապես հետո զղջացել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Ես երբեք նույն գիշերը տարբեր սեռերի երկու կամ ավելի մարդու հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք նույն գիշերը տարբեր սեռերի երկու կամ ավելի մարդու հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Ես երբեք նույն գիշերը երկու կամ ավելի մարդու հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք նույն գիշերը երկու կամ ավելի մարդու հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Ես երբեք միաժամանակ երկու մարդու հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք միաժամանակ երկու մարդու հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Ես երբեք ընկերոջս հետ նույն մարդու հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք ընկերոջս հետ նույն մարդու հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Ես երբեք լավագույն ընկերոջս հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք լավագույն ընկերոջս հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Ես երբեք այս քարտը կարդացողի հետ բան չեմ ունեցել",
+      "propuesta": "Ես երբեք այս քարտը կարդացողի հետ կրքոտ չեմ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Ես երբեք օտարերկրացու հետ բան չեմ ունեցել կամ սեքս չեմ արել",
+      "propuesta": "Ես երբեք օտարերկրացու հետ կրքոտ չեմ համբուրվել կամ սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Ես երբեք ընկերոջս նախկինի հետ բան չեմ ունեցել կամ սեքս չեմ արել",
+      "propuesta": "Ես երբեք ընկերոջս նախկինի հետ կրքոտ չեմ համբուրվել կամ սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Ես երբեք հետույքս այնքան ուժեղ չեմ սրբել, որ թուղթը պատռվի ու մատս դիպչի անուսիս",
+      "propuesta": "Ես երբեք հետույքս այնքան ուժեղ չեմ սրբել, որ թուղթը պատռվի ու մատս դիպչի հետանցքիս"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Ես երբեք անկենդան առարկայով չեմ ձեռնաշարժվել",
+      "propuesta": "Ես երբեք սեքսի համար չնախատեսված առարկայով չեմ ձեռնաշարժվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Ես երբեք չեմ մոռացել մեկին, ում հետ կապվել եմ",
+      "propuesta": "Ես երբեք չեմ մոռացել մեկին, ում հետ կրքոտ համբուրվել եմ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Ես երբեք լրջորեն չեմ մտածել նախկինիս հետ վերադառնալու մասին",
+      "propuesta": "Ես երբեք լրջորեն չեմ մտածել նախկինիս հետ նորից միանալու մասին"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Ես երբեք սոցցանցերում ստացած լայքերի համար չեմ անհանգստացել",
+      "propuesta": "Ես երբեք սոցցանցերում ստացած հավանումների քանակի համար չեմ անհանգստացել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "Ես երբեք չեմ մնացել վերելակի մեջ.",
+      "propuesta": "Ես երբեք վերելակում չեմ մնացել փակված։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Ես երբեք չեմ ուզել այստեղ գտնվող մեկի հետ կապվել",
+      "propuesta": "Ես երբեք չեմ ուզել այստեղ գտնվող մեկի հետ կրքոտ համբուրվել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Ես երբեք սեքսուալ լուսանկար չեմ արել",
+      "propuesta": "Ես երբեք ինքս ինձ գայթակղիչ ձևով չեմ լուսանկարել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Ես երբեք ընկերոջ հանդեպ ձգողականություն չեմ զգացել",
+      "propuesta": "Ես երբեք ընկերոջս հանդեպ սիրային ձգում չեմ զգացել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Ես երբեք զուգընկերոջս ընկերոջ հանդեպ ձգողականություն չեմ զգացել",
+      "propuesta": "Ես երբեք զուգընկերոջս ընկերոջ հանդեպ սիրային ձգում չեմ զգացել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Ես երբեք հարազատի հանդեպ ձգողականություն չեմ զգացել",
+      "propuesta": "Ես երբեք հարազատի հանդեպ սիրային ձգում չեմ զգացել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Ես երբեք մուլտֆիլմի կերպարի հանդեպ ձգողականություն չեմ զգացել",
+      "propuesta": "Ես երբեք մուլտֆիլմի կերպարի հանդեպ սիրային ձգում չեմ զգացել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Ես երբեք այստեղ գտնվող մեկի հետ չէի կապվի",
+      "propuesta": "Ես երբեք այստեղ գտնվող մեկի հետ կրքոտ չէի համբուրվի"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    640
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
