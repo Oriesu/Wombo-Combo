@@ -131,6 +131,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1052,12 +1058,348 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "Relais final de mime ! Chaque équipe écrit trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de mime après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux.",
       "propuesta": "Relais final de mime ! Chaque équipe note trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de personne chargée de mimer après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Je n'ai jamais ouvert le réfrigérateur plusieurs fois en attendant l'apparition de nouveaux aliments.",
+      "propuesta": "Je n'ai jamais ouvert le frigo plusieurs fois de suite en espérant que de nouveaux aliments y apparaissent."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Je n’ai jamais fini par manger au petit-déjeuner tôt le matin à une heure où d’autres personnes commençaient déjà la journée.",
+      "propuesta": "Je n'ai jamais terminé une soirée en prenant mon petit-déjeuner au moment où les autres commençaient leur journée."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Je n'ai jamais éteint et rallumé quelque chose en espérant que cela prouverait que je connais les ordinateurs.",
+      "propuesta": "Je n'ai jamais éteint puis rallumé un appareil en espérant prouver que je m'y connaissais en informatique."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Je n’ai jamais hoché la tête lors d’une conversation sur un sujet dont je n’avais aucune idée.",
+      "propuesta": "Je n'ai jamais hoché la tête dans une conversation sur un sujet auquel je ne comprenais absolument rien."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Je n’ai jamais augmenté la taille de la police ou les marges pour faire paraître une œuvre plus longue.",
+      "propuesta": "Je n'ai jamais augmenté la taille des caractères ou des marges pour faire paraître un devoir plus long."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Je n'ai jamais bu plus de 5 verres d'alcool en une soirée",
+      "propuesta": "Je n'ai jamais bu plus de 5 cocktails en une soirée"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Je n'ai jamais cherché de lunettes en les portant.",
+      "propuesta": "Je n'ai jamais cherché mes lunettes alors que je les portais."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Je n'ai jamais calculé la note minimale que je devais réussir au lieu d'essayer d'obtenir une bonne note.",
+      "propuesta": "Je n'ai jamais calculé la note minimale pour réussir un examen au lieu d'essayer d'obtenir une bonne note."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Je n’ai jamais changé la musique que quelqu’un d’autre avait jouée parce que je considérais la mienne comme étant objectivement meilleure.",
+      "propuesta": "Je n'ai jamais changé la musique mise par quelqu'un d'autre parce que je trouvais la mienne objectivement meilleure."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "Je n'ai jamais annulé des plans avec mes amis pour coucher avec quelqu'un",
+      "propuesta": "Je n'ai jamais annulé une sortie avec mes amis pour coucher avec quelqu'un"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "Je n'ai jamais chanté une chanson représentant plus de la moitié des paroles.",
+      "propuesta": "Je n'ai jamais chanté une chanson en inventant plus de la moitié des paroles."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Je n'ai jamais célébré un but qui n'en était pas un",
+      "propuesta": "Je n'ai jamais fêté un but finalement refusé"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Je n'ai jamais mangé quelque chose d'absolument misérable pour le dîner parce que j'étais trop paresseux pour cuisiner.",
+      "propuesta": "Je n'ai jamais mangé un dîner minable parce que j'avais la flemme de cuisiner."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Je n'ai jamais roulé en suivant une autre voiture parce que je ne savais pas comment y arriver et j'ai paniqué quand je l'ai perdue.",
+      "propuesta": "Je n'ai jamais suivi une autre voiture parce que je ne savais pas comment arriver à destination, puis paniqué quand je l'ai perdue de vue."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Je n'ai jamais raconté d'histoire et à mi-chemin, j'ai réalisé que je l'avais déjà racontée à cette personne.",
+      "propuesta": "Je n'ai jamais commencé à raconter une histoire avant de me rendre compte à mi-chemin que je l'avais déjà racontée à cette personne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Je n'ai jamais triché à un examen et même dans ce cas, j'ai obtenu une pire note que la personne avec laquelle je trichais.",
+      "propuesta": "Je n'ai jamais triché à un examen et malgré ça obtenu une moins bonne note que la personne sur qui j'avais copié."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "Je n'ai jamais critiqué un arbitre sans avoir bien vu le jeu.",
+      "propuesta": "Je n'ai jamais critiqué un arbitre alors que je n'avais pas bien vu l'action."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Je n'ai jamais critiqué les goûts musicaux de quelqu'un en mettant de vraies conneries dans mes playlists.",
+      "propuesta": "Je n'ai jamais critiqué les goûts musicaux de quelqu'un alors que mes propres playlists étaient remplies de merdes."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "Je n'ai jamais traversé la rue sans croiser quelqu'un que je connais.",
+      "propuesta": "Je n'ai jamais traversé la rue pour éviter de croiser quelqu'un que je connais."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Je n'ai jamais liké une vieille photo de quelqu'un en le stalkant",
+      "propuesta": "Je n'ai jamais mis un « J'aime » sur une vieille photo de quelqu'un en fouillant son profil."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Je n'ai jamais fait plusieurs fois le tour pour trouver une place de parking car je n'ai pas payé deux euros.",
+      "propuesta": "Je n'ai jamais tourné en rond pour trouver une place de parking gratuite juste pour éviter de payer 2 €."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Je n’ai jamais défendu une marque de cacao en poudre contre une autre avec une intensité difficile à justifier.",
+      "propuesta": "Je n'ai jamais défendu une marque de chocolat en poudre face à une autre avec un acharnement difficile à justifier."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Je n’ai jamais arrêté de faire de l’exercice parce que quelque chose m’a fait mal et qui, comme par magie, a cessé de me faire mal quand je suis rentré à la maison.",
+      "propuesta": "Je n'ai jamais arrêté le sport à cause d'une douleur qui a miraculeusement disparu en rentrant chez moi."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Je n'ai jamais laissé un récipient au réfrigérateur aussi longtemps qu'il était effrayant de l'ouvrir.",
+      "propuesta": "Je n'ai jamais laissé une boîte au frigo si longtemps que j'avais peur de l'ouvrir."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Je n'ai jamais laissé un défaut ou un défaut non réparé pendant des mois car \"ça marche toujours\".",
+      "propuesta": "Je n'ai jamais laissé un objet cassé sans le réparer pendant des mois parce que « ça marche encore »."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Je n'ai jamais téléchargé une application, je l'ai ouverte une fois et plus jamais.",
+      "propuesta": "Je n'ai jamais téléchargé une appli, l'ai ouverte une fois puis ne l'ai plus jamais utilisée."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Je n'ai jamais répondu à un message de bienvenue qui ne m'était pas réellement adressé.",
+      "propuesta": "Je n'ai jamais rendu son salut à quelqu'un qui disait en fait bonjour à une autre personne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "Je n'ai jamais dit que j'aimais un film parce que je ne voulais discuter avec personne.",
+      "propuesta": "Je n'ai jamais dit que j'aimais un film parce que je ne voulais me disputer avec personne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Je n'ai jamais dit \"comme mon partenaire l'a expliqué\" parce que je ne savais absolument pas quoi ajouter.",
+      "propuesta": "Je n'ai jamais dit « Comme mon camarade l'a expliqué » parce que je n'avais foutrement rien à ajouter."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Je n'ai jamais dit \"j'arrive\" sans avoir encore quitté la maison.",
+      "propuesta": "Je n'ai jamais dit « J'arrive » alors que je n'avais même pas quitté la maison."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Je n’ai jamais dit « je m’en fiche » à propos de quelque chose qui ne m’intéressait clairement pas.",
+      "propuesta": "Je n'ai jamais dit « Je m'en fiche » à propos de quelque chose qui me tenait clairement à cœur."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Je n'ai jamais dit \"pas d'offense\" juste avant d'offenser quelqu'un.",
+      "propuesta": "Je n'ai jamais dit « Sans vouloir te vexer » juste avant de vexer quelqu'un."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "Je n'ai jamais dit \"un et on s'en va\", sachant parfaitement que c'était un mensonge.",
+      "propuesta": "Je n'ai jamais dit « Un dernier verre et on s'en va » en sachant parfaitement que c'était faux."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Je n’ai jamais dit « j’ai fait ça » en regardant des sports professionnels depuis mon canapé.",
+      "propuesta": "Je n'ai jamais dit « Moi aussi, j'en faisais avant » en regardant du sport professionnel depuis mon canapé."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "Je n'ai jamais discuté de la manière dont le rouleau de papier toilette doit être placé.",
+      "propuesta": "Je n'ai jamais débattu de la façon dont le rouleau de papier toilette doit être placé."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Je n'ai jamais regretté le sexe avec un ex",
+      "propuesta": "Je n'ai jamais regretté de ne plus coucher avec un ex"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Je n'ai jamais fait boire quelqu'un pour essayer de le séduire",
+      "propuesta": "Je n'ai jamais saoulé quelqu'un pour essayer de coucher avec cette personne"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Je n'ai jamais commencé un régime un lundi pour l'envoyer en enfer avant mercredi.",
+      "propuesta": "Je n'ai jamais commencé un régime le lundi avant de me dire « Et puis merde » dès le mercredi."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Je n'ai jamais trouvé les sex-toys de quelqu'un d'autre",
+      "propuesta": "Je n'ai jamais trouvé les sextoys de quelqu'un d'autre"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Je n'ai jamais répété un argument dans mon imagination et je l'ai gagné par une écrasante majorité.",
+      "propuesta": "Je n'ai jamais rejoué une dispute dans ma tête en imaginant la gagner haut la main."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "Je n'ai jamais rendu un article sans le relire parce que je préférais ne pas savoir.",
+      "propuesta": "Je n'ai jamais rendu un devoir sans le relire parce que je préférais ne pas savoir."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Je n'ai jamais envoyé de virement mobile avec un concept pouvant servir de preuve judiciaire.",
+      "propuesta": "Je n'ai jamais fait un virement depuis mon téléphone avec un libellé qui pourrait servir de preuve au tribunal."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Je n'ai jamais espionné les vestiaires du genre qui m'attire",
+      "propuesta": "Je n'ai jamais espionné les vestiaires des personnes du sexe qui m'attire"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Je n'ai jamais été dans la friendzone",
+      "propuesta": "Je n'ai jamais été considéré comme un simple ami par quelqu'un qui me plaisait"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "Je n'ai jamais prétendu avoir fait quelque chose que je n'avais pas fait",
+      "propuesta": "Je n'ai jamais frimé en prétendant avoir fait quelque chose que je n'avais pas fait"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Je n'ai jamais prétendu comprendre ce qu'un mécanicien m'expliquait pour ne pas avoir l'impression qu'il pouvait facilement m'arnaquer.",
+      "propuesta": "Je n'ai jamais fait semblant de comprendre ce qu'un garagiste m'expliquait pour qu'il ne pense pas pouvoir facilement m'arnaquer."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Je n’ai jamais prétendu reconnaître quelqu’un qui me connaissait clairement et je n’avais aucune putain d’idée de qui il s’agissait.",
+      "propuesta": "Je n'ai jamais fait semblant de reconnaître quelqu'un qui me connaissait clairement alors que je n'avais foutrement aucune idée de qui c'était."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Je n'ai jamais fait semblant d'être le petit ami de quelqu'un",
+      "propuesta": "Je n'ai jamais fait semblant d'être en couple avec quelqu'un"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    180
   ]
 }
 <!-- AUDIT-END -->
