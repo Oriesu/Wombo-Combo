@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -6180,12 +6180,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 185,
       "original": "ខ្ញុំមិនដែលរួមភេទជាមួយ អតីតសង្សារ បន្ទាប់ពីបែកគ្នាទេ។",
       "propuesta": "ខ្ញុំមិនដែលរួមភេទជាមួយអតីតសង្សារបន្ទាប់ពីបែកគ្នាទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "ខ្ញុំមិនដែលរួមភេទខណៈកំពុងមើល អាសអាភាស ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរួមភេទខណៈកំពុងមើលរឿងអាសអាភាសទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "ខ្ញុំមិនដែលជក់ ស៊ីសា ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលជក់ស៊ីសាទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "ខ្ញុំមិនដែលជក់ កញ្ឆា ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលជក់កញ្ឆាទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "ខ្ញុំមិនដែល រក្សាទុកវីដេអូ អាសអាភាស ទុកក្នុង ចំណូលចិត្ត ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរក្សាទុកវីដេអូអាសអាភាសក្នុងបញ្ជីចំណូលចិត្តទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "ខ្ញុំមិនដែលធ្វើអ្វី ផ្លូវភេទ នៅសាលា ឬសាកលវិទ្យាល័យទេ។",
+      "propuesta": "ខ្ញុំមិនដែលធ្វើអ្វីផ្លូវភេទនៅសាលា ឬសាកលវិទ្យាល័យទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "ខ្ញុំមិនដែលស្គាល់មិត្តថ្មីក្នុងបង្គន់ ក្លឹបរាត្រី ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលស្គាល់មិត្តថ្មីក្នុងបង្គន់ក្លឹបរាត្រីទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "ខ្ញុំមិនដែលធ្វើ ឬទទួល ការប្រើសុដន់រំញោចលិង្គ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរំញោចលិង្គដោយប្រើសុដន់ឱ្យគេ ឬត្រូវគេធ្វើឱ្យទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "ខ្ញុំមិនដែល ផ្ញើសារផ្លូវភេទ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលផ្ញើសារផ្លូវភេទទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "ខ្ញុំមិនដែលជិះ ស្នូប័រ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលជិះស្នូប័រទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "ខ្ញុំមិនដែលជិះ ជិះរលក ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលជិះក្តារលើរលកសមុទ្រទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "ខ្ញុំមិនដែលដោះអាវឱ្យឃើញដើមទ្រូងនៅទីសាធារណៈទេ។",
+      "propuesta": "ខ្ញុំមិនដែលនៅដោយមិនពាក់អាវបង្ហាញសុដន់ (topless) ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "ខ្ញុំមិនដែល ផ្សាយផ្ទាល់ លើ Twitch ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលឡាយផ្ទាល់លើ Twitch ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "ខ្ញុំមិនដែលធ្វើ រាំដោះខោអាវ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរាំដោះខោអាវទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "ខ្ញុំមិនដែលមាន ការរួមភេទបីនាក់ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលរួមភេទបីនាក់ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "ខ្ញុំមិនដែលធ្វើបញ្ជីមនុស្សទាំងអស់ដែលខ្ញុំធ្លាប់ ស្និទ្ធស្នាលជាមួយទេ។",
+      "propuesta": "ខ្ញុំមិនដែលធ្វើបញ្ជីមនុស្សទាំងអស់ដែលខ្ញុំធ្លាប់ស្និទ្ធស្នាលជាមួយទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "ខ្ញុំមិនដែលទៅរៀនទាំង ស្រវឹងកញ្ឆា ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលទៅរៀនទាំងស្រវឹងកញ្ឆាទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "ខ្ញុំមិនដែលទៅ កាស៊ីណូ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលទៅកាស៊ីណូទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "ខ្ញុំមិនដែលទៅ ក្លឹបរាំដោះខោអាវ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលទៅក្លឹបរាំដោះខោអាវទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "ខ្ញុំមិនដែលទៅ មហោស្រព ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលទៅមហោស្រពទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "ខ្ញុំមិនដែលទៅជួប អ្នកចិត្តវិទ្យា ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលទៅជួបអ្នកចិត្តវិទ្យាទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "ខ្ញុំមិនដែលព្យាយាម ស្និទ្ធស្នាលជាមួយមនុស្សល្បីទេ។",
+      "propuesta": "ខ្ញុំមិនដែលព្យាយាមញ៉ែមនុស្សល្បីទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "ខ្ញុំមិនដែលព្យាយាមធ្វើឱ្យមិត្តម្នាក់មានអារម្មណ៍ ផ្លូវភេទ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលព្យាយាមធ្វើឱ្យមិត្តម្នាក់មានអារម្មណ៍ចង់រួមភេទទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "ខ្ញុំមិនដែលសាក ការរួមភេទតាមរន្ធគូថ ហើយចប់មិនល្អទេ។",
+      "propuesta": "ខ្ញុំមិនដែលសាករួមភេទតាមរន្ធគូថតែធ្វើមិនបានសម្រេចទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "ខ្ញុំមិនដែលលេង ល្បែងសម្ដែងតួ ហ្គេម ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលេងហ្គេមសម្ដែងតួអង្គ (RPG) ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "ខ្ញុំមិនដែលលេង ល្បែងបង្វិលដប ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលេងល្បែងបង្វិលដបទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "ខ្ញុំមិនដែលលេង ផ្លូវភេទ ហ៊ានធ្វើ ហ្គេម កខ្វក់ដែលប្រើអាហារទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលេងល្បែងនំប៊ីស្គីតដែលប្រើទឹកកាមទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "ខ្ញុំមិនដែលលេង បៀរពុង ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលេងបៀរពុងទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "ខ្ញុំមិនដែលលេង ផេនបាល់ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលេងផេនបាល់ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "ខ្ញុំមិនដែលលេង ប៉ុកឃ័រដោះខោអាវ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលេងប៉ុកឃ័រដោះខោអាវ (strip poker) ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "ខ្ញុំមិនដែលលេង វីដេអូ ហ្គេម តែមួយលើស 500 ម៉ោងទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលេងហ្គេមតែមួយលើស 500 ម៉ោងទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "ខ្ញុំមិនដែលលើកទូរស័ព្ទឱ្យខ្ពស់បំផុតដើម្បីរក សញ្ញា ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលលើកទូរស័ព្ទឱ្យខ្ពស់បំផុតដើម្បីរកសេវាទូរស័ព្ទទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "ខ្ញុំមិនដែល ស្និទ្ធស្នាលជាមួយអ្នកណាម្នាក់ គ្រាន់តែធ្វើឱ្យមនុស្សទីបីច្រណែនទេ។",
+      "propuesta": "ខ្ញុំមិនដែលញ៉ែអ្នកណាម្នាក់គ្រាន់តែធ្វើឱ្យមនុស្សទីបីប្រច័ណ្ឌទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "ខ្ញុំមិនដែល ស្និទ្ធស្នាលជាមួយអ្នកណាម្នាក់ ខណៈខ្ញុំមានដៃគូស្នេហ៍ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលញ៉ែអ្នកណាម្នាក់ខណៈខ្ញុំមានដៃគូស្នេហ៍ទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "ខ្ញុំមិនដែល ស្និទ្ធស្នាលជាមួយ អ្នកលាយស្រា ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលញ៉ែអ្នកបម្រើភោជនីយដ្ឋានទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "ខ្ញុំមិនដែល ញ៉ែ ជាមួយអ្នកណាម្នាក់ អនឡាញ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលញ៉ែអ្នកណាម្នាក់តាមអ៊ីនធឺណិតទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "ខ្ញុំមិនដែលទូរស័ព្ទទៅលេខ ការរួមភេទតាមទូរស័ព្ទ ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលទូរស័ព្ទទៅលេខសេវារួមភេទតាមទូរស័ព្ទទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "ខ្ញុំមិនដែលមក ជប់លៀងមុនចេញ ទាំងស្រវឹងទេ។",
+      "propuesta": "ខ្ញុំមិនដែលមកដល់កម្មវិធីផឹកជុំគ្នាមុនចេញដើរលេងយប់ទាំងស្រវឹងរួចទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "ខ្ញុំមិនដែលពាក់ ខោអាវរឹតរាង ទេ។",
+      "propuesta": "ខ្ញុំមិនដែលពាក់ខោអាវរឹតរាងទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "ខ្ញុំមិនដែលផ្ញើ សារជាសំឡេង ពេលកំពុងនោមទេ។",
+      "propuesta": "ខ្ញុំមិនដែលផ្ញើសារជាសំឡេងពេលកំពុងនោមទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "ខ្ញុំមិនដែល សម្រេចកាមដោយខ្លួនឯង ឱ្យអ្នកណាម្នាក់ដោយប្រើជើងទេ។",
+      "propuesta": "ខ្ញុំមិនដែលប្រើជើងសម្រេចកាមឱ្យអ្នកណាម្នាក់ទេ។"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
