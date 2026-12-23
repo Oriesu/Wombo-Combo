@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          599
         ]
       ]
     },
@@ -3163,12 +3163,243 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 478,
       "original": "Men hesh qashan film kórip atırıp seks penen bánt bolıp, filmni ekinshi ret kóriwge májbúr bolmaǵanman",
       "propuesta": "Men hesh qashan birinshi ret film kórip atırǵanda seks penen bánt bolıp, filmdi ekinshi ret kóriwge májbúr bolmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Men hesh qashan pohmel bolmaǵanman",
+      "propuesta": "Men hesh qashan ishkenimnen keyingi kúni bas awırıwınan azaplanbaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Men hesh qashan kayf halda seks qılmaǵanman",
+      "propuesta": "Men hesh qashan esirtki tásirinde seks qılmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Men hesh qashan marixuanadan álsirep, aǵarıp ketetuǵın «whitey» halına túspegenmen",
+      "propuesta": "Men hesh qashan esirtkiden sonsha más bolıp, ózimdi óte jaman sezbegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "Men hesh qashan ádetten tıs jerime zasos almaǵanman",
+      "propuesta": "Men hesh qashan denemniń ádetten tıs jerine súyiwden qalǵan iz almaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "Men hesh qashan moynımnan basqa jerge zasos almaǵanman",
+      "propuesta": "Men hesh qashan moynımnan basqa jerge súyiwden qalǵan iz almaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "Men hesh qashan dosımnıń aǵa-inisi yamasa apa-sińlisine crush bolmaǵanman",
+      "propuesta": "Men hesh qashan dosımnıń aǵa-inisin yamasa apa-sińlisin unatpaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Men hesh qashan muǵallimime crush bolmaǵanman",
+      "propuesta": "Men hesh qashan muǵallimimdi súyip qalmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Men hesh qashan tek seks ushın ushırasatuǵın dosım bolmaǵan",
+      "propuesta": "Men hesh qashan dosım menen súyispenshilik qatnasısız seks qılmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Men hesh qashan erekciya bolmay qalıw jaǵdayına túspegenmen",
+      "propuesta": "Men hesh qashan erekciya bolıwın qálegende erekciya bolmay qalǵan jaǵdayǵa túspegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "Men hesh qashan bul jerdegi birew haqqında ıǵal tús kórmegenmen",
+      "propuesta": "Men hesh qashan bul jerdegi birew haqqında erotik tús kórip, orgazm bolmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Men hesh qashan júklilikten qorqıp ketetuǵın jaǵdayǵa túspegenmen",
+      "propuesta": "Men hesh qashan ózim yamasa basqa birewdi tosattan júkli etip qoyǵanman dep qorqıp ketpegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "Hech qachon ismini emas, shovqinidan yaxshi biladigan qo'shnim bo'lmagan.",
+      "propuesta": "Men hesh qashan atınan góri shıǵaratuǵın dawısların jaqsıraq biletuǵın qosnım bolmaǵan."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "Men hech qachon axlatni kim olib tashlashi kerakligi haqida birgalikda yashash uchun bahslashmaganman.",
+      "propuesta": "Men hesh qashan birge jasaytuǵın adamım menen shıǵındını kim shıǵarıwı kerek ekeni haqqında tartıspaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Menda hech qachon ismini ko'rsatishdan uyaladigan pleylistim bo'lmagan.",
+      "propuesta": "Men hesh qashan atın birewge kórsetiwge uyalatuǵın qosıqlar dizimim bolmaǵan."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "Men hesh qashan prikol ushın flirt qılıp, kútilgennen de jaqsı nátiyje almaǵanman",
+      "propuesta": "Men hesh qashan házil ushın birewdi ilindiriwge urınıp, kútilgennen de jaqsı nátiyje almaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "Men hesh qashan farttı jasırıw ushın jótelmegenmen",
+      "propuesta": "Men hesh qashan gaz shıǵarǵanımdı jasırıw ushın jótelmegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "Men hech qachon uy hayvoniga o'zim bilgan odamdan yaxshiroq munosabatda bo'lmaganman.",
+      "propuesta": "Men hesh qashan úy haywanına ózim tanıytuǵın adamnan jaqsıraq qatnas jasamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Men hesh qashan tanısıw app'ların isletpegenmen",
+      "propuesta": "Men hesh qashan tanısıw ushın mobil qosımshanı isletpegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Men hesh qashan kiyim ishine kólem beretuǵın pad salmaǵanman",
+      "propuesta": "Men hesh qashan bir nárse úlkenirek kórinsin dep kiyinim ishine qosımsha material salmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "Men hech qachon eski fotosuratni ishlatmaganman, chunki bugungi kunda u yomonroq bo'lib chiqdi.",
+      "propuesta": "Men hesh qashan jańa súwretlerde jamanıraq kóringenim ushın eski súwretimdi isletpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "Men pechni hech qachon ombor sifatida ishlatmaganman.",
+      "propuesta": "Men hesh qashan peshti zat saqlaytuǵın jer retinde isletpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Men hech qachon oyoq kiyimining bog'ichini kun bo'yi qimirlamaslik uchun bahona sifatida ishlatmaganman.",
+      "propuesta": "Men hesh qashan bulshıq etlerimniń awırıwın kún boyı qıymıldamay otırıwǵa baháne etpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "Men hech qachon aqlliroq ko'rinish uchun ma'nosi aniq bo'lmagan so'zni ishlatmaganman.",
+      "propuesta": "Men hesh qashan aqıllıraq kóriniw ushın mánisin tolıq bilmegen sózdi isletpegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Men hesh qashan ata-anamnıń birewin kayf halda kórmegenmen",
+      "propuesta": "Men hesh qashan ata-anamnıń birewin esirtki tásirinde kórmegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Men hech qachon unga o'xshamaydigan narsani an'anaviy taom nomi bilan ataganini ko'rmaganman va bu jinoyat bo'lishi kerak deb o'yladim.",
+      "propuesta": "Men hesh qashan dástúriy taǵam dep atap, biraq oǵan uqsamaǵan nárseni kórip, «bul jınayat bolıwı kerek» dep oylamaǵanman."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Men hech qachon filmning qisqacha mazmunini ko'rmaganman, chunki uni to'liq ko'rishga dangasa bo'ldim.",
+      "propuesta": "Men hesh qashan filmdi tolıq kóriwge erinip, onıń qısqa mazmunın kórmegenmen."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Men hesh qashan dosımnıń ústine quspaǵanman yamasa siymegenmen",
+      "propuesta": "Men hesh qashan birewdiń ústine quspaǵanman yamasa siymegenmen"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "Men hesh qashan eksim menen jarasıp qaytpaǵanman",
+      "propuesta": "Men hesh qashan burınǵı súyiklim menen qayta jaraspaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Men hesh qashan bir nárse alıw ushın birewge ádeyi súykelmegenmen",
+      "propuesta": "Men hesh qashan bir nárse alıw ushın birewdi ilindiriwge urınbaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Men hesh qashan eń jaqın dosım menen bir tósekte uyıqlamaǵanman",
+      "propuesta": "Men hesh qashan eń jaqın dosım menen seks qılmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Men hesh qashan tanımaytuǵın adam menen birge uyıqlamaǵanman",
+      "propuesta": "Men hesh qashan tanımaytuǵın adam menen seks qılmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Men hesh qashan maǵan oral seks qılıp atırǵanda farttı ishimde uslap turmaǵanman",
+      "propuesta": "Men hesh qashan maǵan oral seks qılıp atırǵanda gaz shıǵarmaw ushın ózimdi uslap turmaǵanman"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Men hech qachon sport zaliga qatnashmaganman va besh martadan kamroq borganman.",
+      "propuesta": "Men hesh qashan sport zalına jazılıp, bes retten az barmaǵanman."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    600
   ]
 }
 <!-- AUDIT-END -->
