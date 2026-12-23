@@ -236,6 +236,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -12195,11 +12201,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 81,
       "original": "ಎಲ್ಲಾ ಆಟಗಾರರುನ ಉಪನಾಮಗಳು ಹೇಳು. ಪ್ರತೀ ತಪ್ಪಿಗೆ 1 ಸಿಪ್",
       "propuesta": "ಎಲ್ಲ ಆಟಗಾರರ ಕುಲನಾಮಗಳನ್ನು ಹೇಳು. ಪ್ರತಿ ತಪ್ಪಿಗೆ 1 ಸಿಪ್ ಕುಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ಒಂದು",
+      "propuesta": "ಜೇನುನೊಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ಬಿಳಿ",
+      "propuesta": "ಓವರ್‌ಕೋಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "ನಾಯಿ",
+      "propuesta": "ಕಡಿದಾದ ಬಂಡೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "ಹಕ್ಕಿ",
+      "propuesta": "ಅಕಾರ್ಡಿಯನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "ಜೇನುನೊಣ",
+      "propuesta": "ನಟ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "ಸೇಬು",
+      "propuesta": "ಜಲವರ್ಣ ಚಿತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "ಈರುಳ್ಳಿ",
+      "propuesta": "ಡಿಎನ್‌ಎ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "ಅಕ್ಕಿ",
+      "propuesta": "ನೀರು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "ಅಮ್ಮ",
+      "propuesta": "ಹದ್ದು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "ತಲೆ",
+      "propuesta": "ಬೆಳ್ಳುಳ್ಳಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "ಮನೆ",
+      "propuesta": "ಚಾಪೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "ಕಂಪ್ಯೂಟರ್",
+      "propuesta": "ಆಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "ಶಾಲೆ",
+      "propuesta": "ಅಳಿಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "ಕಾರು",
+      "propuesta": "ಹಾರ್ಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "ವೈದ್ಯ",
+      "propuesta": "ವಾಸ್ತುಶಿಲ್ಪಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "ಶರ್ಟ್",
+      "propuesta": "ಹವಳದ ದಿಬ್ಬ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "ಕ್ರಿಕೆಟ್",
+      "propuesta": "ಅಕ್ಕಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "ಪುಸ್ತಕ",
+      "propuesta": "ವ್ಯಾಕ್ಯೂಮ್ ಕ್ಲೀನರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "ಬೆಳಿಗ್ಗೆ",
+      "propuesta": "ಗಗನಯಾತ್ರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "ಸೂರ್ಯ",
+      "propuesta": "ಖಗೋಳಶಾಸ್ತ್ರಜ್ಞ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ದೀಪಾವಳಿ",
+      "propuesta": "ಅಥ್ಲೆಟಿಕ್ಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "ತಿನ್ನುವುದು",
+      "propuesta": "ಪರಮಾಣು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "ದೊಡ್ಡ",
+      "propuesta": "ಹೆಡ್‌ಫೋನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "ಸಂಗೀತ",
+      "propuesta": "ಬಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "ಮೂರು",
+      "propuesta": "ಉಷ್ಟ್ರಪಕ್ಷಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "ಕೆಂಪು",
+      "propuesta": "ವಿಮಾನ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ಕುದುರೆ",
+      "propuesta": "ಬ್ಯಾಕ್ಟೀರಿಯಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "ಕಾಗೆ",
+      "propuesta": "ಕೊಲ್ಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "ಇರುವೆ",
+      "propuesta": "ನರ್ತಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "ಬಾಳೆಹಣ್ಣು",
+      "propuesta": "ಬ್ಯಾಲೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "ಶುಂಠಿ",
+      "propuesta": "ಹ್ಯಾಂಡ್‌ಬಾಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "ಹಾಲು",
+      "propuesta": "ದೋಣಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ತಾಯಿ",
+      "propuesta": "ಡ್ರಮ್ ಸೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ಕಣ್ಣು",
+      "propuesta": "ರೀಚಾರ್ಜ್ ಬ್ಯಾಟರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "ಬಾಗಿಲು",
+      "propuesta": "ಬೇಸ್‌ಬಾಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "ಮೊಬೈಲ್",
+      "propuesta": "ಗ್ರಂಥಾಲಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "ವಿಶ್ವವಿದ್ಯಾಲಯ",
+      "propuesta": "ಸೈಕಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ರೈಲು",
+      "propuesta": "ಅಗ್ನಿಶಾಮಕ ಸಿಬ್ಬಂದಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ಶಿಕ್ಷಕ",
+      "propuesta": "ಕಾಡು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "ಪ್ಯಾಂಟ್",
+      "propuesta": "ಬೂಟು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ಬ್ಯಾಸ್ಕೆಟ್‌ಬಾಲ್",
+      "propuesta": "ಬಾಕ್ಸಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ಪೆನ್",
+      "propuesta": "ಸ್ಕಾರ್ಫ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "ಮಧ್ಯಾಹ್ನ",
+      "propuesta": "ಕುದುರೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "ನಕ್ಷತ್ರ",
+      "propuesta": "ಕಳ್ಳಿ ಗಿಡ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ಯುಗಾದಿ",
+      "propuesta": "ಕಾಫಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "ಹೋಗುವುದು",
+      "propuesta": "ಸಾಕ್ಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "ಹೊಸ",
+      "propuesta": "ಹಾಸಿಗೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "ಚಿತ್ರಕಲೆ",
+      "propuesta": "ಊಸರವಳ್ಳಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ಐದು",
+      "propuesta": "ಕ್ಯಾಮೆರಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "ಹಳದಿ",
+      "propuesta": "ಲಾರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "ಹಸು",
+      "propuesta": "ಟೀಶರ್ಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "ನವಿಲು",
+      "propuesta": "ಏಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "ಚಿಟ್ಟೆ",
+      "propuesta": "ಕಾಂಗರೂ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "ಕಿತ್ತಳೆಹಣ್ಣು",
+      "propuesta": "ಕನೂ ದೋಣಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "ಆಲೂಗಡ್ಡೆ",
+      "propuesta": "ಕ್ಯಾಪುಚಿನೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "ಉಪ್ಪು",
+      "propuesta": "ಚಿಪ್ಪು ಬಸವನಹುಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "ಅಣ್ಣ",
+      "propuesta": "ಬಡಗಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "ಮೂಗು",
+      "propuesta": "ಜಲಪಾತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "ಮೇಜು",
+      "propuesta": "ಕೋಟೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "ಕೀಬೋರ್ಡ್",
+      "propuesta": "ಚಾಕೊಲೇಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "ಅಂಗಡಿ",
+      "propuesta": "ಬಿಸಿ ಚಾಕೊಲೇಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "ಸೈಕಲ್",
+      "propuesta": "ರೇನ್‌ಕೋಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "ಪೊಲೀಸ್",
+      "propuesta": "ಸೈಕ್ಲಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "ಸೀರೆ",
+      "propuesta": "ಜಿಂಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "ಬ್ಯಾಡ್ಮಿಂಟನ್",
+      "propuesta": "ಸಿನಿಮಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "ರಬ್ಬರ್",
+      "propuesta": "ಬೆಲ್ಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "ಇಂದು",
+      "propuesta": "ತರಗತಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "ಆಕಾಶ",
+      "propuesta": "ಕಾರು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ಗಣೇಶ ಚತುರ್ಥಿ",
+      "propuesta": "ಅಡುಗೆಗಾರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ನೋಡುವುದು",
+      "propuesta": "ತೆಂಗಿನಕಾಯಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "ಒಳ್ಳೆಯದು",
+      "propuesta": "ರಾಕೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "ಸಿನಿಮಾ",
+      "propuesta": "ಮೆತ್ತೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "ಏಳು",
+      "propuesta": "ಕೋಲಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "ನೇರಳೆ",
+      "propuesta": "ಶಾಲೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "ಮೇಕೆ",
+      "propuesta": "ಕಾಮಿಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ಕೋಗಿಲೆ",
+      "propuesta": "ಡ್ರಾಯರ್ ಕಪಾಟು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "ಸೊಳ್ಳೆ",
+      "propuesta": "ಕಾಂಪಾಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "ದ್ರಾಕ್ಷಿ",
+      "propuesta": "ಸಂಗೀತ ಕಚೇರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "ಬದನೆಕಾಯಿ",
+      "propuesta": "ಗೇಮ್ ಕನ್ಸೋಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "ಎಣ್ಣೆ",
+      "propuesta": "ಪಾಸ್‌ವರ್ಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ಅಕ್ಕ",
+      "propuesta": "ಇಮೇಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ಹಲ್ಲು",
+      "propuesta": "ಪರದೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ಹಾಸಿಗೆ",
+      "propuesta": "ಕಟ್ಲೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ಪ್ರಿಂಟರ್",
+      "propuesta": "ನೋಟ್‌ಬುಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "ಆಸ್ಪತ್ರೆ",
+      "propuesta": "ಚಮಚ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "ಸ್ಕೂಟರ್",
+      "propuesta": "ಗುಹೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "ರೈತ",
+      "propuesta": "ಹುಟ್ಟುಹಬ್ಬ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "ಧೋತಿ",
+      "propuesta": "ಡಾಲ್ಫಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "ಹಾಕಿ",
+      "propuesta": "ದಂತವೈದ್ಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "ಬ್ಲ್ಯಾಕ್‌ಬೋರ್ಡ್",
+      "propuesta": "ಮರುಭೂಮಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "ನಿನ್ನೆ",
+      "propuesta": "ಬೀಳ್ಕೊಡುಗೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "ಗಾಳಿ",
+      "propuesta": "ನಿಘಂಟು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "ಹೊಸವರ್ಷ",
+      "propuesta": "ಡಿಪ್ಲೊಮಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "ಓದುವುದು",
+      "propuesta": "ಡೋನಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "ಬಿಸಿ",
+      "propuesta": "ಡ್ರ್ಯಾಗನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "ಗಿಟಾರ್",
+      "propuesta": "ಡ್ರೋನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "ಒಂಬತ್ತು",
+      "propuesta": "ಶವರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "ಕಿತ್ತಳೆ",
+      "propuesta": "ಮರಳಿನ ದಿಬ್ಬ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "ಹಂದಿ",
+      "propuesta": "ಸೂರ್ಯಗ್ರಹಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "ಬಾತುಕೋಳಿ",
+      "propuesta": "ಆನೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ಜಿರಳೆ",
+      "propuesta": "ಸಲಾಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ಪಪ್ಪಾಯಿ",
+      "propuesta": "ಬಂಡೆ ಹತ್ತುವುದು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ಸೌತೆಕಾಯಿ",
+      "propuesta": "ಚೇಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ಕಾಫಿ",
+      "propuesta": "ಬರೆಯುವ ಮೇಜು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "ಗಂಡ",
+      "propuesta": "ಕತ್ತಿವರಸೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "ತುಟಿ",
+      "propuesta": "ಸ್ಪಗೆಟ್ಟಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "ಹಾಸುಗೆ",
+      "propuesta": "ಕನ್ನಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "ಇಂಟರ್ನೆಟ್",
+      "propuesta": "ಸ್ಕೀಯಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ಔಷಧಾಲಯ",
+      "propuesta": "ರೈಲು ನಿಲ್ದಾಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "ವಿಮಾನ",
+      "propuesta": "ಕ್ರೀಡಾಂಗಣ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ಬಡಗಿ",
+      "propuesta": "ಪುಸ್ತಕದ ಕಪಾಟು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ಕುರ್ತಾ",
+      "propuesta": "ಪರೀಕ್ಷೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ಖೋಖೋ",
+      "propuesta": "ದೆವ್ವ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ಬಿಳಿಬೋರ್ಡ್",
+      "propuesta": "ಮೆಡಿಕಲ್ ಸ್ಟೋರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ಈಗ",
+      "propuesta": "ಜಾತ್ರೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ಬೆಂಕಿ",
+      "propuesta": "ಫ್ಲೆಮಿಂಗೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ಕ್ರಿಸ್ಮಸ್",
+      "propuesta": "ಕ್ಯಾರಮೆಲ್ ಪುಡ್ಡಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "ಕೊಡುವುದು",
+      "propuesta": "ಕೊಳಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "ಉದ್ದ",
+      "propuesta": "ಛಾಯಾಚಿತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "ತಬಲಾ",
+      "propuesta": "ಫೋಟೋಗ್ರಾಫರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ಹನ್ನೊಂದು",
+      "propuesta": "ಅಡುಗೆಮನೆಯ ಸಿಂಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "ಚಿನ್ನ",
+      "propuesta": "ಸ್ಟ್ರಾಬೆರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ಆನೆ",
+      "propuesta": "ಅಂತ್ಯಕ್ರಿಯೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "ಹಂಸ",
+      "propuesta": "ವ್ಯಾನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ಜೇಡ",
+      "propuesta": "ಫುಟ್ಬಾಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ಸೀತಾಫಲ",
+      "propuesta": "ಬಿಸ್ಕತ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ಹಾಗಲಕಾಯಿ",
+      "propuesta": "ಕೋಳಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ದೋಸೆ",
+      "propuesta": "ಸೀಗಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ಮಗ",
+      "propuesta": "ಬೆಕ್ಕು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ಹುಬ್ಬು",
+      "propuesta": "ಟೊಮೇಟೊ ಸೂಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "ಅಡುಗೆಮನೆ",
+      "propuesta": "ಜಿಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "ವೆಬ್‌ಸೈಟ್",
+      "propuesta": "ಹಿಮನದಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "ಉದ್ಯಾನ",
+      "propuesta": "ಪದವಿ ಪ್ರದಾನ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "ಹಡಗು",
+      "propuesta": "ಐಸ್ ಸ್ಲಷ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "ಅಡುಗೆಯವ",
+      "propuesta": "ಆಲಿಕಲ್ಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "ಉಡುಪು",
+      "propuesta": "ನಲ್ಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "ಚೆಸ್",
+      "propuesta": "ಚಿರಗುಟ್ಟುವ ಕೀಟ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "ಪರೀಕ್ಷೆ",
+      "propuesta": "ಕೈಗವಸು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "ವಾರ",
+      "propuesta": "ಗಿಟಾರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "ಕಲ್ಲು",
+      "propuesta": "ಬರ್ಗರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "ಹಬ್ಬ",
+      "propuesta": "ಐಸ್‌ಕ್ರೀಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "ಖರೀದಿಸುವುದು",
+      "propuesta": "ನೀರಾನೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "ಎತ್ತರ",
+      "propuesta": "ಹಾಕಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "ಕೊಳಲು",
+      "propuesta": "ಇರುವೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "ಹದಿಮೂರು",
+      "propuesta": "ಓವನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "ಬೂದು",
+      "propuesta": "ಆಸ್ಪತ್ರೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "ಹುಲಿ",
+      "propuesta": "ಹೋಟೆಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "ಹದ್ದು",
+      "propuesta": "ಅಯಸ್ಕಾಂತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "ಸಪೋಟಾ",
+      "propuesta": "ಪ್ರಿಂಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "ಹಸಿಮೆಣಸಿನಕಾಯಿ",
+      "propuesta": "ಗಿಡಮೂಲಿಕೆ ಚಹಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "ವಡೆ",
+      "propuesta": "ದ್ವೀಪ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "ಅಜ್ಜ",
+      "propuesta": "ಕಾಡುಹಂದಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "ಕೈ",
+      "propuesta": "ಹ್ಯಾಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "ಸ್ನಾನಗೃಹ",
+      "propuesta": "ತೋಟಗಾರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "ಇಮೇಲ್",
+      "propuesta": "ಜಿರಾಫೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "ಆಟೋ ರಿಕ್ಷಾ",
+      "propuesta": "ಜೂಡೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "ಲೇಖಕ",
+      "propuesta": "ನ್ಯಾಯಾಧೀಶ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "ಚಪ್ಪಲಿ",
+      "propuesta": "ಕಿವಿ ಹಣ್ಣು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "ಓಟ",
+      "propuesta": "ಪ್ರಯೋಗಾಲಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "ಪಾಠ",
+      "propuesta": "ದೀಪ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ವರ್ಷ",
+      "propuesta": "ಪೆನ್ಸಿಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ಮಳೆ",
+      "propuesta": "ವಾಷಿಂಗ್ ಮೆಷಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ದೇವರು",
+      "propuesta": "ಹಾಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ಮಲಗುವುದು",
+      "propuesta": "ಸಿಂಹ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ಭಾರ",
+      "propuesta": "ಪುಸ್ತಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "ಪಿಯಾನೊ",
+      "propuesta": "ಕಾಡುಮೊಲ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "ಹದಿನೈದು",
+      "propuesta": "ನಿಂಬೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "ಚಿನ್ನದ ಬಣ್ಣ",
+      "propuesta": "ನಿಂಬೆ ಪಾನಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "ಚಿರತೆ",
+      "propuesta": "ಮಳೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "ಗರುಡ",
+      "propuesta": "ಗಿಳಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ಹಲಸಿನಹಣ್ಣು",
+      "propuesta": "ಮಿಂಚುಹುಳು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "ಟೊಮ್ಯಾಟೊ",
+      "propuesta": "ಚಂದ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ಉಪ್ಪಿಟ್ಟು",
+      "propuesta": "ಸೇಬು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ಚಿಕ್ಕಪ್ಪ",
+      "propuesta": "ನಕ್ಷೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ಬೆರಳು",
+      "propuesta": "ಚಿಟ್ಟೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "ಸೋಫಾ",
+      "propuesta": "ವೈದ್ಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "ಪಾಸ್‌ವರ್ಡ್",
+      "propuesta": "ಜೆಲ್ಲಿಫಿಶ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ಟ್ರಕ್",
+      "propuesta": "ಮಸ್ಸೆಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ನಟ",
+      "propuesta": "ಕರ್ಬೂಜ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "ಬೂಟು",
+      "propuesta": "ಪೆನ್‌ಡ್ರೈವ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ಈಜು",
+      "propuesta": "ಮಾರುಕಟ್ಟೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "ವಿಷಯ",
+      "propuesta": "ಮೈಕ್ರೊಫೋನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ಗಂಟೆ",
+      "propuesta": "ಸೂಕ್ಷ್ಮದರ್ಶಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "ಬಿಸಿಲು",
+      "propuesta": "ಜೇನುತುಪ್ಪ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ಪ್ರಾರ್ಥನೆ",
+      "propuesta": "ಬೆನ್ನುಚೀಲ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "ನಡೆಯುವುದು",
+      "propuesta": "ಮೋಕಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ವೇಗ",
+      "propuesta": "ಸ್ಕೇಟ್‌ಬೋರ್ಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "ವಯಲಿನ್",
+      "propuesta": "ಪರ್ವತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ಹದಿನೇಳು",
+      "propuesta": "ಸೊಳ್ಳೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "ಕರಡಿ",
+      "propuesta": "ಮೊಬೈಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "ಖರ್ಜೂರ",
+      "propuesta": "ಬಾವಲಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "ಬೀಟ್ರೂಟ್",
+      "propuesta": "ವಸ್ತುಸಂಗ್ರಹಾಲಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ಪೂರಿ",
+      "propuesta": "ಕಿತ್ತಳೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ಚಿಕ್ಕಮ್ಮ",
+      "propuesta": "ಈಜು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ಮಣಿಕಟ್ಟು",
+      "propuesta": "ಬಾಹ್ಯಾಕಾಶ ನೌಕೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ಕನ್ನಡಿ",
+      "propuesta": "ಕ್ರಿಸ್ಮಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ಕ್ಯಾಮೆರಾ",
+      "propuesta": "ಫ್ರಿಜ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "ಟ್ರ್ಯಾಕ್ಟರ್",
+      "propuesta": "ದಟ್ಟ ಮಂಜು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "ನೃತ್ಯಗಾರ",
+      "propuesta": "ಹಿಮ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "ಟೋಪಿ",
+      "propuesta": "ಮಹಾಸಾಗರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "ಸೈಕ್ಲಿಂಗ್",
+      "propuesta": "ಒಪೆರಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "ಉತ್ತರ",
+      "propuesta": "ಕಂಪ್ಯೂಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "ಸೆಕೆಂಡ್",
+      "propuesta": "ಕಪ್ಪು ಕರಡಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "ಗುಡುಗು",
+      "propuesta": "ಪಲಾವ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "ಪ್ರಸಾದ",
+      "propuesta": "ಖರ್ಜೂರದ ಮರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "ಕುಳಿತುಕೊಳ್ಳುವುದು",
+      "propuesta": "ಬ್ರೆಡ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "ಸಿಹಿ",
+      "propuesta": "ಬೇಕರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "ಡೊಳ್ಳು",
+      "propuesta": "ಬ್ರೆಡ್ ತಯಾರಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ಹತ್ತೊಂಬತ್ತು",
+      "propuesta": "ಪಾಂಡಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ಕೋಲಾ",
+      "propuesta": "ಪ್ರೊಜೆಕ್ಷನ್ ಸ್ಕ್ರೀನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ಕಲ್ಲಂಗಡಿ",
+      "propuesta": "ಪ್ಯಾಂಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ಕೋಸು",
+      "propuesta": "ಜೌಗು ಪ್ರದೇಶ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ರೊಟ್ಟಿ",
+      "propuesta": "ಪಾರ್ಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "ಮಾವ",
+      "propuesta": "ಆಲೂಗಡ್ಡೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "ಮೊಣಕಾಲು",
+      "propuesta": "ಕಿವಿಯೋಲೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "ಗೋಡೆ",
+      "propuesta": "ಸೌತೆಕಾಯಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ಹೆಡ್‌ಫೋನ್",
+      "propuesta": "ಪತ್ರಕರ್ತ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "ಜೀಪ್",
+      "propuesta": "ನಾಯಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "ನ್ಯಾಯಾಧೀಶ",
+      "propuesta": "ಕ್ಲೌನ್‌ಫಿಶ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "ಕೈಗವಸು",
+      "propuesta": "ಪಿಯಾನೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ಬಾಕ್ಸಿಂಗ್",
+      "propuesta": "ಪೆಂಗ್ವಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "ಕಥೆ",
+      "propuesta": "ಪೈನ್ ಮರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "ಸೋಮವಾರ",
+      "propuesta": "ಚಿತ್ರಕಾರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "ಮೋಡ",
+      "propuesta": "ಸಮುದ್ರದ ಕಳ್ಳ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "ಹೂಮಾಲೆ",
+      "propuesta": "ಕಪ್ಪುಹಲಗೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "ಕಲಿಯುವುದು",
+      "propuesta": "ಪಿಜ್ಜಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "ಹುಳಿ",
+      "propuesta": "ಗ್ರಹ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "ಹಾಡು",
+      "propuesta": "ಬಾಳೆಹಣ್ಣು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "ಮೂವತ್ತು",
+      "propuesta": "ಕಡಲತೀರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "ನರಿ",
+      "propuesta": "ಚೌಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "ಸ್ಟ್ರಾಬೆರಿ",
+      "propuesta": "ಪೊಲೀಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "ಕುಂಬಳಕಾಯಿ",
+      "propuesta": "ಹುಲ್ಲಿನ ಮೈದಾನ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "ಬಿಸಿಬೇಳೆಬಾತ್",
+      "propuesta": "ಶಿಕ್ಷಕ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "ಸೊಸೆ",
+      "propuesta": "ಬಾಗಿಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "ಭುಜ",
+      "propuesta": "ಬಂದರು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "ನೆಲ",
+      "propuesta": "ಚಿಗಟ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ಮೈಕ್ರೊಫೋನ್",
+      "propuesta": "ಆಕ್ಟೋಪಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ಅಂಬ್ಯುಲೆನ್ಸ್",
+      "propuesta": "ಬಳೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ಇಂಜಿನಿಯರ್",
+      "propuesta": "ಚೀಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ಪಟ್ಟಿ",
+      "propuesta": "ಬೇರು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ಜೂಡೋ",
+      "propuesta": "ಮೌಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "ಕಾದಂಬರಿ",
+      "propuesta": "ಶಾಲಾ ವಿರಾಮ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "ಬುಧವಾರ",
+      "propuesta": "ಸ್ಕೇಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "ಗಾಳಿ ಮಳೆ",
+      "propuesta": "ಗಡಿಯಾರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ಭಜನೆ",
+      "propuesta": "ರೆಸ್ಟೋರೆಂಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "ತೆರೆಯುವುದು",
+      "propuesta": "ಭಾವಚಿತ್ರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "ಸ್ವಚ್ಛ",
+      "propuesta": "ರಾಜ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "ತಾಳ",
+      "propuesta": "ನದಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "ಐವತ್ತು",
+      "propuesta": "ಓಕ್ ಮರ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "ಮೊಲ",
+      "propuesta": "ರೋಬೋಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "ನಿಂಬೆಹಣ್ಣು",
+      "propuesta": "ಗುಲಾಬಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ಬೂದುಗುಂಬಳಕಾಯಿ",
+      "propuesta": "ಸ್ಕೆಚ್ ಪೆನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ಚಿತ್ರಾನ್ನ",
+      "propuesta": "ರೂಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "ಮೊಮ್ಮಗ",
+      "propuesta": "ರಗ್ಬಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ಹೊಟ್ಟೆ",
+      "propuesta": "ಬೆಡ್‌ಶೀಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "ಬೀಗ",
+      "propuesta": "ಸಾಸೇಜ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "ಚಾರ್ಜರ್",
+      "propuesta": "ಸಾಲ್ಮನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "ನೌಕೆ",
+      "propuesta": "ಸಾರ್ಡಿನ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "ವಿಜ್ಞಾನಿ",
+      "propuesta": "ಹುರಿಯುವ ಬಾಣಲೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "ಕಿವಿಯೋಲೆ",
+      "propuesta": "ಬೀಜ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ಯೋಗ",
+      "propuesta": "ಸೋಫಾ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "ವಿಜ್ಞಾನ",
+      "propuesta": "ಹ್ಯಾಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "ಶುಕ್ರವಾರ",
+      "propuesta": "ಸೂಪ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ಕಡಲು",
+      "propuesta": "ಜಲಾಂತರ್ಗಾಮಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ನಗುವುದು",
+      "propuesta": "ಸೂಪರ್‌ಹೀರೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ಸುಂದರ",
+      "propuesta": "ಸರ್ಫಿಂಗ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ರಂಗಭೂಮಿ",
+      "propuesta": "ಸುಶಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ಎಪ್ಪತ್ತು",
+      "propuesta": "ಸ್ಟೂಲ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ಇಲಿ",
+      "propuesta": "ಟಾಕೋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "ಬೀನ್ಸ್",
+      "propuesta": "ಕೇಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "ಸಾಂಬಾರ್",
+      "propuesta": "ಟ್ಯಾಕ್ಸಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "ದೀಪ",
+      "propuesta": "ಕೇಬಲ್ ಕಾರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ರಿಕ್ಷಾ",
+      "propuesta": "ಬಟ್ಟೆ ಒಣಗಿಸುವ ಹಗ್ಗ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "ಛಾಯಾಗ್ರಾಹಕ",
+      "propuesta": "ಟೆನಿಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ಸರ",
+      "propuesta": "ಥರ್ಮಾಮೀಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ಚೆಂಡು",
+      "propuesta": "ನಿಧಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ಇತಿಹಾಸ",
+      "propuesta": "ಶಾರ್ಕ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "ಭಾನುವಾರ",
+      "propuesta": "ಟೊಮೇಟೊ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ದ್ವೀಪ",
+      "propuesta": "ಟಾನಿಕ್ ವಾಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "ಹಾಡುವುದು",
+      "propuesta": "ಆಮ್ಲೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ಸತ್ಯ",
+      "propuesta": "ಆಮೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "ಪ್ರೇಕ್ಷಕ",
+      "propuesta": "ಟ್ರ್ಯಾಕ್ಟರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "ತೊಂಬತ್ತು",
+      "propuesta": "ಕ್ಲೋವರ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "ಮಂಗ",
+      "propuesta": "ರೈಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ಅವರೆಕಾಯಿ",
+      "propuesta": "ಟ್ರಂಪೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "ಪಲ್ಯ",
+      "propuesta": "ದ್ರಾಕ್ಷಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "ಬಲ್ಬ್",
+      "propuesta": "ಹಸು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "ಬಂಡಿ",
+      "propuesta": "ಹಾಯಿದೋಣಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "ವ್ಯಾಪಾರಿ",
+      "propuesta": "ಕಿಟಕಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "ಹಾರ",
+      "propuesta": "ಡ್ರೆಸ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ರಾಕೆಟ್",
+      "propuesta": "ಪಶುವೈದ್ಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "ಭಾಷೆ",
+      "propuesta": "ವಿಡಿಯೋ ಗೇಮ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ಜನವರಿ",
+      "propuesta": "ಪಿಟೀಲು"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ಕಣಿವೆ",
+      "propuesta": "ಜ್ವಾಲಾಮುಖಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "ಆಡುವುದು",
+      "propuesta": "ಕ್ಯಾರೆಟ್"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ಸರಳ",
+      "propuesta": "ಶೂ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ಪ್ರದರ್ಶನ",
+      "propuesta": "ಮೃಗಾಲಯ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "ಸಾವಿರ",
+      "propuesta": "ನರಿ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ಚಿಂಪಾಂಜಿ",
+      "propuesta": "ಮರದ ಪಾದರಕ್ಷೆ"
+    },
+    {
+      "ruta": "non_ios/game_data_kn.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ಪಾಯಸ",
+      "propuesta": "ಜ್ಯೂಸ್"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
