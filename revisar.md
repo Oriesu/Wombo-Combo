@@ -129,7 +129,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          59
+          113
         ]
       ]
     },
@@ -982,12 +982,40 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Mindkét csapat válassza ki a legjobb combú játékost. 20 másodperces guggolóverseny következik.",
       "propuesta": "Mindkét csapat válassza ki a legjobb combú játékost. Az a csapat nyer, amelyiknek a képviselője 20 másodperc alatt több guggolást végez."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Az a játékos nyeri meg a kört a csapatának, akinek a legtöbb tárhelyet foglalja a telefonja.",
+      "propuesta": "Az a játékos nyeri meg a kört a csapatának, aki a legtöbb tárhelyet használja a telefonján."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Az első csapat, amelyik készít egy közös szelfit úgy, hogy mindenki ugyanazt a pózt csinálja, nyer.",
+      "propuesta": "Az első csapat, amelyik készít egy közös szelfit úgy, hogy mindenki ugyanazt az arckifejezést vagy mozdulatot mutatja, nyer."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Az a csapat nyer, amelynek tagjai összesen a legtöbb órával és gyűrűvel rendelkeznek",
+      "propuesta": "Az a csapat nyer, amelynek tagjai összesen a legtöbb karórát és gyűrűt viselik."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Emelje fel a kezét, aki már játszott Wombo Combót ma este előtt. A több kézzel rendelkező csapat nyer.",
+      "propuesta": "Emelje fel a kezét, aki már ma este előtt is játszott Wombo Combót! Az a csapat nyer, amelyikből többen jelentkeznek."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    60
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
