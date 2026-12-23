@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          109
+          219
         ]
       ]
     },
@@ -327,12 +327,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 109,
       "original": "დაასახელე მასწავლებლების 3 უცნაური ჩვევა",
       "propuesta": "დაასახელე მასწავლებლების 3 გამაღიზიანებელი ჩვევა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "დაასახელე 3 საოცრება, რაც უკვე გინახავს",
+      "propuesta": "დაასახელე 3 საოცარი რამ, რაც უკვე გინახავს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "დაასახელე 'აი უკვე გამოვდივარ'-ისხელა 3 დიდი ტყუილი",
+      "propuesta": "დაასახელე 3 ისეთივე დიდი ტყუილი, როგორიცაა „აი, უკვე გამოვდივარ“"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "დაასახელე 3 მიზეზი, რატომ უნდა წახვიდე ტელე-შოუში",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ მიიღებდი მონაწილეობას სატელევიზიო თამაშში"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "დაასახელე 3 მიზეზი, რატომ უნდა წახვიდე პაემნების შოუში",
+      "propuesta": "დაასახელე გაცნობის სატელევიზიო შოუში მონაწილეობის 3 მიზეზი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "დაასახელე 85 წლის ბაბუასთან პაემანზე წასვლის 3 მიზეზი",
+      "propuesta": "დაასახელე 85 წლის კაცთან პაემანზე წასვლის 3 მიზეზი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "დაასახელე 3 საგანი, რასაც ხელოსნის გამოჩენილ 'ღარში' ჩააგდებდი",
+      "propuesta": "დაასახელე 3 საგანი, რასაც ხელოსნის გამოჩენილ დუნდულებს შორის ჩააგდებდი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "დაასახელე 3 მიზეზი ექსთან ფოტოების წასაშლელად",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ არ წაშლიდი ყოფილ შეყვარებულთან ერთად გადაღებულ ფოტოებს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "დაასახელე 3 მიზეზი, რატომ დაუმალავდი ვინმეს შენს Instagram Story-ებს",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ დაუმალავდი ვინმეს Instagram-ის ისტორიებს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "დაასახელე 3 მიზეზი, რატომ დაგტოვეს წაკითხულზე",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ წაიკითხა ვინმემ შენი შეტყობინება და არ გიპასუხა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "დაასახელე 3 მიზეზი, რატომ შეიცვლიდი ორიენტაციას",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ შეხვდებოდი შენი სქესის ადამიანს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "დაასახელე 3 რედ ფლეგი, როცა ვინმეს ეცნობი",
+      "propuesta": "დაასახელე 3 გამაფრთხილებელი ნიშანი, როცა ვინმეს ეცნობი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "დაასახელე 3 საბაზისო წესი, რომ სექს-მეგობართან ურთიერთობამ იმუშაოს",
+      "propuesta": "დაასახელე 3 ძირითადი წესი, რომ მეგობართან სექსუალური ურთიერთობა კარგად აეწყოს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "დაასახელე სექსის შემდეგ 'კუნთების დაჭიმულობის' თავიდან აცილების 3 ტექნიკა",
+      "propuesta": "დაასახელე სექსის შემდეგ კუნთების ტკივილის თავიდან აცილების 3 გზა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "დაასახელე შხაპის 'ყურმილის' 3 გამოყენება",
+      "propuesta": "დაასახელე შხაპის თავის გამოყენების 3 გზა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "მოიყვანე 3 არგუმენტი, რატომ არ იყო მარიამ მაგდალინელი ისეთი წმინდანი",
+      "propuesta": "მოიყვანე 3 არგუმენტი, რატომ არ იყო ღვთისმშობელი მარიამი ისეთი უდანაშაულო"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "მიეცი 3 რჩევა 2 კვერცხის ერთად მოსაწოვად",
+      "propuesta": "მიეცი 3 რჩევა, როგორ ჩაიდო ორივე კვერცხი პირში ერთდროულად"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "დაასახელე ერთი სწრაფი, დაუგეგმავი სექსის 3 მიზეზი",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ დაკავდებოდი სწრაფი სექსით აქ და ახლა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "დაასახელე ტოპლესად ყოფნის 3 მიზეზი",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ იქნებოდი წელს ზემოთ შიშველი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "დაასახელე 3 მიზეზი, რატომ არ უნდა დადო შეყვარებულთან ფოტოები",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ არ დადებდი სოციალურ ქსელში შეყვარებულთან ერთად გადაღებულ ფოტოებს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "დაასახელე ტელეფონში ინკოგნიტო ტაბის ჩართვის 3 მიზეზი",
+      "propuesta": "დაასახელე ტელეფონში კერძო დათვალიერების რეჟიმის ჩართვის 3 მიზეზი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "დაასახელე მეგობრის ექსთან პაემანზე წასვლის 3 მიზეზი",
+      "propuesta": "დაასახელე მეგობრის ყოფილ შეყვარებულთან შეხვედრის 3 მიზეზი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "დაასახელე ნუდისტობის 3 მიზეზი",
+      "propuesta": "დაასახელე საჯარო ადგილას შიშვლად სიარულის 3 მიზეზი"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    110
+    220
   ]
 }
 <!-- AUDIT-END -->
