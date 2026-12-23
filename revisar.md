@@ -104,3 +104,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 ## Cachemir — game_data_ks.json
 
 - Persoárabe: el original incluía frases completas en inglés, secuencias repetidas/corruptas y penalizaciones de non_ios copiadas en iOS. Se reconstruyeron desde el significado de ES y EN; se conservaron variantes juveniles reconocibles y los 300 pares de Impostor. Queda por contrastar con hablante cachemir el registro de los términos sexuales de especial dificultad y la naturalidad dialectal de oraciones largas (especialmente `yoNuncaFrases[37,61,73,96,119,123,213,524,544]`, que estaban corruptas). Es una incertidumbre lingüística, no un fallo de estructura.
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "archivo": "game_data_ku_Arab_LEVANT.json",
+  "base": "6e7be5279f5ce4a371c0108413e1b9dd0b11f717",
+  "blobs": {
+    "ios/game_data_ku_Arab_LEVANT.json": "3bb2ee5fa7e46a98d6388fe6a75312281f700dda",
+    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
+    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
+    "non_ios/game_data_ku_Arab_LEVANT.json": "0b8cddadaa6cb97adafa78aeec31001379e2cadf",
+    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
+    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
