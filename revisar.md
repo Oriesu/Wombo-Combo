@@ -119,6 +119,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          251
+        ]
       ]
     },
     "non_ios": {}
@@ -774,11 +780,214 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Tu coucherais avec quelqu'un du même genre que toi ?",
       "propuesta": "Tu coucherais avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Danse un tango avec ----.",
+      "propuesta": "Danse la salsa avec ----."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Embrasse un joueur du même genre que toi",
+      "propuesta": "Embrasse un joueur du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix ou faire un squat par joueur",
+      "propuesta": "Tous les autres joueurs doivent te donner une claque sur la partie du corps de leur choix, ou tu fais un squat par autre joueur"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Change ta photo de profil sur ta messagerie pour toute la soirée avec une photo choisie par les autres",
+      "propuesta": "Pendant toute la soirée, remplace ta photo de profil WhatsApp par une photo choisie par les autres"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Commente « Ouh là, c'est HOT » sous la première photo qui apparaît quand tu ouvres ton réseau social préféré",
+      "propuesta": "Commente « Putain, trop sexy ! » sous la première photo que tu vois en ouvrant Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "La prochaine fois qu'une fille va aux toilettes, transporte-la sur ton dos à l'aller et au retour",
+      "propuesta": "Chaque fois qu'une fille veut aller aux toilettes, porte-la sur ton dos à l'aller et au retour"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Raconte la blague la plus offensante que tu connais",
+      "propuesta": "Raconte la blague la plus offensante que tu connaisses"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Raconte l'un de tes rêves érotiques",
+      "propuesta": "Raconte un rêve où tu as eu un orgasme en dormant"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Fais un bisou à toutes les personnes du même genre que toi",
+      "propuesta": "Fais un bisou à toutes les personnes du même sexe que toi"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Fais un bisou à toutes les personnes du genre opposé",
+      "propuesta": "Fais un bisou à toutes les personnes du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Like les 5 premières photos de la première personne non célèbre qui apparaît sur ton réseau social préféré",
+      "propuesta": "Mets un « J'aime » sur 5 photos de la première personne non célèbre que tu vois sur Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Déclare ton amour au premier chat de ta messagerie, hors famille et groupes",
+      "propuesta": "Déclare ton amour à la première personne de ta liste de conversations WhatsApp, hors famille et groupes"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Laisse ---- publier une story sur l'un de tes réseaux. Tu dois la laisser jusqu'à la fin de la partie",
+      "propuesta": "Laisse ---- publier une story sur ton compte Instagram. Tu dois la laisser jusqu'à la fin de la partie"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "Défie le joueur de ton choix à un concours de regard. Le premier qui cligne des yeux perd",
+      "propuesta": "Défie le joueur de ton choix à un concours de regards. Le premier qui cligne des yeux perd"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Pendant un tour, termine toutes tes phrases par « et même au bout du monde ils le savent »",
+      "propuesta": "Pendant un tour, termine toutes tes phrases par « et même les Martiens le savent »"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Le groupe choisit à qui tu dois envoyer en DM « On se voit ? »",
+      "propuesta": "Le groupe choisit à qui tu dois envoyer en message privé « On se voit ? »"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Envoie un message proposant du sexe à la troisième personne de ta messagerie",
+      "propuesta": "Envoie un message proposant de faire l'amour à la troisième personne de ta liste de conversations WhatsApp"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Envoie une demande à un compte Instagram privé choisi par les autres. Si le compte t'accepte avant la fin de la partie, choisis quelqu'un pour faire une imitation",
+      "propuesta": "Envoie une demande d'abonnement à un compte Instagram privé choisi par les autres. Si le compte t'accepte avant la fin de la partie, choisis quelqu'un pour faire une imitation"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Écris à ton ex que tu lui manques",
+      "propuesta": "Écris à ton ex que cette personne te manque"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Fais une battle de freestyle avec ----",
+      "propuesta": "Fais un duel de rap improvisé avec ----"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "Branle pendant 10 secondes le premier objet que tu trouves",
+      "propuesta": "Mime la masturbation du premier objet que tu trouves pendant 10 secondes"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Prends une photo en faisant ressortir ton double menton et envoie-la à ton crush",
+      "propuesta": "Prends une photo en faisant ressortir ton double menton et envoie-la à la personne qui te plaît"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Échange ton t-shirt avec quelqu'un d'un autre genre",
+      "propuesta": "Échange ton t-shirt avec quelqu'un du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Envoie un message vocal à quelqu'un en simulant ton meilleur orgasme",
+      "propuesta": "Envoie un message vocal WhatsApp à quelqu'un en simulant ton meilleur orgasme"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Regarde ---- dans les yeux et dites chacun votre tour vos meilleures phrases de chanteur de reggaeton. Le premier qui rit ou sèche perd",
+      "propuesta": "Regarde ---- dans les yeux et citez chacun votre tour vos meilleures paroles de rap. Le premier qui rit ou sèche perd"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Publie la dernière photo de ta galerie sur un de tes réseaux",
+      "propuesta": "Publie la dernière photo de ta galerie sur Instagram"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Choisis une story au hasard et publie une imitation aussi fidèle que possible. Est-ce que la personne s'en rendra compte ?",
+      "propuesta": "Choisis une story Instagram au hasard et publie la tienne en l'imitant le plus fidèlement possible. Est-ce que la personne s'en rendra compte ?"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Publie sur un réseau social une vidéo où tu chantes une chanson choisie par le groupe. Elle doit rester jusqu'au prochain tour",
+      "propuesta": "Publie sur TikTok une vidéo où tu chantes « Macarena ». Elle doit rester jusqu'au prochain tour"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termine toutes tes phrases par « bite » pendant un tour",
+      "propuesta": "Termine toutes tes phrases par « mec » pendant un tour"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
+    "equipos",
     0
   ]
 }
