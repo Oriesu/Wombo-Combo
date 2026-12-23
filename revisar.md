@@ -160,6 +160,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          44
+        ]
       ]
     },
     "non_ios": {}
@@ -1830,12 +1836,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "ເຮັດຊາຮ້ອນເດືອດຫົກໃສ່ ຄອມພິວເຕີ ໃໝ່ ຫຼື ເຮັດຊາຮ້ອນເດືອດຫົກໃສ່ຂອງລັບ?",
       "propuesta": "ຖ້າເຮັດຈອກຊາຮ້ອນເດືອດຫົກ ຢາກໃຫ້ມັນຫົກໃສ່ຄອມພິວເຕີໃໝ່ ຫຼືໃສ່ຂອງລັບຂອງເຈົ້າ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "ເຈົ້າຈະມີເຊັກກັບຕົວລະຄອນ ກາຕູນ ຕົວໃດ?",
+      "propuesta": "ເຈົ້າຈະມີເຊັກກັບຕົວລະຄອນກາຕູນຕົວໃດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "ເຈົ້າເສຍ ການບໍ່ເຄີຍມີເຊັກ ຕອນອາຍຸເທົ່າໃດ ແລະກັບໃຜ?",
+      "propuesta": "ເຈົ້າມີເຊັກຄັ້ງທຳອິດຕອນອາຍຸເທົ່າໃດ ແລະກັບໃຜ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "ເລືອກຕັ້ງເທື່ອຫຼ້າສຸດ ເຈົ້າໂຫວດໃຫ້ພັກໃດ?",
+      "propuesta": "ໃນການເລືອກຕັ້ງຄັ້ງຫຼ້າສຸດ ເຈົ້າລົງຄະແນນໃຫ້ໃຜ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "ປົກກະຕິເຈົ້າ ສ່ອງ ໃຜຢູ່ ອອນລາຍ?",
+      "propuesta": "ປົກກະຕິເຈົ້າມັກແອບສ່ອງໃຜໃນໂຊຊຽວ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "ເຈົ້າເຄີຍສົງໄສເລື່ອງລົດນິຍົມທາງເພດຂອງຕົນເອງບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍສົງໄສບໍວ່າຕົນເອງມັກຄົນເພດໃດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "ເຈົ້າເຄີຍ ເຊັກສາມຄົນ ບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍມີເຊັກສາມຄົນບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "ເຈົ້າເຄີຍ ຝັນປຽກ ບໍ? ເລົ່າໃຫ້ຟັງ.",
+      "propuesta": "ເຈົ້າເຄີຍຝັນປຽກບໍ? ເລົ່າໃຫ້ຟັງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "ເຈົ້າເຄີຍ ມີຫຍັງກັນ ກັບຫຼາຍຄົນໃນຄືນດຽວບໍ?",
+      "propuesta": "ເຈົ້າເຄີຍຈູບຫຼືກອດຈູບຫຼາຍຄົນໃນຄືນດຽວບໍ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "ເຈົ້າເຄີຍ ມີຫຍັງກັນ ກັບຈັກຄົນ?",
+      "propuesta": "ເຈົ້າເຄີຍຈູບຫຼືກອດຈູບກັບຈັກຄົນ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "ເຈົ້າຢາກໃຊ້ຄືນສຸດເຫວີ່ຍກັບສິລະປິນຄົນໃດ?",
+      "propuesta": "ເຈົ້າຢາກໃຊ້ຄືນແບບສຸດມ່ວນກັບສິລະປິນຄົນໃດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "ທຸກຄົນແລ່ນ ມາຣາທອນ: ໃຜຮອດກ່ອນ, ໃຜເກືອບຫາຍໃຈບໍ່ອອກ, ແລະໃຜໂກງ?",
+      "propuesta": "ຖ້າທຸກຄົນແລ່ນມາຣາທອນ: ໃຜຮອດກ່ອນ, ໃຜເກືອບຫາຍໃຈບໍ່ອອກ ແລະໃຜຂີ້ໂກງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "ວິດີໂອ ສື່ລາມົກ ທີ່ແປກທີ່ສຸດທີ່ເຈົ້າເຄີຍເບິ່ງແມ່ນຫຍັງ?",
+      "propuesta": "ຄລິບໂປ້ທີ່ແປກທີ່ສຸດທີ່ເຈົ້າເຄີຍເບິ່ງແມ່ນຫຍັງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "ຄັອກເທວ ທີ່ເຈົ້າມັກທີ່ສຸດແມ່ນຫຍັງ?",
+      "propuesta": "ເຈົ້າມັກເຫຼົ້າປະສົມແບບໃດທີ່ສຸດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "ຈິນຕະນາການ ທາງເພດຂອງເຈົ້າແມ່ນຫຍັງ?",
+      "propuesta": "ຈິນຕະນາການທາງເພດຂອງເຈົ້າແມ່ນຫຍັງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "ຄວາມມັກລັບໆທີ່ຮູ້ສຶກຜິດຂອງເຈົ້າແມ່ນຫຍັງ?",
+      "propuesta": "ນິໄສເສຍລັບໆທີ່ເຈົ້າບໍ່ກ້າບອກໃຜແມ່ນຫຍັງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "ນັດພົບ ທີ່ຫ່ວຍທີ່ສຸດຂອງເຈົ້າເປັນແນວໃດ? ເປັນຫຍັງ?",
+      "propuesta": "ການເດດທີ່ຫ່ວຍທີ່ສຸດຂອງເຈົ້າເປັນແນວໃດ? ເປັນຫຍັງ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    45
   ]
 }
 <!-- AUDIT-END -->
