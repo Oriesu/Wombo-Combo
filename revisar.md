@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1183,11 +1189,305 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "تو دنیایی بدون پورن زندگی کنی یا دنیایی که سالی یک بار Purge اتفاق می‌افته؟",
       "propuesta": "در دنیای بدون پورن زندگی کنی یا در دنیایی که سالی یک بار هر جرمی برای یک شب آزاد باشد، مانند فیلم «پاکسازی»؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "معمولاً کی را بیشتر از همه آنلاین استاک می‌کنی؟",
+      "propuesta": "در شبکه‌های اجتماعی معمولا پنهانی دنبال خبرها و عکس‌های چه کسی می‌گردی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "تا حالا تری‌سام داشتی؟",
+      "propuesta": "تا حالا رابطهٔ جنسی سه‌نفری داشتی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "با چند نفر تا حالا لب گرفتی یا هوک‌آپ داشتی؟",
+      "propuesta": "تا حال با چند نفر بوسهٔ عاشقانه رد و بدل کرده‌ای؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "عجیب‌ترین پوزیشنی که موقع سکس امتحان کردی چی بوده؟",
+      "propuesta": "عجیب‌ترین حالتی که هنگام رابطهٔ جنسی امتحان کردی چه بود؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "فانتزی جنسی‌ات چیه؟",
+      "propuesta": "خیال جنسی‌ات چیست؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "بدترین دیتت چی بوده؟ چرا؟",
+      "propuesta": "بدترین قرار عاشقانه‌ات چه بود؟ چرا؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "۳ تا بهترین اپ موبایلت کدوما هستن؟",
+      "propuesta": "سه تا از بهترین برنامه‌های موبایلت کدام‌اند؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "چند گیلاس لازم داری تا حاضر شی با ---- لب‌گیری کنی؟",
+      "propuesta": "چند گیلاس مشروب لازم داری تا حاضر شوی با ---- بوسهٔ زبانی بگیری؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "چند وقته شبکه‌های اجتماعی اکست را چک نکردی؟",
+      "propuesta": "چه مدت است که شبکه‌های اجتماعی یار سابقت را ندیده‌ای؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "ویدیوی XXX کدوم بازیکن را حاضر بودی ببینی؟",
+      "propuesta": "حاضر بودی فیلم مستهجن کدام بازیکن را ببینی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "با دو نفر از آدم‌های اینجا تری‌سام می‌کنی؟",
+      "propuesta": "با دو نفر از آدم‌های اینجا رابطهٔ جنسی سه‌نفری می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "تا حالا سکس‌توی خریدی؟ چی؟",
+      "propuesta": "تا حال وسیله‌ای برای لذت جنسی خریده‌ای؟ چی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "تا حالا تو اورجی شرکت کردی؟ حاضر بودی شرکت کنی؟",
+      "propuesta": "تا حالا تو رابطهٔ جنسی گروهی شرکت کردی؟ حاضر بودی شرکت کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "تا حالا با کسی که آنلاین شناختی دیت رفتی یا قرار گذاشتی؟",
+      "propuesta": "تا حال با کسی که از اینترنت شناخته‌ای قرار عاشقانه داشته‌ای؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "تا حالا به پارتنرت خیانت کردی؟ با کی؟",
+      "propuesta": "تا حالا به یار عاطفی‌ات خیانت کردی؟ با کی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "تا حالا تو تخت پدر و مادر پارتنرت سکس داشتی؟",
+      "propuesta": "تا حالا تو تخت پدر و مادر یار عاطفی‌ات سکس داشتی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "زامبی‌ها حمله کردن: کی بانکر دارد، کی اول می‌میره و کی با زامبی سکس می‌کند؟",
+      "propuesta": "مرده‌های متحرک حمله کردند: کی پناهگاه دارد، کی اول می‌میرد و کی با یکی از آن‌ها سکس می‌کند؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "اگر پارتنرت با بهترین دوستت بهت خیانت کنه می‌بخشی‌ش؟",
+      "propuesta": "اگر یار عاطفی‌ات با بهترین دوستت بهت خیانت کنه می‌بخشی‌ش؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "اولین بوسه‌ات چند سالگی بود؟",
+      "propuesta": "وقتی نخستین بار کسی را بوسیدی چند ساله بودی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "بیشتر از همه چی روشن‌ت می‌کند؟",
+      "propuesta": "بیشتر از همه چی از نظر جنسی تحریک‌ات می‌کند؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "آخرین چیزی که با موبایل سرچ کردی چی بود؟",
+      "propuesta": "آخرین چیزی که در موبایلت جست‌وجو کردی چی بود؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "اگر مادرت را تو کلاب ببینی چی کار می‌کنی؟",
+      "propuesta": "اگر مادرت را تو محفل شبانه ببینی چی کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "اگر اشتباهی نودت را تو گروه کلاس یا کار بفرستی و نتانی پاکش کنی چی کار می‌کنی؟",
+      "propuesta": "اگر اشتباهی عکس برهنهٔ خودت را در گروه درسی یا کاری بفرستی و نتوانی پاکش کنی چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "اگر پارتنر خواهر یا برادرت بخواهد با تو فلرت کند، چه کار می‌کنی؟",
+      "propuesta": "اگر یار عاطفی خواهر یا برادرت بخواهد دل تو را به دست آورد، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "اگر کسی تهدیدت کنه که بزرگ‌ترین رازت را فاش می‌کنه مگر اینکه ۱۰ هزار یورو بهش بدی، چی کار می‌کنی؟",
+      "propuesta": "اگر کسی تهدیدت کند که بزرگ‌ترین رازت را فاش می‌کند مگر اینکه ۷۲۰ هزار افغانی به او بدهی، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "اگر بفهمی بی‌خبر با پسرعمو یا دخترعموی درجه‌دوت سکس داشتی چی کار می‌کنی؟",
+      "propuesta": "اگر بفهمی ندانسته با یکی از خویشاوندان هم‌نسلت که پدربزرگ یا مادربزرگ‌تان خواهر و برادرند رابطهٔ جنسی داشته‌ای، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "اگر برای استریپ‌تیز جلوی ۱۰۰ نفر ۵ هزار یورو بهت پیشنهاد کنن چی کار می‌کنی؟",
+      "propuesta": "اگر به تو ۳۶۰ هزار افغانی پیشنهاد کنند که جلوی صد نفر برقصی و لباس‌هایت را یکی‌یکی دربیاوری، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "اگر پارتنرت بخواد اسمش را تتو کنی چی کار می‌کنی؟",
+      "propuesta": "اگر یار عاطفی‌ات بخواد اسمش را خال‌کوبی کنی چی کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "اگر اولین بار خانهٔ فامیل پارتنرت بروی و تشناب‌شان را بند کنی، چه کار می‌کنی؟",
+      "propuesta": "اگر اولین بار خانهٔ فامیل یار عاطفی‌ات بروی و تشناب‌شان را بند کنی، چه کار می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "کدوم قسمت بدن بیشتر روشن‌ت می‌کند؟",
+      "propuesta": "کدام بخش بدن بیشتر از همه از نظر جنسی تحریک‌ات می‌کند؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "نظرت دربارهٔ تری‌سام چیه؟",
+      "propuesta": "نظرت دربارهٔ رابطهٔ جنسی سه‌نفری چیه؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "برای یک میلیون یورو پارتنرت را ول می‌کنی؟",
+      "propuesta": "برای ۷۲ میلیون افغانی از یار عاطفی‌ات جدا می‌شوی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "اگر اکست پورن بسازه، نگاه می‌کنی؟",
+      "propuesta": "اگر یار سابقت پورن بسازه، نگاه می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "اگر فرصت دیت‌کردن با یکی از بازیکن‌ها را داشته باشی، کی را انتخاب می‌کنی؟",
+      "propuesta": "اگر فرصت قرار عاشقانه با یکی از بازیکن‌ها را داشته باشی، کی را انتخاب می‌کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "اگر برای هر کسی که با او لب گرفته‌ای ۱۰۰ افغانی می‌گرفتی، همین حالا چه چیزی می‌توانستی بخری؟",
+      "propuesta": "اگر در ازای هر کسی که با او لب گرفته‌ای ۷۰ افغانی می‌گرفتی، همین حالا چه چیزی می‌توانستی بخری؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "برای ۳۰۰ یورو سوسک می‌خوری؟ برای چه مبلغی حاضر می‌شی؟",
+      "propuesta": "برای ۲۲ هزار افغانی سوسک می‌خوری؟ در برابر چه مبلغی حاضر می‌شوی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "از سکس مقعدی گیرنده لذت می‌بری؟",
+      "propuesta": "از اینکه هنگام سکس مقعدی چیزی وارد مقعدت شود لذت می‌بری؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "تا حالا با عکس اکست خودارضایی کردی؟",
+      "propuesta": "تا حالا با عکس یار سابقت خودارضایی کردی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "اگر پارتنرت بازیگر پورن باشه اذیت می‌شی؟",
+      "propuesta": "اگر یار عاطفی‌ات بازیگر پورن باشه اذیت می‌شی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "فکر سکس در فضای عمومی روشن‌ت می‌کند؟",
+      "propuesta": "آیا فکر رابطهٔ جنسی در جای عمومی تحریک‌ات می‌کند؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "برای ۵۰ هزار یورو حاضر می‌شی صورت ---- را روی بدنت تتو کنی؟",
+      "propuesta": "برای سه میلیون و ششصد هزار افغانی حاضر می‌شوی چهرهٔ ---- را روی بدنت خال‌کوبی کنی؟"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "با پارتنر یکی از دوست‌هات سکس می‌کنی؟",
+      "propuesta": "با یار عاطفی یکی از دوست‌هات سکس می‌کنی؟"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
