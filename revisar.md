@@ -172,6 +172,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          177
+        ]
       ]
     },
     "non_ios": {}
@@ -5188,11 +5194,1257 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "ߣߌ ߕߤߋ ߞߊߟߊߣ ߕߊߛߛߋ ߓߋߣߣߊ, ߌ ߓ'ߊ ߝߋ ߊ ߞߊ ߓߋߣ ߌ ߏߙߘߌߣߊߕߋߎߙ ߞߎߙߊ ߞߊߣ ߥߊߟߌߡߊ ߌ ߔߙߌߝ߭ߊߕߋ ߔߊߙߕߛ ߞߊߣ?",
       "propuesta": "ߣߌ߫ ߕߤߋ ߞߏ߲ߘߋ߲ ߞߏߔߏ߯ ߓߋ߲ߣߊ߸ ߌ ߓ'ߊ߬ ߝߍ߬ ߊ߬ ߞߊ߬ ߓߋ߲ ߌ ߏߙߘߌߣߊߕߋߎߙ ߞߎߙߊ ߞߊ߲߬ ߥߟߊ߫ ߌ ߝߊ߬ߘߌ ߜ߭ߎ߲ߘߏ ߦߏߙߏ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- ߓߋ ߓߊߜ߭ߊߣ ߖߎߡߊߊ ߗߏߜ߭ߏ ߟߊ?",
+      "propuesta": "---- ߓߍ߫ ߘߊߒߕߊ߲ ߖߐ߲ ߗߏ߮ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "ߌ ߓߋߣߊ ߛߋߞ߭ ߞߋ ߘߋߛߛߌߣ ߊߣߌߡߋ ߔߋߙߛߏߣߣߊߜ߭ߋ ߖߎߡߊߊ ߝߋ?",
+      "propuesta": "ߘߋߛߛߌ߲ ߊߣߌߡߋ ߞߣߐ߫ ߡߐ߱ ߖߐ߲ ߌ ߘߌ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "ߌ ߕߎߣ ߓߋ ߛߊߣ ߖߏߟߌ ߣߌ ߌ ߞߊ ߝ߭ߌߙߜ߭ߌߣߌߕߦ ߓߏߙߊ, ߣߌߢ߭ ߊ ߞߋߙߊ ߣߌ ߖߎߡߊߊ ߦߋ?",
+      "propuesta": "ߌ ߕߎ߲ ߓߍ߫ ߛߊ߲ ߖߏߟߌ ߣߌ߫ ߌ ߦߋ߫ ߡߐ߱ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߛߋ߲߬ߧߊ߫ ߝߟߐ߸ ߣߌ߫ ߖߐ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "ߌ ߦߋ ߝ߭ߏߕߋ ߘߌ ߔߊߙߕߌ ߖߎߡߊߊ ߡߊ ߋߟߋߗߕߌߏߣߛ ߟߊߓߊߢ߭ ߣߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߝ߭ߏߕߋ ߘߌ ߔߊߙߕߌ ߖߐ߲ ߡߊ߫ ߋߟߋߗߕߌߏ߲ߛ ߟߊߓߊ߲ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "ߌ ߓߋ ߖߎߡߊߊ ߛߕߊߟߞߋߙ ߞߊ ߗߊ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ?",
+      "propuesta": "ߌ ߓߍ߫ ߖߐ߲ ߞߊ߬ ߔߙߏߝߌߟ ߟߊߖߍ߫ ߕߎߡߊ ߓߍ߯ ߌ߲ߕߍߙߣߍߕߌ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "ߌ ߦߋ ߌ ߞߊ ߛߋߞ߭ߎߊߟߌߕߦ ߛߌߜ߭ߌߦߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߌ ߞߊ߬ ߛߋߞߛߎߊߟߌߕߦ ߛߌߜ߭ߌߦߊ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "ߌ ߦߋ ߌ ߦߋߙߋ ߔߤߏߕߏ ߝߊߙߌߞߏߟߏ ߓߏߟߋߣ ߗߌ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߌ ߦߋ߬ߙߋ ߖߌ߬ߦߊ߬ߓߍ ߝߊ߬ߘߌ ߓߏߟߋ߲ ߗߌ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "ߛߊߦߊ ߡߊ ߌ ߛߏߕߏ ߛߎߙߎߣ ߞߊߓߊߣ ߥߊ? ߡߎߣ ߞߋߙߊ?",
+      "propuesta": "ߛߊߦߊ ߡߊ߫ ߌ ߛߐ߬ߘߐ߲߬ ߛߎߙߎ߲ ߞߊߓߊ߲ ߥߊ߫؟ ߡߎ߲ ߞߋߙߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "ߌ ߦߋ ߔߟߊߣ ߊ ߕߙߏߌߛ ߞߋ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߡߐ߱ ߛߓߊ߬ ߟߊ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "ߌ ߦߋ ߛߎߜ߭ߎߣ ߋߙߏߕߌߞ߫ߎߋ ߘߏߏ ߞߋ ߞߊߓߊߣ ߥߊ? ߊ ߟߊߞߊߟߌ",
+      "propuesta": "ߌ ߦߋ߫ ߛߎߜ߭ߎ߲ ߋߙߏߕߌߞߋ ߘߏ߫ ߞߍ߫ ߞߊߓߊ߲ ߥߊ߫؟ ߊ߬ ߟߊߞߊߟߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "ߎ ߦߋ ߌ ߛߌߙߌ ߛߌߣߏߏ ߦߏߙߏ ߟߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߊ߬ߟߎ߬ ߦߋ߫ ߌ ߛߌߙߌ ߟߊߝߋ߲ ߞߊ߲߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "ߌ ߦߋ ߡߏߏ ߗߊߡߊߣ ߛߎߡߓߎ ߔߊߙߕߦ ߞߌߟߌߢ߭ ߞߏߣߏ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߛߌߦߊ߯ߡߊ ߛߎ߲ߓߎ߫ ߛߎ ߞߋߟߋ߲ ߞߣߐ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "ߌ ߦߋ ߕߊߊ ߣߌ ߊߘߘߌߕߌߏߣ ߡߊ ߛߊߙߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߕߊ߯ ߣߌ߫ ߊߘߘߌߕߌߏ߲ ߡߊ߫ ߛߙߊ߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "ߌ ߓߋ ߘߏߣߞߌߟߌ ߝߏ ߘߏߎߗߋ ߞߏߣߏ ߥߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߘߐ߲߬ߞߟߌ ߝߐ߫ ߘߎߗߤߋ ߞߣߐ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "ߕߏߏߟߊ ߖߎߡߊߊ ߌ ߓߋߣߊ ߘߌ ߌ ߔߙߌߝ߭ߊߕߋ ߔߊߙߕߛ ߡߊ?",
+      "propuesta": "ߕߏ߯ߟߊ ߖߐ߲ ߌ ߘߌ߫ ߘߌ ߌ ߝߊ߬ߘߌ ߜ߭ߎ߲ߘߏ ߦߏߙߏ ߡߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "ߌ ߤߊߞߌߟߌ ߟߊ, ---- ߞߊ ߗߏߜ߭ߏ ߘߌ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߌ ߤߊߞߟߌ ߟߊ߫߸ ---- ߞߊ߬ ߗߏ߮ ߘߌ ߟߊߝߋ߲ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "ߌ ߞߊ ߛߋߞ߭ ߟߊߓߊߣߟߎ ߞߋߙߊ ߗߏߜ߭ߏ ߘߌ?",
+      "propuesta": "ߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߟߊߓߊ߲ߟߎ ߞߋߙߊ ߗߏ߮ ߘߌ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߖߏߟߌ ߦߋ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߖߏߟߌ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "ߌ ߦߋ ߡߏߏ ߖߏߟߌ ߛߎߡߓߎ ߞߊߓߊߣ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߖߏߟߌ ߛߎ߲ߓߎ߫ ߞߊߓߊ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "ߌ ߕߎߣ ߓߋ ߛߊߣ ߖߏߟߌ ߌ ߞߊ ߛߋߞ߭ ߝߏߟߏߏ ߕߎߡߊ?",
+      "propuesta": "ߌ ߕߎ߲ ߓߍ߫ ߛߊ߲ ߖߏߟߌ ߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߝߟߐ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "ߌ ߓߋߣߊ ߛߎ ߞߌߟߌߢ߭ ߞߋ ߊߙߕߌߛߕߋ ߖߎߡߊߊ ߝߋ ߣߊߟߏߡߊߦߊ ߟߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߛߎ ߞߋߟߋ߲ ߞߍ߫ ߊߙߕߌߛߕߋ ߖߐ߲ ߝߍ߬ ߣߊߟߏߡߊߦߊ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "ߌ ߓߋߣߊ ߛߋߞ߭ ߞߋ ߗߋߟߋߓߙߌߕߦ ߖߎߡߊߊ ߝߋ?",
+      "propuesta": "ߡߐ߱ ߟߏ߲ߣߋ߲ ߖߐ߲ ߌ ߘߌ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "ߌ ߞߊ ߛߋߞ߭ ߢߎߡߊ ߓߋߋ ߞߋߙߊ ߣߌ ߖߎߡߊߊ ߦߋ? ߊ ߟߊߞߊߟߌ!",
+      "propuesta": "ߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߢߌߡߊ ߓߍ߯ ߞߋߙߊ ߣߌ߫ ߖߐ߲ ߦߋ߫؟ ߊ߬ ߟߊߞߊߟߌ!"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "ߊߟߌ ߓߋ ߡߊߙߊߕߤߏߣ ߓߏߟߌ: ߖߎߡߊߊ ߓߋ ߛߋ ߝߏߟߏߏ, ߖߎߡߊߊ ߓߋ ߊ ߣߦߋߣߊߡߊ ߓߏ, ߣߌߢ߭ ߖߎߡߊߊ ߓߋ ߕߙߌߗߋߙ?",
+      "propuesta": "ߊߟߎ߫ ߓߍ߫ ߡߊߙߊߕߤߏ߲ ߓߏߟߌ: ߖߐ߲ ߓߍ߫ ߛߋ߫ ߝߟߐ߸ ߖߐ߲ ߓߍ߫ ߊ߬ ߝߏ߯ߙߏ߯ߟߎ ߓߏ ߣߌ߫ ߊ߬ ߕߊ߯ߕߊ ߕߋߟߌ߸ ߣߌ߫ ߖߐ߲ ߓߍ߫ ߝߊ߲ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "ߌ ߓߋ ߖߌߣߋߟߎ ߟߊߝߌߢߋ ߥߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߖߌߣߋߟߎ ߟߊߝߌߢߋ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "ߦߏߙߏ ߞߊߓߊߞߏߡߊ ߖߎߡߊߊ ߣߊ ߌ ߦߋ ߛߋߞ߭ ߞߋ?",
+      "propuesta": "ߦߏߙߏ ߞߊߓߊߞߏߡߊ ߖߐ߲ ߣߊ߬ ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "ߥߊߊߕߌ ߖߊߣ ߓߋߋ ߖߏߟߌ ߌ ߞߋߙߊ ߌ ߡߊ ߞߏ?",
+      "propuesta": "ߟߐ߯ߕߍ ߖߊ߲ ߓߍ߯ ߖߏߟߌ ߌ ߞߋߙߊ ߌ ߡߊ߫ ߞߏ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "ߦߏߙߏ ߖߎߜ߭ߎ ߖߎߡߊߊ ߣߊ ߌ ߦߋ ߡߊߛߕߎߙߓߊߕߌߏߣ ߞߋ?",
+      "propuesta": "ߦߏߙߏ ߖߎߜߎ ߖߐ߲ ߣߊ߬ ߌ ߦߋ߫ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "ߔߏߙߣߏ ߝ߭ߌߘߋߏ ߞߊߓߊߞߏߡߊ ߖߎߡߊߊ ߌ ߦߋ ߟߊߖߋ?",
+      "propuesta": "ߔߏߙߣߏ ߝ߭ߌߘߋߏ ߞߊߓߊߞߏߡߊ ߖߐ߲ ߌ ߦߋ߫ ߟߊߖߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "ߣߊߟߏߡߊ ߓߊߊߙߊߞߋߟߌ ߓߋߟߋߓߋߟߋ ߖߎߡߊߊ ߌ ߦߋ ߞߋ ߘߋߣߡߌߛߋߣ ߕߎߡߊ?",
+      "propuesta": "ߣߊߟߏߡߊ ߓߊ߯ߙߊߞߍߟߌ ߓߋߟߋߓߋߟߋ ߖߐ߲ ߌ ߦߋ߫ ߞߍ߫ ߘߋ߲ߡߌߛߋ߲ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "ߛߋߞ߭ ߔߏߛߌߕߌߏߣ ߞߊߓߊߞߏߡߊ ߖߎߡߊߊ ߌ ߦߋ ߋߛߛߊߦߋߙ?",
+      "propuesta": "ߘߍ߭ ߞߍ߫ ߗߏ߮ ߞߊߓߊߞߏߡߊ ߖߐ߲ ߌ ߦߋ߫ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "ߘߏߟߏ ߖߎߡߊߊ ߞߊ ߘߌ ߌ ߦߋ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ?",
+      "propuesta": "ߘߟߐ߬ ߖߐ߲ ߞߊ߬ ߘߌ ߌ ߦߋ߫ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "ߌ ߞߊ ߝߊߣߕߊߛߡߋ ߛߋߞ߭ߎߋߟ ߦߋ ߡߎߣ ߦߋ?",
+      "propuesta": "ߌ ߞߊ߬ ߝߊ߲ߕߊߛߡߋ ߛߋߞߛߎߋߟ ߦߋ߫ ߡߎ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "ߌ ߞߊ ߙߋߗߏߙߘ ߦߋ ߟߋߙߋ ߖߏߟߌ ߦߋ ߛߌߣߏߏ ߕߋ?",
+      "propuesta": "ߌ ߞߊ߬ ߙߋߗߏߙߘ ߦߋ߫ ߟߋߙߋ ߖߏߟߌ ߦߋ߫ ߛߌߣߐ߮ ߕߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "ߌ ߞߊ ߛߌߙߊߣߦߊ ߓߋߟߋߓߋߟߋ ߦߋ ߡߎߣ ߦߋ?",
+      "propuesta": "ߌ ߞߊ߬ ߛߌߙߊ߲ߦߊ ߓߋߟߋߓߋߟߋ ߦߋ߫ ߡߎ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "ߌ ߞߊ ߞ߫ߎߊߟߌߕߋ ߓߋߟߋߓߋߟߋ ߦߋ ߡߎߣ ߦߋ?",
+      "propuesta": "ߌ ߞߊ߬ ߞߊߟߌߕߋ ߓߋߟߋߓߋߟߋ ߦߋ߫ ߡߎ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 36,
+      "original": "ߌ ߞߊ ߘߋߝߊߎߕ ߖߎߜ߭ߎ ߓߋߋ ߦߋ ߡߎߣ ߦߋ?",
+      "propuesta": "ߌ ߞߊ߬ ߘߋߝߊߎߕ ߖߎߜߎ ߓߍ߯ ߦߋ߫ ߡߎ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "ߌ ߞߊ ߡߊߛߕߎߙߓߊߕߌߏߣ ߙߋߗߏߙߘ ߦߋ ߛߌߢߊߊ ߖߏߟߌ ߦߋ ߕߌߟߋ ߞߌߟߌߢ߭ ߞߏߣߏ?",
+      "propuesta": "ߌ ߞߊ߬ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߙߋߗߏߙߘ ߦߋ߫ ߛߋ߲߬ߧߊ߫ ߖߏߟߌ ߦߋ߫ ߕߋߟߋ ߞߋߟߋ߲ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "ߌ ߞߊ ߝ߭ߌߗߋ ߡߌߣ ߌ ߕߋ ߝߏ ߡߏߏ ߡߊ ߦߋ ߡߎߣ ߦߋ?",
+      "propuesta": "ߌ ߞߊ߬ ߝ߭ߌߗߋ ߡߍ߲ ߌ ߕߍ߫ ߝߐ߫ ߡߐ߱ ߡߊ߫ ߦߋ߫ ߡߎ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "ߦߏߙߏ ߜ߭ߋߟߋߣ ߓߋߋ ߖߎߡߊߊ ߣߊ ߌ ߞߊ ߞߊߣ ߞߊ ߓߏߟߌ ߞߋ?",
+      "propuesta": "ߦߏߙߏ ߜߍ߬ߟߍ߲߬ ߓߍ߯ ߖߐ߲ ߣߊ߬ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߞߐߡߊߕߊ߮ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "ߦߏߙߏ ߜ߭ߋߟߋߣ ߓߋߋ ߖߎߡߊߊ ߣߊ ߌ ߦߋ ߛߋߞ߭ ߞߋ?",
+      "propuesta": "ߦߏߙߏ ߜߍ߬ߟߍ߲߬ ߓߍ߯ ߖߐ߲ ߣߊ߬ ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "ߝߋߢ߭ ߣߏߜ߭ߏߟߋߣ ߓߋߋ ߖߎߡߊߊ ߌ ߦߋ ߞߋ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߝߋ߲ ߣߏߜ߭ߏߟߋ߲ ߓߍ߯ ߖߐ߲ ߌ ߦߋ߫ ߞߍ߫ ߟߊߝߋ߲ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "ߌ ߞߊ ߘߊߕߋ ߖߎߜ߭ߎ ߓߋߋ ߖߎߡߊߊ ߦߋ? ߡߎߣ ߣߊ?",
+      "propuesta": "ߌ ߞߊ߬ ߓߋ߲ߏ߯ ߞߊ߬ߣߌ߲ ߟߊ߫ ߡߍ߲ ߞߊ߬ ߖߎߜߎ ߓߍ߯߸ ߥߏ ߖߐ߲ ߦߋ߫؟ ߡߎ߲ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "ߌ ߞߊ ߡߊߟߏߦߊ ߥߊߊߕߌ ߓߋߟߋߓߋߟߋ ߖߎߡߊߊ ߦߋ?",
+      "propuesta": "ߌ ߞߊ߬ ߡߊߟߏߦߊ ߟߐ߯ߕߍ ߓߋߟߋߓߋߟߋ ߖߐ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "ߥߊߙߌ ߖߏߟߌ ߞߊ ߞߊߣ ߞߊ ߛߊߙߊ ߌ ߡߊ ߥߊߟߊߛߊ ߡߏߏ ߘߏߏ ߞߊ ߛߎ ߞߌߟߌߢ߭ ߞߋ ߌ ߝߋ?",
+      "propuesta": "ߥߊߘߌ ߖߏߟߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߛߙߊ߬ ߌ ߡߊ߫ ߥߊߟߊߛߊ ߡߐ߱ ߘߏ߫ ߞߊ߬ ߛߎ ߞߋߟߋ߲ ߞߍ߫ ߌ ߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "ߣߌ ߌ ߥߎߟߌߙߊ ߛߊߣ 100 ߣߋߣߣߌ ߞߏߏߟߊ, ߌ ߞߊ ߢߌߣߌߣߞߊߟߌ ߝߏߟߏߏ ߓߋߣߊ ߞߋ ߡߎߣ ߦߋ?",
+      "propuesta": "ߣߌ߫ ߌ ߥߎߟߌߙߊ ߛߊ߲ 100 ߣߋ߲ߣߌ ߞߐߝߍ߬߸ ߌ ߞߊ߬ ߢߌ߬ߣߌ߲߬ߞߊߟߌ ߝߟߐ ߘߌ߫ ߞߍ߫ ߡߎ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "ߌ ߕߋߟߋߝߏߣߏߏ ߞߊ ߊߔߔ ߢߎߡߊ ߛߊߓߊ ߦߋ ߖߎߡߋߟߎ ߦߋ?",
+      "propuesta": "ߌ ߣߍ߰ߖߟߎ ߞߊ߬ ߊߔ ߢߌߡߊ ߛߓߊ߬ ߦߋ߫ ߖߎߡߋߟߎ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "ߥߊ߯ߕߌ ߡߌߣߊ ߌ ߦߋ߫ ߌ ߦߙߍ߬ ߟߊߝߌߦߊ ߛߌߢߍ߲ ߟߊߓߊ߲ ߟߊ߫؟",
+      "propuesta": "ߌ ߦߋ߫ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߞߍ߫ ߛߋ߲߬ߧߊ߫ ߟߊߓߊ߲ ߡߍ߲ ߣߊ߬߸ ߏ ߞߋߙߊ ߟߐ߯ߕߍ ߖߐ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߟߊߓߊߢ߭ ߥߊߊߕߌ ߖߎߡߊߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߟߊߓߊ߲ ߟߐ߯ߕߍ ߖߐ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "ߡߌߣߣߌ ߖߏߟߌ ߞߊ ߞߊߣ ߞߊ ߌ ߞߏߣߏ ߥߊߟߊߛߊ ߌ ߞߊ ---- ߛߎߡߓߎ ߣߌ ߣߋߣ ߦߋ?",
+      "propuesta": "ߡߌ߲߬ߠߌ߲ ߖߏߟߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߌ ߞߣߐ߫ ߥߊߟߊߛߊ ߌ ߞߊ߬ ---- ߛߎ߲ߓߎ߫ ߣߌ߫ ߣߋ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "ߌ ߓߋ ߥߊߙߌ ߖߏߟߌ ߛߏߕߏ?",
+      "propuesta": "ߌ ߓߍ߫ ߥߊߘߌ ߖߏߟߌ ߛߐ߬ߘߐ߲߬ ߓߊ߯ߙߊ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "ߌ ߦߋ ߥߊߊߕߌ ߖߊߣ ߓߋߋ ߖߏߟߌ ߞߋ ߛߋߞ߭ ߕߋ ߞߊߓߌߣߌ ߌ ߞߊ ߝߏߟߏߏ?",
+      "propuesta": "ߌ ߦߋ߫ ߟߐ߯ߕߍ ߖߊ߲ ߓߍ߯ ߖߏߟߌ ߞߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߕߍ߫ ߞߊߓߌߣߌ ߌ ߞߊ߬ ߝߟߐ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "ߥߊߊߕߌ ߖߏߟߌ ߕߋߡߋߣߊ ߞߊߓߌߣߌ ߌ ߡߊ ߌ ߋߞ߭ ߛߏߗߌߊߟ ߡߋߘߌߊ ߟߊߖߋ?",
+      "propuesta": "ߟߐ߯ߕߍ ߖߏߟߌ ߕߋߡߋߣߊ ߞߊߓߌߣߌ ߌ ߡߊ߫ ߌ ߋߞߛ ߛߏߗߌߊߟ ߡߋߘߌߊ ߟߊߖߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "ߝߋߢ߭ ߘߏߏ ߟߊߞߊߟߌ ߡߌߣ ߊߣ ߕ'ߊ ߟߏߢ߭ ߌ ߞߊߣ",
+      "propuesta": "ߝߋ߲ ߘߏ߫ ߟߊߞߊߟߌ ߡߍ߲ ߊ߲ ߕ'ߊ߬ ߟߐ߲߫ ߌ ߞߊ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "ߟߊߞߊߟߌ ߘߏߏ ߞߋ ߡߌߣ ߞߋߙߊ ߌ ߟߊ ߕߌߢߋ ߣߊ… ߥߊߟߌߡߊ ߊ ߡߊ ߞߋ. ߡߏߏ ߕߏߏߟߎ ߞߊ ߟߏߢ߭ ߌ ߓߋ ߣߜ߭ߊߟߏߣ ߝߏ ߥߊ.",
+      "propuesta": "ߟߊߞߊߟߌ ߘߏ߫ ߞߍ߫ ߡߍ߲ ߞߋߙߊ ߌ ߟߊ߫ ߕߎ߬ߢߊ ߣߊ߬… ߥߟߊ߫ ߊ߬ ߡߊ߫ ߞߍ߫. ߕߏߟߏ߲ߠߊ ߟߎ߬ ߞߊ߬ ߟߐ߲߫ ߞߏ߫ ߌ ߓߍ߫ ߣߜ߭ߊߟߏ߲ ߝߐ߫ ߥߟߊ߫ ߕߎ߬ߢߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "ߌ ߞߊ ߛߋߞ߭ ߟߊߓߊߢ߭ ߟߊߞߊߟߌ ߊߣ ߦߋ",
+      "propuesta": "ߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߟߊߓߊ߲ ߟߊߞߊߟߌ ߊ߲ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "ߘߏߣߞߌߟߌ ߖߎߡߊߊ ߌ ߓ'ߊ ߓߋߋ ߟߏߢ߭ ߤߊߞߌߟߌ ߟߊ?",
+      "propuesta": "ߘߐ߲߬ߞߟߌ ߖߐ߲ ߌ ߓߴߊ߬ ߓߍ߯ ߟߐ߲߫ ߤߊߞߟߌ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߖߎߡߊߊ ߞߊ ߞ߭ߞ߭ߞ߭ ߝ߭ߌߘߋߏ ߌ ߓߋ ߟߊߖߋ?",
+      "propuesta": "ߕߏߟߏ߲ߠߊ ߖߐ߲ ߞߊ߬ XXX ߝ߭ߌߘߋߏ ߌ ߓߍ߫ ߟߊߖߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "10 ߞߊߣ, ߣߏߕߋ ߖߏߟߌ ߌ ߓߋߣߊ ߘߌ ߌ ߦߋߙߋ ߡߊ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߝߟߐ 1 ߝߐ߫ 10 ߞߊ߲߬߸ ߣߏߕߋ ߖߏߟߌ ߌ ߘߌ߫ ߘߌ ߌ ߦߋ߬ߙߋ ߡߊ߫ ߛߎ߬ߛߎ߬ߟߌ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߖߎߡߊߊ ߣߌ ߌ ߓߋߣߊ ߛߋߞ߭ ߞߋ, ߖߎߡߊߊ ߣߌ ߌ ߓߋߣߊ ߝߎߙߎ, ߣߌߢ߭ ߖߎߡߊߊ ߌ ߓߋߣߊ ߝߊߜ߭ߊ? ߝߏ",
+      "propuesta": "ߕߏߟߏ߲ߠߊ ߖߐ߲ ߌ ߘߌ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫߸ ߖߐ߲ ߣߌ߫ ߌ ߘߌ߫ ߝߎߙߎ߸ ߣߌ߫ ߖߐ߲ ߌ ߘߌ߫ ߝߊߜ߭ߊ؟ ߝߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "ߌ ߞߊ ߛߋߞ߭ ߝߏߟߏߏ ߞߋߙߊ ߡߌߣ?",
+      "propuesta": "ߌ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߝߟߐ ߞߋߙߊ ߡߌ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "ߜ߭ߙߏߎߔ ߓߋߣߊ ߢߌߣߌߣߞߊߟߌ ߘߏߏ ߞߋ ߌ ߡߊ. ߌ ߞߊ ߞߊߣ ߞߊ ߕߌߢߋ ߝߏ ߓߋߋ ߟߊ",
+      "propuesta": "ߕߏߟߏ߲ߠߊ ߟߎ߬ ߘߌ߫ ߢߌ߬ߣߌ߲߬ߞߊߟߌ ߘߏ߫ ߞߍ߫ ߌ ߡߊ߫. ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߕߎ߬ߢߊ ߓߍ߯ ߝߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "ߓߏߣߦߊ ߓߋ ߗߏߡߔߕߋ ߞߋ ߕߌߢߋ ߣߊ ߥߊ? ߡߎߣ ߣߊ?",
+      "propuesta": "ߓߏ߲ߦߊ ߓߍ߫ ߣߊߝߊ߯ ߘߏ߲ ߕߎ߬ߢߊ ߣߊ߬ ߥߊ߫؟ ߡߎ߲ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "ߘߙߏߜ߭ߎߋ ߡߌߣߣߎ ߌ ߦߋ ߋߛߛߊߦߋߙ ߞߊߓߊߣ, ߎ ߓߋߋ ߕߏߏ ߝߏ.",
+      "propuesta": "ߘߙߏߜ߭ߎߋ ߡߍ߲ ߠߎ߬ ߌ ߦߋ߫ ߕߊ ߞߊߓߊ߲߸ ߊ߬ߟߎ߬ ߓߍ߯ ߕߐ߮ ߝߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "ߊߣ ߓߋ ߛߊߣ 2040 ߟߊ: ߖߎߡߊߊ ߦߋ ߣߊߝߏߟߏߕߌߜ߭ߌ ߦߋ, ߖߎߡߊߊ ߓߋ ߡߏߓߌߟߌ ߡߌߣ ߓߋ ߔߊߣ ߓߏߟߌ, ߣߌߢ߭ ߖߎߡߊߊ ߓߋ ߛߌߜ߭ߌ ߔߏߣߕ ߖߎߞߏߙߏ?",
+      "propuesta": "ߊ߲ ߓߍ߫ ߛߊ߲ 2040 ߟߊ߫: ߖߐ߲ ߦߋ߫ ߣߊߝߏߟߏߕߌߜ߭ߌ ߦߋ߫߸ ߖߐ߲ ߓߍ߫ ߡߏߓߌߟߌ ߡߍ߲ ߓߍ߫ ߔߊ߲ ߓߏߟߌ߸ ߣߌ߫ ߖߐ߲ ߓߍ߫ ߛߌ߯ ߔߏ߲ߕ ߖߎߞߏߙߏ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "ߝߊߙߊߕߌ ߓߋ ߌ ߟߊ ߣߌߢ߭ ߌ ߓߋ ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߝߌߟߊ ߥߋߟߋ: ߖߎߡߊߊ ߓߋ ߖߊߊߓߌ ߏ ߦߏߙߏߣߌߣ, ߣߌߢ߭ ߖߎߡߊߊ ߓߋ ߖߊߊߓߌ ߘߏߜ߭ߏߞߎߣ ߞߌߟߌߢ߭ ߞߏߏߟߊ?",
+      "propuesta": "ߝߊߙߊߕߌ ߓߍ߫ ߌ ߟߊ߫ ߣߌ߫ ߌ ߓߍ߫ ߕߏߟߏ߲ߠߊ ߝߌ߬ߟߊ߬ ߥߋߟߋ: ߖߐ߲ ߓߍ߫ ߖߋ߬ߓߌ߬ ߏ ߦߏߙߏߣߌ߲߸ ߣߌ߫ ߖߐ߲ ߓߍ߫ ߖߋ߬ߓߌ߬ ߟߐ߯ߕߍ ߞߋߟߋ߲ ߞߐߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "ߌ ߓߋ ߞߊߣߎߦߊ ߞߏߣߏ ߥߊ? ߖߎߡߊߊ ߝߋ?",
+      "propuesta": "ߌ ߓߍ߫ ߞߊ߬ߣߌ߲ ߞߣߐ߫ ߥߊ߫؟ ߖߐ߲ ߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "ߌ ߓߋ ߛߏߣ ߞߊ ߔߟߊߣ ߊ ߕߙߏߌߛ ߞߋ ߣߌ ߡߏߏ ߝߌߟߊ ߡߌߣߣߎ ߓߋ ߦߊߣ ߥߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߛߏ߲ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߡߐ߱ ߛߓߊ߬ ߟߊ߫ ߣߌ߫ ߡߐ߱ ߝߌ߬ߟߊ߬ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߦߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "ߌ ߦߋ ߡߏߏ ߡߌߣ ߛߋߞ߭ߋ ߓߋ ߌ ߛߋߞ߭ߋ ߞߌߟߌߢ߭ ߦߋ ߛߎߡߓߎ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߡߍ߲ ߛߋߞߛߋ ߓߍ߫ ߌ ߛߋߞߛߋ ߞߋߟߋ߲ ߦߋ߫ ߛߎ߲ߓߎ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "ߌ ߦߋ ߓߏߟߌ ߞߋ ߦߏߙߏ ߥߋߙߋ ߟߊ ߕߏߌߟߋߕ ߡߊ ߞߋ ߞߊߓߊߣ ߥߊ? ߡߌߣ?",
+      "propuesta": "ߌ ߦߋ߫ ߌ ߞߐߡߊߕߊ߮ ߦߏߙߏ ߥߋߙߋ ߟߊ߫ ߡߍ߲ ߕߍ߫ ߢߍ߲߮ ߦߋ߫ ߞߊߓߊ߲ ߥߊ߫؟ ߡߍ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "ߌ ߦߋ ߊߣߎߛ ߦߊߟߊߦߊߟߊ ߥߊߟߌߡߊ ߡߏߏ ߦߋ ߌ ߕߊ ߦߊߟߊߦߊߟߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߘߏ߫ ߓߏ߬ߘߊ ߣߋߥ߫ ߥߟߊ߫ ߡߐ߱ ߦߋ߫ ߌ ߕߊ ߣߋߥ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "ߌ ߦߋ ߛߋߞ߭-ߕߏߦ ߛߊߣ ߞߊߓߊߣ ߥߊ? ߖߎߡߊߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߋߞߛ-ߕߏߦ ߛߊ߲ ߞߊߓߊ߲ ߥߊ߫؟ ߖߐ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "ߌ ߦߋ ߕߙߌߗߋߙ ߋߞ߭ߊߡߋߣ ߣߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߝߊ߲ ߞߍ߫ ߋߞߛߊߡߋ߲ ߣߊ߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "ߌ ߦߋ ߌ ߓߊߊߟߎ ߛߋߞ߭ ߡߊߣߞߊߣ ߡߋߣ ߥߊߟߌߡߊ ߎ ߦߋ ߛߋߞ߭ ߞߋߟߌ ߦߋ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߌ ߣߊ߫ ߣߌ߫ ߌ ߝߊ߬ ߡߋ߲ ߥߟߊ߫ ߊ߬ߟߎ߬ ߦߋ߫ ߊ߬ߟߎ߬ ߓߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߟߊ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "ߌ ߦߋ ߝߋߢ߭ ߘߏߏ ߞߋ ߡߌߣ ߌ ߣߌߡߌߛߊߙߊ ߊ ߟߊ ߣߌ ߌ ߛߊߏߎߟߋߙ ߕߎߣ ߘߏߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߝߋ߲ ߘߏ߫ ߞߍ߫ ߡߍ߲ ߌ ߣߌߡߌߛߊߙߊ ߊ߬ ߟߊ߫ ߣߌ߫ ߌ ߘߟߐ߬ߡߌ߲߬ߠߊ ߕߎ߲ ߘߏ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "ߌ ߦߋ ߏߙߜ߭ߌߋ ߘߏߏ ߟߊ ߞߊߓߊߣ ߥߊ? ߌ ߓߋߣߊ ߛߋߜ߭ߌߣ ߊ ߟߊ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߏߙߜ߭ߌߋ ߘߏ߫ ߟߊ߫ ߞߊߓߊ߲ ߥߊ߫؟ ߌ ߘߌ߫ ߛߋ߲߬ ߊ߬ ߟߊ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "ߌ ߦߋ ߡߏߏ ߡߌߣ ߌ ߦߋ ߟߏߢ߭ ߌߣߕߋߙߣߋߕ ߞߊߣ ߦߋ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߡߍ߲ ߌ ߦߋ߫ ߟߐ߲߫ ߌ߲ߕߍߙߣߍߕߌ ߞߊ߲߬ ߦߋ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "ߌ ߦߋ ߝߋߢ߭ ߘߏߏ ߛߏߣ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߝߋ߲ ߘߏ߫ ߛߏ߲ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "ߌ ߦߋ ߌߣߝߌߘߋߟߋ ߞߋ ߞߊߓߊߣ ߥߊ? ߣߌ ߖߎߡߊߊ ߦߋ?",
+      "propuesta": "ߌ ߦߋ߫ ߌ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߖߊ߲ߝߊ߯ ߞߊߓߊ߲ ߥߊ߫؟ ߣߌ߫ ߖߐ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "ߌ ߦߋ ߔߤߏߣߋ ߛߋߞ߭ ߞߋ ߞߊߓߊߣ ߥߊ? ߣߌ ߤߊߊ, ߊ ߟߊߞߊߟߌ.",
+      "propuesta": "ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߣߍ߰ߖߟߎ ߞߊ߲߬ ߞߊߓߊ߲ ߥߊ߫؟ ߣߌ߫ ߐ߲߬ߤߐ߲߫߸ ߊ߬ ߟߊߞߊߟߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߡߌߣ ߛߋߞ߭ߋ ߓߋ ߌ ߛߋߞ߭ߋ ߞߌߟߌߢ߭ ߦߋ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߡߍ߲ ߛߋߞߛߋ ߓߍ߫ ߌ ߛߋߞߛߋ ߞߋߟߋ߲ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߘߏߏ ߡߌߣ ߓߋ ߦߊߣ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߘߏ߫ ߡߍ߲ ߓߍ߫ ߦߊ߲ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߌ ߓߊߊߟߎ ߞߊ ߛߌߣߏߏ ߦߏߙߏ ߟߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߌ ߣߊ߫ ߣߌ߫ ߌ ߝߊ߬ ߞߊ߬ ߟߊߝߋ߲ ߞߊ߲߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߌ ߓߋߊߎ-ߔߊߙߋߣߕߟߎ ߞߊ ߛߌߣߏߏ ߦߏߙߏ ߟߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߌ ߓߌߕߊ߲ߞߋߥߏ ߣߌ߫ ߌ ߓߌߕߊ߲ߡߎߛߏ߯ ߞߊ߬ ߟߊߝߋ߲ ߞߊ߲߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߛߌߢߊߊ ߝߌߟߊ ߞߊ ߕߋߡߋ ߏ ߘߏߜ߭ߏߞߎߣ ߕߋߡߋߣߋߣ ߞߏߣߏ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߛߋ߲߬ߧߊ߫ ߝߌ߬ߟߊ߬ ߞߊ߬ ߕߋߡߋ ߟߐ߯ߕߍ ߕߋߡߋߣߋ߲ ߞߣߐ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "ߌ ߦߋ ߛߋߞ߭ ߞߋ ߦߏߙߏ ߔߎߓߟߌߗ ߟߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߖߊߡߊ ߢߊ ߣߊ߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "ߌ ߦߋ ߛߎߜ߭ߎߣ ߋߙߏߕߌߞ߫ߎߋ ߞߋ ߣߌ ߡߏߏ ߘߏߏ ߡߌߣ ߓߋ ߦߊߣ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߛߎߜ߭ߎ߲ ߋߙߏߕߌߞߋ ߞߍ߫ ߣߌ߫ ߡߐ߱ ߘߏ߫ ߡߍ߲ ߓߍ߫ ߦߊ߲ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "ߡߏߏ ߘߏߏ ߓߋ ߦߊߣ ߡߌߣ ߣߌ ߌ ߓߋߣߊ ߛߋߞ߭ ߞߋ ߥߊ?",
+      "propuesta": "ߡߐ߱ ߘߏ߫ ߓߍ߫ ߦߊ߲ ߡߍ߲ ߌ ߘߌ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "ߣߜ߭ߊߟߏߣ ߘߏߏ ߓߋ ߦߋߣ ߡߌߣ ߌ ߓߋ ߝߏ ߕߎߡߊ ߗߊߡߊߣ ߌ ߦߋߙߋ ߞߊߣ ߥߊ?",
+      "propuesta": "ߣߜ߭ߊߟߏ߲ ߘߏ߫ ߓߍ߫ ߦߋ߲ ߡߍ߲ ߌ ߓߍ߫ ߝߐ߫ ߕߎߡߊ ߗߊߡߊ߲ ߌ ߦߋ߬ߙߋ ߞߊ߲߬ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "ߌ ߦߋ ߡߏߏ ߘߏߏ ߛߋߣ ߛߎߗߋߙ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߐ߱ ߘߏ߫ ߛߋ߲ ߠߎ߬ ߡߊߛߎ߬ߛߎ߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "ߖ߭ߏߡߓߌߋߟߎ ߓߋ ߣߊ ߊߣ ߞߊߣ: ߖߎߡߊߊ ߞߊ ߓߎߣߞߋߙ ߓߋ ߦߋߣ, ߖߎߡߊߊ ߓߋ ߛߊ ߝߏߟߏߏ, ߣߌߢ߭ ߖߎߡߊߊ ߓߋ ߛߋߞ߭ ߞߋ ߖ߭ߏߡߓߌߋ ߝߋ?",
+      "propuesta": "ߖ߭ߏߡߓߌߋߟߎ ߓߍ߫ ߣߊ߬ ߊ߲ ߞߊ߲߬: ߖߐ߲ ߞߊ߬ ߓߎ߲ߞߋߙ ߓߍ߫ ߦߋ߲߸ ߖߐ߲ ߓߍ߫ ߛߊ ߝߟߐ߸ ߣߌ߫ ߖߐ߲ ߓߍ߫ ߖ߭ߏߡߓߌߋ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "ߌ ߓߋ ߥߊߙߌ ߛߊߙߊ ߞߊ ߥߊߊߕߌ ߕߋߡߋߣߋߣ ߘߏߏ ߞߋ ߞߏߞߎߙߊ ߥߊ? ߖߏߟߌ, ߖߎߡߊߊ, ߣߌߢ߭ ߡߎߣ ߣߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߥߊߘߌ ߛߙߊ߬ ߞߊ߬ ߟߐ߯ߕߍ ߕߋߡߋߣߋ߲ ߘߏ߫ ߞߍ߫ ߞߏߞߎߙߊ ߥߊ߫؟ ߖߏߟߌ߸ ߖߐ߲߸ ߣߌ߫ ߡߎ߲ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "ߌ ߓߋߣߊ ߌ ߔߊߙߕߣߋߙ ߦߊߝߊ ߣߌ ߊ ߦߋ ߌ ߕߙߏߡߔߋߙ ߌ ߕߋߙߌ ߢߎߡߊ ߝߋ ߥߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߌ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߦߊߝߊ ߣߌ߫ ߊ߬ ߦߋ߫ ߌ ߖߊ߲ߝߊ߯ ߣߌ߫ ߌ ߕߋߙߌ ߢߌߡߊ ߦߋ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "ߥߊߙߌ ߖߏߟߌ ߟߊ ߌ ߓߋ ߡߏߏ ߡߌߣ ߌ ߡߊ ߟߏߢ߭ ߝߊߜ߭ߊ?",
+      "propuesta": "ߥߊߘߌ ߖߏߟߌ ߟߊ߫ ߌ ߓߍ߫ ߡߐ߱ ߡߍ߲ ߌ ߡߊ߫ ߟߐ߲߫ ߝߊߜ߭ߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "ߥߊߙߌ ߖߏߟߌ ߟߊ ߌ ߓߋ ߌ ߛߏߎߙߗߌߟߟߎ ߓߏ?",
+      "propuesta": "ߥߊߘߌ ߖߏߟߌ ߟߊ߫ ߌ ߓߍ߫ ߌ ߛߎߙߗߌߟߟߎ ߓߏ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "ߛߋߞ߭ ߓߊߊߙߊߞߋߟߌ ߖߎߡߊߊ ߌ ߤߊߞߌߟߌ ߟߊ ߌ ߕߋߣߊ ߋߛߛߊߦߋߙ ߊߓߊߘߊ?",
+      "propuesta": "ߛߎ߬ߛߎ߬ߟߌ ߛߎ߮ ߖߐ߲ ߌ ߤߊߞߟߌ ߟߊ߫ ߌ ߕߍ߫ ߘߌ߫ ߞߍ߫ ߤߓߊߘߊ߲߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "ߔߛߋߎߘߏ ߖߎߡߊߊ ߌ ߓ'ߊ ߝߋ ߞߊ ߛߏߕߏ ߣߌ ߌ ߕߎߣ ߦߋ ߔߏߙߣߏ ߛߕߊߙ ߦߋ?",
+      "propuesta": "ߕߏ߯ߟߊ ߖߐ߲ ߌ ߓߴߊ߬ ߝߍ߬ ߞߊ߬ ߛߐ߬ߘߐ߲߬ ߣߌ߫ ߌ ߕߎ߲ ߦߋ߫ ߔߏߙߣߏ ߊߗߕߋߎߙ ߟߏ߲ߣߋ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߛߋߜ߭ߌߣ ߛߊߣ 10 ߞߏߏߟߊ, ߡߎߣ ߌ ߓߋߣߊ ߦߋߟߋߡߊ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߛߋ߲߬ ߛߊ߲ 10 ߞߐߝߍ߬߸ ߡߎ߲ ߌ ߘߌ߫ ߡߊߝߊ߬ߟߋ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "ߡߏߏߟߎ ߓߋ ߡߎߣ ߤߊߞߌߟߌ ߟߊ ߌ ߞߊߣ ߡߌߣ ߕߋ ߕߌߢߋ ߦߋ ߓߋߋ ߟߊ?",
+      "propuesta": "ߡߐ߱ ߟߎ߬ ߓߍ߫ ߡߎ߲ ߤߊߞߟߌ ߟߊ߫ ߌ ߞߊ߲߬ ߡߍ߲ ߕߍ߫ ߕߎ߬ߢߊ ߦߋ߫ ߓߍ߯ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "ߌ ߕߎߣ ߓߋ ߛߊߣ ߖߏߟߌ ߌ ߞߊ ߛߎߡߓߎ ߝߏߟߏߏ ߕߎߡߊ?",
+      "propuesta": "ߌ ߕߎ߲ ߓߍ߫ ߛߊ߲ ߖߏߟߌ ߌ ߞߊ߬ ߛߎ߲ߓߎ߫ ߝߟߐ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "ߝߋߢ߭ ߗߏߎߙߊߜ߭ߋߎߞ߭ ߓߋߋ ߖߎߡߊߊ ߌ ߦߋ ߞߋ ߔߊߙߕߦ ߟߊ?",
+      "propuesta": "ߝߋ߲ ߝߊߕߌ߲ߏ ߓߋߟߋߓߋߟߋ ߖߐ߲ ߌ ߦߋ߫ ߞߍ߫ ߛߋߟߌ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "ߝߋߢ߭ ߣߏߜ߭ߏߟߋߣ ߓߋߋ ߖߎߡߊߊ ߌ ߦߋ ߞߋ ߦߏߙߏ ߔߎߓߟߌߗ ߟߊ?",
+      "propuesta": "ߝߋ߲ ߣߏߜ߭ߏߟߋ߲ ߓߍ߯ ߖߐ߲ ߌ ߦߋ߫ ߞߍ߫ ߦߏߙߏ ߔߎߓߟߌߗ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "ߝߋߢ߭ ߡߊߟߏߦߊ ߓߋߋ ߖߎߡߊߊ ߌ ߦߋ ߞߋ ߣߌ ߌ ߛߊߏߎߟߋߙ ߕߎߣ ߘߏߣ?",
+      "propuesta": "ߝߋ߲ ߡߊߟߏߦߊ ߓߍ߯ ߖߐ߲ ߌ ߦߋ߫ ߞߍ߫ ߣߌ߫ ߌ ߘߟߐ߬ߡߌ߲߬ߠߊ ߕߎ߲ ߘߏ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "ߢߌߣߌߣߌ ߞߊߓߊߞߏߡߊ ߓߋߋ ߖߎߡߊߊ ߎ ߦߋ ߞߋ ߌ ߡߊ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߢߌߣߌߣߌ ߞߊߓߊߞߏߡߊ ߓߍ߯ ߖߐ߲ ߊ߬ߟߎ߬ ߦߋ߫ ߞߍ߫ ߌ ߡߊ߫ ߟߊߝߋ߲ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "ߝߋߢ߭ ߡߊߟߏߦߊ ߓߋߋ ߖߎߡߊߊ ߞߊ ߞߋ ߞߊ ߛߏߕߏ ߌ ߤߌߛߕߏߙߌߞ߫ߎߋ ߞߏߣߏ?",
+      "propuesta": "ߝߋ߲ ߡߊߟߏߦߊ ߓߍ߯ ߖߐ߲ ߞߊ߬ ߞߍ߫ ߞߊ߬ ߛߐ߬ߘߐ߲߬ ߌ ߤߌߛߕߏߙߌߞߋ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "ߝߋߢ߭ ߡߊߟߏߦߊ ߓߋߋ ߖߎߡߊߊ ߞߋߙߊ ߌ ߟߊ ߛߋߞ߭ ߕߎߡߊ?",
+      "propuesta": "ߝߋ߲ ߡߊߟߏߦߊ ߓߍ߯ ߖߐ߲ ߞߋߙߊ ߌ ߟߊ߫ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "ߣߌ ߌ ߦߋ ߟߏߕߏ ߜ߭ߊߜ߭ߣߋߙ, ߝߋߢ߭ ߝߏߟߏߏ ߖߎߡߊߊ ߌ ߓߋߣߊ ߞߋ?",
+      "propuesta": "ߣߌ߫ ߌ ߦߋ߫ ߟߏߕߋߙߌߥߏ ߛߋ߫߸ ߝߋ߲ ߝߟߐ ߖߐ߲ ߌ ߘߌ߫ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "ߡߎߣ ߓߋ ߌ ߋߞ߭ߗߌߕߋߙ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ?",
+      "propuesta": "ߡߎ߲ ߓߍ߫ ߌ ߟߊ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߤߊߥߊ ߟߐ߬ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "ߝߋߢ߭ ߟߊߓߊߢ߭ ߖߎߡߊߊ ߌ ߦߋ ߛߏߣ? ߌ ߦ'ߊ ߞߋ ߗߏߜ߭ߏ ߘߌ?",
+      "propuesta": "ߝߋ߲ ߟߊߓߊ߲ ߖߐ߲ ߌ ߦߋ߫ ߛߏ߲؟ ߌ ߦ'ߊ߬ ߞߍ߫ ߗߏ߮ ߘߌ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "ߝߋߢ߭ ߟߊߓߊߢ߭ ߖߎߡߊߊ ߌ ߦߋ ߢߌߣߌ ߌ ߕߋߟߋߝߏߣߏߏ ߞߊߣ?",
+      "propuesta": "ߝߋ߲ ߟߊߓߊ߲ ߖߐ߲ ߌ ߦߋ߫ ߢߣߌ ߌ ߣߍ߰ߖߟߎ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ---- ߞߊߛߊ ߞߊ ߖߎߜ߭ߎ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ---- ߞߊߛߊ ߞߊ߬ ߖߎߜߎ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߘߏߣߣߊ ߞߏ ߌ ߓߏߛߛ ߓ'ߊ ߝߋ ߌ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߊ߬ ߟߐ߲߫ ߞߏ߫ ߌ ߞߎ߲߬ߕߌ߮ ߞߊ߬ ߌ ߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߘߏߣߣߊ ߞߏ ߌ ߢߋߝߋ ߛߌߜ߭ߌߢߏߜ߭ߏߣ ߓߋ ߌ ߋߛߔߌߏߣߣߋߙ ߛߎ ߓߋߋ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߊ߬ ߟߐ߲߫ ߞߏ߫ ߌ ߢߋߝߋ ߛߌߜ߭ߌߢߏߜ߭ߏ߲ ߓߍ߫ ߌ ߟߊߖߍ߫ ߛߕߎ߬ߙߊ߬ ߟߊ߫ ߛߎ ߓߍ߯؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߦߋ ߝ߭ߌߓߙߏߡߊߛߛߋߎߙ ߛߏߕߏ ߌ ߓߊ ߞߊ ߕߊߓߟߋ ߘߋ ߣߎߌߕ ߞߊߣ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߝ߭ߌߓߙߏߡߊߛߛߋߎߙ ߛߐ߬ߘߐ߲߬ ߌ ߓߊ ߞߊ߬ ߕߊߓߟߋ ߟߋ߬ ߣߎߌߕ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߦߋ ߌ ߓߊ ߦߋ ߗߟߎߓ ߟߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߌ ߣߊ߫ ߦߋ߫ ߘߌߛߗߏ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߦߋ ߣߎߘߋ ߘߏߏ ߗߌ ߌ ߗߟߊߛߛߋ ߥߊߟߌߡߊ ߓߊߊߙߊ ߜ߭ߙߏߎߔ ߞߏߣߏ ߝߌߟߌߟߌ ߟߊ ߣߌߢ߭ ߌ ߕߋ ߛߋ ߞߊ ߊ ߓߏ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߌ ߦߋ߬ߙߋ ߖߌ߬ߦߊ߬ߓߍ ߝߊ߬ߘߌ ߓߏߟߋ߲ ߗߌ ߌ ߗߟߊߛߛߋ ߥߟߊ߫ ߓߊ߯ߙߊ ߜߊ߬ߙߊ ߞߣߐ߫ ߝߟߌߟߌ ߟߊ߫ ߣߌ߫ ߌ ߕߍ߫ ߛߋ߫ ߞߊ߬ ߊ߬ ߓߏ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߓߋ ߌ ߛߌߣߏߏ ߦߏߙߏ ߟߊ ߛߎ ߝߋ ߞߊ ߡߏߏ ߡߋߣ ߊ ߓߋ ߌ ߥߊߙߊ ߛߏߣ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߓߍ߫ ߌ ߟߊߝߋ߲ ߞߊ߲߬ ߛߎ ߝߍ߬ ߞߊ߬ ߡߐ߱ ߡߋ߲ ߊ߬ ߓߍ߫ ߌ ߓߏ߲ ߞߣߐ߫ ߛߏ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߕߎߣ ߦߋ ߛߋߞ߭ߋ ߥߋߙߋ ߦߋ ߕߌߟߋ ߞߌߟߌߢ߭?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߕߎ߲ ߦߋ߫ ߛߋߞߛߋ ߥߋߙߋ ߦߋ߫ ߕߋߟߋ ߞߋߟߋ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߓߊߟߌߡߊߞߋ ߥߊߟߌߡߊ ߓߊߟߌߡߊߡߎߛߏ ߔߊߙߕߣߋߙ ߘߊߡߌߣߋߣߊ ߞߊ ߌ ߘߙߊߜ߭ߎߋߙ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߓߊߟߌߡߊߞߋ ߥߟߊ߫ ߓߊߟߌߡߊߡߎߛߏ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߟߊߝߌߕߊ ߞߊ߬ ߌ ߞߊߣߎ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߦߋ ߌ ߓߊߡߊ ߞߌߟߌߢ߭ ߛߏߕߏ ߊ ߓߋ ߕߏߏ ߞߌߟߌߢ߭ ߕߙߏߡߔߋߙ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߌ ߣߊ߫ ߥߟߊ߫ ߌ ߝߊ߬ ߛߐ߬ߘߐ߲߬ ߊ߬ ߓߍ߫ ߕߏ߯ߥߏ ߖߊ߲ߝߊ߯ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߡߏߏ ߘߏߏ ߓߋ ߌ ߝߊߌߙߋ ߗߊߣߕߋߙ ߞߊ ߝߏ ߞߏ ߊ ߓߋߣߊ ߌ ߜ߭ߎߣߘߏ ߓߋߟߋߓߋߟߋ ߝߏ ߣߌ ߌ ߡߊ ߥߊߙߌ ߓߋߟߋߓߋߟߋ ߘߌ ߊ ߡߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߡߐ߱ ߘߏ߫ ߓߍ߫ ߌ ߛߌߟߊ߲ߘߌ ߞߏ߫ ߊ߬ ߘߌ߫ ߌ ߜ߭ߎ߲ߘߏ ߓߋߟߋߓߋߟߋ ߝߐ߫ ߣߌ߫ ߌ ߡߊ߫ 3.500.000 XOF / 60.000.000 GNF ߘߌ ߊ߬ ߡߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߎ ߞߏ ߌ ߓߋߣߊ ߘߋߣ ߛߊߓߊ ߞߋߟߋߣߦߏߙߏ ߛߏߕߏ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߊ߬ߟߎ߬ ߞߏ߫ ߌ ߘߌ߫ ߘߋ߲ ߛߓߊ߬ ߞߋߟߋ߲ߦߏߙߏ ߛߐ߬ߘߐ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߘߏߣߣߊ ߞߏ ߌ ߦߋ ߛߋߞ߭ ߞߋ ߣߌ ߌ ߗߏߎߛߌߣ ߥߊߟߌߡߊ ߗߏߎߛߌߣߋ ߖߊߣߦߊ ߘߏߏ ߦߋ ߌ ߡߊ ߊ ߟߏߢ߭?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߊ߬ ߟߐ߲߫ ߞߏ߫ ߌ ߦߋ߫ ߌ ߣߌ߫ ߌ ߗߎߛߌ߲ ߥߟߊ߫ ߗߎߛߌߣߋ ߖߊ߲ߦߊ ߘߏ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߌ ߡߊ߫ ߊ߬ ߟߐ߲߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߎ ߦߋ ߌ ߞߊ ߓߊߊߙߊ ߛߎߜ߭ߎߣ ߢߎߡߊ ߘߌ ߌ ߡߊ ߦߏߙߏ ߖߊߣߦߊ ߞߏߛߋߓߋ ߣߌߢ߭ ߌ ߞߊ ߞߊߣ ߞߊ ߓߋߋ ߓߌߟߊ ߞߊ ߕߊߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߊ߬ߟߎ߬ ߦߋ߫ ߌ ߞߊ߬ ߓߊ߯ߙߊ ߛߎߜ߭ߎ߲ ߢߌߡߊ ߘߌ ߌ ߡߊ߫ ߦߏߙߏ ߖߊ߲ߦߊ ߞߐߛߓߍ ߣߌ߫ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߓߍ߯ ߓߌߟߊ ߞߊ߬ ߕߊ߯؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߎ ߦߋ ߥߊߙߌ ߓߋߟߋߓߋߟߋ ߘߌ ߌ ߡߊ ߥߊߟߊߛߊ ߌ ߞߊ ߛߕߙߌߔ-ߕߋߊߛߋ ߞߋ ߡߏߏ 100 ߢߊߊ ߣߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߊ߬ߟߎ߬ ߦߋ߫ 1.750.000 XOF / 30.000.000 GNF ߘߌ ߌ ߡߊ߫ ߥߊߟߊߛߊ ߌ ߞߊ߬ ߛߕߙߌߔ-ߕߋߊߛߋ ߞߍ߫ ߡߐ߱ 100 ߢߊ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߕߋߙߌ ߢߎߡߊ ߦ'ߊ ߝߏ ߌ ߡߊ ߞߏ ߊ ߓߋ ߞߊߣߎߦߊ ߞߏߣߏ ߌ ߝߋ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߕߋߙߌ ߢߌߡߊ ߦ'ߊ߬ ߝߐ߫ ߌ ߡߊ߫ ߞߏ߫ ߊ߬ ߓߍ߫ ߞߊ߬ߣߌ߲ ߞߣߐ߫ ߌ ߝߍ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߔߊߙߕߣߋߙ ߦ'ߊ ߢߌߣߌ ߌ ߝߋ ߌ ߞߊ ߊ ߕߏߏ ߕߊߕߏߎߋߙ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߦ'ߊ߬ ߢߣߌ ߌ ߝߍ߬ ߌ ߞߊ߬ ߊ߬ ߕߐ߮ ߕߊߕߎߋߙ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "ߌ ߓߋߣߊ ߡߎߣ ߞߋ ߣߌ ߌ ߦߋ ߓߋߊߎ-ߔߊߙߋߣߕߟߎ ߕߏߌߟߋߕ ߘߊߕߎߜ߭ߎ ߌ ߕߊߊ ߝߏߟߏߏ ߟߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߎ߲ ߞߍ߫ ߣߌ߫ ߌ ߦߋ߫ ߌ ߓߌߕߊ߲ߞߋߥߏ ߣߌ߫ ߓߌߕߊ߲ߡߎߛߏ߯ ߞߊ߬ ߢߍ߲߮ ߘߊߕߎߜ߭ߎ ߌ ߕߊ߯ ߝߟߐ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߖߎߡߊߊ ߌ ߓ'ߊ ߝߋ ߊ ߞߊ ߘߊ ߘߊߕߎߜ߭ߎ ߡߌߣߌߕ ߟߎߎߟߎ?",
+      "propuesta": "ߕߏߟߏ߲ߠߊ ߖߐ߲ ߌ ߓߴߊ߬ ߝߍ߬ ߊ߬ ߞߊ߬ ߘߊ ߘߊߕߎߜ߭ߎ ߡߌߣߌߕߌ ߟߏ߯ߟߎ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߖߎߡߊߊ ߞߊ ߞߊߣ ߞߊ ߘߊߕߎߜ߭ߎ ߖ߭ߏߏ ߞߏߣߏ?",
+      "propuesta": "ߕߏߟߏ߲ߠߊ ߖߐ߲ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߘߊߕߎߜ߭ߎ ߖ߭ߏ߯ ߞߣߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "ߌ ߝߊߙߌߞߏߟߏ ߝߊߣ ߖߎߡߊߊ ߓߋ ߌ ߋߞ߭ߗߌߕߋߙ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ?",
+      "propuesta": "ߌ ߝߊ߬ߘߌ ߝߊ߲ ߖߐ߲ ߓߍ߫ ߌ ߟߊ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߤߊߥߊ ߟߐ߬ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "ߡߏߏ ߖߎߡߊߊ ߦߊߣ ߌ ߓߋߣߊ ߛߊߗߙߌߝߌߗߋ ߥߊߟߊߛߊ ߕߏߏߟߎ ߞߊ ߞߌߛߌ?",
+      "propuesta": "ߡߐ߱ ߖߐ߲ ߦߊ߲ ߌ ߘߌ߫ ߛߊߗߙߌߝߌߗߋ ߥߊߟߊߛߊ ߕߏ߯ߟߎ ߞߊ߬ ߞߌߛߌ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "ߌ ߤߊߞߌߟߌ ߦߋ ߡߎߣ ߦߋ ߔߟߊߣ ߊ ߕߙߏߌߛ ߞߊߣ?",
+      "propuesta": "ߌ ߤߊߞߟߌ ߦߋ߫ ߡߎ߲ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߡߐ߱ ߛߓߊ߬ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "ߌ ߤߊߞߌߟߌ ߟߊ, ---- ߓߋߣߊ ߖߎߡߊߊ ߛߎߜ߭ߊߣߘߌ: ߞߎߡߊ ߓߋߋ ߟߊߓߊߢ߭ ߣߌ ߕߏߢߏߟߌ ߞߎߡߊ ߦߋ ߥߊߟߌߡߊ ߞߊ ߙߏߕߋߙ ߞߎߡߊ ߓߋߋ ߟߊ?",
+      "propuesta": "ߌ ߤߊߞߟߌ ߟߊ߫߸ ---- ߘߌ߫ ߖߐ߲ ߛߎߥߊߘߌ߫: ߞߎߡߊ ߓߍ߯ ߟߊߓߊ߲ ߣߌ߫ ߕߏߢߏߟߌ ߞߎߡߊ ߦߋ߫ ߥߟߊ߫ ߞߊ߬ ߙߏߕߋߙ ߞߎߡߊ ߓߍ߯ ߟߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "ߌ ߓ'ߊ ߝߋ ߞߊ ߕߊߊ ߞߊߛߏ ߟߊ ߝߋߢ߭ ߡߌߣ ߌ ߡߊ ߞߋ ߞߏߛߏߣ ߥߊߟߌߡߊ ߌ ߕߋߙߌ ߘߏߏ ߞߊ ߕߊߊ ߞߊߛߏ ߟߊ ߝߋߢ߭ ߡߌߣ ߌ ߦߋ ߞߋ ߞߏߛߏߣ?",
+      "propuesta": "ߌ ߓߴߊ߬ ߝߍ߬ ߞߊ߬ ߕߊ߯ ߞߊߛߏ ߟߊ߫ ߝߋ߲ ߡߍ߲ ߌ ߡߊ߫ ߞߍ߫ ߞߏߛߏ߲ ߥߟߊ߫ ߌ ߕߋߙߌ ߘߏ߫ ߞߊ߬ ߕߊ߯ ߞߊߛߏ ߟߊ߫ ߝߋ߲ ߡߍ߲ ߌ ߦߋ߫ ߞߍ߫ ߞߏߛߏ߲؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "ߢߌߣߌߣߞߊߟߌ ߖߎߡߊߊ ߓߋ ߌ ߛߌߙߊߣߦߊ ߣߌߣ ߕߎߟߏߢ߭ ߞߏߣߏ ߞߊ ߌ ߞߊ ߊ ߕߊ?",
+      "propuesta": "ߢߌ߬ߣߌ߲߬ߞߊߟߌ ߖߐ߲ ߓߍ߫ ߌ ߛߌߙߊ߲ߦߊ ߣߌ߲ ߕߏߟߏ߲ ߞߣߐ߫ ߞߊ߬ ߌ ߞߊ߬ ߊ߬ ߕߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "ߛߎߔߋߙ-ߔߏߎߝ߭ߏߌߙ ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߛߎߔߋߙ-ߔߎߝ߭ߏߌߙ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "ߡߎߣ ߌ ߞߊ ߘߌ ߡߏߏ ߞߊ ߝߏ ߌ ߡߊ ߛߌߣߏߏ ߦߏߙߏ ߟߊ?",
+      "propuesta": "ߡߎ߲ ߌ ߞߊ߬ ߘߌ ߡߐ߱ ߞߊ߬ ߝߐ߫ ߌ ߡߊ߫ ߟߊߝߋ߲ ߞߊ߲߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "ߔߏߙߣߏ ߛߎߜ߭ߎ ߖߎߡߊߊ ߞߊ ߘߌ ߌ ߦߋ?",
+      "propuesta": "ߔߏߙߣߏ ߛߎ߮ ߖߐ߲ ߞߊ߬ ߘߌ ߌ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "ߕߎߟߏߣߞߋߟߊߟߎ ߞߏߣߏ, ߌ ߤߊߞߌߟߌ ߟߊ ߖߎߡߊߊ ߕߊ ߞߊ ߓߏߣ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ, ߖߎߡߊߊ ߕߊ ߞߊ ߡߌߛߋߣ, ߣߌߢ߭ ߖߎߡߊߊ ߕߊ ߞߊ ߣߦߊߜ߭ߊߡߌ?",
+      "propuesta": "ߕߏߟߏ߲ߠߊ ߟߎ߬ ߞߣߐ߫߸ ߌ ߤߊߞߟߌ ߟߊ߫ ߖߐ߲ ߟߊ߫ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߞߊ߬ ߓߏ߲ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬߸ ߖߐ߲ ߕߊ ߞߊ߬ ߡߌߛߋ߲߸ ߣߌ߫ ߖߐ߲ ߕߊ ߞߊ߬ ߣߦߊߜ߭ߊߡߌ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "ߜ߭ߙߏߎߔ ߞߏߣߏ ߖߎߡߊߊ ߦߋ ߤߊߞߌߟߌߕߌߜ߭ߌ ߓߋߋ ߦߋ, ߖߎߡߊߊ ߞߊ ߖߏߟߌ ߓߋߋ, ߣߌߢ߭ ߖߎߡߊߊ ߞߊ ߣߋߜ߭ߋ ߓߋߋ?",
+      "propuesta": "ߕߏߟߏ߲ߠߊ ߟߎ߬ ߞߣߐ߫ ߖߐ߲ ߦߋ߫ ߤߊߞߌߟߌߕߌߜ߭ߌ ߦߋ߫߸ ߖߐ߲ ߢߊ ߞߊ߬ ߘߌ ߓߍ߯ ߕߌ߸ ߣߌ߫ ߖߐ߲ ߞߊ߬ ߦߟߍߘߌߦߊ ߓߍ߯ ߕߌ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "ߖߎߡߊߊ ߞߊ ߗߊߣߗߋ ߞߊ ߗߊ ߞߊ ߛߊ ߝߏߟߏߏ, ߣߌߢ߭ ߗߏߜ߭ߏ ߘߌ?",
+      "propuesta": "ߖߐ߲ ߞߊ߬ ߛ߭ߊ߲ߗߋ ߞߊ߬ ߗߊ ߞߊ߬ ߛߊ ߝߟߐ߸ ߣߌ߫ ߗߏ߮ ߘߌ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "ߌ ߓߋߣߊ ߌ ߔߊߙߕߣߋߙ ߓߌߟߊ ߣߊߝߏߟߏߓߊ ߞߏߛߏߣ ߥߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߌ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߓߌߟߊ 350.000.000 XOF / 6.000.000.000 GNF ߞߏߛߏ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "ߌ ߓߏߟߏ ߓߌߟߊ ߡߏߏ ߞߊߣ ߡߌߣ ߌ ߤߊߞߌߟߌ ߟߊ ߝߊߙߌ ߞߊ ߖߏߟߌ ߞߊ ߕߋߡߋ ߓߋߋ ߞߊߣ",
+      "propuesta": "ߌ ߓߏߟߏ ߓߌߟߊ ߡߐ߱ ߞߊ߲߬ ߡߍ߲ ߌ ߤߊߞߟߌ ߟߊ߫ ߝߊ߬ߘߌ ߞߊ߬ ߖߏߟߌ ߞߊ߬ ߕߋߡߋ ߓߍ߯ ߞߊ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߡߏߓߌߟߌ ߏ ߡߏߓߌߟߌ ߛߊߣ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߡߏߓߌߟߌ ߏ ߡߏߓߌߟߌ ߛߊ߲߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߝߋߢ߭ ߏ ߝߋߢ߭ ߝߏ ߌ ߓߏߛߛ ߡߊ ߣߌ ߞߏߟߏߛߌ ߕߋ, ߌ ߓߋߣߊ ߡߎߣ ߝߏ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߝߋ߲ ߏ ߝߋ߲ ߝߐ߫ ߌ ߞߎ߲߬ߕߌ߮ ߡߊ߫ ߣߌ߫ ߞߏߟߏߛߌ ߕߍ߫߸ ߌ ߘߌ߫ ߡߎ߲ ߝߐ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߞߋ ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߥߋߙߋ ߦߋ ߕߌߟߋ ߞߌߟߌߢ߭, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߞߍ߫ ߕߏߟߏ߲ߠߊ ߥߋߙߋ ߦߋ߫ ߕߋߟߋ ߞߋߟߋ߲߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߓߊߜ߭ߊߣ ߏ ߓߊߜ߭ߊߣ ߞߋ ߌ ߞߊ ߓߊߜ߭ߊߣ ߦߋ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ ߣߌߢ߭ ߡߎߣ ߣߊ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߓߊߜ߭ߊ߲ ߏ ߓߊߜ߭ߊ߲ ߞߍ߫ ߌ ߞߊ߬ ߓߊߜ߭ߊ߲ ߦߋ߫߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫ ߣߌ߫ ߡߎ߲ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߛߋߞ߭ ߞߋ ߗߋߟߋߓߙߌߕߦ ߏ ߗߋߟߋߓߙߌߕߦ ߝߋ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߡߐ߱ ߟߏ߲ߣߋ߲ ߏ ߡߐ߱ ߟߏ߲ߣߋ߲ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߘߎߡߎߣߌ ߞߌߟߌߢ߭ ߘߏߙߏߢ߭ ߘߎߣ ߝߏ ߌ ߢߋߣߊߡߊߦߊ ߟߊߓߊߢ߭, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߘߊߥߎ߲ߠߌ߲ ߞߋߟߋ߲ ߘߐߙߐ߲߫ ߘߎ߲ ߝߐ߫ ߌ ߢߋߣߊߡߊߦߊ ߟߊߓߊ߲߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "ߣߌ ߌ ߕߎߣ ߦߋ ߌ ߞߌߟߌߢ߭ ߦߋ ߞߎߣߜ߭ߏ ߘߌߣߜ߭ߌߙߊ ߞߊߣ ߕߌߟߋ ߛߊߓߊ, ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߖߎߡߊߊ ߌ ߓߋߣߊ ߕߊ?",
+      "propuesta": "ߣߌ߫ ߌ ߕߎ߲ ߦߋ߫ ߌ ߞߋߟߋ߲ ߦߋ߫ ߖߏ߯ߦߋ߯ ߞߊ߲߬ ߕߋߟߋ ߛߓߊ߬߸ ߕߏߟߏ߲ߠߊ ߖߐ߲ ߌ ߘߌ߫ ߕߊ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "ߣߌ ߌ ߋߞ߭ ߕߎߣ ߓߋ ߔߏߙߣߏ ߞߋ, ߌ ߓߋߣߊ ߟߊߖߋ ߥߊ?",
+      "propuesta": "ߣߌ߫ ߌ ߋߞߛ ߕߎ߲ ߓߍ߫ ߔߏߙߣߏ ߞߍ߫߸ ߌ ߘߌ߫ ߟߊߖߍ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "ߣߌ ߌ ߓߋ ߛߋ ߞߊ ߓߏ ߣߌ ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߘߏߏ ߦߋ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߣߌ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߓߏ ߣߌ߫ ߕߏߟߏ߲ߠߊ ߘߏ߫ ߦߋ߫߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "ߣߌ ߌ ߞߊ ߞߊߣ ߞߊ ߓߏߎߕߌߞ߫ߎߋ ߘߏߏ ߘߊߦߋߟߋ, ߡߎߣ ߌ ߓߋߣߊ ߝߋߋߙߋ?",
+      "propuesta": "ߣߌ߫ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߓߎߕߌߞߋ ߘߏ߫ ߘߊߦߋߟߋ߸ ߡߎ߲ ߌ ߘߌ߫ ߝߋ߯ߙߋ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "ߣߌ ߌ ߞߊ ߞߊߣ ߞߊ ߢߊߊ, ߕߎߟߏ, ߣߋߣ, ߞߊߛߊ ߥߊߟߌߡߊ ߡߊߜ߭ߊ ߞߌߟߌߢ߭ ߓߌߟߊ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߊߗߙߌߝߌߗߋ?",
+      "propuesta": "ߣߌ߫ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߢߊ߸ ߕߎߟߏ߸ ߣߋ߲߸ ߞߊߛߊ ߥߟߊ߫ ߡߊߜ߭ߊ ߞߋߟߋ߲ ߓߌߟߊ߸ ߖߐ߲ ߌ ߘߌ߫ ߛߊߗߙߌߝߌߗߋ؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "ߣߌ ߌ ߞߊ ߞߊߣ ߞߊ ߥߊߙߌ ߛߏߕߏ ߛߊߙߌߦߊ ߞߏߏߟߊ, ߗߏߜ߭ߏ ߘߌ ߌ ߓߋߣߊ ߞߋ?",
+      "propuesta": "ߣߌ߫ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߥߊߘߌ ߛߐ߬ߘߐ߲߬ ߛߊߙߌߦߊ ߞߐߝߍ߬߸ ߗߏ߮ ߘߌ ߌ ߘߌ߫ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "ߣߌ ߌ ߞߊ ߞߊߣ ߞߊ ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߘߏߏ ߕߋߕߏߣ ߦߊߟߊߦߊߟߊ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߣߌ߫ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߕߏߟߏ߲ߠߊ ߘߏ߫ ߕߋߕߏ߲ ߣߋߥ߫߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "ߣߌ ߌ ߞߊ ߞߊߣ ߞߊ ߘߌߢߋ ߦߏߙߏ ߘߏߏ ߕߏߏ ߘߌ ߌ ߘߋߣ ߡߊ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ?",
+      "propuesta": "ߣߌ߫ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߘߌߢߋ ߦߏߙߏ ߘߏ߫ ߕߐ߮ ߘߌ ߌ ߘߋ߲ ߡߊ߫߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "ߣߌ ߌ ߞߊ ߞߊߣ ߞߊ ߛߋߞ߭ ߞߋ ߕߎߟߏߣߞߋߟߊߟߎ ߞߏߣߏ ߡߏߏ ߘߏߏ ߝߋ, ߖߎߡߊߊ ߌ ߓߋߣߊ ߛߎߜ߭ߊߣߘߌ ߣߌߢ߭ ߡߎߣ ߣߊ?",
+      "propuesta": "ߣߌ߫ ߌ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߕߏߟߏ߲ߠߊ ߟߎ߬ ߞߣߐ߫ ߡߐ߱ ߘߏ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫߸ ߖߐ߲ ߌ ߘߌ߫ ߛߎߥߊߘߌ߫ ߣߌ߫ ߡߎ߲ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "ߣߌ ߓߊߟߟߋ ߞߌߟߌߢ߭ ߓߋ ߌ ߓߏߟߏ ߌ ߦߋ ߡߏߏ ߡߌߣ ߛߎߡߓߎ ߓߋߋ ߞߏߛߏߣ, ߛߌߛߊߣ ߌ ߓߋ ߛߋ ߞߊ ߡߎߣ ߛߊߣ ߣߌ ߏߟߎ ߦߋ?",
+      "propuesta": "ߣߌ߫ 350 XOF / 6.000 GNF ߓߍ߫ ߌ ߓߟߏ ߌ ߦߋ߫ ߡߐ߱ ߡߍ߲ ߛߎ߲ߓߎ߫ ߓߍ߯ ߞߏߛߏ߲߸ ߛߌߛߍ߲߬ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߡߎ߲ ߛߊ߲ ߣߌ߫ ߏ߬ ߟߎ߬ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "ߣߌ Guinness ߙߋߗߏߙߘ ߘߏߏ ߓߋ ߌ ߕߏߏ ߟߊ, ߊ ߓߋߣߊ ߞߋ ߡߎߣ ߦߋ?",
+      "propuesta": "ߣߌ߫ Guinness ߙߋߗߏߙߘ ߘߏ߫ ߓߍ߫ ߌ ߕߐ߮ ߟߊ߫߸ ߊ߬ ߘߌ߫ ߞߍ߫ ߡߎ߲ ߦߋ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "ߌ ߓߋߣߊ ߗߊߝߊߙߘ ߘߏߏ ߘߎߣ ߥߊߙߌ ߞߏߛߏߣ ߥߊ? ߥߊߙߌ ߖߏߟߌ ߕߌߢߋ ߣߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߗߊߝߊߙߘ ߘߏ߫ ߘߊߥߎ߲߬ 105.000 XOF / 1.800.000 GNF ߞߏߛߏ߲ ߥߊ߫؟ ߥߊߘߌ ߖߏߟߌ ߕߎ߬ߢߊ ߣߊ߬؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "ߌ ߞߊ ߘߌ ߡߏߏ ߞߊ ߌ ߕߊ ߞߏߏߟߊ ߛߋߞ߭ ߕߎߡߊ ߥߊ?",
+      "propuesta": "ߌ ߞߊ߬ ߘߌ ߡߐ߱ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߌ ߓߏ߬ߘߊ ߝߍ߬ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "ߡߏߏ ߘߏߏ ߦߋ ߕߎߝߋ ߌ ߞߊߣ ߛߋߞ߭ ߕߎߡߊ ߥߊߟߌߡߊ ߌ ߦߋ ߕߎߝߋ ߡߏߏ ߘߏߏ ߞߊߣ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߡߐ߱ ߘߏ߫ ߦߋ߫ ߕߎߝߋ ߌ ߞߊ߲߬ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ ߥߟߊ߫ ߌ ߦߋ߫ ߕߎߝߋ ߡߐ߱ ߘߏ߫ ߞߊ߲߬ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "ߎ ߦߋ ߌ ߜ߭ߋߣ ߞߊߟߊߣ ߦߏߙߏ ߟߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߊ߬ߟߎ߬ ߦߋ߫ ߌ ߜ߭ߋ߲ ߞߊߟߊ߲ ߦߏߙߏ ߟߊ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "ߡߏߏ ߦߋ ߌ ߛߏߕߏ ߔߏߙߣߏ ߟߊߖߋߟߌ ߟߊ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߡߐ߱ ߦߋ߫ ߌ ߛߐ߬ߘߐ߲߬ ߔߏߙߣߏ ߟߊߖߋߟߌ ߟߊ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "ߌ ߦߋ ߝߋߢ߭ ߘߏߏ ߘߏߣ ߌ ߊߣߎߛ ߞߏߣߏ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߝߋ߲ ߘߏ߫ ߘߏ߲ ߌ ߓߏ߬ߘߊ ߞߣߐ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "ߌ ߦߋ ߡߊߛߕߎߙߓߊߕߌߏߣ ߞߋ ߣߌ ߌ ߋߞ߭ ߔߤߏߕߏ ߦߋ ߞߊߓߊߣ ߥߊ?",
+      "propuesta": "ߌ ߦߋ߫ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߞߍ߫ ߣߌ߫ ߌ ߋߞߛ ߖߌ߬ߦߊ߬ߓߍ ߦߋ߫ ߞߊߓߊ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "ߊ ߓߋ ߌ ߕߏߙߏ ߣߌ ߌ ߔߊߙߕߣߋߙ ߦߋ ߔߏߙߣߏ ߊߗߕߋߎߙ ߥߊߟߌߡߊ ߊߗߕߙߌߗߋ ߦߋ ߥߊ?",
+      "propuesta": "ߊ߬ ߓߍ߫ ߌ ߕߏߙߏ ߣߌ߫ ߌ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߦߋ߫ ߔߏߙߣߏ ߊߗߕߋߎߙ ߥߟߊ߫ ߊߗߕߙߌߗߋ ߦߋ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "ߌ ߓߋ ߌ ߓߏߟߏ ߞߏ ߕߎߡߊ ߓߋߋ ߣߌ ߌ ߓߏߙߊ ߕߏߌߟߋߕ ߟߊ ߥߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߌ ߓߟߏ ߟߎ߬ ߞߏ߫ ߕߎߡߊ ߓߍ߯ ߖߊ߲ߣߌ߲ ߌ ߓߍ߫ ߓߏ ߢߍ߲߮ ߟߊ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "ߌ ߓߋ ߔߌߛߛߋߙ ߘߏߎߗߋ ߞߏߣߏ ߥߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߛߎ ߞߍ߫ ߌ ߞߏ߫ ߕߎߡߊ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "ߛߋߞ߭ ߞߋߟߌ ߖߊߡߊ ߢߊߊ ߣߊ ߤߊߞߌߟߌ ߓߋ ߌ ߋߞ߭ߗߌߕߋߙ ߥߊ?",
+      "propuesta": "ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߖߊߡߊ ߢߊ ߣߊ߬ ߓߍ߫ ߌ ߟߊ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߤߊߥߊ ߟߐ߬ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "ߌ ߓߋ ߛߏߣ ߞߊ ---- ߢߊߊ ߕߊߕߏߎߋߙ ߌ ߝߊߙߌ ߟߊ ߥߊߙߌ ߓߋߟߋߓߋߟߋ ߞߏߛߏߣ ߥߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߛߏ߲ ߞߊ߬ ---- ߢߊߘߊ ߕߊߕߎߋߙ ߌ ߝߊ߬ߘߌ ߟߊ߫ 17.500.000 XOF / 300.000.000 GNF ߞߏߛߏ߲ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "ߌ ߓߋߣߊ ߛߋߞ߭ ߞߋ ߌ ߕߋߙߌ ߘߏߏ ߔߊߙߕߣߋߙ ߝߋ ߥߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߌ ߕߋߙߌ ߘߏ߫ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "ߌ ߓߋߣߊ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߡߌߣ ߛߋߞ߭ߋ ߓߋ ߌ ߛߋߞ߭ߋ ߞߌߟߌߢ߭ ߦߋ ߥߊ?",
+      "propuesta": "ߌ ߘߌ߫ ߡߐ߱ ߡߍ߲ ߛߋߞߛߋ ߓߍ߫ ߌ ߛߋߞߛߋ ߞߋߟߋ߲ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "ߜ߭ߎߣߘߏ ߘߏߏ ߓߋ ߌ ߓߏߟߏ ߡߌߣ ߡߏߏ ߛߌ ߕ'ߊ ߟߏߢ߭ ߥߊ?",
+      "propuesta": "ߜ߭ߎ߲ߘߏ ߘߏ߫ ߓߍ߫ ߌ ߓߏߟߏ ߡߍ߲ ߡߐ߱ ߛߌ߫ ߕ'ߊ߬ ߟߐ߲߫ ߥߊ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "ߊߟߌ ߓߋ ߕߊߊ ߔߊߙߕߦ ߟߊ: ߖߎߡߊߊ ߓߋ ߛߌߣߏߏ ߝߏߟߏߏ, ߖߎߡߊߊ ߓߋ ߓߊߣ ߗߏߡߊ ߋߕߤߦߟߌߞ߫ߎߋ ߟߊ, ߣߌߢ߭ ߖߎߡߊߊ ߓߋ ߛߋߞ߭ ߞߋ ߔߊߙߕߦ ߞߎߣߕߌߜ߭ߌ ߝߋ?",
+      "propuesta": "ߊߟߎ߫ ߓߍ߫ ߕߊ߯ ߛߋߟߌ ߟߊ߫: ߖߐ߲ ߓߍ߫ ߛߌߣߐ߮ ߝߟߐ߸ ߖߐ߲ ߓߍ߫ ߓߊ߲߫ ߗߏߡߊ ߋߕߤߦߟߌߞߋ ߟߊ߫߸ ߣߌ߫ ߖߐ߲ ߓߍ߫ ߛߋߟߌ ߞߎ߲߬ߕߌ߮ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫؟"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "ߌ ߓߋ ߔߏߙߣߏ ߟߊߖߋ ߥߊ?",
+      "propuesta": "ߌ ߓߍ߫ ߔߏߙߣߏ ߟߊߖߍ߫ ߥߊ߫؟"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
