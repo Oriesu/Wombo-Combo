@@ -130,6 +130,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1821,11 +1827,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Bittiń: #### berpi isle",
       "propuesta": "Bittiń: #### ret burpi shınıǵıwın orınla"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Hár komanda moda kórsetiliwine bir wákil tańlasın. Saxnada kiyimi eń jaman kóringen oyınshınıń komandası bul raundta jeńiledi.",
+      "propuesta": "Hár komanda moda kórsetiliwine bir wákil tańlasın. Podiumda eń jaman júrgen oyınshınıń komandası bul raundta jeńiledi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Hár komanda bir wákil tańlap, onı bólmeden shıǵarsın. Keyin hár komanda óz oyınshılarınıń kiyimine úsh zat jasıradı. Wákiller kózin baylap, qarsı komanda jasırǵan zatlardı eki minut izlesin. Zatlardı kóbirek tapqan komanda jeńedi.",
+      "propuesta": "Hár komanda bir wákil tańlap, onı bólmeden shıǵarsın. Keyin hár komanda óz oyınshılarınıń denesinde úsh zat jasıradı. Wákiller kózin baylap, qarsı komanda jasırǵan zatlardı eki minut izlesin. Zatlardı kóbirek tapqan komanda jeńedi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "TikTokqa video jaylaǵan oyınshıları kóbirek komanda bul raundta jeńiledi.",
+      "propuesta": "Telegramda óziniń qısqa múddetli videosın járiyalaǵan oyınshıları kóbirek komanda bul raundta jeńiledi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "C, M hám T háriplerinen baslanatuǵın birewden buyımdı birinshi tapqan komanda jeńedi.",
+      "propuesta": "B, M hám T háriplerinen baslanatuǵın birewden buyımdı birinshi tapqan komanda jeńedi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Instagramda eksin ele follow qılatuǵınları kóbirek komanda jeńedi.",
+      "propuesta": "Instagramda burınǵı súyiklisiniń betine ele jazılǵan aǵzaları kóbirek komanda jeńedi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Tilin murnına birinshi tiygize alǵan oyınshı komandasına jeńis ákeledi.",
+      "propuesta": "Tilin murnına tiygize alatuǵın oyınshı komandasına jeńis ákeledi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "Bul háptede eń qızıǵı tús kórgen oyınshı túsin aytıp bersin. Onıń komandası jeńedi.",
+      "propuesta": "Bul háptede eń ǵalati tús kórgen oyınshı túsin aytıp bersin. Onıń komandası jeńedi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Bári birdey bet-álpet qılǵan topar selfisin birinshi alǵan komanda jeńedi.",
+      "propuesta": "Bári birdey bet-álpet yamasa ım-ishara qılǵan topar súwretin birinshi túsirgen komanda jeńedi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Bárshe aǵzalarınıń shashın tolıq shatasdırıp bolǵan birinshi komanda jeńedi.",
+      "propuesta": "Bárshe aǵzalarınıń shashın tolıq shatastırıp bolǵan birinshi komanda jeńedi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Eń qımbat outfiti bar oyınshı qaysı komandada bolsa, sol komanda jeńedi.",
+      "propuesta": "Eń qımbat kiyimler kiygen oyınshı qaysı komandada bolsa, sol komanda jeńedi."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Eki raund dawamında bir komandadaǵı oyınshılar bir-birine qol tiygizbesin. Eki oyınshı bir-birine tiygizse, olardıń komandası sol raundta jeńiledi.",
+      "propuesta": "Eki raund dawamında bir komandadaǵı oyınshılar bir-birine tiymesin. Eki oyınshı bir-birine tiyse, olardıń komandası sol raundta jeńiledi."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
