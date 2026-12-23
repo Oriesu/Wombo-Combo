@@ -106,6 +106,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -523,11 +529,123 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "Nefndu 3 bestu líkamlegu eiginleikana þína.",
       "propuesta": "Nefndu 3 það besta við útlit þitt."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Hver er líklegast með nokkrar skrúfur lausar?",
+      "propuesta": "Hver er líklegast svolítið áttavilltur?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Hver myndi líklegast enn búa hjá foreldrunum þegar fertugsaldurinn nálgast?",
+      "propuesta": "Hver myndi líklegast enn búa hjá foreldrunum fertugur?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Hver myndi líklegast vinna verðlaun á Paralympics?",
+      "propuesta": "Hver myndi líklegast vinna verðlaun á Ólympíumóti fatlaðra?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Hver kann minnst að daðra? Ef heppnin er með í kvöld er heiðurinn endurheimtur.",
+      "propuesta": "Hver er líklegast til að klúðra daðrinu? Ef viðkomandi fær að ríða í kvöld fær hann annað tækifæri."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Hver er með stærsta?",
+      "propuesta": "Hver er líklegast með það stærsta?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Hvern er líklegast að maki haldi framhjá?",
+      "propuesta": "Hjá hverjum er líklegast að makinn haldi framhjá?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Hver myndi líklegast deyja af fáránlegustu ástæðunni?",
+      "propuesta": "Hver myndi líklegast deyja við að gera eitthvað heimskulegt?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Hver giftist aldrei?",
+      "propuesta": "Hver er líklegast til að giftast aldrei?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Hver myndi líklegast eignast vin úr ókunnugri manneskju á einni djammnótt?",
+      "propuesta": "Hver myndi líklegast eignast nýjan vin á djamminu sem hann þekkti ekki áður?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Hver myndi líklegast kjafta frá leyndarmáli?",
+      "propuesta": "Hver myndi líklegast kjafta frá leyndarmáli óvart?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Hver myndi líklegast fá sér nafn einhvers tattúverað eftir viku af kynnum?",
+      "propuesta": "Hver myndi líklegast láta húðflúra á sig nafn einhvers sem hann kynntist fyrir viku?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Hver myndi líklegast lifa á ríkum maka?",
+      "propuesta": "Hver myndi líklegast eiga í ástarsambandi gegn fjárhagslegum stuðningi?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Hver felur skrýtnasta vanann?",
+      "propuesta": "Hver er líklegast til að vera leynilega með allt á heilanum?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Hver er líklegast með kynlífstruflun?",
+      "propuesta": "Hver er líklegast til að eiga í erfiðleikum með frammistöðu í rúminu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Hver myndi líklegast lenda í óvæntri meðgöngu?",
+      "propuesta": "Hver er líklegast til að verða óvænt ólétt eða gera einhvern ólétta óvart?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Hver ætti sinn eigin raunveruleikaþátt?",
+      "propuesta": "Hver er líklegast til að fá sinn eigin raunveruleikaþátt?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
