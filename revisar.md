@@ -130,6 +130,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1457,11 +1463,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Þú ert óheppin/n: gerðu #### burpees",
       "propuesta": "Hertu upp hugann: gerðu #### burpee-æfingar."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, teldu upp að 100 í fjögurra skrefa bilum. Ef þú gerir mistök tapar liðið þitt umferðinni. Ef þú kemst villulaust upp í 100 tapar hitt liðið.",
+      "propuesta": "----, teldu upp í 100 með því að telja fjóra í einu. Ef þú gerir mistök tapar liðið þitt umferðinni. Ef þú kemst villulaust upp í 100 tapar hitt liðið."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "---- skoðar föt mótherjanna vandlega í eina mínútu. Svo fer þessi leikmaður út á meðan hitt liðið býr til 6 spurningar um fötin sín. Ef að minnsta kosti 3 svör eru rétt vinnur þitt lið.",
+      "propuesta": "----, skoðaðu föt mótherjanna vandlega í eina mínútu. Farðu svo út á meðan hitt liðið býr til 6 spurningar um fötin sín. Ef þú svarar að minnsta kosti 3 rétt vinnur þitt lið."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Liðið með lægsta leikmanninn tapar umferðinni.",
+      "propuesta": "Liðið með lágvaxnasta leikmanninn tapar umferðinni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Hvort lið velur þann sem á dramatískustu söguna um fyrrverandi maka. Fulltrúarnir segja sögurnar ítarlega. Sá sem á sorglegustu söguna vinnur.",
+      "propuesta": "Hvort lið velur þann leikmann sem á dramatískustu söguna um fyrrverandi maka. Báðir segja sögurnar ítarlega. Sorglegasta sagan vinnur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Hvort lið hefur 30 sekúndur til að skrifa niður lög sem innihalda orðið „dansa“. Liðið með færri lög tapar umferðinni.",
+      "propuesta": "Hvort lið hefur 30 sekúndur til að skrifa niður eins mörg lög og það getur sem innihalda orðið „dansa“. Liðið með færri lög tapar umferðinni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Liðið sem á næsta afmælisbarn vinnur.",
+      "propuesta": "Lið leikmannsins sem á afmæli næst vinnur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Liðið með fleiri göt í líkamanum vinnur.",
+      "propuesta": "Liðið sem er með flest göt í líkamanum samanlagt vinnur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Liðið sem á leikmanninn með mest reiðufé á sér vinnur.",
+      "propuesta": "Lið leikmannsins sem er með mest reiðufé á sér vinnur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Fyrsta liðið sem tekur hópsjálfu þar sem allir eru í sömu stellingu vinnur.",
+      "propuesta": "Fyrsta liðið sem tekur hópsjálfu þar sem allir gera sömu grettu eða hreyfingu vinnur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Liðið sem hefur flest úr og hringir samtals vinnur",
+      "propuesta": "Liðið sem er með flest úr og hringa samanlagt vinnur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Hver hefur stillt vekjaraklukkuna fyrst á morgun? Lið viðkomandi tapar umferðinni.",
+      "propuesta": "Hver er með vekjaraklukkuna stillta á elsta tímann á morgun? Lið viðkomandi tapar umferðinni."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
