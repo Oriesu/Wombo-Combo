@@ -248,6 +248,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -21041,11 +21047,165 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 127,
       "original": "Représentant umue wa equipe yonso ukuata glaçon na tshianza ikwatwe kufika enyanganaka. Udi abwaki tshio kumpala utuma tshisumbu tshiende tshijimija musangu eu",
       "propuesta": "Représentant umue wa equipe yonso ukuata glaçon na tshianza ikwatwe kufika enyanganaka. Udi abwaki tshio kumpala utuma equipe nende tshijimija tour eu"
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Nua gorgées ####; munayi ya mutamba nebe wa mulume anue umue kakese kupita, eu ya tshianza nende wa mulume umue kakese kabidi, kino 0",
+      "propuesta": "Nua ba gorgées ####; munayi udi ku luseke luebe lua balume anue umue mukese, ulonda ku luseke luende lua balume anue umue mukese kabidi, nunku too ne ku 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Nua gorgées 6; munayi ya mutamba nebe wa mukaji anue 5, eu ya tshianza nende wa mukaji 4, nunku nunku kino 0",
+      "propuesta": "Nua ba gorgées 6; munayi udi ku luseke luebe lua bakaji anue 5, ulonda ku luseke luende lua bakaji 4, nunku too ne ku 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Muntu utu wakula diba dionso 'j’arrive dans 5 minutes' anue",
+      "propuesta": "Muntu utu wamba dîba dionso «Ndi mfika mu minite 5» anue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Muntu wa ndekelu eu wakapesha kiss na muntu eu uvua partenaire nende to anue",
+      "propuesta": "Muntu wa ndekelu kutua mishiku muntu uvua kayi partenaire wende to anue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Muntu wa ndekelu eu wakenza kiss ya bantu misato anue",
+      "propuesta": "Muntu wa ndekelu kutuana mishiku ne bantu basatu pamo anue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Muntu eu wakumvua nyama bibi kupita anue",
+      "propuesta": "Muntu ununkisha bibi kupita anue."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Bantu badi banua makanya batu banua",
+      "propuesta": "Bantu batu banua fwanka banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Bantu ba mu tshimanyishilu tshia Pisces batu banua",
+      "propuesta": "Bantu ba signe zodiacal Poissons banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "Bantu eu badi kupita 1,75 m banue",
+      "propuesta": "Bantu badi ne bula bupite 1,75 m banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "Bantu eu badi na panshi ya 1,75 m banue",
+      "propuesta": "Bantu badi ne bula bwa panshi pa 1,75 m banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Bantu badi ne tshiamu tshia telefone tshitshibuka anyi tshikosa badi banua",
+      "propuesta": "Bantu badi ne écran wa téléphone mubukibue anyi rayé banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Bantu bajike batu banua maluvu",
+      "propuesta": "Bantu célibataires banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Muntu eu wamana kwikala na relation à distance anue",
+      "propuesta": "Bantu bakatu kuikala mu relation à distance banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "Bantu eu dina nabu tshidi na A banue",
+      "propuesta": "Bantu badi ne A mu dîna diabu banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "Bantu eu dina nabu tshidi na E banue",
+      "propuesta": "Bantu badi ne E mu dîna diabu banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "Bantu eu dina nabu tshidi na I banue",
+      "propuesta": "Bantu badi ne I mu dîna diabu banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "Bantu eu dina nabu tshidi na O banue",
+      "propuesta": "Bantu badi ne O mu dîna diabu banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "Bantu eu dina nabu tshidi na U banue",
+      "propuesta": "Bantu badi ne U mu dîna diabu banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Bantu eu badi kupita 80 kg basilisa boisson nabu",
+      "propuesta": "Bantu badi ne poids upite 80 kg bamana bia kunua biabu."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "Bantu eu badi na panshi ya 70 kg banue",
+      "propuesta": "Bantu badi ne poids wa panshi pa 70 kg banuayi."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Amba noms de diku ya Banayi bonso. Nua bua faute yonso",
+      "propuesta": "Amba mena a mêku a banayi bonso. Nua pa faute yonso."
+    },
+    {
+      "ruta": "non_ios/game_data_lua.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "Biwikala wavwala ba bagues, nua",
+      "propuesta": "Biwikala udi ne mpeta, nua."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
