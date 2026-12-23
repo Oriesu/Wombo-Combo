@@ -1188,13 +1188,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kac.json",
       "lista": "challenges123",
-      "indice": 144,
-      "original": "Hpang na Tinder date hta butter la sa na reason 3 hpe tsun u",
-      "propuesta": "Hpang na tsawra ai wa hte hkrum na aten butter la sa na dawng 3 hpe tsun u."
-    },
-    {
-      "ruta": "ios/game_data_kac.json",
-      "lista": "challenges123",
       "indice": 145,
       "original": "Penis hpe chocolate fountain hta bang na reason 3 hpe tsun u",
       "propuesta": "Penis hpe chocolate hka pru ai hpan hta bang na dawng 3 hpe tsun u."
@@ -15300,13 +15293,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kac.json",
       "lista": "rules",
-      "indice": 5,
-      "original": "Lahkawng lang na matu nang tsun ra ai, na a ga hta yak hkak ai nsen langai hpe yaw shada let shut ai hku tsun ra ai.",
-      "propuesta": "Ginsup lahkawng lang laman «th» nsen ni hpe «t» shing n rai «d» hku tsun ra ai."
-    },
-    {
-      "ruta": "non_ios/game_data_kac.json",
-      "lista": "rules",
       "indice": 6,
       "original": "Game ngut hkra lu ai aten shagu normal hta 1 sip grau lu u. Sip jaw ai aten gaw lahkawng lapran hte jaw u",
       "propuesta": "Ginsup ngut hkra lu ai aten shagu normal hta langai lang grau lu u. Kaga wa hpe lu shangun ai aten gaw lahkawng lapran jaw u."
@@ -16444,13 +16430,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Morning church sa na reason 3 hpe tsun u",
       "propuesta": "Thong hku sha bu nna hpung htingnu kaw sa na dawng 3 hpe tsun u."
-    },
-    {
-      "ruta": "non_ios/game_data_kac.json",
-      "lista": "challenges123",
-      "indice": 144,
-      "original": "Hpang na Tinder date hta butter la sa na reason 3 hpe tsun u",
-      "propuesta": "Hpang na tsawra ai wa hte hkrum na aten butter la sa na dawng 3 hpe tsun u."
     },
     {
       "ruta": "non_ios/game_data_kac.json",
@@ -32331,20 +32310,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_kac.json",
       "lista": "retos",
-      "indice": 56,
-      "original": "Na same sex person shagu hpe light kiss jaw u",
-      "propuesta": "Nang hte la num bung ai masha shagu hpe n-gup hta ahkyak sha pup u."
-    },
-    {
-      "ruta": "ios/game_data_kac.json",
-      "lista": "retos",
-      "indice": 57,
-      "original": "Opposite sex person shagu hpe light kiss jaw u",
-      "propuesta": "Nang hte la num n bung ai masha shagu hpe n-gup hta ahkyak sha pup u."
-    },
-    {
-      "ruta": "ios/game_data_kac.json",
-      "lista": "retos",
       "indice": 59,
       "original": "Instagram hta shawng pru ai n famous ai person a post 5 hpe like galaw u",
       "propuesta": "TikTok kaw shawng mu ai mying kaba n rai ai masha a sumla 5 hpe ra ai masat jaw u."
@@ -32355,13 +32320,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 60,
       "original": "Youngest player hpe kiss galaw u",
       "propuesta": "Asak kaji dik ai masha hpe n-gup hta pup u."
-    },
-    {
-      "ruta": "ios/game_data_kac.json",
-      "lista": "retos",
-      "indice": 61,
-      "original": "Oldest player hpe light kiss jaw u",
-      "propuesta": "Asak kaba dik ai masha hpe n-gup hta ahkyak sha pup u."
     },
     {
       "ruta": "ios/game_data_kac.json",
@@ -33122,20 +33080,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_kac.json",
       "lista": "retos",
-      "indice": 68,
-      "original": "Na same sex person shagu hpe light kiss jaw u shing n rai 3 sip lu u",
-      "propuesta": "Nang hte la num bung ai masha shagu hpe n-gup hta ahkyak sha pup u shing n rai 3 lang lu u."
-    },
-    {
-      "ruta": "non_ios/game_data_kac.json",
-      "lista": "retos",
-      "indice": 69,
-      "original": "Opposite sex person shagu hpe light kiss jaw u shing n rai 3 sip lu u",
-      "propuesta": "Nang hte la num n bung ai masha shagu hpe n-gup hta ahkyak sha pup u shing n rai 3 lang lu u."
-    },
-    {
-      "ruta": "non_ios/game_data_kac.json",
-      "lista": "retos",
       "indice": 71,
       "original": "Instagram hta shawng pru ai n famous ai person a post 5 hpe like galaw u shing n rai 3 sip lu u",
       "propuesta": "TikTok kaw shawng mu ai mying kaba n rai ai masha a sumla 5 hpe ra ai masat jaw u shing n rai 3 lang lu u."
@@ -33146,13 +33090,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 72,
       "original": "Youngest player hpe kiss galaw u shing n rai 3 sip lu u",
       "propuesta": "Asak kaji dik ai masha hpe n-gup hta pup u shing n rai 3 lang lu u."
-    },
-    {
-      "ruta": "non_ios/game_data_kac.json",
-      "lista": "retos",
-      "indice": 73,
-      "original": "Oldest player hpe light kiss jaw u",
-      "propuesta": "Asak kaba dik ai masha hpe n-gup hta ahkyak sha pup u."
     },
     {
       "ruta": "non_ios/game_data_kac.json",
@@ -33405,6 +33342,69 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 698,
       "original": "Ngai nga a hpang hpe hpa ten mung n hkru nna lagaw hpe nnam yu shi ai",
       "propuesta": "Ngai galoi mung nye a dang bau hpe hkrat ngut nna lata n-dau ni hpe n nam yu shi ai."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Hpang na Tinder date hta butter la sa na reason 3 hpe tsun u",
+      "propuesta": "Hpang na Tinder kaw chye ai wa hte hkrum ai aten butter la sa na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Na same sex person shagu hpe light kiss jaw u",
+      "propuesta": "Nang hte la num bung ai masha shagu hte n-gup hta ahkyak sha pup u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Opposite sex person shagu hpe light kiss jaw u",
+      "propuesta": "Nang hte la num n bung ai masha shagu hte n-gup hta ahkyak sha pup u."
+    },
+    {
+      "ruta": "ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Oldest player hpe light kiss jaw u",
+      "propuesta": "Asak kaba dik ai masha hte n-gup hta ahkyak sha pup u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Hpang na Tinder date hta butter la sa na reason 3 hpe tsun u",
+      "propuesta": "Hpang na Tinder kaw chye ai wa hte hkrum ai aten butter la sa na dawng 3 hpe tsun u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Lahkawng lang na matu nang tsun ra ai, na a ga hta yak hkak ai nsen langai hpe yaw shada let shut ai hku tsun ra ai.",
+      "propuesta": "Ginsup lahkawng lang laman «sh» nsen ni hpe «s» hku tsun ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Na same sex person shagu hpe light kiss jaw u shing n rai 3 sip lu u",
+      "propuesta": "Nang hte la num bung ai masha shagu hte n-gup hta ahkyak sha pup u shing n rai masum lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Opposite sex person shagu hpe light kiss jaw u shing n rai 3 sip lu u",
+      "propuesta": "Nang hte la num n bung ai masha shagu hte n-gup hta ahkyak sha pup u shing n rai masum lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Oldest player hpe light kiss jaw u",
+      "propuesta": "Asak kaba dik ai masha hte n-gup hta ahkyak sha pup u."
     }
   ],
   "siguiente": null
