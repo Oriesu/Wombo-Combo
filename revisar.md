@@ -95,6 +95,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1744,12 +1750,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 137,
       "original": "ދިރިއުޅޭތާ ކުޑަކުއްޖާ ވޮއިސް ތަ މުސްކުޅި މީހެއް ވޮއިސް؟",
       "propuesta": "ދިރިއުޅޭތާ ކުޑަކުއްޖަކުގެ އަޑެއް ހުންނާނީ ތަ މުސްކުޅި މީހަކުގެ އަޑެއް ހުންނާނީ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "އޮންލައިން ގައި ކަލޭ އެންމެ ގިނައިން ފަހަތުން ބެލުން ކުރަނީ ކާކުތޯ؟",
+      "propuesta": "އިންޓަނެޓުގައި ކަލޭ ދާއިމީކޮށް ފޮރުވިގެން ބަލާ މީހާއަކީ ކާކު؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "ކުރިން ކަލޭގެ ސެކްޝުއަލިޓީ އާ މެދު ޝައްކު ކޮށްފައި ވޭތޯ؟",
+      "propuesta": "ކުރިން ކަލޭގެ ޖިންސީ ރުހުންތަކާމެދު ޝައްކުކޮށްފައި ވޭތޯ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "ކުރިން ނަގޫ ފޮޓޯ ފޮނުވާފައި ވޭތޯ؟",
+      "propuesta": "ކުރިން ކަލޭ ފޭރާފައި ނެގި ފޮޓޯ ފޮނުވާފައި ވޭތޯ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "ކުރިން ތްރީސަމް ކޮށްފައި ވޭތޯ؟",
+      "propuesta": "ކުރިން 3 މީހުން އެކީ ޖިންސީ ގުޅުން ހިންގާފައި ވޭތޯ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "ކުރިން ޖިންސީ ހުވަފެން ފެނިފައި ވޭތޯ؟ ވާހަކަ ދައްކާ",
+      "propuesta": "ކުރިން ނިދާތިއްބާ ޖިންސީ ހުވަފެނެއް ފެނި ކާމަސްކަން ލިބިފައި ވޭތޯ؟ ވާހަކަ ދައްކާ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "އެއް ރޭގައި ގިނަ މީހުންނާ މޭކްއައުޓް ކޮށްފައި ވޭތޯ؟",
+      "propuesta": "އެއް ރޭގައި ގިނަ މީހުންނާ ލޯބިދައްކާ ބޮސް ދީފައި ވޭތޯ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "ކިތައް މީހުންނާ މޭކްއައުޓް ކޮށްފައި ވޭތޯ؟",
+      "propuesta": "ކިތައް މީހުންނަކަށް ލޯބިދައްކާ ބޮސް ދީފައި ވޭތޯ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "ހުރިހާ މީހުން މެރެތޮން ދުވެންޏާ: ކާކު ފުރަތަމަ ނިމުން ދެނީ، ކާކުގެ ލަންގްސް ބޭރު ނެރޭ ހާލު ވާނީ، އަދި ކާކު ޗީޓް ކުރާނީ؟",
+      "propuesta": "އެންމެން މެރެތޮންއެއް ދުވާނަމަ: ކާކު ފުރަތަމަ ނިމުން ދެނީ، ކާކު ނޭވާ ނެތި ހަލާކު ވާނީ، އަދި ކާކު ދޮގު ކޮށްގެން މޮޅުވާން އުޅޭނީ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "ޖިންސީ ގުޅުން ގައި މަސައްކަތް ކުރި އެންމެ އަޖައިބު ޕޮޒިޝަން އަކީ؟",
+      "propuesta": "ޖިންސީ ގުޅުން ހިންގި އެންމެ އަޖައިބު ގޮތަކީ ކޮބައި؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "ކަލޭގެ ޖިންސީ ހުވަފެން އަކީ ކޮބައި؟",
+      "propuesta": "ކަލޭގެ ޖިންސީ ހިޔާލަކީ ކޮބައި؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "ތި މީހުން ނޭނގޭ ކަމެއް ބުނޭ.",
+      "propuesta": "ކަލޭއާ ބެހޭ އަހަރެންމެންނަށް ނޭނގޭ ކަމެއް ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "ކަލޭގެ ވާހަކައެއް ބުނޭ—ތެދެއް ވެސް، ދޮގެއް ވެސް ވެދާނެ. އެހެން ކުޅުންތެރިން ހީކުރުން ކުރާނެ.",
+      "propuesta": "ކަލޭއަށް ދިމާވި ނުވަތަ ދިމާނުވި ވާހަކައެއް ބުނޭ. އެ ވާހަކަ ތެދެއްތޯ ދޮގެއްތޯ އެހެން ކުޅުންތެރިން ހީކުރާނެ."
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "ކޮން ކުޅުންތެރި އެއްގެ XXX ވީޑިއޯ ކަލޭ ބަލާނީ؟",
+      "propuesta": "ކޮން ކުޅުންތެރިއެއްގެ ޕޯން ވީޑިއޯ ކަލޭ ބަލާނީ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "ތިބާ ޓްރައި ކޮށްފައި ހުރި ހުރިހާ ޑްރަގް ތައް ބުނޭ.",
+      "propuesta": "ތިބާ ބޭނުންކޮށް ބަލާފައިވާ މަސްތުވާ ތަކެތި ހުރިހާއެއްޗެއް ބުނޭ."
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "މިތާ ހުންނަ ދެ މީހަކާއެކު ތްރީސަމް ކުރާނަންތޯ؟",
+      "propuesta": "މިތާ ތިބި ދެ މީހަކާއެކު އެއްފަހަރުގައި ޖިންސީ ގުޅުން ހިންގާނަންތޯ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "އޯޖީ އެއްގައި ބައިވެރިވުން ކޮށްފައި ވޭތޯ؟ ދެން ކުރާނަންތޯ؟",
+      "propuesta": "ގިނަ މީހުންނާ އެއްފަހަރުގައި ޖިންސީ ގުޅުން ހިންގާފައި ވޭތޯ؟ ދެން ކުރާނަންތޯ؟"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "މިތާ ހުންނަ މީހަކު ހިމެނޭ ޖިންސީ ހުވަފެން އެއް ފެނިފައި ވޭތޯ؟",
+      "propuesta": "މިތާ ތިބި މީހަކު ހިމެނޭ ޖިންސީ ހުވަފެނެއް ފެނި ކާމަސްކަން ލިބިފައި ވޭތޯ؟"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
