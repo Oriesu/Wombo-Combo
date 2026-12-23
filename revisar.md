@@ -159,7 +159,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          149
+          199
         ]
       ]
     },
@@ -2482,12 +2482,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 148,
       "original": "Bi 5 peyvên ku lîstikvanên din didin te rapek bike. Ew biryar didin tu xilas î an vedixwî",
       "propuesta": "Bi 5 peyvên ku lîstikvanên din didin te rapek bike. Ew biryar didin ka çend puanan bidin te"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "10 saniyeyan li yekem tiştê ku dibînî wek ku handjob didî hereket bike",
+      "propuesta": "10 saniyeyan li yekem tiştê ku dibînî bi destê xwe hereketên masturbasyonê bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 151,
+      "original": "Squat-ek bike bi tiştek di balansê de li serê xwe. Heke bikeve, 2 qurt vexwe",
+      "propuesta": "Carekê rûnê û rabe bi tiştekî ku li serê te di balansê de ye"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Bi qedeha xwe selfie bigire û ji diya xwe re bişîne yan 3 qurt vexwe",
+      "propuesta": "Bi tiştê herî ecêb ku dibînî selfieyekê bigire û ji diya xwe re bişîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Wêneyek bi double-chin ji xwe bigire û ji crush-a xwe re bişîne",
+      "propuesta": "Wêneyekî xwe bigire ku çeneya duqat a te xuya be û ji kesê ku tu jê hez dikî re bişîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "Du heywanan teqlîd bike. Heke kes nas neke, 2 qurt vexwe",
+      "propuesta": "Du heywanan teqlîd bike. Kom divê texmîn bike kîjan in"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "Wek pisîk teqlîd bike û bihêle 'xwediyê' ku hilbijêrî te mest bike",
+      "propuesta": "Pisîkekê teqlîd bike û bihêle xwediyê ku tu hilbijêrî destê xwe li te bide"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "Lîstikvanek ku kom hilbijêre teqlîd bike. Heke kom bawer neke ku baş bû, 2 qurt vexwe",
+      "propuesta": "Lîstikvanekî ku kom hilbijêre teqlîd bike. Lîstikvan wê lîstina te binirxînin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Dîmenek ji fîlmekê teqlîd bike. Heke kes texmîn neke, vexwe",
+      "propuesta": "Dîmenek ji fîlmekê teqlîd bike. Yên din divê texmîn bikin kîjan e"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Fîlmek navdar teqlîd bike. Yê yekem ku texmîn bike 3 qurt belav dike",
+      "propuesta": "Fîlmekî navdar teqlîd bike. Yê yekem ku texmîn bike fîlma din hilbijêre"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Hevalek vexwîne partyê. Heke neyê, 3 qurt vexwe",
+      "propuesta": "Hevalekî vexwîne şahiyê. Hewl bide wî/wê razî bikî ku were"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Rabe û wek Cupid teqlîd bike, tîran bavêje du lîstikvanên ku hilbijêrî. Her du divê hev maç bikin yan 3 qurt vexwin",
+      "propuesta": "Rabe û wek Cupid teqlîd bike, tîran bavêje du lîstikvanên ku hilbijêrî. Her du divê hev maç bikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "Gazî jimareyek random bike û pizza bixwaze. Heta ew dibêjin jimare şaş e, tu israr bike",
+      "propuesta": "Gazî jimareyeke tesadufî bike û pizza bixwaze. Heta ew bibêjin jimare şaş e, tu îsrar bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Gazî yekem kontaktê ku bi D dest pê dike bike (dayik nayê hesibandin) û 'Rojbûna te pîroz be' jê re bibêje. Heke bikî, lîstikvanek hilbijêre ku qedeha xwe biqedîne",
+      "propuesta": "Gazî yekem kontaktê ku bi D dest pê dike bike (dayik nayê hesibandin) û strana 'Rojbûna te pîroz be' jê re bêje. Heke bikî, kesek hilbijêre ku straneke din bêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Ji kesekî re peyameke dengî di messengerê de bişîne û orgazmê xwe yê herî baş teqlîd bike",
+      "propuesta": "Ji kesekî re peyameke dengî bi WhatsAppê bişîne û orgazma xwe ya herî baş teqlîd bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Li çavên ---- binêre û bi dorê gotinên xwe yên herî baş a la reggaeton bibêjin. Yê yekem ku bikene an şaş bike vedixwe",
+      "propuesta": "Li çavên ---- binêre û bi dorê gotinên xwe yên herî baş ên stranbêjên reggaeton bibêjin. Yê yekem ku bikene an şaş bike winda dike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Ber bi jor binêre, kartêk li eniya xwe dayne û bê destan bikeve devê te. Heke bikeve erdê, vexwe",
+      "propuesta": "Ber bi jor binêre, kartekê li eniya xwe dayne û bê destan wê bixe devê xwe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Heta dor dîsa were te tu fêşek nebêje",
+      "propuesta": "Heta dor dîsa were te qet heqaretê neke"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "30 saniyeyan çav bipirçikîne neke",
+      "propuesta": "30 saniyeyan çavê xwe nelivîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Wek ku alerjiya alkolê te heye û zimanê te werimî ye; yek dor bi zimanê derve lîze yan 5 qurt vexwe",
+      "propuesta": "Xeyal bike zimanê te bêhîs bûye. Yek dor bi zimanê xwe yê derve bilîze"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    150
+    200
   ]
 }
 <!-- AUDIT-END -->
