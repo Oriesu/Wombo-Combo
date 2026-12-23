@@ -122,7 +122,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          279
+          413
         ]
       ]
     },
@@ -359,12 +359,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 268,
       "original": "Kondomit nioqqutissiat aqqi pingasut taakkit",
       "propuesta": "Kondomit mærkii pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Suliffimmi imminut kanngusuutissinniarluni periaatsit ekstremit pingasut takorloorsinnaasatit",
+      "propuesta": "Suliffimmi suulluunniit aserortinniarlugit periaatsit ingasattut pingasut takorloorsinnaasatit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Kinguneqarnissaa qularinngilluinnarukku iliuuserisinnaasatit pingasut taakkit",
+      "propuesta": "Kinguneqarnaviannginnera qularinngilluinnarukku iliuuserisinnaasatit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Pissutsit sisamanik nallarsimallutit naammassisinnaasatit pingasut taakkit",
+      "propuesta": "Pissutsit sisamanik nallaffigilersartakkatit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Ikinngutit unnuami nalunaaqutaq arfineq-pingasut tungaanut aneerusunnermik attassisinnaanngitsut pingasut taakkit",
+      "propuesta": "Ikinngutit ullaakkut nalunaaqutaq arfineq-marluk tungaanut festersinnaanngitsut pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Sukangasoorujussuusoq paasigukku iliuuserisinnaasatit pingasut taakkit",
+      "propuesta": "Nerukitsorujussuusoq paasigukku iliuuserisinnaasatit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "Attention pissarsiniarlugu periaatsit pingasut taakkit",
+      "propuesta": "Malugineqalernissamut periaatsit pingasut taakkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "Kunstige negle atornissaannut pissutaasut pingasut taakkit",
+      "propuesta": "Kukiusaasanik atuinermut pissutaasut pingasut taakkit"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    280
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
