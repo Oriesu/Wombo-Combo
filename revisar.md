@@ -96,7 +96,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          99
+          145
         ]
       ]
     },
@@ -3693,12 +3693,292 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Nàtia be nàhe bad luck vɛ ŋutɔ gake ame aɖeke manya o, alo ame sia ame nabu be nàhe bad luck vɛ gake menye nyateƒe o?",
       "propuesta": "Nàtia be nàhe nukpe vɛ na amewo ŋutɔ gake ame aɖeke manya o alo ame sia ame nabu be nèhea nukpe vɛ gake menye nyateƒe o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Nàtia be ame aɖeke mate ŋu akpɔ wò o alo nàte ŋu afa?",
+      "propuesta": "Nàtia be ame aɖeke mate ŋu akpɔ wò o alo nàte ŋu azɔ le yame?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Nàtia be nànye anti-vaccine campaign ƒe ŋkume alo campaign si gbe climate change?",
+      "propuesta": "Nàtia be nànye ame si naɖo ŋgɔ ɖe ɖoɖo si tsia tre ɖe dɔvɔ̃ ƒe atike xɔxɔ ŋu, alo ɖoɖo si gbe be xexeame ƒe yame ƒe nɔnɔme le tɔtrɔm?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "Nàtia be nànye ame si ame sia ame lé fu le dɔwɔƒe gake wòle promotion xɔm ɣeyiɣi sia ɣeyiɣi, alo ame si ame sia ame lɔ̃ gake meyi ŋgɔ o?",
+      "propuesta": "Nàtia be nànye ame si ame sia ame lé fu le dɔwɔƒe gake wòle dɔ gãwo xɔm ɣeyiɣi sia ɣeyiɣi, alo ame si ame sia ame lɔ̃ gake meyi ŋgɔ o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Nàtia be nàwɔ mediocre le wò dɔ me alo le lɔlɔ̃tɔ nɔnɔ me?",
+      "propuesta": "Nàtia be mànya dɔwɔwɔ nyuie o alo mànya lɔlɔ̃tɔ nɔnɔ nyuie o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Nàtia racist alo homophobic?",
+      "propuesta": "Nàtia be nàlé fu ame bubuwo ɖe woƒe ŋutilãdede ta alo ɖe lɔlɔ̃me si woɖe fia na ame si le abe wo ke ene ta?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Nàtia be nànye musician ŋutete ŋutɔ gake drugs agblẽ wò, alo musician ordinary kple health perfect?",
+      "propuesta": "Nàtia be nànye hadzila si ŋutete geɖe le si gake atike manyamanya gblẽ wò, alo hadzila siwo me ŋutete tɔxɛ mele o gake lãmesẽ le asiwò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Nàtia be nànye cult ƒe leader alo drug cartel ƒe boss? Ðe wò ŋuɖoɖo me",
+      "propuesta": "Nàtia be nànye subɔsubɔhame aɖe ƒe kplɔla alo atike manyamanya dzrala ƒuƒoƒo ƒe gã? Ɖe wò ŋuɖoɖo me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Nàtia be nànye suppository alo toilet brush?",
+      "propuesta": "Nàtia be nànye atike si woakɔ ɖe agɔme alo afɔkpɔƒe ƒe ŋɔti?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Nàtia be nànye homeless person si le dzidzɔ me le USA ƒe Midwest democratic state me alo Hitler ƒe eve hafi wòawɔ suicide?",
+      "propuesta": "Nàtia be nànye ame si aƒe mele esi o gake le dzidzɔ me le Amerika titina Ɣetoɖoƒe ƒe nuto si Democratic Party le dzi kpɔkpɔm, alo nànye Hitler ƒe eve hafi wòawu eɖokui?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Nàtia vegan alo feminist?",
+      "propuesta": "Nàtia be nànye ame si meɖua lã alo lãwo ƒe nu aɖeke o alo ame si kpe ɖe nyɔnuwo ƒe tɔtrɔsewo ŋu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Nàtia virgin le wò agbe katã alo cancer?",
+      "propuesta": "Nàtia be màwɔ gbɔdɔdɔ gbeɖe o le wò agbe katã me alo nàxɔ cancer dɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "Nàtia be nàƒo nu kple gbe gã ko alo whisper ko?",
+      "propuesta": "Nàtia be nàte ŋu aƒo nu kple ɣlidodo ko alo nàte ŋu aƒo nu ɖe eme blewu ko?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Nàtia be ati ƒe aŋgba ko nàzã atsɔ aklɔ wò butt alo nàkpɔ celebrity gossip show hour 10 kwasiɖa sia kwasiɖa?",
+      "propuesta": "Nàtia be ati ƒe aŋgba ko nàzã atsɔ aklɔ wò agɔme alo nàkpɔ televiziɔ̃ dzi ame ŋkɔxɔɖitɔwo ŋuti alakpa nyawo ƒe ɖoɖowo gaƒoƒo 10 kwasiɖa sia kwasiɖa?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Nàtia be nàɖɔ adudɔ esi nèmlɔ anyi ko alo ne nàdi sex la, ele be nàŋlɔ form eye nàxɔ hour 1 le government office?",
+      "propuesta": "Nàtia be nàɖɔ adudɔ esi nèmlɔ anyi ko alo ne nàdi gbɔdɔdɔ la, ele be nàŋlɔ ŋkɔ ɖe agbalẽ me eye nàwɔ seŋuti dɔ gaƒoƒo ɖeka le seŋuti nuŋlɔɖila gbɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Nàtia hour 3 hafi orgasm nava alo second 40 me nàfinish?",
+      "propuesta": "Nàtia be gaƒoƒo etɔ̃ nayi hafi gbɔdɔdɔ ƒe dzidzɔ gãtɔ nava alo dzidzɔ ma nava le sɛkɔnd 40 me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Nàtia butt tattoo alo tongue piercing? Nuka ta?",
+      "propuesta": "Nàtia be nàŋlɔ tata ɖe wò afɔme dzi tegbee alo nàtɔ kɔ le wò aɖe dzi? Nu ka ta?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Nàtia penis ƒe tattoo alo wò ex ƒe ŋkɔ ƒe tattoo?",
+      "propuesta": "Nàtia be nàŋlɔ ŋutsu ƒe gbɔdɔdɔnu ƒe tata alo wò lɔlɔ̃tɔ tsã ƒe ŋkɔ ɖe ŋutilãwò dzi tegbee?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "Nàtia nu eve alo anus eve?",
+      "propuesta": "Nàtia be nu eve anɔ asiwò alo agɔme eve?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Nàtia wò ex ƒe ŋkume alo wò ex ƒe ŋutilã?",
+      "propuesta": "Nàtia be wò lɔlɔ̃tɔ tsã ƒe ŋkume nanɔ asiwò alo eƒe ŋutilã?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Nàtia be nàse abe adudɔ le ŋuwò ɣeyiɣi sia ɣeyiɣi alo abe nèle gblẽgblẽ tso to gã aɖe dzi?",
+      "propuesta": "Nàtia be nàse abe nèdi be yeaɖɔ adudɔ ɣesiaɣi ene alo abe nèle dze ɖi tso to gã aɖe dzi ene?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Nàtia be mosquito naɖi le wò to me zã sia zã alo 'Baby Shark' nana le megbe ne ame aɖe ƒo nu na wò?",
+      "propuesta": "Nàtia be mosikito ƒe ʋuʋugbe naɖi le wò to me zã sia zã alo «Baby Shark» naɖi le megbe ne ame aɖe ƒo nu na wò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Nàtia be nàbla fitted sheet 10 ŋkeke sia ŋkeke alo nàɖu dry cracker 10 le ŋdi me tsi manom?",
+      "propuesta": "Nàtia be nàbla wò aba dzi avɔ siwo me ka kliẽ le nu 10 gbe sia gbe alo nàɖu abolo ƒuƒui 10 le ŋdi me màno nane o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Nàtia be hand puppet dzi nàƒo nu ɣeyiɣi sia ɣeyiɣi alo silicone sex doll nanye wò partner ɖeka pɛ?",
+      "propuesta": "Nàtia be asidodo ƒe amedzesi ko nàzã le nuƒoƒo me ɣesiaɣi alo gbɔdɔdɔ ƒe amedzesi alakpa si wowɔ kple silikon nanye wò lɔlɔ̃tɔ ɖeka pɛ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Ðe wòle be nàdo dinosaur-wu ayi dɔbiagbalẽvi ɖesiaɖe me alo nàdo awu abe aɖaʋawɔla ene le srɔ̃ɖeƒe ɖesiaɖea?",
+      "propuesta": "Nàtia be nàdo dinosaur ƒe awu ayi dɔxɔxɔ ƒe biabia sia biabia teƒe alo nàdo nukokowɔla ƒe awu yi srɔ̃ɖeɣi sia srɔ̃ɖeɣi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Nàtia be bumblebee aɖe naƒo xlã wò abe ɣleti ene ɣeyiɣi sia ɣeyiɣi alo nàɖe wò aƒe ƒe keys tso sɔ ƒe anus me ne nàdi be nàdzo?",
+      "propuesta": "Nàtia be anyidɔ gã aɖe nazɔ xlã wò abe ɣleti ene ɣesiaɣi ŋutɔ alo nàɖe wò aƒe ƒe safuiwo tso sɔ ƒe agɔme ne nèdi be yeadzo?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Nàtia robotic arm si fi nu alo si ka amewo ƒe butt ɣeyiɣi sia ɣeyiɣi?",
+      "propuesta": "Nàtia be nànɔ asi si woawɔ kple mɔ̃, si fia nu alo si léa amewo ƒe afɔme ɣesiaɣi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Nàtia be taɖa ɖeka si lolo 6 cm eye mate ŋu agbã o nato le wò nose me alo pizza kple Nutella ko nàɖu?",
+      "propuesta": "Nàtia be fu ɖeka si lolo, didi 6 cm eye mate ŋu agbã o nato le wò ŋɔti me alo nàɖu pizza kple Nutella ko?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Nàtia relationship si trust le ŋu gake excitement meli o alo relationship si passion le ŋu gake trust meli o?",
+      "propuesta": "Nàtia be nànɔ lɔlɔ̃me ƒe kadodo si me xɔse le gake dzidzɔ meli o alo kadodo si me lɔlɔ̃ gã le gake xɔse meli o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Nàtia sugar allergy vɔ̃ alo oral sex allergy?",
+      "propuesta": "Nàtia be wò ŋutilã magaxɔ sukli gbeɖe o alo magate ŋu axɔ gbɔdɔdɔ kple nu o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Nàtia foreplay vɔ̃ kple wò xɔ̃wo alo foreplay nyui kple wò grandparents?",
+      "propuesta": "Nàtia be gbɔdɔdɔ dzeɖoɖo vɔ̃ nanɔ asiwò kple wò xɔ̃wo alo gbɔdɔdɔ dzeɖoɖo nyui ŋutɔ kple wò tɔgbuiwo kple mamawo?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Nàtia pubic hair ɖe aɖu teƒe alo aɖu ɖe pubic hair teƒe?",
+      "propuesta": "Nàtia be gbɔdɔdɔnu ƒe fuwo nanɔ ɖe aɖuwo teƒe alo aɖuwo nanɔ ɖe gbɔdɔdɔnu ƒe fuwo teƒe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Nàtia baby ƒe gbe le wò agbe katã alo ame tsitsi ƒe gbe le wò agbe katã?",
+      "propuesta": "Nàtia be ɖevi sue ƒe gbe nanɔ asiwò le wò agbe katã me alo ametsitsi ƒe gbe nanɔ asiwò le wò agbe katã me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Fe le ŋuwò. Nàtia be nàxɔ ga le mafia gbɔ alo nàxɔ ame si nènya adzoe eye nàbia ransom?",
+      "propuesta": "Fe le ŋuwò. Nàtia be nàbia ga le afifito ƒuƒoƒo gã aɖe gbɔ alo nàle ame si nènya le sesẽ me eye nàbia ga hafi nàɖe asi le eŋu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Nàtia be nàklɔ prison toiletwo le ƒe 1 me alo nànɔ psychiatric hospital me le ɣleti 3 me le vodada ta?",
+      "propuesta": "Nàtia be nàwɔ dɔ hele gaxɔ ƒe afɔkpɔƒewo le ƒe ɖeka me alo woadɔ wò ɖe tagbãdɔ ƒe dɔyɔƒe le vodada ta le ɣleti etɔ̃ me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Nàtia be nàkpɔ ame le sex wɔm alo ame aɖe nakpɔ wò esi nèle sex wɔm?",
+      "propuesta": "Nàtia be nàkpɔ ame aɖe le gbɔdɔdɔ wɔm alo ame aɖe nakpɔ wò ne nèle gbɔdɔdɔ wɔm?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Nàtia boxing glove le asiwo me alo swim fin le afɔwo me?",
+      "propuesta": "Nàtia be nànɔ agbe kple asiwɔnu si wodoa le asiƒoƒo ƒe fefe me ɖe asiwò dzi alo tsime tɔtɔ ƒe afɔwuwo siwo le abe tɔmelã ƒe afɔwo ene ɖe afɔwò dzi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Nàtia be nànɔ '1984' ƒe hame me alo anarchy kpata me?",
+      "propuesta": "Nàtia be nànɔ «1984» me dukɔhame me alo teƒe si me se kple dziɖuɖu aɖeke meli o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Nàtia xexeame si porn meli o alo xexeame si me The Purge dzɔna zi ɖeka le ƒe me?",
+      "propuesta": "Nàtia be nànɔ xexe si me gbɔdɔdɔ ƒe sinitata meli o alo xexe si me The Purge dzɔna zi ɖeka le ƒe me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Nàtia be nàɖe xe ne nèfɔ ɣesiaɣi alo incontinence?",
+      "propuesta": "Nàtia be nàɖe xe ɣesiaɣi si nèfɔ alo màte ŋu atsia adudɔ alo mi nu o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Nèɖe tea si xɔ dzo ɖe anyi: nàtia be wò computer yeye dzi wòadze alo wò private parts dzi?",
+      "propuesta": "Èkɔ ti si le dzo dom ɖe anyi. Nàtia be wò kɔmpiuta yeye dzi wòadze alo wò gbɔdɔdɔnuwo dzi?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    100
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
