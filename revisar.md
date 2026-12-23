@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          219
+          413
         ]
       ]
     },
@@ -252,12 +252,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 213,
       "original": "Donne 3 raisons de te cacher dans les toilettes d'une gare routière",
       "propuesta": "Donne 3 raisons de te cacher dans les toilettes d'un bus ou d'un bateau-bus"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Donne 3 raisons de coucher avec le père et le fils, mais pas avec le Saint-Esprit",
+      "propuesta": "Donne 3 raisons de coucher avec le père et le fils (mais pas avec le Saint-Esprit)"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Dis 3 choses plus vraies que les histoires d'amour dans une émission de téléréalité",
+      "propuesta": "Dis 3 choses plus vraies que les faux seins dans une émission de téléréalité de rencontres"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Dis 3 villes où partir étudier si ton vrai objectif est surtout de faire la fête",
+      "propuesta": "Dis 3 villes où partir étudier si ton vrai objectif est surtout de coucher avec un maximum de personnes"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Dis 3 façons de partir sans payer",
+      "propuesta": "Dis 3 façons de quitter un restaurant sans payer"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Dis 3 prénoms que tu trouves vraiment ringards",
+      "propuesta": "Dis 3 prénoms qu'on associe aux fêtards et aux fêtardes"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Dis 3 problèmes à sortir avec une personne nymphomane",
+      "propuesta": "Dis 3 problèmes à sortir avec une personne accro au sexe"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Dis ou mime 3 positions que tu aimerais essayer",
+      "propuesta": "Dis ou mime 3 positions sexuelles que tu aimerais essayer"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Cite 3 choses plus prévisibles que la fin d'une série mal écrite",
+      "propuesta": "Cite 3 choses plus prévisibles que la fin d'un feuilleton"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Cite 3 endroits où tu peux la mouiller",
+      "propuesta": "Cite 3 endroits où tu peux mouiller ta bite"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Nomme 3 choses que tu ferais si tu devenais du genre opposé",
+      "propuesta": "Nomme 3 choses que tu ferais si tu devenais du sexe opposé"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nomme 3 sélections nationales qui ont déjà gagné une grande compétition internationale",
+      "propuesta": "Nomme 3 rois ou reines de pays différents"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    220
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
