@@ -159,7 +159,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          99
+          149
         ]
       ]
     },
@@ -2272,12 +2272,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Di yek dorê de her car lîstikvanê li çepê te vedixwe, navê wî/wê bi awayek seksî bi pîsîpîsî bibêje",
       "propuesta": "Di yek dorê de her car lîstikvanê li çepê te diaxive, navê wî/wê bi awayekî seksî bi pîsîpîsî bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Di yek dorê de hemû hevokên xwe bi 'heta li serê dinê cîhanê jî ev tê zanîn' biqedîne. Ji bo her car ji bîr bikî 1 qurt vexwe",
+      "propuesta": "Di yek dorê de hemû hevokên xwe bi 'heta li serê dinê cîhanê jî ev tê zanîn' biqedîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Di yek dorê de, her car ku vedixwî di dawiyê de dengê orgazmê derxe. Heke ji bîr bikî, carek din vexwe",
+      "propuesta": "Di yek dorê de, her car hevokeke xwe biqedînî dengê nalîna seksî derxe"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Di yek dorê de, her car ku vedixwî bibêje: 'Ez ji seksê hez dikim'",
+      "propuesta": "Di yek dorê de, her car dor were te bibêje: 'Ez ji seksê hez dikim'"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 103,
+      "original": "Di yek dorê de, her car ku divê vexwî, lîstikvanê li rastê te divê bide te",
+      "propuesta": "Di yek dorê de, lîstikvanê li rastê te hemû meydanên ku ji te re derdikevin bi dengê bilind dixwîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "Kom biryar dide tu bi kê re maç bikî yan 3 qurt vexwe",
+      "propuesta": "Kom biryar dide tu bi kê re maç bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Kom hilbijêre tu ji kê re bi peyama taybet binivîsî 'Em hev bibînin?' yan 3 qurt vexwe",
+      "propuesta": "Kom hilbijêre tu ji kê re bi peyama taybet binivîsî 'Em hev bibînin?'"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Kom wêneyek ku hilbijêre li storya tora civakî ya te dike. Heke red bikî an jê bibî, qedeha xwe tijî bike û hemû vexwe",
+      "propuesta": "Kom wêneyekî ji bo storya te hilbijêre. Heta dawîya lîstikê wê bihêle"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Kom ji te re shotek surprîz amade dike. Çavên xwe girêbide û texmîn bike çi ye; heke na, qedeha xwe biqedîne",
+      "propuesta": "Kom ji te re xwarineke surprîz amade dike. Bi çavên girtî hewl bide ji bîhna wê nas bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 110,
+      "original": "Lîstikvanên din vîdyoyek hilbijêrin. Heke bê ken temaşe bikî, hemû vedixwin; heke bikeni, tu vedixwî",
+      "propuesta": "Lîstikvanên din vîdyoyekê hilbijêrin. Hewl bide bê ken hemûyê temaşe bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Lîstikvanên din ji 2 heta #### tiştên li ser hev têne danîn hilbijêrin û tu divê tenê bi devê ji wan kulek çêkî. Heke têk biçî, vexwe",
+      "propuesta": "Lîstikvanên din ji 2 heta #### tiştên li ser hev têne danîn hilbijêrin û tu divê tenê bi devê ji wan bircekê çêkî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 114,
+      "original": "Du kes hilbijêre da ku hev maç bikin. Yê ku red bike vedixwe",
+      "propuesta": "Du kes hilbijêre da ku hev maç bikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 116,
+      "original": "Lîstikvanek hilbijêre ku di 2 doran de li şûna te vexwe an meydanên te bike",
+      "propuesta": "Lîstikvanek hilbijêre ku di 2 doran de meydanên te li şûna te bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "Dest bi stranekê bike; ---- divê berdewam bike. Heke nizanibe, 3 qurt vedixwe",
+      "propuesta": "Dest bi stranekê bike; ---- divê berdewam bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Ji kesê sêyem ê di messengerê xwe de re peyamek bişîne û pêşniyara seksê bike",
+      "propuesta": "Ji kesê sêyem ê di WhatsAppa xwe de re peyamek bişîne û pêşniyara seksê bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Ji hesabek taybet a tora civakî ku lîstikvanên din hilbijêrin re request bişîne. Heke heta dawiyê qebûl bike, 3 qurt belav bike",
+      "propuesta": "Ji hesabekî taybet ê Instagramê ku lîstikvanên din hilbijêrin re daxwaz bişîne. Heke heta dawîya lîstikê te qebûl bike, kesek hilbijêre ku teqlîdekê bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Selfieyek ji exa xwe re bişîne",
+      "propuesta": "Selfieyekê ji evîndarê xwe yê berê re bişîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Navê xwe bi eruktasyonê bibêje",
+      "propuesta": "Navê xwe bi gêrbûnê bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Ji exa xwe re binivîse ku bêriya wî/wê dikî",
+      "propuesta": "Ji evîndarê xwe yê berê re binivîse ku bêriya wî/wê dikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Ji exa xwe re binivîse: 'Klamîdyayê min heye'",
+      "propuesta": "Ji evîndarê xwe yê berê re binivîse: 'Klamîdyayê min heye'"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "10 saniyeyan li dora xwe bizivire û qedehek tijî bike bê ku tiştek birije. Heke bikarî, hemû ji bilî te vedixwin; heke na, tu vedixwî",
+      "propuesta": "10 saniyeyan li dora xwe bizivire û hewl bide qedehekê bi av tijî bikî bêyî ku tiştek birije"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Berî ku dor dîsa were te, kengê bixwazî qîr bike 'BOMBA!'. Yê dawî ku serê xwe diparêze vedixwe",
+      "propuesta": "Berî ku dor dîsa were te, kengê bixwazî biqîre 'BOMBA!'. Yê dawî ku serê xwe diparêze winda dike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Yek dor bi aksentek biyanî biaxive. Heke red bikî an ji bîr bikî, vexwe",
+      "propuesta": "Yek dor bi aksentekî biyanî biaxive"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Yek dor bi dengê GPS biaxive. Heke ji bîr bikî, 3 qurt vexwe",
+      "propuesta": "Yek dor bi dengê GPS biaxive"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "#### burpee bike yan nîvê wê hejmarê qurt vexwe (ber bi jor girover bike)",
+      "propuesta": "#### burpee bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "5 push-up bike",
+      "propuesta": "5 şinav bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "5 push-up bike bi lîstikvanek li bin te. Her car ku dadikevî, ew maç bike",
+      "propuesta": "5 şinav bike bi lîstikvanekî li bin te. Her car ku dadikevî, wî/wê maç bike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Bi lîstikvanek ku hilbijêrî tîm bibe. Her car yek vedixwe, yê din jî vedixwe",
+      "propuesta": "Bi lîstikvanekî ku hilbijêrî tîm bibe. Di yek dorê de hûn ê meydanên ku ji we re derdikevin bi hev re bikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Bi lîstikvanê li çepê kevir-kaxez-makas bike. Yê ku winda dike vedixwe",
+      "propuesta": "Bi lîstikvanê li çepê kevir-kaxez-makas bike. Yê ku winda dike teqlîda ku yê serketî hilbijêre dike"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Bi ---- re arm-wrestling bike. Yê ku winda dike 3 qurt vedixwe",
+      "propuesta": "Bi ---- re milê xwe biceribîne. Yê serketî stranekê hilbijêre ku yê windakirî divê bi devê girtî bêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 148,
+      "original": "Bi 5 peyvên ku lîstikvanên din didin te rapek bike. Ew biryar didin tu xilas î an vedixwî",
+      "propuesta": "Bi 5 peyvên ku lîstikvanên din didin te rapek bike. Ew biryar didin ka çend puanan bidin te"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    100
+    150
   ]
 }
 <!-- AUDIT-END -->
