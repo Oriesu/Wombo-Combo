@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          119
+          159
         ]
       ]
     },
@@ -2493,12 +2493,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 118,
       "original": "ສະແດງ 3 ຮູບຫຼ້າສຸດໃນ ແກລເລີຣີ.",
       "propuesta": "ໃຫ້ຄົນອື່ນເບິ່ງ 3 ຮູບຫຼ້າສຸດໃນແກລເລີຣີຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "ສົ່ງ «ຂ້ອຍຄິດວ່າຄືນນີ້ຈະໄດ້ ເຊັກສາມຄົນ» ແລ້ວຕາມດ້ວຍ «Oops ສົ່ງຜິດຄົນ» ໃຫ້ຄົນທີ່ ---- ເລືອກ.",
+      "propuesta": "ສົ່ງຂໍ້ຄວາມ «ຂ້ອຍຄິດວ່າຄືນນີ້ຈະໄດ້ມີເຊັກສາມຄົນ» ແລ້ວສົ່ງຕໍ່ອີກວ່າ «ອຸ້ຍ ສົ່ງຜິດຄົນ» ໃຫ້ຄົນທີ່ ---- ເລືອກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "ສົ່ງ ເຊວຟີ ໃຫ້ ແຟນເກົ່າ.",
+      "propuesta": "ສົ່ງຮູບເຊວຟີໃຫ້ແຟນເກົ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "ເອີ້ກ ເປັນຊື່ຂອງເຈົ້າ.",
+      "propuesta": "ເອີ້ກໃຫ້ເປັນຊື່ຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "ສົ່ງໃຫ້ ແຟນເກົ່າ ວ່າເຈົ້າຄິດຮອດເຂົາ.",
+      "propuesta": "ສົ່ງຂໍ້ຄວາມໃຫ້ແຟນເກົ່າວ່າເຈົ້າຄິດຮອດລາວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "ສົ່ງໃຫ້ ແຟນເກົ່າ ວ່າ «ຂ້ອຍມີ ຄລາມີເດຍ».",
+      "propuesta": "ສົ່ງຂໍ້ຄວາມຫາແຟນເກົ່າວ່າ «ຂ້ອຍຕິດເຊື້ອຄລາມີເດຍ»."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 130,
+      "original": "ແກ້ງ ຈຸດສຸດຍອດ.",
+      "propuesta": "ແກ້ງເຮັດທ່າເຖິງຈຸດສຸດຍອດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "ກ່ອນຮອດວາລະເຈົ້າອີກ ໃຫ້ຮ້ອງ «GRENADE!» ຕອນໃດກໍໄດ້. ຄົນສຸດທ້າຍທີ່ປິດຫົວແພ້.",
+      "propuesta": "ກ່ອນຮອດຮອບເຈົ້າອີກເທື່ອ ໃຫ້ຮ້ອງ «ລະເບີດ!» ຕອນໃດກໍໄດ້. ຄົນສຸດທ້າຍທີ່ເອົາມືປິດຫົວແພ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "ເຮັດ ບາພີ #### ຄັ້ງ.",
+      "propuesta": "ເຮັດທ່າບາພີ #### ຄັ້ງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "ເຮັດ ວິດພື້ນ 5 ຄັ້ງ.",
+      "propuesta": "ວິດພື້ນ 5 ຄັ້ງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "ເຮັດ ວິດພື້ນ 5 ຄັ້ງ ໂດຍໃຫ້ຜູ້ຫຼິ້ນຄົນໜຶ່ງນອນຢູ່ລຸ່ມ. ທຸກເທື່ອທີ່ລົງ ຈູບເຂົາ.",
+      "propuesta": "ວິດພື້ນ 5 ຄັ້ງໂດຍໃຫ້ຜູ້ຫຼິ້ນຄົນໜຶ່ງນອນຢູ່ລຸ່ມ. ທຸກເທື່ອທີ່ຍໍ່ລົງ ໃຫ້ຈູບລາວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "ເຕັ້ນ ຫຸ່ນຍົນ.",
+      "propuesta": "ເຕັ້ນແບບຫຸ່ນຍົນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "ເຮັດ ຄຳທ້າທາຍ ຫຍັງກໍໄດ້ທີ່ຄົນອື່ນໃຫ້.",
+      "propuesta": "ເຮັດຄຳທ້າທາຍທີ່ຜູ້ຫຼິ້ນຄົນອື່ນເລືອກໃຫ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "ເຕັ້ນສ່າຍກົ້ນແບບ ເຕັ້ນສ່າຍກົ້ນ!",
+      "propuesta": "ເຕັ້ນເທີກ (ສ່າຍກົ້ນ)!"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "ແຂ່ງ ຟຣີສະຕາຍ ກັບ ----.",
+      "propuesta": "ແຂ່ງແຣັບຟຣີສະຕາຍກັບ ----."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "ຖ່າຍຮູບໃຫ້ເຫັນຄາງສອງຊັ້ນ ແລ້ວສົ່ງໃຫ້ ຄົນທີ່ແອບມັກ.",
+      "propuesta": "ຖ່າຍຮູບໃຫ້ເຫັນຄາງສອງຊັ້ນ ແລ້ວສົ່ງໃຫ້ຄົນທີ່ເຈົ້າແອບມັກ."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    120
+    160
   ]
 }
 <!-- AUDIT-END -->
