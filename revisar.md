@@ -120,7 +120,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -139,6 +146,27 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "ios/game_data_kl.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Nikittaallusi The Simpsons-imi inuttaannik taaguisaritsi",
+      "propuesta": "Nikittaallusi The Simpsons-imi inuttaasunik taaguisaritsi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Nikittaallusi aalakoornermit imaluunniit aalakoornerup aqaguani kingunerinit kingunerisinnaasunik taaguisaritsi",
+      "propuesta": "Nikittaallusi aalakoornerup imaluunniit hangover-ip kingunerinik taaguisaritsi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Nikittaallusi imigassiat aalakoornartut taaguutaannik taaguisaritsi",
+      "propuesta": "Nikittaallusi imigassiat aalakoornartut mærkiinik taaguisaritsi"
+    },
+    {
+      "ruta": "non_ios/game_data_kl.json",
       "lista": "frikiQuestions",
       "indice": 16,
       "original": "Nikittaallusi The Simpsons-imi inuttaannik taaguisaritsi",
