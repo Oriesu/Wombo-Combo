@@ -162,6 +162,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -3091,11 +3121,1600 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 31,
       "original": "Tu e il giocatore di fronte dovete fare le sfide l'uno dell'altro",
       "propuesta": "Tu e il giocatore di fronte dovete fare entrambe le sfide, sia la tua sia la sua"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "A turno, dite capitali d'Europa.",
+      "propuesta": "A turno, dite capitali d'Europa"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "A turno, dite effetti di una bella sbronza o dei postumi",
+      "propuesta": "A turno, dite effetti di una bella sbronza o dei postumi della sbornia"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "A turno, dite paesi del Sud America.",
+      "propuesta": "A turno, dite Paesi del Sud America"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "A turno, dite paesi in ordine alfabetico.",
+      "propuesta": "A turno, dite Paesi in ordine alfabetico"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "A turno, dite modi diversi per dire 'bere'. Vale anche lo slang",
+      "propuesta": "A turno, dite modi diversi per dire 'bere'. Vale anche il gergo"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "Di' 3 amici con cui potresti guardare porno",
+      "propuesta": "Di' 3 amici con cui potresti guardare un porno"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Di' 3 cose più false dei concorsi per smartphone su Instagram.",
+      "propuesta": "Di' 3 cose più false dei concorsi che promettono smartphone gratis su Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Di' 3 cose che dici quando scendi e senti odore di pesce.",
+      "propuesta": "Di' 3 cose che dici quando scendi per fare sesso orale e senti odore di pesce"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Di' 3 cose che faresti dopo aver preso troppo Viagra e poi ti annullano l'appuntamento",
+      "propuesta": "Di' 3 cose che faresti se, dopo aver preso troppo Viagra, la persona con cui hai un appuntamento lo annullasse"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Di' 3 cose che non dovresti dire durante un threesome",
+      "propuesta": "Di' 3 cose che non dovresti dire durante un rapporto a tre"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Di' 3 cose che possono andare storte durante una diretta hot",
+      "propuesta": "Di' 3 cose che possono andare storte durante una diretta sulle fantasie sessuali"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Di' 3 cose che puoi dire in un Uber e a letto",
+      "propuesta": "Di' 3 cose che puoi dire in un taxi e a letto"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "Di' 3 cose che ti farebbero mettere in dubbio la tua sessualità",
+      "propuesta": "Di' 3 cose che ti farebbero mettere in dubbio il tuo orientamento sessuale"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Di' 3 modi per creare una coda di 100 km sul Grande Raccordo Anulare di Roma.",
+      "propuesta": "Di' 3 modi per creare una coda di 100 km su un'autostrada trafficata"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Di' 3 modi per continuare a rimandare qualcuno senza dirgli direttamente di no",
+      "propuesta": "Di' 3 modi per continuare a dare buca a qualcuno senza dirgli direttamente di no"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Di' 3 cose che potrebbe dire un barman mentre serve una birra",
+      "propuesta": "Di' 3 frasi tipiche di chi ci prova con tutti"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Di' 3 frasi che funzionano sia a un colloquio di lavoro sia a una festa di sex toy",
+      "propuesta": "Di' 3 frasi che funzionano sia a un colloquio di lavoro sia a una festa a tema giocattoli erotici"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Di' 3 posti dove pensi di mettere le tue parti intime stasera",
+      "propuesta": "Di' 3 posti dove infilerai il cazzo stasera"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Di' 3 motivi per partecipare a un dating show",
+      "propuesta": "Di' 3 motivi per partecipare a un programma televisivo di incontri"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Di' 3 motivi per uscire con una persona di 85 anni",
+      "propuesta": "Di' 3 motivi per uscire con un uomo di 85 anni"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Di' 3 persone che dovrebbero andare in Turchia a farsi un trapianto di capelli",
+      "propuesta": "Di' 3 persone che avrebbero proprio bisogno di un trapianto di capelli"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Di' 3 motivi per cancellare le foto con il tuo ex",
+      "propuesta": "Di' 3 motivi per non cancellare le foto con il tuo ex"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Di' 3 motivi per cui qualcuno ti ha lasciato in visualizzato",
+      "propuesta": "Di' 3 motivi per cui qualcuno ha visualizzato il tuo messaggio senza rispondere"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Di' 3 motivi per passare all'altra sponda",
+      "propuesta": "Di' 3 motivi per cui usciresti con una persona del tuo stesso sesso"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Completa in 3 modi: Meglio morta che...",
+      "propuesta": "Completa in 3 modi: Meglio morto/a che..."
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Dai 3 scuse dopo essere venuto in 2 secondi",
+      "propuesta": "Dai 3 scuse dopo essere venuto/a in 2 secondi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Dai 3 motivi per baciare un tuo amico/a",
+      "propuesta": "Dai 3 motivi per baciare un tuo amico o una tua amica"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Dai 3 motivi per andare in bagno con un amico/a",
+      "propuesta": "Dai 3 motivi per andare in bagno con un amico o un'amica"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Dai 3 motivi per perdonare o spiegare il fatto di non riuscire ad averlo duro",
+      "propuesta": "Dai 3 motivi per giustificare o spiegare la difficoltà ad avere un'erezione"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Dai 3 motivi per vederti con l'ex di un tuo amico/a",
+      "propuesta": "Dai 3 motivi per vederti con l'ex di un tuo amico o di una tua amica"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Di' 3 cose più vere delle tette che vedi in un reality show",
+      "propuesta": "Di' 3 cose più vere delle tette rifatte che vedi in un reality di incontri"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Di' 3 cose che potresti mettere sotto il cuscino prima di fare sesso e tirare fuori durante",
+      "propuesta": "Di' 3 cose che potresti mettere sotto il cuscino prima di fare sesso e tirare fuori mentre lo fai"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Di' 3 giorni dell'anno in cui sai che non ti laverai",
+      "propuesta": "Di' 3 giorni dell'anno in cui sai che non farai la doccia"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Di' 3 modi per far capire al tuo migliore amico/a che vuoi andarci a letto",
+      "propuesta": "Di' 3 modi per dire al tuo migliore amico o alla tua migliore amica che vuoi andarci a letto"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Di' 3 nomi da maranza",
+      "propuesta": "Di' 3 nomi che ti fanno pensare a un tamarro o a una tamarra"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Di' 3 motivi per avere una bambola gonfiabile",
+      "propuesta": "Di' 3 motivi per avere una bambola erotica gonfiabile"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Elenca le 3 cose più grandi che ti sei mai messo/a in bocca",
+      "propuesta": "Elenca le 3 cose più grandi che tu abbia mai mangiato"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Immagina 3 scherzi terribili da fare al tuo coinquilino/a",
+      "propuesta": "Immagina 3 scherzi terribili da fare al tuo coinquilino o alla tua coinquilina"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Di' 3 cose che puoi fare contemporaneamente al sesso",
+      "propuesta": "Di' 3 cose che puoi fare mentre fai sesso"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Di' 3 cose che fai quando ti accorgi che non entra",
+      "propuesta": "Di' 3 cose che fai quando ti accorgi che è molto stretto"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Di' 3 modi facili per far incazzare il partner o un amico/a",
+      "propuesta": "Di' 3 modi facili per far incazzare il partner o un amico o un'amica"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Di' 3 reality in lingua italiana che difenderesti dicendo che 'non sono poi così trash'",
+      "propuesta": "Di' 3 reality che difenderesti dicendo che 'non sono poi così trash'"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "Di' 3 motivi per rifiutare un threesome",
+      "propuesta": "Di' 3 motivi per rifiutare un rapporto a tre"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "Di' 3 motivi per cui dovresti andare a letto con la madre di un tuo amico/a",
+      "propuesta": "Di' 3 motivi per cui dovresti andare a letto con la madre di un tuo amico o di una tua amica"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Di' 3 re d'Italia",
+      "propuesta": "Di' 3 re o regine di Paesi diversi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Di' 3 tipi di messaggi che ricevi, leggi e lasci in visualizzato",
+      "propuesta": "Di' 3 tipi di messaggi che ricevi, leggi e a cui non rispondi"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Di' 3 vantaggi di andare a letto con il tuo migliore amico/a",
+      "propuesta": "Di' 3 vantaggi di andare a letto con il tuo migliore amico o la tua migliore amica"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Chi è più probabile che sia un po' rincoglionito/a?",
+      "propuesta": "Chi pensate che sia un po' sulle nuvole?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Chi è più probabile che venga rapito/a?",
+      "propuesta": "Chi pensate che venga rapito/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Chi è più probabile che si riduca uno straccio stasera?",
+      "propuesta": "Chi pensate che si sbronzerà di brutto stasera?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "Chi è più probabile che finisca in galera?",
+      "propuesta": "Chi pensate che finisca in galera?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Chi è più probabile che resista per anni su un'isola deserta?",
+      "propuesta": "Chi pensate che resista per anni su un'isola deserta?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Chi è più probabile che finisca al Grande Fratello?",
+      "propuesta": "Chi pensate che finisca al Grande Fratello?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Chi è più probabile che dorma ancora con un peluche?",
+      "propuesta": "Chi pensate che dorma ancora con un peluche?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Chi è più probabile che viva ancora con i genitori a 40 anni?",
+      "propuesta": "Chi pensate che viva ancora con i genitori a 40 anni?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Chi è più probabile che stia già bevendo dalla mattina?",
+      "propuesta": "Chi pensate che inizi a bere alcolici già di mattina?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Chi è più probabile che baci meglio?",
+      "propuesta": "Chi pensate che baci meglio?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Chi è più probabile che guidi peggio?",
+      "propuesta": "Chi pensate che guidi peggio?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Chi è più probabile che trovi lavoro in un circo?",
+      "propuesta": "Chi pensate che trovi lavoro in un circo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Chi è più probabile che si creda più figo/a di quanto sia davvero?",
+      "propuesta": "Chi pensate che si creda più figo/a di quanto sia davvero?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Chi è più probabile che racconti una battuta e non faccia ridere nessuno?",
+      "propuesta": "Chi pensate che racconti una battuta e non faccia ridere nessuno?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Chi è più probabile che sparisca nel nulla durante una serata?",
+      "propuesta": "Chi pensate che sparisca nel nulla durante una serata?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Chi è più probabile che dica 'Stasera non bevo' e finisca ubriaco/a?",
+      "propuesta": "Chi pensate che dica 'Stasera non bevo' e finisca ubriaco/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Chi è più probabile che dica 'Io non sono razzista, però...' ?",
+      "propuesta": "Chi pensate che dica 'Io non sono razzista, però...'?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "Chi è più probabile che conquisti il mondo?",
+      "propuesta": "Chi pensate che sarebbe capace di governare il mondo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Chi è più probabile che senta di più la mancanza del partner?",
+      "propuesta": "A chi pensate che manchi di più il partner?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Chi è più probabile che sia ancora sexy a 70 anni?",
+      "propuesta": "Chi pensate che sarà il più sexy a 70 anni?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Chi è più probabile che sia ossessionato/a dai like sui social?",
+      "propuesta": "Chi pensate che sia ossessionato/a dai like sui social?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Chi è più probabile che faccia sesso stasera?",
+      "propuesta": "Chi pensate che faccia sesso stasera?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Chi è più probabile che sia il migliore a letto?",
+      "propuesta": "Chi pensate che sia il migliore a letto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Chi è più probabile che sia il peggiore a letto?",
+      "propuesta": "Chi pensate che sia il peggiore a letto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Chi è più probabile che da bambino/a fosse il più brutto/a?",
+      "propuesta": "Chi pensate che da bambino/a fosse il più brutto/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Chi è più probabile che sarebbe stato più felice negli anni '80?",
+      "propuesta": "Chi pensate che sarebbe stato più felice negli anni '80?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Chi è più probabile che vinca alla lotteria e perda il biglietto?",
+      "propuesta": "Chi pensate che vinca alla lotteria e perda il biglietto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Chi è più probabile che vinca Hunger Games?",
+      "propuesta": "Chi pensate che vinca Hunger Games?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Chi è più probabile che vinca una medaglia olimpica?",
+      "propuesta": "Chi pensate che vinca una medaglia olimpica?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Chi è più probabile che vinca una medaglia paralimpica?",
+      "propuesta": "Chi pensate che vinca una medaglia paralimpica?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Chi è più probabile che faccia la stella marina durante il sesso?",
+      "propuesta": "Chi pensate che se ne stia immobile come una stella marina durante il sesso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Chi è più probabile che faccia più rumore a letto?",
+      "propuesta": "Chi pensate che faccia più rumore a letto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Chi è più probabile che faccia il miglior sesso orale?",
+      "propuesta": "Chi pensate che faccia il miglior sesso orale?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Chi è più probabile che faccia domande in continuazione durante un film o una serie?",
+      "propuesta": "Chi pensate che faccia domande in continuazione durante un film o una serie?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Chi è più probabile che faccia una domanda stupida?",
+      "propuesta": "Chi pensate che faccia una domanda stupida?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Chi è più probabile che abbia leccato più fighe in vita sua?",
+      "propuesta": "Chi pensate che abbia leccato più fighe in vita sua?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Chi è più probabile che abbia succhiato più cazzi in vita sua?",
+      "propuesta": "Chi pensate che abbia succhiato più cazzi in vita sua?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Chi è più probabile che abbia fatto finta di bere dall'inizio della partita?",
+      "propuesta": "Chi pensate che abbia fatto finta di bere dall'inizio della partita?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Chi è più probabile che abbia fatto più sesso questa settimana?",
+      "propuesta": "Chi pensate che abbia fatto più sesso questa settimana?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Chi è più probabile che dia fuoco alla casa cucinando?",
+      "propuesta": "Chi pensate che dia fuoco alla casa cucinando?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Chi è più probabile che faccia schifo a rimorchiare? Se stasera combina qualcosa, ha diritto alla rivincita",
+      "propuesta": "Chi pensate che faccia più fatica a rimorchiare? Se stasera combina qualcosa, ha diritto alla rivincita"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Chi è più probabile che ce l'abbia più grosso?",
+      "propuesta": "Chi pensate che ce l'abbia più grosso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Chi è più probabile che non abbia voglia di uscire e poi non voglia più tornare a casa?",
+      "propuesta": "Chi pensate che non abbia voglia di uscire e poi non voglia più tornare a casa?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Chi è più probabile che venga tradito/a?",
+      "propuesta": "Chi pensate che venga tradito/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Chi è più probabile che rubi il partner a un amico/a?",
+      "propuesta": "Chi pensate che rubi il partner a un amico o a un'amica?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Chi è più probabile che si porti una giacca 'per sicurezza' anche con 30 °C?",
+      "propuesta": "Chi pensate che si porti una giacca 'per sicurezza' anche con 30 °C?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Chi è più probabile che abbia un preservativo con sé?",
+      "propuesta": "Chi pensate che abbia un preservativo con sé?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Chi è più probabile che uccida qualcuno per sbaglio?",
+      "propuesta": "Chi pensate che uccida qualcuno per sbaglio?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Chi è più probabile che tiri fuori l'argomento ex?",
+      "propuesta": "Chi pensate che tiri fuori l'argomento ex?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Chi è più probabile che muoia per primo durante un'apocalisse zombie?",
+      "propuesta": "Chi pensate che muoia per primo durante un'apocalisse zombie?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Chi è più probabile che muoia per primo in un film horror?",
+      "propuesta": "Chi pensate che muoia per primo in un film horror?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "Chi è più probabile che muoia facendo una cazzata?",
+      "propuesta": "Chi pensate che muoia facendo una cazzata?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Chi è più probabile che muoia vergine?",
+      "propuesta": "Chi pensate che muoia vergine?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Chi è più probabile che abbia già bisogno di un altro drink?",
+      "propuesta": "Chi pensate che abbia già bisogno di un altro drink?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Chi è più probabile che finisca per aver bisogno di un fegato nuovo?",
+      "propuesta": "Chi pensate che abbia più urgentemente bisogno di un fegato nuovo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Chi è più probabile che non risponda ai messaggi?",
+      "propuesta": "Chi pensate che non risponda ai messaggi?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Chi è più probabile che non lasci parlare nessuno durante una conversazione?",
+      "propuesta": "Chi pensate che non lasci parlare nessuno durante una conversazione?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Chi è più probabile che duri pochissimo a letto?",
+      "propuesta": "Chi pensate che duri pochissimo a letto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Chi è più probabile che non abbia le mutande?",
+      "propuesta": "Chi pensate che non abbia le mutande?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Chi è più probabile che non ricordi niente dopo una serata?",
+      "propuesta": "Chi pensate che non ricordi niente dopo una serata?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "Chi è più probabile che non si sposi mai?",
+      "propuesta": "Chi pensate che non si sposi mai?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Chi è più probabile che perda il telefono?",
+      "propuesta": "Chi pensate che perda il telefono?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Chi è più probabile che perda il passaporto in vacanza?",
+      "propuesta": "Chi pensate che perda il passaporto in vacanza?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Chi è più probabile che perda la verginità più tardi?",
+      "propuesta": "Chi pensate che perderà la verginità per ultimo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Chi è più probabile che tradisca?",
+      "propuesta": "Chi pensate che tradisca?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Chi è più probabile che dia a suo figlio il nome di un personaggio di una serie, un film o un videogioco?",
+      "propuesta": "Chi pensate che dia a suo figlio il nome di un personaggio di una serie, un film o un videogioco?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Chi è più probabile che proponga di uscire e poi non abbia più voglia?",
+      "propuesta": "Chi pensate che proponga di uscire e poi non abbia più voglia?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Chi è più probabile che bruci più calorie facendo sesso?",
+      "propuesta": "Chi pensate che bruci più calorie facendo sesso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Chi è più probabile che riutilizzi un preservativo?",
+      "propuesta": "Chi pensate che riutilizzi un preservativo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Chi è più probabile che si faccia la madre o il padre di qualcuno qui?",
+      "propuesta": "Chi pensate che si faccia la madre o il padre di qualcuno qui?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Chi è più probabile che accetti qualsiasi piano?",
+      "propuesta": "Chi pensate che dica sempre di sì a qualsiasi proposta di uscire?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "Chi è più probabile che cambi nome e si trasferisca in un altro paese?",
+      "propuesta": "Chi pensate che cambi nome e si trasferisca in un altro paese?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Chi è più probabile che si sposi per primo?",
+      "propuesta": "Chi pensate che si sposi per primo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Chi è più probabile che si faccia suora?",
+      "propuesta": "Chi pensate che si faccia suora?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Chi è più probabile che diventi stripper?",
+      "propuesta": "Chi pensate che diventi spogliarellista?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "Chi è più probabile che si spogli in pubblico?",
+      "propuesta": "Chi pensate che si spogli in pubblico?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Chi è più probabile che si addormenti in classe?",
+      "propuesta": "Chi pensate che si addormenti in classe?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Chi è più probabile che faccia amicizia con uno sconosciuto durante una serata?",
+      "propuesta": "Chi pensate che faccia amicizia con uno sconosciuto durante una serata?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "Chi è più probabile che diventi famoso/a?",
+      "propuesta": "Chi pensate che diventi famoso/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Chi è più probabile che diventi ricco/a al casinò?",
+      "propuesta": "Chi pensate che diventi ricco/a al casinò?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Chi è più probabile che si faccia un piercing ai genitali?",
+      "propuesta": "Chi pensate che si faccia un piercing ai genitali?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Chi è più probabile che lasci scadere i preservativi?",
+      "propuesta": "Chi pensate che lasci scadere i preservativi?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Chi è più probabile che si lasci scappare un segreto?",
+      "propuesta": "Chi pensate che si lasci scappare un segreto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Chi è più probabile che creda a qualunque cosa? Quel giocatore beve 3 sorsi. Se crede anche a questa, lasciateglieli bere tutti e 3; altrimenti solo 1",
+      "propuesta": "Chi pensate che creda a qualunque cosa? Quel giocatore beve 3 sorsi. Se crede anche a questa, lasciateglieli bere tutti e 3; altrimenti solo 1"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Chi è più probabile che si masturbi in pubblico?",
+      "propuesta": "Chi pensate che si masturbi in pubblico?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Chi è più probabile che si masturbi più spesso?",
+      "propuesta": "Chi pensate che si masturbi più spesso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Chi è più probabile che finisca in una rissa?",
+      "propuesta": "Chi pensate che finisca in una rissa?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Chi è più probabile che dimentichi i compleanni degli altri?",
+      "propuesta": "Chi pensate che dimentichi i compleanni degli altri?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Chi è più probabile che dimentichi il compleanno del partner?",
+      "propuesta": "Chi pensate che dimentichi il compleanno del partner?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Chi è più probabile che diventi calvo/a?",
+      "propuesta": "Chi pensate che diventi calvo/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Chi è più probabile che rida nel momento peggiore possibile?",
+      "propuesta": "Chi pensate che rida nel momento peggiore possibile?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Chi è più probabile che si tatui il nome di una persona conosciuta una settimana fa?",
+      "propuesta": "Chi pensate che si tatui il nome di una persona conosciuta una settimana fa?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Chi è più probabile che molli una scoreggia e poi giuri di non essere stato lui/lei?",
+      "propuesta": "Chi pensate che molli una scoreggia e poi giuri di non essere stato lui/lei?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "Chi è più probabile che se ne vada per primo stasera?",
+      "propuesta": "Chi pensate che se ne vada per primo stasera?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Chi è più probabile che sia stato/a adottato/a?",
+      "propuesta": "Chi pensate che sia stato/a adottato/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Chi è più probabile che sia cliente VIP di un bordello?",
+      "propuesta": "Chi pensate che sia cliente VIP di un bordello?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Chi è più probabile che sia possessivo/a e controllante?",
+      "propuesta": "Chi pensate che sia possessivo/a e controllante?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Chi è più probabile che venga arrestato/a?",
+      "propuesta": "Chi pensate che venga arrestato/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Chi è più probabile che sia il primo ad avere figli?",
+      "propuesta": "Chi pensate che sia il primo ad avere figli?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Chi è più probabile che sia infedele?",
+      "propuesta": "Chi pensate che sia infedele?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Chi è più probabile che si faccia mantenere dal partner?",
+      "propuesta": "Chi pensate che si faccia mantenere dal partner?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Chi è più probabile che finisca povero/a?",
+      "propuesta": "Chi pensate che finisca povero/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Chi è più probabile che sia un professionista nello schivare i baci?",
+      "propuesta": "Chi pensate che sia un asso nello schivare i baci?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Chi è più probabile che faccia il sugar baby?",
+      "propuesta": "Chi pensate che si metta con una persona più ricca in cambio di sostegno economico?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Chi è più probabile che sia sottomesso/a durante il sesso?",
+      "propuesta": "Chi pensate che sia sottomesso/a durante il sesso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Chi è più probabile che sia un pervertito/a in segreto?",
+      "propuesta": "Chi pensate che sia ossessionato/a da tutto ma non lo dia a vedere?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Chi è più probabile che sopravviva a Squid Game?",
+      "propuesta": "Chi pensate che sopravviva a Squid Game?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Chi è più probabile che pubblichi una foto senza fregarsene se gli altri sono venuti malissimo?",
+      "propuesta": "Chi pensate che pubblichi una foto sui social senza fregarsene se gli altri sono venuti malissimo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Chi è più probabile che si prenda una ramanzina dai genitori per essere qui stasera?",
+      "propuesta": "Chi pensate che si prenda una ramanzina dai genitori per essere qui stasera?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Chi è più probabile che ci metta due settimane a rispondere a un messaggio?",
+      "propuesta": "Chi pensate che ci metta due settimane a rispondere a un messaggio?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Chi è più probabile che ti aiuti mentre abbracci il water? Quell'angelo può regalare il proprio sorso a qualcun altro, se vuole",
+      "propuesta": "Chi pensate che ti aiuti mentre abbracci il water? Quell'angelo può regalare il proprio sorso a qualcun altro, se vuole"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Chi è più probabile che abbia il dildo più grande?",
+      "propuesta": "Chi pensate che abbia il dildo più grande?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Chi è più probabile che abbia il divieto d'ingresso in una discoteca?",
+      "propuesta": "Chi pensate che abbia il divieto d'ingresso in una discoteca?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Chi è più probabile che faccia più sesso in un solo giorno?",
+      "propuesta": "Chi pensate che faccia più sesso in un solo giorno?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Chi è più probabile che abbia più peli pubici?",
+      "propuesta": "Chi pensate che abbia più peli pubici?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Chi è più probabile che abbia il culo più bello?",
+      "propuesta": "Chi pensate che abbia il culo più bello?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Chi è più probabile che abbia genitori che sono fratello e sorella?",
+      "propuesta": "Chi pensate che abbia genitori che sono fratello e sorella?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Chi è più probabile che abbia i gusti musicali peggiori?",
+      "propuesta": "Chi pensate che abbia i gusti musicali peggiori?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Chi è più probabile che abbia problemi di prestazione a letto?",
+      "propuesta": "Chi pensate che abbia problemi di prestazione a letto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Chi è più probabile che faccia sesso con una persona brutta?",
+      "propuesta": "Chi pensate che faccia sesso con una persona brutta?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Chi è più probabile che si faccia un/una prof per farsi alzare il voto?",
+      "propuesta": "Chi pensate che si faccia un/una prof per farsi alzare il voto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Chi è più probabile che abbia o causi una gravidanza indesiderata?",
+      "propuesta": "Chi pensate che abbia una gravidanza non programmata o metta incinta qualcuno per sbaglio?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Chi è più probabile che finisca in un reality tutto suo?",
+      "propuesta": "Chi pensate che finisca in un reality tutto suo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Chi è più probabile che lasci per primo il partner?",
+      "propuesta": "Chi pensate che lasci per primo il partner?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Chi è più probabile che finisca la serata vomitando?",
+      "propuesta": "Chi pensate che finisca la serata vomitando?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Chi è più probabile che prenda il Viagra?",
+      "propuesta": "Chi pensate che prenda il Viagra?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Chi è più probabile che lavori in una fattoria?",
+      "propuesta": "Chi pensate che lavori in una fattoria?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Chi è più probabile che vada in discoteca e non balli per niente?",
+      "propuesta": "Chi pensate che vada in discoteca e non balli per niente?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Chi è più probabile che guardi più porno?",
+      "propuesta": "Chi pensate che guardi più porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Chi è più probabile che torni con l'ex?",
+      "propuesta": "Chi pensate che torni con l'ex?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Bere uno shot dall'ombelico peloso di qualcuno o baciare con la lingua una persona senza denti?",
+      "propuesta": "Bere un cicchetto dall'ombelico peloso di qualcuno o baciare con la lingua una persona senza denti?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Cambiare sesso ogni volta che starnutisci o non riuscire a distinguere un neonato da un cupcake?",
+      "propuesta": "Cambiare sesso ogni volta che starnutisci o non riuscire a distinguere un neonato da un tortino?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Mangiare porridge tutti i giorni per un anno o sbattere il mignolo del piede contro un mobile ogni giorno per 3 mesi?",
+      "propuesta": "Mangiare pappa d'avena tutti i giorni per un anno o sbattere il mignolo del piede contro un mobile ogni giorno per 3 mesi?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Mettere per sbaglio like a una vecchia foto dell'ex o mandare per sbaglio una foto nuda nel gruppo WhatsApp del lavoro?",
+      "propuesta": "Mettere per sbaglio un like a una vecchia foto dell'ex o mandare per sbaglio una tua foto di nudo nel gruppo WhatsApp del lavoro?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Durante un'apocalisse zombie, preferiresti poterli uccidere solo leccandogli un orecchio oppure non farti attaccare in cambio di una sega?",
+      "propuesta": "Durante un'apocalisse zombie, preferiresti poter uccidere gli zombie solo leccandogli un orecchio oppure non farti attaccare purché li masturbi?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Pisciare addosso ogni volta che ridi o cagarti addosso ogni volta che ti spaventi?",
+      "propuesta": "Pisciarti addosso ogni volta che ridi o cagarti addosso ogni volta che ti spaventi?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Ti serve una batteria per vivere: preferisci 4 ore di autonomia o autonomia infinita ma una vita massima di 50 anni?",
+      "propuesta": "Ti serve una batteria per vivere: preferisci 4 ore di autonomia o un'autonomia infinita, ma vivere solo fino a 50 anni?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Non lavarti mai più o non masturbarti mai più?",
+      "propuesta": "Non farti mai più la doccia o non masturbarti mai più?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Non cambiarti i vestiti per un mese o non lavarti per un mese?",
+      "propuesta": "Portare gli stessi vestiti per un mese o non farti la doccia per un mese?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Non bere mai più alcol o arrivare ubriaco/a a ogni colloquio di lavoro della tua vita?",
+      "propuesta": "Non bere mai più alcol o arrivare ubriaco/a a ogni colloquio di lavoro per il resto della vita?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Preferiresti dormire otto ore in dieci minuti, ma svegliarti gridando \"Sono un tostapane!\" ininterrottamente per i successivi trenta minuti, o non aver mai bisogno di dormire, ma dover restare sdraiato immobile come un manichino per due ore ogni giorno?",
+      "propuesta": "Dormire otto ore in soli dieci minuti, ma al risveglio urlare 'Sono un tostapane!' per mezz'ora, o non aver mai bisogno di dormire ma dover stare in piedi immobile come un manichino per due ore al giorno?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Essere in grado di diventare invisibile quando vuoi, ma i tuoi vestiti sono ancora visibili, o essere in grado di camminare attraverso i muri, ma suonare un allarme mentre lo fai?",
+      "propuesta": "Poter diventare invisibile quando vuoi, ma con i vestiti ancora visibili, o poter attraversare i muri facendo scattare un allarme ogni volta?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Essere in grado di tornare indietro nel tempo di cinque minuti una volta al giorno, ma avere una gallina che ti insegue per le successive 24 ore, o essere in grado di fermare il tempo cinque minuti al giorno, ma rimanere completamente nudo?",
+      "propuesta": "Poter riavvolgere il tempo di cinque minuti una volta al giorno ma farti inseguire da una gallina per le 24 ore successive, o poter fermare il tempo per cinque minuti al giorno perdendo ogni volta tutti i peli del corpo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Essere in grado di volare, ma solo alla velocità di una persona che cammina, o essere in grado di teletrasportarsi, ma apparire sempre vestito da pollo?",
+      "propuesta": "Poter volare, ma solo alla velocità di chi cammina, o teletrasportarti ovunque, ma arrivare sempre con un costume da pollo?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Che ogni volta che entri in una stanza suona la musica del circo o che ogni volta che esci tutti i presenti applaudono con sollievo?",
+      "propuesta": "Far partire la musica del circo ogni volta che entri in una stanza o far applaudire tutti per il sollievo ogni volta che esci?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Che ogni volta che starnutisci ti cadono i pantaloni o che ogni volta che sbadigli urli come una capra?",
+      "propuesta": "Farti cadere i pantaloni ogni volta che starnutisci o urlare come una capra ogni volta che sbadigli?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Essere trascinato/a in una conga ogni volta che esci di casa o svegliarti ogni giorno con 'Sarà perché ti amo'?",
+      "propuesta": "Essere trascinato/a in un trenino di sconosciuti ogni volta che esci di casa o svegliarti ogni giorno con 'Sarà perché ti amo'?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Farti pisciare addosso o vomitare addosso?",
+      "propuesta": "Farti pisciare addosso o farti vomitare addosso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Far fare al tuo migliore amico/a un threesome con il tuo partner e uno dei tuoi genitori o farti truffare nell'azienda che avete fondato insieme e restare al verde?",
+      "propuesta": "Far fare sesso a tre al tuo migliore amico o alla tua migliore amica con il tuo partner e uno dei tuoi genitori, oppure farti truffare nell'azienda che avete fondato insieme e restare al verde?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Avere come nuovo capo un ex che ti odia o una persona che prendevi in giro a scuola e che ti odia altrettanto?",
+      "propuesta": "Avere come nuovo capo un ex che ti odia o una persona che bullizzavi a scuola e che ti odia altrettanto?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Far andare a letto il tuo partner con il tuo migliore amico/a o con qualcuno della tua famiglia?",
+      "propuesta": "Far andare a letto il tuo partner con il tuo migliore amico o la tua migliore amica, oppure con qualcuno della tua famiglia?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Preferiresti che la tua ombra tentasse di ucciderti tre volte al giorno, o subiresti tu stesso una torsione testicolare?",
+      "propuesta": "Avere un'ombra che tenta di ucciderti tre volte al giorno o subire una torsione testicolare?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Essere un senzatetto felice in una città progressista o essere Hitler due anni prima del suo suicidio?",
+      "propuesta": "Essere una persona senza fissa dimora felice in una grande città o essere Hitler due anni prima del suo suicidio?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Poter pisciare solo da sdraiato/a o dover compilare un modulo e passare un'ora dal notaio ogni volta che vuoi fare sesso?",
+      "propuesta": "Poter pisciare solo da sdraiato/a o dover compilare un modulo e passare un'ora in un ufficio pubblico ogni volta che vuoi fare sesso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Piegare 10 lenzuola con gli angoli ogni giorno o mangiare 10 fette biscottate a colazione senza poter bere niente?",
+      "propuesta": "Piegare 10 lenzuola con gli angoli ogni giorno o mangiare 10 cracker secchissimi a colazione senza poter bere niente?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Dover parlare sempre usando un pupazzo a mano o avere come unico partner una bambola gonfiabile di silicone?",
+      "propuesta": "Dover parlare sempre tramite una marionetta da mano o avere come unico partner una bambola erotica di silicone?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Dover indossare un costume da dinosauro ad ogni colloquio di lavoro o presentarsi ad ogni matrimonio vestito da clown?",
+      "propuesta": "Indossare un costume da dinosauro a ogni colloquio di lavoro o presentarti vestito/a da pagliaccio a ogni matrimonio?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Avere un bombo gigante che ti orbita intorno come la Luna tutto il tempo o dover recuperare le chiavi di casa dall'ano di un cavallo ogni volta che vuoi uscire?",
+      "propuesta": "Avere un bombo che ti gira intorno come la Luna tutto il tempo o dover recuperare le chiavi di casa dall'ano di un cavallo ogni volta che vuoi uscire?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Vivere in un mondo senza porno o in un mondo dove una volta all'anno c'è la Purga?",
+      "propuesta": "Vivere in un mondo senza porno o in un mondo in cui una volta all'anno si svolge la notte del giudizio come nel film?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Hai mai avuto dubbi sulla tua sessualità?",
+      "propuesta": "Hai mai avuto dubbi sul tuo orientamento sessuale?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Hai mai fatto un threesome? Se no, bevi: magari ti aiuta a organizzarne uno",
+      "propuesta": "Hai mai fatto sesso a tre? Se no, bevi: magari ti aiuta a riuscirci"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Hai mai fatto un sogno erotico? Racconta",
+      "propuesta": "Hai mai fatto un sogno erotico culminato in un orgasmo? Racconta"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Quante volte ti sei masturbato in un giorno?",
+      "propuesta": "Qual è il maggior numero di volte in cui ti sei masturbato/a in un giorno?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Qual è il massimo di tempo che sei rimasto/a senza lavarti?",
+      "propuesta": "Quanto tempo sei rimasto/a al massimo senza farti la doccia?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Qual è il massimo di ore che sei rimasto/a sveglio/a?",
+      "propuesta": "Qual è il periodo più lungo in cui sei rimasto/a sveglio/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Qual è il tuo piacere proibito che non confesseresti mai?",
+      "propuesta": "Qual è quel piacere segreto di cui ti vergogni un po'?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Quando è stata l'ultima volta che ti sei masturbato?",
+      "propuesta": "Quando è stata l'ultima volta che ti sei masturbato/a?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Di quale giocatore guarderesti un video XXX?",
+      "propuesta": "Quale giocatore vorresti vedere in un video porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Faresti un threesome con due persone qui presenti?",
+      "propuesta": "Faresti sesso a tre con due persone qui presenti?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Perdoneresti il partner se ti tradisse con il tuo migliore amico/a?",
+      "propuesta": "Perdoneresti il partner se ti tradisse con il tuo migliore amico o la tua migliore amica?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Cosa faresti se mandassi per sbaglio una foto nuda nel gruppo della classe o del lavoro e non potessi cancellarla?",
+      "propuesta": "Cosa faresti se mandassi per sbaglio una tua foto di nudo nel gruppo della classe o del lavoro e non potessi cancellarla?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Cosa faresti se qualcuno minacciasse di rivelare il tuo segreto più grande se non gli dai una grossa somma?",
+      "propuesta": "Cosa faresti se qualcuno minacciasse di rivelare il tuo segreto più grande se non gli dessi 10.000 €?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Cosa faresti se ti offrissero qualche mese di stipendio per fare uno striptease davanti a 100 persone?",
+      "propuesta": "Cosa faresti se ti offrissero 5.000 € per fare uno spogliarello davanti a 100 persone?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Cosa faresti se il tuo migliore amico/a confessasse di essere innamorato/a di te?",
+      "propuesta": "Cosa faresti se il tuo migliore amico o la tua migliore amica confessasse di essere innamorato/a di te?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Cosa ne pensi dei threesome?",
+      "propuesta": "Cosa ne pensi del sesso a tre?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Se dovessi dare a tuo figlio qualsiasi nome al mondo, quale sceglieresti?",
+      "propuesta": "Se dovessi dare a tuo figlio il nome di un luogo nel mondo, quale sceglieresti?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Se ricevessi il prezzo di un caffè per ogni persona con cui sei stato/a, cosa potresti comprarti adesso?",
+      "propuesta": "Se ricevessi un euro per ogni persona con cui hai limonato, cosa potresti comprarti adesso?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Mangeresti uno scarafaggio per una settimana di stipendio? Qual è il minimo per cui lo faresti?",
+      "propuesta": "Mangeresti uno scarafaggio per 300 €? Qual è il minimo per cui lo faresti?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Ingoieresti lo sperma di uno sconosciuto per una settimana di stipendio? Qual è il minimo per cui lo faresti?",
+      "propuesta": "Ingoieresti lo sperma di uno sconosciuto per 500 €? Qual è il minimo per cui lo faresti?"
+    },
+    {
+      "ruta": "non_ios/game_data_it.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Andate tutti a una festa: chi si addormenta per primo, chi finisce in intossicazione alcolica e chi si fa la persona che ha organizzato la festa?",
+      "propuesta": "Andate tutti a una festa: chi si addormenta per primo, chi si prende un'intossicazione da alcol e chi va a letto con chi ha organizzato la festa?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "retos",
     0
   ]
 }
