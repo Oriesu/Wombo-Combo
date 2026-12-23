@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -2044,11 +2050,473 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 140,
       "original": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé nakpɔ towe?",
       "propuesta": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé na kpɔ́n we hwenu a ɖò sex blo?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Cartoon character tɛ́ a na blo sex kpóɖó?",
+      "propuesta": "Mɛ tɛ́ ɖò cartoon mɛ ɔ́ kpóɖó a na blo sex?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Party tɛ́ a vote na ɖò election sɔgbe?",
+      "propuesta": "xwe tɛ́ a vote na ɖò election sɔgbe?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Mɛ̌ tɛ́ a nɔ stalk online gègé?",
+      "propuesta": "Mɛ tɛ́ a nɔ kpɔ́n ɖò internet jí whemɛ gègé?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "A ko ɖo naked photo towe kpɔ́n à?",
+      "propuesta": "A ko ɖo fɔtó towe amama kpɔ́n à?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "A ko hook up kpóɖó mɛ gègé ɖò zán ɖokpó mɛ kpɔ́n à?",
+      "propuesta": "A ko kísì nú mɛ gègé ɖò zán ɖokpó mɛ kpɔ́n à?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "A nɔ jìhàn ɖò douche mɛ à?",
+      "propuesta": "A nɔ jìhàn hwenu a ɖò wŭ lɛ̀ wɛ à?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Mɛ nenie kpóɖó nèhook up kpɔ́n?",
+      "propuesta": "Mɛ nenie wɛ a ko kísì nú?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Fe nenie A xɔ hwenu a blo sex gbã?",
+      "propuesta": "Xwè nabí a xɔ hwenu a blo sex gbã?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "Fe nenie A xɔ hwenu nègbugbɔ nǔ gbã?",
+      "propuesta": "Xwè nabí a xɔ hwenu a kísì nú mɛ ɖé gbã?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Celebrity tɛ́ kpóɖó a na blo sex?",
+      "propuesta": "Mɛ tɛ́ ɖé mɛ bí tùn ɔ́ kpóɖó a na blo sex?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Mi bí miele marathon jí: mɛ tɛ́ axɔ godo, mɛ tɛ́ àfɔ̀ nu wutu, bɔ̀ mɛ tɛ́ blo cheating?",
+      "propuesta": "Mǐ bí mǐ ɖò marathon jí: mɛ tɛ́ axɔ nukɔn, mɛ tɛ́ gbɔjɛ na, bɔ̀ mɛ tɛ́ blo cheating?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Hour nenie ce diditɔ ɖé nègbɔ alɔ̃ dɔdɔ nu?",
+      "propuesta": "Ganxixo nabí a ko nɔ a ma dɔ alɔ̃ ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Wò quality nyuitɔ tɛ́?",
+      "propuesta": "Nǔ nyuitɔ tɛ́ ɖò towe mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "Wò faute gãtɔ tɛ́?",
+      "propuesta": "Hwɛ gãtɔ tɛ́ ɖò towe mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Tefe sesẽtɔ tɛ́ mɛ nèyi toilet kpɔ́n?",
+      "propuesta": "Tefe sesẽtɔ tɛ́ mɛ nèyi adadojí kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "App nyuitɔ atɔ̀n kawoe ɖò towe phone jí?",
+      "propuesta": "App nyuitɔ atɔ̀n kawoe ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Drink nenie nàhiã hwɛ nàFrench-kiss ----?",
+      "propuesta": "Ahan nenie nàhiã hwɛ nàkísì nú ---- kpóɖó ɖɛ̀?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Ɖɔ nutinya ɖé ɖé dzɔ ɖe jí towe... alo meɖe ǎ. Player ɖévò lɛ nagblɔ ɖɔ nyatefee alo alakpa.",
+      "propuesta": "Ɖɔ hwenuxó ɖé ɖé dzɔ ɖe jí towe... alo e ma dzɔ ǎ. Ayihúntɔ́ ɖevó lɛ na lìn ɖɔ nyatefe wɛ alo alakpa."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Player tɛ́ a na kpɔ́n ɖò XXX video mɛ?",
+      "propuesta": "Ayihúntɔ́ tɛ́ a na kpɔ́n ɖò XXX video mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Ɖɔ player ɖé kpóɖó a na blo sex, hwenu kpóɖó nàɖe srɔ̃, kpóɖó hwenu nàwu",
+      "propuesta": "Ɖɔ ayihúntɔ́ tɛ́ kpóɖó a na blo sex, mɛ tɛ́ kpóɖó nàɖe srɔ̃, bo mɛ tɛ́ nàwu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Group ɔ́ abia towe biabia ɖé. Ɖo enu kpóɖó nyatefe bí",
+      "propuesta": "Ayihúntɔ́ lɛ na bia towe biabia ɖé. Ɖo nu kpóɖó nyatefe bí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Enye 2040: mɛ tɛ́ xwé akwɛ, mɛ tɛ́ kplɔ flying car, bɔ̀ mɛ tɛ́ nɔ́ bridge te?",
+      "propuesta": "Xwè 2040 wɛ: mɛ tɛ́ nye gannɔ̀, mɛ tɛ́ kun mɔ́tɔ́ ɖé nɔ zɔn ɖò jixwe, bo mɛ tɛ́ nɔ́ bridge te?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "Nèle danger mɛ bɔ̀ nèfo telefon na player wè: mɛ tɛ́ ɖo nu enumake, bɔ̀ mɛ tɛ́ ɖo nu kwasiɖa ɖokpo godo?",
+      "propuesta": "A ɖò danger mɛ bo yɔ ayihúntɔ́ wè ɖò tɛ́lɛ́fɔ́nù jí: mɛ tɛ́ na ɖo nu enumake, bo mɛ tɛ́ na ɖo nu kwasiɖa ɖokpo godo?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Nèle wañ mea? Mɛ tɛ́ nu?",
+      "propuesta": "A ɖó wan nú mɛ ɖé à? Mɛ tɛ́ nu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Ègbugbɔ nǔ kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe kpɔ́n?",
+      "propuesta": "A ko kísì nú mɛ ɖé ɖò sex ɖokpo kpóɖó towe kpɔ́n à?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "Èyi toilet ɖò te ɖé má nyi toilet ǎ kpɔ́n? Afika?",
+      "propuesta": "Èyi adadojí ɖò te ɖé má nyi adadojí ǎ kpɔ́n? Afika?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Èwɔ rim job na mɛ alo mɛ blo na towe kpɔ́n?",
+      "propuesta": "A ko le mɛ ɖé sín yonu alo mɛ ɖé ko le towe tɔn kpɔ́n à?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Èwɔ phone sex kpɔ́n? Ne ee ɔ́, ɖɔ enu nyá.",
+      "propuesta": "A ko blo sex ɖò tɛ́lɛ́fɔ́nù jí kpɔ́n à? Nú ɛɛn ɔ́, ɖɔ enu xó."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Zombiewo wá: player tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?",
+      "propuesta": "Zombiewo wá: ayihúntɔ́ tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xwé̃ nyuitɔ?",
+      "propuesta": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xɔntɔn nyuitɔ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Ga nenie woatsɔ na na towe hwɛ nànlɔ towe eyebrowwo?",
+      "propuesta": "Akwɛ́ nenie ye na na we hwɛ nà xwlɛ́ towe nǔkúnfún lɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Nǔ tɛ́ nàtrɔ nú A sɔ nu agbugbɔ ayi sín 10 godo?",
+      "propuesta": "Nǔ tɛ́ nàtrɔ nú a sɔ nu agbugbɔ ayi xwè 10 godo?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Fe nenie A xɔ hwenu nègbugbɔ nǔ gbã?",
+      "propuesta": "Hwenu a xɔ xwè nabí ɔ́ wɛ a kísì nú mɛ gbã?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Nǔ boldtɔ tɛ́ a blo ɖò party kpɔ́n?",
+      "propuesta": "Nǔ boldtɔ tɛ́ a blo ɖò xwe kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Nǔ zikpuitɔ tɛ́ a blo ɖò public kpɔ́n?",
+      "propuesta": "Nǔ vɔ̃tɔ tɛ́ a blo ɖò mɛ bí nukɔn kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Nǔ sɔgbe tɛ́ nèsearch ɖò towe phone jí?",
+      "propuesta": "Nǔ sɔgbe tɛ́ nèba ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Nǔ tɛ́ a na blo nú nèɖo nude ɖe towe class alo azɔ́ group mɛ ɖò accident mɛ bɔ̀ A ma sɔ nu aɖee ǎ?",
+      "propuesta": "Nǔ tɛ́ a na blo nú nèɖo fɔtó towe amama yì towe kílásì alo azɔ́ group mɛ ɖò accident mɛ bo a ma sɔ nu aɖee ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ yeafia towe secret gãtɔ negbe nèxe akwɛ ɖé sɔ nu atrɔ towe gbɛ?",
+      "propuesta": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ ye na ɖe towe secret gãtɔ afia nú a ma xe 6 000 000 FCFA ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ yeana towe mois ɖokpo sín dɔga ɖɔ a na blo striptease ɖò mɛ 100 godo?",
+      "propuesta": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ ye na na we 3 000 000 FCFA ɖɔ nà blo striptease ɖò mɛ 100 nukɔn?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Nǔ tɛ́ a na blo nú towe xwé̃ nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?",
+      "propuesta": "Nǔ tɛ́ a na blo nú towe xɔntɔn nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Nǔ tɛ́ a na blo nú nèyi towe in-laws gɔ zi títɔ́ bɔ̀ nàblock toilet?",
+      "propuesta": "Nǔ tɛ́ a na blo nú nèyi towe in-laws gɔ zi títɔ́ bɔ̀ nàblock adadojí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Player tɛ́ a jlo ɖɔ toweanɔ silence vie?",
+      "propuesta": "Ayihúntɔ́ tɛ́ a jlo ɖɔ é na nɔ abɔ̆ vie?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Player tɛ́ é ɖò ɖɔ woade zoo mɛ?",
+      "propuesta": "ayihúntɔ́ tɛ́ é ɖò ɖɔ woade zoo mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Nǔ tɛ́ ---- atia: sentence é sentence na blo busunya sín nǔwuwu alo belch na blo ɖò sentence é sentence mɛ?",
+      "propuesta": "Nǔ tɛ́ ---- atia: xó é xó na fó kpóɖó busunya alo belch na blo ɖò xó é xó mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "A jlo woade towe gaxɔ ɖò nǔ ɖé mèwɔ ǎ wutu alo towe xwé̃ nage gaxɔ ɖò nǔ ɖé a blo wutu?",
+      "propuesta": "A jlo woade towe gaxɔ ɖò nǔ ɖé mèwɔ ǎ wutu alo towe xɔntɔn nage gaxɔ ɖò nǔ ɖé a blo wutu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Nàgblẽ towe partner ɖò akwɛ ɖé sɔ nu atrɔ towe gbɛ wutu?",
+      "propuesta": "Nà jo towe partner do nú 600 000 000 FCFA wutu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Fia player ɖé A lìn ɖɔ é sín awu nyo hú",
+      "propuesta": "Fia ayihúntɔ́ ɖé A lìn ɖɔ é sín awu nyo hú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Ne A sɔ nu afle car ɖe é ɖe ɔ́, hwenu tɛ́ A jlo?",
+      "propuesta": "Nú a sɔ nu afle mɔ́tɔ́ ɖe é ɖe ɔ́, mɔ́tɔ́ tɛ́ a jlo?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Ne A sɔ nu atrɔ zu player ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?",
+      "propuesta": "Ne A sɔ nu atrɔ zu ayihúntɔ́ ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, player tɛ́ nàkplɔ?",
+      "propuesta": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, ayihúntɔ́ tɛ́ nàkplɔ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Ne ali ɖò asitowe ɖɔ A na yì date kpóɖó player ɖokpo ɔ́, mɛ tɛ́?",
+      "propuesta": "Ne ali ɖò asitowe ɖɔ A na yì date kpóɖó ayihúntɔ́ ɖokpo ɔ́, mɛ tɛ́?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Ne ele ɖɔ nàvu shop ɔ́, nǔ tɛ́ nàdzra?",
+      "propuesta": "Nú ele ɖɔ nàvu cɔ́fù ɔ́, nǔ tɛ́ nàdzra?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Ne ele ɖɔ A na nɔ́ sense atɔ̀nawo mɛ ɖé ɖokpo manɔmee ɔ́, hwenu tɛ́ A jlo?",
+      "propuesta": "Nú ele ɖɔ a na nɔ gbɛ bo sense atɔ́n-wè ɖé lɛ mɛ ɖokpo ma ɖò asitowe ǎ ɔ́, ɖe tɛ́ nàjo do?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Ne ele ɖɔ nàle player ɖokpo sín nipple ɔ́, mɛ tɛ́ tɔ?",
+      "propuesta": "Ne ele ɖɔ nàle ayihúntɔ́ ɖokpo sín nipple ɔ́, mɛ tɛ́ tɔ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Ne ele ɖɔ a na ze nyìkɔ́ ɖe é ɖe ɖò xexeame na towe vi ɔ́, hwenu tɛ́?",
+      "propuesta": "Nú ele ɖɔ a na ze tefe ɖé ɖò xexeame sín nyìkɔ́ na towe vi ɔ́, tefe tɛ́ nàtia?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Ne ele ɖɔ A na dɔ alɔ̃ kpóɖó player ɖokpo ɔ́, mɛ tɛ́ A jlo bɔ̀ nuka wutu?",
+      "propuesta": "Ne ele ɖɔ A na dɔ alɔ̃ kpóɖó ayihúntɔ́ ɖokpo ɔ́, mɛ tɛ́ A jlo bɔ̀ nuka wutu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ne drink ɖokpo sín asixɔxɔ A na xɔ ɖò mɛ é mɛ ɖé kpóɖó nèhook up wutu ɔ́, nǔ tɛ́ A sɔ nu afle fifia?",
+      "propuesta": "Nú a na xɔ 600 FCFA ɖò mɛ é mɛ ɖé a ko kísì nú wutu ɔ́, nǔ tɛ́ a sɔ nu afle fifia?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Nàɖu cockroach ɖò kwasiɖa ɖokpo sín dɔga wutu? Ga vi nenie A na xɔ?",
+      "propuesta": "Nàɖu cockroach ɖò 180 000 FCFA wutu? Akwɛ́ nenie a na xɔ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Mɛ ɖé tu ɖe jí towe alo nètu ɖe mɛ ɖé nu ɖò sex mɛ kpɔ́n?",
+      "propuesta": "Mɛ ɖé ko tu atán ɖe we jí alo a ko tu atán ɖe mɛ ɖé jí ɖò sex mɛ kpɔ́n à?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Woɖe towe ɖò suku mɛ kpɔ́n?",
+      "propuesta": "Woɖe towe ɖò sùkú mɛ kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Ètsɔ nǔ ɖé de towe butt mɛ kpɔ́n?",
+      "propuesta": "A ko tsɔ nǔ ɖé de towe adigwè mɛ kpɔ́n à?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Èwɔ masturbation kpóɖó towe ex sín photo kpɔ́n?",
+      "propuesta": "Èwɔ masturbation kpóɖó towe ex sín fɔtó kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò toilet?",
+      "propuesta": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò adadojí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Nàwɔ ---- sín nkume sín tattoo ɖò sín 1 dɔga wutu?",
+      "propuesta": "Nàwɔ ---- sín nkume sín tattoo ɖe towe wutu jí nú 30 000 000 FCFA wutu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Nàwɔ sex kpóɖó towe xwé̃ye mɛ ɖé ɖokpo sín partner?",
+      "propuesta": "Nàwɔ sex kpóɖó towe xɔntɔn lɛ mɛ ɖé ɖokpo sín partner?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Mi bí mieyi party: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ axɔ alcohol poisoning, bɔ̀ mɛ tɛ́ adɔ alɔ̃ kpóɖó host?",
+      "propuesta": "Mǐ bí mǐ yì ɖu xwe: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ ahan na gblẽ, bo mɛ tɛ́ awà ayɔ̆ kpóɖó xwégán?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
+    "retos",
     0
   ]
 }
