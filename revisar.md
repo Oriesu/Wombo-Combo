@@ -227,7 +227,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          185
+          242
         ]
       ]
     }
@@ -11271,12 +11271,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Wek pisîk teqlîd bike û bihêle 'xwediyê' ku hilbijêrî te mest bike",
       "propuesta": "Pisîkekê teqlîd bike û bihêle xwediyê ku tu hilbijêrî destê xwe li te bide"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Hevalek vexwîne partyê. Heke neyê, 3 qurt vexwe",
+      "propuesta": "Hevalekî vexwîne şahiyê. Heke neyê, 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Gazî jimareyek random bike û pizza bixwaze. Heta ew dibêjin jimare şaş e, tu israr bike",
+      "propuesta": "Gazî jimareyeke tesadufî bike û pizza bixwaze. Heta ew bibêjin jimare şaş e, tu îsrar bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Gazî yekem kontaktê ku bi D dest pê dike bike (dayik nayê hesibandin) û 'Rojbûna te pîroz be' jê re bibêje. Heke bikî, lîstikvanek hilbijêre ku qedeha xwe biqedîne",
+      "propuesta": "Gazî yekem kontaktê ku bi D dest pê dike bike (dayik nayê hesibandin) û strana 'Rojbûna te pîroz be' jê re bêje. Heke bikî, lîstikvanek hilbijêre ku qedeha xwe biqedîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Ji kesekî re peyameke dengî di messengerê de bişîne û orgazmê xwe yê herî baş teqlîd bike",
+      "propuesta": "Ji kesekî re peyameke dengî bi WhatsAppê bişîne û orgazma xwe ya herî baş teqlîd bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Wêneyek seksî bi messengerê ji ---- re bişîne",
+      "propuesta": "Wêneyekî seksî bi WhatsAppê ji ---- re bişîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mîmîk! Vê hevokê nîşan bide da ku yên din texmîn bikin: bi ereksiyon hişyar bûn",
+      "propuesta": "Mîmîk! Vê hevokê nîşan bide da ku yên din texmîn bikin: şiyar bûn dema kîrê te rabûye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Mîmîk! Vê hevokê nîşan bide: testîsek lêlîsîn",
+      "propuesta": "Mîmîk! Vê hevokê nîşan bide da ku yên din texmîn bikin: testîsekê lîsîn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mîmîk! Vê hevokê nîşan bide: kondom danîn",
+      "propuesta": "Mîmîk! Vê hevokê nîşan bide da ku yên din texmîn bikin: kondom danîn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Li çavên ---- binêre û bi dorê gotinên xwe yên herî baş a la reggaeton bibêjin. Yê yekem ku bikene an şaş bike vedixwe",
+      "propuesta": "Li çavên ---- binêre û bi dorê gotinên xwe yên herî baş ên stranbêjên reggaeton bibêjin. Yê yekem ku bikene an şaş bike vedixwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Ber bi jor binêre, kartêk li eniya xwe dayne û bê destan bikeve devê te. Heke bikeve erdê, vexwe",
+      "propuesta": "Ber bi jor binêre, kartekê li eniya xwe dayne û bê destan wê bixe devê xwe. Heke bikeve erdê, vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Heta dor dîsa were te tu fêşek nebêje yan 3 qurt vexwe",
+      "propuesta": "Heta dor dîsa were te qet heqaretê neke yan 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "30 saniyeyan çav bipirçikîne neke yan 2 qurt vexwe",
+      "propuesta": "30 saniyeyan çavê xwe nelivîne yan 2 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "30 saniyeyan qûna xwe derxe da ku kom deng bide qûna te baş e an na. Heke nebaş e 2 qurt, heke baş e 3 qurt vexwe",
+      "propuesta": "30 saniyeyan qûna xwe ber bi jor bide da ku kom deng bide ka qûna te pir xweşik e. Heke ne wisa be, 2 qurt vexwe, heke wisa be, 3 qurt vexwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Bikeve bin lîstikvanê ku cesaret dike 5 push-up bike",
+      "propuesta": "Bikeve bin lîstikvanê ku cesaret dike 5 şinav bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Ji kesê ku qedeha wî/wê herî vala ye re wek bartender vexwarinek amade bike",
+      "propuesta": "Ji kesê ku vexwarina wî/wê herî kêm maye re wek barmanekî vexwarinek amade bike"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Wêneyê dawî yê gallerya xwe li tora civakî parve bike",
+      "propuesta": "Wêneyê dawî yê galeriya xwe li Instagramê parve bike"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    186
+    243
   ]
 }
 <!-- AUDIT-END -->
