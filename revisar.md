@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          169
+          251
         ]
       ]
     },
@@ -1494,12 +1494,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 166,
       "original": "להמחיז אורגזמה בסגנון גרמני",
       "propuesta": "לחקות אורגזמה בגרמנית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "להחליף חולצות עם אדם ממגדר אחר",
+      "propuesta": "להחליף חולצות עם אדם מהמין השני"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "לשכנע קרוב משפחה שאת בהיריון או שהכנסת מישהי להיריון",
+      "propuesta": "להתקשר לקרוב משפחה ולשכנע אותו שאת בהיריון או שהכנסת מישהי להיריון"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "לשלוח למישהו בוואטסאפ הודעה קולית של האורגזמה הכי טובה שלך",
+      "propuesta": "לשלוח למישהו בוואטסאפ הודעה קולית שבה את/ה מחקה את האורגזמה הכי טובה שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "להסתכל ל---- בעיניים ולהחליף משפטי פתיחה הכי קרינג׳ שאפשר. הראשון שצוחק או נתקע מפסיד",
+      "propuesta": "להסתכל ל---- בעיניים ולצטט בתורות את שורות הראפ האהובות עליכם. הראשון שצוחק או נתקע מפסיד"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "להראות את 3 התמונות האחרונות בגלריה",
+      "propuesta": "להראות לשאר השחקנים את 3 התמונות האחרונות בגלריה שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "להעביר יד מתחת לברך ולגעת באף. בזמן שהאחרים מנסים להצחיק אותך, להחזיק 10 שניות",
+      "propuesta": "להעביר יד מתחת לברך ולגעת באף. להישאר ככה 10 שניות בזמן שכולם צוחקים עליך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "לעשות גריינד עם השחקן מימינך",
+      "propuesta": "לרקוד צמוד לשחקן/ית מימינך תוך כדי התחככות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "להמציא מילקשייק ולהציג אותו לקבוצה כמו מלצר/ית",
+      "propuesta": "להמציא שייק פירות ולהציג אותו לקבוצה כמו מלצר/ית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "להעלות לרשת החברתית את התמונה האחרונה בגלריה",
+      "propuesta": "להעלות לאינסטגרם את התמונה האחרונה בגלריה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "לבחור סטורי אקראי ולהעלות סטורי שמעתיק אותו הכי קרוב שאפשר. האם ישימו לב?",
+      "propuesta": "לבחור סטורי אקראי באינסטגרם ולהעלות סטורי משלך שמעתיק אותו כמה שיותר במדויק. האם ישימו לב?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "לשבת על הברכיים של ---- במשך 2 סיבובים",
+      "propuesta": "לשבת בחיקו/ה של ---- במשך 2 סיבובים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "לדמיין שיש לך מיקרופון ולעשות פרשנות לייב לכל הסיבוב",
+      "propuesta": "לדמיין שיש לך מיקרופון ולדווח בשידור חי על כל מה שקורה בסיבוב הזה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "להעלות לרשת סרטון שבו את/ה שר/ה «Macarena». לא למחוק עד הסיבוב הבא",
+      "propuesta": "להעלות לטיקטוק סרטון שבו את/ה שר/ה «מקרנה». לא למחוק עד הסיבוב הבא"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "להישאר סיבוב שלם עם עיניים עצומות",
+      "propuesta": "לכסות את העיניים במשך סיבוב שלם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "במשך סיבוב לסיים כל משפט ב«כוסאומו»",
+      "propuesta": "במשך סיבוב לסיים כל משפט ב«אחי»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "ליפול לרצפה כמו דג מחוץ למים ולצעוק «MAGIKAAARP!»",
+      "propuesta": "ליפול לרצפה כמו דג מחוץ למים ולצעוק «מג׳יקאאארפ!»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "לשכב על הרצפה ולתת לאחרים ללכת מעליך או לעבור מעליך",
+      "propuesta": "לשכב על הרצפה ולתת לאחרים לעבור מעליך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "נדפקת: עשה #### ברפיז",
+      "propuesta": "נדפקת: לעשות #### ברפיז"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    170
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
