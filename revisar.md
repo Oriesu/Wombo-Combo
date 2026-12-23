@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -2675,12 +2675,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 195,
       "original": "Nikad nisam imao/imala seks u sobi svojih roditelja",
       "propuesta": "Nikad nisam imao/imala seks u spavaćoj sobi svojih roditelja"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Nikad nisam trošio novac da bih si uštedio smiješnu količinu truda.",
+      "propuesta": "Nikad nisam potrošio/potrošila novac da si uštedim smiješno malo truda."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "Nikad nisam spremio/spremila porno-snimku u favorite",
+      "propuesta": "Nikad nisam spremio/spremila porno-snimku među omiljene"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Nikada nisam spremio vrećicu s namirnicama u drugu vrećicu s namirnicama.",
+      "propuesta": "Nikad nisam stavio/stavila vrećicu za kupnju u drugu takvu vrećicu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "Nikad nisam mjesecima držao praznu kutiju jer \"sigurno će nečemu poslužiti\".",
+      "propuesta": "Nikad nisam mjesecima držao/držala praznu kutiju jer „sigurno će nečemu poslužiti“."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Nikad nisam razgovarao s ljubimcem kao da savršeno razumije sve moje probleme.",
+      "propuesta": "Nikad nisam razgovarao/razgovarala s ljubimcem kao da savršeno razumije sve moje probleme."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Nikada nisam snimio 30 praktički identičnih fotografija da bih na kraju postavio prvu.",
+      "propuesta": "Nikad nisam snimio/snimila 30 gotovo identičnih fotografija da bih na kraju objavio/objavila prvu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Nikad se nisam bavio bungee jumpingom",
+      "propuesta": "Nikad nisam skočio/skočila s elastičnim užetom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Nikad nisam sekstao/sekstala",
+      "propuesta": "Nikad nisam slao/slala seksualno eksplicitne poruke"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Nikad nisam vozio/vozila snowboard",
+      "propuesta": "Nikad se nisam spuštao/spuštala na dasci za snijeg"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Nikad nisam streamao/streamala uživo na Twitchu",
+      "propuesta": "Nikad nisam prenosio/prenosila uživo na Twitchu"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Nikada nisam održao prezentaciju, a da prethodno nisam pročitao slajd koji mi je dodijeljen.",
+      "propuesta": "Nikad nisam održao/održala prezentaciju bez prethodnog čitanja slajda koji mi je dodijeljen."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Nikada nisam fotografirao hranu i kad sam je završio, već je bila hladna.",
+      "propuesta": "Nikad nisam toliko dugo fotografirao/fotografirala hranu da se u međuvremenu ohladila."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Nikada se nisam slikao nakon treninga jer mi je desetak minuta djelovalo kao da sam jak.",
+      "propuesta": "Nikad se nisam fotografirao/fotografirala odmah nakon treninga jer mišići izgledaju nabildano još desetak minuta."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Nikad nisam napravio/napravila popis ljudi s kojima sam se spetljao/spetljala",
+      "propuesta": "Nikad nisam napravio/napravila popis svih s kojima sam se ljubio/ljubila"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "Nikad nisam išao na ispit oslanjajući se više na vjeru nego na znanje.",
+      "propuesta": "Nikad nisam išao/išla na ispit oslanjajući se više na vjeru nego na znanje."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "Nikad nisam išao/išla u kino s nekim samo da bismo se vatali",
+      "propuesta": "Nikad nisam išao/išla s nekim u kino prvenstveno zato da ga/je mogu dodirivati"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "Nikad nisam psovao/psovala roditelje iz čiste zlobe",
+      "propuesta": "Nikad nisam ozbiljno uvrijedio/uvrijedila svoje roditelje"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Nikad nisam pokušao nešto popraviti kod kuće, ja sam to pogoršao i onda sam se pravio da je već tako.",
+      "propuesta": "Nikad nisam pokušao/pokušala nešto popraviti kod kuće pa pogoršao/pogoršala stvar i pravio/pravila se da je već bilo tako."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Nikad nisam igrao/igrala RPG",
+      "propuesta": "Nikad nisam igrao/igrala igru uloga"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "Nikad nisam igrao/igrala boce",
+      "propuesta": "Nikad nisam igrao/igrala istinu ili izazov s vrtnjom boce"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Nikad nisam igrao/igrala igru keksa",
+      "propuesta": "Nikad nisam igrao/igrala odvratnu seksualnu igru izazova s hranom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Nikad nisam proveo/provela više od 500 sati u istoj igri",
+      "propuesta": "Nikad nisam proveo/provela više od 500 sati u istoj videoigri"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "Nikada nisam šutke osuđivao sve u javnom prijevozu.",
+      "propuesta": "Nikad nisam u sebi osuđivao/osuđivala sve ljude u javnom prijevozu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "Nikad nisam krišom čitao/čitala poruke na tuđem mobitelu",
+      "propuesta": "Nikad nisam krišom čitao/čitala sadržaj tuđeg mobitela"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Nikad nisam pročitao/pročitala obavijest bez otvaranja poruke samo da se ne prikažem online.",
+      "propuesta": "Nikad nisam pročitao/pročitala obavijest bez otvaranja poruke samo da ne bude vidljivo da sam na mreži."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Nikad se nisam spetljao/spetljala s nekim samo da bih drugu osobu napravio/napravila ljubomornom",
+      "propuesta": "Nikad se nisam ljubio/ljubila s nekim samo da bih drugu osobu učinio/učinila ljubomornom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Nikad se nisam spetljao/spetljala s nekim dok sam bio/bila u vezi",
+      "propuesta": "Nikad se nisam ljubio/ljubila s nekim drugim dok sam bio/bila u vezi"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Nikad nisam flertao/flertala s konobarom/konobaricom",
+      "propuesta": "Nikad se nisam ljubio/ljubila s konobarom/konobaricom"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Nikad se nisam spetljao/spetljala s nekim preko interneta",
+      "propuesta": "Nikad nisam koketirao/koketirala s nekim preko interneta"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Nikad nisam stigao/stigla pijan/pijana dok tulum još nije počeo",
+      "propuesta": "Nikad nisam stigao/stigla pijan/pijana na zagrijavanje prije izlaska"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "Nikad nisam nosio/nosila protezu za zube",
+      "propuesta": "Nikad nisam nosio/nosila aparatić za zube"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
