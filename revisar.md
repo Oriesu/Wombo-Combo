@@ -242,6 +242,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -6762,12 +6768,71 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 209,
       "original": "화면",
       "propuesta": "스크린"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "만",
+      "propuesta": "큰 만"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "녹차",
+      "propuesta": "차"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "수납장",
+      "propuesta": "침대 옆 협탁"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "조종기",
+      "propuesta": "게임 컨트롤러"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "추모식",
+      "propuesta": "빈소"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "오렌지주스",
+      "propuesta": "오렌지소다"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "군함",
+      "propuesta": "대형 선박"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "예약자동차",
+      "propuesta": "호출 차량"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "스무디",
+      "propuesta": "밀크셰이크"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
