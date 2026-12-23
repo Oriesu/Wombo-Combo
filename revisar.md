@@ -297,7 +297,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 24,
       "original": "Nevn 3 ting, tú helt vóru ólekkur sum barn, men elskar nú",
-      "propuesta": "Nevn 3 ting, tær vammast við sum barn, men sum tú elskar nú"
+      "propuesta": "Nevn 3 ting, sum tær dámdi illa sum barni, men sum tú elskar nú"
     },
     {
       "ruta": "ios/game_data_fo.json",
@@ -675,7 +675,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 319,
       "original": "Nevn 3 støð, har tú kanst fáa hana váta.",
-      "propuesta": "Nevn 3 støð, har tú kanst fáa kukkin vátan"
+      "propuesta": "Nevn 3 støð, har tú kundi fingið kukkin vátan"
     },
     {
       "ruta": "ios/game_data_fo.json",
@@ -899,7 +899,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 20,
       "original": "Vinna 50.000 evrur ella lata besta vin tín vinna 1 millión evrur?",
-      "propuesta": "Vinna 350.000 krónur ella lata besta vin tín vinna 7 milliónir krónur?"
+      "propuesta": "Vinna 375.000 krónur ella lata besta vin tín vinna 7,5 milliónir krónur?"
     },
     {
       "ruta": "ios/game_data_fo.json",
@@ -2187,7 +2187,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 86,
       "original": "Eg havi ongantíð av misgáum like'að eina gamla mynd, meðan eg stalkeraði onkran",
-      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúrt eftir onkrum á netinum"
+      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúri eftir onkrum á netinum"
     },
     {
       "ruta": "ios/game_data_fo.json",
@@ -2222,7 +2222,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 95,
       "original": "Eg havi ongantíð latið onkran vera graðan og ónøgdan",
-      "propuesta": "Eg havi ongantíð latið onkran eftir, sum vildi hava meira"
+      "propuesta": "Eg havi ongantíð latið onkran standa eftir við hugi til meira"
     },
     {
       "ruta": "ios/game_data_fo.json",
@@ -3074,13 +3074,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fo.json",
       "lista": "impostorComunes",
-      "indice": 18,
-      "original": "Rúmdarfari",
-      "propuesta": "Rúmdarmaður"
-    },
-    {
-      "ruta": "ios/game_data_fo.json",
-      "lista": "impostorComunes",
       "indice": 107,
       "original": "Skí",
       "propuesta": "Skíðing"
@@ -3398,7 +3391,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 24,
       "original": "Nevn 3 ting, tú helt vóru ólekkur sum barn, men elskar nú",
-      "propuesta": "Nevn 3 ting, tær vammast við sum barn, men sum tú elskar nú"
+      "propuesta": "Nevn 3 ting, sum tær dámdi illa sum barni, men sum tú elskar nú"
     },
     {
       "ruta": "non_ios/game_data_fo.json",
@@ -3776,7 +3769,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 319,
       "original": "Nevn 3 støð, har tú kanst fáa hana váta.",
-      "propuesta": "Nevn 3 støð, har tú kanst fáa kukkin vátan"
+      "propuesta": "Nevn 3 støð, har tú kundi fingið kukkin vátan"
     },
     {
       "ruta": "non_ios/game_data_fo.json",
@@ -4014,7 +4007,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 24,
       "original": "Vinna 50.000 evrur ella lata besta vin tín vinna 1 millión evrur?",
-      "propuesta": "Vinna 350.000 krónur ella lata besta vin tín vinna 7 milliónir krónur?"
+      "propuesta": "Vinna 375.000 krónur ella lata besta vin tín vinna 7,5 milliónir krónur?"
     },
     {
       "ruta": "non_ios/game_data_fo.json",
@@ -5589,7 +5582,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 86,
       "original": "Eg havi ongantíð av misgáum like'að eina gamla mynd, meðan eg stalkeraði onkran",
-      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúrt eftir onkrum á netinum"
+      "propuesta": "Eg havi ongantíð av misgáum dámt eina gamla mynd, meðan eg lúri eftir onkrum á netinum"
     },
     {
       "ruta": "non_ios/game_data_fo.json",
@@ -5624,7 +5617,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 95,
       "original": "Eg havi ongantíð latið onkran vera graðan og ónøgdan",
-      "propuesta": "Eg havi ongantíð latið onkran eftir, sum vildi hava meira"
+      "propuesta": "Eg havi ongantíð latið onkran standa eftir við hugi til meira"
     },
     {
       "ruta": "non_ios/game_data_fo.json",
@@ -6483,13 +6476,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fo.json",
       "lista": "impostorComunes",
-      "indice": 18,
-      "original": "Rúmdarfari",
-      "propuesta": "Rúmdarmaður"
-    },
-    {
-      "ruta": "non_ios/game_data_fo.json",
-      "lista": "impostorComunes",
       "indice": 107,
       "original": "Skí",
       "propuesta": "Skíðing"
@@ -6668,6 +6654,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_fo.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Gólvið er lava: tann síðsti, sum gevst at nema gólvið, tømir glasið",
+      "propuesta": "Gólvið er lava: tann síðsti, sum gevst at nerta við gólvið, tømir glasið"
     }
   ],
   "siguiente": null
