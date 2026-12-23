@@ -105,7 +105,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          74
+          133
         ]
       ]
     },
@@ -818,12 +818,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 69,
       "original": "Ո՞վ ավելի շուտ երեխային սերիալի, ֆիլմի կամ խաղի կերպարի անուն կտա",
       "propuesta": "Ո՞վ ավելի շուտ երեխային սերիալի, ֆիլմի կամ տեսախաղի կերպարի անուն կտա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "Ո՞վ ավելի շուտ ստրիպտիզ պարող կդառնա",
+      "propuesta": "Ո՞վ ավելի շուտ մերկապարող կդառնա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Ո՞վ ավելի շուտ կազինոյում կհարստանա",
+      "propuesta": "Ո՞վ ավելի շուտ խաղատանը կհարստանա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Ո՞վ ավելի շուտ սեռական օրգանների պիրսինգ կանի",
+      "propuesta": "Ո՞վ ավելի շուտ սեռական օրգանները կծակի զարդ կրելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Ո՞ւմ պահպանակներն են ամենաշուտը ժամկետանց դառնալու",
+      "propuesta": "Ո՞վ ավելի շուտ թույլ կտա, որ իր պահպանակների ժամկետը լրանա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Ո՞վ ավելի շուտ բորդելի VIP հաճախորդ կլինի",
+      "propuesta": "Ո՞վ ավելի շուտ հասարակաց տան պատվավոր հաճախորդ կլինի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Ո՞վ ավելի շուտ պրոֆեսիոնալ ձևով կխուսափի համբույրից",
+      "propuesta": "Ո՞վ ավելի շուտ համբույրից խուսափելու վարպետ կդառնա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Ո՞վ ավելի շուտ շուգար բեյբի կլինի",
+      "propuesta": "Ո՞ւմ ավելի շուտ հարուստ ու տարիքով զուգընկերը կպահի իր հաշվին"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ո՞վ է գաղտնի ամենամոլագարը",
+      "propuesta": "Ո՞վ է ամենահավանականը, որ գաղտնի ամեն ինչով չափազանց տարված լինի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Ո՞վ ավելի շուտ կդիմանա «Squid Game»-ին",
+      "propuesta": "Ո՞վ ավելի շուտ ողջ կմնա «Կաղամարի խաղում»"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Ո՞ւմ մոտ է ամենամեծ դիլդոն",
+      "propuesta": "Ո՞ւմ մոտ է ամենամեծ արհեստական առնանդամը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Ո՞վ ավելի շուտ մեկ օրում ամենաշատ սեքսը կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ մեկ օրում ամենաշատ անգամ սեքս կանի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "Ո՞ւմ մոտ է ամենաշատ ցայլքի մազը",
+      "propuesta": "Ո՞ւմ ցայլքի մազերն են ամենաշատը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Ո՞վ ավելի շուտ էրեկցիայի խնդիր կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ սեռական կարողության խնդիրներ կունենա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Ո՞վ ավելի շուտ անցանկալի հղիություն կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ չպլանավորված հղիություն կունենա կամ պատահաբար կհղիացնի մեկին"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Ո՞վ ավելի շուտ սեփական ռեալիթի շոուն կունենա",
+      "propuesta": "Ո՞վ ավելի շուտ սեփական իրական կյանքի հեռուստաշոուն կունենա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Ո՞վ ավելի շուտ ֆերմայում կաշխատի",
+      "propuesta": "Ո՞վ ավելի շուտ գյուղատնտեսական տնտեսությունում կաշխատի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Ո՞վ ավելի շուտ նորից կմիանա նախկինին",
+      "propuesta": "Ո՞վ ավելի շուտ նորից հարաբերություններ կհաստատի նախկինի հետ"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    75
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
