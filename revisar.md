@@ -236,6 +236,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -15695,11 +15701,32 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 86,
       "original": "손전화기이 눈에 보이는 곳에 있으면 마셔.",
       "propuesta": "손전화기가 눈에 보이는 곳에 있으면 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "후미",
+      "propuesta": "작은 만"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "곰",
+      "propuesta": "검은곰"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KP.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "화면",
+      "propuesta": "영사막"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
