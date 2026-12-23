@@ -191,7 +191,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          194
+          283
         ]
       ]
     }
@@ -19663,12 +19663,635 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 194,
       "original": "Lick beard nke person nwere beard kacha ọtụtụ, ma ọ bụ ṅụọ sips 3",
       "propuesta": "Rachaa afụ ọnụ nke onye nwere afụ ọnụ kacha ibu ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "Lick ụkwụ gị ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Rachaa ụkwụ gị ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Flip coin ugboro 3. Mgbe ọ bụla ọ bụ heads, yipụ otu uwe",
+      "propuesta": "Tụgharịa mkpụrụ ego ugboro 3. Mgbe ọ bụla akụkụ isi ya pụtara, yipụ otu uwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Flip coin. Heads: yipụ otu uwe gị. Tails: yipụ otu uwe n’ahụ player ị họọrọ",
+      "propuesta": "Tụgharịa mkpụrụ ego. Akụkụ isi: yipụ otu uwe gị. Akụkụ nke ọzọ: yipụ otu uwe n’ahụ onye egwuregwu ị họọrọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Flip coin. Tails: ṅụọ sips 4. Heads: ṅụọ sips 5. Too bad",
+      "propuesta": "Tụba mkpụrụ ego ka ọ daa. Akụkụ ọdụ: ṅụọ ntakịrị ugboro anọ. Akụkụ isi: ṅụọ ntakịrị ugboro ise. Ndo"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Gụọ message ọ bụla ị na-enweta loud n’ime rounds 3, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Gụọ ozi ọ bụla ị na-enweta n’olu dara ụda n’agba atọ, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Bilie mee dịka Cupid na-agba arrows n’ebe players abụọ ị họọrọ nọ. Ha ga-kiss ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Bilie mee ka Cupid na-agbapụ akụ n’ebe ndị egwuregwu abụọ ị họọrọ nọ. Ha ga-esusu ibe ha ọnụ ma ọ bụ onye ọ bụla n’ime ha ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Call random person, imitate old person na-orgasm, ma ọ bụ ṅụọ sips 5",
+      "propuesta": "Kpọọ mmadụ n’amaghị ama, mee ka ị bụ agadi mmadụ ruru oke ụtọ mmekọahụ, ma ọ bụ ṅụọ ntakịrị ugboro ise"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Call person ikpeazụ i kọrọ okwu na phone, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Kpọọ onye ikpeazụ gị na ya kwuru okwu n’ekwentị ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "Call stranger, kwuo serious: 'Anyị egbuola ya. Gịnị ka anyị ga-eji body mee?' ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Kpọọ onye ị na-amaghị, kwuo n’olu dị njọ: 'Anyị egbuola ya. Gịnị ka anyị ga-eji ozu ahụ mee?' ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Call family member, mee ka o kwenye na ị pregnant ma ọ bụ i mere onye pregnant, ma ọ bụ ṅụọ sips 5",
+      "propuesta": "Kpọọ onye ikwu gị, mee ka o kwenye na ị dị ime ma ọ bụ i mere ka mmadụ tụrụ ime, ma ọ bụ ṅụọ ntakịrị ugboro ise"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "Call random number ma order pizza. Kọgide na ya ọbụna ma ha sị na ọ bụ wrong number",
+      "propuesta": "Kpọọ nọmba ekwentị ị họọrọ n’enweghị atụmatụ ma nye iwu ka e weta pizza. Kọgide na ya ọbụna ma ha sị na ọ bụ nọmba na-ezighi ezi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Call first contact aha ya ji M amalite, ewezuga Mama, bụrụ ya 'Happy Birthday'. Ọ bụrụ na i mee ya, họrọ otu player ka o mechaa drink ya niile",
+      "propuesta": "Kpọọ onye mbụ na ndepụta nọmba ekwentị gị aha ya malitere na M, ewezuga Mama, bụrụ ya abụ ncheta ọmụmụ. Ọ bụrụ na i mee ya, họrọ otu onye egwuregwu ka o mechaa ihe ọṅụṅụ ya niile"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Jupụta liquid n’ọnụ gị. Ekwela ka ị swallow ma ọ bụ spit ruo turn gị ọzọ",
+      "propuesta": "Jupụta mmiri ọ bụla n’ọnụ gị. Elokwala ya ma ọ bụ gbụpụta ya ruo oge egwuregwu gị ọzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Send WhatsApp voice message nye mmadụ ka ị na-act best orgasm gị",
+      "propuesta": "Zipụ ozi olu WhatsApp nye mmadụ ka ị na-eme ka à ga-asị na ị ruru oke ụtọ mmekọahụ gị kacha mma"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Send spicy photo nye ---- na WhatsApp",
+      "propuesta": "Zigara ---- foto na-akpali agụụ mmekọahụ na WhatsApp"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Mechie anya gị otu round ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Mechie anya gị n’otu agba egwuregwu ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Tinye ice cube n’okpuru shirt gị, hapụ ya ruo mgbe ọ melt",
+      "propuesta": "Tinye iberibe mmiri kpụkọrọ akpụkọ n’okpuru uwe elu gị, hapụ ya ruo mgbe ọ gbazere"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mime nke a ka ndị ọzọ guess: iteta na erection",
+      "propuesta": "Gosi ihe a n’ekwughị okwu ka ndị ọzọ mata ya: iteta ka amụ gị kwụrụ ọtọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Mime nke a ka ndị ọzọ guess: lick testicle",
+      "propuesta": "Gosi ihe a n’ekwughị okwu ka ndị ọzọ mata ya: ịracha mkpụrụ amụ nwoke"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mime nke a ka ndị ọzọ guess: itinye condom",
+      "propuesta": "Gosi ihe a n’ekwughị okwu ka ndị ọzọ mata ya: itinye kondọm"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Gị na ---- lee ibe unu anya, tụgharị n’otu n’otu kwuo best rapper lines unu. Onye mbụ chịrị ọchị ma ọ bụ stuck ṅụọ",
+      "propuesta": "Gị na ---- lee ibe unu anya, tụgharị n’otu n’otu kwuo okwu kacha mma unu maara n’abụ okwu ọsọ ọsọ. Onye mbụ chịrị ọchị ma ọ bụ enweghịzi ihe ọ ga-ekwu ṅụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Lee elu, tinye card n’egedege ihu gị, mee ka ọ ruo n’ọnụ gị n’enweghị aka. Ọ bụrụ na ọ daa, ṅụọ",
+      "propuesta": "Lee elu, tinye kaadị n’egedege ihu gị, mee ka ọ ruo n’ọnụ gị n’ejighị aka. Ọ bụrụ na ọ daa, ṅụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "Ta butt nke person kacha attract gị ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Taa ike onye kacha amasị gị n’ụzọ ịhụnanya ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Gosi photos 3 ikpeazụ na gallery gị",
+      "propuesta": "Gosi ndị ọzọ foto 3 ikpeazụ n’ebe nchekwa foto ekwentị gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Kụọ aka nonstop otu round",
+      "propuesta": "Kụọ aka n’esepụghị aka otu agba egwuregwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "Ekwula swear word ọ bụla tupu turn gị ọzọ, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Ekwula okwu mkparị ọ bụla tupu oge gị ọzọ, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Ekwula okwu otu round ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Ekwula okwu n’otu agba egwuregwu ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Eblinkela seconds 30 ma ọ bụ ṅụọ sips 2",
+      "propuesta": "Emechila anya sekọnd iri atọ ma ọ bụ ṅụọ ntakịrị ugboro abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Pretend na alcohol allergy jidere gị, tongue gị swell. N’ime otu round niile, hapụ tongue gị n’èzí ma ọ bụ ṅụọ sips 5",
+      "propuesta": "Mee ka à ga-asị na ahụ gị anaghị anabata mmanya ma ire gị azala. N’agba egwuregwu dum, hapụ ire gị n’èzí ma ọ bụ ṅụọ ntakịrị ugboro ise"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Jiri tongue gị gafee n’olu mmadụ",
+      "propuesta": "Jiri ire gị gafee n’olu mmadụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "Tinye aka n’okpuru knee gị, metụ nose gị. Jide seconds 10 ka ndị ọzọ na-achị gị ọchị",
+      "propuesta": "Tinye aka n’okpuru ikpere gị, metụ imi gị. Jide sekọnd 10 ka ndị ọzọ na-achị gị ọchị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Nọgide kwụrụ n’ime rounds 3 na-abịa, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Nọgide kwụrụ ọtọ n’agba atọ na-abịa, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Grind na player nọ n’aka nri gị ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Gị na onye egwuregwu nọ n’aka nri gị kụgidere ahụ unu ka unu na-agba egwu ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Mee realistic wish. Ruo game agwụ, players ndị ọzọ ga-agbalị ime ka ọ mee",
+      "propuesta": "Kwuo otu ọchịchọ a pụrụ imezu. Ruo mgbe egwuregwu gwụrụ, ndị egwuregwu ndị ọzọ ga-agbalị imezu ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Propose marriage nye ---- n’ụzọ kacha romantic i nwere ike, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Jụọ ---- ka ọ lụọ gị n’ụzọ kacha gosipụta ịhụnanya i nwere ike, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Bulie butt gị elu seconds 30 ka group vote: butt gị nice ka ọ bụghị? Ọ bụrụ na mba, ṅụọ sips 2; ọ bụrụ na ee, ṅụọ sips 3",
+      "propuesta": "Bulie ike gị elu sekọnd iri atọ ka ndị otu tụọ vootu ma ike gị mara mma. Ọ bụrụ na mba, ṅụọ ntakịrị ugboro abụọ; ọ bụrụ na ee, ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Gaa all fours, ṅụọ mmiri site n’aka player ọzọ, ma ọ bụ ṅụọ sips 5",
+      "propuesta": "Gbadakwuo n’ala n’aka na ụkwụ anọ ma ṅụọ mmiri site n’aka onye egwuregwu ọzọ, ma ọ bụ ṅụọ ntakịrị ugboro ise"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Gaa all fours, bark dịka puppy",
+      "propuesta": "Guzo n’aka na ikpere, gbaa ụja dịka nwa nkịta"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Dina n’okpuru player nwere courage ime push-ups 5",
+      "propuesta": "Dina n’okpuru onye egwuregwu nwere obi ike iji aka ya kwanye ahụ ya elu ma wedata ya ugboro 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "Balance glass n’isi gị. Ọ bụrụ na ọ daa tupu seconds 8, ṅụọ",
+      "propuesta": "Debe iko n’isi gị ka ọ ghara ịda. Ọ bụrụ na ọ daa n’ime sekọnd asatọ, ṅụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "Tinye shoe n’isi gị otu round. Ọ bụrụ na ọ daa, ṅụọ sips 4",
+      "propuesta": "Tinye akpụkpọ ụkwụ n’isi gị otu agba egwuregwu. Ọ bụrụ na ọ daa, ṅụọ ntakịrị ugboro anọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Mee drink dịka bartender nye onye glass ya kacha empty",
+      "propuesta": "Kwadebere onye iko ya kacha tọgbọ chakoo ihe ọṅụṅụ dị ka onye ọkachamara na-enye mmanya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Post photo ikpeazụ na gallery gị na Instagram",
+      "propuesta": "Bipụta foto ikpeazụ n’ebe nchekwa foto ekwentị gị na Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "Nọ naanị n’underwear gị ma GBAA ỌSỌ! Ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Nọ naanị n’uwe ime gị ma GBAA ỌSỌ! Ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Yipụ otu uwe n’ahụ player ọzọ n’enweghị iji aka, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Yipụ otu uwe n’ahụ onye egwuregwu ọzọ n’ejighị aka, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Yipụ shirt player ọzọ ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Yipụ uwe elu onye egwuregwu ọzọ ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Yipụ shirt gị otu round ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Yipụ uwe elu gị ruo mgbe oge gị ruru ọzọ ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "Yipụ otu uwe ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Yipụ otu uwe ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Yipụ otu uwe n’ụzọ sexy ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Yipụ otu uwe n’ụzọ na-akpali agụụ mmekọahụ ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Ka player ọzọ nye gị otu slap ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Ka onye egwuregwu ọzọ maa gị otu ụra ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Players ndị ọzọ ga-enye gị #### light hits n’azụ isi. Sip ọ bụla ị ṅụrụ cancel otu",
+      "propuesta": "Ndị egwuregwu ndị ọzọ ga-akụ gị nwayọọ n’azụ isi ugboro ####. Otu ntakịrị ihe ọṅụṅụ ọ bụla ị ṅụrụ na-ewepụ otu ugboro"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Pour alcohol n’ime glass gị seconds 2",
+      "propuesta": "Wunye mmanya n’iko gị sekọnd abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Fill glass nke ---- otu ịchọrọ",
+      "propuesta": "Juo iko nke ---- otú ịchọrọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "Roll n’elu floor ruo mgbe ahụ gị ruru unyi. Ọ bụrụ na ọ bụghị enough, ndị ọzọ nwere ike inyere gị",
+      "propuesta": "Gbagharịa n’elu ala ruo mgbe ahụ gị ruru unyi. Ọ bụrụ na o zughị, ndị ọzọ nwere ike inyere gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Bụrụ supportive: ṅụọ otu amount players abụọ na-abịa ga-aṅụ",
+      "propuesta": "Nye ndị ọzọ nkwado: ṅụọ otu ọnụ ọgụgụ ntakịrị ihe ọṅụṅụ ndị egwuregwu abụọ na-abịa ga-aṅụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "Bụrụ supportive: mee challenges nke player nọ n’aka ekpe na nke nọ n’aka nri gị n’ọnọdụ ha, ma ọ bụ ṅụọ sips 4",
+      "propuesta": "Nye ndị ọzọ nkwado: mee ihe ịma aka nke ndị egwuregwu nọ n’aka ekpe na n’aka nri gị n’ọnọdụ ha, ma ọ bụ ṅụọ ntakịrị ugboro anọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Họrọ random Instagram story, post nke gị na-copy ya dịka i nwere ike. Onye ahụ ga-notice?",
+      "propuesta": "Họrọ akụkọ Instagram n’enweghị atụmatụ, bipụta nke gị na-eṅomi ya dịka i nwere ike. Onye ahụ ga-achọpụta?"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "Ọ bụrụ na i kwe ka ndị ọzọ post photo ọ bụla ha chọrọ na social media gị, nye sips 10. Ọ bụrụ na i kweghị, ṅụọ sips 2",
+      "propuesta": "Ọ bụrụ na i kwe ka ndị ọzọ bipụta foto ọ bụla ha chọrọ na mgbasa ozi mmekọrịta mmadụ gị, nye ndị ọzọ iwu ịṅụ ntakịrị ugboro iri. Ọ bụrụ na i kweghị, ṅụọ ntakịrị ugboro abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "Ọ bụrụ na oyi na-atụ, yipụ otu uwe. Ọ bụrụ na ọkụ dị, yipụ abụọ. Ọ bụrụ na i jụ, ṅụọ sips 3",
+      "propuesta": "Ọ bụrụ na oyi na-atụ, yipụ otu uwe. Ọ bụrụ na ọkụ dị, yipụ abụọ. Ọ bụrụ na i jụ, ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 254,
+      "original": "Ọ bụrụ na light dị on, gbanyụọ ya. Ọ bụrụ na ọ dị off, gbanye ya. Hapụ ya otu ahụ otu round",
+      "propuesta": "Ọ bụrụ na ọkụ na-enwu, gbanyụọ ya. Ọ bụrụ na agbanyụrụ ya, gbanye ya. Hapụ ya otu ahụ otu agba egwuregwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 255,
+      "original": "Nọdụ n’apata ---- rounds 2 ma ọ bụ ṅụọ sips 4",
+      "propuesta": "Nọdụ n’apata ---- n’agba egwuregwu abụọ ma ọ bụ ṅụọ ntakịrị ugboro anọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "Pretend na ị ji microphone, report ihe niile na-eme n’ime round a",
+      "propuesta": "Mee ka à ga-asị na ị ji igwe okwu, kọọ ihe niile na-eme n’ime agba egwuregwu a"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Enweghị excuse: mechaa drink gị niile otu mgbe",
+      "propuesta": "Ndo, mana ṅụọ ihe ọṅụṅụ gị niile otu mgbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Post short video na TikTok ebe ị na-abụ 'Macarena'. Hapụ ya ruo round ọzọ",
+      "propuesta": "Bipụta obere vidio na TikTok ebe ị na-abụ ‘Macarena’. Hapụ ya ruo agba egwuregwu ọzọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 259,
+      "original": "Rịgoro chair, tie obi gị, tie mkpu dịka Tarzan",
+      "propuesta": "Rịgoro oche, tie obi gị, tie mkpu dịka Tarzan"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 260,
+      "original": "Jide #### objects round a niile n’enweghị ka otu daa, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Jide ihe #### n’agba egwuregwu a niile n’enweghị ka otu daa, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Whisper days of the week n’ntị player nọ n’aka ekpe gị na sexy voice, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Kpọọ aha ụbọchị izu nwayọọ n’ntị onye nọ n’aka ekpe gị n’olu na-akpali agụụ mmekọahụ, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Whisper months of the year n’ntị player nọ n’aka nri gị na sexy voice, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Kpọọ aha ọnwa n’afọ nwayọọ n’ntị onye nọ n’aka nri gị n’olu na-akpali agụụ mmekọahụ, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 263,
+      "original": "Kpuchie anya gị otu round",
+      "propuesta": "Kpuchie anya gị otu agba egwuregwu"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 264,
+      "original": "Kpuchie anya, guess drink player nyere gị. Kọgide na-try ruo mgbe i nweta",
+      "propuesta": "Kpuchie anya gị, nwalee ịmata ihe ọṅụṅụ onye egwuregwu nyere gị. Nọgide na-anwale ruo mgbe i matara ya"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "Kpuchie anya, identify player ọ bụla site n’imetụ ihu ha. Mmejọ ọ bụla bụ sip 1",
+      "propuesta": "Kpuchie anya gị, mata onye egwuregwu ọ bụla site n’imetụ ihu ya. Ṅụọ maka azịza ọ bụla na-ezighị ezi"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Hum song ọ bụla jiri naanị sound 'ka' nye player nọ n’aka nri gị. Ọ bụrụ na ọ guess ya, nye sips 3. Ọ bụrụ na ọ naghị, gị ṅụọ",
+      "propuesta": "Jiri naanị ụda 'ka' bụrụ otu abụ n’enweghị okwu nye onye nọ n’aka nri gị. Ọ bụrụ na ọ mata ya, nye ndị ọzọ iwu ịṅụ ntakịrị ugboro atọ. Ọ bụrụ na ọ mataghị ya, gị ṅụọ atọ ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Mechie ahịrịokwu ọ bụla na 'bro' otu round. Ọ bụrụ na i chefuo, ṅụọ!",
+      "propuesta": "Jiri okwu 'nwanne' mechie ahịrịokwu ọ bụla n’otu agba egwuregwu. Ọ bụrụ na i chefuo, ṅụọ!"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 268,
+      "original": "I nwere seconds 8 iji tongue gị metụ nose gị n’enweghị aka",
+      "propuesta": "I nwere sekọnd 8 iji ire gị metụ imi gị n’enweghị aka"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "I nwere tries 3 iji tụba object n’ime glass player kacha anya, ma ọ bụ ṅụọ sips 3",
+      "propuesta": "I nwere ohere atọ iji tụba ihe n’iko onye egwuregwu kacha anya n’ebe ị nọ, ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "I nwere otu round iji were photos nke player n’amaghị ya. Ọ bụrụ na i succeed, ọ ṅụọ sips 2. Ọ bụrụ na ọ hụ gị, gị ṅụọ",
+      "propuesta": "I nwere otu agba egwuregwu iji see foto onye egwuregwu ọzọ n’amaghị ya. Ọ bụrụ na i mezuo ya, ọ ṅụọ ntakịrị ugboro abụọ. Ọ bụrụ na ọ hụ gị, gị ṅụọ abụọ ahụ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "Flip coin. Ọ bụrụ na heads, kiss player nọ n’ihu gị; ma ọ bụghị ya, ṅụọ sips 3",
+      "propuesta": "Tụba mkpụrụ ego ka ọ daa. Ọ bụrụ na akụkụ isi pụta, susuo onye egwuregwu nọ n’ihu gị ọnụ; ma ọ bụghị ya, ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "Tụba onwe gị n’ala, imitate fish pụọ na mmiri ka ị na-eti 'MAGIKAAAARP!' ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Tụda onwe gị n’ala mee ka ị bụ azụ si na mmiri pụta ka ị na-eti mkpu 'MAGIKAAAARP!' ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 273,
+      "original": "Burp nke ọma ma ọ bụ ṅụọ sips 2",
+      "propuesta": "Mee ka ikuku si n’afọ gị pụta n’ọnụ n’ụda dara ụda ma ọ bụ ṅụọ ntakịrị ugboro abụọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "Metụ butt onye ọ bụla n’ime group ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Metụ ike onye ọ bụla n’ime otu a aka ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Ṅụọ sip, debe ya n’ọnụ, bụrụ song. Ọ bụrụ na onye ọ bụla amataghị song ahụ, spit ya laghachi n’ime glass gị. Maka later",
+      "propuesta": "Ṅụọ otu ntakịrị, debe ya n’ọnụ gị ma bụrụ abụ. Ọ bụrụ na onye ọ bụla amataghị abụ ahụ, gbụọ ya laghachi n’iko gị maka mgbe e mesịrị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "Gị na ---- mee sit-ups seconds 30. Winner nye loser challenge",
+      "propuesta": "Gị na ---- si n’ọnọdụ ịdina bilie n’úkwù ugboro ugboro sekọnd 30. Onye meriri nye onye e meriri ihe ịma aka"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "Gị na ---- mee fashion show. Onye mee worst ga-eme challenge group họọrọ",
+      "propuesta": "Gị na ---- mee ngosi uwe. Onye kacha eme ya njọ ga-eme ihe ịma aka ndị egwuregwu họọrọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 278,
+      "original": "Dina n’ala. ---- ga-pour drink n’ọnụ gị site na height ####0 cm",
+      "propuesta": "Dina n’ala. ---- ga-awụsa ihe ọṅụṅụ n’ọnụ gị site n’ogo sentimita ####0"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 279,
+      "original": "Dina n’ala, ka players ndị ọzọ gafee n’elu gị",
+      "propuesta": "Dina n’ala, ka ndị egwuregwu ndị ọzọ gafee n’elu gị"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "Gaa toilet, were spicy photo, send ya nye ----",
+      "propuesta": "Gaa ụlọ mposi, see foto na-akpali agụụ mmekọahụ ma ziga ya nye ----"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 281,
+      "original": "Gị na onye ị họọrọ nọrọ naanị minutes 5, ma ọ bụ ogologo karịa ma ọ bụrụ na ọ dị mkpa",
+      "propuesta": "Gị na onye ị họọrọ nọrọ naanị nkeji 5, ma ọ bụ ogologo karịa ma ọ bụrụ na ọ dị mkpa"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 282,
+      "original": "Gị na onye group họọrọ nọrọ naanị minutes 5 ma ọ bụ ṅụọ sips 3",
+      "propuesta": "Gị na onye ndị otu họọrọ nọrọ naanị unu nkeji ise ma ọ bụ ṅụọ ntakịrị ugboro atọ"
+    },
+    {
+      "ruta": "non_ios/game_data_ig.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Ị banyela na nsogbu: mee #### burpees",
+      "propuesta": "Ị banyela na nsogbu: mee #### ugboro nke ịgbada n’ikpere, ịdina n’aka na ụkwụ, ịkwanye ahụ gị elu, ma bilie wụlịa"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    195
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
