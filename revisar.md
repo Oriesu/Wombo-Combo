@@ -187,6 +187,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          91
+        ]
       ]
     }
   },
@@ -8373,12 +8379,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "Za ka haɗiye maniyyin baƙo saboda $500? Menene mafi ƙarancin kuɗin da za ka amince?",
       "propuesta": "Za ka haɗiye maniyyin mutumin da ba ka sani ba saboda kuɗin da ya kai dala 500 na Amurka? Nawa za ka amince a ba ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ya ba ka hickey a duk inda ya zaɓa ko ka sha kurɓa 3",
+      "propuesta": "---- ya yi maka alamar sumbata a duk sashen jikinka da ya zaɓa. Idan bai yi ba, kai ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- ya zaɓi wuri, ---- kuma ya zaɓi posture. Ka zauna a wurin cikin wannan posture na zagaye ɗaya, sanye da kayan da sauran suka zaɓa, ko ka sha kurɓa 4",
+      "propuesta": "---- ya zaɓi wuri, ---- kuma ya zaɓi yadda za ka daidaita jikinka. Ka zauna a wurin a wannan yanayin na zagaye ɗaya, sanye da kayan da sauran suka zaɓa da kwalliyar da suka zaɓa, ko ka sha kurɓa 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- ya rada maka tambaya a kunne. Ka amsa da ƙarfi kowa ya ji. Duk wanda yake son sanin tambayar sai ya sha kurɓa 5, sannan ka rada masa",
+      "propuesta": "---- ya raɗa maka tambaya a kunne. Ka amsa da ƙarfi kowa ya ji. Duk wanda yake son sanin tambayar sai ya sha kurɓa 5, sannan ka raɗa masa tambayar"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "Kai da ---- ku tsaya baya da baya ku kwaikwayi jima'i ta waya. Idan rukuni ba ta gamsu ba, ku sha kurɓa 3 kowannenku",
+      "propuesta": "Kai da ---- ku tsaya baya da baya ku kwaikwayi jima'i ta waya. Idan rukuni bai gamsu ba, ku sha kurɓa 3 kowannenku"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- da ---- kowannensu ya mare ka sau ɗaya. Ka sa su sha kurɓa 1, 2 ko 3 yadda ka yanke",
+      "propuesta": "----, ---- da ---- kowannensu ya mare ka sau ɗaya. Ka sa kowannensu ya sha kurɓa 1, 2 ko 3 yadda ka yanke"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- da kai ku yi synchronized tsugunawa 5 kuna riƙe hannu. Duk lokacin da kuka sauka ku ce 'oh, yes'",
+      "propuesta": "----, ---- da kai ku riƙe hannuwa ku yi tsugunawa sau 5 a lokaci guda. Duk lokacin da kuka sauka ku ce 'oh, eh'"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Ka yi hasashen abubuwa 5 da ke cikin jaka ko backpack da sauran suka zaɓa. Kowane kuskure = kurɓa 1",
+      "propuesta": "Yi hasashen abubuwa 5 da ke cikin jakar da sauran suka zaɓa. Duk kuskuren da ka yi, sha kurɓa 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Ka yi hasashen shoe size na kowane ɗan wasa. Kowane kuskure = kurɓa 1",
+      "propuesta": "Yi hasashen girman takalmin kowane ɗan wasa. Duk kuskuren da ka yi, sha kurɓa 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Yi breakdance ko ka sha kurɓa 2",
+      "propuesta": "Yi rawar breakdance ko ka sha kurɓa 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Yi Macarena ko ka sha kurɓa 2",
+      "propuesta": "Yi rawar Macarena ko ka sha kurɓa 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Yi tango da ----. Idan ɗayanku ya ƙi, sha kurɓa 2",
+      "propuesta": "Yi rawar tango da ----. Duk wanda ya ƙi cikin ku biyun ya sha kurɓa 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Sha ƙaramin gilashin vinegar",
+      "propuesta": "Sha ƙaramin gilashin ruwan tsami"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Sumbaci bayan ---- kana zana kowace siffa da kake so. Idan ka ƙi ko bai gane ba, sha kurɓa 3",
+      "propuesta": "Sumbaci bayan ---- kana zana kowace siffa da kake so. Idan ka ƙi ko bai gane ba, kai ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Kowane ɗan wasa ya zaɓi wani sashi wanda abin sha na gaba yakamata ya ƙunshi.",
+      "propuesta": "Kowane ɗan wasa ya zaɓi sinadari guda ɗaya da abin shanka na gaba zai ƙunsa."
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Duk sauran 'yan wasa su mari duk wani sashe na jikinka da suka zaɓa, ko kai ka sha kurɓa 1 ga kowane ɗan wasa",
+      "propuesta": "Duk sauran 'yan wasa su mare ka sau ɗaya a sashen jikinka da suka zaɓa, ko kai ka sha kurɓa 1 ga kowane ɗaya daga cikin sauran 'yan wasan"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Canja WhatsApp hoton bayanai ɗinka na dukan daren zuwa wanda sauran suka zaɓa ko ka sha kurɓa 4",
+      "propuesta": "Canja hoton bayananka na WhatsApp na dukan daren zuwa hoton da sauran 'yan wasa suka zaɓa ko ka sha kurɓa 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Rera chorus na wata waƙa. Idan sauran ba su gane ta ba, sha kurɓa 3",
+      "propuesta": "Rera amshin wata waƙa. Idan sauran ba su gane ta ba, sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Rera opera ko ka sha kurɓa 3",
+      "propuesta": "Rera waƙar opera ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Rubuta 'Kai, HOT!' a hoton farko da ka gani idan ka buɗe Instagram",
+      "propuesta": "Rubuta 'Kai, abin sha'awa!' a ƙarƙashin hoton farko da ka gani idan ka buɗe Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Wildcard! Ka ƙalubalanci duk wani a rukuni ya yi duk ƙalubalen da ka zaɓa",
+      "propuesta": "Damar zaɓi! Ka ƙalubalanci kowane ɗan wasa ya yi duk ƙalubalen da ka zaɓa"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Gwada yawan ice cubes da za ka iya saka a bakinka ko ka sha kurɓa 3",
+      "propuesta": "Gwada yawan ƙwayoyin kankara da za ka iya saka a bakinka ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Amsa wani bazata labarin wucin gadi da duk abin da Ƙungiyar ta zaɓa ko ka sha kurɓa 3",
+      "propuesta": "Zaɓi wani labarin ɗan lokaci a Instagram ka amsa masa da duk abin da ƙungiyar ta zaɓa ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Gaya wa kowa wasa da jima'i mafi muni da ka taɓa yi ko ka sha kurɓa 5",
+      "propuesta": "Gaya wa kowa game da kwarewarka mafi muni wajen jima'i ko ka sha kurɓa 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Faɗi sirri ɗaya wasa da wani ɗan wasa ko ka sha kurɓa 3",
+      "propuesta": "Faɗi sirri ɗaya game da wani ɗan wasa ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Ba da labari wasa da kanka. Sauran su yanke ko gaskiya ne ko ƙarya. Idan mafi yawansu suka gane daidai, sha kurɓa 2; in ba haka ba, duk wanda ya yi kuskure ya sha",
+      "propuesta": "Ba da labari game da kanka. Sauran 'yan wasan su yanke ko gaskiya ne ko ƙarya. Idan mafi yawansu suka gane daidai, kai ka sha kurɓa 2; in ba haka ba, duk wanda ya yi hasashen da bai dace ba ya sha"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Gaya wa kowa ɗaya daga mafarkan jima'inka",
+      "propuesta": "Gaya wa kowa labarin ɗaya daga cikin mafarkan jima'inka da ya sa maniyyi ya fito"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Ba abokanka masterclass kan yadda ake gano clitoris",
+      "propuesta": "Ba abokanka cikakken darasi kan yadda ake gano kan tsikar mace"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Yi massage na daƙiƙa 15 ga ɗan wasa na farko da ya cire rigarsa. Idan babu wanda ya yi, cire taka",
+      "propuesta": "Yi wa ɗan wasa na farko da ya cire rigarsa tausa na daƙiƙa 15. Idan babu wanda ya cire tasa, cire taka"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Ba kowane mai jinsinka ƙaramin kiss ko ka sha kurɓa 3",
+      "propuesta": "Yi wa kowane ɗan wasa mai jinsinka gajeriyar sumbata ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Ba kowane mai jinsin da ba naka ba ƙaramin kiss ko ka sha kurɓa 3",
+      "propuesta": "Yi wa kowane ɗan wasa na ɗaya jinsin gajeriyar sumbata ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 72,
+      "original": "Sumbaci mafi ƙanƙantar shekaru ko ka sha kurɓa 3",
+      "propuesta": "Sumbaci ɗan wasan da ya fi kowa ƙanƙantar shekaru ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Ba mafi tsufa ƙaramin kiss",
+      "propuesta": "Yi wa ɗan wasan da ya fi kowa tsufa gajeriyar sumbata"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Tsaye, saka hannunka ƙarƙashin gwiwarka ka gwada taɓa hancinka da shi. Idan ba ka iya riƙewa daƙiƙa 6 ba, ka daina shan hukunci zagaye 3",
+      "propuesta": "Kana tsaye, saka hannunka ƙarƙashin gwiwarka ka yi ƙoƙarin taɓa hancinka da shi. Idan ka kasa riƙe haka na daƙiƙa 6, ka daina shan abin sha na zagaye 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Rubuta kalmar 'kayak' daga baya zuwa gaba. Idan ka kasa, sha cikakken gilashin ruwa. Idan ka yi, sha kurɓa 3",
+      "propuesta": "Faɗi haruffan kalmar 'kayak' daga ƙarshe zuwa farko. Idan ka kasa, sha cikakken gilashin ruwa. Idan ka yi nasara, sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Bayyana soyayyarka ga hira na WhatsApp na farko a jerinka wanda ba iyali ko rukuni ba, ko ka sha kurɓa 4",
+      "propuesta": "Bayyana soyayyarka ga mutum na farko a jerin hirarka ta WhatsApp, banda iyali da hirar rukuni, ko ka sha kurɓa 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Bari ---- ya saka labarin wucin gadi a Instagram asusu ɗinka. Ka bar shi har wasan ya ƙare",
+      "propuesta": "Bari ---- ya wallafa labarin ɗan lokaci a asusunka na Instagram. Ka bar shi har wasan ya ƙare"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Bari ---- ya cafke ɗuwawunka na daƙiƙa 7. Idan ɗayanku ya ƙi, sha kurɓa 3",
+      "propuesta": "Bari ---- ya cafke ɗuwawunka na daƙiƙa 7. Duk wanda ya ƙi cikin ku biyun ya sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "Bari wani ya rubuta kalma a goshinka da lipstick. Ka bar ta har wasan ya ƙare ko ka sha kurɓa 4",
+      "propuesta": "Bari wani ya rubuta kalma a goshinka da jan bakin leɓe. Ka bar ta har wasan ya ƙare ko ka sha kurɓa 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 88,
+      "original": "Bari sauran su shafa ka yayin da kake yin 'meow' da purr kamar mage ko ka sha kurɓa 3",
+      "propuesta": "Bari sauran 'yan wasa su riƙa shafa jikinka yayin da kake kwaikwayon kukan mage da gunagunin jin daɗinta ko ka sha kurɓa 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Rubuta sunanka daga baya zuwa gaba. Idan ka yi kuskure, sha",
+      "propuesta": "Faɗi haruffan sunanka daga ƙarshe zuwa farko. Idan ka yi kuskure, sha"
+    },
+    {
+      "ruta": "non_ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Ƙalubalanci ---- ya yi ihu 'BEEEEEEER!' na tsawon lokacin da zai iya. Wanda ya fara dainawa ya sha kurɓa 3",
+      "propuesta": "Ƙalubalanci ---- ku yi ihu 'GIYAAAAA!' na tsawon lokacin da za ku iya. Wanda ya fara dainawa ya sha kurɓa 3"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    92
   ]
 }
 <!-- AUDIT-END -->
