@@ -178,7 +178,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          479
         ]
       ]
     },
@@ -5049,12 +5049,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 398,
       "original": "Naino bazwaka ngai contenu ya verre na elongi te",
       "propuesta": "Naino basopela contenu ya verre na elongi na ngai te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "Nazwi naino mokanda ya Administration te mpe nakanisaki ete nasalaki likambo ya mabe liboso ya kofungola yango.",
+      "propuesta": "Naino nazwa mokanda ya Administration mpe nakanisi ete nasalaki likambo ya mabe liboso ya kofungola yango te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Naino nazwá mbata mpo nazalaki ko draguer moto te",
+      "propuesta": "Naino nazwá mbata mpo nazalaki koluka bolingo ya moto te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Nabongisaki lisusu masini ya kosukola basaani te nsima wana moto mosusu atondisaki yango \"na ndenge ya mabe.\"",
+      "propuesta": "Naino nabongisa lisusu basaani na masini ya kosukola nsima ya moto mosusu kotondisa yango «na ndenge ya mabe» te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "Nazongisaki nsima ata mokolo moko te kokende epai ya monganga/monganga ya mino kino nzoto na ngai ekomonisa polele ete kosolola ezalaki lisusu nzela te.",
+      "propuesta": "Naino nazongisa mokolo ya kokende na monganga to dentiste tii nzoto na ngai emonisi polele ete nakoki lisusu kozela te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Naino natalaka dernière connexion ya partenaire na ngai te",
+      "propuesta": "Naino natala ntango partenaire na ngai azalaki en ligne mpo na mbala ya suka te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Natalaki mbala misato kombo naino te liboso ya kotinda transfert mobile mpo na kobanga kopesa mosolo na mopaya.",
+      "propuesta": "Naino natala nkombo mbala misato liboso ya kotinda mbongo na mobile money mpo nabangaki kotindela mopaya te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "Nasambelaki naino te kozanga kozala mondimi kaka liboso ya komona mokanda moko.",
+      "propuesta": "Naino nasambela kozanga kozala mondimi, mbala moko liboso ya komona note na ngai ya examen te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Naino nayiba eloko ya valeur koleka 50 dollars te",
+      "propuesta": "Naino nayiba eloko ya valeur koleka 45 dollars te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "Naino nabima ndako na bilamba ebaluki sima-liboso te",
+      "propuesta": "Naino nabima ndako na bilamba oyo elatami na ngambo ya kati libanda te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "Naino napesa mbote na moto na kokanisaka ete ezalaki moto mosusu.",
+      "propuesta": "Naino napesa moto mbote na kokanisa ete azalaki moto mosusu te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "Naino bazala ko menacer ngai na liwa te",
+      "propuesta": "Naino babangisa ngai ete bakoboma ngai te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "Naino nazala complice ya infidélité te",
+      "propuesta": "Naino nasalisa moto akosa partenaire na ye na moto mosusu te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Naino nasala infidélité to basalela ngai infidélité te",
+      "propuesta": "Naino nakosa partenaire na ngai na moto mosusu to ye mpe akosa ngai bongo te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Naino bakanga ngai na ndako ntango nazalaki high te",
+      "propuesta": "Naino bakanga ngai na ndako ntango namelaki cannabis te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Naino nazala voyeur te",
+      "propuesta": "Naino nasepela kotala bato mosusu na kobombama na ntango ya intime na bango te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Naino nakangaki monɔkɔ ya etuluku moko mpo ete basangani na yango bamonanaki lokola bakoki kokanga motema te mpo na ngai.",
+      "propuesta": "Naino nakanga son ya ba notifications ya groupe moko mpo basangani na yango batungisaki ngai makasi te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "Naino na soufflé na appareil électronique lokola méthode officielle ya réparation.",
+      "propuesta": "Naino napepa mopepe na kati ya appareil électronique lokola méthode ya kobongisa yango te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "Naino nasoupçonner ete baboti na ngai basalá infidélité te",
+      "propuesta": "Naino nakanisa ete baboti na ngai bakosaki bango na bango na bato mosusu te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Naino nastalker moto moko awa te",
+      "propuesta": "Naino natala réseaux sociaux ya moto moko awa na kobombama te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Naino natia eloko na réseaux sociaux kaka mpo crush na ngai azongisa réponse te",
+      "propuesta": "Naino natia eloko na réseaux sociaux kaka mpo moto oyo nalingaka azongisa eyano te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Na uploader lisolo moko te pe na vérifié mbala ebele nani amonaki yango.",
+      "propuesta": "Naino natia story mpe natalaki mbala mingi nani amonaki yango te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "Nazwaki ata mokolo moko te ntango molai mpo na kokabola mosolo koleka kolya.",
+      "propuesta": "Naino nalekisa ntango molai mpo na kokabola facture koleka ntango ya kolia te."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Naino nazala na ba onglets koleka 50 te oyo efungwami na navigateur.",
+      "propuesta": "Naino nazala na ba onglets koleka 50 ya kofungwama na navigateur te."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    480
   ]
 }
 <!-- AUDIT-END -->
