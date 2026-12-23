@@ -120,6 +120,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -537,11 +555,942 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 107,
       "original": "Who has the earliest morning alarm? Their team loses the round.",
       "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "I never judge people for their tastes",
+      "propuesta": "I never criticise other people's tastes"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "I have never opened the refrigerator several times waiting for new food to appear.",
+      "propuesta": "I have never opened the fridge several times hoping new food would appear."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "I have never ended up eating doughnuts for breakfast at an hour when everyone else was just starting their day.",
+      "propuesta": "I have never ended a night out by eating doughnuts for breakfast when other people were already starting their day."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "I have never accepted cookies without having the slightest idea of ​​what I was accepting.",
+      "propuesta": "I have never accepted cookies without having the slightest idea of what I was accepting."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "I have never turned something off and on hoping that it would prove that I know about computers.",
+      "propuesta": "I have never turned something off and on hoping it would prove I know a thing or two about computers."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "I have never increased the font size or margins to make a work appear longer.",
+      "propuesta": "I have never increased the font size or margins to make an assignment look longer."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "I have never looked for the end of a series before finishing it.",
+      "propuesta": "I have never looked up how a series ends before finishing it."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "I have never looked for glasses while wearing them.",
+      "propuesta": "I have never looked for my glasses while wearing them."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "I have never changed the music that someone else had played because I considered mine to be objectively better.",
+      "propuesta": "I have never changed someone else's music because I thought mine was objectively better."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "I have never eaten something that had fallen on the floor applying the five second rule.",
+      "propuesta": "I have never eaten something that fell on the floor using the five-second rule."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Never have I ever competed with someone to hook up with the same person",
+      "propuesta": "Never have I ever competed with someone to pick up the same person"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "I have never bought sports clothing with more intention of wearing it on the street than of playing sports.",
+      "propuesta": "I have never bought sportswear mainly to wear casually rather than to exercise."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "I have never driven following another car because I had no idea how to get there and I panicked when I lost it.",
+      "propuesta": "I have never followed another car because I had no idea how to get somewhere and panicked when I lost it."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Never have I ever counted how many people I have hooked up with",
+      "propuesta": "Never have I ever counted how many people I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "I have never told an anecdote \"without giving names\" giving enough information to know perfectly well who I was talking about.",
+      "propuesta": "I have never told a story 'without naming names' while giving enough detail for everyone to know exactly who I meant."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "I have never told a story and halfway through I realized that I had already told it to that person.",
+      "propuesta": "I have never told a story and realised halfway through that I had already told it to that person."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "I have never cheated on a test and even then I have gotten a worse grade than the person I was cheating from.",
+      "propuesta": "I have never cheated on a test and still got a worse grade than the person I copied from."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "I have never corrected someone and later discovered that I was the wrong one.",
+      "propuesta": "I have never corrected someone and later discovered that I was the one who was wrong."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "I have never criticized a referee without having seen the play well.",
+      "propuesta": "I have never criticised a referee without having seen the incident properly."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "I have never criticized someone's musical taste by having real garbage on my playlists.",
+      "propuesta": "I have never criticised someone's taste in music while having absolute rubbish on my own playlists."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "I have never left a fault or defect unfixed for months because \"it still works.\"",
+      "propuesta": "I have never left something broken unfixed for months because 'it still works.'"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "I have never downloaded an application, I have opened it once and never again.",
+      "propuesta": "I have never downloaded an app, opened it once and never used it again."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Never have I ever wanted a relationship to end so I could hook up with one of them",
+      "propuesta": "Never have I ever wanted a couple to break up so I could try to pick up one of them"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "I have never returned a greeting that was not actually addressed to me.",
+      "propuesta": "I have never waved or said hello back to someone who was actually greeting someone else."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "I have never said that I don't like Christmas and then I have taken the holidays quite seriously.",
+      "propuesta": "I have never said I don't like Christmas and then taken the holidays very seriously."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "I have never said \"as my partner explained\" because I had no fucking idea what to add.",
+      "propuesta": "I have never said 'as my classmate explained' because I had no fucking idea what to add."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "I have never said \"I'm arriving\" without having yet left home.",
+      "propuesta": "I have never said 'I'm on my way' while I was still at home."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "I have never said \"it's not to criticize\" when I was very clear that I was going to criticize.",
+      "propuesta": "I have never said 'not to criticise, but...' when I was clearly about to criticise."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "I have never said \"one and we're gone\" knowing perfectly well that it was a lie.",
+      "propuesta": "I have never said 'one more and we're off' knowing perfectly well it was a lie."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "I have never said \"I did that\" watching professional sports from the couch.",
+      "propuesta": "I have never said 'I used to do that' while watching professional sport from the couch."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Never have I ever gotten someone drunk to try to hook up with them",
+      "propuesta": "Never have I ever got someone drunk to try to pick them up"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "I have never started a diet on a Monday and sent it to hell before Wednesday.",
+      "propuesta": "I have never started a diet on a Monday and ditched it before Wednesday."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "I have never walked into a room and completely forgotten what I was going for.",
+      "propuesta": "I have never walked into a room and completely forgotten what I went in for."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "I have never handed in a paper without re-reading it because I preferred not to know.",
+      "propuesta": "I have never handed in an assignment without re-reading it because I preferred not to know."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "I have never sent a mobile payment with a note that could be used as evidence in court.",
+      "propuesta": "I have never sent a bank transfer with a payment reference that could be used as evidence in court."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Never have I ever sent a sexual message to the wrong person",
+      "propuesta": "Never have I ever sent a sexy message to the wrong person"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "I have never waited for pay day as if it were Christmas.",
+      "propuesta": "I have never waited for payday as if it were Christmas."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "I have never pretended to know a song so as not to look like a grandfather.",
+      "propuesta": "I have never pretended to know a song so I wouldn't look like an old fart."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "I have never pretended to understand what a mechanic was explaining to me so that it wouldn't seem like they could easily scam me.",
+      "propuesta": "I have never pretended to understand what a mechanic was explaining so they wouldn't think they could easily rip me off."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "I have never pretended to recognize someone who clearly knew me and I had no fucking idea who they were.",
+      "propuesta": "I have never pretended to recognise someone who clearly knew me when I had no fucking idea who they were."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Never have I ever had sex during a period",
+      "propuesta": "Never have I ever had sex while I or my partner was on their period"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Never have I ever had sex with my pet watching",
+      "propuesta": "Never have I ever had sex while my pet was watching"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Never have I ever smoked hookah",
+      "propuesta": "Never have I ever smoked a hookah"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "I have never given a presentation without having previously read the slide that was assigned to me.",
+      "propuesta": "I have never given a presentation without reading my assigned slide beforehand."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "I have never taken a photo of food and when I finished taking it it was already cold.",
+      "propuesta": "I have never taken so long photographing my food that it was cold by the time I finished."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "I have never taken a photo after training because for ten minutes it seemed like I was strong.",
+      "propuesta": "I have never taken a photo right after training because for ten minutes I looked ripped."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Never have I ever made a list of everyone I have hooked up with",
+      "propuesta": "Never have I ever made a list of everyone I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "I have never gone to do a procedure convinced that I had all the papers and I have been missing exactly the paper I needed.",
+      "propuesta": "I have never gone to a government office convinced I had all the paperwork and still been missing the one document I needed."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "Never have I ever seriously insulted my parents",
+      "propuesta": "Never have I ever deliberately insulted my parents to hurt them"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "I have never tried to fix something at home, I have made it worse and then I have pretended that it was already like that.",
+      "propuesta": "I have never tried to fix something at home, made it worse, then pretended it was already like that."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "Never have I ever tried to hook up with a famous person",
+      "propuesta": "Never have I ever tried to pick up a celebrity"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 270,
+      "original": "Never have I ever played Wombo Combo before tonight",
+      "propuesta": "Before tonight, I had never played Wombo Combo"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "Never have I ever played the same video game for more than 500 hours",
+      "propuesta": "Never have I ever spent more than 500 hours playing the same game"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "Never have I ever hooked up with someone just to make another person jealous",
+      "propuesta": "Never have I ever picked someone up just to make another person jealous"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "Never have I ever hooked up with someone while I was in a relationship",
+      "propuesta": "Never have I ever picked someone up while I was in a relationship"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "Never have I ever arrived drunk at a pre-party",
+      "propuesta": "Never have I ever turned up drunk to pre-drinks"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "I have never brought a sandwich wrapped in aluminum foil prepared by my mother at an unjustifiable age.",
+      "propuesta": "I have never brought a sandwich my mother wrapped in aluminum foil when I was far too old for that."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Never have I ever lied during this Never Have I Ever",
+      "propuesta": "Never have I ever lied in this round of Never Have I Ever"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Never have I ever lied about how many people I have hooked up with",
+      "propuesta": "Never have I ever lied about how many people I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "Never have I ever lied about myself to hook up with someone",
+      "propuesta": "Never have I ever lied about myself to pick someone up"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "I have never looked at my bank account and decided it was better to close the application.",
+      "propuesta": "I have never looked at my bank account and decided it was better to close the banking app."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Never have I ever needed someone to remind me who I hooked up with because I couldn't remember",
+      "propuesta": "Never have I ever needed someone to remind me who I made out with because I couldn't remember"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "I have never smelled food to decide if it was still legal to eat it.",
+      "propuesta": "I have never smelled food to decide if it was still safe to eat."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "I have never paid something and said \"you'll transfer me now\" knowing that I would have to chase someone for weeks.",
+      "propuesta": "I have never paid for something and said 'just transfer me the money later' knowing I would have to chase someone for weeks."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Never have I ever paid for or tried Pornhub Premium",
+      "propuesta": "Never have I ever paid for or tried a premium porn subscription"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "I have never thought that an audio of more than two minutes should be illegal.",
+      "propuesta": "I have never thought that a voice note longer than two minutes should be illegal."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "I have never thought \"what a bunch of assholes\" looking at my own group of friends.",
+      "propuesta": "I have never thought 'what a bunch of assholes' while looking at my own group of friends."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Never have I ever given oral sex to someone who was not shaved",
+      "propuesta": "Never have I ever given oral sex to someone who had not removed their pubic hair"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Never have I ever tested how far I could swallow something",
+      "propuesta": "Never have I ever tested how deep I could get something down my throat"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "I have never promised to keep a secret and told it to someone \"trusted.\"",
+      "propuesta": "I have never promised to keep a secret and then told someone I trusted."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "I have never delayed going to the doctor/dentist until my body has made it clear that negotiating was no longer an option.",
+      "propuesta": "I have never put off going to the doctor or dentist until my body made it clear that negotiating was no longer an option."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "I have never triple-checked the name before sending a mobile transfer for fear of financing a stranger.",
+      "propuesta": "I have never triple-checked the recipient's name before making a bank transfer because I was afraid of sending money to a stranger."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "I have never prayed without being a believer just before seeing a note.",
+      "propuesta": "I have never prayed just before checking an exam mark despite not being religious."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "Never have I ever left a toilet making a disgusted face so people would think the bad smell was already there",
+      "propuesta": "Never have I ever left the toilet looking disgusted so people would think someone else had left the bad smell."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "Never have I ever jumped over a fire",
+      "propuesta": "Never have I ever jumped over a bonfire"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Never have I ever been a class representative",
+      "propuesta": "Never have I ever been the class rep"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "Never have I ever received a speeding ticket",
+      "propuesta": "Never have I ever been fined for speeding"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "I have never silenced a group because its members seemed unbearable to me.",
+      "propuesta": "I have never muted a group chat because I found its members unbearable."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "I have never uploaded a story and I have checked several times who had seen it.",
+      "propuesta": "I have never posted a story and checked several times who had seen it."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "I have never had more than 50 tabs open in the browser.",
+      "propuesta": "I have never had more than 50 browser tabs open."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "I have never had a neighbor whom I knew perfectly by their noises but not by name.",
+      "propuesta": "I have never had a neighbour I knew better by their noises than by their name."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "I have never had a cohabitation argument over who should take out the trash.",
+      "propuesta": "I have never argued with someone I lived with over who should take out the rubbish."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "I have never had a playlist whose name I would be embarrassed to show.",
+      "propuesta": "I have never had a playlist with a name I'd be embarrassed to show anyone."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Never have I ever used an eraser until it was completely gone",
+      "propuesta": "Never have I ever used up an entire pencil eraser"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "I have never seen a summary of a movie because I was too lazy to watch it in its entirety.",
+      "propuesta": "I have never watched a summary of a movie because I was too lazy to watch the whole thing."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Never have I ever helped a friend hook up with someone",
+      "propuesta": "Never have I ever helped a friend find someone to make out with"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "Never have I ever stolen someone my friend was flirting with",
+      "propuesta": "Never have I ever swooped in and picked up someone my friend was trying to get with"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Never have I ever joined a gym to hook up with people",
+      "propuesta": "Never have I ever joined a gym to pick people up"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "I have never joined the gym and I have gone less than five times.",
+      "propuesta": "I have never joined a gym and gone fewer than five times."
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "Never have I ever regretted who I lost my virginity to",
+      "propuesta": "Never have I ever regretted the person I lost my virginity to"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Never have I ever worn a costume during sex",
+      "propuesta": "Never have I ever dressed up in a costume while having sex"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Never have I ever been drunk for more than three days in a row",
+      "propuesta": "Never have I ever got drunk more than three days in a row"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Never have I ever hooked up with someone more than 10 years older or younger than me",
+      "propuesta": "Never have I ever made out with someone more than 10 years older or younger than me"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Never have I ever hooked up with someone more than 5 years older or younger than me",
+      "propuesta": "Never have I ever made out with someone more than 5 years older or younger than me"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Never have I ever hooked up with someone just to hurt a third person",
+      "propuesta": "Never have I ever made out with someone just to hurt someone else"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Never have I ever hooked up with someone out of desperation",
+      "propuesta": "Never have I ever made out with someone out of desperation"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Never have I ever hooked up with someone out of pity",
+      "propuesta": "Never have I ever made out with someone out of pity"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Never have I ever hooked up with someone here",
+      "propuesta": "Never have I ever made out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Never have I ever hooked up with someone who had just vomited",
+      "propuesta": "Never have I ever made out with someone who had just vomited"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Never have I ever hooked up with someone I did not like",
+      "propuesta": "Never have I ever made out with someone I didn't like"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Never have I ever hooked up with someone who was in a relationship",
+      "propuesta": "Never have I ever made out with someone who was in a relationship"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Never have I ever hooked up with someone and regretted it immediately",
+      "propuesta": "Never have I ever made out with someone and regretted it immediately"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Never have I ever hooked up with two or more people of different genders in one night",
+      "propuesta": "Never have I ever made out with two or more people of different genders in one night"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Never have I ever hooked up with two or more people in one night",
+      "propuesta": "Never have I ever made out with two or more people in one night"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Never have I ever hooked up with two people at the same time",
+      "propuesta": "Never have I ever made out with two people at the same time"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Never have I ever hooked up with the same person as a friend",
+      "propuesta": "Never have I ever made out with the same person as a friend"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Never have I ever hooked up with my best friend",
+      "propuesta": "Never have I ever made out with my best friend"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Never have I ever hooked up with the person reading this",
+      "propuesta": "Never have I ever made out with the person reading this"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Never have I ever hooked up with or slept with someone from another country",
+      "propuesta": "Never have I ever made out with or slept with someone from another country"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Never have I ever hooked up with or slept with a friend's ex",
+      "propuesta": "Never have I ever made out with or slept with a friend's ex"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Never have I ever cleaned semen off the bedsheets",
+      "propuesta": "Never have I ever wiped cum off myself on the bedsheets"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Never have I ever forgotten someone I hooked up with",
+      "propuesta": "Never have I ever forgotten someone I made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Never have I ever wanted to hook up with someone here",
+      "propuesta": "Never have I ever wanted to make out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Never have I ever torn the skin under the head of my penis during sex",
+      "propuesta": "Never have I ever torn the frenulum under my penis during sex"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Never have I ever burped or farted since the game started",
+      "propuesta": "I haven't burped or farted since the game started"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "I would never hook up with someone here",
+      "propuesta": "I would never make out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Eclipse",
+      "propuesta": "Solar eclipse"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Shrimp",
+      "propuesta": "Prawn"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "Cricket",
+      "propuesta": "Field cricket"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "Kiwi",
+      "propuesta": "Kiwifruit"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bear",
+      "propuesta": "Black bear"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palm tree",
+      "propuesta": "Date palm"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Screen",
+      "propuesta": "Projection screen"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Shoe",
+      "propuesta": "Dress shoe"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Cocoa",
+      "propuesta": "Cocoa powder"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Drawer unit",
+      "propuesta": "Bedside table"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Prawn",
+      "propuesta": "Crayfish"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "Coconut tree",
+      "propuesta": "Coconut palm"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Computer monitor"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "Pepper",
+      "propuesta": "Bell pepper"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "Subway",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Sneaker",
+      "propuesta": "Running shoe"
+    },
+    {
+      "ruta": "ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "Sandal",
+      "propuesta": "Flip-flop"
     }
   ],
   "siguiente": [
-    "ios",
-    "yoNuncaFrases",
+    "non_ios",
+    "rules",
     0
   ]
 }
