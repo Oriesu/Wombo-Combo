@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          119
+        ]
       ]
     },
     "non_ios": {}
@@ -530,12 +536,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 107,
       "original": "Who has the earliest morning alarm? Their team loses the round.",
       "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "I have never accepted cookies without having the slightest idea of ​​what I was accepting.",
+      "propuesta": "I have never accepted cookies without having the slightest idea of what I was accepting."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "I have never turned something off and on hoping that it would prove that I know about computers.",
+      "propuesta": "I have never turned something off and on hoping it would prove I know a thing or two about computers."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "I have never looked for glasses while wearing them.",
+      "propuesta": "I have never looked for my glasses while wearing them."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "I have never calculated what minimum grade I needed to pass instead of trying to get a good grade.",
+      "propuesta": "I have never calculated the minimum mark I needed to pass instead of trying to get a good mark."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "I have never celebrated a goal that did not count",
+      "propuesta": "I have never celebrated a goal that was disallowed"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "I have never argued about whether pavlova is Australian or New Zealand as if it were a matter of state.",
+      "propuesta": "I have never argued about whether pavlova came from Australia or New Zealand as if it were a matter of national importance."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    120
   ]
 }
 <!-- AUDIT-END -->
