@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          119
+          239
         ]
       ]
     },
@@ -578,12 +578,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 94,
       "original": "I have never argued about whether pavlova is Australian or New Zealand as if it were a matter of state.",
       "propuesta": "I have never argued about whether pavlova came from Australia or New Zealand as if it were a matter of national importance."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "I have never said \"one and we're gone\" knowing perfectly well that it was a lie.",
+      "propuesta": "I have never said 'one more and we're off' knowing perfectly well it was a lie."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "I have never got someone drunk to try to hook up with them",
+      "propuesta": "I have never got someone drunk to try to pick them up"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "I have never sent a sexual message to the wrong person",
+      "propuesta": "I have never sent a saucy message to the wrong person"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "I have never pretended to know a song so as not to look like a grandfather.",
+      "propuesta": "I have never pretended to know a song so I wouldn't look like an old fart."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "I have never had sex during a period",
+      "propuesta": "I have never had sex while I or my partner was on their period"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "I have never had sex with a coworker",
+      "propuesta": "I have never had sex with a workmate"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "I have never smoked hookah",
+      "propuesta": "I have never smoked a hookah"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "I have never done bungee jumping",
+      "propuesta": "I have never been bungy jumping"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    120
+    240
   ]
 }
 <!-- AUDIT-END -->
