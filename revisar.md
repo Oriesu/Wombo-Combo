@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -280,12 +280,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Sebut 3 kalimat yang cocok di wawancara kerja dan di pesta sex toy",
       "propuesta": "Sebut 3 kalimat yang cocok di wawancara kerja dan di pesta mainan seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Sebut 3 cara memberi blowjob",
+      "propuesta": "Sebut 3 cara mengisap penis"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Sebut 3 cara mengatasi morning wood",
+      "propuesta": "Sebut 3 cara mengatasi ereksi saat bangun tidur"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Sebut 3 alasan keliling party mencari orang buat hook up",
+      "propuesta": "Sebut 3 alasan berkeliling klub malam mencari orang buat bermesraan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "Sebut 3 alasan ikut orgy bareng nenek sendiri",
+      "propuesta": "Sebut 3 alasan ikut pesta seks bareng nenek sendiri"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Sebut 3 alasan ikut reality show kencan",
+      "propuesta": "Sebut 3 alasan ikut acara televisi cari jodoh"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Sebut 3 benda yang bisa dimasukkan ke belahan bokong tukang ledeng",
+      "propuesta": "Sebut 3 benda yang bisa dimasukkan ke belahan bokong tukang ledeng yang mengintip dari balik celananya"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Sebut 3 tantangan survival yang yakin bisa kamu menangkan",
+      "propuesta": "Sebut 3 tantangan bertahan hidup yang yakin bisa kamu menangkan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Sebut 3 alasan datang ke acara keluarga cuma pakai thong",
+      "propuesta": "Sebut 3 alasan datang ke acara keluarga cuma pakai celana dalam bertali tipis"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Sebut 3 alasan menyembunyikan Instagram Story dari seseorang",
+      "propuesta": "Sebut 3 alasan menyembunyikan cerita Instagram-mu dari seseorang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Sebut 3 alasan seseorang cuma membaca chat kamu tanpa membalas",
+      "propuesta": "Sebut 3 alasan seseorang cuma membaca pesanmu tanpa membalas"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Sebut 3 alasan menyeberang jalan",
+      "propuesta": "Sebut 3 alasan kamu mau kencan dengan orang yang berjenis kelamin sama denganmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "Sebut 3 alasan ikut orgy",
+      "propuesta": "Sebut 3 alasan ikut pesta seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "Sebut 3 alasan memakai kondom glow in the dark",
+      "propuesta": "Sebut 3 alasan memakai kondom yang menyala dalam gelap"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Sebut 3 serial yang menurutmu layak dapat lebih banyak season",
+      "propuesta": "Sebut 3 serial yang menurutmu layak dapat lebih banyak musim tayang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Sebut 3 cara masuk party atau tempat hiburan tanpa bayar",
+      "propuesta": "Sebut 3 cara masuk klub malam tanpa bayar"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Sebut 3 kegunaan kepala shower",
+      "propuesta": "Sebut 3 kegunaan kepala pancuran"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Sebut 3 kegunaan utama petroleum jelly",
+      "propuesta": "Sebut 3 kegunaan utama vaselin"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Kasih 3 alasan untuk meyakinkan anak bahwa saat dia membuka pintu kamu tadi bukan lagi melakukan oral",
+      "propuesta": "Kasih 3 alasan untuk meyakinkan anakmu bahwa kalian tidak sedang melakukan seks oral saat dia membuka pintu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Kasih 3 alasan buat quickie di sini, sekarang juga",
+      "propuesta": "Kasih 3 alasan buat seks kilat di sini, sekarang juga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Kasih 3 alasan nggak upload foto bareng pasangan di media sosial",
+      "propuesta": "Kasih 3 alasan nggak mengunggah foto bareng pasangan di media sosial"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
