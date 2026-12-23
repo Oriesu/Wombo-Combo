@@ -176,7 +176,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          59
+          113
         ]
       ]
     },
@@ -3563,12 +3563,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 53,
       "original": "Kibumbo kyonso kisonge mu masegonde 30 majina a ñimbo idi na kinenwa «kukina». Kibumbo kisoneka ñimbo mikese kikanekenibwa.",
       "propuesta": "Kibumbo kyonso kisoneke mu masegonde 30 majina a nyimbo idi na kinenwa «kuvina». Kibumbo kisoneka nyimbo mikese kikanekenibwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Kibumbo kidi na bashani bavule bātekele video pa TikTok kikanekenibwa.",
+      "propuesta": "Kibumbo kidi na bashani bavule bātudile vidéo pa TikTok kikanekenibwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Kibumbo kikwabo kisoneke ñimbo 5. ----, tonga mushani wa kibumbo kyobe ambe «wouf» bwa kabwa na kwimba ñimbo. Udi na miniti 2 ya kuyuka ñimbo yonso. Shi wayuka yonso, kibumbo kikwabo kikanekenibwa; shi kebibwanepo, kyobe kikanekenibwa.",
+      "propuesta": "Kibumbo kikwabo kisoneke nyimbo 5. ----, tonga mushani wa kibumbo kyobe ambe «wouf» bu mbwa na kulula nyimbo. Udi na miniti 2 ya kutongola nyimbo yonso. Shi watongola yonso, kibumbo kikwabo kikanekenibwa; shi ke, kyobe kikanekenibwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Kibumbo kya muntu wātekele musapu pa Instagram mu kitatyi kya pabwipi kutabuka kikanekenibwa.",
+      "propuesta": "Kibumbo kya muntu wātidile publication pa Instagram wa mfulo kikanekenibwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Mushani wālongele myanda ya bulalelalume na mulunda mu kitatyi kya pabwipi kutabuka unekenyesha kibumbo kyandi.",
+      "propuesta": "Mushani wālele na muntu mu kitatyi kya pabwipi kutabuka unekenyesha kibumbo kyandi."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Kibumbo kya kumpala kufikisha bantu bakyo babidi ku kwififya pa kanwa kinekenya.",
+      "propuesta": "Kibumbo kya kumpala kufikisha bantu bakyo babidi ku kupopelana pa kanwa kinekenya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Kibumbo kisoneka ñimbo ivule ya rumba congolaise mu masegonde 30 kinekenya.",
+      "propuesta": "Kibumbo kisoneka nyimbo mivule ya Fally Ipupa mu masegonde 30 kinekenya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Kibumbo kisoneka ñimbo ivule idi na kinenwa «bufuku» mu muniti umo kinekenya.",
+      "propuesta": "Kibumbo kisoneka nyimbo mivule idi na kinenwa «bufuku» mu muniti umo kinekenya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Kibumbo kibwanya kwimba pamo bipindi bya kuzongela bya ñimbo ya pa Afrika bivule kutabuka kinekenya.",
+      "propuesta": "Kibumbo kibwanya kwimba pamo bipindi bya kuzongela bya nyimbo ya rumba congolaise bivule kutabuka kinekenya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Bonso kwatañanai mu maboko! Bintu bilongeka mu makayo bikale mu makayo.",
+      "propuesta": "Miyambanai bonso! Myanda ilongeka mu mukando ikale mu mukando."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Makayo a mfulo a kulombola bintu pampikwa kunena! Kibumbo kyonso kisonekele kikwabo majina a banyema 3 bashile. Bibumbo bisakane kimo kupwa kikwabo; kyonso kidi na muniti umo wa kuyuka majina. Shi bayuka dijina dimo, bashintule muntu ulombola na ngitu. Kibumbo kiyuka banyema bavule kutabuka kinekenya makayo. Shi bungi bumo, zongelai na banyema 3 bapya.",
+      "propuesta": "Mukando wa mfulo wa kulombola bintu pampikwa kunena! Kibumbo kyonso kisonekele kikwabo majina a banyama 3 bashile. Bibumbo bisakane kimo kupwa kikwabo; kyonso kidi na muniti umo wa kutongola majina. Shi batongola dijina dimo, bashintulule muntu ulombola na ngitu. Kibumbo kitongola banyama bavule kinekenya mukando. Shi bungi bumo, zongelai na banyama 3 bapya."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    60
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
