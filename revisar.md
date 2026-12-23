@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -1212,12 +1212,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 175,
       "original": "Soha nem tettem úgy, mintha felismernék valakit, aki egyértelműen ismert engem, miközben fogalmam sem volt, ki volt.",
       "propuesta": "Soha nem tettem úgy, mintha felismernék valakit, aki nyilvánvalóan ismert engem, miközben rohadtul nem tudtam, ki az."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Soha nem költöttem pénzt arra, hogy megkíméljem magam egy nevetséges mennyiségű erőfeszítéstől.",
+      "propuesta": "Soha nem költöttem pénzt azért, hogy egy nevetségesen kis erőfeszítést megspóroljak."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Én még soha nem költöttem 150 000 forintnál többet ruhára egyetlen nap alatt.",
+      "propuesta": "Én még soha nem költöttem 170 000 forintnál többet ruhára egyetlen nap alatt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Én még soha nem csináltam vagy kaptam mellközötti szexet.",
+      "propuesta": "Én még soha nem csináltam vagy kaptam olyat, amikor a péniszt két mell között izgatják."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Soha nem ugrottam bungee jumpingot",
+      "propuesta": "Soha nem ugrottam gumikötéllel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Én még soha nem sextingeltem.",
+      "propuesta": "Én még soha nem váltottam szexuális üzeneteket senkivel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Én még soha nem napoztam topless.",
+      "propuesta": "Én még soha nem mutatkoztam félmeztelenül."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Én még soha nem streameltem Twitchen.",
+      "propuesta": "Én még soha nem közvetítettem élőben a Twitchen."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Soha nem fényképeztem ételt, és amikor befejeztem, már hideg volt.",
+      "propuesta": "Soha nem fotóztam olyan sokáig az ételemet, hogy mire végeztem, már kihűlt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Soha nem fényképeztem edzés után, mert tíz percig úgy tűnt, hogy erős vagyok.",
+      "propuesta": "Soha nem készítettem edzés után fotót magamról csak azért, mert tíz percig izmosnak látszottam."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Én még soha nem készítettem listát azokról, akikkel kavartam.",
+      "propuesta": "Én még soha nem készítettem listát azokról, akikkel csókolóztam."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Én még soha nem játszottam strip pokert.",
+      "propuesta": "Én még soha nem játszottam vetkőzős pókert."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Soha nem olvastam el egy értesítést anélkül, hogy kinyitottam volna az üzenetet, hogy ne jelenjek meg az interneten.",
+      "propuesta": "Soha nem olvastam el egy üzenetet csak az értesítésben, hogy ne látszódjon, hogy online vagyok."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "Én még soha nem hívtam erotikus telefonszámot.",
+      "propuesta": "Én még soha nem flörtöltem senkivel az interneten."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "Soha nem jutottam el szilveszterkor a tizenkettedik szőlőszemig úgy, hogy még tele volt a szám az előzőkkel.",
+      "propuesta": "Én még soha nem szólítottam „anyának” egy tanárnőt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "Én még soha nem szólítottam „anyának” egy tanárnőt.",
+      "propuesta": "Én még soha nem hívtam szextelefonszámot."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
