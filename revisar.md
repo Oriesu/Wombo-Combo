@@ -84,7 +84,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          239
         ]
       ]
     },
@@ -1070,12 +1070,467 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "Gblɔ se vevi etɔ̃ siwo ana friends-with-benefits nawɔ dɔ",
       "propuesta": "Gblɔ se vevi etɔ̃ siwo ana xɔ̃wɔwɔ kple gbɔdɔdɔ keakea nadze edzi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "Gblɔ ŋuɖoɖo etɔ̃ ne bartender bia be 'Nu ka mana wò?'",
+      "propuesta": "Gblɔ ŋuɖoɖo etɔ̃ ne ahadzrala bia be «Nu ka mana wò?»"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Gblɔ series etɔ̃ siwo nèbu be wòle be woaxɔ season bubu",
+      "propuesta": "Gblɔ televiziɔ̃ dzi ƒe sinitata siwo wogbãna ɖe akpa geɖe me etɔ̃ siwo nèbu be wòle be woawɔ akpa yeyewo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Gblɔ nɔnɔme etɔ̃ siwo me lubricant hiã ŋutɔ",
+      "propuesta": "Gblɔ nɔnɔme etɔ̃ siwo me ami si nana ŋutilã natsrɔ hiã vevie."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Gblɔ mɔ etɔ̃ siwo nàtsɔ age ɖe nightclub me femaxee",
+      "propuesta": "Gblɔ mɔ etɔ̃ siwo nàto age ɖe zãɖuƒe femaxee."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "Gblɔ technique etɔ̃ siwo nàtsɔ ana penis nalolo",
+      "propuesta": "Gblɔ mɔ etɔ̃ siwo nàtsɔ ana gbɔdɔdɔnu nalolo."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Gblɔ mɔ etɔ̃ siwo nàtsɔ ana ŋutilã meve wò le sex megbe o",
+      "propuesta": "Gblɔ mɔ etɔ̃ siwo nàtsɔ ana ŋutilã ƒe lãwo mave wò le gbɔdɔdɔ megbe o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Gblɔ test etɔ̃ siwo ƒe result wòle be nye negative",
+      "propuesta": "Gblɔ dodokpɔ etɔ̃ siwo ƒe nuwuwu le be wòfia be nu si wodi la meli o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Gblɔ punishment ƒomevi etɔ̃ siwo ŋu wò dɔ ɖe",
+      "propuesta": "Gblɔ tohehe ƒomevi etɔ̃ siwo nana gbɔdɔdɔ ƒe didi nɔa asiwò."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "Gblɔ electric toothbrush ƒe zãzã manyamanya etɔ̃",
+      "propuesta": "Gblɔ adɔkplɔnu si zãa elektrik ƒe zãzã siwo ame mabu ŋu o etɔ̃."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Gblɔ shower head ƒe zãzã etɔ̃",
+      "propuesta": "Gblɔ nu etɔ̃ siwo wòwɔ kple nu si tona tsi ɖe ame dzi le tsileƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Gblɔ viɖe etɔ̃ siwo le brothel yi kple wò fofo me",
+      "propuesta": "Gblɔ viɖe etɔ̃ siwo le ahasiwo ƒe aƒe yim kple wò fofo me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Gblɔ viɖe etɔ̃ siwo le ame kpui aɖe kple dating wɔwɔ me",
+      "propuesta": "Gblɔ viɖe etɔ̃ siwo le ame kpui aɖe lɔlɔ̃me me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Gblɔ viɖe etɔ̃ siwo le blind person kple dating wɔwɔ me",
+      "propuesta": "Gblɔ viɖe etɔ̃ siwo le ŋkuagbãtɔ aɖe lɔlɔ̃me me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "Gblɔ viɖe etɔ̃ siwo le ŋu si breast sue le me",
+      "propuesta": "Gblɔ viɖe etɔ̃ siwo le no suewo nɔnɔ kple ame me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Gblɔ vodada gãtɔ etɔ̃ siwo le ame si le wò ƒeɖe dzi me",
+      "propuesta": "Gblɔ ame si le wò ɖusime la ƒe vodada gãtɔ etɔ̃."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Gblɔ teƒe vɔ̃tɔ etɔ̃ siwo me woate ŋu awɔ porn film",
+      "propuesta": "Gblɔ teƒe vɔ̃tɔ etɔ̃ siwo me woawɔ gbɔdɔdɔ ƒe sinitata."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Gblɔ petroleum jelly ƒe zãzã vevitɔ etɔ̃",
+      "propuesta": "Gblɔ Vaseline ƒe zãzã vevitɔ etɔ̃."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Yi nya sia ŋgɔ le mɔ etɔ̃ me: Nya nya mele be maku wu...",
+      "propuesta": "Yi nya sia ŋgɔ le mɔ etɔ̃ me: Manyo maku wu be ma..."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Ʋu nu le mess etɔ̃ siwo me nège eye emegbe wòdzɔ le wò dzi",
+      "propuesta": "Ʋu nu le nya sesẽ etɔ̃ siwo me nège eye emegbe ètrɔ dzi me ɖe wo ŋu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Na argument etɔ̃ be ame si dzena abe ame dzadzɛ ene menye dzadzɛ ŋutɔ o",
+      "propuesta": "Na nyaɖoɖo etɔ̃ be Maria, Yesu dada la, menye nyɔnu dzadzɛ abe ale si wogblɔna ene o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Na aɖaŋu etɔ̃ be aleke nàtsɔ testicle eveawo ɖe nu me le ɣeyiɣi ɖeka me",
+      "propuesta": "Na aɖaŋu etɔ̃ be aleke woatsɔ veku eveawo ɖe nu me le ɣeyiɣi ɖeka me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Na excuse etɔ̃ ne èfinish le second 2 me",
+      "propuesta": "Na nyaɖeɖamɔ etɔ̃ siwo nàgblɔ ne gbɔdɔdɔ ƒe dzidzɔ vɔ le sɛkɔnd eve ko me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Na excuse etɔ̃ be nàtsɔ ana wò vi nase be mimedze oral sex me o esi wòʋu ʋɔtru",
+      "propuesta": "Na nyaɖeɖamɔ etɔ̃ siwo nàtsɔ ana wò vi naxɔe ase be mèwɔ gbɔdɔdɔ kple nu o esi wòʋu ʋɔtru."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "Na excuse dzedzetɔ etɔ̃ be nàgbe 'drink mamlɛtɔ ɖeka eye míayi'",
+      "propuesta": "Na nyaɖeɖamɔ nyui etɔ̃ be nàtsɔ agbe «Aha mamlɛtɔ ɖeka eye míayi»."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Na susu etɔ̃ ta si nàwɔ quickie le afisia enumake",
+      "propuesta": "Na susu etɔ̃ siwo ta nàwɔ gbɔdɔdɔ kpui enumake le afisia."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Na susu etɔ̃ ta si nàgbugbɔ nu kple wò xɔ̃",
+      "propuesta": "Na susu etɔ̃ siwo ta nàtu nu na wò xɔ̃."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "Na susu etɔ̃ ta si nàtu wò ŋkuwo le sex me",
+      "propuesta": "Na susu etɔ̃ siwo ta nàtu wò ŋkuwo le gbɔdɔdɔ me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Na susu etɔ̃ ta si nàɖe mɔ ame bubuwo nakpɔ wò esi nèle sex wɔm",
+      "propuesta": "Na susu etɔ̃ siwo ta nàɖe mɔ ame bubuwo nakpɔ wò esi nèle gbɔdɔdɔ wɔm."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Na susu etɔ̃ ta si nàɖo wò photo amama",
+      "propuesta": "Na susu etɔ̃ siwo ta nàɖo wò foto amama ɖe ame aɖe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Na susu etɔ̃ ta si nànɔ topless",
+      "propuesta": "Na susu etɔ̃ siwo ta nànɔ no mamama."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "Na susu etɔ̃ ta si nàyi toilet kple wò xɔ̃",
+      "propuesta": "Na susu etɔ̃ siwo ta nàyi afɔkpɔƒe kple wò xɔ̃."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Na susu etɔ̃ ta si mèɖoa photo kple wò partner ɖe social media dzi o",
+      "propuesta": "Na susu etɔ̃ siwo ta mètsɔ foto si nèɖe kple wò lɔlɔ̃tɔ dea intanɛt ƒe ƒomedodoƒewo dzi o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "Na susu etɔ̃ ta si nàbe be partner le asiwò",
+      "propuesta": "Na susu etɔ̃ siwo ta nàɣla be lɔlɔ̃tɔ le asiwò."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "Na susu etɔ̃ ta si nàzɔ amama le retirement home",
+      "propuesta": "Na susu etɔ̃ siwo ta nàzɔ amama le ametsitsiwo nɔƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Na susu etɔ̃ ta si nàtsɔ atsɔke alo aɖe nu me ne erection meva o",
+      "propuesta": "Na susu etɔ̃ siwo ta nàtsɔe ake alo nàɖe mɔ le gbɔdɔdɔnu matsitretra ŋu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "Na susu etɔ̃ ta si nàdo do ɖe wò xɔ̃wo ƒe condomwo me",
+      "propuesta": "Na susu etɔ̃ siwo ta nàdo do ɖe wò xɔ̃wo ƒe gbɔdɔdɔkotokuwo me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Na susu etɔ̃ ta si nàzã private browsing le wò phone dzi",
+      "propuesta": "Na susu etɔ̃ siwo ta nàzã wò asitelefon ƒe internet didi ɣaɣla me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Na susu etɔ̃ ta si nàtsɔ bag aɖe ado ame ƒe ta esi miele sex wɔm",
+      "propuesta": "Na susu etɔ̃ siwo ta nàtsɔ kotoku aɖe ado ame ƒe ta esi miele gbɔdɔdɔ wɔm."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Na susu etɔ̃ ta si vagina ate ŋu ave",
+      "propuesta": "Na susu etɔ̃ siwo ta nyɔnu ƒe gbɔdɔdɔnu ate ŋu ave wò."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "Na susu etɔ̃ ta si penis ate ŋu ave",
+      "propuesta": "Na susu etɔ̃ siwo ta ŋutsu ƒe gbɔdɔdɔnu ate ŋu ave wò."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Na susu etɔ̃ ta si nàdo go wò xɔ̃ ƒe ex",
+      "propuesta": "Na susu etɔ̃ siwo ta nàdo go wò xɔ̃ ƒe lɔlɔ̃tɔ tsã."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "Na susu etɔ̃ ta si nànɔ naked-photo album",
+      "propuesta": "Na susu etɔ̃ siwo ta nànɔ fotogbalẽ si me fotowo katã nye amama ta."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "Na susu etɔ̃ ta si nàɖo note ɖe lift me",
+      "propuesta": "Na susu etɔ̃ siwo ta nàɖo gbedeasi aɖe ɖe xɔ si kɔa ame dzi kple anyi le xɔ gãwo me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "Na susu etɔ̃ ta si nàgbugbɔ gift",
+      "propuesta": "Na susu etɔ̃ siwo ta nàtsɔ nunana atrɔ aɖo ɖe ame si nɛ la gbɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Na susu etɔ̃ ta si nàbe ɖe local train ƒe toilet me",
+      "propuesta": "Na susu etɔ̃ siwo ta nàɣla ɖokuiwò ɖe keteke ƒe afɔkpɔƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Na susu etɔ̃ ta si nàwɔ sex le public transport dzi",
+      "propuesta": "Na susu etɔ̃ siwo ta nàwɔ gbɔdɔdɔ le amewo ƒe ʋu me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Na susu etɔ̃ ta si nàzɔ amama le public",
+      "propuesta": "Na susu etɔ̃ siwo ta nàzɔ amama le amewo ƒe ŋkume."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "Na susu etɔ̃ ta si nàkplɔ bartender ayi aƒe",
+      "propuesta": "Na susu etɔ̃ siwo ta nàkplɔ ahadzrala ayi wò aƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "Na susu etɔ̃ ta si ŋutsuwo dona cap",
+      "propuesta": "Na susu etɔ̃ siwo ta ŋutsuwo dona kuku."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Na susu etɔ̃ ta si mèhiã be nàwɔe le beach o",
+      "propuesta": "Na susu etɔ̃ siwo ta mele be nàwɔ gbɔdɔdɔ le ƒuta o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "Na susu etɔ̃ ta si màte ŋu anɔ kple wò partner o",
+      "propuesta": "Na susu etɔ̃ siwo ta màte ŋu anɔ kple wò lɔlɔ̃tɔ le aƒe ɖeka me o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Na susu etɔ̃ ta si nàyi reality show kple wò partner",
+      "propuesta": "Na susu etɔ̃ siwo ta nàyi televiziɔ̃ ƒe ɖoɖo si me amewo ƒe agbenɔnɔ le fiaƒiam kple wò lɔlɔ̃tɔ."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Na susu etɔ̃ ta si nàyi reality show eye nàwɔ abe single ene",
+      "propuesta": "Na susu etɔ̃ siwo ta nàyi televiziɔ̃ ƒe ɖoɖo si me amewo ƒe agbenɔnɔ le fiaƒiam eye nàwɔ abe lɔlɔ̃tɔ mele asiwò o ene."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "Na susu etɔ̃ ta si nàdɔ alɔ̃ kple wò partner ƒe nɔvi",
+      "propuesta": "Na susu etɔ̃ siwo ta nàdɔ alɔ̃ kple wò lɔlɔ̃tɔ ƒe nɔvi."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Na susu etɔ̃ ta si nàgbugbɔ aƒo nu kple wò ex",
+      "propuesta": "Na susu etɔ̃ siwo ta nàgbugbɔ aƒo nu kple wò lɔlɔ̃tɔ tsã."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Gblɔ reaction etɔ̃ ne wò partner na wò strap-on",
+      "propuesta": "Gblɔ nɔnɔme etɔ̃ siwo nàfia ne wò lɔlɔ̃tɔ na wò gbɔdɔdɔnu alakpa si woabla ɖe alime."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Na susu nyateƒetɔ etɔ̃ ta si nàyi gym",
+      "propuesta": "Na susu nyateƒetɔ etɔ̃ siwo ta nàyi ŋutilã ƒe kpekpeɖeŋu wɔƒe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Gblɔ rich people ƒe hobby etɔ̃",
+      "propuesta": "Gblɔ kesinɔtɔwo ƒe nu etɔ̃ siwo wolɔ̃a wɔwɔ le woƒe ɣeyiɣi si me dɔ meli o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Gblɔ app etɔ̃ siwo hiã single person ŋutɔ",
+      "propuesta": "Di asitelefon ƒe dɔwɔnu etɔ̃ siwo hiã ame si lɔlɔ̃tɔ mele esi o vevie."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Gblɔ comment etɔ̃ siwo nàŋlɔ ɖe porn video te",
+      "propuesta": "Di nya etɔ̃ siwo nàŋlɔ ɖe gbɔdɔdɔ ƒe sinitata te."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Gblɔ nu etɔ̃ siwo ŋu nèbuna esi è-nye mí",
+      "propuesta": "Di nu etɔ̃ siwo ŋu nèbuna ne èle mi ɖem."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Gblɔ nu etɔ̃ siwo le nyateƒe wu reality TV",
+      "propuesta": "Di nu etɔ̃ siwo nye nyateƒe wu no siwo fiaa ɖe televiziɔ̃ ƒe lɔlɔ̃me ƒe ɖoɖowo me."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Gblɔ nu etɔ̃ siwo nèɖuna le party nyui megbe",
+      "propuesta": "Di nu etɔ̃ siwo nèɖuna le dzidzɔɖuɣi nyui megbe."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Gblɔ nu etɔ̃ siwo melina didi abe celebrity marriage ene o",
+      "propuesta": "Di nu etɔ̃ siwo mewɔa ɣeyiɣi didi wu ame ŋkɔxɔɖitɔwo ƒe srɔ̃ɖeɖe o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Gblɔ nu etɔ̃ siwo nèwɔna ne sexual desire lé wò",
+      "propuesta": "Di nu etɔ̃ siwo nèwɔna ne gbɔdɔdɔ ƒe didi le asiwò."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    240
   ]
 }
 <!-- AUDIT-END -->
