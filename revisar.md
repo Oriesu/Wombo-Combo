@@ -166,7 +166,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -3798,12 +3798,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "Amba munayi tshinyi neuenza sexe nende, nganyi okobala ne nganyi neushipe",
       "propuesta": "Amba munayi kayi neulale nende, munayi ne usela anyi uselame nende, ne munayi neushipe."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "muaba tshinyi wakenza rapport sexuel ya kumpala?",
+      "propuesta": "Muaba tshinyi wakenza rapport sexuel ya kumpala?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Groupe ekotunebe nkonko; udi ne bua kuyanola na vérité yonso",
+      "propuesta": "Groupe ne akukonke lukonko; udi ne bua kuandamuna ne bulelela buonso."
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "vraiment taille tshidi na importance? Bua tshinyi?",
+      "propuesta": "Le bunene bua pénis budi ne mushinga menemene? Bua tshinyi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "tudi na 2040: nganyi udi riche, nganyi akumbaka motoka epumbwaka, ne nganyi afandaka na panshi ya pont?",
+      "propuesta": "Tudi na 2040: nganyi udi riche, nganyi akumbaka motoka epumbwaka, ne nganyi afandaka na panshi ya pont?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "udi na danger ne obengi banayi 2: nganyi neapingaje musangu umue ne nganyi neapingaje poso umue kunyima?",
+      "propuesta": "Udi mu njiwu ne ubikila banayi 2: nganyi udi mua kuandamuna lukasa ne nganyi udi mua kuandamuna lumingu lulonda?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "udi na dinanga? Na nganyi?",
+      "propuesta": "Udi munange muntu? Nganyi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "neuenza trio na bantu ibidi eu badi apa?",
+      "propuesta": "Neuenza trio na bantu ibidi eu badi apa?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Wakenzaku kupesha kiss na muntu ya genre umue nebe?",
+      "propuesta": "Wakatua mishiku muntu wa sexe umue nebe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Wakenzaku kuenza besoin na muaba eu yadi toilette to? Penyi?",
+      "propuesta": "Wakaya ku kabine mu muaba uvua kayi WC to? Penyi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Wakenzaku kulécher matshi wa muntu anyi muntu alembolaki webe?",
+      "propuesta": "Wakalembula matako a muntu anyi muntu wakalembula matako ebe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Wakenzaku kuenza bualu eu udi na regret buadi munui?",
+      "propuesta": "Wakenza bualu kampanda budi ukuatshika bulanda padi uvua munui?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Wakenzaku kuenza sexe na muntu ya genre umue nebe?",
+      "propuesta": "Wakenza sexe ne muntu wa sexe umue nebe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Wakenzaku kuenza sexe kupita musangu ibidi na poso eu yapita?",
+      "propuesta": "Wakenza sexe misangu mipite ibidi mu lumingu luapita?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "tshidi na muntu apa eu neuenza sexe nende?",
+      "propuesta": "Tshidi na muntu apa eu neuenza sexe nende?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "tshidi na bubela umue eu utu wakula musangu bikole bualu nebe?",
+      "propuesta": "Kudi dishima kampanda ditu wamba misangu yonso bua wewe nkayebe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Wakenzaku kunua makasa wa muntu?",
+      "propuesta": "Wakaminaku makasa a muntu mu mukana?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "biwikala ba zombies bakoti: munayi tshinyi udi na bunker, nganyi akokufa kumpala ne nganyi neenze sexe na zombie?",
+      "propuesta": "Zombies badi batukotela: munayi kayi udi ne bunker, nganyi neufue kumpala ne nganyi neulale ne zombie?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "neufute bua kupingana na moment umue ya kale? Boniboni, penyi ne bua tshinyi?",
+      "propuesta": "Neufute makuta bua kupingana ku tshikondo tshia kale? Makuta bungi kayi, tshikondo kayi ne bua tshinyi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "okolimbisa infidélité ya partenaire webe na meilleur meme nebe?",
+      "propuesta": "Neulekelela partenaire webe wakalala ne mulunda webe wa pa muoyo?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "neushipe muntu eu mmumanye nansha kakese to bua argent boni?",
+      "propuesta": "Neushipe muntu udi kuyi mumanye nansha kakese to bua makuta bungi kayi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "okokata ba sourcils nebe bua argent boni?",
+      "propuesta": "Neukose misuki ya pa mesu ebe bua makuta bungi kayi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "activité sexuelle tshinyi unanga neuenza nansha umue?",
+      "propuesta": "Mudimu kayi wa sexe udi wela meji ne: kuena mua kuwenza nansha musangu umue to?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "biwikala uvua star porno, surnom tshinyi udi musue?",
+      "propuesta": "Biwikala uvua star porno, surnom tshinyi udi musue?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "bantu bakanisaka tshinyi bualu nebe eu tshidi bubela?",
+      "propuesta": "Bantu badi bela meji tshinyi bua wewe tshidi dishima?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Wakapesha kiss ya kumpala na bidimu boni?",
+      "propuesta": "Uvua ne bidimu bungi kayi pawakatua mishiku musangu wa kumpala?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Ntshinyi ya kumvua kupita wakenza kale kuenza diba olangwaki?",
+      "propuesta": "Bualu kayi bua bundu bunene buwakenza padi uvua munui?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Ntshinyi ya kumvua kupita tudi mua kupeta na historique nebe?",
+      "propuesta": "Bualu kayi bua bundu bunene butudi mua kupeta mu historique webe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Ntshinyi ya kumvua kupita yajika kufundila wewe diba uvua kuenza sexe?",
+      "propuesta": "Bualu kayi bua bundu bunene buakakufikila padi wenza sexe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Ntshinyi ya kumpala neuenza biwikala waseka loterie?",
+      "propuesta": "Ntshinyi neuenze kumpala biwikala watshimuna loterie?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "tshintu tshinyi ya ndekelu oyibaki kale bikole to? Wakenza mushindu tshinyi?",
+      "propuesta": "Tshintu tshinyi ya ndekelu oyibaki kale bikole to? Wakenza mushindu tshinyi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "recherche tshinyi ya ndekelu wakenza na téléphone webe?",
+      "propuesta": "Recherche tshinyi ya ndekelu wakenza na téléphone webe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "neuenza tshinyi biwikala ---- wakumvua nyama bibi?",
+      "propuesta": "Neuenza tshinyi biwikala ---- ununkisha bibi?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "neuenza tshinyi biwikala mmumanye ete patron nebe utu usua wewe?",
+      "propuesta": "Neuenza tshinyi biwikala mmumanye ete patron nebe utu usua wewe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "neuenza tshinyi biwikala mmumanye ete voisin ya face atalaka wewe na kusokoka bufuku yonso?",
+      "propuesta": "Neuenza tshinyi biwikala wamanye ne: voisin udi muntantshi nebe ukutangila mu musokoko butuku buonso?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "neuenza tshinyi biwikala usangana vibrateur na table ya pembeni ya bulalu ya mamu webe?",
+      "propuesta": "Neuenza tshinyi biwikala usangana vibrateur na table ya pembeni ya bulalu ya mamu webe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "neuenza tshinyi biwikala usangana mamu webe mu club?",
+      "propuesta": "Neuenza tshinyi biwikala usangana mamu webe mu club?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "neuenza tshinyi biwikala wakatuma nude na erreur mu groupe ya classe anyi mudimu ne udi mua ko supprimer tshio to?",
+      "propuesta": "Neuenza tshinyi biwikala watuma nude mu tshilema mu groupe wa classe anyi mudimu ne kuena mua kujimija yo to?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "neuenza tshinyi biwikala udi na bulalu bufuku ne wakumvua muntu udi kuyiba mu nzubu?",
+      "propuesta": "Neuenza tshinyi biwikala udi na bulalu bufuku ne wakumvua muntu udi kuyiba mu nzubu?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "neuenza tshinyi biwikala uvua genre opposé dituku umue?",
+      "propuesta": "Neuenza tshinyi biwikala uvua ne sexe mukuabu dituku dimue?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "neuenza tshinyi biwikala partenaire ya ndeko nebe ameki ko draguer wewe?",
+      "propuesta": "Neuenza tshinyi biwikala partenaire ya ndeko nebe ameki ko draguer wewe?"
+    },
+    {
+      "ruta": "ios/game_data_lua.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "neuenza tshinyi biwikala wakakanga umue ba baledi bebe udi kuenza infidélité na mukuabu?",
+      "propuesta": "Neuenza tshinyi biwikala wakuata mulédi umue wa baledi bebe udi ulala ne muntu mukuabu?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
