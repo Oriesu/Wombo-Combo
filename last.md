@@ -1,1 +1,1 @@
-game_data_fa_AF.json
+game_data_fa_IR.json
