@@ -162,7 +162,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          119
+          145
         ]
       ]
     },
@@ -1127,12 +1127,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 114,
       "original": "Vai tu labāk varētu čurāt tikai guļus vai pirms katra seksa aizpildītu veidlapu un stundu pavadītu birokrātijā?",
       "propuesta": "Vai tu labāk varētu čurāt tikai guļus vai ikreiz pirms seksa aizpildītu veidlapu un kārtotu formalitātes stundu pie notāra?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Vai jums jāsazinās tikai ar izdomātiem sakāmvārdiem vai visas jūsu sarunas beidzas ar absurdu morāli?",
+      "propuesta": "Vai tu labāk sazinātos tikai ar izdomātiem sakāmvārdiem vai katru sarunu pabeigtu ar absurdu morāli?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Vai vēlaties gulēt ar spilvenu, kas vienmēr ir silts, vai dušā ar dušas galvu, kas jūs apvaino, kamēr jūs ieziepējat?",
+      "propuesta": "Vai tu labāk gulētu uz vienmēr karsta spilvena vai mazgātos zem dušas klausules, kas lamā tevi, kad ziepējies?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Vai tu labāk visu laiku runātu ar roku lelli uz rokas vai tavs vienīgais seksa partneris būtu silikona lelle?",
+      "propuesta": "Vai tu labāk vienmēr runātu ar lelli uz rokas vai tavs vienīgais partneris būtu silikona seksa lelle?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Uz katru darba interviju jāvalkā dinozaura kostīms vai jāierodas katrās kāzās ģērbies kā klauns?",
+      "propuesta": "Vai tu labāk uz katru darba interviju vilktu dinozaura kostīmu vai visās kāzās ierastos klauna tērpā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Vai tu labāk gribētu, lai no deguna aug viens neiznīcināms 6 cm resns mats, vai drīkstētu picu ēst tikai ar Nutellu?",
+      "propuesta": "Vai tu labāk gribētu vienu 6 cm garu, resnu un nepārraujamu deguna spalvu vai varētu ēst picu tikai ar Nutellu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Vai tu labāk gribētu matus zobu vietā vai zobus kaunuma apmatojuma vietā?",
+      "propuesta": "Vai tu labāk gribētu kaunuma apmatojumu zobu vietā vai zobus kaunuma apmatojuma vietā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Vai tu labāk skatītos, kā citi nodarbojas ar seksu, vai ļautu citiem skatīties uz tevi?",
+      "propuesta": "Vai tu labāk skatītos, kā kāds nodarbojas ar seksu, vai citi skatītos uz tevi, kamēr tu to dari?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "Karstas tējas krūze izkrīt no rokām: vai tu labāk uzlietu to savam jaunajam klēpjdatoram vai dzimumorgāniem?",
+      "propuesta": "Tu apgāz krūzi ar verdošu tēju. Vai tu labāk to uzlietu uz sava jaunā datora vai uz dzimumorgāniem?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    120
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
