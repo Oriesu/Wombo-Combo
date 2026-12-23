@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          49
+          99
         ]
       ]
     },
@@ -421,12 +421,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Tanga makambo 3 oyo ekoki kobeba ntango ozali kosiba na quatre pattes",
       "propuesta": "Tanga makambo 3 oyo ekoki kobeba ntango ozali kosiba na maboko mpe na mabɔlɔngɔ"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Tanga makambo 3 oyo ekoki kobeba na facial",
+      "propuesta": "Tanga makambo 3 oyo ekoki kobeba soki abimisi mayi ya mibali na elongi na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Tanga makambo 3 oyo okoki kosala mpo na ko compenser micropénis",
+      "propuesta": "Tanga makambo 3 oyo okoki kosala mpo na kofuta litomba oyo ozangi mpo na libolo ya moke mpenza"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Tanga makambo 3 oyo okoyoka soki mama na yo asibi na meilleur ami na yo",
+      "propuesta": "Tanga makambo 3 oyo okoyoka soki mama na yo asibi na moninga na yo ya motema"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 61,
+      "original": "Tanga makambo 3 oyo epesaka yo chair de poule",
+      "propuesta": "Tanga makambo 3 oyo esalaka ete baposo na yo etomboka"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 64,
+      "original": "Tanga biloko ya rond 3 oyo ekoki koliama",
+      "propuesta": "Tanga biloko 3 ya motindo ya ndembo oyo ekoki koliama"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "Tanga biloko 3 ya salité lokola toilette ya club",
+      "propuesta": "Tanga biloko 3 ya mbindo lokola toilette ya club"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Tanga ba excuses 3 oyo ekoki kosala lokola sexe oral ezali infidélité te",
+      "propuesta": "Tanga bantina 3 oyo ekoki kolimbola ete sexe oral ezali te kokosa partenaire na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Tanga ndenge 3 ya koloba ete ozali na posa makasi ya kosala besoin",
+      "propuesta": "Tanga ndenge 3 ya koloba ete ozali na posa makasi ya kosumba"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Tanga ndenge 3 ya kosala embouteillage ya 100 km na engumba monene",
+      "propuesta": "Tanga ndenge 3 ya kosala embouteillage ya 100 km na banzela ya Kinshasa to Brazzaville"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Tanga ndenge 3 ya kokoba kopesa moto ba excuses mpo osolola na ye te",
+      "propuesta": "Tanga ndenge 3 ya kobalola likambo ntango moto azali kozela eyano na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Tanga ndenge 3 ya koyebisa moto ete fermeture ya pantalon na ye ezali polele",
+      "propuesta": "Tanga ndenge 3 ya koyebisa moto ete fermeture ya pantalon na ye efungwami"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "Tanga ndenge 3 ya ko dilater anus na yo",
+      "propuesta": "Tanga ndenge 3 ya kofungola monene libulu ya masoko na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "Tanga ndenge 3 ya kobomba pet",
+      "propuesta": "Tanga ndenge 3 ya kobomba ete obimisi mopepe na masoko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Tanga ndenge 3 ya kobomba suçon",
+      "propuesta": "Tanga ndenge 3 ya kobomba elembo ya suçon"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Tanga ndenge 3 ya koyeba ete ekoti mozindo",
+      "propuesta": "Tanga ndenge 3 ya koyeba ete akotisi libolo na ye tii na nsuka"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Tanga ndenge 3 ya ko réparer libulu na pare-brise",
+      "propuesta": "Tanga ndenge 3 ya kokanga libulu na pare-brise"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Tanga bafraze 3 ya serveur ya bar oyo azali ko draguer",
+      "propuesta": "Tanga bafraze 3 oyo moto oyo alingaka kolanda basi to mibali alobaka mingi"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    50
+    100
   ]
 }
 <!-- AUDIT-END -->
