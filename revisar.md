@@ -154,6 +154,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          44
+        ]
       ]
     },
     "non_ios": {}
@@ -1383,12 +1389,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "ໃຜມີແນວໂນ້ມຈະກັບໄປຫາ ແຟນເກົ່າ?",
       "propuesta": "ໃຜມີແນວໂນ້ມຈະກັບໄປຄົບກັບແຟນເກົ່າ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "ດື່ມນ້ຳຈາກສະລອຍນ້ຳສາທາລະນະ ຫຼື ກິນ ຄຣົວຊອງ ທີ່ເກັບຈາກຖັງຂີ້ເຫຍື້ອ?",
+      "propuesta": "ດື່ມນ້ຳຈາກສະລອຍນ້ຳສາທາລະນະ ຫຼືກິນຄຣົວຊອງທີ່ເກັບຈາກຖັງຂີ້ເຫຍື້ອ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "ດື່ມ ຊັອດ ຈາກສະດືທີ່ມີຂົນ ຫຼື ຈູບແບບໃຊ້ລີ້ນ ຄົນບໍ່ມີແຂ້ວ?",
+      "propuesta": "ດື່ມເຫຼົ້າໜຶ່ງຊັອດຈາກສະດືທີ່ມີຂົນ ຫຼືຈູບແບບໃຊ້ລີ້ນກັບຄົນບໍ່ມີແຂ້ວ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "ປ່ຽນເພດທຸກເທື່ອທີ່ຈາມ ຫຼື ແຍກບໍ່ອອກລະຫວ່າງເດັກນ້ອຍກັບ ຄັບເຄັກ?",
+      "propuesta": "ປ່ຽນເພດທຸກເທື່ອທີ່ຈາມ ຫຼືແຍກບໍ່ອອກລະຫວ່າງເດັກນ້ອຍກັບຄັບເຄັກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "ກິນເຂົ້າປຽກ 1 ປີ ຫຼື ຕຳນິ້ວກ້ອຍຕີນໃສ່ເຟີນິເຈີທຸກມື້ 3 ເດືອນ?",
+      "propuesta": "ກິນແຕ່ເຂົ້າປຽກ 1 ປີ ຫຼືຕຳນິ້ວກ້ອຍຕີນໃສ່ເຟີນິເຈີທຸກມື້ 3 ເດືອນ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "ເຜີກົດ ໄລກ໌ ຮູບເກົ່າ ແຟນເກົ່າ ຫຼື ເຜີສົ່ງຮູບໂປ້ເຂົ້າ WhatsApp ກຸ່ມ ວຽກ?",
+      "propuesta": "ເຜີກົດໄລກ໌ຮູບເກົ່າຂອງແຟນເກົ່າ ຫຼືເຜີສົ່ງຮູບໂປ້ເຂົ້າກຸ່ມ WhatsApp ຂອງບ່ອນເຮັດວຽກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "ມີວຽກເງິນເດືອນສູງເພາະເສັ້ນສາຍ ແລະທຸກຄົນກຽດ ຫຼື ເຮັດວຽກຈົນຕາຍເພື່ອຊ່ວຍເດັກ ໄດ້ເງິນໜ້ອຍແລະບໍ່ມີໃຜຍອມຮັບ?",
+      "propuesta": "ມີວຽກເງິນເດືອນສູງຍ້ອນມີເສັ້ນສາຍແຕ່ທຸກຄົນກຽດ ຫຼືເຮັດວຽກໜັກເພື່ອຊ່ວຍເດັກນ້ອຍໃນອາຟຣິກາ ໄດ້ເງິນໜ້ອຍແລະບໍ່ມີໃຜເຫັນຄຸນຄ່າ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "ຍິງ ຈຸດໂທດ ສຸດທ້າຍພາດໃນນັດຊິງ World Cup ຫຼື ເຮັດວຽກບອກເດັກນ້ອຍວ່າ Santa Claus ບໍ່ມີຈິງ?",
+      "propuesta": "ຍິງຈຸດໂທດລູກສຸດທ້າຍພາດໃນນັດຊິງບານໂລກ ຫຼືເຮັດວຽກບອກເດັກນ້ອຍວ່າ Santa Claus ແມ່ນພໍ່ແມ່ຂອງເຂົາເອງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "ຖືກ 1,000,000,000₭ ຫຼື ໃຫ້ໝູ່ສະໜິດຖືກ 20,000,000,000₭?",
+      "propuesta": "ໄດ້ເງິນ 500,000,000 ກີບ ຫຼືໃຫ້ໝູ່ສະໜິດໄດ້ 10,000,000,000 ກີບ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "ຖືກຫວຍ ຫຼື ເຮັດໃຫ້ສັດຕູສຸດເກັດເສຍເງິນທັງໝົດ?",
+      "propuesta": "ຖືກຫວຍ ຫຼືໃຫ້ສັດຕູຕົວສຳຄັນຂອງເຈົ້າເສຍເງິນທັງໝົດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "ສອບເສັງມັດທະຍົມທຸກວິຊາອີກເທື່ອ ຫຼື ເລີ່ມ ລັອກດາວ COVID ຈາກມື້ທຳອິດອີກ?",
+      "propuesta": "ສອບເສັງມັດທະຍົມທຸກວິຊາໃໝ່ ຫຼືເລີ່ມຊ່ວງລັອກດາວຍ້ອນ COVID ຈາກມື້ທຳອິດອີກ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "ສູ້ກັບງົວ 50 ໂຕຂະໜາດ chihuahua ຫຼື ສູ້ກັບ chihuahua 1 ໂຕຂະໜາດງົວ?",
+      "propuesta": "ສູ້ກັບງົວໂຕຜູ້ 50 ໂຕຂະໜາດໝາຊິວາວາ ຫຼືສູ້ກັບໝາຊິວາວາ 1 ໂຕຂະໜາດງົວ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "ຂ້າ ແພນດາ ຕົວສຸດທ້າຍໂດຍບໍ່ມີໃຜຮູ້ ຫຼື ໃຫ້ ຫົວໜ້າ ປະຈານເຈົ້າຕໍ່ໜ້າເພື່ອນຮ່ວມວຽກທຸກມື້?",
+      "propuesta": "ຂ້າໝີແພນດາຝູງສຸດທ້າຍໂດຍບໍ່ມີໃຜຮູ້ ຫຼືໃຫ້ຫົວໜ້າປະຈານເຈົ້າຕໍ່ໜ້າເພື່ອນຮ່ວມວຽກທຸກມື້?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "ຍ່ຽວອອກເປັນໝາກອະງຸ່ນ ຫຼື ຖ່າຍອອກເປັນ ໝາກນັດ?",
+      "propuesta": "ຍ່ຽວອອກເປັນໝາກອະງຸ່ນ ຫຼືຂີ້ອອກເປັນໝາກນັດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "ສູງ 1.30 m ຫຼື ສູງ 2.40 m?",
+      "propuesta": "ສູງ 1.30 ແມັດ ຫຼືສູງ 2.40 ແມັດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "ຕາຍທັງທີ່ຍັງ ຄົນທີ່ບໍ່ເຄີຍມີເຊັກ ຫຼື ມີເຊັກຄັ້ງທຳອິດກ່ອນຕາຍ 1 ມື້ ແລ້ວຮູ້ວ່າເສຍຊີວິດໄປລ້າໆ?",
+      "propuesta": "ຕາຍໄປໂດຍບໍ່ເຄີຍມີເຊັກ ຫຼືມີເຊັກຄັ້ງທຳອິດກ່ອນຕາຍ 1 ມື້ແລ້ວຈຶ່ງຮູ້ວ່າເສຍຊີວິດໄປລ້າໆ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "ງໍສອກບໍ່ໄດ້ ຫຼື ຕ້ອງທັກຄົນດ້ວຍ Nazi ທ່າຄຳນັບ ຕະຫຼອດ?",
+      "propuesta": "ງໍສອກບໍ່ໄດ້ ຫຼືຕ້ອງທັກຄົນດ້ວຍທ່າຄຳນັບແບບນາຊີຕະຫຼອດ?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    45
   ]
 }
 <!-- AUDIT-END -->
