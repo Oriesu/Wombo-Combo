@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          149
+          199
         ]
       ]
     },
@@ -666,12 +666,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 149,
       "original": "Tanga bantina 3 ya koyoka nsolo ya loboko nsima ya komikɔta na lisoko",
       "propuesta": "Tanga bantina 3 ya koyoka nsolo ya loboko na yo nsima ya kokweya lisoko"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "Tanga bantina 3 ya kofungola compte OnlyFans",
+      "propuesta": "Tanga bantina 3 ya kofungola compte mpo na kotɛka ba contenus érotiques"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Tanga bantina 3 ya kondima mosala ya mwa ntango ya koteka bracelets na esika ya promenade",
+      "propuesta": "Tanga bantina 3 ya kondima mosala ya mwa ntango ya koteka bracelets pembeni ya ebale"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Tanga bantina 3 oyo compte OnlyFans ya mosani na loboko na yo ya mwasi ekoki kozala na succès mingi",
+      "propuesta": "Tanga bantina 3 oyo compte ya mosani oyo azali na gauche na yo mpo na kotɛka ba contenus érotiques ekoki kolonga mingi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Tanga bantina 3 oyo basundolaki message na yo sans réponse",
+      "propuesta": "Tanga bantina 3 oyo batángaki message na yo kasi bazongisaki eyano te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Tanga bantina 3 oyo okoleka na ngambo mosusu ya nzela",
+      "propuesta": "Tanga bantina 3 oyo okoki kolingana na moto oyo azali mwasi lokola yo to mobali lokola yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "Tanga ba réactions 3 soki bakangi yo na infidélité",
+      "propuesta": "Tanga makambo 3 oyo okosala soki bakangi yo ozali kokosa partenaire na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Tanga ba red flags 3 ntango ozali koyeba moto",
+      "propuesta": "Tanga bilembo 3 ya likama (red flags) ntango ozali koyeba moto sika"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Tanga mibeko ya base 3 mpo relation ya sex-friend esimba",
+      "propuesta": "Tanga mibeko ya ntina 3 mpo relation na moninga oyo bosibaka kaka ezala malamu"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "Tanga situations 3 oyo lolemo na yo ekoki kozala utile",
+      "propuesta": "Tanga makambo 3 oyo lolemo na yo ekoki kosalisa yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "Tanga situations 3 oyo lokuta ezali malamu koleka vérité",
+      "propuesta": "Tanga makambo 3 oyo eleki malamu kokosa koleka koloba solo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Tanga situations 3 oyo lubrifiant esengeli kozanga te",
+      "propuesta": "Tanga makambo 3 oyo lubrifiant esengeli kozanga te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "Tanga ba tactiques 3 ya kokota na club sans kofuta",
+      "propuesta": "Tanga ndenge 3 ya kokota na club kozanga kofuta"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Tanga ba techniques 3 mpo nzoto epasi yo te nsima ya kosiba",
+      "propuesta": "Tanga ndenge 3 mpo misisa ya nzoto epesa yo mpasi te nsima ya kosiba"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Tanga mitindo ya punition 3 oyo epesaka yo posa",
+      "propuesta": "Tanga lolenge 3 ya etumbu oyo epesaka yo posa ya kosiba"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Tanga ba avantages 3 ya kokende na bordel elongo na tata na yo",
+      "propuesta": "Tanga matomba 3 ya kokende na ndako ya basi ya ndumba elongo na tata na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Tanga ba avantages 3 ya kozala na relation na moto mokuse",
+      "propuesta": "Tanga matomba 3 ya kozala na bolingo na moto mokuse"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "Tanga ba avantages 3 ya kozala na relation na moto akufá miso",
+      "propuesta": "Tanga matomba 3 ya kozala na bolingo na moto oyo amonaka te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "Tanga ba avantages 3 ya kozala na mabele mike",
+      "propuesta": "Tanga matomba 3 ya kozala na mabele ya mike"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Tanga ba usages 3 ya vaseline",
+      "propuesta": "Tanga ndenge 3 oyo bato basalelaka vaseline mingi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "Silisa na ndenge 3: 'Nalingi nakufa liboso ya...'",
+      "propuesta": "Silisa na ndenge 3: 'Nalingi kutu nakufa na esika ya...'"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Confesser makambo 3 oyo okotaki kati mpe osilaki koyoka regret",
+      "propuesta": "Yambola makambo 3 oyo okotaki kati mpe nsima oyokaki mawa na yango"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "Pesa ba excuses 3 nsima ya kosilisa na secondes 2",
+      "propuesta": "Pesa ba excuses 3 nsima ya kobimisa momboto na secondes 2"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Pesa bantina 3 ya kosala rapide 'awa kaka sikoyo'",
+      "propuesta": "Pesa bantina 3 ya kosiba noki 'awa kaka, sikoyo'"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "Pesa bantina 3 ya kopesa moninga na yo kiss",
+      "propuesta": "Pesa bantina 3 ya kopesa moninga na yo lipwepwe"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    150
+    200
   ]
 }
 <!-- AUDIT-END -->
