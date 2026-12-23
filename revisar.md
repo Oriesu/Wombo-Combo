@@ -134,6 +134,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -1155,6 +1161,944 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "អ្នកត្រូវបានអញ្ជើញទៅ ជប់លៀង ហើយត្រូវយករបស់ 3 យ៉ាងដែលចាប់ផ្តើមដោយអក្សរដំបូងនៃឈ្មោះអ្នក។ តើអ្នកយកអ្វី?",
+      "propuesta": "អ្នកត្រូវបានអញ្ជើញទៅពិធីជប់លៀង ហើយត្រូវយករបស់ 3 យ៉ាងដែលចាប់ផ្តើមដោយអក្សរដំបូងនៃឈ្មោះអ្នក។ តើអ្នកយកអ្វី?"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "រាប់អាហារ 3 មុខដែលអ្នកនឹងប្រើដើម្បីធ្វើឱ្យអ្វីៗក្តៅឡើង។",
+      "propuesta": "រាប់អាហារ 3 មុខដែលអ្នកនឹងប្រើដើម្បីដុតកម្ដៅបរិយាកាសស្នេហា។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "រាប់មិត្ត 3 នាក់ដែលអ្នកអាចអង្គុយមើល អាសអាភាស ជាមួយបាន។",
+      "propuesta": "រាប់មិត្ត 3 នាក់ដែលអ្នកអាចអង្គុយមើលរឿងអាសអាភាសជាមួយបាន។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "រាប់ហេតុផល 3 យ៉ាងថាហេតុអ្វីនៅ នៅលីវ ល្អជាង។",
+      "propuesta": "រាប់ហេតុផល 3 យ៉ាងថាហេតុអ្វីនៅលីវល្អជាង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "រាប់របស់ 3 យ៉ាងដែលអ្នកនឹងទិញនៅ ហាងលក់ឧបករណ៍ផ្លូវភេទ ។",
+      "propuesta": "រាប់របស់ 3 យ៉ាងដែលអ្នកនឹងទិញនៅហាងលក់ឧបករណ៍ផ្លូវភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "រាប់ពាក្យ 3 យ៉ាងដែលអ្នកនិយាយពេលភ្ញាក់ឡើងហើយ អាការៈស្រវឹងសល់ ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលអ្នកនិយាយពេលភ្ញាក់ឡើងទាំងនៅស្រវឹងសល់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្រោយលេប Viagra ច្រើនពេក ហើយ ការណាត់ជួប លុបចោល។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្រោយលេប Viagra ច្រើនពេក ហើយគេលុបចោលការណាត់ជួប។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអាចធ្វើក្នុងព្រះវិហារ ក្រៅពីអធិស្ឋាន។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកអាចធ្វើនៅវត្ត ក្រៅពីការបួងសួង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកធ្វើបានល្អជាងកាលពី 5 ឆ្នាំមុន។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលកាលពី 5 ឆ្នាំមុនអ្នកធ្វើបានល្អជាងឥឡូវ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្នុងភាពយន្ត អាសអាភាស របស់ខ្លួនឯង។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្នុងរឿងអាសអាភាសរបស់ខ្លួនឯង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "រាប់របស់ 3 យ៉ាងដែលអ្នកនឹងឱ្យមនុស្សដែលអ្នកកំពុង ការណាត់ជួប ។",
+      "propuesta": "រាប់អំណោយ 3 មុខដែលអ្នកនឹងឱ្យមនុស្សដែលអ្នកកំពុងញ៉ែ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "រាប់ពាក្យ 3 យ៉ាងដែលមិនគួរនិយាយពេល ការរួមភេទបីនាក់ ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលមិនគួរនិយាយពេលរួមភេទបីនាក់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នករៀបចំមុនទៅ ការណាត់ជួប ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នករៀបចំមុនទៅណាត់ជួបគេ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងក្នុងបន្ទប់ងងឹតនៅ ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងក្នុងបន្ទប់ងងឹតនៅក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេលលេង Ouija ក្តារ ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេលលេងក្តារហៅខ្មោច Ouija។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "ប្រាប់ 3 រឿងដែលអាចខុសពេលរួមភេទក្នុងឥរិយាបថបួនជើង។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេលរួមភេទក្នុងក្បាច់លុតជង្គង់ផ្អែកដៃ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេល ការបាញ់ទឹកកាម លើមុខ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេលបាញ់ទឹកកាមលើមុខ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេល ការផ្សាយផ្ទាល់ និយាយអំពីសុបិនផ្លូវភេទ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេលឡាយនិយាយពីការស្រមើស្រមៃផ្លូវភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "រាប់របស់ 3 យ៉ាងដែលអាចរកឃើញក្នុងបង្គន់ ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់របស់ 3 យ៉ាងដែលអាចរកឃើញក្នុងបង្គន់ក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអាចធ្វើដើម្បីបំពេញចន្លោះពី លិង្គតូចខ្លាំង ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអាចធ្វើដើម្បីប៉ះប៉ូវលិង្គតូចខ្លាំង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលកខ្វក់ដូចបង្គន់ ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលកខ្វក់ដូចបង្គន់ក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "រាប់លេសសមហេតុផល 3 យ៉ាងថាហេតុអ្វី ការរួមភេទតាមមាត់ មិនរាប់ថាជាការក្បត់។",
+      "propuesta": "រាប់លេសសមហេតុផល 3 យ៉ាងថាហេតុអ្វីការរួមភេទតាមមាត់មិនរាប់ថាជាការក្បត់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "រាប់ ចំណង់ផ្លូវភេទពិសេស ផ្លូវភេទ 3 យ៉ាង។",
+      "propuesta": "រាប់ចំណង់ផ្លូវភេទពិសេស 3 យ៉ាង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "រាប់វិធី 3 យ៉ាងដើម្បីបានស្រាផឹកឥតគិតថ្លៃនៅ ជប់លៀង ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងដើម្បីបានភេសជ្ជៈមានជាតិអាល់កុលផឹកឥតគិតថ្លៃនៅពិធីជប់លៀង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "រាប់វិធី 3 យ៉ាងដែលអាចបង្កកកស្ទះចរាចរណ៍ 100 km លើមហាវិថីព្រះមុនីវង្ស។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងដែលអាចបង្កការកកស្ទះចរាចរណ៍ 100 km លើមហាវិថីព្រះមុនីវង្ស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "រាប់វិធី 3 យ៉ាងសម្រាប់ពន្យារពេលមនុស្សម្នាក់ជារឿយៗ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងសម្រាប់រកលេសគេចពីមនុស្សម្នាក់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "រាប់វិធី 3 យ៉ាងប្រាប់គេថា ខ្សែរ៉ូត បើក។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងប្រាប់គេថាខ្សែរ៉ូតខោបើក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "រាប់វិធី 3 យ៉ាងទុកស្នាមលើ អតីតសង្សារ របស់អ្នក។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងទុកស្នាមលើអតីតសង្សាររបស់អ្នក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "រាប់វិធី 3 យ៉ាងឱ្យ ល្បីពេញបណ្ដាញ ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងឱ្យល្បីពេញបណ្ដាញ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "រាប់វិធី 3 យ៉ាងសម្គាល់អ្នកដែលមិនទាន់ធ្លាប់រួមភេទនៅ ជប់លៀង ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងសម្គាល់អ្នកដែលមិនទាន់ធ្លាប់រួមភេទនៅពិធីជប់លៀង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "រាប់វិធី 3 យ៉ាងលាក់ស្រាចូល ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងលាក់ស្រាចូលក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "រាប់វិធី 3 យ៉ាងលាក់ស្នាម ស្នាមជញ្ជក់ ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងលាក់ស្នាមជញ្ជក់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "រាប់វិធី 3 យ៉ាងសម្គាល់ ប្រុសលេងស្នេហ៍ ឬ អ្នកលេងស្នេហ៍ ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងសម្គាល់ប្រុសព្រាន ឬ fuckboy។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "រាប់វិធី 3 យ៉ាងលួចរបស់ពី ផ្សារទំនើប ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងលួចរបស់ពីផ្សារទំនើប។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "រាប់ពាក្យ 3 យ៉ាងដែល អ្នកលាយស្រា អាចនិយាយពេលចាក់ស្រាបៀរ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលអ្នកពូកែញ៉ែគេតែងនិយាយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "រាប់ប្រយោគ 3 យ៉ាងដែលធ្វើឱ្យអ្នកសប្បាយដូចឮថា «អត់គិតលុយ»។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលធ្វើឱ្យអ្នកសប្បាយដូចឮថា «គេបង់លុយរួចទាំងអស់ហើយ»។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "រាប់ប្រយោគ 3 យ៉ាងដែលប្រើបានទាំងក្នុង សម្ភាសការងារ និង ជប់លៀង របស់ ឧបករណ៍ផ្លូវភេទ ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលនិយាយបានទាំងពេលសម្ភាសការងារ និងនៅពិធីជប់លៀងលក់ឧបករណ៍ផ្លូវភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "រាប់រាវ 3 ប្រភេទដែលអ្នកអាចងូតក្នុងវាបាន។",
+      "propuesta": "រាប់វត្ថុរាវ 3 ប្រភេទដែលអ្នកអាចងូតបាន។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "រាប់វិធី 3 យ៉ាងក្នុងការធ្វើ ការបឺតលិង្គ ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងក្នុងការបឺតលិង្គ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "រាប់ពេល 3 ដែលអ្នកទុកឱ្យ ការណាត់ជួប របស់អ្នកចេញលុយ។",
+      "propuesta": "រាប់ពេល 3 ដែលអ្នកទុកឱ្យមនុស្សដែលអ្នកណាត់ជួបជាអ្នកចេញលុយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ផឹក ទឹកស ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ផឹកទឹកសាវែល។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ចូល ការរួមភេទជាក្រុម ជាមួយជីដូនរបស់អ្នក។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់រួមភេទជាក្រុមជាមួយយាយរបស់អ្នក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ចូលកម្មវិធី ការណាត់ជួប កម្មវិធី ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ចូលកម្មវិធីទូរទស្សន៍រកគូស្នេហ៍។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ទៅ ការណាត់ជួប ជាមួយបុរសអាយុ 85 ឆ្នាំ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ណាត់ជួបបុរសអាយុ 85 ឆ្នាំ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "រាប់របស់ 3 យ៉ាងដែលអាចដាក់ក្នុងចន្លោះខោរបស់ជាងទឹក។",
+      "propuesta": "រាប់របស់ 3 យ៉ាងដែលអាចដាក់ចូលចន្លោះគូថដែលលេចចេញពីខោរបស់ជាងទឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "រាប់ប្រទេស 3 ដែលចាប់ផ្តើមដោយអក្សរ G ។",
+      "propuesta": "រាប់ប្រទេស 3 ដែលចាប់ផ្តើមដោយអក្សរ ក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "រាប់មនុស្ស 3 នាក់ដែលអ្នកនឹងថត អាសអាភាស ជាមួយ។",
+      "propuesta": "រាប់មនុស្ស 3 នាក់ដែលអ្នកនឹងថតរឿងអាសអាភាសជាមួយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "រាប់ បេសកកម្ម រស់រាន 3 ដែលអ្នកគិតថាអ្នកនឹងឈ្នះ។",
+      "propuesta": "រាប់ការប្រកួតរស់រានមានជីវិត 3 ដែលអ្នកគិតថាអ្នកនឹងឈ្នះ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ទៅព្រះវិហារដោយពាក់ ខោក្នុងខ្សែ ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ទៅវត្តដោយពាក់ខោក្នុងខ្សែ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "រាប់ហេតុផល 3 សម្រាប់យកប៊ឺទៅ ការណាត់ជួប Tinder បន្ទាប់របស់អ្នក។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់យកប៊ឺទៅពេលណាត់ជួបតាម Tinder លើកក្រោយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ដាក់លិង្គចូលក្នុង សូកូឡា អណ្ដូងបាញ់ ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ដាក់លិង្គចូលក្នុងម៉ាស៊ីនបង្ហូរសូកូឡា។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "រាប់ហេតុផល 3 សម្រាប់រក្សារូបថតជាមួយ អតីតសង្សារ ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់រក្សារូបថតជាមួយអតីតសង្សារ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "រាប់ហេតុផល 3 សម្រាប់លាក់ Instagram ស្តូរី ពីមនុស្សម្នាក់។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់លាក់ស្តូរី Instagram ពីមនុស្សម្នាក់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "រាប់ហេតុផល 3 សម្រាប់បើកគណនី OnlyFans ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់បើកគណនី OnlyFans។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "រាប់ហេតុផល 3 យ៉ាងថា ហេតុអ្វីមនុស្សម្នាក់ទុកសារអ្នកអានហើយមិនឆ្លើយ។",
+      "propuesta": "រាប់ហេតុផល 3 ថាហេតុអ្វីគេបានអានសាររបស់អ្នកហើយមិនឆ្លើយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ឆ្លងទៅម្ខាងទៀតនៃផ្លូវ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ណាត់ជួបមនុស្សដែលមានភេទដូចអ្នក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ចូល ការរួមភេទជាក្រុម ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ចូលរួមពិធីរួមភេទជាក្រុម។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "រាប់ សញ្ញាព្រមាន 3 ពេលកំពុងស្គាល់មនុស្សម្នាក់។",
+      "propuesta": "រាប់សញ្ញាព្រមាន (red flags) 3 ពេលកំពុងស្គាល់មនុស្សម្នាក់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "រាប់ច្បាប់មូលដ្ឋាន 3 សម្រាប់ មិត្តដែលរួមភេទគ្នាដោយគ្មានការប្តេជ្ញា ឱ្យដំណើរការ។",
+      "propuesta": "រាប់ច្បាប់មូលដ្ឋាន 3 ដើម្បីឱ្យទំនាក់ទំនងជាមួយមិត្តដែលរួមភេទគ្នាដោយគ្មានការប្តេជ្ញាចិត្តដំណើរការបានល្អ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "រាប់ចម្លើយ 3 ពេល អ្នកលាយស្រា សួរ «ចង់បានអី?»។",
+      "propuesta": "រាប់ចម្លើយ 3 ពេលអ្នកបម្រើភេសជ្ជៈសួរថា «ចង់ផឹកអី?»។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "រាប់ ស៊េរី 3 ដែលអ្នកគិតថាគួរមាន រដូវ បន្ថែម។",
+      "propuesta": "រាប់រឿងភាគ 3 ដែលអ្នកគិតថាគួរមានវគ្គបន្ថែម។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "រាប់ស្ថានភាព 3 ដែល ទឹករំអិល ចាំបាច់។",
+      "propuesta": "រាប់ស្ថានភាព 3 ដែលត្រូវការទឹករំអិលជាចាំបាច់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "រាប់វិធី 3 ចូល ក្លឹបរាត្រី ដោយមិនបង់លុយ។",
+      "propuesta": "រាប់វិធី 3 ចូលក្លឹបរាត្រីដោយមិនបង់លុយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "រាប់កន្លែងអាក្រក់បំផុត 3 សម្រាប់ថត អាសអាភាស ។",
+      "propuesta": "រាប់កន្លែងអាក្រក់បំផុត 3 សម្រាប់ថតរឿងអាសអាភាស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "រាប់ការប្រើ វ៉ាសឺលីន សំខាន់ៗ 3 យ៉ាង។",
+      "propuesta": "រាប់ការប្រើវ៉ាសឺលីនសំខាន់ៗ 3 យ៉ាង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "បំពេញប្រយោគនេះ 3 របៀប៖ ថ្ងៃមុនខ្ញុំទៅព្រះវិហារដើម្បី...",
+      "propuesta": "បំពេញប្រយោគនេះ 3 របៀប៖ ថ្ងៃមុនខ្ញុំទៅវត្តដើម្បី..."
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "ឱ្យហេតុផល 3 ថា ព្រហ្មចារី Mary ប្រហែលមិនស្លូតត្រង់ដូចគេនិយាយទេ។",
+      "propuesta": "ឱ្យហេតុផល 3 ថាព្រះនាងម៉ារីប្រហែលមិនស្លូតត្រង់ដូចគេគិតទេ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "ឱ្យលេស 3 ក្រោយបញ្ចប់ក្នុងរយៈពេល 2 វិនាទី។",
+      "propuesta": "ឱ្យលេស 3 ក្រោយចេញទឹកកាមក្នុងរយៈពេល 2 វិនាទី។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "ឱ្យលេស 3 ដើម្បីបញ្ចុះបញ្ចូលកូនថាអ្នកមិនបានធ្វើ ការរួមភេទតាមមាត់ ទេ ពេលវាបើកទ្វារ។",
+      "propuesta": "ឱ្យលេស 3 ដើម្បីបញ្ចុះបញ្ចូលកូនថាពេលវាបើកទ្វារ អ្នកទាំងពីរមិនបានរួមភេទតាមមាត់ទេ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ ការរួមភេទលឿន នៅទីនេះ ឥឡូវនេះ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់រួមភេទរហ័សៗនៅទីនេះឥឡូវនេះ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់មិនបង្ហោះរូបជាមួយដៃគូលើ បណ្ដាញសង្គម ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់មិនបង្ហោះរូបជាមួយដៃគូលើបណ្ដាញសង្គម។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ដើរអាក្រាតក្នុងផ្ទះចាស់ជរា។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ដើរអាក្រាតក្នុងមណ្ឌលថែទាំមនុស្សចាស់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ប្រើ ការរុករកឯកជន លើទូរស័ព្ទ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ប្រើមុខងាររុករកឯកជនលើទូរស័ព្ទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ជួប អតីតសង្សារ របស់មិត្ត។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ជួបអតីតសង្សាររបស់មិត្ត។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់លាក់ខ្លួនក្នុងបង្គន់លើរថភ្លើង ឬ រថភ្លើងក្រោមដី ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់លាក់ខ្លួនក្នុងបង្គន់លើរថភ្លើង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់នៅអាក្រាតនៅទីសាធារណៈ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ចូលចិត្តអាក្រាតកាយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់នាំ អ្នកលាយស្រា ទៅផ្ទះ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់នាំអ្នកបម្រើភេសជ្ជៈទៅផ្ទះ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "ឱ្យហេតុផល 3 ដែលមិនគួរធ្វើវានៅឆ្នេរ។",
+      "propuesta": "ឱ្យហេតុផល 3 ដែលមិនគួររួមភេទនៅឆ្នេរ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ចូល រៀលីធី កម្មវិធី ជាមួយដៃគូ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ចូលរួមកម្មវិធី reality show ជាមួយដៃគូ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ចូល រៀលីធី កម្មវិធី ដោយធ្វើជាអ្នក នៅលីវ ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ចូលរួមកម្មវិធី reality show ដោយធ្វើជាអ្នកនៅលីវ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ដេកជាមួយព្រះបិតា និងព្រះបុត្រា (តែមិនមែនព្រះវិញ្ញាណបរិសុទ្ធ)។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ដេកជាមួយឪពុក និងកូនប្រុស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់និយាយជាមួយ អតីតសង្សារ ម្តងទៀត។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់និយាយជាមួយអតីតសង្សារម្តងទៀត។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "ឱ្យប្រតិកម្ម 3 បើដៃគូឱ្យ ខ្សែពាក់ដីលដូ មួយ។",
+      "propuesta": "ឱ្យប្រតិកម្ម 3 បើដៃគូឱ្យដីលដូប្រភេទមានខ្សែចងជាប់នឹងខ្លួនមួយ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "ឱ្យហេតុផលពិតៗ 3 សម្រាប់ទៅ កន្លែងហាត់ប្រាណ ។",
+      "propuesta": "ឱ្យហេតុផលពិតៗ 3 សម្រាប់ទៅកន្លែងហាត់ប្រាណ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "រាប់ កម្មវិធី 3 ដែលសំខាន់សម្រាប់អ្នក នៅលីវ ។",
+      "propuesta": "រាប់កម្មវិធី 3 ដែលសំខាន់សម្រាប់អ្នកនៅលីវ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "រាប់ មតិយោបល់ 3 ដែលអ្នកនឹងសរសេរក្រោមវីដេអូ អាសអាភាស ។",
+      "propuesta": "រាប់មតិយោបល់ 3 ដែលអ្នកនឹងសរសេរក្រោមវីដេអូអាសអាភាស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលពិតជាង រៀលីធី ទូរទស្សន៍ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលពិតជាងដើមទ្រូងដែលអ្នកឃើញក្នុងកម្មវិធី reality show។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកញ៉ាំក្រោយ ជប់លៀង ល្អមួយ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកញ៉ាំក្រោយជប់លៀងសប្បាយមួយយប់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកធ្វើពេល មានអារម្មណ៍ចង់រួមភេទ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកធ្វើពេលមានអារម្មណ៍ចង់រួមភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេល ការរួមភេទតាមរន្ធគូថ ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេលរួមភេទតាមរន្ធគូថ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "រាប់អ្វី 3 យ៉ាងដែល រ៉ូបូត អាចធ្វើបានល្អជាងដៃគូរបស់អ្នក។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលរ៉ូបូតអាចធ្វើបានល្អជាងដៃគូរបស់អ្នក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "រាប់កន្លែងល្អឥតខ្ចោះ 3 សម្រាប់ ការណាត់ជួប ។",
+      "propuesta": "រាប់កន្លែងល្អឥតខ្ចោះ 3 សម្រាប់ណាត់ជួប។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "រាប់ពេល 3 ដែលអ្នកក្តាប់គូថ។",
+      "propuesta": "រាប់ពេល 3 ដែលអ្នកប្រឹងខ្ជឹបគូថ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "រាប់ឈ្មោះ ទូទៅតាមស្ទីរ៉េអូទីប 3 របស់ ជប់លៀង នារី ឬ ជប់លៀង បុរស ។",
+      "propuesta": "រាប់ឈ្មោះមនុស្ស 3 ដែលអ្នកគិតថាស័ក្តិសមនឹងក្មេងស្ទាវចូលចិត្តដើរលេងយប់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "រាប់របស់ប្រើរាល់ថ្ងៃ 3 យ៉ាងដែលធ្វើឱ្យអ្នក មានអារម្មណ៍ចង់រួមភេទ ។",
+      "propuesta": "រាប់របស់ប្រើរាល់ថ្ងៃ 3 យ៉ាងដែលធ្វើឱ្យអ្នកមានអារម្មណ៍ចង់រួមភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "រាប់ហេតុផល 3 សម្រាប់មិនដាក់រូបដៃគូ និងកូនធ្វើ ផ្ទាំងរូបភាព ទូរស័ព្ទ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់មិនដាក់រូបដៃគូ និងកូនធ្វើផ្ទាំងរូបភាពទូរស័ព្ទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "រាប់ហេតុផល 3 សម្រាប់មាន ការរួមភេទ តុក្កតា បំប៉ោងខ្យល់។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់មានតុក្កតាសិចបំប៉ោងខ្យល់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "រាប់លក្ខខណ្ឌ 3 សម្រាប់ក្លាយជា អាសអាភាស តារាសម្ដែង ។",
+      "propuesta": "រាប់លក្ខខណ្ឌ 3 សម្រាប់ក្លាយជាតារាសម្ដែងរឿងអាសអាភាស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "រាប់ ការជាវ ប្រចាំខែ 3 ដែលអ្នកមិនអាចរស់ដោយគ្មានវា។",
+      "propuesta": "រាប់សេវាកម្មជាវប្រចាំខែ 3 ដែលអ្នកមិនអាចរស់ដោយគ្មានបាន។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "រាប់វិធី 3 លាក់ស្រាចូល ជប់លៀង ។",
+      "propuesta": "រាប់វិធី 3 លាក់ស្រាចូលពិធីជប់លៀង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "រាយរបស់ធំបំផុត 3 ដែលអ្នកធ្លាប់ដាក់ក្នុងមាត់។",
+      "propuesta": "រាយអ្វីធំបំផុត 3 ដែលអ្នកធ្លាប់ញ៉ាំ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "ស្រមៃវិធីខុសធ្ងន់ៗ 3 នៅការងារ។",
+      "propuesta": "ស្រមៃវិធី 3 យ៉ាងដែលអាចធ្វើឱ្យមានរឿងខូចខាតធ្ងន់ធ្ងរនៅកន្លែងធ្វើការ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "ស្រមៃ ល្បិចកំប្លែង អាក្រក់ៗ 3 សម្រាប់ធ្វើលើ មិត្តរួមបន្ទប់ ។",
+      "propuesta": "ស្រមៃល្បិចឌឺដងអាក្រក់ៗ 3 សម្រាប់ធ្វើលើមិត្តរួមបន្ទប់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "ស្រមៃស្ថានភាពអាម៉ាស់បំផុត 3 នៅ ការណាត់ជួប ។",
+      "propuesta": "ស្រមៃស្ថានភាពអាម៉ាស់បំផុត 3 ពេលណាត់ជួប។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើបើមើលមិនឃើញខ្លួនមួយថ្ងៃ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើបើគេមើលអ្នកមិនឃើញរយៈពេលមួយថ្ងៃ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលពិបាកពន្យល់ជាង ទ្រឹស្តីខ្សែ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលពិបាកពន្យល់ជាងទ្រឹស្តីខ្សែ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "រាប់អ្វី 3 យ៉ាងដែល អៀនអន់ ជាងភាពស្ងាត់ក្នុងជណ្តើរយន្ត។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលធ្វើឱ្យអ្នកអៀនអន់ជាងភាពស្ងាត់ក្នុងជណ្តើរយន្ត។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលទាយបានងាយជាងចុងបញ្ចប់រឿង ល្ខោនភាគ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលទាយបានងាយជាងចុងបញ្ចប់រឿងភាគ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនិយាយទៅខ្លួនឯងក្រោយមើល អាសអាភាស ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនិយាយទៅខ្លួនឯងក្រោយមើលរឿងអាសអាភាសចប់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "រាប់កន្លែង 3 ដែលអ្នកអាចធ្វើឱ្យវាសើមបាន។",
+      "propuesta": "រាប់កន្លែង 3 ដែលអ្នកអាចធ្វើឱ្យប្រដាប់ភេទរបស់អ្នកសើមបាន។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "រាប់ភាពយន្ត 3 ដែលអ្នកចង់ឱ្យមាន កំណែ អាសអាភាស ។",
+      "propuesta": "រាប់ភាពយន្ត 3 ដែលអ្នកចង់ឱ្យមានកំណែអាសអាភាស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "រាប់ អាសអាភាស តារាសម្ដែង បច្ចុប្បន្ន 3 នាក់។",
+      "propuesta": "រាប់ឈ្មោះតារាសម្ដែងរឿងអាសអាភាសសម័យនេះ 3 នាក់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "រាប់ កម្មវិធី 3 ដែលអ្នកបើកដោយស្វ័យប្រវត្តិពេលភ្ញាក់ពីគេង។",
+      "propuesta": "រាប់កម្មវិធី 3 ដែលអ្នកបើកភ្លាមៗពេលភ្ញាក់ពីគេង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "រាប់អត្ថប្រយោជន៍ 3 នៃ ការនោមលើគ្នាផ្លូវភេទ ។",
+      "propuesta": "រាប់អត្ថប្រយោជន៍ 3 នៃការនោមដាក់គ្នាពេលរួមភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នករៀនពី រៀលីធី ទូរទស្សន៍ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលរៀនបានពីការមើល reality show។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអាចជំនួស ប្រដាប់រំញ័រ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអាចជំនួសប្រដាប់រំញ័របាន។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "រាប់សញ្ញា 3 ដែលធ្វើឱ្យអ្នកគិតថាកំពុងនៅក្នុង ពុល ទំនាក់ទំនង ។",
+      "propuesta": "រាប់សញ្ញា 3 ដែលធ្វើឱ្យអ្នកគិតថាកំពុងនៅក្នុងទំនាក់ទំនងមិនល្អដែលប៉ះពាល់ផ្លូវចិត្ត។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "រាប់គុណវិបត្តិ 3 នៃការធ្វើជា អាសអាភាស តារាសម្ដែង ។",
+      "propuesta": "រាប់គុណវិបត្តិ 3 នៃការធ្វើជាតារាសម្ដែងរឿងអាសអាភាស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "រាប់ សម្លៀកបំពាក់តួ សិចស៊ី 3 ឈុត។",
+      "propuesta": "រាប់ឈុតបន្លំខ្លួនសិចស៊ី 3 ឈុត។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "រាប់ អ៊ីមូជី 3 ដែលមានន័យផ្លូវភេទ។",
+      "propuesta": "រាប់អ៊ីមូជី 3 ដែលមានន័យផ្លូវភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "រាប់វិធី 3 ធ្វើខ្នោះដៃ ធ្វើនៅផ្ទះ ។",
+      "propuesta": "រាប់វិធី 3 ធ្វើខ្នោះដៃនៅផ្ទះ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "រាប់ឃ្លា 3 ដែលតែងឮក្នុង អាសអាភាស ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលតែងឮក្នុងរឿងអាសអាភាស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "រាប់កន្លែង 3 ដែលអ្នកមិនចង់ជួប មេ របស់អ្នក។",
+      "propuesta": "រាប់កន្លែង 3 ដែលអ្នកមិនចង់ជួបមេរបស់អ្នក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "រាប់ការងារ 3 ដែលតែងលេចឡើងក្នុងភាពយន្ត អាសអាភាស ។",
+      "propuesta": "រាប់មុខរបរ 3 ដែលតែងលេចឡើងក្នុងភាពយន្តអាសអាភាស។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "រាប់ រៀលីធី កម្មវិធី 3 ដែលអ្នកនឹងការពារថា «មិនមែន សំរាម ទូរទស្សន៍ ទេ»។",
+      "propuesta": "រាប់កម្មវិធី reality show 3 ដែលអ្នកហ៊ានអះអាងថា «មិនមែនកម្មវិធីអត់ប្រយោជន៍ទេ»។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ ការធ្វើឲ្យស រន្ធគូថ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ធ្វើឱ្យរន្ធគូថសឡើង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "រាប់ហេតុផល 3 សម្រាប់បដិសេធ ការរួមភេទបីនាក់ ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់បដិសេធការរួមភេទបីនាក់។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "រាប់ហេតុផល 3 សម្រាប់លាប ទឹកជ្រលក់ Caesar លើប្រដាប់ភេទ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់លាបទឹកជ្រលក់ Caesar លើប្រដាប់ភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "រាប់ហេតុផល 3 សម្រាប់ប្រើ ខ្សែក្រវាត់បិទប្រដាប់ភេទ ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់ប្រើខ្សែក្រវាត់បិទប្រដាប់ភេទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "រាប់ប្រតិកម្ម 3 ពេលមានគេប្រាប់ថាគេមាន ក្លាមីឌៀ ក្រោយអ្នកបានរួមភេទជាមួយគេ។",
+      "propuesta": "រាប់ប្រតិកម្ម 3 ពេលមានគេប្រាប់ថាគេមានជំងឺក្លាមីឌៀ ក្រោយអ្នកបានរួមភេទជាមួយគេ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "រាប់ ស៊េរី 3 ដែលអ្នកចង់រស់នៅក្នុងនោះ។",
+      "propuesta": "រាប់រឿងភាគ 3 ដែលអ្នកចង់រស់នៅក្នុងនោះ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "រាប់ ប្រភេទ អាសអាភាស ចម្លែកបំផុត 3 ។",
+      "propuesta": "រាប់ប្រភេទរឿងអាសអាភាសចម្លែកបំផុត 3។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "រាប់កម្មវិធីកុមារភាពល្អបំផុត 3 របស់អ្នក។",
+      "propuesta": "រាប់កម្មវិធីទូរទស្សន៍ល្អបំផុត 3 ដែលអ្នកបានមើលកាលពីក្មេង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "និយាយឈ្មោះទីក្រុង ផ្លែឈើ និងសត្វមួយ ដែលចាប់ផ្តើមដោយអក្សរ A ។",
+      "propuesta": "ប្រាប់ឈ្មោះទីក្រុង ផ្លែឈើ និងសត្វមួយ ដែលចាប់ផ្តើមដោយអក្សរ អ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
       "lista": "challenges123",
       "indice": 413,
       "original": "អ្នកត្រូវបានអញ្ជើញទៅ ជប់លៀង ហើយត្រូវយករបស់ 3 យ៉ាងដែលចាប់ផ្តើមដោយអក្សរដំបូងនៃឈ្មោះអ្នក។ តើអ្នកយកអ្វី?",
