@@ -3363,3 +3363,8 @@ Buscar también equivalentes fonéticos y flexionados, sin reemplazo mecánico. 
 ## Interferencia de lenguas próximas: karakalpako (`kaa`)
 
 Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `partyge`, `fart qılmaǵanman`, `friendzone'da`, `follow request`, `outfiti`, `freestyle battle`), buscar frases enteras en uzbeko: `hech qachon`, `qildingiz`, `qilmaganman`, `bo'lgan`, `ko'rmaganman`, `boshqa odam`, `o'yinchi`, `marta`, `qanday`, `do'stlarim`. Confirmar por frase completa: son lenguas túrquicas próximas y algunas formas comparten raíces. Para Impostor, detectar plantillas repetidas del tipo adjetivo + sustantivo (p. ej. `úlken`, `kishkene`, `bul`, `sol`) que aparentan unicidad, pero no constituyen palabras diferenciadas y jugables.
+
+## Interferencia multilingüe detectada en cabilio (`kab`)
+
+- Buscar `tegenover`, `möglichst`, `zodra`, `sobald`, `gymbros`, `staring contest`, `phone sex`, `whitey`, `threesome kiss`, `Sorry not sorry`, `Smokers drink`, `Single people drink`, y frases enteras copiadas de otra lengua. Detectar asimismo combinaciones mecánicas de sufijos posesivos/demostrativos (`-iw`, `-ik`, `-nneɣ`, `-nnwen`, `-is`, `-nsen`, `-agi`, `-inna`) en Impostor; no constituyen conceptos distintos.
+- En contacto con francés, comprobar los giros `le plus`, `récemment`, `faux compte`, `pire expérience`, `double menton`, `position sexuelle`, `numéro inconnu`, `en ralenti`, `en direct` y `gorgée(s)` en contexto. No prohibir préstamos asentados ni sustituir marcas accesibles arbitrariamente.
