@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -2962,12 +2962,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 598,
       "original": "מעולם לא התחרטתי על הודעה ששלחתי היום. להניח את הטלפון ולהפסיק לעשות שטויות",
       "propuesta": "מעולם לא התחרטתי על הודעה ששלחתי היום. תניח/י את הטלפון ותפסיק/י לעשות שטויות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "מעולם לא ליקקתי יותר מווגינה אחת בלילה אחד",
+      "propuesta": "מעולם לא ירדתי ליותר מאישה אחת בלילה אחד"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "מעולם לא היה לי הוקאפ עם מישהו שיש בינינו פער גיל של יותר מ-10 שנים",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו שיש בינינו פער גיל של יותר מ-10 שנים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "מעולם לא היה לי הוקאפ עם מישהו שיש בינינו פער גיל של יותר מ-5 שנים",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו שיש בינינו פער גיל של יותר מ-5 שנים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "מעולם לא היה לי הוקאפ רק כדי לפגוע באדם שלישי",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו רק כדי לפגוע באדם אחר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "מעולם לא היה לי הוקאפ מתוך ייאוש",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו מתוך ייאוש"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "מעולם לא היה לי הוקאפ מתוך רחמים",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו מתוך רחמים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "מעולם לא היה לי הוקאפ עם מישהו שנמצא כאן",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו שנמצא כאן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "מעולם לא היה לי הוקאפ עם מישהו שרק עכשיו הקיא",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו שרק עכשיו הקיא"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "מעולם לא היה לי הוקאפ עם מישהו שבכלל לא מצא חן בעיניי",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו שבכלל לא מצא חן בעיניי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "מעולם לא היה לי הוקאפ עם אדם שהיה בזוגיות",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו שהיה בזוגיות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "מעולם לא התחרטתי מיד אחרי הוקאפ",
+      "propuesta": "מעולם לא התמזמזתי עם מישהו והתחרטתי על זה מיד"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "מעולם לא היה לי הוקאפ באותו לילה עם 2 אנשים או יותר ממגדרים שונים",
+      "propuesta": "מעולם לא התמזמזתי באותו לילה עם 2 אנשים או יותר ממגדרים שונים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "מעולם לא היה לי הוקאפ עם 2 אנשים או יותר באותו לילה",
+      "propuesta": "מעולם לא התמזמזתי עם 2 אנשים או יותר באותו לילה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "מעולם לא היה לי הוקאפ עם 2 אנשים באותו זמן",
+      "propuesta": "מעולם לא התמזמזתי עם 2 אנשים באותו זמן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "מעולם לא היה לי הוקאפ עם אותו אדם שגם חבר/ה שלי היה איתו",
+      "propuesta": "מעולם לא התמזמזתי עם אותו אדם שחבר/ה שלי התמזמז/ה איתו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "מעולם לא היה לי הוקאפ עם החבר/ה הכי טוב/ה שלי",
+      "propuesta": "מעולם לא התמזמזתי עם החבר/ה הכי טוב/ה שלי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "מעולם לא היה לי הוקאפ עם מי שקורא/ת עכשיו את הקלף הזה",
+      "propuesta": "מעולם לא התמזמזתי עם מי שקורא/ת עכשיו את הקלף הזה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "מעולם לא היה לי הוקאפ או סקס עם תייר/ת או אדם מחו״ל",
+      "propuesta": "מעולם לא התמזמזתי או שכבתי עם מישהו מחו״ל"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "מעולם לא היה לי הוקאפ או סקס עם האקס/ית של חבר/ה",
+      "propuesta": "מעולם לא התמזמזתי או שכבתי עם האקס/ית של חבר/ה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "מעולם לא סיימתי לאונן והשארתי את הידיים בלי לשטוף",
+      "propuesta": "מעולם לא אוננתי בלי לשטוף ידיים אחר כך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "מעולם לא שכחתי אדם שהיה לי איתו הוקאפ",
+      "propuesta": "מעולם לא שכחתי מישהו שהתמזמזתי איתו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "מעולם לא רציתי להתחיל עם מישהו שנמצא כאן",
+      "propuesta": "מעולם לא רציתי להתמזמז עם מישהו שנמצא כאן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "מעולם לא נקרע לי הפרנולום של הפין בזמן סקס",
+      "propuesta": "מעולם לא נקרע לי הרסן של הפין (העור שמתחת לעטרה) בזמן סקס"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "מעולם לא צילמתי תמונה מפורשת או עירומה של עצמי",
+      "propuesta": "מעולם לא צילמתי תמונה פרובוקטיבית של עצמי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "בחיים לא יהיה לי הוקאפ עם מישהו שנמצא כאן",
+      "propuesta": "בחיים לא אתמזמז עם מישהו שנמצא כאן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "מעולם לא הייתי מוכן/ה למות בשביל מישהו אחר",
+      "propuesta": "בחיים לא אקריב את חיי בשביל מישהו אחר"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
