@@ -122,7 +122,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -276,6 +283,167 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "ruta": "ios/game_data_ko_CN.json",
       "lista": "frikiQuestions",
       "indice": 21,
+      "original": "차례대로 영화 악당을/를 하나씩 말해.",
+      "propuesta": "차례대로 영화 속 악당을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "차례대로 애니메이션을/를 하나씩 말해.",
+      "propuesta": "차례대로 애니메이션 제목을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "차례대로 유럽 수도을/를 하나씩 말해.",
+      "propuesta": "차례대로 유럽의 수도를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "차례대로 여러 나라의 유명 음식을/를 하나씩 말해.",
+      "propuesta": "차례대로 중국의 유명한 음식을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "차례대로 독재자을/를 하나씩 말해.",
+      "propuesta": "차례대로 독재자를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "차례대로 취했을 때나 숙취 때 생기는 증상을/를 하나씩 말해.",
+      "propuesta": "차례대로 술에 취하거나 숙취가 있을 때 나타나는 증상을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "차례대로 광고 문구을/를 하나씩 말해.",
+      "propuesta": "차례대로 광고 문구를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "차례대로 새 종류을/를 하나씩 말해.",
+      "propuesta": "차례대로 새의 종류를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "차례대로 약속을 취소할 핑계을/를 하나씩 말해.",
+      "propuesta": "차례대로 약속을 취소할 핑계를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "차례대로 스폰지밥 명대사을/를 하나씩 말해.",
+      "propuesta": "차례대로 스폰지밥의 명대사를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "차례대로 여러 나라의 유명 축구선수을/를 하나씩 말해.",
+      "propuesta": "차례대로 유명 축구 선수를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "차례대로 악기을/를 하나씩 말해.",
+      "propuesta": "차례대로 악기를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "차례대로 보드게임을/를 하나씩 말해.",
+      "propuesta": "차례대로 보드게임을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "차례대로 술 브랜드을/를 하나씩 말해.",
+      "propuesta": "차례대로 술 브랜드를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "차례대로 침대에서 쓸 수 있는 물건을/를 하나씩 말해.",
+      "propuesta": "차례대로 침대에서 쓸 수 있는 물건을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "차례대로 남아메리카 국가을/를 하나씩 말해.",
+      "propuesta": "차례대로 남아메리카 국가를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "차례대로 알파벳 순서의 나라을/를 하나씩 말해.",
+      "propuesta": "차례대로 가나다순으로 나라 이름을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "차례대로 심슨 가족 캐릭터을/를 하나씩 말해.",
+      "propuesta": "차례대로 심슨 가족 캐릭터를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "차례대로 대표적인 아시아 음식을/를 하나씩 말해.",
+      "propuesta": "차례대로 아시아의 대표 음식을 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "차례대로 카마수트라 체위을/를 하나씩 말해.",
+      "propuesta": "차례대로 카마수트라 체위를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "차례대로 비디오게임 시리즈을/를 하나씩 말해.",
+      "propuesta": "차례대로 비디오게임 시리즈를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "차례대로 ‘마시다’를 뜻하는 다른 표현을/를 하나씩 말해. 흔한 속어도 인정.",
+      "propuesta": "차례대로 ‘마시다’와 뜻이 비슷한 표현을 하나씩 말해. 흔한 속어도 인정."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "차례대로 슈퍼히어로을/를 하나씩 말해.",
+      "propuesta": "차례대로 슈퍼히어로를 하나씩 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
       "original": "차례대로 영화 악당을/를 하나씩 말해.",
       "propuesta": "차례대로 영화 속 악당을 하나씩 말해."
     }
