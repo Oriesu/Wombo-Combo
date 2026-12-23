@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          219
+          413
         ]
       ]
     },
@@ -481,12 +481,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 215,
       "original": "დაასახელე ნუდისტობის 3 მიზეზი",
       "propuesta": "დაასახელე საჯარო ადგილას შიშვლად სიარულის 3 მიზეზი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "დაასახელე 3 მიზეზი, რატომ წახვიდოდი რეალითი შოუში როგორც სინგლი",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ წახვიდოდი რეალითი შოუში და თავს მარტოხელად გაასაღებდი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "დაასახელე 3 მიზეზი, რატომ დაელაპარაკები ისევ შენს ექსს",
+      "propuesta": "დაასახელე 3 მიზეზი, რატომ დაელაპარაკებოდი ისევ შენს ყოფილ შეყვარებულს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "თქვი 3 აპი, რომელიც სინგლისთვის აუცილებელია",
+      "propuesta": "თქვი 3 აპლიკაცია, რომელიც აუცილებელია მათთვის, ვისაც შეყვარებული არ ჰყავს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "თქვი 3 რამ, რასაც კარგი ფართის მერე ჭამ",
+      "propuesta": "თქვი 3 რამ, რასაც კარგი წვეულების შემდეგ ჭამ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "თქვი 3 რამ, რაც წინასაარჩევნო დაპირებაზე ნაკლებ ხანს ძლებს",
+      "propuesta": "თქვი 3 რამ, რაც ცნობილი ადამიანის ქორწინებაზე ნაკლებ ხანს ძლებს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "თქვი 3 რამ, რასაც ტრაკივით (ძალიან ცუდად) აკეთებ",
+      "propuesta": "თქვი 3 რამ, რასაც საშინლად ცუდად აკეთებ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "თქვი 3 სახელი, რომლებიც ყველაზე ქაჯურად ჟღერს",
+      "propuesta": "თქვი 3 სახელი, რომელიც სტერეოტიპულად დიდ მოქეიფეს შეეფერება"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "თქვი ნიმფომანთან ურთიერთობის 3 პრობლემა",
+      "propuesta": "თქვი სექსზე დამოკიდებულ ადამიანთან ურთიერთობის 3 პრობლემა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "თქვი 3 პროფესია, რაც გაფანტაზიორებს",
+      "propuesta": "თქვი 3 პროფესია, რომელიც ფანტაზიებს აღგიძრავს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "თქვი ფართიზე ალკოჰოლის შეპარების 3 ტექნიკა",
+      "propuesta": "თქვი წვეულებაზე ალკოჰოლის შეპარების 3 გზა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "თქვი სკოლაში შპარგალკის გამოყენების 3 ტექნიკა",
+      "propuesta": "თქვი სკოლაში გადაწერის 3 გზა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "თქვი დისტანციური ურთიერთობის 3 პლიუსი",
+      "propuesta": "თქვი შორ მანძილზე ურთიერთობის 3 უპირატესობა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "თქვი ან განასახიერე 3 პოზა, რომლის მოსინჯვაც გინდა",
+      "propuesta": "თქვი ან განასახიერე 3 სექსუალური პოზა, რომლის მოსინჯვაც გინდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "წარმოიდგინე შენი რუმმეითისთვის რამე ნაბიჭვრობის გაკეთების 3 გზა",
+      "propuesta": "წარმოიდგინე 3 საშინელი ხუმრობა, რომელსაც შენს თანამობინადრეს მოუწყობდი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "დაასახელე შენი 3 უსარგებლო სქილი, რითიც ამაყობ",
+      "propuesta": "დაასახელე შენი 3 უსარგებლო უნარი, რომლითაც ამაყობ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "დაასახელე 3 ადგილი, სადაც 'ამის' დასველება შეგიძლია",
+      "propuesta": "დაასახელე 3 ადგილი, სადაც პენისის დასველება შეგიძლია"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "დაასახელე 3 ადგილი, სადაც შეიძლება დაგაბან",
+      "propuesta": "დაასახელე 3 ადგილი, სადაც ვინმემ შეიძლება შეგკრას"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 325,
+      "original": "დაასახელე 3 ადამიანი, ვის დანახვაზეც გერევა",
+      "propuesta": "დაასახელე 3 ადამიანი, ვის დანახვაზეც გული გერევა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "დაასახელე 3 მეგობარი, ვინც დილის 7-მდე ფართიზე ვერ ძლებს",
+      "propuesta": "დაასახელე 3 მეგობარი, ვინც დილის 7 საათამდე გარეთ გართობას ვერ გაუძლებდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "დაასახელე 'ოქროს წვიმის' 3 ბენეფიტი",
+      "propuesta": "დაასახელე „ოქროს შხაპის“ 3 უპირატესობა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "დაასახელე 3 რამ, რაც ცუდად ბერდება",
+      "propuesta": "დაასახელე 3 რამ, რაც დროთა განმავლობაში მიმზიდველობას კარგავს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "დაასახელე 3 რამ, რაც შეხების გარეშე უნდა გაადიდო",
+      "propuesta": "დაასახელე 3 რამ, რისი გადიდებაც შეხების გარეშე შეგიძლია"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "დაასახელე 3 ადამიანი, ვისთანაც შენ მარცხნივ მყოფ მოთამაშეს ბინძური რაღაცების კეთება უნდოდეს",
+      "propuesta": "დაასახელე 3 ადამიანი, ვისთანაც შენ მარცხნივ მყოფ მოთამაშეს ბინძური რაღაცების გაკეთება მოუნდებოდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "დაასახელე სამეულზე უარის თქმის 3 მიზეზი",
+      "propuesta": "დაასახელე სამკაციან სექსზე უარის თქმის 3 მიზეზი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "დაასახელე 3 ტიპის მესიჯი, რომელსაც წაკითხულზე ტოვებ",
+      "propuesta": "დაასახელე 3 ტიპის შეტყობინება, რომელსაც კითხულობ და არ პასუხობ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "გეპატიჟებიან ფართიზე და უნდა წაიღო 3 ნივთი, რომელიც შენი სახელის პირველ ასოზე იწყება. რას წაიღებ?",
+      "propuesta": "გეპატიჟებიან წვეულებაზე და უნდა წაიღო 3 ნივთი, რომელთა სახელები შენი სახელის პირველ ასოზე იწყება. რას წაიღებ?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    220
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
