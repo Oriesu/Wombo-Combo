@@ -97,13 +97,112 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_kab.json": "f307e88bcb44915b3da3944337bfba9273eb7b97"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "S nnuba, init-d ismawen n dictateurs",
+      "propuesta": "S nnuba, init-d ismawen n inebbaḍen iḥekkmen s leqher"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "S nnuba, init-d ayen i d-yeṭṭafaren taɛeqqayt neɣ la gueule de bois",
+      "propuesta": "S nnuba, init-d ayen i d-yeṭṭafaren tissit n waṭas n ccrab neɣ lewjaɛ n uzekka-nni"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "S nnuba, init-d slogans n publicité",
+      "propuesta": "S nnuba, init-d tifyar yettwassnen n useɣres"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "S nnuba, init-d tiḥeǧǧa i wakken ad tesfesxeḍ rendez-vous neɣ sortie",
+      "propuesta": "S nnuba, init-d tisebba i wakken ad tesfesxem tuffɣa n tmeddit"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "S nnuba, init-d tifyar icebḥen seg films neɣ séries iqbayliyen d izzayriyen",
+      "propuesta": "S nnuba, init-d tifyar yettwassnen deg isura neɣ israyen iqbayliyen d izzayriyen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "S nnuba, init-d ismawen n footballeurs iqbayliyen neɣ izzayriyen",
+      "propuesta": "S nnuba, init-d ismawen n yimeẓla n ddabex n uḍar iqbayliyen neɣ izzayriyen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "S nnuba, init-d jeux de société",
+      "propuesta": "S nnuba, init-d ismawen n wuraren n ṭṭabla"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "S nnuba, init-d marques n l'alcool",
+      "propuesta": "S nnuba, init-d ismawen n tmarcin n ccrab"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "S nnuba, init-d tiɣawsiwin i nezmer ad nessemres deg yidles n taddart... neɣ deg wussu",
+      "propuesta": "S nnuba, init-d tiɣawsiwin i nezmer ad nessemres deg wussu"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "S nnuba, init-d timura n Tegzirin n Wenẓul n Marikan",
+      "propuesta": "S nnuba, init-d timura n Marikan n Wenẓul"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "S nnuba, init-d synonyms neɣ slang i «sew»",
+      "propuesta": "S nnuba, init-d awalen d tenfaliyin yesɛan anamek n «sew»"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "S nnuba, init-d super-héros",
+      "propuesta": "S nnuba, init-d iwudam yesɛan tazmert ur nesɛi ara imdanen nniḍen"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "S nnuba, init-d villains n films",
+      "propuesta": "S nnuba, init-d iwudam n ccer deg yisura"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
