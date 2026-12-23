@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          239
         ]
       ]
     },
@@ -436,12 +436,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 155,
       "original": "ऑर्जी शामिल करे के 3 कारण बतावऽ",
       "propuesta": "ऑर्जी में शामिल होवे के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "सेक्स के बाद शरीर दर्द नइ हो—ए खातिर 3 तरीका बतावऽ",
+      "propuesta": "सेक्स के बाद मांसपेशी में दर्द नइ हो—ए खातिर 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "शावर मुँह के 3 इस्तेमाल बतावऽ",
+      "propuesta": "शावर के मुँह के 3 इस्तेमाल बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "अपन बाप के साथ स्ट्रिप क्लब जाए के 3 फायदा बतावऽ",
+      "propuesta": "अपन बाप के साथ वेश्यालय जाए के 3 फायदा बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Vaseline के 3 मुख्य इस्तेमाल बतावऽ",
+      "propuesta": "वैसलीन के 3 मुख्य इस्तेमाल बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "वर्जिन मैरी एतना मासूम नइ रहली—ए बात के 3 दलील देऽ",
+      "propuesta": "वर्जिन मैरी एतना पाक-साफ नइ रहली—ए बात के 3 दलील देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "«एक आखिरी पेय आउर घर» मना करे के 3 ठोस बहाना देऽ",
+      "propuesta": "«एक आखिरी ड्रिंक आउ घर» मना करे के 3 ठोस बहाना देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "नग्न भेजे के 3 कारण देऽ",
+      "propuesta": "नग्न फोटो भेजे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "इरेक्शन नाकाम हो जाए त माफ करे कि बहाना देवे के 3 कारण देऽ",
+      "propuesta": "लिंग खड़ा नइ हो पाए त माफ करे कि बहाना देवे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "अपन दोस्त के एक्स से मिले के 3 कारण देऽ",
+      "propuesta": "अपन दोस्त के एक्स से भेंट करे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "सार्वजनिक यातायात में सेक्स करे के 3 कारण देऽ",
+      "propuesta": "बस-ट्रेन जइसन सार्वजनिक सवारी में सेक्स करे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "नग्नतावाद करे के 3 कारण देऽ",
+      "propuesta": "नंगा घूमे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "पिता आउर पुत्र दुनू के साथ सेक्स करे के—लेकिन पवित्र आत्मा के साथ नइ—3 कारण बोलऽ",
+      "propuesta": "बाप आउ बेटा दुनू के साथ सेक्स करे के 3 कारण बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Bigg बॉस के रोमांस से भी जादे असली 3 चीज बतावऽ",
+      "propuesta": "बिग बॉस में दिखे वाला नकली रोमांस से भी जादे असली 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "2-मिनट Maggi से भी कम टिके वाला 3 चीज बतावऽ",
+      "propuesta": "2-मिनट मैगी से भी कम टिके वाला 3 चीज बतावऽ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    240
   ]
 }
 <!-- AUDIT-END -->
