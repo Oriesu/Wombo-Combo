@@ -111,7 +111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -614,12 +614,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Hogy az összes kisgyerek rád mutogat és sírni kezd, vagy hogy az összes idősebb ember összetéveszt téged valakivel, aki tartozik nekik?",
       "propuesta": "Inkább minden kisgyerek rád mutatna és sírni kezdene, vagy minden idős ember összetévesztene valakivel, aki tartozik neki?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Inkább a saját árnyékod próbálna megölni naponta háromszor, vagy magad is heretorziót szenvedne el?",
+      "propuesta": "Inkább a saját árnyékod próbálna megölni naponta háromszor, vagy herecsavarodásod lenne?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "Inkább tévedésből nyilvánosan cancellálnának, vagy soha többé nem kapnál orális szexet?",
+      "propuesta": "Inkább tévedésből nyilvánosan kiközösítenének, vagy soha többé nem kapnál orális szexet?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Inkább egy jólelkű milliomos szolgája lennél vagy egy borzalmas ember párja?",
+      "propuesta": "Inkább egy jólelkű milliomos rabszolgája lennél vagy egy igazi seggfej párja?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Inkább boldog hajléktalan lennél az USA középnyugati részének egy demokrata államában, vagy Hitler két évvel az öngyilkossága előtt?",
+      "propuesta": "Inkább boldog hajléktalan lennél egy nagyvárosban, vagy Hitler két évvel az öngyilkossága előtt?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Inkább folyamatosan azt éreznéd, hogy bepisilsz, vagy hogy lezuhansz egy szakadékba?",
+      "propuesta": "Inkább folyamatosan azt éreznéd, hogy mindjárt bepisilsz, vagy hogy egy szakadékba zuhansz?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Kizárólag kitalált közmondásokon keresztül kell kommunikálnia, vagy ha minden beszélgetése abszurd erkölcsiséggel végződik?",
+      "propuesta": "Inkább csak kitalált közmondásokkal kommunikálhatnál, vagy minden beszélgetést egy abszurd tanulsággal kellene lezárnod?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Mindig meleg párnával kell aludnia, vagy olyan zuhanyfejjel kell zuhanyoznia, amely megsérti szappanozás közben?",
+      "propuesta": "Inkább mindig forró párnán aludnál, vagy olyan zuhanyfejjel zuhanyoznál, amely sérteget mosakodás közben?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Minden állásinterjún dinoszaurusz jelmezt kell viselnie, vagy minden esküvőn bohócnak öltözve kell megjelennie?",
+      "propuesta": "Inkább dinoszauruszjelmezben mennél minden állásinterjúra, vagy bohócnak öltözve jelennél meg minden esküvőn?"
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Inkább pornó nélküli világban élnél, vagy olyanban, ahol évente egyszer van egy „Purge” éjszaka?",
+      "propuesta": "Inkább pornó nélküli világban élnél, vagy olyanban, ahol évente egyszer van egy Bűn éjszakája?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
