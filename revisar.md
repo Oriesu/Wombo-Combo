@@ -182,6 +182,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -1830,12 +1866,862 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Van a una fiesta: ¿quién se duerme primero, a quién le da una intoxicación alcohólica y quién se coge a quien organiza la fiesta?",
       "propuesta": "Van a una fiesta: ¿quién se duerme primero, a quién le da un coma etílico y quién se coge a quien organiza la fiesta?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- debe hacerte un chupetón en la parte del cuerpo que elija o tomá 3 tragos",
+      "propuesta": "---- debe hacerte un chupetón en la parte del cuerpo que elija. Si no lo hace, vos tomás 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Cada jugador debe darte un mordisco donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)",
+      "propuesta": "Cada uno de los demás jugadores debe darte un mordisco donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Cada uno de los demás jugadores debe darte un cachetazo en la parte del cuerpo que elija o tomá un trago por jugador",
+      "propuesta": "Cada uno de los demás jugadores debe darte un cachetazo en la parte del cuerpo que elija o vos tomás un trago por cada uno de ellos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Cada jugador debe lamerte donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)",
+      "propuesta": "Cada uno de los demás jugadores debe lamerte donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Comentá 'Uff qué HOT' en la primera foto que te aparezca al abrir Instagram",
+      "propuesta": "Comentá 'Uf, qué sexy' en la primera foto que te aparezca al abrir Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Dale un beso a todas las personas de tu mismo género o tomá 3 tragos",
+      "propuesta": "Dale un beso rápido en los labios a todas las personas de tu mismo género o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Dale un beso a todas las personas del género contrario o tomá 3 tragos",
+      "propuesta": "Dale un beso rápido en los labios a todas las personas del género contrario o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Dale 5 likes a la primera persona no famosa que te aparezca en Instagram o tomá 3 tragos",
+      "propuesta": "Dale 'me gusta' a 5 fotos de la primera persona no famosa que te aparezca en Instagram o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Dale un beso a la persona de más edad",
+      "propuesta": "Dale un beso rápido en los labios a la persona de más edad"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Declarale tu amor al primer chat de WhatsApp que tengas abierto (no cuentan familiares ni grupos) o tomá 4 tragos",
+      "propuesta": "Declarale tu amor a la primera persona de tu lista de chats de WhatsApp (no cuentan familiares ni grupos) o tomá 4 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Durante 2 rondas, vos y el jugador de enfrente harán los retos de ambos",
+      "propuesta": "Durante 2 rondas, vos y el jugador de enfrente deberán hacer los retos de ambos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Los demás jugadores eligen entre 2 y #### objetos que se puedan apilar. Hacé una torre usando solo la boca; si se cae, tomá 3 tragos",
+      "propuesta": "Los demás jugadores eligen entre 2 y #### objetos que se puedan apilar. Hacé una torre usando solo la boca; si fallás, tomás"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Mandá un mensaje proponiendo tener sexo a la tercera persona de tu WhatsApp o tomá 3 tragos",
+      "propuesta": "Mandale un mensaje proponiéndole tener sexo a la tercera persona de tu lista de chats de WhatsApp o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Mandá una solicitud a una cuenta privada de Instagram que el resto de jugadores elija. Si te acepta antes de que termine la partida, repartís 3 tragos",
+      "propuesta": "Mandá una solicitud de seguimiento a una cuenta privada de Instagram que elijan los demás jugadores. Si te acepta antes de que termine la partida, repartí 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Hacé #### burpees o tomá la mitad de tragos (redondeando hacia arriba)",
+      "propuesta": "Hacé #### burpees o tomá la mitad de esa cantidad en tragos, redondeando hacia arriba"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Hacé una batalla de freestyle con ----",
+      "propuesta": "Hacé una batalla de rap improvisado con ----"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Hacé una sentadilla con un objeto en equilibrio sobre tu cabeza. Si se cae, tomá 2 tragos",
+      "propuesta": "Hacé una sentadilla con un objeto en equilibrio sobre tu cabeza. Si fallás, tomá 2 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Sacate una foto sacando papada y mandásela a tu crush o tomá 3 tragos",
+      "propuesta": "Sacate una foto sacando papada y mandásela a la persona que te gusta o tomá 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "Lanzá una moneda al aire. Si sale cruz, tomás 4 tragos. Si sale cara, tomás 5. Jodete",
+      "propuesta": "Lanzá una moneda al aire. Si sale cruz, tomás 4 tragos. Si sale cara, tomás 5 tragos. Jodete"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Pedí un deseo realista. Hasta el final del juego, los demás tienen que intentar que se cumpla",
+      "propuesta": "Pedí un deseo realista. Hasta el final del juego, los demás jugadores deberán hacer que se cumpla"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Terminá todas las frases con 'bro' durante una ronda. Si te olvidás, tomás",
+      "propuesta": "Terminá todas las frases con 'boludo' durante una ronda. Si te olvidás, tomás"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, dependés de tu equipo: toma un trago por cada pantalla de celular rota o rayada",
+      "propuesta": "----, dependés de tu equipo: tomá un trago por cada pantalla de celular rota o rayada que haya en tu equipo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, tenés un minuto para fijarte bien en la ropa del otro equipo. Después salí del grupo mientras preparan 6 preguntas sobre su ropa. Si acertás 3, gana tu equipo.",
+      "propuesta": "----, tenés un minuto para fijarte bien en la ropa del otro equipo. Después salí del grupo mientras preparan 6 preguntas sobre su ropa. Si acertás al menos 3, gana tu equipo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, tu equipo decide: o te terminás el vaso o todos toman 1 trago. Acá se ve quiénes son amigos de verdad",
+      "propuesta": "----, tu equipo decide: o te terminás el vaso o cada uno de tus compañeros toma 1 trago. Acá se ve quiénes son amigos de verdad"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Cada equipo elige a un jugador para tomarse un shot. Al terminarlo, pondrá el vaso boca abajo, colocará un dedo encima y dará 5 vueltas alrededor. Quien termine más rápido gana.",
+      "propuesta": "Cada equipo elige a un jugador para tomarse un trago corto. Al terminarlo, pondrá el vaso boca abajo, colocará un dedo encima y dará 5 vueltas a su alrededor. Quien termine más rápido gana."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentarán a un duelo de sentadillas. Gana el que sea capaz de hacer más sentadillas en 20 segundos.",
+      "propuesta": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentan en un duelo de sentadillas. Gana quien haga más en 20 segundos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Cada equipo escoge un representante. Los representantes deben llenar sus vasos antes de enfrentarse en duelo. Gana el jugador que termine su vaso primero y logre un flip cup.",
+      "propuesta": "Cada equipo elige un representante y ambos llenan sus vasos. Gana quien termine su bebida primero y consiga voltear su vaso vacío de un toque para que caiga boca abajo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "El equipo con más jugadores que tengan una app de citas en el celular brinda y toma en honor al amor",
+      "propuesta": "El equipo con más jugadores que tengan una aplicación de citas en el celular brinda y toma en honor al amor"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "El primer equipo en sacarse un selfie grupal donde salgan todos haciendo el mismo gesto gana.",
+      "propuesta": "El primer equipo en tomarse una foto grupal donde todos hagan el mismo gesto gana."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "El primer jugador en mostrar una foto de su adorable niñez hace ganar a su equipo.",
+      "propuesta": "El primer jugador en mostrar una foto tierna de su infancia hace ganar a su equipo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Gana el equipo que pueda escribir más canciones del Festival de Viña del Mar en 30 segundos.",
+      "propuesta": "Gana el equipo que pueda escribir más canciones de Soda Stereo en 30 segundos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Gana el equipo que tenga al integrante con el outfit más caro.",
+      "propuesta": "Gana el equipo que tenga al integrante con la ropa más cara."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- y vos hacen un bottle flip. El primero que lo consiga hace beber al otro",
+      "propuesta": "---- y vos compiten lanzando una botella parcialmente llena para que caiga de pie. El primero que lo consiga hace tomar al otro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Toma quien lleve el outfit más caro",
+      "propuesta": "Toma quien lleve la ropa más cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Toman los gymbros",
+      "propuesta": "Toman los que viven en el gimnasio"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Beben los que tengan la pantalla del móvil rota o rayada",
+      "propuesta": "Toman los que tengan la pantalla del celular rota o rayada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Toma el que haya tenido una relación a distancia",
+      "propuesta": "Toman quienes hayan tenido una relación a distancia"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Los morenos toman",
+      "propuesta": "Toman los que tengan el pelo oscuro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Yo nunca he escuchado que la tengo pequeña",
+      "propuesta": "Nunca me han dicho que la tengo chica"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "Yo nunca he escuchado que ronco",
+      "propuesta": "Nunca me han dicho que ronco"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Yo nunca he acabado desayunando comida de madrugada a una hora en la que otra gente ya estaba empezando el día.",
+      "propuesta": "Yo nunca he terminado desayunando empanadas a una hora en la que otra gente ya estaba empezando el día."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Yo nunca he tomado más de 5 tragos en una noche",
+      "propuesta": "Yo nunca he tomado más de 5 cócteles en una noche"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Yo nunca me he tomado un shot en llamas",
+      "propuesta": "Yo nunca me he tomado un trago corto en llamas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Yo nunca he celebrado un gol que no ha sido",
+      "propuesta": "Yo nunca he celebrado un gol que luego anularon"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Yo nunca he comparado mi pene o mis tetas con mis amigos",
+      "propuesta": "Yo nunca he comparado mi pene o mis tetas con los de mis amigos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Yo nunca he conocido a un/a stripper",
+      "propuesta": "Yo nunca he conocido personalmente a alguien que hace striptease"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Yo nunca he contado las personas con las que me he besado",
+      "propuesta": "Yo nunca he contado con cuántas personas me he besado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Yo nunca he criticado el gusto musical de alguien teniendo auténtica basura en mis playlists.",
+      "propuesta": "Yo nunca he criticado el gusto musical de alguien teniendo pura basura en mis listas de reproducción."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Yo nunca he dado like a una foto antigua de alguien mientras le stalkeaba",
+      "propuesta": "Yo nunca le he dado 'me gusta' por accidente a una foto antigua mientras espiaba el perfil de alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Yo nunca he dejado plantada a una cita",
+      "propuesta": "Yo nunca he dejado plantada a una persona en una cita"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Yo nunca he dejado un tupper en la heladera tanto tiempo que ya daba miedo abrirlo.",
+      "propuesta": "Yo nunca he dejado un recipiente con comida en la heladera tanto tiempo que ya daba miedo abrirlo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Yo nunca he dejado una avería o desperfecto sin arreglar durante meses porque «todavía funciona».",
+      "propuesta": "Yo nunca he dejado algo dañado sin arreglar durante meses porque «todavía funciona»."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Yo nunca he desvirgado a alguien",
+      "propuesta": "Yo nunca he sido la primera pareja sexual de alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "Yo nunca he disfrutado que me den un cachetazo durante el sexo",
+      "propuesta": "Yo nunca he disfrutado de que me den un cachetazo durante el sexo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Yo nunca he enviado un mensaje hot a la persona equivocada",
+      "propuesta": "Yo nunca he enviado un mensaje subido de tono a la persona equivocada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Yo nunca he estado en la friendzone",
+      "propuesta": "Yo nunca me he quedado en la zona de amigos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Yo nunca he fumado hookah",
+      "propuesta": "Yo nunca he fumado en una pipa de agua"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Yo nunca he tenido sexo entre los pechos ni me lo han practicado",
+      "propuesta": "Yo nunca he practicado sexo entre los pechos ni me lo han practicado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Yo nunca hice bungee jumping",
+      "propuesta": "Yo nunca hice puenting"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Yo nunca he hecho sexting",
+      "propuesta": "Yo nunca he intercambiado mensajes o fotos sexuales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Yo nunca he hecho stream en Twitch",
+      "propuesta": "Yo nunca he hecho una transmisión en vivo en Twitch"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Yo nunca he hecho una foto a la comida y cuando he terminado de hacerla ya estaba fría.",
+      "propuesta": "Yo nunca me he demorado tanto en tomarle una foto a la comida que ya estaba fría cuando terminé."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Yo nunca he hecho una foto después de entrenar porque durante diez minutos parecía que estaba fuerte.",
+      "propuesta": "Yo nunca me he tomado una foto después de entrenar porque durante diez minutos me veía musculoso/a."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Yo nunca he influenciado a una persona para que corte con su pareja",
+      "propuesta": "Yo nunca he influido en alguien para que terminara con su pareja"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Yo nunca he jugado a un reto sexual asqueroso con comida",
+      "propuesta": "Yo nunca he jugado al juego sexual de la galleta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Yo nunca he jugado al strip poker",
+      "propuesta": "Yo nunca he jugado al póquer de prendas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Yo nunca he mentido en este yo nunca",
+      "propuesta": "Yo nunca he mentido en este juego del Yo nunca"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Yo nunca he pagado algo y he dicho «ya me hacéis la transferencia» sabiendo que tendría que perseguir a alguien durante semanas.",
+      "propuesta": "Yo nunca he pagado algo y he dicho «después me hacen la transferencia» sabiendo que tendría que perseguir a alguien durante semanas."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Yo nunca he perdido el sueño por ver una película de terror",
+      "propuesta": "Yo nunca he pasado una noche entera sin dormir por culpa de una película de terror"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Yo nunca he pensado cómo sería probar la regla",
+      "propuesta": "Yo nunca he pensado en probar la sangre menstrual"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Yo nunca he pensado que un audio de más de dos minutos debería ser ilegal.",
+      "propuesta": "Yo nunca he pensado que un mensaje de voz de más de dos minutos debería ser ilegal."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Yo nunca he practicado fisting",
+      "propuesta": "Yo nunca he practicado la penetración con el puño (fisting)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "Yo nunca he probado la menstruación",
+      "propuesta": "Yo nunca he probado sangre menstrual"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Yo nunca he recibido el contenido de un vaso en la cara",
+      "propuesta": "Yo nunca he recibido una bebida en la cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "Yo nunca he robado un trago en un boliche",
+      "propuesta": "Yo nunca me he robado un vaso de un boliche"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Yo nunca he sido infiel ni me han sido infiel",
+      "propuesta": "Yo nunca he sido infiel ni me han sido infieles"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Yo nunca he stalkeado a alguien presente",
+      "propuesta": "Yo nunca he espiado el perfil de alguien de acá en redes sociales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Yo nunca he subido algo a las redes sociales para que me respondiera mi crush",
+      "propuesta": "Yo nunca he subido algo a las redes sociales para que me respondiera la persona que me gusta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Yo nunca he tenido una resaca horrible",
+      "propuesta": "Yo nunca he tenido resaca"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Yo nunca he estado tan drogado que me he sentido realmente mal",
+      "propuesta": "Yo nunca he sufrido un bajón fuerte después de fumar marihuana"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Yo nunca he tenido un amigo o amiga con derecho",
+      "propuesta": "Yo nunca he tenido un amigo o amiga con derechos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Yo nunca he tenido un problema de erección",
+      "propuesta": "Yo nunca he perdido la erección justo cuando iba a tener sexo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Yo nunca he tenido una playlist cuyo nombre me daría vergüenza enseñar.",
+      "propuesta": "Yo nunca he tenido una lista de reproducción cuyo nombre me daría vergüenza mostrar."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Yo nunca he tenido una resaca de no acordarme de nada",
+      "propuesta": "Yo nunca he gastado una goma de borrar de tanto usarla"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Yo nunca he usado anteojos de sol para mirar a otra persona",
+      "propuesta": "Yo nunca he usado anteojos de sol para mirar disimuladamente a otra persona"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "Yo nunca he tenido Tinder",
+      "propuesta": "Yo nunca he usado Tinder"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Yo nunca he usado un test de embarazo",
+      "propuesta": "Yo nunca he usado una prueba de embarazo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Yo nunca he visto a uno de mis padres colocado",
+      "propuesta": "Yo nunca he visto a uno de mis padres drogado/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Yo nunca le he conseguido un lío a un amigo",
+      "propuesta": "Yo nunca le he conseguido una cita a un amigo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Yo nunca lo he hecho con más gente alrededor",
+      "propuesta": "Yo nunca he tenido sexo con más gente alrededor (el gato cuenta)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Yo nunca he dormido con mi mejor amigo/a",
+      "propuesta": "Yo nunca he tenido sexo con mi mejor amigo/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Yo nunca he dormido con un desconocido",
+      "propuesta": "Yo nunca he tenido sexo con un desconocido"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Yo nunca me he apuntado al gimnasio para coquetear",
+      "propuesta": "Yo nunca me he anotado en un gimnasio para chamuyar"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Yo nunca me he apuntado al gimnasio y he ido menos de cinco veces.",
+      "propuesta": "Yo nunca me he anotado en un gimnasio y he ido menos de cinco veces."
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Yo nunca me he corrido sin avisar",
+      "propuesta": "Yo nunca me he venido sin avisar"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Yo nunca me he enfadado jugando a un videojuego",
+      "propuesta": "Yo nunca me he enojado jugando a un videojuego"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Yo nunca he tenido algo con alguien de acá",
+      "propuesta": "Yo nunca me he chapado a alguien de acá"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Yo nunca he tenido algo con mi mejor amigo o amiga",
+      "propuesta": "Yo nunca me he besado con mi mejor amigo o amiga"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Yo nunca me he besado o acostado con un/a extranjero/a",
+      "propuesta": "Yo nunca me he besado ni acostado con un/a extranjero/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Yo nunca me he besado o acostado con el ex de un amigo/a",
+      "propuesta": "Yo nunca me he besado ni acostado con el ex de un amigo/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Yo nunca me he limpiado semen en las sábanas",
+      "propuesta": "Yo nunca he limpiado semen de las sábanas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Yo nunca tendría algo con alguien de acá",
+      "propuesta": "Yo nunca me besaría con alguien de acá"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "Chubasquero",
+      "propuesta": "Impermeable"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "Donut",
+      "propuesta": "Dona"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Monopatín",
+      "propuesta": "Patineta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Pradera",
+      "propuesta": "Pastizal"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Moqueta",
+      "propuesta": "Tapiz"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "Altavoz",
+      "propuesta": "Parlante"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "Prismáticos",
+      "propuesta": "Binoculares"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "Camarero",
+      "propuesta": "Mozo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Mando",
+      "propuesta": "Control de videojuegos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Empanadilla",
+      "propuesta": "Empanada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "Deberes",
+      "propuesta": "Tarea"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Mercadillo",
+      "propuesta": "Mercado ambulante"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Manopla",
+      "propuesta": "Mitón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "Perrito caliente",
+      "propuesta": "Pancho"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "Bolígrafo",
+      "propuesta": "Lapicera"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "Café solo",
+      "propuesta": "Café negro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "Jeans",
+      "propuesta": "Pantalón de jean"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "Mousepad",
+      "propuesta": "Alfombrilla para ratón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_RIOPLATENSE.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ginger ale",
+      "propuesta": "Gaseosa de jengibre"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "retos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
