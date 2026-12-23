@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          249
         ]
       ]
     },
@@ -301,12 +301,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 158,
       "original": "Mondj 3 red flaget, amikor ismerkedsz valakivel.",
       "propuesta": "Mondj 3 intő jelet, amikor ismerkedsz valakivel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "Mondj 3 legnagyobb hibát a jobb oldali játékosban.",
+      "propuesta": "Mondd meg a jobbra ülő játékos 3 legnagyobb hibáját."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Mondj 3 okot arra, miért napoznál topless.",
+      "propuesta": "Mondj 3 okot arra, miért lennél félmeztelen."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Mondj 3 okot arra, miért nem posztolnál képet a pároddal.",
+      "propuesta": "Mondj 3 okot arra, miért nem tennél ki közös képet a pároddal a közösségi oldalakra."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Mondj 3 kifogást vagy magyarázatot egy merevedési kudarcra.",
+      "propuesta": "Mondj 3 okot, ami miatt megbocsátanád vagy megmagyaráznád, ha nem áll fel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Mondj 3 okot arra, miért lennél nudista.",
+      "propuesta": "Mondj 3 okot arra, miért mutatkoznál meztelenül nyilvános helyen."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Mondj 3 okot arra, miért jelentkeznél a pároddal realitybe.",
+      "propuesta": "Mondj 3 okot arra, miért jelentkeznél a pároddal egy valóságshow-ba."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Mondj 3 okot arra, miért jelentkeznél szingliként realitybe.",
+      "propuesta": "Mondj 3 okot arra, miért jelentkeznél egy valóságshow-ba úgy, mintha szingli lennél."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Mondj 3 okot arra, miért feküdnél le az apával és a fiával, de a Szentlélekkel nem.",
+      "propuesta": "Mondj 3 okot arra, miért feküdnél le az apával és a fiával (de a Szentlélekkel nem)."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Mondj 3 appot, ami nélkülözhetetlen egy szinglinek.",
+      "propuesta": "Mondj 3 alkalmazást, ami nélkülözhetetlen egy szinglinek."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    250
   ]
 }
 <!-- AUDIT-END -->
