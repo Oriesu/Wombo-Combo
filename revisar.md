@@ -242,6 +242,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -13706,11 +13712,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: Bokabwana na ba équipes mibale mpe botelema face à face. Bosala course de relais ya kosilisa ba verres. Équipe ya liboso kosilisa elongi lisano",
       "propuesta": "Valar Drinkghulis: Bokabwana na ba ekipi mibale mpe botelema miso na miso. Bosala course de relais ya kosilisa ba verres. Ekipi ya liboso kosilisa elongi lisano"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- mpe yo bosala bottle flip. Moto ya liboso kolonga atinda mosusu amela",
+      "propuesta": "---- mpe yo bobwaka bouteille na mopɛpɛ mpo ebaluka mpe etelema na se na yango. Moto ya liboso kolonga atinda mosusu amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Mela ba gorgées ####; mosani ya mopanzi na yo ya mobali amela moko moke koleka, oyo ya loboko na ye ya mobali moko moke lisusu, kino 0",
+      "propuesta": "Mela ba gorgées ####; mosani oyo azali na droite na yo amela moko moke koleka, oyo azali na droite na ye moko moke lisusu, kino 0"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Mela ba gorgées 6; mosani ya mopanzi na yo ya mwasi amela 5, oyo ya loboko na ye ya mwasi 4, bongo bongo kino 0",
+      "propuesta": "Mela ba gorgées 6; mosani oyo azali na gauche na yo amela 5, oyo azali na gauche na ye 4, bongo bongo kino 0"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Moto oyo aseka facilement koleka amela",
+      "propuesta": "Moto oyo aseka na pete koleka amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Moto ya suka oyo apesaki kiss na moto oyo azalaki partenaire na ye te amela",
+      "propuesta": "Moto ya suka oyo apesaki lipwepwe na moto oyo azalaki partenaire na ye te amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Moto ya suka oyo asalaki kiss ya bato misato amela",
+      "propuesta": "Moto ya suka oyo asalaki lipwepwe ya bato misato amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Mela gorgée 1 mpo na notification non lue nyonso na téléphone na yo",
+      "propuesta": "Mela gorgée 1 mpo na notification nyonso oyo otangi naino te na téléphone na yo"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Moto oyo ayoki nsolo mabe koleka amela",
+      "propuesta": "Moto oyo abimisaka nsolo mabe koleka amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Moto oyo a drague mingi koleka amela",
+      "propuesta": "Moto oyo alandaka basi to mibali mingi koleka amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Moto oyo alekisi ntango molai koleka sans sexe amela",
+      "propuesta": "Moto oyo alekisi ntango molai koleka kozanga kosiba amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Moto oyo azali na chatouilles mingi koleka amela",
+      "propuesta": "Moto oyo aseka koleka soki batikali kosimba ye na ndenge ya kosɛkisa amela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Bato oyo bamɛlaka likaya bamɛlaka",
+      "propuesta": "Bato oyo bamɛlaka likaya bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Ba gymbros bamela",
+      "propuesta": "Bato oyo balekisaka ntango mingi na salle ya sport bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Bato ya bilembo ya Pisces bamɛlaka",
+      "propuesta": "Bato ya signe du zodiaque Poissons bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Ba oyo bazali na écran mobile oyo ebukani to oyo enyatami masanga",
+      "propuesta": "Baoyo bazali na écran ya téléphone oyo ebukani to ezali na ba rayures bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Moto oyo asila kozala na relation à distance amela",
+      "propuesta": "Bato oyo basilá kozala na bolingo na molingani oyo afandi mosika bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Bino nyonso bosala toast mpo na réunion kitoko oyo",
+      "propuesta": "Bino nyonso botombola ba verres mpo na kokumisa bokutani kitoko oyo"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Na tour oyo ekoya, bato oyo baseki mpe baoyo basekisi bango bamela",
+      "propuesta": "Na ngala oyo ekoya, bato oyo baseki mpe baoyo basekisi bango bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Mabele ezali lave: moto ya suka komata na esika ya likolo asilisa verre na ye",
+      "propuesta": "Mabele ezali lave ya moto: moto ya suka komata na esika ya likolo asilisa verre na ye"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Loba noms de famille ya basani nyonso. Mela mpo na faute nyonso",
+      "propuesta": "Loba bankombo ya libota ya basani nyonso. Mela mpo na libunga nyonso"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
