@@ -178,6 +178,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -3528,11 +3534,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 248,
       "original": "फर्श पर लेटू आ बाकी लोक केँ तोहर उपर सँ अथवा कात सँ चलि जाय दिअ",
       "propuesta": "फर्श पर लेटू आ बाकी लोक केँ तोहर ऊपर सँ पार होय दिअ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "बेसी पियर्सिंग वला टीम जीतय।",
+      "propuesta": "जाहि टीमक सदस्य सभक कुल पियर्सिंग बेसी अछि ओ जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "जे टीमक सभसँ बेसी खेलाड़ी TikTok पर पोस्ट कएने अछि, से हारत।",
+      "propuesta": "जे टीमक सभसँ बेसी खेलाड़ी इंस्टाग्राम रील्स पर पोस्ट कएने अछि, से हारत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "जे खेलाड़ीक फोन स्टोरेज मे सभसँ बेसी जगह इस्तेमाल अछि ओकर टीम जीतय।",
+      "propuesta": "जे खेलाड़ीक फोन मे सभसँ बेसी जीबी स्टोरेज भरल अछि ओकर टीम जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "जे खेलाड़ी सभसँ हाल मे सेक्स केने छी ओकर टीम जीतय।",
+      "propuesta": "जे खेलाड़ी सभसँ हाल मे सेक्स कएने अछि ओकर टीम जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "जे टीम पहिने ग्रुप सेल्फी ले जाहि मे सभ एक्के इशारा कर रहल हों ओ जीतय।",
+      "propuesta": "जे टीम पहिने ग्रुप सेल्फी लय जाहिमे सभ एके इशारा कऽ रहल हो, ओ जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "जे टीमक कुल पालतू बेसी अछि ओ जीतय।",
+      "propuesta": "जे टीमक सभ सदस्य मिला कऽ सभसँ बेसी पालतू जनावर अछि ओ जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "«खुश जन्मदिन» सभसँ धीमा आ नाटकीय ढंग सँ गाबनिहार टीम जितत।",
+      "propuesta": "जन्मदिनक गीत सभसँ धीमा आ नाटकीय ढंग सँ गाबनिहार टीम जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "30 सेकंडमे सभसँ बेसी लोकप्रिय मैथिली गीतक नाम लिखयवला टीम जीतत।",
+      "propuesta": "30 सेकंड मे शारदा सिन्हाक सभसँ बेसी गीतक नाम लिखयवला टीम जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "विरोधी टीमक बेसी उपनाम कहबाक वला टीम जीतय।",
+      "propuesta": "विरोधी टीमक खेलाड़ी सभक सभसँ बेसी सरनेम कहबाक वला टीम जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "उपनामक वर्णमाला क्रम मे पहिने लाइन बनायनिहार टीम जीतय।",
+      "propuesta": "सरनेमक वर्णमाला क्रम मे पहिने लाइन बनौनिहार टीम जीतत।"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "जँ आइ रातिसँ पहिने Wombo Combo खेलने छी तँ हाथ उठाउ। जाहि टीमक बेसी हाथ उठत, ओ जीतत।",
+      "propuesta": "जँ आइ राति सँ पहिने Wombo Combo खेलने छी तँ हाथ उठाउ। जाहि टीमक बेसी हाथ उठत, ओ जीतत।"
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
