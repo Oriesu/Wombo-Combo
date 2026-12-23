@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          124
+        ]
       ]
     },
     "non_ios": {}
@@ -392,12 +398,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 174,
       "original": "Would you tattoo ----'s face on yourself for 50 grand?",
       "propuesta": "Would you tattoo ----'s face on yourself for $50,000?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 8,
+      "original": "Guess 5 things inside a bag or backpack chosen by the other players. One light tap on the back of your head for every wrong guess",
+      "propuesta": "Guess 5 things inside a bag or backpack chosen by the other players. Get a slap on the back of your head for every wrong guess"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Guess the color of every player's underwear. They must show you so you can check",
+      "propuesta": "Guess the colour of every player's underwear. They must show you so you can check"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Every other player gives you one slap on any body part they choose or does a squat for each player",
+      "propuesta": "Every other player gives you one slap on a body part of their choice, or you do one squat per other player."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Sing the chorus of a song. If the others do not recognize it, stay standing for 2 rounds",
+      "propuesta": "Sing the chorus of a song. If the others don't recognise it, stay standing for 2 rounds"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Whenever a girl wants to go to the toilet, carry her there and back on your back",
+      "propuesta": "Whenever a girl wants to go to the toilet, give her a piggyback ride there and back"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "For the next 2 rounds, move in slow motion",
+      "propuesta": "For the next 2 rounds, act in slow motion"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "For one round, you and ---- must stay hugging",
+      "propuesta": "For one round, you and ---- must stay in each other's arms"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "The group chooses who you must DM 'Want to meet?'",
+      "propuesta": "The group chooses who you must DM 'Want to catch up?'"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Send a message proposing sex to the third person in your WhatsApp list",
+      "propuesta": "Send a message proposing sex to the third person in your WhatsApp chat list"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    125
   ]
 }
 <!-- AUDIT-END -->
