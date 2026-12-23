@@ -268,6 +268,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -5143,12 +5149,85 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 272,
       "original": "Veļas žāvētājs",
       "propuesta": "Veļas žāvēšanas statīvs"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "Mutes harmonikas",
+      "propuesta": "Mutes ermoņikas"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Grīdas segums",
+      "propuesta": "Paklāju segums"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Jūras līcītis",
+      "propuesta": "Liels jūras līcis"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "Muiža",
+      "propuesta": "Pils"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Zāļu kiosks",
+      "propuesta": "Zāļu tirgotava"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "Bēru mielasts",
+      "propuesta": "Atvadīšanās no mirušā"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Austere",
+      "propuesta": "Ēdamgliemene"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "Espreso",
+      "propuesta": "Melna kafija"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "Zirņu biezenis",
+      "propuesta": "Risoto"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Korķozols",
+      "propuesta": "Mūžzaļais ozols"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "Salami",
+      "propuesta": "Pikantā čorizo desa"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
