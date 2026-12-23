@@ -131,6 +131,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -170,12 +176,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 20,
       "original": "Bi dorê superqehreman bibêjin",
       "propuesta": "Bi dorê navên superqehremanan bibêjin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "3 pirs, gotin an meydanên 3 dorên dawî bi bîr bîne",
+      "propuesta": "3 pirs, gotin an erkên 3 dorên dawî bi bîr bîne"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "3 hereketên laşî bibêje ku dikarî di odeya xwe de bikî",
+      "propuesta": "3 çalakiyên bedenî bibêje ku dikarî di odeya xwe de bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "3 tiştên qeşeng/xweş bibêje ku dikarin li salona bedewiyê biqewimin",
+      "propuesta": "3 tiştên kenok bibêje ku dikarin li salona bedewiyê biqewimin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "3 tiştên biçûk bibêje ku te şaş dikin",
+      "propuesta": "3 tiştên biçûk bibêje ku te heyirî dikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "3 sedem bibêje ku single bûn baştir e",
+      "propuesta": "3 sedem bibêje ku bê hevjîn jiyan baştir e"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 20,
+      "original": "3 tişt bibêje ku tu tu carî ji bo wan pere nadî",
+      "propuesta": "3 tişt bibêje ku tu ç car ji bo wan pere nadî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "3 tişt bibêje ku divê te ji bo wan risk girtiba",
+      "propuesta": "3 tişt bibêje ku divê te ji bo wan metirsî qebûl kiriba"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "3 tişt bibêje ku tu ji seks shopê bikirî",
+      "propuesta": "3 tişt bibêje ku tu ji dikana kelûpelên seksî bikirî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "3 tişt bibêje ku di zaroktiyê de te ji wan kerihî û niha ji wan hez dikî",
+      "propuesta": "3 tişt bibêje ku di zaroktiyê de te ji wan qirf dikir û niha ji wan hez dikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "3 tişt bibêje ku piştî zêde Viagra xwarinê û betalkirina date-ê bikî",
+      "propuesta": "3 tişt bibêje ku piştî zêde Viagra xwarinê û betalkirina hevdîtina te ya evînî bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "3 tişt bibêje ku dema seksê divê ji partnerê xwe re nebêjî",
+      "propuesta": "3 tişt bibêje ku dema seksê divê ji hevjînê xwe re nebêjî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "3 tişt bibêje ku berî date-ê amade dikî",
+      "propuesta": "3 tişt bibêje ku berî hevdîtineka evînî amade dikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "3 tişt bibêje ku di facialekê de dikarin şaş biçin",
+      "propuesta": "3 tişt bibêje ku dema avê mêrî li rûyê kesekî dirije, dikarin şaş biçin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 55,
+      "original": "3 tişt bibêje ku dikarin werin pêçandin û ava wan were derxistin",
+      "propuesta": "3 tişt bibêje ku dikarin werin guvaştin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "3 tişt bibêje ku heke diya te bi hevala/hevalê herî baş ê te re seks bike, tu hîs bikî",
+      "propuesta": "3 hest bibêje ku heke diya te bi hevalê te yê herî baş re seks bike, tu hîs bikî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "3 tişt bibêje ku te li ser orientasyona xwe ya seksî dixe gumanê",
+      "propuesta": "3 tişt bibêje ku te li ser arasteya xwe ya seksî dixin gumanê"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 64,
+      "original": "3 tiştên girover û xwarinê bibêje",
+      "propuesta": "3 tiştên girover ên xwarinê bibêje"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "3 bahane yên maqûl bibêje ku seksa devkî wek xiyanet neyê hesibandin",
+      "propuesta": "3 bahaneyên maqûl bibêje ku seksa devkî wek xiyanet neyê hesibandin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "3 gotin bibêje ku wateya 'ez ê xwe bikim' dikin",
+      "propuesta": "3 gotin bibêje ku wateya «ez qezaya mezin dikim» dikin"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "3 rê bibêje ku li otobanekê trafîka 100 km çêkî",
+      "propuesta": "3 rê bibêje ku li rêya mezin qerebalixa trafîkê ya 100 km çêkî"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "3 rê bibêje ku tu dikarî li exa xwe şop bihêlî",
+      "propuesta": "3 rê bibêje ku tu dikarî li hevjînê xwe yê berê şop bihêlî"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
