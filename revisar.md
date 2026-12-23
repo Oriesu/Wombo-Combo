@@ -246,6 +246,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -6850,11 +6856,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: atsistokite komandomis vieni prieš kitus ir estafetės principu kuo greičiau baikite savo gėrimus. Pirma baigusi komanda laimi žaidimą.",
       "propuesta": "Valar Drinkghulis: pasidalykite į dvi komandas ir atsistokite vieni prieš kitus. Surenkite estafetę — kuo greičiau iki galo išgerkite savo gėrimus. Pirma baigusi komanda laimi žaidimą."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Tu ir ---- atliekate bottle flip. Pirmas sėkmingai apvertęs butelį priverčia kitą gerti.",
+      "propuesta": "Tu ir ---- varžotės bottle flip rungtyje: meskite butelį taip, kad jis apsisuktų ore ir nusileistų stačias. Pirmas, kuriam pavyks, priverčia kitą gerti."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Išgerk #### gurkšnius. Žmogus iš dešinės geria vienu mažiau, kitas dar vienu mažiau ir taip iki 0.",
+      "propuesta": "Išgerk #### gurkšnius. Žmogus iš dešinės geria vienu gurkšniu mažiau už tave, jo dešinėje esantis dar vienu mažiau ir taip iki 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Jei manai, kad kažkas čia turi tragišką vardą, gerk 3 gurkšnius.",
+      "propuesta": "Jei manai, kad kažkas čia turi šūdiną vardą, gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Išgerk 6 gurkšnius. Žmogus iš kairės geria vienu mažiau, kitas dar vienu mažiau ir taip iki 0.",
+      "propuesta": "Išgerk 6 gurkšnius. Žmogus iš kairės geria vienu gurkšniu mažiau už tave, jo kairėje esantis dar vienu mažiau ir taip iki 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Labiausiai sekso ištroškęs žmogus geria.",
+      "propuesta": "Žmogus, kuris labiausiai trokšta pasidulkinti, geria."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Paskutinis pornografiją žiūrėjęs žmogus geria.",
+      "propuesta": "Paskutinis porno žiūrėjęs žmogus geria."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Daugiausia pasimatymų turintis žmogus geria.",
+      "propuesta": "Daugiausia flirtuojantis žmogus geria."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Labiausiai kutenamas žmogus geria.",
+      "propuesta": "Žmogus, kuris labiausiai bijo kutenimo, geria."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Turintiems sulūžusį ar subraižytą mobiliojo ekrano gėrimą",
+      "propuesta": "Visi, kurių telefono ekranas sudaužytas ar subraižytas, geria."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Vieniši žmonės geria",
+      "propuesta": "Visi, neturintys poros, geria."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Grindys yra lava: paskutinis, kuris nustoja liesti grindis, išgeria savo gėrimą iki dugno.",
+      "propuesta": "Grindys yra lava: paskutinis, kuris užlipa aukščiau, išgeria savo gėrimą iki dugno."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
