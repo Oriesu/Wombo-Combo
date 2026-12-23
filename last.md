@@ -1,1 +1,1 @@
-game_data_mn_CN.json
+game_data_mn_MN.json

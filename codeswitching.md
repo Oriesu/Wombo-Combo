@@ -3424,3 +3424,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Detectar cirílico ajeno al bloque, incluidos enunciados completos, y transliteración fonética artificial como `ᠡᠡᠯᠵᠡᠡᠷ`, `ᠽᠦᠢᠯ`, `ᠤᠤᠬ`, `ᠰᠶᠡᠺᠰ`; contrastar con escritura tradicional genuina, no aplicar estos patrones al bloque cirílico.
 - Expresiones inglesas a revisar en contexto: `private account`, `follow request`, `accept`, `voice message`, `gallery`, `submissive`, `roleplay`, `browser history`, `dating app`, `notification`, `outfit`, `slow motion`, `surprise shot`, `group hug`, `clitoral suction toy`, `video call`, `trainer`, `padding`, `fake account`. No marcar como error marcas, siglas, nombres de obras o préstamos asentados.
+
+### Mongol cirílico (`mn_MN`)
+
+- Revisar interferencias `submissive`, `roleplay`, `retouch`, `notification`, `padding`, `trainer`, `fake account`, `group hug`, `clitoral suction toy`, `subscription`, `titjob`, `stalk хийж`, `flirt хийж`, `squat хий`, `vibrator хэрэглэж`; contextualizar los préstamos asentados en público joven, las siglas y las marcas. Detectar calcos semánticos: `жигнэмэг` cuando corresponde a cookies del navegador, `гутлын үдээс` para agujetas musculares, `өгүүллэг` para story de redes.
