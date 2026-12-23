@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -1060,12 +1060,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 532,
       "original": "Ma pole kunagi midagi toppinud, et see suurem paistaks.",
       "propuesta": "Ma pole kunagi polstrit kasutanud, et miski suurem paistaks."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Ma pole kunagi näinud midagi, mida nimetati „paellaks“, ja mõelnud, et see peaks olema kuritegu.",
+      "propuesta": "Ma pole kunagi näinud midagi, mida nimetati „mulgipudruks“, kuigi see polnud üldse mulgipudru moodi, ja mõelnud, et see peaks olema kuritegu."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "Ma pole kunagi näinud filmi kokkuvõtet, sest olin liiga laisk, et seda tervikuna vaadata.",
+      "propuesta": "Ma pole kunagi filmi kokkuvõtet vaadanud, sest olin liiga laisk, et filmi tervikuna vaadata."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Ma pole kunagi ühe õhtu jooksul rohkem kui kahele peenisele oraalseksi teinud.",
+      "propuesta": "Ma pole kunagi ühe õhtu jooksul rohkem kui kaht peenist suhu võtnud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Ma pole kunagi ilma ette hoiatamata tulnud.",
+      "propuesta": "Ma pole kunagi orgasmi saanud ilma teist inimest ette hoiatamata."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Ma pole kunagi vale augu otsa sattunud ega lasknud kellelgi valesse auku minna.",
+      "propuesta": "Ma pole kunagi sattunud valesse auku ega kogenud, et keegi teine satub minu puhul valesse auku."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Ma pole kunagi teinud „kiire pihukas ja magama“.",
+      "propuesta": "Ma pole kunagi masturbeerinud ja kohe magama läinud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Ma pole kunagi kellegagi amelenud ainult selleks, et kolmandat inimest vihastada.",
+      "propuesta": "Ma pole kunagi kellegagi amelenud ainult selleks, et kolmandale inimesele haiget teha."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Ma pole kunagi välismaalasega amelenud või maganud.",
+      "propuesta": "Ma pole kunagi välismaalasega amelenud ega seksinud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Ma pole kunagi sõbra eksiga amelenud või maganud.",
+      "propuesta": "Ma pole kunagi sõbra eksiga amelenud ega seksinud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Ma pole kunagi kellegagi väga hullusti kakelnud.",
+      "propuesta": "Ma pole kunagi kellegagi füüsiliselt kakelnud."
+    },
+    {
+      "ruta": "ios/game_data_et.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Ma pole kunagi muretsenud selle pärast, mitu like'i mu postitus sotsiaalmeedias sai.",
+      "propuesta": "Ma pole kunagi muretsenud selle pärast, mitu meeldimist mu postitus sotsiaalmeedias sai."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
