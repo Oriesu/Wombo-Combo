@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -878,12 +878,572 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߌ ߊߣߎߛ ߓߏߣߦߊ",
       "propuesta": "ߗߏߜ߭ߏ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߓߏ߬ߘߊ ߓߏ߲ߦߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 80,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߌ ߛߋߣ ߞߊߛߊ ߘߏߜ߭ߏ ߣߌ ߌ ߦߋ ߛ߭ߏߋߛ ߓߏ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߛߋ߲ ߠߎ߬ ߞߊߛߊ ߛߕߎ߬ߙߊ߬ ߣߌ߫ ߌ ߦߋ߫ ߛߊ߲ߞߏߟߎ ߓߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 81,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߌ ߞߊ ߝߊߙߕ ߘߏߜ߭ߏ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߞߊ߬ ߓߏ߬ߕߋ ߛߕߎ߬ߙߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 82,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߓߏ ߞߊߛߏ ߟߊ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߓߏ ߞߊߛߏ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߊߗߗߌߘߋߣߕ ߘߏߏ ߞߋ ߞߏ ߊ ߞߋߙߊ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߊߗߗߌߘߋ߲ߕ ߘߏ߫ ߞߍ߫ ߞߏ߫ ߊ߬ ߞߋߙߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߌ ߞߊ ߗߏߎߔ ߘ'ߎߣ ߛߏߌߙ ߡߊ ߛߋ ߞߏ ߊ ߞߊ ߥߊ ߌ ߥߊߙߊ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߣߌ߫ ߌ ߦߋ߫ ߘߍ߭ ߞߍ߫ ߞߎߣߎ߲߬ ߛߎ ߟߊ߫ ߟߊ߫ ߊ߬ ߞߊ߬ ߝߎ߲ߕߌ ߌ ߓߏ߲ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߌ ߕߏߏ ߓߏ ߛߏߗߌߊߟ ߡߋߘߌߊ ߞߊߣ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߕߐ߮ ߓߏ ߌ߲ߕߍߙߣߍߕߌ ߞߊ߲߬ ߝߐ߫ ߡߐ߱ ߛߌߦߊ߯ߡߊ ߦߋ߫ ߊ߬ ߟߐ߲߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 86,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߘߙߏߜ߭ߎߋ ߕߊ ߣߌ ߡߏߏߟߎ ߡߊ ߊ ߦߋ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߘߙߏߜ߭ߎߋ ߕߊ ߣߌ߫ ߡߐ߱ ߟߎ߬ ߡߊ߫ ߊ߬ ߦߋ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߡߏߏ ߡߌߣ ߡߊ ߛߋߞ߭ ߞߋ ߝߏߟߏߏ ߟߏߢ߭ ߔߊߙߕߦ ߟߊ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߡߊ߫ ߘߍ߭ ߞߍ߫ ߝߟߐ ߟߐ߲߫ ߛߋߟߌ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߘߏߟߏ ߘߏߣ ߗߟߎߓ ߞߏߣߏ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߘߟߐ߬ ߘߏ߲ ߗߟߎߓ ߞߣߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߛߎߗߏߣ ߘߏߜ߭ߏ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߛߎߗߏ߲ ߛߕߎ߬ߙߊ߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "ߛߊߙߊ ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߣߌ ߗߊߙߕߋ ߣߌ ߗߊߛ߭ ߕߋ ߌ ߓߏߟߏ",
+      "propuesta": "ߛߙߊ߬ ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߣߌ߫ ߞߊߙߕߏ߯ ߣߌ߫ ߥߊߘߌ ߕߍ߫ ߌ ߓߟߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߝ߭ߌߙߜ߭ߌߣߌߕߦ ߓߏ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߘߍ߭ ߞߍ߫ ߛߋ߲߬ߧߊ߫ ߝߟߐ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߝߊߗߏ ߟߏߢ߭",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߓߍ߫ ߔߏߟߌߕߌߞߋ ߞߌߣߌ߲ߝߊ߲ߞߊ ߖߎߜߎ ߟߊ߫ ߟߐ߲߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߝߎߗߞߓߏߦ ߥߊߟߌߡߊ ߘߙߊߜ߭ߎߋߙߓߊ ߟߏߢ߭",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߓߍ߫ ߡߎߛߏ߯ߟߎ ߟߊ߫ ߞߊ߬ߣߌ߲ ߝߟߐ-ߝߟߐ ߟߊ߫ ߢߣߌ ߟߐ߲߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߝߋߢ߭ ߛߏߣ ߛߎߔߋߙߡߊߙߗߋ ߟߊ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߝߋ߲ ߛߏ߲ ߛߎߔߋߙߡߊߙߗߤߋ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "ߕߊߊߡߊߛߌߦߋߣ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߓߋ ߖߌߙߊ ߞߏ ߊ ߓ'ߊ ߝߋ ߞߊ ߕߊߊ ߘߎߣߎߣ ߞߏߣߏ ߞߏߛߋߓߋ",
+      "propuesta": "ߕߊ߯ߡߊߛߌߦߋ߲ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߖߌߙߊ ߞߏ߫ ߊ߬ ߟߊ߫ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߘߏ߲ߣߊ ߝߐ߫ ߊ߬ ߟߊߓߊߣߏ߯ߟߎ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߔߊߙߋ-ߓߙߌߛߋ ߘߌߣߜ߭ߋ ߘߊߕߎߜ߭ߎ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߔߊߙߋ-ߓߙߌߛߋ ߘߌ߲ߜ߭ߋ ߘߊߕߎߜ߭ߎ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "ߞߎߡߊ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߘߙߊߜ߭ߎߋߙߓߊ ߓߋ ߝߏ ߓߊߙ ߟߊ",
+      "propuesta": "ߞߎߡߊ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߡߐ߱ ߡߍ߲ ߓߍ߫ ߞߊߣߎ߲ߕߋ߯ߟߎ ߢߣߌ ߕߎߡߊ ߓߍ߯ ߞߊ߬ ߝߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "ߞߎߡߊ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߓߋ ߌ ߞߋ ߣߌߛߏߣߘߌߦߊ ߟߊ ߌ ߞߏ « ߓߌ ߒߕߋ ߓߋ ߓߋߋ ߛߊߙߊ! »",
+      "propuesta": "ߞߎߡߊ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߌ ߞߍ߫ ߣߌߛߏ߲ߘߌߦߊ ߟߊ߫ ߌ ߞߏ߫ « ߓߌ߬ ߒߠߋ ߓߍ߫ ߓߍ߯ ߛߙߊ߬! »"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "ߞߎߡߊ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߓߋ ߛߋ ߞߊ ߝߏ ߕߙߊߝ߭ߊߌߟ ߋߣߕߙߋߕߌߋߣ ߣߊ ߝߊߣߊ ߛߋߞ߭-ߕߏߦߛ ߔߊߙߕߦ ߟߊ",
+      "propuesta": "ߞߎߡߊ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߝߐ߫ ߓߊ߯ߙߊ ߟߊ߫ ߢߌ߬ߣߌ߲߬ߞߊߟߌ ߟߊ߫ ߝߊߣߊ ߛߋߞߛߏ ߕߎߟߏ߲ߝߋ߲ߏߟߎ ߟߊ߫ ߛߋߟߌ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "ߜ߭ߋߟߋߦߊ ߛߊߓߊ ߝߏ ߛߋߞ߭ ߞߋߟߌ ߟߊ ߡߏߓߌߟߌ ߞߏߣߏ",
+      "propuesta": "ߜ߭ߋߟߋߦߊ ߛߓߊ߬ ߝߐ߫ ߘߍ߭ ߞߍ߫ ߟߊ߫ ߡߏߕߟߌ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "ߖߌ ߛߎߜ߭ߎ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߞߏߣߏ ߌ ߓߋ ߛߋ ߞߊ ߞߏ",
+      "propuesta": "ߖߌ ߛߎ߮ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߞߣߐ߫ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߞߏ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "ߣߊߟߏߡߊ ߓߊߊߙߊߞߋߟߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߌ ߓߋ ߛߋ ߞߊ ߞߋ ߞߊ ߛߋߞ߭ ߛߏߕߏ",
+      "propuesta": "ߣߊߟߏߡߊ ߓߊ߯ߙߊߞߍߟߌ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߞߍ߫ ߞߊ߬ ߘߍ߭ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "ߦߏߙߏ ߛߊߓߊ ߝߏ ߞߊ ߗߏߣߘߏߡߟߎ ߘߏߜ߭ߏ ߥߊߟߊߛߊ ߌ ߓߊ ߞߊߣߊ ߎ ߦߋ",
+      "propuesta": "ߦߏߙߏ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߞߏ߲ߘߏߡߏߟߎ ߛߕߎ߬ߙߊ߬ ߥߊߟߊߛߊ ߌ ߣߊ߫ ߞߊߣߊ ߊ߬ߟߎ߬ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 104,
+      "original": "ߦߏߙߏ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߌ ߦߋ ߝߏߏߣߏ ߞߊߓߊߣ",
+      "propuesta": "ߦߏߙߏ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߌ ߦߋ߫ ߝߏ߯ߣߏ ߞߊߓߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "ߦߏߙߏ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߌ ߓߋߣߊ ߌ ߔߋߣߌߛ ߘߏߣ ߓߌ ߛߎ",
+      "propuesta": "ߦߏߙߏ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߌ ߘߌ߫ ߌ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߘߏ߲ ߓߌ߬ ߛߎ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "ߦߏߙߏ ߞߊߓߊߞߏߡߊ ߛߊߓߊ ߝߏ ߞߊ ߡߊߛߕߎߙߓߊߕߌߏߣ ߞߋ",
+      "propuesta": "ߦߏߙߏ ߞߊߓߊߞߏߡߊ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߞߍ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߝߋߟߟߊߕߌߏߣ ߞߋ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߡߊߛߎ߬ߛߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "ߗߏߜ߭ߏ ߛߊߓߊ ߝߏ ߞߊ ߋߙߋߞߛߌߦߏߣ ߛߏߜ߭ߏߡߊߘߊ ߢߋߣߊߓߏ",
+      "propuesta": "ߗߏ߮ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߋߙߋߞߛߌߦߏ߲ ߛߏߜ߭ߏߡߊߘߊ ߢߋߣߊߓߏ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "ߕߋߊߗߋߙߟߎ ߞߊ ߡߊߣߌ ߛߊߓߊ ߝߏ",
+      "propuesta": "ߞߊߙߊߡߏ߯ߟߎ ߟߊ߫ ߊ߯ߘߏ߯ ߛߓߊ߬ ߝߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "ߞߊߓߊߞߏ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߌ ߦߋ ߎ ߦߋ ߞߊߓߊߣ",
+      "propuesta": "ߞߊߓߊߞߏ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߌ ߦߋ߫ ߊ߬ߟߎ߬ ߦߋ߫ ߞߊߓߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "ߣߜ߭ߊߟߏߣ ߓߋߟߋߓߋߟߋ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߓߋ « ߒߕߋ ߓߏߙߊ ߞߊߓߊߣ » ߗߏߜ߭ߏ ߟߊ",
+      "propuesta": "ߣߜ߭ߊߟߏ߲ ߓߋߟߋߓߋߟߋ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߓߍ߫ « ߒߠߋ ߓߏߙߊ ߞߊߓߊ߲ » ߗߏ߮ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "ߥߊߊߕߌ ߘߌߦߊ ߛߊߓߊ ߝߏ ߕߏߌߟߋߕ ߟߊ",
+      "propuesta": "ߟߐ߯ߕߍ ߘߌߦߊ ߛߓߊ߬ ߝߐ߫ ߢߍ߲߮ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "ߥߊߊߕߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߞߎߣߛߌߜ߭ߌ ߛߌߙߌ ߞߊ ߝߌߛߊ",
+      "propuesta": "ߟߐ߯ߕߍ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߞߎ߲߬ߛߌ ߛߌߙߌ ߞߊ߬ ߝߌߛߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "ߥߊߊߕߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߌ ߓߋߣߊ « ߡߊߣߘߋߣ ߞߊ ߤߋߙߋ! » ߥߊߟߌߡߊ ߖߊߡߊߣߊ ߞߊߣߎߦߊ ߞߎߡߊ ߘߏߏ ߔߋߙߋߣ",
+      "propuesta": "ߟߐ߯ߕߍ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߌ ߘߌ߫ « ߖߌ߲ߞߙߊ߫ ߣߌ߫ ߡߊߟߌ߫ ߞߊ߬ ߤߋߙߋ! » ߔߋߙߋ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "ߛߌߢߊߊ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߌ ߦߋ ߌ ߘߊߕߋ ߓߌߟߊ ߊ ߞߊ ߛߊߙߊ",
+      "propuesta": "ߛߋ߲߬ߧߊ߫ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߌ ߦߋ߫ ߡߐ߱ ߡߍ߲ ߣߌ߫ ߌ ߓߍ߫ ߓߋ߲ߣߊ ߞߊ߬ߣߌ߲ ߟߊ߫ ߓߌߟߊ ߊ߬ ߦߋ߫ ߛߙߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "ߥߊߊߕߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߕߏߏ ߝߌߟߌߟߌ ߡߊ ߞߊߣ ߞߊ ߞߋ",
+      "propuesta": "ߟߐ߯ߕߍ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߕߐ߮ ߝߟߌߟߌ ߡߊ߫ ߞߊ߲߬ ߞߊ߬ ߞߍ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "ߥߊߊߕߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߞߊ ߢߌ ߡߊߛߕߎߙߓߊߕߌߏߣ ߞߋߟߌ ߡߊ",
+      "propuesta": "ߟߐ߯ߕߍ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߞߊ߬ ߢߌ ߡߊߛߕߎߙߓߊߕߌߏ߲ ߞߋߟߌ ߡߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "ߥߊߊߕߌ ߢߎߡߊ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߌ ߓߋ ߛߋ ߞߊ ߌ ߦߋߙߋ ߔߤߏߕߏ ߕߊ ߌ ߝߊߙߌߞߏߟߏ ߓߏߟߋߣ",
+      "propuesta": "ߟߐ߯ߕߍ ߢߌߡߊ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߌ ߦߋ߬ߙߋ ߖߌ߬ߦߊ߬ߓߍ ߕߊ ߌ ߝߊ߬ߘߌ ߓߏߟߋ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "ߘߋߣߡߌߛߋߣߦߊ ߡߊߟߏߦߊ ߥߊߊߕߌ ߛߊߓߊ ߝߏ",
+      "propuesta": "ߘߋ߲ߡߌߛߋ߲ߦߊ ߡߊߟߏߦߊ ߟߐ߯ߕߍ ߛߓߊ߬ ߝߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߌ ߓߏߟߏ ߞߏߣߌ ߦߊߟߊߦߊߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߓߟߏ ߞߣߐ ߡߊߛߎ߬ߛߎ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߡߎߣߎ ߘߏߙߏߢ߭ ߞߊ ߔߟߊߣ ߗߎߟ ߘߏߏ ߛߏߕߏ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߡߎߣߎߡߎߣߎ ߘߐߙߐ߲߫ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߢߣߌ ߌ ߣߌ߫ ߊ߬ ߘߍ߭ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߕߏ ߝߊߙߌߞߏߟߏ ߓߏߟߋߣ ߡߎߛߋߋ ߞߏߣߏ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߟߊ߫ ߝߊ߬ߘߌ ߓߏߟߋ߲ ߡߎߛߋ߯ ߞߣߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߋߊߎ ߘߋ ߖߊߝ߭ߋߟ ߡߌߣ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߋߊߎ ߘߋ ߖߊߝ߭ߋߟ ߡߌ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߏߙߜ߭ߌߋ ߞߋ ߌ ߡߊߡߊߓߊ ߝߋ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߏߙߜ߭ߌߋ ߞߍ߫ ߌ ߡߊߡߊߓߊ ߝߍ߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߕߊߊ TV ߕߎߟߏߢ߭ ߘߏߏ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߕߊ߯ ߕߝ߭ ߕߏߟߏ߲ ߘߏ߫ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߕߊߊ ߘߊߕߌߣߜ߭ ߋߡߌߛߛߌߏߣ ߘߏߏ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߕߊ߯ ߕߋߟߋߝ߭ߌߖ߭ߦߏ߲ ߞߊ߬ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߢߌߣߌߙߏ߯ߟߎ ߟߊ߫ ߕߏߟߏ߲ ߘߏ߫ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߌ ߜ߭ߋߣ ߓߊߊߙߊ ߞߋ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߜ߭ߋ߲ ߓߊ߯ߙߊ ߞߍ߫ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߤߋߡߏߚߏߌߘߋߛ ߛߏߕߏ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߤߋߡߏߙߙߏߌߘߋߛ ߛߐ߬ߘߐ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߘߊߕߋ ߞߋ ߗߋ ߛߊߣ 85 ߡߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߓߋ߲ ߞߊ߬ߣߌ߲ ߟߊ߫ ߞߋ߯ ߛߊ߲ 85 ߡߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߋߙߋߞߛߌߦߏߣ ߛߏߕߏ ߛߎ ߘߏߣ ߕߎߡߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߟߐ߬ ߛߎ ߡߊߙߊߦߏߙߏ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ߝߋߢ߭ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߌ ߓߋ ߛߋ ߞߊ ߘߏߣ ߔߟߏߡߓߌߋߙ ߞߊ ߕߌߙߋߟߌߙߋ ߞߏߣߏ",
+      "propuesta": "ߝߋ߲ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߌ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߘߏ߲ ߔߟߏߡߓߌߋߙ ߞߊ߬ ߕߌߙߋߟߌߙߋ ߞߣߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "ߝߋߢ߭ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߌ ߓ'ߊ ߝߋ ߞߊ ߓߊߊߙߊ ߞߋ ߛߋߞ߭ ߕߎߡߊ",
+      "propuesta": "ߝߋ߲ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߌ ߓ'ߊ߬ ߝߍ߬ ߞߊ߬ ߓߊ߯ߙߊ ߞߍ߫ ߘߍ߭ ߞߍ߫ ߕߎߡߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "ߖߊߡߊߣߊ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߕߏߏ ߓߋ ߘߊߡߌߣߋ ߜ߭ ߟߊ",
+      "propuesta": "ߖߡߊ߬ߣߊ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߕߐ߮ ߓߍ߫ ߘߊߡߌ߬ߣߍ߬ ߜ߭ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "ߖߎߙߎߡߎ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߌ ߓ'ߎ ߞߋ ߕߎߡߊ ߓߋߋ",
+      "propuesta": "ߖߎߙߎߡߎ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߌ ߓ'ߊ߬ߟߎ߬ ߞߍ߫ ߕߎߡߊ ߓߍ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "ߡߏߏ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߌ ߌ ߓߋߣߊ ߔߏߙߣߏ ߝߌߟߡ ߞߋ",
+      "propuesta": "ߡߐ߱ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߌ߫ ߌ ߘߌ߫ ߔߏߙߣߏ ߝߌߟߡߎ ߞߍ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "ߡߏߏ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߞߊ ߞߊߣ ߞߊ ߎ ߞߎߣߛߌߜ߭ߌ ߗߏߜ߭ߏ ߓߋߋ ߦߋߟߋߡߊ",
+      "propuesta": "ߡߐ߱ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߊ߬ߟߎ߬ ߞߎ߲߬ߛߌ ߗߏ߮ ߓߍ߯ ߡߊߝߊ߬ߟߋ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "ߘߎߡߎߣߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߌ ߓ'ߎ ߕߏߓߌ ߕߎߡߊ ߗߊߡߊߣ ߣߞߊ Gordon Ramsay ߓߋߣߊ ߎ ߕߎߝߋ",
+      "propuesta": "ߘߊߥߎ߲ߠߌ߲ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߌ ߓ'ߊ߬ߟߎ߬ ߕߏߓߌ ߕߎߡߊ ߗߊߡߊ߲ ߒߞߊ߬ Gordon Ramsay ߘߌ߫ ߊ߬ߟߎ߬ ߕߎߝߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 138,
+      "original": "ߢߌߣߌߣߞߊߟߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߌ ߕߋߣߊ « ߏߥߏ » ߖߊߊߓߌ ߊߓߊߘߊ",
+      "propuesta": "ߢߌ߬ߣߌ߲߬ߞߊߟߌ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߌ ߕߍ߫ ߘߌ߫ « ߐ߲߬ߤߐ߲߫ » ߖߋ߬ߓߌ߬ ߤߓߊߘߊ߲߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "ߝߏߟߌ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߌ ߓߋߣߊ « ߏߥߏ » ߖߊߊߓߌ ߏ ߦߏߙߏߣߌߣ ߓߋߋ",
+      "propuesta": "ߝߏߟߌ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߌ ߘߌ߫ « ߐ߲߬ߤߐ߲߫ » ߖߋ߬ߓߌ߬ ߏ ߦߏߙߏߣߌ߲ ߓߍ߯"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "ߛߎߙߝ߭ߌߋ ߋߔߙߋߎߝ߭ߋ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߌ ߓߋߣߊ ߝߏߟߏߏ ߛߏߕߏ",
+      "propuesta": "ߛߌߙߊ߲ ߓߊߟߏ߯ ߞߊߙߊ߲ߘߌߙߏ߯ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߌ ߘߌ߫ ߝߟߐ ߛߐ߬ߘߐ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "ߜ߭ߋߟߋߦߊ ߖߎߜ߭ߎ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߞߊ ߖߎߜ߭ߎ ߌ ߞߏ ߞߊ ߓߏߟߌ ߞߋ ߔߊߔߌߋߙ ߕߏߌߟߋߕ ߕߋ ߦߋߣ",
+      "propuesta": "ߜ߭ߋߟߋߦߊ ߖߎߜߎ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߞߊ߬ ߖߎߜߎ ߌ ߞߏ߫ ߞߊ߬ ߞߐߡߊߕߊ߮߸ ߞߊ߬ ߊ߬ ߦߋ߫ ߞߏ߫ ߔߊߔߌߋߙ ߢߍ߲߮ ߕߍ߫ ߖߍ߯."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߓߏߟߌ ߞߋ ߌ ߓߏߟߏ ߞߏߣߏ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߞߐߡߊߕߊ߮ ߌ ߓߟߏ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߛߋ ߘߋߣߓߊߦߊ ߗߋߙߋߡߏߣߌߋ ߡߊ ߣߌ ߛߕߙߌߣߜ߭ ߘߏߙߏߢ߭ ߓߋ ߌ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߕߊ߯ ߛߊߟߌ ߦߏߙߏ ߟߊ߫ ߣߌ߫ ߕߊ߲ߜ߭ߊ ߘߐߙߐ߲߫ ߓߍ߫ ߌ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߓߋߎߚߋ ߕߊ ߌ ߞߊ ߘߊߕߋ ߣߊߕߊ ߡߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߓߋߎߙߙߋ ߕߊ ߣߌ߫ ߌ ߣߌ߫ ߡߐ߱ ߡߍ߲ ߌ ߦߋ߫ ߟߐ߲߫ Tinder ߞߊ߲߬ ߓߍ߫ ߓߋ߲ߣߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߌ ߔߋߣߌߛ ߘߏߣ ߗߏߗߏߟߊߕ ߝߏߣߕߊߌߣߋ ߞߏߣߏ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߘߏ߲ ߛ߭ߏߗߏߟߊߕ ߝߏ߲ߕߊߌߣߋ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߌ ߋߞ߭ ߞߊ ߔߤߏߕߏߟߎ ߡߊߙߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߋߞߛ ߞߊ߬ ߝߏߕߏߟߎ ߡߊߙߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߕߋߕߏߣ ߦߊߟߊߦߊߟߊ ߓߊߟߌ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߕߋߕߏ߲ ߣߋߥߏ߯ ߓߊߟߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߌ ߞߊ ߛߕߏߙߌߋߛ ߘߏߜ߭ߏ ߡߏߏ ߘߏߏ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߞߊ߬ ߛߕߏߙߌߋߛ Instagram ߞߊ߲߬ ߛߕߎ߬ߙߊ߬ ߡߐ߱ ߘߏ߫ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߌ ߓߏߟߏ ߞߊߛߊ ߟߊߖߋ ߌ ߞߏߏ ߓߏ ߌ ߦߋ ߌ ߞߏߞߎߣ ߜ߭ߙߊߕߕߋߙ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߌ ߓߟߏ ߞߊߛߊ ߟߊߖߍ߫ ߌ ߦߋ߫ ߌ ߖߎ߭ ߢߊ߲ߌ ߞߏ߯ ߓߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߗߏߡߔߕߋ ߔߊߦߊߣߕ ߘߏߏ ߘߊߦߋߟߋ ߞߊ ߗߏߣߕߋߣߎ ߊߘߎߟߕߋ ߓߌߟߊ ߊ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߗߏߡߔߕߋ ߔߊߦߊ߲ߕ ߘߏ߫ ߘߊߦߋߟߋ ߞߊ߬ ߗߏ߲ߕߋߣߎ ߊߘߎߟߕߋ ߓߌߟߊ ߊ߬ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߓߊߊߙߊ ߞߋ ߥߊߊߕߌߓߋߋ ߕߊ ߞߊ ߓߙߊߗߋߟߋߕߛ ߝߋߋߙߋ ߕߏߎߙߌߛߡߋ ߦߏߙߏ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߓߊ߯ߙߊ ߞߍ߫ ߥߊ߯ߕߌߓߋ߯ ߕߊ ߞߊ߬ ߓߙߊߗߋߟߋߕߛ ߝߋ߯ߙߋ ߕߎߙߌߛߡߋ ߦߏߙߏ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߡߏߏ ߡߌߣ ߓߋ ߌ ߣߎߡߊߛߋߣߝߋ ߞߊ ߗߏߣߕߋߣߎ ߊߘߎߟߕߋ ߗߏߡߔߕߋ ߓߋ ߛߋ ߞߊ ߕߊߊ ߢߊߊ ߞߏߛߋߓߋ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߡߐ߱ ߡߍ߲ ߓߍ߫ ߌ ߣߎߡߊߛߋ߲ߝߍ߬ ߞߊ߬ ߗߏ߲ߕߋߣߎ ߊߘߎߟߕߋ ߗߏߡߔߕߋ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߕߊ߯ ߢߊ ߞߐߛߓߍ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߡߌߣߣߎ ߣߊ ߡߏߏ ߘߏߏ ߦߋ ߌ ߡߋߛߛߊߜ߭ߋ ߟߊߖߋ ߞߊ ߖߊߊߓߌ ߡߊ ߞߋ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߡߍ߲ ߠߎ߬ ߣߊ߬ ߡߐ߱ ߘߏ߫ ߦߋ߫ ߌ ߡߋߛߛߊߜ߭ߋ ߟߊߖߍ߫ ߞߊ߬ ߖߋ߬ߓߌ߬ ߡߊ߫ ߞߍ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߕߙߏߕߕߏߌߙ ߦߋߟߋߡߊ ߣߌ ߌ ߦߋ ߡߏߏ ߘߏߏ ߣߊߕߏ ߦߋ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߞߊ߬ߣߌ߲ ߟߊ߫ ߡߐ߱ ߡߍ߲ ߛߋߞߛߋ ߓߍ߫ ߌ ߛߋߞߛߋ ߞߋߟߋ߲ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߘߏߣ ߏߙߜ߭ߌߋ ߟߊ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߘߏ߲ ߏߙߜ߭ߌߋ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "ߛߊߓߊߓߎ ߛߊߓߊ ߝߏ ߞߊ ߗߏߣߘߏߡ ߡߌߣ ߓߋ ߦߋ ߘߌߓߌ ߟߊ ߓߊߊߙߊ ߞߋ",
+      "propuesta": "ߛߊߓߊߓߎ ߛߓߊ߬ ߝߐ߫ ߞߊ߬ ߞߏ߲ߘߏߡߏ߯ ߡߍ߲ ߓߍ߫ ߦߋ߫ ߘߌߓߌ ߟߊ߫ ߓߊ߯ߙߊ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "ߖߊߊߓߌ ߛߊߓߊ ߝߏ ߣߌ ߡߏߏ ߦߋ ߌ ߛߏߕߏ ߌ ߓߋ ߌ ߔߊߙߕߣߋߙ ߕߙߏߡߔߋߙ",
+      "propuesta": "ߖߋ߬ߓߌ߬ ߛߓߊ߬ ߝߐ߫ ߣߌ߫ ߡߐ߱ ߦߋ߫ ߌ ߛߐ߬ߘߐ߲߬ ߌ ߓߍ߫ ߌ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߖߊ߲ߝߊ߯ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "ߙߋߘ ߝߟߊߜ߭ ߛߊߓߊ ߝߏ ߣߌ ߌ ߘߊߡߌߣߋߣߊ ߞߊ ߡߏߏ ߘߏߏ ߟߏߢ߭",
+      "propuesta": "ߙߋߘ ߝߟߊߜ߭ ߛߓߊ߬ ߝߐ߫ ߣߌ߫ ߌ ߘߊߡߌߣߋߣߊ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߟߐ߲߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "ߛߊߙߌߦߊ ߛߊߓߊ ߝߏ ߥߊߟߊߛߊ ߛߋߞ߭-ߝߙߌߋߣߘߛ ߞߊ ߢߏߜ߭ߏߣߦߊ ߞߊ ߕߊߊ ߢߊߊ",
+      "propuesta": "ߛߊߙߌߦߊ ߛߓߊ߬ ߝߐ߫ ߥߊߟߊߛߊ ߌ ߣߌ߫ ߌ ߕߋߙߌ ߡߍ߲ ߣߌ߫ ߌ ߓߍ߫ ߘߍ߭ ߞߍ߫ ߟߊ߫߸ ߒߞߊ߬ ߊߟߎ߫ ߕߍ߫ ߝߎߕߎ߯ߙߌ߲ߘߏߟߎ ߕߌ߸ ߞߊ߬ ߕߋߙߌߦߊ߯ ߕߊ߯ ߢߊ."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
