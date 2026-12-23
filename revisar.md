@@ -230,6 +230,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -14058,11 +14064,151 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis: ببن دو تیم ئوو ل هەمبەر هەڤ راوەستن. رەلای بکن دا کو قەدەهێن خوە خلاس بکن. تیما کو یەکەم خلاس بکە لیستکێ قەزەنج دکە",
       "propuesta": "Valar Drinkghulis: ببن دوو تیم و ل هەمبەر هەڤ راوەستن. ب دۆرێ پێشبازی بکن دا کو قەدەهێن خوە خلاس بکن. تیما کو یەکەم خلاس بکە لیستکێ قەزەنج دکە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- ئوو تو بۆتتلە فلپ بکن. کی یەکەم سەرکەفتی ببە, یێ دن ددە ڤەخوارن",
+      "propuesta": "---- و تو شووشەیەکێ ل هەوایێ دزڤرینن دا کو راوەستە. کی یەکەم سەرکەفتی ببە، یێ دن ددە ڤەخوارن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "کەسێ هەری دەستتەنگ ڤەدخوە",
+      "propuesta": "کەسێ هەری چنگتەنگ ڤەدخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "کەسێ کو هەری داوی کەسەکی کو پارتنەرێ وی/وێ نەبوو ماچ کر ڤەدخوە",
+      "propuesta": "کەسێ کو هەری داوی کەسەکی کو هەڤژینێ وی نەبوو ماچ کر ڤەدخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "ژ بۆ هەر نۆتفجاتۆنا نەخوەندی یا ل تەلەفۆنێ خوە قورتەک ڤەخوە",
+      "propuesta": "ژ بۆ هەر ئاگەهداریا نەخوەندی یا ل تەلەفۆنێ خوە قورتەکێ ڤەخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "کەسێ کو ئۆوتفتێ هەری بها ل بەر ئە ڤەدخوە",
+      "propuesta": "کەسێ کو کنجێن هەری بها ل بەر نە ڤەدخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "کەسێ کو کنجێ هوندر یێ هەری کێم جۆۆل ل بەر ئە ڤەدخوە",
+      "propuesta": "کەسێ کو کنجێ هوندر یێ هەری خراب ل بەر ئە ڤەدخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "کەسێ کو کنجێ هوندر یێ هەری سەخی ل بەر ئە ڤەدخوە",
+      "propuesta": "کەسێ کو کنجێ هوندر یێ هەری سەکسی ل بەر ئە ڤەدخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "کەسێ کو دەڤێ هەری سەخی هەیە ڤەدخوە",
+      "propuesta": "کەسێ کو دەڤێ هەری سەکسی هەیە ڤەدخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "کەسێ کو ئەخ-ئێن هەری نەبەدەو هەیە ڤەدخوە",
+      "propuesta": "کەسێ کو هەڤژینێن وی یێن بەرێ هەری نەبەدەو نە ڤەدخوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Cixarekêş vedixwin",
+      "propuesta": "کەسێن جخارە دکشینن ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "گیمبرۆ ڤەدخون",
+      "propuesta": "کەسێن کو هەر تم ل سالۆنا وەرزشێ نە ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Kesên nîşana Pisces vedixwin",
+      "propuesta": "کەسێن بورجا ماسیان ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Yên ku ekrana desta wan şikestî an jî xişandin vedixwin",
+      "propuesta": "کەسێن کو ئەکرانا تەلەفۆنێ وان شکەستی ئان خڕاندیە ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "کەسێن کو پەرجنگ هەنە ڤەدخون",
+      "propuesta": "کەسێن کو پێرسینگ هەنە ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "کەسێن کو تاتتۆۆ هەنە ڤەدخون",
+      "propuesta": "کەسێن کو تاتۆ هەنە ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Kesên tenê vedixwin",
+      "propuesta": "کەسێن بێ هەڤژین ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "کەسێن کو زێدەتر ژ 3 تاتتۆۆ هەنە ڤەدخون",
+      "propuesta": "کەسێن کو ژ 3 تاتۆیان زێدەتر هەنە ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "هەموو ئەم تۆاست بکن ژ بۆ ڤێ جڤینا خوەش",
+      "propuesta": "هەموو ئەم ژ بۆ ڤێ جڤینا خوەش قەدەهان بلند بکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "کەسێن کو پارتنەرێ وان هەیە ڤەدخون",
+      "propuesta": "کەسێن کو هەڤژینێ وان هەیە ڤەدخون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "کەسێن کو چەرمێ وان ڤەکری یە ڤەدخون",
+      "propuesta": "کەسێن کو رەنگێ چەرمێ وان سووک ئە ڤەدخون"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
