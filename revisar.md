@@ -198,6 +198,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -2504,11 +2510,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 404,
       "original": "몸에서 가장 대충 씻는 부위 3곳을 말해봐",
       "propuesta": "몸에서 가장 덜 씻는 부위 3곳을 말해봐"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "가짜 강도 계획에 절대 끼우고 싶지 않은 사람은 누구야?",
+      "propuesta": "만약 강도질을 계획한다면 절대 팀에 끼우고 싶지 않은 사람은 누구야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "플러팅하다 완전히 망할 것 같은 사람은 누구야? 오늘 밤 진짜 성공하면 다시 뽑아",
+      "propuesta": "플러팅하다 완전히 망할 것 같은 사람은 누구야? 오늘 밤 진짜 성공하면 복수할 기회를 줘"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "애인이 바람피울 것 같은 사람은 누구야?",
+      "propuesta": "애인에게 바람맞을 것 같은 사람은 누구야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "콘돔을 유통기한까지 묵혀 둘 것 같은 사람은 누구야?",
+      "propuesta": "콘돔을 유통기한이 지나도록 묵혀 둘 것 같은 사람은 누구야?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "겉으로는 멀쩡한데 사적으로는 완전 변태일 것 같은 사람은 누구야?",
+      "propuesta": "겉으로는 멀쩡한데 몰래 별난 습관을 갖고 있을 것 같은 사람은 누구야?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
