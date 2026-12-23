@@ -176,6 +176,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -1754,12 +1790,806 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 177,
       "original": "¿Te tragarías semen de un desconocido por 500 dólares? ¿Por cuánto?",
       "propuesta": "¿Te tragarías semen de un desconocido por 500 lucas? ¿Por cuánto?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- debe hacerte un chupetón en la parte del cuerpo que elija o toma 3 tragos",
+      "propuesta": "---- debe hacerte un chupón en la parte del cuerpo que elija. Si no lo hace, tú tomas 3 tragos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Baila cueca con ----. Si alguno se niega, toma 2 tragos",
+      "propuesta": "Baila cueca con ----. Quien se niegue toma 2 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Toma un shot del ombligo de ---- o toma 3 tragos",
+      "propuesta": "Toma un trago corto del ombligo de ---- o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Tómate un shot de vinagre",
+      "propuesta": "Tómate un trago corto de vinagre"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Besa la espalda de ---- dibujando lo que quieras. Si no lo haces o no adivina qué es, toma 3 tragos",
+      "propuesta": "Besa la espalda de ---- dibujando lo que quieras. Si no lo haces o no adivina qué es, tú tomas 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o toma un trago por jugador",
+      "propuesta": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o tú tomas un trago por cada uno de ellos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Comenta 'Uff qué HOT' en la primera foto que te aparezca al abrir Instagram",
+      "propuesta": "Comenta 'Uff, ¡qué sexy!' en la primera foto que te aparezca al abrir Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Dale 5 likes a la primera persona no famosa que te aparezca en Instagram o toma 3 tragos",
+      "propuesta": "Dale 'me gusta' a 5 fotos de la primera persona no famosa que te aparezca en Instagram o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Declárale tu amor al primer contacto que te aparezca en los chats de WhatsApp (no cuentan familiares ni grupos) o toma 4 tragos",
+      "propuesta": "Declárale tu amor a la primera persona de tu lista de chats de WhatsApp (no cuentan familiares ni grupos) o toma 4 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Deja que ---- te manosee el culo durante 7 segundos, si uno se opone, toma 3 tragos",
+      "propuesta": "Deja que ---- te manosee el culo durante 7 segundos. Si alguno de los dos se opone, tú tomas 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Di un país con cada letra del abecedario. Toma un trago por cada letra que falles",
+      "propuesta": "Di un país que empiece por cada letra del abecedario. Toma un trago por cada letra que falles"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Durante 2 rondas, tú y el jugador de enfrente harán los retos de ambos",
+      "propuesta": "Durante 2 rondas, tú y el jugador de enfrente deberán hacer ambos los retos de los dos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "El grupo te prepara un shot sorpresa. Véndate los ojos y adivina qué es o acábate el vaso",
+      "propuesta": "El grupo te prepara un trago corto sorpresa. Véndate los ojos y adivina qué es o acábate el vaso"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Empieza cantando una canción. ---- tiene que seguirla. Si no se la sabe, toma 3 tragos",
+      "propuesta": "Empieza cantando una canción. ---- tiene que seguirla. Si no se la sabe, esa persona toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Envía un mensaje proponiendo tener sexo a la tercera persona de tu WhatsApp o toma 3 tragos",
+      "propuesta": "Manda un mensaje proponiéndole tener sexo a la tercera persona de tu lista de chats de WhatsApp o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Mándale un selfie a tu ex o toma 3 tragos",
+      "propuesta": "Mándale una foto tuya a tu ex o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Haz twerk!",
+      "propuesta": "¡Perrea!"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Haz una batalla de freestyle con ----",
+      "propuesta": "Haz una batalla de rap improvisado con ----"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Tómate una selfie con tu trago y mándasela a tu mamá o toma 3 tragos",
+      "propuesta": "Tómate una foto con tu trago y mándasela a tu mamá o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Hazte una foto sacando papada y mándasela a tu crush o toma 3 tragos",
+      "propuesta": "Tómate una foto sacando papada y mándasela a la persona que te gusta o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Levántate e imita a Cupido lanzando flechas a dos jugadores que elijas. Los dos tienen que besarse o tomar 3 tragos",
+      "propuesta": "Levántate e imita a Cupido lanzando flechas a dos jugadores que elijas. Deben besarse o tomar 3 tragos cada uno"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Mira a ---- a los ojos y digan por turnos sus mejores frases de reguetonero. Quien se ría o se quede sin ideas primero, toma",
+      "propuesta": "Mira a ---- a los ojos y digan por turnos sus mejores frases de reggaetoneros. Quien se ría o se quede sin ideas primero toma"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Pon el culo en pompa durante 30 segundos para que el grupo vote si tienes un culazo. Si no lo tienes, tomas 2 tragos; si lo tienes, toma 3",
+      "propuesta": "Saca el poto durante 30 segundos para que el grupo vote si tienes un buen poto. Si no lo tienes, toma 2 tragos; si lo tienes, toma 3"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Prepara una bebida para quien tenga el vaso más vacío como si fueras bartender",
+      "propuesta": "Prepara una bebida para quien tenga el vaso más vacío como si fueras un barman"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "Simula que tienes un micro en la mano y retransmite lo que pase en esta ronda",
+      "propuesta": "Simula que tienes un micrófono en la mano y narra lo que pase en esta ronda"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Termina todas las frases con 'pico' durante una ronda. Si se te olvida, tomas",
+      "propuesta": "Termina todas tus frases con 'weón' durante una ronda. Si se te olvida, toma un trago"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "retos",
+      "indice": 281,
+      "original": "Vete 5 minutos a solas con quien tú quieras (o lo que consideres necesario)",
+      "propuesta": "Vete 5 minutos a solas con quien tú quieras (o el tiempo que consideres necesario)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, elige a un jugador de tu equipo para que se tome un shot. Si no lo hace, tu equipo pierde la ronda.",
+      "propuesta": "----, elige a un jugador de tu equipo para que se tome un trago corto. Si no lo hace, tu equipo pierde la ronda."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Cada equipo elige a un jugador para tomarse un shot. Al terminarlo, pondrá el vaso boca abajo, colocará un dedo encima y dará 5 vueltas alrededor. Quien termine más rápido gana.",
+      "propuesta": "Cada equipo elige a un jugador para tomarse un trago corto. Al terminarlo, pondrá el vaso boca abajo, colocará un dedo encima y dará 5 vueltas a su alrededor. Quien termine más rápido gana."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentarán a un duelo de sentadillas. Gana el que sea capaz de hacer más sentadillas en 20 segundos.",
+      "propuesta": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentan en un duelo de sentadillas. Gana quien haga más en 20 segundos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Cada equipo escoge un representante. Los representantes deben llenar sus vasos antes de enfrentarse en duelo. Gana el jugador que termine su vaso primero y logre un flip cup.",
+      "propuesta": "Cada equipo escoge un representante. Ambos llenan sus vasos antes de competir. Gana quien termine primero su vaso y logre voltearlo de un toque para que quede boca abajo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "El equipo con más jugadores que tengan una app de citas en el celular brinda y toma en honor al amor",
+      "propuesta": "El equipo con más jugadores que tengan una aplicación de citas en el celular brinda y toma en honor al amor"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "El equipo contrario escribe 5 canciones. ----, escoge a un jugador de tu equipo para que tararee las canciones diciendo 'guau' como un perrito. Tienes 2 minutos para adivinarlas todas. Si las adivinas todas, pierde el otro equipo. Si no, pierde el tuyo.",
+      "propuesta": "El equipo contrario escribe en secreto 5 canciones. ----, escoge a un jugador de tu equipo para que las tararee haciendo 'guau' como un perro. Tienes 2 minutos para adivinarlas todas. Si lo consigues, pierde el otro equipo. Si no, pierde el tuyo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "El primer equipo en sacarse un selfie grupal donde salgan todos haciendo el mismo gesto gana.",
+      "propuesta": "El primer equipo en tomarse una foto grupal donde todos hagan el mismo gesto gana."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "El primer jugador en mostrar una foto de su adorable niñez hace ganar a su equipo.",
+      "propuesta": "El primer jugador en mostrar una foto tierna de su infancia hace ganar a su equipo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Gana el equipo que pueda escribir más canciones de Los Prisioneros en 30 segundos.",
+      "propuesta": "Gana el equipo que pueda anotar más títulos de canciones de Los Prisioneros en 30 segundos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Gana el equipo que tenga al integrante con el outfit más caro.",
+      "propuesta": "Gana el equipo que tenga al integrante con la ropa más cara."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- y tú hacen un bottle flip. El primero que lo consiga hace beber al otro",
+      "propuesta": "---- y tú compiten para lanzar una botella y dejarla de pie. El primero que lo consiga hace tomar al otro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Toma quien más ligue",
+      "propuesta": "Toma quien más éxito tenga coqueteando"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Toma quien lleve el outfit más caro",
+      "propuesta": "Toma quien lleve la ropa más cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Toman los gymbros",
+      "propuesta": "Toman los fanáticos del gimnasio"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Beben los que tengan la pantalla del móvil rota o rayada",
+      "propuesta": "Toman los que tengan la pantalla del celular rota o rayada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Los morenos toman",
+      "propuesta": "Toman los que tengan el pelo oscuro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Yo nunca he recibido un comentario de que la tengo pequeña",
+      "propuesta": "Nunca me han dicho que la tengo chica"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "Yo nunca he recibido el comentario de que ronco",
+      "propuesta": "Nunca me han dicho que ronco"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "Yo nunca he recibido un 'más lento' porque iba demasiado rápido",
+      "propuesta": "Nunca me han pedido que vaya más lento porque iba demasiado rápido"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Yo nunca me he tomado un shot en llamas",
+      "propuesta": "Yo nunca me he tomado un trago corto en llamas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Yo nunca he celebrado un gol que no ha sido",
+      "propuesta": "Yo nunca he celebrado un gol que luego anularon"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Yo nunca he conocido a un/a stripper",
+      "propuesta": "Yo nunca he conocido personalmente a alguien que hace striptease"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Yo nunca he criticado el gusto musical de alguien teniendo auténtica basura en mis playlists.",
+      "propuesta": "Yo nunca he criticado el gusto musical de alguien teniendo pura basura en mis listas de reproducción."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Yo nunca he dado like a una foto antigua de alguien mientras le stalkeaba",
+      "propuesta": "Yo nunca le he dado 'me gusta' por accidente a una foto antigua mientras espiaba el perfil de alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Yo nunca he defendido Milo o Nesquik con una intensidad difícil de justificar.",
+      "propuesta": "Yo nunca he defendido Cola Cao o Nesquik con una intensidad difícil de justificar."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Yo nunca he dejado un tupper en el refrigerador tanto tiempo que ya daba miedo abrirlo.",
+      "propuesta": "Yo nunca he dejado un recipiente con comida en el refrigerador tanto tiempo que ya daba miedo abrirlo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Yo nunca he dejado una avería o desperfecto sin arreglar durante meses porque «todavía funciona».",
+      "propuesta": "Yo nunca he dejado algo dañado sin arreglar durante meses porque «todavía funciona»."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Yo nunca he desvirgado a alguien",
+      "propuesta": "Yo nunca he sido la primera pareja sexual de alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Yo nunca he enviado una transferencia bancaria con un concepto que podría usarse como prueba en un juicio.",
+      "propuesta": "Yo nunca he enviado dinero por MACHBANK con un mensaje que podría usarse como prueba en un juicio."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Yo nunca he enviado un mensaje hot a la persona equivocada",
+      "propuesta": "Yo nunca he enviado un mensaje subido de tono a la persona equivocada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Yo nunca he estado en la friendzone",
+      "propuesta": "Yo nunca me he quedado en la zona de amigos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Yo nunca he fumado hookah",
+      "propuesta": "Yo nunca he fumado en una pipa de agua"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Yo nunca he tenido sexo entre los pechos ni me lo han practicado",
+      "propuesta": "Yo nunca he practicado sexo entre los pechos ni me lo han practicado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Yo nunca he hecho sexting",
+      "propuesta": "Yo nunca he intercambiado mensajes o fotos sexuales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Yo nunca he hecho stream en Twitch",
+      "propuesta": "Yo nunca he hecho una transmisión en vivo en Twitch"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Yo nunca he hecho una foto a la comida y cuando he terminado de hacerla ya estaba fría.",
+      "propuesta": "Yo nunca me he demorado tanto en tomarle una foto a la comida que ya estaba fría cuando terminé."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Yo nunca he hecho una foto después de entrenar porque durante diez minutos parecía que estaba fuerte.",
+      "propuesta": "Yo nunca me he tomado una foto después de entrenar porque durante diez minutos me veía musculoso/a."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Yo nunca he influenciado a una persona para que corte con su pareja",
+      "propuesta": "Yo nunca he influido en alguien para que terminara con su pareja"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Yo nunca he jugado al strip poker",
+      "propuesta": "Yo nunca he jugado al póquer de prendas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Yo nunca he mentido en este yo nunca",
+      "propuesta": "Yo nunca he mentido en este juego del Yo nunca"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Yo nunca he pagado algo y he dicho «ya me hacéis la transferencia» sabiendo que tendría que perseguir a alguien durante semanas.",
+      "propuesta": "Yo nunca he pagado algo y he dicho «después me mandan la plata por MACH» sabiendo que tendría que perseguir a alguien durante semanas."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Yo nunca he pagado o probado PornHub Premium",
+      "propuesta": "Yo nunca he pagado o probado Pornhub Premium"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Yo nunca he pensado cómo sería probar la regla",
+      "propuesta": "Yo nunca he pensado en probar la sangre menstrual"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Yo nunca he pensado que un audio de más de dos minutos debería ser ilegal.",
+      "propuesta": "Yo nunca he pensado que un mensaje de voz de más de dos minutos debería ser ilegal."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Yo nunca he practicado fisting",
+      "propuesta": "Yo nunca he practicado la penetración con el puño (fisting)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Yo nunca he recibido el contenido de un vaso en la cara",
+      "propuesta": "Yo nunca he recibido una bebida en la cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Yo nunca he revisado tres veces el nombre antes de mandar una transferencia bancaria por miedo a transferirle a un desconocido.",
+      "propuesta": "Yo nunca he revisado tres veces el nombre antes de mandar plata por MACHBANK por miedo a transferirle a un desconocido."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Yo nunca he sido infiel ni me han sido infiel",
+      "propuesta": "Yo nunca he sido infiel ni me han sido infieles"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Yo nunca he stalkeado a alguien aquí presente",
+      "propuesta": "Yo nunca he espiado el perfil de alguien aquí presente en redes sociales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Yo nunca he subido algo a las redes sociales para que me respondiera mi crush",
+      "propuesta": "Yo nunca he subido algo a las redes sociales para que me respondiera la persona que me gusta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Yo nunca he tenido un amigo o amiga con derecho",
+      "propuesta": "Yo nunca he tenido un amigo o amiga con derechos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Yo nunca he tenido una playlist cuyo nombre me daría vergüenza enseñar.",
+      "propuesta": "Yo nunca he tenido una lista de reproducción cuyo nombre me daría vergüenza mostrar."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Yo nunca he usado un test de embarazo",
+      "propuesta": "Yo nunca he usado una prueba de embarazo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Yo nunca le he conseguido un lío a un amigo",
+      "propuesta": "Yo nunca le he conseguido una cita a un amigo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Yo nunca me he apuntado al gimnasio para conquistar a alguien",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio para conquistar a alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Yo nunca me he apuntado al gimnasio y he ido menos de cinco veces.",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio y he ido menos de cinco veces."
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Yo nunca me he corrido sin avisar",
+      "propuesta": "Yo nunca me he venido sin avisar"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Yo nunca me he enfadado jugando a un videojuego",
+      "propuesta": "Yo nunca me he enojado jugando a un videojuego"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Yo nunca me he limpiado semen en las sábanas",
+      "propuesta": "Yo nunca he limpiado semen de las sábanas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Auriculares",
+      "propuesta": "Audífonos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "Calcetín",
+      "propuesta": "Calcetín corto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "Chubasquero",
+      "propuesta": "Impermeable"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "Donut",
+      "propuesta": "Dona"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "Furgoneta",
+      "propuesta": "Furgón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Monopatín",
+      "propuesta": "Patineta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "Pendientes",
+      "propuesta": "Aros"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Pradera",
+      "propuesta": "Pastizal"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Moqueta",
+      "propuesta": "Tapiz"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "Altavoz",
+      "propuesta": "Parlante"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Media",
+      "propuesta": "Calcetín largo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "Prismáticos",
+      "propuesta": "Binoculares"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "Camarero",
+      "propuesta": "Garzón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Mando",
+      "propuesta": "Control de videojuegos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Empanadilla",
+      "propuesta": "Empanada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "Deberes",
+      "propuesta": "Tarea"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Mercadillo",
+      "propuesta": "Mercado ambulante"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "Magdalena",
+      "propuesta": "Muffin"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Manopla",
+      "propuesta": "Mitón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "Perrito caliente",
+      "propuesta": "Completo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "Bolígrafo",
+      "propuesta": "Lápiz pasta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "Café solo",
+      "propuesta": "Café negro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "Calabacín",
+      "propuesta": "Zapallito italiano"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "Mousepad",
+      "propuesta": "Base para mouse"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "VTC",
+      "propuesta": "Auto por aplicación"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ginger ale",
+      "propuesta": "Gaseosa de jengibre"
+    },
+    {
+      "ruta": "non_ios/game_data_es_CL.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Zapatilla deportiva",
+      "propuesta": "Zapatilla"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "retos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
