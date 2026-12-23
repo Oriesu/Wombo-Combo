@@ -2573,6 +2573,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Ginger ale",
       "propuesta": "Refresco de jengibre"
+    },
+    {
+      "ruta": "ios/game_data_es_MX.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Termina todas las frases con 'picha' durante una ronda",
+      "propuesta": "Termina todas las frases con 'verga' durante una ronda"
     }
   ],
   "siguiente": null
