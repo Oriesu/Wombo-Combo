@@ -141,6 +141,48 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
       ]
     }
   },
@@ -11442,11 +11484,8964 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "जिंजर एले",
       "propuesta": "अदरक दा सोडा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "अगले 3 round तगर जे कोई तेरा नांऽ लै तां मुड़ियै नेईं दिक्खना। मुड़ें तां 1 घूंट पी",
+      "propuesta": "अगली 3 बारियां तगर जे कोई तेरा नांऽ लै तां मुड़ियै नेईं दिक्खना। मुड़ें तां 1 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "इस खेढ च जेह्ड़ा हार मन्नियै beer ते उतरदा ऐ, ओ दुगना पीग",
+      "propuesta": "इस खेढ च जेह्ड़ा कमजोर बनियै बीयर पींदा ऐ, ओह् दुगना पीग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "तूं Cupid ऐं: दो खिलाड़ी चुन ते उ'नेंगी couple बना। इक पीग तां दूआ बी पीग",
+      "propuesta": "तूं कामदेव ऐं: दो खिलाड़ी चुन ते उं'नेंगी प्रेमी जोड़ा बना। इक पीग तां दूआ बी पीग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Tax department ने नमा tax लाया ऐ: हर खिलाड़ी कपड़े दी इक चीज उतारै ते खेढ मुक्कने तगर वापस नेईं पावै",
+      "propuesta": "कर विभाग ने नमां कर लगाएआ ऐ: हर खिलाड़ी इक कपड़ा उतारै ते खेढ मुक्कने तगर वापस नेईं पावै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "खेढ मुक्कने तगर कोई बी अपना गिलास मुकाए बिना bathroom नेईं जाई सकदा",
+      "propuesta": "खेढ मुक्कने तगर कोई बी अपना गिलास मुकाए बिना गुसलखाने नेईं जाई सकदा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "अगले 2 round च जेह्ड़े खिलाड़ी तेरियां अक्खां च दिक्खन, ओह् अपनी हिम्मत आस्तै 1 घूंट पीन",
+      "propuesta": "अगली 2 बारियां च जेह्ड़े खिलाड़ी तेरियां अक्खां च दिक्खन, ओह् अपनी हिम्मत आस्तै 1 घूंट पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Wombo Combo खेढने जां challenge पूरा करने दे सिवा कोई फोन नेईं छूग। सब थमां पैह्ला नियम तोड़ने आला 3 घूंट पीग",
+      "propuesta": "Wombo Combo खेढने जां चुनौती पूरी करने थमां अलावा कोई फोन नेईं छूग। सभनें शा पैह्ला नियम तोड़ने आह्ला 3 घूंट पीग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "जे अज्ज दी party च weed ऐ, तां अगले 2 round हर घूंट दी जगह इक puff होग। weed नेईं ऐ जां खिलाड़ी smoke नेईं करदा, तां बस ओदे घूंट दुगने होन ☺️",
+      "propuesta": "जे अज्ज दी पार्टी च गांजा ऐ, तां अगली 2 बारियां हर घूंट दी जगह इक कश होग। गांजा नेईं ऐ जां खिलाड़ी नेईं पींदा, तां सिरफ ओदे घूंट दुगने होन ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 27,
+      "original": "इक round तगर सिरफ थल्ले गै दिक्खना",
+      "propuesta": "इक बारी तगर सिरफ थल्लै गै दिक्खना।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "तूं ते तेरे सामने बैठे दा खिलाड़ी इक-दुए दे challenges बी करगे",
+      "propuesta": "तूं ते तेरे सामने बैठे दा खिलाड़ी इक-दुए दियां चुनौतियां बी करगे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "खेढ च दो बारी तूं कुसै होर खिलाड़ी कोला अपनी थाहर challenge पूरा करवाई सकना ऐं। इक बारी तुसें कुसै होर खिलाड़ी दी थाहर challenge पूरा करना पौग। जे खेढ मुक्की जा ते तूं एह् नेईं कीता, तां ओह् बदला लै सकदे न",
+      "propuesta": "खेढ च दो बारी तूं कुसै होर खिलाड़ी कोला अपनी थाह्र चुनौती पूरी करी सकना ऐं। इक बारी तुगी कुसै होर खिलाड़ी दी थाह्र चुनौती पूरी करनी पौग। जे खेढ मुक्की जा ते तूं एह् नेईं कीता, तां ओह् बदला लै सकदे न।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "बारी-बारी anime दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी ऐनिमे दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी डुग्गर ते जम्मू दे मशहूर पकवानें दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी भारत दे मशहूर पकवानें दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "बारी-बारी भारत दे क्रिकेट खिलाड़ी दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी भारत दे क्रिकेट खिलाड़ियें दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "बारी-बारी बिस्तरे च इस्तेमाल होई सकने आलियां चीजां दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी बिस्तरे च इस्तेमाल होई सकने आह्लियां चीजां दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी The Simpsons दे characters दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी «द सिम्पसन्स» दे किरदारें दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "बारी-बारी वीडियो गेम दियां श्रृंखलां दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी वीडियो खेढें दी श्रृंखलाएं दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "बारी-बारी «पीना» दे समानार्थी लफ्ज़ जां मुहावरे दस्सो",
+      "propuesta": "बारी-बारी «पीना» दे होर लफ्ज़ जां मुहावरे दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "बारी-बारी superheroes दे नांऽ दस्सो",
+      "propuesta": "बारी-बारी सुपरहीरो दे नांऽ दस्सो"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "3 शैहर दस्स जित्थें तूं sex करी चुकेआ ऐं",
+      "propuesta": "3 शैहर दस्स जित्थें तूं हमबिस्तर होई चुकेआ ऐं"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "3 चीजां दस्स जिनें बारे sex करदे बेल्लै सोचणा नेईं चाहिदा",
+      "propuesta": "3 चीजां दस्स जिनें बारे हमबिस्तर होंदे बेल्लै सोचना नेईं चाहिदा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "beauty salon च तेरे कन्नै होई सकदियां 3 मजेदार चीजां दस्स",
+      "propuesta": "सजने-संवरने आह्ली दुकान च तेरे कन्नै होई सकदियां 3 मजेदार चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "sex shop थमां खरीदने आलियां 3 चीजां दस्स",
+      "propuesta": "सैक्स दे समाने दी दुकान थमां खरीदने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 26,
+      "original": "size दिक्खियै disappointment होवै तां आखने आलियां 3 गल्लां दस्स",
+      "propuesta": "नाप दिक्खियै निराशा होवै तां आखने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "जे गलती कन्नै गलत छेद च चली जाए तां आखने आलियां 3 गल्लां दस्स",
+      "propuesta": "जे ओह् गलती कन्नै गलत छेद च चली जाए तां आखने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "बहुत Viagra खाई लैते ते date cancel होई जाए तां करने आलियां 3 चीजां दस्स",
+      "propuesta": "बहुत वियाग्रा खाई लैती ते मिलना रद्द होई जाए तां करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "प्रार्थना दे अलावा गिरजे च करने आलियां 3 चीजां दस्स",
+      "propuesta": "प्रार्थना दे अलावा मंदर च करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "अपनी porn film च करने आलियां 3 चीजां दस्स",
+      "propuesta": "अपनी अश्लील फिल्म च करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "sex करदे बेल्लै तोड़ चुकी दियां 3 चीजां दस्स",
+      "propuesta": "हमबिस्तर होंदे बेल्लै तोड़ी चुकी दियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "तेरी बिल्ली तुगी masturbate करदे दिक्खी लै तां उसी आखने आलियां 3 गल्लां दस्स",
+      "propuesta": "तेरी बिल्ली तुगी अपने आप गी काम-सुख दिंदे दिक्खी लै तां उसी आखने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "threesome करदे बेल्लै नेईं आखनियां चाहिदियां 3 गल्लां दस्स",
+      "propuesta": "त्रिकड़ी च हमबिस्तर होंदे बेल्लै नेईं आखनियां चाहिदियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "sex करदे बेल्लै अपने partner गी कदें नेईं आखनियां 3 गल्लां दस्स",
+      "propuesta": "हमबिस्तर होंदे बेल्लै अपने साथी गी कदें नेईं आखनियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "date थमां पैह्लें तैयार करने आलियां 3 चीजां दस्स",
+      "propuesta": "मिलने थमां पैह्लें तैयार करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "doggy style sex च गलत होई सकदियां 3 चीजां दस्स",
+      "propuesta": "चार पैरें आह्ली मुद्रा च हमबिस्तर होंदे बेल्लै गलत होई सकदियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "sexual fantasy दी live stream च गलत होई सकदियां 3 चीजां दस्स",
+      "propuesta": "अपनी यौन कल्पनाएं दे बारे सिद्धा प्रसारण करदे बेल्लै गलत होई सकदियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "तेरी मां तेरे best friend कन्नै sex करै तां तुगी होन आलियां 3 feelings दस्स",
+      "propuesta": "तेरी मां तेरे सभनें शा खास दोस्त कन्नै हमबिस्तर होऐ तां तुगी केह् महसूस होग? 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "3 चीजां दस्स जेह्ड़ियां तुगी अपनी sexuality बारे doubt करान",
+      "propuesta": "3 चीजां दस्स जेह्ड़ियां तुगी अपनी यौन रुचि बारे शक करान"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "3 कारण दस्स जिनें कन्नै oral sex cheating नेईं मननी चाहिदी",
+      "propuesta": "मुंह कन्नै यौन सुख देना धोखा नेईं मन्नेआ जाना चाहिदा—3 वाजब बहाने दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "बहुत जोर कन्नै bathroom जाना होवै तां आखने दे 3 expressions दस्स",
+      "propuesta": "बड़ी जोर कन्नै हग्गना होवै तां आखने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "3 यौन फेटिश दस्स",
+      "propuesta": "यौन सुख दियां 3 खास पसंदां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "कुसै गी ओदी zip खुल्ली ऐ एह् दस्सने दे 3 तरीके दस्स",
+      "propuesta": "कुसै गी ओदी पैंट दी ज़िप खुल्ली ऐ एह् दस्सने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "अपने ex दे शरीर ते निशान छड्डने दे 3 तरीके दस्स",
+      "propuesta": "अपने पुराने प्रेमी जां प्रेमिका दे शरीर पर निशान छड्डने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "anus dilate करने दे 3 तरीके दस्स",
+      "propuesta": "अपनी गुदा चौड़ी करने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "fake accident दिखाने दे 3 तरीके दस्स",
+      "propuesta": "झूठा हादसा दिखाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "social media ते viral होने दे 3 तरीके दस्स",
+      "propuesta": "समाजी मीडिया पर बड़ी तेजी कन्नै मशहूर होने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 86,
+      "original": "drugs गी बिना ध्यान खिच्चे लेई जाने दे 3 तरीके दस्स",
+      "propuesta": "नशीले पदार्थें गी बिना ध्यान खिच्चे लेई जाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "party च virgin कु'न ऐ एह् पहचानने दे 3 तरीके दस्स",
+      "propuesta": "पार्टी च अजें तक कुसै कन्नै हमबिस्तर नेईं होए दा बंदा पन्छानने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "club च alcohol छुपाइयै अंदर लै जाने दे 3 तरीके दस्स",
+      "propuesta": "नाच-गाने आह्ली थाह्र च शराब लुकाइयै अंदर लै जाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "hickey लुकाने दे 3 तरीके दस्स",
+      "propuesta": "चुम्मी कन्नै पए निशान गी लुकाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "card ते cash दोवें नेईं होन तां payment करने दे 3 तरीके दस्स",
+      "propuesta": "पैसे ते भुगतान आह्ला कार्ड दोवें नेईं होन तां बिल भरने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "virginity खोने दे 3 तरीके दस्स",
+      "propuesta": "पैह्ली बारी हमबिस्तर होने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "कट्टर far-right बंदे गी पहचानने दे 3 signs दस्स",
+      "propuesta": "कट्टर दक्षिणपंथी बंदे गी पन्छानने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "fuckboy जां बहुत बड़े flirt गी पहचानने दे 3 signs दस्स",
+      "propuesta": "खाली जिस्मानी रिश्ते दे चक्कर च रौह्ने आह्ले जां हर कुड़ी कन्नै इश्क लड़ाने आह्ले बंदे गी पन्छानने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "supermarket थमां चोरी करने दे 3 तरीके दस्स",
+      "propuesta": "बड्डी किराने दी दुकान थमां चोरी करने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "ओ बहुत deep ऐ एह् समझने दे 3 signs दस्स",
+      "propuesta": "ओह् अपना लिंग पूरे अंदर पाई चुकेआ ऐ, एह् पच्छानने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "windshield दे छेद गी बंद करने दे 3 तरीके दस्स",
+      "propuesta": "गड्डी दे अग्गले शीशे च छेद बंद करने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "bar च heavy flirt करने आला बंदा आखी सकदा 3 typical lines दस्स",
+      "propuesta": "शराबखाने च इश्क लड़ाने आह्ला बंदा जेह्ड़ियां अक्सर आखदा ऐ, ऐसी 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "job interview ते sex-toy party दोवें च चल सकदियां 3 lines दस्स",
+      "propuesta": "नौकरी दे साक्षात्कार ते यौन खिलौने दिखाने आह्ली पार्टी दोवें च चल सकदियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "car च sex करने दियां 3 problems दस्स",
+      "propuesta": "गड्डी च हमबिस्तर होने दियां 3 दिक्कतां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "3 liquids दस्स जिनें च तूं नहाई सकना ऐं",
+      "propuesta": "3 तरल पदार्थ दस्स जिनें च तूं नहाई सकना ऐं"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "sex लैने आस्तै करने गी तैयार 3 crazy चीजां दस्स",
+      "propuesta": "हमबिस्तर होने आस्तै कर सकने आह्लियां 3 पागलपंती दियां गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "अपनी मां थमां condom लुकाने दे 3 ठिकाने दस्स",
+      "propuesta": "अपनी मां थमां कंडोम लुकाने दे 3 ठिकाने दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "masturbate करने दियां 3 अजीब थाह्रां दस्स",
+      "propuesta": "अपने आप गी काम-सुख देने दियां 3 अजीब थाह्रां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "blowjob देने दे 3 तरीके दस्स",
+      "propuesta": "मुंह कन्नै लिंग चूसने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "morning erection संभालने दे 3 तरीके दस्स",
+      "propuesta": "सवेरै लिंग खड़ा होने गी संभालने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "teachers दियां 3 common आदतां दस्स",
+      "propuesta": "अध्यापकें दियां 3 आम आदतां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "bathroom च होने आले 3 मजेदार moments दस्स",
+      "propuesta": "गुसलखाने च होने आह्ले 3 मजेदार पल दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "3 situations दस्स जदूं तूं अपनी date गी bill भरन दित्ता",
+      "propuesta": "3 मौके दस्स जदूं तूं अपने कन्नै मिलने आए दे साथी गी बिल भरने दित्ता"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "3 situations दस्स जदूं गलत नांऽ लैना बिलकुल नेईं चलदा",
+      "propuesta": "3 मौके दस्स जदूं गलत नांऽ लैना बिलकुल नेईं चलदा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "masturbate करने दे 3 ideal times दस्स",
+      "propuesta": "अपने आप गी काम-सुख देने दे 3 सही मौके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "nude/selfie लैने दे 3 अच्छे मौके दस्स",
+      "propuesta": "अपनी नंगी फोटो खिच्चने दे 3 चंगे मौके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "बचपन दे 3 ऐसे शर्मनाक moments दस्स जेह्ड़े लगभग सारे करदे न",
+      "propuesta": "बचपन दे 3 ऐसे शर्मनाक पल दस्स जिनें थमां तकरीबन सारे गुजरे दे न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "सिरफ hookup दी तलाश च गड्डी/bike लैइयै घुम्मने दे 3 कारण दस्स",
+      "propuesta": "सिरफ हमबिस्तर होने आस्तै कुसै दी तलाश च गड्डी जां मोटरसैकल लैइयै घुम्मने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "museum च नंगा होने दे 3 कारण दस्स",
+      "propuesta": "अजायबघर च नंगा होने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "bleach पीने दे 3 absurd कारण दस्स",
+      "propuesta": "कपड़े सफेद करने आह्ला तेज़ रसायन पीने दे 3 बेतुके कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "अपनी दादी कन्नै orgy करने दे 3 absurd कारण दस्स",
+      "propuesta": "अपनी दादी कन्नै सामूहिक यौन संबंध बनाने दे 3 बेतुके कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "TV game show च जाने दे 3 कारण दस्स",
+      "propuesta": "टीवी दी प्रतियोगिता च जाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "dating show च जाने दे 3 कारण दस्स",
+      "propuesta": "प्रेमी साथी लब्भने आह्ले टीवी कार्यक्रम च जाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "job थमां निकाले जाने दे 3 कारण दस्स",
+      "propuesta": "नौकरी थमां कड्डे जाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "hemorrhoids होने दे 3 कारण दस्स",
+      "propuesta": "बवासीर होने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "85 साल दे बंदे कन्नै date करने दे 3 कारण दस्स",
+      "propuesta": "85 साल दे बंदे कन्नै मिलने जाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "funeral च erection होने दे 3 कारण दस्स",
+      "propuesta": "शवगृह च लिंग खड़ा होने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "sex दे दौरान इस्तेमाल करने गी पसंद करगियां 3 चीजां दस्स",
+      "propuesta": "हमबिस्तर होंदे बेल्लै इस्तेमाल करने गी पसंद करगियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "3 लोकें दे नांऽ दस्स जिनें कन्नै तूं porn film बनाना चाह्गा",
+      "propuesta": "3 लोकें दे नांऽ दस्स जिनें कन्नै तूं अश्लील फिल्म बनाना चाह्गा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "3 proposals दस्स जिनेंगी तूं फौरन ‘हां’ आखें",
+      "propuesta": "3 पेशकशां दस्स जिनेंगी तूं फौरन «हां» आखें"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "3 survival challenges दस्स जिनें च तुगी भरोसा ऐ जे तूं first आएगा",
+      "propuesta": "जान बचाने दियां 3 परीक्षां दस्स जिनें च तुगी भरोसा ऐ जे तूं पैह्ला आएगा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "toilet करने दे बाद paper नेईं मिलना जित्तियां खराब 3 situations दस्स",
+      "propuesta": "हग्गने दे बाद साफ करने आह्ला कागज नेईं मिलना जित्तियां खराब 3 हालात दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "अपने हत्थ च potty करने दे 3 absurd कारण दस्स",
+      "propuesta": "अपने हत्थ च हग्गने दे 3 बेतुके कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "गिरजे दी प्रार्थना च सिर्फ थॉन्ग पा के जाने दे 3 कारण दस्स",
+      "propuesta": "मंदर दी पूजा च सिरफ थॉन्ग पाइयै जाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "अपनी अगली Tinder date ते मक्खन लेई जाने दे 3 कारण दस्स",
+      "propuesta": "Tinder पर लब्भे दे साथी कन्नै अगली मुलाकात ते मक्खन लेई जाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "chocolate fountain च penis पाने दे 3 कारण दस्स",
+      "propuesta": "चाकलेट दे फव्वारे च लिंग पाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "अपने ex दियां photos संभालियै रखने दे 3 कारण दस्स",
+      "propuesta": "अपने पुराने प्रेमी साथी कन्नै खिच्चियां फोटोआं नेईं मिटाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "nipple चाटने थमां मना करने दे 3 कारण दस्स",
+      "propuesta": "छाती दा चुचुक चाटने थमां मना करने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "अपनी Instagram stories कुसै थमां hide करने दे 3 कारण दस्स",
+      "propuesta": "Instagram पर अपनी स्टोरी कुसै थमां लुकाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "पिछवाड़ा खुजलाने दे बाद अपने हत्थ दी smell लेने दे 3 कारण दस्स",
+      "propuesta": "पिछवाड़ा खुजलाने दे बाद अपना हत्थ सुंघने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "कुसै ने message दिक्खी लैता पर जवाब नेईं दित्ता—3 कारण दस्स",
+      "propuesta": "कुसै ने सुनेहा पढ़ी लैता पर जवाब नेईं दित्ता—3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "सड़क पार करियै दूए पासे चले जाने दे 3 कारण दस्स",
+      "propuesta": "अपने गै लिंग दे कुसै बंदे कन्नै इश्क लड़ाने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "orgy join करने दे 3 कारण दस्स",
+      "propuesta": "सामूहिक यौन संबंधें च शामल होने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "glow-in-the-dark condom इस्तेमाल करने दे 3 कारण दस्स",
+      "propuesta": "न्हेरे च चमकने आह्ला कंडोम इस्तेमाल करने दे 3 कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "partner गी cheat करदे फड़ी जाओ तां देन आलियां 3 reactions दस्स",
+      "propuesta": "अपने प्रेमी साथी गी धोखा दिंदे फड़ी जाओ तां देने आह्लियां 3 प्रतिक्रियावां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "नमे बंदे गी जानदे बेल्लै 3 red flags दस्स",
+      "propuesta": "नमें बंदे गी जानदे बेल्लै खतरे दे 3 इशारे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "friends-with-benefits relation चलाने दे 3 basic rules दस्स",
+      "propuesta": "बिना प्रेमी रिश्ता बनाए हमबिस्तर होने आह्ले दोस्त कन्नै रिश्ता चलाने दे 3 बुनियादी नियम दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "waiter पूछै ‘केह् लाना?’ तां देने आले 3 जवाब दस्स",
+      "propuesta": "खाना-पीना परोसने आह्ला पूछै «केह् लाना?» तां देने आह्ले 3 जवाब दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "3 series दस्स जिनेंगी होर seasons मिलनियां चाहिदियां न",
+      "propuesta": "3 धारावाहिक दस्स जिनें दे होर भाग बनने चाहिदे न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "3 situations दस्स जित्थें तेरी जीभ बड़े कम्म दी होई सकदी ऐ",
+      "propuesta": "3 हालात दस्स जित्थें तेरी जीभ बड़े कम्म दी होई सकदी ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "3 situations दस्स जदूं सच थमां झूठ बोलना बेहतर हो सकदा ऐ",
+      "propuesta": "3 हालात दस्स जदूं सच बोलने थमां झूठ बोलना बेहतर होई सकदा ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "3 situations दस्स जदूं lubricant जरूरी ऐ",
+      "propuesta": "3 हालात दस्स जित्थें फिसलन आह्ली चिकनाई जरूरी ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "club च fee दिए बिना घुसने दे 3 तरीके दस्स",
+      "propuesta": "नाच-गाने आह्ली थाह्र च पैसे दित्ते बिना घुसने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "penis बड़ा करने दियां 3 techniques दस्स",
+      "propuesta": "लिंग बड़ा करने दियां 3 तरकीबां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "3 tests दस्स जिनें दा result तूं negative चाह्गा",
+      "propuesta": "3 जांचां दस्स जिनें दे नतीजे तूं नकारात्मक चाह्गा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "3 punishment types दस्स जेह्ड़े तुगी turn on करदे न",
+      "propuesta": "3 किस्मां दी सजाएं दस्स जेह्ड़ियां तेरी यौन उत्तेजना बधांदियां न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "रस्सी दे 3 uses दस्स",
+      "propuesta": "रस्सी दे 3 इस्तेमाल दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "electric toothbrush दे 3 unusual uses दस्स",
+      "propuesta": "बिजली कन्नै चलने आह्ले दंदें दे ब्रश दे 3 अनोखे इस्तेमाल दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "shower head दे 3 uses दस्स",
+      "propuesta": "नहाने आह्ले फव्वारे दे 3 इस्तेमाल दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "अपने बापू कन्नै brothel जाने दे 3 फायदे दस्स",
+      "propuesta": "अपने बापू कन्नै वेश्यालय जाने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "छोटे कद दे बंदे कन्नै date करने दे 3 फायदे दस्स",
+      "propuesta": "निक्के कद दे बंदे कन्नै इश्क लड़ाने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "अन्ने बंदे कन्नै date करने दे 3 फायदे दस्स",
+      "propuesta": "अन्ने बंदे कन्नै इश्क लड़ाने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "छोटियां breasts होने दे 3 फायदे दस्स",
+      "propuesta": "निक्कियां छातियां होने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 178,
+      "original": "drunk होने आस्तै 3 सब थमां खराब ठिकाने दस्स",
+      "propuesta": "नशे च धुत्त होने आस्तै 3 सभनें शा खऱाब ठिकाने दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "porn film shoot करने आस्तै 3 सब थमां खराब ठिकाने दस्स",
+      "propuesta": "अश्लील फिल्म बनाने आस्तै 3 सभनें शा खराब ठिकाने दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Vaseline दे 3 मुख्य uses दस्स",
+      "propuesta": "वैसलीन दे 3 मुख्य इस्तेमाल दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "3 तरीके कन्नै पूरा कर: ‘परसों मैं गिरजे दी प्रार्थना च गया हा, क्योंकि...’",
+      "propuesta": "3 तरीके कन्नै पूरा कर: «परसों मैं मंदर च पूजा करने गेआ हा, क्योंकि...»"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "दो testicles इक बारी मुंह च लैने आस्तै 3 सलाहां दे",
+      "propuesta": "दो अंडे इक्के बारी मुंह च लैने आस्तै 3 सलाहां दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2 seconds च orgasm होई जाने दे बाद 3 बहाने दे",
+      "propuesta": "2 सेकंड च गै वीर्य निकली जाने दे बाद 3 बहाने दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "बच्चा दरवाजा खोले ते तुस oral sex नेईं करदे हे—उसी मनाने दे 3 बहाने दे",
+      "propuesta": "बच्चा दरवाजा खोले ते तुस मुंह कन्नै यौन सुख नेईं देआ करदे हे—उसी मनाने दे 3 बहाने दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "‘बस आखरी drink, फ्ही चलदे आं’ गी मना करने दे 3 valid कारण दे",
+      "propuesta": "«बस आखरी पैग, फ्ही चलदे आं» गी मना करने दे 3 वाजब कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "इत्त्थै गै quickie करने दे 3 कारण दे",
+      "propuesta": "इत्थै गै फटाफट हमबिस्तर होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "अपने दोस्त गी kiss करने दे 3 कारण दे",
+      "propuesta": "अपने दोस्त गी चुम्मी देने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "sex करदे बेल्लै अक्खां बंद करने दे 3 कारण दे",
+      "propuesta": "हमबिस्तर होंदे बेल्लै अक्खां बंद करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "लोकें गी तुसेंगी sex करदे दिक्खने देने दे 3 कारण दे",
+      "propuesta": "लोकें गी तुसेंगी हमबिस्तर होंदे दिक्खने देने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "अपनी nude photo भेजने दे 3 कारण दे",
+      "propuesta": "अपनी नंगी फोटो भेजने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "topless होने दे 3 कारण दे",
+      "propuesta": "कमर थमां उत्ते नंगा होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "अपने दोस्त कन्नै bathroom जाने दे 3 कारण दे",
+      "propuesta": "अपने दोस्त कन्नै गुसलखाने जाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "social media ते partner कन्नै photos नेईं चढ़ाने दे 3 कारण दे",
+      "propuesta": "समाजी मीडिया पर अपने प्रेमी साथी कन्नै फोटोआं नेईं चढ़ाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "अपने relation गी hide करने दे 3 कारण दे",
+      "propuesta": "अपना प्रेमी रिश्ता लुकाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "old-age home च नंगा घुम्मने दे 3 absurd कारण दे",
+      "propuesta": "बुजुर्गें दे आश्रम च नंगा घुम्मने दे 3 बेतुके कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "bed च performance fail होई जाए तां माफ करने जां excuse देने दे 3 कारण दे",
+      "propuesta": "मौके पर लिंग खड़ा नेईं होऐ तां माफ करने जां बहाना बनाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "दोस्तें दे condoms च छेद करने दे 3 absurd कारण दे",
+      "propuesta": "दोस्तें दे कंडोम च छेद करने दे 3 बेतुके कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "फोन च private/incognito browsing चालू करने दे 3 कारण दे",
+      "propuesta": "फोन पर गुप्त रूप कन्नै इंटरनेट दिक्खने दा ढंग चालू करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "sex करदे बेल्लै कुसै दे सिर ते bag पाने दे 3 कारण दे",
+      "propuesta": "हमबिस्तर होंदे बेल्लै कुसै दे सिर पर थैला पाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "vagina च दर्द होने दे 3 कारण दे",
+      "propuesta": "योनि च दर्द होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "penis च दर्द होने दे 3 कारण दे",
+      "propuesta": "लिंग च दर्द होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "अपने दोस्त दे ex कन्नै meet/date करने दे 3 कारण दे",
+      "propuesta": "अपने दोस्त दे पुराने प्रेमी साथी कन्नै मिलने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "अपनियां nude photos दा album रखने दे 3 कारण दे",
+      "propuesta": "अपनियां नंगियां फोटोआं दी पूरी एलबम रखने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 211,
+      "original": "lift/elevator च note छड्डने दे 3 कारण दे",
+      "propuesta": "लिफ्ट च चिट्ठी छड्डने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "gift वापस करने दे 3 कारण दे",
+      "propuesta": "तोहफा वापस करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "public transport च sex करने दे 3 कारण दे",
+      "propuesta": "सार्वजनिक सवारी च हमबिस्तर होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "naturism/nudism करने दे 3 कारण दे",
+      "propuesta": "नंगा रौह्ने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "waiter जां waitress गी अपने घर लेई जाने दे 3 कारण दे",
+      "propuesta": "खाना-पीना परोसने आह्ले बंदे गी अपने घर लेई जाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "मर्द cap कीऽ पांदे न—3 कारण दे",
+      "propuesta": "मर्द टोपी कीऽ पांदे न—3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "अपने partner कन्नै इक घर च नेईं रौहने दे 3 कारण दे",
+      "propuesta": "अपने प्रेमी साथी कन्नै इक घर च नेईं रौह्ने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "partner कन्नै reality show च जाने दे 3 कारण दे",
+      "propuesta": "अपने प्रेमी साथी कन्नै असल जिंदगी आह्ले टीवी कार्यक्रम च जाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "dating/reality show च अपने आप गी single दिखाने दे 3 कारण दे",
+      "propuesta": "टीवी दे प्रेमी साथी लब्भने आह्ले कार्यक्रम च अपने आप गी कल्ला दस्सने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "अपने partner दे प्रा जां भैन कन्नै sex करने दे 3 कारण दे",
+      "propuesta": "अपने प्रेमी साथी दे प्रा जां भैन कन्नै हमबिस्तर होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "पिता ते पुत्तर कन्नै सेक्स करने दे 3 कारण दे (पर पवित्र आत्मा कन्नै नेईं)",
+      "propuesta": "इक बापू ते ओदे बालग पुत्तर कन्नै हमबिस्तर होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "अपने ex कन्नै दोबारा गल्ल करने दे 3 कारण दे",
+      "propuesta": "अपने पुराने प्रेमी साथी कन्नै दोबारा गल्ल करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "partner तुगी harness ते dildo gift करै तां 3 reactions दस्स",
+      "propuesta": "तेरा प्रेमी साथी तुगी नकली लिंग लक्क कन्नै बन्नने आह्ली पेटी तोहफे च देऐ तां 3 प्रतिक्रियावां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "gym जाने दे 3 असली कारण दस्स",
+      "propuesta": "कसरत करने आह्ली थाह्र च जाने दे 3 असली कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "अमीर लोकें दे 3 hobbies दस्स",
+      "propuesta": "अमीर लोकें दे 3 शौक दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "single बंदे आस्तै जरूरी 3 apps दस्स",
+      "propuesta": "कल्ले बंदे आस्तै जरूरी 3 मोबाइल ऐप दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "porn video दे थल्ले लिखने आलियां 3 comments दस्स",
+      "propuesta": "अश्लील वीडियो दे थल्ले लिखने आह्लियां 3 टिप्पणियां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "potty करदे बेल्लै दिमाग च औंदियां 3 गल्लां दस्स",
+      "propuesta": "हग्गने बेल्लै दिमाग च औंदियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "चंगी party दे बाद खाने आलियां 3 चीजां दस्स",
+      "propuesta": "चंगी पार्टी दे बाद खाने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "celebrity marriage थमां बी जल्दी मुक्की जाने आलियां 3 चीजां दस्स",
+      "propuesta": "मशहूर हस्तियें दे ब्याह थमां बी जल्दी मुक्की जाने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "horny होने पर करने आलियां 3 चीजां दस्स",
+      "propuesta": "यौन उत्तेजना होन पर करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "अपने parents गी sex करदे सुनें तां करने आलियां 3 चीजां दस्स",
+      "propuesta": "अपने मां-बाप गी हमबिस्तर होंदे सुनें तां करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "अपनी mother-in-law गी कदें नेईं आखनियां 3 गल्लां दस्स",
+      "propuesta": "अपनी सस्स गी कदें नेईं आखनियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "funeral च नेईं करने आलियां 3 चीजां दस्स",
+      "propuesta": "अंतिम संस्कार च नेईं करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "anal sex दे दौरान होई सकदियां 3 चीजां दस्स",
+      "propuesta": "गुदा राहें हमबिस्तर होंदे बेल्लै होई सकदियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "potty करदे बेल्लै करने आलियां 3 चीजां दस्स",
+      "propuesta": "हग्गने बेल्लै करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "sex थमां पैह्लें pillow दे थल्ले लुकाइयै बाद च कड्डी सकदियां 3 चीजां दस्स",
+      "propuesta": "हमबिस्तर होने थमां पैह्लें सिरहाने दे थल्ले लुकाइयै बाद च कड्डी सकदियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "3 चीजां दस्स जेह्ड़ियां robot तेरे partner थमां बेहतर करी सकदा ऐ",
+      "propuesta": "3 चीजां दस्स जेह्ड़ियां रोबोट तेरे प्रेमी साथी थमां बेहतर करी सकदा ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "restaurant च bill दिए बिना निकलने दे 3 तरीके दस्स",
+      "propuesta": "खाने दी दुकान च बिल दित्ते बिना निकलने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "semen stain साफ करने दे 3 तरीके दस्स",
+      "propuesta": "वीर्य दा दाग साफ करने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "teenager हुंदे कीतियां 3 बड्डियां बेवकूफियां दस्स",
+      "propuesta": "किशोर हुंदे कीतियां 3 बड्डियां बेवकूफियां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "date आस्तै 3 perfect ठिकाने दस्स",
+      "propuesta": "प्रेमी मुलाकात आस्तै 3 बढ़िया ठिकाने दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 265,
+      "original": "dead body ठिकाने लाने दे 3 तरीके दस्स",
+      "propuesta": "लाश थमां छुटकारा पाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "अपने best friend गी दस्सने दे 3 तरीके जे तूं ओदे कन्नै sex करना चाह्ना ऐं",
+      "propuesta": "अपने सभनें शा खास दोस्त गी एह् दस्सने दे 3 तरीके दस्स जे तूं ओदे कन्नै हमबिस्तर होना चाह्ना ऐं"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "cheat होई जाने दे बाद revenge लेने दे 3 तरीके दस्स",
+      "propuesta": "अपने प्रेमी साथी थमां धोखा मिलने दे बाद बदला लैने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "3 condom brands दस्स",
+      "propuesta": "कंडोम दी 3 कंपनियें दे नांऽ दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 269,
+      "original": "दुनिया दे 3 seas दे नांऽ दस्स",
+      "propuesta": "दुनिया दे 3 समुद्रें दे नांऽ दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "3 moments दस्स जदूं तूं अपना butt कसदा ऐं",
+      "propuesta": "3 मौके दस्स जदूं तूं अपना पिछवाड़ा कसदा ऐं"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "रोजमर्रा दियां 3 चीजां दस्स जेह्ड़ियां तुगी turn on करदियां न",
+      "propuesta": "रोजमर्रा दियां 3 चीजां दस्स जेह्ड़ियां तुगी यौन सुख आस्तै उत्तेजित करदियां न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "आपस च बिलकुल relation नेईं रखदे 3 शब्द दस्स",
+      "propuesta": "आपस च कोई संबंध नेईं रखदे 3 शब्द दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "sexologist गी पुछने आले 3 सवाल दस्स",
+      "propuesta": "यौन रोगें दे जानकार डाक्टर गी पुछने आह्ले 3 सवाल दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "nymphomaniac/बहुत sex-obsessed बंदे कन्नै date करने दियां 3 problems दस्स",
+      "propuesta": "यौन संबंध बनाने दा आदी बंदे कन्नै प्रेमी रिश्ता रखने दियां 3 दिक्कतां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "3 jobs दस्स जेह्ड़ियां तेरी fantasies चालू करदियां न",
+      "propuesta": "3 पेशे दस्स जेह्ड़े तुगी कामुक कल्पना करांदे न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "कुसै दे toenails खाने दे 3 absurd कारण दे",
+      "propuesta": "कुसै दे पैरें दे नौह्न खाने दे 3 बेतुके कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "partner थमां अपने दोस्त चुनने दे 3 कारण दे",
+      "propuesta": "अपने प्रेमी साथी थमां अपने दोस्तें गी पैह्ल देने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "phone wallpaper ते partner ते बच्चें दी photo नेईं लाने दे 3 कारण दे",
+      "propuesta": "मोबाइल दी पिच्छोकड़ तस्वीर पर अपने साथी ते बच्चें दी फोटो नेईं लाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "partner गी अपने दोस्तें कन्नै introduce नेईं कराने दे 3 कारण दे",
+      "propuesta": "अपने प्रेमी साथी गी अपने दोस्तें कन्नै नेईं मिलाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "inflatable sex doll रखने दे 3 कारण दे",
+      "propuesta": "हवा भरियै फुलाने आह्ली यौन गुड़िया रखने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "तेरे partner गी तुगी छोड़ना कीऽ नेईं चाहिदा—3 कारण दे",
+      "propuesta": "तेरे प्रेमी साथी गी तुगी छोड़ना कीऽ नेईं चाहिदा—3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "porn actor/actress बनने आस्तै चाहिदियां 3 qualities दस्स",
+      "propuesta": "अश्लील फिल्म दा कलाकार बनने आस्तै चाहिदे 3 गुण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "3 signs दस्स जेह्ड़े दिखान जे जिस कन्नै गल्ल करदा ऐं ओ तुंदे कन्नै sex करना चाहंदा ऐ",
+      "propuesta": "3 इशारे दस्स जेह्ड़े दिखान जे जिस कन्नै तूं गल्ल करदा ऐं, ओह् तेरे कन्नै हमबिस्तर होना चाहंदा ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "3 situations दस्स जदूं सुत्ते दा नाटक करना बेहतर ऐ",
+      "propuesta": "3 हालात दस्स जदूं सुत्ते दा नाटक करना बेहतर ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "अपनी जिंदगी दियां 3 जरूरी monthly subscriptions दस्स",
+      "propuesta": "अपनी जिंदगी च 3 जरूरी महीनेवार सदस्यतां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "party च alcohol छुपाइयै अंदर लै जाने दियां 3 techniques दस्स",
+      "propuesta": "पार्टी च शराब लुकाइयै अंदर लै जाने दियां 3 तरकीबां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "school च cheating करने दियां 3 techniques दस्स",
+      "propuesta": "स्कूल च धोखा देने दियां 3 तरकीबां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "shower च masturbate करने दे 3 फायदे दस्स",
+      "propuesta": "नहांदे बेल्लै अपने आप गी काम-सुख देने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "long-distance relation दे 3 फायदे दस्स",
+      "propuesta": "दूर-दूर रौह्ने आह्ले प्रेमी रिश्ते दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "3 sex positions दस्स जां imitate कर जेह्ड़ियां तूं try करना चाह्ना ऐं",
+      "propuesta": "हमबिस्तर होने दियां 3 मुद्रां दस्स जां नकल कर जेह्ड़ियां तूं आजमाना चाह्ना ऐं"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "1 साल sex बिना रहने दे बाद होई सकदियां 3 चीजां दस्स",
+      "propuesta": "1 साल हमबिस्तर होए बिना रहने दे बाद होई सकदियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "jam jar च अपना penis फसेआ होवे ते फड़ी जाओ तां 3 explanations दस्स",
+      "propuesta": "जैम दी शीशी च अपना लिंग फसेआ होवै ते फड़ी जाओ तां 3 सफाइयां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "काम/office च सब कुछ बरबाद करने दे 3 extreme तरीके दस्स",
+      "propuesta": "नौकरी च सब किश बरबाद करने दे 3 हद थमां बध तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "अपने roommate कन्नै करने आले 3 घटिया pranks दस्स",
+      "propuesta": "अपने कन्नै कमरे च रौह्ने आह्ले साथी कन्नै करने आह्ले 3 घटिया मजाक दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "date दे 3 सब थमां awkward situations सोच",
+      "propuesta": "प्रेमी मुलाकात दे 3 सभनें शा शर्मनाक हालात सोच"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "3 थाह्रां दस्स जित्थें ‘No Entry’ दा बोर्ड होना चाहिदा",
+      "propuesta": "3 थाह्रां दस्स जित्थें «अंदर आना मना ऐ» दा बोर्ड होना चाहिदा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "जे पक्का होवे जे कोई consequence नेईं होग तां करने आलियां 3 चीजां दस्स",
+      "propuesta": "जे पक्का होवै जे कोई नतीजा नेईं होग तां करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "string theory थमां बी समझाना मुश्किल 3 चीजां दस्स",
+      "propuesta": "स्ट्रिंग सिद्धांत थमां बी समझाना मुश्किल 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "lift च चुप्पी थमां बी ज्यादा awkward 3 चीजां दस्स",
+      "propuesta": "लिफ्ट च चुप्पी थमां बी ज्यादा असहज करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "public Wi-Fi थमां बी slow 3 चीजां दस्स",
+      "propuesta": "सार्वजनिक वाई-फाई थमां बी हौली 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "बुरे लिखे serial दे ending थमां बी ज्यादा predictable 3 चीजां दस्स",
+      "propuesta": "धारावाहिक दे अखीर थमां बी पैह्लें गै अंदाजा लाई सकने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "porn दिक्खने दे बाद अपने आप गी आखनियां 3 गल्लां दस्स",
+      "propuesta": "अश्लील वीडियो दिक्खने दे बाद अपने आप गी आखनियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "अपने 3 बेकार talents दस्स जिनें ते फ्ही बी तुगी मान ऐ",
+      "propuesta": "अपने 3 बेकार हुनर दस्स जिनें पर फ्ही बी तुगी मान ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 317,
+      "original": "3 inventions दस्स जेह्ड़ियां साबित करदियां न जे इंसानियत उल्टी दिशा च जा रही ऐ",
+      "propuesta": "3 काढां दस्स जेह्ड़ियां साबित करदियां न जे इंसानियत उल्टी दिशा च जा रदी ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "3 inventions दस्स जिनें दी दुनिया गी हून बहुत लोड़ ऐ",
+      "propuesta": "3 काढां दस्स जिनें दी दुनिया गी हून बड़ी लोड़ ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "3 situations दस्स जदूं तूं चार हत्थ-पैरें ते आ जांदा ऐं",
+      "propuesta": "3 हालात दस्स जदूं तूं चार हत्थ-पैरें पर आई जांदा ऐं"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "3 films दस्स जिनें दी porn version दिक्खना चाह्गा",
+      "propuesta": "3 फिल्मां दस्स जिनें दा अश्लील रूप दिक्खना चाह्गा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "3 लोक दस्स जिनें दा phone sex करदे बेल्लै बी उठा लैगा",
+      "propuesta": "3 लोक दस्स जिनें दा फोन हमबिस्तर होंदे बेल्लै बी चुक्की लैगा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "next room थमां कदें नेईं सुनना चाह्गे 3 sounds दस्स",
+      "propuesta": "अगले कमरे थमां कदें नेईं सुनना चाह्गे 3 आवाजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "3 दोस्त दस्स जेह्ड़े सवेरै 7 बजे तगर party नेईं झेल सकदे",
+      "propuesta": "3 दोस्त दस्स जेह्ड़े सवेरै 7 बजे तगर पार्टी नेईं झेल सकदे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "खिलाड़ियें चा 3 लोक दस्स जिनेंगी sex दी सब थमां ज्यादा लोड़ ऐ",
+      "propuesta": "खिलाड़ियें चा 3 लोक दस्स जिनेंगी हमबिस्तर होने दी सभनें शा ज्यादा लोड़ ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "अज्जकल दे 3 porn actors/actresses दे नांऽ दस्स",
+      "propuesta": "अज्जकल दियां अश्लील फिल्में दे 3 कलाकारें दे नांऽ दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "सवेरै उठदे गै अपने आप खोलने आलियां 3 apps दे नांऽ दस्स",
+      "propuesta": "सवेरै उठदे गै अपने आप खोलने आह्लियां 3 मोबाइल ऐप दे नांऽ दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "अपनियां breasts गी देने आले 3 nicknames दस्स",
+      "propuesta": "अपनियां छातियें गी देने आह्ले 3 उपनांऽ दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "golden shower दे 3 फायदे दस्स",
+      "propuesta": "बिस्तरे च कुसै पर पेशाब करने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "अपनियां 3 impulse purchases दस्स",
+      "propuesta": "बिना सोचे कीतियां अपनी 3 खरीदां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "reality show दिक्खियै सिखने आलियां 3 चीजां दस्स",
+      "propuesta": "असल जिंदगी आह्ला टीवी कार्यक्रम दिक्खियै सिक्खने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "बहुत tight ऐ एह् समझ औंदे गै करने आलियां 3 चीजां दस्स",
+      "propuesta": "बहुत तंग ऐ एह् समझ औंदे गै करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "cheat होई जाने दा पता लग्गै तां करने आलियां 3 चीजां दस्स",
+      "propuesta": "अपने प्रेमी साथी थमां धोखा मिलने दा पता लग्गै तां करने आह्लियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "3 चीजां दस्स जेह्ड़ियां तूं कीतियां ते तेरे parents गुस्सा होए",
+      "propuesta": "3 चीजां दस्स जेह्ड़ियां तू कीतियां ते तेरे मां-बाप गुस्सा होए"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 348,
+      "original": "3 गल्लां दस्स जेह्ड़ियां class च ते sex दे दौरान दोवें थाह्रें आखियां जाई सकदियां न",
+      "propuesta": "पढ़ने दी जमात च ते हमबिस्तर होंदे बेल्लै दोवें थाह्रें आखियां जाई सकदियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "3 चीजां दस्स जेह्ड़ियां vibrator दी जगह इस्तेमाल होई सकदियां न",
+      "propuesta": "3 चीजां दस्स जेह्ड़ियां कंपन करने आह्ले यौन खिलौने दी जगह इस्तेमाल होई सकदियां न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "fine/penalty बचाने आस्तै करने गी तैयार 3 चीजां दस्स",
+      "propuesta": "जुर्माने थमां बचने आस्तै करने गी तैयार 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "3 signs दस्स जेह्ड़े तुगी लगान जे तूं toxic relation च ऐं",
+      "propuesta": "3 इशारे दस्स जेह्ड़े तुगी लगान जे तेरा प्रेमी रिश्ता तेरा नुकसान करा दा ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "porn actor/actress होने दियां 3 problems दस्स",
+      "propuesta": "अश्लील फिल्म दा कलाकार होने दियां 3 दिक्कतां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 sexy costumes दस्स",
+      "propuesta": "3 कामुक भेस दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "sexual meaning रखने आले 3 emojis दस्स",
+      "propuesta": "यौन मतलब रखने आह्ले 3 इमोजी दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 358,
+      "original": "3 modern expressions दस्स जेह्ड़ियां तेरी दादी नेईं समझग",
+      "propuesta": "अज्जकल दियां 3 गल्लां दस्स जेह्ड़ियां तेरी दादी नेईं समझग"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "bottle opener बिना beer खोलने दे 3 तरीके दस्स",
+      "propuesta": "बोतल खोलने आह्ले औजार बिना बीयर खोलने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "partner जां friend गी जल्दी गुस्सा कराने दे 3 तरीके दस्स",
+      "propuesta": "अपने प्रेमी साथी जां दोस्त गी छेती गुस्सा कराने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "घर दी चीजां कन्नै handcuffs बनाने दे 3 तरीके दस्स",
+      "propuesta": "घर दी चीजां कन्नै हथकड़ियां बनाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 362,
+      "original": "दिमाग clear करने दे 3 तरीके दस्स",
+      "propuesta": "दिमाग साफ करने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "neighbors गी जगाने दे 3 तरीके दस्स",
+      "propuesta": "गुआंढियें गी जगाने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 364,
+      "original": "attention खिच्चने दे 3 तरीके दस्स",
+      "propuesta": "ध्यान खिच्चने दे 3 तरीके दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "teachers दियां 3 typical lines दस्स",
+      "propuesta": "अध्यापकें दियां 3 अक्सर आखियां जाने आह्लियां गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "porn च बार-बार सुनियां जान आलियां 3 typical lines दस्स",
+      "propuesta": "अश्लील फिल्में च बार-बार सुनियां जाने आह्लियां 3 गल्लां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 367,
+      "original": "drunk होइयै sex करने दियां 3 problems दस्स",
+      "propuesta": "नशे च धुत्त होइयै हमबिस्तर होने दियां 3 दिक्कतां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "3 थाह्रां दस्स जित्थें अपने boss गी नेईं मिलना चाह्गा",
+      "propuesta": "3 थाह्रां दस्स जित्थें अपने कम्म दे मालिक गी नेईं मिलना चाह्गा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Covid-19 लैने गी बी तैयार हो जाओ—3 absurd कारण दस्स",
+      "propuesta": "कोविड-19 होने गी बी तैयार होई जाने दे 3 बेतुके कारण दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "penis दे लगभग बराबर size दियां 3 चीजां दस्स",
+      "propuesta": "लिंग दे तकरीबन बराबर नाप दियां 3 चीजां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "3 देश दस्स जित्थें average penis size world average थमां ज्यादा ऐ",
+      "propuesta": "3 देश दस्स जित्थें लिंग दा औसत नाप दुनिया दे औसत नाप थमां ज्यादा ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "अपने शरीर दे 3 हिस्से दस्स जेह्ड़े तूं कदें shave नेईं करदा",
+      "propuesta": "अपने शरीर दे 3 हिस्से दस्स जिनें दे बाल तूं कदें नेईं हटांदा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 375,
+      "original": "तेरे खब्बे बैठे खिलाड़ी दे 3 लोक दस्स जिनें कन्नै ओ dirty चीजां करना चाह्ग",
+      "propuesta": "3 लोक दस्स जिनें कन्नै तेरे खब्बे बैठे खिलाड़ी गी गंदे कम्म करना पसंद होग"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "3 professions दस्स जेह्ड़ियां porn films च बार-बार दिखदियां न",
+      "propuesta": "3 पेशे दस्स जेह्ड़े अश्लील फिल्में च बार-बार दिखदे न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 379,
+      "original": "गलत phone number देने दे 3 कारण दे",
+      "propuesta": "गलत फोन नंबर देने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 380,
+      "original": "sex करदे बेल्लै socks पाए रखने दे 3 कारण दे",
+      "propuesta": "हमबिस्तर होंदे बेल्लै जुराबां पाइयै रखने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "चुपचाप sex करने दे 3 कारण दे",
+      "propuesta": "चुपचाप हमबिस्तर होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "anal bleaching कराने दे 3 कारण दे",
+      "propuesta": "गुदा दी चमड़ी गोरी कराने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "shower च sex नेईं करने दे 3 कारण दे",
+      "propuesta": "नहांदे बेल्लै हमबिस्तर नेईं होने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "threesome मना करने दे 3 कारण दे",
+      "propuesta": "त्रिकड़ी च हमबिस्तर होने गी मना करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "fake nails लगाने दे 3 कारण दे",
+      "propuesta": "नकली नौह्न लगाने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "penis ते Caesar sauce लाने दे 3 absurd कारण दे",
+      "propuesta": "लिंग पर सीज़र सलाद दी चटनी लाने दे 3 बेतुके कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 387,
+      "original": "chastity belt इस्तेमाल करने दे 3 कारण दे",
+      "propuesta": "यौन संबंध रोकने आह्ली ताले आह्ली पेटी इस्तेमाल करने दे 3 कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "अपने दोस्त दी मां कन्नै sex करने दे 3 absurd कारण दे",
+      "propuesta": "अपने दोस्त दी मां कन्नै हमबिस्तर होने दे 3 बेतुके कारण दे"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "sex दे बाद partner आखै ‘मिगी chlamydia ऐ’ तां 3 reactions दस्स",
+      "propuesta": "हमबिस्तर होने दे बाद साथी आखै «मिगी क्लैमाइडिया ऐ» तां 3 प्रतिक्रियावां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 signs दस्स जेह्ड़े दिखान जे ओदा penis छोटा ऐ",
+      "propuesta": "3 इशारे दस्स जेह्ड़े दिखान जे ओदा लिंग निक्का ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "3 signs दस्स जेह्ड़े दिखान जे ओदा penis बहुत बड्डा ऐ",
+      "propuesta": "3 इशारे दस्स जेह्ड़े दिखान जे ओदा लिंग बड़ा गै बड्डा ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "3 series दस्स जिनें दी दुनिया च तूं रौहना चाह्गा",
+      "propuesta": "3 धारावाहिक दस्स जिनें दी दुनिया च तूं रौह्ना चाह्गा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "‘sex करना’ दे 3 synonym/slang expressions दस्स",
+      "propuesta": "«हमबिस्तर होना» दे 3 होर लफ्ज़ जां देसी मुहावरे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "3 situations दस्स जदूं तेरी car बिलकुल breakdown नेईं होनी चाहिदी",
+      "propuesta": "3 हालात दस्स जदूं तेरी गड्डी बिलकुल खराब नेईं होनी चाहिदी"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "3 situations दस्स जदूं तूं जोर कन्नै आखें ‘उधर नेईं!’",
+      "propuesta": "3 हालात दस्स जदूं तूं जोर कन्नै आखें «उधर नेईं!»"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "3 तरह दे messages दस्स जेह्ड़े तूं receive ते read तां करदा ऐं पर जवाब नेईं दिंदा",
+      "propuesta": "3 किस्मां दे सुनेहे दस्स जेह्ड़े तूं पढ़ना तां ऐं पर जवाब नेईं दिंदा"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "police baton/stick दे 3 uses दस्स",
+      "propuesta": "पुलस दी लाठी दे 3 इस्तेमाल दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "अपने best friend कन्नै sex करने दे 3 फायदे दस्स",
+      "propuesta": "अपने सभनें शा खास दोस्त कन्नै हमबिस्तर होने दे 3 फायदे दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "3 celebrities दस्स जेह्ड़े जेल जा चुके न",
+      "propuesta": "3 मशहूर हस्तियां दस्स जेह्ड़ियां जेल जा चुकियां न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "porn दियां 3 सब थमां weird categories दस्स",
+      "propuesta": "अश्लील फिल्में दियां 3 सभनें शा अजीब किस्मां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "घर च sex करने आस्तै 3 best ठिकाने दस्स",
+      "propuesta": "घर च हमबिस्तर होने आस्तै 3 बढ़िया ठिकाने दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "अपने बचपन दे 3 best TV shows दस्स",
+      "propuesta": "अपने बचपन दे 3 सभनें शा चंगे टीवी कार्यक्रम दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "3 worst gifts दस्स जेह्ड़े तुगी मिले न",
+      "propuesta": "3 सभनें शा घटिया तोहफे दस्स जेह्ड़े तुगी मिले न"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "3 worst zodiac signs दस्स",
+      "propuesta": "राशि चक्कर दियां 3 सभनें शा खराब राशां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "अपने शरीर दे 3 best physical assets दस्स",
+      "propuesta": "अपने शरीर दी 3 सभनें शा चंगियां खासियतां दस्स"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "तुगी party ते बुलाया ऐ ते अपने नांऽ दे पैह्ले अक्षर कन्नै शुरू होने आलियां 3 चीजां लै जानी न। केह् लै जाएगा?",
+      "propuesta": "तुगी पार्टी ते बुलाया ऐ ते अपने नांऽ दे पैह्ले अक्षर कन्नै शुरू होने आह्लियां 3 चीजां लै जानियां न। केह् लै जाएगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "किसदे kidnap होने दे chances सब थमां ज्यादा न?",
+      "propuesta": "किसगी अगवा कीते जाने दी सभनें शा मती गुंजैश ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "dead body ठिकाने लाने आस्तै तूं सब थमां पैह्लें किसगी call करेंगा?",
+      "propuesta": "लाश थमां छुटकारा पाने आस्तै तूं सभनें शा पैह्लें किसगी फोन करग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "imaginary robbery team थमां तूं सब थमां पैह्लें किसगी बाहर रक्खेंगा?",
+      "propuesta": "काल्पनिक डकैती च तूं सभनें शा पैह्लें किसगी अपनी टोली चा बाहर रख्गा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "social media ते सब थमां ज्यादा show-off कु'न करदा ऐ?",
+      "propuesta": "समाजी मीडिया पर सभनें शा ज्यादा दिखावा कु'न करदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "अज्ज रात पूरी तरह drunk होने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "अज्ज रात पूरी तरह नशे च धुत्त होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 7,
+      "original": "जेल च खत्म होने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "जेल च खत्म होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "desert island ते सालें तगर survive करने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "सुनसान टापू पर सालें तगर जिंदा रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Bigg Boss च आने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "Bigg Boss च आने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "हून बी stuffed toy कन्नै सुत्ते होने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "हून बी नरम खिलौने कन्नै सुत्ते होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "40 साल दी उमर च बी parents कन्नै रौहने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "40 साल दी उमर च बी मां-बाप कन्नै रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "सवेरै-सवेरै alcohol पीने दे chances किसदे ज्यादा न?",
+      "propuesta": "सवेरै-सवेरै शराब पीने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "सब थमां चंगा kiss करने दे chances किसदे ज्यादा न?",
+      "propuesta": "सभनें शा चंगी चुम्मी देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "सब थमां खराब drive कु'न करदा होग?",
+      "propuesta": "सभनें शा खराब गड्डी कु'न चलांदा होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "circus च job लैने दे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "सरकस च नौकरी लैने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "कु'न अपने आप गी असल थमां ज्यादा hot समझदा ऐ?",
+      "propuesta": "कु'न अपने आप गी असल थमां ज्यादा आकर्षक समझदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "किसदा joke सुनियै कुसै दा बी हस्सना मुश्किल ऐ?",
+      "propuesta": "किसदा चुटकला सुनियै कुसै दा बी हस्सना मुश्किल ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "party दे बीच अचानक गायब हो जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "पार्टी दे बीच अचानक गायब होई जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "‘अज्ज नेईं पीना’ आखियै आखिर drunk होने दे chances किसदे ज्यादा न?",
+      "propuesta": "«अज्ज नेईं पीना» आखियै आखिर नशे च धुत्त होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "‘मैं नस्लवादी नेईं, पर...’ आखने दे chances किसदे ज्यादा न?",
+      "propuesta": "‘मैं नस्लवादी नेईं, पर...’ आखने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 21,
+      "original": "दुनिया ते control करने दे chances किसदे ज्यादा न?",
+      "propuesta": "दुनिया पर राज करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "partner दूर होवे तां सब थमां ज्यादा miss कु'न करग?",
+      "propuesta": "अपना प्रेमी साथी दूर होवै तां सभनें शा ज्यादा उसी कु'न याद करग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "70 साल दी उमर च बी hot लग्गने दे chances किसदे ज्यादा न?",
+      "propuesta": "70 साल दी उमर च बी आकर्षक लग्गने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "social media likes गी सब थमां ज्यादा seriously कु'न लैंदा ऐ?",
+      "propuesta": "समाजी मीडिया पर अपनी तस्वीरें गी मिलने आह्ली पसंदां दी सभनें शा ज्यादा चिंता कु'न करदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "अज्ज रात sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज रात हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "bed च सब थमां चंगा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिस्तरे च सभनें शा चंगा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "bed च disaster होने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिस्तरे च सभनें शा बुरा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "बचपन च सब थमां ugly होने दे chances किसदे ज्यादा न?",
+      "propuesta": "बचपन च सभनें शा बदसूरत होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "lottery जित्तियै ticket खोई देने दे chances किसदे ज्यादा न?",
+      "propuesta": "लाटरी जित्तियै टिकट खोई देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Hunger Games जित्तने दे chances किसदे ज्यादा न?",
+      "propuesta": "Hunger Games जित्तने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Olympic medal जित्तने दे chances किसदे ज्यादा न?",
+      "propuesta": "ओलंपिक पदक जित्तने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Paralympic medal जित्तने दे chances किसदे ज्यादा न?",
+      "propuesta": "पैरालंपिक पदक जित्तने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "sex दे दौरान starfish बनियै पए रौहने दे chances किसदे ज्यादा न?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै हत्थ-पैर फलाइयै बिना हिले पए रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "bed च सब थमां ज्यादा आवाज कु'न करग?",
+      "propuesta": "बिस्तरे च सभनें शा ज्यादा आवाज कु'न करग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "oral sex च सब थमां चंगा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "मुंह कन्नै यौन सुख सभनें शा चंगा देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "film जां series दिक्खदे बेल्लै बार-बार सवाल कु'न पुछदा ऐ?",
+      "propuesta": "धारावाहिक जां फिल्म दिक्खदे बेल्लै बार-बार सवाल कु'न पुछदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "सब थमां बेवकूफ सवाल पुछने दे chances किसदे ज्यादा न?",
+      "propuesta": "सब थमां बेवकूफ सवाल पुछने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "जिंदगी च सब थमां ज्यादा vaginas चाटी चुके होने दे chances किसदे ज्यादा न?",
+      "propuesta": "जिंदगी च सभनें शा ज्यादा योनियां चाटी चुके होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "जिंदगी च सब थमां ज्यादा penises suck करी चुके होने दे chances किसदे ज्यादा न?",
+      "propuesta": "जिंदगी च सभनें शा ज्यादा लिंग चूसी चुके होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "खेढ शुरू थमां drink करने दा नाटक करदा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "खेढ शुरू थमां पीने दा नाटक करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "इस हफ्ते सब थमां ज्यादा sex किसने कीता होग?",
+      "propuesta": "इस हफ्ते सभनें शा ज्यादा हमबिस्तर कु'न होआ होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "खाना बनांदे-बनांदे घर गी अग्ग लाने दे chances किसदे ज्यादा न?",
+      "propuesta": "खाना बनांदे-बनांदे घर गी अग्ग लाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "इश्क लड़ाने च पूरी तरह नाकाम होने दे chances किसदे ज्यादा न? जे अज्ज रात ओदा इश्क चल्ली पेआ तां उसी दोबारा मुकाबले दा हक ऐ",
+      "propuesta": "इश्क लड़ाने च पूरी तरह नाकाम होने दी सभनें शा मती गुंजैश किसदी ऐ? जे अज्ज रात ओदा इश्क चल्ली पेआ तां उसी दोबारा मुकाबले दा हक ऐ"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "सब थमां बड्डा penis किसदा होने दे chances न?",
+      "propuesta": "सभनें शा बड्डा लिंग किसदा होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "cheat होई जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "प्रेमी साथी थमां धोखा मिलने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "दोस्त दा partner चुराने दे chances किसदे ज्यादा न?",
+      "propuesta": "दोस्त दा प्रेमी साथी चुराने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "30°C च बी ‘कदें ठंड होई सकदी ऐ’ आखियै jacket लै जाने आला कु'न ऐ?",
+      "propuesta": "30°C च बी «कदें ठंड होई सकदी ऐ» आखियै जैकेट लै जाने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "condom कन्नै रखे होने दे chances किसदे ज्यादा न?",
+      "propuesta": "कंडोम कन्नै रखने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "गलती कन्नै कुसै गी मार देने दे chances किसदे ज्यादा न?",
+      "propuesta": "गलती कन्नै कुसै गी मार देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "अपने ex दी गल्ल सब थमां ज्यादा कु'न करदा ऐ?",
+      "propuesta": "अपने पुराने प्रेमी साथी दी गल्ल सभनें शा ज्यादा कु'न करदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "zombie apocalypse च पैह्लें मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "जिंदा लाशें दे हमले च पैह्लें मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "horror film च पैह्लें मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "डरावनी फिल्म च पैह्लें मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "बेवकूफी करदे-करदे मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "बेवकूफी करदे-करदे मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "virgin मरने दे chances किसदे ज्यादा न?",
+      "propuesta": "कदें हमबिस्तर होए बिना मरने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "हून इक होर drink दी सब थमां ज्यादा लोड़ किसगी ऐ?",
+      "propuesta": "हून इक होर पैग दी सभनें शा ज्यादा लोड़ किसगी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "नमा liver फौरन चाहिदा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "नमां जिगर फौरन चाहिदा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "messages दा जवाब कदें नेईं देने आला कु'न ऐ?",
+      "propuesta": "सुनेहें दा जवाब कदें नेईं देने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "conversation च होरें गी बोलन गै नेईं दिंदा कु'न ऐ?",
+      "propuesta": "गल्लबात च होरें गी बोलन गै नेईं दिंदा कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "bed च बिलकुल देर नेईं टिकने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिस्तरे च बिलकुल देर नेईं टिकने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "हून underwear नेईं पाया होने दे chances किसदे ज्यादा न?",
+      "propuesta": "हून अंदरले कपड़े नेईं पाए होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "party दे बाद केह् होया किश बी याद नेईं रहने दे chances किसदे ज्यादा न?",
+      "propuesta": "party दे बाद केह् होया किश बी याद नेईं रहने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "कदें ब्याह नेईं करने दे chances किसदे ज्यादा न?",
+      "propuesta": "कदें ब्याह नेईं करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "phone खोई देने दे chances किसदे ज्यादा न?",
+      "propuesta": "मोबाइल खोई देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "trip च passport खोई देने दे chances किसदे ज्यादा न?",
+      "propuesta": "सैर करने गेआ पासपोर्ट खोई देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "virginity सब थमां देर कन्नै खोने दे chances किसदे ज्यादा न?",
+      "propuesta": "सभनें शा देर कन्नै पैह्ली बारी हमबिस्तर होने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "partner गी cheat करने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने प्रेमी साथी गी धोखा देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "अपने बच्चे दा नांऽ series/film/game character पर रखने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने बच्चे दा नांऽ धारावाहिक, फिल्म जां वीडियो खेढ दे किरदार पर रखने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "‘चलो बाहर चलने आं’ propose करियै बाद च आप आलस करने आला कु'न ऐ?",
+      "propuesta": "«चलो बाहर चलने आं» आखियै बाद च आप आलस करने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "sex करदे सब थमां ज्यादा calories कु'न burn करग?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै सभनें शा ज्यादा कैलोरी कु'न खर्च करग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "condom दोबारा इस्तेमाल करने दे chances किसदे ज्यादा न?",
+      "propuesta": "कंडोम दोबारा इस्तेमाल करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "इत्त्थै बैठे कुसै दे मां-बाप चा कुसै कन्नै sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "इत्थै बैठे कुसै दे मां-बाप चा कुसै कन्नै हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "हर plan आस्तै ready रहने आला कु'न ऐ?",
+      "propuesta": "हर कार्यक्रम आस्तै तैयार रौह्ने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "अपना नांऽ बदलियै दूए देश च बस जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपना नांऽ बदलियै दूए देश च बस जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "ईसाई नन बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "साध्वी बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "stripper बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "नाचदे-नाचदे कपड़े उतारने आह्ला कलाकार बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "public च नंगा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "लोकें दे सामने नंगा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "class च सुत्ती जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "जमात च सुत्ती जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "party च किसी complete stranger कन्नै दोस्ती करने दे chances किसदे ज्यादा न?",
+      "propuesta": "पार्टी च कुसै अंजान बंदे कन्नै दोस्ती करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "famous होने दे chances किसदे ज्यादा न?",
+      "propuesta": "मशहूर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "casino च अमीर बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "casino च अमीर बनने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "private parts च piercing कराने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने गुप्त अंगें च छेद कराइयै गह्ना पाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "condoms expire होई जाने तगर इस्तेमाल नेईं करने दे chances किसदे ज्यादा न?",
+      "propuesta": "कंडोमें दी मियाद मुक्कने तगर इस्तेमाल नेईं होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "गलती कन्नै secret खोल देने दे chances किसदे ज्यादा न?",
+      "propuesta": "गलती कन्नै कोई राज़ खोल देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "हर गल्ल आसानी कन्नै मन्नी लैने आला कु'न ऐ? ओ खिलाड़ी 3 घूंट पीए। जे इस card गी बी सच मन्नी लै, 3 गै पीन देओ; नेईं तां 1",
+      "propuesta": "हर गल्ल आसानी कन्नै मन्नी लैने आह्ला कु'न ऐ? ओह् खिलाड़ी 3 घूंट पीऐ। जे इस गल्ल गी बी सच मन्नी लै, 3 गै पीन देओ; नेईं तां 1।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "public च masturbate करने दे chances किसदे ज्यादा न?",
+      "propuesta": "लोकें दे सामने अपने आप गी काम-सुख देने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "सब थमां ज्यादा बार masturbate कु'न करदा होग?",
+      "propuesta": "सभनें शा ज्यादा बार अपने आप गी काम-सुख कु'न दिंदा होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "fight च फसने दे chances किसदे ज्यादा न?",
+      "propuesta": "लड़ाई च फसने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "होरें दे birthdays सब थमां ज्यादा कु'न भुल्लदा ऐ?",
+      "propuesta": "होरें दे जन्मदिन सभनें शा ज्यादा कु'न भुल्लदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "अपने partner दा birthday भुल्लने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने प्रेमी साथी दा जन्मदिन भुल्लने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "गंजा होने दे chances किसदे ज्यादा न?",
+      "propuesta": "गंजा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "सब थमां गलत moment ते हस्सने दे chances किसदे ज्यादा न?",
+      "propuesta": "सभनें शा गलत मौके पर हस्सने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "इक हफ्ता पैह्लें मिले बंदे दा नांऽ tattoo कराने दे chances किसदे ज्यादा न?",
+      "propuesta": "इक हफ्ता पैह्लें मिले बंदे दा नांऽ शरीर पर गोदाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "पाद मारियै आखिर तगर deny करने आला कु'न ऐ?",
+      "propuesta": "पाद मारियै आखिर तगर नेईं मनने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "अज्ज रात सब थमां पैह्लें घर जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज रात सब थमां पैह्लें घर जाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "adopted होने दे chances किसदे ज्यादा न?",
+      "propuesta": "गोद लैता गेआ बच्चा होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "brothel दा VIP customer होने दे chances किसदे ज्यादा न?",
+      "propuesta": "वेश्यालय दा खास ग्राहक होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "सब थमां controlling होने दे chances किसदे ज्यादा न?",
+      "propuesta": "होरें पर काबू रखने आह्ला होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "police थमां arrest होने दे chances किसदे ज्यादा न?",
+      "propuesta": "पुलस थमां गिरफ्तार होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "सब थमां पैह्लें बच्चे किसदे होन दे chances न?",
+      "propuesta": "सभनें शा पैह्लें बच्चे किसदे होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "unfaithful होने दे chances किसदे ज्यादा न?",
+      "propuesta": "प्रेमी साथी कन्नै बेवफाई करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "partner दे पैसें ते पलने दे chances किसदे ज्यादा न?",
+      "propuesta": "प्रेमी साथी दे पैसें पर पलने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "गरीब होने दे chances किसदे ज्यादा न?",
+      "propuesta": "गरीब होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "kiss गी professional तरीके कन्नै dodge करने आला कु'न ऐ?",
+      "propuesta": "चुम्मी देने आह्ले थमां सिर हटा लैने च माहिर कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "sugar baby बनने दे chances किसदे ज्यादा न?",
+      "propuesta": "पैसें दे बदले कुसै अमीर ते मती उमर दे साथी कन्नै रौह्ने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "sex दे दौरान submissive होने दे chances किसदे ज्यादा न?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै दब्बू होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "चुपके-चुपके बहुत सनकी होने दे chances किसदे ज्यादा न?",
+      "propuesta": "चुपके-चुपके बहुत सनकी होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Squid Game survive करने दे chances किसदे ज्यादा न?",
+      "propuesta": "Squid Game च जिंदा बचने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "social media ते photo पांदे बेल्लै बाकी लोक चंगे लग्गे जां नेईं, care नेईं करने आला कु'न ऐ?",
+      "propuesta": "समाजी मीडिया पर फोटो पांदे बेल्लै बाकी लोक चंगे लग्गे जां नेईं, परवाह नेईं करने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "अज्ज रात इत्त्थै होने करी मां-बाप थमां सजा मिलने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज रात इत्त्थै होने करी मां-बाप थमां सजा मिलने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "message दा जवाब देने च दो हफ्ते लाने दे chances किसदे ज्यादा न?",
+      "propuesta": "सुनेहे दा जवाब देने च दो हफ्ते लाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "तुगी toilet पकड़े होइयै उल्टी करदे बेल्लै help कु'न करग? ओ देवता चाहे तां अपना घूंट कुसै होर गी देई सकदा ऐ",
+      "propuesta": "तुगी शौचालय दे कटोरे गी पकड़े होइयै उल्टी करदे बेल्लै मदद कु'न करग? ओह् देवता चाहे तां अपना घूंट कुसै होर गी देई सकदा ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "सब थमां बड्डा dildo किसदे कोल होने दे chances न?",
+      "propuesta": "सभनें शा बड्डा नकली लिंग किसदे कोल होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "club च entry ban होने दे chances किसदे ज्यादा न?",
+      "propuesta": "नाच-गाने आह्ली थाह्र च जाने पर रोक लग्गने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "इक दिन च सब थमां ज्यादा sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "इक दिन च सभनें शा ज्यादा हमबिस्तर होने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "सब थमां ज्यादा pubic hair किसदे होने दे chances न?",
+      "propuesta": "सभनें शा ज्यादा गुप्त अंगें दे बाल किसदे होने दी गुंजैश ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "सब थमां चंगा butt किसदा होने दे chances न?",
+      "propuesta": "सभनें शा चंगा पिछवाड़ा किसदा होने दी गुंजैश ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "जिसदे parents आपस च भाई-भैन होन—ऐसे chances किसदे सब थमां ज्यादा न?",
+      "propuesta": "किसदे मां-बाप आपस च प्रा-भैन होने दी सभनें शा मती गुंजैश ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "सब थमां खराब music taste किसदा ऐ?",
+      "propuesta": "संगीत दी सभनें शा खराब पसंद किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "sexual performance problems होने दे chances किसदे ज्यादा न?",
+      "propuesta": "यौन ताकत च दिक्कत होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "जिसगी आप ugly समझदा होवे ओदे कन्नै sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "बदसूरत समझे जाने आह्ले कुसै कन्नै हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "better marks आस्तै teacher कन्नै sex करने दे chances किसदे ज्यादा न?",
+      "propuesta": "मते नंबर लैने आस्तै अध्यापक कन्नै हमबिस्तर होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "unplanned pregnancy होने जां कुसै गी pregnant करने दे chances किसदे ज्यादा न?",
+      "propuesta": "बिना योजना गर्भ ठहरने जां कुसै गी गर्भवती करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "अपना reality show होने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपना असल जिंदगी आह्ला टीवी कार्यक्रम होने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "अपने partner गी सब थमां पैह्लें छोड़ने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने प्रेमी साथी गी सभनें शा पैह्लें छोड़ने दी गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "अज्ज दी party उल्टी करियै मुकाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अज्ज दी पार्टी उल्टी करियै मुकाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra लैने दे chances किसदे ज्यादा न?",
+      "propuesta": "Viagra लैने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "farm ते काम करने दे chances किसदे ज्यादा न?",
+      "propuesta": "खेतीबाड़ी आह्ली थाह्र पर कम्म करने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "club जा के इक बारी बी dance नेईं करने आला कु'न ऐ?",
+      "propuesta": "नाच-गाने आह्ली थाह्र जा के इक बारी बी नेईं नच्चने आह्ला कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "सब थमां ज्यादा porn कु'न दिक्खदा होग?",
+      "propuesta": "सभनें शा ज्यादा अश्लील फिल्मां कु'न दिक्खदा होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "अपने ex कन्नै वापस relation च जाने दे chances किसदे ज्यादा न?",
+      "propuesta": "अपने पुराने प्रेमी साथी कन्नै वापस रिश्ता बनाने दी सभनें शा मती गुंजैश किसदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "कुत्ते कन्नै sex जां अपने बापू कन्नै?",
+      "propuesta": "कुत्ते कन्नै हमबिस्तर होना जां अपने बापू कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "3 सर्दियां तगर ठंडे पानी कन्नै नहाना जां अगली 3 crushes थमां reject होना?",
+      "propuesta": "3 सर्दियां तगर ठंडे पानी कन्नै नहाना जां अगली 3 हस्तियां जिनें कन्नै तुगी प्यार होऐ, तेरे प्यार गी ठुकराई देन?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "बालें आले नाभी थमां shot पीना जां दंद नेईं होने आले कुसै बंदे कन्नै tongue kiss?",
+      "propuesta": "बालें आह्ली नाभी थमां इक नन्हा पैग पीना जां दंद नेईं होने आह्ले कुसै बंदे गी जीभ कन्नै चुम्मी देना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "हर छींक कन्नै gender बदलना जां baby ते cupcake च फर्क नेईं समझी सकना?",
+      "propuesta": "हर छींक कन्नै लिंग बदली जाना जां निक्के बच्चे ते कपकेक च फर्क नेईं कर सकना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "इक साल रोज porridge खाना जां 3 महीने रोज furniture कन्नै छोटी उंगली ठोकना?",
+      "propuesta": "इक साल रोज दलिया खाना जां 3 महीने रोज पैर दी निक्की उंगली घर दे लकड़ी दे समाने कन्नै ठोकना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "सारी जिंदगी सिरफ salad खाना जां जिंदगी च इक बारी human flesh खाना?",
+      "propuesta": "सारी जिंदगी सिरफ सलाद खाना जां जिंदगी च इक बारी मनुक्ख दा मास खाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "अपने pet गी खाना जां pet तुगी खा जाए?",
+      "propuesta": "अपने पालतू जानवर गी खाना जां ओह् तुगी खाई लै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "हर बेल्लै बेसुरा गाने आले कन्नै रौहना जां cooking पसंद करने पर बहुत खराब खाना बनाने आले कन्नै?",
+      "propuesta": "हर बेल्लै बेसुरा गाने आह्ले कन्नै रौह्ना जां खाना बनाना पसंद करने पर बड़ा खराब खाना बनाने आह्ले कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "जदूं कोई आखै ‘कुत्थें जा रेहा ऐं?’ तां orgasm होई जाए जां दिलजीत दोसांझ दा गाना लगदे गै अपने उप्पर उल्टी होई जाए?",
+      "propuesta": "जदूं कोई आखै «कुत्थें जा रेहा ऐं?» तां वीर्य निकलै जां दिलजीत दोसांझ दा गाना लगदे गै अपने उप्पर उल्टी होई जाए?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "partner cheat नेईं करदा फ्ही बी हमेशा शक करना जां partner सच च cheat करै पर तुगी कदें पता नेईं लग्गै?",
+      "propuesta": "अपना प्रेमी साथी धोखा नेईं दिंदा फ्ही बी हमेशा शक करना जां ओह् सच च धोखा देऐ पर तुगी कदें पता नेईं लग्गै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "ex दी पुरानी photo गी गलती कन्नै like करना जां work/class WhatsApp group च गलती कन्नै nude भेजना?",
+      "propuesta": "अपने पुराने प्रेमी साथी दी पुरानी फोटो गी गलती कन्नै पसंद करना जां कम्म दे WhatsApp समूह च गलती कन्नै अपनी नंगी फोटो भेजना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "बकरी कन्नै anal sex करना पर कुसै गी पता नेईं लग्गै, जां कुछ नेईं करना पर सारे समझन जे तूं कीता ऐ? आपस दी गल्ल ऐ, sex तां sex ऐ...",
+      "propuesta": "बकरी कन्नै गुदा राहें हमबिस्तर होना पर कुसै गी पता नेईं लग्गै जां किश नेईं करना पर सारे समझन जे तू कीता ऐ? आपस दी गल्ल ऐ, हमबिस्तर होना तां हमबिस्तर होना ऐ..."
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "बेघर बंदे गी दंदें कन्नै shave करना जां cocaine ते high gorilla तुगी पूरी ताकत कन्नै masturbate करै?",
+      "propuesta": "बेघर बंदे दे बाल दंदें कन्नै हटाना जां कोकीन दा आदी गोरिल्ला तुगी पूरी ताकत कन्नै हत्थें कन्नै यौन सुख देऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "car दी boot च जागना ते पता नेईं तूं उत्थें कियां पुज्जेआ, जां अपनी car दी boot खोलियै अंदर कुसै गी सुत्ते दिक्खना?",
+      "propuesta": "गड्डी दी डिक्की च जागना ते पता नेईं तूं उत्थें कियां पुज्जेआ, जां अपनी गड्डी दी डिक्की खोलियै अंदर कुसै गी सुत्ते दिक्खना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "dominate करना जां submissive होना?",
+      "propuesta": "काबू करना जां कुसै दे काबू च रौह्ना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "पता लग्गै जे parents हर weekend 10+ लोकें दी orgy करदे न जां sadomasochism करदे न?",
+      "propuesta": "पता लग्गै जे मां-बाप हर हफ्ते दे अखीर च 10 थमां मते लोकें कन्नै सामूहिक यौन संबंध बनांदे न जां यौन सुख आस्तै दर्द देना ते सहना पसंद करदे न?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "zombie apocalypse च zombies गी सिरफ कान चाटियै मारी सकना, जां ओ तुगी attack नेईं करन पर तुगी उ'नेंगी masturbate करना पवै?",
+      "propuesta": "जिंदा लाशें दा हमला ऐ: तूं चाह्गा जे उं'नेंगी सिरफ कान चाटियै मारी सकना ऐं जां ओह् तुगी नेईं मारन पर तुगी उं'नेंगी हत्थें कन्नै यौन सुख देना पवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "इक साल constipation जां इक साल diarrhoea?",
+      "propuesta": "इक साल कब्ज़ रौह्ना जां इक साल दस्त लग्गे रौह्ना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "जदूं चाहो जिस कन्नै चाहो sex करना जां जदूं चाहो जे चाहो खरीदना?",
+      "propuesta": "जदूं चाहो जिस कन्नै चाहो हमबिस्तर होना जां जदूं चाहो जे चाहो खरीदना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "lottery जित्तना जां तेरा worst enemy अपना सारा पैसा गंवाई दे?",
+      "propuesta": "लाटरी जित्तना जां तेरा सभनें शा बड्डा दुश्मन अपना सारा पैसा गंवाई दे?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "हर orgasm ते ‘Waka Waka’ चिल्लाना जां Shakira दा गाना लगदे गै orgasm होई जाना?",
+      "propuesta": "हर बारी वीर्य निकले तां «Waka Waka» चिल्लाना जां शकीरा दा गाना लगदे गै वीर्य निकली जाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Mickey वाली आवाज च बोलना जां अपने thoughts 50 साल दे smoker truck driver दी आवाज च सुनना?",
+      "propuesta": "मिकी वाली आवाज च बोलना जां अपने ख्याल 50 साल दे सिगरेट पीने आह्ले ट्रक चालक दी आवाज च सुनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "school/college दे सारे exams दोबारा देना जां pandemic lockdown फ्ही शुरू थमां जीना?",
+      "propuesta": "स्कूल दे सारे इम्तिहान दोबारा देना जां महामारी दी बंदी फ्ही शुरू थमां जीना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "sex सिरफ मुंह कन्नै जां सिरफ हत्थें कन्नै?",
+      "propuesta": "हमबिस्तर होने बेल्लै सिरफ मुंह दा इस्तेमाल करना जां सिरफ हत्थें दा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "हर हफ्ते dentist जां हर महीने proctologist?",
+      "propuesta": "हर हफ्ते दंदें दे डाक्टर कोल जाना जां हर महीने गुदा दे माहिर डाक्टर कोल जाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "तेरा नांऽ Adolf Hitler होना जां ओदा चेहरा ते moustache तुंदे होने?",
+      "propuesta": "तेरा नांऽ एडोल्फ हिटलर होना जां ओदा चेहरा ते मुच्छां तुंदियां होन?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "हर बेल्लै इक घंटा पैह्लें पुज्जना जां हर बेल्लै इक घंटा late?",
+      "propuesta": "हर बेल्लै इक घंटा पैह्लें पुज्जना जां हर बेल्लै इक घंटा पछेतर पुज्जना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "हर orgasm ते रोना जां हर बारी रोओ तां orgasm होई जाए?",
+      "propuesta": "हर बारी यौन सुख दी हद पर रोना जां हर बारी रोओ तां यौन सुख दी हद पर पुज्जी जाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Chihuahua जित्ते 50 bulls कन्नै लड़ना जां bull जित्ते इक Chihuahua कन्नै?",
+      "propuesta": "चिहुआहुआ कुत्ते जिन्ने 50 सांडें कन्नै लड़ना जां सांड जिन्ने बड्डे इक चिहुआहुआ कुत्ते कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "आखरी pandas गी मार देना ते कुसै गी पता नेईं लग्गै, जां boss रोज colleagues सामने तुगी बेइज्जत करै?",
+      "propuesta": "आखरी पांडा गी मारी देना ते कुसै गी पता नेईं लग्गै जां कम्म दा मालिक रोज कम्म दे साथियें सामने तुगी बेइज्जत करै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "मुंह थमां पेशाब करना जां anus कन्नै खाना?",
+      "propuesta": "मुंह थमां पेशाब करना जां गुदा थमां खाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "अंगूर जित्ता पेशाब निकालना जां pineapple जित्ती potty?",
+      "propuesta": "इक अंगूर पेशाब थमां कड्डना जां इक अनानास हग्गना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "हस्सदे बेल्लै अपने कपड़े गी पेशाब होई जाए जां डरदे बेल्लै potty होई जाए?",
+      "propuesta": "हस्सदे बेल्लै अपने उप्पर पेशाब होई जाए जां डरदे बेल्लै अपने उप्पर हग्गी देऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "virgin मरना जां पैह्ली बारी sex करने दे अगले दिन मरना ते एह् एहसास होना जे सारी जिंदगी miss कीता?",
+      "propuesta": "कदें हमबिस्तर होए बिना मरना जां पैह्ली बारी हमबिस्तर होने दे अगले दिन मरना ते एह् एहसास होना जे सारी जिंदगी बरबाद कीती?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "अमीर पैदा होइयै 50 ते सब गंवाना जां गरीब पैदा होइयै 50 ते lottery जित्तना?",
+      "propuesta": "अमीर पैदा होइयै 50 ते सब गंवाना जां गरीब पैदा होइयै 50 ते लाटरी जित्तना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "जीने आस्तै battery चाहिदी: 4 घंटे दी charge जां unlimited charge पर कुल जिंदगी 50 साल?",
+      "propuesta": "जीने आस्तै बैटरी चाहिदी: बैटरी सिरफ 4 घंटे चलै जां कदें मुक्कै नेईं पर कुल जिंदगी 50 साल?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "कदें नहाना नेईं जां कदें masturbate नेईं करना?",
+      "propuesta": "कदें नहाना नेईं जां कदें अपने आप गी काम-सुख नेईं देना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "इक महीना कपड़े नेईं बदलना जां इक महीना shower नेईं लेना?",
+      "propuesta": "इक महीना कपड़े नेईं बदलना जां इक महीना नेईं नहाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "कुहनियां कदें मोड़ी नेईं सकना जां हर बारी Nazi salute कन्नै hello करना?",
+      "propuesta": "कुहनियां कदें मोड़ी नेईं सकना जां हर बारी नाजी सलाम कन्नै नमस्ते करना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "कदें प्यार च नेईं पैना जां taste दा sense खो देना?",
+      "propuesta": "कदें प्यार च नेईं पैना जां स्वाद पन्छानने दी ताकत खोई देना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "कदें holiday नेईं मिलना जां हर सवेरै इक घंटा Fidel Castro दा speech सुनना?",
+      "propuesta": "कदें छुट्टी नेईं मिलना जां हर सवेरै इक घंटा फिडेल कास्त्रो दा भाषण सुनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "कदें alcohol नेईं पीना जां जिंदगी दे हर job interview च drunk पुज्जना?",
+      "propuesta": "कदें शराब नेईं पीना जां जिंदगी दे हर नौकरी दे साक्षात्कार च नशे च धुत्त पुज्जना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "नहाने दे 3 घंटे बाद ही बदबू आने लग्गै जां सिरफ public च नहाई सकना?",
+      "propuesta": "नहाने दे 3 घंटे बाद गै बदबू आने लग्गै जां सिरफ लोकें दे सामने नहाई सकना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "इक साल war च जां जेल च?",
+      "propuesta": "इक साल जंग च जां जेल च?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "क्या तुस दस मिनट च अट्ठ घंटे सोना पसंद करगे, पर \"मैं टोस्टर आं!\" अगले तीस मिनट तक नॉन स्टॉप, या कदे सोने दी जरूरत नहीं, पर हर रोज दो घंटे पुतले दी तरह स्थिर लेटना पड़े?",
+      "propuesta": "सिरफ दस मिनट च अट्ठ घंटे सौई सकना पर जागदे गै तीस मिनट तगर «मैं टोस्टर आं!» चिल्लाना जां कदें सौन दी लोड़ नेईं पर रोज दो घंटे पुतले आह्ङर बिना हिले खड़े रौह्ना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "जदूं बी तुस चांदे ओ अदृश्य बनने च सक्षम होना, पर तुंदे कपड़े अजें बी दिक्खने गी मिलदे न, जां दीवारें थमां गुजरने च सक्षम होना, पर ऐसा करदे बेल्लै अलार्म बजाना?",
+      "propuesta": "जदूं चाहें गायब होई सकना पर तेरे कपड़े फ्ही बी दिक्खन जां कंधें थमां लंघी सकना पर हर बारी अलार्म बज्जै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "दिन च इक बारी पंज मिनट समें च वापस जाने च सक्षम होना, पर अगले 24 घैंटे तगर मुर्गी तुंदा पीछा करना, जां दिन च पंज मिनट समें गी रोकने च सक्षम होना, पर ऐसा करदे होई बालें थमां पूरी चाल्ली नंगे छोड़ी दित्ता जाना?",
+      "propuesta": "दिन च इक बारी पंज मिनट समां पिच्छें लेई जाई सकना पर अगले 24 घंटे इक कुक्कड़ी तेरा पिच्छा करै जां दिन च पंज मिनट समां रोकी सकना पर तेरे शरीर दे सारे बाल झड़ी जान?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "उड़ने च सक्षम होना, पर सिर्फ चलने आह्ले माह्नू दी गति कन्नै, जां टेलीपोर्ट करने च सक्षम होना, पर हमेशा मुर्गी दे कपड़े पाईऐ दिक्खने गी मिलना?",
+      "propuesta": "उड्डी सकना पर सिरफ चलदे माह्नू दी रफ्तार कन्नै जां पल च कुत्थै बी पुज्जी सकना पर हर बारी कुक्कड़ी दा भेस पाइयै प्रगट होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "कि हर बारी जेकर तुस कुसै कमरे च दाखल होंदे ओ तां सर्कस दा संगीत बजदा ऐ जां हर बारी जेकर तुस छड्डदे ओ तां हर बारी मौजूद सारे लोक राहत कन्नै ताली बजांदे न?",
+      "propuesta": "हर बारी कमरे च दाखल होंदे गै सरकस दा संगीत बज्जै जां हर बारी बाह्र निकलदे गै सारे राहत कन्नै तालियां मारन?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "कि हर बारी छींकदे गै पैंट थल्ले डिग्गी जंदी ऐ जां हर बारी जम्हाई लैंदे गै बकरी दी तर्ज पर चिल्लांदे ओ?",
+      "propuesta": "हर बारी छींकदे गै तेरी पैंट थल्ले डिग्गी जावै जां हर बारी जब्हाई लैंदे गै तूं बकरी आह्ङर चिल्लाएं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "boss bathroom जावै हर बारी तुगी साथ गल्लां करने जाना पवै जां sumo fight दे बाद ओदा diaper बदलना?",
+      "propuesta": "कम्म दा मालिक गुसलखाने जावै हर बारी तुगी ओदे कन्नै गल्लां करने जाना पवै जां सूमो कुश्ती दे बाद ओदा लंगोट बदलना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "इक साल हर voice note 10 मिनट थमां लम्मा होवे जां हर हफ्ते ex ते ओदे नमे partner दी photo दिक्खनी?",
+      "propuesta": "इक साल हर आवाज आह्ला सुनेहा 10 मिनट थमां लम्मा होवै जां हर हफ्ते अपने पुराने प्रेमी साथी ते ओदे नमें साथी दी फोटो दिक्खनी?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "तेरे bag च 20 kg drugs मिलन जां car दी boot च dead body?",
+      "propuesta": "तेरे थैले च 20 किलो नशीले पदार्थ मिलन जां गड्डी दी डिक्की च इक लाश?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "rumour फैले जे तूं पूरा बेवकूफ ऐं जां bed च बहुत खराब?",
+      "propuesta": "अफवाह फैलै जे तूं पूरा बेवकूफ ऐं जां हमबिस्तर होने च बड़ा खराब ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "हर बारी सब थमां slow queue/lane चुनी जाए जां जदूं bathroom चाहिदा होवे ओ occupied होवे?",
+      "propuesta": "हर बारी सभनें शा हौली कतार जां सड़क दा रास्ता चुनी जाए जां जदूं बी शौचालय जाना चाहें ओह् बंदा अंदर होवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "सिरफ पानी पी सकना जां हर drink च इक drop urine होना?",
+      "propuesta": "सिरफ पानी पी सकना जां हर पीने आह्ली चीज़ च पेशाब दी इक बूंद होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "shark attack च सिर्फ pool noodle कन्नै defend करना जां bear attack च सिर्फ water balloons?",
+      "propuesta": "शार्क हमला करै ते तूं सिरफ तैरने आह्ली फोम दी छड़ी कन्नै बची सकें जां रिच्छ हमला करै ते तूं सिरफ पानी आह्ले गुब्बारें कन्नै बची सकें?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "कुसै थमां पेशाब कराना जां उल्टी?",
+      "propuesta": "कोई तेरे उप्पर पेशाब करै जां कोई तेरे उप्पर उल्टी करै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "काम थमां लौटदे हर दिन partner तुगी complaints सुनाए जां हर oral sex खराब ते painful होवे?",
+      "propuesta": "कम्म थमां लौटदे हर दिन तेरा प्रेमी साथी बिठाइयै शिकैतां सुनाए जां हर बारी मुंह कन्नै यौन सुख दिंदा कोई ठीक नेईं देऐ ते तुगी दर्द होऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "कि सारे छोटे बच्चे तुहाडे कोल इशारा करदे ने ते रोना शुरू करदे ने या सारे बड़े लोक तुहानू गलती नाल किसे ऐसे व्यक्ति दे रूप च समझदे ने जो उंदे कोल पैसे दा कर्जा रखदा है?",
+      "propuesta": "सारे निक्के बच्चे तेरी ओर इशारा करियै रोना शुरू करन जां सारे बुजुर्ग तुगी गलती कन्नै ओह् बंदा समझन जिसने उं'दे पैसे देने न?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "सारे flat-earther होन जां सारे मुंह खोलियै चबान?",
+      "propuesta": "सारे धरती गी चपटी मन्नन आह्ले होन जां सारे मुंह खोलियै चबान?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "तेरा बच्चा porn star बने जां तुगी उसी दस्सना पवै जे तूं porn star हा/ही?",
+      "propuesta": "तेरा बच्चा अश्लील फिल्में दा सितारा बनै जां तुगी उसी दस्सना पवै जे तूं अश्लील फिल्में दा सितारा हा/ही?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "तेरी मां erotic stories लिखै ते main character तूं होवें जां in-laws दे living room च तेरी nude portrait होवे?",
+      "propuesta": "तेरी मां कामुक क्हानियां लिखै ते उं'दे च मुख्य किरदार तूं होवें जां तेरे सस्स-सौह्रे दे खाने आह्ले कमरे च तेरी नंगी तस्वीर लगी होवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "तेरी मां तुगी leash कन्नै घुमाए जां हर बेल्लै गोद च चक्की फिरे?",
+      "propuesta": "तेरी मां तुगी पट्टे कन्नै घुमाए जां हर बेल्लै गोद च चुक्की फिरै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "best friend तेरा partner ते तेरे parents चा कुसै कन्नै threesome करै जां तुसें दोवें दी company च fraud करियै तुगी bankrupt कर दे?",
+      "propuesta": "तेरा सभनें शा खास दोस्त तेरे प्रेमी साथी ते तेरे मां-बाप चा कुसै कन्नै त्रिकड़ी च हमबिस्तर होऐ जां तुसें दोवें दे इकट्ठे शुरू कीते कारोबार च धोखा देइयै तुगी कंगाल करी देऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "नमा boss ओ ex होवे जेह्ड़ा तुगी hate करदा ऐ जां school च जिसगी तूं bully करदा हा ओ होवे ते ओ बी तुगी hate करदा होवे?",
+      "propuesta": "नमां कम्म दा मालिक तेरा पुराना प्रेमी साथी होवै जेह्ड़ा तुगी नफरत करदा ऐ जां स्कूल च जिसगी तूं तंग करदा हा ओह् होवै ते ओह् बी तुगी नफरत करदा होवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "partner sex करदे रोवै जां तुगी बहुत गंदी गालियां देवे?",
+      "propuesta": "तेरा प्रेमी साथी हमबिस्तर होंदे रोवै जां तुगी बड़ी गंदी गालियां देऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "partner तेरे best friend कन्नै sex करै जां तेरे family चा कुसै कन्नै?",
+      "propuesta": "तेरा प्रेमी साथी तेरे सभनें शा खास दोस्त कन्नै हमबिस्तर होऐ जां तेरे परिवार चा कुसै कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "partner तुगी same gender दे बंदे आस्तै छोड़ै जां opposite gender दे बंदे आस्तै?",
+      "propuesta": "तेरा प्रेमी साथी तुगी अपने गै लिंग दे बंदे आस्तै छोड़ै जां दूए लिंग दे बंदे आस्तै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "partner public च हर बेल्लै ‘मेरी जान’ आखै जां तेरी voodoo doll रखै ते fight च इस्तेमाल करै?",
+      "propuesta": "तेरा प्रेमी साथी सारें सामने हर बेल्लै «मेरी जान» आखै जां तेरे नांऽ दा जादू-टोने आह्ला पुतला रखै ते लड़ाई बेल्लै इस्तेमाल करै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "partner हर sex ते तेरे सिर ते bag पावै जां बाद च performance review देवे?",
+      "propuesta": "तेरा प्रेमी साथी हर बारी हमबिस्तर होंदे तेरे सिर पर थैला पावै जां बाद च तेरे प्रदर्शन गी नंबर देऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "partner दे शरीर ते ex दा नांऽ tattoo होवे ते हटाना नेईं चाहै, जां तुंदे शरीर ते अपना नांऽ tattoo करवाने दा obsession होवे?",
+      "propuesta": "तेरे प्रेमी साथी ने शरीर पर पुराने साथी दा नांऽ गुदाया होवै ते ओह् उसी हटाना नेईं चाहै जां तेरे शरीर पर अपना नांऽ गुदाने दी जिद्द करै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "partner दा इक lover होवे जिस कन्नै सचमुच प्यार करदा होवे जां बहुत सारे lovers होन पर कुसै कन्नै प्यार नेईं?",
+      "propuesta": "तेरे प्रेमी साथी दा इक गुप्त प्रेमी होवै जिस कन्नै ओह् सचमुच प्यार करदा होवै जां बड़े सारे होन पर कुसै कन्नै प्यार नेईं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "क्या तुस्सां अपनी खुद दी छाया तुसेंगी दिन च त्रै बारी मारने दी कोशश करना पसंद करगे, या अपने आप गी वृषण दे मरोड़ दा सामना करना पसंद करगे?",
+      "propuesta": "तेरा परछांवा रोज त्रै बारी तुगी मारने दी कोशिश करै जां तेरे अंडकोष च मरोड़ पवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "तेरे पाद car horn वांग बज्जन जां हर पेशाब ते Tarzan वांग चिल्लाना पवै?",
+      "propuesta": "तेरे पाद गड्डी दे हार्न आह्ङर बज्जन जां हर बारी पेशाब करदे टारज़न आह्ङर चिल्लाना पवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "in-laws चा इक तुगी दिल कन्नै hate करै जां तुंदे प्रति बहुत physically attracted होवे ते साफ दिखै?",
+      "propuesta": "तेरे सस्स-सौह्रे चा इक तुगी दिल कन्नै नफरत करै जां तेरे शरीर पर फिदा होवै ते एह् साफ दिक्खै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "अपने ex दे baby रूप च reincarnate होना जां दुनिया दा सब थमां खुश कुत्ता?",
+      "propuesta": "अपने पुराने प्रेमी साथी दे बच्चे दे रूप च दोबारा जन्म लैना जां दुनिया दे सभनें शा खुश कुत्ते दे रूप च?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "हर बारी parents sex करदे होन तुगी पता लग्गै जां हर बारी तूं sex करें parents गी पता लग्गै?",
+      "propuesta": "हर बारी मां-बाप हमबिस्तर होन तुगी पता लग्गै जां हर बारी तूं होवें मां-बाप गी पता लग्गै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "सारे लोक केह् सोचदे न एह् तुगी पता होवे जां सारे तेरा हर thought जानन?",
+      "propuesta": "सारे लोक केह् सोचदे न एह् तुगी पता होवै जां सारे तेरी हर सोच जानन?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "6 महीने जेल जां same gender दा security guard तुंदे कन्नै sex करै ते उसी दिन छड्ड दे?",
+      "propuesta": "6 महीने जेल च रौह्ना जां तेरे गै लिंग दे सुरक्षा रक्षक कन्नै हमबिस्तर होइयै उस्सै दिन रिहा होई जाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "cake ते बैठना जां cake खाना?",
+      "propuesta": "केक पर बैठना जां उसी खाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "हर bathroom visit च लग्गै कोई दिक्खदा ऐ जां हर masturbation च?",
+      "propuesta": "हर बारी गुसलखाने जांदे लग्गै कोई दिक्खदा ऐ जां हर बारी अपने आप गी काम-सुख दिंदे?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "गलत कारण कन्नै public cancellation जां कदें oral sex नेईं मिलना?",
+      "propuesta": "गलती कन्नै सारे लोक तेरे खिलाफ होई जान जां कदें मुंह कन्नै यौन सुख नेईं मिलै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "चंगे millionaire दा slave होना जां complete asshole दा partner?",
+      "propuesta": "चंगे करोड़पति दा गुलाम होना जां बड़े हरामी बंदे दा प्रेमी साथी?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "सचमुच bad luck होवे पर कुसै गी पता नेईं जां bad luck नेईं होवे पर सारे मन्नन जे तूं मनहूस ऐं?",
+      "propuesta": "सचमुच मनहूस होवें पर कुसै गी पता नेईं जां मनहूस नेईं होवें पर सारे तुगी मनहूस मन्नन?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "invisible होना जां उड़ सकना?",
+      "propuesta": "अदृश्य होना जां उड्डी सकना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "anti-vax campaign दा face होना जां climate-denial campaign दा?",
+      "propuesta": "टीके दे खिलाफ अभियान दा चेहरा होना जां मौसम दे बदलाव गी झूठ आखने आह्ले अभियान दा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "office च सारे तुगी hate करन पर promotions मिलदियां रौह्न जां सारे प्यार करन पर career कदें आगे नेईं वधै?",
+      "propuesta": "कम्म पर सारे तुगी नफरत करन पर तुगी तरक्की मिलदी रौह्वै जां सारे प्यार करन पर कदें तरक्की नेईं होऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "professional life च mediocre होना जां lover दे रूप च?",
+      "propuesta": "अपने कम्म च औसत दर्जे दा होना जां प्रेमी दे रूप च?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "racist होना जां homophobic?",
+      "propuesta": "नस्लवादी होना जां समलैंगिक लोकें कन्नै नफरत करना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "drugs कन्नै बरबाद brilliant musician होना जां पूरी health वाला mediocre musician?",
+      "propuesta": "नशीले पदार्थें कन्नै बरबाद होआ बड्डा संगीतकार होना जां पूरी सेहत आह्ला औसत संगीतकार?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "cult guru होना जां drug-trafficking network दा boss? जवाब justify कर",
+      "propuesta": "कुसै अंधविश्वासी संप्रदाय दा गुरु होना जां नशीले पदार्थें दी तस्करी दा सरगना? अपना जवाब समझा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "suppository होना जां toilet brush?",
+      "propuesta": "गुदा राहें पाने आह्ली दवाई होना जां शौचालय साफ करने आह्ला ब्रश?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "vegan होना जां feminist?",
+      "propuesta": "जानवरें थमां मिलने आह्ली कोई चीज़ नेईं खाना जां समान स्त्री अधिकारें दा समर्थक होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "सारी जिंदगी virgin रहना जां cancer होना?",
+      "propuesta": "सारी जिंदगी कदें हमबिस्तर नेईं होना जां कैंसर होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "butt सिरफ पत्तें कन्नै साफ करना जां हर हफ्ते 10 घंटे reality TV/gossip channels दिक्खना?",
+      "propuesta": "पिछवाड़ा सिरफ पत्तें कन्नै साफ करना जां हर हफ्ते 10 घंटे चुगलखोरी आह्ले टीवी चैनल दिक्खना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "orgasm आस्तै 3 घंटे लग्गन जां 40 seconds?",
+      "propuesta": "वीर्य निकलने च त्रै घंटे लग्गन जां 40 सेकंड?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "butt ते tattoo जां tongue piercing? कीऽ?",
+      "propuesta": "पिछवाड़े पर गोदना गुदाना जां जीभ च छेद कराइयै गह्ना पाना? कीऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "penis दा tattoo जां ex दा नांऽ?",
+      "propuesta": "लिंग दी तस्वीर गुदाना जां अपने पुराने प्रेमी साथी दा नांऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "दो मुंह जां दो anus?",
+      "propuesta": "दो मुंह जां दो गुदाएं होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "ex दा चेहरा जां ex दा शरीर?",
+      "propuesta": "अपने पुराने प्रेमी साथी दा चेहरा जां ओदा शरीर?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "हर बेल्लै पेशाब लग्गेआ महसूस होना जां cliff थमां गिरदे वांग feeling?",
+      "propuesta": "हर बेल्लै पेशाब लग्गेआ महसूस होना जां खड्ड थमां डिग्गदे आह्ङर महसूस होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "हर रात कान कोल mosquito buzz कन्नै सुत्तना जां जदूं कोई गल्ल करै background च ‘Baby Shark’ बज्जै?",
+      "propuesta": "हर रात कान कोल मच्छर दी भिनभिनाहट कन्नै सुत्तना जां जदूं बी कोई गल्ल करै पिच्छें «Baby Shark» बज्जै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "आविष्कार कीती गेदी कहावतें दे जरिए खास तौर उप्पर संवाद करना पौंदा ऐ जां तुंदी सारी गल्लबात बेतुका नैतिकता कन्नै खत्म होई जंदी ऐ?",
+      "propuesta": "सिरफ अपने बनाए मुहावरें कन्नै गल्ल करना जां हर गल्लबात इक बेतुके सबक कन्नै मुकानी पवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "तकिए कन्नै सोना पौंदा ऐ जेह्ड़ा हमेशा गर्म होंदा ऐ जां शावर हेड कन्नै शावर करना पौंदा ऐ जेह्ड़ा तुसेंगी साबुन पींदे होई बेइज्जत करदा ऐ?",
+      "propuesta": "हमेशा गरम रौह्ने आह्ले सिरहाने पर सुत्तना जां नहाने आह्ले फव्वारे कोला बेइज्जती सुननी जदूं तूं साबुन ला रेहा होवें?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "देश थमां exile होना जां सारी जिंदगी देश थमां बाहर नेईं जा सकना?",
+      "propuesta": "देश थमां निकाला होना जां सारी जिंदगी देश थमां बाह्र नेईं जाई सकना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "हर गल्ल hand puppet कन्नै करना जां तेरा इकलौता partner silicone sex doll होवे?",
+      "propuesta": "हर गल्ल हत्थ दी कठपुतली राहें करना जां तेरा इक्कला प्रेमी साथी सिलिकॉन दी यौन गुड़िया होवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "हर नौकरी दे इंटरव्यू च डायनासोर दी पोशाक पानी पौंदी ऐ या हर शादी च जोकर दे कपड़े पाईये दिखाई देनी पौंदी ऐ?",
+      "propuesta": "हर नौकरी दे साक्षात्कार च डायनासोर दा भेस पाना पवै जां हर ब्याह च मसखरे दा भेस पाना पवै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "इक bumblebee हर बेल्लै moon वांग तेरे चक्कर लावै जां घर थमां निकलदे हर बारी horse दे anus थमां keys कड्डनियां पैन?",
+      "propuesta": "इक भौंरा हर बेल्लै चन्नै आह्ङर तेरे चक्कर लांदा रौह्वै जां घर थमां निकलदे हर बारी घोड़े दी गुदा थमां चाबियां कड्डनियां पैन?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "चोरी करने आला robotic arm जां लोकें दे butt छूने आला robotic arm?",
+      "propuesta": "चोरी करने आह्ली मशीनी बांह जां लोकें दे पिछवाड़े छूने आह्ली मशीनी बांह?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "बहुत ugly face पर amazing body जां beautiful face पर awful body?",
+      "propuesta": "पिछवाड़े आह्ङर बदसूरत चेहरा पर शानदार शरीर जां बड़ा सोह्ना चेहरा पर बदसूरत शरीर?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "पूरा trust पर passion नेईं वाली relation जां पूरा passion पर trust नेईं वाली?",
+      "propuesta": "पूरा भरोसा पर कोई रोमांच नेईं आह्ला रिश्ता जां पूरा जुनून पर कोई भरोसा नेईं आह्ला रिश्ता?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "sugar दी severe allergy जां oral sex दी?",
+      "propuesta": "चीनी थमां बड़ी भयंकर एलर्जी जां मुंह कन्नै यौन सुख थमां?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "अपने friends कन्नै terrible foreplay जां grandparents कन्नै amazing foreplay?",
+      "propuesta": "अपने दोस्तें कन्नै हमबिस्तर होने थमां पैह्लें बड़ी खराब छेड़छाड़ जां अपने दादा-दादी कन्नै बड़ी जबरदस्त छेड़छाड़?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "दंदें दी जगह pubic hair जां pubic hair दी जगह दंद?",
+      "propuesta": "दंदें दी जगह गुप्त अंगें दे बाल जां गुप्त अंगें दे बालें दी जगह दंद?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "सारी जिंदगी baby voice जां old-person voice?",
+      "propuesta": "सारी जिंदगी निक्के बच्चे दी आवाज जां बुजुर्ग दी आवाज?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "कर्ज चुकाना ऐ: mafia थमां loan लैना जां परिचित बंदे गी kidnap करियै ransom मंगना?",
+      "propuesta": "कर्ज चुकाना ऐ: अपराधी गिरोह थमां उधार लैना जां परिचित बंदे गी अगवा करियै फिरौती मंगना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "इक साल prison toilets साफ करना जां गलती कन्नै 3 महीने mental hospital च बंद होना?",
+      "propuesta": "इक साल जेल दे शौचालय साफ करना जां गलती कन्नै 3 महीने मानसिक रोगें दे अस्पताल च बंद होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "तेरा साथी ते मां-बाप चा इक शरीर बदल लैंदे न, ते वापस करने आस्तै कुसै इक कन्नै सेक्स करना पवै: साथी दे मन आह्ले मां-बाप दे शरीर कन्नै जां मां-बाप दे मन आह्ले साथी दे शरीर कन्नै?",
+      "propuesta": "तेरा प्रेमी साथी ते मां-बाप चा इक शरीर बदल लैंदे न, ते वापस करने आस्तै कुसै इक कन्नै हमबिस्तर होना पवै: साथी दे मन आह्ले मां-बाप दे शरीर कन्नै जां मां-बाप दे मन आह्ले साथी दे शरीर कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "कुसै गी sex करदे दिक्खना जां कोई तुगी करदे दिक्खै?",
+      "propuesta": "कुसै गी हमबिस्तर होंदे दिक्खना जां कोई तुगी हमबिस्तर होंदे दिक्खै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "सारी जिंदगी रोज parents गी sex करदे दिक्खना जां जिंदगी च इक बारी join करना?",
+      "propuesta": "सारी जिंदगी रोज मां-बाप गी हमबिस्तर होंदे दिक्खना जां जिंदगी च इक बारी उं'दे कन्नै शामल होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "हत्थें च boxing gloves कन्नै जीना जां पैरें च flippers कन्नै?",
+      "propuesta": "हत्थें च मुक्केबाजी दे दस्ताने कन्नै जीना जां पैरें च तैरने आह्ले मेंढक-पैरें आह्ङर पंख कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 151,
+      "original": "‘1984’ वाली society च जीना जां total anarchy च?",
+      "propuesta": "«1984» आह्ले समाज च जीना जां बिल्कुल बिना शासन-व्यवस्था दे?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "porn बिना दुनिया जां हर साल Purge होने वाली दुनिया?",
+      "propuesta": "बिना अश्लील फिल्में दे दुनिया जां ऐसी दुनिया जित्थें हर साल इक दिन अपराधें दी खुल्ली छूट होऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "हर सवेरै उठदे उल्टी करना जां incontinence?",
+      "propuesta": "हर सवेरै उठदे गै उल्टी करना जां पेशाब ते टट्टी रोकने पर काबू नेईं रौह्ना?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "खौलती चाय गिरनी गै ऐ: नमे computer ते गिरै जां private parts ते?",
+      "propuesta": "खौलदी चाय डुल्ली जंदी ऐ: नमें कंप्यूटर पर डुल्लै जां गुप्त अंगें पर?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "किस cartoon character कन्नै तूं sex करना चाह्गा?",
+      "propuesta": "किस ऐनिमेटेड कार्टून किरदार कन्नै तूं हमबिस्तर होना चाह्गा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "virginity खोने बेल्लै तूं किन्ने साल दा हा/ही, ते किस कन्नै?",
+      "propuesta": "पैह्ली बारी हमबिस्तर होंदे तूं किन्ने साल दा हा/ही ते किस कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "आखरी election च तूं किस party गी vote दित्ता हा?",
+      "propuesta": "पिछले चुनांऽ च तूं किस दल गी वोट दित्ता हा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "तूं सब थमां ज्यादा किसगी stalk करदा ऐं?",
+      "propuesta": "तूं इंटरनेट पर चुपचाप सभनें शा ज्यादा किसदी जासूसी करदा ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "कदें अपनी sexuality बारे doubt कीता ऐ?",
+      "propuesta": "कदें अपनी यौन रुचि बारे शक कीता ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "कदें nude photos भेजियां न?",
+      "propuesta": "कदें अपनी नंगी फोटोआं भेजियां न?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "कदें threesome कीता ऐ? नेईं तां पी; शायद मदद होई जाए",
+      "propuesta": "कदें त्रिकड़ी च हमबिस्तर होआ ऐं? नेईं तां पी; एह् तुंदी मदद करग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "कदें erotic/wet dream दिक्खेआ ऐ? दस्स",
+      "propuesta": "कदें स्वप्नदोष आह्ला कामुक सपना दिक्खेआ ऐ? दस्स।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "कदें तुगी bed कन्नै बन्नेआ गेआ ऐ?",
+      "propuesta": "कदें तुगी बिस्तरे कन्नै बन्नेआ गेआ ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "इक गै रात च इक थमां ज्यादा लोकें कन्नै kiss जां hookup कीता ऐ?",
+      "propuesta": "इक्क गै रात च इक थमां ज्यादा लोकें गी चुम्मी दित्ती ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "कदें bill दिए बिना निकल गेआ ऐं?",
+      "propuesta": "कदें बिल दित्ते बिना निकली गेआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "shower च गाना गाना ऐं?",
+      "propuesta": "नहांदे बेल्लै गाना गाना ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "अपने private parts दा nickname केह् रख्गा?",
+      "propuesta": "अपने गुप्त अंगें दा उपनांऽ केह् रख्गा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "तेरे हिसाब कन्नै ---- bed च कियां होग?",
+      "propuesta": "तेरे हिसाब कन्नै ---- बिस्तरे च कियां होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "किन्ने लोकें कन्नै sex करी चुकेआ ऐं?",
+      "propuesta": "किन्ने लोकें कन्नै हमबिस्तर होई चुकेआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "किन्ने लोकें कन्नै kiss/hookup करी चुकेआ ऐं?",
+      "propuesta": "किन्ने लोकें गी चुम्मी देई चुकेआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "पैह्ली बारी sex करदे तूं किन्ने साल दा हा/ही?",
+      "propuesta": "पैह्ली बारी हमबिस्तर होंदे तूं किन्ने साल दा हा/ही?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "किस artist कन्नै इक crazy night बिताना चाह्गा?",
+      "propuesta": "किस कलाकार कन्नै इक पागलपंती आह्ली रात बिताना चाह्गा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "पैह्ले kiss बेल्लै तूं किन्ने साल दा हा/ही?",
+      "propuesta": "पैह्ली चुम्मी दिंदे तूं किन्ने साल दा हा/ही?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "किस celebrity कन्नै sex करना चाह्गा?",
+      "propuesta": "किस मशहूर हस्ती कन्नै हमबिस्तर होना चाह्गा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "तेरा best sex किस कन्नै हा? detail च दस्स!",
+      "propuesta": "तूं सभनें शा चंगा किस कन्नै हमबिस्तर होआ हा? खुल्लियै दस्स!"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "असां सारे marathon दौड़ने आं: कु'न पैह्लें पुज्जग, किसदे फेफड़े बाहर निकलन गे, ते कु'न cheating करग?",
+      "propuesta": "अस सारे मैराथन दौड़ने आं: कु'न पैह्लें पुज्जग, किसदे फेफड़े बाह्र निकलन गे, ते कु'न धोखा देग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "spirits/ghosts ते विश्वास ऐ?",
+      "propuesta": "भूत-प्रेतें पर विश्वास ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "सब थमां weird थाह्र जित्थें तूं sex कीता ऐ?",
+      "propuesta": "सभनें शा अजीब थाह्र जित्थें तूं हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "सब थमां खराब थाह्र जित्थें तूं masturbate कीता ऐ?",
+      "propuesta": "सभनें शा खराब थाह्र जित्थें तूं अपने आप गी काम-सुख दित्ता ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "सब थमां weird porn video जेह्ड़ा तूं दिक्खेआ ऐ?",
+      "propuesta": "सभनें शा अजीब अश्लील वीडियो जेह्ड़ा तूं दिक्खेआ ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "बचपन दी अपनी सब थमां बड्डी शरारत/बेवकूफी केह् ही? बहुत हल्की ऐ तां पी!",
+      "propuesta": "बचपन दी अपनी सभनें शा बड्डी शरारत केह् ही? बड़ी हल्की ऐ तां पी!"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "sex च सब थमां weird position जेह्ड़ी तूं try कीती ऐ?",
+      "propuesta": "हमबिस्तर होंदे बेल्लै सभनें शा अजीब मुद्रा जेह्ड़ी तूं आजमाई ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "तेरी sexual fantasy केह् ऐ?",
+      "propuesta": "तेरी कामुक कल्पना केह् ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "बिना सुत्ते रहने दा तेरा record किन्ने घंटे ऐ?",
+      "propuesta": "बिना सुत्ते रौह्ने दा तेरा रिकार्ड किन्ने घंटे ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "तेरी सब थमां चंगी quality केह् ऐ?",
+      "propuesta": "तेरी सभनें शा चंगी खूबी केह् ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "तेरी favourite sex position केह् ऐ? demo कर!",
+      "propuesta": "हमबिस्तर होने दी तेरी पसंदीदा मुद्रा केह्ड़ी ऐ? करियै दिखा!"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "इक दिन च masturbate करने दा तेरा record किन्नी बारी ऐ?",
+      "propuesta": "इक दिन च अपने आप गी काम-सुख देने दा तेरा रिकार्ड किन्नी बारी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "तेरी ऐसी आदत/vice केह् ऐ जेह्ड़ी तूं आमतौर ते नेईं दस्सदा?",
+      "propuesta": "तेरी ओह् केह्ड़ी भैड़ी आदत ऐ जेह्ड़ी तूं आमतौर पर नेईं दस्सदा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "सब थमां uncomfortable थाह्र जित्थें तुगी potty करनी पेई?",
+      "propuesta": "सभनें शा असहज थाह्र जित्थें तुगी हग्गना पेआ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "सब थमां uncomfortable थाह्र जित्थें तूं sex कीता ऐ?",
+      "propuesta": "सभनें शा असहज थाह्र जित्थें तूं हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "bed च कीती अपनी सब थमां dirty चीज केह् ऐ?",
+      "propuesta": "बिस्तरे च कीती अपनी सभनें शा गंदी चीज़ केह् ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "तेरी worst date केह्ड़ी ही? कीऽ?",
+      "propuesta": "तेरी सभनें शा खराब प्रेमी मुलाकात केह्ड़ी ही? कीऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "तेरा सब थमां awkward moment केह् हा?",
+      "propuesta": "तेरा सभनें शा शर्मनाक पल केह् हा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "100 साल freeze रहने दे बाद जागें तां पैह्ला सवाल केह् पुछेंगा?",
+      "propuesta": "100 साल जमे रौह्ने दे बाद जागें तां पैह्ला सवाल केह् पुछेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "तेरे phone दियां best 3 apps केह्ड़ियां न?",
+      "propuesta": "तेरे मोबाइल दियां 3 सभनें शा चंगियां ऐप केह्ड़ियां न?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "आखरी बारी sex कदूं कीता हा?",
+      "propuesta": "आखरी बारी हमबिस्तर कदूं होआ हा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "---- गी tongue kiss करने आस्तै तुगी किन्ने drinks चाहिदे?",
+      "propuesta": "---- गी जीभ कन्नै चुम्मी देने आस्तै तुगी किन्ने पैग चाहिदे?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "पैह्ली बारी sex दे बाद sex बिना सब थमां लम्मा gap किन्ने चिर दा हा?",
+      "propuesta": "पैह्ली बारी हमबिस्तर होने दे बाद बिना हमबिस्तर होए सभनें शा लम्मा किन्ने चिर रेहा ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "ex दी social media नेईं दिक्खी किन्ने चिर होई गेआ?",
+      "propuesta": "अपने पुराने प्रेमी साथी दा समाजी मीडिया नेईं दिक्खेआ किन्ने चिर होई गेआ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "अपने बारे ऐसी गल्ल दस्स जेह्ड़ी अस नेईं जानदे, नेईं तां 2 घूंट पी",
+      "propuesta": "अपने बारे ऐसी गल्ल दस्स जेह्ड़ी अस नेईं जानदे, नेईं तां 2 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "इक कहानी दस्स—सच्ची बी होई सकदी ऐ ते झूठी बी। बाकी guess करन। सही निकले तां तूं पी",
+      "propuesta": "इक क्हानी दस्स—सच्ची बी होई सकदी ऐ ते झूठी बी। बाकी खिलाड़ी अंदाजा लान। सही निकले तां तूं पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "आखरी बारी sex कियां हा—पूरी story दस्स",
+      "propuesta": "आखरी बारी हमबिस्तर होना कियां हा—पूरी गल्ल दस्स।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "1 थमां 10 च bed च अपने आप गी किन्ने नंबर देगा?",
+      "propuesta": "1 थमां 10 च बिस्तरे च अपने आप गी किन्ने नंबर देगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "दस्स किस खिलाड़ी कन्नै sex करेंगा, किस कन्नै ब्याह ते किसगी मारेंगा—नेईं तां 3 घूंट पी",
+      "propuesta": "दस्स किस खिलाड़ी कन्नै हमबिस्तर होग, किस कन्नै ब्याह ते किसगी मारग—नेईं तां 3 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "पैह्ली बारी sex कुत्थें कीता हा?",
+      "propuesta": "पैह्ली बारी हमबिस्तर कुत्थें होआ हा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "ग्रुप तुगी इक सवाल पुछग। पूरा सच जवाब दे, नेईं तां 2 घूंट पी",
+      "propuesta": "बाकी खिलाड़ी तुगी इक सवाल पुछङन। पूरा सच जवाब दे, नेईं तां 2 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "size सचमुच matter करदा ऐ? कीऽ?",
+      "propuesta": "नाप सचमुच मायने रखदा ऐ? कीऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "जिन्ने drugs try कीते न सारे दस्स। इक बी नेईं तां पी!",
+      "propuesta": "जिन्ने नशीले पदार्थ आजमाए न सारे दस्स। इक बी नेईं तां पी!"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "2040 ऐ: कु'न rich ऐ, कु'न flying car चलांदा ऐ, ते कु'न पुल दे थल्ले रौंदा ऐ?",
+      "propuesta": "2040 ऐ: कु'न अमीर ऐ, कु'न उड्डने आह्ली गड्डी चलांदा ऐ ते कु'न पुल दे थल्लै रौह्ंदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "तूं खतरे च ऐं ते दो players गी call करना: कु'न फौरन उठाग ते कु'न हफ्ते बाद?",
+      "propuesta": "तूं खतरे च ऐं ते दो खिलाड़ियें गी फोन करना ऐं: कु'न फौरन चुक्कग ते कु'न हफ्ते बाद?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "इत्त्थै बैठे दो लोकें कन्नै threesome करेंगा?",
+      "propuesta": "इत्थै बैठे दो लोकें कन्नै त्रिकड़ी च हमबिस्तर होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "अपने same gender दे कुसै बंदे गी kiss कीता ऐ?",
+      "propuesta": "अपने गै लिंग दे कुसै बंदे गी चुम्मी दित्ती ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "कदें toilet दे अलावा कुत्थें potty कीती ऐ? कुत्थें?",
+      "propuesta": "कदें शौचालय दे अलावा कुत्थै हग्गेआ ऐ? कुत्थै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "कदें कुसै दा anus चाटेआ ऐ जां कुसै ने तेरा?",
+      "propuesta": "कदें कुसै दी गुदा चाटी ऐ जां कुसै ने तेरी?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "कदें sex toy खरीदेआ ऐ? केह्ड़ा?",
+      "propuesta": "कदें यौन खिलौना खरीदेआ ऐ? केह्ड़ा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "कदें exam च cheating कीती ऐ?",
+      "propuesta": "कदें इम्तिहान च नकल कीती ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "कदें parents गी sex करदे सुनेआ जां दिक्खेआ ऐ?",
+      "propuesta": "कदें मां-बाप गी हमबिस्तर होंदे सुनेआ जां दिक्खेआ ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "drunk होइयै ऐसी गल्ल कीती जेह्ड़ी बाद च पछतावा होया?",
+      "propuesta": "नशे च धुत्त होइयै ऐसी गल्ल कीती जेह्ड़ी दा बाद च पछतावा होआ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "कदें orgy च हिस्सा लैता ऐ? जे मौका मिलै तां करेंगा?",
+      "propuesta": "कदें सामूहिक यौन संबंधें च हिस्सा लैता ऐ? जे मौका मिलै तां करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "internet ते मिले कुसै बंदे कन्नै real life च मिलेआ ऐं?",
+      "propuesta": "इंटरनेट पर मिले कुसै बंदे कन्नै असल जिंदगी च मिलेआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "कदें unfaithful/cheat कीता ऐ? किस कन्नै?",
+      "propuesta": "कदें अपने प्रेमी साथी गी धोखा दित्ता ऐ? किस कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "कदें phone sex कीता ऐ? हां तां दस्स; नेईं तां पी!",
+      "propuesta": "कदें फोन पर कामुक गल्लां करियै यौन सुख लैता ऐ? हां तां दस्स; नेईं तां पी!"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "कदें अपने same gender दे कुसै बंदे कन्नै sex कीता ऐ?",
+      "propuesta": "कदें अपने गै लिंग दे कुसै बंदे कन्नै हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "इत्त्थै बैठे कुसै कन्नै sex कीता ऐ?",
+      "propuesta": "इत्थै बैठे कुसै कन्नै हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "parents दे bed ते कदें sex कीता ऐ?",
+      "propuesta": "मां-बाप दे बिस्तरे पर कदें हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "in-laws दे bed ते कदें sex कीता ऐ?",
+      "propuesta": "सस्स-सौह्रे दे बिस्तरे पर कदें हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "पिछले हफ्ते दो बारी थमां ज्यादा sex कीता ऐ?",
+      "propuesta": "पिछले हफ्ते दो बारी थमां ज्यादा हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "public place च कदें sex कीता ऐ?",
+      "propuesta": "लोकें दी थाह्र च कदें हमबिस्तर होआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "इत्त्थै बैठे कुसै बारे wet dream दिक्खेआ ऐ?",
+      "propuesta": "इत्थै बैठे कुसै बारे स्वप्नदोष आह्ला कामुक सपना दिक्खेआ ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "इत्त्थै कोई ऐसा ऐ जिस कन्नै तूं sex करना चाह्गा?",
+      "propuesta": "इत्थै कोई ऐसा ऐ जिस कन्नै तूं हमबिस्तर होना चाह्गा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "zombie attack: किसदे कोल bunker होग, कु'न पैह्लें मरग, ते कु'न zombie कन्नै sex करग?",
+      "propuesta": "जिंदा लाशें दा हमला: किसदे कोल जमीन थल्लै लुकने दी थाह्र होग, कु'न पैह्लें मरग ते कु'न जिंदा लाश कन्नै हमबिस्तर होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "इत्त्थै बैठे कुसै कन्नै sex करने आस्तै पैसे देगा? किन्ने? किसगी?",
+      "propuesta": "इत्थै बैठे कुसै कन्नै हमबिस्तर होने आस्तै पैसे देगा? किन्ने? किसगी?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "past दे कुसै moment च वापस जाने आस्तै पैसे देगा? किन्ने, किस moment आस्तै, ते कीऽ?",
+      "propuesta": "पिछले कुसै पल च वापस जाने आस्तै पैसे देगा? किन्ने, किस पल आस्तै ते कीऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "partner तेरा best friend कन्नै cheat करै तां माफ करेंगा?",
+      "propuesta": "तेरा प्रेमी साथी तेरे सभनें शा खास दोस्त कन्नै धोखा करै तां माफ करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "complete stranger गी मारने आस्तै किन्ने पैसे चाहिदे?",
+      "propuesta": "इक बिल्कुल अनजान बंदे गी मारने आस्तै किन्ने पैसे चाहिदे?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "eyebrows shave करने आस्तै किन्ने पैसे चाहिदे?",
+      "propuesta": "अपनियां भौंहां मूंडने आस्तै किन्ने पैसे चाहिदे?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "केह्ड़ी sexual practice ऐ जेह्ड़ी तुगी लगदा कदें try नेईं करेंगा?",
+      "propuesta": "केह्ड़ा यौन कम्म ऐ जेह्ड़ा तुगी लगदा ऐ कदें नेईं आजमाएगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "porn star होवें तां stage name केह् होग?",
+      "propuesta": "अश्लील फिल्में दा सितारा होवें तां तेरा फिल्मी नांऽ केह् होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "पैह्ले kiss बेल्लै किन्ने साल दा हा/ही? उस number दे आधे घूंट पी",
+      "propuesta": "पैह्ली चुम्मी दिंदे किन्ने साल दा हा/ही? उस गिनती दे आधे घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "party च कीती अपनी सब थमां daring चीज केह् ऐ?",
+      "propuesta": "पार्टी च कीती अपनी सभनें शा दिलेरी आह्ली चीज़ केह् ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "public place च कीती अपनी सब थमां disgusting चीज केह् ऐ?",
+      "propuesta": "लोकें दी थाह्र च कीती अपनी सभनें शा घिनौनी चीज़ केह् ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "drunk होइयै कीती अपनी सब थमां embarrassing चीज केह् ऐ?",
+      "propuesta": "नशे च धुत्त होइयै कीती अपनी सभनें शा शर्मनाक चीज़ केह् ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "bed च तुंदे थमां मंगी गेई सब थमां weird चीज केह्ड़ी ऐ?",
+      "propuesta": "बिस्तरे च तेरे थमां मंगी गेई सभनें शा अजीब चीज़ केह्ड़ी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "तेरे history च ऐसी सब थमां शर्मनाक चीज केह्ड़ी मिल सकदी ऐ?",
+      "propuesta": "तेरे इंटरनेट पर दिक्खे गेदे पन्नें दे इतिहास च सभनें शा शर्मनाक चीज़ केह्ड़ी मिल सकदी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "sex करदे तेरे कन्नै होई सब थमां awkward चीज केह्ड़ी ऐ?",
+      "propuesta": "हमबिस्तर होंदे तेरे कन्नै होई सभनें शा शर्मनाक चीज़ केह्ड़ी ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "lottery लग्गै तां पैह्लें केह् करेंगा?",
+      "propuesta": "लाटरी लग्गै तां पैह्लें केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "तुगी सब थमां ज्यादा केह् turn on करदा ऐ?",
+      "propuesta": "तुगी सभनें शा ज्यादा कामुक केह् करदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "phone ते आखरी search केह् कीती?",
+      "propuesta": "मोबाइल पर आखरी केह् चीज़ तोपी ही?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "पता लग्गै boss तुगी पसंद करदा ऐ तां केह् करेंगा?",
+      "propuesta": "पता लग्गै जे कम्म दा मालिक तुगी पसंद करदा ऐ तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "सामने आला neighbor हर रात तुगी spy करदा ऐ एह् पता लग्गै तां केह् करेंगा?",
+      "propuesta": "सामने आह्ला गुआंढी हर रात तेरी जासूसी करदा ऐ एह् पता लग्गै तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "अपनी मां दे bedside table च vibrator मिलै तां केह् करेंगा?",
+      "propuesta": "अपनी मां दे सिरहाने दी मेज च कंपन करने आह्ला यौन खिलौना मिलै तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "अपनी मां गी club च दिक्खें तां केह् करेंगा?",
+      "propuesta": "अपनी मां गी नाचने-गाने आह्ली थाह्र च दिक्खें तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "class/work group च गलती कन्नै nude भेजी दित्ती ते delete बी नेईं होई सकदी—केह् करेंगा?",
+      "propuesta": "पढ़ाई जां कम्म दे समूह च गलती कन्नै अपनी नंगी फोटो भेजी दित्ती ते मिटाई बी नेईं सकदी—केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "रात अपने bed च पए होवो ते घर दे अंदर कुसै दे चोरी करदे दी आवाज सुनो तां केह् करेंगा?",
+      "propuesta": "रात अपने बिस्तरे च पए होओ ते घर दे अंदर कुसै दे चोरी करदे दी आवाज सुनो तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "इक दिन आस्तै opposite gender हो जाओ तां केह् करेंगा?",
+      "propuesta": "इक दिन आस्तै दूए लिंग दे होई जाओ तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "तेरे प्रा/भैन दा partner तुंदे कन्नै flirt करै तां केह् करेंगा?",
+      "propuesta": "तेरे प्रा/भैन दा प्रेमी साथी तेरे कन्नै इश्क लड़ाए तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "अपने इक parent गी दूए कन्नै बेवफाई करदे फड़ी लै तां केह् करेंगा?",
+      "propuesta": "अपने मां-बाप चा इक गी दूए कन्नै बेवफाई करदे फड़ी लै तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "तुगी आखन जे तेरे triplets होने आले न तां केह् करेंगा?",
+      "propuesta": "तुगी आखन जे तेरे इक बारी त्रै बच्चे होने आह्ले न तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "बिना जाने अपने दूजे दर्जे दे कजिन कन्नै sex करी चुके हो, एह् पता लग्गै तां केह् करेंगा?",
+      "propuesta": "बिना जाने अपने दूए दर्जे दे चचेरे जां ममेरे प्रा/भैन कन्नै हमबिस्तर होई चुके ओ, एह् पता लग्गै तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "dream job बहुत दूर मिलै ते सब कुछ छड्डियै जाना पवै तां केह् करेंगा?",
+      "propuesta": "सपनें दी नौकरी बड़ी दूर मिलै ते सब किश छड्डियै जाना पवै तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "100 लोकें सामने striptease करने दे बदले ₹5 लाख देन तां केह् करेंगा?",
+      "propuesta": "100 लोकें सामने नाचदे-नाचदे कपड़े उतारने दे बदले ₹5 लाख देन तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "best friend आखै जे ओ तुंदे कन्नै प्यार करदा ऐ तां केह् करेंगा?",
+      "propuesta": "तेरा सभनें शा खास दोस्त आखै जे ओह् तेरे कन्नै प्यार करदा ऐ तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "partner आखै जे ओदा नांऽ tattoo करा तां केह् करेंगा?",
+      "propuesta": "तेरा प्रेमी साथी आखै जे ओदा नांऽ शरीर पर गुदा तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "in-laws दे घर पैह्ली बारी जाओ ते toilet block कर देओ तां केह् करेंगा?",
+      "propuesta": "सस्स-सौह्रे दे घर पैह्ली बारी जाओ ते शौचालय जाम करी देओ तां केह् करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "किस खिलाड़ी गी zoo च बंद करना चाहिदा?",
+      "propuesta": "किस खिलाड़ी गी चिड़ियाघर च बंद करना चाहिदा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "शरीर दा केह्ड़ा हिस्सा तुगी सब थमां ज्यादा turn on करदा ऐ?",
+      "propuesta": "शरीर दा केह्ड़ा हिस्सा तुगी सभनें शा ज्यादा यौन उत्तेजना दिंदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "बाकी सारेंगी बचाने आस्तै इत्त्थै किसगी sacrifice करेंगा?",
+      "propuesta": "बाकी सारें गी बचाने आस्तै इत्थै किसगी बलिदान करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "threesome बारे तेरा केह् विचार ऐ?",
+      "propuesta": "त्रिकड़ी च हमबिस्तर होने बारे तेरा केह् विचार ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "तेरे हिसाब कन्नै ---- केह् चुने: हर sentence गाली कन्नै मुकाना जां हर sentence च burp करना? गलत guess तां पी",
+      "propuesta": "तेरे हिसाब कन्नै ---- केह् चुनग: हर वाक्य गाली कन्नै मुकाना जां हर वाक्य च डकार मारना? गलत अंदाजा तां पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "ऐसे crime आस्तै जेल जाना जेह्ड़ा तूं नेईं कीता जां तेरे crime आस्तै तेरा दोस्त जेल जाए?",
+      "propuesta": "ऐसे अपराध आस्तै जेल जाना जेह्ड़ा तूं नेईं कीता जां तेरे अपराध आस्तै तेरा दोस्त जेल जाए?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "इस game च केह्ड़ा सवाल औने थमां तुगी डर लगदा ऐ?",
+      "propuesta": "इस खेढ च केह्ड़ा सवाल औने थमां तुगी डर लगदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "केह्ड़ी superpower चुनेंगा?",
+      "propuesta": "केह्ड़ी अद्भुत ताकत चुनेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "bed च तुगी केह् सुनना पसंद ऐ?",
+      "propuesta": "बिस्तरे च तुगी केह् सुनना पसंद ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "किस type दा porn पसंद ऐ?",
+      "propuesta": "किस किस्म दी अश्लील फिल्म तुगी पसंद ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "players चा किसदा penis सब थमां बड्डा, किसदा छोटा ते किसदा ugly लगदा ऐ?",
+      "propuesta": "खिलाड़ियें चा किसदा लिंग सभनें शा बड्डा, किसदा निक्का ते किसदा बदसूरत लगदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "ग्रुप च सब थमां अक्लमंद कु'न, सब थमां सोहणा कु'न, ते सब थमां मजाकिया कु'न ऐ?",
+      "propuesta": "टोली च सभनें शा अक्लमंद कु'न, सभनें शा सोह्ना कु'न ते सभनें शा मजाकिया कु'न ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "सब थमां पैह्लें मरने दे chances किसदे न, ते कियां?",
+      "propuesta": "सभनें शा पैह्लें मरने दी गुंजैश किसदी ऐ ते कियां?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "₹10 करोड़ आस्तै अपने partner कन्नै रिश्ता तोड़ी देगा?",
+      "propuesta": "₹10 करोड़ आस्तै अपने प्रेमी साथी कन्नै रिश्ता तोड़ी देगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "जिस खिलाड़ी दा शरीर तुगी सब थमां चंगा लगदा ऐ उसी point कर, नेईं तां 3 घूंट पी",
+      "propuesta": "जिस खिलाड़ी दा शरीर तुगी सभनें शा चंगा लगदा ऐ ओदी ओर इशारा कर, नेईं तां 3 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "कोई बी car खरीद सकें तां केह्ड़ी?",
+      "propuesta": "कोई बी गड्डी खरीदी सकें तां केह्ड़ी?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "boss गी बिना consequence कोई बी गल्ल आख सकें तां केह् आखेंगा?",
+      "propuesta": "अपने कम्म दे मालिक गी बिना कुसै नतीजे कोई बी गल्ल आख सकें तां केह् आखेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "दुनिया दा कोई बी जानवर pet बना सकें तां केह्ड़ा ते कीऽ?",
+      "propuesta": "दुनिया दा कोई बी जानवर पाली सकें तां केह्ड़ा ते कीऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "किस celebrity कन्नै sex करना चुनेंगा?",
+      "propuesta": "किस मशहूर हस्ती कन्नै हमबिस्तर होई सकें तां किस कन्नै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "सारी जिंदगी सिरफ इक dish खानी पवै तां केह्ड़ी?",
+      "propuesta": "सारी जिंदगी सिरफ इक पकवान खाना पवै तां केह्ड़ा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "3 दिन island ते फसे होवो तां किस player गी कन्नै लै जाओगे?",
+      "propuesta": "3 दिन टापू पर फसे होओ तां किस खिलाड़ी गी कन्नै लै जाओगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "तेरा ex porn करै तां दिक्खेंगा?",
+      "propuesta": "तेरा पुराना प्रेमी साथी अश्लील फिल्म बनावै तां दिक्खेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "जे कुसै खिलाड़ी कन्नै date करने दा मौका मिलै, तां किस कन्नै करेंगा?",
+      "propuesta": "जे कुसै खिलाड़ी कन्नै प्रेमी मुलाकात दा मौका मिलै तां किस कन्नै करेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "shop खोलनी पवै तां केह् बेचेंगा?",
+      "propuesta": "दुकान खोलनी पवै तां केह् बेचेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "5 senses चा इक छड्डना पवै तां केह्ड़ा?",
+      "propuesta": "पंज ज्ञानेंद्रियें चा इक थमां बगैर जीना पवै तां केह्ड़ी चुनेंगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "illegal तरीके कन्नै पैसा कमाना पवै तां कियां?",
+      "propuesta": "गैरकानूनी तरीके कन्नै पैसा कमाना पवै तां कियां?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "players चा कुसै दा nipple चाटना पवै तां किसदा?",
+      "propuesta": "खिलाड़ियें चा कुसै दी छाती दा चुचुक चाटना पवै तां किसदा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "players चा कुसै कन्नै sex करना पवै तां किस कन्नै ते कीऽ?",
+      "propuesta": "खिलाड़ियें चा कुसै कन्नै हमबिस्तर होना पवै तां किस कन्नै ते कीऽ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "जिन्ने लोकें कन्नै तूं kiss जां hookup कीता ऐ, हर इक आस्तै ₹100 मिलदे तां हून केह् खरीदी सकदा?",
+      "propuesta": "जिन्ने लोकें गी तूं चुम्मी दित्ती ऐ हर इक आस्तै ₹100 मिलदे तां हून केह् खरीदी सकदा हा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "तेरा Guinness record होवे तां किस चीज दा होग?",
+      "propuesta": "तेरा गिनीज़ रिकार्ड होवै तां किस चीज़ दा होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "₹30,000 आस्तै cockroach खाई लैगा? नेईं तां किन्ने पैसे आस्तै?",
+      "propuesta": "₹30,000 आस्तै तिलचट्टा खाई लैगा? नेईं तां किन्ने पैसे आस्तै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "तुगी anal sex पसंद ऐ?",
+      "propuesta": "तुगी गुदा राहें हमबिस्तर होना पसंद ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "sex करदे कदें कुसै ने तुंदे उप्पर spit कीता जां तूं कुसै उप्पर?",
+      "propuesta": "हमबिस्तर होंदे कदें कुसै ने तेरे उप्पर थुक्केआ जां तूं कुसै उप्पर थुक्केआ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "कदें school थमां expelled होएआ ऐं?",
+      "propuesta": "कदें स्कूल थमां कड्डे गेआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "कदें porn दिक्खदे फड़े गेआ ऐं?",
+      "propuesta": "कदें अश्लील वीडियो दिक्खदे फड़े गेआ ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "कदें अपने anus च कोई चीज पाई ऐ?",
+      "propuesta": "कदें अपनी गुदा च कोई चीज़ पाई ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "ex दी photo कन्नै masturbate कीता ऐ?",
+      "propuesta": "अपने पुराने प्रेमी साथी दी फोटो दिक्खियै अपने आप गी काम-सुख दित्ता ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "partner porn actor/actress होवे तां तुगी problem होग?",
+      "propuesta": "तेरा प्रेमी साथी अश्लील फिल्म दा कलाकार होवै तां तुगी बुरा लग्गग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "bathroom थमां निकलदे हर बारी हत्थ धोना ऐं?",
+      "propuesta": "गुसलखाने थमां निकलदे हर बारी हत्थ धोना ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "shower च पेशाब करदा ऐं?",
+      "propuesta": "नहांदे बेल्लै पेशाब करदा ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "public sex दा idea तुगी turn on करदा ऐ?",
+      "propuesta": "लोकें सामने हमबिस्तर होने दा ख्याल तुगी उत्तेजित करदा ऐ?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "₹50 लाख आस्तै ---- दी शक्ल दा tattoo अपने शरीर ते बनवाएगा?",
+      "propuesta": "₹50 लाख आस्तै ---- दी शक्ल अपने शरीर पर गुदाएगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "₹50,000 आस्तै कुसै अनजान बंदे दा semen निगलेंगा? नेईं तां किन्ने पैसे आस्तै?",
+      "propuesta": "₹50,000 आस्तै कुसै अनजान बंदे दा वीर्य निगलेंगा? नेईं तां किन्ने पैसे आस्तै?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "अपने दोस्तें चा कुसै दे partner कन्नै sex करेंगा?",
+      "propuesta": "अपने दोस्तें चा कुसै दे प्रेमी साथी कन्नै हमबिस्तर होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "अपने same gender दे बंदे कन्नै sex करेंगा?",
+      "propuesta": "अपने गै लिंग दे बंदे कन्नै हमबिस्तर होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "कोई secret ऐ जेह्ड़ा कुसै गी नेईं पता?",
+      "propuesta": "कोई राज़ ऐ जेह्ड़ा कुसै गी नेईं पता?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "असां party ते आं: कु'न पैह्लें सुत्तग, किसगी alcohol coma होग, ते कु'न host कन्नै sex करग?",
+      "propuesta": "अस पार्टी पर आं: कु'न पैह्लें सुत्तग, कु'न शराब दे नशे च बेहोश होग ते कु'न पार्टी देने आह्ले कन्नै हमबिस्तर होग?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "verdades",
+      "indice": 182,
+      "original": "porn दिक्खना ऐं?",
+      "propuesta": "अश्लील फिल्मां दिक्खना ऐं?"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "बारी-बारी इक ऐसी चीज दस्सो जेह्ड़ी तुसें कदें नेईं कीती। जेह्ड़े कर चुके न, ओ पीन",
+      "propuesta": "बारी-बारी इक ऐसी चीज़ दस्सो जेह्ड़ी तुसें कदें नेईं कीती। जिनें कीती दी ऐ, ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "मिगी कदें नेईं आखेआ गेआ जे मेरा छोटा ऐ",
+      "propuesta": "मिगी कदें नेईं आखेआ गेआ जे मेरा लिंग निक्का ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "बहुत fast होने करी कुसै ने मिगी slow होने आस्तै कदें नेईं आखेआ",
+      "propuesta": "बड़ी तेजी करी कुसै ने मिगी हौली होने आस्तै कदें नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "मेरा phone कदें toilet च नेईं गिरा",
+      "propuesta": "मेरा मोबाइल कदें शौचालय च नेईं डिग्गा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "मेरा condom कदें नेईं फटेआ",
+      "propuesta": "मेरा कंडोम कदें नेईं फटेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "मैं इत्त्थै बैठे कुसै गी कदें kiss नेईं करांगा",
+      "propuesta": "मैं इत्थै बैठे कुसै गी कदें चुम्मी नेईं देआंगा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "मैं अपने सज्जे बैठे player गी कदें kiss नेईं करांगा",
+      "propuesta": "मैं अपने सज्जे बैठे खिलाड़ी गी कदें चुम्मी नेईं देआंगा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "मैं लोकें गी उ'नें दे taste आस्तै judge नेईं करदा",
+      "propuesta": "मैं लोकें दी उं'दी पसंद आस्तै कदें बुराई नेईं करदा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "मैं घर च bathroom दा दरवाजा खुल्ला नेईं छड्डदा",
+      "propuesta": "मैं घर च गुसलखाने दा दरवाजा खुल्ला नेईं छड्डदा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "मैं कदें police station च नेईं पुज्जेआ",
+      "propuesta": "मैं कदें पुलस थाने च नेईं पुज्जेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "मैं कदें पहाड़ें च camping नेईं कीती",
+      "propuesta": "मैं कदें पहाड़ें च तंबू लाइयै नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "मैं कदें बिना समझे website दियां cookies accept नेईं कीतियां जे मैं किस गल्ल आस्तै हां करदा आं",
+      "propuesta": "मैं कदें इंटरनेट पन्ने दी कुकीज़ बिना एह् जाने मंजूर नेईं कीतियां जे मैं किस गल्ल आस्तै हां करा दा आं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "मैं कदें कुसै होर दे private parts shave नेईं कीते",
+      "propuesta": "मैं कदें कुसै होर दे गुप्त अंगें दे बाल नेईं मूंडे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "मैं कदें police officer ते हमला नेईं कीता",
+      "propuesta": "मैं कदें पुलस आह्ले पर हमला नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "मैं कदें पैसे bet नेईं कीते",
+      "propuesta": "मैं कदें पैसे दी शर्त नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "मैं sex करदे कदें कुसै गी scratch नेईं कीता ते न कुसै ने मिगी",
+      "propuesta": "मैं कदें हमबिस्तर होंदे कुसै गी नौह्नें कन्नै नेईं खरोंचेआ ते न कुसै मिगी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "मैं sex करदे अपने partner गी कदें नेईं बन्नेआ",
+      "propuesta": "मैं हमबिस्तर होंदे अपने प्रेमी साथी गी कदें नेईं बन्नेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "मैं कदें नंगा dance नेईं कीता",
+      "propuesta": "मैं कदें नंगा नेईं नच्चेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "मैं कदें mirror सामने नंगा dance नेईं कीता",
+      "propuesta": "मैं कदें शीशे सामने नंगा नेईं नच्चेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "मैं कदें owner गी बिना पता लगे कुसै होर दे glass थमां नेईं पीता",
+      "propuesta": "मैं कदें कुसै होर गी पता लगे बिना ओदे गिलास थमां नेईं पीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "मैं इक रात च कदें 5 drinks थमां ज्यादा नेईं पीतियां",
+      "propuesta": "मैं इक रात च कदें शराब रलाई दे 5 पैग थमां ज्यादा नेईं पीते।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "मैं कदें flaming shot नेईं पीता",
+      "propuesta": "मैं कदें अग्ग लगी दा नन्हा पैग नेईं पीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "मैं कदें braces वाले कुसै बंदे गी kiss नेईं कीता",
+      "propuesta": "मैं कदें दंदें पर तारां आह्ले कुसै बंदे गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "मैं कदें ऐसे बंदे गी kiss नेईं कीता जिसगी hate करदा हा",
+      "propuesta": "मैं कदें ऐसे बंदे गी चुम्मी नेईं दित्ती जिसगी मैं नफरत करदा हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "मैं कदें internet ते ‘flirt कियां करना’ search नेईं कीता",
+      "propuesta": "मैं कदें इंटरनेट पर नेईं तोपेआ जे इश्क कियां लड़ाना।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "मैं कदें series पूरी करने थमां पैह्लें ओदा ending search नेईं कीता",
+      "propuesta": "मैं कदें धारावाहिक पूरा करने थमां पैह्लें ओदा अखीर नेईं तोपेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "मैं कदें internet ते oral sex बेहतर कियां करना search नेईं कीता",
+      "propuesta": "मैं कदें इंटरनेट पर नेईं तोपेआ जे मुंह कन्नै बेहतर यौन सुख कियां देना।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "मैं कदें Google ते अपना नांऽ search नेईं कीता",
+      "propuesta": "मैं कदें Google पर अपना नांऽ नेईं तोपेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "मैं कदें बाहर खुले च potty नेईं कीती",
+      "propuesta": "मैं कदें बाह्र खुल्ले च नेईं हग्गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "मैं कदें beach ते potty नेईं कीती",
+      "propuesta": "मैं कदें समुंदर दे कंडै नेईं हग्गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "potty करदे बाद toilet दा पानी मेरे उप्पर कदें splash नेईं होया",
+      "propuesta": "मेरे हग्गने बाद शौचालय दा पानी कदें मेरे उप्पर नेईं छिटकेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "मैं कदें चंगा grade लाने दी कोशिश करने दे बजाय सिर्फ pass होने आस्तै जरूरी सब थमां घट marks नेईं गिने",
+      "propuesta": "मैं कदें चंगे नंबर लैने दी कोशिश करने दे बजाय सिरफ पास होने आस्तै जरूरी सभनें शा घट्ट नंबरें दा हिसाब नेईं लाया।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "sex करदे cramp आने करी मैं कदें position नेईं बदली",
+      "propuesta": "हमबिस्तर होंदे मांसपेशी अकड़ने करी मैं कदें मुद्रा नेईं बदली।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "कुसै दी identity लुकाने आस्तै मैं कदें contact name नेईं बदलेआ",
+      "propuesta": "कुसै दी पन्छाण लुकाने आस्तै मैं कदें अपने फोन च ओदा नांऽ नेईं बदलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "मैं कदें अपनी profile photo इस उम्मीद च नेईं बदली जे इक खास बंदा उसी दिक्खै",
+      "propuesta": "मैं कदें अपनी प्रोफाइल दी फोटो इस उम्मीद च नेईं बदली जे इक खास बंदा उसी दिक्खै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "sex आस्तै मैं कदें दोस्तें कन्नै plans cancel नेईं कीते",
+      "propuesta": "कुसै कन्नै हमबिस्तर होने आस्तै मैं कदें दोस्तें कन्नै बनाया कार्यक्रम रद्द नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "मैं कदें ऐसे goal गी celebrate नेईं कीता जेह्ड़ा होया गै नेईं हा",
+      "propuesta": "मैं कदें ऐसे गोल दी खुशी नेईं मनाई जेह्ड़ा होआ गै नेईं हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "मैं कदें vandalism नेईं कीता",
+      "propuesta": "मैं कदें कुसै दी जायदाद दी तोड़-फोड़ नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "मैं कदें cannabis वाला खाना नेईं खादा",
+      "propuesta": "मैं कदें भांग आह्ला खाना नेईं खादा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "मैं कदें अपना penis जां breasts दोस्तें कन्नै compare नेईं कीते",
+      "propuesta": "मैं कदें अपना लिंग जां अपनी छातियां दोस्तें दियें कन्नै नेईं मेचियां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "इक गै बंदे गी पटाने आस्तै मैं कदें कुसै कन्नै competition नेईं कीती",
+      "propuesta": "इक्क गै बंदे गी पटाने आस्तै मैं कदें कुसै कन्नै मुकाबला नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "मैं कदें stickers/trading cards दी collection पूरी नेईं कीती",
+      "propuesta": "मैं कदें स्टिकर जां इकट्ठे करने आह्ले कार्डें दा पूरा संग्रह नेईं बनाया।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "मैं underage हुंदे कदें alcohol नेईं खरीदी",
+      "propuesta": "मैं कदें नाबालग होंदे शराब नेईं खरीदी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "मैं कदें sex shop थमां किश नेईं खरीदेआ",
+      "propuesta": "मैं कदें यौन खिलौनें दी दुकान थमां किश नेईं खरीदेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "मैं इक बारी च कदें 25g थमां ज्यादा cannabis नेईं खरीदी",
+      "propuesta": "मैं इक बारी च कदें 25 ग्राम थमां ज्यादा गांजा नेईं खरीदेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "मैं कदें sportswear इस इरादे कन्नै नेईं खरीदी जे खेलन थमां ज्यादा सड़क ते पावां",
+      "propuesta": "मैं कदें खेढें दे कपड़े इस इरादे कन्नै नेईं खरीदे जे खेढने थमां ज्यादा सड़क पर पावां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "मैं कदें drunk होइयै drive नेईं कीता",
+      "propuesta": "मैं कदें नशे च धुत्त होइयै गड्डी नेईं चलाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "मैं कदें stripper गी नेईं मिलेआ",
+      "propuesta": "मैं कदें नाचदे-नाचदे कपड़े उतारने आह्ले कलाकार गी नेईं मिलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "मैं कदें उनें लोकें दी गिनती नेईं कीती जिनें कन्नै kiss/hookup कीता",
+      "propuesta": "मैं कदें उं'नें लोकें दी गिनती नेईं कीती जिनेंगी चुम्मी दित्ती ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "मैं कदें exam च नकल करियै बी उस बंदे थमां घट नंबर नेईं लैते जिसदे कोला नकल कीती",
+      "propuesta": "मैं कदें इम्तिहान च नकल करियै बी उस बंदे थमां घट्ट नंबर नेईं लैते जिस कोला नकल कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "मैं कदें race च 10 km थमां ज्यादा नेईं दौड़ेआ",
+      "propuesta": "मैं कदें मुकाबले च 10 किलोमीटर थमां ज्यादा नेईं दौड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "मैं कदें ghosts/spirits ते विश्वास नेईं कीता",
+      "propuesta": "मैं कदें भूत-प्रेतें पर विश्वास नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "मैं कदें नेईं सोचेआ जे मिगी STI होई सकदी ऐ",
+      "propuesta": "मैं कदें नेईं सोचेआ जे मिगी यौन संचारित रोग होई सकदा ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "मैं कदें खेल दी चाल ठीक कन्नै दिक्खे बिना referee दी बुराई नेईं कीती",
+      "propuesta": "मैं कदें खेढ दी चाल ठीक कन्नै दिक्खे बिना निर्णायक दी बुराई नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "मैं कदें अपनी playlist च घटिया गाने रखदे होई कुसै होर दे music taste दी बुराई नेईं कीती",
+      "propuesta": "मैं कदें अपनी गानें दी सूची च घटिया गाने रखदे होइयै कुसै होर दी संगीत दी पसंद दी बुराई नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "मैं कदें gossip दी बुराई करियै फ्ही ओदे सारे details नेईं मंगे",
+      "propuesta": "मैं कदें चुगली दी बुराई करियै फ्ही ओदा सारा ब्यौरा नेईं मंगेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "मैं कदें New Year resolution पूरा नेईं कीता",
+      "propuesta": "मैं कदें नमें साल दा संकल्प पूरा नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "stalk करदे मैं कदें कुसै दी पुरानी photo like नेईं कीती",
+      "propuesta": "इंटरनेट पर कुसै दी चुपचाप जासूसी करदे मैं कदें ओदी पुरानी फोटो पसंद नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "doggy style करदे मैं कदें कुसै दे butt ते slap नेईं मारेआ",
+      "propuesta": "चार पैरें आह्ली मुद्रा च हमबिस्तर होंदे मैं कदें कुसै दे पिछवाड़े पर थप्पड़ नेईं मारेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "मैं कदें date ते कुसै गी wait करा के खुद नेईं गया",
+      "propuesta": "मैं कदें प्रेमी मुलाकात पर कुसै गी इंतजार कराइयै आप नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "मैं कदें anilingus नेईं कीता",
+      "propuesta": "मैं कदें कुसै दी गुदा नेईं चाटी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "मैं कदें अपना phone number लिखी note कुसै गी नेईं दित्ती",
+      "propuesta": "मैं कदें अपना फोन नंबर लिखियै चिट्ठी कुसै गी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "मैं कदें ₹200 parking fee बचाने आस्तै कई चक्कर नेईं लाए",
+      "propuesta": "मैं कदें ₹200 गड्डी खड़ी करने दी फीस बचाने आस्तै कई चक्कर नेईं लाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "मैं कदें ₹200 थमां घट कर्जा देइयै मन च एह् उम्मीद नेईं कीती जे अगला बंदा उसी भुल्ली जाए",
+      "propuesta": "मैं कदें ₹200 थमां घट्ट उधार लैइयै मन च एह् उम्मीद नेईं कीती जे अगला बंदा उसी भुल्ली जावै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "मैं कदें कुसै गी sex च unsatisfied छड्डियै नेईं गेआ",
+      "propuesta": "मैं कदें कुसै गी यौन सुख थमां बिना संतुष्ट कीते छड्डियै नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "मैं कदें dog shit सड़क ते नेईं छड्डी",
+      "propuesta": "मैं कदें कुत्ते दी टट्टी सड़क पर नेईं छड्डी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "मैं कदें एह् wish नेईं कीती जे कोई couple टूटै ताकि मैं उ'नें चा कुसै गी पटा सकां",
+      "propuesta": "मैं कदें नेईं चाहेआ जे कुसै दा प्रेमी रिश्ता टूटै तां जे मैं उं'नें चा कुसै गी पटा सकां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "मैं कदें कुसै दी virginity नेईं लैई",
+      "propuesta": "मैं कदें कुसै दे पैह्ले यौन अनुभव दा साथी नेईं बनेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "मैं कदें dirty car ते penis नेईं draw कीता",
+      "propuesta": "मैं कदें गंदी गड्डी पर लिंग दा चित्र नेईं बनाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "मैं कदें बिना feel कीते ‘मैं तुगी प्यार करदा’ नेईं आखेआ",
+      "propuesta": "मैं कदें बिना महसूस कीते «मैं तुगी प्यार करदा आं» नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "मैं sex करदे कदें कुसै होर दा नांऽ नेईं बोलेआ",
+      "propuesta": "मैं हमबिस्तर होंदे कदें कुसै होर दा नांऽ नेईं बोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "भारी party दे बाद मैं कदें ‘हून कदें alcohol नेईं पीना’ नेईं आखेआ",
+      "propuesta": "बड़ी नशे आह्ली रात दे बाद मैं कदें «हून कदें शराब नेईं पीना» नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "मैं कदें ‘मिगी Christmas पसंद नेईं’ नेईं आखेआ ते फ्ही ओह्दी छुट्टियां पूरे जोश कन्नै नेईं मनाइयां",
+      "propuesta": "मैं कदें «मिगी दिवाली पसंद नेईं» आखियै बाद च त्योहार पूरे जोश कन्नै नेईं मनाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "मैं कदें बी कुसै गी नाराज करने कोला ठीक पैह्ले \"कोई अपराध नेईं\" नेईं आखेआ।",
+      "propuesta": "मैं कदें कुसै गी नाराज करने थमां ठीक पैह्लें «बुरा मन्नने आह्ली गल्ल नेईं» नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "मैं कदें ‘बस इक ड्रिंक होर ते चलने आं’ नेईं आखेआ जदूं पता हा जे एह् झूठ ऐ",
+      "propuesta": "मैं कदें «बस इक पैग होर ते चलने आं» नेईं आखेआ जदूं पता हा जे एह् झूठ ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "मैं कदें बी सोफे थमां प्रोफेशनल स्पोर्ट्स दिक्खदे होई \"मैं एह् कीता\" नेईं आखेआ।",
+      "propuesta": "मैं कदें सोफे पर बैठियै माहिरें दी खेढ दिक्खदे «मैं बी एह् करी लैना हा» नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "मैं कदें कुसै गी जज करने थमां ठीक पैह्लें ‘मैं जज नेईं करदा’ नेईं आखेआ",
+      "propuesta": "मैं कदें कुसै दी बुराई करने थमां ठीक पैह्लें «मैं कुसै दी बुराई नेईं करदा» नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "sex करदे slap मिलना मिगी कदें पसंद नेईं आया",
+      "propuesta": "हमबिस्तर होंदे बेल्लै थप्पड़ मिलना मिगी कदें पसंद नेईं आया।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "मैं कदें बी सचमुच उस नाटक दा मजा नेईं लेआ जिसदा मेरे कन्नै बिल्कुल कोई लेना-देना नेईं हा।",
+      "propuesta": "मैं कदें उस झगड़े दा मता मजा नेईं लैता जिसदा मेरे कन्नै बिल्कुल कोई लेना-देना नेईं हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "मैं कदें sperm donate नेईं कीता",
+      "propuesta": "मैं कदें वीर्य दान नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "मैं कदें beach ते नेईं सुत्ता",
+      "propuesta": "मैं कदें समुंदर दे कंडै नेईं सुत्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "मैं कदें इत्त्थै बैठे कुसै दी sexual orientation ते doubt नेईं कीता",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै दी यौन रुचि पर शक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "मैं कदें अपनी sexual orientation ते doubt नेईं कीता",
+      "propuesta": "मैं कदें अपनी यौन रुचि पर शक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "मैं कदें doubt नेईं कीता जे कुसै कन्नै सचमुच sex कीता हा जां नेईं",
+      "propuesta": "मैं कदें शक नेईं कीता जे कुसै कन्नै सचमुच हमबिस्तर होआ हा जां नेईं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "मैं कदें doubt नेईं कीता जे अंदर गेआ हा जां नेईं",
+      "propuesta": "मैं कदें शक नेईं कीता जे लिंग अंदर गेआ हा जां नेईं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "मैं कदें 2 साल थमां लम्मी relation च नेईं रौह्या",
+      "propuesta": "मैं कदें 2 साल थमां लम्मे प्रेमी रिश्ते च नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "मैं कदें ex कन्नै sex गी miss नेईं कीता",
+      "propuesta": "मैं कदें अपने पुराने प्रेमी साथी कन्नै हमबिस्तर होने गी याद नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "मैं कदें exam थमां पैह्ली रात गंभीरता कन्नै पढ़ाई शुरू नेईं कीती",
+      "propuesta": "मैं कदें इम्तिहान थमां पैह्ली रात गंभीरता कन्नै पढ़ाई शुरू नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "मैं कदें सोमवार गी diet शुरू करियै बुधवार थमां पैह्लें उसी भाड़ च नेईं सुट्टेआ",
+      "propuesta": "मैं कदें सोमवार गी खाने-पीने दा परहेज शुरू करियै बुधवार थमां पैह्लें उसी भाड़ च नेईं सुट्टेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "मैं कदें कुसै होर दे sex toys नेईं labhe",
+      "propuesta": "मैं कदें कुसै होर दे यौन खिलौने नेईं लब्भे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "मैं कदें मन च बहस दी rehearsal करियै उस बहस च दूए गी बुरी तरह नेईं हराया",
+      "propuesta": "मैं कदें मन च बहस दी तैयारी करियै उस बहस च दूए गी बुरी चाल्ली नेईं हराएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "मैं कदें brothel च नेईं गेआ",
+      "propuesta": "मैं कदें वेश्यालय च नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "मैं कदें PhonePe ते ऐसी payment note कन्नै पैसे नेईं भेजे जेह्ड़ा अदालत च सबूत बनी सकै",
+      "propuesta": "मैं कदें PhonePe पर पैसे भेजदे बेल्लै ऐसी गल्ल नेईं लिखी जेह्ड़ी अदालत च सबूत बनी सकै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "मैं कदें गलत बंदे गी sexy message नेईं भेजेआ",
+      "propuesta": "मैं कदें गलत बंदे गी कामुक सुनेहा नेईं भेजेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "मैं कुसै गी kiss करदे कदें burp नेईं कीता",
+      "propuesta": "मैं कुसै गी चुम्मी दिंदे कदें डकार नेईं मारी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "मैं drunk होइयै कदें ex गी message नेईं भेजेआ",
+      "propuesta": "मैं नशे च धुत्त होइयै कदें अपने पुराने प्रेमी साथी गी सुनेहा नेईं भेजेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "मैं कदें इत्त्थै बैठे कुसै गी sex करदे नेईं सुनेआ",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै गी हमबिस्तर होंदे नेईं सुनेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "मैं कदें दो दोस्तें गी sex करदे नेईं सुनेआ",
+      "propuesta": "मैं कदें दो दोस्तें गी हमबिस्तर होंदे नेईं सुनेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "मैं कदें payday दा इंतजार इ'यां नेईं कीता जि'यां Christmas औने आला होवे",
+      "propuesta": "मैं कदें तनखाह मिलने दा इंतजार इयां नेईं कीता जियां दिवाली औने आह्ली होवै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "मैं कदें कुसै गी shower च spy नेईं कीता",
+      "propuesta": "मैं कदें कुसै गी नहांदे चुपचाप नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "मैं कदें उस gender दे changing room च spy नेईं कीता जिस तरफ attraction ऐ",
+      "propuesta": "मैं कदें जिस लिंग दी बक्ख खिच्च महसूस करदा आं उं'दे कपड़े बदलने आह्ले कमरे च जासूसी नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "मैं कदें ski नेईं कीती",
+      "propuesta": "मैं कदें बर्फ पर स्कीइंग नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "मैं कदें sex addict बंदे कन्नै relation च नेईं रौह्या",
+      "propuesta": "मैं कदें यौन सुख दे आदी बंदे कन्नै प्रेमी रिश्ते च नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "मैं कदें friendzone च नेईं रौह्या",
+      "propuesta": "मैं कदें ऐसी हालत च नेईं रेहा जित्थै मैं कुसै गी चाहंदा हा पर ओह् मिगी सिरफ दोस्त समझदा हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "मैं कदें 2 दिन थमां ज्यादा बिना shower नेईं रौह्या",
+      "propuesta": "मैं कदें 2 दिन थमां ज्यादा बिना नहाए नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "sex life शुरू होने दे बाद मैं कदें पूरा साल sex बिना नेईं रौह्या",
+      "propuesta": "पैह्ली बारी हमबिस्तर होने दे बाद मैं कदें पूरा साल बिना हमबिस्तर होए नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "मैं कदें signature fake नेईं कीती",
+      "propuesta": "मैं कदें कुसै दे झूठे दस्तखत नेईं बनाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "मैं कदें class miss करियै फ्ही गुस्सा नेईं कीता जे उस दिन जरूरी चीज पढ़ाई गेई",
+      "propuesta": "मैं कदें जमात छोड़ी फ्ही गुस्सा नेईं कीता जे उस दिन जरूरी चीज़ पढ़ाई गेई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "hangover करी मैं कदें work/class miss नेईं कीती",
+      "propuesta": "नशे दी खुमारी करी मैं कदें कम्म जां जमात नेईं छोड़ी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "मैं कदें lift/elevator च sex करने दी fantasy नेईं कीती",
+      "propuesta": "मैं कदें लिफ्ट च हमबिस्तर होने दी कामुक कल्पना नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "मैं कदें ऐसा नाटक नेईं कीता जे मैंने कोई चीज कीती ऐ जदूं असल च नेईं कीती ही",
+      "propuesta": "मैं कदें ऐसे कम्म दी फड़ नेईं मारी जेह्ड़ा मैं नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "मैं कदें mechanic दी गल्ल समझने दा नाटक नेईं कीता तां जे उसी नेईं लग्गै जे मिगी आसानी कन्नै ठगी सकदा ऐ",
+      "propuesta": "मैं कदें मिस्त्री दी गल्ल समझने दा नाटक नेईं कीता तां जे उसी नेईं लग्गै जे मिगी आसानी कन्नै ठगी सकदा ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "मैं parents दे सामने कदें sober होने दा नाटक नेईं कीता",
+      "propuesta": "मैं मां-बाप दे सामने कदें होश च होने दा नाटक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "मैं कदें अपना अधूरा कम्म छुपाने आस्तै झूठे technical problem नेईं बनाए",
+      "propuesta": "मैं कदें अपना अधूरा कम्म लुकाने आस्तै झूठियां तकनीकी दिक्कतां नेईं बनाइयां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "मैं कदें कुसै दा boyfriend/girlfriend होने दा नाटक नेईं कीता",
+      "propuesta": "मैं कदें कुसै दा प्रेमी साथी होने दा नाटक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "मैं कदें orgasm fake नेईं कीता",
+      "propuesta": "मैं कदें यौन सुख दी हद पर पुज्जने दा नाटक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "मैं कदें शादीशुदा बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें ब्याहे गेदे बंदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "मैं कदें अपने same gender दे बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें अपने गै लिंग दे बंदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "मैं कदें उस्सै दिन मिले बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें उस्सै दिन मिले दे बंदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "मैं कदें ऐसे बंदे कन्नै sex नेईं कीता जिसदे बच्चे होन",
+      "propuesta": "मैं कदें ऐसे बंदे कन्नै हमबिस्तर नेईं होआ जिसदे बच्चे होन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "मैं कदें उस्सै बंदे कन्नै sex नेईं कीता जिसदे कन्नै इत्थै बैठे होर player ने बी कीता होऐ",
+      "propuesta": "मैं कदें उस्सै बंदे कन्नै हमबिस्तर नेईं होआ जिसदे कन्नै कोई होर खिलाड़ी बी होआ होऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "मैं कदें period दे दौरान sex नेईं कीता",
+      "propuesta": "मैं कदें माहवारी दे दौरान हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "मैं कदें breakup दे बाद ex कन्नै फेर sex नेईं कीता",
+      "propuesta": "मैं कदें रिश्ता टूटने दे बाद पुराने प्रेमी साथी कन्नै फ्ही हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "मैं कदें pet गी उस्सै कमरे च रखियै sex नेईं कीता",
+      "propuesta": "मैं कदें अपने पालतू जानवर गी सामने रखियै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "मैं कदें colleague कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें कम्म दे साथी कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "मैं कदें family member कन्नै sex नेईं कीता। जे तूं छोटे पिंड थमां ऐं तां +2 घूंट",
+      "propuesta": "मैं कदें परिवार दे कुसै सदस्य कन्नै हमबिस्तर नेईं होआ। जे तूं निक्के पिंड थमां ऐं तां +2 घूंट।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "मैं कदें tourist कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें सैर करने आए दे कुसै यात्री कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "मैं कदें दोस्त दे घर sex नेईं कीता",
+      "propuesta": "मैं कदें दोस्त दे घर हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "मैं कदें जंगल च sex नेईं कीता",
+      "propuesta": "मैं कदें जंगल च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "मैं कदें गड्डी दे bonnet उप्पर sex नेईं कीता",
+      "propuesta": "मैं कदें गड्डी दे अग्गले ढक्कन उप्पर हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "मैं कदें cinema च sex नेईं कीता",
+      "propuesta": "मैं कदें सिनेमाघर च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "मैं कदें गड्डी च sex नेईं कीता",
+      "propuesta": "मैं कदें गड्डी च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "मैं कदें parents दे bedroom च sex नेईं कीता",
+      "propuesta": "मैं कदें मां-बाप दे सोने आह्ले कमरे च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "मैं कदें काम आली थाह्र sex नेईं कीता",
+      "propuesta": "मैं कदें कम्म आह्ली थाह्र हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "मैं कदें pool च sex नेईं कीता",
+      "propuesta": "मैं कदें तैरने आह्ले तालाब च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "मैं कदें beach ते sex नेईं कीता",
+      "propuesta": "मैं कदें समुंदर दे कंडै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "मैं कदें public place च sex नेईं कीता",
+      "propuesta": "मैं कदें लोकें दी थाह्र च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "मैं कदें tent च sex नेईं कीता",
+      "propuesta": "मैं कदें तंबू च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "मैं कदें मेज उप्पर sex नेईं कीता",
+      "propuesta": "मैं कदें मेज उप्पर हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "मैं कदें घर च होर कोई होंदे होए sex नेईं कीता",
+      "propuesta": "मैं कदें घर च होर कोई होंदे होए हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "मैं कदें porn दिक्खदे होए sex नेईं कीता",
+      "propuesta": "मैं कदें अश्लील फिल्म दिक्खदे हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "मैं कदें मन नेईं होंदे होए sex नेईं कीता",
+      "propuesta": "मैं कदें मन नेईं होंदे हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "मैं कदें hookah/shisha नेईं पीती",
+      "propuesta": "मैं कदें हुक्का नेईं पीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "मैं कदें parents कन्नै बैठियै smoke नेईं कीता",
+      "propuesta": "मैं कदें मां-बाप कन्नै बैठियै सिगरेट नेईं पीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "मैं कदें family member कन्नै smoke नेईं कीता",
+      "propuesta": "मैं कदें परिवार दे कुसै सदस्य कन्नै सिगरेट नेईं पीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "मैं कदें cannabis नेईं पीती",
+      "propuesta": "मैं कदें गांजा नेईं पीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "मैं कदें इक महीने च खाने थमां ज्यादा पैसे alcohol उप्पर नेईं खर्चे",
+      "propuesta": "मैं कदें इक महीने च खाने थमां मते पैसे शराब पर नेईं खर्चे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "मैं कदें इन्ना जोर कन्नै moan नेईं कीता जे सारे सुनी लैण",
+      "propuesta": "मैं कदें इन्नी जोर कन्नै कराहने दी आवाज नेईं कड्डी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "मैं कदें boss उप्पर नेईं चिल्लाया",
+      "propuesta": "मैं कदें अपने कम्म दे मालिक पर नेईं चिल्लाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "मैं कदें porn video favourite/bookmark नेईं कीती",
+      "propuesta": "मैं कदें अश्लील वीडियो पसंदीदा सूची च नेईं रक्खी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "मैं कदें 30 लगभग इक्खो जिहियां photos खिच्चियै आखिर च पैह्ली photo नेईं post कीती",
+      "propuesta": "मैं कदें करीब इक जनेहियां 30 फोटोआं खिच्चियै अखीर च पैह्ली फोटो नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "मैं कदें school जां university च कोई sexual कम्म नेईं कीता",
+      "propuesta": "मैं कदें स्कूल जां विश्वविद्यालय च कोई यौन कम्म नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "मैं कदें club दे bathroom च अनजान लोकें कन्नै दोस्ती नेईं बनाई",
+      "propuesta": "मैं कदें नाचने आह्ली थाह्र दे गुसलखाने च अनजान लोकें कन्नै दोस्ती नेईं बनाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "मैं कदें आखरी पल kiss थमां मुँह नेईं मोड़ेआ",
+      "propuesta": "मैं कदें आखरी पल चुम्मी थमां मुंह नेईं मोड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "मैं कदें class नेईं छोड़ी",
+      "propuesta": "मैं कदें जमात नेईं छोड़ी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "मैं कदें beach ते nudism नेईं कीता",
+      "propuesta": "मैं कदें समुंदर दे कंडै नंगा नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "मैं कदें titjob नेईं दित्ती ते ना मिगी मिली",
+      "propuesta": "मैं कदें छातियें बीच लिंग कन्नै यौन सुख नेईं दित्ता ते न मिगी मिलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "मैं कदें parachute jump नेईं कीती",
+      "propuesta": "मैं कदें पैराशूट कन्नै छलांग नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "मैं कदें bungee jumping नेईं कीती",
+      "propuesta": "मैं कदें लचीली रस्सी बन्नियै ऊंची थाह्र थमां छलांग नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "मैं कदें sexting नेईं कीती",
+      "propuesta": "मैं कदें कामुक सुनेहे नेईं भेजे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "मैं कदें snowboard नेईं कीता",
+      "propuesta": "मैं कदें बर्फ पर स्नोबोर्ड नेईं चलाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "मैं कदें surf नेईं कीता",
+      "propuesta": "मैं कदें लहरें पर सर्फबोर्ड नेईं चलाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "मैं कदें topless नेईं रेआ",
+      "propuesta": "मैं कदें कमर थमां उप्पर नंगा नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "मैं कदें burping contest च हिस्सा नेईं लेता",
+      "propuesta": "मैं कदें डकार मारने दे मुकाबले च हिस्सा नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "मैं कदें Twitch ते live stream नेईं कीती",
+      "propuesta": "मैं कदें Twitch पर सिद्धा प्रसारण नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "मैं कदें restaurant च bill दित्ते बगैर नेईं निकलेआ",
+      "propuesta": "मैं कदें रेस्तरां च बिल दित्ते बगैर नेईं निकलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "मैं कदें striptease नेईं कीता",
+      "propuesta": "मैं कदें नाचदे-नाचदे कपड़े नेईं उतारे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "मैं कदें threesome नेईं कीता",
+      "propuesta": "मैं कदें त्रिकड़ी च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "मैं कदें अपनी presentation वाली slide पैह्लें पढ़े बगैर presentation नेईं दित्ती",
+      "propuesta": "मैं कदें अपने हिस्से दी स्लाइड पैह्लें पढ़े बगैर पेशकारी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "मैं कदें खाने दी photo खिच्चदे-खिच्चदे उसी ठंडा नेईं होने दित्ता",
+      "propuesta": "मैं कदें खाने दी फोटो खिच्चदे-खिच्चदे उसी ठंडा नेईं होने दित्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "मैं कदें workout दे बाद photo नेईं खिच्ची सिर्फ इस करिए जे अगले 10 मिनट तगर मैं muscular लगदा हा",
+      "propuesta": "मैं कदें कसरत दे बाद फोटो नेईं खिच्ची सिरफ इस करियै जे अगले 10 मिनट तगर मैं ताकतवर लगदा हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "मैं कदें उनें लोकें दी list नेईं बनाई जिनें कन्नै मेरा hook-up होआ",
+      "propuesta": "मैं कदें उं'नें लोकें दी सूची नेईं बनाई जिनेंगी चुम्मी दित्ती ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "मैं कदें police थमां नेईं नस्सेआ",
+      "propuesta": "मैं कदें पुलस थमां नेईं नस्सेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "मैं कदें नशे च class नेईं गेआ",
+      "propuesta": "मैं कदें नशे च जमात नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "मैं कदें high होइयै class नेईं गेआ",
+      "propuesta": "मैं कदें गांजे दे नशे च जमात नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "मैं कदें सिर्फ attendance लग्गने आस्तै class नेईं गेआ",
+      "propuesta": "मैं कदें सिरफ हाजरी लगवाने आस्तै जमात नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "मैं कदें strip club नेईं गेआ",
+      "propuesta": "मैं कदें नाचदे-नाचदे कपड़े उतारने आह्ली थाह्र नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "मैं कदें festival नेईं गेआ",
+      "propuesta": "मैं कदें संगीत मेले च नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "मैं कदें सिर्फ sex आस्तै hotel room नेईं लेता",
+      "propuesta": "मैं कदें सिरफ हमबिस्तर होने आस्तै होटल दा कमरा नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "मैं कदें bill औने ते bathroom च इस आस्तै नेईं गेआ जे होर मेरा हिस्सा देई देन",
+      "propuesta": "मैं कदें बिल औने पर गुसलखाने इस आस्तै नेईं गेआ जे होर मेरा हिस्सा देई देन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "मैं कदें cinema कुसै कन्नै बैठियै उसी हाथ लगाने आस्तै नेईं गेआ",
+      "propuesta": "मैं कदें कुसै कन्नै सिनेमाघर उसी हत्थ लाने आस्तै नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "मैं कदें psychologist/therapist कोल नेईं गेआ",
+      "propuesta": "मैं कदें मनोविज्ञान दे माहिर डाक्टर कोल नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "मैं कदें रातीं cemetery नेईं गेआ",
+      "propuesta": "मैं कदें रातीं कब्रिस्तान नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "मैं कदें सड़क ते underwear पाए बगैर नेईं गेआ",
+      "propuesta": "मैं कदें सड़क पर अंदरले कपड़े पाए बगैर नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "मैं कदें कुसै गी अपने partner कन्नै breakup करने आस्तै influence नेईं कीता",
+      "propuesta": "मैं कदें कुसै गी अपने प्रेमी साथी कन्नै रिश्ता तोड़ने आस्तै नेईं मनाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "मैं कदें parents गी जानबूझियै बहुत गंदी गाल नेईं कड्डी",
+      "propuesta": "मैं कदें मां-बाप गी जानबूझियै बड़ी गंदी गाल नेईं कड्डी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "मैं कदें spirit बुलाने दी कोशिश नेईं कीती। जे सच च आया होऐ तां +3 घूंट",
+      "propuesta": "मैं कदें कुसै भूत-प्रेत गी बुलाने दी कोशिश नेईं कीती। जे सच च आया होऐ तां +3 घूंट।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "मैं कदें celebrity कन्नै flirt करने दी कोशिश नेईं कीती",
+      "propuesta": "मैं कदें कुसै मशहूर हस्ती कन्नै इश्क लड़ाने दी कोशिश नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "मैं कदें दोस्त गी turn on करने दी कोशिश नेईं कीती",
+      "propuesta": "मैं कदें अपने दोस्त गी कामुक करने दी कोशिश नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "मैं कदें anal sex try करके बीच च नेईं रोकना पेआ",
+      "propuesta": "मैं कदें गुदा राहें हमबिस्तर होने दी कोशिश नेईं कीती जेह्ड़ी ठीक नेईं चली।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "मैं कदें sex दे दौरान कुसै character/role दा roleplay नेईं कीता",
+      "propuesta": "मैं कदें हमबिस्तर होंदे कुसै किरदार दा अभिनय नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "मैं कदें role-playing/RPG game नेईं खेढी",
+      "propuesta": "मैं कदें किरदार निभाने आह्ली खेढ नेईं खेढी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "मैं कदें spin the bottle नेईं खेढेआ",
+      "propuesta": "मैं कदें बोतल घुम्माने आह्ली खेढ नेईं खेढी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "मैं कदें biscuit game नेईं खेढेआ",
+      "propuesta": "मैं कदें बिस्कुट आह्ली यौन खेढ नेईं खेढी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "मैं कदें beer pong नेईं खेढेआ",
+      "propuesta": "मैं कदें बीयर पोंग नेईं खेढेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "मैं कदें paintball नेईं खेढेआ",
+      "propuesta": "मैं कदें पेंटबॉल नेईं खेढेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "मैं कदें strip poker नेईं खेढेआ",
+      "propuesta": "मैं कदें कपड़े उतारने आह्ली पोकर खेढ नेईं खेढी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "मैं कदें इक्खै video game च 500 घंटे थमां ज्यादा नेईं खेढेआ",
+      "propuesta": "मैं कदें इक्खै वीडियो खेढ च 500 घंटे थमां ज्यादा नेईं खेढेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "मैं कदें public transport च बैठे लोकें गी मन च चुपचाप जज नेईं कीता",
+      "propuesta": "मैं कदें सार्वजनिक सवारी च बैठे सारें लोकें दी मन च चुपचाप बुराई नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "मैं कदें कुसै दा anus नेईं चट्टेआ ते ना कुसै ने मेरा",
+      "propuesta": "मैं कदें कुसै दी गुदा नेईं चाटी ते न कुसै ने मेरी चाटी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "मैं कदें चोरी-छिपे कुसै दा phone नेईं पढ़ेआ",
+      "propuesta": "मैं कदें चोरी-छिपे कुसै दा मोबाइल नेईं पढ़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "मैं कदें signal पकड़ने आस्तै phone गी जित्थों तक होई सके उन्ना उच्चा नेईं चक्केआ",
+      "propuesta": "मैं कदें सिग्नल नेईं होने पर मोबाइल गी जित्थूं तक होई सकै उन्ना उंचा नेईं चुक्केआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "मैं कदें कुसै होर गी jealous करने आस्तै कुसै कन्नै flirt नेईं कीता",
+      "propuesta": "मैं कदें कुसै होर गी जलाने आस्तै कुसै कन्नै इश्क नेईं लड़ाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "मैं कदें relationship च होंदे होए कुसै होर कन्नै flirt नेईं कीता",
+      "propuesta": "मैं कदें प्रेमी रिश्ता होंदे होए कुसै होर कन्नै इश्क नेईं लड़ाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "मैं कदें waiter/waitress कन्नै flirt नेईं कीता",
+      "propuesta": "मैं कदें खाना-पीना परोसने आह्ले कुसै बंदे कन्नै इश्क नेईं लड़ाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "मैं कदें internet ते flirt नेईं कीता",
+      "propuesta": "मैं कदें इंटरनेट पर इश्क नेईं लड़ाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "मैं कदें गलती कन्नै female teacher गी ‘मां’ नेईं आखेआ",
+      "propuesta": "मैं कदें गलती कन्नै अध्यापिका गी «मां» नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "मैं कदें erotic phone line ते call नेईं कीती",
+      "propuesta": "मैं कदें कामुक गल्लें आस्तै कुसै नंबर पर फोन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "मैं कदें pre-party च पैह्लें थमां drunk होइयै नेईं पहुंचेआ",
+      "propuesta": "मैं कदें पार्टी दी तैयारी च पैह्लें थमां नशे च धुत्त होइयै नेईं पुज्जेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "मैं कदें काम ते drunk होइयै नेईं पहुंचेआ",
+      "propuesta": "मैं कदें कम्म पर नशे च धुत्त होइयै नेईं पुज्जेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "मैं कदें braces नेईं पाए",
+      "propuesta": "मैं कदें दंदें पर तारां नेईं लवाइयां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "मैं कदें इक्खो बेला दो अलग-अलग socks नेईं पाए",
+      "propuesta": "मैं कदें इक्खो बेल्लै दो बक्ख-बक्ख जुराबां नेईं पाइयां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "मैं कदें लगातार दो दिन थमां ज्यादा इक्खै socks नेईं पाए",
+      "propuesta": "मैं कदें लगातार दो दिन थमां ज्यादा इक्खै जुराबां नेईं पाइयां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "मैं कदें इन्नी बड्डी उम्र च बी अपनी मां दा foil च लपेटेआ sandwich नेईं लै गेआ जे लोक हस्सन",
+      "propuesta": "मैं कदें इन्नी बड्डी उमर च बी अपनी मां दे चांदी रंग दे कागजे च लपेटेआ सैंडविच नेईं लै गेआ जे लोक हस्सन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "मैं कदें shapewear/gaine नेईं पाई",
+      "propuesta": "मैं कदें शरीर कसने आह्ली पेटी नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "मैं कदें film दिक्खियै नेईं रोएआ",
+      "propuesta": "मैं कदें फिल्म दिक्खियै नेईं रोएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "मैं कदें sex दे दौरान कुसै गी चुप रहने आस्तै नेईं आखेआ",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै कुसै गी चुप रौह्ने आस्तै नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "मैं कदें अपनी potty दी photo नेईं भेजी",
+      "propuesta": "मैं कदें अपनी टट्टी दी फोटो नेईं भेजी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "मैं कदें पेशाब करदे होए voice note नेईं भेजी",
+      "propuesta": "मैं कदें पेशाब करदे होए आवाज आह्ला सुनेहा नेईं भेजेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "मैं कदें deadline थमां सिर्फ इक मिनट पैह्लें अपना काम नेईं जमा कराया",
+      "propuesta": "मैं कदें कम्म जमा कराने दे समें थमां सिरफ इक मिनट पैह्लें अपना कम्म नेईं जमा कराएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "मैं कदें पैरें कन्नै कुसै गी masturbate नेईं कीता",
+      "propuesta": "मैं कदें पैरें कन्नै कुसै दे गुप्त अंग सहलाइयै यौन सुख नेईं दित्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "मैं कदें drive करदे कुसै गी masturbate नेईं कीता",
+      "propuesta": "मैं कदें गड्डी चलांदे कुसै गी हत्थें कन्नै यौन सुख नेईं दित्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "मैं कदें कुसै गी orgasm तक masturbate नेईं कीता",
+      "propuesta": "मैं कदें कुसै गी हत्थें कन्नै यौन सुख दी हद तगर नेईं पुजाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "मैं कदें shower च पेशाब नेईं कीता",
+      "propuesta": "मैं कदें नहांदे बेल्लै पेशाब नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "मैं कदें इस group दे कुसै बंदे कन्नै झूठ नेईं बोलेआ",
+      "propuesta": "मैं कदें इस टोली दे कुसै बंदे कन्नै झूठ नेईं बोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "मैं कदें job interview च झूठ नेईं बोलेआ",
+      "propuesta": "मैं कदें नौकरी दे साक्षात्कार च झूठ नेईं बोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "मैं कदें अपने hook-ups दी गिनती बारे झूठ नेईं बोलेआ",
+      "propuesta": "मैं कदें जिनें लोकें गी चुम्मी दित्ती ऐ उं'दी गिनती बारे झूठ नेईं बोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "मैं कदें कुसै कन्नै hook-up होने बारे झूठ नेईं बोलेआ",
+      "propuesta": "मैं कदें कुसै गी चुम्मी देने बारे झूठ नेईं बोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "मैं कदें virgin होने जां नेईं होने बारे झूठ नेईं बोलेआ",
+      "propuesta": "मैं कदें हमबिस्तर होए दा जां नेईं होए दा झूठ नेईं बोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "मैं कदें sex दे दौरान 3 थमां ज्यादा उंगलियां अंदर नेईं पाईयां ते ना मिगी पाईयां गेइयां",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै 3 थमां ज्यादा उंगलियां अंदर नेईं पाइयां ते न मिगी पाइयां गेइयां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "मैं कदें sex दे दौरान कुसै दे anus च उंगली नेईं पाई ते ना कुसै ने मेरे च",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै कुसै दी गुदा च उंगली नेईं पाई ते न कुसै ने मेरी च पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "मैं कदें time दिक्खियै इक second बाद फ्ही time नेईं दिक्खेआ",
+      "propuesta": "मैं कदें समां दिक्खियै इक सेकंड बाद फ्ही समां नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "मैं कदें nipple नेईं काटेआ",
+      "propuesta": "मैं कदें छाती दा चुचुक दंदें कन्नै नेईं काटेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "मैं कदें इन्ना drunk नेईं होआ जे मिगी याद करवाना पेआ होऐ मैं किस कन्नै hook-up कीता हा",
+      "propuesta": "मैं कदें इन्ना नेईं भुल्लेआ जे मिगी याद करोआना पेआ होऐ जे मैं किसगी चुम्मी दित्ती ही।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "मैं कदें socks उतारियै उ'नें गी सूंघेआ नेईं",
+      "propuesta": "मैं कदें जुराबां उतारियै उं'नेंगी नेईं सुंघेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "मैं कदें underwear उतारियै उस्सी सूंघेआ नेईं",
+      "propuesta": "मैं कदें अपनी कच्छी उतारियै नेईं सुघी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "मैं कदें कुसै दा नांऽ ओदे अपना परिचय देने दे कुछ seconds बाद नेईं भूलेआ",
+      "propuesta": "मैं कदें कुसै दा नांऽ ओदे अपना परिचय देने दे किश सेकंड बाद नेईं भुल्लेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "मैं कदें exam होना नेईं भूलेआ",
+      "propuesta": "मैं कदें इम्तिहान होना नेईं भुल्लेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "मैं कदें Pornhub Premium आस्तै pay जां try नेईं कीता",
+      "propuesta": "मैं कदें Pornhub Premium आस्तै पैसे नेईं दित्ते ते न उसी आजमाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "मैं कदें OnlyFans दी paid subscription नेईं लेई",
+      "propuesta": "मैं कदें OnlyFans दी पैसे आह्ली सदस्यता नेईं लैई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "मैं कदें sex रोकियै bathroom नेईं गेआ",
+      "propuesta": "मैं कदें हमबिस्तर होना बीच च रोकियै गुसलखाने नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "मैं कदें protest/demonstration च हिस्सा नेईं लेता",
+      "propuesta": "मैं कदें विरोध प्रदर्शन च हिस्सा नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "मैं कदें orgy च हिस्सा नेईं लेता",
+      "propuesta": "मैं कदें सामूहिक यौन संबंधें च हिस्सा नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "मैं कदें series चुनने च उसी दिक्खने थमां ज्यादा समां नेईं लाया",
+      "propuesta": "मैं कदें धारावाहिक चुनने च उसी दिक्खने थमां ज्यादा समां नेईं लाया।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "मैं कदें horror film दे कारण सारी रात जागेआ नेईं",
+      "propuesta": "मैं कदें डरावनी फिल्म दे कारण सारी रात नेईं जागेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "मैं कदें सिर्फ discount होने करी खाना order नेईं कीता",
+      "propuesta": "मैं कदें सिरफ छूट होने करी खाना नेईं मंगेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "मैं कदें salad मंगाइयै फ्ही बाकी लोकें दा खाना नेईं चुराया",
+      "propuesta": "मैं कदें सलाद मंगाइयै फ्ही बाकी लोकें दा खाना नेईं चुराएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "मैं कदें अनजान बंदे कोला cigarette नेईं मंगी",
+      "propuesta": "मैं कदें कुसै अनजान बंदे कोला सिगरेट नेईं मंगी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "मैं कदें menstrual blood दा taste किन्ना होग इस बारे नेईं सोचेआ",
+      "propuesta": "मैं कदें माहवारी दे खून दा स्वाद कियां दा होग एह् नेईं सोचेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "मैं कदें orgasm देर कन्नै आवे इस आस्तै turn-off चीजां बारे नेईं सोचेआ",
+      "propuesta": "मैं कदें वीर्य देर कन्नै निकले इस आस्तै मन खराब करने आह्लियां चीजां बारे नेईं सोचेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "मैं कदें बहस दे कई घंटे बाद मन च ओह perfect जवाब नेईं सोचेआ जेह्ड़ा उस बेल्लै देना चाहिदा हा",
+      "propuesta": "मैं कदें बहस दे कई घंटे बाद मन च ओह् सही जवाब नेईं सोचेआ जेह्ड़ा उस बेल्लै देना चाहिदा हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "मैं कदें नेईं सोचेआ जे कोई बहुत खराब kiss करदा ऐ",
+      "propuesta": "मैं कदें नेईं सोचेआ जे कोई बड़ा खराब चुम्मी दिंदा ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "मैं कदें नेईं सोचेआ जे मेरी जिंदगी दा best sex मेरे ex कन्नै हा",
+      "propuesta": "मैं कदें नेईं सोचेआ जे मेरी जिंदगी दा सभनें शा चंगा यौन अनुभव मेरे पुराने प्रेमी साथी कन्नै हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "मैं कदें नेईं सोचेआ जे मिगी सब थमां चंगा kiss करने आला इत्थै बैठा ऐ",
+      "propuesta": "मैं कदें नेईं सोचेआ जे मिगी सभनें शा चंगी चुम्मी देने आह्ला इत्थै बैठा ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "मैं कदें नेईं सोचेआ जे जे कोई चंगा dance करदा ऐ तां sex बी चंगा करदा होग",
+      "propuesta": "मैं कदें नेईं सोचेआ जे जेकर कोई चंगा नच्चदा ऐ तां हमबिस्तर बी चंगा होंदा होग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "मैं कदें नेईं सोचेआ जे शायद मैं asexual आं",
+      "propuesta": "मैं कदें नेईं सोचेआ जे शायद मिगी यौन खिच्च महसूस गै नेईं होंदी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "मैं कदें नेईं सोचेआ जे 2 मिनट थमां लंबा voice message गैरकानूनी होना चाहिदा",
+      "propuesta": "मैं कदें नेईं सोचेआ जे 2 मिनट थमां लम्मा आवाज आह्ला सुनेहा गैरकानूनी होना चाहिदा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "मैं कदें नेईं सोचेआ जे इत्थै बैठा कोई बंदा बहुत खराब kiss करदा ऐ",
+      "propuesta": "मैं कदें नेईं सोचेआ जे इत्थै बैठा कोई बंदा बड़ी खराब चुम्मी दिंदा ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "मैं कदें bed थमां इलावा कुसै होर थाह्र virginity नेईं गंवाई",
+      "propuesta": "मैं कदें बिस्तरे दे अलावा कुसै होर थाह्र पैह्ली बारी हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "मैं कदें traffic offence कारण driving licence ते penalty/sanction नेईं खादी",
+      "propuesta": "मैं कदें सड़क नियम तोड़ने करी गड्डी चलाने दे लाइसेंस पर जुर्माना नेईं खादा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "मैं कदें कुसै गी masturbate करदे नेईं पकड़ेआ",
+      "propuesta": "मैं कदें कुसै गी अपने आप गी काम-सुख दिंदे नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "मैं कदें कुसै गी मेरे breasts दिक्खदे नेईं पकड़ेआ",
+      "propuesta": "मैं कदें कुसै गी मेरियां छातियां दिक्खदे नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "मैं कदें कुसै गी sex करदे नेईं पकड़ेआ",
+      "propuesta": "मैं कदें कुसै गी हमबिस्तर होंदे नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "मैं कदें parents गी sex करदे नेईं पकड़ेआ",
+      "propuesta": "मैं कदें अपने मां-बाप गी हमबिस्तर होंदे नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "मिगी कदें STI नेईं होई",
+      "propuesta": "मिगी कदें यौन संचारित बीमारी नेईं होई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "मैं कदें volunteering नेईं कीती",
+      "propuesta": "मैं कदें अपनी मरजी कन्नै सेवा नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "मैं कदें fisting नेईं कीती",
+      "propuesta": "मैं कदें किसी दे गुप्त छेद च पूरी मुट्ठी नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "मैं कदें sadomasochism नेईं कीता ते ना उसदे accessories इस्तेमाल कीते",
+      "propuesta": "मैं कदें यौन सुख आस्तै दर्द देना जां सहना नेईं आजमाएआ ते न ओदे साधन इस्तेमाल कीते।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "मैं कदें anal sex नेईं कीता",
+      "propuesta": "मैं कदें गुदा राहें हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "मैं अपनी जिंदगी च कदें 5 जां ज्यादा लोकें कन्नै sex नेईं कीता",
+      "propuesta": "मैं अपनी जिंदगी च कदें 5 जां ज्यादा लोकें कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "मैं कदें अपने थमां 10 साल बड़े बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें अपने थमां 10 साल बड्डे बंदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "मैं कदें अपने थमां 10 साल छोटे बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें अपने थमां 10 साल निक्के बंदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "मैं कदें शीशे दे सामने sex नेईं कीता",
+      "propuesta": "मैं कदें शीशे दे सामने हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "मैं कदें club दे bathroom च sex नेईं कीता",
+      "propuesta": "मैं कदें नाच-गाने आह्ली थाह्र दे गुसलखाने च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "मैं कदें countryside च sex नेईं कीता",
+      "propuesta": "मैं कदें खेतें च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "मैं कदें lift/elevator च sex नेईं कीता",
+      "propuesta": "मैं कदें लिफ्ट च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "मैं कदें unshaved बंदे गी oral sex नेईं दित्ती",
+      "propuesta": "मैं कदें ऐसे बंदे गी मुंह कन्नै यौन सुख नेईं दित्ता जिस अपने गुप्त अंगें दे बाल नेईं हटाए दे हे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "मैं कदें condom दे बगैर sex नेईं कीता",
+      "propuesta": "मैं कदें कंडोम दे बगैर हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 377,
+      "original": "मैं कदें cocaine नेईं try कीती",
+      "propuesta": "मैं कदें कोकीन नेईं आजमाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "मैं कदें pet food नेईं चक्खेआ",
+      "propuesta": "मैं कदें पालतू जानवरें दा खाना नेईं चक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "मैं कदें menstrual blood नेईं चक्खेआ",
+      "propuesta": "मैं कदें माहवारी दा खून नेईं चक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "मैं कदें अपना semen नेईं चक्खेआ",
+      "propuesta": "मैं कदें अपना वीर्य नेईं चक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "मैं कदें hallucinogenic mushrooms नेईं try कीते",
+      "propuesta": "मैं कदें भ्रम पैदा करने आह्ली खुम्बां नेईं चक्खियां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "मैं कदें hard drug नेईं try कीती",
+      "propuesta": "मैं कदें कोई तेज नशीला पदार्थ नेईं आजमाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "मैं कदें kitchen च आग नेईं लवाई",
+      "propuesta": "मैं कदें रसोई च अग्ग नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "मैं कदें vagina च उंगली नेईं पाई",
+      "propuesta": "मैं कदें योनि च उंगली नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "मैं कदें अपनी photos ते philosophical quotes नेईं पाए",
+      "propuesta": "मैं कदें अपनियां फोटोआं पर दार्शनिक गल्लां नेईं पाइयां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "मैं कदें मुँह कन्नै condom नेईं पाया",
+      "propuesta": "मैं कदें मुंह कन्नै कंडोम नेईं पाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "मैं कदें सुत्ते बंदे कन्नै dirty prank नेईं कीता",
+      "propuesta": "मैं कदें सुत्ते बंदे कन्नै घटिया मजाक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "मैं कदें Pokémon trainer बनना नेईं चाहेआ",
+      "propuesta": "मैं कदें पोकेमॉन सखाने आह्ला बनना नेईं चाहेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "मैं कदें दोस्त दे भाई/भैण कन्नै sex करना नेईं चाहेआ",
+      "propuesta": "मैं कदें दोस्त दे प्रा जां भैन कन्नै हमबिस्तर होना नेईं चाहेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "मैं कदें दोस्त दे partner कन्नै sex करना नेईं चाहेआ",
+      "propuesta": "मैं कदें दोस्त दे प्रेमी साथी कन्नै हमबिस्तर होना नेईं चाहेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "मैं कदें दोस्त दे मां-बाप चों कुसै कन्नै sex करना नेईं चाहेआ",
+      "propuesta": "मैं कदें दोस्त दे मां-बाप चा कुसै कन्नै हमबिस्तर होना नेईं चाहेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "मैं कदें public च अपने private parts नेईं खुजाए",
+      "propuesta": "मैं कदें लोकें दे सामने अपने गुप्त अंग नेईं खुजलाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "मैं कदें कुसै होर दी गड्डी नेईं scratch कीती",
+      "propuesta": "मैं कदें कुसै होर दी गड्डी पर खरोंच नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "मैं कदें threesome नेईं ठुकराया",
+      "propuesta": "मैं कदें त्रिकड़ी च हमबिस्तर होने दी पेशकश नेईं ठुकराई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "मिगी कदें पूरे glass दा drink मुँह ते नेईं सुट्टेआ गेआ",
+      "propuesta": "मिगी कदें पूरे गिलास दी चीज़ मुंह पर नेईं सुट्टी गेई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "मिगी कदें party कारण neighbors दी complaint नेईं मिली",
+      "propuesta": "मिगी कदें पार्टी करी गुआंढियें दी शिकायत नेईं मिली।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "मिगी कदें oral sex नेईं मिली",
+      "propuesta": "मिगी कदें मुंह कन्नै यौन सुख नेईं मिलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "मिगी कदें hickey नेईं मिली",
+      "propuesta": "मिगी कदें चुम्मी कन्नै निशान नेईं पेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "मिगी कदें video game खेढदे होए oral sex नेईं मिली",
+      "propuesta": "मिगी कदें वीडियो खेढ खेढदे होए मुंह कन्नै यौन सुख नेईं मिलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "मिगी कदें sex दे दौरान slap नेईं पई",
+      "propuesta": "मिगी कदें हमबिस्तर होंदे बेल्लै थप्पड़ नेईं पई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "मिगी कदें flirt करने कारण थप्पड़ नेईं पई",
+      "propuesta": "मिगी कदें इश्क लड़ाने करी थप्पड़ नेईं पई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "मैं कदें कुसै होर दे ‘गलत’ भरे dishwasher दे बर्तन फ्ही अपनी मरजी कन्नै नेईं सजाए",
+      "propuesta": "मैं कदें कुसै होर दे «गलत» भरे बर्तन धोने आह्ली मशीन दे बर्तन फ्ही अपनी मरजी कन्नै नेईं सजाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "मैं कदें सिर्फ sex आस्तै hotel room book नेईं कीता",
+      "propuesta": "मैं कदें सिरफ हमबिस्तर होने आस्तै होटल दा कमरा नेईं रक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 409,
+      "original": "मैं कदें sex दे दौरान phone नेईं उठाया",
+      "propuesta": "मैं कदें हमबिस्तर होंदे फोन नेईं चुक्केआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "मैं कदें social media ते photo पाण थमां पैह्लें उस्सी edit नेईं कीता",
+      "propuesta": "मैं कदें समाजी मीडिया पर फोटो पाने थमां पैह्लें उसी नेईं संवारेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "मैं कदें doctor जां dentist कोल जाना इन्ना नेईं टालेआ जे आखिर शरीर ने मजबूर करी दित्ता",
+      "propuesta": "मैं कदें डाक्टर जां दंदें दे डाक्टर कोल जाना इन्ना नेईं टालेआ जे आखिर शरीर ने मजबूर करी दित्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "मैं कदें partner दा last seen/last active नेईं check कीता",
+      "propuesta": "मैं कदें नेईं जांचेआ जे मेरा प्रेमी साथी आखरी बारी इंटरनेट पर कदूं जुड़िया हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "मैं कदें exam दे marks दिक्खने थमां ठीक पैह्लें बिना आस्था दे बी प्रार्थना नेईं कीती",
+      "propuesta": "मैं कदें इम्तिहान दे नंबर दिक्खने थमां ठीक पैह्लें बिना आस्था दे बी प्रार्थना नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 415,
+      "original": "मैं कदें parents कोला चोरी नेईं कीती",
+      "propuesta": "मैं कदें अपने मां-बाप कोला चोरी नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 417,
+      "original": "मैं कदें shop थमां चोरी नेईं कीती",
+      "propuesta": "मैं कदें दुकान थमां चोरी नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "मैं कदें club थमां glass नेईं चुराया",
+      "propuesta": "मैं कदें नाच-गाने आह्ली थाह्र थमां गिलास नेईं चुराएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "मैं कदें condom नेईं फाड़ेआ",
+      "propuesta": "मैं कदें कंडोम नेईं फाड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "मैं कदें message भेजियै relationship खत्म नेईं कीती",
+      "propuesta": "मैं कदें लिखे दा सुनेहा भेजियै प्रेमी रिश्ता खत्म नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "मैं कदें musical instrument बजाना नेईं सिक्खेआ",
+      "propuesta": "मिगी कदें कोई संगीत दा साज बजाना नेईं आया।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "मैं कदें dirty-clothes basket चों कपड़ा कड्डियै फेर नेईं पाया",
+      "propuesta": "मैं कदें गंदे कपड़ें दी टोकरी चा कपड़ा कड्डियै फ्ही नेईं पाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "मैं कदें bathroom चों निकलदे होए बदबू कुसै होर दी लग्गै इस आस्तै disgust दा नाटक नेईं कीता",
+      "propuesta": "मैं कदें गुसलखाने चा निकलदे बदबू कुसै होर दी लग्गै इस आस्तै घिन दा नाटक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "मैं कदें news च नेईं आया",
+      "propuesta": "मैं कदें खबरें च नेईं आया।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "मैं कदें campfire दे उप्पर नेईं टप्पेआ",
+      "propuesta": "मैं कदें अग्ग दे ढेर उप्परों नेईं टप्पेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "मैं कदें dance करदे होए कुसै दी erection अपने शरीर कन्नै महसूस नेईं कीती",
+      "propuesta": "मैं कदें नच्चदे होइयै कुसै दा खड़ेआ लिंग अपने शरीर कन्नै महसूस नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "मैं कदें कुसै dictator आस्तै sympathy नेईं रखी",
+      "propuesta": "मैं कदें कुसै तानाशाह आस्तै हमदर्दी नेईं रक्खी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "मिगी कदें death threat नेईं मिली",
+      "propuesta": "मिगी कदें जान मारने दी धमकी नेईं मिली।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "मैं कदें कुसै गी अपने partner कन्नै cheat करने च मदद नेईं कीती",
+      "propuesta": "मैं कदें कुसै दी अपने प्रेमी साथी गी धोखा देने च मदद नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "मैं कदें class representative नेईं बनेआ",
+      "propuesta": "मैं कदें अपनी जमात दा प्रतिनिधि नेईं बनेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "मिगी कदें police ने arrest नेईं कीता",
+      "propuesta": "मिगी कदें पुलस ने गिरफ्तार नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "मैं कदें कुसै दा secret lover/mistress नेईं बनेआ",
+      "propuesta": "मैं कदें कुसै दा गुप्त प्रेमी नेईं बनेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "मैं कदें bed कन्नै नेईं बन्नेआ गेआ",
+      "propuesta": "मिगी कदें बिस्तरे कन्नै हथकड़ी नेईं लाई गेई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "मिगी कदें club थमां kick out नेईं कीता गेआ",
+      "propuesta": "मिगी कदें नाच-गाने आह्ली थाह्र थमां बाह्र नेईं कड्डेआ गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "मिगी कदें public place थमां बाहर नेईं कड्डेआ गेआ",
+      "propuesta": "मिगी कदें सार्वजनिक थाह्र थमां बाह्र नेईं कड्डेआ गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "मैं कदें partner कन्नै cheat नेईं कीता ते ना partner ने मेरे कन्नै",
+      "propuesta": "मैं कदें अपने प्रेमी साथी गी धोखा नेईं दित्ता ते न ओने मिगी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "मैं कदें club थमां आखरी बंदा बनियै नेईं निकलेआ",
+      "propuesta": "मैं कदें नाच-गाने आह्ली थाह्र थमां आखरी बंदा बनियै नेईं निकलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "मिगी कदें fine नेईं लगी",
+      "propuesta": "मिगी कदें जुर्माना नेईं लगेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "मिगी कदें speeding आस्तै fine नेईं लगी",
+      "propuesta": "मिगी कदें बड़ी तेज गड्डी चलाने आस्तै जुर्माना नेईं लगेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "मैं कदें sex करदे होए नेईं दिक्खेआ गेआ",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै नेईं दिक्खेआ गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "मेरी कदें operation/surgery नेईं होई",
+      "propuesta": "मेरा कदें ऑपरेशन नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "parents ने मिगी कदें drunk नेईं पकड़ेआ",
+      "propuesta": "मां-बाप ने मिगी कदें नशे च धुत्त नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "मैं कदें sex करदे रंगे हाथ नेईं पकड़ेआ गेआ",
+      "propuesta": "मैं कदें हमबिस्तर होंदे रंगे हत्थ नेईं पकड़ेआ गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "मैं कदें high होइयै घर औंदे नेईं पकड़ेआ गेआ",
+      "propuesta": "मैं कदें गांजे दे नशे च घर औंदे नेईं पकड़ेआ गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "parents ने मिगी कदें smoke करदे नेईं पकड़ेआ",
+      "propuesta": "मां-बाप ने मिगी कदें सिगरेट पींदे नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "in-laws ने मिगी कदें sex करदे नेईं पकड़ेआ",
+      "propuesta": "सस्स-सौह्रे ने मिगी कदें हमबिस्तर होंदे नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "मिगी कदें public च reject नेईं कीता गेआ",
+      "propuesta": "मिगी कदें सारें सामने नेईं ठुकराएआ गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "मिगी कदें इक्खै रातीं दो जां ज्यादा लोकें ने reject नेईं कीता",
+      "propuesta": "मिगी कदें इक्कै रातीं दो जां मते लोकें ने नेईं ठुकराएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "मैं कदें voyeur नेईं बनेआ",
+      "propuesta": "मैं कदें यौन सुख आस्तै कुसै गी चोरी-छिपे नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "मैं कदें group chat mute नेईं कीता सिर्फ इस करिए जे ओदे लोक मिगी बरदाश्त नेईं हुंदे हे",
+      "propuesta": "मैं कदें समूह दी गल्लबात दे सुनेहें दी आवाज इस करियै बंद नेईं कीती जे ओदे लोक मिगी बरदाश्त नेईं होंदे हे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "मैं कदें सपना नेईं दिक्खेआ जे काश मेरा जन्म fictional universe च होआ होंदा",
+      "propuesta": "मैं कदें सपना नेईं दिक्खेआ जे काश मेरा जन्म कुसै काल्पनिक दुनिया च होआ होंदा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "मैं कदें electronic device ठीक करने आस्तै उसी फूंक नेईं मारी",
+      "propuesta": "मैं कदें बिजली कन्नै चलने आह्ले यंत्र गी ठीक करने आस्तै उसी फूंक नेईं मारी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "मैं कदें शक नेईं कीता जे मेरे parents चों इक ने दूए कन्नै cheat कीता होऐ",
+      "propuesta": "मैं कदें शक नेईं कीता जे मेरे मां-बाप चा इक ने दूए गी धोखा दित्ता होऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "मैं कदें इत्थै बैठे कुसै बंदे गी stalk नेईं कीता",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै बंदे दी इंटरनेट पर चोरी-छिपे जासूसी नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "मैं कदें Instagram ते अपने पीते drink दी photo नेईं पाई",
+      "propuesta": "मैं कदें Instagram पर अपने पीते दे पैग दी फोटो नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "मैं कदें सिर्फ crush दा reply लैने आस्तै social media ते कुछ नेईं पाया",
+      "propuesta": "मैं कदें सिरफ जिसगी चाहंदा आं ओदा जवाब लैने आस्तै समाजी मीडिया पर किश नेईं पाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "मैं कदें social media ते story पाईयै बार-बार नेईं दिक्खेआ जे उसी किस-किस ने दिक्खेआ",
+      "propuesta": "मैं कदें समाजी मीडिया पर स्टोरी पाइयै बार-बार नेईं दिक्खेआ जे उसी किस-किस ने दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "मिगी कदें alcohol coma नेईं होआ",
+      "propuesta": "मैं कदें शराब दे नशे च बेहोशी दी हालत च नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "मैं कदें ex गी वापस औने आस्तै मिन्नत नेईं कीती",
+      "propuesta": "मैं कदें अपने पुराने प्रेमी साथी गी वापस औने आस्तै मिन्नत नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "मेरा कदें criminal record नेईं रेआ",
+      "propuesta": "मेरा कदें कोई आपराधिक रिकार्ड नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "मैं कदें इत्थै बैठे कुसै बंदे थमां jealous नेईं होआ",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै बंदे थमां नेईं जलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "मैं कदें इस phone दे owner बारे fantasy नेईं कीती",
+      "propuesta": "मैं कदें इस मोबाइल दे मालिक बारे कामुक कल्पना नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "मैं कदें group दे कुसै बंदे बारे sexual fantasy नेईं कीती",
+      "propuesta": "मैं कदें टोली दे कुसै बंदे बारे यौन कल्पना नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "मेरा कदें 15 cm थमां बड़ा penis नेईं रेआ ते ना मैं ऐसे size आले बंदे कन्नै sex कीता",
+      "propuesta": "मेरा कदें 15 cm थमां बड्डा लिंग नेईं रेहा ते न मैं ऐसे नाप आह्ले बंदे कन्नै हमबिस्तर होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "मिगी कदें bra खोलने च मुश्किल नेईं होई",
+      "propuesta": "मिगी कदें छाती दे अंदरले कपड़े खोलने च मुश्किल नेईं होई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "मिगी कदें club च entry ban नेईं होई",
+      "propuesta": "मेरे पर कदें नाच-गाने आह्ली थाह्र च जाने दी रोक नेईं लगी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "मैं कदें कुसै गी bra खोलना नेईं सिखाया ते ना कुसै ने मिगी",
+      "propuesta": "मैं कदें कुसै गी छाती दे अंदरले कपड़े खोलना नेईं सिखाएआ ते न कुसै ने मिगी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "मैं कदें बहुत spicy खाना खाइयै bathroom गी नेईं नस्सेआ",
+      "propuesta": "मैं कदें बड़ा मिर्ची आह्ला खाना खाइयै गुसलखाने गी नेईं नस्सेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 476,
+      "original": "मिगी कदें toilet water च हाथ नेईं पाना पेआ",
+      "propuesta": "मिगी कदें शौचालय दे कटोरे दे पानी च हत्थ नेईं पाना पेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "मैं कदें हस्स-हस्स के sex बीच च नेईं रोकना पेआ",
+      "propuesta": "मिगी कदें हस्सने करी हमबिस्तर होना बीच च नेईं रोकना पेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "मैं कदें इक्खै film दो बारी इस आस्तै नेईं दिक्खी जे पैह्ली बारी sex करदे होए miss होई ही",
+      "propuesta": "मैं कदें इक्खै फिल्म दो बारी इस आस्तै नेईं दिक्खी जे पैह्ली बारी हमबिस्तर होंदे रेहा हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "मैं कदें समझने आस्तै इक्खै film दो बारी नेईं दिक्खी",
+      "propuesta": "मैं कदें समझने आस्तै इक्खै फिल्म दो बारी नेईं दिक्खी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "मिगी कदें hangover नेईं होआ",
+      "propuesta": "मिगी कदें शराब दी खुमारी नेईं होई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "मेरे मुँह ते कदें semen नेईं पेआ",
+      "propuesta": "मेरे मुंह पर कदें वीर्य नेईं पेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "मैं कदें relationship च बैठे बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें ऐसे बंदे कन्नै हमबिस्तर नेईं होआ जिसदा प्रेमी साथी होऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "मैं कदें socks पाए होए sex नेईं कीता",
+      "propuesta": "मैं कदें जुराबां पाइयै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "मैं कदें दोस्त दे family member कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें दोस्त दे परिवार दे कुसै सदस्य कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "मैं कदें costume/role dress पाइयै sex नेईं कीता",
+      "propuesta": "मैं कदें कुसै दा भेस बनाइयै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 486,
+      "original": "मैं कदें पानी च sex नेईं कीता",
+      "propuesta": "मैं कदें पानी च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "मैं कदें plane च sex नेईं कीता",
+      "propuesta": "मैं कदें हवाई जहाज च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "मैं कदें jacuzzi च sex नेईं कीता",
+      "propuesta": "मैं कदें जैकूज़ी च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "मैं कदें reggaeton सुनदे होए sex नेईं कीता",
+      "propuesta": "मैं कदें रेगेटोन सुनदे होए हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "मैं कदें high होइयै sex नेईं कीता",
+      "propuesta": "मैं कदें गांजे दे नशे च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "मैं कदें smoke करदे होए sex नेईं कीता",
+      "propuesta": "मैं कदें सिगरेट पींदे होए हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "मैं कदें video call ते sexual activity नेईं कीती",
+      "propuesta": "मैं कदें वीडियो फोन राहें यौन कम्म नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "मैं कदें phone sex नेईं कीता",
+      "propuesta": "मैं कदें फोन पर कामुक गल्लां करियै यौन सुख नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "मेरा कदें car accident नेईं होआ",
+      "propuesta": "मेरी गड्डी दा कदें हादसा नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "मिगी कदें smoke करने दे बाद बहुत खराब reaction/malaise नेईं होई",
+      "propuesta": "मिगी कदें गांजा पींदे बेल्लै अचानक बड़ी भैड़ी हालत नेईं होई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "मिगी कदें unusual थाह्र hickey नेईं मिली",
+      "propuesta": "मिगी कदें अजीब थाह्र पर चुम्मी दा निशान नेईं पेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "मिगी कदें गर्दन थमां इलावा होर थाह्र hickey नेईं मिली",
+      "propuesta": "मिगी कदें गर्दन थमां अलावा कुसै होर थाह्र पर चुम्मी दा निशान नेईं पेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "मैं कदें dildo हाथ च नेईं पकड़ेआ",
+      "propuesta": "मैं कदें नकली लिंग हत्थ च नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "मैं कदें दोस्त दे भाई/भैण ते crush नेईं रखेआ",
+      "propuesta": "मैं कदें दोस्त दे प्रा जां भैन पर फिदा नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "मैं कदें teacher ते crush नेईं रखेआ",
+      "propuesta": "मैं कदें कुसै अध्यापक पर फिदा नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "मेरा कदें friends-with-benefits वाला relation नेईं रेआ",
+      "propuesta": "मेरा कदें ऐसा दोस्त नेईं रेहा जिस कन्नै बिना प्रेमी रिश्ते हमबिस्तर होवां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "मिगी कदें sexual performance failure नेईं होई",
+      "propuesta": "मिगी कदें हमबिस्तर होंदे बेल्लै लिंग खड़ा होने च मुश्किल नेईं होई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "मैं कदें इत्थै बैठे कुसै बंदे कन्नै erotic सपना नेईं दिक्खेआ",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै बंदे बारे स्वप्नदोष आह्ला कामुक सपना नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "मिगी कदें unplanned pregnancy दा डर नेईं लगेआ",
+      "propuesta": "मिगी कदें अनचाहे गर्भ दा डर नेईं लगेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "मेरा कदें ऐसा neighbor नेईं रेआ जिसगी मैं ओदियां आवाजां थमां चंगी चाल्ली जानदा हा पर नांऽ नेईं जानदा हा",
+      "propuesta": "मेरा कदें ऐसा गुआंढी नेईं रेहा जिसगी मैं ओदियां आवाजां थमां चंगी चाल्ली जानदा हा पर नांऽ नेईं जानदा हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "मैं कदें सिर्फ कुसै होर गी hurt करने आस्तै date नेईं कीती",
+      "propuesta": "मैं कदें सिरफ कुसै होर दा दिल दुखाने आस्तै प्रेमी मुलाकात नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "मैं कदें teacher बारे sexual fantasy नेईं कीती",
+      "propuesta": "मैं कदें अध्यापक बारे यौन कल्पना नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "मैं कदें असली fight च हिस्सा नेईं लेता",
+      "propuesta": "मैं कदें असली लड़ाई च हिस्सा नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "मेरी कदें ऐसी playlist नेईं रेई जिसदा नांऽ लोकें गी दिखाने च मिगी शर्म औंदी",
+      "propuesta": "मेरी कदें ऐह्जी गानें दी सूची नेईं रेही जिसदा नांऽ लोकें गी दिखाने च मिगी शर्म औंदी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "मेरा कदें open relationship नेईं रेआ",
+      "propuesta": "मेरा कदें ऐसा प्रेमी रिश्ता नेईं रेहा जित्थै दोवें गी होर लोकें कन्नै हमबिस्तर होने दी इजाजत होऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "मेरा कदें इक साल थमां लंबा relationship नेईं रेआ",
+      "propuesta": "मेरा कदें इक साल थमां लम्मा प्रेमी रिश्ता नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "मैं कदें party दे बाद hospital नेईं पहुंचेआ",
+      "propuesta": "मैं कदें पार्टी दे बाद अस्पताल नेईं पुज्जेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "मैं कदें eraser गी पूरा खत्म होने तक इस्तेमाल नेईं कीता",
+      "propuesta": "मैं कदें रबड़ पूरी मुक्कने तगर नेईं इस्तेमाल कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 515,
+      "original": "मैं कदें sex दे दौरान कुसै दे बाल नेईं खिच्चे",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै कुसै दे बाल नेईं खिच्चे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "मैं कदें मजाक च flirt करियै उम्मीद थमां ज्यादा success नेईं पाई",
+      "propuesta": "मैं कदें मजाक च इश्क लड़ाइयै उम्मीद थमां मती सफलता नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "मैं कदें ukulele नेईं बजाया",
+      "propuesta": "मैं कदें यूकुलेली नेईं बजाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "मैं कदें music band च नेईं बजाया",
+      "propuesta": "मैं कदें संगीत टोली च नेईं बजाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "मैं कदें hard drug नेईं लेई",
+      "propuesta": "मैं कदें कोई तेज नशीला पदार्थ नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "मैं कदें morning-after pill नेईं लेई",
+      "propuesta": "मैं कदें हमबिस्तर होने दे बाद गर्भ रोकने आह्ली आपातकालीन गोली नेईं लैई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "मैं कदें fart दी आवाज दबाने आस्तै cough नेईं कीता",
+      "propuesta": "मैं कदें पाद दी आवाज दबाने आस्तै खंघेआ नेईं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "मैं कदें semen swallow नेईं कीता",
+      "propuesta": "मैं कदें वीर्य नेईं निगलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "मैं कदें अपने pet कन्नै कुसै जान-पछाण वाले बंदे थमां बी चंगा बर्ताव नेईं कीता",
+      "propuesta": "मैं कदें अपने पालतू जानवर कन्नै कुसै जान-पन्छाण आह्ले बंदे थमां बी चंगा बर्ताव नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "मैं कदें कुसै दे शरीर ते chocolate नेईं लाई",
+      "propuesta": "मैं कदें कुसै दे शरीर पर चाकलेट नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "मैं कदें toilet paper दे बदले कुसै होर चीज कन्नै अपना पिछला हिस्सा साफ नेईं कीता",
+      "propuesta": "मैं कदें शौचालय दे कागजे दी जगह कुसै होर चीज़ कन्नै अपना पिछवाड़ा नेईं साफ कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "मैं कदें dating app नेईं इस्तेमाल कीती",
+      "propuesta": "मैं कदें प्रेमी साथी लब्भने आह्ली ऐप नेईं इस्तेमाल कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "मैं कदें flavoured condom नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें स्वाद आह्ला कंडोम नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "मैं कदें sunglasses पाइयै चोरी-छिपे कुसै गी नेईं दिक्खेआ",
+      "propuesta": "मैं कदें धुप्प दे चश्मे पाइयै चोरी-छिपे कुसै गी नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "मैं कदें bed च ice नेईं इस्तेमाल कीती",
+      "propuesta": "मैं कदें बिस्तरे च बर्फ नेईं इस्तेमाल कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 531,
+      "original": "मैं कदें breakup करदे ‘तुगी नेईं, मिगी समस्या ऐ’ नेईं आखेआ",
+      "propuesta": "मैं कदें प्रेमी रिश्ता तोड़दे «गलती तेरी नेईं, मेरी ऐ» नेईं आखेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "मैं कदें ज्यादा volume दिखाने आस्तै padding नेईं इस्तेमाल कीती",
+      "propuesta": "मैं कदें बड्डा आकार दिखाने आस्तै कपड़ें च अतिरिक्त गद्दी नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "मैं कदें कुसै होर दा पैह्लें पाया underwear नेईं पाया",
+      "propuesta": "मैं कदें कुसै होर दे पैह्लें पाए दे अंदरले कपड़े नेईं पाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "मेरा कदें Tinder account नेईं रेआ",
+      "propuesta": "मैं कदें Tinder नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "मैं कदें expired condom नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें मियाद मुक्के दा कंडोम नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "मैं कदें condom गी balloon दे तौर ते नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें कंडोम गी गुब्बारे आह्ङर नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "मैं कदें parents दा condom नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें मां-बाप दा कंडोम नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "मैं कदें suction clitoral stimulator नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें भगशेफ गी चूसने आह्ला यौन खिलौना नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "मैं कदें tampon 12 घंटे थमां ज्यादा नेईं रखेआ",
+      "propuesta": "मैं कदें टैम्पोन 12 घंटे थमां मता नेईं रक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "मैं कदें pregnancy test नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें गर्भ जांचने आह्ला सामान नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "मैं कदें इक्खै sanitary pad गी इक दिन थमां ज्यादा नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें इक्खै माहवारी आह्ले पैड गी इक दिन थमां मता नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "मैं कदें पुरानी photo इस करिए नेईं इस्तेमाल कीती जे नमी photos च मैं होर खराब लगदा आं",
+      "propuesta": "मैं कदें पुरानी फोटो इस करियै नेईं इस्तेमाल कीती जे नमियां फोटोआं च मैं होर खराब लगदा आं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "मैं कदें workout दे बाद मांसपेशियें दे दर्द दा बहाना नेईं बनाया तां जे सारा दिन नेईं हिलना पवै",
+      "propuesta": "मैं कदें कसरत दे बाद मांसपेशियें दे दर्द दा बहाना नेईं बनाएआ तां जे सारा दिन नेईं हिलना पवै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "मैं कदें sex toy नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें यौन खिलौना नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "मैं कदें vibrator नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें कंपन करने आह्ला यौन खिलौना नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "मैं कदें drugs नेईं बेचे",
+      "propuesta": "मैं कदें नशीले पदार्थ नेईं बेचे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 549,
+      "original": "मैं कदें 10 थमां ज्यादा देशें च travel नेईं कीता",
+      "propuesta": "मैं कदें 10 थमां मते देशें च सैर नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "मैं कदें सिर्फ sex आस्तै इक घंटे जां उस थमां ज्यादा travel नेईं कीता",
+      "propuesta": "मैं कदें सिरफ हमबिस्तर होने आस्तै इक घंटे जां उस थमां ज्यादा सफर नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "मैं कदें इस group दे कुसै बंदे गी naked नेईं दिक्खेआ",
+      "propuesta": "मैं कदें इस टोली दे कुसै बंदे गी नंगा नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "मैं कदें अपने मां जां बाप गी high/stoned नेईं दिक्खेआ",
+      "propuesta": "मैं कदें अपने मां जां बाप गी गांजे दे नशे च नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "मैं कदें hentai नेईं दिक्खेआ",
+      "propuesta": "मैं कदें जापानी अश्लील कार्टून नेईं दिक्खे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "मैं कदें gay porn नेईं दिक्खेआ",
+      "propuesta": "मैं कदें समलैंगिक लोकें दी अश्लील फिल्म नेईं दिक्खी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "मैं कदें इक्खै film 10 बारी थमां ज्यादा नेईं दिक्खी",
+      "propuesta": "मैं कदें इक्खै फिल्म 10 बारी थमां मती नेईं दिक्खी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "मैं कदें कुसै गी kiss करदे उल्टी नेईं कीती",
+      "propuesta": "मैं कदें कुसै गी चुम्मी दिंदे उल्टी नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "मैं कदें ex कन्नै relationship च वापस नेईं गेआ",
+      "propuesta": "मैं कदें अपने पुराने प्रेमी साथी कन्नै फ्ही रिश्ता नेईं बनाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "मैं कदें anal sex दे बाद अपना penis गंदा निकलदा नेईं दिक्खेआ",
+      "propuesta": "मैं कदें गुदा राहें हमबिस्तर होने दे बाद अपना लिंग गंदा निकलदा नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "मैं अपने खब्बे बैठे खिलाड़ी गी कदें जोरदार tongue kiss नेईं करांगा",
+      "propuesta": "मैं अपने खब्बे बैठे खिलाड़ी गी कदें जीभ कन्नै जोरदार चुम्मी नेईं देआंगा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "मैं कदें दोस्त गी कुसै कन्नै kiss जां sex करवाने च मदद नेईं कीती",
+      "propuesta": "मैं कदें अपने दोस्त गी कोई इश्क लड़ाने आह्ला साथी नेईं लब्भियै दित्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "मैं कदें कुसै गी fake phone number नेईं दित्ती",
+      "propuesta": "मैं कदें कुसै गी झूठा फोन नंबर नेईं दित्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "मैं कदें बच्चे गी Santa Claus जां Tooth Fairy दा राज नेईं खोलेआ",
+      "propuesta": "मैं कदें किसै बच्चे गी सांता क्लॉज़ जां दंद लै जाने आह्ली परी दा राज़ नेईं खोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "मैं कदें अपने नए partner कन्नै अपने sexual experiences बारे झूठ नेईं बोलेआ",
+      "propuesta": "मैं कदें अपने नमें प्रेमी साथी कन्नै अपने यौन अनुभवें बारे झूठ नेईं बोलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "मैं कदें इत्थै बैठे कुसै दा ass नेईं दिक्खेआ",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै दा पिछवाड़ा नेईं दिक्खेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "मैं कदें कुसै दा ass नेईं काटेआ",
+      "propuesta": "मैं कदें कुसै दे पिछवाड़े पर दंद नेईं मारे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "मैं कदें कुसै कोला अपनी smoking नेईं छुपाई",
+      "propuesta": "मैं कदें कुसै थमां नेईं लुकाएआ जे मैं सिगरेट पीना आं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "मैं कदें कुसै गी orgasm नेईं दित्ती",
+      "propuesta": "मैं कदें कुसै गी यौन सुख दी हद तगर नेईं पुजाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "मैं कदें waiter दे ‘enjoy your meal’ दा जवाब ‘same to you’ नेईं दित्ती",
+      "propuesta": "मैं कदें खाना परोसने आह्ले दे «खाने दा मजा लैओ» दा जवाब «तुस बी» नेईं दित्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "मैं कदें दोस्त जिस बंदे कन्नै flirt करदा हा उस्सी अपने पास नेईं खिच्चेआ",
+      "propuesta": "मैं कदें दोस्त जिस बंदे कन्नै इश्क लड़ांदा हा उसी अपने पास नेईं खिच्चेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "मैं कदें पेशाब करदे कुसै दा penis नेईं पकड़ेआ",
+      "propuesta": "मैं कदें पेशाब करदे कुसै दा लिंग नेईं पकड़ेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "मैं कदें कुसै थमां कुछ हासिल करने आस्तै उसी flirt नेईं कीता",
+      "propuesta": "मैं कदें कुसै थमां किश हासिल करने आस्तै ओदे कन्नै इश्क नेईं लड़ाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "मैं कदें virgin बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें कुसै ऐसे बंदे कन्नै हमबिस्तर नेईं होआ जेह्ड़ा ओदे पैह्लें कदें नेईं होआ हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 581,
+      "original": "मैं कदें इक्खै दिन इक थमां ज्यादा लोकें कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें इक्खै दिन इक थमां ज्यादा लोकें कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "मैं कदें होर लोकें दे आसपास होंदे sex नेईं कीता—बिल्ली बी गिनी जंदी ऐ",
+      "propuesta": "मैं कदें होर लोकें दे आसपास होंदे हमबिस्तर नेईं होआ—बिल्ली बी गिनी जंदी ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "मैं कदें shower च sex नेईं कीता",
+      "propuesta": "मैं कदें नहांदे बेल्लै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "मैं कदें missionary position च sex नेईं कीता",
+      "propuesta": "मैं कदें आमने-सामने इक दूए दे उप्पर लेटने आह्ली मुद्रा च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "मैं कदें public transport च sex नेईं कीता",
+      "propuesta": "मैं कदें सार्वजनिक सवारी च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "मैं कदें अपनी मर्जी दे खिलाफ sex नेईं कीता",
+      "propuesta": "मैं कदें अपनी मर्जी दे बगैर हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "मैं कदें first date ते sex नेईं कीता",
+      "propuesta": "मैं कदें पैह्ली प्रेमी मुलाकात च हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "मैं कदें Tinder ते मिले बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें Tinder पर मिले दे बंदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "मैं कदें नाम तक नेईं जानदे बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें कुसै बंदे दा नांऽ जाने बिना ओदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "मैं कदें अपने best friend कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें अपने सभनें शा खास दोस्त कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "मैं कदें कुसै अनजान बंदे कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें कुसै अनजान बंदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "मैं कदें oral sex मिलदे होए fart नेईं रोकी",
+      "propuesta": "मैं कदें मुंह कन्नै यौन सुख मिलदे होए पाद नेईं रोकेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "मैं कदें सिर्फ flirt करने आस्तै gym membership नेईं लेई",
+      "propuesta": "मैं कदें सिरफ इश्क लड़ाने आस्तै कसरत आह्ली थाह्र दी सदस्यता नेईं लैई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "मैं कदें gym join करियै पंज बारी थमां घट नेईं गेआ",
+      "propuesta": "मैं कदें कसरत आह्ली थाह्र च नांऽ लिखाइयै पंज बारी थमां घट्ट नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "मैं कदें उस बंदे गी चुन्नने ते regret नेईं कीता जिसदे कन्नै virginity गंवाई",
+      "propuesta": "मैं कदें जिस बंदे कन्नै पैह्ली बारी हमबिस्तर होआ हा उसी चुनने पर पछताएआ नेईं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "मैं कदें partner गी छड्डने ते regret नेईं कीता",
+      "propuesta": "मैं कदें अपने प्रेमी साथी गी छड्डने पर पछताएआ नेईं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "मैं कदें अज्ज भेजे message ते regret नेईं कीता। Phone थल्लै रख ते बेवकूफी बंद कर",
+      "propuesta": "मैं कदें अज्ज भेजे दे सुनेहे पर पछताएआ नेईं। मोबाइल थल्लै रख ते बेवकूफी बंद कर।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "मैं कदें tattoo करवाने ते regret नेईं कीता",
+      "propuesta": "मैं कदें शरीर पर कोई गोदना गुदाने पर पछताएआ नेईं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "मैं कदें कुसै कन्नै sex करने ते शर्मिंदा नेईं होआ",
+      "propuesta": "मैं कदें कुसै कन्नै हमबिस्तर होने पर शर्मिंदा नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "मैं कदें beach ते naked swim नेईं कीती",
+      "propuesta": "मैं कदें समुंदर दे कंडै नंगा नेईं नहाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "मैं कदें इत्थै बैठे कुसै बंदे गी kiss नेईं कीता",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै बंदे गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "मैं कदें अपने best friend गी kiss नेईं कीता",
+      "propuesta": "मैं कदें अपने सभनें शा खास दोस्त गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "मैं कदें pant च potty नेईं कीती",
+      "propuesta": "मैं कदें पैंट च नेईं हग्गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "मैं कदें bicycle थमां नेईं डिग्गेआ",
+      "propuesta": "मैं कदें सैकल थमां नेईं डिग्गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "मैं कदें hair colour नेईं बदलेआ",
+      "propuesta": "मैं कदें अपने बालें दा रंग नेईं बदलेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "मैं कदें glass door कन्नै नेईं टकराया",
+      "propuesta": "मैं कदें शीशे दे दरवाजे कन्नै नेईं टकराएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "मैं कदें इक्खै रातीं 2 थमां ज्यादा penis नेईं suck कीते",
+      "propuesta": "मैं कदें इक्खै रातीं दो थमां ज्यादा लिंग नेईं चूसे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "मैं कदें इक्खै रातीं 1 थमां ज्यादा vagina नेईं lick कीती",
+      "propuesta": "मैं कदें इक्खै रातीं इक थमां ज्यादा योनि नेईं चाटी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "मैं कदें इक्खै समें 1 थमां ज्यादा penis नेईं suck कीते",
+      "propuesta": "मैं कदें इक्खै समें इक थमां ज्यादा लिंग नेईं चूसे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "मैं कदें condom पाए penis गी suck नेईं कीता",
+      "propuesta": "मैं कदें कंडोम पाए दे लिंग गी नेईं चूसेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "मैं कदें flavoured condom पाए penis गी suck नेईं कीता",
+      "propuesta": "मैं कदें स्वाद आह्ला कंडोम पाए दे लिंग गी नेईं चूसेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "मैं कदें porn magazine नेईं खरीदी",
+      "propuesta": "मैं कदें अश्लील पत्रिका नेईं खरीदी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "मैं कदें बगैर चेतावनी orgasm नेईं कीता",
+      "propuesta": "मैं कदें बगैर दस्से वीर्य नेईं कड्डेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "मैं कदें private parts shave करदे अपने आप गी नेईं कटेआ",
+      "propuesta": "मैं कदें अपने गुप्त अंगें दे बाल मूंडदे अपने आप गी नेईं काटेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "मैं कदें social media ते fake account नेईं बनाया",
+      "propuesta": "मैं कदें समाजी मीडिया पर नकली खाता नेईं बनाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "मैं कदें sex करदे एह् नेईं जाणेआ जे कोई मिगी दिक्ख रेआ ऐ—बिल्ली बी गिनी जंदी ऐ",
+      "propuesta": "मैं कदें हमबिस्तर होंदे एह् नेईं जाणेआ जे कोई मिगी दिक्खा दा ऐ—बिल्ली बी गिनी जंदी ऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "मैं कदें कुसै दे घर अपना underwear नेईं छड्डेआ",
+      "propuesta": "मैं कदें कुसै होर दे घर अपने अंदरले कपड़े नेईं छड्डे।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "मैं कदें sex दे दौरान costume/disguise नेईं पाया",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै कोई भेस नेईं बनाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "मैं कदें parents कन्नै पीयै पूरा drunk नेईं होआ",
+      "propuesta": "मैं कदें मां-बाप कन्नै पीयै नशे च धुत्त नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "मैं कदें लगातार 3 दिन थमां ज्यादा drunk नेईं रेआ",
+      "propuesta": "मैं कदें लगातार 3 दिन थमां ज्यादा नशे च धुत्त नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "मैं कदें सवेरे थमां ई drunk नेईं होआ",
+      "propuesta": "मैं कदें सवेरै-सवेरै नशे च धुत्त नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "मैं कदें अकेला बैठियै drunk नेईं होआ",
+      "propuesta": "मैं कदें कल्ला बैठियै नशे च धुत्त नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "मिगी कदें class च erection नेईं होई",
+      "propuesta": "मेरा कदें जमात च लिंग खड़ा नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "मैं कदें video game कारण सचमुच अपना temper नेईं गुआया",
+      "propuesta": "मैं कदें वीडियो खेढ करी सचमुच अपना आपा नेईं गुआएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "मैं कदें sex दे दौरान गलत hole च नेईं गेआ ते ना कुसै ने मेरे कन्नै ऐसा कीता",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै गलत छेद च नेईं गेआ ते न कुसै ने मेरे कन्नै ऐसा कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "मैं कदें neighbor कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें गुआंढी कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "मैं कदें ashtray चों cigarette butt कड्डियै नेईं पीती",
+      "propuesta": "मैं कदें राखदानी चा सिगरेट दा टोटा कड्डियै नेईं पीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "मैं कदें masturbate करदे अपने आप गी चोट नेईं लाई",
+      "propuesta": "मैं कदें हस्तमैथुन करदे अपने आप गी चोट नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "मैं कदें sex दे दौरान घायल नेईं होआ",
+      "propuesta": "मैं कदें हमबिस्तर होंदे बेल्लै अपने आप गी चोट नेईं लाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "मैं कदें masturbate करके फौरन बाद नेईं सुत्ता",
+      "propuesta": "मैं कदें हस्तमैथुन करियै फौरन बाद नेईं सुत्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "मैं कदें ex कन्नै travel नेईं कीता",
+      "propuesta": "मैं कदें अपने पुराने प्रेमी साथी कन्नै सैर करने नेईं गेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "मैं कदें इत्थै बैठे दो लोकें गी आपस च sex करदे imagine नेईं कीता",
+      "propuesta": "मैं कदें इत्थै बैठे दो लोकें गी आपस च हमबिस्तर होए दी कल्पना नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "मैं कदें अपने दोस्त दे penis दा size imagine नेईं कीता",
+      "propuesta": "मैं कदें अपने दोस्त दे लिंग दे नाप दी कल्पना नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "मैं कदें अपना penis खुद suck करने दी कोशिश नेईं कीती",
+      "propuesta": "मैं कदें अपना लिंग आप चूसने दी कोशिश नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "मैं कदें sex टालने आस्तै बीमार होने दा नाटक नेईं कीता",
+      "propuesta": "मैं कदें हमबिस्तर होना टालने आस्तै बीमार होने दा नाटक नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "मैं कदें अपने थमां 10 साल थमां ज्यादा age gap आले बंदे कन्नै kiss जां hookup नेईं कीता",
+      "propuesta": "मैं कदें अपने थमां 10 साल थमां मती उमर दे फर्क आह्ले बंदे गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "मैं कदें अपने थमां 5 साल थमां ज्यादा age gap आले बंदे कन्नै kiss जां hookup नेईं कीता",
+      "propuesta": "मैं कदें अपने थमां 5 साल थमां मती उमर दे फर्क आह्ले बंदे गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "मैं कदें कुसै तीसरे बंदे गी चोट पुजाने आस्तै कुसै कन्नै kiss जां hookup नेईं कीता",
+      "propuesta": "मैं कदें कुसै तीसरे बंदे दा दिल दुखाने आस्तै कुसै गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "मैं कदें desperation च कुसै गी kiss नेईं कीता",
+      "propuesta": "मैं कदें हताशा च कुसै गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "मैं कदें pity कारण कुसै गी kiss नेईं कीता",
+      "propuesta": "मैं कदें दया करी कुसै गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "मैं कदें इत्थै बैठे कुसै बंदे कन्नै hook-up नेईं कीता",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै कन्नै इश्क नेईं लड़ाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "मैं कदें ऐसे बंदे गी kiss नेईं कीता जेह्ड़ा अभी-अभी उल्टी करके आया होऐ",
+      "propuesta": "मैं कदें ऐसे बंदे गी चुम्मी नेईं दित्ती जेह्ड़ा अजें-अजें उल्टी करियै आया होऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "मैं कदें ऐसे बंदे गी kiss नेईं कीता जेह्ड़ा मिगी पसंद नेईं हा",
+      "propuesta": "मैं कदें ऐसे बंदे गी चुम्मी नेईं दित्ती जेह्ड़ा मिगी पसंद नेईं हा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "मैं कदें relationship च बैठे बंदे गी kiss नेईं कीता",
+      "propuesta": "मैं कदें प्रेमी साथी आह्ले बंदे गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "मैं कदें कुसै गी kiss करके फौरन regret नेईं कीता",
+      "propuesta": "मैं कदें कुसै गी चुम्मी देइयै फौरन पछताएआ नेईं।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "मैं कदें इक्खै रातीं अलग-अलग gender दे 2 जां ज्यादा लोकें कन्नै kiss जां hookup नेईं कीता",
+      "propuesta": "मैं कदें इक्खै रातीं बक्ख-बक्ख लिंग दे दो जां मते लोकें गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "मैं कदें इक्खै रातीं 2 जां ज्यादा लोकें गी kiss नेईं कीता",
+      "propuesta": "मैं कदें इक्खै रातीं दो जां मते लोकें गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "मैं कदें इक्खै समें दो लोकें गी kiss नेईं कीता",
+      "propuesta": "मैं कदें इक्खै समें दो लोकें गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "मैं कदें उस्सै बंदे गी kiss नेईं कीता जिस्सी मेरे दोस्त ने बी kiss कीता होऐ",
+      "propuesta": "मैं कदें उस्सै बंदे गी चुम्मी नेईं दित्ती जिसगी मेरे दोस्त ने बी दित्ती होऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "मैं कदें अपने best friend कन्नै hook-up नेईं कीता",
+      "propuesta": "मैं कदें अपने सभनें शा खास दोस्त कन्नै इश्क नेईं लड़ाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "मैं कदें एह text पढ़ने आले बंदे गी kiss नेईं कीता",
+      "propuesta": "मैं कदें एह् पढ़ने आह्ले बंदे गी चुम्मी नेईं दित्ती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "मैं कदें कुसै होर देश दे बंदे गी kiss जां sex नेईं कीता",
+      "propuesta": "मैं कदें कुसै होर देश दे बंदे गी चुम्मी नेईं दित्ती जां ओदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "मैं कदें दोस्त दे ex गी kiss जां sex नेईं कीता",
+      "propuesta": "मैं कदें दोस्त दे पुराने प्रेमी साथी गी चुम्मी नेईं दित्ती जां ओदे कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "मैं कदें ass साफ करदे toilet paper फटने ते उंगली गलत थाह्र नेईं पहुंचाई",
+      "propuesta": "मैं कदें पिछवाड़ा इन्ना जोर कन्नै नेईं साफ कीता जे कागज फटी गेआ ते उंगली गुदा पर लग्गी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "मैं कदें bedsheet थमां semen नेईं साफ कीता",
+      "propuesta": "मैं कदें बिस्तरे दी चादर थमां अपना वीर्य नेईं साफ कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "मैं कदें इक्खै दिन च 4 बारी masturbate नेईं कीता",
+      "propuesta": "मैं कदें इक्खै दिन च 4 बारी हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "मैं कदें masturbate करने आस्तै food नेईं इस्तेमाल कीता",
+      "propuesta": "मैं कदें हस्तमैथुन करने आस्तै खाना नेईं इस्तेमाल कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "मैं कदें दोस्त कन्नै masturbation session नेईं कीता",
+      "propuesta": "मैं कदें दोस्त कन्नै मिलियै हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "मैं कदें masturbate करने आस्तै ऐसी चीज नेईं इस्तेमाल कीती जेह्ड़ी इस कम्म आस्तै बनी नेईं ही",
+      "propuesta": "मैं कदें हस्तमैथुन करने आस्तै ऐसी चीज़ नेईं इस्तेमाल कीती जेह्ड़ी इस कम्म आस्तै बनी नेईं ही।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "मैं कदें masturbate करने आस्तै non-porn film नेईं इस्तेमाल कीती",
+      "propuesta": "मैं कदें गैर-अश्लील फिल्म दिक्खियै हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "मैं कदें दोस्त दे घर masturbate नेईं कीता",
+      "propuesta": "मैं कदें दोस्त दे घर हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "मैं कदें class जां काम दे दौरान masturbate नेईं कीता",
+      "propuesta": "मैं कदें जमात जां कम्म दे दौरान हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "मैं कदें cinema च film दिक्खदे masturbate नेईं कीता",
+      "propuesta": "मैं कदें सिनेमाघर च फिल्म दिक्खदे हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "मैं कदें गड्डी च masturbate नेईं कीता",
+      "propuesta": "मैं कदें गड्डी च हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "मैं कदें group masturbation च हिस्सा नेईं लेता",
+      "propuesta": "मैं कदें समूह च हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "मैं पिछले 24 घंटे च masturbate नेईं कीता",
+      "propuesta": "मैं पिछले 24 घंटे च हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "मैं कदें public place च masturbate नेईं कीता",
+      "propuesta": "मैं कदें लोकें दी थाह्र च हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "मैं कदें दिन दी शुरुआत masturbate करके नेईं कीती",
+      "propuesta": "मैं कदें जागदे गै हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "मैं कदें masturbate करदे इत्थै बैठे कुसै बंदे बारे नेईं सोचेआ",
+      "propuesta": "मैं कदें हस्तमैथुन करदे इत्थै बैठे कुसै बंदे बारे नेईं सोचेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "मैं कदें सिर्फ boredom दूर करने आस्तै masturbate नेईं कीता",
+      "propuesta": "मैं कदें सिरफ ऊब दूर करने आस्तै हस्तमैथुन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "मैं कदें masturbate करके हाथ धोए बगैर नेईं रेआ",
+      "propuesta": "मैं कदें हस्तमैथुन करने दे बाद हत्थ धोए बगैर नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "मैं कदें pant च पेशाब नेईं कीता",
+      "propuesta": "मैं कदें पैंट च पेशाब नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "मैं कदें अपना penis नेईं नापेआ",
+      "propuesta": "मैं कदें अपना लिंग नेईं नापेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "मैं कदें अपने anus च उंगली नेईं पाई",
+      "propuesta": "मैं कदें अपनी गुदा च उंगली नेईं पाई।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "मैं कदें nails नेईं चबाए",
+      "propuesta": "मैं कदें नौह्न नेईं चबाए।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "मैं कदें भूलेआ नेईं जे मैं किस-किस गी kiss कीता",
+      "propuesta": "मैं कदें भुल्लेआ नेईं जे मैं किस-किस गी चुम्मी दित्ती ही।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "मैं कदें chewing gum कुसै कन्नै mouth-to-mouth share नेईं कीती",
+      "propuesta": "मैं कदें चुइंगम मुंह थमां मुंह च कुसै कन्नै नेईं बंडी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "मैं कदें असली fist fight च हिस्सा नेईं लेता",
+      "propuesta": "मैं कदें असली मुक्कामारी च हिस्सा नेईं लैता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "मैं कदें toilet जाने थमां पैह्लें ते बाद अपना weight compare नेईं कीता",
+      "propuesta": "मैं कदें शौचालय जाने थमां पैह्लें ते बाद अपना वजन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "मैं कदें ex कन्नै वापस relationship च जाने बारे नेईं सोचेआ",
+      "propuesta": "मैं कदें अपने पुराने प्रेमी साथी कन्नै वापस रिश्ता बनाने बारे नेईं सोचेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "मैं कदें social media दे likes दी फिक्र नेईं कीती",
+      "propuesta": "मैं कदें समाजी मीडिया पर मिलने आह्लियां पसंदां दी फिक्र नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "मैं कदें beach ते पेट दे बल लेटियै erection नेईं छुपाई",
+      "propuesta": "मैं कदें समुंदर दे कंडै पेट दे बल लेटियै खड़े दे लिंग गी नेईं लुकाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "मैं कदें sex दे दौरान नेईं सुत्ता",
+      "propuesta": "मैं कदें हमबिस्तर होंदे नेईं सुत्ता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "मैं कदें sex दे बाद dissatisfied नेईं रेआ",
+      "propuesta": "मैं कदें हमबिस्तर होने दे बाद असंतुष्ट नेईं रेहा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "मैं कदें इत्थै बैठे कुसै बंदे गी kiss करने दा मन नेईं कीता",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै गी चुम्मी देने दा मन नेईं कीता।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "मैं कदें ass खुजाने दे बाद उंगली नेईं सूंघी",
+      "propuesta": "मैं कदें पिछवाड़ा खुजलाने दे बाद उंगलियां नेईं सुंघियां।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "मैं कदें funeral च नेईं हस्सेआ",
+      "propuesta": "मैं कदें अंतिम संस्कार च नेईं हस्सेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "मेरा कदें sex दे दौरान frenulum नेईं फटेआ",
+      "propuesta": "मेरा कदें हमबिस्तर होंदे बेल्लै लिंग दे सिर पर चमड़ी दी पतली पट्टी नेईं फटी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "मैं कदें अपनी provocative photo नेईं खिच्ची",
+      "propuesta": "मैं कदें अपनी उत्तेजक फोटो नेईं खिच्ची।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "मैं कदें दोस्त वल्ल attracted नेईं होआ",
+      "propuesta": "मैं कदें दोस्त दी ओर खिच्च महसूस नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "मैं कदें partner दे दोस्त वल्ल attracted नेईं होआ",
+      "propuesta": "मैं कदें अपने प्रेमी साथी दे दोस्त दी ओर खिच्च महसूस नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "मैं कदें family member वल्ल attracted नेईं होआ",
+      "propuesta": "मैं कदें परिवार दे कुसै सदस्य दी ओर खिच्च महसूस नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "मैं कदें cartoon character वल्ल attracted नेईं होआ",
+      "propuesta": "मैं कदें कार्टून दे कुसै किरदार दी ओर खिच्च महसूस नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "मैं कदें इत्थै बैठे कुसै बंदे दे मां जां बाप वल्ल sexually attracted नेईं होआ",
+      "propuesta": "मैं कदें इत्थै बैठे कुसै बंदे दे मां जां बाप दी ओर यौन खिच्च महसूस नेईं कीती।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "मैं कदें ex कन्नै sex नेईं कीता",
+      "propuesta": "मैं कदें अपने पुराने प्रेमी साथी कन्नै हमबिस्तर नेईं होआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "इस game शुरू होने थमां मैं कदें burp जां fart नेईं कीता",
+      "propuesta": "इस खेढ दे शुरू होने थमां मैं अजें तगर डकार जां पाद नेईं मारेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "मैं कदें pool च fart नेईं कीता",
+      "propuesta": "मैं कदें तैरने आह्ले तालाब च पाद नेईं मारेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "मैं कदें खाना खांदे fart नेईं कीता",
+      "propuesta": "मैं कदें खाना खांदे पाद नेईं मारेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "मैं कदें sport करदे fart नेईं कीता",
+      "propuesta": "मैं कदें कसरत करदे पाद नेईं मारेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "मैं कदें silent fart नेईं कीता",
+      "propuesta": "मैं कदें बगैर आवाज दे पाद नेईं मारेआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "मैं कदें fart करके इल्जाम कुसै होर ते नेईं पाया",
+      "propuesta": "मैं कदें पाद मारियै इल्जाम कुसै होर पर नेईं पाएआ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "मैं कदें job interview आस्तै जानबूझियै sexy outfit नेईं चुनदा",
+      "propuesta": "मैं कदें नौकरी दे साक्षात्कार आस्तै जानबूझियै कामुक कपड़े नेईं चुने।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "मैं इत्थै बैठे कुसै कन्नै कदें hookup नेईं करांगा",
+      "propuesta": "मैं इत्थै बैठे कुसै कन्नै कदें इश्क नेईं लड़ांगा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "मैं कदें sex थमां चंगा खाना नेईं चुनदा",
+      "propuesta": "मैं कदें हमबिस्तर होने थमां चंगा खाना नेईं चुनदा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "मैं इत्थै बैठे कुसै कन्नै कदें sex नेईं करांगा",
+      "propuesta": "मैं इत्थै बैठे कुसै कन्नै कदें हमबिस्तर नेईं होआंगा।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "मैं travel दी photos पायै show off करने आस्तै social media नेईं इस्तेमाल करदा",
+      "propuesta": "मैं कदें अपने सफर दियां फोटोआं पाइयै दिखावा करने आस्तै समाजी मीडिया नेईं इस्तेमाल करदा।"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
