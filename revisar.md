@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          339
+          413
         ]
       ]
     },
@@ -994,12 +994,229 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 338,
       "original": "3 વસ્તુઓ કહો જેને પૈસા બદલી કરી શકતા નથી",
       "propuesta": "3 વસ્તુઓ કહો જેની જગ્યા પૈસા લઈ શકતા નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "3 વસ્તુઓ કહો જે તું મોટી સ્મિત સાથે કરે છે",
+      "propuesta": "3 વસ્તુઓ કહો જે કરતી વખતે તારા ચહેરા પર મોટું સ્મિત હોય છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "એક દિવસ માટે બીજા જેન્ડરના બની જાઓ તો કરવાની 3 વસ્તુઓ કહો",
+      "propuesta": "એક દિવસ માટે વિપરીત લિંગની વ્યક્તિ બની જાય તો તું કરે એવાં 3 કામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "3 વસ્તુઓ કહો જેનાથી તું માતા-પિતાને પાગલ કરી ચૂક્યો છે",
+      "propuesta": "માતા-પિતાને ગુસ્સે કરી દીધાં હોય એવાં 3 કામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 સેક્સ્યુઅલ ફૅન્ટસીઓ કહો",
+      "propuesta": "3 કામુક વેશભૂષાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "સેક્સ્યુઅલ અર્થવાળા 3 ઇમોજીસ કહો",
+      "propuesta": "જાતીય અર્થ ધરાવતા 3 ઇમોજી કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "બોટલ ઓપનર વગર બિયર ખોલવાની 3 રીત કહો",
+      "propuesta": "બોટલ ખોલવાના સાધન વિના બિયરની બોટલ ખોલવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "શિક્ષકની 3 સામાન્ય લાઇન્સ કહો",
+      "propuesta": "શિક્ષકો સામાન્ય રીતે બોલે એવાં 3 વાક્યો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "પોર્નની 3 સામાન્ય લાઇન્સ કહો",
+      "propuesta": "અશ્લીલ ફિલ્મોમાં સામાન્ય રીતે બોલાતાં 3 વાક્યો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "લિંગ જેટલી કદની 3 વસ્તુઓ કહો",
+      "propuesta": "એવાં 3 કારણ કહો જેના લીધે તું કોવિડ-૧૯નો ચેપ લાગવાનું જોખમ લેવા તૈયાર થાય"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "લિંગ જેટલી કદની 3 વધુ વસ્તુઓ કહો",
+      "propuesta": "શિશ્ન જેટલા કદની 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "પોતાના લિંગની કદ વધારીને કહેવાની 3 રીત કહો",
+      "propuesta": "એવા 3 દેશોનાં નામ કહો જ્યાં શિશ્નનું સરેરાશ કદ વિશ્વની સરેરાશ કરતાં મોટું હોવાનું કહેવાય છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "શરીરના 3 ભાગ કહો જેને તું ક્યારેય શેવ કરતો નથી",
+      "propuesta": "શરીરના 3 ભાગ કહો જેના વાળ તું ક્યારેય દૂર કરતો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "પોર્નમાં વારંવાર દેખાતી 3 વ્યવસાયો કહો",
+      "propuesta": "અશ્લીલ ફિલ્મોમાં વારંવાર દેખાતા 3 વ્યવસાયો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "ગુદા બ્લીચ કરાવવાના 3 કારણ કહો",
+      "propuesta": "ગુદાની આજુબાજુની ત્વચા ફિક્કી કરાવવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 384,
+      "original": "થ્રીસમ નકારવાના 3 કારણ કહો",
+      "propuesta": "ત્રણ જણ સાથેના સેક્સના પ્રસ્તાવને નકારવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "જનનાંગો પર Caesar sauce લગાવવાના 3 કારણ કહો",
+      "propuesta": "શિશ્ન પર સીઝર સલાડનું ડ્રેસિંગ લગાવવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "ગુજરાતના 3 ઐતિહાસિક રાજા અથવા શાસકોનાં નામ કહો",
+      "propuesta": "ગુજરાતના 3 ઐતિહાસિક રાજા, રાણીઓ કે શાસકોનાં નામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 સંકેતો કહો કે તેનો લિંગ નાનો છે",
+      "propuesta": "એનું શિશ્ન નાનું છે એના 3 સંકેતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "3 સંકેતો કહો કે તેનો લિંગ બહુ મોટો છે",
+      "propuesta": "એનું શિશ્ન બહુ મોટું છે એના 3 સંકેતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "3 સિરીઝ કહો જેઓની દુનિયામાં તું રહેવા માંગે",
+      "propuesta": "એવી 3 ધારાવાહિકો કહો જેની દુનિયામાં તું રહેવા માંગે છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "«સેક્સ કરવું»ના 3 સમાનાર્થી/સ્લૅન્ગ કહો",
+      "propuesta": "«સેક્સ કરવું» કહેવાની બીજી 3 રીતો કે બોલચાલના શબ્દો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "3 પ્રકારના મેસેજ કહો જેને વાંચીને પણ જવાબ નથી કરતો",
+      "propuesta": "એવા 3 પ્રકારના સંદેશા કહો જે વાંચીને તું જવાબ આપતો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "પોલીસના દંડાના 3 વાપરે કહો",
+      "propuesta": "પોલીસના દંડાના 3 ઉપયોગ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "બેસ્ટ ફ્રેન્ડ સાથે સેક્સના 3 ફાયદા કહો",
+      "propuesta": "પોતાના સૌથી નજીકના મિત્ર સાથે સેક્સ કરવાના 3 ફાયદા કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 402,
+      "original": "3 સેલિબ્રિટીઓ કહો જે જેલ જઈ ચૂક્યા છે",
+      "propuesta": "જેલ જઈ ચૂકેલી 3 પ્રસિદ્ધ વ્યક્તિઓનાં નામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "ઘરમાં સેક્સ કરવાની 3 બેસ્ટ જગ્યાઓ કહો",
+      "propuesta": "ઘરમાં સેક્સ કરવા માટેની 3 શ્રેષ્ઠ જગ્યાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "બાળપણના 3 બેસ્ટ ટીવી કાર્યક્રમો અથવા કાર્ટૂન કહો",
+      "propuesta": "બાળપણના 3 મનપસંદ ટીવી કાર્યક્રમો કે કાર્ટૂન કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "મળેલા 3 સૌથી ખરાબ ભેટો કહો",
+      "propuesta": "તને મળેલી 3 સૌથી ખરાબ ભેટો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "3 સૌથી ખરાબ રાશિના ચિહ્નો કહો",
+      "propuesta": "3 સૌથી ખરાબ રાશિઓનાં નામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "પોતાના દેખાવની 3 બેસ્ટ વાતો કહો",
+      "propuesta": "પોતાના દેખાવની 3 સૌથી સારી બાબતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 413,
+      "original": "પાર્ટીમાં પોતાના નામના પહેલા અક્ષરથી શરૂ થતી 3 વસ્તુઓ લાવવાની છે. શું લાવશો?",
+      "propuesta": "તને પાર્ટીનું આમંત્રણ છે અને તારા નામના પહેલા અક્ષરથી શરૂ થતી 3 વસ્તુઓ લાવવાની છે. શું લાવીશ?"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    340
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
