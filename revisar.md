@@ -126,7 +126,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -282,6 +289,139 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 21,
       "original": "Ka bɔ movie villain-ŋai turn pɔɔ",
       "propuesta": "Ka movie villain-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Ka bɔ anime-ŋai turn pɔɔ",
+      "propuesta": "Ka anime-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Ka bɔ Africa capital-city-ŋai turn pɔɔ",
+      "propuesta": "Ka Africa taa kɛtɛ-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Ka bɔ Kpelle-region li-mɛni-ŋai: rice, palm-oil chop, cassava, kola da mɛni gbɛtɛ-ŋai",
+      "propuesta": "Ka Kpelle kpînin mii-sɛŋ-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Ka bɔ dictator-ŋai turn pɔɔ",
+      "propuesta": "Ka dictator-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Ka bɔ mɛni ɓe strong-drink da hangover kɛ nuu ma",
+      "propuesta": "Ka mɛni-ŋai bɔ ɓe bia loo strong-drink kpele a kɛ nuu ma, tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Ka bɔ advertising slogan-ŋai turn pɔɔ",
+      "propuesta": "Ka advertising slogan-ŋai bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Ka bɔ bird-ŋai wɔ type-ŋai turn pɔɔ",
+      "propuesta": "Ka pɔni-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Ka bɔ excuse-ŋai ɓe nuu pɛli bɔ nɔ outing cancel-kɛ",
+      "propuesta": "Ka mɛni-ŋai bɔ ɓe nuu pɛli bɔ a fe lii, tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Ka bɔ song, dance loo series-line-ŋai ɓe Kpelle young-nuu-ŋai kɔlɔŋ",
+      "propuesta": "Ka SpongeBob SquarePants wɔ woo-ŋai bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Ka bɔ African footballer-ŋai turn pɔɔ",
+      "propuesta": "Ka Africa footballer-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Ka bɔ music-instrument-ŋai turn pɔɔ",
+      "propuesta": "Ka music-instrument-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Ka bɔ board-game-ŋai turn pɔɔ",
+      "propuesta": "Ka board-game-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Ka bɔ alcohol brand-ŋai turn pɔɔ",
+      "propuesta": "Ka strong-drink brand-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Ka bɔ mɛni-ŋai ɓe nuu pɛli zã bed ma",
+      "propuesta": "Ka mɛni-ŋai bɔ ɓe nuu pɛli zã nɔ gbìŋ ma, tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Ka bɔ Africa country-ŋai turn pɔɔ",
+      "propuesta": "Ka Africa country-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Ka bɔ country-ŋai alphabet pɔɔ",
+      "propuesta": "Ka country-ŋai laa bɔ alphabet pɔɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Ka bɔ Simpsons character-ŋai turn pɔɔ",
+      "propuesta": "Ka Simpsons character-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Ka bɔ Asia li-mɛni-ŋai turn pɔɔ",
+      "propuesta": "Ka Asia mii-sɛŋ-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Ka bɔ Kamasutra position-ŋai turn pɔɔ",
+      "propuesta": "Ka Kamasutra position-ŋai laa bɔ tɛi-tɛi."
     }
   ],
   "siguiente": [
