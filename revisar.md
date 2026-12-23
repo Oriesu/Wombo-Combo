@@ -144,13 +144,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Mwa turn, mwaahimye anime",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na anime."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Mwa turn, mwaahimye clubes de futebol sa Moçambique",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na epooma yuulupale ya elapo ya Europa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Mwa turn, mwaahimye soolya sa norte de Moçambique",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na yoolya ya oNorte wa Moçambique."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Mwa turn, mwaahimye maditador",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na muhooleli onilamula mwamphamvu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Mwa turn, mwaahimye itthu sinikhumelela nuumala ohapala wala hangover",
+      "propuesta": "Khula mmosa a nyuwo ahimye etthu enikhumelela nuumala owurya vanceene niipha."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Mwa turn, mwaahimye slogans sa publicidade",
+      "propuesta": "Khula mmosa a nyuwo ahimye nuulumo na publicidade."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Mwa turn, mwaahimye mitthenkho sa ipaapi",
+      "propuesta": "Khula mmosa a nyuwo ahimye ntoko na epalame."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Mwa turn, mwaahimye desculpas sa ocancelar mukwaha wa okhuma",
+      "propuesta": "Khula mmosa a nyuwo ahimye mathowa a ohiya mukwaha wa okhuma."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Mwa turn, mwaahimye ritmos ni masipo sa norte de Moçambique",
+      "propuesta": "Khula mmosa a nyuwo ahimye nuulumo na osekeha na série ya televisão «Os Simpsons»."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Mwa turn, mwaahimye jogadores de futebol moçambicanos wala africanos",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na mutthu onittikha mphirya a Moçambique wala África."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Mwa turn, mwaahimye instrumentos sa música",
+      "propuesta": "Khula mmosa a nyuwo ahimye ekaruma ya wiipa masipo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Mwa turn, mwaahimye jogos de tabuleiro",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na othweela va mesa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Mwa turn, mwaahimye marcas a soowurya sinihapala",
+      "propuesta": "Khula mmosa a nyuwo ahimye marca ya niipha."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Mwa turn, mwaahimye itthu sinwerya orumeeliwa va bed",
+      "propuesta": "Khula mmosa a nyuwo ahimye etthu enirumeeliwa va olili."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Mwa turn, mwaahimye ilapo sa África Austral",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na elapo ya América do Sul."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Mwa turn, mwaahimye ilapo mwa ordem alfabética",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na elapo, otthara ordem wa letras."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Mwa turn, mwaahimye personagens a Simpsons",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na mutthu a «Os Simpsons»."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Mwa turn, mwaahimye soolya sa Ásia",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na yoolya ya Ásia."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Mwa turn, mwaahimye positions a Kamasutra",
+      "propuesta": "Khula mmosa a nyuwo ahimye enamuna emosa ya orupihana ya Kamasutra."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Mwa turn, mwaahimye inamuna sa ohimya 'owurya'",
+      "propuesta": "Khula mmosa a nyuwo ahimye nuulumo nikina na ohimya 'owurya', hata moolumo manloolo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Mwa turn, mwaahimye super-heróis",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na super-herói."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Mwa turn, mwaahimye vilões a filmes",
+      "propuesta": "Khula mmosa a nyuwo ahimye nsina na mutthu ootakhala a filme."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
