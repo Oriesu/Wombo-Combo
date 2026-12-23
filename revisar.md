@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -1947,11 +1959,123 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 718,
       "original": "Je ne préfère jamais un bon repas au sexe",
       "propuesta": "Je ne choisis jamais un bon repas plutôt que le sexe"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Éclipse",
+      "propuesta": "Éclipse solaire"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Ours",
+      "propuesta": "Ours noir"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palmier",
+      "propuesta": "Palmier dattier"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Écran",
+      "propuesta": "Écran de projection"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "Tableau",
+      "propuesta": "Tableau noir"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Chaussure",
+      "propuesta": "Chaussure de ville"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Cacao",
+      "propuesta": "Cacao en poudre"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Meuble à tiroirs",
+      "propuesta": "Table de chevet"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "Camionnette",
+      "propuesta": "Pick-up"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Gambas",
+      "propuesta": "Ouassou"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "Galerie",
+      "propuesta": "Galerie d'art"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "Café-restaurant",
+      "propuesta": "Café (établissement)"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Chêne vert",
+      "propuesta": "Acajou"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Voiture de transport avec chauffeur",
+      "propuesta": "VTC"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ginger ale",
+      "propuesta": "Soda au gingembre"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Milkshake"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
