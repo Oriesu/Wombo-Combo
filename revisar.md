@@ -191,7 +191,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          194
+          283
         ]
       ]
     }
@@ -2912,12 +2912,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 183,
       "original": "Utánozz egy német orgazmust.",
       "propuesta": "Utánozz egy orgazmust németül."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Dobj fel egy érmét. Fejnél vegyél le egy ruhadarabot; írásnál vetess le egyet valakivel, akit választasz.",
+      "propuesta": "Dobj fel egy érmét. Fejnél vegyél le magadról egy ruhadarabot; írásnál vegyél le egyet egy általad választott játékosról."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Állj fel, játssz Cupido-t, és lőj képzeletbeli nyilat két választott játékosra. Csókolják meg egymást, vagy igyanak 3 kortyot.",
+      "propuesta": "Állj fel, játssz Ámort, és lőj képzeletbeli nyilat két választott játékosra. Csókolják meg egymást, vagy igyanak fejenként 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Mutogasd el ezt: reggeli merevedéssel ébredni.",
+      "propuesta": "Mutogasd el, milyen reggeli merevedéssel ébredni. A többiek találják ki!"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Mutogasd el ezt: herét nyalni.",
+      "propuesta": "Mutogasd el, hogyan nyalnál meg egy herét. A többiek találják ki!"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Mutogasd el ezt: óvszert felhúzni.",
+      "propuesta": "Mutogasd el, hogyan húznál fel egy óvszert. A többiek találják ki!"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Nézzetek egymás szemébe ---- játékossal, és felváltva mondjátok a legjobb reggaetonos dumáitokat. Aki előbb nevet vagy kifogy, iszik.",
+      "propuesta": "Nézzetek egymás szemébe ---- játékossal, és felváltva idézzetek a legjobb rapszövegeitekből. Aki előbb nevet vagy kifogy az ötletekből, iszik."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Készíts italt annak, akinek a legüresebb a pohara, mintha bartender lennél.",
+      "propuesta": "Készíts pultosként egy italt annak, akinek a legüresebb a pohara."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Vedd le a pólódat egy körre, vagy igyál 3 kortyot.",
+      "propuesta": "Vedd le a pólódat, amíg újra rád nem kerül a sor, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "Vetkőzz le egy ruhadarabot érzékien, vagy igyál 3 kortyot.",
+      "propuesta": "Vegyél le érzékien egy ruhadarabot, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "A többiek összesen #### barackot adnak a fejedre. Minden megivott korttyal eggyel kevesebbet kapsz.",
+      "propuesta": "A többiek összesen #### enyhe tarkón legyintést adnak neked. Minden megivott korttyal eggyel kevesebbet kapsz."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Légy szolidáris: idd ugyanazt, amit a következő két játékos.",
+      "propuesta": "Légy szolidáris: igyál ugyanannyit, mint a következő két játékos."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "Suttogd a hét napjait szexi hangon a tőled balra ülő játékos fülébe, vagy igyál 3 kortyot",
+      "propuesta": "Suttogd a hét napjait szexi hangon a tőled balra ülő játékos fülébe, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "Suttogd az év hónapjait szexi hangon a tőled jobbra ülő játékos fülébe, vagy igyál 3 kortyot",
+      "propuesta": "Suttogd az év hónapjait szexi hangon a tőled jobbra ülő játékos fülébe, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Egy körön át minden mondatodat fejezd be azzal, hogy „bazdmeg”. Ha elfelejted, iszol.",
+      "propuesta": "Egy körön át minden mondatodat fejezd be azzal, hogy „tesó”. Ha elfelejted, iszol."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Megszívtad: csinálj #### négyütemű fekvőtámaszt",
+      "propuesta": "Megszívtad: csinálj #### négyütemű fekvőtámaszt."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    195
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
