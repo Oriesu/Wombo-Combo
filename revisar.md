@@ -187,7 +187,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -9093,11 +9100,53 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "bihîstin",
       "propuesta": "şîrê tevlihev"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "rules",
+      "indice": 2,
+      "original": "Her lîstikvan ji xwe re fêşekek wek paşnav hilbijêre; divê heta dawiyê hemû bi wan paşnavan bang bikin",
+      "propuesta": "Her lîstikvan heqaretekê wek paşnavê xwe hilbijêre; divê heta dawîya lîstikê hemû hev bi wan paşnavan bang bikin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Ji bo du dewran divê hûn biaxivin, bi qestî yek ji dengên dijwar ên di zimanê xwe de xelet bilêv bikin.",
+      "propuesta": "Di du doran de divê tu bi qestî yek ji dengên dijwar ên zimanê xwe şaş bilêv bikî."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Lîstikvanên din te bi awayekî nerehet û acizker li xwe dikin; heta dawiyê wisa bimîne",
+      "propuesta": "Lîstikvanên din cilên nerehet û acizker li te dikin; heta dawîya lîstikê wisa bimîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Bacê zêde hat: her lîstikvan cilêk ji xwe dike û heta dawiyê bê wî cilî dimîne",
+      "propuesta": "Bacê zêde hat: her lîstikvan cilek ji xwe derdixe û heta dawîya lîstikê bê wî cilî dimîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Heke îşev giya hebe, di 2 doran de qurt dibin dûd. Heke tune be an lîstikvan nedûxîne, tenê qurt du qat dibin ☺️​",
+      "propuesta": "Heke îşev marihuana hebe, di 2 doran de şûna her qurtekê carek cixareya wê bikişînin. Heke tune be an lîstikvan nekişîne, tenê qurt du qat dibin ☺️​"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Di nav lîstikê de du caran dikarî lîstikvanekî din bidî ku meydanekê li şûna te bike. Carekê divê tu meydanekê li şûna lîstikvanekî din bikî. Heke lîstik biqede û te ev nekiribe, ew dikarin tola xwe ji te bistînin",
+      "propuesta": "Di nav lîstikê de du caran dikarî lîstikvanekî din bidî ku meydanekê li şûna te bike. Carekê divê tu meydanekê li şûna lîstikvanekî din bikî. Heke lîstik biqede û te ev nekiribe, lîstikvanên din dikarin tola xwe ji te bistînin."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
