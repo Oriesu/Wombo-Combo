@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -2168,12 +2168,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 58,
       "original": "Na 1 kino 10, okopesa performance na yo ya sexe note nini?",
       "propuesta": "Na 1 kino 10, okomipesa note boni na ndenge osibaka?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Esika nini osalaki rapport sexuel ya liboso?",
+      "propuesta": "Esika nini osibaki mpo na mbala ya liboso?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "Groupe ekotuna yo motuna; osengeli koyanola na vérité nyonso",
+      "propuesta": "Bato ya groupe bakotuna yo motuna; osengeli koyanola na solo nyonso"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Vraiment taille ezali na importance? Mpo na nini?",
+      "propuesta": "Monene na yango ezali na ntina mpenza? Mpo na nini?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Tozali na 2040: nani azali riche, nani akumbaka motuka epumbwaka, mpe nani afandaka na se ya pont?",
+      "propuesta": "Tozali na 2040: nani azali mozwi, nani akumbaka motuka epumbwaka, mpe nani afandaka na se ya pont?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Ozali na danger mpe obengi basani 2: nani akozongisa mbala moko mpe nani akozongisa poso moko sima?",
+      "propuesta": "Ozali na danger mpe obengi basani 2: nani akoyanola mbala moko mpe nani akoyanola poso moko nsima?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Osila kopesa kiss na moto ya genre moko na yo?",
+      "propuesta": "Osila kopesa lipwepwe na moto oyo azali mwasi lokola yo to mobali lokola yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Osila kosala besoin na esika oyo ezalaki toilette te? Wapi?",
+      "propuesta": "Osila kosumba na esika oyo ezalaki toilette te? Wapi?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Osila kosala likambo oyo ozali na regret mpo ozalaki molangwi?",
+      "propuesta": "Osila kosala likambo ntango olangwaki mpe oyokaki regret nsima?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Osila kosala infidélité? Na nani?",
+      "propuesta": "Osila kokosa partenaire na yo na moto mosusu? Na nani?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Osila kosiba na moto ya genre moko na yo?",
+      "propuesta": "Osila kosiba na moto oyo azali mwasi lokola yo to mobali lokola yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Osila kozwa rêve érotique na moto moko oyo azali awa?",
+      "propuesta": "Osila kozwa orgasme na ndoto na yo elongo na moto moko oyo azali awa?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Okofuta mpo na kozonga na moment moko ya kala? Boniboni, wapi mpe mpo na nini?",
+      "propuesta": "Okofuta mbongo mpo na kozonga na ntango moko ya kala? Boniboni, ntango nini mpe mpo na nini?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Okolimbisa infidélité ya partenaire na yo na meilleur ami na yo?",
+      "propuesta": "Okolimbisa partenaire na yo soki akosi yo na moninga na yo ya motema?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Opesaki kiss ya liboso na mibu boni?",
+      "propuesta": "Opesaki lipwepwe ya liboso na mibu boni?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Nini ya audacieux koleka osila kosala na soirée?",
+      "propuesta": "Likambo nini ya mpiko koleka osila kosala na soirée?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Nini ya dégoûtant koleka osila kosala na esika ya public?",
+      "propuesta": "Likambo nini ya mabe mpe ya mbindo koleka osila kosala na esika ya public?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Nini ya soni koleka tokoki kokuta na historique na yo?",
+      "propuesta": "Nini ya soni koleka tokoki kokuta na historique ya Internet na yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Nini epesaka yo posa mingi koleka?",
+      "propuesta": "Nini epesaka yo posa ya kosiba koleka?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Okosala nini soki ---- ayoki nsolo mabe?",
+      "propuesta": "Okosala nini soki ---- azali kobimisa nsolo mabe?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Okosala nini soki otindi nude na erreur na groupe ya classe to mosala mpe okoki ko supprimer yango te?",
+      "propuesta": "Okosala nini soki otindi photo na yo bolumbu na erreur na groupe ya classe to mosala mpe okoki kolongola yango te?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Okosala nini soki partenaire ya ndeko na yo ameki ko draguer yo?",
+      "propuesta": "Okosala nini soki partenaire ya ndeko na yo ameki koluka bolingo na yo?"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Okosala nini soki okangi moko ya baboti na yo azali kosala infidélité na mosusu?",
+      "propuesta": "Okosala nini soki okangi moko ya baboti na yo azali kokosa mosusu na moto mosusu?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
