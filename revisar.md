@@ -109,6 +109,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -1842,11 +1848,466 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Tettwaɛerḍeḍ ɣer party, ilaq ad tawiḍ 3 n tɣawsiwin i ibeddun s usekkil amezwaru n yisem-ik. D acu ara tawiḍ?",
       "propuesta": "Tettwaɛerḍeḍ ɣer tmeɣra, ilaq ad tawiḍ 3 n tɣawsiwin i ibeddun s usekkil amezwaru n yisem-ik. D acu ara tawiḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Deg takerḍa imaginaire, anwa i ur tettekkaḍ yid-s werǧin?",
+      "propuesta": "Ma tezwiḍ deg uxemmem-ik ad takreḍ, anwa i ur tettekkaḍ yid-s werǧin?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Anwa i yettshow-off ugar n wiyaḍ deg réseaux sociaux?",
+      "propuesta": "Anwa i yesskanen iman-is ugar n wiyaḍ deg iẓeḍwan inmettiyen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Anwa i izemren ad yeffeɣ deg reality show?",
+      "propuesta": "Anwa i izemren ad yeffeɣ deg wahil n tilibizyu n tudert n tidet am Big Brother?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Anwa i yezmer mazal yetṭṭes s doudou?",
+      "propuesta": "Anwa i izemren mazal yeṭṭes s wurar aleqqaq gar yifassen-is?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Anwa i izemren ad yili yeswa l'alcool seg ṣṣbeḥ?",
+      "propuesta": "Anwa i izemren ad yili yeswa ccrab seg ṣṣbeḥ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Anwa i yesseḥbib ugar?",
+      "propuesta": "Anwa i yessudunen xir n wiyaḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Anwa i izemren ad yili d conducteur akk diri?",
+      "propuesta": "Anwa i izemren ad yessucceḍ aṭas mi yettawi tomobil?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Anwa i d-yettawi pranks ur yesseḍṣayen ḥedd?",
+      "propuesta": "Anwa i d-yettawin tiḍsa ur yesseḍṣayen ḥedd?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Anwa i izemren ad iruḥ deg party ur nessin ara anda yella?",
+      "propuesta": "Anwa i izemren ad yeɣli seg allen-nneɣ deg tuffɣa n tmeddit?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Anwa i yettwahḥec i partenaire-is ugar n wiyaḍ?",
+      "propuesta": "Anwa i yettwahḥec i win yid-s deg tayri ugar n wiyaḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Anwa i iḥemmlen likes n réseaux sociaux ugar n wayen ilaq?",
+      "propuesta": "Anwa i iḥemmlen aṭas ticraḍ n usmenyif deg iẓeḍwan inmettiyen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Anwa i tɣileḍ ad yili yefreḥ ugar ma yella yedder deg les années 80?",
+      "propuesta": "Anwa i tɣileḍ ad yili yefreḥ ugar ma yella yedder deg yiseggasen n 80?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Anwa i izemren ad yeqqim am étoile de mer deg sexe, ur ixeddem kra?",
+      "propuesta": "Anwa i izemren ad yeqqim am yiṭri n yilel deg wassaɣ n tuzzuft, ur yettḥerrik ara?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Anwa i izemren ad yili igerrzen akk deg sexe oral?",
+      "propuesta": "Anwa i izemren ad yili igerrzen akk deg wassaɣ n tuzzuft s uqemmum?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Anwa i izemren ad yili yesseḍ ugar n pénis deg tudert-is?",
+      "propuesta": "Anwa i izemren ad yili yesseḍḍ ugar n uzufen deg tudert-is?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Anwa i d-yettḥecm ugar mi ara yessneɛtay yiwen? Ma yella yewwet zher ass-a, yesɛa lḥeqq ad yerr revenge.",
+      "propuesta": "Anwa i d-yettḥecmen ugar mi ara yettnadi ad yessen yiwen deg tayri? Ma yewwet zher iḍ-a, yesɛa lḥeqq ad yeɛreḍ tikelt nniḍen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Anwa i izemren ad yili yegguma ad yeffeɣ ɣer party, sakin mi yewweḍ ur yebɣi ara ad yuɣal?",
+      "propuesta": "Anwa i izemren ad yili yegguma ad yeffeɣ ɣer unecreḥ, maca mi yeffeɣ ur yebɣi ara ad yuɣal ɣer uxxam?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Anwa i izemren ad xedmen-as trahison?",
+      "propuesta": "Anwa i izemren ad xedmen-as lxiyana?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Anwa i izemren ad yeṭṭef partenaire n umeddukel-is?",
+      "propuesta": "Anwa i izemren ad yeṭṭef win yellan deg tayri akked umeddukel-is?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Anwa i izemren xas deg +30°C ad yawi jacket «just in case»?",
+      "propuesta": "Anwa i izemren xas deg 30°C ad yawi taksiwt n ufella «ma yella teḥwaǧ»?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Anwa i d-yettawi ex-is deg yal ameslay?",
+      "propuesta": "Anwa i d-yettawin win yid-s yellan zik deg yal ameslay?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Anwa i izemren ad yemmet mazal d virgin?",
+      "propuesta": "Anwa i izemren ad yemmet war ma yesɛa assaɣ n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Anwa i iḥwaǧen gorgée-nniḍen ugar n wiyaḍ?",
+      "propuesta": "Anwa i iḥwaǧen tissit-nniḍen ugar n wiyaḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Anwa i izemren ad iḥwaǧ akebbuḍ amaynut s zzerb?",
+      "propuesta": "Anwa i izemren ad iḥwaǧ tasa tamaynut s zzerb?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Anwa i izemren ad yeǧǧ messages war tiririt?",
+      "propuesta": "Anwa i izemren ad yeǧǧ iznan war tiririt?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Anwa i izemren ad yeddu war sous-vêtement?",
+      "propuesta": "Anwa i izemren ad yeddu war iceṭṭiḍen n ddaw?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Anwa i izemren ad d-yekker deffir party ur yeǧǧi kra deg ccfawa?",
+      "propuesta": "Anwa i izemren ad d-yekker deffir tuffɣa n tmeddit ur yeǧǧi kra deg ccfawa?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Anwa i izemren ad iḍeyyeɛ virginity-is akk d aneggaru?",
+      "propuesta": "Anwa i izemren ad yesɛu assaɣ n tuzzuft i tikkelt tamezwarut d aneggaru?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Anwa i izemren ad yexdem trahison?",
+      "propuesta": "Anwa i izemren ad yexdem lxiyana?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Anwa i izemren ad isemmi mmi-s s yisem n personnage n série, film neɣ jeu vidéo?",
+      "propuesta": "Anwa i izemren ad isemmi mmi-s s yisem n uwadem n usray, asaru neɣ urar n uvidyu?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "Anwa i izemren ad yessefruḥ party sakin ad yeɛyu uqbel ad yeffeɣ?",
+      "propuesta": "Anwa i izemren ad d-yessumer tuffɣa sakin ad yeɛyu uqbel ad yeffeɣ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Anwa i izemren ad yini «ad d-aseɣ» i yal plan?",
+      "propuesta": "Anwa i izemren ad yini «ih» i yal aɣawas?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Anwa i izemren ad yuɣal d religieuse?",
+      "propuesta": "Anwa i izemren ad yuɣal d tameɣrabit i yesseqdacen iman-is i ddin?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Anwa i izemren ad yeṭṭes deg classe?",
+      "propuesta": "Anwa i izemren ad yeṭṭes deg tneɣrit?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Anwa i izemren ad yessneɛtay yiwen ur nessin ara deg party, ad yuɣal d ameddukel-is s zzerb?",
+      "propuesta": "Anwa i izemren ad yessen yiwen ur nessin ara deg tuffɣa n tmeddit u ad yuɣal d ameddukel-is s zzerb?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "Anwa i izemren ad yuɣal d célèbre?",
+      "propuesta": "Anwa i izemren ad yuɣal d amdan yettwassnen?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "Anwa i izemren ad yuɣal d amerkan deg casino?",
+      "propuesta": "Anwa i izemren ad yuɣal d amerkanti deg kazino?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Anwa i izemren préservatifs-is ad fukken date war ma ten-yessemres?",
+      "propuesta": "Anwa i izemren ad yeǧǧ tazmert n préservatifs-is ad tfak war ma ten-yessemres?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "Anwa i izemren ad yettu anniversaire n wiyaḍ?",
+      "propuesta": "Anwa i izemren ad yettu ass n tlalit n wiyaḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Anwa i izemren ad yettu anniversaire n partenaire-is?",
+      "propuesta": "Anwa i izemren ad yettu ass n tlalit n win yid-s deg tayri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Anwa i izemren ad d-yefk gaz sakin ad yini «mačči d nekk»?",
+      "propuesta": "Anwa i izemren ad yerḍ sakin ad yini «mačči d nekk»?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "Anwa i izemren ad yili d adopted?",
+      "propuesta": "Anwa i izemren ad yili d aqcic i d-ssnen imawlan ur ten-id-yurwin ara?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Anwa i yettcontrôli partenaire-is ugar n wiyaḍ?",
+      "propuesta": "Anwa i iḥemmlen ad iḥkem ɣef wiyaḍ ugar n wiyaḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Anwa i izemren ad yili d traître?",
+      "propuesta": "Anwa i izemren ad yexdem lxiyana i win yid-s deg tayri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Anwa i izemren ad yidir s idrimen n partenaire-is?",
+      "propuesta": "Anwa i izemren ad yidir s idrimen n win yid-s deg tayri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Anwa i izemren ad yuɣal d professionnel n ad iḥbes baiser deg seconde taneggarut?",
+      "propuesta": "Anwa i izemren ad yissin ad irwel i usuden deg tasint taneggarut?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Anwa i izemren ad yili d sugar baby?",
+      "propuesta": "Anwa i izemren ad yili akked yiwen amerkanti i idrimen-is neɣ i tikciwin-is?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Anwa i izemren ad yili soumis deg sexe?",
+      "propuesta": "Anwa i izemren ad yeǧǧ win yid-s ad yeḥkem deg wakud n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Anwa i izemren ad yili d obsessif maniaco s tuffra?",
+      "propuesta": "Anwa i izemren s tuffra ad yettxemmem aṭas ɣef yal taɣawsa?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Anwa i izemren ad yessers tugna deg réseaux sociaux xas ma wiyaḍ ffɣen-d deg-sen diri?",
+      "propuesta": "Anwa i izemren ad yessers tugna deg iẓeḍwan inmettiyen xas ma wiyaḍ ffɣen-d deg-s diri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Anwa i izemren imawlan-is ad t-ssiwlen ugar n wiyaḍ acku yella dagi ass-a?",
+      "propuesta": "Anwa i izemren imawlan-is ad fernen fell-as ugar n wiyaḍ acku yella dagi iḍ-a?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Anwa i izemren ad d-yerr i message deffir sin n ddur?",
+      "propuesta": "Anwa i izemren ad d-yerr i izen deffir snat n ddurat?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Anwa ara k-iɛiwen mi teṭṭfeḍ toilettes teḥwaǧeḍ tallalt?",
+      "propuesta": "Anwa ara k-iɛiwen mi teṭṭfeḍ lkas n tazeqfaɣt la terreḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Anwa i izemren ad yili interdit d'entrée deg club?",
+      "propuesta": "Anwa i izemren ad as-qeḍɛen anekcum ɣer umkan n unecreḥ n yiḍ?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Anwa i izemren taẓekka-s ad tili d ticebḥant akk?",
+      "propuesta": "Anwa i izemren aqerqur-is ad yili d acebḥan akk?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Anwa i izemren imawlan-is ad ilin d imawlan i qerben gar-asen?",
+      "propuesta": "Anwa i izemren imawlan-is ad ilin d atmaten?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Anwa i yesɛan goût musical akk diri?",
+      "propuesta": "Anwa i yesɛan lḥemmal n ccna akk diri?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Anwa i izemren ad yesɛu problème n dysfonction sexuelle?",
+      "propuesta": "Anwa i izemren ad yesɛu ugur deg wassaɣ n tuzzuft?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Anwa i izemren ad yesɛu grossesse ur nettwaheggi ara?",
+      "propuesta": "Anwa i izemren ad tesɛu tadist war lebɣi-s neɣ ad yerr yiwet s tadist war ma yebɣa?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Anwa i izemren ad yesɛu reality show ines?",
+      "propuesta": "Anwa i izemren ad yesɛu ahil n tilibizyu ɣef tudert-is?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Anwa i izemren ad yebdu rupture akked partenaire-is?",
+      "propuesta": "Anwa i izemren ad yeǧǧ win yid-s deg tayri d amezwaru?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Anwa i izemren ad ifakk iḍ-a s vomi?",
+      "propuesta": "Anwa i izemren ad ifakk iḍ-a s ad yerr?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Anwa i izemren ad ixdem deg ferme?",
+      "propuesta": "Anwa i izemren ad ixdem deg tferka?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Anwa i izemren ad iruḥ ɣer club, sakin ur yettreqqiṣ ara akk?",
+      "propuesta": "Anwa i izemren ad iruḥ ɣer umkan n unecreḥ n yiḍ, sakin ur yettreqqiṣ ara akk?"
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Anwa i izemren ad yuɣal ɣer ex-is?",
+      "propuesta": "Anwa i izemren ad yuɣal ɣer win yid-s yellan zik?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
