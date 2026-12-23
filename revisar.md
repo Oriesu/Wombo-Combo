@@ -193,6 +193,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -9142,11 +9148,46 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Di nav lîstikê de du caran dikarî lîstikvanekî din bidî ku meydanekê li şûna te bike. Carekê divê tu meydanekê li şûna lîstikvanekî din bikî. Heke lîstik biqede û te ev nekiribe, ew dikarin tola xwe ji te bistînin",
       "propuesta": "Di nav lîstikê de du caran dikarî lîstikvanekî din bidî ku meydanekê li şûna te bike. Carekê divê tu meydanekê li şûna lîstikvanekî din bikî. Heke lîstik biqede û te ev nekiribe, lîstikvanên din dikarin tola xwe ji te bistînin."
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Bi dorê paytextên Ewropayê bibêjin",
+      "propuesta": "Bi dorê paytextên welatên Rojhilata Navîn bibêjin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Bi dorê cureyên çûkan bibêjin",
+      "propuesta": "Bi dorê cureyên çûçikan bibêjin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Bi dorê gotinên navdar ên serialên televîzyonê bibêjin",
+      "propuesta": "Bi dorê gotinên navdar ên rêzefîlmên komediyê bibêjin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Bi dorê peyv û gotinên ku wateya 'vexwarin' dikin bibêjin",
+      "propuesta": "Bi dorê peyv û gotinên ku heman wateya «vexwarin» didin bibêjin (gotinên biwêj jî dibin)"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Bi dorê superqehreman bibêjin",
+      "propuesta": "Bi dorê navên superqehremanan bibêjin"
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
