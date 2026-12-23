@@ -242,7 +242,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          242
+          283
         ]
       ]
     }
@@ -4076,12 +4076,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 230,
       "original": "30 sekundes rādi savu dibenu, lai kompānija var novērtēt, vai tas ir labs. Ja saka “nē”, izdzer 2 malkus; ja “jā”, 3.",
       "propuesta": "30 sekundes atliec dibenu, lai kompānija var nobalsot, vai tev ir lielisks dibens. Ja saka «nē», izdzer 2 malkus; ja «jā», 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Ļauj citam spēlētājam tev iepļaukāt vai izdzer 3 malkus.",
+      "propuesta": "Ļauj citam spēlētājam iesist tev pļauku vai izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "Bez atvainošanās: izdzer savu glāzi vienā rāvienā.",
+      "propuesta": "Sorry not sorry: izdzer savu glāzi vienā rāvienā."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "Dungo spēlētājam pa labi vienu dziesmu, izmantojot tikai “la-la”. Ja uzmin, sadali 3 malkus; ja ne, tu izdzer 3.",
+      "propuesta": "Dungo spēlētājam pa labi vienu dziesmu, izmantojot tikai skaņu «ka». Ja uzmin, sadali 3 malkus; ja ne, tu izdzer 3."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Tev ir viena kārta, lai slepus fotografētu vienu spēlētāju. Ja viņš nepamana, izdzer 2 malkus; ja pamana, dzer tu.",
+      "propuesta": "Tev ir viena kārta, lai slepus fotografētu izvēlētu spēlētāju. Ja viņš nepamana, viņš izdzer 2 malkus; ja pamana, tos izdzer tu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "Tu un ---- ejat pa improvizētu mēli kā modes skatē. Kurš uzstājas sliktāk, pilda kompānijas izvēlētu uzdevumu.",
+      "propuesta": "Tu un ---- ejat pa improvizētu podiumu kā modes skatē. Kurš uzstājas sliktāk, pilda kompānijas izvēlētu uzdevumu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "Nepaveicās: izpildi #### burpijus",
+      "propuesta": "Nu gan ieberzies: izpildi #### burpijus."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    243
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
