@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          189
         ]
       ]
     },
@@ -1753,12 +1753,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Es nekad neesmu atstājusi ziņu neatbildētu, jo bija pagājis pārāk daudz laika un es biju samulsis.",
       "propuesta": "Man nekad nav gadījies neatbildēt uz ziņu, jo pagājis tik daudz laika, ka jau kauns atbildēt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Es nekad neesmu lejupielādējis aplikāciju, esmu to atvēris vienreiz un nekad vairs.",
+      "propuesta": "Man nekad nav gadījies lejupielādēt aplikāciju, atvērt to vienreiz un pēc tam vairs nekad."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Es nekad neesmu atbildējis sveicienu, kas patiesībā nebūtu adresēts man.",
+      "propuesta": "Man nekad nav gadījies atbildēt uz sveicienu, kas patiesībā nebija domāts man."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Nekad neesmu teikusi, ka man nepatīk Ziemassvētki, un tad brīvdienas esmu uztvēris diezgan nopietni.",
+      "propuesta": "Man nekad nav gadījies teikt, ka man nepatīk Ziemassvētki, un pēc tam pašam tos svinēt uz nebēdu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Es nekad neesmu teicis «kā jau mans kolēģis paskaidroja», jo man nebija ne jausmas, ko vēl piebilst.",
+      "propuesta": "Es nekad neesmu teicis «kā jau mans kolēģis paskaidroja», jo man nebija ne sūda ko piebilst."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Es nekad neesmu teicis \"kāds sūds mobilais tālrunis\", ja problēma nepārprotami bija mana.",
+      "propuesta": "Es nekad neesmu teicis «kāds sūds tas telefons», kaut gan pats vien biju vainīgs."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "Nekad neesmu teicis \"es netiesāju\" tieši pirms tiesāšanas.",
+      "propuesta": "Es nekad neesmu teicis «es nevienu nenosodu» tieši pirms kāda nosodīšanas."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Nekad nav gadījies nodot spermas paraugu.",
+      "propuesta": "Es nekad neesmu ziedojis spermu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "Nekad nav gadījies domāt, vai kādu no šeit esošajiem patiesībā pievelk cita dzimuma cilvēki, nekā šis cilvēks saka.",
+      "propuesta": "Es nekad neesmu šaubījies par kāda no klātesošajiem seksuālo orientāciju."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Es nekad neesmu sācis diētu pirmdienās un nosūtījis to ellē pirms trešdienas.",
+      "propuesta": "Es nekad neesmu pirmdien sācis diētu un jau pirms trešdienas pasūtījis to dirst."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Es nekad savā iztēlē neesmu atkārtojis strīdu un uzvarējis ar pārliecinošu uzvaru.",
+      "propuesta": "Es nekad neesmu iztēlē vēlreiz izspēlējis strīdu, kurā pats gūstu graujošu uzvaru."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Nekad nav gadījies ballītē nonākt tik tuvu nelaimei, ka viss varēja beigties ļoti slikti.",
+      "propuesta": "Man nekad nav gadījies ballītē teju zaudēt dzīvību."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Es nekad neesmu nonācis draugu zonā.",
+      "propuesta": "Es nekad neesmu nonācis friendzone."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Es nekad neesmu pārspīlējis anekdoti, kamēr tā nebija tehniski izdomāta.",
+      "propuesta": "Es nekad neesmu tik ļoti pārspīlējis kādu atgadījumu, ka tas faktiski jau kļuva par izdomātu stāstu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Es nekad neesmu izlikusies, ka saprotu, ko mehāniķis man skaidro, lai nešķistu, ka viņi varētu mani viegli izkrāpt.",
+      "propuesta": "Man nekad nav gadījies tēlot, ka saprotu automehāniķa skaidrojumu, lai neizskatītos pēc viegli apkrāpjama cilvēka."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Es nekad neesmu izlikusies atpazīt kādu, kurš mani skaidri pazīst, un man nebija ne jausmas, kas viņi ir.",
+      "propuesta": "Man nekad nav gadījies izlikties, ka atpazīstu cilvēku, kurš mani acīmredzami pazīst, kaut gan man nav ne sūda nojausmas, kas tas ir."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    190
   ]
 }
 <!-- AUDIT-END -->
