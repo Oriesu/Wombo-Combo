@@ -158,6 +158,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -911,12 +917,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "Kuram visdrīzāk gadītos nevēlama grūtniecība?",
       "propuesta": "Kuram visdrīzāk gadītos nevēlama grūtniecība vai kurš neplānoti padarītu kādu grūtu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Vai tu labāk izdzertu šotu no spalvaina nabas vai skūpstītos ar mēli ar bezzobainu cilvēku?",
+      "propuesta": "Vai tu labāk izdzertu šotu no spalvainas nabas vai skūpstītos ar mēli ar bezzobainu cilvēku?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Vai tu labāk veselu gadu ēstu tikai rīsu pudiņu vai 3 mēnešus katru dienu atsistu mazo kājas pirkstiņu pret mēbelēm?",
+      "propuesta": "Vai tu labāk veselu gadu ēstu putru vai 3 mēnešus katru dienu atsistu mazo kājas pirkstiņu pret mēbelēm?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "Vai tu labāk apēstu savu mājdzīvnieku vai ļautu tam apēst tevi?",
+      "propuesta": "Vai tu labāk apēstu savu mājdzīvnieku vai tavs mājdzīvnieks apēstu tevi?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Vai tu labāk ar zobiem izrautu bezpajumtnieka ķermeņa apmatojumu vai ļautu gorillai uz kokaīna tevi masturbēt ar pilnu spēku?",
+      "propuesta": "Vai tu labāk ar zobiem izrautu bezpajumtnieka apmatojumu vai tevi no visa spēka masturbētu kokaīna atkarīga gorilla?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Vai tu labāk izkustu katru reizi, kad līst lietus, vai suņiem smaržotu neatvairāmi garšīgi?",
+      "propuesta": "Vai tu labāk izšķīstu, tiklīdz tev pieskaras lietus, vai suņiem šķistu ļoti apetītlīgs?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Vai tu labāk saņemtu 50 000 € vai ļautu savam labākajam draugam saņemt 1 000 000 €?",
+      "propuesta": "Vai tu labāk vinnētu 45 000 € vai tavs labākais draugs vinnētu 900 000 €?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Vai tu labāk katra orgasma laikā kliegtu “Waka Waka” vai dabūtu orgasmu katru reizi, kad dzirdi Šakiru?",
+      "propuesta": "Vai tu labāk katra orgasma laikā kliegtu “Waka Waka” vai dabūtu orgasmu katru reizi, kad skan Šakiras dziesma?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Vai tu labāk runātu Mikija Peles balsī vai dzirdētu savas domas 50 gadus veca fūres šofera balsī, kurš smēķē divas paciņas dienā?",
+      "propuesta": "Vai tu labāk runātu Mikija Peles balsī vai dzirdētu savas domas 50 gadus veca smēķējoša fūres šofera balsī?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Vai tu labāk sauktos Ādolfs Hitlers vai izskatītos tieši kā viņš — ar ūsām un visu pārējo?",
+      "propuesta": "Vai tu labāk sauktos Ādolfs Hitlers vai tev būtu viņa seja ar visām ūsām?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Lai paliktu dzīvs, tev vajadzīga baterija: vai labāk izvēlētos bateriju, kas tur 4 stundas, vai neierobežotu bateriju, bet dzīvotu ne ilgāk par 50 gadiem?",
+      "propuesta": "Lai paliktu dzīvs, tev vajadzīga baterija: vai tu labāk izvēlētos 4 stundu darbības laiku vai neierobežotu darbības laiku, bet mūžu tikai 50 gadus garu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Vai jūs labāk gulētu astoņas stundas desmit minūtēs, bet pamostos, kliedzot \"Es esmu tosteris!\" bez apstājas nākamās trīsdesmit minūtes vai nekad nevajag gulēt, bet katru dienu divas stundas jāguļ nekustīgi kā manekenam?",
+      "propuesta": "Vai tu labāk izgulētos 10 minūtēs kā 8 stundās, bet pamostoties vēl 30 minūtes kliegtu “Es esmu tosteris!”, vai nekad vairs negulētu, bet katru dienu 2 stundas stāvētu nekustīgi kā manekens?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Vai spējat kļūt neredzamai, kad vien vēlaties, bet jūsu drēbes joprojām ir redzamas, vai arī staigāt cauri sienām, bet to darot, zvanīt trauksmei?",
+      "propuesta": "Vai tu labāk varētu kļūt neredzams pēc vēlēšanās, bet drēbes paliktu redzamas, vai iet cauri sienām, bet katru reizi ieslēgtos trauksmes signāls?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Vai ir iespēja atgriezties laikā piecas minūtes reizi dienā, bet vista tevi vajā nākamās 24 stundas, vai arī spēju apturēt laiku piecas minūtes dienā, bet to darot, paliekot pilnīgi bez matiem?",
+      "propuesta": "Vai tu labāk reizi dienā varētu pagriezt laiku 5 minūtes atpakaļ, bet nākamās 24 stundas tevi vajātu vista, vai katru dienu apturētu laiku uz 5 minūtēm, taču tādēļ zaudētu visu ķermeņa apmatojumu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Spēja lidot, bet tikai tādā ātrumā, kā cilvēks iet, vai arī spēj teleportēties, bet vienmēr parādās ģērbies kā vista?",
+      "propuesta": "Vai tu labāk varētu lidot tikai iešanas ātrumā vai teleportēties jebkur, bet vienmēr ierasties vistas tērpā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Ka katru reizi, ieejot istabā, skan cirka mūzika vai ka katru reizi, kad izejat, visi klātesošie atviegloti aplaudē?",
+      "propuesta": "Vai tu labāk gribētu, lai ikreiz, ieejot istabā, skan cirka mūzika, vai lai ikreiz, iznākot no tās, visi ar atvieglojumu aplaudē?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Ka katru reizi, kad šķaudot, nokrīt bikses vai ka katru reizi, kad žāvāties, tu kliedz kā kaza?",
+      "propuesta": "Vai tu labāk gribētu, lai pie katras šķavas tev nokrīt bikses, vai lai katru reizi, žāvājoties, tu blētu kā kaza?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Vai tu labāk par katriem Latvijas futbola izlases vārtiem dabūtu pamatīgu pļauku no tuvākā cilvēka vai dzīvotu pasaulē, kur Injesta piedzima Nīderlandē un Nīderlande uzvarēja 2010. gada Pasaules kausā?",
+      "propuesta": "Vai tu labāk par katriem Latvijas hokeja izlases gūtajiem vārtiem dabūtu pamatīgu pļauku no tuvākā cilvēka vai dzīvotu pasaulē, kur Latvija 2023. gada pasaules čempionātā zaudēja ASV cīņā par bronzu?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
