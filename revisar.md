@@ -136,13 +136,70 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ຜັດກັນບອກຊື່ນະຄອນຫຼວງໃນເອີຣົບ",
+      "propuesta": "ຜັດກັນບອກຊື່ນະຄອນຫຼວງໃນອາຊີ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ຜັດກັນບອກຊື່ອາການເມົາຫຼືອາການເມົາຄ້າງ",
+      "propuesta": "ຜັດກັນບອກອາການຂ້າງຄຽງຈາກການເມົາ ຫຼື ເມົາຄ້າງ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "ຜັດກັນບອກຊື່ຂໍ້ອ້າງເພື່ອຍົກເລີກນັດອອກທ່ຽວ",
+      "propuesta": "ຜັດກັນບອກຂໍ້ອ້າງເພື່ອຍົກເລີກນັດອອກທ່ຽວ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "ຜັດກັນບອກຊື່ຄຳເວົ້າດັງໆຈາກ SpongeBob SquarePants",
+      "propuesta": "ຜັດກັນເວົ້າຄຳເວົ້າດັງໆຈາກກາຕູນສະປອນບັອບ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ຜັດກັນບອກຊື່ຕົວລະຄອນຈາກ The Simpsons",
+      "propuesta": "ຜັດກັນບອກຊື່ຕົວລະຄອນຈາກເດິ ຊິມສັນ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "ຜັດກັນບອກຊື່ທ່າ Kama Sutra",
+      "propuesta": "ຜັດກັນບອກທ່າຮ່ວມເພດໃນກາມະສູດ"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ຜັດກັນບອກຊື່ຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’. ຄຳສະແລງທົ່ວໄປນັບໄດ້ນຳ.",
+      "propuesta": "ຜັດກັນເວົ້າຄຳອື່ນທີ່ໃຊ້ແທນ ‘ດື່ມ’ (ສຳນວນກໍນັບໄດ້)"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
