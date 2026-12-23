@@ -264,6 +264,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -9829,12 +9835,85 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 274,
       "original": "ເທີໂມມິເຕີ",
       "propuesta": "ເຄື່ອງວັດອຸນຫະພູມ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "ນ້ຳອັດລົມ",
+      "propuesta": "ນ້ຳໂຊດາບໍ່ຫວານ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ສາຍໂສ້ງ",
+      "propuesta": "ສາຍຮັດໂສ້ງພາດບ່າ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ຕູ້ເກັບຂອງ",
+      "propuesta": "ຕູ້ລິ້ນຊັກ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ໄມ້ສາກ",
+      "propuesta": "ໄມ້ສາກສາມຫຼ່ຽມ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "ໂດນັດ",
+      "propuesta": "ປາທ່ອງໂກ໋"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "ແກ້ວໃສ",
+      "propuesta": "ແຜ່ນແກ້ວ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "ຊາຄາໂມມາຍ",
+      "propuesta": "ຊາດອກຄາໂມມາຍ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "ດາວລຶກ",
+      "propuesta": "ດາວລິກ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "ບາໂຣມິເຕີ",
+      "propuesta": "ເຄື່ອງວັດຄວາມດັນອາກາດ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ໄຂ່ຄົນ",
+      "propuesta": "ໄຂ່ຍີ"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ໝາປ່ານ້ອຍ",
+      "propuesta": "ໝາຈັກຄານ"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
