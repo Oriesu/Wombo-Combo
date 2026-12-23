@@ -114,6 +114,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -510,11 +516,25 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Suck it: do #### burpees",
       "propuesta": "Suck it up: do #### burpees"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Each team chooses the player with the best thighs. They compete to do the most squats in 20 seconds.",
+      "propuesta": "Each team chooses the player with the best thighs. The representative who does the most squats in 20 seconds wins."
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Who has the earliest morning alarm? Their team loses the round.",
+      "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
