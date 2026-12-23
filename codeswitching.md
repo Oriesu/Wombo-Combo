@@ -3394,3 +3394,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - Cadenas completas en inglés detectadas en `non_ios/beber`: `Smokers drink`, `Pisces drink`, `Single people drink`. Revisar expresiones completas fuera de la lengua objetivo, no solo coincidencias de palabras sueltas.
 - Detectar duplicación mecánica de verbos en devanagari (`कर करते`, `कर कइले`, `मेसेज मेसेज`, `जीभ जीभ`); interpretar según el contexto y la lengua, nunca sustitución ciega. Las marcas, títulos y abreviaturas internacionales no son por sí solos errores.
+
+### Maithili (`mai`)
+
+- Detectar sufijos latinos pegados a devanagari (`संकेतs`, `पोज़िशनs`, `पुश-अपs`, `मेसेजs`) y fragmentos de frases mezcladas (`कहियो नहि I`, `घुमाउ the बोतल`). Corregir el plural y el orden sintáctico según el contexto. Detectar asimismo la duplicación de `कर करैत` y `कर नहि केलहुँ` tras nombres verbales, sin aplicar sustituciones fuera de contexto.
