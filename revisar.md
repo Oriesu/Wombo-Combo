@@ -193,6 +193,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -5460,11 +5466,214 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Apes banget: lakukan #### burpee",
       "propuesta": "Apes banget: lakukan #### kali gerakan jongkok, ambil posisi telungkup dan lakukan tolakan, lalu bangkit sambil melompat"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, nasibmu ditentukan tim: minum 1 teguk untuk setiap HP di timmu yang layarnya retak atau pecah",
+      "propuesta": "----, nasibmu ditentukan tim: minum 1 teguk untuk setiap HP di timmu yang layarnya pecah atau tergores"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, pilih satu orang di timmu untuk minum satu shot. Kalau menolak, timmu kalah ronde ini.",
+      "propuesta": "----, pilih satu orang di timmu untuk menenggak segelas kecil minuman keras. Kalau menolak, timmu kalah ronde ini."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, kamu punya 1 menit mengamati pakaian tim lawan. Lalu keluar; mereka menyiapkan 6 pertanyaan tentang outfit mereka. Jawab 3 benar dan timmu menang.",
+      "propuesta": "----, kamu punya 1 menit mengamati pakaian tim lawan. Lalu keluar; mereka menyiapkan 6 pertanyaan tentang pakaian mereka. Jawab 3 dengan benar dan timmu menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Kedua tim bergiliran saling memberi pertanyaan yang nggak personal. Tim pertama yang nggak bisa jawab kalah.",
+      "propuesta": "Kedua tim bergiliran saling memberi pertanyaan yang nggak bersifat pribadi. Tim pertama yang nggak bisa jawab kalah."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Tim yang punya pemain yang paling baru belanja online kalah ronde ini.",
+      "propuesta": "Tim dari pemain yang paling baru belanja lewat internet kalah ronde ini."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Setiap tim pilih satu orang untuk minum satu shot. Setelah habis, balik gelas, taruh satu jari di atasnya lalu putar badan mengelilingi gelas 5 kali. Yang tercepat menang.",
+      "propuesta": "Setiap tim pilih satu orang untuk menenggak segelas kecil minuman keras. Setelah habis, balik gelas, taruh satu jari di atasnya lalu berjalan mengelilingi gelas 5 kali. Yang tercepat menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Setiap tim pilih satu orang untuk fashion show. Pemain dengan catwalk paling parah bikin timnya kalah.",
+      "propuesta": "Setiap tim pilih satu orang untuk peragaan busana. Pemain dengan gaya berjalan di panggung paling parah bikin timnya kalah."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Setiap tim pilih pemain dengan paha paling kuat. Mereka adu siapa paling banyak squat dalam 20 detik.",
+      "propuesta": "Setiap tim pilih pemain dengan paha paling bagus. Wakil yang paling banyak melakukan gerakan jongkok lalu berdiri dalam 20 detik membuat timnya menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Setiap tim pilih satu wakil dan isi gelas penuh. Yang pertama menghabiskan minuman lalu berhasil flip cup menang.",
+      "propuesta": "Setiap tim pilih satu wakil dan isi gelas penuh. Yang pertama menghabiskan minuman lalu berhasil menjentikkan gelas hingga mendarat terbalik menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Setiap tim punya 30 detik menulis sebanyak mungkin lagu yang ada kata 'minum' atau 'drink'. Tim dengan lagu lebih sedikit kalah.",
+      "propuesta": "Setiap tim punya 30 detik menulis sebanyak mungkin lagu yang ada kata 'minum'. Tim dengan lagu lebih sedikit kalah."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Tim yang punya pemain dengan chat belum dibaca paling banyak kalah ronde ini.",
+      "propuesta": "Tim yang punya pemain dengan pesan belum dibaca paling banyak kalah ronde ini."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Tim dengan total follower Instagram paling banyak menang.",
+      "propuesta": "Tim dengan total pengikut Instagram paling banyak menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Tim dengan variasi warna outfit paling banyak menang.",
+      "propuesta": "Tim dengan variasi warna pakaian paling banyak menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Tim dengan anggota yang punya dating app paling banyak bersulang lalu minum demi cinta",
+      "propuesta": "Tim dengan jumlah anggota yang memasang aplikasi kencan paling banyak bersulang lalu minum demi cinta"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Tim dengan jumlah pemain yang pernah upload di TikTok paling banyak kalah.",
+      "propuesta": "Tim dengan jumlah pemain yang pernah mengunggah video di TikTok paling banyak kalah."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Tim pertama yang menemukan benda berawalan C, M, dan T menang.",
+      "propuesta": "Tim pertama yang menemukan masing-masing satu benda berawalan C, M, dan T menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Tim dengan pemain yang masih follow mantan di Instagram paling banyak menang.",
+      "propuesta": "Tim dengan pemain yang masih mengikuti mantan di Instagram paling banyak menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Pemain yang penyimpanan HP-nya paling penuh membuat timnya menang.",
+      "propuesta": "Pemain yang menggunakan ruang penyimpanan HP paling banyak membuat timnya menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Tim dari pemain yang paling baru upload postingan di Instagram kalah.",
+      "propuesta": "Tim dari pemain yang paling baru mengunggah foto di Instagram kalah."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Tim pertama yang mengambil selfie grup dengan semua orang memasang ekspresi atau pose yang sama menang.",
+      "propuesta": "Tim pertama yang mengambil swafoto grup dengan semua orang memasang ekspresi atau pose yang sama menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Pemain pertama yang menunjukkan foto masa kecil yang lucu membuat timnya menang.",
+      "propuesta": "Pemain pertama yang menunjukkan foto masa kecilnya yang lucu membuat timnya menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Pemain pertama yang memulai video call dengan orang yang nggak ada di sini membuat timnya menang.",
+      "propuesta": "Pemain pertama yang memulai panggilan video dengan orang yang nggak ada di sini membuat timnya menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Selamat buat si genius yang mengusulkan main game ini. Timmu otomatis menang ronde ini.",
+      "propuesta": "Selamat buat si jenius yang mengusulkan main permainan ini. Timmu otomatis menang ronde ini."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Tim yang menyanyikan 'Happy Birthday' paling lambat dan dramatis menang.",
+      "propuesta": "Tim yang menyanyikan lagu 'Selamat Ulang Tahun' paling lambat dan dramatis menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Dalam 1 menit, tim yang bisa menulis paling banyak lagu yang punya kata 'minum' atau 'drink' menang.",
+      "propuesta": "Dalam 1 menit, tim yang bisa menulis paling banyak lagu yang punya kata 'minum' menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Tim yang bisa nyanyi bersama reff lagu karaoke yang semua orang tahu paling banyak menang.",
+      "propuesta": "Tim yang bisa menyanyikan bersama bagian ulangan terbanyak dari lagu-lagu Piala Dunia menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Tim yang punya pemain dengan outfit paling mahal menang.",
+      "propuesta": "Tim yang punya pemain dengan pakaian paling mahal menang."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Siapa yang paling baru putus? Tim orang itu kalah ronde ini dan harus mencegah dia nge-chat mantan.",
+      "propuesta": "Siapa yang paling baru putus? Tim orang itu kalah ronde ini dan harus mencegah dia mengirim pesan ke mantan."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Semua minum 1 teguk lalu pelukan grup, supaya jelas apa yang terjadi di game tetap di game",
+      "propuesta": "Semua minum 1 teguk lalu berpelukan bareng, supaya jelas apa yang terjadi di permainan ini tetap di sini"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
