@@ -152,6 +152,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          69
+        ]
       ]
     },
     "non_ios": {}
@@ -737,12 +743,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "Nosauc savas 3 stiprākās fiziskās īpašības.",
       "propuesta": "Nosauc savas 3 labākās fiziskās īpašības."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Kuru tu visvieglāk atstātu ārpus hipotētiskas bankas aplaupīšanas?",
+      "propuesta": "Kuru tu visdrīzāk neiekļautu kādā hipotētiskā laupīšanā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Kurš visilgāk izdzīvotu uz vientuļas salas?",
+      "propuesta": "Kurš visdrīzāk gadiem izturētu uz neapdzīvotas salas?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Kurš visdrīzāk pieteiktos “Survivor”?",
+      "propuesta": "Kurš visdrīzāk parādītos realitātes šovā “Lauku sēta”?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Kurš joprojām guļ ar mīksto rotaļlietu?",
+      "propuesta": "Kurš visdrīzāk joprojām guļ ar mīksto rotaļlietu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Kurš arī 70 gadu vecumā joprojām būs seksīgs?",
+      "propuesta": "Kurš 70 gadu vecumā visdrīzāk izskatīsies visseksīgāk?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kurš visvairāk apsēsts ar laikojumiem?",
+      "propuesta": "Kurš visvairāk apsēsts ar laikiem sociālajos tīklos?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Kurš vislabāk iederētos astoņdesmitajos?",
+      "propuesta": "Kurš visdrīzāk būtu laimīgāks astoņdesmitajos?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Kurš flirtā ir visbezcerīgākais? Ja šovakar paveicas, gods būs atgūts.",
+      "propuesta": "Kurš flirtā ir visbezcerīgākais? Ja šovakar paveicas, viņam ir tiesības uz revanšu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Kurš visdrīzāk nomirtu nevainīgs?",
+      "propuesta": "Kurš visdrīzāk nomirtu, tā arī nezaudējot nevainību?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Kurš visdrīzāk šobrīd ir bez apakšveļas?",
+      "propuesta": "Kurš visdrīzāk nevalkā apakšveļu?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    70
   ]
 }
 <!-- AUDIT-END -->
