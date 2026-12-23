@@ -136,6 +136,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {
@@ -3185,11 +3191,893 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "exाबरोबर परत patch-up कोण करतलो?",
       "propuesta": "आपल्या एक्साकडेन परत कोण वचतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "3 हिवाळे फकत थंड उदकान न्हावचें की फुडल्या 3 लोकांनी reject करचें ज्यांचेर तूं मोग करतलो?",
+      "propuesta": "3 हिवाळे फकत थंड उदकान न्हावचें की फुडल्या 3 जणांनी तुजो मोग नाकारचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "public swimming poolाचें उदक पिवचें की कचऱ्यांत मेळिल्लो वडा-पाव खावचो?",
+      "propuesta": "लोकांच्या पोंवपाच्या तलावाचें उदक पिवचें की कचऱ्यांत मेळिल्लो वडा-पाव खावचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "केसाळ नाभींतल्यान shot पिवचो की दांत नाशिल्ल्या मनशाक tongue kiss करचें?",
+      "propuesta": "केसाळ नाभींतल्यान शॉट पिवचो की दांत नाशिल्ल्या मनशाक जिबेन किस दिवचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "दर शिंके उपरांत gender बदलचो की baby आनी cupcake मधलो फरकच वळखूंक येवचो ना?",
+      "propuesta": "दर शिंके उपरांत लिंग बदलचें की भुरगें आनी कपकेक हांचो फरक वळखूंक येवचो ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "पुरें वर्स फकत शीत-कडी खावची की 3 म्हयने रोज पांयाची करंगळी furnitureाक आपटची?",
+      "propuesta": "पुरें वर्स फकत शीत-कडी खावची की 3 म्हयने रोज पांयाची करंगळी फर्निचराक आपटची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "जिणभर फकत salad खावचें की एक फावट मनशाचें मांस चाखचें?",
+      "propuesta": "जिणभर फकत सॅलड खावचें की एक फावट मनशाचें मांस चाखचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "तुजो pet खावचो की ताका तुका खावंक दिवचें?",
+      "propuesta": "तुजें पाळीव जनावर खावचें की ताका तुका खावंक दिवचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "सदांच बेसूर गावपी मनशाबरोबर रावचें की cookingाची खूब आवड पूण रांदप खूब वायट आशिल्ल्या मनशाबरोबर?",
+      "propuesta": "सदांच बेसूर गावपी मनशाबरोबर रावचें की रांदपाची खूब आवड पूण वायट रांदपी मनशाबरोबर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "कोणें «खंय वता?» विचारलें की orgasm जावचो, की कोंकणी/गोयकार party song लागलें की स्वताचेर ओकारी करची?",
+      "propuesta": "कोणें «खंय वता?» विचारलें की ऑर्गॅझम जावचो, की कोंकणी पार्टीचें गीत लागलें की स्वताचेर ओकारी करची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "कसलेंच कारण नासून partner cheat करता अशो सदांच संशय घेवचो, की partner खरेंच cheat करतलो पूण तुका केन्नाच कळचें ना?",
+      "propuesta": "पार्टनार फटोयता अशो उगोच संशय घेवचो की खरेंच फटोयतना तुका केन्नाच कळचें ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "चुकून exाचो खूब पोरणो photo like करचो की nude photo office groupांत धाडचो?",
+      "propuesta": "चुकून एक्साचो पोरणो फोटो लाइक करचो की नागडो फोटो कामाच्या WhatsApp ग्रुपांत धाडचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "homeless मनशाचे केस दांतांनी उपटचे की cocaineार आशिल्ल्या gorilla कडल्यान full-force handjob घेवचो?",
+      "propuesta": "घर नाशिल्ल्या मनशाचे केंस दांतांनी उपटचे की कोकेनाच्या नशेंतल्या गोरिल्लान तुजें जोरान हस्तमैथुन करचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "carाच्या dickeyंत जाग येची आनी थंय कशें पावलो हें खबर नासचें, की स्वताची dickey उगडून भितर stranger न्हिदिल्लो मेळचो?",
+      "propuesta": "गाडीच्या डिकींत जाग येची आनी थंय कशें पावलो हें कळचें ना, की आपली डिकी उगडून भितर अनवळखी मनीस न्हिदिल्लो मेळचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "dominate करचें की submit?",
+      "propuesta": "ताबो घेवचो की दुसऱ्याच्या ताब्यांत रावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "वळखीमुळे खूब high-paying job मेळची पूण officeांत सगळ्यांनी तिरस्कार करचो, की भुरग्यांक मजत करपाखातीर जीव तोडून काम करचें, कमी पैसे आनी zero recognition?",
+      "propuesta": "वळखीन खूब पगाराची नोकरी मेळची पूण कामार सगळ्यांनी दुस्वास करचो, की आफ्रिकेंत भुरग्यांक वाचोवपाक जीव तोडून काम करचें, कमी पगार आनी कसलोच मान ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "एक वर्स constipation की एक वर्स diarrhea?",
+      "propuesta": "एक वर्स बद्धकोष्ठता की एक वर्स जुलाब?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "World Cup finalांतली deciding penalty miss करची की भुरग्यांक Santa Claus खरो ना हें सांगपाची job करची?",
+      "propuesta": "विश्वचषकाच्या फायनलींतली निमाणी पेनल्टी चुकची की भुरग्यांक सांताक्लॉज खरो ना हें सांगपाची नोकरी करची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "जेंव्हा जाय तेन्ना ज्या मनशाबरोबर जाय ताच्या बरोबर sex करूं येचें की जेंव्हा जाय तेन्ना जें जाय तें विकत घेवूं येचें?",
+      "propuesta": "जाय तेन्ना जाय त्या मनशाबरोबर सेक्स करूं येचें की जाय तेन्ना जाय तें विकत घेवूं येचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "तुका ₹50 लाख मेळचे की तुज्या best friendाक ₹10 कोटी?",
+      "propuesta": "तुका ₹50 लाख मेळचे की तुज्या सगळ्यांत लागींच्या इश्टाक ₹10 कोटी?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "lottery जिंकची की तुज्या सगळ्यांत व्हड दुस्मानाचे सगळे पैसे सोंपोवचे?",
+      "propuesta": "लॉटरी जिंकची की तुज्या सगळ्यांत व्हड दुस्मानाचे सगळे पैसे वचचे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "दर orgasmाक «Waka Waka» ओरडचें की Shakira आयकतकच orgasm जावचो?",
+      "propuesta": "दर ऑर्गॅझमाक «Waka Waka» ओरडचें की Shakira आयकतकच ऑर्गॅझम जावचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Mickey Mouse सारक्या आवाजांत उलयचें की स्वताचे thoughts 50 वर्सांच्या chain-smoker truck driverाच्या आवाजांत आयकचे?",
+      "propuesta": "Mickey Mouse सारक्या आवाजांत उलयचें की आपले विचार 50 वर्सांच्या सतत सिगरेट ओडपी ट्रक चालकाच्या आवाजांत आयकचे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "शाळेचे सगळे exams परत दिवचे की pandemicाचो पुरो lockdown परत जिवचो?",
+      "propuesta": "शाळेच्यो सगळ्यो परीक्षा परत दिवच्यो की महामारीचो पुरो लॉकडाउन परत जियेंवचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "दर आठवड्याक dentist कडेन वचचें की दर म्हयन्याक proctologist कडेन?",
+      "propuesta": "दर आठवड्याक दांतांच्या दोतोराकडेन वचचें की दर म्हयन्याक गुदरोगाच्या दोतोराकडेन?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "तुजें नांव Adolf Hitler आसचें की ताचो चेहरो आनी moustache?",
+      "propuesta": "तुजें नांव Adolf Hitler आसचें की ताचो चेहरो आनी मिश्यो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "सदांच 1 वर पयलीं पावचें की सदांच 1 वर late?",
+      "propuesta": "सदांच एक वर पयलीं पावचें की सदांच एक वर उशिरा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "दर orgasmाक रडचें की दर फावट रडल्यार orgasm जावचो?",
+      "propuesta": "दर ऑर्गॅझमाक रडचें की दर फावट रडल्यार ऑर्गॅझम जावचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Chihuahua इतल्या 50 bulls बरोबर झगडचें की bull इतल्या एका Chihuahua बरोबर?",
+      "propuesta": "चिहुआहुआ इतल्या 50 बैलांबरोबर झगडचें की बैल इतल्या एका चिहुआहुआबरोबर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "निमाणे pandas मारचे आनी कोणाकच कळूंक दिवचें ना, की boss कडल्यान रोज colleagues सामकार insult जावचें?",
+      "propuesta": "निमाणे पांडा मारचे आनी कोणाकच कळूंक दिवचें ना, की बॉसान रोज वांगड्यां मुखार अपमान करचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "तोंडांतल्यान लघवी करची की buttान खावचें?",
+      "propuesta": "तोंडांतल्यान लघवी करची की गांडीन खावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "द्राक्ष लघवींतल्यान भायर काडचें की pineapple शींतल्यान?",
+      "propuesta": "द्राक्ष लघवींतल्यान भायर काडचें की अननस शींतल्यान?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "height 1.30 m की 2.40 m?",
+      "propuesta": "उंचाय 1.30 मीटर की 2.40 मीटर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "virgin मरचें की मरणाच्या आदल्या दिसा पयलीं फावट sex करून कळचें की पुरें आयुष्य वायां गेलें?",
+      "propuesta": "केन्नाच सेक्स न करता मरचें की मरणाच्या आदल्या दिसा पयलीं फावट सेक्स करून कळचें की पुरें आयुष्य वाया गेलें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "गिरेस्त जल्मून 50 वर्सांचेर सगळें वगडोवचें की गरीब जल्मून 50 वर्सांचेर lottery जिंकची?",
+      "propuesta": "गिरेस्त जल्मून 50 वर्सांचेर सगळें वगडोवचें की गरीब जल्मून 50 वर्सांचेर लॉटरी जिंकची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "आयुष्य batteryार चलतलें: 4 वरांची battery life, की infinite charge पूण total lifespan फकत 50 वर्सां?",
+      "propuesta": "जियेवपाक बॅटरी जाय: 4 वरां टिकची की केन्नाच चार्ज करची गरज ना पूण आयुष्य फकत 50 वर्सां?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "परत केन्नाच न्हावचें ना की परत केन्नाच masturbate करचें ना?",
+      "propuesta": "परत केन्नाच न्हावचें ना की परत केन्नाच हस्तमैथुन करचें ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "कोपर वांकडो करूं येचो ना की दर मनशाक Nazi saluteान greet करचें पडचें?",
+      "propuesta": "कोपर वांकडो करूं येचो ना की दर मनशाक नाझी पद्धतीन नमस्कार करचो पडचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "परत केन्नाच मोगांत पडचें ना की tasteाची sense वगडोवची?",
+      "propuesta": "परत केन्नाच मोगांत पडचें ना की चव घेवंक येवची ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "परत केन्नाच सुट्टीर वचचें ना की रोज सकाळीं Fidel Castroाची एक वराची speech आयकची?",
+      "propuesta": "परत केन्नाच सुट्टीर वचूंक मेळचें ना की रोज सकाळीं Fidel Castro चें एक वराचें भाषण आयकचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "परत केन्नाच alcohol पिवचो ना की आयुष्यांतल्या दर job interviewाक drunk वचचें?",
+      "propuesta": "परत केन्नाच सोरो पिवचो ना की आयुष्यांतल्या दर नोकरीच्या मुलाखतीक पिवन वचचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "shower उपरांत 3 वरांतच वास येवपाक सुरवात जावची की फकत publicांत न्हावंक मेळचें?",
+      "propuesta": "न्हाल्या उपरांत 3 वरांनीच वास येवपाक सुरवात जावची की लोकां मुखारच न्हावंक मेळचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "crackाच्या राशीर पडिल्ल्या syringeार पांय दवरचो की strangers भरिल्ल्या abandoned buildingांत एक आठवडो रावचें?",
+      "propuesta": "क्रॅकाच्या राशीर पडिल्ल्या सिरिंजीचेर पांय दवरचो की अनवळखी लोकांनी भरिल्ल्या सोडून दिल्ल्या घरांत एक आठवडो रावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "दिसाक एक फावट पांच मिनटां वेळार फाटीं वचूंक मेळप, पूण फुडले 24 वरां तुमकां कोंबडी फाटोफाट वचप, वा दिसांतल्यान पांच मिनटां वेळ थांबवप, पूण तशें करतना केंस पुरायपणान उक्ते उरप?",
+      "propuesta": "दिसाक एक फावट पांच मिनटां वेळार फाटीं वचूंक मेळचें, पूण फुडले 24 वरां एक कोंबडी फाटोफाट वचची, की दिसाक पांच मिनटां वेळ थांबोवंची, पूण तशें करतना आंगारचे सगळे केंस वचचे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "दर खेपे शिंकता तेन्ना पॅंट सकयल पडटा काय दर खेपे जमनींतल्यान हांसता तेन्ना बोकड्या भशेन किर्र किर्र जाता अशें?",
+      "propuesta": "दर शिंके वेळार पॅंट सकयल पडची की दर जांबयेवेळार बोकड्या भशेन ओरडचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Indiaान wicket घेतली की लागींच्या मनशान तुका slap मारचो, की अशा जगांत रावचें जंय Sachin Tendulkar Australia खातीर खेळलो आनी Indiaान 2011 World Cup केन्नाच जिंकलो ना?",
+      "propuesta": "भारत विकेट घेता तेन्ना लागींच्या मनशान तुका जोरान कानफटांत मारचें की Sachin Tendulkar ऑस्ट्रेलिया खातीर खेळटा आनी भारतान 2011 चो विश्वचषक जिंकलो ना अशा संवसारांत रावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "दर messageाची copy automatically partnerाक वचची की दर दीस बरो की भंगार हें hamster थारायतलो?",
+      "propuesta": "दर WhatsApp मेसेजाची एक प्रत आपोआप पार्टनाराक वचची की दर दीस बरो की वायट वचतलो हें हॅम्स्टरान थारावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "घरांतल्यान भायर सरताच strangers तुका carnival/शिगमोच्या मिरवणुकींत नाचपाक ओडून व्हरचे की रोज सकाळीं एक iconic Goan party song full volumeार वाजचें?",
+      "propuesta": "घरांतल्यान भायर सरताच अनवळखी लोकांनी तुका शिगमोच्या मिरवणुकींत नाचपाक ओडून व्हरचें की रोज सकाळीं गोंयचें एक लोकप्रिय पार्टी गीत मोठ्या आवाजान वाजचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "boss toiletाक गेलो की ताका company दिवपाक वचचें की ताच्या sumo match उपरांत diaper बदलचो?",
+      "propuesta": "बॉस संडासाक गेलो की ताचेकडेन उलयपाक वचचें की ताच्या सुमोच्या झुजा उपरांत डायपर बदलचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "पुरें वर्स फकत 10+ minute चे voice notes मेळचे की दर आठवड्याक exाचो new partnerाबरोबरचो photo पळोवचो?",
+      "propuesta": "पुरें वर्स फकत 10 मिनटांपरस चड लांबीचे व्हॉइस मेसेज मेळचे की दर आठवड्याक एक्साचो नव्या पार्टनाराबरोबरचो फोटो पळोवचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "फुडचो पंतप्रधान religious extremist आसचो की तुजी national team परत केन्नाच World Cup qualify जावची ना?",
+      "propuesta": "फुडलो पंतप्रधान धर्मांध आसचो की देशाची टीम परत केन्नाच विश्वचषकाक पात्र जावची ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "एकमेव entertainment teleshopping आसचें की दर public placeांत full volume heavy metal वाजत रावचें?",
+      "propuesta": "करमणुकी खातीर फकत टीव्हीचेर विक्रीचे कार्यक्रम आसचे की दर सार्वजनिक जाग्यार मोठ्या आवाजान हेवी मेटल वाजचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "luggageांत 20 kg drugs मेळचे की carाच्या dickeyंत dead body?",
+      "propuesta": "तुज्या बॅगींत 20 किलो ड्रग्स मेळचे की गाडीच्या डिकींत मेल्लें शरीर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "सगळ्यांनी rumor पसरचो की तूं मूर्ख आसा, की तूं sexांत खूब वायट आसा?",
+      "propuesta": "सगळ्यांनी अफवा पसरावची की तूं मूर्ख आसा की सेक्स करपाक खूब वायट आसा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "National Museumान तुज्या पुर्‍या private lifeाचेर exhibition लावचें की एक म्हयनो garbage truckांत न्हिदचें?",
+      "propuesta": "राष्ट्रीय संग्रहालयांत तुज्या पुराय मोगाच्या जिणेचेर प्रदर्शन जावचें की एक म्हयनो कचऱ्याच्या ट्रकांत न्हिदचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "सदांच सगळ्यांत slow queue/traffic lane निवडची की गरज पडली तेन्ना toilet हमखास occupied आसचें?",
+      "propuesta": "सदांच सगळ्यांत सावकाश ओळ वा रस्त्याची लेन निवडची की गरज पडली तेन्ना संडासांत सदांच कोण तरी आसचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "फकत उदक पिवचें की दर drinkांत urineाचो एक थेंब आसचो?",
+      "propuesta": "फकत उदक पिवंक मेळचें की दर पेयांत लघवीचो एक थेंब आसचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "shark attack आनी वाचपाक फकत foam swimming ring, की bear attack आनी weapon म्हणून फकत water balloons?",
+      "propuesta": "शार्कान हल्लो करचो आनी वाचपाक फकत पोंवपाची फोमाची नळी आसची, की अस्वलान हल्लो करचो आनी फकत उदकाचे फुगे आसचे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "रोज कामा उपरांत partnerाच्या complaintsाची व्हड list आयकची की दर oral sex इतलो वायट आसचो की दुखपाक लागचें?",
+      "propuesta": "रोज कामा उपरांत पार्टनाराच्यो सगळ्यो कागाळी आयकच्यो की दर फावट तुका केल्लो ओरल सेक्स इतलो वायट आसचो की दुखचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "सगळ्या लोकांनी flat Earthार विस्वास दवरचो की सगळ्यांनी तोंड उगडें दवरून चावचें?",
+      "propuesta": "सगळ्यांनी पृथ्वी सपाट आसा अशें मानचें की सगळ्यांनी तोंड उगडें दवरून चावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "दर फावट शी वा sex केल्या उपरांत तुज्या main messengerांतल्या सगळ्या contactsांक notification वचचें?",
+      "propuesta": "दर फावट शी केल्या उपरांत तुज्या सगळ्या WhatsApp कॉन्टॅक्टांक सूचना वचची की दर फावट सेक्स केल्या उपरांत?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "आवयन तुका main character करून erotic stories बरयच्यो की partnerाच्या parentsाच्या living roomांत तुजें nude portrait टांगल्लें आसचें?",
+      "propuesta": "आवयन तुका मुखेल पात्र करून कामुक काणयो बरयच्यो की पार्टनाराच्या आवय-बापूयच्या बैठकीच्या कुडींत तुजें नागडें चित्र टांगल्लें आसचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "आवयन तुका leashार भोंवोवचें की सदांच कडेर उखलून दवरचें?",
+      "propuesta": "आवयन तुका पट्ट्यान भोंवोवचें की सदांच कडेर उखलून दवरचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "नवो boss तुजो ex आसचो जो तुजो तिरस्कार करता, की शाळेंत ज्याक तुवें bully केल्लें आनी जो तुजो ताचेपरसय चड तिरस्कार करता?",
+      "propuesta": "नवो बॉस तुजो दुस्वास करपी एक्स आसचो की शाळेंत तुवें त्रास दिल्लो आनी तुजो ताचेपरसय चड दुस्वास करपी मनीस?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "partnerान sex करतना रडचें की तुका शिव्यो दिवच्यो—पूण अगदी मनापसून?",
+      "propuesta": "पार्टनारान सेक्स करतना रडचें की तुका अगदी मनापसून शिव्यो दिवच्यो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "partnerान तुज्या best friendाबरोबर निजचें की familyांतल्या कोणाबरोबर?",
+      "propuesta": "पार्टनारान तुज्या सगळ्यांत लागींच्या इश्टाबरोबर निजचें की कुटुंबांतल्या कोणाबरोबर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "partnerान तुका same genderाच्या मनशाखातीर सोडचें की opposite genderाखातीर?",
+      "propuesta": "पार्टनारान तुका ताच्याच लिंगाच्या मनशाखातीर सोडचें की विरुद्ध लिंगाच्या मनशाखातीर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "partnerान publicांत सदांच तुका «बाबू» म्हणचें की तुजी voodoo doll दवरून दर भांडणा उपरांत वापरची?",
+      "propuesta": "पार्टनारान लोकां मुखार सदांच तुका «बाबू» म्हणचें की तुजी वूडू बावली दवरून दर भांडणा उपरांत वापरची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "partnerान दर sex वेळार तुज्या तकलेर bag घालचो की दर फावट उपरांत performance rating दिवची?",
+      "propuesta": "पार्टनारान दर सेक्साच्या वेळार तुज्या तकलेर पिशवी घालची की दर फावटी उपरांत तुज्या कामगिरीक गुण दिवचे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "partnerाच्या आंगार exाचें नांव tattoo आसचें आनी काडपाक नकार दिवचो, की तुका ताचें नांव tattoo करपाचो हट्ट करचो?",
+      "propuesta": "पार्टनाराच्या आंगार एक्साचें नांव टॅटू आसचें आनी काडपाक नकार दिवचो की तुका ताचें नांव टॅटू करपाचो हट्ट करचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "partnerाचो एक lover आसचो ज्याचेर तो मोग करता, की खूब lovers आसचे पूण कोणाचेरय मोग नासचो?",
+      "propuesta": "पार्टनाराचो एक प्रेमी आसचो ज्याचेर तो मोग करता की खूब प्रेमी आसचे पूण कोणाचेरय मोग नासचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "तुमकां तुमचीच सावळी दिसांतल्यान तीन फावटीं मारपाचो यत्न करप, वा स्वता वृषण घुंवडावप पसंत करतले?",
+      "propuesta": "तुजीच सावळी दर दिसा तीन फावटीं तुका मारपाचो यत्न करची की तुज्या वृषणाक पीळ पडचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "तुजो fart car horn सारको वाजचो की दर फावट लघवी करतना Tarzan सारकी किंकाळी भायर सरची?",
+      "propuesta": "तुजो पाद गाडीच्या हॉर्नासारको वाजचो की दर फावट लघवी करतना Tarzan सारकी किंकाळी भायर सरची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "partnerाच्या parentsांतलो कोण तरी तुजो मनापसून तिरस्कार करचो की तुज्याकडेन खूब attracted आसचो आनी तें उगड दाखोवचो?",
+      "propuesta": "पार्टनाराच्या आवय-बापूयंतलो कोण तरी तुजो मनापसून दुस्वास करचो की तुज्या आंगाचेर खूब आकर्षित जावन तें उगड दाखोवचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "exाच्या भुरग्याच्या रूपांत reborn जावचें की जगांतलो सगळ्यांत खुश सुणो जावचो?",
+      "propuesta": "एक्साच्या भुरग्याच्या रूपान परत जल्म घेवचो की जगांतलो सगळ्यांत खुश सुणो जावचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "parents केन्ना sex करतात हें तुका कळचें की तूं केन्ना sex करता हें तांकां कळचें?",
+      "propuesta": "आवय-बापूय केन्ना सेक्स करतात हें तुका कळचें की तूं केन्ना सेक्स करता हें तांकां कळचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "तुज्या मरणाची date खबर आसची की cause?",
+      "propuesta": "तुज्या मरणाचो दीस खबर आसचो की कारण?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "सगळ्यांचे thoughts खबर आसचे की सगळ्यांक तुजे thoughts खबर आसचे?",
+      "propuesta": "सगळ्यांचे विचार कळचे की सगळ्यांक तुजे विचार कळचे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "लागींच्या average-looking शेजाऱ्याक date करचें ज्याकडेन car आसा आनी जो न्हावता, की life partnerाक मेळपाखातीर bus, train आनी taxi बदलत रावचें?",
+      "propuesta": "दिसपाक साधारण पूण गाडी आशिल्ल्या आनी न्हावपी लागींच्या शेजाऱ्याबरोबर डेट करची की जिणेचो मोग मेळपाक बस, ट्रेन आनी टॅक्सी बदलत रावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "cakeार बसचें की cake खावचें?",
+      "propuesta": "केकार बसचें की केक खावचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "दर फावट toiletांत कोण तरी पळयता अशें दिसचें की masturbate करतना?",
+      "propuesta": "दर फावट संडासाक वताना कोण तरी पळयता अशें दिसचें की हस्तमैथुन करतना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "कसलेंच कारण नासतना publicांत cancel जावचें की परत केन्नाच oral sex न मेळचें?",
+      "propuesta": "कसलेंच कारण नासतना लोकांनी तुका बहिष्कृत करचें की परत केन्नाच ओरल सेक्स मेळचो ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "बऱ्या millionaireाचो servant जावचें की complete assholeाक date करचें?",
+      "propuesta": "एका बऱ्या कोट्याधीशाचो गुलाम जावचें की एका हरामी मनशाबरोबर नातें दवरचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "खरेंच bad luck हाडचें पूण कोणाक कळचें ना, की bad luck न हाडता सगळ्यांक तूं cursed दिसचो?",
+      "propuesta": "खरेंच अपशकुन हाडचो पूण कोणाक कळचें ना की अपशकुन न हाडता सगळ्यांक तूं अपशकुनी दिसचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "invisible जावचें की उडूंक येचें?",
+      "propuesta": "अदृश्य जावचें की उडूंक येचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "anti-vaccine campaignाचो चेहरो जावचें की climate-change denial campaignाचो?",
+      "propuesta": "लसींक विरोध करपी मोहिमेचो चेहरो जावचें की हवामान बदल नाकारपी मोहिमेचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 102,
+      "original": "officeांत सगळ्यांनी तिरस्कार करचो पूण promotion मेळत रावचें, की सगळ्यांनी मोग करचो पूण promotion केन्नाच मेळचें ना?",
+      "propuesta": "कामार सगळ्यांनी दुस्वास करचो पूण बढती मेळत रावची, की सगळ्यांनी मोग करचो पूण बढती केन्नाच मेळची ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "average professional की average lover?",
+      "propuesta": "कामांत साधारण आसचें की मोग करपांत?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "racist की homophobic?",
+      "propuesta": "वंशभेद करपी की समलिंगी लोकांचो दुस्वास करपी?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "genius musician पूण drugsान पुरो बर्बाद, की average musician पूण perfect health?",
+      "propuesta": "एक खूब हुशार संगीतकार पूण ड्रग्सान पुरो बर्बाद, की साधारण संगीतकार पूण उत्तम भलायकी?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "cult guru जावचें की drug cartelाचो boss? कारण सांग",
+      "propuesta": "पंथाचो गुरु जावचें की ड्रग्स विकपी टोळयेचो मुखेली? कारण सांग"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "constipation suppository जावचें की toilet brush?",
+      "propuesta": "बद्धकोष्ठतेचें गुदद्वारांत घालपाचें वखद जावचें की संडास साफ करपाचो ब्रश?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "posh भागांतलो खुश homeless मनीस जावचें की suicideाच्या दोन वर्सां आदींचो Hitler?",
+      "propuesta": "श्रीमंत वाठारांतलो खुश घर नाशिल्लो मनीस जावचें की आत्महत्येच्या दोन वर्सां पयलींचो Hitler?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "vegan की feminist?",
+      "propuesta": "व्हेगन की स्त्रीवादी?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "जिणभर virgin रावचें की cancer जावचो?",
+      "propuesta": "जिणभर सेक्स न करचो की कॅन्सर जावचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "फकत dance करत चलूंक येचें की फकत गात उलयूं येचें?",
+      "propuesta": "फकत नाचत चलूंक येचें की फकत गात उलयूं येचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "फकत झाडांच्या पानांनी butt पुसची की दर आठवड्याक 10 वर gossip TV पळोवचें?",
+      "propuesta": "फकत झाडांच्या पानांनी गांड पुसची की दर आठवड्याक 10 वर टीव्हीचेर गजालींचे कार्यक्रम पळोवचे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "फकत आडवें पडून बरयूं येचें की दर sex आदीं paperwork भरून एक वर notary कडेन बसचें?",
+      "propuesta": "फकत आडवें पडून लघवी करूं येची की दर सेक्सा आदीं अर्ज भरून नोटरीकडेन एक वर बसचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "orgasm येवपाक सदांच 3 वरां लागची की 40 seconds?",
+      "propuesta": "ऑर्गॅझम येवपाक सदांच 3 वरां लागची की 40 सेकंद?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "buttार tattoo की tongue piercing? कित्याक?",
+      "propuesta": "गांडेर टॅटू की जिबेचेर पिअर्सिंग? कित्याक?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "penisाचें tattoo करून घेवचें की exाचें नांव?",
+      "propuesta": "लिंगाचें टॅटू करून घेवचें की एक्साचें नांव?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 118,
+      "original": "दोन तोंडां की दोन anus?",
+      "propuesta": "दोन तोंडां की दोन गुदद्वारां?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Trumpाचे केस की Frida Kahloाच्या eyebrows?",
+      "propuesta": "Trumpाचे केंस की Frida Kahlo च्यो भुवयो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "exाचो चेहरो की exाचें body?",
+      "propuesta": "एक्साचो चेहरो की एक्साचें शरीर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "सदांच दिसचें की आतां लघवी सुटतली, की cliff वयल्यान पडता?",
+      "propuesta": "सदांच दिसचें की आतां लघवी सुटतली की उंच कड्यारल्यान पडटा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "दर रातीं कानालागीं भुणभुण करपी mosquito की दर conversationांत backgroundार Baby Shark?",
+      "propuesta": "दर रातीं कानालागीं भुणभुण करपी मूस की दर संवादाच्या फाटभुंयेर Baby Shark?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "फकत आविश्कार केल्ल्या म्हणींतल्यान संवाद सादचो पडप वा तुमचीं सगळीं संवादां व्यर्थ नैतीकतायेन सोंपतात?",
+      "propuesta": "फकत आपण रचिल्ल्या म्हणींनी उलयचें की दर संवादाच्या निमाणें एक हास्यास्पद बोध दिवचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "रोज 10 fitted bedsheets fold करच्यो की breakfastाक 10 पाव-भाजी/वडा-पाव खावचे आनी उदकय पिवचें ना?",
+      "propuesta": "रोज 10 खाटेर घट्ट बसपी चादरी घडी करच्यो की नाश्त्याक 10 वडापाव खावचे आनी उदकय पिवचें ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "सदांच उबें आशिल्ली तकली घेवन न्हीद घेवची पडटा वा शाबू घालतना तुमचो अपमान करपी शावर हेड घेवन शॉवर घेवचो पडटा?",
+      "propuesta": "सदांच उबी उशी घेवन न्हिदचें की साबू लायतना तुजो अपमान करपी शॉवराखाला न्हावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "सदांच hand puppetांतल्यान उलयचें की sexual partner फकत silicone doll?",
+      "propuesta": "सदांच हातांतल्या बावलेन उलयचें की लैंगिक पार्टनार फकत सिलिकॉनाची बावली आसची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "एक huge insect सदांच moon सारको तुज्या भोंवतणीं भोंवत रावचो की घरांतल्यान भायर सरच्या आदीं घोड्याच्या anusांतल्यान keys काडच्यो पडच्यो?",
+      "propuesta": "एक व्हडलें किडें सदांच चंद्रा सारकें तुज्या भोंवतणीं भोंवचें की घरांतल्यान भायर सरच्या आदीं घोड्याच्या गुदद्वारांतल्यान चावयो काडच्यो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "kleptomaniac robotic hand की सतत लोकांच्या buttाक हात लावपी hand?",
+      "propuesta": "चोरी करपी रोबोटाचो हात की सतत लोकांच्या गांडेक हात लावपी?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "नाकांतल्यान 6 cm लांब, जाड आनी न तुटपी केस येचो की pizza फकत Nutellaाबरोबर खावंक मेळचो?",
+      "propuesta": "नाकांतल्यान 6 cm लांब, जाड आनी न तुटपी केंस येचो की पिझ्झा फकत Nutella बरोबर खावंक मेळचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "butt सारको चेहरो आनी perfect body की perfect चेहरो आनी terrible body?",
+      "propuesta": "गांडी सारको चेहरो आनी मस्त शरीर की मस्त चेहरो आनी वायट शरीर?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "पुरो trust पूण zero passion आशिल्ली relationship की खूब passion पूण zero trust?",
+      "propuesta": "पुरो विस्वास पूण कसलोच उत्साह नाशिल्लें नातें की खूब ओड पूण कसलोच विस्वास ना?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "sugarाची severe allergy की oral sexाची?",
+      "propuesta": "साखरेची गंभीर अॅलर्जी की ओरल सेक्साची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "इश्टांबरोबर terrible foreplay की आजी-आजोबांबरोबर amazing foreplay?",
+      "propuesta": "इश्टांबरोबर खूब वायट पूर्वक्रीडा की आजी-आजोबांबरोबर मस्त पूर्वक्रीडा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "दांतांच्या जाग्यार pubic hair की pubic hairाच्या जाग्यार दांत?",
+      "propuesta": "दांतांच्या जाग्यार गुप्तांगांचे केंस की गुप्तांगांच्या केंसांच्या जाग्यार दांत?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "जिणभर babyाचो आवाज की म्हाताऱ्याचो?",
+      "propuesta": "जिणभर भुरग्याचो आवाज की म्हाताऱ्याचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "कर्ज फेडपाचें आसा: mafia कडल्यान loan घेवचो की वळखीच्या मनशाचें kidnapping करून ransom मागचो?",
+      "propuesta": "रीण फेडपाचें आसा: माफिया कडल्यान उधार घेवचें की वळखीच्या मनशाक पळोवन व्हरून खंडणी मागची?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "एक वर्स prison toilets साफ करचे की चुकून 3 म्हयने psychiatric hospitalांत रावचें?",
+      "propuesta": "एक वर्स बंदखणीचे संडास साफ करचे की चुकून 3 म्हयने मनोरुग्णालयांत रावचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "हेरांक sex करतना पळोवचें की तांकां तुका sex करतना पळोवंक दिवचें?",
+      "propuesta": "हेरांक सेक्स करतना पळोवचें की तांकां तुका सेक्स करतना पळोवंक दिवचें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "हातांत boxing gloves घालून जिवचें की पांयांत flippers?",
+      "propuesta": "हातांत बॉक्सिंगाचे हातमोजे घालून जियेवचें की पांयांत पोंवपाचे पंखे?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "«1984» सारक्या societyांत रावचें की complete anarchyांत?",
+      "propuesta": "«1984» सारक्या समाजांत रावचें की पुराय अराजकांत?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "porn नाशिल्लें जग की अशें जग जंय दर वर्सा एक दीस «The Purge» जाता?",
+      "propuesta": "पॉर्न नाशिल्लें जग की अशें जग जंय दर वर्सा एक दीस «The Purge» जाता?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "दर सकाळीं उठताच ओकारी की urinary incontinence?",
+      "propuesta": "दर सकाळीं उठताच ओकारी की लघवीचेर ताबो नासचो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "उकळत्या च्या/उदकाचो mug पडता: नव्या laptopाचेर पडूंक दिवचो की स्वताच्या genitalsाचेर?",
+      "propuesta": "उकळत्या च्याचो कप पडटा: नव्या लॅपटॉपाचेर पडूंक दिवचो की स्वताच्या गुप्तांगांचेर?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
