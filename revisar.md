@@ -136,6 +136,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1505,12 +1511,201 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 103,
       "original": "両チームが交互に相手への創意工夫のある悪口を言う。同じ内容は禁止。先にネタ切れしたチームがこのラウンドに負ける。",
       "propuesta": "両チームが交互に、工夫を凝らして相手への悪口を言う。同じ内容は禁止。先にネタ切れしたチームがこのラウンドに負ける。"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "「小さいね」と言われたことない",
+      "propuesta": "アレが小さいと言われたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "いびきがうるさいと言われたことない",
+      "propuesta": "いびきをかくと言われたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "ここにいる誰かとは絶対キスしたくない",
+      "propuesta": "この中の誰かとキスするなんて絶対に無理"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "右隣の人とはキスしない",
+      "propuesta": "右隣の人とは絶対にキスしない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "警察のお世話になったことない",
+      "propuesta": "警察署に連れて行かれたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "他人の陰部の毛を剃ったことない",
+      "propuesta": "他人の陰毛を剃ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "機械に詳しいふりをして、とりあえず電源を切って入れ直したことない",
+      "propuesta": "パソコンに詳しいと思われたくて、とりあえず電源を切って入れ直したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "一晩で酒を6杯以上飲んだことない",
+      "propuesta": "一晩でカクテルや割りものを6杯以上飲んだことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "ネットで「モテる方法」を検索したことない",
+      "propuesta": "ネットで人の口説き方を検索したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "ネットで「オーラルを上手くする方法」を検索したことない",
+      "propuesta": "ネットでオーラルセックスが上手くなる方法を検索したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "入ってないゴールを入ったと思って喜んだことない",
+      "propuesta": "取り消されたゴールを喜んだことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "物を壊したり落書きしたりしたことない",
+      "propuesta": "他人の物をわざと壊したり落書きしたりしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "自分のチンコや胸を友達と比べたことない",
+      "propuesta": "自分のチンコや胸の大きさを友達のものと比べたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "トレカのシリーズをコンプリートしたことない",
+      "propuesta": "トレカやシールのシリーズを全部集めたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "大麻を一度に大量に買ったことない",
+      "propuesta": "大麻を一度に25gより多く買ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "今までいい感じになった人数を数えたことない",
+      "propuesta": "今までディープキスした相手の人数を数えたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "新年の目標を最後まで達成したことない",
+      "propuesta": "新年の目標を最後まで守ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "駐車料金300円をケチって何周も空きを探したことない",
+      "propuesta": "駐車料金320円をケチって何周も無料駐車場を探したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "300円くらいの借りを返さず、相手が忘れてくれないかなと思ったことない",
+      "propuesta": "320円未満を借りて、相手が忘れてくれないかなと思ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "「まだ使えるから」で壊れかけた物を何か月も放置したことない",
+      "propuesta": "「まだ使えるから」と壊れた物を何か月も直さず放置したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "本気じゃないのに「好き」と言ったことない",
+      "propuesta": "本気じゃないのに「愛してる」と言ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "「今の人が説明した通り」と言って、自分は何も付け足せなかったことない",
+      "propuesta": "「クラスメイトが説明した通り」と言って、自分は何を付け足せばいいかさっぱり分からなかったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "3日以上連続で「明日からやる」と言ったことない",
+      "propuesta": "4日以上連続で「明日からやる」と言ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "たぶん税金と関係ないことに「何のために税金払ってるんだ」と言ったことない",
+      "propuesta": "たぶん税金と関係ないことに「このために税金を払ってるんだ」と言ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "「人をジャッジしない」と言った直後にジャッジしたことない",
+      "propuesta": "「人を決めつけない」と言った直後に誰かを決めつけたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "3日以上風呂に入らなかったことない",
+      "propuesta": "2日を超えてシャワーを浴びなかったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "ナメられたくなくて、整備士の説明を分かったふりしたことない",
+      "propuesta": "簡単にぼったくられると思われたくなくて、整備士の説明を分かったふりしたことない"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    180
   ]
 }
 <!-- AUDIT-END -->
