@@ -300,13 +300,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_he.json",
       "lista": "challenges123",
-      "indice": 56,
-      "original": "לציין 3 משפטים שאפשר להגיד גם ב־Gett וגם במיטה",
-      "propuesta": "לציין 3 משפטים שאפשר להגיד גם במונית וגם במיטה"
-    },
-    {
-      "ruta": "ios/game_data_he.json",
-      "lista": "challenges123",
       "indice": 68,
       "original": "לציין 3 סיבות משכנעות למה אוראלי לא נחשב בגידה",
       "propuesta": "לציין 3 סיבות משכנעות למה סקס אוראלי לא נחשב בגידה"
@@ -3282,20 +3275,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_he.json",
       "lista": "impostorSimilares",
-      "indice": 137,
-      "original": "כפפת חורף",
-      "propuesta": "כפפה בלי אצבעות נפרדות"
-    },
-    {
-      "ruta": "ios/game_data_he.json",
-      "lista": "impostorSimilares",
-      "indice": 197,
-      "original": "ערפל קל",
-      "propuesta": "אד"
-    },
-    {
-      "ruta": "ios/game_data_he.json",
-      "lista": "impostorSimilares",
       "indice": 241,
       "original": "הפסקת מחצית",
       "propuesta": "הפסקה בעבודה"
@@ -3397,13 +3376,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 51,
       "original": "לציין 3 דברים שיכולים להשתבש בלייב על פנטזיות מיניות",
       "propuesta": "לציין 3 דברים שיכולים להשתבש בשידור חי על פנטזיות מיניות"
-    },
-    {
-      "ruta": "non_ios/game_data_he.json",
-      "lista": "challenges123",
-      "indice": 56,
-      "original": "לציין 3 משפטים שאפשר להגיד גם ב־Gett וגם במיטה",
-      "propuesta": "לציין 3 משפטים שאפשר להגיד גם במונית וגם במיטה"
     },
     {
       "ruta": "non_ios/game_data_he.json",
@@ -4997,13 +4969,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_he.json",
       "lista": "beber",
-      "indice": 33,
-      "original": "מי שמתחיל/ה עם הכי הרבה אנשים שותה",
-      "propuesta": "מי שהכי הולך לו/ה עם אנשים ששותף/ה איתם לפלרטוט שותה"
-    },
-    {
-      "ruta": "non_ios/game_data_he.json",
-      "lista": "beber",
       "indice": 36,
       "original": "מי עם האאוטפיט הכי יקר שותה",
       "propuesta": "מי שלובש/ת את הבגדים הכי יקרים שותה"
@@ -6544,20 +6509,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_he.json",
       "lista": "impostorSimilares",
-      "indice": 137,
-      "original": "כפפת חורף",
-      "propuesta": "כפפה בלי אצבעות נפרדות"
-    },
-    {
-      "ruta": "non_ios/game_data_he.json",
-      "lista": "impostorSimilares",
-      "indice": 197,
-      "original": "ערפל קל",
-      "propuesta": "אד"
-    },
-    {
-      "ruta": "non_ios/game_data_he.json",
-      "lista": "impostorSimilares",
       "indice": 241,
       "original": "הפסקת מחצית",
       "propuesta": "הפסקה בעבודה"
@@ -6568,6 +6519,62 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 248,
       "original": "אלה אטלנטית",
       "propuesta": "מהגוני"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "לציין 3 משפטים שאפשר להגיד גם ב־Gett וגם במיטה",
+      "propuesta": "לציין 3 משפטים שאפשר להגיד גם במונית של גט וגם במיטה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "כפפת חורף",
+      "propuesta": "כפפת אגרוף"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ערפל קל",
+      "propuesta": "אובך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "לציין 3 משפטים שאפשר להגיד גם ב־Gett וגם במיטה",
+      "propuesta": "לציין 3 משפטים שאפשר להגיד גם במונית של גט וגם במיטה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "כפפת חורף",
+      "propuesta": "כפפת אגרוף"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ערפל קל",
+      "propuesta": "אובך"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "מי שמתחיל/ה עם הכי הרבה אנשים שותה",
+      "propuesta": "מי שהכי מצליח/ה להתחיל עם אנשים שותה"
+    },
+    {
+      "ruta": "non_ios/game_data_he.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: מתחלקים לקבוצות, עומדים זו מול זו ועושים מרוץ שליחים לריקון הכוסות. הקבוצה שמסיימת ראשונה מנצחת במשחק",
+      "propuesta": "ואלאר דרינקהוליס: מתחלקים לקבוצות, עומדים זו מול זו ועושים מרוץ שליחים לריקון הכוסות. הקבוצה שמסיימת ראשונה מנצחת במשחק"
     }
   ],
   "siguiente": null
