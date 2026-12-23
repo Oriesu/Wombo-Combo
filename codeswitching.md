@@ -3385,3 +3385,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 
 - `Would you rather`, `I have never`, `Anyone with`, `Single people drink`, `Smokers drink`, `Pisces drink`: localizar cadenas completas, no traducir por sustitución ciega.
 - `Tshivua muanji`, `tshiyi`, `tshintu`, `tshisumbu`, `tshia`: posibles intrusiones de ciluba en kiluba; no son defectos en un catálogo ciluba. Comprobar el contexto y la variante lingüística antes de corregir. Identificar también repeticiones anómalas de una misma palabra (p. ej. `kuanji kuanji kuanji`).
+
+## Ciluba (`lua`): señales adicionales de revisión
+
+- `Meme, ntshiena nansha muenze:` en Yo nunca indica una plantilla artificial: revisar la proposición y utilizar negación `Tshitu muanji ... to` o una forma no agentiva cuando corresponda. `mukoshi` en contexto de genitales y `tshiseka` en contexto de ganar pueden ser falsos equivalentes. No sustituir automáticamente fuera de su contexto ni tratar los préstamos naturales como errores.
