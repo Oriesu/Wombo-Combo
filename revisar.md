@@ -188,6 +188,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -3488,11 +3494,347 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 31,
       "original": "너와 맞은편 플레이어는 서로의 미션을 대신 수행해.",
       "propuesta": "너와 맞은편 플레이어는 두 사람에게 주어진 미션을 모두 수행해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "3턴 전에 나왔던 질문, 문장 또는 미션을 기억해봐.",
+      "propuesta": "직전 3턴에 나왔던 질문, 문장 또는 미션을 기억해서 말해 봐."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "그때 그냥 해볼 걸 싶은 일 3개.",
+      "propuesta": "용기를 내서 해 볼 걸 후회하는 일 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "처음 넣기 어려운 것 3개.",
+      "propuesta": "한 번에 넣기 어려운 것 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "5년 전보다 그때 더 잘했던 것 3개.",
+      "propuesta": "지금보다 5년 전에 더 잘했던 것 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "데이트 상대에게 줄 선물 3개.",
+      "propuesta": "썸 타는 상대에게 줄 선물 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "도기 스타일 중 망할 수 있는 것 3개.",
+      "propuesta": "뒤로 하는 체위에서 잘못될 수 있는 일 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "얼굴 사정할 때 망할 수 있는 것 3개.",
+      "propuesta": "얼굴에 사정할 때 잘못될 수 있는 일 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "성적 판타지 라이브 방송에서 망할 수 있는 것 3개.",
+      "propuesta": "성적 판타지에 관한 라이브 방송에서 잘못될 수 있는 일 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "마이크로페니스를 보완할 수 있는 것 3개.",
+      "propuesta": "아주 작은 자지를 보완할 수 있는 방법 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "택시에서도 침대에서도 쓸 수 있는 말 3개.",
+      "propuesta": "디디 택시에서도 침대에서도 쓸 수 있는 말 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "누군가를 계속 미루는 방법 3개.",
+      "propuesta": "누군가를 계속 핑계 대면서 피하는 방법 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "앞유리 금 간 걸 가리는 방법 3개.",
+      "propuesta": "자동차 앞유리의 구멍을 막는 방법 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "바텐더가 맥주 주면서 할 수 있는 말 3개.",
+      "propuesta": "꼬시기 좋아하는 사람이 자주 하는 말 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "‘서비스입니다’만큼 기분 좋은 말 3개.",
+      "propuesta": "‘계산은 다 끝났습니다’만큼 기분 좋은 말 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "오늘 밤 네 사적인 부위를 갖다 댈 곳 3개.",
+      "propuesta": "오늘 밤 네 자지를 넣을 곳 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "데이트 상대가 계산하게 둘 순간 3개.",
+      "propuesta": "데이트 상대가 계산하게 뒀던 순간 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "할머니와 오르지에 참가할 이유 3개.",
+      "propuesta": "할머니와 집단 섹스를 할 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "G로 시작하는 나라 3개.",
+      "propuesta": "ㄱ으로 시작하는 나라 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans 계정 만들 이유 3개.",
+      "propuesta": "유료 야한 콘텐츠 계정을 만들 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "왼쪽 플레이어의 OnlyFans가 대박 날 이유 3개.",
+      "propuesta": "왼쪽 플레이어의 유료 야한 콘텐츠 계정이 대박 날 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "길 건너편으로 갈 이유 3개.",
+      "propuesta": "동성과 데이트할 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "오르지에 참가할 이유 3개.",
+      "propuesta": "집단 섹스에 참가할 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "친구 이상 연인 미만 관계를 유지할 기본 규칙 3개.",
+      "propuesta": "섹스파트너와 친구 관계를 잘 유지할 기본 규칙 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "성기가 더 커 보이거나 느껴지게 하는 방법 3개.",
+      "propuesta": "성기를 더 크게 만드는 방법 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "아빠와 유흥업소 가는 장점 3개.",
+      "propuesta": "아빠와 성매매 업소에 가는 장점 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "세 가지로 완성해: 죽어도 이것보단 낫다...",
+      "propuesta": "세 가지로 완성해: 차라리 죽고 말지, ..."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2초 만에 끝났을 때 둘러댈 말 3개.",
+      "propuesta": "2초 만에 사정했을 때 둘러댈 말 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "상의 벗을 이유 3개.",
+      "propuesta": "가슴을 드러낸 채 다닐 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "발기가 안 됐을 때 둘러댈 이유 3개.",
+      "propuesta": "섹스 도중 발기가 풀렸을 때 둘러댈 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "나쁜 친구를 둘 이유 3개.",
+      "propuesta": "못생긴 친구를 둘 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "공공장소에서 알몸일 이유 3개.",
+      "propuesta": "누드로 지낼 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "부모와 성인 자녀 둘 다와 잘 이유 3개. 성령은 빼고.",
+      "propuesta": "아버지와 아들 둘 다와 잘 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "리얼리티TV보다 더 현실적인 것 3개.",
+      "propuesta": "연애 리얼리티쇼 출연자들의 가슴보다 더 진짜 같은 것 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "연변 사람이 다른 지역 사람보다 잘한다고 우길 수 있는 것 3개.",
+      "propuesta": "연변 사람들이 다른 지역 사람들보다 더 잘하는 것 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "유학 가면 섹스를 더 많이 할 것 같은 나라 3개.",
+      "propuesta": "교환학생으로 가면 섹스를 더 많이 할 것 같은 곳 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "바람맞고 복수하는 방법 3개.",
+      "propuesta": "애인이 바람피웠을 때 복수하는 방법 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "전형적인 파티광 이름 3개.",
+      "propuesta": "날라리에게 어울릴 법한 이름 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "절대 아무 결과도 없다는 걸 안다면 할 일 3개.",
+      "propuesta": "무슨 짓을 해도 아무 불이익이 없다면 할 일 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "네가 젖을 수 있는 장소 3곳.",
+      "propuesta": "네 자지를 적실 수 있는 장소 3곳."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "새벽 7시까지 같이 못 놀 것 같은 사람 3명.",
+      "propuesta": "아침 7시까지 못 버틸 것 같은 친구 3명."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "벗은 모습을 봤거나 보고 싶은 사람 3명.",
+      "propuesta": "벗은 모습을 봤거나 보고 싶은 친구 3명."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "독성 연애 중이라는 신호 3개.",
+      "propuesta": "해로운 연애를 하고 있다는 신호 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "야한 옷 3개.",
+      "propuesta": "야한 코스튬 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "사적인 부위에 시저 드레싱 바를 이유 3개.",
+      "propuesta": "자지에 시저 드레싱을 바를 이유 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "서로 다른 나라의 왕이나 여왕 3명.",
+      "propuesta": "중국 역사에 등장하는 황제 3명."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "그 사람이 작다는 신호 3개.",
+      "propuesta": "그 사람의 자지가 작다는 신호 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "그 사람이 엄청 크다는 신호 3개.",
+      "propuesta": "그 사람의 자지가 엄청 크다는 신호 3개."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "A로 시작하는 도시, 과일, 동물을 하나씩.",
+      "propuesta": "ㄱ으로 시작하는 도시, 과일, 동물을 하나씩."
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
