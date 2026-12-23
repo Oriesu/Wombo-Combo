@@ -107,6 +107,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -3989,12 +3995,376 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "ꈀꂷ ex ꌋꆀꈁꄿꐯꇯꐥꄎ？",
       "propuesta": "ꈀꄸꉻꉂꌠꊿꌋꆀꐊꄉꉂꊂꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "ꆏ 连续3个冬天都冲冷ꒉ澡， ꋋꈨꑭ 接下来ꉌꂵ上的3个ꊿ都拒绝ꆏꎺ？",
+      "propuesta": "ꆏꃅꋆꌕꄮꐰꒉꀉꈠꌌꒈꋌ，ꅀꆏꉂꇁꌠꊿꌕꂷꆏꀋꈁꄷꉉꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "ꆏ ꅝ公共泳池里的ꒉ， ꋋꈨꑭ ꋩ一包从垃圾桶捡ꈴꄿ的辣条ꎺ？",
+      "propuesta": "ꆏꊿꈀꐥꒉꇬꐚꄎꌠꒈꇉꌠꒉꅝ，ꅀꊵꑵꀋꐚꌠꎼꅉꇬꄉꑌꌠꎭꏬꋍꂷꋠꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "ꆏ 从一个长满毛的肚脐眼ꅝ一杯 shot， ꋋꈨꑭ 和一个完全没牙的ꊿFrench ꁬꎺ？",
+      "propuesta": "ꆏꑐꀉꑌꐥꌠꃅꁮꇬꎧꀞꍗꋍꂷꅝ，ꅀꎐꀋꐥꌠꊿꌋꆀꁬꏶꄉꉐꆂꐛꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "ꆏ 只能一边打滑一边ꁧ， ꋋꈨꑭ 只能爬ꎺ？",
+      "propuesta": "ꆏꑦꑦꄉꁧꄎ，ꅀꈛꅤꌠꄡꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "ꆏ ꋩ一整年粥， ꋋꈨꑭ 连续3个月ꑍꑍ都把小脚趾撞到ꀉꄉꂷ具ꎺ？",
+      "propuesta": "ꆏꈎꋍꈎꀉꉘꋠ，ꅀꆪꌕꆪꑍꑍꅽꑭꏷꀄꊭꌠꎊꈬꇬꐛꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "ꆏ 余生只ꋩ沙拉， ꋋꈨꑭ 一辈子ꋩ一次ꊿ肉ꎺ？",
+      "propuesta": "ꆏꈎꊂꇬꅬꍽꀋꌳꄉꋠ，ꅀꊿꎸꋍꄐꋠꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "ꆏ ꋩ掉自己的宠物， ꋋꈨꑭ 让宠物ꋩ掉ꆏꎺ？",
+      "propuesta": "ꆏꅽꑌꋍꂷꋠ，ꅀꅽꑌꆏꋠꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 8,
+      "original": "ꆏ 和一个永远唱歌跑调的ꊿ住， ꋋꈨꑭ 和一个超ꉌꂵ下厨但厨艺烂透的ꊿ住ꎺ？",
+      "propuesta": "ꆏꑵꉙꄸꄉꀋꁏꌠꊿꌋꆀꐊꄉꐥ，ꅀꋠꅍꄻꌠꉂꄉꑌꄻꄸꌠꊿꌋꆀꐊꄉꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "ꆏ 一直以为partnerꇬcheat但其实ꀋꐥ， ꋋꈨꑭ partner真的cheat而ꆏ永远不ꌧꎺ？",
+      "propuesta": "ꆏꅽꉂꌠꊿꉻꊿꐊꄉꂣꄷꉪꄉꑌꂣꀋꉬ，ꅀꉻꊿꐊꄉꂣꐯꄉꆏꈍꄮꑌꀋꌧꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "ꆏ ex ꌠꇬꐨ ꁰꒌ ꋍꂷꏭꀋꉌꊒꄉ like ꃅ，ꋋꈨꑭ nude ꁰꒌ ꌤꃅ Weixin 群ꏭꀋꉌꊒꄉꎭꎺ？",
+      "propuesta": "ꆏꅽꉻꉂꌠꊿꁰꒌꉻꉻꌠꀋꉪꄉꉂꌠꌐꄻ，ꅀꅽꀠꅪꌠꁰꒌꑘꁨ Weixin ꊿꁥꏭꀋꉪꄉꎭꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "ꆏ 醒来发现自己在后备箱里、完全不ꌧ怎么ꇬꈴꌠ， ꋋꈨꑭ 打开自己的后备箱发现里面ꑌ着一个ꊿꎺ？",
+      "propuesta": "ꆏꀀꄓꄮꍮꊪꊁꄿꈐꏭꐥꄉꈍꃅꃹꌠꀋꌧ，ꅀꅽꍮꊪꊁꄿꈐꏭꁉꄮꊿꋍꂷꏀꌠꉜꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "ꆏ 一碰到雨就溶化， ꋋꈨꑭ ꇬꈌ眼里ꂿ起来特别好ꋩꎺ？",
+      "propuesta": "ꆏꉐꒉꐛꄮꐯ，ꅀꈌꈧꌠꆏꋠꏾꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "ꆏ 主导， ꋋꈨꑭ 顺从ꎺ？",
+      "propuesta": "ꆏꏲꂠ，ꅀꉻꊿꅇꉈꊪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "ꆏ 便秘1年， ꋋꈨꑭ 腹泻1年ꎺ？",
+      "propuesta": "ꆏꈎꋍꈎꐔꃅꀋꄎ，ꅀꈎꋍꈎꒇꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "ꆏ 随时和任何想要的ꊿꉌꂵꃅ， ꋋꈨꑭ 随时想买ꑞ就买ꑞꎺ？",
+      "propuesta": "ꆏꈍꄮꑌꆏꉂꌠꊿꌋꆀꐊꄉꂣꄎ，ꅀꈍꄮꑌꆏꃼꏾꌠꊵꑵꃼꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "ꆏ 自己赢到足以改变ꊿ生的一大笔ꎆ， ꋋꈨꑭ ꃅꐯꎆꀕꌠ赢到ꆏ那笔ꎆꌠ20倍ꎺ？",
+      "propuesta": "ꆏꎆꌩꃀ 350,000 CNY ꑌ，ꅀꅽꐋꀨꈻꌠꎆꌩꃀ 7,000,000 CNY ꑌꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "ꆏ 自己中彩票， ꋋꈨꑭ 让最讨厌的敌ꊿ失去全部ꎆꋚꎺ？",
+      "propuesta": "ꆏꎆꅰꃅꈩꀜꄉꎆꑌ，ꅀꅽꇭꅽꀉꑌꌠꊿꎆꋚꈀꐥꆘꅝꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 25,
+      "original": "ꆏ 以后只能用嘴做， ꋋꈨꑭ 只能用手做ꎺ？",
+      "propuesta": "ꆏꈂꀸꌌꄡꃅꄎ，ꅀꇇꌌꄡꃅꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "ꆏ ꂓ叫阿道夫·希特勒， ꋋꈨꑭ 长着ꋍ脸，连小胡子也一样ꎺ？",
+      "propuesta": "ꆏꂓ Adolf Hitler ꄷꈴ，ꅀꋌꑊꌋꆀꁤꍌꄯꌠꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "ꆏ 40岁时赚得比所有ꃅꐯ少， ꋋꈨꑭ 赚得比ꋀꊇ都多但ꋍꈨ只能见一次ꎺ？",
+      "propuesta": "ꆏ40ꈎꑟꄮꅽꐋꀨꈧꌠꑎꆹꎆꀋꑌ，ꅀꋀꊇꑎꆹꎆꀉꑌꑌꄉꑌꈎꋍꈎꋍꄐꌥꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "ꆏ 永远早到一ꄮꈉ， ꋋꈨꑭ 永远迟到一ꄮꈉꎺ？",
+      "propuesta": "ꆏꍅꃅꄮꈉꋍꄮꂴꆽꆏꇁ，ꅀꍅꃅꄮꈉꋍꄮꊁꆏꇁꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "ꆏ 偷偷杀ꌦꃅꄷ上最后几只熊猫而没ꊿ发现， ꋋꈨꑭ ꑍꑍ被ꌊꁈ当着coworker面羞辱ꎺ？",
+      "propuesta": "ꆏꋧꃅꇬꀈꂫꌠꊈꀊꐎꆈꈨꑴꅍꀋꉜꄉꌉꌗꄻ，ꅀꑍꑍꅽꈌꑌꅽꑘꁨꐋꀨꂴꆽꆏꎲꄏꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "ꆏ 从嘴巴pee， ꋋꈨꑭ 从ꈁꁧꋩ东西ꎺ？",
+      "propuesta": "ꆏꈂꀸꇬꍂꄻ，ꅀꁓꅔꐬꇬꋚꋠꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "ꆏ 每次ꇢ就尿裤子， ꋋꈨꑭ 每次害怕就拉裤子ꎺ？",
+      "propuesta": "ꆏꒉꄮꅽꆞꇬꍂꄻ，ꅀꏸꏦꄮꅽꆞꇬꐔꃅꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 36,
+      "original": "ꆏ 身高1.30米， ꋋꈨꑭ 2.40米ꎺ？",
+      "propuesta": "ꆏꈯꄿ 1.30 m ꉬ，ꅀ 2.40 m ꉬꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "ꆏ 处男/处女到ꌦ， ꋋꈨꑭ ꌦ前一天第一次ꉌꂵꃅ，然后发现自己浪费了一辈子ꎺ？",
+      "propuesta": "ꆏꉻꊿꐊꄉꀋꂣꀋꉆꄉꌗ，ꅀꌗꂴꆽꑍꋍꑍꂣꇬꂾꃢꌠꃅꄉꈎꊂꇬꀙꀋꐥꃅꎭꌠꌧꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "ꆏ 痛苦地ꌦ但ꊿꐥꌠ以为ꆏ走得很安详， ꋋꈨꑭ 安详地ꌦ但ꊿꐥꌠ以为ꆏ受尽折磨ꎺ？",
+      "propuesta": "ꆏꈢꄉꌗꄉꊿꈀꐥꆏꐥꌒꄉꌗꄷꉪ，ꅀꆏꐥꌒꄉꌗꄉꊿꈀꐥꆏꈢꀉꑌꄉꌗꄷꉪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "ꆏ 从此再也不洗澡， ꋋꈨꑭ 再也不masturbateꎺ？",
+      "propuesta": "ꆏꒈꋌꀱꀋꋌ，ꅀꆏꀋꏭꇇꌌꈬꆹꀱꀋꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "ꆏ 同一套ꃢꈜ穿1个月， ꋋꈨꑭ 1个月不洗澡ꎺ？",
+      "propuesta": "ꆏꃢꈜꋬꋍꋬꆪꋍꆪꈚ，ꅀꆪꋍꆪꒈꋌꀋꋌꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 43,
+      "original": "ꆏ 永远ꂿ不出别ꊿ对ꆏꉙ谎， ꋋꈨꑭ 每次都ꂿ得出但ꊿꐥꌠ天天骗ꆏꎺ？",
+      "propuesta": "ꆏꉻꊿꆏꏭꅇꈱꉉꄮꈍꄮꑌꀋꌧ，ꅀꍅꃅꌧꄉꑌꊿꈀꐥꑍꑍꆏꏭꅇꈱꉉꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "ꆏ 再也不会ꉌꂵꊿ， ꋋꈨꑭ 再也不会被ꉌꂵꎺ？",
+      "propuesta": "ꆏꊿꀱꀋꉂ，ꅀꊿꆏꀱꀋꉂꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "ꆏ 再也不坠入ꉌꂵ河， ꋋꈨꑭ 永远失去味觉ꎺ？",
+      "propuesta": "ꆏꉻꊿꀱꀋꉂ，ꅀꋚꋠꄮꉂꀋꉂꀱꀋꌧꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "ꆏ 从此再也ꀋꐥ假期， ꋋꈨꑭ ꑍꑍ早上听一ꄮꈉ政治演讲ꎺ？",
+      "propuesta": "ꆏꋩꑍꀱꀋꐥ，ꅀꃅꄜꑍꑍ Fidel Castro ꅇꂷꄮꈉꋍꄮꈨꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "ꆏ 再也不ꎧꅝ， ꋋꈨꑭ 余生每次求职面试都醉着去ꎺ？",
+      "propuesta": "ꆏꎧꀱꀋꅝ，ꅀꈎꊂꇬꑘꁨꅇꅲꄮꎧꑱꄉꁧꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "ꆏ 每次洗澡3ꄮꈉ后就开始发臭， ꋋꈨꑭ 以后只能在公共场所洗澡ꎺ？",
+      "propuesta": "ꆏꒈꋌꄉꄮꈉꌕꄮꊁꏝꅿꇁ，ꅀꊿꈀꐥꂴꆽꄡꒈꋌꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 50,
+      "original": "ꆏ 打ꋍꈨ仗， ꋋꈨꑭ ꑌꋍꈨ牢ꎺ？",
+      "propuesta": "ꆏꈎꋍꈎꌉꃅ，ꅀꈎꋍꈎꏦꑳꇬꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "ꆏ 一整年都在40°C， ꋋꈨꑭ 一整年都在-10°Cꎺ？",
+      "propuesta": "ꆏꈎꋍꈎ 40°C ꇬꐥ，ꅀꈎꋍꈎ -10°C ꇬꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "ꆏ 10 minute ꇬ 8 ꄮꈉ ꑌꄉ ꄉꇬ 30 minute ꇬ «ꉢ toaster ꉬ!» ꄷꉉ, ꋋꈨꑭ ꑌꀋꐥꄉ ꑍꑍ 2 ꄮꈉ mannequin ꌡꄉ ꀋꆭ ꎺ？",
+      "propuesta": "ꆏ10ꃏꇬ8ꄮꈉꏀꄉꀀꄓꄮ30ꃏꇬ «ꉢꎭꏬꐞꌠꏦꌤꉬ!» ꄷꍝ，ꅀꀱꏀꀋꈁꄉꑍꑍ2ꄮꈉꊿꏧꌠꃅꀋꑇꉖꄉꈀꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "ꆏ ꉌꂵꄮ ꊨꏦꀋꂿꐚꄉ ꅽꃢꈜꂿꐚ, ꋈꨑꑭ wall ꇬꁧꄉ ꈍꄮꑌ alarm ꃅ ꎺ？",
+      "propuesta": "ꆏꏾꄮꊿꆏꉜꀋꄎꄉꑌꅽꃢꈜꉜꄎ，ꅀꁧꏢꇬꊐꅐꄎꄉꈍꄮꑌꅇꌦꍝꇁꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "ꆏ ꑍꑍ 5 minute ꇁꏭꈴꄉ 24 ꄮꈉ ꃬꃀꆏꇤꁧ, ꋋꈨꑭ ꑍꑍ 5 minute time ꀋꁧꃅꄉ ꅽꃅꊭꌠꀍꑐꐯꇯꀋꐥ ꎺ？",
+      "propuesta": "ꆏꑍꑍ5ꃏꄮꀱꄉꃅꄎꄉ24ꄮꈉꃬꃀꆏꊂꈹ，ꅀꑍꑍ5ꃏꄮꀋꈴꄻꄎꄉꅽꇭꀧꑐꈀꐥꆘꅝꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "ꆏ ꁧꌠ speed ꌡꄉ ꑾꃅ, ꋋꈨꑭ teleport ꃅꄉ ꈀꅉꁧꑌ ꃬꌠꃢꈜꈚ ꎺ？",
+      "propuesta": "ꆏꁧꌠꐯꄉꃅꐚꄎ，ꅀꈀꅉꑌꈊꃅꎷꅐꑟꄎꄉꃬꃢꈜꈚꄉꑟꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "ꆏ room ꇬꁧꄮꑌ circus ꑵ ꐥ, ꋋꈨꑭ ꆏꁧꇁꄮꑌ ꊿꐥꌠ ꉌꇬꁌꄉ ꇇꅥ ꎺ？",
+      "propuesta": "ꆏꁨꇬꃹꄮꑵꉙꈨꇁ，ꅀꆏꅐꁧꄮꊿꈀꐥꉌꂵꌒꄉꇇꏪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "ꆏ Weixin ꇬꎭꌠꅇꆠꐯꇯpartner ꏭcopyꃅꁧ，ꋋꈨꑭ ꑍꑍꅽ运势仓鼠ꋍꂷꎺꎺ？",
+      "propuesta": "ꆏ Weixin ꇬꎭꌠꅇꂷꈀꐥꅽꉂꌠꊿꏭꐒꄉꎭ，ꅀꑍꑍꅽꐰꇑꀉꉌꀄꊭꌠꋍꂷꏤꄉꉾꄸꌌꌋꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "ꆏ 一整年收到的每条语音都超过10minute， ꋋꈨꑭ 每周都ꂿꊊex和新partnerꌠꁰꒌꎺ？",
+      "propuesta": "ꆏꈎꋍꈎꅇꌦꎭꇁꌠꈀꐥ10ꃏꑍꀉꑌ，ꅀꆏꊂꂱꑱꅽꉻꉂꌠꊿꌋꆀꉂꌠꊿꏀꌠꁰꒌꉜꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "ꆏ 下一个president ꆹ religious extremist ꉬ，ꋋꈨꑭ ꅽ national football ꌩꏪꊿꁥ ꈍꄮꑌ World Cup ꀋqualifyꎺ？",
+      "propuesta": "ꆏꅽꃅꄷꊥꃀꏀꌠꆹꁱꑳꅇꀉꑌꅇꑇꌠꉬ，ꅀꅽꃅꄷꐋꅥꊿꁥꈍꄮꑌꋧꃅꐋꅥꊋꑌꈤꇬꀋꎺꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "ꆏ 行李箱里被搜出20公斤毒品， ꋋꈨꑭ 后备箱里被发现一具尸体ꎺ？",
+      "propuesta": "ꆏꅽꁱꑳꇬꁬꋌꄸ 20 kg ꎹꑌ，ꅀꅽꍮꊪꊁꄿꈐꏭꂿꋍꂷꎹꑌꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "ꆏ ꊿꐥꌠ都觉得ꆏ很蠢， ꋋꈨꑭ ꊿꐥꌠ都觉得ꆏ床上很烂ꎺ？",
+      "propuesta": "ꆏꊿꈀꐥꆏꑴꅑꄷꉪ，ꅀꊿꈀꐥꆏꀀꈤꇬꂣꃅꄸꄷꉪꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "ꆏ 永远排到最慢那条队， ꋋꈨꑭ 每次急着上ꉜꊰꅉ都发现有ꊿ占着ꎺ？",
+      "propuesta": "ꆏꍅꃅꊿꎆꌠꈜꀉꇖꌠꌋ，ꅀꅊꁧꒉꎭꄮꊿꐥꌠꎹꑌꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "ꆏ 以后只ꅝ白ꒉ， ꋋꈨꑭ 每杯饮料里都有一滴尿ꎺ？",
+      "propuesta": "ꆏꀀꈥꄡꅝ，ꅀꎧꀞꍗꂱꑱꍂꄩꋍꄩꐥꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "ꆏ 别ꊿ尿在ꆏ身上， ꋋꈨꑭ ꐷꇬꆏ身上ꎺ？",
+      "propuesta": "ꆏꊿꋍꂷꆏꇭꀧꇬꍂꄻ，ꅀꐷꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "ꆏ ꑍꑍ下班后partner都坐下来逐条投诉ꆏ， ꋋꈨꑭ 以后每次oral sex都差到会痛ꎺ？",
+      "propuesta": "ꆏꑍꑍꑘꁨꈻꄉꅽꉂꌠꊿꆏꌋꆀꑌꄉꆏꏭꅇꎹꀉꑌꉉ，ꅀꈂꀸꌌꂣꄮꈢꄎꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "ꆏ ꀉꑳꐯꇯ ꆏꏭꇇꌺꄉꊉꉆ, ꋋꈨꑭ ꊿꂷꑋꂷꐯꇯ ꆏ ꋀꊇꌠꎆꃀ debt ꐥꌠꊿ ꉬꄷꌧꉌ ꎺ？",
+      "propuesta": "ꆏꀉꑳꈀꐥꆏꏭꇇꏸꐕꄉꊊꉆ，ꅀꃆꃀꈀꐥꆏꋀꊇꎭꎆꐥꌠꊿꉬꄷꉪꌠꈀꑵꌋꎺ？"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
