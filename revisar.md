@@ -234,6 +234,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -4360,11 +4366,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "난 여기 있는 누구와도 후크업 안 할 거야",
       "propuesta": "난 여기 있는 누구와도 키스하거나 진한 스킨십을 하지 않을 거야"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "너와 ----은/는 병 세우기 대결해. 먼저 성공한 사람이 상대를 마시게 해",
+      "propuesta": "----에게 물병 뒤집기 대결을 신청해. 먼저 성공한 사람이 상대를 마시게 해"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "데이트를 제일 많이 하는 사람이 마셔",
+      "propuesta": "이성을 제일 잘 꼬시는 사람이 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "흡연자는 마신다",
+      "propuesta": "흡연자는 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "오늘 섹스하고 싶은 사람은 마셔. 진짜 가능성 있다고 생각하면 2모금 더",
+      "propuesta": "오늘 섹스하고 싶은 사람은 마셔. 진짜 할 것 같으면 2모금 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "물고기자리인 사람은 마신다",
+      "propuesta": "물고기자리인 사람은 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "휴대폰 화면이 깨지거나 긁힌 사람은 마신다",
+      "propuesta": "휴대폰 화면이 깨지거나 긁힌 사람은 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "솔로인 사람은 마신다",
+      "propuesta": "솔로인 사람은 마셔"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_KR.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "바닥은 용암이야. 제일 늦게 바닥에서 발을 뗀 사람이 자기 잔을 비워",
+      "propuesta": "바닥은 용암이야. 제일 늦게 높은 곳에 올라간 사람이 자기 잔을 비워"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "impostorComunes",
     0
   ]
 }
