@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          59
+          119
         ]
       ]
     }
@@ -6333,12 +6333,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 58,
       "original": "Papasakok istoriją apie save. Kiti nusprendžia, ar ji tikra. Jei dauguma atspėja – geri 2 gurkšnius. Jei ne, geria visi suklydę.",
       "propuesta": "Papasakok istoriją apie save. Kiti žaidėjai turi atspėti, ar ji tikra, ar išgalvota. Jei dauguma atspėja, geri 2 gurkšnius. Jei ne, geria visi suklydę."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Greitai pabučiuok visus tos pačios lyties žaidėjus arba gerk 3 gurkšnius.",
+      "propuesta": "Trumpai pabučiuok į lūpas visus tokios pat lyties kaip tu žaidėjus arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Greitai pabučiuok visus priešingos lyties žaidėjus arba gerk 3 gurkšnius.",
+      "propuesta": "Trumpai pabučiuok į lūpas visus priešingos lyties žaidėjus arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Palaikink 5 pirmo ne garsenybės profilio nuotraukas, kurį pamatai „Instagram“, arba gerk 3 gurkšnius.",
+      "propuesta": "Palaikink 5 nuotraukas pirmo „Instagram“ pasirodžiusio žmogaus, kuris nėra garsenybė, arba gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Greitai pabučiuok vyriausią žaidėją.",
+      "propuesta": "Trumpai pabučiuok į lūpas vyriausią žaidėją."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Paraidžiui pasakyk žodį „kayak“ atbulai. Nepavyko – išgerk pilną stiklinę vandens. Pavyko – gerk 3 gurkšnius.",
+      "propuesta": "Paraidžiui pasakyk žodį „savas“ atbulai. Nepavyko — išgerk pilną stiklinę vandens. Pavyko — gerk 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Pirmam asmeniniam „WhatsApp“ pokalbiui sąraše parašyk meilės prisipažinimą. Šeima ir grupės nesiskaito. Arba gerk 4 gurkšnius.",
+      "propuesta": "Parašyk meilės prisipažinimą žmogui, su kuriuo turi pirmą asmeninį pokalbį „WhatsApp“ sąraše (šeima ir grupės nesiskaito), arba gerk 4 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Leisk ---- 7 sekundes laikyti ranką ant tavo užpakalio. Jei kuris nors atsisako – gerk 3 gurkšnius.",
+      "propuesta": "Leisk ---- 7 sekundes grabinėti tavo užpakalį. Jei kuris nors iš jūsų atsisako, atsisakiusysis geria 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "Leisk kitam žaidėjui tave išdažyti kaip tik nori.",
+      "propuesta": "Leisk kitam žaidėjui padaryti tau tokį makiažą, kokį tik nori."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Mesk bet kuriam žaidėjui akmens, popieriaus ir žirklių iššūkį. Pralaimėtojas geria 3 gurkšnius.",
+      "propuesta": "Mesk iššūkį bet kuriam žaidėjui sužaisti „akmuo, popierius, žirklės“. Pralaimėtojas geria 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Mesk bet kuriam žaidėjui blogų bajerių dvikovą. Pirmas nusijuokęs geria 3 gurkšnius.",
+      "propuesta": "Iškviesk bet kurį žaidėją į blogų bajerių dvikovą. Pirmas nusijuokęs geria 3 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Įvardyk po šalį iš kiekvienos abėcėlės raidės. Už kiekvieną nepavykusią raidę – 1 gurkšnis.",
+      "propuesta": "Įvardyk po šalį, kurios pavadinimas prasideda kiekviena abėcėlės raide. Už kiekvieną neatspėtą šalį gerk 1 gurkšnį."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Nupiešk kuo tikroviškesnį penį.",
+      "propuesta": "Nupiešk kuo tikroviškesnį bybį."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "Pasakyk Kirgizijos sostinę arba gerk 2 gurkšnius. Sėkmės.",
+      "propuesta": "Pasakyk Kirgizijos sostinę arba gerk 2 gurkšnius. Sušikai."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "2 raundus tu ir priešais sėdintis žaidėjas atliekate abu iššūkius.",
+      "propuesta": "2 raundus tu ir priešais sėdintis žaidėjas turite kartu atlikti visas abiem tekusias užduotis."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Vieną raundą laikyk vieną ranką ant žaidėjo iš dešinės peties, o vieną koją – ant žaidėjo iš kairės. Nustosi – gerk 4 gurkšnius.",
+      "propuesta": "Vieną raundą laikyk vieną ranką ant žaidėjo iš dešinės peties, o vieną koją — ant žaidėjo iš kairės. Jei to nedarysi arba patrauksi ranką ar koją, gerk 4 gurkšnius."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 115,
+      "original": "Vieną raundą kaskart, kai geri, sakyk „Aš myliu seksą“.",
+      "propuesta": "Vieną raundą kaskart, kai geri, sakyk „Dievinu seksą“."
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 119,
+      "original": "Grupė pasirenka, kam turi parašyti „Gal susitinkam?“ arba gerk 3 gurkšnius.",
+      "propuesta": "Grupė pasirenka, kam privačia žinute parašysi „Gal susitinkam?“, arba gerk 3 gurkšnius."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
