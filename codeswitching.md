@@ -3410,3 +3410,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Malgache (`mg`)
 
 - `partner-nao`, `partenaire-ko`, `genre`, `virginité`, `sperme`, `préservatif`, `défi`, `tour`, `célibataire`, `drogue`, `secret`, `célébrité` y frases francesas completas son señales para revisión contextual, no sustituciones globales. En malgache, el *variaminana* (alternancia malgache-francés entre jóvenes) existe: distinguir préstamos juveniles funcionales de mezcla que elimina el sentido o puede formularse con naturalidad en malgache. No marcar automáticamente `topless`, `strip-poker`, `selfie`, `story`, `crush`, `gym`, siglas o marcas.
+
+### Macedonio (`mk`)
+
+- Revisar `сè`, `нè` (la è latina intrusa en texto cirílico) y usar `сѐ`, `нѐ`. Distinguir de las siglas y caracteres legítimos en marcas, unidades y préstamos asentados: `strip poker`, `golden shower`, `sugar baby`, `BDSM`, `°C`, `Instagram`, etc. No sustituir automáticamente anglicismos de uso juvenil por perífrasis formales.
