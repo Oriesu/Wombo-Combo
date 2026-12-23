@@ -190,7 +190,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -9191,12 +9191,845 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 599,
       "original": "Miyo khaatonko oregret tattoo.",
       "propuesta": "Miyo nkitonko wiitthuna mwaha wa tatuagem."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "Miyo khaatonko okhala ni shame mwaha wo opaka sexo ni mutthu.",
+      "propuesta": "Miyo nkitonko woonela ehaaya mwaha wo orupihana ni mutthu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Miyo khaatonko oswim nude mu sea.",
+      "propuesta": "Miyo nkitonko okata bolumu va praia."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "Miyo khaatonko obeijana ni mutthu va.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu va."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Miyo khaatonko obeijana ni best friend aka.",
+      "propuesta": "Miyo nkitonko ophootana ni mpatthani aka oophentiwa vanceene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Miyo khaatonko opoop mu pants.",
+      "propuesta": "Miyo nkitonko wiinya mu calça."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "Miyo khaatonko owiya va bicicleta.",
+      "propuesta": "Miyo nkitonko omora va bicicleta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "Miyo khaatonko ocinca cor ya ikharari.",
+      "propuesta": "Miyo nkitonko oturukuxa cor ya ikharari."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "Miyo khaatonko okumana face-first ni porta ya vidro.",
+      "propuesta": "Miyo nkitonko omana ekhove aka va porta ya vidro."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Miyo khaatonko ovaha blowjob wa penises 2+ mu ohiyu mmosa.",
+      "propuesta": "Miyo nkitonko ophoota ilopwana sinceene ovikana 2 mu ohiyu mmosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Miyo khaatonko opaka oral va vaginas 2+ mu ohiyu mmosa.",
+      "propuesta": "Miyo nkitonko olata manyoko manceene ovikana 1 mu ohiyu mmosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Miyo khaatonko osuck penis 2+ ikwaha emosa.",
+      "propuesta": "Miyo nkitonko ophoota ilopwana sinceene ovikana 1 okathi mmosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "Miyo khaatonko olya boogers.",
+      "propuesta": "Miyo nkitonko olya mucos do nariz."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "Miyo khaatonko osuck penis awari condom.",
+      "propuesta": "Miyo nkitonko ophoota elopwana eewarenle preservativo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "Miyo khaatonko osuck penis awari flavoured condom.",
+      "propuesta": "Miyo nkitonko ophoota elopwana eewarenle preservativo ya sabor."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "Miyo khaatonko osuma porn magazine.",
+      "propuesta": "Miyo nkitonko othuma revista ya porno."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Miyo khaatonko oclimax ahihimyaka partner ohinatthi.",
+      "propuesta": "Miyo nkitonko ophwanya orgasmo moohimuleela parceiro vahinatthi."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "Miyo khaatonko wiikata ntoko kinasheiva intimate area.",
+      "propuesta": "Miyo nkitonko wiikata kikuhaka ikharari sa mapuro aka oovitheya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "Miyo khaatonko opaka fake account mu rede social.",
+      "propuesta": "Miyo nkitonko ohula conta yootha mu redes sociais."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "Miyo khaatonko orumeela othamwene paahi mwaha wo ohitthuna eparipari.",
+      "propuesta": "Miyo nkitonko okupali wootha paahi mwaha woohiphavela weemererya ekeekhai."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Miyo khaatonko ochuwela wi mutthu anakiweha mu sexo; paka tho onaalakiwa.",
+      "propuesta": "Miyo nkitonko osuwela wi mutthu anakiweha kirupihanaka (kwaatu tho)."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "Miyo khaatonko ohiya underwear mpa wa mutthu mukina.",
+      "propuesta": "Miyo nkitonko ohiya ikuwo saka sa vathi mpa wa mutthu mukina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "Miyo khaatonko olamuka va esika kihichuwaka vaayi.",
+      "propuesta": "Miyo nkitonko olamuka va esika kihichuwaka vaayi."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Miyo khaatonko owara costume/role outfit mu sexo.",
+      "propuesta": "Miyo nkitonko owara costume/role outfit mu sexo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "Miyo khaatonko orapeliwa ni apapa aka.",
+      "propuesta": "Miyo nkitonko ohapala kiri ni asitiithi aka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "Miyo khaatonko okhala drunk mahiku 3+ mutthara mutthara.",
+      "propuesta": "Miyo nkitonko ohapala mahiku manceene ovikana 3 mottharelana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "Miyo khaatonko okhala drunk mensa.",
+      "propuesta": "Miyo nkitonko ohapala vasiisu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "Miyo khaatonko orapeliwa meekha.",
+      "propuesta": "Miyo nkitonko ohapala kiri meekha."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Miyo khaatonko okhala ni erection mu classe.",
+      "propuesta": "Miyo nkitonko okhala ni elopwana yemenle mu aula."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "Miyo khaatonko ophenta atthu 2+ ikwaha emosa.",
+      "propuesta": "Miyo nkitonko ophenta atthu anceene ovikana mmosa okathi mmosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Miyo khaatonko okhala angry vanceene mwaha wa video game.",
+      "propuesta": "Miyo nkitonko onanariwa vanceene kithweelaka videojogo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "Miyo khaatonko omiss wrong hole mu sexo, wala partner omiss.",
+      "propuesta": "Miyo nkitonko ovonya mwithe wala parceiro aka ovonya okathi wa orupihana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Miyo khaatonko opaka sexo ni vizinho.",
+      "propuesta": "Miyo nkitonko orupihana ni vizinho."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "Miyo khaatonko orula cigarette butt mu cinzeiro wi kimalihe.",
+      "propuesta": "Miyo nkitonko okuxa ponta ya cigarro mu cinzeiro wi kifume mpaka omala."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "Miyo khaatonko wiizokiherya ntoko kinamasturbar.",
+      "propuesta": "Miyo nkitonko wiihaya kimasturbaraka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "Miyo khaatonko wiizokiherya mu sexo.",
+      "propuesta": "Miyo nkitonko wiihaya kirupihanaka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Miyo khaatonko omasturbar ni mutthara orupa paahi.",
+      "propuesta": "Miyo nkitonko omasturbar nto orupa paahi."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "Miyo khaatonko otravel ni ex aka.",
+      "propuesta": "Miyo nkitonko orowa mukwaha ni ex aka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "Miyo khaatonko wiimagine atthu 2 ari va anapaka sexo.",
+      "propuesta": "Miyo nkitonko wuupuwela atthu 2 ari va arupihanaka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "Miyo khaatonko wiimagine tamanho ya penis ya friend.",
+      "propuesta": "Miyo nkitonko wuupuwela tamanho ya elopwana ya mpatthani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Miyo khaatonko oweha wiivaha blowjob.",
+      "propuesta": "Miyo nkitonko oyelela ophoota elopwana aka meekha."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "Miyo khaatonko ofake illness wi kicawere sexo.",
+      "propuesta": "Miyo nkitonko wiiriha ntoko kari muretta wi kitthyawelake orupihana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Miyo khaatonko ohookup ni mutthu ori ni age gap 10+ iyaakha.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu ori ni iyaakha sinceene ovikana 10 sa diferença ni miyo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Miyo khaatonko ohookup ni mutthu ori ni age gap 5+ iyaakha.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu ori ni iyaakha sinceene ovikana 5 sa diferença ni miyo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Miyo khaatonko ohookup ni mutthu paahi wi mutthu mukina akhale hurt.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu paahi wi kimutakhalihe mutthu mukina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Miyo khaatonko ohookup mwaha wo okhala desperate.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu mwaha wo ohikhala ni mutthu mukina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Miyo khaatonko ohookup mwaha wo omwiwela pity mutthu.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu mwaha wo omwiiwela ikharari."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Miyo khaatonko ohookup ni mutthu va.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu va."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Miyo khaatonko ohookup ni mutthu aavomit recent.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu aatapike moohipisa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Miyo khaatonko ohookup ni mutthu kihiphenta.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu kihimphenta aka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Miyo khaatonko ohookup ni mutthu aari mu relationship.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu aari ni parceiro."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Miyo khaatonko ohookup ni oregret immediately.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu nto kiitthuna moowaakuveya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Miyo khaatonko ohookup ni atthu 2+ a gêneros ovirikana mu ohiyu mmosa.",
+      "propuesta": "Miyo nkitonko ophootana ni atthu 2+ a géneros ovirikana mu ohiyu mmosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Miyo khaatonko ohookup ni atthu 2+ mu ohiyu mmosa.",
+      "propuesta": "Miyo nkitonko ophootana ni atthu 2+ mu ohiyu mmosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Miyo khaatonko ohookup ni atthu 2 ikwaha emosa.",
+      "propuesta": "Miyo nkitonko ophootana ni atthu 2 okathi mmosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Miyo khaatonko ohookup ni mutthu emosa aahookup ni friend aka.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu aaphootanne ni mpatthani aka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Miyo khaatonko ohookup ni best friend aka.",
+      "propuesta": "Miyo nkitonko ophootana ni mpatthani aka oophentiwa vanceene."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Miyo khaatonko ohookup ni mutthu onirowa osoma card ela.",
+      "propuesta": "Miyo nkitonko ophootana ni mutthu onisoma ola."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Miyo khaatonko ohookup wala opaka sexo ni estrangeiro.",
+      "propuesta": "Miyo nkitonko ophootana wala orupihana ni mutthu a elapo ekina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Miyo khaatonko ohookup wala opaka sexo ni ex a friend.",
+      "propuesta": "Miyo nkitonko ophootana wala orupihana ni ex a mpatthani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Miyo khaatonko osukula butt mpakha toilet paper ivuneya ni munwe okwara anus.",
+      "propuesta": "Miyo nkitonko orapiha nikhuttu mpaka papel higiénico yaapwexeya ni mosapi aka waakhwara nthumu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Miyo khaatonko osukula sêmen stain mu bedsheet.",
+      "propuesta": "Miyo nkitonko orapiha mancha ya esperma mu lençóis."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "Miyo khaatonko okhombe etthu mpa wa mutthu paahi wi kikhale ni excuse yo ohokolola.",
+      "propuesta": "Miyo nkitonko okuxa etthu mpa wa mutthu paahi wi kikhale ni nthowa na otthika."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "Miyo khaatonko omasturbar ikwaha 4 nihiku nimosa.",
+      "propuesta": "Miyo nkitonko omasturbar ikwaha 4 nihiku nimosa."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "Miyo khaatonko omasturbar ni food.",
+      "propuesta": "Miyo nkitonko omasturbar ni yoolya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Miyo khaatonko omasturbar ni friend.",
+      "propuesta": "Miyo nkitonko omasturbar ni mpatthani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Miyo khaatonko omasturbar ni objeto non-sexual.",
+      "propuesta": "Miyo nkitonko omasturbar ni etthu eehinapankiwe wira erumeeliwe eyo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Miyo khaatonko omasturbar ntoko kinoona filme ahiri porno.",
+      "propuesta": "Miyo nkitonko omasturbar ntoko kinoona filme ahiri porno."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Miyo khaatonko omasturbar mpa wa friend.",
+      "propuesta": "Miyo nkitonko omasturbar mpa wa mpatthani."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Miyo khaatonko omasturbar va escola/college/trabalho.",
+      "propuesta": "Miyo nkitonko omasturbar va escola/college/trabalho."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Miyo khaatonko omasturbar mu cinema.",
+      "propuesta": "Miyo nkitonko omasturbar mu cinema."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Miyo khaatonko omasturbar mu carro.",
+      "propuesta": "Miyo nkitonko omasturbar mu carro."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Miyo khaatonko omasturbar akina arivo.",
+      "propuesta": "Miyo nkitonko omasturbar akina arivo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Miyo khaatonko omasturbar mu horas 24 atthare.",
+      "propuesta": "Miyo nkitonko omasturbar mu horas 24 avinre."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Miyo khaatonko omasturbar va público.",
+      "propuesta": "Miyo nkitonko omasturbar va público."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Miyo khaatonko omasturbar mutthara olamuka paahi.",
+      "propuesta": "Miyo nkitonko omasturbar moowaakuveya nuumala ovenya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Miyo khaatonko omasturbar nnuupuwela mutthu va.",
+      "propuesta": "Miyo nkitonko omasturbar nnuupuwela mutthu va."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Miyo khaatonko omasturbar mwaha wo oboreya.",
+      "propuesta": "Miyo nkitonko omasturbar mwaha wo ohirina etthu ya opaka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Miyo khaatonko omasturbar ni ohisamba maboko mutthara.",
+      "propuesta": "Miyo nkitonko omasturbar nto kihirapihile mata nuumala."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "Miyo khaatonko opiss mu pants.",
+      "propuesta": "Miyo nkitonko wiirusa mu calça."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Miyo khaatonko omedi penis aka.",
+      "propuesta": "Miyo nkitonko opima elopwana aka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "Miyo khaatonko ohela munwe mu anus aka.",
+      "propuesta": "Miyo nkitonko ohela mosapi mwa nthumu waka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "Miyo khaatonko ohela objeto mu anus ahitthunelwe etthu eyo.",
+      "propuesta": "Miyo nkitonko ohela mwa nthumu etthu eehinapankiwe wira erumeeliwe eyo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "Miyo khaatonko obite nails aka.",
+      "propuesta": "Miyo nkitonko okura makhoto aka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Miyo khaatonko othamala mpa emosa oya mukina.",
+      "propuesta": "Miyo nkitonko othamala mpa emosa oya mukina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Miyo khaatonko oluwala mutthu kaahookup ni yena.",
+      "propuesta": "Miyo nkitonko oluluwala mutthu kaaphootanne aka ni awe."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Miyo khaatonko oluwala encontro/plan ni mutthu.",
+      "propuesta": "Miyo nkitonko oluluwala wi kaathuneya okumana ni mutthu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "Miyo khaatonko ovuna liino.",
+      "propuesta": "Miyo nkitonko ovuna liino."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Miyo khaatonko ocincana chewing gum mouth-to-mouth.",
+      "propuesta": "Miyo nkitonko oturukuxa pastilha elattaka okhuma mwaano mwaka oya mwaano mwa mutthu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Miyo khaatonko opaka physical fight ni mutthu.",
+      "propuesta": "Miyo nkitonko ommana ni mutthu."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Miyo khaatonko wiipima peso ohinatthi ni numala toilette.",
+      "propuesta": "Miyo nkitonko wiipima peso vahinatthi ni nuumala orowa exaworo."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Miyo khaatonko wuupuwela seriously ohokololana ni ex.",
+      "propuesta": "Miyo nkitonko wuupuwela saana otthikela ni ex."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Miyo khaatonko ostress mwaha wa número ya likes mu social media.",
+      "propuesta": "Miyo nkitonko othunkula murima mwaha wa número ya likes mu redes sociais."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "Miyo khaatonko orupala va erutthu va praia wi kivithe erection.",
+      "propuesta": "Miyo nkitonko orupala va erutthu va praia wi kivithe erection."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "I have never been stuck in an elevator.",
+      "propuesta": "Miyo nkitonko okhalela mu elevador moohiwerya okhuma."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Miyo khaatonko orupa mu sexo.",
+      "propuesta": "Miyo nkitonko orupa kirupihanaka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "Miyo khaatonko okhala unsatisfied mutthara sexo.",
+      "propuesta": "Miyo nkitonko okhala moohisiveliwa nuumala orupihana."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Miyo khaatonko wiipahiha ntoko kinacook.",
+      "propuesta": "Miyo nkitonko wiipahiha kilampihaka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Miyo khaatonko otthuna oflirt mutthu va.",
+      "propuesta": "Miyo nkitonko ophavela ophootana ni mutthu va."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Miyo khaatonko okuta butt ni mutthara onukhela minwe.",
+      "propuesta": "Miyo nkitonko wiikhwarha nikhuttu nto wunkha misapi saka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "Miyo khaatonko oseka mu funeral.",
+      "propuesta": "Miyo nkitonko ottheya omathanga."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Miyo khaatonko ovuna frenulum ya penis mu sexo.",
+      "propuesta": "Miyo nkitonko opwexa frenulo ya elopwana kirupihanaka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Miyo khaatonko opaka explicit/nude foto aka.",
+      "propuesta": "Miyo nkitonko wiipaka foto ya ntthuno."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Miyo khaatonko oattracted ni friend aka.",
+      "propuesta": "Miyo nkitonko omphavela mpatthani mwaha wa ophenta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Miyo khaatonko oattracted ni friend a mutthu kaadate aka.",
+      "propuesta": "Miyo nkitonko omphavela mpatthani a parceiro aka mwaha wa ophenta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Miyo khaatonko oattracted ni relative.",
+      "propuesta": "Miyo nkitonko omphavela mutthu a emusi mwaha wa ophenta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Miyo khaatonko oattracted ni cartoon character.",
+      "propuesta": "Miyo nkitonko omphavela personagem a desenho animado mwaha wa ophenta."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Miyo khaatonko oattracted sexually ni mama wala papa a mutthu va.",
+      "propuesta": "Miyo nkitonko omphavela orupihana ni maai wala paapa a mutthu mmosa va."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Miyo khaatonko opaka sexo ni ex aka.",
+      "propuesta": "Miyo nkitonko orupihana ni ex aka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Miyo khaatonko oburp wala ofart okhuma game opacerya.",
+      "propuesta": "Miyo nkitonko okumiha ekhanana wala epheyo nthumuni okhuma othweela opacerya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Miyo khaatonko ofart mu piscina.",
+      "propuesta": "Miyo nkitonko okumiha epheyo nthumuni mu piscina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Miyo khaatonko ofart ntoko kinalya.",
+      "propuesta": "Miyo nkitonko okumiha epheyo nthumuni kilyaka."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Miyo khaatonko ofart ntoko kinaworkout.",
+      "propuesta": "Miyo nkitonko okumiha epheyo nthumuni kipakaka exercício."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Miyo khaatonko opaka silent fart.",
+      "propuesta": "Miyo nkitonko okumiha epheyo nthumuni moohiiwaneya."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Miyo khaatonko ofart ni oblamer mutthu mukina.",
+      "propuesta": "Miyo nkitonko okumiha epheyo nthumuni nto kahimya wi mutthu mukina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Miyo khaatonko owara sexy de propósito wa job interview.",
+      "propuesta": "Miyo nkitonko owara sexy moophavela wa entrevista ya muteko."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Miyo khaatonko ovomitar va miyo.",
+      "propuesta": "Miyo nkitonko wiitapikela."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Miyo nkinrowa ohookup ni mutthu va.",
+      "propuesta": "Miyo nkinrowa ophootana ni mutthu va."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "Miyo khaatonko okhala ready okhwa mwaha wa mutthu mukina.",
+      "propuesta": "Miyo nkinrowa okhwa mwaha wa mutthu mukina."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Miyo nkinrowa opaka sexo ni mutthu va.",
+      "propuesta": "Miyo nkinrowa orupihana ni mutthu va."
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
