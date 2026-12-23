@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -5868,12 +5868,712 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Fé container tɔnɔ tɔŋ refrigerator su tãi kɛtɛ nɔ a pulu open-maa ŋa yáo ni.",
       "propuesta": "Fé tá container tɔnɔ tɔŋ refrigerator su tãi kɛtɛ nɔ a pulu open-maa ŋa yáo ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Fé fault loo defect leave month gbɛtɛ-ŋai fix fe ɓe « a kɛ still » ni.",
+      "propuesta": "Fé tá fault loo defect leave yálɔŋ gbɛtɛ-ŋai kpɛtɛ fe ɓe «a kɛ still» ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Fé app download kɛ, a open siŋ tɔnɔ, a open gbɛɣɛ fe ni.",
+      "propuesta": "Fé tá app download kɛ, a open siŋ tɔnɔ, a open gbɛɣɛ fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "Ŋa wish kɛ couple kele break up nɔ ŋa one person flirt xoxo fe.",
+      "propuesta": "Fé tá wish kɛ couple kele break up nɔ ŋa one person flirt ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Ŋa nuu kele wɔ first sexual experience kaa xoxo fe.",
+      "propuesta": "Fé tá nuu tɔnɔ wɔ file sex experience kaa ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Fé greeting ɓe a ŋa pɔɔ fe return kɛ ni.",
+      "propuesta": "Fé tá greeting ɓe a ŋa pɔɔ fe return kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "Ŋa penis draw dirty car ma xoxo fe.",
+      "propuesta": "Fé tá tògɔ draw libi kélen ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "Ŋa lono « Ŋa e lɛɛ » siŋ ŋa fe a mean xoxo fe.",
+      "propuesta": "Fé tá «Ŋa wɛli e ma» lono siŋ ŋa fe a mean ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "Ŋa nuu gbɛtɛ wɔ daa lono sex time xoxo fe.",
+      "propuesta": "Fé tá nuu gbɛtɛ wɔ laa lono sex tãi ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "Ŋa lono « Ŋa fe kpele again gbɛɣɛ » hangover gbɛli pɔɔ xoxo fe.",
+      "propuesta": "Fé tá «Ŋa fe kpele again gbɛɣɛ» lono hangover gbɛli pɔɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Fé bɔ ŋa wɛli Christmas ma fe, nɔ holiday-ŋai serious kɛ ni.",
+      "propuesta": "Fé tá bɔ ŋa wɛli Christmas ma fe, nɔ holiday-ŋai serious kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "Fé bɔ ŋa wɛli film ma ɓe ŋa bɔ argument nuu da fe ni.",
+      "propuesta": "Fé tá bɔ ŋa wɛli film ma ɓe ŋa bɔ argument nuu da fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Fé bɔ « abe ŋa partner a explain » ɓe ŋa kɔlɔŋ fe mɛni ɓe ŋa add ni.",
+      "propuesta": "Fé tá bɔ « abe ŋa partner a explain » ɓe ŋa kɔlɔŋ fe mɛni ɓe ŋa add ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Fé bɔ « Ŋa pa-i » siŋ ŋa ŋa pɛrɛ su ni.",
+      "propuesta": "Fé tá bɔ « Ŋa pa-i » siŋ ŋa ŋa pɛrɛ su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "Fé bɔ « Ŋa start tomorrow » day 3 ɓuri consecutive ni.",
+      "propuesta": "Fé tá «Ŋa pɛle tinaa» bɔ yele 3 ɓuri consecutive ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Fé bɔ « Ŋa care fe » mɛni ɓe ŋa really care fe pɔɔ ni.",
+      "propuesta": "Fé tá «Ŋa care fe» bɔ mɛni ɓe ŋa really care kpɔ pɔɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Fé bɔ « Ŋa a deserve » nɔ sɛŋ-kau decision ɓe ŋa regret kɛ ni.",
+      "propuesta": "Fé tá bɔ « Ŋa a deserve » nɔ sɛŋ-kau decision ɓe ŋa regret kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Fé bɔ « criticize pɔɔ fe » siŋ ŋa kɔlɔŋ ɓe ŋa criticize kɛ ni.",
+      "propuesta": "Fé tá bɔ « criticize pɔɔ fe » siŋ ŋa kɔlɔŋ ɓe ŋa criticize kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "Fé bɔ « A pɔɔ ŋa tax tɛɛ » mɛni ɓe ŋa tax da relation fe pɔɔ ni.",
+      "propuesta": "Fé tá bɔ « A pɔɔ ŋa tax tɛɛ » mɛni ɓe ŋa tax da relation fe pɔɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Fé bɔ « phone nyɔ kpɔ » siŋ problem kaa ŋa wɔ ni.",
+      "propuesta": "Fé tá bɔ « phone nyɔ kpɔ » siŋ problem kaa ŋa wɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Fé bɔ « offense fe » nɔ nuu tɔnɔ offend kɛ ni.",
+      "propuesta": "Fé tá bɔ « offense fe » nɔ nuu tɔnɔ offend kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "Fé bɔ « Tɔnɔ da kwa li » siŋ ŋa a kɔlɔŋ ɓe lie kaa ni.",
+      "propuesta": "Fé tá bɔ « Tɔnɔ da kwa li » siŋ ŋa a kɔlɔŋ ɓe lie kaa ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Fé bɔ « Ŋa a kɛ » professional sport gɛɛ couch ma ni.",
+      "propuesta": "Fé tá bɔ « Ŋa a kɛ » professional sport gɛɛ couch ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "Fé bɔ « Ŋa judge fe » nɔ nuu judge kɛ ni.",
+      "propuesta": "Fé tá bɔ « Ŋa judge fe » nɔ nuu judge kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "Fé argument kɛ toilet-paper roll tɔŋ way pɔɔ ni.",
+      "propuesta": "Fé tá argument kɛ kpó-pɛrɛ-paper roll tɔŋ peré pɔɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "Fé argument kɛ air-conditioning temperature pɔɔ ni.",
+      "propuesta": "Fé tá argument kɛ air-conditioning temperature pɔɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "Fé argument serious kɛ pineapple pizza lɛɛ nɔ loo fe pɔɔ ni.",
+      "propuesta": "Fé tá argument serious kɛ pineapple pizza lɛɛ nɔ loo fe pɔɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "Ŋa lɛɛ ɓe nuu ŋa hit kɛ sex time xoxo fe.",
+      "propuesta": "Fé tá lɛɛ ɓe nuu ŋa hit kɛ sex tãi ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Fé drama ɓe ŋa maa fe wɛli a ma kpɔ ni.",
+      "propuesta": "Fé tá drama ɓe ŋa maa fe wɛli a ma kpɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "Ŋa sperm donate kɛ xoxo fe.",
+      "propuesta": "Fé tá semen donate kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "Ŋa sleep kɛ beach ma xoxo fe.",
+      "propuesta": "Fé tá sleep kɛ beach ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "Ŋa nuu tɔnɔ ɓɛ da wɔ sexual orientation doubt kɛ xoxo fe.",
+      "propuesta": "Fé tá nuu tɔnɔ ɓɛ da wɔ sexual orientation doubt kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "Ŋa ŋa wɔ sexual orientation doubt kɛ xoxo fe.",
+      "propuesta": "Fé tá ŋa wɔ sexual orientation doubt kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "Ŋa doubt kɛ ɓe ŋa sex kɛ nuu da loo fe xoxo.",
+      "propuesta": "Fé tá doubt kɛ ɓe ŋa sex kɛ nuu da loo fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "Ŋa doubt kɛ ɓe a enter xoxo loo fe xoxo.",
+      "propuesta": "Fé tá doubt kɛ ɓe a enter loo fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "Ŋa relationship 2 years ɓuri keep kɛ xoxo fe.",
+      "propuesta": "Fé tá relationship káraŋ 2 ɓuri keep kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "Ŋa ex da sex miss kɛ xoxo fe.",
+      "propuesta": "Fé tá ex da sex miss kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Ŋa nuu make-drunk kɛ nɔ ŋa a flirt xoxo fe.",
+      "propuesta": "Fé tá nuu make-drunk kɛ nɔ ŋa a flirt ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "Fé study kɛ serious ŋu exam nyii night ni.",
+      "propuesta": "Fé tá study kɛ serious ŋu exam nyii kpíni ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Fé Monday ma diet tɔŋ, nɔ Wednesday paa fe ŋa a gɔ ni.",
+      "propuesta": "Fé tá Monday ma diet tɔŋ, nɔ Wednesday paa fe ŋa a gɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "Fé series start kɛ ɓe nuu kele a maa lono ni.",
+      "propuesta": "Fé tá series start kɛ ɓe nuu kele a maa lono ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "Ŋa nuu gbɛtɛ wɔ sex-toy-ŋai gɛ xoxo fe.",
+      "propuesta": "Fé tá nuu gbɛtɛ wɔ sex-toy-ŋai gɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "Fé argument kɛ ŋa lii su nɔ ŋa a win kpɔ ni.",
+      "propuesta": "Fé tá argument kɛ ŋa lii su nɔ ŋa a win kpɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "Ŋa brothel su li xoxo fe.",
+      "propuesta": "Fé tá brothel su li ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "Fé room su li nɔ ŋa a pɔɔ ɲima kele ni.",
+      "propuesta": "Fé tá lôm po su li nɔ ŋa li-pɔɔ ɲima kele ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "Fé paper tɛɛ school ma, a read again fe, ɓe ŋa bɔ a mɛni kɔlɔŋ fe ni.",
+      "propuesta": "Fé tá paper tɛɛ school ma, a read again fe, ɓe ŋa bɔ a mɛni kɔlɔŋ fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Fé phone ma money transfer kɛ memo da ɓe court su evidence kaa ni.",
+      "propuesta": "Fé tá phone ma sɛŋ-kau transfer kɛ memo da ɓe court su evidence kaa ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Ŋa sexual message send wrong person ma xoxo fe.",
+      "propuesta": "Fé tá sexual wèlêê tɛɛ wrong nuu ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "Fé « hahahaha » send siŋ ŋa laugh fe ni.",
+      "propuesta": "Fé tá « hahahaha » send siŋ ŋa yɛle fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "Ŋa burp kɛ siŋ ŋa nuu kiss xoxo fe.",
+      "propuesta": "Fé tá burp kɛ siŋ ŋa nuu kiss ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "Ŋa ex ma message send drunk ma xoxo fe.",
+      "propuesta": "Fé tá ex ma wèlêê send drunk ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "Ŋa nuu tɔnɔ ɓɛ da sex sound wɔ xoxo fe.",
+      "propuesta": "Fé tá nuu tɔnɔ ɓɛ da sex sound wɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "Ŋa friend yila sex sound wɔ xoxo fe.",
+      "propuesta": "Fé tá ŋa wɔ barâa 2 sex woo wɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "Fé wele same wɔ siŋ ɓuri nɔ ŋa a hate ni.",
+      "propuesta": "Fé tá wele same wɔ siŋ ɓuri nɔ ŋa a hate ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "Fé pay-day wait kɛ abe Christmas ni.",
+      "propuesta": "Fé tá pay-yele wait kɛ abe Christmas ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "Ŋa nuu spy kɛ shower time xoxo fe.",
+      "propuesta": "Fé tá nuu spy kɛ siŋ a waa ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Ŋa changing-room spy kɛ ɓe nuu-ŋai ɓe ŋa attracted nɔ dí zã xoxo fe.",
+      "propuesta": "Fé tá changing-lôm po spy kɛ ɓe nuu-ŋai ɓe ŋa attracted nɔ dí zã ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "Ŋa ski kɛ xoxo fe.",
+      "propuesta": "Fé tá ski kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Ŋa near-death gɛ party time xoxo fe.",
+      "propuesta": "Fé tá near-death gɛ party tãi ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Ŋa nuu ɓe a sex-addict kaa a da relationship wɔ xoxo fe.",
+      "propuesta": "Fé tá nuu ɓe a sex-addict kaa a da relationship wɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Ŋa friendzone su kaa xoxo fe.",
+      "propuesta": "Fé tá friendzone su kaa ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "Ŋa day yila ɓuri stay kɛ fe shower xoxo fe.",
+      "propuesta": "Fé tá yele 2 ɓuri stay kɛ fe waa ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "Ŋa full year stay kɛ fe sex after ŋa sex wɔli xoxo fe.",
+      "propuesta": "Fé tá káraŋ tɔnɔ nɔ sex fe after file sex ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Fé story tɔnɔ kɛtɛ kɛ nɔ a kaa mɛni ɓe tɛŋ fe ni.",
+      "propuesta": "Fé tá kwèlèŋ tɔnɔ kɛtɛ kɛ nɔ a kaa mɛni ɓe tɛŋ fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "Ŋa signature fake kɛ xoxo fe.",
+      "propuesta": "Fé tá signature fake kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Fé class su li fe nɔ ŋa lii nyɔ ɓe dí mɛni kɛtɛ lé class su ni.",
+      "propuesta": "Fé tá class su li fe nɔ ŋa lii nyɔ ɓe dí mɛni kɛtɛ lé class su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "Ŋa work loo school miss kɛ hangover pɔɔ xoxo fe.",
+      "propuesta": "Fé tá tii loo school miss kɛ hangover pɔɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "Ŋa elevator su sex fantasy wɔ xoxo fe.",
+      "propuesta": "Fé tá elevator su sex fantasy wɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "Ŋa brag kɛ mɛni pɔɔ ɓe ŋa fe kɛ xoxo fe.",
+      "propuesta": "Fé tá brag kɛ mɛni pɔɔ ɓe ŋa fe kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Fé wele tɔnɔ kɔlɔŋ pretend kɛ nɔ ŋa kaa nuu old fe ni.",
+      "propuesta": "Fé tá wele tɔnɔ kɔlɔŋ pretend kɛ nɔ ŋa kaa nuu old fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "Fé pretend kɛ ɓe ŋa film gbɛli kɔlɔŋ ni.",
+      "propuesta": "Fé tá pretend kɛ ɓe ŋa film gbɛli kɔlɔŋ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Fé mechanic wɔ woo kɔlɔŋ pretend kɛ nɔ a lìn gɛɛ a pɔri ŋa deceive fe ni.",
+      "propuesta": "Fé tá mechanic wɔ woo kɔlɔŋ pretend kɛ nɔ a lìn gɛɛ a pɔri ŋa deceive fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "Fé ŋa phone ma gɛɛ pretend kɛ nɔ ŋa nuu tɔnɔ greet fe ni.",
+      "propuesta": "Fé tá ŋa phone ma gɛɛ pretend kɛ nɔ ŋa nuu tɔnɔ greet fe ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "Fé mɛni tɔnɔ kɛ pretend kɛ siŋ ŋa boss loo teacher ŋa yala li ni.",
+      "propuesta": "Fé tá mɛni tɔnɔ kɛ pretend kɛ siŋ ŋa boss loo sen-lé-nuu ŋa yala li ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "Ŋa pretend sober kɛ ŋa parent-ŋai wɔ front ma xoxo fe.",
+      "propuesta": "Fé tá pretend sober kɛ ŋa lee da ŋa nân wɔ front ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Fé technical problem lie kɛ nɔ ŋa mɛni ɓe fé kɛ ni wɔ mɛni explain ni.",
+      "propuesta": "Fé tá technical problem lie kɛ nɔ ŋa mɛni ɓe fé kɛ ni wɔ mɛni explain ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Fé nuu tɔnɔ kɔlɔŋ pretend kɛ ɓe a ŋa kɔlɔŋ kpɔ, kɛɛ fé a kɔlɔŋ ni.",
+      "propuesta": "Fé tá nuu tɔnɔ kɔlɔŋ pretend kɛ ɓe a ŋa kɔlɔŋ kpɔ, kɛɛ fé a kɔlɔŋ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "Fé pretend kɛ ɓe ŋa football kɔlɔŋ lono su ni.",
+      "propuesta": "Fé tá pretend kɛ ɓe ŋa football kɔlɔŋ lono su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "Ŋa pretend kɛ ɓe ŋa relationship wɔ nuu da xoxo fe.",
+      "propuesta": "Fé tá pretend kɛ ɓe ŋa relationship wɔ nuu da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Ŋa fake orgasm kɛ xoxo fe.",
+      "propuesta": "Fé tá fake orgasm kɛ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "Ŋa sex kɛ married person da xoxo fe.",
+      "propuesta": "Fé tá sex kɛ married person da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "Ŋa sex kɛ nuu ɓe a gender kaa ŋa wɔ da xoxo fe.",
+      "propuesta": "Fé tá sex kɛ nuu ɓe a gender kaa ŋa wɔ da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "Ŋa sex kɛ nuu da ɓe ŋa a gɛ day tɔnɔ xoxo fe.",
+      "propuesta": "Fé tá sex kɛ nuu da ɓe ŋa a gɛ yele tɔnɔ ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "Ŋa sex kɛ nuu ɓe children wɔ a ma da xoxo fe.",
+      "propuesta": "Fé tá sex kɛ nuu ɓe nia-pelee wɔ a ma da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "Ŋa sex kɛ nuu da ɓe player gbɛtɛ tɔnɔ sex kɛ a da xoxo fe.",
+      "propuesta": "Fé tá sex kɛ nuu da ɓe player gbɛtɛ tɔnɔ sex kɛ a da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Ŋa sex kɛ menstruation time xoxo fe.",
+      "propuesta": "Fé tá sex kɛ menstruation tãi ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "Ŋa ex da sex kɛ again after kwa break up xoxo fe.",
+      "propuesta": "Fé tá ex da sex kɛ again after kwa break up ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "Ŋa sex kɛ siŋ ŋa pet wɔ room su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ siŋ ŋa pet wɔ lôm po su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "Ŋa sex kɛ coworker da xoxo fe.",
+      "propuesta": "Fé tá sex kɛ coworker da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Ŋa sex kɛ family-member da xoxo fe.",
+      "propuesta": "Fé tá sex kɛ family-member da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "Ŋa sex kɛ tourist da xoxo fe.",
+      "propuesta": "Fé tá sex kɛ tourist da ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "Ŋa sex kɛ friend wɔ pɛrɛ su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ ŋa wɔ barân wɔ pɛrɛ su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "Ŋa sex kɛ bush su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ lɔɔ su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "Ŋa sex kɛ car hood ma xoxo fe.",
+      "propuesta": "Fé tá sex kɛ kélen hood ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "Ŋa sex kɛ cinema su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ cinema su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "Ŋa sex kɛ car su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ kélen su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "Ŋa sex kɛ ŋa parent-ŋai wɔ bedroom su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ ŋa lee da ŋa nân wɔ gbìŋ lôm po su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "Ŋa sex kɛ work-place su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ tii-place su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "Ŋa sex kɛ swimming pool su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ swimming pool su ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "Ŋa sex kɛ beach ma xoxo fe.",
+      "propuesta": "Fé tá sex kɛ beach ma ní."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "Ŋa sex kɛ public place su xoxo fe.",
+      "propuesta": "Fé tá sex kɛ public place su ní."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
