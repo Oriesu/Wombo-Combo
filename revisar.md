@@ -182,6 +182,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -1718,12 +1748,750 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Suck it: do #### burpees",
       "propuesta": "Suck it up: do #### burpees"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, drink 1 sip for every single person on your team",
+      "propuesta": "----, drink 1 sip for every person on your team who isn't in a relationship"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Each team chooses one player to take a shot. When they finish, they put the glass upside down, place one finger on it and spin around it 5 times. The fastest player wins.",
+      "propuesta": "Each team chooses one player to take a shot. When they finish, they put the glass upside down, place one finger on it and walk around it 5 times. The fastest player wins."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Each team chooses the player with the best thighs. They compete to do the most squats in 20 seconds.",
+      "propuesta": "Each team chooses the player with the best thighs. The representative who does the most squats in 20 seconds wins."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Each team chooses one representative and both fill their glasses. The first to finish their drink and complete a flip cup wins.",
+      "propuesta": "Each team chooses one representative and both fill their cups. The first to finish their drink and flip their cup upside down with one flick wins."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "Who has the earliest alarm tomorrow morning? Their team loses the round.",
+      "propuesta": "Who has the earliest alarm set for tomorrow morning? Their team loses the round."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "You and ---- do a bottle flip. The first person to land it makes the other drink",
+      "propuesta": "You and ---- try to flip a bottle so it lands upright. The first person to land it makes the other drink"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Drink 3 sips if you think someone here has a terrible name",
+      "propuesta": "Drink 3 sips if you think someone here has a shit name"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "The shortest person drinks: good things come in small bottles",
+      "propuesta": "The shortest person drinks: good things come in small packages"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "The cheapest person drinks",
+      "propuesta": "The stingiest person drinks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "The person who always says 'I will be there in five minutes' drinks",
+      "propuesta": "The person who's always 'five minutes away' drinks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Whoever has the most luck picking people up drinks",
+      "propuesta": "Whoever is best at picking people up drinks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Everyone makes a toast to this beautiful gathering",
+      "propuesta": "Let's all drink to this lovely get-together"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "If you are wearing rings, drink",
+      "propuesta": "If you're wearing any rings, drink"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "I have never accepted cookies without having the slightest idea of ​​what I was accepting.",
+      "propuesta": "I have never accepted cookies without having the slightest idea of what I was accepting."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "I have never turned something off and on hoping that it would prove that I know about computers.",
+      "propuesta": "I have never turned something off and on hoping it would prove I know a thing or two about computers."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "I have never looked for glasses while wearing them.",
+      "propuesta": "I have never looked for my glasses while wearing them."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "I have never calculated what minimum grade I needed to pass instead of trying to get a good grade.",
+      "propuesta": "I have never calculated the minimum mark I needed to pass instead of trying to get a good mark."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "I have never celebrated a goal that did not count",
+      "propuesta": "I have never celebrated a goal that was disallowed"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "I have never argued about whether pavlova is Australian or New Zealand as if it were a matter of state.",
+      "propuesta": "I have never argued about whether pavlova came from Australia or New Zealand as if it were a matter of national importance."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "I have never said \"one and we're gone\" knowing perfectly well that it was a lie.",
+      "propuesta": "I have never said 'one more and we're off' knowing perfectly well it was a lie."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "I have never got someone drunk to try to hook up with them",
+      "propuesta": "I have never got someone drunk to try to pick them up"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "I have never sent a sexual message to the wrong person",
+      "propuesta": "I have never sent a saucy message to the wrong person"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "I have never pretended to know a song so as not to look like a grandfather.",
+      "propuesta": "I have never pretended to know a song so I wouldn't look like an old fart."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "I have never had sex during a period",
+      "propuesta": "I have never had sex while I or my partner was on their period"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "I have never had sex with a coworker",
+      "propuesta": "I have never had sex with a workmate"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "I have never smoked hookah",
+      "propuesta": "I have never smoked a hookah"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "I have never done bungee jumping",
+      "propuesta": "I have never been bungy jumping"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "I have never tried to fix something at home, I have made it worse and then I have pretended that it was already like that.",
+      "propuesta": "I have never tried to fix something at home, made it worse, then pretended it was already like that."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "Never have I ever played beer pong",
+      "propuesta": "I have never played beer pong"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "I have never arrived drunk at a pre-party",
+      "propuesta": "I have never turned up drunk to pre-drinks"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "I have never brought a sandwich wrapped in aluminium foil prepared by my mother at an unjustifiable age.",
+      "propuesta": "I have never taken a sandwich my mum wrapped in aluminium foil to school or work when I was far too old for that."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "I have never lied during this Never Have I Ever",
+      "propuesta": "I have never lied in this round of Never Have I Ever"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "I have never paid for or tried Pornhub Premium",
+      "propuesta": "I have never paid for or tried a premium porn subscription"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "I have never stuck a booger under a table",
+      "propuesta": "I have never stuck a bogey under a table"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "I have never received demerit points on my driver licence",
+      "propuesta": "I have never had demerit points added to my driving record"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "I have never honked at another car when I was the one screwing up.",
+      "propuesta": "I have never beeped the horn at another driver when I was the one stuffing up."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "I have never tested how far I could swallow something",
+      "propuesta": "I have never tested how deep I could get something down my throat"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "I have never promised to keep a secret and told it to someone \"trusted.\"",
+      "propuesta": "I have never promised to keep a secret and then told someone I trusted."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "I have never burned something and tried to convince others that it was \"toasted.\"",
+      "propuesta": "I have never burnt something and tried to convince others it was just toasted."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "I have never delayed going to the doctor/dentist until my body has made it clear that negotiating was no longer an option.",
+      "propuesta": "I have never put off going to the doctor or dentist until my body made it clear that negotiating was no longer an option."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "I have never prayed despite not being religious right before checking a mark.",
+      "propuesta": "I have never prayed just before checking my exam mark despite not being religious."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "I have never left a toilet making a disgusted face so people would think the bad smell was already there",
+      "propuesta": "I have never left the toilet looking disgusted so people would think someone else had left the bad smell."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "I have never been a class representative",
+      "propuesta": "I have never been the class rep"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "I have never received a speeding ticket",
+      "propuesta": "I have never been fined for speeding"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "I have never had more than 50 tabs open in the browser.",
+      "propuesta": "I have never had more than 50 browser tabs open."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "I have never had sex in a hot tub",
+      "propuesta": "I have never had sex in a spa pool"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "I have never had a playlist whose name I would be embarrassed to show.",
+      "propuesta": "I have never had a playlist with a name I'd be embarrassed to show anyone."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "I have never used an eraser until it was completely gone",
+      "propuesta": "I have never used up an entire rubber"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "I have never pulled my penis out stained after anal sex",
+      "propuesta": "I have never pulled out dirty after anal sex"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "I would never make out with the player to my left",
+      "propuesta": "I would never pash the player to my left"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "I have never had sex when I did not actually want to",
+      "propuesta": "I have never had sex without actually wanting to"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "I have never regretted who I lost my virginity to",
+      "propuesta": "I have never regretted the person I lost my virginity to"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "I have never eaten out more than one person in the same night",
+      "propuesta": "I have never gone down on more than one person with a vulva in the same night"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "I have never eaten a booger",
+      "propuesta": "I have never eaten a bogey"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "I have never worn a costume during sex",
+      "propuesta": "I have never dressed up in a costume while having sex"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "I have never been drunk for more than three days in a row",
+      "propuesta": "I have never got drunk more than three days in a row"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "I have never hooked up with someone more than 10 years older or younger than me",
+      "propuesta": "I have never made out with someone more than 10 years older or younger than me"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "I have never hooked up with someone more than 5 years older or younger than me",
+      "propuesta": "I have never made out with someone more than 5 years older or younger than me"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "I have never hooked up with someone just to hurt a third person",
+      "propuesta": "I have never made out with someone just to hurt someone else"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "I have never hooked up with someone out of desperation",
+      "propuesta": "I have never made out with someone out of desperation"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "I have never hooked up with someone out of pity",
+      "propuesta": "I have never made out with someone out of pity"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "I have never hooked up with someone here",
+      "propuesta": "I have never made out with someone here"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "I have never hooked up with someone who had just vomited",
+      "propuesta": "I have never made out with someone who had just vomited"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "I have never hooked up with someone I did not like",
+      "propuesta": "I have never made out with someone I did not like"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "I have never hooked up with someone who was in a relationship",
+      "propuesta": "I have never made out with someone who was in a relationship"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "I have never hooked up with someone and regretted it immediately",
+      "propuesta": "I have never made out with someone and regretted it immediately"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "I have never hooked up with two or more people of different genders in one night",
+      "propuesta": "I have never made out with two or more people of different genders in one night"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "I have never hooked up with two or more people in one night",
+      "propuesta": "I have never made out with two or more people in one night"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "I have never hooked up with two people at the same time",
+      "propuesta": "I have never made out with two people at the same time"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "I have never hooked up with the same person as a friend",
+      "propuesta": "I have never made out with the same person as a friend"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "I have never hooked up with my best friend",
+      "propuesta": "I have never made out with my best mate"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "I have never hooked up with the person reading this",
+      "propuesta": "I have never made out with the person reading this"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "I have never hooked up with or slept with a foreigner",
+      "propuesta": "I have never made out with or slept with a foreigner"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "I have never hooked up with or slept with a friend's ex",
+      "propuesta": "I have never made out with or slept with a friend's ex"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "I have never forgotten someone I hooked up with",
+      "propuesta": "I have never forgotten someone I made out with"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "I have never considered getting back with an ex",
+      "propuesta": "I have never seriously considered getting back with an ex"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "I have never burned myself while cooking",
+      "propuesta": "I have never burnt myself while cooking"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "I have never wanted to hook up with someone here",
+      "propuesta": "I have never wanted to make out with someone here"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "I would never hook up with someone here",
+      "propuesta": "I would never make out with someone here"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "Airplane",
+      "propuesta": "Aeroplane"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Eclipse",
+      "propuesta": "Solar eclipse"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "Pharmacy",
+      "propuesta": "Chemist"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Shrimp",
+      "propuesta": "Prawn"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "Kiwi",
+      "propuesta": "Kiwifruit"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bear",
+      "propuesta": "Black bear"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palm tree",
+      "propuesta": "Date palm"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Screen",
+      "propuesta": "Projection screen"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Shoe",
+      "propuesta": "Dress shoe"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Semi-truck",
+      "propuesta": "Semi-trailer"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "Candy",
+      "propuesta": "Lolly"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Cocoa",
+      "propuesta": "Cocoa powder"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "Suspenders",
+      "propuesta": "Braces"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "Lemon soda",
+      "propuesta": "Fizzy lemon drink"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Drawer unit",
+      "propuesta": "Bedside table"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "Northern lights",
+      "propuesta": "Southern lights"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Apothecary",
+      "propuesta": "Dispensary"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "Pickup truck",
+      "propuesta": "Ute"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Prawn",
+      "propuesta": "Yabby"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "Yogurt",
+      "propuesta": "Yoghurt"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Orangeade",
+      "propuesta": "Orange fizzy drink"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "Coconut tree",
+      "propuesta": "Coconut palm"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Computer monitor"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Holm oak",
+      "propuesta": "Beech"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "Pepper",
+      "propuesta": "Capsicum"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "Subway",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Trainer",
+      "propuesta": "Running shoe"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
