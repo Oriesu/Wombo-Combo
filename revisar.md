@@ -146,7 +146,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1352,11 +1389,445 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Ginger ale",
       "propuesta": "Refresco de jengibre"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Si hoy hay marihuana, durante 2 rondas cada trago se convierte en una calada. Si no hay o alguien no fuma, a esa persona simplemente se le duplican los tragos ☺️​",
+      "propuesta": "Si hoy está presente la Virgen María-Juana, durante 2 rondas cada trago se convierte en una calada. Si no está presente o alguien no fuma, a esa persona se le duplican los tragos ☺️​"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Tú harás los retos del jugador de enfrente y esa persona hará los tuyos",
+      "propuesta": "Tú y el jugador de enfrente deberán hacer los retos de ambos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Por turnos, digan comidas que pedirías en un food truck latino",
+      "propuesta": "Por turnos, digan comidas que pedirían en un camión de comida latina"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Por turnos, digan formas de decir 'beber', incluyendo expresiones coloquiales",
+      "propuesta": "Por turnos, digan distintas formas de decir 'beber alcohol'. También valen expresiones coloquiales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Di 3 cosas por las que estar soltero/a es mejor",
+      "propuesta": "Di 3 razones por las que es mejor estar soltero/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Di 3 cosas que entren difícilmente a la primera",
+      "propuesta": "Di 3 cosas que cuesta meter al primer intento"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Di 3 cosas que pueden salir mal cuando tienes sexo en cuatro patas",
+      "propuesta": "Di 3 cosas que pueden salir mal cuando tienes sexo a cuatro patas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Di 3 cosas que pueden salir mal en un facial",
+      "propuesta": "Di 3 cosas que pueden salir mal durante una eyaculación en la cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Di 3 formas de provocar un embotellamiento de 100 km en la autopista I-405 de Los Ángeles",
+      "propuesta": "Di 3 formas de provocar un embotellamiento de 62 millas en la autopista I-405 de Los Ángeles"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Di 3 formas de dejarle huellas a tu ex",
+      "propuesta": "Di 3 formas de dejarle marcas a tu ex"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Di 3 formas de reconocer a un fuckboy/mujeriego",
+      "propuesta": "Di 3 formas de reconocer a un ligón o mujeriego"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Di 3 frases típicas de alguien que sirve cerveza de barril",
+      "propuesta": "Di 3 frases típicas de un ligón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Di 3 frases que te hagan tan feliz como escuchar 'va por cuenta de la casa'",
+      "propuesta": "Di 3 frases que te hagan tan feliz como escuchar 'la casa invita'"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Di 3 razones por las que probarías con alguien de tu mismo sexo",
+      "propuesta": "Di 3 razones por las que saldrías con alguien de tu mismo sexo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Di 3 tests que deberían salir negativos",
+      "propuesta": "Di 3 pruebas que deberían salir negativas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Di 3 razones para hacer topless",
+      "propuesta": "Di 3 razones para andar con el pecho descubierto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Di 3 razones por las que presentarse a un reality show con tu pareja",
+      "propuesta": "Di 3 razones para participar en un programa de telerrealidad con tu pareja"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Di 3 razones por las que te presentarías como soltero a un reality show",
+      "propuesta": "Di 3 razones para presentarte como soltero/a a un programa de telerrealidad"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Di 3 reacciones cuando tu pareja te regala un arnés con pene",
+      "propuesta": "Di 3 reacciones cuando tu pareja te regala un arnés con un pene artificial"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Di 3 razones reales para ir al gym",
+      "propuesta": "Di 3 razones reales para ir al gimnasio"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Di 3 hobbies de gente con plata",
+      "propuesta": "Di 3 pasatiempos de gente con dinero"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Di 3 apps que son indispensables para un/a soltero/a",
+      "propuesta": "Di 3 aplicaciones que son indispensables para un/a soltero/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 245,
+      "original": "Di 3 cosas que no hacer en un entierro",
+      "propuesta": "Di 3 cosas que no debes hacer en un entierro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Imagina 3 bromas bien pesadas para hacerle a tu roomie",
+      "propuesta": "Imagina 3 bromas bien pesadas para hacerle a tu compañero/a de apartamento"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Di 3 cosas que puedes hacer con una cuchara que no sean comer",
+      "propuesta": "Di 3 cosas que puedes hacer con una cuchara que no sean comer con ella"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Di 3 apps que abres automáticamente al despertarte",
+      "propuesta": "Di 3 aplicaciones que abres automáticamente al despertarte"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Di 3 cosas que aprendes viendo un reality show",
+      "propuesta": "Di 3 cosas que aprendes viendo un programa de telerrealidad"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Di 3 cosas que harías si te convirtieras en tu sexo opuesto",
+      "propuesta": "Di 3 cosas que harías si te convirtieras en una persona del sexo opuesto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Di 3 cosas que agrandar sin tocar",
+      "propuesta": "Di 3 cosas que puedes agrandar sin tocar"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Di 3 disfraces que te parezcan bien sexys",
+      "propuesta": "Di 3 disfraces que te parezcan muy sexis"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Di 3 motivos por los que te contagiarías de Covid-19",
+      "propuesta": "Di 3 motivos por los que estarías dispuesto/a a contagiarte de COVID-19"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "¿A quién es más probable que tú dejarías fuera de un hipotético atraco?",
+      "propuesta": "¿A quién es más probable que dejarías fuera de un atraco hipotético?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "¿A quién es más probable que nunca le confiarías el cuidado de tu hijo?",
+      "propuesta": "¿A quién es menos probable que le confíes el cuidado de tu hijo?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "¿Quién es más probable que diga 'yo no soy racista, pero...'",
+      "propuesta": "¿Quién es más probable que diga 'yo no soy racista, pero...'?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "¿Quién es más probable que esté obsesionado con los likes en redes sociales?",
+      "propuesta": "¿Quién es más probable que se obsesione con los 'me gusta' en redes sociales?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "¿Quién es más probable que le pongan los cuernos?",
+      "propuesta": "¿A quién es más probable que le pongan los cuernos?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "¿Quién es más probable que muera el primero en un apocalipsis zombie?",
+      "propuesta": "¿Quién es más probable que muera primero en un apocalipsis zombi?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "¿Quién es más probable que se le caduquen los condones?",
+      "propuesta": "¿A quién es más probable que se le venzan los condones?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "¿Quién es más probable que se le escape un secreto?",
+      "propuesta": "¿A quién es más probable que se le escape un secreto?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "¿Quién es más probable que sea sugar baby?",
+      "propuesta": "¿Quién es más probable que tenga una pareja adinerada que le mantenga a cambio de compañía?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "¿Quién es más probable que sus papás lo/la castiguen por estar aquí esta noche?",
+      "propuesta": "¿A quién es más probable que sus papás castiguen por estar aquí esta noche?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "¿Quién es más probable que tenga un reality show?",
+      "propuesta": "¿Quién es más probable que tenga su propio programa de telerrealidad?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "¿Beber un shot de un ombligo peludo o darle un beso con lengua a alguien sin dientes?",
+      "propuesta": "¿Tomar un trago corto de un ombligo peludo o darle un beso con lengua a alguien sin dientes?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un cupcake?",
+      "propuesta": "¿Cambiar de sexo cada vez que estornudes o no ser capaz de diferenciar entre un bebé y un pastelito?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "¿Dar like por accidente a una foto vieja de tu ex o mandar sin querer una nude al grupo de WhatsApp del trabajo?",
+      "propuesta": "¿Darle 'me gusta' por accidente a una foto vieja de tu ex o mandar sin querer una foto íntima al grupo de WhatsApp del trabajo?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "¿Tener un puesto buenísimo gracias a tus contactos y que todo el mundo te odie, o romperte el lomo salvando niños por una miseria sin que nadie reconozca tu trabajo?",
+      "propuesta": "¿Tener un puesto buenísimo gracias a tus contactos y que todo el mundo te odie, o romperte el lomo salvando niños necesitados por una miseria sin que nadie reconozca tu trabajo?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente desnudo de pelo al hacerlo?",
+      "propuesta": "¿Poder retroceder cinco minutos en el tiempo una vez al día, pero que una gallina te persiga durante las siguientes 24 horas, o poder detener el tiempo cinco minutos al día, pero quedarte completamente sin pelo al hacerlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "¿Tener que dormir con una almohada siempre caliente o ducharte con una alcachofa que te insulta mientras te enjabonas?",
+      "propuesta": "¿Tener que dormir con una almohada siempre caliente o bañarte con una ducha que te insulta mientras te enjabonas?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "¿Tener un pelo de la nariz de 6 cm, grueso e indestructible, o comer pizza solo con Nutella?",
+      "propuesta": "¿Tener un pelo de la nariz de 2,4 pulgadas, grueso e indestructible, o comer pizza solo con Nutella?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "¿Tener una cara de culo pero un cuerpo increíble o un rostro sublime pero un cuerpo escombro?",
+      "propuesta": "¿Tener una cara de culo pero un cuerpo increíble o una cara hermosa pero un cuerpo desastroso?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "¿A quién sueles stalkear?",
+      "propuesta": "¿A quién sueles espiar en redes sociales?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "¿Alguna vez has mandado nudes?",
+      "propuesta": "¿Alguna vez has mandado fotos íntimas?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "¿Qué edad tenías cuando diste tu primer beso?",
+      "propuesta": "¿A qué edad diste tu primer beso?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "¿Cuáles son las 3 mejores apps que tienes en el celular?",
+      "propuesta": "¿Cuáles son las 3 mejores aplicaciones que tienes en el celular?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "¿Has comprado alguna vez un artículo sexual? ¿Cuál?",
+      "propuesta": "¿Has comprado alguna vez un juguete sexual? ¿Cuál?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "¿Alguna vez has tenido sexo por teléfono? Si sí, cuéntalo; si no, toma",
+      "propuesta": "¿Alguna vez has tenido sexo por teléfono? Si es así, cuéntalo; si no, toma un trago"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "¿Qué harías si mandaras un nude por error al grupo de clase o del trabajo y no pudieras borrarlo?",
+      "propuesta": "¿Qué harías si mandaras una foto íntima por error al grupo de clase o del trabajo y no pudieras borrarla?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "¿Qué harías si vas por primera vez a casa de tus suegros y atascaras el inodoro?",
+      "propuesta": "¿Qué harías si fueras por primera vez a casa de tus suegros y taparas el inodoro?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "¿Quién crees que la tiene más grande, quién más chica y quién más fea de aquí?",
+      "propuesta": "¿Quién crees que la tiene más grande, quién más pequeña y quién más fea de aquí?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Si pudieras decirle cualquier cosa a tu jefe sin consecuencias ¿qué le dirías?",
+      "propuesta": "Si pudieras decirle cualquier cosa a tu jefe sin consecuencias, ¿qué le dirías?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Si pudieras tener sexo con cualquier famoso/a, ¿quién sería?",
+      "propuesta": "Si pudieras tener sexo con cualquier famoso/a, ¿con quién sería?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_US.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Van todos a una fiesta: ¿quién se duerme primero, a quién le da un coma alcohólico y quién se acuesta con quien organiza la fiesta?",
+      "propuesta": "Van todos a una fiesta: ¿quién se duerme primero, a quién le da un coma etílico y quién se acuesta con quien organiza la fiesta?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
