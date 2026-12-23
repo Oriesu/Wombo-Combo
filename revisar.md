@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -529,12 +529,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 75,
       "original": "누군가를 계속 미루는 방법 3개.",
       "propuesta": "누군가를 계속 핑계 대면서 피하는 방법 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "앞유리 금 간 걸 가리는 방법 3개.",
+      "propuesta": "자동차 앞유리의 구멍을 막는 방법 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "바텐더가 맥주 주면서 할 수 있는 말 3개.",
+      "propuesta": "꼬시기 좋아하는 사람이 자주 하는 말 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "‘서비스입니다’만큼 기분 좋은 말 3개.",
+      "propuesta": "‘계산은 다 끝났습니다’만큼 기분 좋은 말 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "오늘 밤 네 사적인 부위를 갖다 댈 곳 3개.",
+      "propuesta": "오늘 밤 네 자지를 넣을 곳 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "데이트 상대가 계산하게 둘 순간 3개.",
+      "propuesta": "데이트 상대가 계산하게 뒀던 순간 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "할머니와 오르지에 참가할 이유 3개.",
+      "propuesta": "할머니와 집단 섹스를 할 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "G로 시작하는 나라 3개.",
+      "propuesta": "ㄱ으로 시작하는 나라 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans 계정 만들 이유 3개.",
+      "propuesta": "유료 야한 콘텐츠 계정을 만들 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "왼쪽 플레이어의 OnlyFans가 대박 날 이유 3개.",
+      "propuesta": "왼쪽 플레이어의 유료 야한 콘텐츠 계정이 대박 날 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "길 건너편으로 갈 이유 3개.",
+      "propuesta": "동성과 데이트할 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "오르지에 참가할 이유 3개.",
+      "propuesta": "집단 섹스에 참가할 이유 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "친구 이상 연인 미만 관계를 유지할 기본 규칙 3개.",
+      "propuesta": "섹스파트너와 친구 관계를 잘 유지할 기본 규칙 3개."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
