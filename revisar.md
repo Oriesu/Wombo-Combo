@@ -107,6 +107,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          74
+        ]
       ]
     },
     "non_ios": {}
@@ -916,12 +922,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 126,
       "original": "Tko će imati vlastiti reality?",
       "propuesta": "Tko će dobiti vlastitu reality emisiju?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Popiti shot iz nečijeg dlakavog pupka ili se ljubiti jezikom s nekim tko nema zube?",
+      "propuesta": "Popiti čašicu žestice iz nečijeg dlakavog pupka ili se ljubiti jezikom s nekim tko nema zube?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Promijeniti spol svaki put kad kihneš ili ne moći razlikovati bebu od cupcakea?",
+      "propuesta": "Promijeniti spol svaki put kad kihneš ili ne moći razlikovati bebu od malog kolačića?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Svršiti svaki put kad netko pita „Kamo ideš?“ ili povratiti po sebi svaki put kad krene pjesma Miše Kovača?",
+      "propuesta": "Svršiti svaki put kad netko pita „Kamo ideš?“ ili povraćati po sebi svaki put kad krene Shakirina pjesma?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Dominirati ili biti submisivan/submisivna?",
+      "propuesta": "Dominirati ili biti pokoran/pokorna?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Dobiti posao preko veze, zarađivati bogatstvo i biti omražen/omražena ili raditi do iznemoglosti spašavajući djecu u Africi za siću bez ikakvog priznanja?",
+      "propuesta": "Dobiti odlično plaćen posao samo preko veze i biti omražen/omražena ili raditi do iznemoglosti spašavajući djecu za siću bez ikakvog priznanja?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Imati zatvor godinu dana ili dijareju godinu dana?",
+      "propuesta": "Imati zatvor godinu dana ili proljev godinu dana?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Govoriti glasom Mikija Mausa ili svoje misli slušati glasom promuklog kamiondžije od 50 godina?",
+      "propuesta": "Govoriti glasom Mikija Mausa ili svoje misli slušati glasom 50-godišnjeg vozača kamiona koji puno puši?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Roditi se bogat i izgubiti sve sa 50 ili roditi se siromašan i dobiti na lutriji sa 50?",
+      "propuesta": "Roditi se bogat/bogata i izgubiti sve s 50 godina ili roditi se siromašan/siromašna i dobiti na lutriji s 50?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Za život ti treba baterija: 4 sata autonomije ili neograničena autonomija, ali ukupno trajanje od samo 50 godina?",
+      "propuesta": "Za život ti treba baterija: da traje 4 sata ili neograničeno, ali da živiš samo do 50. godine?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "Nikad više ne pružiti ljubav ili je nikad više ne dobiti?",
+      "propuesta": "Nikad više ne voljeti ili nikad više ne biti voljen/voljena?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Nagaziti na špricu na gomili kreka ili provesti tjedan dana u skvotu?",
+      "propuesta": "Nagaziti na špricu na gomili kreka ili provesti tjedan dana u bespravno nastanjenoj napuštenoj zgradi?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Biste li radije spavali osam sati u deset minuta, ali se probudili vičući \"Ja sam toster!\" bez prestanka sljedećih trideset minuta, ili da uopće ne morate spavati, ali morate mirno ležati poput lutke dva sata svaki dan?",
+      "propuesta": "Odspavati osam sati u samo deset minuta, ali se probuditi vičući „Ja sam toster!“ još pola sata ili nikad ne morati spavati, ali svaki dan nepomično stajati poput lutke dva sata?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Biti u mogućnosti postati nevidljiv kad god poželite, ali vaša odjeća je i dalje vidljiva, ili moći hodati kroz zidove, ali pritom oglašavati alarm?",
+      "propuesta": "Moći postati nevidljiv/nevidljiva kad god želiš, ali da ti odjeća ostane vidljiva, ili moći prolaziti kroz zidove, ali svaki put aktivirati alarm?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Biti u mogućnosti vratiti se u prošlost pet minuta jednom dnevno, ali da vas kokoš progoni sljedeća 24 sata, ili moći zaustaviti vrijeme pet minuta dnevno, ali pritom ostati potpuno goli?",
+      "propuesta": "Moći vratiti vrijeme pet minuta unatrag jednom dnevno, ali da te kokoš progoni sljedeća 24 sata, ili moći zaustaviti vrijeme pet minuta dnevno, ali svaki put izgubiti sve dlake na tijelu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Moći letjeti, ali samo brzinom hoda osobe, ili se moći teleportirati, ali se uvijek pojaviti odjeven kao kokoš?",
+      "propuesta": "Moći letjeti, ali samo brzinom hoda, ili se teleportirati kamo želiš, ali uvijek stići u kostimu kokoši?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Da svaki put kad uđete u sobu svira cirkuska glazba ili da svaki put kad izađete svi prisutni zaplješću s olakšanjem?",
+      "propuesta": "Da svaki put kad uđeš u sobu svira cirkuska glazba ili da ti svaki put kad izađeš svi prisutni zaplješću s olakšanjem?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Da ti svaki put kad kihneš hlače padnu ili da svaki put kad zijevaš dereš ko jarac?",
+      "propuesta": "Da ti svaki put kad kihneš padnu hlače ili da se svaki put kad zijevneš dereš kao jarac?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Svaki put kada šef ide u WC moraš ići s njim i praviti mu društvo ili mu nakon sumo mečeva staviti čistu pelenu?",
+      "propuesta": "Svaki put kad šef ide na WC otići s njim razgovarati ili mu nakon sumo mečeva mijenjati pelenu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Stalno birati najsporiji red ili traku ili da WC bude zauzet svaki put baš kad ti treba?",
+      "propuesta": "Uvijek birati najsporiji red ili prometnu traku ili da WC bude zauzet svaki put baš kad ti treba?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Da te napadne morski pas, a za obranu imaš samo madrac na napuhavanje, ili medvjed, a imaš samo vodene balone?",
+      "propuesta": "Da te napadne morski pas, a za obranu imaš samo pjenasti štap za plivanje, ili medvjed, a imaš samo balone s vodom?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    75
   ]
 }
 <!-- AUDIT-END -->
