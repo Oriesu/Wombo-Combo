@@ -126,6 +126,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -816,11 +834,732 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de mimo tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres.",
       "propuesta": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de representante tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Yo nunca he escuchado que la tengo pequeña",
+      "propuesta": "Nunca me han dicho que la tengo pequeña"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "Yo nunca he escuchado que ronco",
+      "propuesta": "Nunca me han dicho que ronco"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Yo nunca he acabado desayunando comida de madrugada a una hora en la que otra gente ya estaba empezando el día.",
+      "propuesta": "Yo nunca he terminado desayunando empanadas a una hora en la que otra gente ya estaba empezando el día."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Yo nunca he tomado más de 5 tragos en una noche",
+      "propuesta": "Yo nunca he tomado más de 5 cócteles en una noche"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Yo nunca me he tomado un shot en llamas",
+      "propuesta": "Yo nunca me he tomado un trago corto en llamas"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Yo nunca he celebrado un gol que no ha sido",
+      "propuesta": "Yo nunca he celebrado un gol que luego anularon"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "Yo nunca he comido directamente de la sartén para no tener que fregar un plato.",
+      "propuesta": "Yo nunca he comido directamente de la sartén para no tener que lavar un plato."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Yo nunca he conducido siguiendo a otro coche porque no tenía ni idea de cómo llegar y he entrado en pánico al perderlo.",
+      "propuesta": "Yo nunca he manejado siguiendo a otro carro porque no tenía ni idea de cómo llegar y he entrado en pánico al perderlo."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Yo nunca he conocido a un/a stripper",
+      "propuesta": "Yo nunca he conocido personalmente a alguien que hace striptease"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Yo nunca he contado las personas con las que he tenido algo",
+      "propuesta": "Yo nunca he contado con cuántas personas me he besuqueado"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Yo nunca he criticado el gusto musical de alguien teniendo auténtica basura en mis playlists.",
+      "propuesta": "Yo nunca he criticado el gusto musical de alguien teniendo pura basura en mis listas de reproducción."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Yo nunca he dado like a una foto antigua de alguien mientras le stalkeaba",
+      "propuesta": "Yo nunca le he dado 'me gusta' por accidente a una foto antigua mientras espiaba el perfil de alguien"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Yo nunca he dejado plantada a una cita",
+      "propuesta": "Yo nunca he dejado plantada a una persona en una cita"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Yo nunca he defendido una marca de cacao en polvo frente a otra con una intensidad difícil de justificar.",
+      "propuesta": "Yo nunca he defendido Nesquik frente a otra marca de chocolate en polvo con una intensidad difícil de justificar."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Yo nunca he defendido una forma concreta de preparar un plato tradicional como si fuera una cuestión de Estado.",
+      "propuesta": "Yo nunca he defendido una forma de preparar las arepas como si fuera una cuestión de Estado."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Yo nunca he dejado un táper en la nevera tanto tiempo que ya daba miedo abrirlo.",
+      "propuesta": "Yo nunca he dejado un recipiente con comida en la nevera tanto tiempo que ya daba miedo abrirlo."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Yo nunca he dejado una avería o desperfecto sin arreglar durante meses porque «todavía funciona».",
+      "propuesta": "Yo nunca he dejado algo dañado sin arreglar durante meses porque «todavía funciona»."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Yo nunca he desvirgado a alguien",
+      "propuesta": "Yo nunca he sido la primera pareja sexual de alguien"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Yo nunca he enviado un mensaje hot a la persona equivocada",
+      "propuesta": "Yo nunca he enviado un mensaje subido de tono a la persona equivocada"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Yo nunca he estado en la friendzone",
+      "propuesta": "Yo nunca me he quedado en la zona de amigos"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Yo nunca he fumado hookah",
+      "propuesta": "Yo nunca he fumado en una pipa de agua"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Yo nunca he tenido sexo entre los pechos ni me lo han practicado",
+      "propuesta": "Yo nunca he practicado sexo entre los pechos ni me lo han practicado"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Yo nunca he hecho sexting",
+      "propuesta": "Yo nunca he intercambiado mensajes o fotos sexuales"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Yo nunca he hecho stream en Twitch",
+      "propuesta": "Yo nunca he hecho una transmisión en vivo en Twitch"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Yo nunca he hecho una foto a la comida y cuando he terminado de hacerla ya estaba fría.",
+      "propuesta": "Yo nunca me he demorado tanto en tomarle una foto a la comida que ya estaba fría cuando terminé."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Yo nunca he hecho una foto después de entrenar porque durante diez minutos parecía que estaba fuerte.",
+      "propuesta": "Yo nunca me he tomado una foto después de entrenar porque durante diez minutos me veía musculoso/a."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Yo nunca he hecho una lista de personas con las que he tenido algo",
+      "propuesta": "Yo nunca he hecho una lista de personas con las que me he besuqueado"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Yo nunca he influenciado a una persona para que corte con su pareja",
+      "propuesta": "Yo nunca he influido en alguien para que terminara con su pareja"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Yo nunca he jugado al strip poker",
+      "propuesta": "Yo nunca he jugado al póquer de prendas"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Yo nunca he mentido en este yo nunca",
+      "propuesta": "Yo nunca he mentido en este juego del Yo nunca"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Yo nunca he mentido sobre con cuántas personas he tenido algo",
+      "propuesta": "Yo nunca he mentido sobre con cuántas personas me he besuqueado"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Yo nunca he mentido sobre haber tenido algo con alguien",
+      "propuesta": "Yo nunca he mentido sobre haberme besuqueado con alguien"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Yo nunca he necesitado que me recuerden con quién había tenido algo porque no me acordaba",
+      "propuesta": "Yo nunca he necesitado que me recuerden con quién me había besuqueado porque no me acordaba"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Yo nunca he perdido el sueño por ver una película de terror",
+      "propuesta": "Yo nunca he pasado una noche entera sin dormir por culpa de una película de terror"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Yo nunca he pensado cómo sería probar la regla",
+      "propuesta": "Yo nunca he pensado en probar la sangre menstrual"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Yo nunca he pensado que un audio de más de dos minutos debería ser ilegal.",
+      "propuesta": "Yo nunca he pensado que un mensaje de voz de más de dos minutos debería ser ilegal."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Yo nunca he pitado a otro coche cuando el que la estaba cagando era yo.",
+      "propuesta": "Yo nunca le he tocado la bocina a otro carro cuando el que la estaba cagando era yo."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Yo nunca he practicado fisting",
+      "propuesta": "Yo nunca he practicado la penetración con el puño (fisting)"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Yo nunca he recibido el contenido de un vaso en la cara",
+      "propuesta": "Yo nunca he recibido una bebida en la cara"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "Yo nunca he robado un trago en un club",
+      "propuesta": "Yo nunca me he robado un vaso de una discoteca"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Yo nunca he sido infiel ni me han sido infiel",
+      "propuesta": "Yo nunca he sido infiel ni me han sido infieles"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Yo nunca he stalkeado a alguien aquí presente",
+      "propuesta": "Yo nunca he espiado el perfil de alguien aquí presente en redes sociales"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Yo nunca he subido algo a las redes sociales para que me respondiera mi crush",
+      "propuesta": "Yo nunca he subido algo a las redes sociales para que me respondiera la persona que me gusta"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Yo nunca he tenido una resaca horrible",
+      "propuesta": "Yo nunca he tenido resaca"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Yo nunca me he puesto tan high que me he sentido realmente mal",
+      "propuesta": "Yo nunca he sufrido un bajón fuerte después de fumar marihuana"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Yo nunca he tenido un amigo o amiga con derecho",
+      "propuesta": "Yo nunca he tenido un amigo o amiga con derechos"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Yo nunca he tenido un problema de erección",
+      "propuesta": "Yo nunca he perdido la erección justo cuando iba a tener sexo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Yo nunca he tenido una playlist cuyo nombre me daría vergüenza enseñar.",
+      "propuesta": "Yo nunca he tenido una lista de reproducción cuyo nombre me daría vergüenza mostrar."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Yo nunca he tenido una resaca de no acordarme de nada",
+      "propuesta": "Yo nunca he gastado un borrador de tanto usarlo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Yo nunca he usado lentes de sol para mirar a otra persona",
+      "propuesta": "Yo nunca he usado lentes de sol para mirar disimuladamente a otra persona"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "Yo nunca he usado un condón caducado",
+      "propuesta": "Yo nunca he usado un condón vencido"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Yo nunca he usado un test de embarazo",
+      "propuesta": "Yo nunca he usado una prueba de embarazo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Yo nunca he visto llamar por el nombre de un plato tradicional a algo que no se le parecía y he pensado que aquello debería ser delito.",
+      "propuesta": "Yo nunca he visto llamar «arepa» a algo que no se le parecía en nada y he pensado que aquello debería ser delito."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Yo nunca le he conseguido un lío a un amigo",
+      "propuesta": "Yo nunca le he conseguido una cita a un amigo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "Yo nunca he respondido 'igualmente' cuando me han dicho que disfrute la comida",
+      "propuesta": "Yo nunca he respondido 'igualmente' cuando alguien que me atendía me ha dicho que disfrute la comida"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Yo nunca me he apuntado al gimnasio para coquetear",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio para coquetear"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Yo nunca me he apuntado al gimnasio y he ido menos de cinco veces.",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio y he ido menos de cinco veces."
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Yo nunca me he corrido sin avisar",
+      "propuesta": "Yo nunca me he venido sin avisar"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Yo nunca me he enfadado jugando a un videojuego",
+      "propuesta": "Yo nunca me he enojado jugando a un videojuego"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Yo nunca he tenido algo con alguien con más de 10 años de diferencia conmigo",
+      "propuesta": "Yo nunca me he besuqueado con alguien con más de 10 años de diferencia conmigo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Yo nunca he tenido algo con alguien con más de 5 años de diferencia conmigo",
+      "propuesta": "Yo nunca me he besuqueado con alguien con más de 5 años de diferencia conmigo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Yo nunca he tenido algo con alguien para fastidiar a otra persona",
+      "propuesta": "Yo nunca me he besuqueado con alguien para fastidiar a otra persona"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Yo nunca he tenido algo con alguien por desesperación",
+      "propuesta": "Yo nunca me he besuqueado con alguien por desesperación"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Yo nunca he tenido algo con alguien por pena",
+      "propuesta": "Yo nunca me he besuqueado con alguien por pena"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Yo nunca he tenido algo con alguien de aquí",
+      "propuesta": "Yo nunca me he besuqueado con alguien de aquí"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Yo nunca he tenido algo con alguien que acababa de vomitar",
+      "propuesta": "Yo nunca me he besuqueado con alguien que acababa de vomitar"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Yo nunca he tenido algo con alguien que no me gustaba",
+      "propuesta": "Yo nunca me he besuqueado con alguien que no me gustaba"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Yo nunca he tenido algo con alguien que tenía pareja",
+      "propuesta": "Yo nunca me he besuqueado con alguien que tenía pareja"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Yo nunca he tenido algo con alguien y me he arrepentido inmediatamente después",
+      "propuesta": "Yo nunca me he besuqueado con alguien y me he arrepentido inmediatamente después"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Yo nunca he tenido algo con dos o más personas de distinto sexo en una noche",
+      "propuesta": "Yo nunca me he besuqueado con dos o más personas de distinto sexo en una noche"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Yo nunca he tenido algo con dos o más personas en una noche",
+      "propuesta": "Yo nunca me he besuqueado con dos o más personas en una noche"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Yo nunca he tenido algo con dos personas a la vez",
+      "propuesta": "Yo nunca me he besuqueado con dos personas a la vez"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Yo nunca he tenido algo con la misma persona que un amigo",
+      "propuesta": "Yo nunca me he besuqueado con la misma persona que un amigo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Yo nunca he tenido algo con mi mejor amigo o amiga",
+      "propuesta": "Yo nunca me he besuqueado con mi mejor amigo o amiga"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Yo nunca he tenido algo con quien está leyendo",
+      "propuesta": "Yo nunca me he besuqueado con quien está leyendo"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Yo nunca he tenido algo o me he acostado con un/a extranjero/a",
+      "propuesta": "Yo nunca me he besuqueado ni me he acostado con un/a extranjero/a"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Yo nunca he tenido algo o me he acostado con el ex de un amigo/a",
+      "propuesta": "Yo nunca me he besuqueado ni me he acostado con el ex de un amigo/a"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Yo nunca me he limpiado semen en las sábanas",
+      "propuesta": "Yo nunca he limpiado semen de las sábanas"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Yo nunca me he olvidado de alguien con quien haya tenido algo",
+      "propuesta": "Yo nunca me he olvidado de alguien con quien me haya besuqueado"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Yo nunca he querido tener algo con alguien de aquí",
+      "propuesta": "Yo nunca he querido besuquearme con alguien de aquí"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Yo nunca tendría algo con alguien de aquí",
+      "propuesta": "Yo nunca me besuquearía con alguien de aquí"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Auriculares",
+      "propuesta": "Audífonos"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "Chubasquero",
+      "propuesta": "Impermeable"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "Donut",
+      "propuesta": "Dona"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Monopatín",
+      "propuesta": "Patineta"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Pradera",
+      "propuesta": "Pastizal"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Moqueta",
+      "propuesta": "Tapiz"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "Altavoz",
+      "propuesta": "Parlante"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "Prismáticos",
+      "propuesta": "Binoculares"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "Camarero",
+      "propuesta": "Mesero"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Mando",
+      "propuesta": "Control de videojuegos"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Empanadilla",
+      "propuesta": "Empanada"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "Deberes",
+      "propuesta": "Tarea"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Mercadillo",
+      "propuesta": "Mercado ambulante"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "Magdalena",
+      "propuesta": "Ponquecito"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Manopla",
+      "propuesta": "Mitón"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "Perrito caliente",
+      "propuesta": "Pan con salchicha"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "Bolígrafo",
+      "propuesta": "Lapicero"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "Café solo",
+      "propuesta": "Café negro"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "Jeans",
+      "propuesta": "Pantalón de mezclilla"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "Mousepad",
+      "propuesta": "Alfombrilla para ratón"
+    },
+    {
+      "ruta": "ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ginger ale",
+      "propuesta": "Gaseosa de jengibre"
     }
   ],
   "siguiente": [
-    "ios",
-    "yoNuncaFrases",
+    "non_ios",
+    "rules",
     0
   ]
 }
