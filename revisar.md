@@ -144,7 +144,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          69
+          133
         ]
       ]
     },
@@ -822,12 +822,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 69,
       "original": "Ким баласына сериал, фильм же оюн каарманынын атын коюшу мүмкүн?",
       "propuesta": "Ким баласына сериалдын, фильмдин же видеооюндун каарманынын атын коюшу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Ким кечил болуп кетиши мүмкүн?",
+      "propuesta": "Ким монастырда кечил аял болуп кетиши мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Ким биринчи таз болуп калышы мүмкүн?",
+      "propuesta": "Ким таз болуп калышы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Ким ишенимсиз болушу көбүрөөк мүмкүн?",
+      "propuesta": "Ким өнөктөшүнүн көзүнө чөп салууга көбүрөөк жакын?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Ким sugar baby болушу мүмкүн?",
+      "propuesta": "Ким бай сүйүктүүсүнөн белек жана акча алып жашаган адам (шугар бейби) болушу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Ким секс учурунда көбүрөөк submissive болот?",
+      "propuesta": "Ким секс учурунда баш ийген ролду жактырат?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Ким сыртынан тынч көрүнүп, ичинде маньяк болушу мүмкүн?",
+      "propuesta": "Ким жашыруун түрдө бир нерсеге өтө эле берилип кеткен болушу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Ким Squid Game'ден аман чыгышы мүмкүн?",
+      "propuesta": "Ким «Кальмар оюну» сериалындагы оюндардан аман чыгышы мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Сен унитазды кучактап жатканда ким жардам берет?",
+      "propuesta": "Сен кусуп, унитазды кучактап жатканда ким жардам бериши мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Кимдин ата-энеси бири-бирине өтө жакын тууган болушу мүмкүн?",
+      "propuesta": "Кимдин ата-энеси бир тууган болушу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Ким каалабаган кош бойлуулукка туш болушу мүмкүн?",
+      "propuesta": "Ким күтпөгөн жерден кош бойлуу болуп же бирөөнү кош бойлуу кылып коюшу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Ким өзүнүн reality show'суна ээ болушу мүмкүн?",
+      "propuesta": "Кимдин өзүнүн реалити-шоусу болушу мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Ким Viagra ичиши көбүрөөк мүмкүн?",
+      "propuesta": "Ким Виагра ичиши көбүрөөк мүмкүн?"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "Ким кайра экси менен кошулушу мүмкүн?",
+      "propuesta": "Ким кайра мурунку сүйүктүүсү менен кошулушу мүмкүн?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    70
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
