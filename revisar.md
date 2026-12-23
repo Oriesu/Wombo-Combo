@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -215,12 +221,264 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 21,
       "original": "ប្ដូរវេនគ្នារាប់ឈ្មោះ វីរបុរសមានអំណាច",
       "propuesta": "ប្ដូរវេនគ្នារាប់ឈ្មោះវីរបុរសដែលមានអំណាចពិសេស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "រាប់អាហារ 3 មុខដែលអ្នកនឹងប្រើដើម្បីធ្វើឱ្យអ្វីៗក្តៅឡើង។",
+      "propuesta": "រាប់អាហារ 3 មុខដែលអ្នកនឹងប្រើដើម្បីដុតកម្ដៅបរិយាកាសស្នេហា។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "រាប់មិត្ត 3 នាក់ដែលអ្នកអាចអង្គុយមើល អាសអាភាស ជាមួយបាន។",
+      "propuesta": "រាប់មិត្ត 3 នាក់ដែលអ្នកអាចអង្គុយមើលរឿងអាសអាភាសជាមួយបាន។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "រាប់ហេតុផល 3 យ៉ាងថាហេតុអ្វីនៅ នៅលីវ ល្អជាង។",
+      "propuesta": "រាប់ហេតុផល 3 យ៉ាងថាហេតុអ្វីនៅលីវល្អជាង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "រាប់របស់ 3 យ៉ាងដែលអ្នកនឹងទិញនៅ ហាងលក់ឧបករណ៍ផ្លូវភេទ ។",
+      "propuesta": "រាប់របស់ 3 យ៉ាងដែលអ្នកនឹងទិញនៅហាងលក់ឧបករណ៍ផ្លូវភេទ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "រាប់ពាក្យ 3 យ៉ាងដែលអ្នកនិយាយពេលភ្ញាក់ឡើងហើយ អាការៈស្រវឹងសល់ ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលអ្នកនិយាយពេលភ្ញាក់ឡើងទាំងនៅស្រវឹងសល់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្រោយលេប Viagra ច្រើនពេក ហើយ ការណាត់ជួប លុបចោល។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្រោយលេប Viagra ច្រើនពេក ហើយគេលុបចោលការណាត់ជួប។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអាចធ្វើក្នុងព្រះវិហារ ក្រៅពីអធិស្ឋាន។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកអាចធ្វើនៅវត្ត ក្រៅពីការបួងសួង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកធ្វើបានល្អជាងកាលពី 5 ឆ្នាំមុន។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលកាលពី 5 ឆ្នាំមុនអ្នកធ្វើបានល្អជាងឥឡូវ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្នុងភាពយន្ត អាសអាភាស របស់ខ្លួនឯង។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកនឹងធ្វើក្នុងរឿងអាសអាភាសរបស់ខ្លួនឯង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "រាប់របស់ 3 យ៉ាងដែលអ្នកនឹងឱ្យមនុស្សដែលអ្នកកំពុង ការណាត់ជួប ។",
+      "propuesta": "រាប់អំណោយ 3 មុខដែលអ្នកនឹងឱ្យមនុស្សដែលអ្នកកំពុងញ៉ែ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "រាប់ពាក្យ 3 យ៉ាងដែលមិនគួរនិយាយពេល ការរួមភេទបីនាក់ ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលមិនគួរនិយាយពេលរួមភេទបីនាក់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នករៀបចំមុនទៅ ការណាត់ជួប ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នករៀបចំមុនទៅណាត់ជួបគេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងក្នុងបន្ទប់ងងឹតនៅ ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងក្នុងបន្ទប់ងងឹតនៅក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេលលេង Ouija ក្តារ ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេលលេងក្តារហៅខ្មោច Ouija។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "ប្រាប់ 3 រឿងដែលអាចខុសពេលរួមភេទក្នុងឥរិយាបថបួនជើង។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេលរួមភេទក្នុងក្បាច់លុតជង្គង់ផ្អែកដៃ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេល ការបាញ់ទឹកកាម លើមុខ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេលបាញ់ទឹកកាមលើមុខ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេល ការផ្សាយផ្ទាល់ និយាយអំពីសុបិនផ្លូវភេទ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចខុសពេលឡាយនិយាយពីការស្រមើស្រមៃផ្លូវភេទ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "រាប់របស់ 3 យ៉ាងដែលអាចរកឃើញក្នុងបង្គន់ ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់របស់ 3 យ៉ាងដែលអាចរកឃើញក្នុងបង្គន់ក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអាចធ្វើដើម្បីបំពេញចន្លោះពី លិង្គតូចខ្លាំង ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអាចធ្វើដើម្បីប៉ះប៉ូវលិង្គតូចខ្លាំង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលកខ្វក់ដូចបង្គន់ ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលកខ្វក់ដូចបង្គន់ក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "រាប់លេសសមហេតុផល 3 យ៉ាងថាហេតុអ្វី ការរួមភេទតាមមាត់ មិនរាប់ថាជាការក្បត់។",
+      "propuesta": "រាប់លេសសមហេតុផល 3 យ៉ាងថាហេតុអ្វីការរួមភេទតាមមាត់មិនរាប់ថាជាការក្បត់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "រាប់ ចំណង់ផ្លូវភេទពិសេស ផ្លូវភេទ 3 យ៉ាង។",
+      "propuesta": "រាប់ចំណង់ផ្លូវភេទពិសេស 3 យ៉ាង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "រាប់វិធី 3 យ៉ាងដើម្បីបានស្រាផឹកឥតគិតថ្លៃនៅ ជប់លៀង ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងដើម្បីបានភេសជ្ជៈមានជាតិអាល់កុលផឹកឥតគិតថ្លៃនៅពិធីជប់លៀង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "រាប់វិធី 3 យ៉ាងដែលអាចបង្កកកស្ទះចរាចរណ៍ 100 km លើមហាវិថីព្រះមុនីវង្ស។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងដែលអាចបង្កការកកស្ទះចរាចរណ៍ 100 km លើមហាវិថីព្រះមុនីវង្ស។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "រាប់វិធី 3 យ៉ាងសម្រាប់ពន្យារពេលមនុស្សម្នាក់ជារឿយៗ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងសម្រាប់រកលេសគេចពីមនុស្សម្នាក់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "រាប់វិធី 3 យ៉ាងប្រាប់គេថា ខ្សែរ៉ូត បើក។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងប្រាប់គេថាខ្សែរ៉ូតខោបើក។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "រាប់វិធី 3 យ៉ាងទុកស្នាមលើ អតីតសង្សារ របស់អ្នក។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងទុកស្នាមលើអតីតសង្សាររបស់អ្នក។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 85,
+      "original": "រាប់វិធី 3 យ៉ាងឱ្យ ល្បីពេញបណ្ដាញ ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងឱ្យល្បីពេញបណ្ដាញ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "រាប់វិធី 3 យ៉ាងសម្គាល់អ្នកដែលមិនទាន់ធ្លាប់រួមភេទនៅ ជប់លៀង ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងសម្គាល់អ្នកដែលមិនទាន់ធ្លាប់រួមភេទនៅពិធីជប់លៀង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "រាប់វិធី 3 យ៉ាងលាក់ស្រាចូល ក្លឹបរាត្រី ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងលាក់ស្រាចូលក្លឹបរាត្រី។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "រាប់វិធី 3 យ៉ាងលាក់ស្នាម ស្នាមជញ្ជក់ ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងលាក់ស្នាមជញ្ជក់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "រាប់វិធី 3 យ៉ាងសម្គាល់ ប្រុសលេងស្នេហ៍ ឬ អ្នកលេងស្នេហ៍ ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងសម្គាល់ប្រុសព្រាន ឬ fuckboy។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 94,
+      "original": "រាប់វិធី 3 យ៉ាងលួចរបស់ពី ផ្សារទំនើប ។",
+      "propuesta": "រាប់វិធី 3 យ៉ាងលួចរបស់ពីផ្សារទំនើប។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "រាប់ពាក្យ 3 យ៉ាងដែល អ្នកលាយស្រា អាចនិយាយពេលចាក់ស្រាបៀរ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលអ្នកពូកែញ៉ែគេតែងនិយាយ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "រាប់ប្រយោគ 3 យ៉ាងដែលធ្វើឱ្យអ្នកសប្បាយដូចឮថា «អត់គិតលុយ»។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលធ្វើឱ្យអ្នកសប្បាយដូចឮថា «គេបង់លុយរួចទាំងអស់ហើយ»។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "រាប់ប្រយោគ 3 យ៉ាងដែលប្រើបានទាំងក្នុង សម្ភាសការងារ និង ជប់លៀង របស់ ឧបករណ៍ផ្លូវភេទ ។",
+      "propuesta": "រាប់ឃ្លា 3 ដែលនិយាយបានទាំងពេលសម្ភាសការងារ និងនៅពិធីជប់លៀងលក់ឧបករណ៍ផ្លូវភេទ។"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
