@@ -180,7 +180,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          169
+          251
         ]
       ]
     },
@@ -4260,12 +4260,306 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 168,
       "original": "Film donnin doo mime. Moo foloo min donna, o be minni saba tila",
       "propuesta": "Fiimoo loŋnen doo mime. Moo foloo min donna, o ka fiimoo nata sugandi."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Teri doo wele party la. Ni a ma na, minni saba min",
+      "propuesta": "Teri doo wele feeto la. I ye a lafiñe ka na."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "---- numasen yalayala",
+      "propuesta": "---- numaseŋo new."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "Moo min ka barbe ka ca bee barbe yalayala",
+      "propuesta": "Moo min ka barbe ka ca bee barbe new."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "I sen yalayala",
+      "propuesta": "I siŋo new."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Wuli ka Cupidon imiter, flèchelu fili tuloŋkeelaa fila minnu i b'a fe ma. U ka ñoo sumbu",
+      "propuesta": "Wuli ka Cupidon sanka, flèche hakililaalu fili tuloŋkeelaa fila minnu i sugandi ma. U ka ñoo sumbu."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Moo doo wele hasard la ka koroba min be orgasme ke imiter walima minni luulu min",
+      "propuesta": "Moo doo wele hasard la ka koroba min be orgasme ke sanka."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "Moo labaŋ min ni i ye call ke wele",
+      "propuesta": "Moo labaŋ min ni i ye kuma telefonoo kaŋ wele."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "I denbaya moo doo wele ka a lafiñe ko i konoma don walima i ye moo doo ke konoma, walima minni luulu min",
+      "propuesta": "I denbaya moo doo wele ka a lafiñe ko i konoma don walima i ye moo doo ke konoma."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Contact foloo min too be damine M la wele, i ba bo a la, ka « San ka here » donkili fo a ye. Ni i y'a ke, moo doo sugandi min ka a koppo ban",
+      "propuesta": "Contact foloo min too be damine M la wele, i baa bo a la, ka « San ka here » donkili fo a ye. Ni i y'a ke, moo doo sugandi min ka donkili were fo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Ji doo dafa i da la. I te se ka a yelen walima ka a tufe fo i tour nata",
+      "propuesta": "Minni doo dafa i da la. I te se ka a kunuŋ walima ka a tufe fo i tour nata."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Message vocal ci moo doo ma ka i ka orgasme ñuma imiter",
+      "propuesta": "Audio ci moo doo ma WhatsApp kaŋ ka i ka orgasme ñuma sanka."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "---- ñaa kono laje, ali be reggaeton chanteur ka kuma ñumanlu fo ñoo ma tour la. Foloo min be nege walima kuma te a bolo, o be min",
+      "propuesta": "---- ñaa kono juubee, ali be reggaeton donkililaalu ka kuma ñumanlu fo ñoo ma tour la. Foloo min be jele walima kuma te a bulu, o filita."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "Sanfe laje, carte doo bila i tulu koro ka a jigin fo i da la ni i bolo ma baara ke. Ni a benna, min",
+      "propuesta": "Sanfe juubee, kartoo doo bila i tinna ka a jigin fo i da la ni i bulolu ma baara ke."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "An b'a laje i allergique dolo la niŋ i nen gonina. Tour kiliŋ bee ke i nen bolen walima minni luulu min",
+      "propuesta": "Hakili la ko i neŋo tununna i la. Tour kiliŋ bee ke i neŋo bolen."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Slow collé-serré ke ni moo min be i kininfe",
+      "propuesta": "Perreo doŋo ke ni moo min be i kininfe."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "I koo korota sekondi 30 walasa group ka vote: koo ka joli wa ayi? Ni ayi, minni fila; ni owo, minni saba",
+      "propuesta": "I juwo korota sekondi 30 walasa tuloŋkeelaalu ka vote: i juwo ka ñi wa ayi?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "To bolo ni sen na ka ji min tuloŋkeelaa were bolo kono walima minni luulu min",
+      "propuesta": "To bulolu ni siŋolu kaŋ ka wuloo minoo ji la sanka."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Koppo doo bila i kun kan. Ni a benna sani sekondi 8, min",
+      "propuesta": "Kopoo doo min kono feŋ te bila i kuŋo kaŋ. A to jee sekondi 8 kana ben."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Chaussure kiliŋ to i kun kan tour kiliŋ. Ni a benna, minni naani min",
+      "propuesta": "Sankoo kiliŋ to i kuŋo kaŋ tour kiliŋ. I ye a mine kana ben."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Minni doo laben moo min koppo ka dafalen doonin bee ye i ko vrai barman",
+      "propuesta": "Batido doo dadaa ka a jira tuloŋkeelaalu la i ko i mu bar la baarakeelaa le ti."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "I galerie photo labaŋ publier i social media kiliŋ kan",
+      "propuesta": "I galerie foto labaŋ publier i Instagram kaŋ."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "To underwear la niŋ BOLI!",
+      "propuesta": "To fanoo la niŋ BOLI!"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "Moo toolu be #### gosili di i kun koola. Minni kiliŋ o minni kiliŋ be gosili kiliŋ bo i ma",
+      "propuesta": "Tuloŋkeelaalu défi ka ñadaa jelendimaa #### ke. Kana jele."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "---- koppo dafa cogo min i b'a fe",
+      "propuesta": "---- ye kopoo dafa ji la ka a di a ma i ko i be restaurant nafoloma kosebe la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Solidarité ke ka moo min be i numasenfe ni kininfe ka défilu ke u no na, walima minni naani min",
+      "propuesta": "Moo min be i numasenfe ni kininfe ka défilu ke u noo na."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Story doo sugandi hasard la ka imitation min be ben a ma ka ca bee publier. A tigi bena a loŋ wa?",
+      "propuesta": "Story doo sugandi hasard la Instagram kaŋ ka imitation min be ben a ma ka ca bee publier. A tigi bena a loŋ wa?"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Ni i y'a to moo toolu ka photo o photo publier i social media kan, minni 10 tila. Ni ayi, minni fila min",
+      "propuesta": "Moo toolu ka foto doo sugandi i social media kaŋ ka kuma doo dadaa foto wo jukoro."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "Ni fiñe ka nene, fini kiliŋ bo. Ni fiñe ka kalan, fila bo. Ni i ma son, minni saba min",
+      "propuesta": "Ni fiñe ka nene, fini kiliŋ bo. Ni fiñe ka kalan, fila bo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Sigi ---- kunguru kan tour fila walima minni naani min",
+      "propuesta": "Sigi ---- kunguru kaŋ tour fila."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Video publier social media doo kan i be donkili min group ye sugandi fo. A ka to fo i tour nata",
+      "propuesta": "Video publier TikTok kaŋ i be « La Macarena » donkiloo fo. A ka to fo i tour nata."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "Korota chaise kan, i kono gosi ka Tarzan peren",
+      "propuesta": "Korota siiralaŋo kaŋ, i disoo gosi ka Tarzan peren."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "I ñaa siri ka minni min tuloŋkeelaa doo di i ma diviner. Segin fo i donna",
+      "propuesta": "I ñaa siri ka jiridenjii min tuloŋkeelaa doo di i ma loŋ."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "I ñaa siri ka tuloŋkeelaa bee diviner ni i be u ñaa maga. Minni kiliŋ min filili bee la",
+      "propuesta": "I ñaa siri ka tuloŋkeelaa bee loŋ ni i be u ñadaa maga."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Donkili min i b'a fe humming ke ni « ka » mankan doroŋ ye moo min be i kininfe ma. Ni a donna, minni saba tila. Ni ayi, i ka u min",
+      "propuesta": "Donkili min i b'a fe fo ni « ka » mankan doroŋ ye moo min be i kininfe ma. Ni a donna, a ka tour be don ka donkili fo."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "I ka kuma bee labaŋ ni « pénis » ye tour kiliŋ. Ni i ñinera, min!",
+      "propuesta": "I ka kuma bee labaŋ ni « jakaroo » ye tour kiliŋ."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "Essai saba be i bolo ka feŋ doo fili tuloŋkeelaa min ka jan bee koppo kono, walima minni saba min",
+      "propuesta": "Essai saba be i bolo ka feŋ doo fili kopoo min kono feŋ te, a be tuloŋkeelaa min ka jan bee koro."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "Tour kiliŋ be i bolo ka tuloŋkeelaa doo photolu ta ni a ma loŋ. Ni i sera, a be minni fila min. Ni a ye i ye, i be u min",
+      "propuesta": "Tour kiliŋ be i bolo ka foto jelendimaa doo ta ni tuloŋkeelaa doo ye. Tuloŋkeelaalu ka a suwaa ni i ka kan ka prix soto."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Pièce doo fili. Face: moo min be i ñefe sumbu. Ni o te, minni saba min",
+      "propuesta": "Pièce doo fili. Face: moo min be i ñefe sumbu."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "I yere fili duguma ka jege min bora ji kono imiter ka « MAGIKAAAARP » peren",
+      "propuesta": "I yere fili duguma ka jee min bora ji kono sanka ka « MAGIKAAAARP » peren."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Minni kiliŋ ta, a mara i da la ka donkili doo fo. Ni moo si ma donkili loŋ, a tufe i koppo kono. A be to koola",
+      "propuesta": "Donkili doo fo ni i daa ma dayele. Moo toolu ka donkili loŋ."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "I ni ---- abdos ke sekondi 30. Min gagner, o be défi doo di min filira ma",
+      "propuesta": "I ni ---- abdos ke sekondi 30. Seelaa ka défi doo di min filira ma."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "Da duguma. ---- ka minni doo bon i da kono ka bo ####0 cm sanfe",
+      "propuesta": "Da duguma. ---- ka je ka feŋ nogolen doo bila récipient min kono feŋ te kono ka bo ####0 cm sanfe."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    170
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
