@@ -119,6 +119,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {}
@@ -1383,12 +1389,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Kalian pergi party bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa tidur dengan tuan rumah?",
       "propuesta": "Kalian pergi ke pesta bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa berhubungan seks dengan tuan rumah?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "Kamu dan ---- berdiri saling membelakangi dan pura-pura phone sex. Grup akan menilai penampilan kalian",
+      "propuesta": "Kamu dan ---- berdiri saling membelakangi dan pura-pura melakukan seks lewat telepon. Grup akan menilai penampilan kalian"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- dan kamu buat 5 squat serempak sambil berpegangan tangan. Setiap turun, bilang 'oh, iya'",
+      "propuesta": "----, ---- dan kamu jongkok lalu berdiri 5 kali serempak sambil berpegangan tangan. Setiap turun, bilang 'oh, iya'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "Breakdance",
+      "propuesta": "Tunjukkan gerakan breakdance"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Joget berpasangan dengan ---- mengikuti lagu yang semua orang tahu",
+      "propuesta": "Menarilah tango dengan ----."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Minum satu shot cuka",
+      "propuesta": "Minum segelas kecil cuka"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Cium pemain dengan gender yang sama",
+      "propuesta": "Cium pemain yang berjenis kelamin sama denganmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Setiap pemain lain menampar satu bagian tubuhmu pilihannya atau melakukan satu squat untuk setiap pemain",
+      "propuesta": "Setiap pemain lain menampar satu bagian tubuhmu pilihannya, atau kamu harus jongkok lalu berdiri sekali untuk setiap pemain lain"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Nyanyikan reff sebuah lagu. Kalau yang lain nggak mengenalinya, tetap berdiri selama 2 ronde",
+      "propuesta": "Nyanyikan bagian ulangan dari sebuah lagu. Kalau yang lain nggak mengenalinya, tetap berdiri selama 2 ronde"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Buka Instagram dan komentari foto pertama yang muncul dengan 'Damn, HOT'",
+      "propuesta": "Buka Instagram dan komentari foto pertama yang muncul dengan 'Wih, SEKSI!'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Wildcard! Tantang siapa pun di grup dengan tantangan pilihanmu",
+      "propuesta": "Kartu bebas! Tantang siapa pun di grup dengan tantangan pilihanmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 41,
+      "original": "Pilih satu story secara acak lalu balas dengan apa pun yang ditentukan grup",
+      "propuesta": "Pilih satu cerita di media sosial secara acak lalu balas dengan apa pun yang ditentukan grup"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Setiap kali ada pemain perempuan mau ke toilet, gendong dia pergi dan kembali",
+      "propuesta": "Setiap kali ada pemain perempuan mau ke toilet, gendong dia di punggung untuk pergi dan kembali"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "Ceritakan lelucon paling ofensif yang kamu tahu",
+      "propuesta": "Ceritakan lelucon paling menyinggung yang kamu tahu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Kasih masterclass ke teman-teman tentang cara menemukan klitoris",
+      "propuesta": "Kasih teman-teman pelajaran tingkat ahli tentang cara menemukan klitoris"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "Cium singkat semua pemain dengan gender yang sama",
+      "propuesta": "Cium singkat semua pemain yang berjenis kelamin sama denganmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Cium singkat semua pemain dengan gender berbeda",
+      "propuesta": "Cium singkat semua pemain yang berjenis kelamin berbeda denganmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Buka profil orang biasa pertama yang muncul di Instagram lalu like 5 fotonya",
+      "propuesta": "Sukai 5 foto dari orang biasa pertama yang muncul di Instagram"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Nyatakan cinta di chat pribadi pertama WhatsApp-mu, bukan keluarga dan bukan grup",
+      "propuesta": "Nyatakan cinta kepada orang pertama dalam daftar percakapan pribadi WhatsApp-mu, kecuali keluarga atau grup"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "Biarkan ---- upload story dari akun Instagram-mu. Jangan hapus sampai permainan selesai",
+      "propuesta": "Biarkan ---- mengunggah cerita dari akun Instagram-mu. Jangan hapus sampai permainan selesai"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
