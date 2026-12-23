@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          99
+          179
         ]
       ]
     },
@@ -803,12 +803,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 90,
       "original": "남들에게 자주 하는 자기 관련 거짓말이 있어?",
       "propuesta": "자신에 대해 자주 하는 거짓말이 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "첫 키스가 몇 살이었어?",
+      "propuesta": "첫 키스는 몇 살 때 했어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "누가 네 최대 비밀을 폭로하겠다며 한 달 월급을 요구하면 어떻게 할 거야?",
+      "propuesta": "누가 네 최대 비밀을 폭로하겠다며 1,400만 원을 요구하면 어떻게 할 거야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "사람 100명 앞에서 스트립쇼 하면 한 달 월급을 준다고 하면 할 거야?",
+      "propuesta": "사람 100명 앞에서 스트립쇼를 하면 700만 원을 준다는 제안을 받으면 어떻게 할 거야?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "인생이 바뀔 만큼 큰돈을 받는다면 애인과 헤어질 수 있어?",
+      "propuesta": "14억 원을 준다면 애인과 헤어질 수 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "아이 이름을 세상 어떤 이름으로든 지을 수 있다면 뭐로 할래?",
+      "propuesta": "아이 이름을 세계 어딘가의 지명으로 지어야 한다면 어떤 이름을 고를래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "후크업한 사람 한 명당 1,000원씩 받았다면 지금 뭘 살 수 있어?",
+      "propuesta": "키스하거나 진한 스킨십을 한 사람 한 명당 1,500원씩 받았다면 지금 뭘 살 수 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "바퀴벌레 한 마리를 먹으면 일주일치 월급을 준다고 하면 먹을래? 최소 얼마면 가능해?",
+      "propuesta": "바퀴벌레 한 마리를 먹으면 40만 원을 준다고 하면 먹을래? 얼마면 가능해?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "엉덩이 안에 뭔가 넣어 본 적 있어?",
+      "propuesta": "항문에 뭔가 넣어 본 적 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "1년치 월급을 준다면 ----의 얼굴을 네 몸에 문신할래?",
+      "propuesta": "7천만 원을 준다면 ----의 얼굴을 네 몸에 문신할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "다 같이 파티에 갔다고 해보자. 누가 제일 먼저 잠들고, 누가 급성 알코올 중독에 걸리고, 누가 파티 주최자와 잘까?",
+      "propuesta": "다 같이 파티에 갔다고 해보자. 누가 제일 먼저 잠들고, 누가 급성 알코올 중독으로 혼수상태에 빠지고, 누가 파티 주최자와 잘까?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    100
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
