@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          249
+          339
         ]
       ]
     },
@@ -651,12 +651,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 242,
       "original": "Faɗi abubuwa 3 da mutane ke faɗa wasa da kai a bayanka",
       "propuesta": "Faɗi maganganu 3 da mutane ke yi game da kai a bayanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Faɗi wawancin abubuwa 3 da ka yi kana matashi",
+      "propuesta": "Faɗi abubuwan wauta 3 da ka yi kana matashi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Faɗi wurare 3 cikakku don fitar soyayya",
+      "propuesta": "Faɗi wurare 3 mafi dacewa da ganawar soyayya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Faɗi kamfanonin kwaroron roba 3",
+      "propuesta": "Faɗi sunayen kamfanonin da ke kera kwaroron roba guda 3"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Faɗi sunayen irin sunayen 'yan biki da ake ɗauka a matsayin na yau da kullum guda 3",
+      "propuesta": "Faɗi sunaye 3 da ake danganta su da samari ko 'yan mata masu yawan zuwa biki da nuna isa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Faɗi ayyuka 3 da suke sa ka yin fantasy",
+      "propuesta": "Faɗi sana'o'i 3 da suke sa ka yin tunanin abubuwan jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Ba da dalilai 3 na mallakar inflatable sex doll",
+      "propuesta": "Ba da dalilai 3 na mallakar ɗan tsana na jima'i da ake hura masa iska"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Faɗi subscriptions 3 na wata-wata da ba za ka iya rayuwa ba tare da su ba",
+      "propuesta": "Faɗi hidimomi 3 da kake biyan kuɗinsu kowane wata kuma ba za ka iya rayuwa ba tare da su ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Faɗi fa'idodi 3 na wasa da al'aura a shawa",
+      "propuesta": "Faɗi fa'idodi 3 na wasa da al'aura lokacin wanka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Jero manyan abubuwa 3 da ka taɓa sakawa a bakinka",
+      "propuesta": "Jero manyan abubuwa 3 da ka taɓa ci"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Ka yi tunanin mugayen prank 3 da za ka yi wa roommate ɗinka",
+      "propuesta": "Ka yi tunanin mugayen dabarun zolaya 3 da za ka yi wa wanda kuke zama a ɗaki ɗaya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Faɗi abubuwa 3 da za ka iya yi da cucumber ban da cin sa",
+      "propuesta": "Faɗi abubuwa 3 da za ka iya yi da kokwamba ban da cin ta"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Faɗi abubuwa 3 da suka fi string theory wahalar bayani",
+      "propuesta": "Faɗi abubuwa 3 da suka fi ka'idar zaruruwa ta kimiyyar lissafi wahalar bayani"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Faɗi abubuwa 3 da suka fi shiru a lif zama awkward",
+      "propuesta": "Faɗi abubuwa 3 da suka fi yin shiru a injin ɗagawa tsakanin bene-bene ba da kunya"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Faɗi abubuwa 3 da aka fi iya hasashen su fiye da ƙarshen soap opera",
+      "propuesta": "Faɗi abubuwa 3 da ya fi sauƙin hasashen su fiye da ƙarshen shirin talabijin mai sassa da yawa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Faɗi skills marasa amfani 3 da kake da su amma kana alfahari da su",
+      "propuesta": "Faɗi ƙwarewa marasa amfani 3 da kake da su amma kana alfahari da su"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Faɗi wurare 3 da za ka iya jika",
+      "propuesta": "Faɗi wurare 3 da za ka iya jika azzakarinka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 326,
+      "original": "Faɗi sautuka 3 da ba za ka taɓa son ji daga ɗakin gaba ba",
+      "propuesta": "Faɗi sautuka 3 da ba za ka taɓa son ji daga ɗakin da ke kusa da naka ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Faɗi abokai 3 da ba za su iya fita har ƙarfe 7 na safe ba",
+      "propuesta": "Faɗi abokai 3 da ba za su iya zama a waje har ƙarfe 7 na safe ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Faɗi fa'idodi 3 na golden shawa",
+      "propuesta": "Faɗi fa'idodi 3 na yin fitsari a jikin wani don jin daɗin jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Faɗi abubuwa 3 da ka koya daga kallon reality TV",
+      "propuesta": "Faɗi abubuwa 3 da ake koya daga kallon shirye-shiryen talabijin na rayuwar zahiri"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    250
+    340
   ]
 }
 <!-- AUDIT-END -->
