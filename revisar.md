@@ -194,7 +194,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -9940,11 +9947,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "musuale ya moyindo",
       "propuesta": "milk-shake"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 0,
+      "original": "Bandá sikoyo kombo na yo ezali 'Zoba'. Moto nyonso oyo abengi yo na kombo na yo ya solo amela gorgée 1 mpo na kozanga respect",
+      "propuesta": "Bandá sikoyo nkombo na yo ezali 'Zoba'. Moto nyonso oyo abengi yo na nkombo mosusu amela gorgée 1 mpo na kozanga respect"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Sikoyo ozali séducteur. Okoki kobeta liso na mosani moko ntango nyonso; ye asengeli kozongisela yo compliment. Soki asali te, mela gorgée 1",
+      "propuesta": "Sikoyo ozali séducteur. Okoki kobeta liso na mosani moko ntango nyonso; ye asengeli kozongisela yo compliment. Soki asali te, mosani wana amela gorgée 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Na boumeli ya ba tour mibale osengeli koloba, kobenga na nko moko ya makɛlɛlɛ ya mpasi na monɔkɔ na yo.",
+      "propuesta": "Na bangala mibale, osengeli koloba na kobungisa na nko son moko ya mpasi ya monoko na yo."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "Na ba tours 2 oyo ekoya, basani oyo bakotala yo na miso bamela gorgée 1 mpo na audace na bango",
+      "propuesta": "Na bangala 2 oyo ekoya, basani oyo bakotala yo na miso bamela gorgée 1 mpo na mpiko na bango"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Na ordre ya tour, moto nyonso apesa gorgée 1 na mosani oyo aponi",
+      "propuesta": "Na ngala na ngala, moto nyonso apesa gorgée 1 na mosani oyo aponi"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Soki 'Marie-Jeanne' azali na soirée oyo, na ba tours 2 ba gorgées ekokoma ba taffes. Soki azali te to mosani abendaka likaya te, ba gorgées ezala kaka mbala mibale ☺️​",
+      "propuesta": "Soki 'Marie-Jeanne' (cannabis) ezali na soirée oyo, na bangala 2 ba gorgées ekokoma ba taffes. Soki ezali te to mosani abendaka yango te, ba gorgées ezala kaka mbala mibale ☺️​"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Mbala nyonso moto alobi 'Tour ya nani?' to 'Ezali tour na ngai?', mela gorgée 1",
+      "propuesta": "Mbala nyonso moto alobi 'Ngala ya nani?' to 'Ezali ngala na ngai?', mela gorgée 1"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Basani nyonso bazongela liloba ya suka ya fraze nyonso. Fraze. Gorgée 1 mpo na faute. Faute. Ekosila ntango moto moko asilisi verre na ye mobimba. Mobimba",
+      "propuesta": "Basani nyonso bazongela liloba ya suka ya fraze nyonso. Nyonso. Gorgée 1 mpo na libunga. Libunga. Mobeko ekosila ntango moto moko asilisi verre na ye oyo etondi. Etondi."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "rules",
+      "indice": 32,
+      "original": "Mbala mibale na lisano, okoki kosenga mosani mosusu asala défi na esika na yo. Mbala moko osengeli kosala défi na esika ya mosani mosusu. Soki lisano esili mpe osali yango te, bakoki kozongisela yo mabe",
+      "propuesta": "Mbala mibale na lisano, okoki kosenga mosani mosusu asala défi na esika na yo. Mbala moko osengeli kosala défi na esika ya mosani mosusu. Soki lisano esili mpe osali yango te, basani mosusu bakoki kozongisela yo mabe."
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "frikiQuestions",
     0
   ]
 }
