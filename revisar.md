@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -446,12 +452,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 22,
       "original": "차례대로 영화 악당을/를 하나씩 말해.",
       "propuesta": "차례대로 영화 속 악당을 하나씩 말해."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "3턴 전에 나왔던 질문, 문장 또는 미션을 기억해봐.",
+      "propuesta": "직전 3턴에 나왔던 질문, 문장 또는 미션을 기억해서 말해 봐."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "그때 그냥 해볼 걸 싶은 일 3개.",
+      "propuesta": "용기를 내서 해 볼 걸 후회하는 일 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "처음 넣기 어려운 것 3개.",
+      "propuesta": "한 번에 넣기 어려운 것 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "5년 전보다 그때 더 잘했던 것 3개.",
+      "propuesta": "지금보다 5년 전에 더 잘했던 것 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "데이트 상대에게 줄 선물 3개.",
+      "propuesta": "썸 타는 상대에게 줄 선물 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "도기 스타일 중 망할 수 있는 것 3개.",
+      "propuesta": "뒤로 하는 체위에서 잘못될 수 있는 일 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "얼굴 사정할 때 망할 수 있는 것 3개.",
+      "propuesta": "얼굴에 사정할 때 잘못될 수 있는 일 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "성적 판타지 라이브 방송에서 망할 수 있는 것 3개.",
+      "propuesta": "성적 판타지에 관한 라이브 방송에서 잘못될 수 있는 일 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "마이크로페니스를 보완할 수 있는 것 3개.",
+      "propuesta": "아주 작은 자지를 보완할 수 있는 방법 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "택시에서도 침대에서도 쓸 수 있는 말 3개.",
+      "propuesta": "디디 택시에서도 침대에서도 쓸 수 있는 말 3개."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "누군가를 계속 미루는 방법 3개.",
+      "propuesta": "누군가를 계속 핑계 대면서 피하는 방법 3개."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
