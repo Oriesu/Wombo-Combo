@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          84
+          169
         ]
       ]
     },
@@ -2348,12 +2348,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 84,
       "original": "Faɗi tongue twister daidai",
       "propuesta": "Faɗi jumlar da take murɗa harshe ba tare da kuskure ba"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Tsawon zagaye 2, kai da ɗan wasan da ke gabanka ku yi ƙalubalen juna",
+      "propuesta": "Na zagaye 2, kai da ɗan wasan da ke gabanka ku yi duk ƙalubalenku biyu tare"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 92,
+      "original": "Tsawon zagaye 2 masu zuwa, motsa a slow motion",
+      "propuesta": "Tsawon zagaye 2 masu zuwa, ka riƙa motsawa a hankali kamar an rage saurin bidiyo"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Na zagaye ɗaya, kai ne commentator. Ka ba da labarin duk abin da ke faruwa",
+      "propuesta": "Na zagaye ɗaya, kai ne mai ba da labarin wasa. Ka bayyana duk abin da ke faruwa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Na zagaye ɗaya, yi magana da muryarka mafi mai tayar da sha'awa",
+      "propuesta": "Na zagaye ɗaya, yi magana da muryarka mafi tayar da sha'awar jima'i"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Na zagaye ɗaya, duk lokacin da ɗan wasan da ke hagunka ya yi magana, rada sunansa da muryar mai tayar da sha'awa",
+      "propuesta": "Na zagaye ɗaya, duk lokacin da ɗan wasan da ke hagunka ya yi magana, raɗa sunansa a kunnensa da murya mai tayar da sha'awa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Ɗan wasan da ke damanka ya zaɓi lamba, na hagunka ya zaɓi harafi. Buɗe lambobin tuntuɓa, nemo harafin, ƙirga zuwa lambar da aka zaɓa sannan ka tura wa mutumin: 'Ni kaɗai nake gida. Za ka zo?'",
+      "propuesta": "Ɗan wasan da ke damanka ya zaɓi lamba, na hagunka ya zaɓi harafi. Buɗe jerin lambobin wayarka, nemo harafin, ƙirga ƙasa gwargwadon lambar sannan ka tura wa mutumin: 'Ni kaɗai nake gida. Za ka zo?'"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 111,
+      "original": "Sauran su zaɓi tsakanin abubuwa 2 da #### da za a iya jera su. Gina tower da bakinka kawai",
+      "propuesta": "Sauran su zaɓi tsakanin abubuwa 2 da #### da za a iya jera su bisa juna. Gina hasumiya da bakinka kawai"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Aika 'Ina ganin zan yi threesome yau da dare' sannan 'Oops, ba kai nake nufi ba' ga wanda ---- ya zaɓa",
+      "propuesta": "Aika 'Ina ganin zan yi jima'i na mutum uku yau da dare' sannan 'Kash, ba kai nake nufi ba' ga wanda ---- ya zaɓa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Aika saƙon neman jima'i ga mutum na uku a jerin WhatsApp ɗinka",
+      "propuesta": "Aika saƙon neman jima'i ga mutum na uku a jerin hirarka ta WhatsApp"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Aika buƙatar bi ga asusun Instagram na sirri da sauran suka zaɓa. Idan ya amince kafin wasan ya ƙare, zaɓi ɗan wasa ya yi kwaikwayo",
+      "propuesta": "Aika buƙatar bin asusun Instagram na sirri da sauran suka zaɓa. Idan mai asusun ya amince kafin wasan ya ƙare, zaɓi ɗan wasa ya yi kwaikwayo"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Zaɓi wani daga rukuni ku kwaikwayi bikin auranku",
+      "propuesta": "Zaɓi wani daga rukuni ku kwaikwayi bikin aurenku tare"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Rubuta 'za ku zama kakanni' a iyali rukuni hira",
+      "propuesta": "Rubuta 'Za ku zama kakanni' a cikin hirar rukunin iyali"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Yi ihu 'GRENADE!' a kowane lokaci kafin zagayenka na gaba. Wanda ya fi kowa jinkirin rufe kansa ya faɗi",
+      "propuesta": "Yi ihu 'GURNADE!' a kowane lokaci kafin lokacinka na gaba. Wanda ya fi kowa jinkirin rufe kansa ya sha kashi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Na zagaye 1, yi magana kamar GPS",
+      "propuesta": "Na zagaye 1, yi magana kamar na'urar da ke nuna hanyar tuƙi (GPS)"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Yi burpees ####",
+      "propuesta": "Yi motsa jikin burpee ####"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "Yi ɗaga jiki 5",
+      "propuesta": "Yi motsa jikin ɗaga jiki da hannuwa sau 5"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Yi ɗaga jiki 5 da wani ɗan wasa yana kwance a ƙarƙashinka. Duk lokacin da ka sauka, sumbace shi",
+      "propuesta": "Yi motsa jikin ɗaga jiki da hannuwa sau 5 da wani ɗan wasa yana kwance a ƙarƙashinka. Duk lokacin da ka sauka, sumbace shi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 140,
+      "original": "Yi robot dance",
+      "propuesta": "Yi rawar kwaikwayon injin mutum-mutumi"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Yi dutse-takarda-almakashi da ɗan wasan da ke hagunka. Wanda ya faɗi ya kwaikwayi abin da wanda ya ci ya zaɓa",
+      "propuesta": "Yi wasan dutse-takarda-almakashi da ɗan wasan da ke hagunka. Wanda ya sha kashi ya kwaikwayi abin da wanda ya ci ya zaɓa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerk!",
+      "propuesta": "Ka yi rawar girgiza ɗuwawu!"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "Yi wa ---- massage",
+      "propuesta": "Yi wa ---- tausa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "Yi arm wrestling da ----. Wanda ya ci ya zaɓi waƙar da wanda ya faɗi zai rera da baki a rufe",
+      "propuesta": "Yi gasar kokawa ta hannu da ----. Wanda ya ci ya zaɓi waƙar da wanda ya sha kashi zai rera da baki a rufe"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Yi gasar freestyle da ----",
+      "propuesta": "Yi gasar rera rap ba tare da shiri ba da ----"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Ɗauki hoto yana nuna double chin ɗinka ka aika wa wanda kake so",
+      "propuesta": "Ɗauki hoton da ke nuna haɓɓarka kamar tana da kashi biyu ka aika wa wanda kake so"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Ji warin numfashin kowa ka ce wa ke da mafi muni",
+      "propuesta": "Shinshina numfashin kowa ka faɗi wanda ya fi wari"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Ji warin hammatar ɗan wasan da Ƙungiyar ta zaɓa",
+      "propuesta": "Shinshina hammatar ɗan wasan da ƙungiyar ta zaɓa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Kwaikwayi zombie",
+      "propuesta": "Kwaikwayi mataccen mutum da ya tashi daga kabari kamar zombie"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Kwaikwayi scene daga fim. Sauran su gane fim ɗin",
+      "propuesta": "Kwaikwayi wani sashe daga fim. Sauran su gane fim ɗin"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    85
+    170
   ]
 }
 <!-- AUDIT-END -->
