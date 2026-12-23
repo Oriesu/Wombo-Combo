@@ -220,6 +220,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -5270,11 +5276,228 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 411,
       "original": "A से शुरू होवे वाला एक शहर, एक फल आउर एक जानवर बतावऽ",
       "propuesta": "अ से शुरू होवे वाला एक शहर, एक फल आउ एक जानवर बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Bigg बॉस में पहुँचे के चांस केकर सबसे जादे हइ?",
+      "propuesta": "बिग बॉस में पहुँचे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "के अबहियो नरम खिलौना लेके सुतऽ हइ?",
+      "propuesta": "के अबहियो टेडी बियर लेके सुतऽ हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "सबसे अच्छा चुम्मा के करऽ हइ?",
+      "propuesta": "सबसे बढ़िया चुम्मा के दे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "सबसे खराब गाड़ी चलाना के करऽ हइ?",
+      "propuesta": "सबसे खराब गाड़ी के चलावऽ हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "80s में सबसे खुश के रहितइ?",
+      "propuesta": "1980 के दशक में सबसे खुश के रहितइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Hunger Games जीते के चांस केकर सबसे जादे हइ?",
+      "propuesta": "«द हंगर गेम्स» जीते के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Olympic पदक जीते के चांस केकर सबसे जादे हइ?",
+      "propuesta": "ओलंपिक पदक जीते के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Paralympic पदक जीते के चांस केकर सबसे जादे हइ?",
+      "propuesta": "पैरालंपिक पदक जीते के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "जिनगी भर में सबसे जादे योनि ओरल के कइले होई?",
+      "propuesta": "जिनगी भर में सबसे जादे औरत के ओरल सेक्स के देलके होई?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "जिनगी भर में सबसे जादे पेनिस ओरल के कइले होई?",
+      "propuesta": "जिनगी भर में सबसे जादे लिंग मुँह में के लेले होई?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "गेम शुरू से पीए के अभिनय के कर रहल हो सकऽ हइ?",
+      "propuesta": "खेल शुरू होवे से पीए के नाटक के कर रहल होई?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "सबसे बड़का केकर होवे के चांस हइ?",
+      "propuesta": "सबसे बड़का लिंग केकर होवे के चांस हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "धोखा दे होवे के चांस केकर सबसे जादे हइ?",
+      "propuesta": "अपन पार्टनर से धोखा खाए के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "एक आउर पेय के जरूरत सबसे जादे केकरा हइ?",
+      "propuesta": "एक आउर ड्रिंक के जरूरत सबसे जादे केकरा हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "मेसेज के जवाब नइ देवे वाला सबसे बड़का दोषी के हइ?",
+      "propuesta": "मेसेज के जवाब नइ देवे के चांस केकरा सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "अपन बच्चा के नाम सीरीज़/फिल्म/गेम के पात्र पर रखे के चांस केकर सबसे जादे हइ?",
+      "propuesta": "अपन बच्चा के नाम सीरियल, फिल्म कि वीडियो गेम के किरदार पर रखे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "पार्टी योजना खुद बनाके बाद में रद्द करे वाला के हइ?",
+      "propuesta": "पार्टी जाए के प्लान खुद बनाके बाद में आलस करे वाला के हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "सेक्स करते सबसे जादे कैलोरी के जलाना करतइ?",
+      "propuesta": "सेक्स करत सबसे जादे कैलोरी के खर्च करतइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "नन बन जाए के चांस केकर सबसे जादे हइ?",
+      "propuesta": "साध्वी बन जाए के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "सब बात पर विश्वास के कर लेऽ हइ? ऊ खिलाड़ी 3 घूँट पीऽ। अगर सच में मान गेल त पीए देऽ; नइ फँसल त 1 घूँट",
+      "propuesta": "सब बात पर विश्वास के कर लेऽ हइ? ऊ खिलाड़ी 3 घूँट पीतइ। ई बातो मान गेल त तीनो पीए देऽ; नइ फँसल त खाली 1 घूँट"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "सार्वजनिक में हस्तमैथुन कर करे के चांस केकर सबसे जादे हइ?",
+      "propuesta": "सबके सामने हस्तमैथुन करे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "सबसे जादे हस्तमैथुन कर के करऽ हइ?",
+      "propuesta": "सबसे बार-बार हस्तमैथुन के करऽ हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "पादके अपन गलती मानने से इनकार के करतइ?",
+      "propuesta": "पादके मानबे नइ करे वाला के हइ कि ऊ पादलके?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "सबसे गरीब होवे के चांस केकर हइ?",
+      "propuesta": "गरीब होवे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "चुम्मा से बच जाए में माहिर के हइ?",
+      "propuesta": "चुम्मा देवे खातिर केहू आगे बढ़े त आखिरी पल में मुँह घुमा लेवे में माहिर के हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Squid गेम बच पावे के करतइ?",
+      "propuesta": "«स्क्विड गेम» में जिंदा बचे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "टॉयलेट पकड़के उल्टी करते रहबऽ त मदद सबसे पहिले के करतइ? ई देवता चाहे त अपन घूँट उपहार कर सके हइ",
+      "propuesta": "टॉयलेट पकड़के उल्टी करते रहबऽ त मदद सबसे पहिले के करतइ? ई भला आदमी चाहे त अपन घूँट केहू आउर के दे सके हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "केकर माँ-बाप आपस में भाई-बहिन जइसन लगऽ हइ?",
+      "propuesta": "केकर माँ-बाप के सगा भाई-बहिन होवे के चांस सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "अनचाहा गर्भ के चांस केकर सबसे जादे हइ?",
+      "propuesta": "बिना योजना के गर्भवती होवे कि केहू के गर्भवती कर देवे के चांस केकर सबसे जादे हइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "आज रात उल्टी करते खतम के करतइ?",
+      "propuesta": "आज रात आखिर में उल्टी के करतइ?"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra लेवे के चांस केकर सबसे जादे हइ?",
+      "propuesta": "वियाग्रा लेवे के चांस केकर सबसे जादे हइ?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
