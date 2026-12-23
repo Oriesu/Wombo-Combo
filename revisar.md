@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          299
         ]
       ]
     },
@@ -527,12 +527,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "Nosauc 3 lietas, ko gribētu redzēt uz sava kapakmens zelta burtiem.",
       "propuesta": "Nosauc 3 lietas, kas zelta burtiem tiks ierakstītas uz tava kapakmens."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Nosauc 3 lietas, ko nekad neteiktu sava partnera vecākiem.",
+      "propuesta": "Nosauc 3 lietas, ko nekad neteiktu sava partnera mammai."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Nosauc 3 lietas, ko Latvijas dienvidu iedzīvotāji dara labāk par ziemeļu iedzīvotājiem.",
+      "propuesta": "Nosauc 3 lietas, ko dienvidnieki dara labāk par ziemeļniekiem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 262,
+      "original": "Nosauc 3 lamuvārdus svešvalodās.",
+      "propuesta": "Nosauc 3 apvainojumus kādā citā valodā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Nosauc 3 klasiski šķebinošus mīļvārdiņus.",
+      "propuesta": "Nosauc 3 tipiskus gopņiku vārdus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Nosauc 3 problēmas, kas var rasties ar nimfomānu partneri.",
+      "propuesta": "Nosauc 3 problēmas, kas var rasties attiecībās ar cilvēku, kurš ir atkarīgs no seksa."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Nosauc 3 priekšnoteikumus, lai kļūtu par pornozvaigzni.",
+      "propuesta": "Nosauc 3 priekšnoteikumus, lai kļūtu par pornoaktieri."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Nosauc 3 abonēšanas pakalpojumus, bez kuriem nevari dzīvot.",
+      "propuesta": "Nosauc 3 ikmēneša abonementus, bez kuriem nevari iztikt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Izdomā 3 paskaidrojumus, ja tevi pieķer ar krānu burkā.",
+      "propuesta": "Izdomā 3 paskaidrojumus, ja tevi pieķer ar krānu ievārījuma burkā."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    300
   ]
 }
 <!-- AUDIT-END -->
