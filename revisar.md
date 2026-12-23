@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          720
         ]
       ]
     },
@@ -2281,12 +2281,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 598,
       "original": "მე არასოდეს მინანია დღეს გაგზავნილი მესიჯი. გაუშვი ხელი ტელეფონს და მორჩი ყლეობების კეთებას",
       "propuesta": "მე არასოდეს მინანია დღეს გაგზავნილი შეტყობინება. გადადე ტელეფონი და მორჩი სისულელეების კეთებას"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "მე არასოდეს შემომიქმნია ფეიქ ექაუნთი სოციალურ ქსელში",
+      "propuesta": "მე არასოდეს შემიქმნია ყალბი ანგარიში სოციალურ ქსელში"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "მე არასოდეს შემიმჩნევია, რომ მიყურებდნენ პროცესში (კატაც ითვლება)",
+      "propuesta": "მე არასოდეს შემიმჩნევია, რომ სექსის დროს მიყურებდნენ (კატაც ითვლება)"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "მე არასოდეს ვყოფილვარ სამოგზაუროდ ექსთან ერთად",
+      "propuesta": "მე არასოდეს მიმოგზაურია ყოფილ შეყვარებულთან ერთად"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "მე არასოდეს მქონია ვინმესთან კოცნაობა მხოლოდ მესამე ადამიანის გასაღიზიანებლად",
+      "propuesta": "მე არასოდეს მქონია ვინმესთან კოცნაობა მხოლოდ იმისთვის, რომ სხვისთვის გული მეტკინა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "მე არასოდეს მქონია კოცნაობა ან სექსი მეგობრის ექსთან",
+      "propuesta": "მე არასოდეს მქონია კოცნაობა ან სექსი მეგობრის ყოფილ შეყვარებულთან"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "მე არასოდეს მიმასტურბირებია უსულო საგნით",
+      "propuesta": "მე არასოდეს მიმასტურბირებია ნივთით, რომელიც სექსისთვის არ იყო განკუთვნილი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "მე არასოდეს მიმასტურბირებია იმიტომ, რომ მოწყენილი ვიყავი",
+      "propuesta": "მე არასოდეს მიმასტურბირებია იმის გამო, რომ მოწყენილობა მტანჯავდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "მე არასოდეს მიფიქრია ექსთან დაბრუნებაზე",
+      "propuesta": "მე არასოდეს მიფიქრია სერიოზულად ყოფილ შეყვარებულთან შერიგებაზე"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "მე არასოდეს გამიხევია პენისის ლაგამი სექსის დროს",
+      "propuesta": "მე არასოდეს გამიხევია პენისის ლაგამი (კანი პენისის თავის ქვემოთ) სექსის დროს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "მე არასოდეს გადამიღია პროვოკაციული ფოტო",
+      "propuesta": "მე არასოდეს გადამიღია საკუთარი პროვოკაციული ფოტო"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "მე არასოდეს ვყოფილვარ მიზიდული მეგობრის მიმართ",
+      "propuesta": "მე არასოდეს მიმიზიდავს მეგობარი სექსუალურად"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "მე არასოდეს ვყოფილვარ მიზიდული ნათესავის მიმართ",
+      "propuesta": "მე არასოდეს მიმიზიდავს ნათესავი სექსუალურად"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "მე არასოდეს ვყოფილვარ მიზიდული მულტფილმის პერსონაჟის მიმართ",
+      "propuesta": "მე არასოდეს მიმიზიდავს მულტფილმის პერსონაჟი სექსუალურად"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "მე არასოდეს დამიძინია ჩემს ყოფილთან",
+      "propuesta": "მე არასოდეს მქონია სექსი ჩემს ყოფილ შეყვარებულთან"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    600
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
