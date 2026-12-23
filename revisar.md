@@ -437,7 +437,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 24,
       "original": "Kes on like'ide pärast kõige rohkem kinnisidees?",
-      "propuesta": "Kes on sotsiaalmeedias meeldimiste kogumisest kõige rohkem kinnisidees?"
+      "propuesta": "Kes on sotsiaalmeedias saadavatest meeldimistest kõige rohkem sõltuvuses?"
     },
     {
       "ruta": "ios/game_data_et.json",
@@ -703,7 +703,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 59,
       "original": "Pane like esimese mittekuulsa inimese viiele postitusele, kelle Instagram sulle ette viskab.",
-      "propuesta": "Märgi Instagramis meeldivaks viie foto jagu postitusi esimeselt inimeselt, kes pole kuulus ja kelle pilte näed."
+      "propuesta": "Märgi Instagramis meeldivaks viis fotot esimeselt ettejuhtuvalt mittekuulsalt inimeselt."
     },
     {
       "ruta": "ios/game_data_et.json",
@@ -1081,7 +1081,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 362,
       "original": "Ma pole kunagi fisting'ut proovinud.",
-      "propuesta": "Ma pole kunagi proovinud rusikaga tungimist (fisting'ut)."
+      "propuesta": "Ma pole kunagi proovinud rusika tuppe või pärakusse viimist (fisting'ut)."
     },
     {
       "ruta": "ios/game_data_et.json",
@@ -1550,7 +1550,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 24,
       "original": "Kes on like'ide pärast kõige rohkem kinnisidees?",
-      "propuesta": "Kes on sotsiaalmeedias meeldimiste kogumisest kõige rohkem kinnisidees?"
+      "propuesta": "Kes on sotsiaalmeedias saadavatest meeldimistest kõige rohkem sõltuvuses?"
     },
     {
       "ruta": "non_ios/game_data_et.json",
@@ -1837,7 +1837,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 71,
       "original": "Pane like esimese mittekuulsa inimese viiele postitusele, kelle Instagram sulle ette viskab, või joo 3 lonksu.",
-      "propuesta": "Märgi Instagramis meeldivaks viie foto jagu postitusi esimeselt inimeselt, kes pole kuulus ja kelle pilte näed, või joo 3 lonksu."
+      "propuesta": "Märgi Instagramis meeldivaks viis fotot esimeselt ettejuhtuvalt mittekuulsalt inimeselt või joo 3 lonksu."
     },
     {
       "ruta": "non_ios/game_data_et.json",
@@ -2383,7 +2383,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 362,
       "original": "Ma pole kunagi fisting'ut proovinud.",
-      "propuesta": "Ma pole kunagi proovinud rusikaga tungimist (fisting'ut)."
+      "propuesta": "Ma pole kunagi proovinud rusika tuppe või pärakusse viimist (fisting'ut)."
     },
     {
       "ruta": "non_ios/game_data_et.json",
