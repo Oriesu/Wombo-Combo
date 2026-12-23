@@ -187,6 +187,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -20833,12 +20851,9171 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 81,
       "original": "རྩེད་མི་ག་རའི་རུས་མིང་སླབ། འཛོལ་རེ་ལུ་ཧུབ་གཅིག་འཐུང།",
       "propuesta": "རྩེད་མི་ག་རའི་མིང་ཆ་ཚང་སླབ། འཛོལ་རེ་ལུ་ཧུབ་གཅིག་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "རེས་མོ་བཞིན་དུ་རང་གིས་ནམ་ཡང་མ་འབད་བའི་ཅ་ལ་གཅིག་སླབ། འབད་མྱོང་མི་ག་ར་འཐུང།",
+      "propuesta": "རེས་མོ་བཞིན་དུ་རང་གིས་ནམ་ཡང་མ་འབད་བའི་ཅ་ལ་གཅིག་སླབ། དེ་འབད་མྱོང་མི་རྩེད་མི་ཚུ་གིས་འཐུང་དགོ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་པར་ཆབ་གསང་ཕོརཔ་ནང་བཀོ མ་མྱོང་།",
+      "propuesta": "ངེའི་ཁ་པར་ནམ་ཡང་ཆབ་གསང་ནང་མ་བུད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "ང་གིས་ནམ་ཡང་སྲུང་ཤུབས་ཆད མ་མྱོང་།",
+      "propuesta": "ངེའི་མཚན་ཤུབས་ནམ་ཡང་མ་ཆད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "ང་གིས་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་འོ་བྱིན ནམ་ཡང་མི་འབད་འོང་།",
+      "propuesta": "ང་གིས་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་ནམ་ཡང་འོ་མི་བྱིན།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "ང་གིས་གཡས་ཁ་ཐུག་གི་རྩེད་མི་ལུ་འོ་བྱིན ནམ་ཡང་མི་འབད་འོང་།",
+      "propuesta": "ང་གིས་གཡས་ཁ་ཐུག་གི་རྩེད་མི་ལུ་ནམ་ཡང་འོ་མི་བྱིན།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "ང་གིས་མི་ཚུ་གི་དགའ་མོས་ལུ་ཁྲིམས་བཅད ནམ་ཡང་མི་འབད།",
+      "propuesta": "ང་གིས་མི་གཞན་གྱི་དགའ་མོས་ལུ་ནམ་ཡང་ཁ་བཏང་མྱོང་པ་མེད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "ང་གིས་ཁྱིམ་ནང་ཆབ་གསང་སྒོ་ཕྱེ་སྟེ་བཞག ནམ་ཡང་མི་འབད།",
+      "propuesta": "ང་གིས་ཁྱིམ་ནང་སྡོདཔ་ད་ཆབ་གསང་གི་སྒོ་ནམ་ཡང་ཕྱེ་སྟེ་མ་བཞག།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "I have never opened the refrigerator several times waiting for new food to appear.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་ཆས་གསརཔ་འཐོན་འོང་མནོ་སྟེ་གྱང་སྒྲོམ་གྱི་སྒོ་ལོག་ཅི་ལོག་ཅི་ཕྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "I have never ended up having food for breakfast in the early morning at a time when other people were already starting the day.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་ཚུ་གིས་ཉིནམ་གསརཔ་འགོ་བཙུགས་པའི་དྲོ་པའི་དུས་ཚོད་ལུ་ད་ཚུན་མ་ཉལ་བར་དྲོ་ཟས་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་ས་ཚིགས་ནང་ལྷོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་ས་ཚིགས་ནང་ལྷོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "ང་གིས་ནམ་ཡང་རི་ཁར་སྒར་བཅགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རི་ཁར་སྒར་བཅགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "I have never accepted cookies without having the slightest idea of ​​what I was accepting.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ག་ཅི་ཁས་ལེན་འབད་དོ་ག་མ་ཤེས་པར་དྲ་ཚིགས་ཀྱི་གནས་སྡུད་གསོག་ཆས་ཁས་ལེན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "I have never accepted conditions without reading even the first sentence.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཚིག་སྒྲུབ་དང་པ་ཡང་མ་བཀླགས་པར་ཆ་རྐྱེན་ཁས་ལེན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་གསང་གནས་ཀྱི་སྤུ་བཞར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་གསང་གནས་ཀྱི་སྤུ་བཞར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་པ་ལུ་རྒོལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་པ་ལུ་རྒོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "I have never added \"literally\" to something that was not literally true.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དངོས་གནས་བདེན་པ་མེན་མི་ལུ་«དངོས་གནས་» ཟེར་ཚིག་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "I have never turned something off and on hoping that it would prove that I know about computers.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་རིག་ཤེས་ཟེར་སྟོན་ནིའི་དོན་ལུ་ཅ་ལ་ཅིག་བསད་དེ་ལོག་སྤར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "ང་གིས་ནམ་ཡང་དངུལ་རྒྱན་བཙུགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དངུལ་རྒྱན་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "I have never supported a team solely because it was winning.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ཅིག་རྒྱལ་དོ་ཡོད་པའི་རྒྱུ་མཚན་རྐྱངམ་ཅིག་ལས་རྒྱབ་སྐྱོར་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་གཞན་ལུ་སེན་མོ་བཏབ་ཡང་ན་གཞན་གྱིས་ང་ལུ་སེན་མོ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་གཞན་ལུ་སེན་མོ་བཏབ་ཡང་ན་གཞན་གྱིས་ང་ལུ་སེན་མོ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "ང་གིས་ནམ་ཡང་གཞན་གྱིས་ག་ཅི་སླབ་དོ་མ་ཉན་པར་མགོ་བསྒུར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཞན་གྱིས་ག་ཅི་སླབ་དོ་མ་ཉན་པར་མགོ་བསྒུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "I have never nodded during a conversation about a topic I had no fucking idea about.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ག་ནི་ཡང་མ་ཤེས་པའི་གནད་དོན་སྐོར་ཁ་སླབ་པའི་སྐབས་མགུ་ཏོ་གུག་སྟེ་ཨིནམ་བཟུམ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་རང་གི་དགའ་རོགས་བཏགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་རང་གི་དགའ་རོགས་བཏགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "I have never increased the font size or margins to make a work appear longer.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་གི་ཤོག་གྲངས་རིངམོ་མཐོང་ནིའི་དོན་ལུ་ཡི་གུའི་ཚད་དང་ཤོག་མཐའ་སྦོམ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "ང་གིས་ནམ་ཡང་གཅེར་བུ་སྦེ་གར་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཅེར་བུ་སྦེ་གར་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "ང་གིས་ནམ་ཡང་མེ་ལོང་གི་གདོང་ཁར་གཅེར་བུ་སྦེ་གར་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མེ་ལོང་གི་གདོང་ཁར་གཅེར་བུ་སྦེ་གར་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "ང་གིས་ནམ་ཡང་གཞན་གྱི་ཕོརཔ་ལས་ཁོང་གིས་མ་ཤེས་པར་འཐུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཞན་གྱི་ཕོརཔ་ལས་ཁོང་གིས་མ་ཤེས་པར་འཐུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་སྦྱོར་ཆང་5 ལས་མངམ་འཐུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་སྦྱོར་ཆང་5 ལས་མངམ་འཐུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "ང་གིས་ནམ་ཡང་མེ་འབར་བའི shot འཐུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མེ་འབར་བཞིན་པའི་ཆང་ཕོརཔ་ཆུང་ཀུ་གང་འཐུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "ང་གིས་ནམ་ཡང་སོ་ལུ braces ཡོད་པའི་མི་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སོ་ཕྲང་ནིའི་ལྕགས་ཆས་བཏགས་མི་མི་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བའི་མི་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བའི་མི་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "I have never Googled something in the middle of an argument just to prove that I was right.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྩོད་པ་རྐྱབ་པའི་སྐབས་ང་བདེན་པ་ཨིནམ་སྟོན་ནི་ཙམ་གྱི་དོན་ལུ་Google གུ་ཅ་ལ་འཚོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "ང་གིས་ནམ་ཡང་online གུ་སྐད་ག་དེ་སྦེ་རྐྱབ་ནི་ཨིན་ན་གྲོས་འཆར་འཚོལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་མི་འཚོལ་ཐངས་ཀྱི་གྲོས་འཆར་ཡོངས་འབྲེལ་གུ་འཚོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "I have never looked for the end of a series before finishing it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱང་མཐོང་གི་བརྙན་རིམ་ཅིག་བལྟ་མ་ཚར་བའི་ཧེ་མ་མཇུག་ག་དེ་སྦེ་ཨིན་ན་འཚོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "I have never looked for my cell phone while I had it in my hand.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་པར་རང་གི་ལགཔ་ནང་ཡོད་རུང་འཚོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "ང་གིས་ནམ་ཡང་online གུ་ཁ་གི་འཁྲིག་སྤྱོད་ལེགས་སུ་འབད་ཐབས་འཚོལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་གི་འཁྲིག་སྤྱོད་ལེགས་སུ་འབད་ཐབས་ཡོངས་འབྲེལ་གུ་འཚོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "ང་གིས་ནམ་ཡང་Google གུ་རང་གི་མིང་འཚོལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Google གུ་རང་གི་མིང་འཚོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "I have never looked for glasses while wearing them.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མིག་ཤེལ་བཏགས་ཏེ་ཡོད་རུང་མིག་ཤེལ་འཚོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "ང་གིས་ནམ་ཡང་ཕྱི་ཁར་བཤང་མ་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕྱི་ཁར་བཤང་མ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "ང་གིས་ནམ་ཡང་མཚོ་འགྲམ་ལུ་བཤང་མ་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཙང་ཆུའི་མཐའ་མར་བཤང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "ང་གིས་ནམ་ཡང་བཤང་མ་བཏང་ཞིནམ་ལས་ཆབ་གསང་ཆུ་རང་གི་གཟུགས་ལུ་འཐོར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་བཤང་མ་བཏང་ཞིནམ་ལས་ཆབ་གསང་ཆུ་རང་གི་གཟུགས་ལུ་འཐོར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "I have never calculated what minimum grade I needed to pass instead of trying to get a good grade.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐུགས་ལེགས་ཤོམ་ལེན་ནིའི་ཚབ་ལུ་ཆོས་རྒྱུགས་ལྷག་ནི་ལུ་སྐུགས་དམའ་ཤོས་ག་དེམ་ཅིག་དགོ་ནི་ཨིན་ན་རྩིས་བཏོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "ང་གིས་ནམ་ཡང་རྩ་འཐེན་པའི་སྐབས་འཁྲིག་པའི་ལུས་སྟངས་བསྒྱུར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྩ་འཐེན་པའི་སྐབས་འཁྲིག་པའི་ལུས་སྟངས་བསྒྱུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "ང་གིས་ནམ་ཡང་མི་ག་ཨིན་ན་སྦ་ནི་ལུ contact གི་མིང་བསྒྱུར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་དེ་ག་ཨིན་ན་སྦ་ནི་ལུ་ཁ་པར་གྱི་མིང་ཐོ་ནང་མིང་བསྒྱུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "I have never changed the music that someone else had played because I considered mine to be objectively better.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་གླུ་གཞས་འདི་དངོས་གནས་ལེགས་ཤོམ་ཨིན་མནོ་སྟེ་མི་གཞན་གྱིས་བཏང་མི་གླུ་གཞས་བསྒྱུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "I have never slightly changed my opinion upon discovering that no one in the group agreed with me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་ག་གིས་ཡང་ང་དང་ཁ་མ་མཐུནམ་ཤེས་ཏེ་རང་གི་བསམ་པ་ཨ་ཙི་བསྒྱུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "I have never changed my profile picture expecting someone specific to see it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་དམིགས་བསལ་ཅིག་གིས་མཐོང་འོང་མནོ་སྟེ་རང་གི་ངོ་སྤྲོད་པར་བསྒྱུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་ནི་དོན་ལུ་ཆ་རོགས་དང་འཆར་གཞི་ཆ་མེད་གཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་ནི་དོན་ལུ་ཆ་རོགས་དང་འཆར་གཞི་ཆ་མེད་གཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "ང་གིས་ནམ་ཡང་One Direction གི་གླུ་གཞས་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་One Direction གི་གླུ་གཞས་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "I have never sung a song making up more than half of the lyrics.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གླུ་གཞས་ཅིག་གི་ཚིག་ཕྱེད་ཀ་ལས་མངམ་རང་གིས་བཟོ་བཏོན་འབད་དེ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "I have never celebrated something without knowing exactly what had happened.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ག་ཅི་བྱུང་ཡི་ག་ཏན་ཏན་མ་ཤེས་པར་དགའ་སྟོན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "ང་གིས་ནམ་ཡང་སྐུགས་མ་རྩི་བའི goal ལུ་དགའ་སྟོན་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐུགས་མ་རྩི་བའི་རྐང་རྩེད་ཀྱི་སྐུགས་བཙུགས་མི་ལུ་དགའ་སྟོན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "I have never had something absolutely miserable for dinner because I was too lazy to cook.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་བཟོ་ནི་ལེ་ལོ་བརྐྱབ་སྟེ་ཕྱི་རུའི་ཟས་སྐྱོ་དྲགས་ཅིག་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "ང་གིས་ནམ་ཡང་གཅེར་བུ་སྦེ་ཟ་མ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཅེར་བུ་སྦེ་ཟ་མ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "ང་གིས་ནམ་ཡང་མི་མང་གི་ཅ་ཆས་གཏོར་བཤིག་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་མང་གི་ཅ་ཆས་གཏོར་བཤིག་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "ང་གིས་ནམ་ཡང་cannabis ཡོད་པའི་ཟ་མ་ཟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཀ་ན་བི་སི་སྨྱོ་རྫས་བླུགས་པའི་ཟ་ཆས་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "I have never eaten something that had fallen on the floor applying the five second rule.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ས་ཁར་འབུད་མི་ཟ་ཆས་སྐར་ཆ་5 མ་ལང་པར་བསྡུ་སྟེ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 60,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་གཟུགས་གུ་ཟ་མ་བཞག་སྟེ་ཟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་གཟུགས་གུ་ཟ་མ་བཞག་སྟེ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "I have never eaten straight from the pan so as not to have to wash a plate.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེར་མ་བཀྲུ་མ་དགོཔ་བཟོ་ནིའི་དོན་ལུ་ཟ་མ་གཡོ་སྣོད་ནང་ལས་ཐད་ཀར་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཕོའི་མཚན་མ་ཡང་ན་ནུ་མ་ཆ་རོགས་ཀྱི་དང་བསྡུར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཕོའི་མཚན་མ་ཡང་ན་ནུ་མ་ཆ་རོགས་ཀྱི་དང་བསྡུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཅིག་ལུ་སྐད་རྐྱབ་ནི་དོན་ལུ་གཞན་དང་འགྲན་བསྡུར་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་དགའ་རོགས་འབད་ནི་ལུ་མི་གཞན་དང་འགྲན་བསྡུར་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "ང་གིས་ནམ་ཡང་trading card ཡང་ན sticker collection གཅིག་ཚང་སྦེ་བསྡུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་པར་ཤོག་བྱང་གི་བསྡུ་གསོག་གཅིག་ཆ་ཚང་བསྡུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "ང་གིས་ནམ་ཡང་ལོ་ཚད་མ་ལང་པར་ཆང་ཉོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལོ་ཚད་མ་ལང་པར་ཆང་ཉོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "ང་གིས་ནམ་ཡང་sex shop ལས་ཅ་ལ་ཉོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་ཅ་ཆས་བཙོང་སའི་ཚོང་ཁང་ལས་ཅ་ལ་ཉོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "ང་གིས་ནམ་ཡང་cannabis 25 g ལས་མངམ་ཐེངས་གཅིག་ལུ་ཉོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཀ་ན་བི་སི་སྨྱོ་རྫས་25 g ལས་མངམ་ཐེངས་གཅིག་ལུ་ཉོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "I have never bought sports clothing with more intention of wearing it on the street than of playing sports.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལུས་རྩལ་འབད་ནི་ལས་ལམ་ཁར་གྱོན་ནི་དགོ་མནོ་སྟེ་ལུས་རྩལ་གྱི་གོ་ལ་ཉོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ་སྣུམ་འཁོར་བསྐོར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ་སྣུམ་འཁོར་བསྐོར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "I have never driven following another car because I had no idea how to get there and I panicked when I lost it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལམ་ག་དེ་སྦེ་འགྱོ་ནི་ཨིན་ན་མ་ཤེས་པར་སྣུམ་འཁོར་གཞན་ཅིག་གི་རྗེས་སུ་བཏང་སྟེ་འཁོར་དེ་བྱངམ་ད་འདྲོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "ང་གིས་ནམ་ཡང་stripper ཅིག་ངོ་ཤེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཞབས་ཁྲ་རྐྱབ་བཞིན་དུ་གོ་ལ་ཕུད་མི་ཅིག་ངོ་མ་ཤེས།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་མི་ག་དེམ་ཅིག་ལུ་འོ་བྱིན་མྱོང་ཡོད་ག་བརྩི མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་མི་ག་དེམ་ཅིག་ལུ་འོ་བྱིན་མྱོང་ཡོད་ག་བརྩི་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "I have never told an anecdote \"without giving names\" giving enough information to know perfectly well who I was talking about.",
+      "propuesta": "ང་གིས་ནམ་ཡང་«མིང་མི་སླབ་» ཟེར་སྒྲུང་བཤད་རུང་མི་ག་ཨིན་ན་ཏན་ཏན་ཤེས་ཚུགསཔ་འབད་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "I have never told a story and halfway through I realized that I had already told it to that person.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྒྲུང་ཅིག་བཤད་དེ་ཕྱེད་ཀ་ལྷོདཔ་ད་མི་དེ་ལུ་ཧེ་མ་བཤད་ཚར་ནུག་ཟེར་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "I have never cheated on a test and even then I have gotten a worse grade than the person I was cheating from.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆོས་རྒྱུགས་ནང་མི་གཞན་ལས་ལན་བཤུས་རུང་མི་དེ་ལས་སྐུགས་ཉུང་སུ་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "I have never corrected someone and later discovered that I was the wrong one.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་འཛོལ་བ་བཅོས་ཞིནམ་ལས་ང་རང་འཛོལ་ནུག་ཟེར་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "ང་གིས་ནམ་ཡང་འགྲན་རྒྱུག་ནང་10 km ལས་ལྷག་རྒྱུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འགྲན་རྒྱུག་ནང་10 km ལས་ལྷག་རྒྱུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "ང་གིས་ནམ་ཡང་འདྲེ་ལུ་ཡིད་ཆེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འདྲེ་ལུ་ཡིད་ཆེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "ང་གིས་ནམ་ཡང་རང་ལུ STI ཐོབ་ནུག་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་ལས་འཐོབ་མི་ནད་ཐོབ་ནུག་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ཁ་ངན་སླབ་ཞིནམ་ལས་ཁོང་གིས་གཏམ་ག་ར་གོ་ནུག་ཟེར་ཤེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ཁ་ངན་སླབ་ཞིནམ་ལས་ཁོང་གིས་གཏམ་ག་ར་གོ་ནུག་ཟེར་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "I have never criticized a referee without having seen the play well.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྩེདམོ་གི་འགུལ་སྐྱོད་ལེགས་ཤོམ་མ་མཐོང་པར་འགྲན་དཔོན་ལུ་ཁ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "I have never criticized someone's musical taste by having real garbage on my playlists.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་གླུ་གཞས་ཐོ་ནང་གླུ་གཞས་སྐྱོ་དྲགས་ཚུ་ཡོད་རུང་མི་གཞན་གྱི་གླུ་གཞས་དགའ་མོས་ལུ་ཁ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "I have never criticized gossip and then asked for all the details.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་གཏམ་ལུ་ཁ་བཏང་ཞིནམ་ལས་ག་ར་ཞིབ་ཕྲ་འདྲི་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "I have never crossed the street without running into someone I know.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ངོ་ཤེས་མི་ཅིག་དང་མ་འཕྱད་ནིའི་དོན་ལུ་ལམ་བརྒལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "ང་གིས་ནམ་ཡང་ལོ་གསར་གྱི་ཁས་བླངས་ཚང་སྦེ་སྲུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལོ་གསར་གྱི་ཁས་བླངས་ཚང་སྦེ་སྲུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "ང་གིས་ནམ་ཡང་online གུ་མི་ཅིག་ལྐོག་བལྟ་འབད་དུས་པར་རྙིངམ་ཅིག་ལུ like མ་ཤེས་པར་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡོངས་འབྲེལ་གུ་མི་ཅིག་ལུ་ལྐོག་བལྟ་འབདཝ་ད་ཁོང་གི་པར་རྙིངམ་ལུ་འཛོལ་ཏེ་དགའ་མིའི་བརྡ་རྟགས་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "ང་གིས་ནམ་ཡང་རྒྱབ་ལས་འཁྲིག་པ་འབད་དུས་མི་ཅིག་གི་རྐུབ་ལུ་ལགཔ་གིས་བརྡུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱབ་ལས་འཁྲིག་པ་འབད་དུས་མི་ཅིག་གི་རྐུབ་ལུ་ལགཔ་གིས་བརྡུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "ང་གིས་ནམ་ཡང་date ལུ་མ་འགྱོ་བར་མི་ཅིག་སྒུག་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་མི་དང་འཕྱད་ནིའི་དུས་ཚོད་ལུ་མ་འགྱོ་བར་སྒུག་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "ང་གིས་ནམ་ཡང་rim job བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་རྐུབ་ཁུང་ལྕེ་གིས་ལྡག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་རང་གི་ཁ་པར་ཨང་ཡོད་པའི་ཤོག་བྱང་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་རང་གི་ཁ་པར་ཨང་ཡོད་པའི་ཤོག་བྱང་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "I have never gone around several times to find parking because I didn't pay two euros.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་བཞག་ནིའི་གླ་ཆ་Nu. 160 མ་སྤྲོད་ནིའི་དོན་ལུ་བཞག་ས་འཚོལ་ཏེ་བསྐོར་ར་ལེ་ཤ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "I have never owed less than two euros and I have secretly hoped that the other person would forget it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་Nu. 160 ལས་ཉུང་བའི་བུ་ལོན་ཡོདཔ་ད་མི་དེ་གིས་བརྗེད་འོང་མནོ་སྟེ་སྒུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "I have never defended one brand of cocoa powder over another with an intensity that is difficult to justify.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཀ་ཀའོ་ཕྱེམ་གྱི་ཚོང་རྟགས་གཅིག་གཞན་ལས་ལེགས་ཟེར་ཧ་ཅང་ཤུགས་སྦེ་རྒྱབ་སྐྱོར་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "I have never defended a specific way of preparing a traditional dish as if it were a matter of State.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཨེ་མ་དར་ཚི་བཟོ་ནིའི་ཐབས་ཅིག་རྒྱལ་ཁབ་ཀྱི་གནད་དོན་བཟུམ་སྦེ་རྒྱབ་སྐྱོར་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ད་རུང་དགོ་སེམས་བཞག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ད་རུང་དགོ་སེམས་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "I have never stopped exercising because something hurt me that magically stopped hurting when I got home.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཟུགས་ན་དོ་ཟེར་ལུས་སྦྱོང་བཞག་ཞིནམ་ལས་ཁྱིམ་ལུ་ལྷོདཔ་ཅིག་ན་ཟུག་ཧ་ལས་སི་སི་སྦེ་མེདཔ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "ང་གིས་ནམ་ཡང་ཁྱིའི་བཤང་མ་ལམ་ཁར་བཞག་སྟེ་མ་བསྡུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྱིའི་བཤང་མ་ལམ་ཁར་བཞག་སྟེ་མ་བསྡུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "I have never left a message unanswered because too much time had passed and I was embarrassed.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དུས་ཚོད་ལེ་ཤ་སོང་སྟེ་ངོ་ཚ་དོ་ཟེར་འཕྲིན་ཅིག་ལུ་ལན་མ་བྱིན་པར་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "I have never left a container in the refrigerator for so long that it was scary to open it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་ཆས་ཀྱི་སྣོད་ཅིག་ཕྱེ་ནི་ལུ་འདྲོག་དགོཔ་ཚུན་གྱང་སྒྲོམ་ནང་ཡུན་རིངམོ་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "I have never left a fault or defect unfixed for months because \"it still works.\"",
+      "propuesta": "ང་གིས་ནམ་ཡང་«ད་ལྟོ་ཡང་ལཱ་འབད་དོ་» ཟེར་སྐྱོན་ཅིག་ཟླཝ་ལེ་ཤ་མ་བཅོས་པར་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "I have never downloaded an application, I have opened it once and never again.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཉེན་ཆས་ཅིག་ཕབ་ལེན་འབད་དེ་ཚར་གཅིག་ཕྱེ་ཞིནམ་ལས་ནམ་ཡང་ལོག་མ་སྤྱད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "ང་གིས་ནམ་ཡང་མཐུན་ལམ་ཅིག་ཚར་དགོ་མནོ་སྟེ་ཁོང་གཉིས་ལས་གཅིག་དང་སྐད་རྐྱབ་ནི་རེ་བ་བསྐྱེད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་གཉིས་ཁ་བྱལ་ན་དགའ་ཟེར་མནོ་སྟེ་གཉིས་ལས་གཅིག་དང་དགའ་རོགས་འབད་ནིའི་རེ་བ་བསྐྱེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་འཁྲིག་པ་དང་པ་འབད་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་འཁྲིག་པ་དང་པ་འབད་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "I have never returned a greeting that was not actually addressed to me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ང་ལུ་མ་སླབ་པའི་འཚམས་འདྲི་ལུ་ལན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་བཙོག་པ་གུ་ཕོའི་མཚན་མ་བྲིས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་བཙོག་པ་གུ་ཕོའི་མཚན་མ་བྲིས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "ང་གིས་ནམ་ཡང་སེམས་ལས་མ་དགའ་རུང་ 'ང་ཁྱོད་ལུ་དགའ' ཟེར་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སེམས་ལས་མ་དགའ་རུང་ 'ང་ཁྱོད་ལུ་དགའ' ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་གཞན་གྱི་མིང་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་གཞན་གྱི་མིང་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་པའི་ཤུལ་ལས་ 'ང་ད་ལས་ཕར་ཆང་མི་འཐུང' ཟེར་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་པའི་ཤུལ་ལས་ 'ང་ད་ལས་ཕར་ཆང་མི་འཐུང' ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "I have never said that I don't like Christmas and then I have taken the holidays quite seriously.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལོ་གསར་ལུ་མི་དགའ་ཟེར་སླབ་ཞིནམ་ལས་དངོས་གནས་ལོ་གསར་གྱི་སྤྲོ་སྟོན་ནང་ནན་ཏན་སྦེ་བཅའ་མར་གཏོགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "I have never said that I liked a movie because I didn't want to argue with anyone.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ག་དང་ཡང་རྩོད་པ་རྐྱབ་མ་དགོ་མནོ་སྟེ་གློག་བརྙན་ཅིག་ལུ་དགའ་ཡི་ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "I have never said \"as my partner explained\" because I had no fucking idea what to add.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཐེབས་ག་ཅི་སླབ་ནི་ཨིན་ན་རང་ག་ནི་ཡང་མ་ཤེས་པར་«ངེའི་ཆ་རོགས་ཀྱིས་བཤད་དོ་བཟུམ་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "I have never said \"I'm arriving\" without having yet left home.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྱིམ་ནང་ལས་མ་ཐོན་པར་«ང་ལྷོད་དོ་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "I have never said \"I'll start tomorrow\" for more than three consecutive days.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གསུམ་ལས་མངམ་བསྟུད་དེ་«ནངས་པ་འགོ་བཙུགས་ནི་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "I have never said \"I don't care\" about something that I clearly didn't care about.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལུ་གལ་ཆེ་བའི་ཅ་ལ་ཅིག་ལུ་«ང་ལུ་ཁྱད་པར་མེད་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "I have never said \"I deserve it\" right before making a regrettable financial decision.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དངུལ་སྐོར་གྱི་གྲོས་ཐག་སྐྱོ་དྲགས་ཅིག་མ་བཅད་པའི་ཧེ་མ་«ང་འོས་འབབ་ཡོད་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "I have never said \"it's not to criticize\" when I was very clear that I was going to criticize.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ལུ་ཁ་གཏང་ནི་ཨིནམ་ཏན་ཏན་ཤེས་རུང་«ཁ་གཏང་ནི་མེན་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "I have never said \"that's why I pay taxes\" for something that probably had nothing to do with my taxes.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཁྲལ་དང་འབྲེལ་བ་མེད་པའི་ཅ་ལ་ཅིག་གི་དོན་ལུ་«དེ་གི་དོན་ལུ་ང་ཁྲལ་བཏབ་ཨིན་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "I have never said \"what a shitty mobile phone\" when the problem was clearly mine.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དཀའ་ངལ་རང་གིས་བཟོ་མི་ཨིན་རུང་«ཁ་པར་ངན་དྲགས་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "I have never said \"no offense\" right before offending someone.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་སེམས་མ་དཀྲུག་པའི་ཧེ་མ་«སེམས་དཀྲུག་ནི་གི་བསམ་པ་མེད་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "I have never said \"one and we're gone\" knowing perfectly well that it was a lie.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྫུན་ཨིནམ་ཧ་གོ་སྟེ་«ཆང་ཕོརཔ་གཅིག་འཐུང་སྟེ་འགྱོ་གེ་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "I have never said \"I did that\" watching professional sports from the couch.",
+      "propuesta": "ང་གིས་ནམ་ཡང་འབོལ་གདན་གུ་སྡོད་དེ་ལུས་རྩལ་མཁས་པ་ཚུ་བལྟཝ་ད་«ང་གིས་དེ་འབད་མྱོང་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "I have never said \"I do not judge\" immediately before judging.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་ལུ་སྐྱོན་མ་བཏོན་པའི་ཧེ་མ་«ང་གིས་སྐྱོན་མི་བཏོན་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "I have never argued about how the toilet paper roll should be placed.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆབ་གསང་གི་ཤོག་ཀུའི་དྲིལ་མ་ག་དེ་སྦེ་བཞག་དགོཔ་ཨིན་ན་རྩོད་པ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "I have never argued about the temperature of the air conditioning.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རླུང་གྱངམོ་བཟོ་འཕྲུལ་གྱི་དྲོད་ཚད་སྐོར་ལུ་རྩོད་པ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "I have never seriously argued about whether pineapple pizza should exist.",
+      "propuesta": "ང་གིས་ནམ་ཡང་པི་ཛ་གུ་ཨ་ན་ན་སི་བླུགས་ན་བཏུབ་ག་ཟེར་ནན་ཏན་སྦེ་རྩོད་པ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ལགཔ་གིས་བརྡུང་བཅུག་ནི་དགའ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ལགཔ་གིས་བརྡུང་བཅུག་ནི་དགའ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "I've never really enjoyed a drama that had absolutely nothing to do with me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་དང་འབྲེལ་བ་ག་ནི་ཡང་མེད་པའི་རྙོགས་དྲ་ཅིག་ལུ་སྤྲོ་བ་དྲགས་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "ང་གིས་ནམ་ཡང་ཁུ་བ་ཞལ་འདེབས་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁུ་བ་ཞལ་འདེབས་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "ང་གིས་ནམ་ཡང་མཚོ་འགྲམ་ལུ་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཙང་ཆུའི་མཐའ་མར་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་ཡི་ག་མ་ཤེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་ཡི་ག་མ་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "ང་གིས་ནམ་ཡང་ནང་ན་བཙུགས་ཚར་ཡི་ག་མ་ཤེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནང་ན་བཙུགས་ཚར་ཡི་ག་མ་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "ང་གིས་ནམ་ཡང་མཐུན་ལམ་ཅིག་ནང་ལོ་2 ལས་ལྷག་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཐུན་ལམ་ཅིག་ནང་ལོ་2 ལས་ལྷག་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "ང་གིས་ནམ་ཡང་ex དང་འབད་མྱོང་བའི་འཁྲིག་པ་དྲན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་དང་འཁྲིག་པ་འབད་མྱོང་མི་དྲན་ཏེ་མ་སྐྱོ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ཆང་རྒྱགས་བཅུག་སྟེ་སྐད་རྐྱབ་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་དགའ་རོགས་འབད་ནིའི་དོན་ལུ་ཆང་གིས་བཟི་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "I have never started studying seriously the night before.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆོས་རྒྱུགས་ཀྱི་ཧེ་མའི་མཚན་མོ་རྐྱངམ་ཅིག་ནང་ནན་ཏན་སྦེ་ལྷབ་ནི་འགོ་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "I have never started a diet on a Monday and sent it to hell before Wednesday.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཟའ་ཟླ་བ་ལུ་ཟ་ཆས་ཀྱི་སྒྲིག་གཞི་འགོ་བཙུགས་ཏེ་གཟའ་ལྷག་པ་མ་རན་པར་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "I have never started a series simply because everyone was talking about it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ག་ར་གིས་སྐོར་ལས་སླབ་དོ་ཡོདཔ་ལས་རྒྱང་མཐོང་གི་བརྙན་རིམ་ཅིག་བལྟ་ནི་འགོ་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི sex toy ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་འཁྲིག་པའི་རྩེད་ཆས་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "I have never rehearsed an argument in my imagination and won by a landslide.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་མནོ་བསམ་ནང་རྩོད་པ་ཅིག་ཚོད་བལྟ་འབད་དེ་རང་རྒྱལ་སོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "ང་གིས་ནམ་ཡང་brothel ནང་འཛུལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨད་ཚོང་ཁང་ནང་འཛུལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "I have never walked into a room and completely forgotten what I was going for.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁང་མིག་ཅིག་ནང་འཛུལ་ཏེ་ག་ཅི་འབད་བར་འོང་ཡི་ག་རྩ་ལས་བརྗེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "I have never handed in a paper without re-reading it because I preferred not to know.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐྱོན་ཤེས་ནི་མི་དགའ་བས་མནོ་སྟེ་ལཱ་ཅིག་ལོག་མ་བལྟ་བར་སྤྲོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "I have never sent a mobile transfer with a concept that could be used as judicial evidence.",
+      "propuesta": "ང་གིས་ནམ་ཡང་mBoB ལས་དངུལ་སྒྱུར་ཏེ་ཁྲིམས་ཁང་ནང་དཔང་རྟགས་སྦེ་སྤྱོད་ཚུགས་པའི་བརྗོད་དོན་ཅིག་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་སྤྱོད་ཀྱི་འཕྲིན་མི་འཛོལ་ཏེ་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་སྤྱོད་ཀྱི་འཕྲིན་མི་འཛོལ་ཏེ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "I have never sent a \"hahahaha\" without laughing in the slightest.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགོད་མ་དགོད་པར་«ཧ་ཧ་ཧ་ཧ་» ཟེར་འཕྲིན་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིན་དུས་སྐྱུག་རླུང་བཏོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིནམ་ད་སྒྲེགས་པ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ ex ལུ་འཕྲིན་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་གིས་བཟི་སྟེ་དགའ་རོགས་ཧེ་མམ་ལུ་འཕྲིན་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་འཁྲིག་པ་འབད་ས་གོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་འཁྲིག་པ་འབད་ས་གོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་གཉིས་འཁྲིག་པ་འབད་ས་གོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་གཉིས་འཁྲིག་པ་འབད་ས་གོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "I have never listened to the same song so many times that I ended up hating it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གླུ་གཞས་གཅིག་ལན་ལེ་ཤ་ཉན་ཏེ་མ་དགའ་བའི་ཚུན་ལུ་ལྷོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "I have never waited for pay day as if it were Christmas.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླ་རིམ་གྱི་གླ་ཆ་ཐོབ་ནིའི་ཉིནམ་འདི་ལོ་གསར་བཟུམ་སྦེ་སྒུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ཁྲུས་འབད་ས་ལྐོག་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ཁྲུས་འབད་ས་ལྐོག་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་དགའ་བའི་ཕོ་མོའི་གོ་ལ་བརྗེ་ཁང་ནང་ལྐོག་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་དགའ་བའི་ཕོ་མོའི་གོ་ལ་བརྗེ་ཁང་ནང་ལྐོག་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "ང་གིས་ནམ་ཡང་skiing འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གངས་ཁར་རྐང་པར་ཤིང་ལེབ་བཏགས་ཏེ་བཤུད་རྩེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་ཕྱི་ཁར་འགྱོ་དུས་ཤི་ནི་ལུ་ཉེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་ཕྱི་ཁར་འགྱོ་དུས་ཤི་ནི་ལུ་ཉེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "ང་གིས་ནམ་ཡང་sex addict ཅིག་དང་མཐུན་ལམ་ཡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་ལུ་ལང་ཤོར་སོང་མི་ཅིག་དང་མཐུན་ལམ་མ་བཟོ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "ང་གིས་ནམ་ཡང་friend zone ནང་ཚུད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ང་དགའ་མི་གིས་ང་ཆ་རོགས་རྐྱངམ་ཅིག་སྦེ་བརྩི་མིའི་གནས་སྟངས་ནང་མ་ཚུད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་གཉིས་ལས་ལྷག་ཁྲུས་མ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གཉིས་ལས་ལྷག་ཁྲུས་མ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "ང་གིས་ནམ་ཡང་ཧེ་མ་འཁྲིག་པ་འབད་མྱོང་ཞིནམ་ལས་ལོ་གཅིག་ཧྲིལ་བུ་མ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཧེ་མ་འཁྲིག་པ་འབད་མྱོང་ཞིནམ་ལས་ལོ་གཅིག་ཧྲིལ་བུ་མ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "I have never exaggerated an anecdote until it was technically fiction.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལོ་རྒྱུས་བཤད་དེ་སྐད་ཆ་ཐེབས་བཙུགས་དྲགས་ནས་བཟོ་བཏོན་གྱི་སྒྲུང་ཅིག་ལུ་གྱུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "ང་གིས་ནམ་ཡང་ལག་བྲིས་རྫུན་མ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལག་བྲིས་རྫུན་མ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "I have never missed class and then been outraged because they explained something important.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ཆད་ཞིནམ་ལས་གནད་དོན་གལ་ཅན་བཤད་ནུག་ཟེར་ཤེས་ཏེ་ཙིགཔ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "ང་གིས་ནམ་ཡང་hangover གིས་ལཱ་ཡང་ན་སློབ་ཁང་ཆད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་འཐུང་བའི་ནངས་པ་གཟུགས་མ་བདེཝ་ལས་ལཱ་ཡང་ན་སློབ་ཁང་ཆད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "ང་གིས་ནམ་ཡང་lift ནང་འཁྲིག་པ་འབད་ནིའི་བསམ་འཆར་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་སྐས་ནང་འཁྲིག་པ་འབད་ནིའི་བསམ་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་མ་འབད་བའི་ལས་ཅིག་འབད་ནུག་ཟེར་ངོམ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་མ་འབད་བའི་ལས་ཅིག་འབད་ནུག་ཟེར་ངོམ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "I have never pretended to know a song so as not to look like a grandfather.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒས་ཤོས་བཟུམ་མ་མཐོང་ནིའི་དོན་ལུ་གླུ་གཞས་ཅིག་ཤེས་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 169,
+      "original": "I have never pretended to understand the ending of a movie.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཅིག་གི་མཇུག་ཧ་གོ་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "I have never pretended to understand what a mechanic was explaining to me so that it wouldn't seem like they could easily scam me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལུ་འཇམ་ཏོང་ཏོ་སྦེ་མགོ་བསྐོར་མ་ཚུགསཔ་སྟོན་ནིའི་དོན་ལུ་འཕྲུལ་ཆས་བཅོས་མི་གིས་བཤད་མི་ཧ་གོ་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "I have never pretended to be focused on my phone to avoid saying hello to someone.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འཚམས་འདྲི་མ་འབད་ནིའི་དོན་ལུ་ཁ་པར་ལུ་སེམས་གཏད་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "I have never pretended to be doing something when my boss or teacher passed by.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་དཔོན་ཡང་ན་སློབ་དཔོན་སྦོ་ལོགས་ལས་འགྱོཝ་ད་ལཱ་འབད་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་གྱི་གདོང་ཁར་ཆང་མ་རྒྱགས་རྫུ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་གྱི་གདོང་ཁར་ཆང་མ་རྒྱགས་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "I have never faked technical problems to justify something I simply had not done.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་ལཱ་མ་འབད་བའི་ཁ་གཏམ་ལུ་འཕྲུལ་ཆས་ཀྱི་སྐྱོན་ཡོད་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "I have never pretended to recognize someone who clearly knew me and I had no fucking idea who they were.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ང་ལུ་ལེགས་ཤོམ་སྦེ་ངོ་ཤེས་མི་ཅིག་ག་ཨིན་ན་རང་ག་ནི་ཡང་མ་ཤེས་རུང་ངོ་ཤེས་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "I have never pretended to know about football during a conversation.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་སླབ་པའི་སྐབས་རྐང་རྩེད་སྐོར་ཤེས་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་དགའ་རོགས་ཨིན་རྫུ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་དགའ་རོགས་ཨིན་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "ང་གིས་ནམ་ཡང་ལུས་ཚོར་མཐར་ཕྱིན་རྫུ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལུས་ཚོར་མཐར་ཕྱིན་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "ང་གིས་ནམ་ཡང་གཉེན་རྐྱབ་ཚར་མི་ཅིག་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཉེན་རྐྱབ་ཚར་མི་ཅིག་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "ང་གིས་ནམ་ཡང་རང་དང་ཕོ་མོ་ཅོག་འཐད་ཀྱི་མི་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་དང་ཕོ་མོ་ཅོག་འཐད་ཀྱི་མི་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་དེ་རང་མཇལ་མི་ཅིག་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་དེ་རང་མཇལ་མི་ཅིག་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "ང་གིས་ནམ་ཡང་ཨ་ལུ་ཡོད་པའི་མི་ཅིག་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཨ་ལུ་ཡོད་པའི་མི་ཅིག་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "ང་གིས་ནམ་ཡང་རྩེད་མི་གཞན་ཅིག་གིས་འཁྲིག་པ་འབད་མྱོང་བའི་མི་དེ་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྩེད་མི་གཞན་ཅིག་གིས་འཁྲིག་པ་འབད་མྱོང་བའི་མི་དེ་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་སྐབས་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་སྐབས་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "ང་གིས་ནམ་ཡང་ex དང་ཁ་བྱལ་ཚར་ཞིནམ་ལས་ལོག་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་དང་ཁ་བྱལ་ཚར་ཞིནམ་ལས་ལོག་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "ང་གིས་ནམ་ཡང་གསོ་བའི་སེམས་ཅན་ཁང་མིག་ནང་ཡོད་དུས་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གསོ་བའི་སེམས་ཅན་ཁང་མིག་ནང་ཡོད་དུས་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "ང་གིས་ནམ་ཡང་ལཱ་རོགས་ཅིག་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་རོགས་ཅིག་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "ང་གིས་ནམ་ཡང་ཉེ་ཚན་ཅིག་དང་འཁྲིག་པ་མ་འབད། གྲོང་གསེབ་ཆུང་ཀུ་ལས་ཨིན་པ་ཅིན་ཧུབ་2 ཁ་སྐོང་འཐུང།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཉེ་ཚན་ཅིག་དང་འཁྲིག་པ་འབད་མ་མྱོང་། གཡུས་ཆུང་ཀུ་ལས་ཨིན་པ་ཅིན་ཧུབ་2 ཁ་སྐོང་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "ང་གིས་ནམ་ཡང་ལྟ་བཤལ་པ་ཅིག་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལྟ་བཤལ་པ་ཅིག་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཁྱིམ་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཁྱིམ་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "ང་གིས་ནམ་ཡང་ནགས་ཚལ་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནགས་ཚལ་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་གྱི་གདོང་ཁེབས་གུ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་གྱི་གདོང་ཁེབས་གུ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཁང་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཁང་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་གྱི་ཉལ་ཁང་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་གྱི་ཉལ་ཁང་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "ང་གིས་ནམ་ཡང་ལཱ་ཁར་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་ཁར་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "ང་གིས་ནམ་ཡང་རྐྱལ་རྫིང་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐྱལ་རྫིང་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "ང་གིས་ནམ་ཡང་མཚོ་འགྲམ་ལུ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཙང་ཆུའི་མཐའ་མར་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "ང་གིས་ནམ་ཡང་མི་མང་ས་ཁོངས་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་མང་ས་ཁོངས་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "ང་གིས་ནམ་ཡང་སྒར་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྒར་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "ང་གིས་ནམ་ཡང་ཅོག་ཙེ་གུ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཅོག་ཙེ་གུ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "ང་གིས་ནམ་ཡང་ཁྱིམ་ནང་མི་གཞན་ཡོད་དུས་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྱིམ་ནང་མི་གཞན་ཡོད་དུས་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "ང་གིས་ནམ་ཡང་porn བལྟ་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་པར་བརྙན་བལྟ་བཞིན་དུ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བཞིན་དུ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བཞིན་དུ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "ང་གིས་ནམ་ཡང་hookah དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆུ་དུང་གི་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་དང་གཅིག་ཁར་དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་དང་གཅིག་ཁར་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "ང་གིས་ནམ་ཡང་ཉེ་ཚན་དང་གཅིག་ཁར་དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེ་ཚན་དང་གཅིག་ཁར་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "ང་གིས་ནམ་ཡང་cannabis དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཀ་ན་བི་སི་སྨྱོ་རྫས་ཀྱི་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "I have never spent money to save myself a ridiculous amount of effort.",
+      "propuesta": "ང་གིས་ནམ་ཡང་འབད་བརྩོན་ཨ་ཙི་ཅིག་མ་འབད་ནིའི་དོན་ལུ་དངུལ་ཟད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་གོ་ལ་ལུ Nu. 40,000 ལས་མངམ་ཟད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་གོ་ལ་ལུ Nu. 40,000 ལས་མངམ་ཟད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 211,
+      "original": "ང་གིས་ནམ་ཡང་ཟླཝ་གཅིག་ནང་ཟ་མ་ལས་ཆང་ལུ་དངུལ་མངམ་ཟད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླཝ་གཅིག་ནང་ཟ་མ་ལས་ཆང་ལུ་དངུལ་མངམ་ཟད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "ང་གིས་ནམ་ཡང་སྐད་སྦོམ་དྲགས་སྦེ་འཁྲིག་སྐད་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐད་སྦོམ་དྲགས་སྦེ་འཁྲིག་སྐད་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "I have never tapped something expecting it to work again.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཅིག་ལོག་ལཱ་འབད་འོང་མནོ་སྟེ་འཇམ་ཏོང་ཏོ་བརྡབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "ང་གིས་ནམ་ཡང་ལཱ་དཔོན་ལུ་སྐད་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་དཔོན་ལུ་སྐད་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "ང་གིས་ནམ་ཡང་porn video ཅིག favorites ནང་བཞག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་པར་བརྙན་ཅིག་དགའ་ཤོས་ཀྱི་ཐོ་ནང་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "I have never stored a grocery bag inside another grocery bag.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཚོང་ཁང་གི་ཁུག་མ་ཅིག་ཁུག་མ་གཞན་ཅིག་གི་ནང་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "I have never kept an empty box for months because \"it's sure to be useful for something.\"",
+      "propuesta": "ང་གིས་ནམ་ཡང་«ཅ་ལ་ག་ཅི་ཅིག་གི་དོན་ལུ་དགོ་འོང་» མནོ་སྟེ་སྒྲོམ་སྟོངམ་ཅིག་ཟླཝ་ལེ་ཤ་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "I have never talked to a pet as if they perfectly understood all my problems.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་དཀའ་ངལ་ག་ར་ལེགས་ཤོམ་སྦེ་ཧ་གོཝ་བཟུམ་སྦེ་ཁྱིམ་ནང་གསོ་བའི་སེམས་ཅན་ལུ་ཁ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "I have never taken 30 practically identical photos to end up uploading the first one.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཧ་ལམ་དྲན་འདྲ་བའི་པར་30 བཏབ་ཞིནམ་ལས་པར་དང་པ་རང་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་གྲྭ་ཡང་ན་སློབ་གྲྭ་ཆེ་བ་ནང་འཁྲིག་སྤྱོད་ག་ཅི་རང་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་གྲྭ་ཡང་ན་སློབ་གྲྭ་ཆེ་བ་ནང་འཁྲིག་སྤྱོད་ག་ཅི་རང་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "ང་གིས་ནམ་ཡང་nightclub གི་ཆབ་གསང་ནང་ཆ་རོགས་གསརཔ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་གི་ཆབ་གསང་ནང་ཆ་རོགས་གསརཔ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་འོ་བྱིན་ཚོད་བལྟ་དུས་རྒྱབ་བཤིག་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་འོ་བྱིན་ཚོད་བལྟ་དུས་རྒྱབ་བཤིག་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ཆད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ཆད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "ང་གིས་ནམ་ཡང་མཚོ་འགྲམ་ལུ་གཅེར་བུ་སྦེ་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཙང་ཆུའི་མཐའ་མར་གཅེར་བུར་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "ང་གིས་ནམ་ཡང་titjob བྱིན་ཡང་ན་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུ་མ་གཉིས་ཀྱི་བར་ན་ཕོ་མཚན་བཙུགས་ཏེ་འཁྲིག་སྤྱོད་འབད་མ་མྱོང་ཡང་ན་འབད་མ་བཅུག།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "ང་གིས་ནམ་ཡང་skydiving འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གནམ་གྲུ་ལས་གདུགས་དང་གཅིག་ཁར་མར་མཆོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "I have never done bungee jumping",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟམ་པ་གུ་རྐངམ་ལུ་ཐགཔ་བཏགས་ཏེ་མར་མཆོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "ང་གིས་ནམ་ཡང་sexting འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་པར་ཐོག་འཁྲིག་པའི་འཕྲིན་དང་པར་བརྗེ་སོར་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "ང་གིས་ནམ་ཡང་snowboarding འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གངས་ཁར་རྐངམ་གཉིས་ཤིང་ལེབ་གཅིག་གུ་བཏགས་ཏེ་བཤུད་རྩེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "ང་གིས་ནམ་ཡང་surfing འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱ་མཚོའི་རྦ་རླབས་གུ་པང་ལེབ་བཞག་སྟེ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་སྟོད་གཅེར་བུ་སྦེ་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་སྟོད་གཅེར་བུ་སྦེ་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 232,
+      "original": "ང་གིས་ནམ་ཡང་69 འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་69 འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "ང་གིས་ནམ་ཡང་སྐྱུག་རླུང་འགྲན་བསྡུར་ནང་འཛུལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྒྲེགས་པ་བཏོན་ནིའི་འགྲན་བསྡུར་ནང་འཛུལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "ང་གིས་ནམ་ཡང་Twitch གུ stream འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Twitch གུ་ཐད་བསྒྱུར་ལས་རིམ་སྟོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "ང་གིས་ནམ་ཡང་རིན་མ་སྤྲོད་པར་བྱོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རིན་མ་སྤྲོད་པར་བྱོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "ང་གིས་ནམ་ཡང་striptease འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཞབས་ཁྲ་རྐྱབ་བཞིན་དུ་གོ་ལ་ཕུད་ནིའི་འཁྲབ་སྟོན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "ང་གིས་ནམ་ཡང་མི་གསུམ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གསུམ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "I have never given a presentation without having previously read the slide that was assigned to me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལུ་ཕོག་མི་སྟོན་ཆའི་ཤོག་ལེབ་ཧེ་མ་མ་བཀླགས་པར་ངག་ཐོག་གསལ་སྟོན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "I have never taken a photo of food and when I finished taking it it was already cold.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མའི་པར་བཏབ་དེ་ཚར་བའི་སྐབས་ཟ་མ་གྱངམོ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "I have never taken a photo after training because for ten minutes it seemed like I was strong.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལུས་སྦྱོང་གི་ཤུལ་ལུ་སྐར་མ་10 རིང་རང་ཤུགས་ཅན་བཟུམ་མཐོངམ་ལས་པར་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ག་རའི་ཐོ་ཡིག་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ག་རའི་ཐོ་ཡིག་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་ད་རུང་འཐུང་ཚུགས་ནི་ལུ་རང་གིས་རང་སྐྱུག་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་ད་རུང་འཐུང་ཚུགས་ནི་ལུ་རང་གིས་རང་སྐྱུག་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་པ་ལས་བྱོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་པ་ལས་བྱོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ་སློབ་ཁང་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ་སློབ་ཁང་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་སློབ་ཁང་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་སློབ་ཁང་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "I have never gone to class just because they took roll call.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ནང་མིང་ཐོ་ལེན་ནིའི་དོན་ལུ་ཙམ་ཅིག་སློབ་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "I have never gone to do a procedure convinced that I had all the papers and I have been missing exactly the paper I needed.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡིག་ཆ་ག་ར་འབག་ཡོད་མནོ་སྟེ་ལས་དོན་ཅིག་འབད་བར་འགྱོཝ་ད་དགོ་མི་ཡིག་ཆ་དེ་རང་མེདཔ་འཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 248,
+      "original": "ང་གིས་ནམ་ཡང་casino ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱན་རྩེ་སའི་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "ང་གིས་ནམ་ཡང་strip club ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཞབས་ཁྲ་རྐྱབ་བཞིན་དུ་གོ་ལ་ཕུད་མིའི་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "I have never gone to an exam depending more on faith than knowledge.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཤེས་བྱ་ལས་ལྷག་སྟེ་དད་པ་ལུ་བློ་གཏད་དེ་ཆོས་རྒྱུགས་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "ང་གིས་ནམ་ཡང་festival ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྤྲོ་སྟོན་ཆེན་མོ་ཅིག་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་རྐྱངམ་ཅིག་དོན་ལུ hotel ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་རྐྱངམ་ཅིག་གི་དོན་ལུ་མགྲོན་ཁང་ནང་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "ང་གིས་ནམ་ཡང་རིན་རྩིས་འོང་དུས་གཞན་གྱིས་སྤྲོད་བཅུག་ནི་ལུ་ཆབ་གསང་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རིན་རྩིས་འོང་དུས་གཞན་གྱིས་སྤྲོད་བཅུག་ནི་ལུ་ཆབ་གསང་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལགཔ་བཀལ་ནི་གཙོ་བོ་སྦེ་གློག་བརྙན་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལགཔ་བཀལ་ནི་གཙོ་བོ་སྦེ་གློག་བརྙན་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "ང་གིས་ནམ་ཡང་སེམས་ཁམས་སྨན་པ་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སེམས་ཁམས་སྨན་པ་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་དུར་ཁྲོད་ལུ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་དུར་ཁྲོད་ལུ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "ང་གིས་ནམ་ཡང་ནང་གོས་མ་བཀོན་པར་ཕྱི་ཁར་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནང་གོས་མ་བཀོན་པར་ཕྱི་ཁར་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་རང་གི་དགའ་རོགས་དང་ཁ་བྱལ་བཅུག་ནི་ལུ་ཤུགས་བཏོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་རང་གི་དགའ་རོགས་དང་ཁ་བྱལ་བཅུག་ནི་ལུ་ཤུགས་བཏོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་ལུ་ཁ་ངན་དྲགས་སྦེ་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་ལུ་ཁ་ངན་དྲགས་སྦེ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "I have never tried to fix something at home, I have made it worse and then I have pretended that it was already like that.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྱིམ་ནང་ཅ་ལ་ཅིག་བཅོས་ནིའི་དཔའ་བཅམ་སྟེ་སྐྱོན་མང་སུ་བཟོ་ཞིནམ་ལས་ཧེ་མ་ལས་དེ་སྦེ་རང་ཡོད་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "ང་གིས་ནམ་ཡང་འདྲེ་འབོ་ཚོད་མ་བལྟ། འགྲུབ་པ་ཅིན་ཧུབ་3 འཐུང།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཤིན་པོའི་རྣམ་ཤེས་འབོ་ཐབས་འབད་མ་མྱོང་། (འགྲུབ་པ་ཅིན་ཧུབ་3 ཁ་སྐོང་འཐུང་།)"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "ང་གིས་ནམ་ཡང་སྐད་གྲགས་ཅན་ཅིག་ལུ་སྐད་རྐྱབ་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་སྐད་གྲགས་ཅན་ཅིག་དང་དགའ་རོགས་འབད་ནིའི་དཔའ་བཅམ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་གི་འདོད་པ་སྐྱེ་བཅུག་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་གི་འདོད་པ་སྐྱེ་བཅུག་ཚོད་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "ང་གིས་ནམ་ཡང་རྐུབ་ཁུང་གི་འཁྲིག་པ་ཚོད་བལྟ་སྟེ་འཛོལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐུབ་ཁུང་གི་འཁྲིག་པ་ཚོད་བལྟ་སྟེ་འཛོལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་སྣ་གཞན་ཅིག་གི་འཁྲབ་སྟོན་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་སྣ་གཞན་ཅིག་གི་འཁྲབ་སྟོན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "ང་གིས་ནམ་ཡང་role-playing game རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་སྣ་གཞན་ཅིག་གི་འཁྲབ་སྟོན་འབད་བའི་རྩེདམོ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "ང་གིས་ནམ་ཡང་spin the bottle རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཤེལ་དམ་བསྐོར་ཏེ་ཁ་གཏད་མི་ལུ་འོ་བྱིན་པའི་རྩེདམོ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "ང་གིས་ནམ་ཡང་ཟ་མ་དང་འབྲེལ་བའི་བཙོག་པའི་འཁྲིག་སྤྱོད་གདོང་ལེན་རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁུ་བ་བག་ལེབ་གུ་བཏང་སྟེ་རྩེ་བའི་རྩེདམོ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 269,
+      "original": "ང་གིས་ནམ་ཡང་Wombo Combo རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Wombo Combo རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "ང་གིས་ནམ་ཡང་beer pong རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྩེད་རིལ་སྦི་རིའི་ཕོརཔ་ནང་གཡུག་པའི་རྩེདམོ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "ང་གིས་ནམ་ཡང་paintball རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཚོས་གཞིའི་རིལ་བུ་ཕན་ཚུན་རྒྱབ་པའི་རྩེདམོ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "ང་གིས་ནམ་ཡང་strip poker རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཤོག་བྱང་རྒྱན་རྩེ་དགོཔ་ད་ཕམ་མི་གིས་གོ་ལ་ཕུད་པའི་པོ་ཀར་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "ང་གིས་ནམ་ཡང་video game གཅིག་ཆུ་ཚོད་500 ལས་ལྷག་རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་འཕྲུལ་རྩེདམོ་གཅིག་ཆུ་ཚོད་500 ལས་ལྷག་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "I have never silently judged everyone on public transportation.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་མང་འགྲུལ་འཁོར་ནང་སྡོད་མི་ག་ར་ལུ་སེམས་ནང་རང་སྐྱོན་བཏོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་རྐུབ་ལྕེ་གིས་བལྡག་ཡང་ན་རང་གི་རྐུབ་བལྡག་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་རྐུབ་ལྕེ་གིས་བལྡག་ཡང་ན་རང་གི་རྐུབ་བལྡག་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 277,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་ཁ་པར་གསང་སྟེ་ལྷག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་ཁ་པར་གསང་སྟེ་ལྷག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "I have never read a notification without opening the message so as not to appear online.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡོངས་འབྲེལ་ནང་ཡོདཔ་མ་མཐོང་ནིའི་དོན་ལུ་འཕྲིན་མ་ཕྱེ་བར་བརྡ་འཕྲིན་བཀླགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "ང་གིས་ནམ་ཡང་signal ཐོབ་ནི་ལུ་ཁ་པར་ག་ཚོད་མཐོ་སར་བཏེགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་པར་གྱི་བརྡ་རྟགས་མ་ཐོབ་པར་ཁ་པར་ག་དེ་ཚུགས་ཚུགས་མཐོ་སར་བཏེགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་ཕྲག་དོག་བཟོ་ནི་རྐྱངམ་ཅིག་དོན་ལུ་མི་ཅིག་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་ཕྲག་དོག་བཟོ་ནི་ཙམ་གྱི་དོན་ལུ་མི་ཅིག་དང་དགའ་གཏམ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "ང་གིས་ནམ་ཡང་རང་ལུ་དགའ་རོགས་ཡོད་དུས་མི་གཞན་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལུ་དགའ་རོགས་ཡོདཔ་ད་མི་གཞན་དང་དགའ་གཏམ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "ང་གིས་ནམ་ཡང་bartender ཅིག་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་ཁང་གི་ཞབས་ཏོགཔ་ཅིག་དང་དགའ་གཏམ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 283,
+      "original": "ང་གིས་ནམ་ཡང་online གུ་མི་ཅིག་ལུ་སྐད་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡོངས་འབྲེལ་ཐོག་མི་ཅིག་དང་དགའ་གཏམ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་དཔོན་ལུ་ 'ཨའི' ཟེར་འབོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་དཔོན་ལུ་ 'ཨའི' ཟེར་འབོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "ང་གིས་ནམ་ཡང་phone-sex གི་ཁ་པར་ཨང་ལུ་ཁ་པར་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་ཁ་གཏམ་སླབ་སའི་ཁ་པར་ཨང་ལུ་ཁ་པར་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "ང་གིས་ནམ་ཡང་pre-party ལུ་ཆང་རྒྱགས་སྦེ་ལྷོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྤྲོ་སྟོན་གཙོ་བོའི་ཧེ་མ་ཆང་འཐུང་སར་ཧེ་མ་ལས་ཆང་གིས་བཟི་སྟེ་ལྷོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "ང་གིས་ནམ་ཡང་ལཱ་ཁར་ཆང་རྒྱགས་སྦེ་ལྷོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་ཁར་ཆང་རྒྱགས་སྦེ་ལྷོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "ང་གིས་ནམ་ཡང་braces བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སོ་ཕྲང་ནིའི་ལྕགས་ཆས་བཏགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "ང་གིས་ནམ་ཡང་རྐངམ་གཉིས་ལུ་རྐང་ཤུབས་མི་འདྲ་བ་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐངམ་གཉིས་ལུ་རྐང་ཤུབས་མི་འདྲ་བ་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 290,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་གཉིས་རྒྱུན་མཐུད་གོ་ལ་གཅིག་ར་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གཉིས་རྒྱུན་མཐུད་གོ་ལ་གཅིག་ར་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "ང་གིས་ནམ་ཡང་རྐང་ཤུབས་གཅིག་ཉིནམ་2 ལས་ལྷག་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐང་ཤུབས་གཅིག་ཉིནམ་2 ལས་ལྷག་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "I have never brought a sandwich wrapped in aluminum foil prepared by my mother at an unjustifiable age.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལོ་སྦོམ་དྲགས་ལང་རུང་ཨའི་གིས་བཟོ་བའི་བག་ལེབ་བར་ན་ཟ་ཆས་བཙུགས་མི་འོད་ཅན་ལྕགས་ཤོག་ནང་བཏུམས་འབག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "ང་གིས་ནམ་ཡང་shapewear བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཟུགས་ཀྱི་དབྱིབས་བསྐྱར་བཟོ་ནིའི་ནང་གོ་དམ་དམ་ཅིག་གྱོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 294,
+      "original": "ང་གིས་ནམ་ཡང་གློག་བརྙན་བལྟ་དུས་སྔུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་བརྙན་བལྟ་དུས་སྔུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་ཅིག་ལུ་ཁ་རོག་སྦེ་སྡོད་ཟེར་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་ཅིག་ལུ་ཁ་རོག་སྦེ་སྡོད་ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 296,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་བཤང་མའི་པར་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་བཤང་མའི་པར་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "ང་གིས་ནམ་ཡང་གཅིན་པ་བཏང་དུས་སྐད་འཕྲིན་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཅིན་པ་བཏང་དུས་སྐད་འཕྲིན་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "I have never submitted a job a minute before the deadline.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དུས་ཚོད་མ་རྫོགས་པའི་སྐར་མ་གཅིག་གི་ཧེ་མ་ལཱ་སྤྲོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "ང་གིས་ནམ་ཡང་རྐངམ་གིས་མི་ཅིག་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐངམ་གིས་མི་ཅིག་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་བསྐོར་དང་མི་ཅིག་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་བསྐོར་དང་མི་ཅིག་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་མཚན་མ་ལུས་ཚོར་མཐར་ཕྱིན་ཚུན་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་མཚན་མ་ལུས་ཚོར་མཐར་ཕྱིན་ཚུན་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 302,
+      "original": "ང་གིས་ནམ་ཡང་ལམ་ཁར་གཅིན་པ་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལམ་ཁར་གཅིན་པ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "ང་གིས་ནམ་ཡང་ཁྲུས་འབད་དུས་གཅིན་པ་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྲུས་འབད་དུས་གཅིན་པ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 304,
+      "original": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་འདི་ནང་མི་ཅིག་ལུ་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་འདི་ནང་མི་ཅིག་ལུ་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "ང་གིས་ནམ་ཡང་Yo nunca འདི་རྩེ་དུས་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་«ང་གིས་ནམ་ཡང་མ་འབད་» རྩེདམོ་འདི་རྩེཝ་ད་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "ང་གིས་ནམ་ཡང་ལཱ་གི་ངོ་འཕྲད་ནང་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་གི་ངོ་འཕྲད་ནང་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 307,
+      "original": "ང་གིས་ནམ་ཡང་Yo nunca རྩེ་དུས་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་«ང་གིས་ནམ་ཡང་མ་འབད་» རྩེདམོ་རྩེཝ་ད་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་མི་ག་དེམ་ཅིག་ལུ་འོ་བྱིན་མྱོང་ཡོད་ག་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་མི་ག་དེམ་ཅིག་ལུ་འོ་བྱིན་མྱོང་ཡོད་ག་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཅིག་ལས་བྱོག་ནི་ལུ་ཉེ་ཚན་ཤི་ནུག་ཟེར་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཅིག་ལས་བྱོག་ནི་ལུ་ཉེ་ཚན་ཤི་ནུག་ཟེར་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིན་མྱོང་མ་མྱོང་སྐོར་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིན་མྱོང་མ་མྱོང་སྐོར་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 311,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ལོ་ཚད་སྐོར་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ལོ་ཚད་སྐོར་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིན་ནི་ལུ་རང་གི་སྐོར་ལས་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་དགའ་གཏམ་སླབ་ནིའི་དོན་ལུ་རང་གི་སྐོར་ལས་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་འཁྲིག་པ་མ་འབད་ཟེར་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་མྱོང་མ་མྱོང་གི་སྐོར་ལས་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "ང་གིས་ནམ་ཡང་མཛུབ་མོ་3 ལས་མངམ་ནང་བཙུགས་ཡང་ན་གཞན་ལུ་བཙུགས་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཛུབ་མོ་3 ལས་མངམ་ནང་བཙུགས་ཡང་ན་གཞན་ལུ་བཙུགས་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་རྐུབ་ཁུང་ནང་མཛུབ་མོ་བཙུགས་ཡང་ན་བཙུགས་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་རྐུབ་ཁུང་ནང་མཛུབ་མོ་བཙུགས་ཡང་ན་བཙུགས་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "I have never looked at the time and a second later I had to look at it again.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆུ་ཚོད་བལྟ་ཞིནམ་ལས་སྐར་ཆ་གཅིག་གི་ཤུལ་ལུ་ལོག་བལྟ་དགོཔ་མ་བྱུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "I have never looked at my bank account and decided it was better to close the application.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་དངུལ་ཁང་གི་རྩིས་ཐོ་བལྟ་ཞིནམ་ལས་མཉེན་ཆས་བསྡམ་བཞག་ན་དྲག་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "ང་གིས་ནམ་ཡང་ནུ་མའི་མགོ་སོ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུ་མའི་མགོ་སོ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "I have never smelled food to decide if it was still legal to eat it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་ད་ལྟོ་ཡང་ཟ་བཏུབ་ག་ཐག་བཅད་ནིའི་དོན་ལུ་དྲིམ་བསྣམས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "ང་གིས་ནམ་ཡང་རྐང་ཤུབས་ཕུད་ཞིནམ་ལས་དྲིམ་བསྣམས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐང་ཤུབས་ཕུད་ཞིནམ་ལས་དྲིམ་བསྣམས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "ང་གིས་ནམ་ཡང་ནང་གོས་ཕུད་ཞིནམ་ལས་དྲིམ་བསྣམས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནང་གོས་ཕུད་ཞིནམ་ལས་དྲིམ་བསྣམས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "I have never forgotten someone's name seconds after they introduced themselves.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་ངོ་སྤྲོད་འབད་ཚར་བའི་སྐར་ཆ་དུམ་གྲ་ཅིག་ནང་ཁོང་གི་མིང་བརྗེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "ང་གིས་ནམ་ཡང་ཆོས་རྒྱུགས་ཡོད་མི་བརྗེད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆོས་རྒྱུགས་ཡོད་མི་བརྗེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "I have never forgotten a password immediately after changing it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གསང་ཚིག་བསྒྱུར་ཚརཝ་ཅིག་བརྗེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "I have never paid something and said \"you'll transfer me now\" knowing that I would have to chase someone for weeks.",
+      "propuesta": "ང་གིས་ནམ་ཡང་བདུན་ཕྲག་ལེ་ཤ་མི་ཅིག་གི་རྗེས་སུ་བདའ་དགོཔ་ཧ་གོ་སྟེ་དངུལ་སྤྲོད་ཞིནམ་ལས་«ད་ལས་mBoB ལས་དངུལ་སྒྱུར་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "ང་གིས་ནམ་ཡང་Pornhub Premium ལུ་དངུལ་སྤྲོད་ཡང་ན་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་པར་བརྙན་གྱི་དྲ་ཚིགས་ཀྱི་དམིགས་བསལ་ཞབས་ཏོག་ལུ་དངུལ་སྤྲོད་མ་མྱོང་ཡང་ན་ཚོད་བལྟ་མ་འབད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "ང་གིས་ནམ་ཡང་OnlyFans subscription ལུ་དངུལ་སྤྲོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་འཁྲིག་པའི་པར་བརྙན་བལྟ་ནིའི་ཟླ་རིམ་ཞབས་ཏོག་ལུ་དངུལ་སྤྲོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ལུ་འགྱོ་ནི་དོན་ལུ་འཁྲིག་པ་བཀག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ལུ་འགྱོ་ནི་དོན་ལུ་འཁྲིག་པ་བཀག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "ང་གིས་ འོད་མདངས་དམག་འཁྲུག་ནང་ ནམ་ཡང་ བཅའ་མར་གཏོགས་མ་ཚུགས།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ག་གི་ཉམས་འགྱུར་ལེགས་ཤོས་ཨིན་ན་སྟོན་ནིའི་འགྲན་བསྡུར་ནང་བཅའ་མར་གཏོགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "ང་གིས་ནམ་ཡང་ངོ་རྒོལ་ནང་འཛུལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ངོ་རྒོལ་ནང་འཛུལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་འཁྲིག་པ་ནང་འཛུལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་འཁྲིག་པ་ནང་འཛུལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "I have never spent more time choosing a series than watching it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱང་མཐོང་གི་བརྙན་རིམ་ཅིག་བལྟ་ནི་ལས་གདམ་ནི་ལུ་དུས་ཚོད་མང་སུ་གཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "ང་གིས་ནམ་ཡང་འཇིགས་སྐྲག་གློག་བརྙན་གྱིས་གཉིད་མ་ཁུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཇིགས་སྐྲག་གློག་བརྙན་གྱིས་གཉིད་མ་ཁུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "I have never ordered food just because there was a discount.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གོང་ཆག་ཡོད་པའི་རྒྱུ་མཚན་རྐྱངམ་ཅིག་ལས་ཟ་མ་མངག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "I have never ordered a salad and then stolen food from others.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཚོད་བསྲེ་མངག་ཞིནམ་ལས་གཞན་གྱི་ཟ་མ་རྐུ་སྟེ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "ང་གིས་ནམ་ཡང་མི་ངོ་མ་ཤེསཔ་ལས་ཏམ་ཁུ་སློང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ངོ་མ་ཤེསཔ་ལས་ཏམ་ཁུ་སློང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "ང་གིས་ནམ་ཡང་DJ ལུ་གླུ་གཞས་གཅིག་ཞུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་DJ ལུ་གླུ་གཞས་གཅིག་ཞུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "ང་གིས་ནམ་ཡང་སྣ་ཆུ་སྐམ་པོ་ཅོག་ཙེའི་འོག་ལུ་སྦྱར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣ་ཆུ་སྐམ་པོ་ཅོག་ཙེའི་འོག་ལུ་སྦྱར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་ཁྲག་གི་རོ་ག་བཟུམ་ཨིན་ན་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་ཁྲག་གི་རོ་ག་བཟུམ་ཨིན་ན་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "ང་གིས་ནམ་ཡང་ལུས་ཚོར་མཐར་ཕྱིན་ཕྱི་སུ་བཏང་ནི་ལུ་འཁྲིག་འདོད་མེད་པའི་ཅ་ལ་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལུས་ཚོར་མཐར་ཕྱིན་ཕྱི་སུ་བཏང་ནི་ལུ་འཁྲིག་འདོད་མེད་པའི་ཅ་ལ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "I have never thought hours later about the perfect answer I should have given.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆུ་ཚོད་ལེ་ཤ་སོང་ཞིནམ་ལས་ཧེ་མ་བྱིན་དགོ་པའི་ལན་ལེགས་ཤོས་ག་ཅི་ཨིན་ན་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་འོ་བྱིན་སྐྱོ་བས་ཟེར་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་འོ་བྱིན་སྐྱོ་བས་ཟེར་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཚེའི་འཁྲིག་པ་ལེགས་ཤོས ex དང་ཨིན་ཟེར་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཚེའི་འཁྲིག་པ་ལེགས་ཤོས་དེ་དགའ་རོགས་ཧེ་མམ་དང་ཨིན་ཟེར་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ལེགས་ཤོས་ནཱ་ཡོད་ཟེར་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ལེགས་ཤོས་ནཱ་ཡོད་ཟེར་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 346,
+      "original": "ང་གིས་ནམ་ཡང་གར་ལེགས་ཤོམ་རྐྱབ་མི་ཉལ་ཁྲི་གུ་ཡང་ལེགས་ཤོམ་འོང་ཟེར་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གར་ལེགས་ཤོམ་རྐྱབ་མི་ཉལ་ཁྲི་གུ་ཡང་ལེགས་ཤོམ་འོང་ཟེར་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "ང་གིས་ནམ་ཡང་རང་ཉིད asexual འོང་ནི་མས་ཟེར་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་མི་ག་ལུ་ཡང་འཁྲིག་འདོད་མ་སྐྱེ་མི་ཨིན་ན་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "I have never thought that an audio of more than two minutes should be illegal.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐར་མ་གཉིས་ལས་རིང་བའི་སྐད་འཕྲིན་འདི་ཁྲིམས་ཀྱིས་མ་ཆོགཔ་བཟོ་དགོ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་འོ་བྱིན་སྐྱོ་བས་ཟེར་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་འོ་བྱིན་སྐྱོ་བས་ཟེར་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 350,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་དྲིམ་སྐྱོ་བས་ཟེར་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་དྲིམ་སྐྱོ་བས་ཟེར་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "I have never thought \"what a bunch of assholes\" looking at my own group of friends.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཆ་རོགས་སྡེ་ཚན་ལུ་བལྟ་སྟེ་«ག་ནི་བ་གླེན་པའི་ཚོགས་པ་ཅིག་» ཟེར་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "ང་གིས་ནམ་ཡང་ཉལ་ཁྲི་མེན་པའི་ས་གཞན་ནང་འཁྲིག་པ་དང་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉལ་ཁྲི་མེན་པའི་ས་གཞན་ནང་འཁྲིག་པ་དང་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "ང་གིས་ནམ་ཡང་casino ནང Nu. 8,000 ལས་མངམ་ཤོར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱན་རྩེ་སའི་ཁང་ནང་Nu. 8,000 ལས་མངམ་ཤོར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "ང་གིས་ནམ་ཡང་འགྲུལ་ལམ་ཁྲིམས་འགལ་གྱི་ཉེས་ཆད་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འགྲུལ་ལམ་ཁྲིམས་འགལ་གྱི་ཉེས་ཆད་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་རང་གི་མཚན་མ་སྤྱད་ས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་རང་གི་མཚན་མ་སྤྱད་ས་བཟུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ངེའི་ནུ་མ་ལུ་བལྟ་ས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ངེའི་ནུ་མ་ལུ་བལྟ་ས་བཟུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་འཁྲིག་པ་འབད་ས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་འཁྲིག་པ་འབད་ས་བཟུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཕམ་འཁྲིག་པ་འབད་ས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཕམ་འཁྲིག་པ་འབད་ས་བཟུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "ང་གིས་ནམ་ཡང་STI ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་ལས་ཐོབ་མི་ནད་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "I have never honked at another car when I was the one screwing up.",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཛོལ་བ་འབད་མི་ང་རང་ཨིན་རུང་སྣུམ་འཁོར་གཞན་ཅིག་ལུ་བརྡ་སྐད་བརྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "ང་གིས་ནམ་ཡང་volunteer ལཱ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དང་བླངས་ཀྱི་ལཱ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "ང་གིས་ནམ་ཡང་fisting ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ཁུ་ཚུར་བཙུགས་ནི་ཚོད་བལྟ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "ང་གིས་ནམ་ཡང་BDSM ཡང་ན་དེའི་ཅ་ཆས་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ན་ཟུག་བྱིན་ནིའམ་ལེན་ནི་དང་དེའི་ཅ་ཆས་སྤྱོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 364,
+      "original": "ང་གིས་ནམ་ཡང་རྐུབ་ཁུང་གི་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐུབ་ཁུང་གི་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 365,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཚེ་ནང་མི་5 ཡང་ན་དེ་ལས་མངམ་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཚེ་ནང་མི་5 ཡང་ན་དེ་ལས་མངམ་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་10 རྒས་པའི་མི་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་10 རྒས་པའི་མི་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་10 གཞོན་པའི་མི་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་10 གཞོན་པའི་མི་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 368,
+      "original": "ང་གིས་ནམ་ཡང་མེ་ལོང་གི་གདོང་ཁར་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མེ་ལོང་གི་གདོང་ཁར་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "ང་གིས་ནམ་ཡང་nightclub གི་ཆབ་གསང་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་གི་ཆབ་གསང་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "ང་གིས་ནམ་ཡང་གྲོང་གསེབ་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཞིང་ཁའམ་གྲོང་གསེབ་ཀྱི་ས་ཁོངས་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 371,
+      "original": "ང་གིས་ནམ་ཡང་lift ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་སྐས་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "ང་གིས་ནམ་ཡང་སྤུ་མ་བཞར་བའི་མི་ལུ་ཁ་གི་འཁྲིག་སྤྱོད་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྤུ་མ་བཞར་བའི་མི་ལུ་ཁ་གི་འཁྲིག་སྤྱོད་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 373,
+      "original": "ང་གིས་ནམ་ཡང་སྲུང་ཤུབས་མེད་པར་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྲུང་ཤུབས་མེད་པར་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 374,
+      "original": "I have never asked something I already knew the answer to just to see if the other person was lying.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་དེ་རྫུན་སླབ་དོ་ག་བལྟ་ནི་ཙམ་གྱི་དོན་ལུ་རང་ལུ་ལན་ཤེས་མི་དྲི་བ་འདྲི་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 375,
+      "original": "I have never lent money thinking that I would probably never see it again.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དངུལ་དེ་ལོག་མི་ཐོབ་མནོ་སྟེ་དངུལ་གཡར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཅིག་ཁ་ནང་ག་ཚོད་ཟབ་བཙུགས་ཚུགས་ག་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཅིག་ཁ་ནང་ག་ཚོད་ཟབ་བཙུགས་ཚུགས་ག་ཚོད་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 377,
+      "original": "ང་གིས་ནམ་ཡང་cocaine ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཀོ་ཀེན་སྨྱོ་རྫས་ཚོད་བལྟ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 378,
+      "original": "ང་གིས་ནམ་ཡང་གསོ་བའི་སེམས་ཅན་གྱི་ཟ་མ་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གསོ་བའི་སེམས་ཅན་གྱི་ཟ་མ་ཚོད་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 379,
+      "original": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་ཁྲག་རོ་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་ཁྲག་རོ་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཁུ་བ་རོ་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཁུ་བ་རོ་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 381,
+      "original": "ང་གིས་ནམ་ཡང་magic mushroom ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མནོ་བསམ་དང་མཐོང་ཚུལ་བསྒྱུར་མི་སྨྱོ་རྫས་ཀྱི་ཤ་མུ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཤུགས་ཆེན་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཤུགས་ཆེན་ཚོད་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "I have never promised to keep a secret and told it to someone \"trusted.\"",
+      "propuesta": "ང་གིས་ནམ་ཡང་གསང་བ་བཞག་ནིའི་ཁས་བླངས་འབད་ཞིནམ་ལས་«བློ་གཏད་ཅན་» གྱི་མི་ཅིག་ལུ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "ང་གིས་ནམ་ཡང་ཐབ་ཚང་ནང་མེ་འབར་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཐབ་ཚང་ནང་མེ་འབར་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 385,
+      "original": "ང་གིས་ནམ་ཡང་མོའི་མཚན་མ་ནང་མཛུབ་མོ་བཙུགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མོའི་མཚན་མ་ནང་མཛུབ་མོ་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 386,
+      "original": "ང་གིས་ནམ་ཡང་པར་གུ་མཚན་ཉིད་ཀྱི་ཚིག་བཀོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་པར་གུ་མཚན་ཉིད་ཀྱི་ཚིག་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་གིས་སྲུང་ཤུབས་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་གིས་སྲུང་ཤུབས་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 388,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གཉིད་ཁུག་སྡོད་དུས་ཁོང་དང་རྩེད་མོ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གཉིད་ཁུག་སྡོདཔ་ད་ཁོང་ལུ་ལཱ་ངན་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "I have never burned something and tried to convince others that it was \"toasted.\"",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་ཆས་ཅིག་མེ་གིས་འཚིག་བཅུག་སྟེ་«བསྲེགས་བསྲེགསཔ་རང་ཨིན་» ཟེར་གཞན་ཚུ་ལུ་ཡིད་ཆེས་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 390,
+      "original": "ང་གིས་ནམ་ཡང་Pokémon trainer འགྱོ་དགོ་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Pokémon སེམས་ཅན་ཚུ་སྦྱོང་བརྡར་བྱིན་མི་འགྱོ་དགོ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་སྤུན་ཆ་དང་ཉལ་དགོ་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་སྤུན་ཆ་དང་ཉལ་དགོ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་དགའ་རོགས་དང་ཉལ་དགོ་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་དགའ་རོགས་དང་ཉལ་དགོ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཨའི་ཡང་ན་ཨ་པ་དང་ཉལ་དགོ་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཨའི་ཡང་ན་ཨ་པ་དང་ཉལ་དགོ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "I have never removed a moldy part and eaten the rest.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་ཆས་རུལ་མིའི་ཧམ་སྤུ་ཡོད་པའི་ཆ་ཤས་བཏོན་ཞིནམ་ལས་ལྷག་མི་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "ང་གིས་ནམ་ཡང་མི་མང་གི་གདོང་ཁར་རང་གི་གསང་གནས་གཡའ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་མང་གི་གདོང་ཁར་རང་གི་གསང་གནས་གཡའ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 396,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་སྣུམ་འཁོར་ལུ་ཐིག་བརྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་སྣུམ་འཁོར་ལུ་ཐིག་བརྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "ང་གིས་ནམ་ཡང་མི་གསུམ་འཁྲིག་པ་ལས་ཁས་མ་ལེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གསུམ་འཁྲིག་པ་ལས་ཁས་མ་ལེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "ང་གིས་ནམ་ཡང་སྤྲོ་སྟོན་གྱི་སྐབས་ཁྱིམ་མཚེས་ལས་ཉོགས་བཤད་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྤྲོ་སྟོན་གྱི་སྐབས་ཁྱིམ་མཚེས་ལས་ཉོགས་བཤད་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་གི་འཁྲིག་སྤྱོད་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་གི་འཁྲིག་སྤྱོད་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "ང་གིས་ནམ་ཡང་འོ་རྟགས་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འོ་རྟགས་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "ང་གིས་ནམ་ཡང་video game རྩེ་དང་ཁ་གི་འཁྲིག་སྤྱོད་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་འཕྲུལ་རྩེདམོ་རྩེ་བཞིན་དུ་ཁ་གི་འཁྲིག་སྤྱོད་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ལགཔ་གིས་བརྡུང་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ལགཔ་གིས་བརྡུང་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "I have never received a letter from the Administration and have assumed that I had done something wrong before opening it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཞུང་ལས་ཡི་གུ་ཅིག་འབྱོརཝ་ད་དེ་མ་ཕྱེ་བར་རང་གིས་ལཱ་ངན་ཅིག་འབད་ནུག་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་སྐད་རྐྱབ་དོན་ལུ་ལགཔ་གིས་བརྡུང་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་དགའ་གཏམ་སླབ་མི་ལས་འགྲམ་ལྕགས་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "I have never reorganized a dishwasher after someone else filled it \"wrongly.\"",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱིས་ཟ་སྣོད་འཁྱུ་འཕྲུལ་ནང་ཅ་ལ་འཛོལ་ཏེ་བཙུགས་མི་ལོག་སྟེ་བསྒྲིགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་རྐྱངམ་ཅིག་དོན་ལུ hotel ཁང་མིག་མངག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་ཙམ་གྱི་དོན་ལུ་མགྲོན་ཁང་གི་ཁང་མིག་ཧེ་མ་ལས་མངག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 409,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་དང་ཁ་པར་ལན་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་དང་ཁ་པར་ལན་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "ང་གིས་ནམ་ཡང་social media གུ་བཀོད་ཧེ་མ་པར་ལེགས་བཅོས་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་སྡེའི་བརྡ་བརྒྱུད་གུ་བཀོད་མི་པར་ལེགས་བཅོས་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "I have never delayed going to the doctor/dentist until my body has made it clear that negotiating was no longer an option.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཟུགས་ཀྱིས་ད་ལས་ཕར་ཕར་འགྱངས་འབད་མི་ཚུགསཔ་གསལ་ཏོག་ཏོ་སྟོན་ཚུན་ཚོད་སྨན་པའམ་སོའི་སྨན་པ་འཕྱད་ནི་ཕར་འགྱངས་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཀྱི last-seen བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཡོངས་འབྲེལ་ནང་མཇུག་ལུ་ནམ་འཛུལ་ཡི་ག་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "I have never triple-checked the name before sending a mobile transfer for fear of financing a stranger.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ངོ་མ་ཤེས་མི་ལུ་དངུལ་འགྱོ་འོང་མནོ་སྟེ་mBoB ལས་དངུལ་མ་སྒྱུར་བའི་ཧེ་མ་མིང་ཚར་གསུམ་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "I have never prayed without being a believer just before seeing a note.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆོས་ལུ་ཡིད་ཆེས་མེད་རུང་ཆོས་རྒྱུགས་ཀྱི་སྐུགས་མ་བལྟ་བའི་ཧེ་མ་སྨོན་ལམ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 415,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་ལས་རྐུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་ལས་རྐུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "ང་གིས་ནམ་ཡང་Nu. 4,000 ལས་གོང་མཐོ་བའི་ཅ་ལ་རྐུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Nu. 4,000 ལས་གོང་མཐོ་བའི་ཅ་ལ་རྐུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 417,
+      "original": "ང་གིས་ནམ་ཡང་ཚོང་ཁང་ལས་ཅ་ལ་རྐུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཚོང་ཁང་ལས་ཅ་ལ་རྐུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "ང་གིས་ནམ་ཡང་nightclub ལས་ཕོརཔ་རྐུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ནང་ལས་ཕོརཔ་རྐུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 419,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱིས་གཡར་བའི་ཅ་ལ་བཅག་ཡང་ན་བརླག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱིས་གཡར་བའི་ཅ་ལ་བཅག་ཡང་ན་བརླག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "ང་གིས་ནམ་ཡང་འཕྲིན་ཐུང་གིས་དགའ་རོགས་མཐུན་ལམ་མཇུག་བསྡུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཕྲིན་ཐུང་གིས་དགའ་རོགས་མཐུན་ལམ་མཇུག་བསྡུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "ང་གིས་ནམ་ཡང་རོལ་ཆ་ཅིག་རྩེ་ཤེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རོལ་ཆ་ཅིག་རྩེ་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "ང་གིས་ནམ་ཡང་གོ་ལ་འཁྱུ་ཕད་ནང་ལས་ལོག་བཏོན་ཏེ་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གོ་ལ་འཁྱུ་ཕད་ནང་ལས་ལོག་བཏོན་ཏེ་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "ང་གིས་ནམ་ཡང་གོ་ལ་ནང་ཕྱི་ལོག་སྟེ་ཁྱིམ་ལས་ཐོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གོ་ལ་ནང་ཕྱི་ལོག་སྟེ་ཁྱིམ་ལས་ཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ལས་དྲིམ་སྐྱོ་བ་ཧེ་མ་ལས་ཡོད་ཟེར་མི་གཞན་ལུ་མནོ་བཅུག་ནི་ལུ་གདོང་བཙོག་པ་བཟོ་སྟེ་ཐོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ལས་དྲིམ་སྐྱོ་བ་ཧེ་མ་ལས་ཡོད་ཟེར་མི་གཞན་ལུ་མནོ་བཅུག་ནི་ལུ་གདོང་བཙོག་པ་བཟོ་སྟེ་ཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་རྒྱལ་ཁབ་ཕྱི་ཁར་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་རྒྱལ་ཁབ་ཕྱི་ཁར་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 427,
+      "original": "ང་གིས་ནམ་ཡང་TV གུ་འཐོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱང་མཐོང་གུ་འཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "ང་གིས་ནམ་ཡང་གསར་འགྱུར་ནང་འཐོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གསར་འགྱུར་ནང་འཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 429,
+      "original": "ང་གིས་ནམ་ཡང་མེ་གུ་མཆོང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མེ་གུ་མཆོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "I have never greeted someone thinking it was someone else.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་མི་གཞན་ཅིག་ཨིན་མནོ་སྟེ་འཚམས་འདྲི་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "ང་གིས་ནམ་ཡང་གར་རྐྱབ་དུས་མི་གཞན་གྱི་ཕོའི་མཚན་མ་ལངས་ཡོད་མི་ཚོར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གར་རྐྱབ་དུས་མི་གཞན་གྱི་ཕོའི་མཚན་མ་ལངས་ཡོད་མི་ཚོར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "ང་གིས་ནམ་ཡང་སྲིད་དབང་གཅིག་བསྡུས་པ་ཅིག་ལུ་སྙིང་རྗེ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྲིད་དབང་གཅིག་བསྡུས་པ་ཅིག་ལུ་སྙིང་རྗེ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 433,
+      "original": "ང་གིས་ནམ་ཡང་གསོད་ནིའི་ཉེན་བརྡ་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གསོད་ནིའི་ཉེན་བརྡ་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་རང་གི་དགའ་རོགས་ལུ་ཁ་གཞན་འགྱོ་ནི་ལུ་གྲོགས་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་རང་གི་དགའ་རོགས་ལུ་སྙིང་མེདཔ་འབད་ནིའི་གྲོགས་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་ཁང་གི་སྐུ་ཚབ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་གི་སྐུ་ཚབ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "ང་གིས་ནམ་ཡང་ཉེན་རྟོག་པ་གིས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་ནམ་ཡང་ཉེན་རྟོག་པ་གིས་མ་བཟུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་གསང་བའི་དགའ་རོགས་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་གསང་བའི་དགའ་རོགས་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "ང་གིས་ནམ་ཡང་ཉལ་ཁྲི་ལུ་ལག་ལྕགས་བཀལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉལ་ཁྲི་ལུ་ལག་ལྕགས་བཀལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "ང་གིས་ནམ་ཡང་nightclub ལས་ཕྱིར་བཏོན མ་མྱོང་།",
+      "propuesta": "ང་ནམ་ཡང་ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ལས་ཕྱིར་མ་བཏོན།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "ང་གིས་ནམ་ཡང་མི་མང་ས་ཁོངས་ལས་ཕྱིར་བཏོན མ་མྱོང་།",
+      "propuesta": "ང་ནམ་ཡང་མི་མང་འཛུལ་སའི་ལས་ཁང་ཅིག་ལས་ཕྱིར་མ་བཏོན།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་གཞན་འགྱོ་ཡང་ན་གཞན་གྱིས་ང་ལུ་ཁ་གཞན་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ལུ་སྙིང་མེདཔ་འབད་མ་མྱོང་ཡང་ན་དགའ་རོགས་ཀྱིས་ང་ལུ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "ང་གིས་ནམ་ཡང་nightclub ལས་མཇུག་ལུ་ཐོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ལས་མཇུག་ཤོས་ཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "ང་གིས་ནམ་ཡང་ཉེས་ཆད་དངུལ་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེས་ཆད་དངུལ་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 444,
+      "original": "ང་གིས་ནམ་ཡང་མགྱོགས་ཚད་ལས་ཉེས་ཆད་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མགྱོགས་ཚད་ལས་ཉེས་ཆད་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 445,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ས་མི་གཞན་གྱིས་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་འཁྲིག་པ་འབད་ས་མི་གཞན་གྱིས་ནམ་ཡང་མ་བལྟ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "ང་གིས་ནམ་ཡང་གཤག་བཅོས་འབད མ་མྱོང་།",
+      "propuesta": "ང་ལུ་ནམ་ཡང་གཤག་བཅོས་མ་འབད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 447,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ་ཕམ་གྱིས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་ཆང་གིས་བཟི་ས་ཕམ་གྱིས་ནམ་ཡང་མ་བཟུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་དང་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་འཁྲིག་པ་འབད་ས་ག་གིས་ཡང་ནམ་ཡང་མ་བཟུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་ཁྱིམ་ལུ་ལྷོད་དུས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་སྨྱོ་རྫས་ཀྱིས་བཟི་སྟེ་ཁྱིམ་ལུ་ལྷོདཔ་ད་ནམ་ཡང་མ་བཟུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 450,
+      "original": "ང་གིས་ནམ་ཡང་དུ་བ་འཐེན་ས་ཕམ་གྱིས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་དུ་བ་འཐེན་ས་ཕམ་གྱིས་ནམ་ཡང་མ་བཟུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "ང་གིས་ནམ་ཡང་གཉེན་ཚང་གྱིས་འཁྲིག་པ་འབད་ས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་འཁྲིག་པ་འབད་ས་གཉེན་ཚང་གིས་ནམ་ཡང་མ་བཟུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "ང་གིས་ནམ་ཡང་མི་མང་གི་གདོང་ཁར་ཁས་མ་ལེན་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་མང་གི་གདོང་ཁར་ཁས་མ་ལེན་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་མི་གཉིས་ཡང་ན་དེ་ལས་མངམ་གྱིས་ཁས་མ་ལེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་མི་གཉིས་ཡང་ན་དེ་ལས་མངམ་གྱིས་ཁས་མ་ལེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "ང་གིས་ནམ་ཡང་voyeur འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་འཁྲིག་སྤྱོད་ལུ་ལྐོག་བལྟ་འབད་ནི་ལུ་སྤྲོ་བ་མ་སྐྱེ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "I have never silenced a group because its members seemed unbearable to me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་གི་མི་ཚུ་ལུ་བཟོད་མ་ཚུགས་ནི་མས་མནོ་སྟེ་སྡེ་ཚན་དེའི་བརྡ་འཕྲིན་གྱི་སྐད་བཀག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "ང་གིས་ནམ་ཡང་རང་ཉིད་སྒྲུང་གི་འཛམ་གླིང་ནང་སྐྱེས་ནུག་ཟེར་རྨི་ལམ་རྨི མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ཉིད་སྒྲུང་གི་འཛམ་གླིང་ནང་སྐྱེས་ནུག་ཟེར་རྨི་ལམ་རྨི་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "I have never blown on an electronic device as an official repair method.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་འཕྲུལ་ཅིག་བཅོས་ནིའི་ཐབས་ངོ་མ་ཨིན་མནོ་སྟེ་འཕུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་གཅིག་གིས་གཞན་ལུ་ཁ་གཞན་འགྱོ་ནུག་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་གཉིས་ལས་གཅིག་གིས་གཞན་མི་ལུ་སྙིང་མེདཔ་འབད་ནུག་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "ང་གིས་ནམ་ཡང་online གུ་ནཱ་ཡོད་པའི་མི་ཅིག་ལྐོག་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡོངས་འབྲེལ་གུ་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་ལྐོག་བལྟ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "ང་གིས་ནམ་ཡང་Instagram གུ་རང་གི་འཐུང་ཆས་ཀྱི་པར་བཀོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Instagram གུ་རང་གི་འཐུང་ཆས་ཀྱི་པར་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "ང་གིས་ནམ་ཡང་crush གིས་ལན་བྱིན་བཅུག་ནི་རྐྱངམ་ཅིག་དོན་ལུ social media གུ་ཅ་ལ་བཀོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་དགའ་མི་གིས་ལན་བྱིན་བཅུག་ནི་ཙམ་གྱི་དོན་ལུ་མི་སྡེའི་བརྡ་བརྒྱུད་གུ་ཅ་ལ་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "I have never uploaded a story and I have checked several times who had seen it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་གི་དོན་ལུ་པར་བརྙན་ཅིག་བཀོད་ཞིནམ་ལས་ག་གིས་བལྟ་ཡི་ག་ཚར་ལེ་ཤ་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་དུག་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་ནམ་ཡང་ཆང་དུག་གིས་དྲན་མེད་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "ང་གིས་ནམ་ཡང་ex ལུ་ང་དང་ལོག་མཐུན་ལམ་བཟོ་ཟེར་ཞུ་བ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་ལུ་ང་དང་ལོག་གཅིག་ཁར་སྡོད་ཟེར་ཞུ་བ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "I have never taken longer to split a bill than to eat.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་ཟ་ནི་ལས་ཡང་ཟ་མའི་རིན་རྩིས་བགོ་ནི་ལུ་དུས་ཚོད་མང་སུ་འགོར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "ང་གིས་ནམ་ཡང་ཉེས་ཅན་ཐོ་ཡིག་ཡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེས་ཅན་ཐོ་ཡིག་ཡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 467,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་ཕྲག་དོག་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་ཕྲག་དོག་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་པར་འདི་གི་བདག་པོའི་སྐོར་ལས་བསམ་འདུན་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་པར་འདི་གི་བདག་པོའི་སྐོར་ལས་བསམ་འདུན་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་མི་ཅིག་གི་སྐོར་ལས་འཁྲིག་སྤྱོད་བསམ་འདུན་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་མི་ཅིག་གི་སྐོར་ལས་འཁྲིག་སྤྱོད་བསམ་འདུན་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "I have never had more than 50 tabs open in the browser.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དྲ་ཚིགས་བལྟ་མི་མཉེན་ཆས་ནང་ཤོག་ལེབ་50 ལས་མངམ་ཕྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "ང་གིས་ནམ་ཡང་15 cm ལས་རིང་བའི་ཕོའི་མཚན་མ་ཡོད་ཡང་ན་དེ་བཟུམ་ཡོད་མི་དང་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་15 cm ལས་རིང་བའི་ཕོའི་མཚན་མ་ཡོད་ཡང་ན་དེ་བཟུམ་ཡོད་མི་དང་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "ང་གིས་ནམ་ཡང་bra ཕྱེ་ནི་ལུ་དཀའ་ངལ་ཐོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུ་ཁེབས་ཀྱི་ཁ་འབྱེད་ནི་ལུ་དཀའ་ངལ་ཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "ང་གིས་ནམ་ཡང་nightclub ནང་འཛུལ་མ་ཆོགཔ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་ལུ་ནམ་ཡང་ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ནང་འཛུལ་ནི་བཀག་བསྡོམ་མ་འབད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ bra ག་དེ་སྦེ་ཕྱེ་ནི་སློབ་ཡང་ན་རང་ལུ་སློབ་དགོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནུ་ཁེབས་ཀྱི་ཁ་ཕྱེ་ཐངས་མི་གཞན་ལུ་སློབ་མ་མྱོང་ཡང་ན་རང་ལུ་སློབ་མ་དགོ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "ང་གིས་ནམ་ཡང་ཟ་མ་ཚ་དྲགས་ཟ་ཞིནམ་ལས་ཆབ་གསང་ལུ་བྱོག་དགོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་ཚ་དྲགས་ཟ་ཞིནམ་ལས་ཆབ་གསང་ལུ་བྱོག་དགོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 476,
+      "original": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ཆུ་ནང་ལགཔ་བཙུགས་དགོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ཆུ་ནང་ལགཔ་བཙུགས་དགོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 477,
+      "original": "ང་གིས་ནམ་ཡང་དགོད་བྲོ་བཀག་མ་ཚུགས་པར་འཁྲིག་པ་བཀག་དགོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགོད་བྲོ་བཀག་མ་ཚུགས་པར་འཁྲིག་པ་བཀག་དགོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 478,
+      "original": "ང་གིས་ནམ་ཡང་ཐེངས་དང་པ་གློག་བརྙན་བལྟ་དུས་འཁྲིག་པ་འབད་དེ་གློག་བརྙན་གཅིག་ལོག་ཐེངས་གཉིས་བལྟ་དགོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཐེངས་དང་པ་གློག་བརྙན་བལྟ་དུས་འཁྲིག་པ་འབད་དེ་གློག་བརྙན་གཅིག་ལོག་ཐེངས་གཉིས་བལྟ་དགོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཧ་གོ་ནི་ལུ་ཐེངས་གཉིས་བལྟ་དགོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཧ་གོ་ནི་ལུ་ཐེངས་གཉིས་བལྟ་དགོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "ང་གིས་ནམ་ཡང་hangover ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་ལུ་ནམ་ཡང་ཆང་འཐུང་བའི་ནངས་པ་གཟུགས་མ་བདེཝ་མ་བྱུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "ང་གིས་ནམ་ཡང་གདོང་གུ་ཁུ་བ་ཕོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གདོང་གུ་ཁུ་བ་ཕོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 482,
+      "original": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཡོད་པའི་མི་ཅིག་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཡོད་པའི་མི་ཅིག་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 483,
+      "original": "ང་གིས་ནམ་ཡང་རྐང་ཤུབས་བཀོན་ཏེ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐང་ཤུབས་བཀོན་ཏེ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཉེ་ཚན་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཉེ་ཚན་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "ང་གིས་ནམ་ཡང་གོ་ལ་དཔེ་ཆས་བཀོན་ཏེ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གོ་ལ་དཔེ་ཆས་བཀོན་ཏེ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 486,
+      "original": "ང་གིས་ནམ་ཡང་ཆུ་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆུ་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 487,
+      "original": "ང་གིས་ནམ་ཡང་གནམ་གྲུ་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གནམ་གྲུ་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "ང་གིས་ནམ་ཡང་hot tub ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆུ་དྲོད་ཅན་རླུང་ཐོན་མི་རྫིང་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "ང་གིས་ནམ་ཡང་reggaeton ཉན་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རེ་གེ་ཊོན་གྱི་ཞབས་ཁྲ་ཉན་བཞིན་དུ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 491,
+      "original": "ང་གིས་ནམ་ཡང་དུ་བ་འཐེན་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དུ་བ་འཐེན་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "ང་གིས་ནམ་ཡང་video call གུ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་པར་བརྙན་གྱི་ཁ་པར་ཐོག་ལས་འཁྲིག་སྤྱོད་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "ང་གིས་ནམ་ཡང་phone sex འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་པར་ཐོག་འཁྲིག་པའི་ཁ་གཏམ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་གྱི་ཐུག་རྐྱེན་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་གྱི་ཐུག་རྐྱེན་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་དྲགས་སྟེ་ན་དྲགས་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་ལུ་ནམ་ཡང་སྨྱོ་རྫས་ཀྱིས་མགུ་འཁོར་དྲགས་ནས་གདོང་དཀརཔོ་འགྱོ་སྟེ་ན་དྲགས་མ་བྱུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "ང་གིས་ནམ་ཡང་སྐེ་མེན་པའི་ས་གཞན་ནང་འོ་རྟགས་ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐེ་མེན་པའི་ས་གཞན་ནང་འོ་རྟགས་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "ང་གིས་ནམ་ཡང་dildo ལགཔ་གིས་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕོ་མཚན་རྫུན་མའི་རྩེད་ཆས་ལགཔ་གིས་བཟུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་སྤུན་ཆ་ལུ crush སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་སྤུན་ཆ་ལུ་དགའ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་དཔོན་ལུ crush སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་དཔོན་ཅིག་ལུ་དགའ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "ང་གིས་ནམ་ཡང་friends with benefits ཡོད མ་མྱོང་།",
+      "propuesta": "ང་ལུ་ནམ་ཡང་དགའ་རོགས་མེན་རུང་འཁྲིག་པ་འབད་མི་ཆ་རོགས་མ་བྱུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "ང་གིས་ནམ་ཡང་དགོ་དུས་ཕོའི་མཚན་མ་ལངས་མ་ཚུགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགོ་དུས་ཕོའི་མཚན་མ་ལངས་མ་ཚུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 503,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་སྐོར་ལས་རློན་རྨི་རྨི མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་སྐོར་ལས་འཁྲིག་འདོད་ཀྱི་རྨི་ལམ་རྨི་སྟེ་ཁུ་བ་ཐོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "ང་གིས་ནམ་ཡང་ཨ་ལུ་སྦྲུམ་ནུག་མནོ་སྟེ་འདྲོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཨ་ལུ་སྦྲུམ་ནུག་མནོ་སྟེ་འདྲོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 505,
+      "original": "I have never had a neighbor whom I knew perfectly by their noises but not by name.",
+      "propuesta": "ང་ལུ་ནམ་ཡང་སྐད་གོ་སྟེ་ལེགས་ཤོམ་སྦེ་ངོ་ཤེས་རུང་མིང་མ་ཤེས་པའི་ཁྱིམ་མཚེས་ཅིག་མ་བྱུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་ལུ་ན་ཚ་བཅུག་ནི་རྐྱངམ་ཅིག་དོན་ལུ date འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་ཅིག་གི་སེམས་ན་བཅུག་ནི་ཙམ་གྱི་དོན་ལུ་དགའ་མི་དང་འཕྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "I have never had a cohabitation argument over who should take out the trash.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཅིག་ཁར་སྡོད་མི་དང་ཕྱགས་སྙིགས་ག་གིས་བཀོ་ནི་ཨིན་ན་རྩོད་པ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་དཔོན་གྱི་སྐོར་ལས་འཁྲིག་སྤྱོད་བསམ་འདུན་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་དཔོན་གྱི་སྐོར་ལས་འཁྲིག་སྤྱོད་བསམ་འདུན་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 509,
+      "original": "ང་གིས་ནམ་ཡང་འཐབ་འཛིང་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཐབ་འཛིང་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "I have never had a playlist whose name I would be embarrassed to show.",
+      "propuesta": "ང་ལུ་ནམ་ཡང་མིང་སྟོན་ནི་ལུ་ངོ་ཚ་བའི་གླུ་གཞས་ཐོ་ཅིག་མ་བྱུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "ང་གིས་ནམ་ཡང་open relationship ཡོད མ་མྱོང་།",
+      "propuesta": "ང་ལུ་ནམ་ཡང་གཉིས་ཆ་ར་གིས་མི་གཞན་དང་འཁྲིག་པ་འབད་ཆོག་པའི་དགའ་བའི་མཐུན་ལམ་མ་བྱུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 512,
+      "original": "ང་གིས་ནམ་ཡང་ལོ་གཅིག་ལས་ལྷག་པའི་མཐུན་ལམ་ཡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལོ་གཅིག་ལས་ལྷག་པའི་མཐུན་ལམ་ཡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་ཕྱི་ཁར་འགྱོ་བའི་ཤུལ་ལས་སྨན་ཁང་ནང་ལྷོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་ཕྱི་ཁར་འགྱོ་བའི་ཤུལ་ལས་སྨན་ཁང་ནང་ལྷོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "ང་གིས་ནམ་ཡང་eraser ཚར་རྫོགས་སྦེ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡི་གུ་བསུབ་མི་འགྱིབ་ཅིག་ཚར་རྫོགས་སྦེ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 515,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་ཅིག་གི་སྐྱ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་ཅིག་གི་སྐྱ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "ང་གིས་ནམ་ཡང་རྩེད་མོ་སྦེ་སྐད་རྐྱབ་ཞིནམ་ལས་མནོ་བ་ལས་ལེགས་ཤོམ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགོད་བྲོའི་དོན་ལུ་མི་ཅིག་དང་དགའ་གཏམ་སླབ་སྟེ་མནོ་བ་ལས་ཡང་ལེགས་ཤོམ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 517,
+      "original": "ང་གིས་ནམ་ཡང་ukulele རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཡུ་ཀུ་ལེ་ལེ་ཟེར་མི་རྒྱུད་མངས་ཆུང་ཀུ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 518,
+      "original": "ང་གིས་ནམ་ཡང་band ནང་རྩེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རོལ་དབྱངས་ཚོགས་པ་ཅིག་ནང་རོལ་ཆ་རྩེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཤུགས་ཆེན་ལེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་ཤུགས་ཆེན་ལེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "ང་གིས་ནམ་ཡང་morning-after pill ལེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་ཤུལ་ལུ་འཕྲལ་མྱུར་ཨ་ལུ་སྦྲུམ་ནི་བཀག་པའི་སྨན་རིལ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 521,
+      "original": "ང་གིས་ནམ་ཡང་Viagra ལེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Viagra ལེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 522,
+      "original": "ང་གིས་ནམ་ཡང་རླུང་བཏང་མི་སྦ་ནི་ལུ་གློ་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རླུང་བཏང་མི་སྦ་ནི་ལུ་གློ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 523,
+      "original": "ང་གིས་ནམ་ཡང་ཁུ་བ་མིད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁུ་བ་མིད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 524,
+      "original": "I have never treated a pet better than someone I know.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ངོ་ཤེས་མི་མི་ཅིག་ལས་ཡང་གསོ་མི་སེམས་ཅན་ཅིག་ལུ་ལེགས་ཤོམ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གུ chocolate གཡོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་གཟུགས་གུ་ཀ་ཀའོ་གི་མངར་ཟས་བྱུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 526,
+      "original": "ང་གིས་ནམ་ཡང་རྐུབ་འཕྱག་ནི་ལུ་ཆབ་ཤོག་མེན་པའི་ཅ་ལ་སྤྱོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐུབ་འཕྱག་ནི་ལུ་ཆབ་ཤོག་མེན་པའི་ཅ་ལ་སྤྱོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "ང་གིས་ནམ་ཡང་dating app ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་པར་གྱི་དགའ་རོགས་འཚོལ་མི་མཉེན་ཆས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 528,
+      "original": "ང་གིས་ནམ་ཡང་རོ་ཡོད་པའི་སྲུང་ཤུབས་ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རོ་ཡོད་པའི་སྲུང་ཤུབས་ལག་ལེན་འཐབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལྐོག་བལྟ་འབད་ནི་ལུ་ཉི་མིག་ཤེལ་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལྐོག་བལྟ་འབད་ནི་ལུ་ཉི་མིག་ཤེལ་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 530,
+      "original": "ང་གིས་ནམ་ཡང་ཉལ་ཁྲི་གུ་གངས་རིལ་ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉལ་ཁྲི་གུ་གངས་རིལ་ལག་ལེན་འཐབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 531,
+      "original": "ང་གིས་ནམ་ཡང་'ཁྱོད་ཀྱི་སྐྱོན་མེན་ ང་རང་གི་སྐྱོན་ཨིན' ཟེར་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་'ཁྱོད་ཀྱི་སྐྱོན་མེན་ ང་རང་གི་སྐྱོན་ཨིན' ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "ང་གིས་ནམ་ཡང་ཅ་ལ་སྦོམ་སྦེ་མཐོང་བཅུག་ནི་ལུ padding ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཟུགས་ཀྱི་ཆ་ཤས་སྦོམ་སྦེ་མཐོང་བཅུག་ནི་ལུ་གོ་ལའི་ནང་ཁ་སྐོང་རྒྱུ་ཆ་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་ནང་གོས་རྙིངམ་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་ནང་གོས་རྙིངམ་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "ང་གིས་ནམ་ཡང་Tinder ཡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Tinder སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "ང་གིས་ནམ་ཡང་དུས་ཚོད་ཡོལ་བའི་སྲུང་ཤུབས་ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དུས་ཚོད་ཡོལ་བའི་སྲུང་ཤུབས་ལག་ལེན་འཐབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 536,
+      "original": "ང་གིས་ནམ་ཡང་སྲུང་ཤུབས་སྒང་ཕུག་བཟུམ་སྤྱོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྲུང་ཤུབས་སྒང་ཕུག་བཟུམ་སྤྱོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་གྱི་སྲུང་ཤུབས་ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་གྱི་སྲུང་ཤུབས་ལག་ལེན་འཐབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "ང་གིས་ནམ་ཡང་clitoral suction toy ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མོ་མཚན་གྱི་རྩ་ཏོ་ཆུང་ཀུ་འཇིབ་མི་འཁྲིག་པའི་རྩེད་ཆས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 539,
+      "original": "ང་གིས་ནམ་ཡང་tampon ཆུ་ཚོད་12 ལས་ལྷག་བཞག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་ཁྲག་འཇིབ་ནིའི་ནང་བཙུགས་རས་ཆུ་ཚོད་12 ལས་ལྷག་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "ང་གིས་ནམ་ཡང་pregnancy test ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཨ་ལུ་སྦྲུམ་ཡོད་མེད་བརྟག་དཔྱད་ཆས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "ང་གིས་ནམ་ཡང་sanitary pad གཅིག་ཉིནམ་གཅིག་ལས་ལྷག་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླ་མཚན་གྱི་ཁྲག་འཇིབ་མི་རས་གཅིག་ཉིནམ་གཅིག་ལས་ལྷག་བཏགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "I have never used an old photo because nowadays it turned out worse.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ད་ལྟོའི་པར་ནང་སྐྱོ་དྲགས་སྦེ་འཐོནམ་ལས་པར་རྙིངམ་ཅིག་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 543,
+      "original": "I have never used the oven as storage.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་སྲེག་ཐབ་འདི་ཅ་ལ་བཞག་སའི་སྒྲོམ་སྦེ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "I have never used shoelaces as an excuse not to move all day.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གང་ར་མ་འགུལ་བར་སྡོད་ནིའི་ཁ་གཏམ་ལུ་ཤ་གནད་ན་དོ་ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "ང་གིས་ནམ་ཡང་sex toy ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་རྩེད་ཆས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "ང་གིས་ནམ་ཡང་vibrator ལག་ལེན་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་འགུལ་རྩེད་ཆས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 547,
+      "original": "I have never used a word whose meaning was not entirely clear in an attempt to appear more intelligent.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་རིག་པ་ཅན་སྦེ་མཐོང་བཅུག་ནིའི་དོན་ལུ་དོན་ཧ་མ་གོ་བའི་ཚིག་ཅིག་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་བཙོང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨྱོ་རྫས་བཙོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 549,
+      "original": "ང་གིས་ནམ་ཡང་རྒྱལ་ཁབ་10 ལས་མངམ་ལུ་ལྟ་བཤལ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྒྱལ་ཁབ་10 ལས་མངམ་ལུ་ལྟ་བཤལ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་རྐྱངམ་ཅིག་དོན་ལུ་ཆུ་ཚོད་གཅིག་ཡང་ན་དེ་ལས་མངམ་འགྲུལ་བསྐྱོད་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་འབད་ནི་རྐྱངམ་ཅིག་དོན་ལུ་ཆུ་ཚོད་གཅིག་ཡང་ན་དེ་ལས་མངམ་འགྲུལ་བསྐྱོད་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 551,
+      "original": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་མི་ཅིག་གཅེར་བུ་སྦེ་མཐོང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་མི་ཅིག་གཅེར་བུ་སྦེ་མཐོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་གཅིག་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་མཐོང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་གཅིག་སྨྱོ་རྫས་ཀྱིས་མགོ་འཁོར་སྦེ་མཐོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "ང་གིས་ནམ་ཡང་hentai བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཇ་པཱན་གྱི་འཁྲིག་པའི་པར་རིས་འགུལ་བརྙན་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "I have never seen something that did not resemble it called by the name of a traditional dish and I have thought that this should be a crime.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཨེ་མ་དར་ཚི་དང་མ་འདྲ་བའི་ཟ་ཆས་ཅིག་ལུ་ཨེ་མ་དར་ཚི་ཟེར་སླབ་ས་གོ་སྟེ་དེ་ཉེས་པ་ཅིག་ཨིན་དགོ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "ང་གིས་ནམ་ཡང་gay porn བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕོ་མོ་འདྲ་བའི་མི་གཉིས་ཀྱི་འཁྲིག་པའི་པར་བརྙན་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "ང་གིས་ནམ་ཡང་Titanic བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Titanic བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 557,
+      "original": "I have never seen a summary of a movie because I was too lazy to watch it in its entirety.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཆ་ཚང་བལྟ་ནི་ལུ་ལེ་ལོ་བརྐྱབ་སྟེ་བསྡུས་དོན་ཙམ་ཅིག་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "ང་གིས་ནམ་ཡང་གློག་བརྙན་གཅིག་ཐེངས་10 ལས་མངམ་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་བརྙན་གཅིག་ཐེངས་10 ལས་མངམ་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 559,
+      "original": "ང་གིས་ནམ་ཡང་ཕྱི་རྒྱལ་ནང་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕྱི་རྒྱལ་ནང་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 560,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་དགའ་བའི་མིའི་གདོང་ཁར་སྐྱུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་དགའ་བའི་མིའི་གདོང་ཁར་སྐྱུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 561,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིན་དང་སྐྱུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིན་དང་སྐྱུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གུ་སྐྱུག་ཡང་ན་གཅིན་པ་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གུ་སྐྱུག་ཡང་ན་གཅིན་པ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 563,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གུ་སྐྱུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གུ་སྐྱུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "ང་གིས་ནམ་ཡང་ex དང་ལོག་མཐུན་ལམ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་དང་ལོག་མཐུན་ལམ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "ང་གིས་ནམ་ཡང་རྐུབ་ཁུང་གི་འཁྲིག་པའི་ཤུལ་ལས་བཙོག་པ་སྦེ་ཕྱི་ཁར་བཏོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐུབ་ཁུང་གི་འཁྲིག་པའི་ཤུལ་ལུ་ཕོ་མཚན་བཙོགཔ་སྦེ་ཕྱི་ཁར་བཏོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "ང་གིས་གཡོན་ཁ་ཐུག་གི་རྩེད་མི་དང་འོ་མངམ་བྱིན ནམ་ཡང་མི་འབད་འོང་།",
+      "propuesta": "ང་གིས་གཡོན་ཁ་ཐུག་གི་རྩེད་མི་ལུ་ནམ་ཡང་ལྕེ་དང་བཅས་པའི་འོ་མི་བྱིན།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་ལུ་མི་གཞན་ལུ་སྐད་རྐྱབ་ནི་ལུ་གྲོགས་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་ལུ་དགའ་མི་འཚོལ་ནིའི་གྲོགས་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 568,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ཁ་པར་ཨང་རྫུན་མ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ཁ་པར་ཨང་རྫུན་མ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "ང་གིས་ནམ་ཡང་ཨ་ལུ་ཅིག་ལུ Santa Claus, Tooth Fairy ཡང་ན་དེ་བཟུམ་གྱི་བདེན་པ་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཨ་ལུ་ཅིག་ལུ་སཱན་ཊ་ཀློ་སི་དང་འོ་སོ་འཐབ་མིའི་ལྷ་མོ་ཡང་ན་དེ་བཟུམ་གྱི་གསང་བ་བདེན་པ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "ང་གིས་ནམ་ཡང་དགའ་རོགས་གསརཔ་ལུ་རང་གི་འཁྲིག་པའི་ཉམས་མྱོང་སྐོར་རྫུན་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་གསརཔ་ལུ་རང་གི་འཁྲིག་པའི་ཉམས་མྱོང་སྐོར་རྫུན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་རྐུབ་ལུ་བལྟ་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་རྐུབ་ལུ་བལྟ་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་རྐུབ་སོ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་རྐུབ་སོ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 573,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་དུ་བ་འཐེན་ཟེར་མི་ཅིག་ལས་སྦ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་དུ་བ་འཐེན་ཟེར་མི་ཅིག་ལས་སྦ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལུས་ཚོར་མཐར་ཕྱིན་བཅུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ལུས་ཚོར་མཐར་ཕྱིན་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "ང་གིས་ནམ་ཡང་ཟ་ཁང་གི་གཡོགཔོ་གིས་ 'ཞལ་ལག་མཉེས' ཟེར་སླབ་དུས་ 'ཁྱོད་ཡང' ཟེར་ལན་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་ཁང་གི་གཡོགཔོ་གིས་ 'ཞལ་ལག་མཉེས' ཟེར་སླབ་དུས་ 'ཁྱོད་ཡང' ཟེར་ལན་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱིས་སྐད་རྐྱབ་སྡོད་མི་ཅིག་འཕྲོག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱིས་དགའ་གཏམ་སླབ་སྡོད་མི་ཅིག་འཕྲོག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 577,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་སྐྱུག་དུས་སྐྱ་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་སྐྱུག་དུས་སྐྱ་བཟུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་གཅིན་པ་བཏང་དུས་ཁོང་གི་ཕོའི་མཚན་མ་བཟུང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གིས་གཅིན་པ་བཏང་དུས་ཁོང་གི་ཕོའི་མཚན་མ་བཟུང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཐོབ་ནི་རྐྱངམ་ཅིག་དོན་ལུ་མི་ཅིག་ལུ་སྐད་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཅ་ལ་ཅིག་ཐོབ་ནི་ཙམ་གྱི་དོན་ལུ་མི་ཅིག་དང་དགའ་གཏམ་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་དང་པ་མ་འབད་བའི་མི་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་དང་པ་མ་འབད་བའི་མི་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 581,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་མི་གཅིག་ལས་མངམ་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་མི་གཅིག་ལས་མངམ་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 583,
+      "original": "ང་གིས་ནམ་ཡང་ཁྲུས་ཁང་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྲུས་ཁང་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "ང་གིས་ནམ་ཡང་missionary position ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་རྒྱབ་ལོག་སྦེ་ཉལ་ཏེ་གཞན་མི་གུ་ལུ་མཐའ་སྐོར་བཟོ་བའི་ལུས་སྟངས་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "ང་གིས་ནམ་ཡང་མི་མང་འགྲུལ་འཁོར་ནང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་མང་འགྲུལ་འཁོར་ནང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "ང་གིས་ནམ་ཡང་དངོས་གནས་མ་དགའ་བཞིན་དུ་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དངོས་གནས་མ་དགའ་བཞིན་དུ་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 587,
+      "original": "ང་གིས་ནམ་ཡང་date དང་པ་རང་མི་ཅིག་དང་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་མི་དང་དང་པ་འཕྱདཔ་ད་རང་ཁོང་དང་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "ང་གིས་ནམ་ཡང་Tinder གུ་མཇལ་མི་ཅིག་དང་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་Tinder གུ་མཇལ་མི་ཅིག་དང་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 589,
+      "original": "ང་གིས་ནམ་ཡང་མིང་མ་ཤེས་པའི་མི་ཅིག་དང་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མིང་མ་ཤེས་པའི་མི་ཅིག་དང་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཆ་རོགས་ལེགས་ཤོས་དང་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཆ་རོགས་ལེགས་ཤོས་དང་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "ང་གིས་ནམ་ཡང་མི་ངོ་མ་ཤེསཔ་དང་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ངོ་མ་ཤེསཔ་དང་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "ང་གིས་ནམ་ཡང་ཁ་གི་འཁྲིག་སྤྱོད་ཐོབ་དུས་རླུང་བཀག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་གི་འཁྲིག་སྤྱོད་ཐོབ་དུས་རླུང་བཀག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱིས་གཡར་བའི་ཅ་ལ་རང་སར་བཞག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱིས་གཡར་བའི་ཅ་ལ་རང་སར་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཚུ་ལུ་སྐད་རྐྱབ་ནི་དོན་ལུ gym ནང་འཛུལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་མི་འཚོལ་ནིའི་དོན་ལུ་ལུས་སྦྱོང་ཁང་ནང་ཐོ་བཀོད་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "I have never joined the gym and I have gone less than five times.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལུས་སྦྱོང་ཁང་ནང་ཐོ་བཀོད་འབད་ཞིནམ་ལས་ཚར་ལྔ་ཡང་མ་འགྱོ་བར་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 596,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་འཁྲིག་པ་དང་པ་ག་དང་འབད་ཡི་ག་དེ་ལུ་འགྱོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་འཁྲིག་པ་དང་པ་ག་དང་འབད་ཡི་ག་དེ་ལུ་འགྱོད་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "ང་གིས་ནམ་ཡང་དགའ་རོགས་དང་ཁ་བྱལ་བའི་སྐོར་ལས་འགྱོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་དང་ཁ་བྱལ་བའི་སྐོར་ལས་འགྱོད་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "ང་གིས་ནམ་ཡང་tattoo ཅིག་ལུ་འགྱོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་པགས་ཀོ་གུ་བརྐྱབ་པའི་རྒྱན་རིས་ཅིག་ལུ་འགྱོད་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 600,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་མྱོང་བའི་སྐོར་ལས་ངོ་ཚ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་མྱོང་བའི་སྐོར་ལས་ངོ་ཚ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "ང་གིས་ནམ་ཡང་མཚོ་འགྲམ་ལུ་གཅེར་བུ་སྦེ་ཆུ་ནང་རྐྱལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཙང་ཆུའི་མཐའ་མར་གཅེར་བུར་ཆུ་ནང་རྐྱལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཆ་རོགས་ལེགས་ཤོས་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཆ་རོགས་ལེགས་ཤོས་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་གོ་ལ་ནང་བཤང་མ་ཤོར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་གོ་ལ་ནང་བཤང་མ་ཤོར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 605,
+      "original": "ང་གིས་ནམ་ཡང་རྐང་འཁོར་ལས་འབུད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐང་འཁོར་ལས་འབུད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "ང་གིས་ནམ་ཡང་སྐྱ་གི་ཚོས་གཞི་བསྒྱུར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐྱ་གི་ཚོས་གཞི་བསྒྱུར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "ང་གིས་ནམ་ཡང་ཤེལ་གྱི་སྒོ་ལུ་མགོ་རྐྱབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཤེལ་གྱི་སྒོ་ལུ་མགོ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་ཕོའི་མཚན་མ་གཉིས་ལས་མངམ་ཁ་གིས་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་ཕོའི་མཚན་མ་གཉིས་ལས་མངམ་ཁ་གིས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་བུད་མེད་གཅིག་ལས་མངམ་ལུ་ཁ་གི་འཁྲིག་སྤྱོད་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་བུད་མེད་གཅིག་ལས་མངམ་ལུ་ཁ་གི་འཁྲིག་སྤྱོད་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "ང་གིས་ནམ་ཡང་ཕོའི་མཚན་མ་གཅིག་ལས་མངམ་དུས་གཅིག་ཁར་ཁ་གིས་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕོའི་མཚན་མ་གཅིག་ལས་མངམ་དུས་གཅིག་ཁར་ཁ་གིས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 611,
+      "original": "ང་གིས་ནམ་ཡང་སྣ་ཆུ་སྐམ་པོ་ཟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣ་ཆུ་སྐམ་པོ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "ང་གིས་ནམ་ཡང་སྲུང་ཤུབས་བཀོན་ཡོད་པའི་ཕོའི་མཚན་མ་ཁ་གིས་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྲུང་ཤུབས་བཀོན་ཡོད་པའི་ཕོའི་མཚན་མ་ཁ་གིས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "ང་གིས་ནམ་ཡང་རོ་ཡོད་པའི་སྲུང་ཤུབས་བཀོན་ཡོད་པའི་ཕོའི་མཚན་མ་ཁ་གིས་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རོ་ཡོད་པའི་སྲུང་ཤུབས་བཀོན་ཡོད་པའི་ཕོའི་མཚན་མ་ཁ་གིས་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "ང་གིས་ནམ་ཡང་porn magazine ཉོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་པར་དེབ་ཅིག་ཉོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "ང་གིས་ནམ་ཡང་གཞན་ལུ་མ་སླབ་པར་ལུས་ཚོར་མཐར་ཕྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཞན་ལུ་མ་སླབ་པར་ལུས་ཚོར་མཐར་ཕྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་གསང་གནས་ཀྱི་སྤུ་བཞར་དུས་རང་གིས་རང་བཅད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་གསང་གནས་ཀྱི་སྤུ་བཞར་དུས་རང་གིས་རང་བཅད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "ང་གིས་ནམ་ཡང་social media account རྫུན་མ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་སྡེའི་བརྡ་བརྒྱུད་ཅིག་གུ་རྫུན་མའི་ཐོ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "ང་གིས་ནམ་ཡང་བདེན་པ་ཁས་མ་ལེན་དགོ་མནོ་སྟེ་རྫུན་ཅིག་ལུ་ཡིད་ཆེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་བདེན་པ་ཁས་མ་ལེན་དགོ་མནོ་སྟེ་རྫུན་ཅིག་ལུ་ཡིད་ཆེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 620,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་ཁྱིམ་ནང་ནང་གོས་བཞག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་ཁྱིམ་ནང་ནང་གོས་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 621,
+      "original": "ང་གིས་ནམ་ཡང་ག་ཏེ་ཨིན་ན་མ་ཤེས་པར་གཉིད་སད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ག་ཏེ་ཨིན་ན་མ་ཤེས་པར་གཉིད་སད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་གོ་ལ་དཔེ་ཆས་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་གོ་ལ་དཔེ་ཆས་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 623,
+      "original": "ང་གིས་ནམ་ཡང་ཕམ་དང་གཅིག་ཁར་ཡོད་དུས་ཆང་རྒྱགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕམ་དང་གཅིག་ཁར་ཡོད་དུས་ཆང་རྒྱགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 624,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་3 ལས་མངམ་རྒྱུན་མཐུད་ཆང་རྒྱགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་3 ལས་མངམ་རྒྱུན་མཐུད་ཆང་རྒྱགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 625,
+      "original": "ང་གིས་ནམ་ཡང་དྲོ་པ་ཆང་རྒྱགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དྲོ་པ་ཆང་རྒྱགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 626,
+      "original": "ང་གིས་ནམ་ཡང་གཅིག་པུ་ཆང་རྒྱགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཅིག་པུ་ཆང་རྒྱགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ནང་ཕོའི་མཚན་མ་ལངས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ནང་ཕོའི་མཚན་མ་ལངས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 628,
+      "original": "ང་གིས་ནམ་ཡང་དུས་གཅིག་ལུ་མི་གཅིག་ལས་མངམ་ལུ་དགའ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དུས་གཅིག་ལུ་མི་གཅིག་ལས་མངམ་ལུ་དགའ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "ང་གིས་ནམ་ཡང་video game རྩེ་དུས་ཁྲོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་འཕྲུལ་རྩེདམོ་རྩེཝ་ད་ཙིགཔ་ཟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "ང་གིས་ནམ་ཡང་འཛོལ་བའི་དོང་ནང་བཙུགས་ཡང་ན་གཞན་གྱིས་བཙུགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཛོལ་བའི་དོང་ནང་བཙུགས་ཡང་ན་གཞན་གྱིས་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "ང་གིས་ནམ་ཡང་ཁྱིམ་མཚེས་དང་འཁྲིག་པ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྱིམ་མཚེས་དང་འཁྲིག་པ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "ང་གིས་ནམ་ཡང་ཐལ་སྒྲོམ་ནང་གི་ཏམ་ཁུའི་རོ་དུ་བ་འཐེན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཐལ་སྒྲོམ་ནང་གི་ཏམ་ཁུའི་རོ་དུ་བ་འཐེན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་མཚན་མ་སྤྱད་དུས་རང་ལུ་ན་ཚ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་མཚན་མ་སྤྱད་དུས་རང་ལུ་ན་ཚ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་རང་ལུ་ན་ཚ་བཟོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་རང་ལུ་ན་ཚ་བཟོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་མཚན་མ་སྤྱད་ཞིནམ་ལས་དེ་འཕྲལ་གཉིད་ཁུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་མཚན་མ་སྤྱད་ཞིནམ་ལས་དེ་འཕྲལ་གཉིད་ཁུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "ང་གིས་ནམ་ཡང་ex དང་ལྟ་བཤལ་འགྱོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་དང་ལྟ་བཤལ་འགྱོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 637,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་གཉིས་འཁྲིག་པ་འབད་ས་མནོ་བསམ་གཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་གཉིས་འཁྲིག་པ་འབད་ས་མནོ་བསམ་གཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 638,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཕོའི་མཚན་མ་ག་དེམ་ཅིག་སྦོམ་འོང་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཕོའི་མཚན་མ་ག་དེམ་ཅིག་སྦོམ་འོང་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཕོའི་མཚན་མ་རང་གིས་ཁ་གིས་སྤྱད་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཕོའི་མཚན་མ་རང་གིས་ཁ་གིས་སྤྱད་ཚོད་བལྟ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་མ་འབད་ནི་ལུ་ན་ཚ་ཡོད་རྫུ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པ་མ་འབད་ནི་ལུ་ན་ཚ་ཡོད་རྫུ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་10 ལས་མངམ་རྒས་ཡང་ན་གཞོན་པའི་མི་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་10 ལས་མངམ་རྒས་ཡང་ན་གཞོན་པའི་མི་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་5 ལས་མངམ་རྒས་ཡང་ན་གཞོན་པའི་མི་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལས་ལོ་5 ལས་མངམ་རྒས་ཡང་ན་གཞོན་པའི་མི་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "ང་གིས་ནམ་ཡང་མི་གསུམ་པ་ཅིག་ལུ་ན་ཚ་བཅུག་ནི་རྐྱངམ་ཅིག་དོན་ལུ་མི་ཅིག་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གསུམ་པ་ཅིག་ལུ་ན་ཚ་བཅུག་ནི་རྐྱངམ་ཅིག་དོན་ལུ་མི་ཅིག་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "ང་གིས་ནམ་ཡང་རེ་ཐག་ཆད་དྲགས་སྟེ་མི་ཅིག་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རེ་ཐག་ཆད་དྲགས་སྟེ་མི་ཅིག་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "ང་གིས་ནམ་ཡང་སྙིང་རྗེ་སྐྱེ་སྟེ་མི་ཅིག་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྙིང་རྗེ་སྐྱེ་སྟེ་མི་ཅིག་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "ང་གིས་ནམ་ཡང་ད་ལྟོ་རང་སྐྱུག་མི་ཅིག་ལུ་འོ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ད་ལྟོ་རང་སྐྱུག་མི་ཅིག་ལུ་འོ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་མ་དགའ་བའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཡོད་པའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཡོད་པའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་མངམ་བྱིན་ཞིནམ་ལས་དེ་འཕྲལ་འགྱོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་མངམ་བྱིན་ཞིནམ་ལས་དེ་འཕྲལ་འགྱོད་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་ཕོ་མོ་མི་འདྲ་བའི་མི་གཉིས་ཡང་ན་མངམ་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་ཕོ་མོ་མི་འདྲ་བའི་མི་གཉིས་ཡང་ན་མངམ་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་མི་གཉིས་ཡང་ན་མངམ་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཚན་མོ་གཅིག་ནང་མི་གཉིས་ཡང་ན་མངམ་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "ང་གིས་ནམ་ཡང་དུས་གཅིག་ལུ་མི་གཉིས་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དུས་གཅིག་ལུ་མི་གཉིས་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱིས་འོ་བྱིན་མྱོང་བའི་མི་དེ་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱིས་འོ་བྱིན་མྱོང་བའི་མི་དེ་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཆ་རོགས་ལེགས་ཤོས་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཆ་རོགས་ལེགས་ཤོས་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "ང་གིས་ནམ་ཡང་འདི་ལྷག་མི་ལུ་འོ་མངམ་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འདི་ལྷག་མི་ལུ་འོ་མངམ་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "ང་གིས་ནམ་ཡང་ཕྱི་རྒྱལ་པ་ཅིག་ལུ་འོ་མངམ་བྱིན་ཡང་ན་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕྱི་རྒྱལ་པ་ཅིག་ལུ་འོ་མངམ་བྱིན་ཡང་ན་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི ex ལུ་འོ་མངམ་བྱིན་ཡང་ན་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་དགའ་རོགས་ཧེ་མམ་ལུ་འོ་བྱིན་ཡང་ན་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "ང་གིས་ནམ་ཡང་རྐུབ་འཕྱག་དྲགས་སྟེ་ཆབ་ཤོག་ཆད་ཞིནམ་ལས་མཛུབ་མོ་རྐུབ་ཁུང་ལུ་རེག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐུབ་འཕྱག་དྲགས་སྟེ་ཆབ་ཤོག་ཆད་ཞིནམ་ལས་མཛུབ་མོ་རྐུབ་ཁུང་ལུ་རེག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "ང་གིས་ནམ་ཡང་ཉལ་ཆས་ལས་ཁུ་བ་གཙང་སྦྲ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉལ་ཆས་ལས་ཁུ་བ་གཙང་སྦྲ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "ང་གིས་ནམ་ཡང་ལོག་འོང་ནི་ལུ་ཁ་གསལ་ཐོབ་ནི་རྐྱངམ་ཅིག་དོན་ལུ་མི་གཞན་གྱི་ཁྱིམ་ལས་ཅ་ལ་ཅིག་འབག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་ཁྱིམ་ནང་ལོག་འགྱོ་ནིའི་ཁ་གཏམ་འཐོབ་ནི་ཙམ་གྱི་དོན་ལུ་ཅ་ལ་ཅིག་འབག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་རང་གི་མཚན་མ་ཐེངས་4 སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གཅིག་ནང་རང་གི་མཚན་མ་ཐེངས་4 སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "ང་གིས་ནམ་ཡང་ཟ་མ་ལག་ལེན་འཐབ་སྟེ་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་ལག་ལེན་འཐབ་སྟེ་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་དང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་དང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "ང་གིས་ནམ་ཡང་sex toy མེན་པའི་ཅ་ལ་ལག་ལེན་འཐབ་སྟེ་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་རྩེད་ཆས་མེན་པའི་ཅ་ལ་སྤྱད་དེ་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "ང་གིས་ནམ་ཡང་porn མེན་པའི་གློག་བརྙན་བལྟ་དང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་པར་བརྙན་མེན་པའི་གློག་བརྙན་བལྟ་བཞིན་དུ་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཁྱིམ་ནང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཀྱི་ཁྱིམ་ནང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ཡང་ན་ལཱ་ཁར་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སློབ་ཁང་ཡང་ན་ལཱ་ཁར་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཁང་ནང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གློག་བརྙན་ཁང་ནང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་ནང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་ནང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྡེ་ཚན་ནང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "ང་གིས་ནམ་ཡང་ཆུ་ཚོད་24 ནང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆུ་ཚོད་24 ནང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "ང་གིས་ནམ་ཡང་མི་མང་ས་ཁོངས་ནང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་མང་ས་ཁོངས་ནང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "ང་གིས་ནམ་ཡང་གཉིད་སད་དེ་འཕྲལ་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཉིད་སད་དེ་འཕྲལ་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་མནོ་དང་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་མནོ་དང་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "ང་གིས་ནམ་ཡང་ལེ་ལོ་གིས་རང་གི་མཚན་མ་སྤྱད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལེ་ལོ་གིས་རང་གི་མཚན་མ་སྤྱད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་མཚན་མ་སྤྱད་ཞིནམ་ལས་ལགཔ་མ་འཁྱུ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་མཚན་མ་སྤྱད་ཞིནམ་ལས་ལགཔ་མ་འཁྱུ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་གོ་ལ་ནང་གཅིན་པ་ཤོར མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་གོ་ལ་ནང་གཅིན་པ་ཤོར་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཕོའི་མཚན་མ་འཇལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཕོའི་མཚན་མ་འཇལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་རྐུབ་ཁུང་ནང་མཛུབ་མོ་བཙུགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་རྐུབ་ཁུང་ནང་མཛུབ་མོ་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "ང་གིས་ནམ་ཡང་དེ་དོན་ལུ་མ་བཟོ་བའི་ཅ་ལ་རང་གི་གཟུགས་ནང་བཙུགས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དེ་དོན་ལུ་མ་བཟོ་བའི་ཅ་ལ་རང་གི་གཟུགས་ནང་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "ང་གིས་ནམ་ཡང་སེན་མོ་སོ་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སེན་མོ་སོ་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "ང་གིས་ནམ་ཡང་ཁྱིམ་གསརཔ་ལུ་སྤོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྱིམ་གསརཔ་ལུ་སྤོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ཅིག་བརྗེད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གིས་འོ་བྱིན་མྱོང་བའི་མི་ཅིག་བརྗེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཆར་གཞི་ཡོད་མི་བརྗེད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཆར་གཞི་ཡོད་མི་བརྗེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 686,
+      "original": "ང་གིས་ནམ་ཡང་སོ་བཅག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སོ་བཅག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་ཁ་ལས chewing gum མི་གཞན་གྱི་ཁ་ནང་སྤྲོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁ་ནང་ལྡད་མི་མངར་ཆའི་འགྱིག་རིལ་རང་གི་ཁ་ལས་གཞན་གྱི་ཁ་ནང་སྤྲོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་ལགཔ་གིས་འཐབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་ལགཔ་གིས་འཐབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ལུ་འགྱོ་བའི་ཧེ་མ་དང་ཤུལ་ལས་རང་གི་ལྗིད་ཚད་འཇལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆབ་གསང་ལུ་འགྱོ་བའི་ཧེ་མ་དང་ཤུལ་ལས་རང་གི་ལྗིད་ཚད་འཇལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "ང་གིས་ནམ་ཡང་ex དང་ལོག་མཐུན་ལམ་བཟོ་ནི་སྐོར་དངོས་གནས་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་དང་ལོག་མཐུན་ལམ་བཟོ་ནིའི་སྐོར་ལས་ནན་ཏན་སྦེ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "ང་གིས་ནམ་ཡང་social media གུ like ག་དེམ་ཅིག་ཐོབ་ག་སེམས་ཁྲལ་འབད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་སྡེའི་བརྡ་བརྒྱུད་གུ་དགའ་མིའི་བརྡ་རྟགས་ག་དེམ་ཅིག་ཐོབ་ག་སེམས་ཁྲལ་འབད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "ང་གིས་ནམ་ཡང་ཕོའི་མཚན་མ་ལངས་མི་སྦ་ནི་ལུ་མཚོ་འགྲམ་ལུ་གདོང་མར་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཕོ་མཚན་ལངས་མི་སྦ་ནི་ལུ་གཙང་ཆུའི་མཐའ་མར་གདོང་མར་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 693,
+      "original": "I have never been stuck in an elevator.",
+      "propuesta": "ང་ནམ་ཡང་གློག་སྐས་ནང་ཐོན་མ་ཚུགས་པར་ལུས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་གཉིད་ཐལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་གཉིད་ཐལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་ཤུལ་ལས་མ་ཚིམ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་ཤུལ་ལས་མ་ཚིམ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "ང་གིས་ནམ་ཡང་ཟ་མ་བཟོ་དུས་རང་གིས་རང་ཚིག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་བཟོ་དུས་རང་གིས་རང་ཚིག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན་དགོ་མནོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་འོ་མངམ་བྱིན་དགོ་མནོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་རྐུབ་གཡའ་ཞིནམ་ལས་མཛུབ་མོ་དྲིམ་བསྣམས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་རྐུབ་གཡའ་ཞིནམ་ལས་མཛུབ་མོ་དྲིམ་བསྣམས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "ང་གིས་ནམ་ཡང་དུར་ཁྲོད་ནང་དགོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཤིན་པོའི་མཆོད་སྦྱིན་ནང་དགོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ཕོའི་མཚན་མའི་འོག་གི་སྐྱི་པགས་ཆད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ཕོའི་མཚན་མའི་འོག་གི་སྐྱི་པགས་ཆད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་གཅེར་འདོད་ཅན་གྱི་པར་བཏབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་གཅེར་འདོད་ཅན་གྱི་པར་བཏབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་ལུ་འདོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་ཅིག་ལུ་འདོད་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཀྱི་ཆ་རོགས་ལུ་འདོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཀྱི་ཆ་རོགས་ལུ་འདོད་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "ང་གིས་ནམ་ཡང་ཉེ་ཚན་ཅིག་ལུ་འདོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉེ་ཚན་ཅིག་ལུ་འདོད་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "ང་གིས་ནམ་ཡང་cartoon གྱི་མི་སྣ་ལུ་འདོད་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་པར་རིས་འགུལ་བརྙན་གྱི་མི་སྣ་ཅིག་ལུ་འཁྲིག་འདོད་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་ཨའི་ཡང་ན་ཨ་པ་ལུ་འཁྲིག་འདོད་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་ཨའི་ཡང་ན་ཨ་པ་ལུ་འཁྲིག་འདོད་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "ང་གིས་ནམ་ཡང་ex དང་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་དང་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "རྩེདམོ་འགོ་བཙུགས་ཞིནམ་ལས་ང་གིས་སྐྱུག་རླུང་ཡང་ན་རླུང་མ་བཏང།",
+      "propuesta": "རྩེདམོ་འགོ་བཙུགས་ཞིནམ་ལས་ང་གིས་སྒྲེགས་པ་ཡང་ན་རླུང་མ་བཏང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "ང་གིས་ནམ་ཡང་རྐྱལ་རྫིང་ནང་རླུང་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྐྱལ་རྫིང་ནང་རླུང་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "ང་གིས་ནམ་ཡང་ཟ་མ་ཟ་དུས་རླུང་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟ་མ་ཟ་དུས་རླུང་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "ང་གིས་ནམ་ཡང་ལུས་རྩལ་འབད་དུས་རླུང་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལུས་རྩལ་འབད་དུས་རླུང་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "ང་གིས་ནམ་ཡང་སྐད་མེད་པའི་རླུང་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐད་མེད་པའི་རླུང་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "ང་གིས་ནམ་ཡང་རླུང་བཏང་ཞིནམ་ལས་ཉེས་པ་མི་གཞན་ལུ་བཀལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རླུང་བཏང་ཞིནམ་ལས་ཉེས་པ་མི་གཞན་ལུ་བཀལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "ང་གིས་ནམ་ཡང་ལཱ་གི་ངོ་འཕྲད་ལུ་གཅེར་འདོད་ཅན་སྦེ་གོ་ལ་བཀོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལཱ་གི་ངོ་འཕྲད་ལུ་གཅེར་འདོད་ཅན་སྦེ་གོ་ལ་བཀོན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་གཟུགས་གུ་སྐྱུག མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་གཟུགས་གུ་སྐྱུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "ང་གིས་ནཱ་ཡོད་པའི་མི་ཅིག་དང་འོ་མངམ་བྱིན ནམ་ཡང་མི་འབད་འོང་།",
+      "propuesta": "ང་གིས་ནཱ་ཡོད་པའི་མི་ཅིག་ལུ་ནམ་ཡང་ལྕེ་དང་བཅས་པའི་འོ་མི་བྱིན།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 717,
+      "original": "ང་གིས་མི་གཞན་གྱི་དོན་ལུ་རང་གི་ཚེ་སྲོག་བཏང ནམ་ཡང་མི་འབད་འོང་།",
+      "propuesta": "ང་གིས་མི་གཞན་གྱི་དོན་ལུ་རང་གི་ཚེ་སྲོག་ནམ་ཡང་མི་གཏང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "ང་གིས་འཁྲིག་པ་ལས་ཟ་མ་ཞིམ་པ་གདམ ནམ་ཡང་མི་འབད།",
+      "propuesta": "ང་གིས་འཁྲིག་པ་ལས་ཟ་མ་ཞིམ་པ་ནམ་ཡང་མི་གདམ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "ང་གིས་ནཱ་ཡོད་པའི་མི་ཅིག་དང་འཁྲིག་པ་འབད ནམ་ཡང་མི་འབད་འོང་།",
+      "propuesta": "ང་གིས་ནཱ་ཡོད་པའི་མི་ཅིག་དང་ནམ་ཡང་འཁྲིག་པ་མི་འབད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "ང་གིས་རང་གི་ལྟ་བཤལ་ངོམ་ནི་ལུ social media ལག་ལེན་འཐབ ནམ་ཡང་མི་འབད།",
+      "propuesta": "ང་གིས་རང་གི་ལྟ་བཤལ་ངོམ་ནིའི་དོན་ལུ་མི་སྡེའི་བརྡ་བརྒྱུད་ནམ་ཡང་མི་སྤྱོད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ཁྱིམ",
+      "propuesta": "གསེར་སྦྱང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "སྒོ",
+      "propuesta": "ཕྱི་གོ་རིངམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "རྩིགཔ",
+      "propuesta": "བྱག་གཟར་དྲགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "སྐས་འཛེགས",
+      "propuesta": "རིམ་ལྟབ་སྙན་ཆ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "ཉལ་ཁྲི",
+      "propuesta": "འཁྲབ་རྩེདཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "ཉལ་ཆས",
+      "propuesta": "ཆུ་ཚོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "ཅོག་ཙེ",
+      "propuesta": "རིགས་རྒྱུན་གྱི་རྫས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "འཆའ་སྒམ",
+      "propuesta": "ཆུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "མེ་ལོང",
+      "propuesta": "ཁྱ་རྒོད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "བཞུ་མར",
+      "propuesta": "སྐྱ་སྒོགཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "འཁྱག་སྒམ",
+      "propuesta": "ས་གདན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "ཁ་པར",
+      "propuesta": "མཉེན་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "ལྡེ་མིག",
+      "propuesta": "སྲེ་མོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "གདན་ཁེབས",
+      "propuesta": "སྒྲ་སྙན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "ཡི་ཙི",
+      "propuesta": "བཟོ་བཀོདཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "ཆུ་ཆར",
+      "propuesta": "མཚོ་བྲག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "ལག་སྒམ",
+      "propuesta": "འབྲས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "ཤེལ་ཕོར",
+      "propuesta": "འཕྱག་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "ཕོརཔ",
+      "propuesta": "མཁའ་སྐྱོད་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "གྲི",
+      "propuesta": "གནམ་རིག་མཁས་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ཆུ་སྣོད",
+      "propuesta": "ལུས་རྩེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "ཁྲུ་མ",
+      "propuesta": "རྡུལ་ཕྲན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "རོ་ཁྱི",
+      "propuesta": "ཉན་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "ཙི་ཙི",
+      "propuesta": "བཱསི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "སྦྲུལ",
+      "propuesta": "རྐང་བྱ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "ཕ་ཝང",
+      "propuesta": "གནམ་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "སྡོམ",
+      "propuesta": "ཕྲ་རབས་སྲོག་ཆགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "རྟ་བླ",
+      "propuesta": "མཚོ་ཁུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "ཞོ་ལོ་མ",
+      "propuesta": "ཞབས་ཁྲཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "ཁྱི་སྤྱང",
+      "propuesta": "རྣམ་འགྱུར་གྱི་ཟློས་གར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "ཉ",
+      "propuesta": "ལག་རིལ་སྒོ་ནང་གཡུག་རྩེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "སྒོང་ང",
+      "propuesta": "གྲུ་ཆུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ཆུ",
+      "propuesta": "རྔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "གངས",
+      "propuesta": "ལོག་སྟེ་གློག་བརྫང་ཚུགས་པའི་གསོག་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "ཉི་མ",
+      "propuesta": "བེསི་བཱོལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "མཚོ",
+      "propuesta": "དཔེ་མཛོད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "སྤྲིན་པ",
+      "propuesta": "རྐང་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "རི",
+      "propuesta": "མེ་གསད་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "མེ",
+      "propuesta": "ནགས་ཚལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "མེ་ཏོག",
+      "propuesta": "ལྷམ་གཡུ་པ་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ངའི་ཁྱིམ",
+      "propuesta": "མཛོག་ཁྱད་རྩེདམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ང་བཅས་ཀྱི་ཁྱིམ",
+      "propuesta": "སྐེ་རས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "ཁོ་གི་ཁྱིམ",
+      "propuesta": "རྟ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "ཨ་ནི་ཁྱིམ་འདི",
+      "propuesta": "རྒྱལ་བ་རིགས་ལྔའི་རྩང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ངའི་ཁང་མིག",
+      "propuesta": "ཀཱ་ཕི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "ང་བཅས་ཀྱི་ཁང་མིག",
+      "propuesta": "ཨོམ་སོ་ཐུང་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "ཁོ་གི་ཁང་མིག",
+      "propuesta": "ཉལ་ཁྲི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "ཨ་ནི་ཁང་མིག་འདི",
+      "propuesta": "ཙི་ཙི་དམརམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ངའི་མགྲོན་ཁང",
+      "propuesta": "པར་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "ང་བཅས་ཀྱི་མགྲོན་ཁང",
+      "propuesta": "དོ་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "ཁོ་གི་མགྲོན་ཁང",
+      "propuesta": "ཁེན་ཇ་ལག་དུམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "ཨ་ནི་མགྲོན་ཁང་འདི",
+      "propuesta": "སྦལཔ་ཀང་ཀུར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "ངའི་ཉལ་ཁང",
+      "propuesta": "ཀེང་ག་རུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "ང་བཅས་ཀྱི་ཉལ་ཁང",
+      "propuesta": "དབྱུག་པ་གཅིག་གིས་གཏང་མི་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "ཁོ་གི་ཉལ་ཁང",
+      "propuesta": "ཀཱ་ཕི་ཨོམ་ཝུ་བ་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "ཨ་ནི་ཉལ་ཁང་འདི",
+      "propuesta": "དུང་སྐྱོག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "ངའི་ཐབ་ཚང",
+      "propuesta": "ཤིང་བཟོ་བོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "ང་བཅས་ཀྱི་ཐབ་ཚང",
+      "propuesta": "གཟར་ཆུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "ཁོ་གི་ཐབ་ཚང",
+      "propuesta": "བཙན་མཁར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "ཨ་ནི་ཐབ་ཚང་འདི",
+      "propuesta": "ཅོག་ལེཊ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "ངའི་ཁྲུས་ཁང",
+      "propuesta": "ཀ་ཀའོ་གི་འཐུང་ཆས་ཚ་ཏོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "ང་བཅས་ཀྱི་ཁྲུས་ཁང",
+      "propuesta": "ཆར་ཁེབས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "ཁོ་གི་ཁྲུས་ཁང",
+      "propuesta": "རྐང་འཁོར་རྩེདམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "ཨ་ནི་ཁྲུས་ཁང་འདི",
+      "propuesta": "ཤ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "ངའི་གསང་སྤྱོད",
+      "propuesta": "གློག་བརྙན་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "ང་བཅས་ཀྱི་གསང་སྤྱོད",
+      "propuesta": "སྐེད་རགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "ཁོ་གི་གསང་སྤྱོད",
+      "propuesta": "སློབ་ཚན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "ཨ་ནི་གསང་སྤྱོད་འདི",
+      "propuesta": "ཀཱར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ངའི་སྒོ",
+      "propuesta": "ཐབ་དཔོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ང་བཅས་ཀྱི་སྒོ",
+      "propuesta": "བེ་ཏ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "ཁོ་གི་སྒོ",
+      "propuesta": "མེ་ཤུགས་འཕུར་མདའ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "ཨ་ནི་སྒོ་འདི",
+      "propuesta": "འབོལ་གདན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "ངའི་སྒེའུ་ཁུང",
+      "propuesta": "ཀོ་ལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "ང་བཅས་ཀྱི་སྒེའུ་ཁུང",
+      "propuesta": "སློབ་གྲྭ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "ཁོ་གི་སྒེའུ་ཁུང",
+      "propuesta": "པར་སྲུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ཨ་ནི་སྒེའུ་ཁུང་འདི",
+      "propuesta": "བཤུད་སྒྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "ངའི་རྩིགཔ",
+      "propuesta": "སྒོར་ཐིག་འབྲི་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "ང་བཅས་ཀྱི་རྩིགཔ",
+      "propuesta": "གླུ་སྟོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "ཁོ་གི་རྩིགཔ",
+      "propuesta": "གློག་འཕྲུལ་རྩེད་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "ཨ་ནི་རྩིགཔ་འདི",
+      "propuesta": "གསང་ཚིག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ངའི་ཁང་ཐོག",
+      "propuesta": "གློག་འཕྲིན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ང་བཅས་ཀྱི་ཁང་ཐོག",
+      "propuesta": "སྒོ་རས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ཁོ་གི་ཁང་ཐོག",
+      "propuesta": "ཀེ་བ་བརྔོ་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ཨ་ནི་ཁང་ཐོག་འདི",
+      "propuesta": "འབྲི་དེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "ངའི་སྐས་འཛེགས",
+      "propuesta": "ཐུརམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "ང་བཅས་ཀྱི་སྐས་འཛེགས",
+      "propuesta": "བྱག་ཕུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "ཁོ་གི་སྐས་འཛེགས",
+      "propuesta": "སྐྱེ་ཚེས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "ཨ་ནི་སྐས་འཛེགས་འདི",
+      "propuesta": "ཌོལ་ཕིན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "ངའི་ཐོག་རྩེག",
+      "propuesta": "སོའི་དྲུང་འཚོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "ང་བཅས་ཀྱི་ཐོག་རྩེག",
+      "propuesta": "བྱེ་ཐང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "ཁོ་གི་ཐོག་རྩེག",
+      "propuesta": "བྲལ་སྨོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "ཨ་ནི་ཐོག་རྩེག་འདི",
+      "propuesta": "ཚིག་མཛོད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "ངའི་ཉལ་ཁྲི",
+      "propuesta": "ཤེས་ཚད་ལག་ཁྱེར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "ང་བཅས་ཀྱི་ཉལ་ཁྲི",
+      "propuesta": "མངར་བོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "ཁོ་གི་ཉལ་ཁྲི",
+      "propuesta": "འབྲུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "ཨ་ནི་ཉལ་ཁྲི་འདི",
+      "propuesta": "འཕུར་འཕྲུལ་ཆུང་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "ངའི་སྔས་མགོ",
+      "propuesta": "ཟིམ་ཁྲུས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "ང་བཅས་ཀྱི་སྔས་མགོ",
+      "propuesta": "བྱེ་རི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "ཁོ་གི་སྔས་མགོ",
+      "propuesta": "གཟའ་འཛིན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "ཨ་ནི་སྔས་མགོ་འདི",
+      "propuesta": "གླངམོ་ཆེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ངའི་ཉལ་ཆས",
+      "propuesta": "ཚོད་བསྲེ་རྗེན་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ང་བཅས་ཀྱི་ཉལ་ཆས",
+      "propuesta": "རི་འཛེགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ཁོ་གི་ཉལ་ཆས",
+      "propuesta": "སྡིག་པ་རྭ་ཙ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ཨ་ནི་ཉལ་ཆས་འདི",
+      "propuesta": "འབྲི་ཅོག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "ངའི་འབོལ་གདན",
+      "propuesta": "གྱི་ཁྱད་རྩེདམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "ང་བཅས་ཀྱི་འབོལ་གདན",
+      "propuesta": "རྒྱ་ཐུག་རིངམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "ཁོ་གི་འབོལ་གདན",
+      "propuesta": "མེ་ལོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "ཨ་ནི་འབོལ་གདན་འདི",
+      "propuesta": "གངས་ཁའི་ཤིང་ལེབ་གཉིས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ངའི་རྐུབ་བཀྱག",
+      "propuesta": "རེལ་ལིའི་ས་ཚིགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "ང་བཅས་ཀྱི་རྐུབ་བཀྱག",
+      "propuesta": "རྩེད་ཐང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ཁོ་གི་རྐུབ་བཀྱག",
+      "propuesta": "དཔེ་དེབ་བང་ཁྲི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ཨ་ནི་རྐུབ་བཀྱག་འདི",
+      "propuesta": "ཆོས་རྒྱུགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ངའི་ཅོག་ཙེ",
+      "propuesta": "འདྲེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ང་བཅས་ཀྱི་ཅོག་ཙེ",
+      "propuesta": "སྨན་ཚོང་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ཁོ་གི་ཅོག་ཙེ",
+      "propuesta": "འགྲེམས་སྟོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ཨ་ནི་ཅོག་ཙེ་འདི",
+      "propuesta": "ཆུ་བྱ་དམརམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "ངའི་འཆའ་སྒམ",
+      "propuesta": "ཨོམ་སྒོང་མངར་ཟས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "ང་བཅས་ཀྱི་འཆའ་སྒམ",
+      "propuesta": "གླིངམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "ཁོ་གི་འཆའ་སྒམ",
+      "propuesta": "པར་བཏབ་ལཱ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "ཨ་ནི་འཆའ་སྒམ་འདི",
+      "propuesta": "པར་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "ངའི་བང་ཁྲི",
+      "propuesta": "ཐབ་ཚང་གི་འཁྱུ་གཞོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "ང་བཅས་ཀྱི་བང་ཁྲི",
+      "propuesta": "ས་འབྲུག་འབྲས་བུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "ཁོ་གི་བང་ཁྲི",
+      "propuesta": "སྤུར་སྦྱང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "ཨ་ནི་བང་ཁྲི་འདི",
+      "propuesta": "ཝེན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ངའི་མེ་ལོང",
+      "propuesta": "རྐང་རྩེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ང་བཅས་ཀྱི་མེ་ལོང",
+      "propuesta": "ཀུ་ཀི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ཁོ་གི་མེ་ལོང",
+      "propuesta": "བྱམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ཨ་ནི་མེ་ལོང་འདི",
+      "propuesta": "ཅི་ཏོང་ཀམ་པུ་ཆུང་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ངའི་སྒྲོན་མེ",
+      "propuesta": "བྱི་ལི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ང་བཅས་ཀྱི་སྒྲོན་མེ",
+      "propuesta": "ཀམ་ཀུ་གི་ཐུག་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "ཁོ་གི་སྒྲོན་མེ",
+      "propuesta": "ལུས་རྩལ་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "ཨ་ནི་སྒྲོན་མེ་འདི",
+      "propuesta": "འཁྱེག་རི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "ངའི་བཞུ་མར",
+      "propuesta": "ཤེས་ཚད་ཐོན་སྟོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "ང་བཅས་ཀྱི་བཞུ་མར",
+      "propuesta": "འཁྱེག་རིལ་བརྡུངས་པའི་འཐུང་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "ཁོ་གི་བཞུ་མར",
+      "propuesta": "སེརཝ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "ཨ་ནི་བཞུ་མར་འདི",
+      "propuesta": "ཆུའི་ཁབ་ཏོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "ངའི་རླུང་འཁོར",
+      "propuesta": "ཏེམ་བྱི་རུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "ང་བཅས་ཀྱི་རླུང་འཁོར",
+      "propuesta": "ལག་ཤུབས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "ཁོ་གི་རླུང་འཁོར",
+      "propuesta": "གི་ཊར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "ཨ་ནི་རླུང་འཁོར་འདི",
+      "propuesta": "ཤ་བག་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "ངའི་འཁྱག་སྒམ",
+      "propuesta": "འཁྱེག་ཟས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "ང་བཅས་ཀྱི་འཁྱག་སྒམ",
+      "propuesta": "ཆུ་རྟ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "ཁོ་གི་འཁྱག་སྒམ",
+      "propuesta": "འདེད་རིལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "ཨ་ནི་འཁྱག་སྒམ་འདི",
+      "propuesta": "གྱོག་མོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "ངའི་ཁ་པར",
+      "propuesta": "མེ་ཐབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "ང་བཅས་ཀྱི་ཁ་པར",
+      "propuesta": "སྨན་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "ཁོ་གི་ཁ་པར",
+      "propuesta": "མགྲོན་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "ཨ་ནི་ཁ་པར་འདི",
+      "propuesta": "རྡོ་ཁབ་ལེན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "ངའི་ལྡེ་མིག",
+      "propuesta": "པར་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "ང་བཅས་ཀྱི་ལྡེ་མིག",
+      "propuesta": "སྨན་རྩྭའི་ཇ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "ཁོ་གི་ལྡེ་མིག",
+      "propuesta": "མཚོ་གླིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "ཨ་ནི་ལྡེ་མིག་འདི",
+      "propuesta": "རི་ཕག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "ངའི་སྒོ་ལྕགས",
+      "propuesta": "ཕག་ཤ་ཚྭ་སྦྱོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "ང་བཅས་ཀྱི་སྒོ་ལྕགས",
+      "propuesta": "ལྡུམ་ར་གཉེརཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "ཁོ་གི་སྒོ་ལྕགས",
+      "propuesta": "སྐེ་རིང་སེམས་ཅན་ཇི་རཕ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "ཨ་ནི་སྒོ་ལྕགས་འདི",
+      "propuesta": "སྐེད་བཤེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "ངའི་གདན་ཁེབས",
+      "propuesta": "དྲང་དཔོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "ང་བཅས་ཀྱི་གདན་ཁེབས",
+      "propuesta": "ཀི་ཝི་ཤིང་འབྲས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "ཁོ་གི་གདན་ཁེབས",
+      "propuesta": "ཚན་རིག་བརྟག་དཔྱད་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "ཨ་ནི་གདན་ཁེབས་འདི",
+      "propuesta": "སྒྲོན་མེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ངའི་ཨ་ཅོར",
+      "propuesta": "ཞ་སྨྱུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ང་བཅས་ཀྱི་ཨ་ཅོར",
+      "propuesta": "འཁྱུ་བཤལ་འཕྲུལ་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ཁོ་གི་ཨ་ཅོར",
+      "propuesta": "ཨོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ཨ་ནི་ཨ་ཅོར་འདི",
+      "propuesta": "སེང་གེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ངའི་ཡི་ཙི",
+      "propuesta": "དཔེ་དེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "ང་བཅས་ཀྱི་ཡི་ཙི",
+      "propuesta": "ཡོས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "ཁོ་གི་ཡི་ཙི",
+      "propuesta": "ཧུམ་ཅུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "ཨ་ནི་ཡི་ཙི་འདི",
+      "propuesta": "ཧུམ་ཅུང་ཆུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "ངའི་གསང་སྤྱོད་ཤོག་བུ",
+      "propuesta": "ཆརཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "ང་བཅས་ཀྱི་གསང་སྤྱོད་ཤོག་བུ",
+      "propuesta": "ནེ་ཙོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ཁོ་གི་གསང་སྤྱོད་ཤོག་བུ",
+      "propuesta": "མེ་འབུཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "ཨ་ནི་གསང་སྤྱོད་ཤོག་བུ་འདི",
+      "propuesta": "ཟླཝ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ངའི་ཆུ་ཆར",
+      "propuesta": "ཨེ་པཱལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ང་བཅས་ཀྱི་ཆུ་ཆར",
+      "propuesta": "སབ་ཁྲ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ཁོ་གི་ཆུ་ཆར",
+      "propuesta": "ཕྱེམ་ལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "ཨ་ནི་ཆུ་ཆར་འདི",
+      "propuesta": "དྲུང་འཚོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "ངའི་ཁྲུས་གཞོང",
+      "propuesta": "ཇེ་ལི་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "ང་བཅས་ཀྱི་ཁྲུས་གཞོང",
+      "propuesta": "གསོབ་ཉ་ནགཔོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ཁོ་གི་ཁྲུས་གཞོང",
+      "propuesta": "ཨ་པའི་མགུ་ཏོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "ཨ་ནི་ཁྲུས་གཞོང་འདི",
+      "propuesta": "ཡུ་ཨེས་བི་གསོག་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ངའི་ལག་སྒམ",
+      "propuesta": "ཁྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "ང་བཅས་ཀྱི་ལག་སྒམ",
+      "propuesta": "སྒྲ་དུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ཁོ་གི་ལག་སྒམ",
+      "propuesta": "ཕྲ་མཐོང་ཤེལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "ཨ་ནི་ལག་སྒམ་འདི",
+      "propuesta": "སྦྱང་རྩི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ངའི་ཤེལ་ཕོར",
+      "propuesta": "ཕད་ཅུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "ང་བཅས་ཀྱི་ཤེལ་ཕོར",
+      "propuesta": "ཀ་ཀའོ་ཅན་ཀཱ་ཕི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ཁོ་གི་ཤེལ་ཕོར",
+      "propuesta": "འཁོར་ལོ་ཅན་གྱི་པང་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "ཨ་ནི་ཤེལ་ཕོར་འདི",
+      "propuesta": "རི་ཆེན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ངའི་ཆུ་དམ",
+      "propuesta": "གཟན་དོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "ང་བཅས་ཀྱི་ཆུ་དམ",
+      "propuesta": "ཁ་པར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "ཁོ་གི་ཆུ་དམ",
+      "propuesta": "ཕ་ཝང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "ཨ་ནི་ཆུ་དམ་འདི",
+      "propuesta": "འགྲེམས་སྟོན་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ངའི་ཕོརཔ",
+      "propuesta": "ཚལ་ལུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ང་བཅས་ཀྱི་ཕོརཔ",
+      "propuesta": "ཆུ་རྐྱལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ཁོ་གི་ཕོརཔ",
+      "propuesta": "བར་སྣང་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ཨ་ནི་ཕོརཔ་འདི",
+      "propuesta": "ཡེ་ཤུའི་འཁྲུངས་སྟོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "ངའི་ཕོར་བ",
+      "propuesta": "འཁྱེག་སྒྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "ང་བཅས་ཀྱི་ཕོར་བ",
+      "propuesta": "ས་སྨུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "ཁོ་གི་ཕོར་བ",
+      "propuesta": "ཁཝ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "ཨ་ནི་ཕོར་བ་འདི",
+      "propuesta": "རྒྱ་མཚོ་ཆེན་མོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "ངའི་ཇ་དམ",
+      "propuesta": "ཟློས་གར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "ང་བཅས་ཀྱི་ཇ་དམ",
+      "propuesta": "གློག་རིག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "ཁོ་གི་ཇ་དམ",
+      "propuesta": "དོམ་ནགཔོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "ཨ་ནི་ཇ་དམ་འདི",
+      "propuesta": "འབྲས་སྔོ་ཚོད་བསྲེས་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "ངའི་ཟེར་མ",
+      "propuesta": "རྩེ་ལོ་སྦོམ་གྱི་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "ང་བཅས་ཀྱི་ཟེར་མ",
+      "propuesta": "བཱམ་རོ་ཊི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "ཁོ་གི་ཟེར་མ",
+      "propuesta": "ཁབ་ཟས་བཟོ་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "ཨ་ནི་ཟེར་མ་འདི",
+      "propuesta": "ཁབ་ཟས་བཟོ་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ངའི་གྲི",
+      "propuesta": "འམོ་གདོང་དཀར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ང་བཅས་ཀྱི་གྲི",
+      "propuesta": "གསལ་གཞི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ཁོ་གི་གྲི",
+      "propuesta": "དོརམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ཨ་ནི་གྲི་འདི",
+      "propuesta": "འདམ་རྫབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ངའི་གྲི་ཆེན",
+      "propuesta": "སྐྱེད་ཚལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "ང་བཅས་ཀྱི་གྲི་ཆེན",
+      "propuesta": "ཀེ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "ཁོ་གི་གྲི་ཆེན",
+      "propuesta": "རྣ་རྒྱན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "ཨ་ནི་གྲི་ཆེན་འདི",
+      "propuesta": "གོན་ཅུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ངའི་བརྫི་སྣོད",
+      "propuesta": "གསར་འགྱུར་རྩོམ་སྒྲིགཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "ང་བཅས་ཀྱི་བརྫི་སྣོད",
+      "propuesta": "རོ་ཁྱི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "ཁོ་གི་བརྫི་སྣོད",
+      "propuesta": "ཉ་ཁྲ་ཁྲ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "ཨ་ནི་བརྫི་སྣོད་འདི",
+      "propuesta": "པི་ཡ་ནོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ངའི་གྲུམ་ཐབ",
+      "propuesta": "མཚོ་བྱ་པེང་གུན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "ང་བཅས་ཀྱི་གྲུམ་ཐབ",
+      "propuesta": "ཐང་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "ཁོ་གི་གྲུམ་ཐབ",
+      "propuesta": "རི་མོ་མཁན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "ཨ་ནི་གྲུམ་ཐབ་འདི",
+      "propuesta": "མཚོ་ཇག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "ངའི་ཁུར་མོ",
+      "propuesta": "བྱང་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "ང་བཅས་ཀྱི་ཁུར་མོ",
+      "propuesta": "པི་ཛ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "ཁོ་གི་ཁུར་མོ",
+      "propuesta": "རྒྱུ་སྐར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "ཨ་ནི་ཁུར་མོ་འདི",
+      "propuesta": "ངང་ལག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "ངའི་ཆུ་སྣོད",
+      "propuesta": "མཚོ་མཐའི་བྱེ་ཐང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "ང་བཅས་ཀྱི་ཆུ་སྣོད",
+      "propuesta": "དབུས་ཐང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "ཁོ་གི་ཆུ་སྣོད",
+      "propuesta": "ཉེན་རྟོག་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "ཨ་ནི་ཆུ་སྣོད་འདི",
+      "propuesta": "སྤང་ཐང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "ངའི་མེ་ཏོག་སྣོད",
+      "propuesta": "སློབ་དཔོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "ང་བཅས་ཀྱི་མེ་ཏོག་སྣོད",
+      "propuesta": "སྒོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "ཁོ་གི་མེ་ཏོག་སྣོད",
+      "propuesta": "གྲུ་འབབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "ཨ་ནི་མེ་ཏོག་སྣོད་འདི",
+      "propuesta": "ཀི་ཤིག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ངའི་ཁྲུ་མ",
+      "propuesta": "ཚིཝ་ར་རྡུགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ང་བཅས་ཀྱི་ཁྲུ་མ",
+      "propuesta": "ལག་གདུབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ཁོ་གི་ཁྲུ་མ",
+      "propuesta": "དར་ཚི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ཨ་ནི་ཁྲུ་མ་འདི",
+      "propuesta": "རྩ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ངའི་ཆུ་སྦུག",
+      "propuesta": "གློག་རིག་ལག་རྟ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "ང་བཅས་ཀྱི་ཆུ་སྦུག",
+      "propuesta": "སློབ་གྲྭའི་བམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "ཁོ་གི་ཆུ་སྦུག",
+      "propuesta": "ཐིག་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "ཨ་ནི་ཆུ་སྦུག་འདི",
+      "propuesta": "ཆུ་ཚོད་འཁོར་ལོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ངའི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "ཟ་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "ང་བཅས་ཀྱི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "འདྲ་རིས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "ཁོ་གི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "མི་དབང་རྒྱལཔོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "ཨ་ནི་ཆུ་འདྲེན་ཆས་འདི",
+      "propuesta": "གཙང་ཆུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "ངའི་ཆུ་རྐང་མ",
+      "propuesta": "སི་སི་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "ང་བཅས་ཀྱི་ཆུ་རྐང་མ",
+      "propuesta": "འཕྲུལ་ཆས་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "ཁོ་གི་ཆུ་རྐང་མ",
+      "propuesta": "སེ་བའི་མེ་ཏོག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ཨ་ནི་ཆུ་རྐང་མ་འདི",
+      "propuesta": "ཚོན་སྨྱུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ངའི་གྲུམ",
+      "propuesta": "དྲ་ལམ་བསྒྱུར་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "ང་བཅས་ཀྱི་གྲུམ",
+      "propuesta": "རག་བི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ཁོ་གི་གྲུམ",
+      "propuesta": "གདན་ཁེབས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "ཨ་ནི་གྲུམ་འདི",
+      "propuesta": "ཤ་རྒྱུན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "ངའི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "སེལ་མོན་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "ང་བཅས་ཀྱི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "སཱར་ཌིན་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "ཁོ་གི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "བརྔོ་སྣོད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "ཨ་ནི་འཐུང་ཆུའི་ཆུ་དམ་འདི",
+      "propuesta": "ས་བོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ངའི་གློག་བཙུག་ས",
+      "propuesta": "འབོལ་ཁྲི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "ང་བཅས་ཀྱི་གློག་བཙུག་ས",
+      "propuesta": "ཞྭམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "ཁོ་གི་གློག་བཙུག་ས",
+      "propuesta": "ཁུ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ཨ་ནི་གློག་བཙུག་ས་འདི",
+      "propuesta": "མཚོ་འོག་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ངའི་མལ་གཟན",
+      "propuesta": "ནུས་པ་ངོ་མཚར་ཅན་གྱི་དཔའ་བོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ང་བཅས་ཀྱི་མལ་གཟན",
+      "propuesta": "རྦ་རླབས་གུ་པང་ལེབ་རྩེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ཁོ་གི་མལ་གཟན",
+      "propuesta": "ཉ་ཤ་དང་འབྲས་སུ་ཤི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ཨ་ནི་མལ་གཟན་འདི",
+      "propuesta": "ཨུབ་སྟེགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ངའི་ཕོ་ཁེབས",
+      "propuesta": "བག་ལེབ་བལྟབས་པའི་ཊ་ཀོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "ང་བཅས་ཀྱི་ཕོ་ཁེབས",
+      "propuesta": "མངར་ཁུར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "ཁོ་གི་ཕོ་ཁེབས",
+      "propuesta": "གླ་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "ཨ་ནི་ཕོ་ཁེབས་འདི",
+      "propuesta": "ཐག་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ངའི་སྔས་འབོལ",
+      "propuesta": "གོ་ལ་སྐམ་སའི་ཐགཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "ང་བཅས་ཀྱི་སྔས་འབོལ",
+      "propuesta": "ཐང་རིལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ཁོ་གི་སྔས་འབོལ",
+      "propuesta": "ཚ་དྲོད་མི་ཊར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ཨ་ནི་སྔས་འབོལ་འདི",
+      "propuesta": "གཏེར་མཛོད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ངའི་ཐོག་པང",
+      "propuesta": "ཤཱརཀ་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "ང་བཅས་ཀྱི་ཐོག་པང",
+      "propuesta": "བླམ་བན་ད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ཁོ་གི་ཐོག་པང",
+      "propuesta": "ཁ་ཁ་འཐུང་ཆས་ཝུ་བ་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "ཨ་ནི་ཐོག་པང་འདི",
+      "propuesta": "སྒོང་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ངའི་མེ་ཏོག",
+      "propuesta": "རུས་སྦལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "ང་བཅས་ཀྱི་མེ་ཏོག",
+      "propuesta": "རྨོ་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "ཁོ་གི་མེ་ཏོག",
+      "propuesta": "ཀོལོ་བཱ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "ཨ་ནི་མེ་ཏོག་འདི",
+      "propuesta": "རེལ་ལི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ངའི་ལམ",
+      "propuesta": "དུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "ང་བཅས་ཀྱི་ལམ",
+      "propuesta": "རྒུན་འབྲུམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "ཁོ་གི་ལམ",
+      "propuesta": "བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "ཨ་ནི་ལམ་འདི",
+      "propuesta": "རླུང་དར་ཅན་གྱི་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "ངའི་སྒོང་ང",
+      "propuesta": "སྒོ་སྒྲིག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "ང་བཅས་ཀྱི་སྒོང་ང",
+      "propuesta": "མོ་གོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ཁོ་གི་སྒོང་ང",
+      "propuesta": "སེམས་ཅན་སྨན་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "ཨ་ནི་སྒོང་ང་འདི",
+      "propuesta": "བརྙན་རྩེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ངའི་བག་ལེབ",
+      "propuesta": "ཝའི་ལིན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ང་བཅས་ཀྱི་བག་ལེབ",
+      "propuesta": "མེ་རི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "ཁོ་གི་བག་ལེབ",
+      "propuesta": "ལ་ཕུག་དམརཔོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ཨ་ནི་བག་ལེབ་འདི",
+      "propuesta": "ལྷམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ངའི་དེབ",
+      "propuesta": "སེམས་ཅན་གླིང་ཁ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "ང་བཅས་ཀྱི་དེབ",
+      "propuesta": "འ་དོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ཁོ་གི་དེབ",
+      "propuesta": "ཤིང་ལྷམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ཨ་ནི་དེབ་འདི",
+      "propuesta": "ཤིང་འབྲས་ཀྱི་ཁུ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ཁང་མིག",
+      "propuesta": "བྱིང་གུམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "སྒེའུ་ཁུང",
+      "propuesta": "སྟེང་གོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "ཁང་ཐོག",
+      "propuesta": "རྫ་རོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "ཐོག་རྩེག",
+      "propuesta": "ཧར་མོ་ནི་ཀ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "སྔས་མགོ",
+      "propuesta": "གླུ་འཐེན་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "འབོལ་གདན",
+      "propuesta": "སྣུམ་ཚོན་རི་མོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "རྐུབ་བཀྱག",
+      "propuesta": "རིགས་རྒྱུན་ཁམས་ཕྲན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "བང་ཁྲི",
+      "propuesta": "ཝུ་བ་འཐོན་མི་ཆུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "སྒྲོན་མེ",
+      "propuesta": "བྱ་ཁྲ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "གློག",
+      "propuesta": "སྒོགཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "རླུང་འཁོར",
+      "propuesta": "གྲམ་ཙི་གདན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "གློག་བཙུག་ས",
+      "propuesta": "དྲ་ཚིགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "སྒོ་ལྕགས",
+      "propuesta": "བྱི་ཙི་ཆུང་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "ཨ་ཅོར",
+      "propuesta": "པྱི་ཝང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "གསང་སྤྱོད་ཤོག་བུ",
+      "propuesta": "འཕྲུལ་དཔོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "ཁྲུས་གཞོང",
+      "propuesta": "བྱུ་རུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "བག་ཐག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "ཇ་དམ",
+      "propuesta": "ཕྱགསམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ཕོར་བ",
+      "propuesta": "གནམ་གྲུའི་དེད་དཔོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "གྲི་ཆེན",
+      "propuesta": "གནམ་གཤིས་མཁས་མཆོག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ཆུ་འདྲེན་ཆས",
+      "propuesta": "བང་རྒྱུག་འགྲན་བསྡུར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "གྲུམ",
+      "propuesta": "རྡུལ་རྟེན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "བྱི་ལི",
+      "propuesta": "སྒྲ་སྐྱེད་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "བྱི་བ",
+      "propuesta": "གློག་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "གྱང་རྨིགས",
+      "propuesta": "ཨེ་མུ་བྱ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "བྱེའུ",
+      "propuesta": "འཁོར་ལོ་ཅན་གྱི་གནམ་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "གྲོག་མ",
+      "propuesta": "ཕྲ་རབས་ནད་འབུཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "སྡིག་པ་ར་ཙ",
+      "propuesta": "མཚོ་ཁུག་ཆེན་པོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "འདྲེ་ཤིག",
+      "propuesta": "ལུས་རྩལཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "སྲེ་མོང",
+      "propuesta": "དེང་སང་གི་ཞབས་ཁྲ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ཤ",
+      "propuesta": "དྲྭ་ལས་བརྒལ་བའི་ལག་རིལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "བག་ལེབ",
+      "propuesta": "སྤྲོ་བཤལ་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "ཇ",
+      "propuesta": "བརྡུང་བའི་རོལ་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ཆར་པ",
+      "propuesta": "ཚར་གཅིག་སྤྱོད་པའི་གློག་གསོག་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "ཟླ་བ",
+      "propuesta": "ཀི་རི་ཀེ་ཊི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "གཙང་པོ",
+      "propuesta": "དཔེ་དེབ་ཚོང་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "གནམ",
+      "propuesta": "ཨ་ལུའི་རྩེད་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "ལམ",
+      "propuesta": "སྲོག་སྐྱབས་འབད་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "དུ་བ",
+      "propuesta": "ནགས་ཚལ་སྟུག་པོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "རྩྭ",
+      "propuesta": "ལྷམ་ཐུང་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ཁྱོད་ཀྱི་ཁྱིམ",
+      "propuesta": "ཀ་ར་ཊི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ཁོང་གི་ཁྱིམ",
+      "propuesta": "སྐེ་རྒྱན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "མོ་གི་ཁྱིམ",
+      "propuesta": "བོང་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ཨ་ཕི་ཁྱིམ་འདི",
+      "propuesta": "ཨེ་ལོ་བེ་ར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ཁྱོད་ཀྱི་ཁང་མིག",
+      "propuesta": "ཇ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ཁོང་གི་ཁང་མིག",
+      "propuesta": "ཨོམ་སོ་རིངམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "མོ་གི་ཁང་མིག",
+      "propuesta": "དཔྱང་ཁྲི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "ཨ་ཕི་ཁང་མིག་འདི",
+      "propuesta": "ཨི་གུ་ཨ་ན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ཁྱོད་ཀྱི་མགྲོན་ཁང",
+      "propuesta": "རྒྱང་ཤེལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "ཁོང་གི་མགྲོན་ཁང",
+      "propuesta": "རྒྱབ་འཁོར་ཅན་གྱི་དོ་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "མོ་གི་མགྲོན་ཁང",
+      "propuesta": "ཁ་སྟོད་སྐེ་སྒོར་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "ཨ་ཕི་མགྲོན་ཁང་འདི",
+      "propuesta": "རྐང་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "ཁྱོད་ཀྱི་ཉལ་ཁང",
+      "propuesta": "ཀེཝ་ལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "ཁོང་གི་ཉལ་ཁང",
+      "propuesta": "དབྱུག་པ་མཐའ་གཉིས་ཅན་གྱི་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "མོ་གི་ཉལ་ཁང",
+      "propuesta": "ཀཱ་ཕི་ཨོམ་མང་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "ཨ་ཕི་ཉལ་ཁང་འདི",
+      "propuesta": "ཁོག་ཤུབས་མེད་པའི་དུང་སྐྱོག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ཁྱོད་ཀྱི་ཐབ་ཚང",
+      "propuesta": "སྒྲོམ་བཟོ་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "ཁོང་གི་ཐབ་ཚང",
+      "propuesta": "ཆུ་མིག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "མོ་གི་ཐབ་ཚང",
+      "propuesta": "ཕོ་བྲང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "ཨ་ཕི་ཐབ་ཚང་འདི",
+      "propuesta": "གུ་རམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "ཁྱོད་ཀྱི་ཁྲུས་ཁང",
+      "propuesta": "ཀོ་ཀོ་ཤིང་འབྲས་ཕྱེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "ཁོང་གི་ཁྲུས་ཁང",
+      "propuesta": "ཉི་གདུགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "མོ་གི་ཁྲུས་ཁང",
+      "propuesta": "ཆུ་རྐྱལ་རྐང་འཁོར་བང་རྒྱུག་འགྲན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "ཨ་ཕི་ཁྲུས་ཁང་འདི",
+      "propuesta": "བྱང་ཕྱོགས་ཀྱི་ཤ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ཁྱོད་ཀྱི་གསང་སྤྱོད",
+      "propuesta": "འཁྲབ་སྟོན་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ཁོང་གི་གསང་སྤྱོད",
+      "propuesta": "དོརམ་འཛིན་པའི་དཔུང་ཐག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "མོ་གི་གསང་སྤྱོད",
+      "propuesta": "གྲོས་གླེང་ཚོགས་འདུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ཨ་ཕི་གསང་སྤྱོད་འདི",
+      "propuesta": "བག་བག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ཁྱོད་ཀྱི་སྒོ",
+      "propuesta": "དྲང་གཞགཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ཁོང་གི་སྒོ",
+      "propuesta": "ཤིང་འབྲས་ཨ་ཝོ་ཀ་ཌོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "མོ་གི་སྒོ",
+      "propuesta": "བར་སྣང་བརྟག་ཞིབ་འཕྲུལ་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ཨ་ཕི་སྒོ་འདི",
+      "propuesta": "ཧང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ཁྱོད་ཀྱི་སྒེའུ་ཁུང",
+      "propuesta": "ལི་མོའི་འཐུང་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ཁོང་གི་སྒེའུ་ཁུང",
+      "propuesta": "གཙུག་ལག་སློབ་གྲྭ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "མོ་གི་སྒེའུ་ཁུང",
+      "propuesta": "པར་རིས་སྒྲུང་དེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ཨ་ཕི་སྒེའུ་ཁུང་འདི",
+      "propuesta": "ཅ་སྒྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "ཁྱོད་ཀྱི་རྩིགཔ",
+      "propuesta": "ཟུར་གསུམ་ཐིག་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "ཁོང་གི་རྩིགཔ",
+      "propuesta": "དུས་སྟོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "མོ་གི་རྩིགཔ",
+      "propuesta": "ཚད་འཛིན་ཡོ་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "ཨ་ཕི་རྩིགཔ་འདི",
+      "propuesta": "གསང་གྲངས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ཁྱོད་ཀྱི་ཁང་ཐོག",
+      "propuesta": "འཕྲིན་ཐུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ཁོང་གི་ཁང་ཐོག",
+      "propuesta": "སྒེའུ་ཁུང་གི་སྒྲིབ་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "མོ་གི་ཁང་ཐོག",
+      "propuesta": "མོག་མོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ཨ་ཕི་ཁང་ཐོག་འདི",
+      "propuesta": "འཆར་གཞིའི་དེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "ཁྱོད་ཀྱི་སྐས་འཛེགས",
+      "propuesta": "རྩེ་ཐུར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "ཁོང་གི་སྐས་འཛེགས",
+      "propuesta": "བྱག་གི་དོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "མོ་གི་སྐས་འཛེགས",
+      "propuesta": "གཉེན་སྟོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "ཨ་ཕི་སྐས་འཛེགས་འདི",
+      "propuesta": "ཉ་ཧོབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ཁྱོད་ཀྱི་ཐོག་རྩེག",
+      "propuesta": "སོ་ཕྲང་མཁས་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ཁོང་གི་ཐོག་རྩེག",
+      "propuesta": "རྩྭ་ཐང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "མོ་གི་ཐོག་རྩེག",
+      "propuesta": "བསུ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "ཨ་ཕི་ཐོག་རྩེག་འདི",
+      "propuesta": "ཤེས་བྱ་ཀུན་བཏུས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "ཁྱོད་ཀྱི་ཉལ་ཁྲི",
+      "propuesta": "ངོ་སྦྱོར་ལག་ཁྱེར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "ཁོང་གི་ཉལ་ཁྲི",
+      "propuesta": "ཁུ་ལེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "མོ་གི་ཉལ་ཁྲི",
+      "propuesta": "ཌའི་ནོ་སོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "ཨ་ཕི་ཉལ་ཁྲི་འདི",
+      "propuesta": "རང་འགུལ་འཕྱག་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "ཁྱོད་ཀྱི་སྔས་མགོ",
+      "propuesta": "ཁྲུས་གཞོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "ཁོང་གི་སྔས་མགོ",
+      "propuesta": "བྱེ་ཐང་སྔོ་ཚལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "མོ་གི་སྔས་མགོ",
+      "propuesta": "བྱང་སྣེའི་འོད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "ཨ་ཕི་སྔས་མགོ་འདི",
+      "propuesta": "བསེ་རུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ཁྱོད་ཀྱི་ཉལ་ཆས",
+      "propuesta": "ཚོད་བསྲེ་བསྲེགས་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ཁོང་གི་ཉལ་ཆས",
+      "propuesta": "རི་ཁར་རྐང་ཐང་འགྱོ་ནི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "མོ་གི་ཉལ་ཆས",
+      "propuesta": "སྡོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ཨ་ཕི་ཉལ་ཆས་འདི",
+      "propuesta": "ཟ་མའི་ཅོག་ཙེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "ཁྱོད་ཀྱི་འབོལ་གདན",
+      "propuesta": "མདའ་རྩེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "ཁོང་གི་འབོལ་གདན",
+      "propuesta": "མེ་ཀ་རི་ནི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "མོ་གི་འབོལ་གདན",
+      "propuesta": "ཤེལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "ཨ་ཕི་འབོལ་གདན་འདི",
+      "propuesta": "གངས་ཁའི་ཤིང་ལེབ་གཅིག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ཁྱོད་ཀྱི་རྐུབ་བཀྱག",
+      "propuesta": "གནམ་ཐང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ཁོང་གི་རྐུབ་བཀྱག",
+      "propuesta": "རྩེད་ར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "མོ་གི་རྐུབ་བཀྱག",
+      "propuesta": "གོ་སྒྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ཨ་ཕི་རྐུབ་བཀྱག་འདི",
+      "propuesta": "ཁྱིམ་ལཱ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ཁྱོད་ཀྱི་ཅོག་ཙེ",
+      "propuesta": "རོ་ལངས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ཁོང་གི་ཅོག་ཙེ",
+      "propuesta": "སྨན་སྦྱོར་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "མོ་གི་ཅོག་ཙེ",
+      "propuesta": "ཁྲོམ་ཁར་ཚོང་ཁྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ཨ་ཕི་ཅོག་ཙེ་འདི",
+      "propuesta": "ཆུ་བྱ་དཀརཔོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "ཁྱོད་ཀྱི་འཆའ་སྒམ",
+      "propuesta": "ཀཱས་ཊཌ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "ཁོང་གི་འཆའ་སྒམ",
+      "propuesta": "རྒྱ་གླིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "མོ་གི་འཆའ་སྒམ",
+      "propuesta": "པར་རིས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "ཨ་ཕི་འཆའ་སྒམ་འདི",
+      "propuesta": "གློག་བརྙན་པར་བཏབ་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ཁྱོད་ཀྱི་བང་ཁྲི",
+      "propuesta": "གདོང་འཁྱུ་གཞོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "ཁོང་གི་བང་ཁྲི",
+      "propuesta": "ཚེར་མ་ཚལ་ལུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "མོ་གི་བང་ཁྲི",
+      "propuesta": "ཤི་མིའི་མཆོད་སྦྱིན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ཨ་ཕི་བང་ཁྲི་འདི",
+      "propuesta": "དོ་སྐྱེལ་སྣུམ་འཁོར་རྒྱབ་སྟོངམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ཁྱོད་ཀྱི་མེ་ལོང",
+      "propuesta": "དྲྭ་རིལ་རྩེདམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ཁོང་གི་མེ་ལོང",
+      "propuesta": "ཀེབ་ཏ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "མོ་གི་མེ་ལོང",
+      "propuesta": "འདམ་བྱ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ཨ་ཕི་མེ་ལོང་འདི",
+      "propuesta": "ཅི་ཏོང་ཀམ་པུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "ཁྱོད་ཀྱི་སྒྲོན་མེ",
+      "propuesta": "སྟག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "ཁོང་གི་སྒྲོན་མེ",
+      "propuesta": "ཀུབ་གི་ཐུག་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "མོ་གི་སྒྲོན་མེ",
+      "propuesta": "ལུས་རྩལ་ལྟེ་བ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "ཨ་ཕི་སྒྲོན་མེ་འདི",
+      "propuesta": "ཆབ་རོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ཁྱོད་ཀྱི་བཞུ་མར",
+      "propuesta": "གསོལ་ར་སྤྲོད་པའི་མཛད་རིམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "ཁོང་གི་བཞུ་མར",
+      "propuesta": "ཇ་གྱངམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "མོ་གི་བཞུ་མར",
+      "propuesta": "བ་མོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "ཨ་ཕི་བཞུ་མར་འདི",
+      "propuesta": "འགྱིབ་ཀྱི་ཆུ་དུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ཁྱོད་ཀྱི་རླུང་འཁོར",
+      "propuesta": "ཅིའུ་དབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ཁོང་གི་རླུང་འཁོར",
+      "propuesta": "མཛུབ་མོ་མཉམ་སྦྲགས་ལག་ཤུབས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "མོ་གི་རླུང་འཁོར",
+      "propuesta": "ཡུ་ཀུ་ལེ་ལེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "ཨ་ཕི་རླུང་འཁོར་འདི",
+      "propuesta": "ནང་རྒྱུན་ཤ་བག་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "ཁྱོད་ཀྱི་འཁྱག་སྒམ",
+      "propuesta": "ཤིང་འབྲས་འཁྱེག་ཟས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "ཁོང་གི་འཁྱག་སྒམ",
+      "propuesta": "མ་ཧེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "མོ་གི་འཁྱག་སྒམ",
+      "propuesta": "འཁར་རིལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "ཨ་ཕི་འཁྱག་སྒམ་འདི",
+      "propuesta": "གྱོག་མོ་དཀརཔོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "ཁྱོད་ཀྱི་ཁ་པར",
+      "propuesta": "གློག་ཐབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "ཁོང་གི་ཁ་པར",
+      "propuesta": "སྨན་བཅོས་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "མོ་གི་ཁ་པར",
+      "propuesta": "ཉལ་ཁྲི་མཉམ་སྤྱོད་མགྲོན་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "ཨ་ཕི་ཁ་པར་འདི",
+      "propuesta": "གློག་ཁབ་ལེན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "ཁྱོད་ཀྱི་ལྡེ་མིག",
+      "propuesta": "པར་བསྡུ་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "ཁོང་གི་ལྡེ་མིག",
+      "propuesta": "ཀ་མོ་མཱའི་མེ་ཏོག་གི་ཇ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "མོ་གི་ལྡེ་མིག",
+      "propuesta": "ཕྱོགས་གསུམ་ཆུ་གླིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "ཨ་ཕི་ལྡེ་མིག་འདི",
+      "propuesta": "ཕགཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "ཁྱོད་ཀྱི་སྒོ་ལྕགས",
+      "propuesta": "ཊར་ཀི་གི་ཤ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "ཁོང་གི་སྒོ་ལྕགས",
+      "propuesta": "སོ་ནམ་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "མོ་གི་སྒོ་ལྕགས",
+      "propuesta": "ཁྲ་རྟ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "ཨ་ཕི་སྒོ་ལྕགས་འདི",
+      "propuesta": "ཊའི་ཀཱོན་ཌོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "ཁྱོད་ཀྱི་གདན་ཁེབས",
+      "propuesta": "ཁྲིམས་རྩོདཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "ཁོང་གི་གདན་ཁེབས",
+      "propuesta": "ཨམ་ཅུ་ཀུ་ལི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "མོ་གི་གདན་ཁེབས",
+      "propuesta": "གནམ་དཔྱད་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "ཨ་ཕི་གདན་ཁེབས་འདི",
+      "propuesta": "གོང་བཞུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ཁྱོད་ཀྱི་ཨ་ཅོར",
+      "propuesta": "སྨྱུ་གུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ཁོང་གི་ཨ་ཅོར",
+      "propuesta": "སྡེར་མ་འཁྱུ་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "མོ་གི་ཨ་ཅོར",
+      "propuesta": "ཞོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ཨ་ཕི་ཨ་ཅོར་འདི",
+      "propuesta": "གཟིག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ཁྱོད་ཀྱི་ཡི་ཙི",
+      "propuesta": "དུས་དེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ཁོང་གི་ཡི་ཙི",
+      "propuesta": "རི་བོང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "མོ་གི་ཡི་ཙི",
+      "propuesta": "ཙུ་ནེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ཨ་ཕི་ཡི་ཙི་འདི",
+      "propuesta": "ཚལ་ལུའི་ཆུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ཁྱོད་ཀྱི་གསང་སྤྱོད་ཤོག་བུ",
+      "propuesta": "རླུང་འཚུབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "ཁོང་གི་གསང་སྤྱོད་ཤོག་བུ",
+      "propuesta": "ནེ་ཙོ་ཆུང་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "མོ་གི་གསང་སྤྱོད་ཤོག་བུ",
+      "propuesta": "ཨ་ཝ་གླང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ཨ་ཕི་གསང་སྤྱོད་ཤོག་བུ་འདི",
+      "propuesta": "ཉིམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ཁྱོད་ཀྱི་ཆུ་ཆར",
+      "propuesta": "གླི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ཁོང་གི་ཆུ་ཆར",
+      "propuesta": "ཕྱོགས་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "མོ་གི་ཆུ་ཆར",
+      "propuesta": "གནམ་གྲུ་འབུཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "ཨ་ཕི་ཆུ་ཆར་འདི",
+      "propuesta": "སྨན་གཡོགམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "ཁྱོད་ཀྱི་ཁྲུས་གཞོང",
+      "propuesta": "མཚོའི་མེ་ཏོག་བཟུམ་གྱི་སེམས་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ཁོང་གི་ཁྲུས་གཞོང",
+      "propuesta": "གསོབ་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "མོ་གི་ཁྲུས་གཞོང",
+      "propuesta": "ཆུ་གོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "ཨ་ཕི་ཁྲུས་གཞོང་འདི",
+      "propuesta": "གསོག་མཛོད་སྡེར་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ཁྱོད་ཀྱི་ལག་སྒམ",
+      "propuesta": "སྣ་ཚང་ཚོང་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ཁོང་གི་ལག་སྒམ",
+      "propuesta": "སྒྲ་བཟུང་འཁོར་ལོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "མོ་གི་ལག་སྒམ",
+      "propuesta": "སྐར་མ་བལྟ་བའི་རྒྱང་ཤེལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ཨ་ཕི་ལག་སྒམ་འདི",
+      "propuesta": "ཤིང་འབྲས་མངར་ཁུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ཁྱོད་ཀྱི་ཤེལ་ཕོར",
+      "propuesta": "ཆས་སྒམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ཁོང་གི་ཤེལ་ཕོར",
+      "propuesta": "ཚིག་ཇ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "མོ་གི་ཤེལ་ཕོར",
+      "propuesta": "འཁོར་ལོ་ཅན་གྱི་ལྷམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "ཨ་ཕི་ཤེལ་ཕོར་འདི",
+      "propuesta": "རི་ཕྲན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ཁྱོད་ཀྱི་ཆུ་དམ",
+      "propuesta": "སྦྱང་ནག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "ཁོང་གི་ཆུ་དམ",
+      "propuesta": "གློག་རིག་ལག་པའི་ཆུ་ཚོད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "མོ་གི་ཆུ་དམ",
+      "propuesta": "འུགཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "ཨ་ཕི་ཆུ་དམ་འདི",
+      "propuesta": "རི་མོ་བཤམས་སའི་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ཁྱོད་ཀྱི་ཕོརཔ",
+      "propuesta": "ཚལ་ཆུང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ཁོང་གི་ཕོརཔ",
+      "propuesta": "ཆུ་ནང་མཆོང་འཛུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "མོ་གི་ཕོརཔ",
+      "propuesta": "བཅོས་མའི་གཟའ་སྐར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ཨ་ཕི་ཕོརཔ་འདི",
+      "propuesta": "ལོ་གསར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "ཁྱོད་ཀྱི་ཕོར་བ",
+      "propuesta": "འཁྱེག་བཟོ་སྒྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "ཁོང་གི་ཕོར་བ",
+      "propuesta": "ན་བུན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "མོ་གི་ཕོར་བ",
+      "propuesta": "འཁྱེག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "ཨ་ཕི་ཕོར་བ་འདི",
+      "propuesta": "རྒྱ་མཚོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ཁྱོད་ཀྱི་ཇ་དམ",
+      "propuesta": "གླུ་གར་འཁྲབ་སྟོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "ཁོང་གི་ཇ་དམ",
+      "propuesta": "གློག་རིག་པང་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "མོ་གི་ཇ་དམ",
+      "propuesta": "དོམ་སྨུག་པོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "ཨ་ཕི་ཇ་དམ་འདི",
+      "propuesta": "འབྲས་ཨོམ་ཁུ་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "ཁྱོད་ཀྱི་ཟེར་མ",
+      "propuesta": "བེ་ཏའི་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "ཁོང་གི་ཟེར་མ",
+      "propuesta": "བཱམ་རོ་ཊི་བསྲེགས་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "མོ་གི་ཟེར་མ",
+      "propuesta": "མངར་བག་ལེབ་ཚོང་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "ཨ་ཕི་ཟེར་མ་འདི",
+      "propuesta": "མངར་བག་ལེབ་བཟོ་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ཁྱོད་ཀྱི་གྲི",
+      "propuesta": "དོམ་དཀར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ཁོང་གི་གྲི",
+      "propuesta": "མཐོང་བྱང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "མོ་གི་གྲི",
+      "propuesta": "རས་མཐུག་གི་དོརམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ཨ་ཕི་གྲི་འདི",
+      "propuesta": "ཆུ་ཞིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ཁྱོད་ཀྱི་གྲི་ཆེན",
+      "propuesta": "ལྡུམ་ར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ཁོང་གི་གྲི་ཆེན",
+      "propuesta": "ཀེ་བ་མངརམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "མོ་གི་གྲི་ཆེན",
+      "propuesta": "མཛུབ་དཀྱི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "ཨ་ཕི་གྲི་ཆེན་འདི",
+      "propuesta": "ཛུ་ཀི་ནི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ཁྱོད་ཀྱི་བརྫི་སྣོད",
+      "propuesta": "རྩོམ་སྒྲིག་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ཁོང་གི་བརྫི་སྣོད",
+      "propuesta": "སྤྱང་ཀི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "མོ་གི་བརྫི་སྣོད",
+      "propuesta": "ཉ་ཕོཝ་སྦོམ་སྦེ་སྦོ་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ཨ་ཕི་བརྫི་སྣོད་འདི",
+      "propuesta": "གློག་སྙན་ལྡེ་སྒྲོམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "ཁྱོད་ཀྱི་གྲུམ་ཐབ",
+      "propuesta": "མཚོ་བྱ་པཱ་ཕིན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "ཁོང་གི་གྲུམ་ཐབ",
+      "propuesta": "གདུང་ཤིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "མོ་གི་གྲུམ་ཐབ",
+      "propuesta": "འཇིམ་བཟོཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "ཨ་ཕི་གྲུམ་ཐབ་འདི",
+      "propuesta": "ཉུལ་འཚོལ་འབད་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "ཁྱོད་ཀྱི་ཁུར་མོ",
+      "propuesta": "འཕར་གཟུགས་སྟོན་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "ཁོང་གི་ཁུར་མོ",
+      "propuesta": "བལྟབ་པའི་པི་ཛ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "མོ་གི་ཁུར་མོ",
+      "propuesta": "སྐར་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "ཨ་ཕི་ཁུར་མོ་འདི",
+      "propuesta": "རྒྱ་ནག་ཀོང་ཙེ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ཁྱོད་ཀྱི་ཆུ་སྣོད",
+      "propuesta": "རྐྱལ་རྫིང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ཁོང་གི་ཆུ་སྣོད",
+      "propuesta": "ཁྲོམ་ལམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "མོ་གི་ཆུ་སྣོད",
+      "propuesta": "ནག་ཅན་ཞིབ་དཔྱོདཔ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ཨ་ཕི་ཆུ་སྣོད་འདི",
+      "propuesta": "ཞིང་ཁ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "ཁྱོད་ཀྱི་མེ་ཏོག་སྣོད",
+      "propuesta": "སློབ་ཕྲུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "ཁོང་གི་མེ་ཏོག་སྣོད",
+      "propuesta": "རྒྱལ་སྒོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "མོ་གི་མེ་ཏོག་སྣོད",
+      "propuesta": "གྲུའི་འབབ་སྟེགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "ཨ་ཕི་མེ་ཏོག་སྣོད་འདི",
+      "propuesta": "ཀེན་ཙལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ཁྱོད་ཀྱི་ཁྲུ་མ",
+      "propuesta": "མཚོ་འབུཔ་རྐང་བཅུ་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ཁོང་གི་ཁྲུ་མ",
+      "propuesta": "ཤལ་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "མོ་གི་ཁྲུ་མ",
+      "propuesta": "མར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ཨ་ཕི་ཁྲུ་མ་འདི",
+      "propuesta": "ཞལ་ལག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ཁྱོད་ཀྱི་ཆུ་སྦུག",
+      "propuesta": "ལག་རྟའི་གདན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ཁོང་གི་ཆུ་སྦུག",
+      "propuesta": "ངལ་གསོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "མོ་གི་ཆུ་སྦུག",
+      "propuesta": "ཟུར་ཁུག་འཇལ་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ཨ་ཕི་ཆུ་སྦུག་འདི",
+      "propuesta": "དུས་ཚོད་འཇལ་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ཁྱོད་ཀྱི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "ཇ་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ཁོང་གི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "རང་གི་འདྲ་རིས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "མོ་གི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "གོང་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ཨ་ཕི་ཆུ་འདྲེན་ཆས་འདི",
+      "propuesta": "མཚོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ཁྱོད་ཀྱི་ཆུ་རྐང་མ",
+      "propuesta": "སི་སི་ཤིང་ལོ་ལྗང་རྟག་བརྟན་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "ཁོང་གི་ཆུ་རྐང་མ",
+      "propuesta": "འཇིག་རྟེན་གཞན་གྱི་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "མོ་གི་ཆུ་རྐང་མ",
+      "propuesta": "དྲིལ་བུ་མེ་ཏོག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "ཨ་ཕི་ཆུ་རྐང་མ་འདི",
+      "propuesta": "རྟགས་སྨྱུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ཁྱོད་ཀྱི་གྲུམ",
+      "propuesta": "འབྲེལ་རྟེན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ཁོང་གི་གྲུམ",
+      "propuesta": "ཨ་མེ་རི་ཀའི་རྐང་རིལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "མོ་གི་གྲུམ",
+      "propuesta": "མལ་ཆ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ཨ་ཕི་གྲུམ་འདི",
+      "propuesta": "ཤ་རྒྱུན་ཚ་དྲགས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ཁྱོད་ཀྱི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "ཊུ་ན་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ཁོང་གི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "ཨེན་ཆོ་ཝི་ཉ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "མོ་གི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "རྫ་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "ཨ་ཕི་འཐུང་ཆུའི་ཆུ་དམ་འདི",
+      "propuesta": "ལྕུག་ཀུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "ཁྱོད་ཀྱི་གློག་བཙུག་ས",
+      "propuesta": "རྐང་ཁྲི་ལག་ཅནམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ཁོང་གི་གློག་བཙུག་ས",
+      "propuesta": "ཉི་ཞྭ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "མོ་གི་གློག་བཙུག་ས",
+      "propuesta": "ཐུག་པ་སྟུག་པོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ཨ་ཕི་གློག་བཙུག་ས་འདི",
+      "propuesta": "གྲུ་ཆེན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ཁྱོད་ཀྱི་མལ་གཟན",
+      "propuesta": "བཀྲ་ཉེས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ཁོང་གི་མལ་གཟན",
+      "propuesta": "རླུང་དར་ཅན་གྱི་པང་ལེབ་རྩེད"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "མོ་གི་མལ་གཟན",
+      "propuesta": "ཉ་ཤ་རྗེན་པའི་ས་ཤི་མི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ཨ་ཕི་མལ་གཟན་འདི",
+      "propuesta": "རྐང་ཁྲི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ཁྱོད་ཀྱི་ཕོ་ཁེབས",
+      "propuesta": "བག་ལེབ་དྲིལ་བའི་བུ་རི་ཊོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "ཁོང་གི་ཕོ་ཁེབས",
+      "propuesta": "བག་ལེབ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "མོ་གི་ཕོ་ཁེབས",
+      "propuesta": "ཁ་པར་ལས་མངག་པའི་གླ་འཁོར"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "ཨ་ཕི་ཕོ་ཁེབས་འདི",
+      "propuesta": "རི་གཟར་གྱི་ཐག་འདྲེན་རེལ་ལི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ཁྱོད་ཀྱི་སྔས་འབོལ",
+      "propuesta": "གོ་གདང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ཁོང་གི་སྔས་འབོལ",
+      "propuesta": "རྩིགཔ་ཅན་གྱི་ཐང་རིལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "མོ་གི་སྔས་འབོལ",
+      "propuesta": "རླུང་ཤུགས་ལྟ་ཆས"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ཨ་ཕི་སྔས་འབོལ་འདི",
+      "propuesta": "རིན་ཆེན་རྡོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ཁྱོད་ཀྱི་ཐོག་པང",
+      "propuesta": "ཉ་ལེབ་མཇུག་མ་ཚེར་མ་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ཁོང་གི་ཐོག་པང",
+      "propuesta": "ཨེ་མ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "མོ་གི་ཐོག་པང",
+      "propuesta": "སྒ་འཐུང་ཆས་ཝུ་བ་ཅན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ཨ་ཕི་ཐོག་པང་འདི",
+      "propuesta": "སྒོང་རྡོག་དཀྲུགས་བརྔོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ཁྱོད་ཀྱི་མེ་ཏོག",
+      "propuesta": "ཆུ་སྲིན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ཁོང་གི་མེ་ཏོག",
+      "propuesta": "ས་རྐོ་འཕྲུལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "མོ་གི་མེ་ཏོག",
+      "propuesta": "ཀེརམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ཨ་ཕི་མེ་ཏོག་འདི",
+      "propuesta": "ས་འོག་རེལ་ལི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ཁྱོད་ཀྱི་ལམ",
+      "propuesta": "སེག་སོ་ཕོན"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ཁོང་གི་ལམ",
+      "propuesta": "ཅེ་རི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "མོ་གི་ལམ",
+      "propuesta": "ལུག"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ཨ་ཕི་ལམ་འདི",
+      "propuesta": "གྲུ་ཁོག་གཉིས་ཅན་གྱི་གྲུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ཁྱོད་ཀྱི་སྒོང་ང",
+      "propuesta": "རབ་གསལ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ཁོང་གི་སྒོང་ང",
+      "propuesta": "སྨད་གོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "མོ་གི་སྒོང་ང",
+      "propuesta": "སྲོག་ཆགས་རིག་པའི་མཁས་པ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ཨ་ཕི་སྒོང་ང་འདི",
+      "propuesta": "ཅོག་ཙེའི་རྩེདམོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ཁྱོད་ཀྱི་བག་ལེབ",
+      "propuesta": "སེ་ལོ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ཁོང་གི་བག་ལེབ",
+      "propuesta": "ཚ་ཆུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "མོ་གི་བག་ལེབ",
+      "propuesta": "ཀ་ཀུ་རུ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ཨ་ཕི་བག་ལེབ་འདི",
+      "propuesta": "ལུས་རྩལ་ལྷམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ཁྱོད་ཀྱི་དེབ",
+      "propuesta": "ཆུ་གནས་སྲོག་ཆགས་ཁང"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ཁོང་གི་དེབ",
+      "propuesta": "ཤིའུ་ལི"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "མོ་གི་དེབ",
+      "propuesta": "རྐངམ་ཕྱི་ཁར་མཐོང་བའི་ལྷམ"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ཨ་ཕི་དེབ་འདི",
+      "propuesta": "ཨོམ་བསྲེས་འཐུང་ཆས"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "yoNuncaFrases",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
