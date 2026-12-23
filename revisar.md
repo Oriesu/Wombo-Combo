@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          104
+          154
         ]
       ]
     },
@@ -6318,12 +6318,362 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 104,
       "original": "I have never returned a greeting that was not actually addressed to me.",
       "propuesta": "ང་གིས་ནམ་ཡང་ང་ལུ་མ་སླབ་པའི་འཚམས་འདྲི་ལུ་ལན་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་བཙོག་པ་གུ་ཕོའི་མཚན་མ་བྲིས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྣུམ་འཁོར་བཙོག་པ་གུ་ཕོའི་མཚན་མ་བྲིས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "ང་གིས་ནམ་ཡང་སེམས་ལས་མ་དགའ་རུང་ 'ང་ཁྱོད་ལུ་དགའ' ཟེར་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སེམས་ལས་མ་དགའ་རུང་ 'ང་ཁྱོད་ལུ་དགའ' ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་གཞན་གྱི་མིང་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་མི་གཞན་གྱི་མིང་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་པའི་ཤུལ་ལས་ 'ང་ད་ལས་ཕར་ཆང་མི་འཐུང' ཟེར་སླབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་པའི་ཤུལ་ལས་ 'ང་ད་ལས་ཕར་ཆང་མི་འཐུང' ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "I have never said that I don't like Christmas and then I have taken the holidays quite seriously.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ལོ་གསར་ལུ་མི་དགའ་ཟེར་སླབ་ཞིནམ་ལས་དངོས་གནས་ལོ་གསར་གྱི་སྤྲོ་སྟོན་ནང་ནན་ཏན་སྦེ་བཅའ་མར་གཏོགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "I have never said that I liked a movie because I didn't want to argue with anyone.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ག་དང་ཡང་རྩོད་པ་རྐྱབ་མ་དགོ་མནོ་སྟེ་གློག་བརྙན་ཅིག་ལུ་དགའ་ཡི་ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "I have never said \"as my partner explained\" because I had no fucking idea what to add.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཐེབས་ག་ཅི་སླབ་ནི་ཨིན་ན་རང་ག་ནི་ཡང་མ་ཤེས་པར་«ངེའི་ཆ་རོགས་ཀྱིས་བཤད་དོ་བཟུམ་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "I have never said \"I'm arriving\" without having yet left home.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁྱིམ་ནང་ལས་མ་ཐོན་པར་«ང་ལྷོད་དོ་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "I have never said \"I'll start tomorrow\" for more than three consecutive days.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཉིནམ་གསུམ་ལས་མངམ་བསྟུད་དེ་«ནངས་པ་འགོ་བཙུགས་ནི་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "I have never said \"I don't care\" about something that I clearly didn't care about.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་ལུ་གལ་ཆེ་བའི་ཅ་ལ་ཅིག་ལུ་«ང་ལུ་ཁྱད་པར་མེད་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "I have never said \"I deserve it\" right before making a regrettable financial decision.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དངུལ་སྐོར་གྱི་གྲོས་ཐག་སྐྱོ་དྲགས་ཅིག་མ་བཅད་པའི་ཧེ་མ་«ང་འོས་འབབ་ཡོད་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "I have never said \"it's not to criticize\" when I was very clear that I was going to criticize.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ལུ་ཁ་གཏང་ནི་ཨིནམ་ཏན་ཏན་ཤེས་རུང་«ཁ་གཏང་ནི་མེན་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "I have never said \"that's why I pay taxes\" for something that probably had nothing to do with my taxes.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་ཁྲལ་དང་འབྲེལ་བ་མེད་པའི་ཅ་ལ་ཅིག་གི་དོན་ལུ་«དེ་གི་དོན་ལུ་ང་ཁྲལ་བཏབ་ཨིན་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "I have never said \"what a shitty mobile phone\" when the problem was clearly mine.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དཀའ་ངལ་རང་གིས་བཟོ་མི་ཨིན་རུང་«ཁ་པར་ངན་དྲགས་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "I have never said \"no offense\" right before offending someone.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་གི་སེམས་མ་དཀྲུག་པའི་ཧེ་མ་«སེམས་དཀྲུག་ནི་གི་བསམ་པ་མེད་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "I have never said \"one and we're gone\" knowing perfectly well that it was a lie.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རྫུན་ཨིནམ་ཧ་གོ་སྟེ་«ཆང་ཕོརཔ་གཅིག་འཐུང་སྟེ་འགྱོ་གེ་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "I have never said \"I did that\" watching professional sports from the couch.",
+      "propuesta": "ང་གིས་ནམ་ཡང་འབོལ་གདན་གུ་སྡོད་དེ་ལུས་རྩལ་མཁས་པ་ཚུ་བལྟཝ་ད་«ང་གིས་དེ་འབད་མྱོང་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "I have never said \"I do not judge\" immediately before judging.",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་ལུ་སྐྱོན་མ་བཏོན་པའི་ཧེ་མ་«ང་གིས་སྐྱོན་མི་བཏོན་» ཟེར་སླབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 123,
+      "original": "I have never argued about how the toilet paper roll should be placed.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆབ་གསང་གི་ཤོག་ཀུའི་དྲིལ་མ་ག་དེ་སྦེ་བཞག་དགོཔ་ཨིན་ན་རྩོད་པ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 124,
+      "original": "I have never argued about the temperature of the air conditioning.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རླུང་གྱངམོ་བཟོ་འཕྲུལ་གྱི་དྲོད་ཚད་སྐོར་ལུ་རྩོད་པ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "I have never seriously argued about whether pineapple pizza should exist.",
+      "propuesta": "ང་གིས་ནམ་ཡང་པི་ཛ་གུ་ཨ་ན་ན་སི་བླུགས་ན་བཏུབ་ག་ཟེར་ནན་ཏན་སྦེ་རྩོད་པ་རྐྱབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ལགཔ་གིས་བརྡུང་བཅུག་ནི་དགའ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་པའི་སྐབས་ལགཔ་གིས་བརྡུང་བཅུག་ནི་དགའ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "I've never really enjoyed a drama that had absolutely nothing to do with me.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་དང་འབྲེལ་བ་ག་ནི་ཡང་མེད་པའི་རྙོགས་དྲ་ཅིག་ལུ་སྤྲོ་བ་དྲགས་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "ང་གིས་ནམ་ཡང་ཁུ་བ་ཞལ་འདེབས་བྱིན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁུ་བ་ཞལ་འདེབས་བྱིན་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "ང་གིས་ནམ་ཡང་མཚོ་འགྲམ་ལུ་ཉལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཙང་ཆུའི་མཐའ་མར་ཉལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "ང་གིས་ནམ་ཡང་རང་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་འཁྲིག་འདོད་ཀྱི་ཕྱོགས་ལུ་དོགས་པ་སྐྱེ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་ཡི་ག་མ་ཤེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་འཁྲིག་པ་འབད་ཡི་ག་མ་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "ང་གིས་ནམ་ཡང་ནང་ན་བཙུགས་ཚར་ཡི་ག་མ་ཤེས མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནང་ན་བཙུགས་ཚར་ཡི་ག་མ་ཤེས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "ང་གིས་ནམ་ཡང་མཐུན་ལམ་ཅིག་ནང་ལོ་2 ལས་ལྷག་སྡོད མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མཐུན་ལམ་ཅིག་ནང་ལོ་2 ལས་ལྷག་སྡོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "ང་གིས་ནམ་ཡང་ex དང་འབད་མྱོང་བའི་འཁྲིག་པ་དྲན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགའ་རོགས་ཧེ་མམ་དང་འཁྲིག་པ་འབད་མྱོང་མི་དྲན་ཏེ་མ་སྐྱོ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་ཆང་རྒྱགས་བཅུག་སྟེ་སྐད་རྐྱབ་ཚོད་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་དང་དགའ་རོགས་འབད་ནིའི་དོན་ལུ་ཆང་གིས་བཟི་བཅུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "I have never started studying seriously the night before.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆོས་རྒྱུགས་ཀྱི་ཧེ་མའི་མཚན་མོ་རྐྱངམ་ཅིག་ནང་ནན་ཏན་སྦེ་ལྷབ་ནི་འགོ་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "I have never started a diet on a Monday and sent it to hell before Wednesday.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གཟའ་ཟླ་བ་ལུ་ཟ་ཆས་ཀྱི་སྒྲིག་གཞི་འགོ་བཙུགས་ཏེ་གཟའ་ལྷག་པ་མ་རན་པར་བཞག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 139,
+      "original": "I have never started a series simply because everyone was talking about it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ག་ར་གིས་སྐོར་ལས་སླབ་དོ་ཡོདཔ་ལས་རྒྱང་མཐོང་གི་བརྙན་རིམ་ཅིག་བལྟ་ནི་འགོ་བཙུགས་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི sex toy ཐོབ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་གཞན་གྱི་འཁྲིག་པའི་རྩེད་ཆས་ཐོབ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "I have never rehearsed an argument in my imagination and won by a landslide.",
+      "propuesta": "ང་གིས་ནམ་ཡང་རང་གི་མནོ་བསམ་ནང་རྩོད་པ་ཅིག་ཚོད་བལྟ་འབད་དེ་རང་རྒྱལ་སོང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "ང་གིས་ནམ་ཡང་brothel ནང་འཛུལ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྨད་ཚོང་ཁང་ནང་འཛུལ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "I have never walked into a room and completely forgotten what I was going for.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཁང་མིག་ཅིག་ནང་འཛུལ་ཏེ་ག་ཅི་འབད་བར་འོང་ཡི་ག་རྩ་ལས་བརྗེད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "I have never handed in a paper without re-reading it because I preferred not to know.",
+      "propuesta": "ང་གིས་ནམ་ཡང་སྐྱོན་ཤེས་ནི་མི་དགའ་བས་མནོ་སྟེ་ལཱ་ཅིག་ལོག་མ་བལྟ་བར་སྤྲོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "I have never sent a mobile transfer with a concept that could be used as judicial evidence.",
+      "propuesta": "ང་གིས་ནམ་ཡང་mBoB ལས་དངུལ་སྒྱུར་ཏེ་ཁྲིམས་ཁང་ནང་དཔང་རྟགས་སྦེ་སྤྱོད་ཚུགས་པའི་བརྗོད་དོན་ཅིག་བཀོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "ང་གིས་ནམ་ཡང་འཁྲིག་སྤྱོད་ཀྱི་འཕྲིན་མི་འཛོལ་ཏེ་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་འཁྲིག་སྤྱོད་ཀྱི་འཕྲིན་མི་འཛོལ་ཏེ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 147,
+      "original": "I have never sent a \"hahahaha\" without laughing in the slightest.",
+      "propuesta": "ང་གིས་ནམ་ཡང་དགོད་མ་དགོད་པར་«ཧ་ཧ་ཧ་ཧ་» ཟེར་འཕྲིན་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིན་དུས་སྐྱུག་རླུང་བཏོན མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ལུ་འོ་བྱིནམ་ད་སྒྲེགས་པ་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "ང་གིས་ནམ་ཡང་ཆང་རྒྱགས་སྦེ ex ལུ་འཕྲིན་བཏང མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆང་གིས་བཟི་སྟེ་དགའ་རོགས་ཧེ་མམ་ལུ་འཕྲིན་བཏང་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་འཁྲིག་པ་འབད་ས་གོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ནཱ་ཡོད་པའི་མི་ཅིག་འཁྲིག་པ་འབད་ས་གོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "ང་གིས་ནམ་ཡང་ཆ་རོགས་གཉིས་འཁྲིག་པ་འབད་ས་གོ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཆ་རོགས་གཉིས་འཁྲིག་པ་འབད་ས་གོ་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 152,
+      "original": "I have never listened to the same song so many times that I ended up hating it.",
+      "propuesta": "ང་གིས་ནམ་ཡང་གླུ་གཞས་གཅིག་ལན་ལེ་ཤ་ཉན་ཏེ་མ་དགའ་བའི་ཚུན་ལུ་ལྷོད་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "I have never waited for pay day as if it were Christmas.",
+      "propuesta": "ང་གིས་ནམ་ཡང་ཟླ་རིམ་གྱི་གླ་ཆ་ཐོབ་ནིའི་ཉིནམ་འདི་ལོ་གསར་བཟུམ་སྦེ་སྒུག་མ་མྱོང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "ང་གིས་ནམ་ཡང་མི་ཅིག་ཁྲུས་འབད་ས་ལྐོག་བལྟ མ་མྱོང་།",
+      "propuesta": "ང་གིས་ནམ་ཡང་མི་ཅིག་ཁྲུས་འབད་ས་ལྐོག་བལྟ་མ་མྱོང་།"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    105
+    155
   ]
 }
 <!-- AUDIT-END -->
