@@ -112,6 +112,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -641,11 +647,270 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 126,
       "original": "Hver ætti sinn eigin raunveruleikaþátt?",
       "propuesta": "Hver er líklegast til að fá sinn eigin raunveruleikaþátt?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Hvort myndirðu frekar taka skot úr loðnum nafla eða tungukyssta tannlausa manneskju?",
+      "propuesta": "Hvort myndirðu frekar taka skot úr loðnum nafla eða tungukissa tannlausa manneskju?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Hvort myndirðu frekar fá fullnægingu í hvert skipti sem einhver spyr „Hvert ertu að fara?“ eða æla í hvert skipti sem lag með Herra Hnetusmjöri kemur á?",
+      "propuesta": "Hvort myndirðu frekar fá fullnægingu í hvert skipti sem einhver spyr „Hvert ertu að fara?“ eða æla yfir sjálfan þig í hvert skipti sem lag með Shakiru kemur á?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Hvort myndirðu frekar læka óvart gamla mynd hjá fyrrverandi eða senda óvart nektarmynd í vinnu-WhatsApp-grúppuna?",
+      "propuesta": "Hvort myndirðu frekar setja óvart læk við gamla mynd hjá fyrrverandi eða senda óvart nektarmynd í WhatsApp-hópinn í vinnunni?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Hvort myndirðu frekar bráðna í hvert skipti sem það rignir eða lykta ómótstæðilega girnilega fyrir hundum?",
+      "propuesta": "Hvort myndirðu frekar leysast upp þegar rigning snertir þig eða líta út eins og gómsætur matur í augum hunda?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Hvort myndirðu frekar græða fúlgur í vinnu sem allir hata eða fá skítalaun fyrir að bjarga börnum í Afríku án þess að nokkur meti það?",
+      "propuesta": "Hvort myndirðu frekar fá mjög vel launaða vinnu eingöngu vegna tengsla og láta alla hata þig fyrir það eða þræla þér út við að bjarga börnum fyrir nánast engin laun og án þess að nokkur meti það?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Hvort myndirðu frekar fá 7.500.000 kr. eða leyfa besta vini þínum að fá 150.000.000 kr.?",
+      "propuesta": "Hvort myndirðu frekar vinna 6.400.000 kr. eða að besti vinur þinn ynni 127.000.000 kr.?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Hvort myndirðu frekar taka öll skólaprófin aftur eða upplifa alla Covid-einangrunina aftur frá byrjun?",
+      "propuesta": "Hvort myndirðu frekar taka öll framhaldsskólaprófin aftur eða upplifa alla Covid-einangrunina aftur frá byrjun?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Hvort myndirðu frekar missa getuna til að beygja olnbogann eða þurfa að heilsa öllum með nasistakveðju?",
+      "propuesta": "Hvort myndirðu frekar missa getuna til að beygja olnbogana eða þurfa að heilsa öllum með nasistakveðju?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Viltu frekar sofa átta tíma á tíu mínútum, en vakna og hrópa \"Ég er brauðrist!\" stanslaust næstu þrjátíu mínúturnar, eða að þurfa aldrei að sofa, en þurfa að liggja kyrr eins og mannekkja í tvo tíma á hverjum degi?",
+      "propuesta": "Hvort myndirðu frekar sofa átta tíma á tíu mínútum en vakna öskrandi „Ég er brauðrist!“ næsta hálftímann, eða þurfa aldrei að sofa en þurfa að standa hreyfingarlaus eins og sýningardúkka í tvo tíma á dag?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Að geta orðið ósýnilegur hvenær sem þú vilt, en fötin þín eru enn sýnileg, eða geta gengið í gegnum veggi, en hringt í viðvörun þegar þú gerir það?",
+      "propuesta": "Hvort myndirðu frekar geta orðið ósýnileg manneskja hvenær sem þú vilt en fötin væru enn sýnileg, eða geta gengið í gegnum veggi en kveikt á viðvörunarkerfi í hvert skipti?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Að geta farið aftur í tímann fimm mínútur einu sinni á dag, en láta kjúkling elta þig næsta sólarhringinn, eða geta stöðvað tímann fimm mínútur á dag, en vera alveg ber með hárið?",
+      "propuesta": "Hvort myndirðu frekar geta spólað fimm mínútur til baka einu sinni á dag en verið elt af hænu næsta sólarhringinn eða stöðvað tímann í fimm mínútur á dag en misst öll líkamshárin við það?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Að geta flogið, en aðeins á hraða þess að maður gengur, eða geta fjarfært, en virðist alltaf klæddur eins og kjúklingur?",
+      "propuesta": "Hvort myndirðu frekar geta flogið en bara á gönguhraða eða geta fært þig á augabragði hvert sem er en alltaf komið klædd í kjúklingabúning?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Að í hvert skipti sem þú kemur inn í herbergi spilar sirkustónlist eða að í hvert skipti sem þú yfirgefur allir viðstaddir klappa léttir?",
+      "propuesta": "Hvort myndirðu frekar að sirkustónlist færi í gang í hvert skipti sem þú kæmir inn í herbergi eða allir klöppuðu fegnir í hvert skipti sem þú færir út?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Að í hvert skipti sem þú hnerrar detti buxurnar þínar niður eða að í hvert skipti sem þú geispur öskrar þú eins og geit?",
+      "propuesta": "Hvort myndirðu frekar að buxurnar dyttu af þér í hvert skipti sem þú hnerrar eða öskra eins og geit í hvert skipti sem þú geispar?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Hvort myndirðu frekar fá almennilegan kinnhest í hvert skipti sem landsliðið skorar eða lifa í heimi þar sem Messi fæddist í Brasilíu og Brasilía vann HM 2010?",
+      "propuesta": "Hvort myndirðu frekar fá almennilegan kinnhest frá næstu manneskju í hvert skipti sem landsliðið skorar eða lifa í heimi þar sem Messi fæddist í Frakklandi og Frakkland vann HM 2022?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Hvort myndirðu frekar láta makann fá afrit af hverjum WhatsApp-skilaboðum eða láta hamstur ákveða á hverjum morgni hvort dagurinn verði góður eða slæmur?",
+      "propuesta": "Hvort myndirðu frekar láta makann fá afrit af öllum WhatsApp-skilaboðum sem þú sendir eða láta hamstur ákveða á hverjum morgni hvort dagurinn verði góður eða skelfilegur?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Hvort myndirðu frekar hlusta í heilt ár bara á raddskilaboð sem eru að minnsta kosti 10 mínútur eða sjá nýja mynd af fyrrverandi og nýja makanum í hverri viku?",
+      "propuesta": "Hvort myndirðu frekar fá einungis raddskilaboð sem eru lengri en 10 mínútur í heilt ár eða sjá nýja mynd af fyrrverandi og nýja makanum í hverri viku?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Hvort myndirðu frekar að næsti forseti Íslands verði trúarofstækismaður eða að íslenska landsliðið í fótbolta komist aldrei aftur á HM?",
+      "propuesta": "Hvort myndirðu frekar að næsti forsætisráðherra Íslands yrði trúarofstækismaður eða að íslenska landsliðið í fótbolta kæmist aldrei aftur á HM?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Að allir litlu krakkarnir bendi á þig og fari að gráta eða að allt eldra fólkið villi þig fyrir einhvern sem skuldar þeim peninga?",
+      "propuesta": "Hvort myndirðu frekar að öll lítil börn bentu á þig og færu að gráta eða að allt eldra fólk héldi að þú værir manneskja sem skuldaði þeim peninga?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Hvort myndirðu frekar láta makann vera með nafn fyrrverandi tattúverað og neita að fjarlægja það eða láta makann neyða þig til að tattúvera nafnið sitt?",
+      "propuesta": "Hvort myndirðu frekar láta makann halda húðflúri með nafni fyrrverandi og neita að fjarlægja það eða vera með það á heilanum að láta þig húðflúra nafnið sitt?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Viltu frekar láta þinn eigin skuggi reyna að drepa þig þrisvar á dag, eða þjást af eistnasnúningi sjálfur?",
+      "propuesta": "Hvort myndirðu frekar láta þinn eigin skugga reyna að drepa þig þrisvar á dag eða fá eistnasnúning?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Hvort myndirðu frekar deita miðlungsheita en snyrtilega nágrannann með bíl eða taka tvo strætóa, leigubíl og flug til að hitta ástina í lífi þínu?",
+      "propuesta": "Hvort myndirðu frekar fara á stefnumót með lítt aðlaðandi en snyrtilegum nágranna sem á bíl eða taka tvo strætisvagna, leigubíl og flug til að hitta ástina í lífi þínu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Hvort myndirðu frekar finna alltaf fyrir því að einhver horfi á þig þegar þú kúkar eða þegar þú fróar þér?",
+      "propuesta": "Hvort myndirðu frekar finna alltaf fyrir því að einhver horfi á þig þegar þú ferð á klósettið eða þegar þú fróar þér?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "Hvort myndirðu frekar sætta þig við miðlungsferil eða miðlungs kynlíf?",
+      "propuesta": "Hvort myndirðu frekar vera miðlungs í vinnunni eða miðlungs í rúminu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Hvort myndirðu frekar lifa með rasísk viðhorf eða hómófóbísk viðhorf?",
+      "propuesta": "Hvort myndirðu frekar vera rasisti eða haldin fordómum gegn samkynhneigðu fólki?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Hvort myndirðu frekar vera hamingjusamur heimilislaus einstaklingur í demókratísku miðvesturríki Bandaríkjanna eða vera í sporum Hitlers tveimur árum fyrir sjálfsvíg hans?",
+      "propuesta": "Hvort myndirðu frekar vera hamingjusöm heimilislaus manneskja í stórborg eða vera Hitler tveimur árum fyrir sjálfsvíg hans?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "Hvort myndirðu frekar þurrka þér bara með laufblöðum eða horfa á 10 tíma af fræga-fólks sjónvarpi í hverri viku?",
+      "propuesta": "Hvort myndirðu frekar mega bara þurrka þér með laufblöðum eða þurfa að horfa á 10 tíma af slúðurþáttum um fræga fólkið í hverri viku?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Hvort myndirðu frekar geta bara pissað liggjandi eða fylla út eyðublað og eyða klukkutíma í skriffinnsku fyrir hvert kynlíf?",
+      "propuesta": "Hvort myndirðu frekar geta bara pissað liggjandi eða þurfa í hvert skipti sem þig langar í kynlíf að fylla út eyðublað og eyða klukkutíma á opinberri skrifstofu?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Hvort myndirðu frekar fá tattú á rassinn eða gat í tunguna? Af hverju?",
+      "propuesta": "Hvort myndirðu frekar fá húðflúr á rassinn eða gat í tunguna? Af hverju?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Hvort myndirðu frekar tattúvera typpi eða nafn fyrrverandi?",
+      "propuesta": "Hvort myndirðu frekar fá húðflúr af typpi eða húðflúra nafn fyrrverandi á þig?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Að þurfa að eiga samskipti eingöngu í gegnum uppspuna spakmæli eða láta öll samtöl þín enda með fáránlegu siðferði?",
+      "propuesta": "Hvort myndirðu frekar mega aðeins tjá þig með uppspunnum málsháttum eða þurfa að enda öll samtöl á fáránlegum boðskap?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Hvort myndirðu frekar brjóta saman 10 gúmmílök á hverjum degi eða borða 10 þurra piparkökukarla í morgunmat án þess að drekka neitt?",
+      "propuesta": "Hvort myndirðu frekar brjóta saman 10 gúmmílök á hverjum degi eða borða 10 mjög þurrar kexkökur í morgunmat án þess að drekka neitt?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Að þurfa að sofa með kodda sem er alltaf hlýr eða sturta með sturtuhaus sem móðgar þig á meðan þú sápur upp?",
+      "propuesta": "Hvort myndirðu frekar sofa á kodda sem er alltaf heitur eða fara í sturtu þar sem sturtuhausinn móðgar þig á meðan þú þværð þér?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Hvort myndirðu frekar tala alltaf með handbrúðu á hendinni eða eiga sílikondúkku sem eina makann þinn?",
+      "propuesta": "Hvort myndirðu frekar geta aðeins talað í gegnum handbrúðu eða eiga kynlífsdúkku úr sílikoni sem eina maka þinn?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Að þurfa að vera í risaeðlubúningi í hvert atvinnuviðtal eða mæta í hvert brúðkaup klæddur sem trúður?",
+      "propuesta": "Hvort myndirðu frekar mæta í hvert atvinnuviðtal í risaeðlubúningi eða mæta í hvert brúðkaup í trúðabúningi?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Hvort myndirðu frekar láta eitt óeyðandi 6 cm þykkt hár vaxa úr nefinu eða mega bara borða pítsu með Nutella?",
+      "propuesta": "Hvort myndirðu frekar láta eitt þykkt, óbrjótanlegt 6 cm langt hár vaxa úr nefinu eða mega bara borða pítsu með Nutella?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Hvort myndirðu frekar vera með hár í stað tanna eða tennur í stað skapahára?",
+      "propuesta": "Hvort myndirðu frekar vera með skapahár í stað tanna eða tennur í stað skapahára?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
