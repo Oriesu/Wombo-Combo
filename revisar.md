@@ -4112,7 +4112,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 20,
       "original": "ꆏ 自己赢到足以改变ꊿ生的一大笔ꎆ， ꋋꈨꑭ ꃅꐯꎆꀕꌠ赢到ꆏ那笔ꎆꌠ20倍ꎺ？",
-      "propuesta": "ꆏꎆꌩꃀ 350,000 CNY ꑌ，ꅀꅽꐋꀨꈻꌠꎆꌩꃀ 7,000,000 CNY ꑌꄻꌠꈀꑵꌋꎺ？"
+      "propuesta": "ꆏꎆꌩꃀ 335,000 CNY ꑌ，ꅀꅽꐋꀨꈻꌠꎆꌩꃀ 6,700,000 CNY ꑌꄻꌠꈀꑵꌋꎺ？"
     },
     {
       "ruta": "ios/game_data_ii.json",
@@ -5288,6 +5288,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios",
     "verdades",
     75
-  ]
+  ],
+  "pendientesLinguisticos": {
+    "descripcion": "El nuosu (ii_CN) presenta sustituciones de vocabulario incorrectas y mezcla sistemática de caracteres Han, inglés y silabario yi. La revisión de tramos incluye correcciones léxicas contrastadas con Ma/Walters (2008), CLDR y gramática, pero la redacción completa de muchas frases, en particular terminología sexual y tecnológica, aún no puede considerarse validada. Los índices siguientes son casos de codeswitching residual detectados en el tramo revisado; no son todos los posibles problemas de naturalidad.",
+    "referencias": [
+      "https://larc-iu.github.io/stedt/source/SIL-Nuosu/",
+      "https://babelstone.co.uk/Yi/pinyin.html",
+      "https://github.com/unicode-org/cldr/blob/main/common/main/ii.xml"
+    ],
+    "indices": {
+      "challenges123": [
+        51,
+        71,
+        86,
+        92,
+        99,
+        123,
+        128,
+        206,
+        299,
+        349,
+        390
+      ],
+      "quienMasProbableFrases": [
+        37,
+        39
+      ],
+      "preferencias": [
+        3,
+        9,
+        12,
+        16,
+        18,
+        22,
+        23,
+        24,
+        26,
+        30,
+        31,
+        34,
+        39,
+        40,
+        44,
+        52,
+        58,
+        59,
+        61,
+        62,
+        65,
+        68,
+        71,
+        87,
+        97,
+        101,
+        105,
+        106,
+        107,
+        108,
+        109,
+        115,
+        127,
+        128,
+        135,
+        138
+      ],
+      "verdades": [
+        73
+      ]
+    }
+  }
 }
 <!-- AUDIT-END -->
