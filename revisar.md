@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          89
+          144
         ]
       ]
     },
@@ -376,12 +376,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 89,
       "original": "Įvardyk 3 būdus paslėpti meilės įkandimą.",
       "propuesta": "Įvardyk 3 būdus paslėpti įsiurbtą mėlynę."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Įvardyk 3 būdus atpažinti kraštutinės dešinės šalininką.",
+      "propuesta": "Įvardyk 3 būdus atpažinti fašistą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Įvardyk 3 tipiškas įkyraus kabintojo frazes.",
+      "propuesta": "Įvardyk 3 tipiškas mergišiaus frazes."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Įvardyk 3 frazes, kurios pradžiugintų taip pat kaip „čia vaišina namai“.",
+      "propuesta": "Įvardyk 3 frazes, kurios pradžiugintų taip pat kaip „jau viskas apmokėta“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "Įvardyk 3 sekso automobilyje minusus.",
+      "propuesta": "Įvardyk 3 dulkinimosi automobilyje minusus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Įvardyk 3 būdus daryti oralinį seksą.",
+      "propuesta": "Įvardyk 3 būdus daryti minetą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Įvardyk 3 akimirkas, kai leistum savo pasimatymo partneriui sumokėti.",
+      "propuesta": "Įvardyk 3 atvejus, kai leidai žmogui, su kuriuo nuėjai į pasimatymą, už tave sumokėti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Įvardyk 3 priežastis vaikščioti po klubą ieškant, su kuo pasikabinti.",
+      "propuesta": "Įvardyk 3 priežastis apsukti ratą po klubą ieškant, ką pakabinti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Įvardyk 3 žmones, su kuriais sukurtum pornografinį filmą.",
+      "propuesta": "Įvardyk 3 žmones, su kuriais filmuotum porno filmą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Įvardyk 3 žmones, kuriems reikėtų vykti plaukų transplantacijai į Turkiją.",
+      "propuesta": "Įvardyk 3 žmones, kuriems reikėtų važiuoti į Turkiją persisodinti plaukų."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Įvardyk 3 dalykus, tokius pat baisius kaip pasituštinti ir suprasti, kad nėra tualetinio popieriaus.",
+      "propuesta": "Įvardyk 3 nesėkmes, tokias pat šūdinas kaip nusišikti ir suprasti, kad nėra tualetinio popieriaus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "Įvardyk 3 priežastis tuštintis į savo ranką.",
+      "propuesta": "Įvardyk 3 priežastis šikti sau į delną."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Įvardyk 3 priežastis eiti į bažnyčią su stringais.",
+      "propuesta": "Įvardyk 3 priežastis eiti į mišias su stringais."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    90
+    145
   ]
 }
 <!-- AUDIT-END -->
