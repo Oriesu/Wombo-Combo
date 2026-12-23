@@ -84,13 +84,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤢𞤲𞤭𞤥𞤫",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤢𞤲𞤭𞤥𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤷𞤢𞤨𞤭𞤼𞤢𞤤𞤶𞤭 𞤀𞤬𞤪𞤭𞤳",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤢𞥄𞤥𞤮𞤪𞤣𞤫 𞤤𞤫𞤴𞤯𞤫 𞤀𞤬𞤪𞤭𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤲𞤴𞤢𞥄𞤥𞤣𞤵𞥅𞤶𞤭 𞤺𞤢𞤲𞥆𞤣𞤢𞥄𞤯𞤭 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤊𞤵𞤤𞤩𞤫 𞤫 𞤅𞤢𞤸𞤫𞤤",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤲𞤴𞤢𞥄𞤥𞤣𞤵𞥅𞤶𞤭 𞤺𞤢𞤲𞥆𞤣𞤢𞥄𞤯𞤭 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤊𞤵𞤤𞤩𞤫 𞤫 𞤤𞤫𞤴𞤯𞤫 𞤅𞤢𞤸𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤣𞤭𞤷𞤼𞤢𞤼𞤫𞤵𞤪𞤩𞤫",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤢𞥄𞤥𞤩𞤫 𞤯𞤮𞤱𞤮𞥅𞤩𞤫 𞤤𞤫𞤴𞤯𞤫 𞤫 𞤣𞤮𞥅𞤤𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤮 𞤱𞤢𞤯𞤢𞤼𞤢 𞤧𞤮 𞤢 𞤴𞤢𞤪𞤭𞥅 𞤢𞤤𞤳𞤮𞥅𞤤 𞤯𞤵𞥅𞤯𞥆𞤵𞤥 𞤱𞤢𞤤𞥆𞤢 𞤩𞤢𞥄𞤱𞤮 𞤴𞤢𞤪𞤵𞤣𞤫 𞤥𞤵𞤥",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤮 𞤱𞤢𞤯𞤢𞤼𞤢 𞤧𞤮 𞤢 𞤴𞤢𞤪𞤭𞥅 𞤢𞤤𞤳𞤮𞥅𞤤 𞤯𞤵𞥅𞤯𞥆𞤵𞤥 𞤱𞤢𞤤𞥆𞤢 𞤩𞤢𞥄𞤱𞤮 𞤴𞤢𞤪𞤵𞤣𞤫 𞤥𞤵𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤧𞤤𞤮𞤺𞤢𞤲𞤶𞤭 𞤨𞤵𞤦𞤤𞤭𞤷𞤭𞤼𞤫",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤮𞤲𞤺𞤵𞤯𞤭 𞤺𞤢𞤲𞥆𞤣𞤢𞥄𞤯𞤭 𞤲𞤺𞤢𞤥 𞤴𞤫𞥅𞤴𞤣𞤫 𞤳𞤵𞥅𞤶𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤭𞤪𞤭 𞤷𞤮𞤤𞥆𞤭",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤭𞤪𞤭 𞤷𞤮𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤲𞤺𞤢𞤥 𞤱𞤮𞤨𞥆𞤵𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤲𞤺𞤢𞤥 𞤱𞤮𞤨𞥆𞤵𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤸𞤢𞥄𞤤𞤢𞥄𞤶𞤭 𞤧𞤫𞤪𞤭𞤫𞤧 𞤚𞤸𞤫 𞤅𞤭𞤥𞤨𞤧𞤮𞤲𞤧 𞤩𞤫 𞤴𞤭𞤥𞤩𞤫 𞤯𞤵𞥅𞤯𞤩𞤫 𞤢𞤲𞥆𞤣𞤭",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤮𞤲𞥆𞤺𞤮𞤤 𞤺𞤢𞤲𞥆𞤣𞤢𞥄𞤲𞤺𞤮𞤤 𞤫 𞤧𞤫𞥅𞤪𞤭𞥅 𞤚𞤸𞤫 𞤅𞤭𞤥𞤨𞤧𞤮𞤲𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤬𞤭𞤶𞤮𞥅𞤩𞤫 𞤬𞤮𞥅𞤼𞤦𞤢𞤤𞥆 𞤀𞤬𞤪𞤭𞤳",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤬𞤭𞤶𞤮𞥅𞤩𞤫 𞤦𞤢𞤤𞥆𞤢𞤤 𞤳𞤮𞤴𞤯𞤫 𞤀𞤬𞤪𞤭𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤵𞥅𞤼𞤮𞤪𞤯𞤫 𞤥𞤭𞤧𞤭𞤳",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤵𞥅𞤼𞤮𞤪𞤯𞤫 𞤶𞤭𞤥𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤬𞤭𞤶𞤭𞤪𞤯𞤫 𞤼𞤢𞥄𞤦𞤢𞤤",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤬𞤭𞤶𞤭𞤪𞤯𞤫 𞤼𞤢𞥄𞤦𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤥𞤢𞤪𞤹𞤵𞤫𞤧 𞤢𞤤𞤳𞤮𞥅𞤤",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤭𞤲𞤯𞤫 𞤲𞤶𞤢𞤪𞤢𞤥 𞤢𞤤𞤳𞤮𞥅𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤵𞥅𞤶𞤫 𞤳𞤵𞥅𞤼𞤮𞤪𞤼𞤫𞥅𞤯𞤫 𞤫 𞤤𞤫𞥅𞤧𞤮",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤳𞤵𞥅𞤶𞤫 𞤳𞤵𞥅𞤼𞤮𞤪𞤼𞤫𞥅𞤯𞤫 𞤫 𞤤𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤫𞤴𞤯𞤫 𞤀𞤬𞤪𞤭𞤳 𞤦𞤢𞤲𞤲𞤺𞤫 𞤸𞤭𞤪𞤲𞤢𞥄𞤲𞤺𞤫",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤫𞤴𞤯𞤫 𞤀𞤬𞤪𞤭𞤳 𞤦𞤢𞤲𞥆𞤺𞤫 𞤸𞤭𞤪𞤲𞤢𞥄𞤲𞤺𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤫𞤴𞤯𞤫 𞤫 𞤮𞤪𞤣𞤪𞤫 𞤢𞤤𞤬𞤢𞤦𞤫𞤼𞤭𞤳",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤫𞤴𞤯𞤫 𞤫 𞤣𞤫𞤺𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤢𞤤𞤳𞤵𞤤𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤨𞤫𞤪𞤧𞤮𞤲𞥆𞤢𞤺𞤫𞤧 𞤚𞤸𞤫 𞤅𞤭𞤥𞤨𞤧𞤮𞤲𞤧",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤴𞤭𞤥𞤩𞤫 𞤫 𞤧𞤫𞥅𞤪𞤭𞥅 𞤚𞤸𞤫 𞤅𞤭𞤥𞤨𞤧𞤮𞤲𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤲𞤴𞤢𞥄𞤥𞤣𞤵𞥅𞤶𞤭 𞤀𞤧𞤭𞤫",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤲𞤴𞤢𞥄𞤥𞤣𞤵𞥅𞤶𞤭 𞤀𞤧𞤭𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤨𞤮𞤧𞤭𞤼𞤭𞤮𞤲𞤧 𞤑𞤢𞤥𞤢𞤧𞤵𞤼𞤪𞤢",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤢𞥄𞤦𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤑𞤢𞤥𞤢𞤧𞤵𞤼𞤪𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤢𞥄𞤦𞤭 𞤺𞤮𞤯𞥆𞤭 𞤱𞤭𞤴𞤣𞤫 '𞤴𞤢𞤪𞤵𞤣𞤫'; 𞤫𞤿𞤨𞤪𞤫𞤧𞥆𞤭𞤮𞤲𞤧 𞤣𞤵𞥅 𞤶𞤢𞤩𞤢𞥄𞤥𞤢",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤤𞤢𞥄𞤦𞤭 𞤺𞤮𞤯𞥆𞤭 𞤱𞤭𞤴𞤣𞤫 '𞤴𞤢𞤪𞤵𞤣𞤫'; 𞤸𞤢𞥄𞤤𞤢𞥄𞤶𞤭 𞤺𞤢𞤲𞥆𞤣𞤢𞥄𞤯𞤭 𞤣𞤵𞥅 𞤶𞤢𞤩𞤢𞥄𞤥𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤧𞤵𞤨𞤫𞤪𞤸𞤫𞤪𞤮𞤧",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤸𞤫𞤪𞤮'𞤫𞤲 𞤶𞤮𞤺𞤭𞥅𞤩𞤫 𞤣𞤮𞥅𞤤𞤫 𞤳𞤫𞥅𞤪𞤭𞥅𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "𞤉 𞤼𞤵𞤪𞤲, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤦𞤮𞤲𞤩𞤫 𞤫 𞤬𞤭𞤤𞤥",
+      "propuesta": "𞤘𞤮𞥅𞤼𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞥅𞤼𞤮, 𞤭𞤲𞥆𞤣𞤫𞥅 𞤦𞤮𞤲𞤩𞤫 𞤫 𞤬𞤭𞤤𞤥"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
