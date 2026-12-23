@@ -164,7 +164,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          499
         ]
       ]
     },
@@ -1759,12 +1759,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 388,
       "original": "누군가 자는 동안 성적으로 장난친 적 없어",
       "propuesta": "누군가 자는 동안 짓궂은 장난을 친 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "나는 숨을 쉬어 본 적이 없다",
+      "propuesta": "숨을 쉬어 본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "하루 생활비보다 비싼 물건을 훔쳐 본 적 없어",
+      "propuesta": "7만 원 넘는 물건을 훔쳐 본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "악기 하나라도 제대로 배워 본 적 없어",
+      "propuesta": "악기를 연주할 줄 알았던 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "독재자에게 연민을 느낀 적 없어",
+      "propuesta": "독재자에게 호감을 느낀 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "섹스하다 현장에서 들킨 적 없어",
+      "propuesta": "현행범으로 딱 걸린 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "약에 취한 채 집에 들어오다 들킨 적 없어",
+      "propuesta": "대마에 취한 채 집에 들어오다 들킨 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "시댁이나 처가 식구에게 섹스하다 들킨 적 없어",
+      "propuesta": "장인이나 장모, 시부모에게 섹스하다 들킨 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "내 술 사진을 SNS에 올린 적 없어",
+      "propuesta": "내 술잔 사진을 인스타그램에 올린 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "급성 알코올 중독에 걸린 적 없어",
+      "propuesta": "급성 알코올 중독으로 혼수상태에 빠진 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "다 같이 아는 떼창곡을 이웃이 들을 만큼 크게 틀어 놓고 섹스해 본 적 없어",
+      "propuesta": "레게톤을 들으면서 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "약에 취한 채 섹스해 본 적 없어",
+      "propuesta": "대마에 취한 채 섹스해 본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "약에 너무 취해서 몸을 못 가눌 정도로 망가진 적 없어",
+      "propuesta": "대마에 취해 얼굴이 창백해지고 심하게 몸이 안 좋아진 적 없어"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    500
   ]
 }
 <!-- AUDIT-END -->
