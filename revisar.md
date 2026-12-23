@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          149
+          204
         ]
       ]
     },
@@ -2122,12 +2122,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 149,
       "original": "Surenk laisvojo stiliaus repo dvikovą su žaidėju, kurio vardas ----.",
       "propuesta": "Surenk freestyle repo dvikovą su žaidėju, kurio vardas ----."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "10 sekundžių apsimesk masturbuojantis pirmą rastą daiktą.",
+      "propuesta": "10 sekundžių imituok, kad ranka masturbuoji pirmą rastą daiktą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Pasidaryk asmenukę su keisčiausiu rastu daiktu ir nusiųsk mamai.",
+      "propuesta": "Pasidaryk selfie su keisčiausiu rastu daiktu ir nusiųsk mamai."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Nusifotografuok išryškinęs dvigubą pagurklį ir nusiųsk žmogui, kuris tau patinka.",
+      "propuesta": "Nusifotografuok išryškinęs dvigubą pagurklį ir nusiųsk savo simpatijai."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Pamėgdžiok orgazmą vokiškai.",
+      "propuesta": "Suvaidink orgazmą vokiškai."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Paskambink atsitiktiniam žmogui ir pamėgdžiok orgazmą patiriantį senuką.",
+      "propuesta": "Paskambink atsitiktiniam žmogui ir pamėgdžiok senyvo žmogaus orgazmą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Paskambink pirmam kontaktui iš M raidės (išskyrus mamą) ir padainuok „Happy Birthday“. Jei padarysi, išrink ką nors, kas padainuos kitą dainą.",
+      "propuesta": "Paskambink pirmam kontaktui, kurio vardas prasideda raide M (mama nesiskaito), ir padainuok „Su gimimo diena“. Jei padarysi, išrink ką nors, kas padainuos kitą dainą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Nusiųsk kam nors „WhatsApp“ balso žinutę ir apsimesk, kad patiri geriausią savo orgazmą.",
+      "propuesta": "Nusiųsk kam nors „WhatsApp“ balso žinutę, kurioje suvaidini geriausią savo orgazmą."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Prisiglaudęs pašok su žaidėju iš dešinės.",
+      "propuesta": "Pasitrindamas užpakaliu pašok su žaidėju iš dešinės."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "30 sekundžių atkišk užpakalį, kad grupė nubalsuotų, ar tavo užpakalis puikus.",
+      "propuesta": "30 sekundžių atkišk užpakalį, kad grupė nubalsuotų, ar turi puikią šikną."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    150
+    205
   ]
 }
 <!-- AUDIT-END -->
