@@ -162,6 +162,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -3330,11 +3336,39 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 714,
       "original": "취업면접에 야하게 입고 간 적 없어.",
       "propuesta": "취업 면접에 야하게 입고 간 적 없어."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "후미",
+      "propuesta": "작은 만"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "야자열매",
+      "propuesta": "코코넛"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "곰",
+      "propuesta": "흑곰"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "화면",
+      "propuesta": "스크린"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
