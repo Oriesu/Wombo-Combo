@@ -138,7 +138,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          299
         ]
       ]
     },
@@ -522,12 +522,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "Козуп турганда кылган 3 нерсеңди айт",
       "propuesta": "Сексуалдык жактан козуп турганда кылган 3 нерсеңди айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Студенттик алмашууга барып, секс көбүрөөк болот деп ойлогон 3 жерди ата",
+      "propuesta": "Студенттик алмашууга барып, секс көбүрөөк болоруна ишенген 3 жерди ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Жуунбай коюшуң мүмкүн болгон жылдагы 3 күндү ата",
+      "propuesta": "Душ кабыл албай турганыңды алдын ала билген жылдын 3 күнүн ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Дейт үчүн идеалдуу 3 жерди айт",
+      "propuesta": "Сүйүү жолугушуусу үчүн эң ылайыктуу 3 жерди айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Bad boy/bad girl вайбы бар 3 атты айт",
+      "propuesta": "Көчөдө өзүн кыйын көрсөткөн, понтчул кызга же жигитке жарашкан 3 атты айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Күнүмдүк жашоодогу сени козгогон 3 нерсени айт",
+      "propuesta": "Күнүмдүк жашоодогу сени сексуалдык жактан козгогон 3 буюмду айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Нимфоман адам менен сүйлөшүүнүн 3 көйгөйүн айт",
+      "propuesta": "Секске көз каранды адам менен сүйлөшүп жүрүүнүн 3 көйгөйүн айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Өнөктөшүң менен балдарыңды телефон обоюна койбогонго 3 себеп айт",
+      "propuesta": "Өнөктөшүң менен балдарыңдын сүрөтүн телефондун экранына койбогонго 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "Жашооңдо сөзсүз керек болгон 3 айлык жазылууну ата",
+      "propuesta": "Жашооңдо сөзсүз керек болгон, ай сайын акы төлөнүүчү 3 жазылууну ата"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    300
   ]
 }
 <!-- AUDIT-END -->
