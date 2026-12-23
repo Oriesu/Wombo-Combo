@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1956,11 +1962,123 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "E, baš nemaš sreće: napravi #### burpeeja",
       "propuesta": "E, baš nemaš sreće: napravi #### marinaca"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, izaberi igrača iz protivničkog tima. Zatvorenih očiju treba dodirom prepoznati 3 predmeta koja mu daš. Ako pogriješi makar jednom, njegov tim gubi rundu. Ako pogodi sva tri, tvoj tim gubi.",
+      "propuesta": "----, izaberi igrača iz protivničkog tima. Zatvorenih očiju treba dodirom prepoznati 3 predmeta koja mu/joj daš. Ako pogriješi makar jednom, njegov/njezin tim gubi rundu. Ako pogodi sva tri, tvoj tim gubi."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Svaki tim bira predstavnika koji izlazi iz prostorije. Zatim svaki tim sakrije 3 predmeta u odjeću ili uz sebe nekih igrača. S povezom na očima predstavnici imaju 2 minuta da pronađu predmete protivničkog tima. Rundu osvaja onaj tko pronađe više.",
+      "propuesta": "Svaki tim bira predstavnika koji izlazi iz prostorije. Zatim svaki tim sakrije 3 predmeta na tijelima svojih igrača. S povezom na očima predstavnici imaju 2 minute da pronađu predmete protivničkog tima. Rundu osvaja tim koji pronađe više."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Svaki tim bira igrača s najboljim bedrima. Njih dvoje se natječu u čučnjevima. Tko napravi više u 20 sekundi osvaja duel.",
+      "propuesta": "Svaki tim bira igrača s najboljim bedrima. Njih dvoje se natječu u čučnjevima. Tko napravi više u 20 sekundi pobjeđuje."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Svaki tim ima 30 sekundi da zapiše pjesme koje sadrže riječ „ples“. Tim koji zapiše manje pjesama gubi rundu.",
+      "propuesta": "Svaki tim ima 30 sekundi da zapiše što više pjesama koje sadrže riječ „ples“. Tim koji zapiše manje pjesama gubi rundu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Tko je najnedavnije započeo novi posao? Tim te osobe gubi rundu.",
+      "propuesta": "Tko je posljednji započeo novi posao? Tim te osobe gubi rundu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Rundu dobiva tim s igračem koji kod sebe ima najviše keša.",
+      "propuesta": "Rundu dobiva tim s igračem koji kod sebe ima najviše gotovine."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Prvi tim koji pronađe predmet na S, drugi na R i treći na B dobiva rundu.",
+      "propuesta": "Rundu dobiva tim koji prvi pronađe jedan predmet na slovo S, jedan na R i jedan na B."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Igrač kome mobitel ima najviše zauzetog prostora donosi rundu svom timu.",
+      "propuesta": "Rundu osvaja tim igrača koji ima najviše zauzetog prostora na mobitelu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Prvi igrač koji može pomaziti kućnog ljubimca osvaja rundu za svoj tim. Ako ga nema, može pomaziti osobu koja čita.",
+      "propuesta": "Prvi igrač koji pomazi kućnog ljubimca u kući osvaja rundu za svoj tim. Ako ga nema, pomazite osobu koja ovo čita."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Prvi tim koji snimi grupni selfie na kojem svi rade istu gestu pobjeđuje.",
+      "propuesta": "Pobjeđuje prvi tim koji snimi zajedničku fotografiju na kojoj svi rade istu grimasu ili gestu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Prvi igrač koji pokaže slatku fotografiju iz perioda kada je bio/bila mali/mala donosi rundu svom timu.",
+      "propuesta": "Prvi igrač koji pokaže slatku fotografiju iz djetinjstva donosi rundu svom timu."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Rundu dobiva tim s više igrača koji nisu desnoruki.",
+      "propuesta": "Rundu dobiva tim s najviše ljevorukih igrača."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Rundu dobiva tim koji najsporije i najdramatičnije otpjeva „Sretan rođendan ti“.",
+      "propuesta": "Rundu dobiva tim koji najsporije i najdramatičnije otpjeva „Sretan rođendan“."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Rundu osvaja tim koji zajedno otpjeva više refrena pjesama s Dore.",
+      "propuesta": "Rundu osvaja tim koji zajedno otpjeva najviše refrena pjesama s Eurovizije."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Rundu dobiva tim s igračem koji ima najskuplji outfit.",
+      "propuesta": "Rundu dobiva tim s igračem koji nosi najskuplju odjeću."
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Tko je najnedavnije prekinuo vezu? Tim te osobe gubi rundu.",
+      "propuesta": "Tko je posljednji prekinuo vezu? Tim te osobe gubi rundu."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
