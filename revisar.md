@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -225,12 +225,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "'오늘 내가 쏜다'만큼 기분 좋아지는 말 3가지를 말해봐",
       "propuesta": "‘계산은 이미 끝났습니다’만큼 기분 좋아지는 말 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "오늘 밤 네 은밀한 부위를 넣고 싶은 곳 3군데를 말해봐",
+      "propuesta": "오늘 밤 네 성기를 넣을 곳 3군데를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "데이트 상대가 계산하게 두는 순간 3가지를 말해봐",
+      "propuesta": "데이트 상대가 계산하게 뒀던 순간 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "클럽에서 후크업 상대를 찾아 헤맬 이유 3가지를 말해봐",
+      "propuesta": "클럽을 돌아다니며 밤을 함께 보낼 상대를 찾을 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "가족 모임에 티팬티만 입고 갈 이유 3가지를 말해봐",
+      "propuesta": "티팬티만 입고 미사에 갈 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "다음 데이트에 버터를 챙겨갈 이유 3가지를 말해봐",
+      "propuesta": "다음 틴더 데이트에 버터를 챙겨갈 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "전 애인과 찍은 사진을 지울 이유 3가지를 말해봐",
+      "propuesta": "전 애인과 찍은 사진을 지우지 않을 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "특정 사람에게 SNS 스토리를 숨길 이유 3가지를 말해봐",
+      "propuesta": "특정 사람에게 인스타 스토리를 숨길 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "잠깐 해변에서 장사하는 단기 알바를 할 이유 3가지를 말해봐",
+      "propuesta": "해변 산책로에서 팔찌를 파는 단기 알바를 할 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "동성도 괜찮을 것 같다고 느끼는 이유 3가지를 말해봐",
+      "propuesta": "동성과 데이트할 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "섹스 파트너 관계를 깔끔하게 유지할 기본 규칙 3가지를 말해봐",
+      "propuesta": "섹스도 하는 친구 사이를 잘 유지할 기본 규칙 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "이 문장을 3가지로 완성해: '며칠 전에 가족 모임에 간 이유는...'",
+      "propuesta": "이 문장을 3가지로 완성해: '며칠 전에 미사에 간 이유는...'"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2초 만에 끝났을 때 둘러댈 핑계 3가지를 말해봐",
+      "propuesta": "2초 만에 사정했을 때 둘러댈 핑계 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "카카오톡을 쓸 이유 3가지를 말해봐",
+      "propuesta": "텔레그램을 쓸 이유 3가지를 말해봐"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "상의 탈의하고 있을 이유 3가지를 말해봐",
+      "propuesta": "가슴을 드러낸 채 다닐 이유 3가지를 말해봐"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
