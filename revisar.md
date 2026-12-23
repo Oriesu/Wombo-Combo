@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -336,12 +336,278 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 73,
       "original": "પાર્ટીમાં મફત ડ્રિંક્સ મેળવવાની 3 રીત કહો",
       "propuesta": "પાર્ટીમાં મફત પીણાં મેળવવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "ગઈ રાતના હૂક-અપને ઘરમાંથી વિદાય કરવાની 3 રીત કહો",
+      "propuesta": "ગઈ રાતે જેની સાથે સંબંધ બાંધ્યો હતો એને ઘરમાંથી વિદાય કરવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "પાર્ટીમાં વર્જિન ઓળખવાની 3 રીત કહો",
+      "propuesta": "પાર્ટીમાં ક્યારેય સેક્સ ન કર્યું હોય એવી વ્યક્તિ ઓળખવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "હિકી છુપાવવાની 3 રીત કહો",
+      "propuesta": "પ્રેમના ચુંબનથી પડેલું નિશાન છુપાવવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "વર્જિનિટી ગુમાવવાની 3 રીત કહો",
+      "propuesta": "પહેલી વાર શારીરિક સંબંધ બાંધવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "બિયર રેડતો બારટેન્ડર બોલે એવી 3 સામાન્ય લાઇન્સ કહો",
+      "propuesta": "નવા પ્રેમસંબંધો બાંધવામાં હોશિયાર માણસ કોઈને પટાવવા જેવાં 3 વાક્યો બોલે તે કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "એવી 3 લાઇન્સ કહો જેને સાંભળીને «આ ઘર તરફથી છે» જેટલી ખુશી થાય",
+      "propuesta": "એવાં 3 વાક્યો કહો જેને સાંભળીને «આ અમારા તરફથી મફત છે» સાંભળવા જેટલી ખુશી થાય"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "3 લાઇન્સ કહો જે જૉબ ઇન્ટરવ્યૂ અને સેક્સ-ટોય પાર્ટી બંનેમાં ચાલે",
+      "propuesta": "3 વાક્યો કહો જે નોકરીની મુલાકાત અને જાતીય રમકડાંની પાર્ટી બંનેમાં ચાલે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "કાર સેક્સના 3 નુકસાન કહો",
+      "propuesta": "ગાડીમાં સેક્સ કરવાના 3 ગેરફાયદા કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "માથી કંડોમ છુપાવવાની 3 જગ્યાઓ કહો",
+      "propuesta": "માથી કંડોમ છુપાવી શકાય એવી 3 જગ્યાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "3 જગ્યાઓ કહો જ્યાં આજે રાતે પોતાનો લિંગ નાખવાનો છે",
+      "propuesta": "આજે રાતે તારું શિશ્ન નાખવાનું છે એવી 3 જગ્યાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "માસ્ટરબેટ કરવાની 3 અજીબ જગ્યાઓ કહો",
+      "propuesta": "હસ્તમૈથુન કરવાની 3 વિચિત્ર જગ્યાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "બ્લોજૉબ આપવાની 3 રીત કહો",
+      "propuesta": "મુખમૈથુન કરવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "સવારની ઇરેકશન સંભાળવાની 3 રીત કહો",
+      "propuesta": "સવારના શિશ્નોત્થાનને સંભાળવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "ટોયલેટમાં મળતા 3 સુખદ પળ કહો",
+      "propuesta": "શૌચાલયમાં મળતી 3 સુખદ પળો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "3 પ્રસંગ કહો જ્યારે ડેટ પર સામેના માણસને તારો બિલ ભરવા દીધો",
+      "propuesta": "3 પ્રસંગ કહો જ્યારે મુલાકાતે સામેની વ્યક્તિને તારું બિલ ભરવા દીધું હોય"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "માસ્ટરબેટ કરવાની 3 પરફેક્ટ પળો કહો",
+      "propuesta": "હસ્તમૈથુન કરવાની 3 ઉત્તમ પળો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "પોતાની નગ્ન ફોટો લેવા માટેની 3 યોગ્ય ક્ષણો કહો",
+      "propuesta": "પોતાનો નગ્ન ફોટો લેવા માટેની 3 યોગ્ય ક્ષણો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "ક્લબમાં હૂક-અપ શોધતા ફરવાના 3 કારણ કહો",
+      "propuesta": "ક્લબમાં કોઈની સાથે પ્રેમસંબંધ બાંધવા માટે ફરતા રહેવાના 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "પોતાની દાદી સાથે ઓર્ગી કરવાના 3 કારણ કહો",
+      "propuesta": "પોતાની દાદી સાથે સામૂહિક સેક્સ કરવાના 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "3 કારણ કહો જેના માટે તને જૉબમાંથી કાઢી શકાય",
+      "propuesta": "3 કારણ કહો જેના માટે તને નોકરીમાંથી કાઢી શકાય"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "શ્રદ્ધાંજલિ કે શોકસભામાં ઇરેકશન થવાના 3 કારણ કહો",
+      "propuesta": "શોકસભામાં શિશ્નોત્થાન થવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "પ્લમ્બરની પાછળનો ભાગ ચીરમાં ફસાવી શકાય એવી 3 વસ્તુઓ કહો",
+      "propuesta": "પાણીની નળીઓનું કામ કરનારના પેન્ટમાંથી દેખાતી નિતંબની તિરાડમાં નાખી શકાય એવી 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 132,
+      "original": "3 વસ્તુઓ કહો જેને સેક્સ દરમિયાન વાપરવા માંગે",
+      "propuesta": "સેક્સ દરમિયાન તું વાપરવા માંગે એવી 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "G અક્ષરથી શરૂ થતા 3 બ્રાન્ડ્સ કહો",
+      "propuesta": "ગ અક્ષરથી શરૂ થતા 3 દેશોનાં નામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "3 વાનગીઓ કહો જે તું વારંવાર બનાવે છે પણ Gordon Ramsay કદાચ થૂંકી દે",
+      "propuesta": "3 વાનગીઓ કહો જે તું વારંવાર બનાવે છે પણ ગોર્ડન રેમ્ઝી કદાચ થૂંકી દે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "3 જીવતા બચવાની ચેલેન્જ કહો જેમાં તું પહેલો આવી શકે",
+      "propuesta": "જીવતા બચવાના એવા 3 પડકારો કહો જેમાં તું જીતી શકે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "ટોયલેટ કાગળ ખતમ થઈ ગયું છે એ ખબર પડવાથી પણ ખરાબ 3 દગા કહો",
+      "propuesta": "હાજત કર્યા પછી ટોયલેટ પેપર ખતમ થઈ ગયું હોય એના કરતાં પણ ખરાબ 3 બાબતો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "કોઈ ધાર્મિક જગ્યાએ thong પહેરીને જવાના 3 કારણ કહો",
+      "propuesta": "ધાર્મિક સ્થળે થોંગ પહેરીને જવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "આગલી ડેટિંગ-ઍપ ડેટ પર માખણ લઈ જવાના 3 કારણ કહો",
+      "propuesta": "ટિન્ડર પર નક્કી થયેલી તારી આગામી મુલાકાતે માખણ લઈ જવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "એક્સની ફોટા હજુ રાખવાના 3 કારણ કહો",
+      "propuesta": "પોતાના ભૂતપૂર્વ પ્રેમી કે પ્રેમિકા સાથેના ફોટા હજુ રાખવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "નિપલ ન ચાટવાના 3 કારણ કહો",
+      "propuesta": "સ્તનની ડીંટડી ન ચાટવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "પોતાની સ્ટોરીઝ કોઈથી છુપાવ કરવાના 3 કારણ કહો",
+      "propuesta": "ઇન્સ્ટાગ્રામ પરની પોતાની સ્ટોરીઝ કોઈથી છુપાવવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans અકાઉન્ટ ખોલવાના 3 કારણ કહો",
+      "propuesta": "ઓન્લીફૅન્સ પર ખાતું ખોલવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "તારી ડાબી બાજુના ખેલાડીનું OnlyFans બહુ ચાલે તેના 3 કારણ કહો",
+      "propuesta": "તારી ડાબી બાજુના ખેલાડીનું ઓન્લીફૅન્સ ખાતું બહુ લોકપ્રિય થાય એનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "તારો મેસેજ સીન કરીને છોડી દેવાના 3 કારણ કહો",
+      "propuesta": "કોઈ તારો સંદેશો વાંચીને પણ જવાબ ન આપે એનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "રસ્તો પાર કરીને બીજી બાજુ ચાલ્યા જવાના 3 કારણ કહો",
+      "propuesta": "પોતાના જ લિંગની વ્યક્તિ સાથે પ્રેમની મુલાકાતે જવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "ઓર્ગીમાં જોડાવાના 3 કારણ કહો",
+      "propuesta": "સામૂહિક સેક્સમાં જોડાવાનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "મિત્રો-વિથ-બેનિફિટ્સ ચાલે તે માટેના 3 મૂળ નિયમો કહો",
+      "propuesta": "પ્રેમની પ્રતિબદ્ધતા વિનાના જાતીય મિત્રસંબંધને જાળવવાના 3 મૂળ નિયમો કહો"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
