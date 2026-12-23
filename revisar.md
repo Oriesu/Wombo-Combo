@@ -89,13 +89,49 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Հերթով դուրս գալը չեղարկելու արդարացումներ ասեք",
+      "propuesta": "Հերթով գիշերային ժամանցը չեղարկելու արդարացումներ ասեք"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Հերթով «Կարգին հաղորդում»-ից հայտնի արտահայտություններ ասեք",
+      "propuesta": "Հերթով «Կարգին հաղորդումից» հայտնի արտահայտություններ ասեք"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Հերթով ալկոհոլի բրենդներ անվանեք",
+      "propuesta": "Հերթով ալկոհոլային խմիչքների ապրանքանիշեր անվանեք"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Հերթով «խմել» բառի հոմանիշներ ասեք (արտահայտություններն էլ են հաշվում)",
+      "propuesta": "Հերթով «խմել» բառի հոմանիշներ ասեք (ժարգոնային արտահայտություններն էլ են հաշվում)"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
