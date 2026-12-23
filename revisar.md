@@ -111,7 +111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -1426,12 +1426,271 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Cewa duk yara kanana suka nufo ka su fara kuka ko kuma duk manya su yi maka kuskure da wanda yake bi bashi?",
       "propuesta": "Duk ƙaramin yaro ya nuna ka da yatsa ya fara kuka, ko duk wani dattijo ya ɗauka kai ne wanda yake bin sa bashi?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Kowa ya yarda duniya flat ce, ko kowa ya riƙa tauna abinci da baki a buɗe?",
+      "propuesta": "Kowa ya yarda duniya shimfiɗa ce ba zagaye ba, ko kowa ya riƙa tauna abinci da baki a buɗe?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Duk WhatsApp lambobin tuntuɓa ɗinka su samu sanarwa duk lokacin da ka yi bayan gida ko duk lokacin da ka yi jima'i?",
+      "propuesta": "Duk mutanen da kake hulɗa da su a WhatsApp su samu sanarwa duk lokacin da ka yi bayan gida, ko duk lokacin da ka yi jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Mahaifiyarka ta rubuta erotic stories da kai a matsayin babban jarumi, ko surukanka su rataya hotonka tsirara a dining room?",
+      "propuesta": "Mahaifiyarka ta rubuta labaran batsa da kai a matsayin babban jarumi, ko surukanka su rataya zanen hotonka tsirara a ɗakin cin abinci?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Mahaifiyarka ta riƙa tafiya da kai da leash ko ta ɗauke ka a hannu koyaushe?",
+      "propuesta": "Mahaifiyarka ta riƙa ja ka da igiya lokacin tafiya ko ta riƙa ɗaukar ka a hannunta koyaushe?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Masoyinka ya saka jaka a kanka duk lokacin da kuke jima'i, ko bayan haka ya ba ka performance review?",
+      "propuesta": "Masoyinka ya rufe kanka da jaka duk lokacin da kuke jima'i, ko bayan kowane lokaci ya ba ka maki bisa yadda ka yi?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Masoyinka ya riƙe tattoo na sunan tsohon masoyinsa ya ƙi cirewa, ko ya nace sai ka yi tattoo na sunansa?",
+      "propuesta": "Masoyinka ya riƙe zanen sunan tsohon masoyinsa a jikinsa ya ƙi cirewa, ko ya nace sai ka zana sunansa a jikinka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "Masoyinka ya kasance da lover ɗaya da yake ƙauna, ko lovers da yawa sosai da ba ya ƙauna?",
+      "propuesta": "Masoyinka ya kasance da masoyi ɗaya da yake ƙauna, ko masoya da yawa sosai da ba ya ƙauna?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Shin za ku gwammace inuwar ku ta yi ƙoƙarin kashe ku sau uku a rana, ko ku sha azabar gori da kanku?",
+      "propuesta": "Inuwarka ta yi ƙoƙarin kashe ka sau uku a rana ko ƙwayar maraininka ta murɗe ta jawo maka azaba?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "Tusarka ta yi sauti kamar horn na mota, ko duk lokacin da ka yi fitsari ka yi ihu irin na Tarzan?",
+      "propuesta": "Tusarka ta yi sauti kamar ƙahon mota, ko duk lokacin da ka yi fitsari ka yi ihu irin na Tarzan?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Ka fita da maƙwabcinka wanda ba shi da kyau sosai amma yana wanka kuma yana da mota, ko ka hau bas biyu, metro da jirgin ƙasa don ganin masoyin rayuwarka?",
+      "propuesta": "Ka fita soyayya da maƙwabcinka wanda ba shi da kyau sosai amma yana wanka kuma yana da mota, ko ka hau bas biyu da jiragen ƙasa biyu don ganin masoyin rayuwarka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "Ka ji ana kallonka duk lokacin da ka yi bayan gida ko duk lokacin da ka yi al'aura?",
+      "propuesta": "Ka ji ana kallonka duk lokacin da ka yi bayan gida ko duk lokacin da ka yi wasa da al'aura?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "A yi maka cancel a bainar jama'a bisa kuskure, ko kada ka sake samun jima'i ta baki?",
+      "propuesta": "A ƙi hulɗa da kai a bainar jama'a bisa kuskure, ko kada ka sake samun jima'i ta baki?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Ka zama bawan millionaire mai kirki, ko masoyin cikakken ɗan iska?",
+      "propuesta": "Ka zama bawan wani mai kuɗin miliyoyi mai kirki, ko masoyin cikakken ɗan iska?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Ka zama fuskar campaign na anti-vaccine ko campaign na ƙaryata climate change?",
+      "propuesta": "Ka zama fuskar yaƙin neman hana allurar rigakafi ko yaƙin neman ƙaryata sauyin yanayi?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Ka zama ƙwararren musician da drugs suka lalata gaba ɗaya, ko musician matsakaici mai cikakkiyar lafiya?",
+      "propuesta": "Ka zama ƙwararren mawaƙi da miyagun ƙwayoyi suka lalata gaba ɗaya, ko mawaƙi matsakaici mai cikakkiyar lafiya?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Ka zama shugaban wata ƙungiyar bautar mutum ko shugaba na drug cartel? Bayyana dalilinka",
+      "propuesta": "Ka zama shugaban wata ƙungiyar bautar mutum ko shugaban ƙungiyar masu safarar miyagun ƙwayoyi? Bayyana dalilinka"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "Ka zama suppository ko burushin bayan gida?",
+      "propuesta": "Ka zama maganin da ake turawa ta dubura ko burushin bayan gida?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Ka zama marar gida mai farin ciki a wani babban birni, ko shugaban kama-karya shekaru biyu kafin mutuwarsa?",
+      "propuesta": "Ka zama marar gida mai farin ciki a wani babban birni, ko ka zama Hitler shekaru biyu kafin ya kashe kansa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Ka zama vegan ko feminist?",
+      "propuesta": "Ka zama wanda ba ya cin duk wani abinci na dabba ko mai fafutukar 'yancin mata?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "Ka kasance virgin har ƙarshen rayuwa ko ka samu cancer?",
+      "propuesta": "Ka rayu har abada ba ka taɓa yin jima'i ba ko ka kamu da cutar daji?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Ka iya yin fitsari kana kwance kawai, ko duk lokacin da kake son jima'i ka cika form ka yi awa ɗaya a ofishin gwamnati?",
+      "propuesta": "Ka iya yin fitsari kana kwance kawai, ko duk lokacin da kake son jima'i sai ka cika takardar neman izini ka yi awa ɗaya a ofishin gwamnati?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Ka yi tattoo a ɗuwawunka ko piercing a harshe? Me ya sa?",
+      "propuesta": "Ka yi zanen dindindin a ɗuwawunka ko a huda harshenka don saka kayan ado? Me ya sa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Ka yi tattoo na azzakari ko sunan tsohon masoyinka?",
+      "propuesta": "Ka yi zanen azzakari a fatar jikinka ko na sunan tsohon masoyinka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 119,
+      "original": "Ka samu gashin wani shahararren ɗan siyasa mai ban mamaki ko girar wata shahararriyar mai zane mai kauri?",
+      "propuesta": "Ka samu gashin kan Donald Trump ko girar Frida Kahlo?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Kasancewar sadarwa ta musamman ta hanyar karin magana da aka ƙirƙira ko duk tattaunawar ku ta ƙare da ɗabi'a mara kyau?",
+      "propuesta": "Ka iya yin magana kawai da karin maganar da ka ƙirƙira, ko ka riƙa rufe kowace hira da wani darasi na banza?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Ka ninka fitted sheets 10 kowace rana ko ka ci crackers busassu 10 a breakfast ba tare da shan komai ba?",
+      "propuesta": "Ka ninka zanen gado mai roba a gefuna guda 10 kullum ko ka ci busassun biskit guda 10 da safe ba tare da shan komai ba?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Dole ne kuyi barci tare da matashin kai wanda ko da yaushe dumi ko shawa tare da kan shawa wanda ke zagin ku yayin da kuke sabulu?",
+      "propuesta": "Ka yi barci bisa matashin kai mai zafi koyaushe, ko ka yi wanka a ƙarƙashin famfon da ke zagin ka yayin wanka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Koyaushe ka yi magana ta hand puppet, ko silicone sex doll ta zama masoyinka kaɗai?",
+      "propuesta": "Kullum ka yi magana ta bakin ɗan tsana da ake sakawa a hannu, ko ɗan tsana na jima'i na silikoni ya zama masoyinka kaɗai?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Dole ne a saka tufafin dinosaur zuwa kowane hira na aiki ko nuna har zuwa kowane bikin aure da aka yi ado a matsayin mai zane?",
+      "propuesta": "Ka sa kayan kwaikwayon dabbar dinosaur a kowace ganawar neman aiki, ko ka je kowane bikin aure sanye da kayan mai barkwanci?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Wani babban ƙwaro ya riƙa kewaye ka kamar wata, ko duk lokacin da za ka fita sai ka ciro makullin gidanka daga duburar doki?",
+      "propuesta": "Wata babbar ƙudan zuma ta riƙa zagaya ka kamar wata, ko duk lokacin da za ka fita sai ka ciro makullin gidanka daga duburar doki?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Ka samu allergy mai tsanani ga sukari ko ga jima'i ta baki?",
+      "propuesta": "Ka samu rashin jituwa da sukari mai tsanani, ko rashin jituwa da jima'i ta baki?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Ka yi foreplay mara kyau da abokanka ko foreplay mai ban mamaki da kakanninka?",
+      "propuesta": "Ka yi munanan wasannin motsa sha'awa kafin jima'i da abokanka, ko masu matuƙar daɗi da kakanninka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Ka yi shekara ɗaya kana tsaftace bayan gidan kurkuku, ko ka yi wata 3 a asibitin ƙwaƙwalwa bisa kuskure?",
+      "propuesta": "Ka yi aikin tsaftace bandakunan kurkuku shekara ɗaya, ko ka yi wata 3 a asibitin tabin hankali bisa kuskure?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Ka kalli wani yana jima'i ko a kalle ka?",
+      "propuesta": "Ka kalli wani yana jima'i ko wani ya kalle ka kana yin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "Ka rayu da boxing gloves a hannunka ko swim fins a ƙafafunka?",
+      "propuesta": "Ka yi rayuwa da safar hannun damben hannu ko takalmin iyo mai fika a ƙafafunka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Ka rayu a al'ummar '1984' ko cikin cikakkiyar rashin doka?",
+      "propuesta": "Ka rayu a al'ummar labarin '1984' ko cikin cikakkiyar rashin doka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Ka rayu a duniya babu batsa ko duniya da ake ba kowa damar aikata laifi sau ɗaya a shekara?",
+      "propuesta": "Ka rayu a duniyar da babu batsa ko a duniyar da ake yi wa kowa izinin aikata laifi kwana ɗaya a shekara kamar a fim ɗin The Purge?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
