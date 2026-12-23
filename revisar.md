@@ -111,7 +111,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          74
+          145
         ]
       ]
     },
@@ -1118,12 +1118,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "Ke tout ti timoun yo lonje dwèt sou ou epi yo kòmanse kriye oswa ke tout moun ki pi gran yo konfonn ou ak yon moun ki dwe yo lajan?",
       "propuesta": "Tout ti timoun lonje dwèt sou ou epi yo kòmanse kriye, oswa tout granmoun aje pran w pou yon moun ki dwe yo lajan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Manman w ekri istwa erotik ak ou kòm pèsonaj prensipal oswa bèlparan w kenbe yon tablo ou toutouni nan sal manje yo?",
+      "propuesta": "Manman w ekri istwa erotik kote ou se pèsonaj prensipal la oswa paran mennaj ou gen yon penti ki montre w toutouni nan sal manje yo?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Manman w mennen w mache ak yon las oswa pote w nan bra l toutan?",
+      "propuesta": "Manman w mennen w mache ak yon kòd tankou yon chen oswa pote w nan bra l toutan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Mennaj ou kriye pandan sèks oswa joure w, epi mwen vle di JOURe w seryezman?",
+      "propuesta": "Mennaj ou kriye pandan sèks oswa joure w, epi se JOURe w toutbon?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Mennaj ou kenbe non ansyen mennaj li tatoo sou kò li epi li refize retire l, oswa li obsede pou fè w tatoo non pa li?",
+      "propuesta": "Mennaj ou kenbe non ansyen mennaj li tatwe sou kò l epi li refize retire l, oswa li obsede pou fè w tatwe non pa l?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Èske ou ta pito gen pwòp lonbraj ou eseye touye ou twa fwa pa jou, oswa soufri torsion tèstikul tèt ou?",
+      "propuesta": "Pwòp lonbraj ou eseye touye w twa fwa pa jou oswa ou soufri paske youn nan grenn ou yo tòde?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Youn nan bèlparan w rayi w ak tout kè li oswa li vrèman atire avè w epi sa vizib anpil?",
+      "propuesta": "Youn nan paran mennaj ou rayi w ak tout kè l oswa li santi yon gwo atraksyon pou ou epi li montre sa klè?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "Reenkane kòm tibebe ansyen mennaj ou oswa kòm chen ki pi kontan nan mond lan?",
+      "propuesta": "Refèt kòm tibebe ansyen mennaj ou oswa kòm chen ki pi kontan nan mond lan?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Sèvitè yon milyonè ki gen bon kè oswa mennaj yon moun ki se yon vrè salòp?",
+      "propuesta": "Esklav yon milyonè ki gen bon kè oswa mennaj yon moun ki se yon vrè salòp?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Figi yon kanpay antivaksen oswa figi yon kanpay ki di chanjman klimatik pa egziste?",
+      "propuesta": "Figi yon kanpay kont vaksen oswa figi yon kanpay ki di chanjman klimatik pa egziste?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "Chèf yon sekt oswa chèf yon katèl dwòg? Esplike repons ou",
+      "propuesta": "Chèf yon sèk relijye oswa chèf yon katèl dwòg? Esplike repons ou"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Yon moun san kay men kontan nan yon eta Demokrat nan Midwès Etazini, oswa Hitler de zan anvan li touye tèt li?",
+      "propuesta": "Yon moun san kay ki kontan nan yon gwo vil, oswa Hitler de zan anvan li touye tèt li?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "Vegan oswa feminis?",
+      "propuesta": "Pa manje okenn pwodui ki soti nan bèt oswa defann dwa fanm?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 116,
+      "original": "Tatoo bouda w oswa fè yon piercing nan lang ou? Poukisa?",
+      "propuesta": "Tatwe bouda w oswa pèse lang ou pou mete yon bijou ladan l? Poukisa?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "Tatoo yon penis oswa non ansyen mennaj ou?",
+      "propuesta": "Fè yon tatouaj ki reprezante yon penis oswa youn ki gen non ansyen mennaj ou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Dòmi chak swa ak yon moustik ap fè bzzz nan zòrèy ou oswa tande 'Choucoune' nan fon chak fwa yon moun pale avè w?",
+      "propuesta": "Dòmi chak swa ak yon moustik ap fè bzzz nan zòrèy ou oswa tande 'Baby Shark' ap jwe nan fon chak fwa yon moun pale avè w?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Èske w oblije kominike sèlman atravè pwovèb envante oswa fè tout konvèsasyon ou fini ak yon moral absid?",
+      "propuesta": "Pale sèlman ak pwovèb ou envante oswa oblije fini tout konvèsasyon ak yon leson moral ki pa gen sans?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "Èske w oblije dòmi ak yon zòrye ki toujou cho oswa douch ak yon douch ki joure w pandan w ap savon?",
+      "propuesta": "Dòmi ak yon zòrye ki toujou cho oswa benyen anba yon tèt douch k ap joure w pandan w ap savon kò w?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Toujou pale atravè yon maryonèt nan men oswa gen yon poupe seksyèl silikon kòm sèl mennaj ou?",
+      "propuesta": "Toujou pale atravè yon maryonèt ou mete nan men w oswa gen yon poupe silikon kòm sèl patnè seksyèl ou?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Èske w oblije mete yon kostim dinozò nan chak entèvyou travay oswa parèt nan chak maryaj abiye tankou yon kloun?",
+      "propuesta": "Oblije mete yon kostim dinozò nan chak entèvyou travay oswa parèt nan chak maryaj abiye tankou yon kloun?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Gen yon sèl plim nen 6 cm, epè epi enposib pou kase, oswa sèlman manje pizza ak Nutella?",
+      "propuesta": "Gen yon sèl pwal nen 6 cm, epè epi enposib pou kase, oswa gen dwa manje pitza ak Nutella sèlman?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Gen move jwèt avan sèks ak zanmi w oswa jwèt avan sèks ekstraòdinè ak granparan w?",
+      "propuesta": "Fè yon move jwèt anvan sèks ak zanmi w oswa yon jwèt anvan sèks ekstraòdinè ak granparan w?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "Gen plim pibyen nan plas dan oswa dan nan plas plim pibyen?",
+      "propuesta": "Gen pwal pati prive w nan plas dan oswa dan nan plas pwal pati prive w?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Viv nan yon mond san porno oswa nan yon mond kote The Purge fèt yon fwa pa ane?",
+      "propuesta": "Viv nan yon mond san pònografi oswa nan yon mond kote The Purge fèt yon fwa pa ane?"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Vomi chak fwa ou leve oswa soufri enkontinans?",
+      "propuesta": "Vomi chak fwa ou leve oswa pa ka kontwole lè w pipi?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    75
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
