@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          359
         ]
       ]
     },
@@ -7185,12 +7185,1146 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤳𞤢𞤱𞤼𞤭𞥅𞤯𞤮",
       "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤪𞤫𞤧𞤭𞥅𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤧𞤫𞤿 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤶𞤭𞤲𞤧𞤭 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤥𞤭 𞤢𞤲𞥆𞤣𞤭 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤮𞥅𞤲 𞤼𞤢𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤥𞤭 𞤢𞤲𞥆𞤣𞤭 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤮𞥅𞤲 𞤼𞤢𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤱𞤮𞥅𞤣𞤯𞤮 𞤧𞤵𞤳𞤢𞥄𞤩𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤱𞤮𞥅𞤣𞤯𞤮 𞤧𞤵𞤳𞤢𞥄𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤺𞤮𞥅𞤼𞤮 𞤥𞤮 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤺𞤮𞤯𞥆𞤮 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤫 𞤥𞤵𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤺𞤮𞥅𞤼𞤮 𞤥𞤮 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤺𞤮𞤯𞥆𞤮 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤫 𞤥𞤵𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤥𞤫𞤲𞤧𞤼𞤪𞤵𞤢𞤼𞤭𞤮𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫 𞤥𞤭𞥅𞤲 𞤱𞤢𞤤𞥆𞤢 𞤺𞤭𞤯𞤮 𞤢𞤥 𞤱𞤮𞤲𞤭 𞤫 𞤲𞤣𞤭𞤴𞤢𞤥 𞤤𞤫𞤱𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤫𞤿 𞤢𞤥 𞤷𞤢𞤺𞥆𞤢𞤤 𞤥𞤭𞤲 𞤧𞤫𞥅𞤪𞤼𞤭",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤺𞤭𞤯𞤮 𞤢𞤥 𞤩𞤫𞤲𞥆𞤵𞤯𞤮 𞤷𞤢𞤺𞥆𞤢𞤤 𞤥𞤭𞤲 𞤧𞤫𞥅𞤪𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤼𞤢𞤱𞤢 𞤨𞤫𞤼 𞤢𞤥 𞤱𞤮𞤲𞤭 𞤫 𞤧𞤵𞥅𞤣𞤵",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤼𞤢𞤱𞤢 𞤣𞤢𞤦𞥆𞤢 𞤧𞤢𞥄𞤪𞤫 𞤢𞤥 𞤱𞤮𞤲𞤭 𞤫 𞤧𞤵𞥅𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤷𞤮𞤱𞤮𞤪𞤳𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤺𞤮𞤤𞥆𞤮𞤣𞤭𞥅𞤯𞤮 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤬𞤢𞤥𞤭𞤤𞤴 𞤥𞤫𞤥𞤦𞤫𞤪.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤫 𞤩𞤫𞤴𞤲𞤺𞤵 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤼𞤮𞤵𞤪𞤭𞤧𞤼",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤭𞤤𞥆𞤮𞥅𞤱𞤮 𞤤𞤫𞤴𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤧𞤢𞥄𞤪𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤧𞤢𞥄𞤪𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤤𞤢𞤣𞥆𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤤𞤢𞤣𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤣𞤮𞤱 𞤦𞤮𞤲𞥆𞤫𞤼 𞤥𞤮𞤼𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤣𞤮𞤱 𞤣𞤢𞤯𞤢𞤤 𞤮𞤼𞤮 𞤴𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤷𞤭𞤲𞤫𞤥𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤧𞤵𞥅𞤣𞤵 𞤲𞤣𞤢𞥄𞤪𞤭𞤪𞤣𞤫 𞤬𞤭𞤤𞤥𞤶𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤥𞤮𞤼𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤥𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤧𞤵𞥅𞤣𞤵 𞤨𞤢𞤪𞤫𞤲𞤼𞤧 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤧𞤵𞥅𞤣𞤵 𞤯𞤢𞥄𞤲𞤭𞤪𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤺𞤮𞤤𞥆𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤺𞤮𞤤𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤨𞤭𞤧𞤷𞤭𞤲𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤲𞤣𞤭𞤴𞤢𞤥 𞤤𞤮𞥅𞤼𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤦𞤫𞤢𞤷𞤸",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤧𞤫𞤪𞤢 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤲𞤮𞤳𞥆𞤵 𞤨𞤵𞤦𞤤𞤭𞤷",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤲𞤮𞤳𞥆𞤵 𞤴𞤭𞤥𞤩𞤫 𞤬𞤮𞤬"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 200,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤼𞤫𞤲𞤼",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤧𞤵𞥅𞤣𞤵 𞤤𞤫𞤨𞥆𞤢𞥄𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 201,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤣𞤮𞤱 𞤼𞤢𞤦𞤤𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤣𞤮𞤱 𞤼𞤢𞥄𞤦𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 202,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤼𞤢𞤱𞤢 𞤲𞤫𞤯𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤱𞤮𞤲𞤭 𞤧𞤢𞥄𞤪𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤼𞤢𞤱𞤢 𞤲𞤫𞤯𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤱𞤮𞤲𞤭 𞤧𞤢𞥄𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 203,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤼𞤢𞤱𞤢 𞤥𞤭𞤯𞤮 𞤲𞤣𞤢𞥄𞤪𞤢 𞤨𞤮𞤪𞤲𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤼𞤢𞤱𞤢 𞤥𞤭𞤯𞤮 𞤲𞤣𞤢𞥄𞤪𞤢 𞤨𞤮𞤪𞤲𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 204,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤴𞤭𞤯𞤢𞥄 𞤯𞤵𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤴𞤭𞤯𞤢𞥄 𞤯𞤵𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤥𞤮𞤳𞤭𞤲𞤺 𞥃𞤭𞥃𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤰𞤵𞤩𞤵𞤣𞤫 𞤼𞤢𞤦𞤢𞥄 𞤫 𞥃𞤭𞥃𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 206,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤥𞤮𞤳𞤭𞤲𞤺 𞤫 𞤨𞤢𞤪𞤫𞤲𞤼𞤧 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤰𞤵𞤩𞤵𞤣𞤫 𞤼𞤢𞤦𞤢𞥄 𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 207,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤥𞤮𞤳𞤭𞤲𞤺 𞤫 𞤬𞤢𞤥𞤭𞤤𞤴 𞤥𞤫𞤥𞤦𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤰𞤵𞤩𞤵𞤣𞤫 𞤼𞤢𞤦𞤢𞥄 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤫 𞤩𞤫𞤴𞤲𞤺𞤵 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 208,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤥𞤮𞤳𞤭𞤲𞤺 𞤥𞤢𞤪𞤭𞤶𞤵𞤢𞤲𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤰𞤵𞤩𞤵𞤣𞤫 𞤥𞤢𞤪𞤭𞤶𞤵𞤢𞤲𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "I have never spent money to save myself a ridiculous amount of effort.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤮𞤩𞤵𞤣𞤫 𞤷𞤫𞥅𞤣𞤫 𞤲𞤺𞤢𞤥 𞤥𞤭 𞤱𞤢𞥄𞤧𞤢 𞤱𞤢𞤯𞤣𞤫 𞤺𞤮𞤤𞥆𞤫 𞤨𞤢𞤥𞤢𞤪𞤫 𞤼𞤢𞤲."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤷𞤫𞥅𞤣𞤫 𞤷𞤮𞤲𞤷𞤭 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮 𞤩𞤵𞤪𞤯𞤫 𞤪𞤫𞤲𞤼 𞤤𞤫𞤱𞤪𞤵 𞤺𞤮𞥅𞤼𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤷𞤫𞥅𞤣𞤫 𞤷𞤮𞤲𞤷𞤭 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮 𞤩𞤵𞤪𞤯𞤫 𞤷𞤫𞥅𞤣𞤫 𞤬𞤮𞤼𞤣𞤫 𞤫 𞥕𞥐𞥐 𞤣𞤮𞤤𞤢 𞤀𞤥𞤫𞤪𞤭𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 212,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤮𞤢𞤲𞤵𞤣𞤫 𞤫 𞤣𞤢𞥄𞤲𞤣𞤫 𞤥𞤢𞤱𞤲𞤣𞤫 𞤧𞤢𞤲𞥆𞤫 𞤲𞤣𞤫𞤪 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤵𞤤𞥆𞤵𞤣𞤫 𞤫 𞤣𞤢𞥄𞤲𞤣𞤫 𞤥𞤢𞤱𞤲𞤣𞤫 𞤧𞤢𞤲𞥆𞤫 𞤲𞤣𞤫𞤪 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "I have never tapped something expecting it to work again.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤴𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤧𞤫𞤯𞥆𞤢 𞤼𞤢𞤱𞤢 𞤥𞤭𞤯𞤮 𞤯𞤢𞤥𞤭𞤲𞤢 𞤲𞤣𞤫 𞤱𞤢𞤯𞤼𞤢 𞤺𞤮𞤤𞥆𞤵𞤣𞤫."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 214,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤵𞤤𞥆𞤵𞤣𞤫 𞤦𞤮𞤧𞥆 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤵𞤤𞥆𞤵𞤣𞤫 𞤩𞤢𞤥𞤯𞤮 𞤢𞤥 𞤫 𞤺𞤮𞤤𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤢𞤾𞤫𞤵𞤣𞤫 𞤾𞤭𞤣𞤫𞤮 𞤨𞤮𞤪𞤲𞤮 𞤫 𞤬𞤢𞤾𞤮𞤵𞤪𞤭𞤼𞤫𞤧",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤮𞥅𞤬𞤼𞤵𞤣𞤫 𞤱𞤭𞤣𞤫𞤱𞤮𞥅 𞤨𞤮𞤪𞤲𞤮 𞤫 𞤳𞤵𞥅𞤶𞤫 𞤯𞤫 𞤥𞤭 𞤩𞤵𞤪𞤭 𞤴𞤭𞤯𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "I have never stored a grocery bag inside another grocery bag.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤧𞤢𞥄𞤳𞤵 𞤧𞤮𞥅𞤣𞤵𞤺𞤮𞤤 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤫 𞤧𞤢𞥄𞤳𞤵 𞤧𞤮𞥅𞤣𞤵𞤺𞤮𞤤 𞤺𞤮𞤯𞥆𞤮."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "I have never kept an empty box for months because \"it's sure to be useful for something.\"",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤮𞥅𞤬𞤼𞤵𞤣𞤫 𞤦𞤮𞥅𞤤𞤭𞤱𞤢𞤤 𞤥𞤫𞤸𞤮𞤤 𞤤𞤫𞤱𞤪𞤵𞥅𞤶𞤭 𞤯𞤵𞥅𞤯𞥆𞤭 𞤧𞤢𞤦𞤵 𞤥𞤭𞤯𞤮 𞤱𞤭𞤴𞤢 '𞤯𞤵𞤥 𞤲𞤢𞤬𞤢𞤼𞤢 𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤺𞤮𞤯𞥆𞤫'."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "I have never talked to a pet as if they perfectly understood all my problems.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤶𞤫𞥅𞤱𞤼𞤵𞤣𞤫 𞤫 𞤣𞤢𞤦𞥆𞤢 𞤧𞤵𞥅𞤣𞤵 𞤢𞤥 𞤦𞤢𞤲𞤢 𞤮 𞤬𞤢𞥄𞤥𞤭𞥅 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤢𞤥 𞤬𞤮𞤬."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "I have never taken 30 practically identical photos to end up uploading the first one.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤬𞤮𞤼𞤮𞥅𞤶𞤭 𞥓𞥐 𞤯𞤭 𞤲𞤶𞤭𞤯𞤭 𞤲𞤮 𞤺𞤮𞥅𞤼𞤭 𞤳𞤢𞤣𞤭 𞤥𞤭 𞤲𞤫𞤤𞤣𞤵 𞤬𞤮𞤼𞤮 𞤢𞤪𞤢𞤲𞤮."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 220,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤧𞤫𞤿𞤵𞤢𞤤 𞤫 𞤧𞤫𞤷𞤮𞤲𞤣𞤢𞤪𞤴 𞤧𞤷𞤸𞤮𞥅𞤤 𞤱𞤢𞤤𞥆𞤢 𞤵𞤲𞤭𞤾𞤫𞤪𞤧𞤭𞤼𞤴",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤶𞤢𞥄𞤥𞤭'𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤩𞤵𞤣𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤩𞤫 𞤲𞤣𞤫𞤪 𞤼𞤮𞤭𞤤𞤫𞤼 𞤷𞤤𞤵𞤦",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤩𞤵𞤣𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤩𞤫 𞤲𞤣𞤫𞤪 𞤧𞤵𞥅𞤣𞤵 𞤷𞤢𞤷𞥆𞤭𞤪𞤣𞤵 𞤫 𞤲𞤮𞤳𞥆𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤶𞤫𞤥𞥆𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 222,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤤𞤢𞥄𞤱𞤮𞤤 𞤲𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤫𞤼𞤭𞥅 𞤳𞤭𞤧𞥆𞤵𞤣𞤫 𞤳𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤮𞤺𞤣𞤫 𞤲𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤫𞤼𞤭𞥅 𞤥𞤵𞥅𞤧𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 223,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞥄𞤧𞤣𞤫 𞤷𞤤𞤢𞤧𞥆 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤢𞤤𞤢𞥄 𞤨𞤫𞤪𞤥𞤭𞤧𞥆𞤭𞤮𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞥄𞤧𞤣𞤫 𞤴𞤢𞤸𞤣𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤢𞤤𞤢𞥄 𞤴𞤢𞤥𞤭𞤪𞤮𞥅𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤵𞤣𞤭𞤧𞤥 𞤫 𞤦𞤫𞤢𞤷𞤸",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤢𞥄𞤣𞤫 𞤫 𞤧𞤫𞤪𞤢 𞤥𞤢𞥄𞤴𞤮 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤩𞤮𞤪𞤲𞤢𞥄𞤳𞤭 𞤸𞤢𞤴 𞤸𞤵𞥅𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤸𞤫𞤩𞤵𞤣𞤫 𞤼𞤭𞤼𞤶𞤮𞤦",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤭𞤤𞥆𞤭𞤲𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤺𞤮𞤯𞥆𞤮 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤩𞤫𞤪𞤯𞤫 𞤢𞤥 𞤱𞤢𞤤𞥆𞤢 𞤺𞤮𞤯𞥆𞤮 𞤱𞤢𞤯𞤢 𞤯𞤵𞤥 𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤳𞤴𞤣𞤭𞤾𞤭𞤲𞤺",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤭𞤱𞤣𞤫 𞤭𞤱𞤣𞤫 𞤫 𞤤𞤢𞥄𞤲𞤢 𞤲𞤣𞤭𞤱𞤮𞥅𞤱𞤢 𞤫 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤢𞤤 𞤤𞤫𞥅𞤬𞤲𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "I have never done bungee jumping",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤭𞤱𞤣𞤫 𞤫 𞤣𞤮𞤱 𞤲𞤮𞤳𞥆𞤵 𞤼𞤮𞥅𞤱𞤯𞤮 𞤼𞤢𞤱𞤢 𞤩𞤫 𞤳𞤢𞤩𞥆𞤭 𞤳𞤢𞤥 𞤫 𞤩𞤮𞤺𞥆𞤮𞤤 𞤣𞤭𞤤𞥆𞤮𞤼𞤮𞥅𞤲𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤫𞤿𞤼𞤭𞤲𞤺",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤫𞤤𞤣𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤩𞤢𞤼𞤢𞤳𞤵𞥅𞤶𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤲𞤮𞤱𞤦𞤮𞤢𞤪𞤣𞤭𞤲𞤺",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤣𞤮𞤱 𞤢𞤤𞥆𞤵𞤱𞤢𞤤 𞤫 𞤩𞤵𞥅𞤩𞤪𞤭 𞤣𞤢𞤲𞤫𞥅𞤶𞤭 𞤤𞤫𞤧 𞤬𞤫𞤤𞥆𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤵𞤪𞤬𞤭𞤲𞤺",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤣𞤮𞤱 𞤢𞤤𞥆𞤵𞤱𞤢𞤤 𞤫 𞤦𞤢𞤤𞥆𞤵𞤶𞤫 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤮𞤨𞤤𞤫𞤧𞥆",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤼𞤢𞤱𞤢 𞤩𞤫𞤪𞤯𞤫 𞤢𞤥 𞤩𞤮𞤪𞤲𞤢𞥄𞤳𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 233,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤣𞤫 𞤦𞤵𞤪𞤨𞤭𞤲𞤺 𞤷𞤮𞤲𞤼𞤫𞤧𞤼",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤣𞤫 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤷𞤮𞤪𞤼𞤵𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤤𞤭𞤾𞤫 𞤫 𞤚𞤱𞤭𞤼𞤷𞤸",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤮𞤤𞥆𞤵𞤣𞤫 𞤳𞤮 𞤥𞤭𞤯𞤮 𞤱𞤢𞤯𞤢 𞤫 𞤧𞤢𞤸𞤢𞥄 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤚𞤱𞤭𞤼𞤷𞤸"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 235,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤴𞤮𞤩𞤢𞥄𞤴 𞤦𞤭𞤤𞥆",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤲𞤮𞤳𞥆𞤵 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤴𞤮𞤩𞤢𞥄𞤴 𞤳𞤮 𞤥𞤭 𞤬𞤮𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤼𞤪𞤭𞤨𞤼𞤫𞤢𞤧𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤭𞤤𞥆𞤵𞤣𞤫 𞤩𞤢𞤲𞤣𞤵 𞤳𞤢𞤣𞤭 𞤭𞤼𞥆𞤵𞤣𞤫 𞤷𞤮𞤤𞤼𞤫 𞤢𞤥 𞤴𞤫𞥅𞤧𞤮 𞤴𞤭𞤥𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤸𞤪𞤫𞥅𞤧𞤮𞤥𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤼𞤢𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "I have never given a presentation without having previously read the slide that was assigned to me.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤸𞤢𞥄𞤤𞤢 𞤴𞤫𞥅𞤧𞤮 𞤴𞤭𞤥𞤩𞤫 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤼𞤢𞤪𞤢𞥄𞤤𞤭 𞤳𞤢𞥄𞤴𞤭𞤼 𞤸𞤮𞤤𞥆𞤭𞤼𞤺𞤮𞤤 𞤲𞤺𞤢𞤤 𞤥𞤭 𞤬𞤮𞤼𞤭 𞤸𞤢𞥄𞤤𞤣𞤫."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "I have never taken a photo of food and when I finished taking it it was already cold.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤬𞤮𞤼𞤮 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤸𞤢𞥄 𞤲𞤣𞤫 𞤥𞤭 𞤼𞤭𞤥𞥆𞤭𞤲𞤭 𞤯𞤵𞤥 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤲𞤣𞤵 𞤩𞤵𞥅𞤩𞤭𞥅."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "I have never taken a photo after training because for ten minutes it seemed like I was strong.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤬𞤮𞤼𞤮 𞤩𞤢𞥄𞤱𞤮 𞤺𞤮𞤤𞥆𞤫 𞤩𞤢𞤲𞤣𞤵 𞤧𞤢𞤦𞤵 𞤫 𞤸𞤮𞤶𞤮𞤥𞤢𞥄𞤶𞤭 𞤧𞤢𞤨𞥆𞤮 𞤥𞤭 𞤴𞤭'𞤭𞤲𞤮𞥅 𞤳𞤮 𞤥𞤭𞤯𞤮 𞤧𞤫𞤥𞥆𞤦𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤵𞤣𞤫 𞤤𞤭𞤧𞤼 𞤴𞤭𞤥𞤩𞤫 𞤬𞤮𞤬 𞤩𞤫 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤥𞤵𞤥-𞤫𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤭𞤲𞥆𞤣𞤵𞤣𞤫 𞤭𞤲𞤯𞤫 𞤴𞤭𞤥𞤩𞤫 𞤬𞤮𞤬 𞤩𞤫 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤥𞤵𞥅𞤧𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤫 𞤥𞤵𞤥-𞤫𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤨𞤪𞤮𞤾𞤮𞤳𞤫 𞤴𞤵𞤱𞤵𞤣𞤫 𞤲𞤺𞤢𞤥 𞤶𞤮𞤳𞥆𞤵 𞤴𞤢𞤪𞤵𞤣𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤥𞤭 𞤴𞤵𞤱𞤭 𞤫 𞤢𞤲𞥆𞤭𞤴𞤢 𞤲𞤺𞤢𞤥 𞤶𞤮𞤳𞥆𞤵 𞤴𞤢𞤪𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤮𞤺𞤣𞤫 𞤨𞤮𞤤𞤭𞤷𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤮𞤺𞤣𞤫 𞤨𞤮𞤤𞤭𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 244,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤷𞤤𞤢𞤧𞥆 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤣𞤪𞤵𞤲𞤳",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤥𞤢𞤲𞥆𞤺𞤭 𞤢𞤤𞤳𞤮𞥅𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 245,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤷𞤤𞤢𞤧𞥆 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤸𞤭𞤺𞤸",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫 𞤼𞤢𞤱𞤢 𞤳𞤵𞥅𞤶𞤫 𞤲𞤶𞤢𞤥𞤲𞤣𞤭 𞤲𞤶𞤢𞤸𞤭𞥅 𞤫 𞤸𞤮𞥅𞤪𞤫 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "I have never gone to class just because they took roll call.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤵 𞤼𞤢𞤲 𞤧𞤢𞤦𞤵 𞤩𞤫 𞤤𞤭𞤥𞤢𞤼𞤢 𞤶𞤢𞤲𞥆𞤺𞤮𞥅𞤩𞤫."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "I have never gone to do a procedure convinced that I had all the papers and I have been missing exactly the paper I needed.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤱𞤢𞤯𞤣𞤫 𞤺𞤮𞤤𞥆𞤫 𞤦𞤭𞤪𞤮 𞤼𞤢𞤱𞤢 𞤥𞤭𞤯𞤮 𞤥𞤭𞥅𞤶𞤭𞥅 𞤳𞤮 𞤥𞤭 𞤪𞤮𞥅𞤲𞤣𞤭𞥅 𞤳𞤢𞥄𞤴𞤭𞤼𞤢𞥄𞤶𞤭 𞤬𞤮𞤬, 𞤳𞤢𞤣𞤭 𞤳𞤢𞥄𞤴𞤭𞤼 𞤺𞤮𞥅𞤼𞤮𞤤 𞤲𞤣𞤫 𞤥𞤭 𞤧𞤮𞤳𞤤𞤭 𞤽𞤢𞤳𞥆𞤭."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤧𞤼𞤪𞤭𞤨 𞤷𞤤𞤵𞤦",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤧𞤵𞥅𞤣𞤵 𞤩𞤫 𞤲𞤣𞤭𞤤𞥆𞤭𞤲𞤼𞤢 𞤩𞤢𞤲𞤣𞤵 𞤳𞤢𞤣𞤭 𞤩𞤫 𞤭𞤼𞥆𞤢 𞤷𞤮𞤥𞤷𞤭 𞤴𞤫𞥅𞤧𞤮 𞤴𞤭𞤥𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 250,
+      "original": "I have never gone to an exam depending more on faith than knowledge.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤶𞤢𞤪𞥆𞤢𞤦𞤵𞤴𞤫𞥅 𞤼𞤢𞤱𞤢 𞤥𞤭𞤯𞤮 𞤸𞤮𞥅𞤤𞤭𞥅 𞤀𞤤𞥆𞤢 𞤩𞤵𞤪𞤭 𞤳𞤮 𞤥𞤭 𞤢𞤲𞥆𞤣𞤭."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤬𞤫𞤧𞤼𞤭𞤾𞤢𞤤",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤶𞤵𞥅𞤤𞤣𞤫 𞤺𞤭𞤥𞤫 𞤥𞤢𞤱𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 252,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤸𞤮𞤼𞤫𞤤 𞤲𞤺𞤢𞤥 𞤧𞤫𞤿 𞤼𞤢𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤮𞤼𞤫𞤤 𞤲𞤺𞤢𞤥 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤼𞤢𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤼𞤮𞤭𞤤𞤫𞤼 𞤲𞤣𞤫 𞤦𞤭𞤤𞥆 𞤱𞤢𞤪𞤭 𞤲𞤺𞤢𞤥 𞤺𞤮𞤯𞥆𞤮 𞤴𞤮𞤩𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤧𞤵𞥅𞤣𞤵 𞤷𞤢𞤷𞥆𞤭𞤪𞤣𞤵 𞤲𞤣𞤫 𞤷𞤫𞥅𞤣𞤫 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤰𞤢𞤥𞤼𞤫𞥅 𞤲𞤺𞤢𞤥 𞤺𞤮𞤯𞥆𞤮 𞤴𞤮𞤩𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 254,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤷𞤭𞤲𞤫𞤥𞤢 𞤫 𞤺𞤮𞤯𞥆𞤮 𞤥𞤢𞤭𞤲𞤤𞤴 𞤲𞤺𞤢𞤥 𞤥𞤫𞤥𞤣𞤫 𞤥𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤲𞤣𞤢𞥄𞤪𞤣𞤫 𞤬𞤭𞤤𞤥 𞤫 𞤺𞤮𞤯𞥆𞤮 𞤼𞤢𞤲 𞤲𞤺𞤢𞤥 𞤥𞤫𞤥𞤣𞤫 𞤥𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 255,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤨𞤧𞤴𞤷𞤸𞤮𞤤𞤮𞤺𞤭𞤧𞤼",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤣𞤮𞤳𞤼𞤮𞥅𞤪 𞤸𞤢𞤳𞥆𞤭𞤤𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 256,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤷𞤫𞤥𞤫𞤼𞤫𞤪𞤴 𞤶𞤫𞤥𞥆𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤸𞤣𞤫 𞤴𞤫𞤲𞤢𞥄𞤲𞤣𞤫 𞤶𞤫𞤥𞥆𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 257,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤤𞤢𞥄𞤱𞤮𞤤 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤢𞤤𞤢𞥄 𞤵𞤲𞤣𞤫𞤪𞤱𞤫𞤢𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤤𞤢𞥄𞤱𞤮𞤤 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤢𞤤𞤢𞥄 𞤷𞤮𞤥𞤷𞤭 𞤤𞤫𞤧𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤭𞤲𞤬𞤤𞤵𞤫𞤲𞤷𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤺𞤢𞤥 𞤧𞤫𞥅𞤪𞤼𞤵𞤣𞤫 𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤵𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤧𞤫𞥅𞤪𞤼𞤢 𞤫 𞤺𞤭𞤯𞤮 𞤥𞤵𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 259,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤭𞤲𞤧𞤵𞤤𞤼𞤵𞤣𞤫 𞤨𞤢𞤪𞤫𞤲𞤼𞤧 𞤢𞤥 𞤫 𞤺𞤮𞥅𞤲𞤺𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤮𞤴𞤪𞤵𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤢𞤥 𞤫 𞤺𞤮𞥅𞤲𞤺𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "I have never tried to fix something at home, I have made it worse and then I have pretended that it was already like that.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤢𞥄𞤣𞤫 𞤬𞤫𞥅𞤱𞤲𞤭𞤼𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤫 𞤧𞤵𞥅𞤣𞤵 𞤢𞤥, 𞤥𞤭 𞤦𞤮𞤲𞥆𞤭 𞤲𞤣𞤫 𞤳𞤢𞤣𞤭 𞤥𞤭 𞤻𞤫𞤥𞥆𞤦𞤭 𞤳𞤮 𞤲𞤣𞤫 𞤦𞤮𞤲𞥆𞤮𞥅 𞤲𞤮𞥅𞤲."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤲𞤮𞤣𞥆𞤵𞤣𞤫 𞤧𞤨𞤭𞤪𞤭𞤼.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤲𞤮𞤣𞥆𞤵𞤣𞤫 𞤺𞤭𞤲𞥆𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 262,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤤𞤭𞤺𞤣𞤫 𞤬𞤢𞤥𞤮𞤵𞤧 𞤨𞤫𞤪𞤧𞤮𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤴𞤭𞤯𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤢𞤲𞥆𞤣𞤢𞥄𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 263,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤫𞤿𞤷𞤭𞤼𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤩𞤫𞤴𞤣𞤵𞤣𞤫 𞤴𞤭𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 264,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤢𞤲𞤢𞤤 𞤧𞤫𞤿 𞤳𞤢𞤣𞤭 𞤯𞤵𞤥 𞤦𞤮𞤲𞤭",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤫𞤼𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤬𞤵𞥅𞤣𞤮 𞤳𞤢𞤣𞤭 𞤯𞤵𞤥 𞤦𞤮𞤲𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 265,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤪𞤮𞤤𞤫𞤨𞤤𞤢𞤴 𞤷𞤸𞤢𞤪𞤢𞤷𞤼𞤫𞤪 𞤲𞤣𞤫𞤪 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤻𞤫𞤥𞥆𞤦𞤵𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤺𞤮𞤯𞥆𞤮 𞤲𞤣𞤫𞤪 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤪𞤮𞤤𞤫-𞤨𞤤𞤢𞤴𞤭𞤲𞤺/𞤈𞤆𞤘 𞤺𞤢𞤥𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤲𞤣𞤫 𞤢 𞤤𞤢𞥄𞤼𞤢𞤼𞤢 𞤲𞤫𞤯𞥆𞤮 𞤥𞤭𞥅𞤶𞤢𞥄𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤧𞤨𞤭𞤲 𞤼𞤸𞤫 𞤦𞤮𞤼𞥆𞤤𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤴𞤭𞤤𞤼𞤵𞤣𞤫 𞤦𞤵𞤼𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤧𞤫𞤿𞤵𞤢𞤤 𞤣𞤭𞤧𞤺𞤵𞤧𞤼𞤭𞤲𞤺 𞤬𞤮𞥅𞤣 𞤷𞤸𞤢𞤤𞥆𞤫𞤲𞤺𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤧𞤮𞤩𞥆𞤫𞤪𞤫 𞤶𞤮𞤺𞤭𞥅𞤲𞤣𞤫 𞤲𞤴𞤢𞥄𞤥𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤦𞤫𞥅𞤪 𞤨𞤮𞤲𞤺",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤴𞤫𞤪𞤵𞤺𞤮𞤤 𞤦𞤢𞤤𞥆𞤢𞤤 𞤼𞤮𞤳𞤮𞥅𞤧𞤫𞤤 𞤫 𞤳𞤢𞥄𞤧𞤢𞥄𞤶𞤭 𞤦𞤭𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤨𞤢𞤭𞤲𞤼𞤦𞤢𞤤𞥆",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤬𞤫𞤪𞤣𞤫 𞤦𞤢𞤤𞥆𞤵𞤶𞤫 𞤨𞤫𞤲𞤼𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤧𞤼𞤪𞤭𞤨 𞤨𞤮𞤳𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤨𞤮𞤳𞤫𞤪 𞤼𞤢𞤱𞤢 𞤩𞤫 𞤭𞤼𞥆𞤢 𞤷𞤮𞤥𞤷𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤾𞤭𞤣𞤫𞤮𞤶𞤵𞤫𞤺𞤮 𞤺𞤮𞥅𞤼𞤮 𞤸𞤮𞤵𞤪𞤧 𞤩𞤵𞤪𞤯𞤫 𞥕𞥐𞥐",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤵𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞤪 𞤺𞤮𞥅𞤼𞤫 𞤱𞤢𞤳𞤼𞤵𞥅𞤶𞤭 𞤩𞤵𞤪𞤯𞤭 𞥕𞥐𞥐"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "I have never silently judged everyone on public transportation.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤻𞤢𞥄𞤱𞤣𞤫 𞤴𞤭𞤥𞤩𞤫 𞤬𞤮𞤬 𞤲𞤣𞤫𞤪 𞤸𞤢𞤳𞥆𞤭𞤤𞥆𞤫 𞤢𞤥 𞤼𞤢𞤱𞤢 𞤥𞤭𞤯𞤮 𞤴𞤢𞥄𞤪𞤢 𞤫 𞤤𞤢𞥄𞤲𞤢 𞤶𞤢𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤯𞤫𞤥𞤵𞤣𞤫 𞤦𞤵𞤼𞥆 𞤱𞤢𞤤𞥆𞤢 𞤩𞤫 𞤯𞤫𞤥𞤭 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤯𞤫𞤥𞤵𞤣𞤫 𞤬𞤵𞥅𞤣𞤮 𞤺𞤮𞤯𞥆𞤮 𞤱𞤢𞤤𞥆𞤢 𞤩𞤫 𞤯𞤫𞤥𞤭 𞤬𞤵𞥅𞤣𞤮 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "I have never read a notification without opening the message so as not to appear online.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤪𞤢𞥄𞤣𞤫 𞤳𞤢𞤦𞤢𞥄𞤪𞤵 𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤵𞤣𞥆𞤭𞤼𞤢𞥄𞤤𞤭 𞤲𞤫𞤤𞤣𞤢𞥄𞤲𞤣𞤫 𞤲𞤣𞤫 𞤲𞤺𞤢𞤥 𞤴𞤭𞤥𞤩𞤫 𞤱𞤢𞥄𞤧𞤢 𞤴𞤭'𞤵𞤣𞤫 𞤳𞤮 𞤥𞤭𞤯𞤮 𞤫 𞤭𞤲𞤼𞤢𞤪𞤲𞤫𞥅𞤼."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤢𞤥𞤣𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤢𞤥 𞤣𞤮𞤱 𞤧𞤢𞤲𞥆𞤫 𞤲𞤺𞤢𞤥 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤲𞤫𞤼𞤱𞤮𞤪𞤳",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤢𞤥𞤣𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤢𞤥 𞤣𞤮𞤱 𞤧𞤢𞤲𞥆𞤫 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤣𞤢𞥄𞤲𞤣𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤼𞤫𞤤𞤫𞤬𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 280,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤣𞤫 𞤮𞤴𞤢 𞤶𞤫𞤢𞤤𞤮𞤵𞤧𞤴",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤴𞤭𞤯𞤣𞤫 𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤣𞤫 𞤮𞤴𞤢 𞤲𞤶𞤢𞤻𞤼𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 281,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤺𞤮𞤯𞥆𞤮 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤱𞤮𞥅𞤣𞤭 𞤨𞤢𞤪𞤼𞤲𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤴𞤭𞤯𞤣𞤫 𞤫 𞤺𞤮𞤯𞥆𞤮 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤱𞤮𞥅𞤣𞤭 𞤺𞤭𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤤𞤭𞤺𞥆𞤵𞤣𞤫 𞤱𞤢𞤭𞤼𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤴𞤭𞤯𞤣𞤫 𞤫 𞤸𞤮𞤳𞥆𞤮𞥅𞤱𞤮 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤱𞤢𞤤𞥆𞤢 𞤲𞤶𞤢𞤪𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 284,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤮𞤣𞥆𞤵𞤣𞤫 𞤼𞤫𞤢𞤷𞤸𞤫𞤪 𞤣𞤫𞤦𞥆𞤮 '𞤴𞤵𞤥𞥆𞤢'",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤮𞤣𞥆𞤵𞤣𞤫 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤱𞤮 𞤣𞤫𞤦𞥆𞤮 '𞤴𞤵𞤥𞥆𞤢'"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 285,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤮𞤣𞥆𞤵𞤣𞤫 𞤨𞤸𞤮𞤲𞤫-𞤧𞤫𞤿 𞤲𞤵𞤥𞤦𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤮𞤣𞥆𞤵𞤣𞤫 𞤤𞤭𞤥𞤺𞤢𞤤 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤲𞤺𞤢𞤥 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤼𞥆𞤵𞤣𞤫 𞤨𞤪𞤫-𞤨𞤢𞤪𞤼𞤴 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤣𞤪𞤵𞤲𞤳",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤼𞥆𞤵𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤼𞤢𞤱𞤮 𞤶𞤫𞤥𞥆𞤢 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤥𞤢𞤲𞥆𞤺𞤭 𞤢𞤤𞤳𞤮𞥅𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 287,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤼𞥆𞤵𞤣𞤫 𞤺𞤮𞤤𞥆𞤫 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤣𞤪𞤵𞤲𞤳",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤼𞥆𞤵𞤣𞤫 𞤺𞤮𞤤𞥆𞤫 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤥𞤢𞤲𞥆𞤺𞤭 𞤢𞤤𞤳𞤮𞥅𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 288,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤦𞤪𞤢𞤷𞤫𞤧",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤳𞤢𞤩𞤭𞤪𞤯𞤫 𞤻𞤭𞥅𞤰𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 289,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤧𞤮𞤷𞤳𞤧 𞤷𞤫𞥅𞤪𞤼𞤵𞤯𞤫 𞤫 𞤳𞤮𞤴𞤲𞤺𞤢𞤤 𞤳𞤢𞤤𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤷𞤮𞤥𞤷𞤭 𞤳𞤮𞤴𞤯𞤫 𞤷𞤫𞥅𞤪𞤼𞤵𞤯𞤫 𞤫 𞤳𞤮𞤴𞤲𞤺𞤢𞤤 𞤳𞤢𞤤𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 291,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤧𞤮𞤷𞤳𞤧 𞤺𞤮𞥅𞤼𞤭 𞤩𞤵𞤪𞤯𞤵𞤥 𞤲𞤴𞤢𞤤𞤯𞤫 𞤯𞤭𞤯𞤭 𞤼𞤮𞤳𞥆𞤵𞤯𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤷𞤮𞤥𞤷𞤭 𞤳𞤮𞤴𞤯𞤫 𞤺𞤮𞥅𞤼𞤭 𞤩𞤵𞤪𞤯𞤵𞤥 𞤲𞤴𞤢𞤤𞤯𞤫 𞤯𞤭𞤯𞤭 𞤼𞤮𞤳𞥆𞤵𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 292,
+      "original": "I have never brought a sandwich wrapped in aluminum foil prepared by my mother at an unjustifiable age.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤪𞤮𞥅𞤲𞤣𞤵𞤣𞤫 𞤦𞤵𞤪𞤮𞥅𞤣𞤵 𞤲𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤢𞤥 𞤬𞤭𞤩𞥆𞤭 𞤫 𞤳𞤢𞥄𞤴𞤭𞤼 𞤢𞤤𞤵𞤥𞤭𞤲𞤴𞤮 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤥𞤢𞤱𞤲𞤭𞥅 𞤧𞤢𞤲𞥆𞤫."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 293,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤱𞤢𞤭𞤧𞤼 𞤼𞤪𞤢𞤭𞤲𞤫𞤪/𞤬𞤢𞤶𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤮𞤪𞤲𞤵𞤣𞤫 𞤷𞤮𞤥𞤷𞤭 𞤯𞤭 𞤻𞤮𞤰𞥆𞤢𞤼𞤢 𞤩𞤢𞤲𞤣𞤵 𞤲𞤺𞤢𞤥 𞤬𞤫𞥅𞤱𞤲𞤭𞤲𞤣𞤫 𞤲𞤮 𞤯𞤵𞤥 𞤴𞤭'𞤫𞤼𞤫𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤭𞤴𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤣𞤫𞤰𞥆𞤵 𞤲𞤣𞤫 𞤥𞤭𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤭𞤴𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤣𞤫𞤰𞥆𞤵 𞤲𞤣𞤫 𞤥𞤭𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤫𞤤𞤣𞤵 𞤢𞤵𞤣𞤭𞤮 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤨𞤭𞤧𞤵𞤣𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤫𞤤𞤣𞤵 𞤩𞤢𞤼𞤢𞤳𞤵𞤪𞤵 𞤣𞤢𞥄𞤲𞤣𞤫 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤨𞤭𞤧𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "I have never submitted a job a minute before the deadline.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤫𞤤𞤣𞤵 𞤺𞤮𞤤𞥆𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫 𞤢𞤥 𞤥𞤭𞤲𞤭𞤼𞤭 𞤺𞤮𞥅𞤼𞤮 𞤼𞤢𞤲 𞤸𞤢𞤣𞤫 𞤧𞤢𞤸𞤢𞥄 𞤼𞤭𞤥𞥆𞤢𞤤."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤢𞤧𞤼𞤵𞤪𞤦𞤢𞤼𞤫 𞤺𞤮𞤯𞥆𞤮 𞤫 𞤳𞤮𞤴𞤯𞤫 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤭𞤲𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤪𞤶𞤭 𞤺𞤮𞤯𞥆𞤮 𞤫 𞤳𞤮𞤴𞤯𞤫 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤢𞤧𞤼𞤵𞤪𞤦𞤢𞤼𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤣𞤪𞤭𞤾𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤭𞤲𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤪𞤶𞤭 𞤺𞤮𞤯𞥆𞤮 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤣𞤮𞤺𞤭𞤲𞤢 𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤢𞤧𞤼𞤵𞤪𞤦𞤢𞤼𞤫 𞤺𞤮𞤯𞥆𞤮 𞤸𞤢𞥄 𞤮 𞤼𞤭𞤥𞥆𞤭𞤲𞤭",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤭𞤶𞤭𞤲𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤪𞤶𞤭 𞤺𞤮𞤯𞥆𞤮 𞤫 𞤶𞤵𞤲𞤺𞤮 𞤢𞤥 𞤸𞤢𞥄 𞤮 𞤼𞤭𞤥𞥆𞤭𞤲𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 303,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤨𞤭𞤧𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞥃𞤮𞤱𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤨𞤭𞤧𞤵𞤣𞤫 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤤𞤮𞥅𞤼𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 '𞤒𞤮 𞤲𞤵𞤲𞤷𞤢' 𞤲𞤣𞤫𞥅",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤣𞤮𞤺𞥆𞤮𞤤 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 '𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴' 𞤲𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 306,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤶𞤮𞤦 𞤭𞤲𞤼𞤫𞤪𞤾𞤭𞤫𞤱",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤰𞤢𞤥𞤤𞤫 𞤸𞤫𞤩𞤣𞤫 𞤺𞤮𞤤𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 307,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤬𞤭𞤶𞤢 '𞤒𞤮 𞤲𞤵𞤲𞤷𞤢'",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤬𞤭𞤶𞤢 '𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴'"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤣𞤮𞤱 𞤲𞤮 𞤴𞤭𞤥𞤩𞤫 𞤶𞤫𞤤𞤵 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤥𞤵𞤥-𞤫𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤣𞤮𞤱 𞤲𞤮 𞤴𞤭𞤥𞤩𞤫 𞤶𞤫𞤤𞤵 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤥𞤵𞥅𞤧𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤫 𞤥𞤵𞤥-𞤫𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 309,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤣𞤮𞤱 𞤥𞤢𞥄𞤴𞤣𞤫 𞤬𞤢𞤥𞤭𞤤𞤴 𞤥𞤫𞤥𞤦𞤫𞤪 𞤲𞤺𞤢𞤥 𞤣𞤮𞤺𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤣𞤮𞤱 𞤥𞤢𞥄𞤴𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤫 𞤩𞤫𞤴𞤲𞤺𞤵 𞤢𞤥 𞤲𞤺𞤢𞤥 𞤣𞤮𞤺𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤺𞤮𞤯𞥆𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤥𞤵𞥅𞤧𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤺𞤮𞤯𞥆𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 313,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤾𞤭𞤪𞤺𞤭𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 314,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤸𞤫𞤩𞤵𞤣𞤫 𞤩𞤫 𞤲𞤢𞥄𞤼𞤲𞤭 𞤬𞤭𞤲𞤺𞤫𞤪𞤧 𞤩𞤵𞤪𞤯𞤫 𞤼𞤢𞤼𞤭",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤸𞤫𞤩𞤵𞤣𞤫 𞤩𞤫 𞤲𞤢𞥄𞤼𞤲𞤭 𞤳𞤮𞤲𞤯𞤫 𞤶𞤵𞥅𞤯𞤫 𞤩𞤵𞤪𞤯𞤫 𞤼𞤢𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤸𞤫𞤩𞤵𞤣𞤫 𞤬𞤭𞤲𞤺𞤫𞤪 𞤲𞤣𞤫𞤪 𞤦𞤵𞤼𞥆 𞤲𞤣𞤫𞤪 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤸𞤫𞤩𞤵𞤣𞤫 𞤩𞤫 𞤲𞤢𞥄𞤼𞤲𞤭 𞤸𞤮𞤲𞥆𞤣𞤵𞤳𞤮 𞤶𞤵𞤲𞤺𞤮 𞤫 𞤬𞤵𞥅𞤣𞤮 𞤲𞤣𞤫𞤪 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "I have never looked at the time and a second later I had to look at it again.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤣𞤢𞥄𞤪𞤣𞤫 𞤧𞤢𞤸𞤢𞥄 𞤲𞤣𞤫𞥅 𞤳𞤢𞤣𞤭 𞤩𞤢𞥄𞤱𞤮 𞤧𞤫𞤳𞤮𞤲𞤣𞤭 𞤺𞤮𞥅𞤼𞤮 𞤥𞤭 𞤧𞤮𞤳𞤤𞤭 𞤲𞤣𞤢𞥄𞤪𞤣𞤫 𞤲𞤣𞤫 𞤳𞤢𞤣𞤭."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "I have never looked at my bank account and decided it was better to close the application.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤣𞤢𞥄𞤪𞤣𞤫 𞤳𞤮𞤲𞤼𞤫 𞤦𞤢𞤲𞤳𞤭 𞤢𞤥 𞤳𞤢𞤣𞤭 𞤥𞤭 𞤥𞤭𞥅𞤶𞤭𞥅 𞤳𞤮 𞤩𞤵𞤪𞤭 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤳𞤮 𞤵𞤣𞥆𞤵𞤣𞤫 𞤶𞤢𞥄𞤩𞤲𞤭𞤪𞤺𞤢𞤤 𞤦𞤢𞤲𞤳𞤭 𞤲𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 318,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤻𞤢𞥄𞤥𞤵𞤣𞤫 𞤲𞤭𞤨𞥆𞤤𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤻𞤢𞥄𞤥𞤵𞤣𞤫 𞤸𞤮𞥅𞤪𞤫 𞤩𞤫𞤪𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤮𞤳𞤤𞤵𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤧𞤭𞤬𞤼𞤭𞤲𞤢 𞤳𞤢𞤥 𞤥𞤮 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤥𞤵𞤥 𞤧𞤢𞤦𞤵 𞤥𞤭 𞤧𞤭𞥅𞤬𞤼𞤮𞤪𞤢𞥄𞤲𞤭",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤧𞤮𞤳𞤤𞤵𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤧𞤭𞤬𞤼𞤭𞤲𞤢 𞤳𞤢𞤥 𞤥𞤮 𞤥𞤭 𞤥𞤫𞥅𞤯𞤭 𞤥𞤵𞥅𞤧𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤫 𞤥𞤵𞤥 𞤧𞤢𞤦𞤵 𞤥𞤭 𞤧𞤭𞥅𞤬𞤼𞤮𞤪𞤢𞥄𞤲𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "I have never smelled food to decide if it was still legal to eat it.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤲𞥆𞤣𞤵𞤣𞤫 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤲𞤺𞤢𞤥 𞤢𞤲𞥆𞤣𞤵𞤣𞤫 𞤧𞤮 𞤲𞤣𞤵 𞤬𞤮𞤼𞤭 𞤲𞤴𞤢𞥄𞤥𞤫𞥅𞤣𞤫 𞤸𞤢𞥄 𞤶𞤮𞥅𞤲𞤭."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 321,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤲𞥆𞤣𞤵𞤣𞤫 𞤧𞤮𞤷𞤳𞤧 𞤢𞤥 𞤩𞤢𞥄𞤱𞤮 𞤭𞤼𞥆𞤵𞤣𞤫 𞤯𞤭",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤲𞥆𞤣𞤵𞤣𞤫 𞤷𞤮𞤥𞤷𞤭 𞤳𞤮𞤴𞤯𞤫 𞤢𞤥 𞤩𞤢𞥄𞤱𞤮 𞤭𞤼𞥆𞤵𞤣𞤫 𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 322,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤲𞥆𞤣𞤵𞤣𞤫 𞤵𞤲𞤣𞤫𞤪𞤱𞤫𞤢𞤪 𞤢𞤥 𞤩𞤢𞥄𞤱𞤮 𞤭𞤼𞥆𞤵𞤣𞤫 𞤯𞤵𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤲𞥆𞤣𞤵𞤣𞤫 𞤷𞤮𞤥𞤷𞤭 𞤤𞤫𞤧𞤯𞤭 𞤢𞤥 𞤩𞤢𞥄𞤱𞤮 𞤭𞤼𞥆𞤵𞤣𞤫 𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "I have never forgotten someone's name seconds after they introduced themselves.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤭𞤲𞥆𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤧𞤫𞤳𞤮𞤲𞤣𞤭𞥅𞤶𞤭 𞤼𞤢𞤲 𞤩𞤢𞥄𞤱𞤮 𞤮 𞤸𞤮𞤤𞥆𞤭 𞤭𞤲𞥆𞤣𞤫 𞤥𞤵𞤥."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 324,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤱𞤮𞥅𞤣𞤭 𞤫𞤿𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤱𞤮𞥅𞤣𞤭 𞤰𞤫𞥅𞤱𞤲𞤣𞤮𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 325,
+      "original": "I have never forgotten a password immediately after changing it.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤫𞤶𞥆𞤭𞤼𞤣𞤫 𞤳𞤫𞤤𞤥𞤫 𞤧𞤭𞤪𞥆𞤫 𞤲𞤣𞤫 𞤥𞤭 𞤱𞤢𞤴𞤤𞤭𞥅 𞤲𞤣𞤫 𞤳𞤢𞤣𞤭 𞤫 𞤧𞤢𞤸𞤢𞥄 𞤯𞤮𞤲."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "I have never paid something and said \"you'll transfer me now\" knowing that I would have to chase someone for weeks.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤮𞤩𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤳𞤢𞤣𞤭 𞤱𞤭𞤴𞤣𞤫 '𞤮𞤲 𞤲𞤫𞤤𞤣𞤵 𞤷𞤫𞥅𞤣𞤫 𞤢𞤥 𞤷𞤢𞤺𞥆𞤢𞤤 𞤯𞤵𞤥' 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤢𞤲𞥆𞤣𞤭 𞤳𞤮 𞤥𞤭 𞤬𞤮𞤼𞤭 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤯𞤫 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤯𞤵𞥅𞤯𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤮𞤩𞤵𞤣𞤫 𞤌𞤲𞤤𞤴𞤊𞤢𞤲𞤧 𞤧𞤵𞤦𞤧𞤷𞤪𞤭𞤨𞤼𞤭𞤮𞤲",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤴𞤮𞤩𞤵𞤣𞤫 𞤷𞤫𞥅𞤣𞤫 𞤲𞤺𞤢𞤥 𞤪𞤫𞤱𞤣𞤫 𞤳𞤮𞤲𞤼𞤫 𞤌𞤲𞤤𞤴𞤊𞤢𞤲𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 329,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤢𞤪𞤼𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤼𞤮𞤭𞤤𞤫𞤼",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤣𞤢𞤪𞤼𞤭𞤲𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤧𞤵𞥅𞤣𞤵 𞤷𞤢𞤷𞥆𞤭𞤪𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "Mi meeɗaa tawtoreede hare aura",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤧𞤵𞤩𞤮𞥅𞤪𞤫 𞤥𞤮 𞤩𞤵𞤪𞤭 𞤱𞤫𞤤𞤣𞤫 𞤴𞤭𞤥𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 331,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤣𞤫 𞤥𞤢𞤲𞤭𞤬𞤫𞤧𞤼𞤢𞤼𞤭𞤮𞤲/𞤨𞤪𞤮𞤼𞤫𞤧𞤼",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤺𞤮𞤤 𞤲𞤺𞤢𞤥 𞤸𞤮𞤤𞥆𞤵𞤣𞤫 𞤧𞤢𞤤𞤢𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤣𞤫 𞤮𞤪𞤺𞤴",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤲𞤢𞥄𞤼𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤴𞤭𞤥𞤩𞤫 𞤯𞤵𞥅𞤯𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 333,
+      "original": "I have never spent more time choosing a series than watching it.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤩𞤵𞤪𞤲𞤵𞤣𞤫 𞤧𞤢𞤸𞤢𞥄 𞤧𞤵𞤩𞤢𞥄𞤣𞤫 𞤧𞤫𞥅𞤪𞤭𞥅 𞤫 𞤧𞤢𞤸𞤢𞥄 𞤲𞤣𞤢𞥄𞤪𞤣𞤫 𞤯𞤵𞤥."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤶𞤮𞥅𞤯𞤢𞥄𞤣𞤫 𞤶𞤫𞤥𞥆𞤢 𞤬𞤮𞤬 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤯𞤢𞥄𞤲𞤢𞥄𞤴 𞤲𞤺𞤢𞤥 𞤸𞤮𞤪𞥆𞤮𞤪 𞤬𞤭𞤤𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤶𞤮𞥅𞤯𞤢𞥄𞤣𞤫 𞤶𞤫𞤥𞥆𞤢 𞤬𞤮𞤬 𞤼𞤢𞤱𞤢 𞤥𞤭 𞤯𞤢𞥄𞤲𞤢𞥄𞤴 𞤲𞤺𞤢𞤥 𞤬𞤭𞤤𞤥 𞤳𞤵𞤤𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 335,
+      "original": "I have never ordered food just because there was a discount.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤼𞤢𞤲 𞤧𞤢𞤦𞤵 𞤲𞤶𞤮𞤩𞤣𞤭 𞤥𞤵𞤥 𞤴𞤭𞤨𞥆𞤭𞤲𞤢𞥄."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 336,
+      "original": "I have never ordered a salad and then stolen food from others.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤧𞤢𞤤𞤢𞤼 𞤳𞤢𞤣𞤭 𞤥𞤭 𞤱𞤵𞤶𞥆𞤭 𞤲𞤴𞤢𞥄𞤥𞤣𞤵 𞤴𞤭𞤥𞤩𞤫 𞤺𞤮𞤯𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤰𞤢𞤥𞤣𞤫 𞤷𞤭𞤺𞤢𞤪𞤫𞤼𞥆𞤫 𞤼𞤮 𞤧𞤼𞤪𞤢𞤲𞤺𞤫𞤪",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤰𞤢𞤥𞤣𞤫 𞤼𞤢𞤦𞤢𞥄 𞤼𞤮 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤥𞤭 𞤢𞤲𞥆𞤣𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 339,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤳𞥆𞤵𞤣𞤫 𞤥𞤵𞤷𞤵𞤧 𞤤𞤫𞤧 𞤼𞤢𞤦𞤤𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤳𞥆𞤵𞤣𞤫 𞤣𞤫𞤲𞤯𞤢𞤤 𞤳𞤭𞤲𞤫 𞤤𞤫𞤧 𞤼𞤢𞥄𞤦𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤲𞤮 𞤥𞤫𞤲𞤧𞤼𞤪𞤵𞤢𞤤 𞤦𞤤𞤮𞥅𞤣 𞤯𞤢𞤳𞥆𞤢",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤲𞤮 𞤲𞤣𞤭𞤴𞤢𞤥 𞤤𞤫𞤱𞤪𞤵 𞤯𞤢𞤳𞥆𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤵𞥅𞤶𞤫 𞤯𞤫 𞤲𞤺𞤢𞤤𞤢𞥄 𞤧𞤫𞤿𞤴 𞤲𞤺𞤢𞤥 𞤤𞤫𞥅𞤤𞤼𞤭𞤲𞤣𞤫 𞤮𞤪𞤺𞤢𞤧𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤵𞥅𞤶𞤫 𞤯𞤫 𞤩𞤫𞤴𞤣𞤢𞤼𞤢𞥄 𞤴𞤭𞤯𞤣𞤫 𞤲𞤺𞤢𞤥 𞤤𞤫𞥅𞤤𞤼𞤭𞤲𞤣𞤫 𞤱𞤫𞤤𞤼𞤢𞥄𞤪𞤫 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤲𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 342,
+      "original": "I have never thought hours later about the perfect answer I should have given.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤧𞤢'𞤢𞥄𞤶𞤭 𞤯𞤵𞥅𞤯𞥆𞤭 𞤩𞤢𞥄𞤱𞤮 𞤣𞤮𞤱 𞤶𞤢𞥄𞤦𞤢𞤱𞤮𞤤 𞤥𞤮𞤰𞥆𞤮𞤤 𞤲𞤺𞤢𞤤 𞤥𞤭 𞤸𞤢𞥄𞤲𞤭 𞤸𞤮𞤳𞥆𞤵𞤣𞤫."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 343,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤺𞤮𞤯𞥆𞤮 𞤳𞤭𞤧𞥆𞤢𞤼𞤢 𞤦𞤮𞤲𞥆𞤮𞥅",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤺𞤮𞤯𞥆𞤮 𞤥𞤵𞥅𞤧𞤢𞤼𞤢 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤦𞤮𞤲𞥆𞤮𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤧𞤫𞤿 𞤢𞤥 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤲𞤺𞤵𞥅𞤪𞤲𞤣𞤢𞤥 𞤱𞤮𞤲𞤭 𞤫 𞤫𞤿 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤢𞤥 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤲𞤺𞤵𞥅𞤪𞤲𞤣𞤢𞤥 𞤱𞤮𞤲𞤭 𞤫 𞤺𞤭𞤯𞤮 𞤢𞤥 𞤩𞤫𞤲𞥆𞤵𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 345,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤲𞤫𞤯𞥆𞤮 𞤳𞤭𞤧𞥆𞤵𞤯𞤮 𞤳𞤢𞤥 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤱𞤮𞤲𞤭 𞤯𞤮𞥅",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤲𞤫𞤯𞥆𞤮 𞤥𞤵𞥅𞤧𞤵𞤯𞤮 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤢𞤥 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤱𞤮𞤲𞤭 𞤯𞤮𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤱𞤢𞥄𞤱𞤭 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤢𞤧𞤫𞤿𞤵𞤢𞤤",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤥𞤭 𞤱𞤢𞥄𞤱𞤭 𞤱𞤮𞤲𞤵𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤢𞤤𞤢𞥄 𞤴𞤭𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "I have never thought that an audio of more than two minutes should be illegal.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤸𞤢𞥄𞤤𞤢 𞤣𞤢𞥄𞤲𞤣𞤫 𞤲𞤣𞤫𞤪 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤩𞤵𞤪𞤲𞤣𞤫 𞤥𞤭𞤲𞤭𞤼𞤭 𞤯𞤭𞤯𞤭 𞤸𞤢𞥄𞤲𞤭 𞤸𞤢𞤯𞤫𞥅𞤣𞤫."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 349,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤯𞤮𞥅 𞤳𞤭𞤧𞥆𞤢𞤼𞤢 𞤦𞤮𞤲𞥆𞤮𞥅",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 𞤳𞤮 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤯𞤮𞥅 𞤥𞤵𞥅𞤧𞤢𞤼𞤢 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤦𞤮𞤲𞥆𞤮𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "I have never thought \"what a bunch of assholes\" looking at my own group of friends.",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤭𞥅𞤶𞤵𞤣𞤫 '𞤩𞤫𞥅 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤩𞤫 𞤢𞤥 𞤳𞤮 𞤯𞤵𞥅𞤯𞤩𞤫 𞤢𞤤𞤢𞥄 𞤸𞤢𞤳𞥆𞤭𞤤𞥆𞤫' 𞤲𞤣𞤫 𞤥𞤭𞤯𞤮 𞤲𞤣𞤢𞥄𞤪𞤢 𞤩𞤫."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 352,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤾𞤭𞤪𞤺𞤭𞤲𞤭𞤼𞤴 𞤲𞤣𞤫𞤪 𞤲𞤮𞤳𞥆𞤵 𞤥𞤮 𞤱𞤮𞤲𞤢𞥄 𞤤𞤫𞥅𞤧𞤮",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤱𞤢𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤤𞤢𞥄𞤱𞤮𞤤 𞤢𞤪𞤢𞤲𞤮𞤤 𞤲𞤣𞤫𞤪 𞤲𞤮𞤳𞥆𞤵 𞤥𞤮 𞤱𞤮𞤲𞤢𞥄 𞤤𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤫 𞤷𞤢𞤧𞤭𞤲𞤮 𞤷𞤫𞥅𞤣𞤫 𞤩𞤵𞤪𞤯𞤫 𞤳𞤮 𞤥𞤭 𞤱𞤢𞥄𞤱𞤭 𞤤𞤮𞤧𞥆𞤵𞤣𞤫",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤥𞤢𞤶𞥆𞤭𞤲𞤣𞤫 𞤫 𞤳𞤢𞤧𞤭𞤲𞥆𞤮 𞤷𞤫𞥅𞤣𞤫 𞤩𞤵𞤪𞤯𞤫 𞤷𞤫𞥅𞤣𞤫 𞤬𞤮𞤼𞤣𞤫 𞤫 𞥑𞥐𞥐 𞤣𞤮𞤤𞤢 𞤀𞤥𞤫𞤪𞤭𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤩𞤵𞤣𞤫 𞤼𞤪𞤢𞤬𞥆𞤭𞤷 𞤨𞤫𞤲𞤢𞤤𞤼𞤴",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤩𞤵𞤣𞤫 𞤭𞤼𞥆𞤵𞤺𞤮𞤤 𞤨𞤮𞤻𞤫𞥅𞤶𞤭 𞤫 𞤴𞤢𞤥𞤭𞤪𞤮𞥅𞤪𞤫 𞤣𞤮𞤺𞤭𞤲𞤣𞤫 𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤥𞤢𞤧𞤼𞤵𞤪𞤦𞤢𞤼𞤭𞤲𞤺",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤱𞤢𞤯𞤢 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞥁𞤢𞤳𞤢𞤪𞤭 / 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞤬𞤢𞤪𞤶𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 356,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤣𞤢𞥄𞤪𞤢 𞤦𞤪𞤫𞤢𞤧𞤼𞤧 𞤢𞤥",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤣𞤢𞥄𞤪𞤢 𞤩𞤫𞤪𞤯𞤫 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 357,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤺𞤮𞤯𞥆𞤮 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 358,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤨𞤢𞤪𞤫𞤲𞤼𞤧 𞤢𞤥 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤧𞤫𞤿",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤼𞤢𞤱𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤢𞤥 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "yoNuncaFrases",
+      "indice": 359,
+      "original": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤩𞤵𞤣𞤫 𞤅𞤚𞤋",
+      "propuesta": "𞤃𞤭 𞤥𞤫𞥅𞤯𞤢𞥄𞤴 𞤸𞤫𞤩𞤵𞤣𞤫 𞤻𞤢𞤱𞤵 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    360
   ]
 }
 <!-- AUDIT-END -->
