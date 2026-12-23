@@ -96,6 +96,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          145
+        ]
       ]
     },
     "non_ios": {}
@@ -639,11 +651,361 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 412,
       "original": "Hvørji 3 ting hevði tú bjargað úr heiminum, um eldur var í?",
       "propuesta": "Hvørji 3 ting hevði tú bjargað úr húsunum, um eldur kom í?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Hvønn hevði tú hildið uttanfyri, um bólkurin ætlaði at gera eitt rán?",
+      "propuesta": "Hvønn hevði tú helst ikki tikið við í eitt hugsað rán?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Hvønn hevði tú ongantíð litið á við barninum hjá tær?",
+      "propuesta": "Hvønn hevði tú minst av øllum litið á at ansa barni tínum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Hvør spælar mest influencer á sosialum miðlum?",
+      "propuesta": "Hvør vísir seg mest fram á sosialum miðlum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Hvør er mest sannlíkur at verða mest full/ur í kvøld?",
+      "propuesta": "Hvør er mest sannlíkur at verða dýrandi full/ur í kvøld?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Hvør er mest sannlíkur framvegis at vera lekkur sum 70 ára gamal/gomul?",
+      "propuesta": "Hvør er mest sannlíkur at vera tann lekkrasti sum 70 ára gamal/gomul?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Hvør er mest besett/ur av likes á sosialum miðlum?",
+      "propuesta": "Hvør gongur mest upp í, hvussu nógv dáma myndirnar á sosialum miðlum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Hvør er mest sannlíkur at hava passa betri inn í 80'unum?",
+      "propuesta": "Hvør hevði helst trivist betur í 80-unum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Hvør er mest sannlíkur at gera seg til láturs, tá viðkomandi roynir at score? Um viðkomandi scorer í kvøld, fær hann/hon revanche",
+      "propuesta": "Hvør er mest sannlíkur at gera seg til láturs, tá viðkomandi roynir at fáa fatur á einum øðrum? Um viðkomandi fær hepni í kvøld, fær hann/hon ein møguleika afturat."
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "Hvør er mest sannlíkur altíð at vera við upp á ein túr í býin?",
+      "propuesta": "Hvør er mest sannlíkur altíð at siga ja til allar ætlanir?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Hvør er mest sannlíkur at avdúka eitt loyndarmál?",
+      "propuesta": "Hvør er mest sannlíkur at avdúka eitt loyndarmál av óvart?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Hvør er mest sannlíkur at gerast skallaður?",
+      "propuesta": "Hvør er mest sannlíkur at gerast skallað/ur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Hvør er mest sannlíkur at vera ein loyniligur pervertur?",
+      "propuesta": "Hvør er mest sannlíkur í loyndum at ganga sjúkliga nógv upp í øllum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Hvør er mest sannlíkur at yvirliva Squid Game?",
+      "propuesta": "Hvør er mest sannlíkur at koma livandi úr Squid Game?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Hvør er mest sannlíkur at hava trupulleikar við seksuellari dysfunktión?",
+      "propuesta": "Hvør er mest sannlíkur at hava trupulleikar í songini?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Hvør er mest sannlíkur at enda við eini óætlaðari viðgongu?",
+      "propuesta": "Hvør er mest sannlíkur at verða upp á vegin óætlað ella gera onkran annan við barn óætlað?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Hvør er mest sannlíkur at gera tað liðugt fyrst?",
+      "propuesta": "Hvør er mest sannlíkur fyrst at gera tað liðugt við makan?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Taka eitt skot úr hárutu nalvuni hjá onkrum ella snáva við einum uttan tenn?",
+      "propuesta": "Taka eitt shot úr eini hárutari nalva ella kyssa við tunguni ein, sum ongar tenn hevur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Av óvart like'a eina gamla mynd av eksinum ella senda eina nakinmynd í arbeiðsbólkin hjá tær?",
+      "propuesta": "Av óvart dáma eina gamla mynd av eksinum ella senda eina nakinmynd í WhatsApp-bólkin hjá starvsfeløgunum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Fáa eitt toppstarv gjøgnum sambond, verða stinkandi rík/ur og hatað/ur av øllum, ella arbeiða teg í hel við at bjarga børnum í Afrika fyri næstan ongar pengar og uttan viðurkenning?",
+      "propuesta": "Fáa eitt væl lønt starv bara vegna sambond og verða hatað/ur av øllum, ella arbeiða teg í hel við at bjarga børnum fyri næstan ongar pengar og uttan viðurkenning?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Vinna 50.000 evrur ella lata besta vin tín vinna 1 millión evrur?",
+      "propuesta": "Vinna 350.000 krónur ella lata besta vin tín vinna 7 milliónir krónur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Taka allar endaligu miðnámsroyndirnar umaftur ella byrja lockdown undir pandemiinum umaftur frá fyrsta degi?",
+      "propuesta": "Taka allar endaligu miðnámsroyndirnar umaftur ella byrja afturlatingina undir farsóttini umaftur frá fyrsta degi?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Pissa gjøgnum munnin ella eta gjøgnum rassinum?",
+      "propuesta": "Pissa gjøgnum munnin ella eta gjøgnum rassin?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Stíga á eina nál omaná einum fjalli av crack ella vera eina viku í einum forlatnum bygningi fullum av fremmandum?",
+      "propuesta": "Stíga á eina sproytu á einum rúgvi av crack ella vera eina viku í einum tómum bygningi, sum fólk hava tikið sær bústað í?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Vilt tú heldur sova átta tímar uppá tíggju minuttir, men vakna og rópa \"Eg eri ein breyðristari!\" non-stop næstu tríati minuttirnar, ella ongantíð hava brúk fyri at sova, men skula liggja still sum ein mannequin í tveir tímar hvønn dag?",
+      "propuesta": "Sova átta tímar upp á tíggju minuttir, men vakna og rópa 'Eg eri ein breyðristari!' uttan steðg í 30 minuttir, ella ongantíð hava tørv á svøvni, men noyðast at standa púra still/ur sum ein sýnisdukka í tveir tímar hvønn dag?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "At kunna gerast ósjónligur, tá tú vilt, men klæðini eru framvegis sjónlig, ella at kunna ganga ígjøgnum veggir, men ljóða alarm, tá tú gert tað?",
+      "propuesta": "Kunna gerast ósjónlig/ur, tá tú vilt, men klæðini síggjast framvegis, ella kunna ganga ígjøgnum veggir, men seta eina ávaring í gongd hvørja ferð?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "At kunna fara aftur í tíðina fimm minuttir eina ferð um dagin, men hava eina hønu at elta teg næstu 24 tímarnar, ella at kunna steðga tíðini fimm minuttir um dagin, men vera eftir heilt berur av hári at gera tað?",
+      "propuesta": "Kunna skrúva tíðina fimm minuttir aftur eina ferð um dagin, men verða elt/ur av eini hønu næstu 24 tímarnar, ella steðga tíðini fimm minuttir um dagin, men missa alt hárið á kroppinum hvørja ferð?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "At kunna flúgva, men bert við ferðini hjá einum persóni, sum gongur, ella at kunna teleportera, men altíð síggjast ílatin sum ein høna?",
+      "propuesta": "Kunna flúgva, men bara so skjótt sum ein gongur, ella kunna flyta teg í einum eygnabragdi allastaðni, men altíð koma fram ílatin sum ein høna?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "At hvørja ferð tú kemur inn í eitt kamar spælir sirkustónleikur ella at hvørja ferð tú fert úr, klappa øll til staðar av lætta?",
+      "propuesta": "Fáa sirkustónleik at spæla hvørja ferð tú kemur inn í eitt rúm, ella fáa øll at klappa av lætta hvørja ferð tú fert út?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "At hvørja ferð tú nýsir detta buksurnar niður ella at hvørja ferð tú geispar rópar tú sum ein geit?",
+      "propuesta": "At buksurnar detta niður hvørja ferð tú nýsur, ella at tú rópar sum ein geit hvørja ferð tú geispar?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Fáa ein lúsing av persóninum nærmast tær hvørja ferð landsliðið skorar ella liva í einum heimi, har Messi varð føddur franskur og Frakland vann HM 2022?",
+      "propuesta": "Fáa ein harðan lúsing av persóninum nærmast tær hvørja ferð landsliðið skorar, ella liva í einum heimi, har Messi varð føddur í Fraklandi og Frakland vann HM 2022?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Lata makan fáa avrit av hvørjum boði, tú sendir, ella lata ein hamster avgera hvønn morgun, um dagurin verður góður ella skitin?",
+      "propuesta": "Lata makan fáa avrit av øllum WhatsApp-boðum, tú sendir, ella lata ein hamster avgera hvønn dag, um hann verður góður ella skitin?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Fylgja stjóranum á vesið hvørja einastu ferð ella skifta blæu á stjóranum eftir sumobrest?",
+      "propuesta": "Fylgja stjóranum á vesið og práta við viðkomandi hvørja ferð, ella hava til arbeiðis at skifta blæur á sumoglímumonnum eftir dystin?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Fáa ein víðgongdan trúarpolitikkara sum næsta løgmann ella at landsliðið ongantíð sleppur til HM aftur?",
+      "propuesta": "Fáa ein víðgongdan átrúnaðarligan persón sum næsta leiðara í landinum ella at fótbóltslandsliðið ongantíð sleppur til HM?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Altíð velja seinastu køina ella bana ella altíð finna vesið upptikið, tá tú veruliga hevur brúk fyri tí?",
+      "propuesta": "Altíð velja seinastu bíðirøðina ella koyribreytina, ella altíð finna vesið upptikið, tá tú hevur brúk fyri tí?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "At øll tey smáu børnini peika á teg og byrja at gráta ella at øll tey eldru mistaka teg fyri onkran, sum skyldar teimum pengar?",
+      "propuesta": "At øll smá børn peika á teg og gráta, ella at øll gomul fólk halda, at tú ert ein, sum skyldar teimum pengar?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Lata øll í kontaktlistanum hjá tær fáa eina fráboðan hvørja ferð tú skítur ella hvørja ferð tú hevur sex?",
+      "propuesta": "Lata øll í WhatsApp-kontaktlistanum hjá tær fáa fráboðan hvørja ferð tú skítur ella hvørja ferð tú hevur sex?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Hava eina mammu, sum skrivar erotiskar søgur við tær sum høvuðspersóni, ella svigerforeldur, sum hava eitt nakinmálning av tær í stovuni?",
+      "propuesta": "Hava eina mammu, sum skrivar erotiskar søgur við tær sum høvuðspersóni, ella verforeldur, sum hava eitt nakinmálverk av tær í matarstovuni?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Verða farin frá av makanum fyri ein av sama kyni ella øðrum kyni?",
+      "propuesta": "At makin fer frá tær til ein av sama kyni sum makin ella ein av øðrum kyni?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Hava eitt svigerforeldur, sum hatar teg av øllum hjarta, ella eitt, sum er ekstremt dragið at tær og ger tað pinligt týðiligt?",
+      "propuesta": "Hava eitt verforeldur, sum hatar teg av øllum hjarta, ella eitt, sum er sera hugtikið av tær og greitt vísir tað?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Vera trælur hjá einum fittum millióningi ella kjæreste við einum risastórum rassholi?",
+      "propuesta": "Vera trælur hjá einum fittum millióningi ella maki hjá einum ordiligum rassholi?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "Vera eydnurík/ur heimleysur í einum stat í miðvestur-USA, har Demokratarnir ráða, ella vera Hitler tvey ár áðrenn sjálvmorðið?",
+      "propuesta": "Vera ein eydnurík/ur heimleysur í einum stórbýi ella vera Hitler tvey ár áðrenn sjálvmorðið?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "Bara sleppa at pissa liggjandi ella noyðast at fylla skjøl út og brúka ein tíma hjá einum notari hvørja ferð tú skalt hava sex?",
+      "propuesta": "Bara sleppa at pissa liggjandi ella noyðast at fylla eitt oyðublað út og brúka ein tíma á eini almennari skrivstovu hvørja ferð tú vilt hava sex?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "Sova hvørja nátt við einum mýggi, sum surrrar við oyrað, ella hoyra 'Baby Shark' í bakgrundini hvørja ferð onkur tosar við teg?",
+      "propuesta": "Sova hvørja nátt við einum mýggi, sum surrar við oyrað, ella hoyra 'Baby Shark' hvørja ferð onkur tosar við teg?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "At skula samskifta einans gjøgnum uppfunnin orðtøk ella at fáa allar tínar samrøður at enda við einum absurdum morali?",
+      "propuesta": "Bara kunna samskifta við uppfunninum orðtøkum ella noyðast at enda allar samrøður við einum løgnum lærdómi?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "At skula sova við einum kodda, sum altíð er heitur ella brúsa við einum brúsuhøvdi, sum háðar teg, meðan tú sápar upp?",
+      "propuesta": "Noyðast at sova við einum kodda, sum altíð er heitur, ella fara í brúsubað við einum brúsuhøvdi, sum háðar teg, meðan tú sápar teg inn?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 127,
+      "original": "Altíð noyðast at tosa gjøgnum eina honddukku ella hava eina silikondukku sum einasta sexpartnara?",
+      "propuesta": "Altíð tosa gjøgnum eina honddukku ella hava eina silikondukku sum einasta maka?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "Skal vera í dinosaurbúna til hvørja starvssamrøðu ella møta upp til hvørt brúdleyp ílatin sum klovnur?",
+      "propuesta": "Vera í dinosaurbúna til hvørja starvssamrøðu ella møta upp til hvørt brúdleyp ílatin sum klovnur?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "Hava eina risastóra bjallu, sum fer runt um teg sum mánin, ella noyðast at taka húslyklarnar úr anusinum á einum hesti hvørja ferð tú skalt út?",
+      "propuesta": "Hava eina humlu, sum ferðast runt um teg sum mánin, ella noyðast at taka húslyklarnar úr anusinum á einum hesti hvørja ferð tú skalt út?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "Hava barnarødd alt lívið ella rødd sum ein gamal maður alt lívið?",
+      "propuesta": "Hava barnarødd restina av lívinum ella rødd sum eitt gamalt fólk restina av lívinum?"
+    },
+    {
+      "ruta": "ios/game_data_fo.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Spýggja hvørja ferð tú vaknar ella vera inkontinent/ur?",
+      "propuesta": "Spýggja hvørja ferð tú vaknar ella ikki kunna halda upp á land ella skarn?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "verdades",
     0
   ]
 }
