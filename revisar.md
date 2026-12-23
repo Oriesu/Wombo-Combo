@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1251,12 +1257,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Proliješ šalicu vrućeg čaja: radije po novom računalu ili po genitalijama?",
       "propuesta": "Proliješ šalicu kipućeg čaja: radije po novom računalu ili po genitalijama?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Koga najčešće stalkaš?",
+      "propuesta": "Čiji profil na internetu najčešće potajno pregledavaš?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Jesi li ikad posumnjao/posumnjala u svoju seksualnost?",
+      "propuesta": "Jesi li ikad preispitivao/preispitivala svoju seksualnu orijentaciju?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Jesi li ikad slao/slala gole fotografije?",
+      "propuesta": "Jesi li ikad slao/slala svoje gole fotografije?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Jesi li se ikad spetljao/spetljala s više osoba iste večeri?",
+      "propuesta": "Jesi li se ikad ljubio/ljubila s više osoba iste večeri?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Kako su izgledali tvoji posljednji seksualni odnosi?",
+      "propuesta": "Kakva su bila tvoja posljednja seksualna iskustva?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "S koliko ljudi si se spetljao/spetljala?",
+      "propuesta": "S koliko ljudi si se ljubio/ljubila?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Koliko si se najviše puta masturbirao/masturbirala u jednom danu?",
+      "propuesta": "Koliko si najviše puta masturbirao/masturbirala u jednom danu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Koje ti je omiljeno piće?",
+      "propuesta": "Koji ti je omiljeni koktel?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Koji je tvoj porok koji ne želiš priznati?",
+      "propuesta": "U čemu potajno uživaš, a neugodno ti je to priznati?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Koje bi bilo tvoje prvo pitanje kada bi se probudio/probudila nakon 100 godina zamrznutosti?",
+      "propuesta": "Koje bi bilo tvoje prvo pitanje kad bi se probudio/probudila nakon 100 godina u zamrznutom stanju?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Tekst kojeg hita znaš od početka do kraja?",
+      "propuesta": "Tekst koje pjesme znaš od početka do kraja?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Čiju bi XXX snimku nekoga od prisutnih pogledao/pogledala?",
+      "propuesta": "Čiju bi porno-snimku od prisutnih igrača pogledao/pogledala?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Koliko bi sebi dao/dala od 1 do 10 u krevetu?",
+      "propuesta": "Koju bi si ocjenu od 1 do 10 dao/dala u krevetu?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Jesi li ikad napravio/napravila nešto zbog čega si požalio/požalila dok si bio/bila pijan/pijana?",
+      "propuesta": "Jesi li ikad u pijanom stanju napravio/napravila nešto zbog čega si poslije požalio/požalila?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Jesi li ikad imao/imala seks u krevetu svojih punca/punice ili svekra/svekrve?",
+      "propuesta": "Jesi li ikad imao/imala seks u krevetu roditelja svog partnera/partnerice?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
