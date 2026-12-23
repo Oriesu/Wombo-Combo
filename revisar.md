@@ -86,6 +86,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          69
+        ]
       ]
     },
     "non_ios": {}
@@ -2337,12 +2343,418 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "Woeyɔ wò ɖe party eye ele be nàtsɔ nu etɔ̃ siwo ƒe ŋkɔ dze egɔme kple wò ŋkɔ ƒe leta gbãtɔ ava. Nu kawo nàtsɔ va?",
       "propuesta": "Woeyɔ wò ɖe dzidzɔɖuɣi, eye ele be nàtsɔ nu etɔ̃ siwo ƒe ŋkɔwo dze egɔme kple wò ŋkɔ ƒe ŋɔŋlɔdzesi gbãtɔ ava. Nu kawo nàtsɔ va?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Ame kae nàbu be wòle clueless vie wu?",
+      "propuesta": "Ame kae nàbu be susu mele eƒe ta me wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Ame kae nàbu be woate ŋu axɔ adzoe wu?",
+      "propuesta": "Ame kae nàbu be woate ŋu abɔ abdu asi le eŋu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Ame kae nàbu be nàƒo telefon na be wòakpe ɖe ŋuwò maɖe corpse ɖa?",
+      "propuesta": "Ame kae nàƒo telefon na be wòakpe ɖe ŋuwò maɖe kukua ɖa?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Ame kae mèmalɔ̃ be nàtsɔ akpe ɖe pretend robbery me o?",
+      "propuesta": "Ame kae màtsɔ ade afi fiƒoƑo si nàbu be nàwɔ me o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Ame kae mèmalɔ̃ be nàtsɔ wò vi ade asi na o?",
+      "propuesta": "Ame kae màlɔ̃ atsɔ viwò ade asi na be wòakpɔ edzi o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Ame kae wɔa show-off le social media dzi wu?",
+      "propuesta": "Ame kae wɔa dada le internet ƒe ƒomedodoƒewo dzi wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Ame kae nàbu be ano aha ase ŋutɔ egbe zã wu?",
+      "propuesta": "Ame kae nàbu be aha amu wu egbe zã?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Ame kae nàbu be ate ŋu anɔ agbe ƒe geɖe le island si ame meli o dzi?",
+      "propuesta": "Ame kae nàbu be ate ŋu anɔ agbe ƒe geɖe le tɔtitina anyigba si dzi ame aɖeke menɔ o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Ame kae nàbu be adze Big Brother reality show me?",
+      "propuesta": "Ame kae nàbu be adze televiziɔ̃ dzi ƒe ɖoɖo si me amewo nɔa aƒe ɖeka me eye wotsɔa woƒe agbenɔnɔ fiaa ame?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Ame kae nàbu be gadɔa alɔ̃ kple stuffed toy?",
+      "propuesta": "Ame kae nàbu be gadɔa alɔ̃ kple fefelã si woɖo kple avɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Ame kae nàbu be ano alcohol le ŋdi me xoxo?",
+      "propuesta": "Ame kae nàbu be ano aha le ŋdi me kaba?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Ame kae nàbu be wònya nugbugbɔ nu nyuie wu?",
+      "propuesta": "Ame kae nàbu be nya nugbugbɔ nu nyuie wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Ame kae nàbu be wònye driver vɔ̃tɔ?",
+      "propuesta": "Ame kae nàbu be kua ʋu vɔ̃ wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Ame kae nàbu be axɔ dɔ le circus?",
+      "propuesta": "Ame kae nàbu be axɔ dɔ le nukunuwo kple fefewɔla gãwo ƒe fefewɔƒe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Ame kae nàbu be wòbua eɖokui hot wu alesi wòle ŋutɔ?",
+      "propuesta": "Ame kae nàbu be abui be edze ŋu wu ale si wòle ŋutɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Ame kae nàbu be agblɔ joke eye ame aɖeke mako nu o?",
+      "propuesta": "Ame kae nàbu be agblɔ nukoko eye ame aɖeke mako nu o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Ame kae nàbu be abu le outing zã me?",
+      "propuesta": "Ame kae nàbu be abu le zãɖuɣi me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Ame kae nàbu be agblɔ 'Nyemano aha egbe o' eye emegbe wòano aha ase ŋutɔ?",
+      "propuesta": "Ame kae nàbu be agblɔ «Nyemano aha egbe o» eye emegbe aha namu ŋutɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Ame kae nàbu be agblɔ 'Nyemenye racist o, gake...' ?",
+      "propuesta": "Ame kae nàbu be agblɔ «Nyemenye ame si léa ame ƒe ŋutilãdede ɖe asi hegblẽ ame o, gake...»?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Ame kae nàbu be awɔ nublanui elabena eƒe partner meli egbɔ o?",
+      "propuesta": "Ame kae nàbu be ve wò be eƒe lɔlɔ̃tɔ meli egbɔ o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Ame kae nàbu be aganɔ hot esi wòxɔ ƒe 70?",
+      "propuesta": "Ame kae nàbu be gadze ŋu wu ne exɔ ƒe 70?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Ame kae nàbu be likes le social media dzi awɔ obsession na?",
+      "propuesta": "Ame kae nàbu be lɔ̃lɔ̃ ƒe dzesiwo xɔxɔ le internet ƒe ƒomedodoƒewo dzi ahia vevie?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Ame kae nàbu be awɔ sex egbe zã?",
+      "propuesta": "Ame kae nàbu be awɔ gbɔdɔdɔ egbe zã?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Ame kae nàbu be wònya sex wɔwɔ nyuie wu?",
+      "propuesta": "Ame kae nàbu be anya gbɔdɔdɔ wɔwɔ nyuie wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Ame kae nàbu be wòwɔa sex vɔ̃ wu?",
+      "propuesta": "Ame kae nàbu be awɔ gbɔdɔdɔ vɔ̃ wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Ame kae nàbu be wòle ugly wu esi wònye ɖevi?",
+      "propuesta": "Ame kae nàbu be meɖe dzedzeme o wu esi wònye ɖevi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Ame kae nàbu be anɔ dzidzɔ me wu le 1980s?",
+      "propuesta": "Ame kae nàbu be anɔ dzidzɔ me wu le ƒe 1980wo me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Ame kae nàbu be aɖu lottery eye wòabu ticket la?",
+      "propuesta": "Ame kae nàbu be aɖu ga ƒe fefe dzi eye wòabu eƒe fefegbalẽ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Ame kae nàbu be axɔ Olympic medal?",
+      "propuesta": "Ame kae nàbu be axɔ Olympic fefe ƒe dzidudzesi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Ame kae nàbu be axɔ Paralympic medal?",
+      "propuesta": "Ame kae nàbu be axɔ Paralympic fefe ƒe dzidudzesi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Ame kae nàbu be adɔ alɔ̃ abe starfish ene le sex me?",
+      "propuesta": "Ame kae nàbu be adɔ anyi hekeke asi kple afɔwo ɖe aga, màwɔ nane o le gbɔdɔdɔ me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Ame kae nàbu be ana oral sex nyuie wu?",
+      "propuesta": "Ame kae nàbu be awɔ gbɔdɔdɔ kple nu nyuie wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Ame kae nàbu be abia biabia ɣeyiɣi sia ɣeyiɣi le film alo series kpɔkpɔ me?",
+      "propuesta": "Ame kae nàbu be abia biabiawo le sinitata kpɔkpɔ me ɣesiaɣi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Ame kae nàbu be eɖu vagina geɖe wu le eƒe agbe me?",
+      "propuesta": "Ame kae nàbu be ewɔ gbɔdɔdɔ kple nu na nyɔnu geɖe wu le eƒe agbe me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Ame kae nàbu be eno penis geɖe wu le eƒe agbe me?",
+      "propuesta": "Ame kae nàbu be ewɔ gbɔdɔdɔ kple nu na ŋutsu geɖe wu le eƒe agbe me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Ame kae nàbu be tso game la ƒe gɔmedzedze me wòle pretend be yele aha nom?",
+      "propuesta": "Ame kae nàbu be nɔa alakpa wɔm be yele aha nom tso fefe la ƒe gɔmedzedze me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Ame kae nàbu be ewɔ sex geɖe wu le kwasiɖa sia me?",
+      "propuesta": "Ame kae nàbu be ewɔ gbɔdɔdɔ geɖe wu le kwasiɖa sia me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Ame kae nàbu be agblẽ flirting? Ne eƒe mɔ dze egbe zã la, wòaxɔ rematch",
+      "propuesta": "Ame kae nàbu be agblẽ nu ne ele lɔlɔ̃tɔ dim? Ne ekpɔ dzidzedze egbe zã la, exɔ mɔ be wòagblɔe ake."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "Ame kae nàbu be anɔ lazy ŋutɔ magayi outing o, eye ne eyi la wòmagadi be yeagbugbɔ aƒe o?",
+      "propuesta": "Ame kae nàbu be ku asɔ wu be yeayi zãɖuɣi, gake ne eyi la, magadi be yeagbugbɔ aƒe o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Ame kae nàbu be partner ate ŋu acheat le eŋu?",
+      "propuesta": "Ame kae nàbu be eƒe lɔlɔ̃tɔ mawɔ nuteƒe nɛ o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Ame kae nàbu be axɔ eƒe xɔ̃ ƒe partner?",
+      "propuesta": "Ame kae nàbu be axɔ eƒe xɔ̃ ƒe lɔlɔ̃tɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Ame kae nàbu be ado jacket le 30°C me, be 'ne nu aɖe dzɔ'?",
+      "propuesta": "Ame kae nàbu be ado awu dzotɔ le 30°C me, be «Ne nu aɖe dzɔ»?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Ame kae nàbu be condom anɔ egbɔ?",
+      "propuesta": "Ame kae nàbu be gbɔdɔdɔkotoku anɔ egbɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "Ame kae nàbu be awu ame le accident me?",
+      "propuesta": "Ame kae nàbu be awu ame le afɔku me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "Ame kae nàbu be agblɔ eƒe ex ŋkɔ?",
+      "propuesta": "Ame kae nàbu be ayɔ eƒe lɔlɔ̃tɔ tsã ƒe ŋkɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Ame kae nàbu be aku gbã le zombie apocalypse?",
+      "propuesta": "Ame kae nàbu be aku gbãtɔ ne amekuku siwo gbugbɔna agbe la hã xexeame katã nu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Ame kae nàbu be aku gbã le horror film?",
+      "propuesta": "Ame kae nàbu be aku gbãtɔ le vɔvɔ̃ ƒe sinitata me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Ame kae nàbu be aku virgin?",
+      "propuesta": "Ame kae nàbu be aku hafi mawɔ gbɔdɔdɔ kpɔ o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Ame kae nàbu be ahiã drink bubu?",
+      "propuesta": "Ame kae nàbu be ahiã aha ƒe kplu bubu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "Ame kae nàbu be ahiã liver yeye kaba?",
+      "propuesta": "Ame kae nàbu be ahiã dɔme ƒe ademe yeye enumake?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Ame kae nàbu be maɖo messagewo ŋu o?",
+      "propuesta": "Ame kae nàbu be maɖo gbedeasiwo ŋu o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Ame kae nàbu be underwear manɔ eŋu o?",
+      "propuesta": "Ame kae nàbu be mado awu gɔmevi o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Ame kae nàbu be maɖo ŋku nane dzi le outing zã megbe o?",
+      "propuesta": "Ame kae nàbu be maɖo ŋku nane dzi le zãɖuɣi megbe o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Ame kae nàbu be abu eƒe phone?",
+      "propuesta": "Ame kae nàbu be abu eƒe asitelefon?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Ame kae nàbu be abu passport le holiday?",
+      "propuesta": "Ame kae nàbu be abu eƒe mɔzɔgbalẽ le dzudzɔɣi me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Ame kae nàbu be abu virginity megbe wu ame bubuwo?",
+      "propuesta": "Ame kae nàbu be awɔ gbɔdɔdɔ zi gbãtɔ megbe wu ame bubuwo?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Ame kae nàbu be acheat?",
+      "propuesta": "Ame kae nàbu be mawɔ nuteƒe na eƒe lɔlɔ̃tɔ o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Ame kae nàbu be atsɔ series, film alo video-game character ƒe ŋkɔ na eƒe vi?",
+      "propuesta": "Ame kae nàbu be atsɔ sinitata alo vidiofefe me nɔnɔmetata aɖe ƒe ŋkɔ na eƒe vi?"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    70
   ]
 }
 <!-- AUDIT-END -->
