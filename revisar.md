@@ -187,6 +187,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
       ]
     }
   },
@@ -2780,11 +2786,270 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Coucherais-tu avec quelqu'un du même genre que toi ?",
       "propuesta": "Coucherais-tu avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- doit te faire un suçon où il ou elle veut, ou tu bois 3 gorgées",
+      "propuesta": "---- doit te faire un suçon à l'endroit de son choix. Si cette personne refuse, tu bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- et toi, mettez-vous dos à dos et faites semblant d'avoir du sexe au téléphone. Si le groupe n'approuve pas, vous buvez tous les deux 3 gorgées",
+      "propuesta": "---- et toi, mettez-vous dos à dos et faites semblant de faire l'amour au téléphone. Si le groupe n'approuve pas, vous buvez chacun 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- et ---- doivent chacun te donner une gifle. Fais-les boire respectivement 1, 2 ou 3 gorgées, comme tu veux",
+      "propuesta": "----, ---- et ---- doivent chacun te donner une gifle. Fais-les boire 1, 2 ou 3 gorgées chacun, comme tu veux"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "Bois 3 gorgées, juste parce que",
+      "propuesta": "Bois 3 gorgées, idiot"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Embrasse un joueur du même genre que toi ou bois 3 gorgées",
+      "propuesta": "Embrasse un joueur du même sexe que toi ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Chaque joueur choisit un ingrédient que devrait contenir votre prochaine boisson.",
+      "propuesta": "Chaque joueur choisit un ingrédient que devra contenir ta prochaine boisson."
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Tous les autres joueurs te donnent une petite claque sur la partie du corps de leur choix, ou tu bois 1 gorgée par joueur",
+      "propuesta": "Tous les autres joueurs te donnent une petite claque sur la partie du corps de leur choix, ou tu bois 1 gorgée par autre joueur"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Remplace ta photo de profil sur ta messagerie principale pour toute la soirée par une photo choisie par les autres, ou bois 4 gorgées",
+      "propuesta": "Remplace ta photo de profil WhatsApp pour toute la soirée par une photo choisie par les autres, ou bois 4 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Commente « Ouf, c'est HOT » sous la première photo que tu vois en ouvrant Instagram",
+      "propuesta": "Commente « Putain, trop sexy ! » sous la première photo que tu vois en ouvrant Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Raconte l'un de tes rêves érotiques",
+      "propuesta": "Raconte un rêve où tu as eu un orgasme en dormant"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Fais un petit bisou à toutes les personnes du même genre que toi ou bois 3 gorgées",
+      "propuesta": "Fais un petit bisou à toutes les personnes du même sexe que toi ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Fais un petit bisou à toutes les personnes d'un autre genre ou bois 3 gorgées",
+      "propuesta": "Fais un petit bisou à toutes les personnes du sexe opposé ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Mets 5 likes à la première personne non célèbre que tu vois sur Instagram ou bois 3 gorgées",
+      "propuesta": "Mets un « J'aime » sur 5 photos de la première personne non célèbre que tu vois sur Instagram ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Déclare ton amour dans ton premier chat privé sur ta messagerie principale, sans compter la famille ni les groupes, ou bois 4 gorgées",
+      "propuesta": "Déclare ton amour à la première personne de ta liste de conversations WhatsApp, hors famille et groupes, ou bois 4 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Défie la personne de ton choix à un concours de regard. Le premier qui cligne des yeux boit 3 gorgées",
+      "propuesta": "Défie la personne de ton choix à un concours de regards. Le premier qui cligne des yeux boit 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Pendant 2 tours, toi et la personne en face de toi devez faire les défis l'un de l'autre",
+      "propuesta": "Pendant 2 tours, toi et la personne en face de toi devez relever chacun vos deux défis"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Pendant un tour, ---- et toi devez rester enlacés, sinon vous buvez tous les deux 3 gorgées",
+      "propuesta": "Pendant un tour, ---- et toi devez rester enlacés, sinon vous buvez 3 gorgées chacun"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Pendant un tour, garde une main sur l'épaule du joueur à ta droite et un pied sur le joueur à ta gauche. Si tu les enlèves, bois 4 gorgées",
+      "propuesta": "Pendant un tour, garde une main sur l'épaule du joueur à ta droite et un pied sur le joueur à ta gauche. Si tu refuses ou enlèves l'un des deux, bois 4 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Pendant un tour, termine toutes tes phrases par « et même quelqu'un à Obock le sait ». Bois 1 gorgée chaque fois que tu oublies",
+      "propuesta": "Pendant un tour, termine toutes tes phrases par « et même les Martiens le savent ». Bois 1 gorgée chaque fois que tu oublies"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Le groupe choisit avec qui et quelle position sexuelle tu dois mimer, ou bois 3 gorgées",
+      "propuesta": "Mime une position sexuelle choisie par le groupe, avec la personne qu'il désigne, ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Le groupe te prépare un shot surprise. Bâillonne-toi les yeux, goûte-le et devine ce que c'est, ou finis ton verre",
+      "propuesta": "Le groupe te prépare un shot surprise. Bande-toi les yeux, goûte-le et devine ce que c'est, ou finis ton verre"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Les autres choisissent une vidéo. Si tu la regardes sans rire, ils boivent tous ; si tu ris, tu bois",
+      "propuesta": "Les autres choisissent une vidéo. Si tu la regardes en entier sans rire, ils boivent tous ; si tu ris, tu bois"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Envoie une proposition de sexe à la troisième personne de tes chats récents ou bois 3 gorgées",
+      "propuesta": "Envoie une proposition de sexe à la troisième personne de ta liste de conversations WhatsApp ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Fais une battle de freestyle avec ----",
+      "propuesta": "Fais un duel de rap improvisé avec ----"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Prends une photo en faisant ressortir ton double menton et envoie-la à ton crush ou bois 3 gorgées",
+      "propuesta": "Prends une photo en faisant ressortir ton double menton et envoie-la à la personne qui te plaît ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "Échange ton haut avec quelqu'un d'un autre genre ou bois 3 gorgées",
+      "propuesta": "Échange ton haut avec quelqu'un du sexe opposé ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Lance une pièce 3 fois. Enlève un vêtement à chaque fois que tu fais face",
+      "propuesta": "Lance une pièce 3 fois. Enlève un vêtement chaque fois que la pièce tombe sur face"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Lève-toi et imite Cupidon en tirant des flèches sur deux joueurs de ton choix. Ils doivent s'embrasser ou boire 3 gorgées",
+      "propuesta": "Lève-toi et imite Cupidon en tirant des flèches sur deux joueurs de ton choix. Ils doivent s'embrasser ou boire 3 gorgées chacun"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Appelle la personne de ton appel le plus récent ou bois 3 gorgées",
+      "propuesta": "Appelle la dernière personne avec qui tu as eu un appel ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "Envoie à quelqu'un un vocal en imitant ton meilleur orgasme",
+      "propuesta": "Envoie à quelqu'un un message vocal WhatsApp en imitant ton meilleur orgasme"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "Envoie une photo sexy à ---- sur ta messagerie principale",
+      "propuesta": "Envoie une photo sexy à ---- sur WhatsApp"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Regarde ---- dans les yeux et, à tour de rôle, sortez vos meilleures phrases de drague. Le premier qui rit ou sèche boit",
+      "propuesta": "Regarde ---- dans les yeux et, à tour de rôle, citez vos meilleures paroles de rap. Le premier qui rit ou sèche boit"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Twerke contre le joueur à ta droite ou bois 3 gorgées",
+      "propuesta": "Danse collé-serré avec le joueur à ta droite ou bois 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "Sois solidaire : bois la même quantité que les deux prochains joueurs",
+      "propuesta": "Sois solidaire : bois le même nombre de gorgées que les deux prochains joueurs"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Termine toutes tes phrases par « bro » pendant un tour. Si tu oublies, tu bois !",
+      "propuesta": "Termine toutes tes phrases par « mec » pendant un tour. Si tu oublies, tu bois !"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "Tu as un tour pour prendre des photos d'un autre joueur sans qu'il s'en rende compte. Si tu réussis, distribue 2 gorgées ; s'il te surprend, tu les bois",
+      "propuesta": "Tu as un tour pour prendre des photos d'un autre joueur sans qu'il s'en rende compte. Si tu réussis, il boit 2 gorgées ; s'il te surprend, tu les bois"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_DJ.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "Prends une gorgée, garde-la en bouche et chante une chanson. Si personne ne la reconnaît, recrache-la dans ton verre. Pour la prochaine fois",
+      "propuesta": "Prends une gorgée, garde-la en bouche et chante une chanson. Si personne ne la reconnaît, recrache la gorgée dans ton verre pour plus tard"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
+    "equipos",
     0
   ]
 }
