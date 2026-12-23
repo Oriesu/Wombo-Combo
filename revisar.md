@@ -188,7 +188,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          519
+          619
         ]
       ]
     },
@@ -4856,12 +4856,285 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 519,
       "original": "हम कहियो कठिन नशे की चीज इस्तेमाल नहि केलहुँ",
       "propuesta": "हम कहियो भारी नशीला पदार्थ नहि लेलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "हम कहियो आपात गर्भनिरोधक गोली नहि लेलहुँ",
+      "propuesta": "हम कहियो अगिला दिनक आपात गर्भनिरोधक गोली नहि लेलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 521,
+      "original": "हम कहियो Viagra नहि लेलहुँ",
+      "propuesta": "हम कहियो वियाग्रा नहि लेलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 531,
+      "original": "हम कहियो ब्रेकअप मे «तोरा मे समस्या नहि, मुझमें अछि» नहि कहलहुँ",
+      "propuesta": "हम कहियो ब्रेकअप मे «तोरा मे गलती नहि, हमरा मे अछि» नहि कहलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 533,
+      "original": "हम कहियो कोनो औरक इस्तेमाल अंडरवियर नहि पहिरब",
+      "propuesta": "हम कहियो केकरो इस्तेमाल कएल अंडरवियर नहि पहिरलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "हम कहियो Tinder इस्तेमाल नहि केलहुँ",
+      "propuesta": "हम कहियो टिंडर इस्तेमाल नहि केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "हम कहियो माय-बाप सँ कंडोम नहि लेलहुँ",
+      "propuesta": "हम कहियो माय-बापक कंडोम नहि इस्तेमाल केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "हम कहियो क्लिटोरल स्टिम्युलेटर इस्तेमाल नहि केलहुँ",
+      "propuesta": "हम कहियो क्लिटोरिस चूषय वला सेक्स टॉय नहि इस्तेमाल केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "हम कहियो गर्भ-जाँच इस्तेमाल नहि केलहुँ",
+      "propuesta": "हम कहियो प्रेग्नेंसी टेस्ट नहि केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 541,
+      "original": "हम कहियो एक सेनेटरी पैड 24 घंटे सँ बेसी नहि पहिरब",
+      "propuesta": "हम कहियो एके सेनेटरी पैड एक दिन सँ बेसी नहि पहिरलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 548,
+      "original": "हम कहियो नशे की चीज नहि बेचलहुँ",
+      "propuesta": "हम कहियो नशीला पदार्थ नहि बेचलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "हम कहियो अपन कोनो माय-बाप केँ नशा मे नहि देखलहुँ",
+      "propuesta": "हम कहियो अपन माय-बाप मे सँ केकरो नशीला पदार्थक नशा मे नहि देखलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "हम कहियो कोनो व्यंजनक नाम सुनि «ई अपराध होयब चाही» नहि सोचलहुँ",
+      "propuesta": "हम कहियो कोनो चीज केँ «लिट्टी» कहल सुनि ई नहि सोचलहुँ जे एहन करब अपराध होयबाक चाही"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "हम कहियो «Titanic» नहि देखलहुँ",
+      "propuesta": "हम कहियो «टाइटैनिक» नहि देखलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 558,
+      "original": "हम कहियो एक्के फिल्म 10 सँ बेसी बेर नहि देखी",
+      "propuesta": "हम कहियो एके फिल्म 10 बेर सँ बेसी नहि देखलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "हम कहियो दोस्त पर उल्टी आ पेशाब दुनू नहि केलहुँ",
+      "propuesta": "हम कहियो केकरो ऊपर उल्टी वा पेशाब नहि केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "हम कहियो एनल सेक्सक बाद गंदा पेनिस बाहर नहि निकाललहुँ",
+      "propuesta": "हम कहियो एनल सेक्सक बाद अपन लिंग गंदा हालत मे बाहर नहि निकाललहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "हम अपन बामा कात वला खेलाड़ी केँ कहियो जीभ चुम्मा नहि करब",
+      "propuesta": "हम अपन बामा कात वला खेलाड़ी केँ कहियो जीभ सँ चुम्मा नहि देब"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "हम कहियो दोस्तक हुकअप करवाबए पूरा योजना नहि बनएलहुँ",
+      "propuesta": "हम कहियो दोस्त लेल केकरो नहि पटौलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "हम कहियो बच्चा केँ Santa Claus, टूथ फेयरी कि एहन कोनो चीजक सच्चाइ नहि कहलहुँ",
+      "propuesta": "हम कहियो बच्चा केँ सांता क्लॉज, दाँतक परी वा एहन कोनो रहस्यक सच्चाइ नहि कहलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 572,
+      "original": "हम कहियो कोनोक पिछवाड़ा पर काट नहि केलहुँ",
+      "propuesta": "हम कहियो केकरो पिछवाड़ा नहि काटलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 574,
+      "original": "हम कहियो कोनो लोक केँ ऑर्गैज़्म धरि नहि पहुँचलहुँ",
+      "propuesta": "हम कहियो केकरो चरमसुख धरि नहि पहुँचौलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "हम कहियो वेटरक «enjoy your meal» सुनि गलती सँ «तोहरो» नहि कहलहुँ",
+      "propuesta": "हम कहियो वेटरक «भोजनक आनंद लिअ» सुनि गलती सँ «अहाँ सेहो» नहि कहलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "हम कहियो दोस्तक हुकअप केँ ओकरा सँ नहि छीनलहुँ",
+      "propuesta": "हम कहियो दोस्त जाहि लोक केँ पटौने छल ओकरा अपन दिस नहि खींचलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 578,
+      "original": "हम कहियो कोनो औरक पेनिस तखन नहि पकड़लहुँ जखन ओ पेशाब कर रहल छल",
+      "propuesta": "हम कहियो केकरो लिंग ओहि समय नहि पकड़लहुँ जखन ओ पेशाब करि रहल छल"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "हम कहियो खाली कोनो फायदे लेल कोनो लोक केँ पटाउ नहि केलहुँ",
+      "propuesta": "हम कहियो खाली कोनो फायदाक लेल केकरो संग फ्लर्ट नहि केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "हम कहियो पास मे दोसर लोक होइत भेल सेक्स नहि केलहुँ",
+      "propuesta": "हम कहियो पास मे दोसर लोक होइत भेल सेक्स नहि केलहुँ (बिल्ली सेहो गिनती मे अछि)"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 585,
+      "original": "हम कहियो सार्वजनिक यातायात मे सेक्स नहि केलहुँ",
+      "propuesta": "हम कहियो बस-ट्रेन सन सार्वजनिक सवारी मे सेक्स नहि केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "हम कहियो Tinder पर भेटल कोनो व्यक्तिक संग सेक्स नहि केलहुँ",
+      "propuesta": "हम कहियो टिंडर पर भेटल कोनो लोकक संग सेक्स नहि केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "हम कहियो खाली कोनो लोक केँ पटेबाक लेल जिम शामिल नहि केलहुँ",
+      "propuesta": "हम कहियो खाली केकरो पटेबाक लेल जिम मे नाम नहि लिखौलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "हम कहियो आइ भेजे मेसेज पर पछतावा नहि केलहुँ। फोन नीचा राखू आ बेवकूफ़ी बंद करू",
+      "propuesta": "हम कहियो आइ पठाओल मेसेज पर पछतावा नहि केलहुँ। फोन नीचा राखू आ बेवकूफी बंद करू"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "हम कहियो पैंट मे टॉयलेट नहि केलहुँ",
+      "propuesta": "हम कहियो अपन कपड़ा मे पाखाना नहि केलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "हम कहियो गिलास दरवाजा सँ चेहरा-पहिल नहि टकरायलहुँ",
+      "propuesta": "हम कहियो काँचक दरवाजा सँ नहि टकरौलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "हम कहियो एक रात मे 2 सँ बेसी पेनिस नहि चूसलहुँ",
+      "propuesta": "हम कहियो एक राति मे दू सँ बेसी लिंग नहि चूसलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "हम कहियो एक रात मे 1 सँ बेसी योनि चाट नहि केलहुँ",
+      "propuesta": "हम कहियो एक राति मे एक सँ बेसी चूत नहि चाटलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "हम कहियो एक संग 1 सँ बेसी पेनिस चूस नहि केलहुँ",
+      "propuesta": "हम कहियो एके समय एक सँ बेसी लिंग नहि चूसलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "हम कहियो कंडोम पहिरल पेनिस केँ चूस नहि केलहुँ",
+      "propuesta": "हम कहियो कंडोम पहिरल लिंग नहि चूसलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "हम कहियो स्वाद वाला कंडोम पहिरल पेनिस केँ चूस नहि केलहुँ",
+      "propuesta": "हम कहियो स्वाद वाला कंडोम पहिरल लिंग नहि चूसलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 618,
+      "original": "हम कहियो खाली तेँ झूठ पर विश्वास नहि केलहुँ किएक तँ सच मानि ले नहि करब चाहैत छल",
+      "propuesta": "हम कहियो खाली एहि लेल झूठ पर विश्वास नहि केलहुँ जे सच मानय नहि चाहैत छलहुँ"
+    },
+    {
+      "ruta": "ios/game_data_mai.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "हम कहियो ध्यान नहि केलहुँ कि सेक्सक दौरान कोनो हमरा देख रहल अछि (बिल्ली सेहो गिन होइत अछि)",
+      "propuesta": "हमरा सेक्स करैत कहियो ई पता नहि चलल जे केओ हमरा देखि रहल छल (बिल्ली सेहो गिनती मे अछि)"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    520
+    620
   ]
 }
 <!-- AUDIT-END -->
