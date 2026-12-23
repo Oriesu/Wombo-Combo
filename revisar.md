@@ -105,7 +105,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          74
+          133
         ]
       ]
     },
@@ -790,12 +790,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 69,
       "original": "Siapa yang paling mungkin menamai anaknya dari karakter serial, film, atau video game?",
       "propuesta": "Siapa yang paling mungkin menamai anaknya dari karakter serial, film, atau gim video?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Siapa yang paling mungkin paling sering masturbasi?",
+      "propuesta": "Siapa yang kira-kira paling sering masturbasi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Siapa yang paling mungkin paling posesif dan suka mengontrol?",
+      "propuesta": "Siapa yang kira-kira paling suka mengatur orang lain?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "Siapa yang paling mungkin paling miskin?",
+      "propuesta": "Siapa yang kira-kira bakal hidup miskin?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Siapa yang paling mungkin jadi sugar baby?",
+      "propuesta": "Siapa yang paling mungkin jadi pasangan simpanan orang kaya yang lebih tua?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Siapa yang paling mungkin submissive saat seks?",
+      "propuesta": "Siapa yang paling mungkin lebih suka menurut saat seks?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Siapa yang paling mungkin kelihatan normal tapi diam-diam mesum banget?",
+      "propuesta": "Siapa yang paling mungkin diam-diam terobsesi sama segala hal?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Siapa yang paling mungkin upload foto tanpa peduli orang lain kelihatan jelek?",
+      "propuesta": "Siapa yang paling mungkin mengunggah foto ke media sosial tanpa peduli orang lain kelihatan jelek?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Siapa yang paling mungkin baru balas chat dua minggu kemudian?",
+      "propuesta": "Siapa yang paling mungkin baru balas pesan dua minggu kemudian?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Siapa yang paling mungkin punya dildo paling besar?",
+      "propuesta": "Siapa yang paling mungkin punya penis tiruan paling besar?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Siapa yang paling mungkin diblokir masuk klub malam?",
+      "propuesta": "Siapa yang paling mungkin dilarang masuk klub malam?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Siapa yang paling mungkin seks paling banyak kali dalam sehari?",
+      "propuesta": "Siapa yang kira-kira bisa berhubungan seks paling sering dalam sehari?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Siapa yang paling mungkin orang tuanya sebenarnya masih saudaraan?",
+      "propuesta": "Siapa yang paling mungkin punya orang tua yang kakak beradik?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Siapa yang paling mungkin punya reality show sendiri?",
+      "propuesta": "Siapa yang paling mungkin punya acara realitas sendiri?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Siapa yang paling mungkin paling banyak nonton porno?",
+      "propuesta": "Siapa yang kira-kira paling banyak nonton film porno?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    75
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
