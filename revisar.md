@@ -230,7 +230,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          125
+          185
         ]
       ]
     }
@@ -8943,12 +8943,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Кимге директтен «Жолугалыбы?» деп жазарыңды топ тандайт же 3 ууртам ич",
       "propuesta": "Кимге жеке билдирүү аркылуу «Жолугалыбы?» деп жазарыңды топ тандайт же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "WhatsAppтагы үчүнчү адамга секс сунуштап билдирүү жөнөт же 3 ууртам ич",
+      "propuesta": "Ватсаптагы үчүнчү адамга секс сунуштап билдирүү жөнөт же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Калгандар тандаган жабык Instagram аккаунтуна жазылуу өтүнүчүн жөнөт. Оюн бүткөнгө чейин кабыл алса, 3 ууртам тарат",
+      "propuesta": "Калгандар тандаган жабык Инстаграм аккаунтуна жазылуу өтүнүчүн жөнөт. Оюн бүткөнгө чейин кабыл алса, 3 ууртам тарат"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Эксиңе селфи жөнөт же 3 ууртам ич",
+      "propuesta": "Мурунку сүйүктүүңө селфи жөнөт же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 141,
+      "original": "Үй-бүлөлүк группага «Силер чоң ата-чоң эне болосуңар» деп жаз",
+      "propuesta": "Үй-бүлөлүк топко «Силер чоң ата-чоң эне болосуңар» деп жаз"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 142,
+      "original": "Эксиңе аны сагынганыңды жаз же 3 ууртам ич",
+      "propuesta": "Мурунку сүйүктүүңө аны сагынганыңды жаз же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Эксиңе «Менде хламидиоз бар» деп жаз же 3 ууртам ич",
+      "propuesta": "Мурунку сүйүктүүңө «Менде хламидиоз бар» деп жаз же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Оң жагыңдагы оюнчуну 10 секундда козго",
+      "propuesta": "Оң жагыңдагы оюнчуну 10 секундда сексуалдык жактан козго"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "#### burpee жаса же анын жарымындай ууртам ич — өйдө карай тегеректе",
+      "propuesta": "#### жолу бёрпи жаса же анын жарымындай ууртам ич (жогору карай тегеректе)"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "5 жолу отжимание жаса же 3 ууртам ич",
+      "propuesta": "5 жолу колго таянып, жерден өйдө түртүлүп көнүгүү жаса же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "Бир оюнчу астыңда жатканда 5 отжимание жаса. Ар түшкөн сайын аны өп",
+      "propuesta": "Бир оюнчу астыңда жатканда 5 жолу колго таянып, өйдө түртүлүп көнүгүү жаса. Ар түшкөн сайын аны өп"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Twerk кыл!",
+      "propuesta": "Тверк бийле!"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "---- менен freestyle battle жаса",
+      "propuesta": "---- менен фристайл рэп жарышын өткөр"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "Алдыңа биринчи туш келген буюмга 10 секунд кол менен секс кылып жаткандай кыймыл жаса",
+      "propuesta": "Алдыңа биринчи туш келген буюмду 10 секунд кол менен мастурбация кылгандай кыймыл жаса"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Башыңа бир буюм коюп, баланс менен squat жаса. Түшүрүп алсаң, 2 ууртам ич",
+      "propuesta": "Башыңа бир буюм коюп, кулатпай бир жолу отуруп-тур. Түшүрүп алсаң, 2 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Кош ээгиң көрүнгөн сүрөт тартып, крашыңа жөнөт же 3 ууртам ич",
+      "propuesta": "Кош ээгиң көрүнгөн сүрөт тартып, көңүлүң түшкөн адамга жөнөт же 3 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "Топтогу бирөөнү туурап бер, калгандар ким экенин тапсын. Таппаса, 2 ууртам ич",
+      "propuesta": "Топтогу бирөөнү туурап бер, калгандар ким экенин тапсын, же 2 ууртам ич"
+    },
+    {
+      "ruta": "non_ios/game_data_ky.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "Фильмден бир сценаны туурап бер. Эч ким таппаса, ич!",
+      "propuesta": "Фильмден бир көрүнүштү туурап бер. Эч ким таппаса, ич!"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    126
+    186
   ]
 }
 <!-- AUDIT-END -->
