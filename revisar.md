@@ -244,7 +244,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          242
+          283
         ]
       ]
     }
@@ -9237,12 +9237,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "खाली अंडरवियर मे रहू आ भागो! कि 3 घूँट",
       "propuesta": "खाली अंडरवियर मे रहू आ दौड़ू! कि 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "बाकी खेलाड़ी तोरा #### हल्के थप्पड़/चपत दें; हर घूँट पिबि एक रद्द कऽ सकैत छह",
+      "propuesta": "बाकी खेलाड़ी तोरा गरदनिक पाछाँ #### हल्का चपत देत; हर घूँट पीबि एक चपत रद्द कऽ सकैत छह"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "फर्श पर लुढ़को ताकि कपड़े गंदे हों। कम लगल तँ बाकी मदद कऽ सकैत अछि",
+      "propuesta": "फर्श पर लोटू जाहिसँ गंदा होइ। कम लगय तँ बाकी खेलाड़ी मदति कऽ सकैत अछि"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "एकजुटता देखाउ: अगिला दू खेलाड़ी जतेक पिउ, ओतेक तोँ सेहो पिउ",
+      "propuesta": "एकजुटता देखाउ: अगिला दू खेलाड़ी जतेक पीयत, ततबे तोँ सेहो पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "एकजुटता देखाउ: बामा आ दहिना कात वला खेलाड़ीक चुनौती सेहो करू, कि 4 घूँट",
+      "propuesta": "एकजुटता देखाउ: बामा आ दहिना कात वला खेलाड़ीक चुनौती ओकर बदला पूरा करू, कि 4 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "ठंड अछि तँ एक कपड़ा उतारू। गर्मी अछि तँ दू। मना केल तँ 3 घूँट",
+      "propuesta": "ठंढ अछि तँ एक कपड़ा उतारू। गर्मी अछि तँ दू। मना कएलह तँ 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Instagram Reels पर «Macarena» गबैत वीडियो पोस्ट करू। अगिला दौर आयबाक धरि नहि हटाउ",
+      "propuesta": "इंस्टाग्राम रील्स पर «मकारेना» गबैत वीडियो पोस्ट करू। अगिला दौर आयबाक धरि नहि हटाउ"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 259,
+      "original": "कुर्सी पर ठाढ़ भऽ छाती पीटू आ Tarzan जकाँ चिल्लाउ",
+      "propuesta": "कुर्सी पर ठाढ़ भऽ छाती पीटू आ टार्जन जकाँ चिल्लाउ"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 260,
+      "original": "पूरा दौर #### चीज सभ पकड़े रहू, एक सेहो नहि गिराओ, कि 3 घूँट",
+      "propuesta": "पूरा दौर #### चीज सभ पकड़ि कऽ राखू, एको नहि खसय दिअ, कि 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 263,
+      "original": "एक दौर आँखि बंद राखू",
+      "propuesta": "एक दौर आँखि पर पट्टी बान्हू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 264,
+      "original": "आँखि बंद कऽ दोसर खेलाड़ीक देल पेय अंदाज करू। सही होयबाक धरि दोहरा करू",
+      "propuesta": "आँखि पर पट्टी बान्हि दोसर खेलाड़ीक देल पेयक अंदाज करू। सही होयबाक धरि दोहराउ"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 265,
+      "original": "आँखि बंद कऽ हर खेलाड़ीक चेहरा छूकर पहचानो। हर गलती पर पिउ",
+      "propuesta": "आँखि पर पट्टी बान्हि हर खेलाड़ीक चेहरा छू कऽ पहिचानू। हर गलती पर पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "दहिना कात वला केँ खाली «का» ध्वनि सँ कोनो धुन गुनगुनाउ। अंदाज कर ले तँ 3 घूँट बाँटू; नहि तँ अपने पिउ",
+      "propuesta": "दहिना कात वला केँ खाली «का» ध्वनि सँ कोनो धुन गुनगुनाउ। ओ अंदाज लगा लय तँ 3 घूँट बाँटू; नहि तँ तू 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 269,
+      "original": "सभसँ दूर वला खेलाड़ीक गिलास मे कोनो वस्तु फेकबाक 3 कोशिश अछि, नहि तँ 3 घूँट",
+      "propuesta": "सभसँ दूर वला खेलाड़ीक गिलास मे कोनो वस्तु फेकबाक 3 मौका अछि, नहि तँ 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "एक दौरक अंदर कोनो खेलाड़ीक फोटो बिनु ध्यान कराए लिअ। सफल भेल तँ ओ 2 घूँट; पकड़ लेल तँ तोँ",
+      "propuesta": "एक दौरक भीतर कोनो खेलाड़ीक फोटो चुपचाप लिअ। ओकरा पता नहि चलल तँ ओ 2 घूँट पीयत; पकड़ि लेलक तँ तू 2 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "सिक्का उछाल: सिर—सामने वला खेलाड़ी केँ चुम्मा करू कि 3 घूँट",
+      "propuesta": "सिक्का उछालू। चित आय तँ सामने वला खेलाड़ी केँ चुम्मा दिअ कि 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 274,
+      "original": "ग्रुप मे सबकी पिछवाड़ा छू करू कि 3 घूँट",
+      "propuesta": "ग्रुप मे सभक पिछवाड़ा छुबू कि 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "एक घूँट मुँह मे राखि बिनु निगले गीत गाउ। कोनो अंदाज नहि करय तँ वापस गिलास मे थूक दू—बाद लेल रहत",
+      "propuesta": "एक घूँट मुँह मे राखि बिनु निगले गीत गाउ। केओ अंदाज नहि लगाबय तँ वापस गिलास मे थूकू—अगिला बेर लेल"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 278,
+      "original": "फर्श पर लेटू। ---- तोहर मुँह मे ####0 cm ऊंचाई सँ पेय डाले",
+      "propuesta": "फर्श पर लेटू। ---- केँ ####0 सेंटीमीटरक ऊँचाई सँ तोहर मुँह मे पेय डालबाक अछि"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "retos",
+      "indice": 279,
+      "original": "फर्श पर लेटू आ बाकी लोक केँ तोहर उपर सँ अथवा कात सँ चलि जाय दिअ",
+      "propuesta": "फर्श पर लेटू आ बाकी लोक केँ तोहर ऊपर सँ पार होय दिअ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    243
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
