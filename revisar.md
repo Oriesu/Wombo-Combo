@@ -215,6 +215,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          71
+        ]
       ]
     }
   },
@@ -17039,12 +17045,432 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 180,
       "original": "ژٕ porn وُچھان چھُکھا؟",
       "propuesta": "ژٕ پورن وُچھان چھُکھا؟"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ژےٚ پننِہ مرضی ہٕنٛد جایہٕ hickey دِی، یا ژٕ چَو 3 گھوٗنٛٹ",
+      "propuesta": "---- ژےٚ پننِہ مرضی ہٕنٛدِ جسمُکِس حصہَس پٮ۪ٹھ چُمہٕ ہُنٛد داغ دِی۔ اگر سُہ نہٕ کَرِ تہٕ ژٕ چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- ژارِ اَکھ جاے تہٕ ---- اَکھ position۔ اَکھ ٹرن تَتھ جایہٕ تہٕ تَتھے position مَنٛز روز، کپٕر تہٕ decoration باقی یِم ژارن، یا چَو 4 گھوٗنٛٹ",
+      "propuesta": "---- ژارِ اَکھ جاے تہٕ ---- اَکھ پوزیشن۔ اَکھ ٹرن تَتھ جایہٕ تہٕ تَتھے پوزیشن مَنٛز روز، تِمۍ کپٕر تہٕ سجاوٹ سۭتۍ یِم باقی ژارن، یا چَو 4 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- ژےٚ کانَس مَنٛز سوال whisper کَرِ۔ جواب loud وَن یُتھ سارِے بوزَن۔ یَس سوال زانُن یژھِ سُہ چَیِہ 5 گھوٗنٛٹ؛ پَتہٕ تَس whisper کر",
+      "propuesta": "---- ژےٚ کانَس مَنٛز سوال آہستہٕ وَنِ۔ جواب زور سان وَن یُتھ سارِے بوزَن۔ یُس سوال زانُن یژھِ سُہ چَیِہ 5 گھوٗنٛٹ؛ پَتہٕ تَس کانَس مَنٛز وَن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- تہٕ ژٕ back-to-back کھڑا گژھِو تہٕ pretend کرِو زِ phone sex کَران چھِو۔ گروپ approve نہٕ کَرِ تہٕ دۄنٛوے چَیِو 3 گھوٗنٛٹ",
+      "propuesta": "---- تہٕ ژٕ اَکھ اَکِس طرفہٕ پُشت کٔرِتھ کھڑا گژھِو تہٕ فونَس پٮ۪ٹھ سیکس کرنُک ڈرامہٕ کَرِو۔ گروپ قبول نہٕ کَرِ تہٕ دۄنٛوے چَیِو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----، ---- تہٕ ---- ہر اَکھ ژےٚ slap دِن۔ ژٕ پننِہ مرضی سۭتۍ تِمَن بالترتیب 1، 2 یا 3 گھوٗنٛٹ چاون دِی",
+      "propuesta": "----، ---- تہٕ ---- ہر اَکھ ژےٚ اَکھ تھپڑ دِن۔ ژٕ پننِہ مرضی سۭتۍ تِمَن 1، 2 یا 3 گھوٗنٛٹ چاون دِی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----، ---- تہٕ ژٕ اَتھ تھامِتھ 5 synchronized squat کَرِو۔ ہر بۄن گژھنہٕ وِزِ وَنِو «oh yes»",
+      "propuesta": "----، ---- تہٕ ژٕ اَتھ تھامِتھ اَکِس تالَس مَنٛز 5 لَٹہِ اُٹھ بِہہ کَرِو۔ ہر بۄن گژھنہٕ وِزِ وَنِو «او، آ»"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----، ----، ----، ---- تہٕ ---- ہر اَکھ edible چیز لَبِ۔ بنمُت mix ژٕ کھٮ۪ن یا چُن",
+      "propuesta": "----، ----، ----، ---- تہٕ ---- ہر اَکھ کھٮ۪نہٕ لایق چیز لَبِ۔ تِمن ہُنٛد ملاوٕمُت چیز ژٕ کھٮ۪ن یا چُن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 9,
+      "original": "Bottoms up: پنُن گلاس اَکِس وارَس ختم کر",
+      "propuesta": "ژٕ پھَسِتھ: پنُن گلاس اَکِس وارَس ختم کر"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "باقی یُس bag ژارن تَتھ مَنٛز 5 چیز guess کر۔ ہر غلطی پٮ۪ٹھ چَو 1 گھوٗنٛٹ",
+      "propuesta": "باقی یُس تھیلی یا بستہٕ ژارن تَتھ مَنٛز 5 چیز اندازٕ لاگاو۔ ہر غلطی پٮ۪ٹھ چَو 1 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "ہر کھِلاڑی ہٕنٛد underwear رنگ guess کر۔ ہر غلطی پٮ۪ٹھ 1 گھوٗنٛٹ۔ verify کرنہٕ خٲطرٕ تِم ژےٚ دکھاون",
+      "propuesta": "ہر کھِلاڑی ہٕنٛدِ اندرہٕ کپڑُک رنگ اندازٕ لاگاو۔ ہر غلطی پٮ۪ٹھ 1 گھوٗنٛٹ چَو۔ تصدیق خٲطرٕ گژھن تِم ژےٚ دکھاونۍ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "ہر کھِلاڑی ہُنٛد shoe size guess کر۔ ہر غلطی پٮ۪ٹھ 1 گھوٗنٛٹ",
+      "propuesta": "ہر کھِلاڑی ہٕنٛدِ جوتٕ ہُنٛد نمبر اندازٕ لاگاو۔ ہر غلطی پٮ۪ٹھ چَو 1 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "30 second سانس روٚک یا چَو 2 گھوٗنٛٹ",
+      "propuesta": "30 سیکنڈ سانس روٚک یا چَو 2 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "گروپ یَس ژارِ تَس butt پٮ۪ٹھ slap کر، یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "گروپ یَس ژارِ تَس گاٹھ پٮ۪ٹھ تھپڑ دِی، یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "breakdance کر یا چَو 2 گھوٗنٛٹ",
+      "propuesta": "بریک ڈانس کر یا چَو 2 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "ساروٕے ridiculous اندازَس مَنٛز dance کر یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "ساروٕے مضحکہ خیز اندازَس مَنٛز نَژ یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Macarena dance کر یا چَو 2 گھوٗنٛٹ",
+      "propuesta": "Macarena پٮ۪ٹھ نَژ یا چَو 2 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "---- سۭتۍ afro song پٮ۪ٹھ dance کر۔ توہہِ مَنٛز یُس انکار کَرِ سُہ چَیِہ 2 گھوٗنٛٹ",
+      "propuesta": "---- سۭتۍ ٹینگو نَژ۔ توہہِ مَنٛز یُس انکار کَرِ سُہ چَیِہ 2 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "گروپ یُس song ژارِ تَتھ پٮ۪ٹھ dance کر",
+      "propuesta": "گروپ یُس گانٕ ژارِ تَتھ پٮ۪ٹھ نَژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "اَتھ بغیر 2 گھوٗنٛٹ چَو۔ fail گژھِکھ تہٕ penalty 4 گھوٗنٛٹ",
+      "propuesta": "اَتھ بغیر 2 گھوٗنٛٹ چَو۔ اگر نہٕ ہیکِکھ تہٕ سزا پٲٹھۍ 4 گھوٗنٛٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "اگر ژٕ 10 کھۄتہٕ زیادٕ آدمین سۭتۍ sex کرمُت چھُکھ تہٕ چَو 3 گھوٗنٛٹ",
+      "propuesta": "اگر ژٕ 10 کھۄتہٕ زیادٕ آدمین سۭتۍ سیکس کرمُت چھُکھ تہٕ چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "صرف یِتھ خٲطرٕ 3 گھوٗنٛٹ چَو",
+      "propuesta": "3 گھوٗنٛٹ چَو، احمق آسُن وجہہٕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "table پٮ۪ٹھ یُتہٕ خالی گلاس چھِ، تِتہٕ گھوٗنٛٹ چَو",
+      "propuesta": "میزِ پٮ۪ٹھ یُتہٕ خالی گلاس چھِ، تِتہٕ گھوٗنٛٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "---- ہٕنٛد نافہٕ پٮ۪ٹھ shot چَو یا 3 گھوٗنٛٹ",
+      "propuesta": "---- ہٕنٛدِ نافہٕ پٮ۪ٹھ شاٹ چَو یا 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "vinegar ہُنٛد اَکھ shot چَو",
+      "propuesta": "سرکہٕ ہُنٛد اَکھ شاٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "گروپ مَنٛز کٲنٛسہِ 5 second kiss کر",
+      "propuesta": "گروپ مَنٛز کٲنٛسہِ 5 سیکنڈ چُمہٕ دِی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "گروپ یَس ژارِ تَس kiss کر یا چَو 4 گھوٗنٛٹ",
+      "propuesta": "گروپ یَس ژارِ تَس چُمہٕ دِی یا چَو 4 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "پننِہ جنس ہٕنٛد اَکھ کھِلاڑی kiss کر یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "پننِہ جنس ہٕنٛدِس اَکِس کھِلاڑیَس چُمہٕ دِی یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "---- ہٕنٛد back پٮ۪ٹھ kiss کٔرِتھ پننِہ مرضی ہٕنٛز shape بناو۔ انکار کرِکھ یا سُہ shape guess نہٕ کَرِ تہٕ چَو 3 گھوٗنٛٹ",
+      "propuesta": "---- ہٕنٛدِ پُشتَس پٮ۪ٹھ چُمہٕ دِتھ پننِہ مرضی ہٕنٛز شکل بناو۔ اگر نہٕ کَرِکھ یا سُہ اندازٕ نہٕ لاگاوِ، چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "ہر کھلاڑی چُھ اکھ اجزاء منتخب کران یُس پننہٕ اگلی کُپہٕ ہنز گنجٲیش ہنز ضرورت چُھ",
+      "propuesta": "ہر کھِلاڑی ژارِ اَکھ اجزا یُس ژےٚ اَگلہِ گلاسَس مَنٛز گژھِ آسُن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "ہر کھِلاڑی ژارِ اَکھ لفظ۔ کانٛسہِ اَکھ message سوز یَتھ تِم سارِے لفظ آسن، یا چَو 4 گھوٗنٛٹ",
+      "propuesta": "ہر کھِلاڑی ژارِ اَکھ لفظ۔ کانٛسہِ اَکھ پیغام سوز یَتھ تِم سارِے لفظ آسن، یا چَو 4 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "باقی سارِے کھِلاڑی ژےٚ پننِہ مرضی ہٕنٛد جایہٕ bite کَرَن۔ یُس انکار کَرِ سُہ چَیِہ 3 گھوٗنٛٹ۔ درد مَت دِی",
+      "propuesta": "باقی سارِے کھِلاڑی ژےٚ پننِہ مرضی ہٕنٛد جایہٕ دانٛدہٕ لاگاون۔ یُس انکار کَرِ سُہ چَیِہ 3 گھوٗنٛٹ (حد مَت پار کر)"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "باقی سارِے ژےٚ پننِہ مرضی ہٕنٛد body part پٮ۪ٹھ ہلکی slap دِن، یا ہر کھِلاڑی پٮ۪ٹھ ژٕ 1 گھوٗنٛٹ چَو",
+      "propuesta": "باقی سارِے ژےٚ پننِہ مرضی ہٕنٛدِ جسمُکِس حصہَس پٮ۪ٹھ تھپڑ دِن، یا ژٕ ہر اَکِس کھِلاڑی خٲطرٕ 1 گھوٗنٛٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "باقی سارِے ژےٚ پننِہ مرضی ہٕنٛد body part چاٹَن۔ یُس انکار کَرِ سُہ چَیِہ 3 گھوٗنٛٹ۔ حد مَت پار کر",
+      "propuesta": "باقی سارِے ژےٚ پننِہ مرضی ہٕنٛدِ جسمُکِس حصہَس پٮ۪ٹھ چاٹَن۔ یُس انکار کَرِ سُہ چَیِہ 3 گھوٗنٛٹ (حد مَت پار کر)"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "پوری رات پَننِہ main messaging app ہُنٛد profile photo تَتھ photo سۭتۍ بدل یُس باقی ژارن، یا چَو 4 گھوٗنٛٹ",
+      "propuesta": "پوری رات پَننِس WhatsApp پروفائلَک فوٹو تَتھ فوٹو سۭتۍ بدل یُس باقی ژارن، یا چَو 4 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "کُنہِ song ہُنٛد chorus گاو۔ اگر باقی نہٕ پہچانَن، چَو 3 گھوٗنٛٹ",
+      "propuesta": "کُنہِ گانَک مکھڑا گاو۔ اگر باقی نہٕ پہچانَن، چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "opera گاو یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "اوپیرا گاو یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "children song جِتھ زور سان ہیکَکھ گاو یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "بچَن ہُنٛد گانٕ جِتھ زور سان ہیکَکھ گاو یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "پنُن انگلی sensual پٲٹھۍ چوس",
+      "propuesta": "پنُن اَنگہٕ جنسی اندازس مَنٛز چوس"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "اَچھ بند کر تہٕ کٲنٛسہِ ژےٚ kiss کرن دِی۔ guess کر کُس ٲس، یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "اَچھ بند کر تہٕ کٲنٛسہِ ژےٚ چُمہٕ دِن دِی۔ اندازٕ لاگاو کُس اوس، یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Joker! گروپ مَنٛز یَس یژھ پَننِہ مرضی ہُنٛد challenge دِی",
+      "propuesta": "جوکر! گروپ مَنٛز یَس یژھ پَننِہ مرضی ہُنٛد چیلنج دِی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "وُچھ کَتہٕ ice cube بوٚٹھ مَنٛز تراوِتھ ہیکَکھ یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "وُچھ کَتہٕ برفٕ ہٕنٛد ٹکرٕ بوٚٹھ مَنٛز تراوِتھ ہیکَکھ یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "اَچھ بند کٔرِتھ باقی یَس کھِلاڑی ژارن تَس butt اَتھ لاگاو تہٕ guess کر کُس چھُ، یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "اَچھ بند کٔرِتھ باقی یَس کھِلاڑی ژارن تَس گاٹھ اَتھ لاگاو تہٕ اندازٕ لاگاو کُس چھُ، یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "random story ہُنٛد جواب سُہ سوز یُس گروپ decide کَرِ، یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "کُنہِ تہِ سٹوری ہُنٛد جواب سُہ سوز یُس گروپ طے کَرِ، یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "ییلہِ کانٛہہ کور toilet گژھُن یژھِ، تَس back پٮ۪ٹھ نِتھ toilet تام نِی تہٕ واپس تہِ، یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "ییلہِ کانٛہہ کوٗر غسل خانَس گژھُن یژھِ، تَس پُشتَس پٮ۪ٹھ نِتھ غسل خانَس تام نِی تہٕ واپس تہِ، یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 54,
+      "original": "3 3 کٔرِتھ 66 تام count کر۔ غلطی گٔیہِ تہٕ چَو",
+      "propuesta": "3 3 کٔرِتھ 66 تام شمار کر۔ غلطی گٔیہِ تہٕ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "پننِہ زاننہٕ ہٕنٛد ساروٕے offensive joke وَن یا چَو 2 گھوٗنٛٹ",
+      "propuesta": "پننِہ زاننہٕ ہٕنٛد ساروٕے توہین آمیز لطیفہٕ وَن یا چَو 2 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "پننِہ ساروٕے خراب sexual experience بیان کر یا چَو 5 گھوٗنٛٹ",
+      "propuesta": "پننِہ ساروٕے خراب جنسی تجربہٕ بیان کر یا چَو 5 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "پننِس بارَس مَنٛز اَکھ story وَن۔ باقی decide کَرَن true چھا false۔ اگر majority صحیح آسِہ تہٕ ژٕ چَو 2؛ نہٕ تہٕ غلط guess کَرَن وٲلۍ چَیِن",
+      "propuesta": "پننِس بارَس مَنٛز اَکھ کہانی وَن۔ باقی طے کَرَن سچ چھا دروغ۔ اگر اکثریت صحیح آسِہ تہٕ ژٕ چَو 2 گھوٗنٛٹ؛ نہٕ تہٕ یُس غلط آسِہ سُہ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "پننِس erotic dream مَنٛزہٕ اَکھ بیان کر",
+      "propuesta": "پننٮ۪ن جنسی خوابَن مَنٛزہٕ اَکھ بیان کر"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 60,
+      "original": "#### چکر پننِس آپَس اردگرد گھوم، پَتہٕ #### meter دَو",
+      "propuesta": "#### چکر پننِس آپَس اردگرد گھوم، پَتہٕ #### میٹر دَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "دوستَن clitoris لَبنہٕ پٮ۪ٹھ full lecture دِی",
+      "propuesta": "دوستَن بظر لَبنہٕ پٮ۪ٹھ پورہٕ سبق دِی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 62,
+      "original": "ہر 5 minute پَتہٕ وقت announce کر۔ بُھلِکھ تہٕ چَو 3 گھوٗنٛٹ",
+      "propuesta": "ہر 5 منٹ پَتہٕ وقت وَن۔ بُھلِکھ تہٕ چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 64,
+      "original": "اَکہِ پادَس پٮ۪ٹھ table ہُنٛد چکر لاگاو۔ fail گژھِکھ تہٕ چَو 3 گھوٗنٛٹ",
+      "propuesta": "اَکہِ پادَس پٮ۪ٹھ میزِ ہُنٛد چکر لاگاو۔ اگر نہٕ ہیکِکھ تہٕ چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "ہر کھِلاڑی hug کر یا چَو 2 گھوٗنٛٹ",
+      "propuesta": "ہر کھِلاڑیَس گلے لاگاو یا چَو 2 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 66,
+      "original": "ہر کھِلاڑی تَتھ جایہٕ kiss کر یَتھ سُہ وَنِ۔ ہر انکار پٮ۪ٹھ اَکھ کپٕر کَڈ",
+      "propuesta": "ہر کھِلاڑیَس تَتھ جایہٕ چُمہٕ دِی یَتھ سُہ وَنِ۔ ہر انکار پٮ۪ٹھ اَکھ کپٕر کَڈ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "گوڈنِس کھِلاڑی یُس shirt/top کَڈِ تَس 15 second massage دِی۔ کانٛہہ نہٕ کَڈِ تہٕ پنُن کَڈ",
+      "propuesta": "گوڈنِس کھِلاڑیَس یُس قمیص کَڈِ تَس 15 سیکنڈ مالش کَر۔ کانٛہہ نہٕ کَڈِ تہٕ پنُن کَڈ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "پننِہ جنس ہٕنٛد سارنٕے اَکھ نٔنۍ kiss دِی یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "پننِہ جنس ہٕنٛدٮ۪ن سارنٕے اَکھ نٔنۍ چُمہٕ دِی یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "بیٚیہِ جنس ہٕنٛد سارنٕے اَکھ نٔنۍ kiss دِی یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "بیٚیہِ جنس ہٕنٛدٮ۪ن سارنٕے اَکھ نٔنۍ چُمہٕ دِی یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 70,
+      "original": "10 second پننِس آپَس اردگرد گھوم یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "10 سیکنڈ پننِس آپَس اردگرد گھوم یا چَو 3 گھوٗنٛٹ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Instagram پٮ۪ٹھ گوڈنِس non-celebrity شخصَس 5 like دِی یا چَو 3 گھوٗنٛٹ",
+      "propuesta": "Instagram پٮ۪ٹھ گوڈنِس غیر مشہور شخصَس 5 لائک دِی یا چَو 3 گھوٗنٛٹ"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    72
   ]
 }
 <!-- AUDIT-END -->
