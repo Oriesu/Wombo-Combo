@@ -208,6 +208,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           32
         ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
       ]
     }
   },
@@ -2577,11 +2583,25 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 32,
       "original": "Divreiz spēles laikā vari likt citam spēlētājam izpildīt uzdevumu tavā vietā. Vienreiz spēles laikā tev jāizpilda uzdevums cita spēlētāja vietā. Ja spēle beidzas un tu to neesi izdarījis, pārējie var atriebties",
       "propuesta": "Divreiz spēles laikā vari likt citam spēlētājam izpildīt uzdevumu tavā vietā. Vienreiz spēles laikā tev jāizpilda cita spēlētāja uzdevums. Ja spēle beidzas un tu to vēl neesi izdarījis, pārējie var tev atriebties."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Pēc kārtas sauciet atrunas, lai atceltu vakara iziešanu",
+      "propuesta": "Pēc kārtas nosauciet atrunas, lai atceltu sarunātu iziešanu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Pēc kārtas sauciet citātus no “Nelūgtie viesi”",
+      "propuesta": "Pēc kārtas sauciet citātus no seriāla “Nelūgtie viesi”."
     }
   ],
   "siguiente": [
     "non_ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
