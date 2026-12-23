@@ -249,7 +249,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 38,
       "original": "Name 3 things you would give to someone you're flirting with",
-      "propuesta": "Name 3 things you would give someone you've hooked up with"
+      "propuesta": "Name 3 things you'd give someone you've been seeing"
     },
     {
       "ruta": "ios/game_data_en_AU_NZ.json",
@@ -858,7 +858,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 514,
       "original": "I have never used an eraser until it was completely gone",
-      "propuesta": "I have never used up an entire rubber"
+      "propuesta": "I have never used up an entire pencil eraser"
     },
     {
       "ruta": "ios/game_data_en_AU_NZ.json",
@@ -893,7 +893,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 609,
       "original": "I have never eaten out more than one person in the same night",
-      "propuesta": "I have never gone down on more than one person with a vulva in the same night"
+      "propuesta": "I have never eaten more than one pussy in the same night"
     },
     {
       "ruta": "ios/game_data_en_AU_NZ.json",
@@ -1327,7 +1327,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 38,
       "original": "Name 3 things you would give to someone you're flirting with",
-      "propuesta": "Name 3 things you would give someone you've hooked up with"
+      "propuesta": "Name 3 things you'd give someone you've been seeing"
     },
     {
       "ruta": "non_ios/game_data_en_AU_NZ.json",
@@ -2083,7 +2083,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 514,
       "original": "I have never used an eraser until it was completely gone",
-      "propuesta": "I have never used up an entire rubber"
+      "propuesta": "I have never used up an entire pencil eraser"
     },
     {
       "ruta": "non_ios/game_data_en_AU_NZ.json",
@@ -2118,7 +2118,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 609,
       "original": "I have never eaten out more than one person in the same night",
-      "propuesta": "I have never gone down on more than one person with a vulva in the same night"
+      "propuesta": "I have never eaten more than one pussy in the same night"
     },
     {
       "ruta": "non_ios/game_data_en_AU_NZ.json",
@@ -2490,6 +2490,202 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Trainer",
       "propuesta": "Running shoe"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Name 3 ways to make last night's hookup leave your place",
+      "propuesta": "Name 3 ways to get last night's date to leave your place"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Name 3 shows on commercial TV that aren't trash TV",
+      "propuesta": "Name 3 shows on commercial TV that aren't rubbish"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Have you ever hooked up with several people in the same night?",
+      "propuesta": "Have you ever made out with several people in the same night?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "How many people have you hooked up with?",
+      "propuesta": "How many people have you made out with?"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "I have never competed with someone to hook up with the same person",
+      "propuesta": "I have never competed with someone to pick up the same person"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "I have never counted how many people I have hooked up with",
+      "propuesta": "I have never counted how many people I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "I have never wanted a relationship to end so I could hook up with one of them",
+      "propuesta": "I have never wanted a couple to break up so I could try to pick up one of them"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "I have never made a list of everyone I have hooked up with",
+      "propuesta": "I have never made a list of everyone I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "I have never lied about how many people I have hooked up with",
+      "propuesta": "I have never lied about how many people I have made out with"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "I have never lied about myself to hook up with someone",
+      "propuesta": "I have never lied about myself to pick someone up"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "I have never needed someone to remind me who I hooked up with because I could not remember",
+      "propuesta": "I have never needed someone to remind me who I made out with because I couldn't remember"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "I have never helped a friend hook up with someone",
+      "propuesta": "I have never helped a mate find someone to make out with"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "I have never swooped in and hooked up with someone my friend was trying to pull",
+      "propuesta": "I have never swooped in and picked up someone my mate was trying to pull"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "If you got one buck for every person you have hooked up with, what could you buy right now?",
+      "propuesta": "If you got $1 for every person you have made out with, what could you buy right now?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Name 3 ways to make last night's hookup leave your place",
+      "propuesta": "Name 3 ways to get last night's date to leave your place"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Name 3 shows on commercial TV that aren't trash TV",
+      "propuesta": "Name 3 shows on commercial TV that aren't rubbish"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Have you ever hooked up with several people in the same night?",
+      "propuesta": "Have you ever made out with several people in the same night?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "How many people have you hooked up with?",
+      "propuesta": "How many people have you made out with?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "I have never competed with someone to hook up with the same person",
+      "propuesta": "I have never competed with someone to pick up the same person"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "I have never counted how many people I have hooked up with",
+      "propuesta": "I have never counted how many people I have made out with"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "I have never wanted a relationship to end so I could hook up with one of them",
+      "propuesta": "I have never wanted a couple to break up so I could try to pick up one of them"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "I have never made a list of everyone I have hooked up with",
+      "propuesta": "I have never made a list of everyone I have made out with"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "I have never lied about how many people I have hooked up with",
+      "propuesta": "I have never lied about how many people I have made out with"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 312,
+      "original": "I have never lied about myself to hook up with someone",
+      "propuesta": "I have never lied about myself to pick someone up"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "I have never needed someone to remind me who I hooked up with because I could not remember",
+      "propuesta": "I have never needed someone to remind me who I made out with because I couldn't remember"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "I have never helped a friend hook up with someone",
+      "propuesta": "I have never helped a mate find someone to make out with"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "I have never swooped in and hooked up with someone my friend was trying to pull",
+      "propuesta": "I have never swooped in and picked up someone my mate was trying to pull"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "If you got one buck for every person you have hooked up with, what could you buy right now?",
+      "propuesta": "If you got $1 for every person you have made out with, what could you buy right now?"
     }
   ],
   "siguiente": null
