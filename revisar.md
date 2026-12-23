@@ -2873,7 +2873,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 9,
       "original": "Ko honɗun a ɓur-ɗa yiɗude: heɓude weltaare ɓurnde kala nde goɗɗo ƴamii 'To aɗa yaha?' walla yuwude dow hoore maa kala nde Shakira yimbi?",
-      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: heɓude weltaare sakkitiinde jokkondiral ɓalli kala nde goɗɗo ƴamii 'To aɗa yaha?' walla yuwude dow hoore maa kala nde Šakira yimbi?"
+      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: heɓude weltaare sakkitiinde jokkondiral ɓalli kala nde goɗɗo ƴamii 'To aɗa yaha?' walla yuwude dow hoore maa kala nde Shakira yimbi?"
     },
     {
       "ruta": "ios/game_data_ff_WEST.json",
@@ -2957,7 +2957,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 22,
       "original": "Ko honɗun a ɓur-ɗa yiɗude: wullude 'Waka Waka' kala nde a heɓi weltaare ɓurnde walla heɓude weltaare ɓurnde kala nde Shakira yimbi?",
-      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: wullude 'Waka Waka' kala nde a heɓi weltaare sakkitiinde jokkondiral ɓalli walla heɓude weltaare ndeen kala nde Šakira yimbi?"
+      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: wullude 'Waka Waka' kala nde a heɓi weltaare sakkitiinde jokkondiral ɓalli walla heɓude weltaare ndeen kala nde Shakira yimbi?"
     },
     {
       "ruta": "ios/game_data_ff_WEST.json",
@@ -3062,7 +3062,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 47,
       "original": "Ko honɗun a ɓur-ɗa yiɗude: hoto heɓde fowtaare golle kadi walla nanude haala Fidel Castro sa'a gooto subaka kala?",
-      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: hoto heɓde ñalɗe fowtugol kadi walla nanude haala Fidel Kastro juutɗo waktuuji gooto subaka kala?"
+      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: hoto heɓde ñalɗe fowtugol kadi walla nanude haala Fidel Castro juutɗo waktuuji gooto subaka kala?"
     },
     {
       "ruta": "ios/game_data_ff_WEST.json",
@@ -6150,237 +6150,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 4,
       "original": "----, a woodi miniti gooto ngam ndaarde conci oya ekip. Caggal ɗum, yaltu tuma nde ɓe kebbintoo ƴamle 6 baɗte conci maɓɓe. So a jaabii tati no feewi, ekip maa jaal.",
       "propuesta": "----, a woodi miniti gooto ngam ndaarde conci oya ekip. Caggal ɗum, yaltu tuma nde ɓe kebbintoo ƴamle 6 baɗte conci maɓɓe. So a jaabii ko famɗi tati no feewi, ekip maa jaal."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 14,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 15,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 16,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 17,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 18,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 19,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 20,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 21,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 22,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 23,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 24,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 25,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 26,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 27,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 28,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 29,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 30,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 31,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 32,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 33,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 34,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 35,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 36,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 37,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 38,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 39,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 40,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 41,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 42,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 43,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 44,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 45,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 46,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
     },
     {
       "ruta": "ios/game_data_ff_WEST.json",
@@ -17076,7 +16845,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 10,
       "original": "Ko honɗun a ɓur-ɗa yiɗude: heɓude weltaare ɓurnde kala nde goɗɗo ƴamii 'To aɗa yaha?' walla yuwude dow hoore maa kala nde Shakira yimbi?",
-      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: heɓude weltaare sakkitiinde jokkondiral ɓalli kala nde goɗɗo ƴamii 'To aɗa yaha?' walla yuwude dow hoore maa kala nde Šakira yimbi?"
+      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: heɓude weltaare sakkitiinde jokkondiral ɓalli kala nde goɗɗo ƴamii 'To aɗa yaha?' walla yuwude dow hoore maa kala nde Shakira yimbi?"
     },
     {
       "ruta": "non_ios/game_data_ff_WEST.json",
@@ -17181,7 +16950,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 26,
       "original": "Ko honɗun a ɓur-ɗa yiɗude: wullude 'Waka Waka' kala nde a heɓi weltaare ɓurnde walla heɓude weltaare ɓurnde kala nde Shakira yimbi?",
-      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: wullude 'Waka Waka' kala nde a heɓi weltaare sakkitiinde jokkondiral ɓalli walla heɓude weltaare ndeen kala nde Šakira yimbi?"
+      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: wullude 'Waka Waka' kala nde a heɓi weltaare sakkitiinde jokkondiral ɓalli walla heɓude weltaare ndeen kala nde Shakira yimbi?"
     },
     {
       "ruta": "non_ios/game_data_ff_WEST.json",
@@ -17286,7 +17055,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 51,
       "original": "Ko honɗun a ɓur-ɗa yiɗude: hoto heɓde fowtaare golle kadi walla nanude haala Fidel Castro sa'a gooto subaka kala?",
-      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: hoto heɓde ñalɗe fowtugol kadi walla nanude haala Fidel Kastro juutɗo waktuuji gooto subaka kala?"
+      "propuesta": "Ko honɗun a ɓur-ɗa yiɗude: hoto heɓde ñalɗe fowtugol kadi walla nanude haala Fidel Castro juutɗo waktuuji gooto subaka kala?"
     },
     {
       "ruta": "non_ios/game_data_ff_WEST.json",
@@ -20500,237 +20269,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 17,
       "original": "Ekip kala suɓo gooto ngam shot. Caggal mum o waylu kaas les, waɗ finger dow mum kadi yiltu laabi 5. Mo timmini arano jaal.",
       "propuesta": "Ekip kala suɓo gooto ngam yarude kaas pamarel njaram. Caggal mum o waylu kaas les, waɗ honnduko jungo dow mum kadi yiila ngal laabi 5. Mo timmini arano jaal."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 18,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 19,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 20,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 21,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 22,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 23,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 24,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 25,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 26,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 27,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 28,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 29,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 30,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 31,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 32,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 33,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 34,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 35,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 36,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 37,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 38,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 39,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 40,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 41,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 42,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 43,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 44,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 45,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 46,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 47,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 48,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 49,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
-    },
-    {
-      "ruta": "non_ios/game_data_ff_WEST.json",
-      "lista": "equipos",
-      "indice": 50,
-      "original": "Kala ekip suɓo neɗɗo gooto ngam jedondirde e ****",
-      "propuesta": "Ekip kala suɓo neɗɗo gooto ngam fijude e ****."
     },
     {
       "ruta": "non_ios/game_data_ff_WEST.json",
