@@ -132,6 +132,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          69
+        ]
       ]
     },
     "non_ios": {}
@@ -1186,12 +1192,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 410,
       "original": "3 تایبەتمەندیێن لاشی یێن خوە یێن هەری باش ببێژە",
       "propuesta": "3 تایبەتمەندیێن جەستەیی یێن خوە یێن هەری باش ببێژە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "کی هەری زێدە دبە کو هنەکی کێمتێگهشتی بە?",
+      "propuesta": "کی هەری زێدە دبە کو هەندەک کێم عقل بە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "کی ل تۆرێن جڤاکی هەری زێدە ژ بۆ خوە نیشاندانێ یە?",
+      "propuesta": "کی ل تۆڕێن جڤاکی هەری زێدە خوە نیشان ددە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "کی هەری زێدە دبە کو د رەالتی سهۆوەک وەک Big Brother دە دەرکەڤە?",
+      "propuesta": "کی هەری زێدە دبە کو د بەرنامەیەکا رەالیتی وەک Big Brother دە دەرکەڤە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "کی هەری زێدە دبە کو خوە ژ راستیێ بەدەوتر/سەکسیتر ببینە?",
+      "propuesta": "کی هەری زێدە دبە کو خوە ژ یا کو ب راستی یە جوانتر ببینە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "کی هەری زێدە دبە کو بێریا پارتنەرێ خوە بکە?",
+      "propuesta": "کی هەری زێدە دبە کو بێریا هەڤژینێ خوە بکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "کی هەری زێدە دبە کو د 70 سالیا خوە دە هین ژی سەکسی/بەدەو بە?",
+      "propuesta": "کی هەری زێدە دبە کو د 70 سالیا خوە دە هین ژی سەکسی بێ؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "کی هەری زێدە دبە کو ب لکە-ئان ل تۆرێن جڤاکی ئۆبسەسیف بە?",
+      "propuesta": "کی هەری زێدە دبە کو ئاشقێ لایکێن ل تۆڕێن جڤاکی ببە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "کی هەری زێدە دبە کو دەما سەکسێ وەک ماسیا ستێرکێ بێهەرەکەت بمینە?",
+      "propuesta": "کی هەری زێدە دبە کو دەما سەکسێ وەک ماسیا ستێرکێ دەست و پێن خوە ڤەکری بێ هەرەکەت بمینە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "کی هەری زێدە دبە کو ل نڤینێ دەنگ بکە?",
+      "propuesta": "کی هەری زێدە دبە کو ل نڤینێ زێدەتر دەنگ بکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "کی هەری زێدە دبە کو د ناڤ سەرال/فیلمێ دە پرسان بکە?",
+      "propuesta": "کی هەری زێدە دبە کو د ناڤ زنجیرەیا تەلەڤیزیۆنێ ئان فیلمێ دە پرسان بکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "کی هەری زێدە دبە کو د ژیانا خوە دە زێدەتر پەنس لێلیسیبە?",
+      "propuesta": "کی هەری زێدە دبە کو د ژیانا خوە دە زێدەتر ئەندامێن نێرینە مژیبن؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "کی هەری زێدە دبە کو ژ دەستپێکا لیستکێ خوە وەک کو ڤەدخوە نیشان دابە?",
+      "propuesta": "کی هەری زێدە دبە کو ژ دەستپێکا لیستکێ خوە وەک کەسەکێ ڤەدخوە نیشان دابە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "کی هەری زێدە دبە کو دەما فلرتێ هەر تشت خەراب بکە? هەکە ئیشەڤ سەرکەفتی ببە, مافێ رەڤانشێ هەیە",
+      "propuesta": "کی هەری زێدە دبە کو دەما فلرتێ هەر تشتێ خەراب بکە؟ هەکە ئیشەڤ سەرکەفتی ببە، مافێ تۆلکرنێ هەیە"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "کی هەری زێدە دبە کو یا وی هەری مەزن بە?",
+      "propuesta": "کی هەری زێدە دبە کو ئەندامێ وی یێ نێرینە هەری مەزن بە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "کی هەری زێدە دبە کو پارتنەرێ وی ل وی خیانەت بکە?",
+      "propuesta": "کی هەری زێدە دبە کو هەڤژینێ وی ل وی خیانەت بکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "کی هەری زێدە دبە کو پارتنەرێ هەڤالا/هەڤالێ خوە ژێ بستینە?",
+      "propuesta": "کی هەری زێدە دبە کو هەڤژینێ هەڤالێ خوە ژێ بستینە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 52,
+      "original": "کی هەری زێدە دبە کو بەهسا ئەخا خوە بکە?",
+      "propuesta": "کی هەری زێدە دبە کو بەهسا هەڤژینێ خوە یێ بەرێ بکە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "کی هەری زێدە دبە کو د ئاپۆجالیپسە-ئا زۆمبیان دە یەکەم بمرە?",
+      "propuesta": "کی هەری زێدە دبە کو د داویا جیهانێ یا زۆمبیان دە یەکەم بمرە؟"
+    },
+    {
+      "ruta": "ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "کی هەری زێدە دبە کو ناڤێ کاراکتەرەک ژ سەرال/فیلم/لیستکێ ل زارۆکێ خوە بکە?",
+      "propuesta": "کی هەری زێدە دبە کو ناڤێ کاراکتەرەکێ زنجیرەیا تەلەڤیزیۆنێ، فیلمێ ئان لیستکا ڤیدیۆیێ ل زارۆکێ خوە بکە؟"
     }
   ],
   "siguiente": [
     "ios",
     "quienMasProbableFrases",
-    0
+    70
   ]
 }
 <!-- AUDIT-END -->
