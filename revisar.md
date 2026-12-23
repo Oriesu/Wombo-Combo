@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -7846,11 +7883,3266 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 296,
       "original": "एक्वेरियम",
       "propuesta": "मछलीघर"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "अब तुम ग्रुप के फ्लर्ट उस्ताद हो। जब चाहो किसी खिलाड़ी को आँख मारो; उसे तुम्हारी तारीफ़ में कोई फ्लर्टी बात कहनी होगी। नहीं कहे तो 1 घूंट पिए।",
+      "propuesta": "अब तुम मंडली के आधिकारिक इश्क़बाज़ हो। जब चाहो किसी खिलाड़ी को आँख मारो; उसे तुम्हारी तारीफ़ करनी होगी। नहीं करे तो 1 घूँट पिए।"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "इस गेम में जो भी हार मानकर बीयर पर उतर आए, वह दोगुना पिएगा",
+      "propuesta": "इस खेल में जो भी कमज़ोर पड़कर बीयर पीने लगे, वह दोगुना पिएगा"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "बाकी खिलाड़ी तुम्हारे कपड़े ऐसे सेट करें कि तुम्हें जितना हो सके अजीब और असहज लगे। गेम खत्म होने तक वैसे ही रहो",
+      "propuesta": "बाकी खिलाड़ी तुम्हें ऐसे कपड़े पहनाएँ कि जितना हो सके अजीब और असहज लगे। खेल खत्म होने तक वैसे ही रहो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "कोहनी या घुटने में से एक चुनो। गेम खत्म होने तक उन्हें मोड़ नहीं सकते",
+      "propuesta": "कोहनियाँ या घुटने चुनो। खेल खत्म होने तक उन्हें मोड़ नहीं सकते"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "कोई एक चीज़ चुनो। वह तुम्हारा लकी चार्म है। गेम खत्म होने तक उसे हाथ से नहीं छोड़ना",
+      "propuesta": "कोई एक चीज़ चुनो। वह तुम्हारा शुभ ताबीज़ है। खेल खत्म होने तक उसे हाथ से नहीं छोड़ना"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 11,
+      "original": "एक शब्द चुनो। गेम खत्म होने तक वह शब्द बोलना मना है",
+      "propuesta": "एक शब्द चुनो। खेल खत्म होने तक किसी को भी वह शब्द बोलने की इजाज़त नहीं है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "तुम क्यूपिड हो: दो खिलाड़ियों को कपल बनाओ। जब एक पिएगा, दूसरा भी पिएगा",
+      "propuesta": "तुम प्यार के देवता हो: दो खिलाड़ियों की जोड़ी बनाओ। जब एक पिएगा, दूसरा भी पिएगा"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "तुम ग्रुप के पक्के पियक्कड़ हो। हर बार तुम्हारी बारी आए, 1 घूंट पियो और 1 घूंट किसी और को दो।",
+      "propuesta": "तुम मंडली के पक्के पियक्कड़ हो। हर बार तुम्हारी बारी आए, 1 घूँट पियो और 1 घूँट किसी और को पिलाओ।"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "आयकर विभाग ने नया टैक्स लगा दिया है: हर खिलाड़ी एक कपड़ा उतारे और खेल खत्म होने तक वापस न पहने।",
+      "propuesta": "आयकर विभाग ने नया कर लगा दिया है: हर खिलाड़ी एक कपड़ा उतारे और खेल खत्म होने तक वापस न पहने।"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "चश्मा पहनने वाले खिलाड़ियों को «पीओ» वाले खाने से छूट है। उनके हिस्से के घूंट वे किसी और को दे सकते हैं 😎",
+      "propuesta": "चश्मा पहनने वाले खिलाड़ियों को «पियो» वाले खाने से छूट है। उनके हिस्से के घूँट वे किसी और को दे सकते हैं 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Wombo Combo खेलने या कोई चैलेंज पूरा करने के अलावा कोई फोन नहीं छुएगा। सबसे पहले नियम तोड़ने वाला 3 घूंट पिएगा।",
+      "propuesta": "Wombo Combo खेलने या कोई चुनौती पूरी करने के अलावा कोई फोन नहीं छुएगा। सबसे पहले नियम तोड़ने वाला 3 घूँट पिएगा।"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "तुम और तुम्हारे सामने बैठा खिलाड़ी एक-दूसरे के चैलेंज भी पूरे करोगे।",
+      "propuesta": "तुम और तुम्हारे सामने बैठा खिलाड़ी एक-दूसरे की चुनौतियाँ भी पूरी करोगे।"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी भारतीय खाने के नाम बोलो",
+      "propuesta": "बारी-बारी अलग-अलग देशों के मशहूर पकवानों के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "बारी-बारी मशहूर ऐडवर्टाइजिंग स्लोगन्स बोलो",
+      "propuesta": "बारी-बारी मशहूर विज्ञापनों के नारे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "बारी-बारी बाहर जाने का प्लान कैंसल करने के बहाने बताओ",
+      "propuesta": "बारी-बारी रात को बाहर जाने का कार्यक्रम रद्द करने के बहाने बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "बारी-बारी भारतीय फुटबॉल खिलाड़ियों के नाम बोलो।",
+      "propuesta": "बारी-बारी दुनिया के मशहूर फुटबॉल खिलाड़ियों के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "बारी-बारी म्यूज़िकल इंस्ट्रूमेंट्स के नाम बोलो",
+      "propuesta": "बारी-बारी संगीत वाद्ययंत्रों के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "बारी-बारी शराब के ब्रांड्स के नाम बोलो",
+      "propuesta": "बारी-बारी शराब के ब्रांड के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी «The Simpsons» के किरदार के नाम बोलो",
+      "propuesta": "बारी-बारी «द सिम्पसन्स» के किरदारों के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "बारी-बारी एशिया के ट्रेडिशनल डिशेज़ के नाम बोलो",
+      "propuesta": "बारी-बारी एशिया के पारंपरिक पकवानों के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "बारी-बारी कामसूत्र की पोज़िशन्स के नाम बोलो",
+      "propuesta": "बारी-बारी कामसूत्र की मुद्राओं के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "बारी-बारी «पीना» कहने के अलग-अलग तरीके या स्लैंग बोलो",
+      "propuesta": "बारी-बारी «पीना» कहने के अलग-अलग बोलचाल के तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "बारी-बारी फिल्मों के विलन्स के नाम बोलो",
+      "propuesta": "बारी-बारी फिल्मों के खलनायकों के नाम बोलो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "ऐसी 3 चीज़ें बताओ जिनके लिए हाथों की ज़रूरत नहीं पड़ती",
+      "propuesta": "3 ऐसे काम बताओ जिनके लिए हाथों की ज़रूरत नहीं पड़ती"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "3 फिजिकल एक्टिविटीज़ बताओ जो अपने कमरे में कर सकते हो",
+      "propuesta": "3 शारीरिक गतिविधियाँ बताओ जो अपने कमरे में कर सकते हो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Viagra के 3 ऑल्टरनेटिव्स बताओ",
+      "propuesta": "वियाग्रा के 3 विकल्प बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "3 घटिया गाने बताओ जिनके लिरिक्स सबको आते हैं",
+      "propuesta": "3 घटिया गाने बताओ जिनके बोल सबको आते हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "3 बहुत बड़ी चीज़ें बताओ जो तुम्हारे मुंह में जा चुकी हैं",
+      "propuesta": "3 बहुत बड़ी चीज़ें बताओ जो तुम्हारे छोटे से मुँह में जा चुकी हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "3 शर्मनाक चीज़ें बताओ जो पब्लिक में तुम्हारे साथ हो सकती हैं",
+      "propuesta": "3 शर्मनाक चीज़ें बताओ जो सबके सामने तुम्हारे साथ हो सकती हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagram पर मोबाइल के फर्जी इनामी ड्रॉ से भी ज़्यादा नकली 3 चीज़ें बताओ",
+      "propuesta": "इंस्टाग्राम पर मुफ्त मोबाइल की फर्जी प्रतियोगिता से भी ज़्यादा नकली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "3 चीज़ें बताओ जिनके लिए तुम्हें रिस्क लेना चाहिए था",
+      "propuesta": "3 चीज़ें बताओ जिनके लिए तुम्हें जोखिम उठाना चाहिए था"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "3 बातें बताओ जो नीचे जाते समय मछली जैसी बदबू आए तो कहोगे",
+      "propuesta": "ओरल सेक्स करते वक्त मछली जैसी बदबू आए तो कहने वाली 3 बातें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "अगर पार्टनर गलत होल में चला जाए तो तुम क्या 3 बातें कहोगे",
+      "propuesta": "अगर पार्टनर गलत छेद में चला जाए तो तुम क्या 3 बातें कहोगे"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "अगर बहुत ज्यादा Viagra ले ली और डेट कैंसल हो गई तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "अगर बहुत ज़्यादा वियाग्रा ले ली और डेट रद्द हो गई तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "अगर बिल्ली तुम्हें मास्टर्बेट करते पकड़ ले तो उसे कहने वाली 3 बातें बताओ",
+      "propuesta": "अगर बिल्ली तुम्हें हस्तमैथुन करते पकड़ ले तो उसे कहने वाली 3 बातें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "जिससे बस कैज़ुअल सीन चल रहा हो, उसे देने वाले 3 गिफ्ट्स बताओ",
+      "propuesta": "जिससे तुम्हारी मुलाकातें चल रही हों, उसे देने वाले 3 तोहफ़े बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "फेशियल के दौरान गलत हो सकने वाली 3 चीज़ें बताओ",
+      "propuesta": "चेहरे पर वीर्यपात के दौरान गलत हो सकने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "सेक्सुअल फैंटेसीज़ पर लाइव स्ट्रीम करते समय गलत हो सकने वाली 3 चीज़ें बताओ",
+      "propuesta": "यौन कल्पनाओं पर लाइव प्रसारण करते समय गलत हो सकने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "माइक्रोपेनिस की भरपाई करने वाली 3 चीज़ें बताओ",
+      "propuesta": "बेहद छोटे लिंग की भरपाई करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "3 बातें बताओ जो Uber में भी और बिस्तर में भी कही जा सकती हैं",
+      "propuesta": "3 बातें बताओ जो ऊबर की गाड़ी में भी और बिस्तर में भी कही जा सकती हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "सोशल मीडिया पर सिर्फ शो-ऑफ वाली 3 चीज़ें बताओ",
+      "propuesta": "सिर्फ दिखावे के लिए की जाने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "अगर तुम्हारी मां तुम्हारे सबसे अच्छा दोस्त के साथ सो जाए तो महसूस होने वाली 3 फीलिंग्स बताओ",
+      "propuesta": "अगर तुम्हारी माँ तुम्हारे सबसे अच्छे दोस्त के साथ सो जाए तो महसूस होने वाली 3 भावनाएँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "3 चीज़ें बताओ जो तुम्हें अपनी सेक्सुअलिटी पर डाउट करा दें",
+      "propuesta": "3 चीज़ें बताओ जिनसे तुम्हें अपने यौन रुझान पर शक हो जाए"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "आखिरी WhatsApp का जवाब न देने के 3 बहाने बताओ",
+      "propuesta": "वॉट्सऐप पर आखिरी संदेश का जवाब न देने के 3 बहाने बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "3 कन्विन्सिंग रीज़न्स बताओ कि ओरल सेक्स चीटिंग क्यों नहीं माना जाना चाहिए",
+      "propuesta": "3 वाजिब वजहें बताओ कि ओरल सेक्स को बेवफ़ाई क्यों नहीं माना जाना चाहिए"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "अगर मास्टर्बेट करते पकड़े जाओ तो देने वाली 3 सफाइयां बताओ",
+      "propuesta": "अगर हस्तमैथुन करते पकड़े जाओ तो देने वाली 3 सफाइयाँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "3 सेक्सुअल फेटिशेज़ बताओ",
+      "propuesta": "3 अनोखी यौन पसंद बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "पार्टी में फ्री ड्रिंक्स पाने के 3 तरीके बताओ",
+      "propuesta": "पार्टी में मुफ्त में पेय पाने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "गुदा स्ट्रेच करने के 3 तरीके बताओ",
+      "propuesta": "गुदा फैलाने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "एक्सीडेंट जैसा दिखाने के 3 तरीके बताओ",
+      "propuesta": "किसी हादसे का नाटक करने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "पिछली रात वाले हुक-अप को घर से विदा करने के 3 तरीके बताओ",
+      "propuesta": "कल रात जिसके साथ डेट पर थे, उसे अपने घर से विदा करने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "पार्टी में वर्जिन पहचानने के 3 तरीके बताओ",
+      "propuesta": "पार्टी में किसी कुंवारे को पहचानने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 90,
+      "original": "जब कार्ड और कैश दोनों न हों तब पेमेंट करने के 3 तरीके बताओ",
+      "propuesta": "जब न कार्ड हो न नकद, तब भुगतान करने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "वर्जिनिटी खोने के 3 तरीके बताओ",
+      "propuesta": "पहली बार सेक्स करने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "किसी औरतबाज़ को या सिर्फ़ साथ सोने के लिए प्यार का नाटक करने वाले लड़के को पहचानने के 3 तरीके बताओ",
+      "propuesta": "इश्क़बाज़ या किसी को फँसाने वाले लड़के को पहचानने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "विंडशील्ड का छेद बंद करने के 3 तरीके बताओ",
+      "propuesta": "गाड़ी के सामने वाले शीशे का छेद बंद करने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "बीयर डालते बारटेंडर की 3 टिपिकल लाइन्स बताओ",
+      "propuesta": "किसी इश्क़बाज़ के 3 आम पटाने वाले जुमले बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "3 ऐसी लाइन्स बताओ जिन्हें सुनकर «घर की तरफ से है» जितनी खुशी मिले",
+      "propuesta": "3 ऐसी बातें बताओ जिन्हें सुनकर उतनी ही खुशी मिले जितनी «ये हमारी तरफ़ से है» सुनकर मिलती है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "3 लाइन्स बताओ जो जॉब इंटरव्यू और सेक्स-टॉय पार्टी दोनों में चल जाएं",
+      "propuesta": "3 बातें बताओ जो नौकरी के इंटरव्यू और सेक्स के खिलौनों की पार्टी दोनों में चल जाएँ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 100,
+      "original": "कार सेक्स के 3 नुकसान बताओ",
+      "propuesta": "कार में सेक्स करने के 3 नुकसान बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "3 लिक्विड्स बताओ जिनमें नहाया जा सकता है",
+      "propuesta": "3 तरल पदार्थ बताओ जिनमें नहाया जा सकता है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "मास्टर्बेट करने की 3 अजीब जगहें बताओ",
+      "propuesta": "हस्तमैथुन करने की 3 अजीब जगहें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "सुबह की इरेक्शन संभालने के 3 तरीके बताओ",
+      "propuesta": "सुबह लिंग में तनाव होने पर उसे संभालने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "टीचर्स की 3 इरिटेटिंग हैबिट्स बताओ",
+      "propuesta": "शिक्षकों की 3 परेशान करने वाली आदतें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "3 मौके बताओ जब किसी का नाम बिल्कुल नहीं भूलना चाहिए",
+      "propuesta": "3 मौके बताओ जब किसी का गलत नाम बिल्कुल नहीं लेना चाहिए"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "मास्टर्बेट करने के 3 परफेक्ट मोमेंट्स बताओ",
+      "propuesta": "हस्तमैथुन करने के 3 बढ़िया मौके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "अपनी न्यूड फोटो लेने के 3 सही मौके बताओ",
+      "propuesta": "अपनी नग्न तस्वीर लेने के 3 सही मौके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "बचपन की 3 सचमुच एम्बैरसिंग चीज़ें बताओ जिनसे लगभग हर कोई गुजरता है",
+      "propuesta": "बचपन की 3 सचमुच शर्मनाक हरकतें बताओ जो लगभग सभी ने की हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "क्लब में किसी हुक-अप की तलाश में घूमने के 3 कारण बताओ",
+      "propuesta": "क्लब में साथ बिताने के लिए किसी साथी की तलाश करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "म्यूज़ियम में पूरा न्यूड होने के 3 कारण बताओ",
+      "propuesta": "संग्रहालय में पूरी तरह नंगे होने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 127,
+      "original": "3 कारण बताओ जिनके लिए तुम्हें जॉब से निकाला जा सकता है",
+      "propuesta": "3 कारण बताओ जिनके लिए तुम्हें नौकरी से निकाला जा सकता है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "श्रद्धांजलि या शोकसभा में इरेक्शन होने के 3 कारण बताओ",
+      "propuesta": "शोकसभा में लिंग में तनाव होने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "प्लंबर की पिछवाड़ा क्रैक में फंसाई जा सकने वाली 3 चीज़ें बताओ",
+      "propuesta": "झुके हुए प्लंबर के खुले नितंबों के बीच फँसाई जा सकने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "G अक्षर से शुरू होने वाले 3 ब्रांड्स बताओ",
+      "propuesta": "ग अक्षर से शुरू होने वाले 3 देशों के नाम बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "3 लोगों के नाम बताओ जिन्हें साफ़ तौर पर बाल ट्रांसप्लांट की ज़रूरत है",
+      "propuesta": "3 लोगों के नाम बताओ जिन्हें बाल प्रत्यारोपण की सख्त ज़रूरत है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "3 डिशेज़ बताओ जो तुम अक्सर बनाते हो लेकिन Gordon Ramsay शायद थूक दे",
+      "propuesta": "3 पकवान बताओ जो तुम अक्सर बनाते हो लेकिन गॉर्डन रैम्ज़ी शायद थूक दें"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "3 ऑफर्स बताओ जिन्हें सुनते ही तुम «हाँ» कह दोगे",
+      "propuesta": "3 प्रस्ताव बताओ जिन्हें सुनते ही तुम «हाँ» कह दोगे"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "3 सर्वाइवल चैलेंज बताओ जिनमें तुम फर्स्ट आ सकते हो",
+      "propuesta": "ज़िंदा बचने की 3 चुनौतियाँ बताओ जिनमें तुम जीत सकते हो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "अगली डेटिंग-ऐप डेट पर मक्खन ले जाने के 3 कारण बताओ",
+      "propuesta": "टिंडर की अगली डेट पर मक्खन ले जाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "एक्स की फोटो अभी तक रखने के 3 कारण बताओ",
+      "propuesta": "अपने एक्स के साथ वाली तस्वीरें न मिटाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "अपनी स्टोरीज़ किसी से हाइड करने के 3 कारण बताओ",
+      "propuesta": "इंस्टाग्राम की अपनी स्टोरी किसी से छिपाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "OnlyFans अकाउंट खोलने के 3 कारण बताओ",
+      "propuesta": "ओनलीफैन्स खाता खोलने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "बीच पर टेम्पररी ब्रेसलेट सेलर बनने के 3 कारण बताओ",
+      "propuesta": "समुद्र किनारे के बाज़ार में कुछ दिनों के लिए कंगन बेचने का काम करने की 3 वजहें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "तुम्हारे बाईं तरफ वाले खिलाड़ी का OnlyFans बहुत चलने के 3 कारण बताओ",
+      "propuesta": "तुम्हारे बाईं तरफ वाले खिलाड़ी का ओनलीफैन्स खाता खूब चलने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "तुम्हारा मैसेज सीन करके छोड़ देने के 3 कारण बताओ",
+      "propuesta": "तुम्हारा संदेश पढ़कर जवाब न देने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "सड़क पार करके दूसरी तरफ चले जाने के 3 कारण बताओ",
+      "propuesta": "अपने ही लिंग के किसी व्यक्ति के साथ डेट पर जाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 156,
+      "original": "ग्लो-इन-द-डार्क कंडोम इस्तेमाल करने के 3 कारण बताओ",
+      "propuesta": "अंधेरे में चमकने वाले कंडोम इस्तेमाल करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "चीटिंग करते पकड़े जाने पर 3 रिएक्शन्स बताओ",
+      "propuesta": "बेवफ़ाई करते पकड़े जाने पर 3 प्रतिक्रियाएँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "दोस्त-विद-बेनेफिट्स चलाने के 3 बेसिक रूल्स बताओ",
+      "propuesta": "बिना प्रेम संबंध के यौन संबंध रखने वाले दोस्तों के 3 बुनियादी नियम बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "3 सिचुएशन्स बताओ जहां तुम्हारी जीभ काम आ सकती है",
+      "propuesta": "3 परिस्थितियाँ बताओ जहाँ तुम्हारी जीभ काम आ सकती है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 163,
+      "original": "3 सिचुएशन्स बताओ जहां सच से बेहतर झूठ बोलना है",
+      "propuesta": "3 परिस्थितियाँ बताओ जहाँ सच से बेहतर झूठ बोलना है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "3 सिचुएशन्स बताओ जहां ल्यूब के बिना काम नहीं चलेगा",
+      "propuesta": "3 परिस्थितियाँ बताओ जहाँ चिकनाई के बिना काम नहीं चलेगा"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "क्लब में फ्री एंट्री पाने के 3 तरीके बताओ",
+      "propuesta": "नाइटक्लब में मुफ्त प्रवेश पाने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "3 टेस्ट्स बताओ जिनका रिज़ल्ट नेगेटिव आना चाहिए",
+      "propuesta": "3 जाँचें बताओ जिनके नतीजे नेगेटिव आने चाहिए"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "3 पनिशमेंट्स बताओ जो तुम्हें टर्न ऑन करती हैं",
+      "propuesta": "3 तरह की सजाएँ बताओ जो तुम्हें कामुक रूप से उत्तेजित करती हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "रस्सी के 3 यूज़ बताओ",
+      "propuesta": "रस्सी के 3 इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "इलेक्ट्रिक टूथब्रश के 3 अनएक्सपेक्टेड यूज़ बताओ",
+      "propuesta": "इलेक्ट्रिक टूथब्रश के 3 अनोखे इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "बिडेट के 3 यूज़ बताओ",
+      "propuesta": "शॉवर के नल के 3 इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "पापा के साथ ब्रॉथल जाने के 3 फायदे बताओ",
+      "propuesta": "पापा के साथ वेश्यालय जाने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "कम हाइट वाले इंसान को डेट करने के 3 फायदे बताओ",
+      "propuesta": "कम कद वाले इंसान को डेट करने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "दृष्टिबाधित इंसान के साथ रिलेशनशिप के 3 फायदे बताओ",
+      "propuesta": "दृष्टिहीन इंसान के साथ रिश्ता रखने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "छोटे ब्रेस्ट्स के 3 फायदे बताओ",
+      "propuesta": "छोटे स्तनों के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "पोर्न शूट करने की 3 सबसे खराब जगहें बताओ",
+      "propuesta": "पोर्न फिल्म बनाने की 3 सबसे खराब जगहें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "वैसलीन के 3 मेन यूज़ बताओ",
+      "propuesta": "वैसलीन के 3 मुख्य इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "3 आर्ग्युमेंट्स दो कि Virgin Mary शायद उतनी भी इनोसेंट नहीं थीं",
+      "propuesta": "3 दलीलें दो कि कुंवारी मरियम शायद उतनी भी मासूम नहीं थीं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "एक साथ दोनों अंडकोष मुंह में लेने के 3 टिप्स दो",
+      "propuesta": "एक साथ दोनों अंडकोष मुँह में लेने के 3 सुझाव दो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "2 सेकंड में क्लाइमैक्स हो जाने के बाद देने वाले 3 बहाने बताओ",
+      "propuesta": "2 सेकंड में चरमसुख तक पहुँच जाने के बाद देने वाले 3 बहाने बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "बच्चे को 3 एक्सप्लेनेशन्स दो कि दरवाज़ा खोलते समय जो देखा वह ओरल सेक्स नहीं था",
+      "propuesta": "बच्चे को यकीन दिलाने के 3 बहाने बताओ कि दरवाज़ा खोलते समय उसने जो देखा वह ओरल सेक्स नहीं था"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "3 मोमेंट्स बताओ जब बाल खींचा जाना तुम्हें पसंद है",
+      "propuesta": "3 मौके बताओ जब बाल खींचा जाना तुम्हें पसंद है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "यहीं और अभी क्विकी करने के 3 कारण बताओ",
+      "propuesta": "यहीं और अभी जल्दी से सेक्स करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Telegram पर चैट करने के 3 कारण बताओ",
+      "propuesta": "टेलीग्राम पर बातचीत करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "अपनी न्यूड फोटो भेजने के 3 कारण बताओ",
+      "propuesta": "अपनी नग्न तस्वीर भेजने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "रिलेशनशिप छिपाने के 3 कारण बताओ",
+      "propuesta": "अपना प्रेम संबंध छिपाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "इरेक्शन प्रॉब्लम के लिए 3 एक्सक्यूज़ बताओ",
+      "propuesta": "लिंग में तनाव न आने पर देने के 3 बहाने बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "वजाइना में दर्द होने के 3 कारण बताओ",
+      "propuesta": "योनि में दर्द होने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "अपनी न्यूड फोटो का एल्बम बनाने के 3 कारण बताओ",
+      "propuesta": "अपनी नग्न तस्वीरों का एल्बम बनाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 212,
+      "original": "गिफ्ट वापस करने के 3 कारण बताओ",
+      "propuesta": "तोहफ़ा वापस करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "पब्लिक ट्रांसपोर्ट में सेक्स करने के 3 कारण बताओ",
+      "propuesta": "सार्वजनिक परिवहन में सेक्स करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "न्यूडिज़्म करने के 3 कारण बताओ",
+      "propuesta": "सार्वजनिक जगह पर नग्न घूमने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "वेटर या वेट्रेस को अपने घर ले जाने के 3 कारण बताओ",
+      "propuesta": "बार में पेय परोसने वाले को अपने घर ले जाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "बीच पर सेक्स न करने के 3 कारण बताओ",
+      "propuesta": "समुद्र किनारे सेक्स न करने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "पार्टनर के साथ लाइव-in में न रहने के 3 कारण बताओ",
+      "propuesta": "पार्टनर के साथ न रहने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "पिता और बेटे दोनों के साथ सोने, लेकिन पवित्र आत्मा के साथ नहीं, इसके 3 कारण बताओ",
+      "propuesta": "पिता और बेटे दोनों के साथ सोने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "पार्टनर तुम्हें स्ट्रैप-ऑन गिफ्ट करे तो 3 रिएक्शन्स बताओ",
+      "propuesta": "पार्टनर तुम्हें स्ट्रैप-ऑन तोहफ़े में दे तो 3 प्रतिक्रियाएँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "पोर्न के नीचे लिखने वाले 3 टिप्पणियाँ बताओ",
+      "propuesta": "पोर्न वीडियो के नीचे लिखने वाली 3 टिप्पणियाँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "रियलिटी-शो कंटेस्टेंट्स के बॉडीज़ से भी ज़्यादा रियल 3 चीज़ें बताओ",
+      "propuesta": "डेटिंग वाले रियलिटी शो में नकली स्तनों से भी ज़्यादा असली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "टर्न ऑन होने पर करने वाली 3 चीज़ें बताओ",
+      "propuesta": "कामुक उत्तेजना होने पर करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "3 बातें बताओ जो अपनी सास या ससुराल वालों से कभी नहीं कहोगे",
+      "propuesta": "3 बातें बताओ जो अपनी सास से कभी नहीं कहोगे"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "3 चीज़ें बताओ जो दिल्ली वाले मुंबई वालों से बेहतर करते हैं",
+      "propuesta": "3 चीज़ें बताओ जो दक्षिण भारत के लोग उत्तर भारत के लोगों से बेहतर करते हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "साल के 3 दिन बताओ जब तुम पक्का शॉवर नहीं लेते",
+      "propuesta": "साल के 3 दिन बताओ जब तुम पक्का नहीं नहाते"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "रेस्टोरेंट से बिना पे किए निकलने के 3 तरीके बताओ",
+      "propuesta": "रेस्तराँ से बिना पैसे दिए निकलने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "3 लाइन्स बताओ जो तुम्हारी दादी/नानी बार-बार कहती हैं",
+      "propuesta": "3 बातें बताओ जो तुम्हारी दादी या नानी बार-बार कहती हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "सुबह 4 बजे तुम्हें मिलने की सबसे लाइकली 3 जगहें बताओ",
+      "propuesta": "3 जगहें बताओ जहाँ सुबह 4 बजे तुम्हारे मिलने की सबसे ज़्यादा संभावना है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "डेट की 3 परफेक्ट जगहें बताओ",
+      "propuesta": "डेट की 3 बढ़िया जगहें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "चीटिंग का बदला लेने के 3 तरीके बताओ",
+      "propuesta": "बेवफ़ाई का बदला लेने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "कंडोम के 3 ब्रांड्स बताओ",
+      "propuesta": "कंडोम के 3 ब्रांड बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "3 मोमेंट्स बताओ जब तुम अपनी पिछवाड़ा कसकर पकड़ते हो",
+      "propuesta": "3 मौके बताओ जब तुम अपने नितंब कस लेते हो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "अमीर पार्टी गर्ल/बॉय के 3 घिसे-पिटे नाम बताओ",
+      "propuesta": "पार्टी करने वाले लड़के या लड़की के 3 घिसे-पिटे नाम बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "3 रोज़मर्रा की चीज़ें बताओ जो तुम्हें टर्न ऑन करती हैं",
+      "propuesta": "3 रोज़मर्रा की चीज़ें बताओ जो तुम्हें कामुक रूप से उत्तेजित करती हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "सेक्सोलॉजिस्ट से पूछने वाले 3 सवाल बताओ",
+      "propuesta": "यौन रोग विशेषज्ञ से पूछने वाले 3 सवाल बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "अत्यधिक यौन इच्छा वाले इंसान के साथ रिलेशनशिप की 3 समस्याएँ बताओ",
+      "propuesta": "सेक्स की लत वाले इंसान के साथ रिश्ता रखने की 3 समस्याएँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "3 प्रोफेशन्स बताओ जिनसे तुम्हें सेक्सुअल फैंटेसीज़ आती हैं",
+      "propuesta": "3 पेशे बताओ जिनके बारे में तुम्हारी यौन कल्पनाएँ हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "पोर्न एक्टर/एक्ट्रेस के लिए 3 रिक्वायरमेंट्स बताओ",
+      "propuesta": "पोर्न कलाकार बनने के लिए 3 ज़रूरी योग्यताएँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "3 साइन्स बताओ कि सामने वाला तुम्हारे साथ सोना चाहता है",
+      "propuesta": "3 संकेत बताओ कि सामने वाला तुम्हारे साथ सोना चाहता है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "3 सिचुएशन्स बताओ जब सोने का नाटक करना बेहतर है",
+      "propuesta": "3 हालात बताओ जब सोने का नाटक करना बेहतर है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "एग्ज़ाम में चीटिंग करने के 3 तरीके बताओ",
+      "propuesta": "स्कूल की परीक्षा में नकल करने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "शॉवर में मास्टर्बेट करने के 3 फायदे बताओ",
+      "propuesta": "नहाते वक्त हस्तमैथुन करने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "लॉन्ग-डिस्टेंस रिलेशनशिप के 3 फायदे बताओ",
+      "propuesta": "दूर रहकर प्रेम संबंध निभाने के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "3 सेक्स पोज़िशन्स बताओ या करके दिखाओ जिन्हें ट्राय करना चाहते हो",
+      "propuesta": "3 यौन मुद्राएँ बताओ या करके दिखाओ जिन्हें आज़माना चाहते हो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "अब तक मुंह में डाली गई 3 सबसे बड़ी चीज़ें बताओ",
+      "propuesta": "अब तक खाई हुई 3 सबसे बड़ी चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "अगर हम शरीर स्वैप कर लें तो तुम 3 क्या चीज़ें करोगे",
+      "propuesta": "अगर हम दोनों के शरीर बदल जाएँ तो तुम क्या 3 चीज़ें करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "3 चीज़ें इमैजिन करो जो 70 साल की उम्र में भी कर सकोगे",
+      "propuesta": "कल्पना करो कि 70 साल की उम्र में भी तुम कौन-सी 3 चीज़ें कर सकोगे"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "एक साल बिना सेक्स के रहने के बाद होने वाली 3 चीज़ें इमैजिन करो",
+      "propuesta": "कल्पना करो कि एक साल बिना सेक्स के रहने के बाद कौन-सी 3 चीज़ें हो सकती हैं"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "अगर जैम के जार में लिंग के साथ पकड़े जाओ तो 3 एक्सप्लेनेशन्स बनाओ",
+      "propuesta": "अगर जैम के जार में लिंग डालते पकड़े जाओ तो 3 सफाइयाँ सोचो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "फ्लैटमेट पर करने के 3 ब्रूटल प्रैंक्स बताओ",
+      "propuesta": "अपने साथ रहने वाले साथी के साथ करने के लिए 3 भयानक मज़ाक सोचो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "डेट की 3 सबसे ऑकवर्ड सिचुएशन्स इमैजिन करो",
+      "propuesta": "डेट पर हो सकने वाली 3 सबसे शर्मनाक परिस्थितियों की कल्पना करो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "एक दिन इनविज़िबल हो जाओ तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "एक दिन अदृश्य हो जाओ तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 306,
+      "original": "टाइम रोक सको तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "समय रोक सको तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "अगर पक्का पता हो कि कोई कन्सीक्वेन्स नहीं होगा तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "अगर पक्का पता हो कि कोई नतीजा नहीं भुगतना पड़ेगा तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "लिफ्ट की ऑकवर्ड साइलेंस से भी ऑकवर्ड 3 चीज़ें बताओ",
+      "propuesta": "3 चीज़ें बताओ जो लिफ्ट में छाई असहज चुप्पी से भी ज़्यादा असहज हों"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "पब्लिक वाई-फाई से भी स्लो 3 चीज़ें बताओ",
+      "propuesta": "सार्वजनिक वाई-फाई से भी धीमी 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "डेली सोप के एंडिंग से भी ज़्यादा प्रेडिक्टेबल 3 चीज़ें बताओ",
+      "propuesta": "टीवी धारावाहिक के अंत से भी ज़्यादा आसानी से अंदाज़ा लगाई जा सकने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "3 बेकार स्किल्स बताओ जिन पर पता नहीं क्यों गर्व है",
+      "propuesta": "3 बेकार हुनर बताओ जिन पर तुम्हें पता नहीं क्यों गर्व है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "3 जगहें बताओ जहां ब्रश डुबोया जा सकता है",
+      "propuesta": "3 आविष्कार बताओ जिनकी दुनिया को सख्त ज़रूरत है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "3 जगहें बताओ जहां तुम भीग सकते हो",
+      "propuesta": "3 जगहें बताओ जहाँ तुम अपना लिंग भिगो सकते हो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "3 मोमेंट्स बताओ जब तुम चारों हाथ-पैर पर होते हो",
+      "propuesta": "3 मौके बताओ जब तुम चारों हाथ-पैर पर होते हो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "3 करंट पोर्न एक्टर्स/एक्ट्रेसेज़ के नाम बताओ",
+      "propuesta": "3 मौजूदा पोर्न कलाकारों के नाम बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "3 दोस्तों के नाम बताओ जिन्हें न्यूड देख चुके हो या देखना चाहोगे",
+      "propuesta": "3 दोस्तों के नाम बताओ जिन्हें नग्न देख चुके हो या देखना चाहोगे"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "सुबह उठते ही ऑटोमैटिकली खोलने वाले 3 ऐप्स बताओ",
+      "propuesta": "सुबह उठते ही बिना सोचे खोलने वाले 3 ऐप बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "अपने ब्रेस्ट्स के लिए 3 उपनाम बताओ",
+      "propuesta": "अपने स्तनों के लिए 3 उपनाम बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 341,
+      "original": "3 चीज़ें बताओ जो बड़ी स्माइल के साथ करते हो",
+      "propuesta": "3 चीज़ें बताओ जो चेहरे पर बड़ी मुस्कान के साथ करते हो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "चीटिंग पता चलने पर करने वाली 3 चीज़ें बताओ",
+      "propuesta": "बेवफ़ाई का पता चलने पर करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "एक दिन के लिए दूसरे जेंडर के हो जाओ तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "एक दिन के लिए विपरीत लिंग के हो जाओ तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 345,
+      "original": "3 चीज़ें बताओ जिनसे माता-पिता को पागल कर चुके हो",
+      "propuesta": "3 चीज़ें बताओ जिनसे तुमने माता-पिता को गुस्सा दिलाया है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "फाइन से बचने के लिए करने को तैयार 3 चीज़ें बताओ",
+      "propuesta": "जुर्माने से बचने के लिए करने को तैयार 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "ज़हरीले रिश्ते के 3 साइन्स बताओ",
+      "propuesta": "ज़हरीले रिश्ते के 3 संकेत बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 सेक्सुअल फैंटेसीज़ बताओ",
+      "propuesta": "3 सेक्सी पोशाकें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "सेक्सुअल मीनिंग वाले 3 इमोजी बताओ",
+      "propuesta": "यौन अर्थ वाले 3 इमोजी बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "बॉटल ओपनर के बिना बीयर खोलने के 3 तरीके बताओ",
+      "propuesta": "बोतल खोलने वाले औज़ार के बिना बीयर खोलने के 3 तरीके बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 365,
+      "original": "टीचर की 3 टिपिकल लाइन्स बताओ",
+      "propuesta": "शिक्षकों के 3 आम जुमले बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "पोर्न की 3 टिपिकल लाइन्स बताओ",
+      "propuesta": "पोर्न फिल्मों के 3 आम जुमले बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "लिंग जितनी साइज़ की 3 चीज़ें बताओ",
+      "propuesta": "3 कारण बताओ जिनके लिए तुम कोरोना होने का जोखिम उठाओगे"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 372,
+      "original": "लिंग जितनी साइज़ की 3 और चीज़ें बताओ",
+      "propuesta": "लिंग के आकार जैसी 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "अपने लिंग की साइज़ बढ़ा-चढ़ाकर बताने के 3 तरीके बताओ",
+      "propuesta": "3 ऐसे देश बताओ जहाँ लिंग का औसत आकार दुनिया के औसत से ज़्यादा है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 377,
+      "original": "पोर्न में अक्सर दिखने वाली 3 प्रोफेशन्स बताओ",
+      "propuesta": "पोर्न फिल्मों में अक्सर दिखाए जाने वाले 3 पेशे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "3 रियलिटी शोज़ बताओ जिन्हें तुम «ये बेवकूफ़ टीवी नहीं है» कहकर डिफेंड करोगे",
+      "propuesta": "3 रियलिटी शो बताओ जिनकी तरफ़दारी करते हुए तुम कहोगे «ये घटिया टीवी नहीं है»"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 385,
+      "original": "फेक नाखून पहनने के 3 कारण बताओ",
+      "propuesta": "नकली नाखून लगाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "जननांग पर सीज़र सॉस लगाने के 3 कारण बताओ",
+      "propuesta": "लिंग पर सीज़र सलाद की ड्रेसिंग लगाने के 3 कारण बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "सेक्स के बाद सामने वाला बताए कि उसे क्लैमाइडिया है तो 3 रिएक्शन्स बताओ",
+      "propuesta": "सेक्स के बाद सामने वाला बताए कि उसे क्लैमाइडिया है तो 3 प्रतिक्रियाएँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "भारत के 3 ऐतिहासिक राजा या सम्राट बताओ",
+      "propuesta": "अलग-अलग देशों के 3 राजाओं या रानियों के नाम बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 साइन्स बताओ कि उसका लिंग छोटा है",
+      "propuesta": "3 संकेत बताओ कि उसका लिंग छोटा है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "3 साइन्स बताओ कि उसका लिंग बहुत बड़ा है",
+      "propuesta": "3 संकेत बताओ कि उसका लिंग बहुत बड़ा है"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 396,
+      "original": "3 सिचुएशन्स बताओ जब गाड़ी का धोखा देना बिल्कुल नहीं चलेगा",
+      "propuesta": "3 हालात बताओ जब गाड़ी खराब होना बिल्कुल नहीं चलेगा"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 397,
+      "original": "3 सिचुएशन्स बताओ जब तुम चिल्लाओगे «वहां नहीं!»",
+      "propuesta": "3 हालात बताओ जब तुम चिल्लाओगे «वहाँ नहीं!»"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "3 तरह के मैसेज बताओ जिन्हें पढ़कर भी रिप्लाई नहीं करते",
+      "propuesta": "3 तरह के संदेश बताओ जिन्हें पढ़कर भी जवाब नहीं देते"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "पुलिस बैटन के 3 यूज़ बताओ",
+      "propuesta": "पुलिस की लाठी के 3 इस्तेमाल बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "सबसे अच्छा दोस्त के साथ सेक्स के 3 फायदे बताओ",
+      "propuesta": "सबसे अच्छे दोस्त के साथ सेक्स के 3 फायदे बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "घर में सेक्स करने की 3 बेस्ट जगहें बताओ",
+      "propuesta": "घर में सेक्स करने की 3 सबसे अच्छी जगहें बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 406,
+      "original": "बचपन के 3 बेस्ट टीवी शोज़ या कार्टून्स बताओ",
+      "propuesta": "बचपन के 3 सबसे अच्छे टीवी कार्यक्रम या कार्टून बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 407,
+      "original": "मिले हुए 3 सबसे खराब गिफ्ट्स बताओ",
+      "propuesta": "मिले हुए 3 सबसे खराब तोहफ़े बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 408,
+      "original": "3 सबसे खराब ज़ोडिएक साइन्स बताओ",
+      "propuesta": "3 सबसे खराब राशियाँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "अपनी दिखावट की 3 बेस्ट बातें बताओ",
+      "propuesta": "अपनी शक्ल-सूरत की 3 सबसे अच्छी खूबियाँ बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "सोशल मीडिया पर इन्फ्लुएंसर बनने का सबसे ज़्यादा नाटक कौन करता है?",
+      "propuesta": "सोशल मीडिया पर सबसे ज़्यादा दिखावा कौन करता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "कौन किसी सुनसान आइलैंड पर कई साल सर्वाइव कर सकता है?",
+      "propuesta": "कौन किसी सुनसान द्वीप पर कई साल ज़िंदा रह सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "कौन रियलिटी शो में पहुंचने की सबसे ज़्यादा संभावना रखता है?",
+      "propuesta": "बिग बॉस जैसे रियलिटी शो में किसके जाने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "कौन अभी भी स्टफ्ड टॉय लेकर सोता होगा?",
+      "propuesta": "कौन अभी भी मुलायम खिलौना लेकर सोता होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "सुबह से अल्कोहल पीने वाला कौन हो सकता है?",
+      "propuesta": "सुबह से शराब पीने वाला कौन हो सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "किसे सर्कस में जॉब मिलने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "किसे सर्कस में नौकरी मिलने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "कौन ऐसा जोक मारेगा जिस पर कोई नहीं हंसेगा?",
+      "propuesta": "कौन ऐसा चुटकुला सुनाएगा जिस पर कोई नहीं हँसेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "कौन सबसे पहले बोलेगा «मैं रेसिस्ट नहीं हूं, लेकिन...»?",
+      "propuesta": "कौन सबसे पहले बोलेगा «मैं नस्लभेदी नहीं हूँ, लेकिन...»?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "अपने पार्टनर को सबसे ज़्यादा कौन मिस करेगा?",
+      "propuesta": "अपने पार्टनर की याद सबसे ज़्यादा किसे आएगी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "बचपन में सबसे डरावना दिखने वाला कौन रहा होगा?",
+      "propuesta": "बचपन में सबसे बदसूरत कौन रहा होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "80s में पैदा होता तो सबसे खुश कौन रहता?",
+      "propuesta": "1980 के दशक में सबसे खुश कौन रहता?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "«The Hunger Games» कौन जीतेगा?",
+      "propuesta": "«द हंगर गेम्स» कौन जीतेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "ओलंपिक मेडल कौन जीत सकता है?",
+      "propuesta": "ओलंपिक पदक कौन जीत सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "पैरालंपिक मेडल कौन जीत सकता है?",
+      "propuesta": "पैरालंपिक पदक कौन जीत सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "सेक्स के दौरान स्टारफ़िश बनकर कौन पड़ा रहता होगा?",
+      "propuesta": "सेक्स के दौरान तारामछली की तरह हाथ-पैर फैलाकर कौन पड़ा रहता होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "अब तक सबसे ज़्यादा योनियाँ किसने लिक की होंगी?",
+      "propuesta": "अब तक सबसे ज़्यादा योनियाँ किसने चाटी होंगी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "चीट होने की सबसे ज़्यादा संभावना किसके साथ है?",
+      "propuesta": "किसके साथ बेवफ़ाई होने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "ज़ॉम्बी अपॉकलिप्स में सबसे पहले कौन मरेगा?",
+      "propuesta": "ज़ॉम्बी प्रलय में सबसे पहले कौन मरेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "किसे जल्द नई लिवर की ज़रूरत पड़ सकती है?",
+      "propuesta": "किसे जल्द नए लिवर की ज़रूरत पड़ सकती है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "मैसेज का रिप्लाई सबसे कम कौन करता है?",
+      "propuesta": "संदेशों का जवाब सबसे कम कौन देता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "अभी अंडरवियर न पहनने वाला सबसे लाइकली कौन है?",
+      "propuesta": "किसके अभी अंडरवियर न पहनने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "ट्रिप में पासपोर्ट कौन खो देगा?",
+      "propuesta": "छुट्टियों में घूमने जाते वक्त पासपोर्ट कौन खो देगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "सबसे देर से वर्जिनिटी कौन खोएगा?",
+      "propuesta": "सबसे देर से पहली बार सेक्स कौन करेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "पार्टनर को चीट कौन कर सकता है?",
+      "propuesta": "पार्टनर से बेवफ़ाई कौन कर सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "बाहर चलने का प्लान बनाकर खुद ही आलस कौन करेगा?",
+      "propuesta": "बाहर जाने की बात करके खुद ही आलस कौन करेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "हर प्लान के लिए «मैं रेडी हूं» कौन कहता है?",
+      "propuesta": "हर योजना के लिए «मैं तैयार हूँ» कौन कहता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "कौन सन्यासी/मठवासी बनने निकल सकता है?",
+      "propuesta": "कौन संन्यास ले सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "पब्लिक में न्यूड कौन हो सकता है?",
+      "propuesta": "सार्वजनिक जगह पर नग्न कौन हो सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "एक रात की पार्टी में स्ट्रेंजर से सबसे अच्छा दोस्त कौन बन जाएगा?",
+      "propuesta": "रात की पार्टी में किसी अजनबी से दोस्ती कौन कर लेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "फेमस कौन होगा?",
+      "propuesta": "मशहूर कौन होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "कैसिनो में अमीर बनने की कोशिश में कौन लगेगा?",
+      "propuesta": "कैसिनो में अमीर किसके बनने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "किसके कंडोम एक्सपायर होने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "किसके कंडोम इस्तेमाल होने से पहले ही पुराने पड़ जाने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "गलती से किसी का सीक्रेट कौन खोल देगा?",
+      "propuesta": "गलती से किसी का राज़ कौन खोल देगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "कौन किसी भी बात पर भरोसा कर लेगा? यह खिलाड़ी 3 घूंट पिए। अगर बात सच में मान गया तो पूरे 3, नहीं तो सिर्फ 1",
+      "propuesta": "कौन किसी भी बात पर भरोसा कर लेगा? यह खिलाड़ी 3 घूँट पिए। अगर यह बात भी मान गया तो पूरे 3, नहीं तो सिर्फ 1"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "पब्लिक में मास्टर्बेट कौन कर सकता है?",
+      "propuesta": "सार्वजनिक जगह पर हस्तमैथुन कौन कर सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "सबसे ज़्यादा मास्टर्बेट कौन करता होगा?",
+      "propuesta": "सबसे ज़्यादा हस्तमैथुन कौन करता होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "अपने पार्टनर का बर्थडे कौन भूल सकता है?",
+      "propuesta": "अपने पार्टनर का जन्मदिन कौन भूल सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "सिर्फ एक हफ्ते से जानने वाले इंसान का नाम टैटू कौन करवा सकता है?",
+      "propuesta": "एक हफ्ते पहले मिले इंसान के नाम का टैटू कौन बनवा सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "किसके गोद लिया गया होने की सबसे ज़्यादा संभावना लगती है?",
+      "propuesta": "किसके गोद लिए गए होने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "ब्रॉथल का वीआईपी कस्टमर कौन हो सकता है?",
+      "propuesta": "वेश्यालय का खास ग्राहक कौन हो सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "कंट्रोल फ्रीक सबसे ज़्यादा कौन है?",
+      "propuesta": "कौन हर चीज़ अपने काबू में रखना चाहता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "सबसे पहले अरेस्ट कौन हो सकता है?",
+      "propuesta": "सबसे पहले किसकी गिरफ्तारी हो सकती है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "शुगर बेबी कौन बन सकता है?",
+      "propuesta": "पैसों के लिए किसी अमीर प्रेमी के साथ रिश्ता कौन रख सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "सीक्रेटली सबसे किंकी कौन है?",
+      "propuesta": "कौन चुपके से हर चीज़ को लेकर हद से ज़्यादा जुनूनी होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "«Squid Game» कौन सर्वाइव करेगा?",
+      "propuesta": "«स्क्विड गेम» में कौन ज़िंदा बचेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "फोटो अपलोड करते समय बाकी सब खराब दिख रहे हैं यह कौन नोटिस नहीं करेगा?",
+      "propuesta": "सोशल मीडिया पर फोटो डालते समय किसे बाकी लोगों के खराब दिखने की परवाह नहीं होगी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "मैसेज का रिप्लाई दो हफ्ते बाद कौन करेगा?",
+      "propuesta": "संदेश का जवाब दो हफ्ते बाद कौन देगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "किसकी किसी क्लब में एंट्री बैन होने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "किस पर नाइटक्लब में घुसने की पाबंदी लगने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "सबसे ज़्यादा प्यूबिक बाल किसके होंगे?",
+      "propuesta": "जननांग के आसपास सबसे ज़्यादा बाल किसके होंगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "सबसे सेक्सी पिछवाड़ा किसकी है?",
+      "propuesta": "सबसे सेक्सी पिछवाड़ा किसका है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "किसके माता-पिता के भाई-बहन होने जैसी वाइब आती है?",
+      "propuesta": "किसे देखकर सबसे ज़्यादा लगता है कि उसके माता-पिता भाई-बहन हैं?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "सबसे खराब म्यूज़िक टेस्ट किसका है?",
+      "propuesta": "संगीत का सबसे खराब स्वाद किसका है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "कौन किसी अनअट्रैक्टिव इंसान के साथ सो सकता है?",
+      "propuesta": "कौन किसी बदसूरत इंसान के साथ सेक्स कर सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "बेहतर मार्क्स के लिए टीचर के साथ कौन सो सकता है?",
+      "propuesta": "बेहतर अंक पाने के लिए शिक्षक के साथ कौन सो सकता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "अनप्लान्ड प्रेग्नेंसी किसके साथ होने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "अनचाहे गर्भ की नौबत किसके साथ आने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "रिलेशनशिप सबसे पहले कौन खत्म करेगा?",
+      "propuesta": "अपना रिश्ता सबसे पहले कौन खत्म करेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "आज रात टॉयलेट और उल्टी के साथ कौन खत्म करेगा?",
+      "propuesta": "आज की रात उल्टी करते हुए कौन खत्म करेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra कौन लेता होगा?",
+      "propuesta": "वियाग्रा कौन लेता होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "फार्म पर काम करने वाला सबसे लाइकली कौन है?",
+      "propuesta": "किसके खेत में काम करने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "3 सर्दियों तक सिर्फ ठंडे पानी से नहाना या अगले 3 लोगों से रिजेक्ट होना जिनसे तुम्हें प्यार हो?",
+      "propuesta": "3 सर्दियों तक सिर्फ ठंडे पानी से नहाना या अगले 3 लोगों से ठुकराया जाना जिनसे तुम्हें प्यार हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "बालों वाली नाभि से शॉट पीना या बिना दांत वाले इंसान से जीभ किस करना?",
+      "propuesta": "बालों वाली नाभि से शॉट पीना या बिना दाँत वाले इंसान से जीभ वाला चुंबन लेना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "हर छींक पर जेंडर बदलना या बेबी और कपकेक में फर्क न कर पाना?",
+      "propuesta": "हर छींक पर लिंग बदलना या बच्चे और कपकेक में फर्क न कर पाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "जब भी कोई पूछे «कहां जा रहे हो?» तब ऑर्गैज़्म होना, या जब भी Yo Yo Honey Singh का गाना बजे तब अपने ऊपर उल्टी करना?",
+      "propuesta": "जब भी कोई पूछे «कहाँ जा रहे हो?» तब चरमसुख मिलना, या जब भी शकीरा का गाना बजे तब अपने ऊपर उल्टी करना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "बिना वजह हमेशा शक करना कि पार्टनर चीट कर रहा है, या पार्टनर सच में चीट करे लेकिन तुम्हें कभी पता न चले?",
+      "propuesta": "बिना वजह हमेशा शक करना कि पार्टनर बेवफ़ाई कर रहा है, या पार्टनर सच में बेवफ़ाई करे और तुम्हें कभी पता न चले?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "गलती से एक्स की बहुत पुरानी फोटो लाइक करना या न्यूड फोटो ऑफिस ग्रुप में भेज देना?",
+      "propuesta": "गलती से एक्स की बहुत पुरानी तस्वीर लाइक करना या अपनी नग्न तस्वीर दफ़्तर के वॉट्सऐप ग्रुप में भेज देना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "बकरी के साथ सेक्स करना और किसी को कभी पता न चले, या न करना लेकिन सबको पक्का लगे कि किया है? आखिर सेक्स तो सेक्स है...",
+      "propuesta": "बकरी के साथ गुदा में सेक्स करना और किसी को कभी पता न चले, या न करना लेकिन सबको पक्का लगे कि किया है? आखिर सेक्स तो सेक्स है..."
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "किसी होमलेस इंसान के बाल दांतों से उखाड़ना या कोकीन पर चढ़े गोरिल्ला से पूरी ताकत से हैंडजॉब लेना?",
+      "propuesta": "किसी बेघर इंसान के शरीर के बाल दाँतों से उखाड़ना या कोकीन के नशे में गोरिल्ला से पूरी ताकत से हस्तमैथुन करवाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "कार की डिक्की में उठना और पता न हो वहां कैसे पहुंचे, या अपनी डिक्की खोलकर उसमें किसी स्ट्रेंजर को सोता पाना?",
+      "propuesta": "कार की डिक्की में उठना और पता न हो वहाँ कैसे पहुँचे, या अपनी डिक्की खोलकर उसमें किसी अजनबी को सोता पाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "पता चले कि माता-पिता हर वीकेंड 10+ लोगों की ऑर्जी करते हैं, या वे सैडोमासोकिज़्म करते हैं?",
+      "propuesta": "पता चले कि माता-पिता हर हफ्ते की छुट्टी में 10 से ज़्यादा लोगों के साथ सामूहिक सेक्स करते हैं, या वे बीडीएसएम करते हैं?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "जान-पहचान से बहुत हाई-पेइंग जॉब पाना लेकिन ऑफिस में सब तुमसे नफरत करें, या बच्चों की मदद के लिए जान तोड़ मेहनत करना, बहुत कम पैसे और ज़ीरो रिकग्निशन के साथ?",
+      "propuesta": "जान-पहचान से बहुत अच्छी तनख्वाह वाली नौकरी पाना लेकिन दफ़्तर में सब तुमसे नफ़रत करें, या बच्चों को बचाने के लिए जान तोड़ मेहनत करना, नाममात्र के पैसे और बिना किसी पहचान के?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "ज़ॉम्बी अपॉकलिप्स में ज़ॉम्बी को सिर्फ कान चाटकर मार पाना, या वे तुम्हें तब तक अटैक न करें जब तक तुम उन्हें मास्टर्बेट करते रहो?",
+      "propuesta": "ज़ॉम्बी प्रलय में ज़ॉम्बी को सिर्फ कान चाटकर मार पाना, या हस्तमैथुन करवाने पर वे तुम्हें छोड़ दें?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "वर्ल्ड कप फ़ाइनल में डिसाइडिंग पेनल्टी मिस करना या बच्चों को बताने की जॉब करना कि Santa Claus असली नहीं है?",
+      "propuesta": "विश्व कप फ़ाइनल में निर्णायक पेनल्टी चूकना या छोटे बच्चों को यह बताने की नौकरी करना कि सांता क्लॉज़ असली नहीं है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "तुम्हें ₹50 लाख मिलें या तुम्हारे सबसे अच्छा दोस्त को ₹10 करोड़?",
+      "propuesta": "तुम्हें ₹46 लाख मिलें या तुम्हारे सबसे अच्छे दोस्त को ₹9.3 करोड़?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "हर ऑर्गैज़्म पर «Waka Waka» चिल्लाना या Shakira सुनते ही ऑर्गैज़्म हो जाना?",
+      "propuesta": "हर चरमसुख पर «वाका वाका» चिल्लाना या शकीरा का गाना सुनते ही चरमसुख मिल जाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Mickey Mouse जैसी आवाज़ में बोलना या अपने थॉट्स 50 साल के बहुत ज़्यादा सिगरेट पीने वाला ट्रक ड्राइवर की आवाज़ में सुनना?",
+      "propuesta": "मिकी माउस जैसी आवाज़ में बोलना या अपने खयाल 50 साल के बहुत ज़्यादा सिगरेट पीने वाले ट्रक चालक की आवाज़ में सुनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "स्कूल के सारे एग्ज़ाम्स फिर से देना या पैंडेमिक का पूरा लॉकडाउन फिर से जीना?",
+      "propuesta": "स्कूल की सारी परीक्षाएँ फिर से देना या महामारी का पूरा लॉकडाउन फिर से जीना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "तुम्हारा नाम Adolf Hitler होना या उसका चेहरा और मूंछ होना?",
+      "propuesta": "तुम्हारा नाम अडोल्फ हिटलर होना या उसका चेहरा और मूँछ होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "हर ऑर्गैज़्म पर रोना या हर बार रोने पर ऑर्गैज़्म होना?",
+      "propuesta": "हर चरमसुख पर रोना या हर बार रोने पर चरमसुख मिलना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "चिहुआहुआ जितने 50 बुल्स से लड़ना या बुल जितने एक चिहुआहुआ से?",
+      "propuesta": "चिहुआहुआ कुत्ते जितने 50 साँड़ से लड़ना या साँड़ जितने एक चिहुआहुआ से?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "मुंह से पेशाब करना या पिछवाड़ा से खाना?",
+      "propuesta": "मुँह से पेशाब करना या पिछवाड़े से खाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "हाइट 1.30 m होना या 2.40 m?",
+      "propuesta": "कद 130 सेमी होना या 240 सेमी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "वर्जिन मरना या मौत से एक दिन पहले पहली बार सेक्स करना और समझना कि पूरी ज़िंदगी बेकार गंवा दी?",
+      "propuesta": "बिना सेक्स किए मरना या मौत से एक दिन पहले पहली बार सेक्स करके समझना कि पूरी ज़िंदगी बेकार गँवा दी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "ज़िंदगी बैटरी पर चले: 4 घंटे की बैटरी लाइफ, या इनफिनिट चार्ज लेकिन टोटल लाइफस्पैन सिर्फ 50 साल?",
+      "propuesta": "ज़िंदा रहने के लिए बैटरी चाहिए: वह सिर्फ 4 घंटे चले या कभी खत्म न हो लेकिन ज़िंदगी सिर्फ 50 साल की हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "फिर कभी न नहाना या फिर कभी मास्टर्बेट न करना?",
+      "propuesta": "फिर कभी न नहाना या फिर कभी हस्तमैथुन न करना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 51,
+      "original": "फिर कभी छुट्टी पर न जाना या हर सुबह Fidel Castro की एक घंटे की स्पीच सुनना?",
+      "propuesta": "फिर कभी छुट्टी पर न जाना या हर सुबह फ़िदेल कास्त्रो का एक घंटे का भाषण सुनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "फिर कभी अल्कोहल न पीना या ज़िंदगी के हर जॉब इंटरव्यू में ड्रंक पहुंचना?",
+      "propuesta": "फिर कभी शराब न पीना या ज़िंदगी के हर नौकरी के इंटरव्यू में नशे में पहुँचना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "शॉवर के 3 घंटे बाद ही बदबू आने लगना या सिर्फ पब्लिक में नहा पाना?",
+      "propuesta": "नहाने के 3 घंटे बाद ही बदबू आने लगना या सिर्फ सार्वजनिक जगह पर नहा पाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "क्रैक के ढेर पर पड़ी सिरिंज पर पैर रखना या स्ट्रेंजर्स से भरी अबैंडन्ड बिल्डिंग में एक हफ्ता रहना?",
+      "propuesta": "क्रैक कोकीन के ढेर पर पड़ी सिरिंज पर पैर रखना या अजनबियों से भरी खाली पड़ी इमारत में एक हफ्ता रहना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "क्या आप दस मिनट में आठ घंटे सोएंगे, लेकिन चिल्लाते हुए उठेंगे \"मैं एक टोस्टर हूं!\" अगले तीस मिनट तक बिना रुके, या कभी सोने की ज़रूरत नहीं, लेकिन हर दिन दो घंटे तक पुतले की तरह लेटे रहना होगा?",
+      "propuesta": "सिर्फ दस मिनट में आठ घंटे की नींद पूरी करना, लेकिन उठकर आधे घंटे तक «मैं टोस्टर हूँ!» चिल्लाना, या कभी सोने की ज़रूरत न होना लेकिन रोज़ दो घंटे पुतले की तरह बिना हिले खड़े रहना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "जब भी आप चाहें अदृश्य होने में सक्षम होना, लेकिन आपके कपड़े अभी भी दिखाई दे रहे हैं, या दीवारों के माध्यम से चलने में सक्षम होना, लेकिन ऐसा करते समय अलार्म बजाना?",
+      "propuesta": "जब चाहो अदृश्य हो जाना लेकिन कपड़े दिखाई देते रहें, या दीवारों के आर-पार निकल पाना लेकिन हर बार अलार्म बजना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "दिन में एक बार समय में पाँच मिनट पीछे जाने में सक्षम होना, लेकिन अगले 24 घंटों तक मुर्गे का आपका पीछा करते रहना, या दिन में पाँच मिनट समय को रोकने में सक्षम होना, लेकिन ऐसा करने पर बालों से पूरी तरह मुक्त रहना?",
+      "propuesta": "दिन में एक बार समय पाँच मिनट पीछे ले जाना लेकिन अगले 24 घंटे मुर्गी तुम्हारा पीछा करे, या दिन में पाँच मिनट समय रोक पाना लेकिन हर बार शरीर के सारे बाल झड़ जाएँ?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "उड़ने में सक्षम होना, लेकिन केवल चलने वाले व्यक्ति की गति से, या टेलीपोर्ट करने में सक्षम होना, लेकिन हमेशा मुर्गे की पोशाक में दिखना?",
+      "propuesta": "पैदल चलने की रफ़्तार से उड़ पाना या कहीं भी तुरंत पहुँच जाना लेकिन हमेशा मुर्गी की पोशाक में?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "क्या हर बार जब आप कमरे में प्रवेश करते हैं तो सर्कस का संगीत बजता है या हर बार जब आप वहां मौजूद सभी लोगों को राहत के साथ तालियां बजाते हुए छोड़ते हैं?",
+      "propuesta": "हर बार कमरे में घुसने पर सर्कस का संगीत बजना या हर बार निकलने पर सबका राहत की तालियाँ बजाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "कि हर बार जब आप छींकते हैं तो आपकी पैंट नीचे गिर जाती है या कि हर बार जब आप जम्हाई लेते हैं तो बकरी की तरह चिल्लाते हैं?",
+      "propuesta": "हर छींक पर पैंट नीचे गिर जाना या हर जम्हाई पर बकरी की तरह मिमियाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "हर बार भारत विकेट ले तो पास वाला तुम्हें थप्पड़ मारे, या ऐसी दुनिया में रहना जहां Sachin Tendulkar ऑस्ट्रेलिया के लिए खेले और भारत 2011 वर्ल्ड कप कभी न जीते?",
+      "propuesta": "हर बार भारत विकेट ले तो पास वाला तुम्हें थप्पड़ मारे, या ऐसी दुनिया में रहना जहाँ सचिन तेंदुलकर ऑस्ट्रेलिया के लिए खेले और भारत 2011 विश्व कप कभी न जीते?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "हर मैसेज की कॉपी ऑटोमैटिकली पार्टनर को जाना या हर दिन हैम्स्टर तय करे कि दिन अच्छा होगा या घटिया?",
+      "propuesta": "वॉट्सऐप पर तुम्हारे हर संदेश की प्रति अपने-आप पार्टनर को जाना या हर दिन एक हैम्स्टर तय करे कि दिन अच्छा होगा या घटिया?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "घर से निकलते ही स्ट्रेंजर्स तुम्हें भांगड़ा में खींच लें या हर सुबह «Kala Chashma» फुल वॉल्यूम पर बजे?",
+      "propuesta": "घर से निकलते ही अजनबी तुम्हें भांगड़े में खींच लें या हर सुबह «काला चश्मा» पूरी आवाज़ में बजे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "पूरा साल सिर्फ 10+ मिनट के वॉइस नोट्स मिलना या हर हफ्ते एक्स की न्यू पार्टनर के साथ फोटो देखना?",
+      "propuesta": "पूरा साल सिर्फ 10 मिनट से लंबे ध्वनि संदेश मिलना या हर हफ्ते एक्स की नए पार्टनर के साथ तस्वीर देखना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "अगला प्रधानमंत्री धार्मिक कट्टरपंथी हो या भारतीय राष्ट्रीय फुटबॉल टीम फिर कभी विश्व कप के लिए क्वालिफाई न करे?",
+      "propuesta": "अगला प्रधानमंत्री धार्मिक कट्टरपंथी हो या भारतीय राष्ट्रीय क्रिकेट टीम फिर कभी विश्व कप के लिए चयनित न हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "एकमात्र एंटरटेनमेंट टेलीशॉपिंग हो या हर पब्लिक प्लेस में फुल वॉल्यूम हेवी मेटल बजता रहे?",
+      "propuesta": "टेलीशॉपिंग ही मनोरंजन का इकलौता साधन हो या हर सार्वजनिक जगह पर तेज़ आवाज़ में हेवी मेटल संगीत बजता रहे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "लगेज में 20 किलो ड्रग्स मिलें या कार की डिक्की में डेड शरीर?",
+      "propuesta": "सूटकेस में 20 किलो नशीले पदार्थ मिलें या कार की डिक्की में लाश?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "सब अफ़वाह फैलाएं कि तुम बेवकूफ़ हो या कि तुम सेक्स में बहुत खराब हो?",
+      "propuesta": "सबको यकीन हो कि तुम बेवकूफ़ हो या कि तुम बिस्तर में बहुत खराब हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "नेशनल म्यूज़ियम तुम्हारी पूरी प्राइवेट लाइफ पर एग्ज़िबिशन लगाए या एक महीने गार्बेज ट्रक के अंदर सोना?",
+      "propuesta": "राष्ट्रीय कला दीर्घा तुम्हारी पूरी प्रेम-ज़िंदगी पर प्रदर्शनी लगाए या एक महीना कूड़ा ढोने वाले ट्रक में सोना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "हमेशा सबसे स्लो क्यू/ट्रैफिक लेन चुनना या जरूरत के ठीक समय टॉयलेट हमेशा ऑक्युपाइड होना?",
+      "propuesta": "हमेशा सबसे धीमी कतार या सड़क की लेन चुनना या ज़रूरत के ठीक समय शौचालय हमेशा भरा होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "शार्क अटैक करे और बचाव के लिए सिर्फ फोम स्विमिंग रिंग हो, या बेयर अटैक करे और वेपन सिर्फ वॉटर बलून्स हों?",
+      "propuesta": "शार्क हमला करे और बचाव के लिए सिर्फ तैरने वाला फोम का डंडा हो, या भालू हमला करे और हथियार सिर्फ पानी भरे गुब्बारे हों?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "कि सभी छोटे बच्चे आपकी ओर इशारा करके रोने लगते हैं या कि सभी बड़े लोग आपको गलती से कोई ऐसा व्यक्ति समझ लेते हैं जिस पर उनका पैसा बकाया है?",
+      "propuesta": "हर छोटा बच्चा तुम्हारी ओर इशारा करके रोने लगे या हर बुज़ुर्ग तुम्हें गलती से ऐसा इंसान समझ ले जिस पर उसका पैसा बकाया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "हर बार पॉटी या सेक्स करने पर तुम्हारे मेन मैसेंजर के सभी कॉन्टैक्ट्स को नोटिफिकेशन मिले?",
+      "propuesta": "हर बार पॉटी या सेक्स करने पर तुम्हारे वॉट्सऐप के सभी संपर्कों को सूचना मिले?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "मां तुम्हें मेन किरदार बनाकर इरॉटिक स्टोरीज़ लिखे या पार्टनर के माता-पिता के लिविंग रूम में तुम्हारा न्यूड पोर्ट्रेट टंगा हो?",
+      "propuesta": "माँ तुम्हें मुख्य किरदार बनाकर कामुक कहानियाँ लिखे या ससुराल वालों के भोजन कक्ष में तुम्हारी नग्न तस्वीर टंगी हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "सबसे अच्छा दोस्त तुम्हारे पार्टनर और तुम्हारे एक पैरेंट के साथ थ्रीसम करे, या जॉइंट बिज़नेस में तुम्हें धोखा देकर सब ले जाए?",
+      "propuesta": "सबसे अच्छा दोस्त तुम्हारे पार्टनर और तुम्हारे माता-पिता में से किसी एक के साथ थ्रीसम करे, या साथ शुरू किए कारोबार में तुम्हें धोखा देकर कंगाल कर दे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "नया बॉस तुम्हारा एक्स हो जो तुमसे नफरत करता है, या स्कूल में जिसे तुम बुली करते थे और वह तुमसे उससे भी ज़्यादा नफरत करता हो?",
+      "propuesta": "नया बॉस तुम्हारा एक्स हो जो तुमसे नफ़रत करता है, या वह इंसान हो जिसे तुम स्कूल में सताते थे और जो तुमसे नफ़रत करता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "पार्टनर तुम्हारे सबसे अच्छे दोस्त के साथ सोए या फैमिली के किसी सदस्य के साथ?",
+      "propuesta": "पार्टनर तुम्हारे सबसे अच्छे दोस्त के साथ सोए या परिवार के किसी सदस्य के साथ?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "पार्टनर तुम्हें सेम जेंडर के इंसान के लिए छोड़े या ऑपोज़िट जेंडर के लिए?",
+      "propuesta": "पार्टनर तुम्हें समान लिंग के व्यक्ति के लिए छोड़े या विपरीत लिंग के लिए?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "पार्टनर पब्लिक में हमेशा तुम्हें «बाबू» कहे या तुम्हारी वूडू डॉल रखे और हर लड़ाई के बाद इस्तेमाल करे?",
+      "propuesta": "पार्टनर सबके सामने हमेशा तुम्हें «बाबू» कहे या तुम्हारी वूडू गुड़िया रखे और हर झगड़े के बाद इस्तेमाल करे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 90,
+      "original": "पार्टनर हर सेक्स के दौरान तुम्हारे सिर पर बैग डाले या हर बार बाद में परफॉर्मेंस रेटिंग दे?",
+      "propuesta": "पार्टनर हर बार सेक्स के दौरान तुम्हारे सिर पर बैग डाले या हर बार बाद में तुम्हारे प्रदर्शन का आकलन करे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "पार्टनर के शरीर पर एक्स का नाम टैटू हो और हटाने से मना करे, या तुम्हें अपना नाम टैटू कराने का जुनून हो?",
+      "propuesta": "पार्टनर के शरीर पर एक्स का नाम गुदा हो और हटाने से मना करे, या वह तुमसे अपना नाम गुदवाने की ज़िद करे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "पार्टनर का एक लवर हो जिससे वह प्यार करता हो, या बहुत सारे प्रेमी हों जिनसे प्यार न करता हो?",
+      "propuesta": "पार्टनर का एक प्रेमी हो जिससे वह प्यार करता हो, या बहुत सारे प्रेमी हों जिनसे प्यार न करता हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "क्या आप चाहेंगे कि आपकी अपनी परछाई आपको दिन में तीन बार मारने की कोशिश करे, या स्वयं वृषण मरोड़ झेले?",
+      "propuesta": "तुम्हारी अपनी परछाई रोज़ तीन बार तुम्हें मारने की कोशिश करे या तुम्हें अंडकोष में मरोड़ की तकलीफ़ हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "तुम्हारा फार्ट कार हॉर्न जैसा बजे या हर बार पेशाब करते Tarzan जैसी चीख निकले?",
+      "propuesta": "तुम्हारे पाद कार के हॉर्न जैसे बजें या हर बार पेशाब करते टार्ज़न जैसी चीख निकले?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "पार्टनर के माता-पिता में से कोई तुमसे दिल से नफरत करे या तुम्हारी तरफ बहुत ज़्यादा अट्रैक्टेड हो और साफ़ दिखाए?",
+      "propuesta": "ससुराल वालों में से कोई तुमसे दिल से नफ़रत करे या तुम्हारी तरफ़ बेहद आकर्षित हो और खुलकर जताए?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 96,
+      "original": "अपने एक्स के बच्चे के रूप में रीबॉर्न होना या दुनिया का सबसे खुश डॉग बनना?",
+      "propuesta": "अपने एक्स के बच्चे के रूप में फिर जन्म लेना या दुनिया का सबसे खुश कुत्ता बनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 99,
+      "original": "सबके थॉट्स जानना या सबको तुम्हारे थॉट्स पता होना?",
+      "propuesta": "सबके मन की बात जानना या सबको तुम्हारे मन की बात पता होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "पास के एवरेज-लुकिंग पड़ोसी को डेट करना जिसके पास कार है और वह नहाता है, या लाइफ पार्टनर से मिलने के लिए मेट्रो, बस और ऑटो बदलते रहना?",
+      "propuesta": "कम आकर्षक पड़ोसी को डेट करना जो नहाता है और जिसके पास कार है, या अपनी ज़िंदगी के प्यार से मिलने के लिए मेट्रो, बस और ऑटो बदलते रहना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 103,
+      "original": "हर बार टॉयलेट में लगे कोई देख रहा है या हर बार मास्टर्बेट करते ऐसा लगे?",
+      "propuesta": "हर बार शौचालय जाते हुए लगे कि कोई देख रहा है या हर बार हस्तमैथुन करते हुए ऐसा लगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "गलती से पब्लिक में कैंसल होना या फिर कभी ओरल सेक्स न मिलना?",
+      "propuesta": "गलती से सार्वजनिक रूप से बहिष्कृत होना या फिर कभी ओरल सेक्स न मिलना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "अच्छे मिलियनेयर का सर्वेंट बनना या कम्प्लीट ऐसहोल को डेट करना?",
+      "propuesta": "किसी दयालु करोड़पति का गुलाम बनना या किसी बेहद घटिया इंसान का पार्टनर बनना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "असल में बैड लक लाना लेकिन किसी को पता न हो, या बैड लक न लाना लेकिन सब तुम्हें कर्स्ड समझें?",
+      "propuesta": "असल में बदकिस्मती लाना लेकिन किसी को पता न हो, या बदकिस्मती न लाना लेकिन सब तुम्हें मनहूस समझें?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 107,
+      "original": "इनविज़िबल होना या उड़ पाना?",
+      "propuesta": "अदृश्य होना या उड़ पाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 108,
+      "original": "एंटी-वैक्‍सीन कैंपेन का चेहरा बनना या क्लाइमेट-चेंज डिनायल कैंपेन का?",
+      "propuesta": "टीकों के विरोध वाले अभियान का चेहरा बनना या जलवायु परिवर्तन को नकारने वाले अभियान का?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 109,
+      "original": "ऑफिस में सब तुमसे नफरत करें लेकिन प्रमोशन मिलती रहे, या सब प्यार करें लेकिन प्रमोशन कभी न मिले?",
+      "propuesta": "दफ़्तर में सब तुमसे नफ़रत करें लेकिन तुम्हारी तरक्की होती रहे, या सब प्यार करें लेकिन तरक्की कभी न मिले?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 110,
+      "original": "एवरेज प्रोफेशनल होना या एवरेज लवर?",
+      "propuesta": "अपने काम में औसत होना या प्रेमी के रूप में औसत होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 111,
+      "original": "रेसिस्ट होना या होमोफोबिक?",
+      "propuesta": "नस्लभेदी होना या समलैंगिकों से नफ़रत करने वाला?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 112,
+      "original": "जीनियस म्यूज़िशियन होना लेकिन ड्रग्स से पूरी तरह बर्बाद, या एवरेज म्यूज़िशियन होना लेकिन परफेक्ट हेल्थ?",
+      "propuesta": "कमाल का संगीतकार होना लेकिन नशीले पदार्थों से पूरी तरह बर्बाद, या औसत संगीतकार होना लेकिन एकदम स्वस्थ?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "कल्ट गुरु बनना या ड्रग कार्टेल का बॉस? वजह बताओ",
+      "propuesta": "किसी कट्टर पंथ का मुखिया बनना या नशीले पदार्थों के गिरोह का सरगना? वजह बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "कब्ज़ सपोज़िटरी बनना या टॉयलेट ब्रश?",
+      "propuesta": "मलाशय में डालने वाली दवा बनना या शौचालय साफ़ करने वाला ब्रश?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "पॉश इलाके का खुश होमलेस इंसान बनना या सुसाइड से दो साल पहले का Hitler?",
+      "propuesta": "किसी बड़े शहर का खुश बेघर इंसान बनना या आत्महत्या से दो साल पहले का हिटलर?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "ज़िंदगी भर वर्जिन रहना या कैंसर होना?",
+      "propuesta": "ज़िंदगी भर सेक्स किए बिना रहना या कैंसर होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "सिर्फ पेड़ के पत्तों से पिछवाड़ा साफ़ करना या हर हफ्ते 10 घंटे गॉसिप टीवी देखना?",
+      "propuesta": "सिर्फ पेड़ के पत्तों से पिछवाड़ा साफ़ करना या हर हफ्ते नामी हस्तियों की गपशप वाले 10 घंटे के टीवी कार्यक्रम देखना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "सिर्फ लेटकर लिख पाना या हर सेक्स से पहले काग़ज़ी काम भरकर एक घंटा नोटरी के पास बैठना?",
+      "propuesta": "सिर्फ लेटकर पेशाब कर पाना या हर बार सेक्स से पहले फ़ॉर्म भरना और एक घंटा सरकारी दफ़्तर में बिताना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 122,
+      "original": "ऑर्गैज़्म आने में हमेशा 3 घंटे लगना या 40 सेकंड?",
+      "propuesta": "चरमसुख आने में हमेशा 3 घंटे लगना या 40 सेकंड?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "पिछवाड़ा पर टैटू या जीभ पियर्सिंग? क्यों?",
+      "propuesta": "पिछवाड़े पर टैटू बनवाना या जीभ छिदवाना? क्यों?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Trump के बाल या Frida Kahlo की आइब्रो?",
+      "propuesta": "डोनाल्ड ट्रंप के बाल या फ़्रीडा काहलो की भौंहें?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "हर रात कान के पास भिनभिनाता मच्छर या हर कन्वर्सेशन में बैकग्राउंड में Baby Shark?",
+      "propuesta": "हर रात कान के पास भिनभिनाता मच्छर या हर बातचीत में पीछे «बेबी शार्क» गाना बजना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "क्या आपको विशेष रूप से आविष्कृत कहावतों के माध्यम से संवाद करना पड़ता है या आपकी सभी बातचीत एक बेतुकी नैतिकता के साथ समाप्त होती है?",
+      "propuesta": "सिर्फ मनगढ़ंत कहावतों में बात कर पाना या हर बातचीत का अंत किसी बेतुके उपदेश से करना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "रोज़ 10 फिटेड बेडशीट्स फोल्ड करना या ब्रेकफास्ट में 10 समोसे खाना, पानी भी न पी सको?",
+      "propuesta": "रोज़ 10 गद्दे पर कसकर चढ़ने वाली चादरें तह करना या नाश्ते में 10 सूखे मठरी जैसे बिस्कुट बिना पानी पिए खाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "हमेशा गर्म रहने वाले तकिये के साथ सोना पड़ता है या ऐसे शॉवर हेड के साथ स्नान करना पड़ता है जो साबुन लगाते समय आपका अपमान करता है?",
+      "propuesta": "हमेशा गर्म रहने वाले तकिए पर सोना या ऐसे शॉवर के नीचे नहाना जो नहाते वक्त तुम्हारी बेइज़्ज़ती करे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "हमेशा हैंड पपेट के थ्रू बोलना या सेक्सुअल पार्टनर सिर्फ सिलिकॉन डॉल होना?",
+      "propuesta": "हमेशा हाथ की कठपुतली के ज़रिए बोलना या सिर्फ सिलिकॉन की सेक्स गुड़िया को अपना साथी बनाना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "क्या आपको हर नौकरी के लिए इंटरव्यू में डायनासोर की पोशाक पहननी होगी या हर शादी में जोकर की तरह कपड़े पहनकर आना होगा?",
+      "propuesta": "नौकरी के हर इंटरव्यू में डायनासोर की पोशाक पहनना या हर शादी में जोकर की तरह जाकर पहुँचना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "एक ह्यूज इंसेक्ट हमेशा मून की तरह तुम्हारे आसपास घूमे या घर से निकलने से पहले घोड़े के गुदा से कीज़ निकालनी पड़ें?",
+      "propuesta": "एक भौंरा हमेशा चाँद की तरह तुम्हारे चारों ओर घूमता रहे या घर से निकलने से पहले घोड़े की गुदा से चाबियाँ निकालनी पड़ें?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 137,
+      "original": "क्लेप्टोमैनियाक रोबोटिक हैंड या ऐसा हैंड जो हर समय लोगों की पिछवाड़ा छुए?",
+      "propuesta": "एक ऐसा रोबोट वाला हाथ जो चीज़ें चुराए या ऐसा हाथ जो हर समय लोगों का पिछवाड़ा पकड़े?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "नाक से 6 सेमी लंबा एक मोटा, न टूटने वाला बाल निकले या पिज़्ज़ा सिर्फ Nutella के साथ खा सको?",
+      "propuesta": "नाक से 6 सेमी लंबा एक मोटा, न टूटने वाला बाल निकले या पिज़्ज़ा सिर्फ नुटेला के साथ खा सको?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "पूरा ट्रस्ट लेकिन ज़ीरो पैशन वाली रिलेशनशिप या बहुत पैशन लेकिन ज़ीरो ट्रस्ट?",
+      "propuesta": "पूरा भरोसा लेकिन कोई जुनून नहीं वाला रिश्ता या बहुत जुनून लेकिन बिल्कुल भरोसा नहीं वाला रिश्ता?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 141,
+      "original": "शुगर से सीवियर एलर्जी या ओरल सेक्स से?",
+      "propuesta": "चीनी से भयानक एलर्जी या ओरल सेक्स से?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "दोस्तों के साथ टेरिबल फोरप्ले या दादा-दादी के साथ कमाल का फोरप्ले?",
+      "propuesta": "दोस्तों के साथ बेहद खराब यौन पूर्वक्रीड़ा या दादा-दादी के साथ शानदार पूर्वक्रीड़ा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "दांतों की जगह प्यूबिक बाल या प्यूबिक बाल की जगह दांत?",
+      "propuesta": "दाँतों की जगह जननांगों के बाल या जननांगों के बालों की जगह दाँत?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "ज़िंदगी भर बेबी की आवाज़ या बूढ़े की आवाज़?",
+      "propuesta": "ज़िंदगी भर बच्चे की आवाज़ या बूढ़े की आवाज़?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "कर्ज़ चुकाना हो: माफिया से लोन लेना या किसी जानने वाले को किडनैप करके रैनसम मांगना?",
+      "propuesta": "कर्ज़ चुकाना है: माफिया से उधार लेना या किसी जानने वाले का अपहरण करके फिरौती माँगना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 146,
+      "original": "एक साल प्रिज़न टॉयलेट साफ़ करना या गलती से 3 महीने साइकियाट्रिक हॉस्पिटल में रहना?",
+      "propuesta": "एक साल जेल के शौचालय साफ़ करना या गलती से 3 महीने मनोरोग अस्पताल में बिताना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "पार्टनर और एक पैरेंट की बॉडीज़ स्वैप हो गईं और वापस करने के लिए किसी एक के साथ सेक्स करना होगा: पैरेंट के शरीर में पार्टनर के साथ या पार्टनर के शरीर में पैरेंट के साथ?",
+      "propuesta": "पार्टनर और तुम्हारे माता-पिता में से किसी एक का शरीर आपस में बदल गया है। उसे वापस करने के लिए किसी एक के साथ सेक्स करना होगा: माता या पिता के शरीर में पार्टनर के साथ या पार्टनर के शरीर में माता या पिता के साथ?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "माता-पिता को रोज़ सेक्स करते देखना या एक बार उनके साथ शामिल होना?",
+      "propuesta": "ज़िंदगी भर माता-पिता को रोज़ सेक्स करते देखना या एक बार उनके साथ शामिल होना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 150,
+      "original": "हाथों में बॉक्सिंग ग्लव्स पहनकर जीना या पैरों में फ्लिपर्स?",
+      "propuesta": "हाथों में मुक्केबाज़ी के दस्ताने पहनकर जीना या पैरों में तैरने के पंख पहनकर?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 151,
+      "original": "«1984» जैसी सोसाइटी में रहना या कम्प्लीट एनार्की में?",
+      "propuesta": "«1984» जैसे समाज में रहना या पूरी अराजकता में?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "पोर्न के बिना दुनिया या ऐसी दुनिया जहां हर साल एक दिन «The Purge» हो?",
+      "propuesta": "पोर्न के बिना दुनिया या ऐसी दुनिया जहाँ हर साल एक दिन «द पर्ज» हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "उबलती चाय/पानी का मग गिर रहा है: नए लैपटॉप पर गिरने देना या अपने जननांग पर?",
+      "propuesta": "उबलती चाय का कप गिर रहा है: नए कंप्यूटर पर गिरने देना या अपने जननांगों पर?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "किस उम्र में वर्जिनिटी खोई और किसके साथ?",
+      "propuesta": "पहली बार सेक्स किस उम्र में और किसके साथ किया था?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "किसकी प्रोफाइल सबसे ज़्यादा स्टॉक करते हो?",
+      "propuesta": "किसकी ऑनलाइन प्रोफ़ाइल की सबसे ज़्यादा टोह लेते हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "क्या कभी अपनी सेक्सुअलिटी पर डाउट हुआ है?",
+      "propuesta": "क्या कभी अपने यौन रुझान पर शक हुआ है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "क्या कभी अपनी न्यूड फोटो भेजी हैं?",
+      "propuesta": "क्या कभी अपनी नग्न तस्वीरें भेजी हैं?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "क्या कभी इरॉटिक ड्रीम आया है? बताओ",
+      "propuesta": "क्या कभी कोई कामुक सपना आया है? बताओ"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "क्या कभी तुम्हें बेड से बांधा गया है?",
+      "propuesta": "क्या कभी किसी ने तुम्हें बिस्तर से बाँधा है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "क्या कभी एक ही रात में कई लोगों के साथ हुक-अप किया है?",
+      "propuesta": "क्या कभी एक ही रात में कई लोगों के साथ गले लगकर चुंबन लिया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "क्या कभी रेस्टोरेंट/बार से बिना पे किए निकले हो?",
+      "propuesta": "क्या कभी बिल चुकाए बिना निकले हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "अपने जननांग को क्या निकनेम दोगे?",
+      "propuesta": "अपने जननांग को क्या उपनाम दोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "तुम्हारा पिछला सेक्स कैसा था?",
+      "propuesta": "तुम्हारे हाल के यौन अनुभव कैसे रहे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "कितने लोगों के साथ हुक-अप किया है?",
+      "propuesta": "कितने लोगों के साथ गले लगकर चुंबन लिए हैं?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "किस आर्टिस्ट के साथ एक वाइल्ड नाइट बिताना चाहोगे?",
+      "propuesta": "किस कलाकार के साथ एक मस्ती भरी रात बिताना चाहोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "किस सेलिब्रिटी के साथ सेक्स करना चाहोगे?",
+      "propuesta": "किस मशहूर हस्ती के साथ सेक्स करना चाहोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "ज़िंदगी का बेस्ट सेक्स किसके साथ था? बताओ!",
+      "propuesta": "ज़िंदगी का सबसे अच्छा सेक्स किसके साथ था? बताओ!"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "तुम सब मैराथन दौड़ रहे हो: कौन फर्स्ट आएगा, कौन फेफड़े बाहर निकाल देगा, और कौन चीटिंग करेगा?",
+      "propuesta": "तुम सब मैराथन दौड़ रहे हो: कौन पहले आएगा, किसका दम निकल जाएगा और कौन बेईमानी करेगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "आपने एक दिन में सबसे अधिक बार क्या हस्तमैथुन किया है?",
+      "propuesta": "एक दिन में सबसे ज़्यादा कितनी बार हस्तमैथुन किया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "सबसे खराब जगह कौन सी है जहां मास्टर्बेट किया है?",
+      "propuesta": "सबसे खराब जगह कौन सी है जहाँ हस्तमैथुन किया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "सेक्स में ट्राय की हुई सबसे अजीब पोज़िशन कौन सी है?",
+      "propuesta": "सेक्स के दौरान आज़माई हुई सबसे अजीब मुद्रा कौन सी है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "तुम्हारा फेवरेट ड्रिंक क्या है?",
+      "propuesta": "तुम्हारा पसंदीदा कॉकटेल कौन सा है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "तुम्हारी सेक्सुअल फैंटेसी क्या है?",
+      "propuesta": "तुम्हारी यौन कल्पना क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "फेवरेट सेक्स पोज़िशन कौन सी है? करके दिखाओ!",
+      "propuesta": "पसंदीदा सेक्स मुद्रा कौन सी है? करके दिखाओ!"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "एक दिन में सबसे ज़्यादा कितनी बार मास्टर्बेट किया है?",
+      "propuesta": "एक दिन में हस्तमैथुन करने का तुम्हारा रिकॉर्ड क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "तुम्हारी सीक्रेट बैड हैबिट क्या है?",
+      "propuesta": "कौन-सा ऐसा शौक है जिसे छिपाते हो क्योंकि उसके बारे में शर्म आती है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "सबसे इनकन्वीनियंट जगह कौन सी है जहां पॉटी करनी पड़ी?",
+      "propuesta": "सबसे असुविधाजनक जगह कौन सी थी जहाँ पॉटी करनी पड़ी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "सबसे इनकन्वीनियंट जगह कौन सी है जहां सेक्स किया?",
+      "propuesta": "सबसे असुविधाजनक जगह कौन सी थी जहाँ सेक्स किया?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "बिस्तर में किया हुआ सबसे ग्रोस काम क्या है?",
+      "propuesta": "बिस्तर में किया हुआ सबसे गंदा काम क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "ज़िंदगी का सबसे एम्बैरसिंग मोमेंट क्या था?",
+      "propuesta": "ज़िंदगी का सबसे शर्मनाक पल कौन सा था?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "तुम्हारे फोन के 3 बेस्ट ऐप्स कौन से हैं?",
+      "propuesta": "तुम्हारे फोन के 3 सबसे अच्छे ऐप कौन से हैं?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "आखिरी बार आपने कब हस्तमैथुन किया था?",
+      "propuesta": "आखिरी बार हस्तमैथुन कब किया था?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "---- को जीभ किस करने के लिए तुम्हें कितना पीना पड़ेगा?",
+      "propuesta": "---- को जीभ वाला चुंबन देने के लिए तुम्हें कितनी शराब पीनी पड़ेगी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "वर्जिनिटी खोने के बाद सबसे लंबा कितना समय बिना सेक्स के रहे?",
+      "propuesta": "पहली बार सेक्स करने के बाद सबसे लंबा कितना समय बिना सेक्स के रहे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "एक कहानी सुनाओ जो तुम्हारे साथ हुई थी... या शायद नहीं। बाकी लोग गेस करेंगे सच है या झूठ। पकड़ लिए गए तो तुम पियोगे!",
+      "propuesta": "एक कहानी सुनाओ जो तुम्हारे साथ हुई थी... या शायद नहीं। बाकी लोग अंदाज़ा लगाएँ कि सच है या झूठ। अगर उनका अंदाज़ा सही हुआ तो तुम पियोगे!"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "किस गाने के पूरे लिरिक्स तुम्हें याद हैं?",
+      "propuesta": "किस गाने के पूरे बोल तुम्हें याद हैं?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "1 से 10 तक बिस्तर में खुद को कितने मार्क्स दोगे?",
+      "propuesta": "1 से 10 तक बिस्तर में खुद को कितने अंक दोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "ग्रुप तुम्हें एक सवाल पूछेगा। पूरी ईमानदारी से जवाब दो या 2 घूंट पियो",
+      "propuesta": "बाकी खिलाड़ी तुमसे एक सवाल पूछेंगे। पूरी ईमानदारी से जवाब दो या 2 घूँट पियो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "अब तक ट्राय किए सारे ड्रग्स बताओ। एक भी नहीं तो पियो!",
+      "propuesta": "अब तक आज़माए सारे नशीले पदार्थ बताओ। एक भी नहीं बता सकते तो पियो!"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "साल 2040 है: कौन अमीर है, कौन उड़ता कार चला रहा है और कौन पुल के नीचे रहता है?",
+      "propuesta": "साल 2040 है: कौन अमीर है, कौन उड़ती कार चला रहा है और कौन पुल के नीचे रहता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "तुम खतरे में हो और सिर्फ दो खिलाड़ी को कॉल कर सकते हो: कौन तुरंत उठाएगा और कौन एक हफ्ते बाद?",
+      "propuesta": "तुम खतरे में हो और दो खिलाड़ियों को फोन करते हो: कौन तुरंत उठाएगा और कौन एक हफ्ते बाद जवाब देगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "क्या कभी सेम जेंडर के इंसान को किस किया है?",
+      "propuesta": "क्या कभी अपने ही लिंग के व्यक्ति को चूमा है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "क्या कभी किसी का गुदा लिक किया है या किसी ने तुम्हारा?",
+      "propuesta": "क्या कभी किसी की गुदा चाटी है या किसी ने तुम्हारी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "क्या कभी टेस्ट या एग्ज़ाम में चीटिंग की है?",
+      "propuesta": "क्या कभी परीक्षा में नकल की है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "क्या ड्रंक होकर कभी ऐसा कुछ किया जिस पर बाद में पछतावा हुआ?",
+      "propuesta": "क्या नशे में कभी ऐसा कुछ किया जिस पर बाद में पछतावा हुआ?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "क्या कभी चीट किया है? किसके साथ?",
+      "propuesta": "क्या कभी पार्टनर से बेवफ़ाई की है? किसके साथ?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "क्या कभी सेम जेंडर के इंसान के साथ सेक्स किया है?",
+      "propuesta": "क्या कभी अपने ही लिंग के इंसान के साथ सेक्स किया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "क्या कभी माता-पिता के बेड पर सेक्स किया है?",
+      "propuesta": "क्या कभी माता-पिता के बिस्तर पर सेक्स किया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "क्या कभी पार्टनर के माता-पिता के बेड पर सेक्स किया है?",
+      "propuesta": "क्या कभी पार्टनर के माता-पिता के बिस्तर पर सेक्स किया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "क्या कभी पब्लिक प्लेस में सेक्स किया है?",
+      "propuesta": "क्या कभी सार्वजनिक जगह पर सेक्स किया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "क्या यहां किसी के बारे में इरॉटिक ड्रीम आया है?",
+      "propuesta": "क्या यहाँ किसी के बारे में कामुक सपना आया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "क्या कभी किसी के पैर की उंगलियां चूसे हैं?",
+      "propuesta": "क्या कभी किसी के पैर चूसे हैं?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "क्या पास्ट के किसी मोमेंट में लौटने के लिए पैसे दोगे? कितने, कब और क्यों?",
+      "propuesta": "क्या अतीत के किसी पल में वापस लौटने के लिए पैसे दोगे? कितने, कब और क्यों?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "अगर पार्टनर तुम्हारे सबसे अच्छा दोस्त के साथ चीट करे तो माफ़ करोगे?",
+      "propuesta": "अगर पार्टनर तुम्हारे सबसे अच्छे दोस्त के साथ बेवफ़ाई करे तो क्या उसे माफ़ करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "किस अमाउंट के लिए किसी कम्प्लीट स्ट्रेंजर को मार दोगे?",
+      "propuesta": "कितने पैसे के लिए किसी बिल्कुल अजनबी इंसान को मार दोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "कितने पैसे के लिए आइब्रो शेव करोगे?",
+      "propuesta": "कितने पैसे के लिए अपनी भौंहें मुंडवाओगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "कौन सी सेक्सुअल प्रैक्टिस कभी ट्राय नहीं करोगे?",
+      "propuesta": "कौन-सी यौन क्रिया कभी आज़माना नहीं चाहोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "अगर पोर्न स्टार बनो तो स्टेज नेम क्या रखोगे?",
+      "propuesta": "अगर पोर्न स्टार बनो तो क्या उपनाम रखोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "पार्टी में की गई सबसे बोल्ड हरकत क्या है?",
+      "propuesta": "पार्टी में की गई सबसे हिम्मत वाली हरकत क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "पब्लिक में किया हुआ सबसे ग्रोस काम क्या है?",
+      "propuesta": "सबके सामने किया हुआ सबसे घिनौना काम क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "ड्रंक होकर किया हुआ सबसे एम्बैरसिंग काम क्या है?",
+      "propuesta": "नशे में किया हुआ सबसे शर्मनाक काम क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "ब्राउज़र हिस्ट्री में मिलने वाली सबसे एम्बैरसिंग चीज़ क्या है?",
+      "propuesta": "तुम्हारे इंटरनेट खोज इतिहास में मिलने वाली सबसे शर्मनाक चीज़ क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "सेक्स के दौरान तुम्हारे साथ हुई सबसे एम्बैरसिंग बात क्या है?",
+      "propuesta": "सेक्स के दौरान तुम्हारे साथ हुई सबसे शर्मनाक बात क्या है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "तुम्हें सबसे ज़्यादा क्या टर्न ऑन करता है?",
+      "propuesta": "तुम्हें सबसे ज़्यादा कामुक रूप से क्या उत्तेजित करता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "फोन पर आखिरी चीज़ क्या सर्च की थी?",
+      "propuesta": "फोन पर आखिरी बार क्या खोजा था?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "अगर पता चले बॉस तुम्हें पसंद करता/करती है तो क्या करोगे?",
+      "propuesta": "अगर पता चले कि बॉस तुम्हारी ओर आकर्षित है तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "मां की बेडसाइड टेबल पर वाइब्रेटर मिल जाए तो क्या करोगे?",
+      "propuesta": "माँ की बिस्तर के पास वाली मेज़ की दराज़ में वाइब्रेटर मिल जाए तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "गलती से न्यूड फोटो क्लास या वर्क ग्रुप में भेज दो और डिलीट न कर सको तो क्या करोगे?",
+      "propuesta": "गलती से नग्न तस्वीर कक्षा या दफ़्तर के चैट ग्रुप में भेज दो और मिटा न सको तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "एक दिन के लिए दूसरे जेंडर के हो जाओ तो क्या करोगे?",
+      "propuesta": "एक दिन के लिए विपरीत लिंग के हो जाओ तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "एक पैरेंट को दूसरे को चीट करते पकड़ लो तो क्या करोगे?",
+      "propuesta": "माता-पिता में से एक को दूसरे से बेवफ़ाई करते पकड़ लो तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "कोई तुम्हारा सबसे बड़ा सीक्रेट खोलने की धमकी देकर ₹10 लाख मांगे तो क्या करोगे?",
+      "propuesta": "कोई तुम्हारा सबसे बड़ा राज़ खोलने की धमकी देकर ₹9.3 लाख माँगे तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "पता चले तीन जुड़वाँ होने वाले हैं तो क्या करोगे?",
+      "propuesta": "पता चले कि एक साथ तीन बच्चे होने वाले हैं तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "पता चले कि बिना जाने अपने दूर के कज़िन के साथ सो चुके हो तो क्या करोगे?",
+      "propuesta": "पता चले कि अनजाने में अपने दूर के चचेरे या ममेरे भाई या बहन के साथ सो चुके हो तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "अगर ड्रीम जॉब बहुत दूर मिले और उसके लिए सब छोड़ना पड़े तो क्या करोगे?",
+      "propuesta": "अगर मनपसंद नौकरी बहुत दूर मिले और उसके लिए सब छोड़ना पड़े तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "100 लोगों के सामने स्ट्रिप करने के लिए ₹5 लाख मिलें तो क्या करोगे?",
+      "propuesta": "100 लोगों के सामने कामुक ढंग से कपड़े उतारने के लिए ₹4.6 लाख मिलें तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "सबसे अच्छा दोस्त कहे कि वह तुमसे प्यार करता/करती है तो क्या करोगे?",
+      "propuesta": "सबसे अच्छा दोस्त कहे कि वह तुमसे प्यार करता है तो क्या करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "शरीर का कौन सा हिस्सा तुम्हें सबसे ज़्यादा टर्न ऑन करता है?",
+      "propuesta": "शरीर का कौन सा हिस्सा तुम्हें सबसे ज़्यादा कामुक रूप से उत्तेजित करता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "बाकी सबको बचाने के लिए यहां किसे कुर्बानी करोगे?",
+      "propuesta": "बाकी सबको बचाने के लिए यहाँ किसकी बलि दोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "तुम्हारे हिसाब से ---- क्या चुनेगा/चुनेगी: हर वाक्य गाली से खत्म करना या हर वाक्य के बाद डकार लेना? गलत गेस तो पियो",
+      "propuesta": "तुम्हारे हिसाब से ---- क्या चुनेगा/चुनेगी: हर वाक्य गाली से खत्म करना या हर वाक्य के बीच डकार लेना? गलत अंदाज़ा हो तो पियो"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "जिस काम को तुमने नहीं किया उसके लिए अरेस्ट होना, या जो तुमने किया उसके लिए दोस्त को जेल जाने देना?",
+      "propuesta": "जो काम तुमने नहीं किया उसके लिए जेल जाना, या जो तुमने किया उसके लिए दोस्त को जेल जाने देना?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "ग्रुप में सबसे स्मार्ट, सबसे सेक्सी और सबसे फनी कौन है?",
+      "propuesta": "ग्रुप में सबसे समझदार, सबसे आकर्षक और सबसे मज़ाकिया कौन है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "₹10 करोड़ के लिए पार्टनर से ब्रेकअप करोगे?",
+      "propuesta": "₹9.3 करोड़ के लिए पार्टनर से रिश्ता तोड़ोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "बॉस से बिना कन्सीक्वेन्स कुछ भी कह सको तो क्या कहोगे?",
+      "propuesta": "बॉस से बिना कोई नतीजा भुगते कुछ भी कह सको तो क्या कहोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "एक दिन के लिए किसी दूसरे खिलाड़ी बन सको तो किसे चुनोगे?",
+      "propuesta": "एक दिन के लिए कोई दूसरा खिलाड़ी बन सको तो किसे चुनोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "किसी भी सेलिब्रिटी के साथ सेक्स कर सको तो किसे चुनोगे?",
+      "propuesta": "किसी भी मशहूर हस्ती के साथ सेक्स कर सको तो किसे चुनोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "ज़िंदगी भर सिर्फ एक डिश खानी हो तो कौन सी?",
+      "propuesta": "ज़िंदगी भर सिर्फ एक पकवान खाना हो तो कौन सा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "3 दिन आइलैंड पर फंस जाओ तो किस खिलाड़ी को साथ ले जाओगे?",
+      "propuesta": "3 दिन द्वीप पर फँस जाओ तो किस खिलाड़ी को साथ ले जाओगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "यहां किसी एक खिलाड़ी का निप्पल लिक करना पड़े तो किसका?",
+      "propuesta": "यहाँ किसी एक खिलाड़ी का निप्पल चाटना पड़े तो किसका?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "बच्चे को कोई भी नाम दे सको तो क्या रखोगे?",
+      "propuesta": "बच्चे का नाम दुनिया की किसी जगह के नाम पर रखना पड़े तो क्या रखोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "हर हुक-अप के लिए ₹100 मिले तो अभी उन पैसों से क्या खरीद सकते हो?",
+      "propuesta": "जिन-जिन लोगों को गले लगाकर चूमा है, उनमें से हर एक के लिए ₹93 मिलें तो अभी उन पैसों से क्या खरीद सकते हो?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "तुम्हारा Guinness World Record हो तो किस चीज़ का होगा?",
+      "propuesta": "तुम्हारा गिनीज़ विश्व रिकॉर्ड हो तो किस चीज़ का होगा?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "क्या ₹30,000 के लिए तिलचट्टा खाओगे? सबसे कम कितना चाहिए?",
+      "propuesta": "क्या ₹28,000 के लिए तिलचट्टा खाओगे? सबसे कम कितना चाहिए?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "क्या रिसीविंग साइड में एनल सेक्स पसंद है?",
+      "propuesta": "क्या तुम्हें गुदा में प्रवेश वाला सेक्स करवाना पसंद है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "क्या सेक्स के दौरान किसी ने तुम पर स्पिट किया है या तुमने किसी पर?",
+      "propuesta": "क्या सेक्स के दौरान किसी ने तुम पर थूका है या तुमने किसी पर?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "क्या कभी अपने गुदा में कुछ डाला है?",
+      "propuesta": "क्या कभी अपनी गुदा में कुछ डाला है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "क्या कभी एक्स की फोटो देखकर मास्टर्बेट किया है?",
+      "propuesta": "क्या कभी एक्स की तस्वीर देखकर हस्तमैथुन किया है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "पार्टनर पोर्न एक्टर हो तो क्या तुम्हें प्रॉब्लम होगी?",
+      "propuesta": "पार्टनर पोर्न कलाकार हो तो क्या तुम्हें परेशानी होगी?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "पब्लिक सेक्स का आइडिया तुम्हें टर्न ऑन करता है?",
+      "propuesta": "सार्वजनिक जगह पर सेक्स करने का खयाल तुम्हें उत्तेजित करता है?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "₹50 लाख के लिए ---- का चेहरा टैटू कराओगे?",
+      "propuesta": "₹46 लाख के लिए ---- का चेहरा गुदवाओगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "₹50,000 के लिए स्ट्रेंजर का वीर्य निगलोगे? सबसे कम कितने में?",
+      "propuesta": "₹46,000 के लिए किसी अजनबी का वीर्य निगलोगे? कम से कम कितने में?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "क्या सेम जेंडर के इंसान के साथ सेक्स करोगे?",
+      "propuesta": "क्या अपने ही लिंग के व्यक्ति के साथ सेक्स करोगे?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "क्या कोई सीक्रेट है जो किसी को नहीं पता?",
+      "propuesta": "क्या कोई राज़ है जो किसी को नहीं पता?"
+    },
+    {
+      "ruta": "non_ios/game_data_hi.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "तुम सब पार्टी जा रहे हो: कौन पहले सोएगा, किसे अल्कोहल पॉइज़निंग होगी और कौन होस्ट के साथ सोएगा?",
+      "propuesta": "तुम सब पार्टी में जा रहे हो: कौन पहले सोएगा, किसे शराब के ज़्यादा नशे से विषाक्तता होगी और कौन मेज़बान के साथ सोएगा?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
