@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          659
         ]
       ]
     },
@@ -4129,12 +4129,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 599,
       "original": "ຂ້ອຍບໍ່ເຄີຍເສຍໃຈກັບ ຮອຍສັກ.",
       "propuesta": "ຂ້ອຍບໍ່ເຄີຍເສຍໃຈເລື່ອງຮອຍສັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຮັດ ຮ່ວມເພດທາງປາກ ໃຫ້ຜູ້ຍິງຫຼາຍກວ່າ 1 ຄົນໃນຄືນດຽວ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໃຊ້ປາກໃຫ້ຜູ້ຍິງຫຼາຍກວ່າ 1 ຄົນໃນຄືນດຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 614,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຊື້ວາລະສານ ສື່ລາມົກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຊື້ວາລະສານໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຈຸດສຸດຍອດ ໂດຍບໍ່ບອກອີກຄົນກ່ອນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເຖິງຈຸດສຸດຍອດໂດຍບໍ່ບອກອີກຄົນກ່ອນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "ຂ້ອຍບໍ່ເຄີຍສ້າງບັນຊີໂຊຊຽວມີເດຍປອມ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍສ້າງບັນຊີປອມໃນໂຊຊຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໂມໂຫຕອນຫຼິ້ນ ວິດີໂອ ເກມ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໂມໂຫຕອນຫຼິ້ນເກມ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປທ່ຽວກັບ ແຟນເກົ່າ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປທ່ຽວກັບແຟນເກົ່າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນທີ່ອາຍຸຫຼາຍ ຫຼືນ້ອຍກວ່າຂ້ອຍເກີນ 10 ປີ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນທີ່ອາຍຸຫຼາຍ ຫຼືນ້ອຍກວ່າຂ້ອຍເກີນ 10 ປີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນທີ່ອາຍຸຫຼາຍ ຫຼືນ້ອຍກວ່າຂ້ອຍເກີນ 5 ປີ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນທີ່ອາຍຸຫຼາຍ ຫຼືນ້ອຍກວ່າຂ້ອຍເກີນ 5 ປີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບໃຜເພື່ອໃຫ້ອີກຄົນໜຶ່ງເຈັບໃຈ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບໃຜເພື່ອໃຫ້ອີກຄົນໜຶ່ງເຈັບໃຈ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບໃຜເພາະໝົດຫວັງ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບໃຜເພາະໝົດຫວັງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບໃຜເພາະສົງສານ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບໃຜເພາະສົງສານ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນຢູ່ນີ້.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນຢູ່ນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນທີ່ຫາກໍຮາກມາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນທີ່ຫາກໍຮາກມາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນທີ່ຂ້ອຍບໍ່ມັກ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນທີ່ຂ້ອຍບໍ່ມັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນທີ່ມີແຟນຢູ່ແລ້ວ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນທີ່ມີແຟນຢູ່ແລ້ວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບໃຜແລ້ວເສຍໃຈທັນທີ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບໃຜແລ້ວເສຍໃຈທັນທີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບ 2 ຄົນຂຶ້ນໄປທີ່ມີເພດຕ່າງກັນໃນຄືນດຽວ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບ 2 ຄົນຂຶ້ນໄປທີ່ມີເພດຕ່າງກັນໃນຄືນດຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບ 2 ຄົນຂຶ້ນໄປໃນຄືນດຽວ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບ 2 ຄົນຂຶ້ນໄປໃນຄືນດຽວ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບ 2 ຄົນພ້ອມກັນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບ 2 ຄົນພ້ອມກັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນດຽວກັນກັບໝູ່.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນດຽວກັນກັບໝູ່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບໝູ່ສະນິດຂອງຂ້ອຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບໝູ່ສະນິດຂອງຂ້ອຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ກັບຄົນທີ່ກຳລັງອ່ານນີ້.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບກັບຄົນທີ່ກຳລັງອ່ານນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ຫຼືນອນກັບຄົນຕ່າງປະເທດ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບຫຼືນອນກັບຄົນຕ່າງປະເທດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ມີຫຍັງກັນ ຫຼືນອນກັບ ແຟນເກົ່າ ຂອງໝູ່.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍກອດຈູບຫຼືນອນກັບແຟນເກົ່າຂອງໝູ່."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    600
+    660
   ]
 }
 <!-- AUDIT-END -->
