@@ -126,6 +126,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -991,11 +1003,200 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "I would never hook up with someone here",
       "propuesta": "I would never make out with someone here"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "Airplane",
+      "propuesta": "Aeroplane"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Eclipse",
+      "propuesta": "Solar eclipse"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "Pharmacy",
+      "propuesta": "Chemist"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Shrimp",
+      "propuesta": "Prawn"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "Kiwi",
+      "propuesta": "Kiwifruit"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Bear",
+      "propuesta": "Black bear"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palm tree",
+      "propuesta": "Date palm"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Screen",
+      "propuesta": "Projection screen"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Shoe",
+      "propuesta": "Dress shoe"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "Semi-truck",
+      "propuesta": "Semi-trailer"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "Candy",
+      "propuesta": "Lolly"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "Cocoa",
+      "propuesta": "Cocoa powder"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "Suspenders",
+      "propuesta": "Braces"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "Lemon soda",
+      "propuesta": "Fizzy lemon drink"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Drawer unit",
+      "propuesta": "Bedside table"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "Northern lights",
+      "propuesta": "Southern lights"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Apothecary",
+      "propuesta": "Dispensary"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "Pickup truck",
+      "propuesta": "Ute"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Prawn",
+      "propuesta": "Yabby"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "Yogurt",
+      "propuesta": "Yoghurt"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Orangeade",
+      "propuesta": "Orange fizzy drink"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "Coconut tree",
+      "propuesta": "Coconut palm"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Computer monitor"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Holm oak",
+      "propuesta": "Beech"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "Pepper",
+      "propuesta": "Capsicum"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "Subway",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "ios/game_data_en_AU_NZ.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Trainer",
+      "propuesta": "Running shoe"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
