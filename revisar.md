@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          251
         ]
       ]
     },
@@ -7129,12 +7129,656 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "ꌷcat，ꀱꎺꋍ‘主ꊿ’ꇁꄻꆏ",
       "propuesta": "ꀉꑐꎴꃅ，ꌋꋍꂷꌋꄉꆏꉩꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 160,
+      "original": "ꌷꊿꂷꌠ指定ꌠꌩꏪꊿ。ꊿꈁꂷꊿ给ꆏꌠ表演评分",
+      "propuesta": "ꈩꀜꊿꌋꌠꊿꎴꃅ。ꉻꈩꀜꊿꆏꏭꌐꑌꌞ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "ꌷꈌ，只能用ꈜ把别ꊿ扔出去ꌠꀋꂿ叼回来",
+      "propuesta": "ꈌꎴꃅ，ꉻꊿꇵꌠꊵꑵꈂꀸꌌꄡꀱꌊꇁ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Zombie ꌷ。",
+      "propuesta": "ꂿꀱꄉꇁꌠꊿꎴꃅ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 163,
+      "original": "ꃬ ꌷ。",
+      "propuesta": "ꃬꎴꃅ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "拍ꎺꀉꌠꈁꁧꅥ出一首歌ꌠ节奏，ꅷ有ꊿ猜到",
+      "propuesta": "ꅽꁓꅔꇤꄉꑵꉙꋍꑵꅇꌦꅐ，ꊿꋍꂷꄤꉬꑟꃅ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "ꌷꅽꈁꂷꉇꇁꌠꌩꏪꊿ指定ꌠꑌꊂ",
+      "propuesta": "ꅽꇀꑳꇬꐥꌠꈩꀜꊿꌋꌠꇙꇙꎴꃅ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "用德语模仿orgasm",
+      "propuesta": "ꄓꇩꉙꃅꂣꌠꉌꂵꇿꀉꑌꑟꌠꎴꃅ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "演ꋍꄆꒌ场景。ꊿꈁꂷꊿ猜ꉬ哪部ꄆꒌ",
+      "propuesta": "ꄆꑳꋍꑵꇬꌤꋍꑵꎴꃅ。ꉻꈩꀜꊿꄆꑳꑞꉬꌠꄤ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "演一部知名ꄆꒌ。第ꋍ猜到ꌠꊿꎺ下一部ꄆꒌ",
+      "propuesta": "ꄆꑳꂓꅑꌠꋍꑵꎴꃅ。ꇬꂾꄤꉬꌠꊿꊂꃬꄆꑳꌋ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "即兴ꉙꑵ ꉙ10ꇙ",
+      "propuesta": "10 s ꇬꅇꉉꐳꄉꑵꉙꉙ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "和另一sex别ꌠꊿ交换top",
+      "propuesta": "ꆏꌺꃰꉬꄮꌋꅪ，ꌋꅪꉬꄮꌺꃰꋍꂷꌋꆀꀂꄁꏵꀠ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "编ꋍ关于ꅽꈁꂷꉇꇁꌠꌩꏪꊿꌠ故事",
+      "propuesta": "ꅽꇀꑳꇬꐥꌠꈩꀜꊿꅇꂷꋍꑵꏧꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "邀请ꋍꃅꐯ来聚会，试着说服对方过来",
+      "propuesta": "ꐋꀨꋍꂷꊿꐯꏑꎧꅝꈩꀜꅉꇁꄻ，ꋌꇁꎭꅰꑷ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "ꅽꈁꂷꉇꇁꌠꌩꏪꊿꎺꆏ要ꈁ掉ꌠꃢꈜꋍꈬ",
+      "propuesta": "ꅽꇀꑳꇬꐥꌠꈩꀜꊿꆏꁌꎭꌠꃢꈜꋍꊵꌋ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "---- ꌠ elbow ꑿ。",
+      "propuesta": "---- ꌠꇇꁨꇬꆼꌠꅉꉐꆂꌌꐛ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "lick现场胡子最多那个ꊿꌠ胡子",
+      "propuesta": "ꁤꍌꀉꑌꐥꌠꊿꌠꁤꍌꉐꆂꌌꐛ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "ꆏꊨꏦꌠꇱ ꑿ。",
+      "propuesta": "ꊨꏦꑭꉐꆂꌌꐛ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "抛硬币3次。每出现一次正面就ꈁꃢꈜꋍꈬ",
+      "propuesta": "ꎆꅊꋍꂷꇵꄉꀱꅔꋍꄐꋍꄐꌕꄐꃅ。ꂴꏯꅐꄮꑌꃢꈜꋍꊵꁌ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "抛硬币。正面：ꆏꈁ一件。反面：ꆏ指定任意ꌩꏪꊿremove一件",
+      "propuesta": "ꎆꅊꋍꂷꇵꄉꀱꅔ。ꂴꏯꅐꆏꅽꃢꈜꋍꊵꁌ。ꊁꄿꅐꆏꈩꀜꊿꆏꌋꌠꊿꃢꈜꋍꊵꁌ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "ꊁꆏ3轮，收到ꌠ每条ꅇꆠ都要大声读出来",
+      "propuesta": "ꊁꆏꈩꀜꌕꈭꅇꂷꎭꇁꌠꈀꐥꌦꀉꑌꃅꀘ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "ꄓꇁ扮丘比特，ꏯꆏꎺꌠ两名ꌩꏪꊿ射箭。ꋀꊇ必须ꁬ",
+      "propuesta": "ꈀꄉ Cupid ꎴꃅ，ꆏꌋꌠꈩꀜꊿꑍꂷꏭꃅꑟꁻ。ꋀꊇꐊꄉꁬꏶꑟꌶ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "随机ꄆꉸꅥ给ꋍꊿ，模仿老ꊿorgasm",
+      "propuesta": "ꊿꋍꂷꀋꌋꄉꄆꅇꄷꄉꃆꃀꂣꌠꉌꂵꇿꀉꑌꑟꌠꎴꃅ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "ꄆꉸꅥ给ꆏ最近一次通话ꌠꊿ",
+      "propuesta": "ꆏꌐꂫꄆꅇꌌꅇꉉꀐꌠꊿꄆꅇꄷ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "ꄆꉸꅥ给ꋍ陌生ꊿ，很认真地ꉙ‘ꉢ们把他杀了。尸体怎么办？’",
+      "propuesta": "ꊽꋍꂷꏭꄆꅇꄷꄉꅇꐯꃅ «ꉢꊇꋌꌉꌗꄻꀐ。ꂿꈍꃅꃅꎭ？» ꄷꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 184,
+      "original": "ꄆꉸꅥ给ꋍꀁꇬꊿ，让对方相信ꆏ怀孕了或把别ꊿ搞怀孕了",
+      "propuesta": "ꏤꊿꋍꂷꏭꄆꅇꄷꄉꆏꌺꑌꀐꀋꉬꆏꉻꊿꌺꑌꄻꀐꄷꅇꑇꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "随机拨ꋍ号码订披萨。即使对方ꉙꄆꉸꅥ错了，也要坚持继续点",
+      "propuesta": "ꄆꅇꌗꋍꑵꀋꌋꄉꄷꄉ pizza ꃼ。ꋀꊇꄆꅇꆹꑽꄷꉉꑌꆏꃼꎭꄷꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "ꄆꉸꅥ给联系ꊿ里第ꋍꂓ拼音以 M 开头ꌠꊿ（ꀉꂿ不算），然后给他ꑵ ꉙ《生日快乐》。完成ꌠ话指定一名ꌩꏪꊿꑵ ꉙ另一首歌",
+      "propuesta": "ꄆꅇꊿꂓꁱꌠꇬ M ꂴꐯꅐꌠꊿꇬꂾꌠꏭꄆꅇꄷ（ꀉꂿꀋꉬ），«ꒆꑍꉌꌒ» ꑵꉙꉙ。ꃅꌬꆏꈩꀜꊿꋍꂷꌋꄉꑵꉙꉻꌠꋍꑵꉙꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 187,
+      "original": "ꈜ里含满任意液体。到下次turnꆏ前都不能吞也不能吐",
+      "propuesta": "ꈂꀸꇬꒉꑞꑌꁰꇅꃅꏴ。ꅽꈩꀜꄮꀱꑟꂴꆽꀋꊰꀋꁌ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Weixin ꇬꊿꋍꂷꏭvoice ꅇꆠ ꎭ，ꅽꀉꑌ orgasm ꃅꄻ。",
+      "propuesta": "Weixin ꇬꊿꋍꂷꏭꅇꌦꅇꂷꎭ，ꂣꌠꉌꂵꇿꀉꑌꑟꌠꎴꃅ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "闭眼ꈊ ꋍꂷ",
+      "propuesta": "ꈩꀜꋍꈭꑓꂭꄉꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "把一块冰塞进ꃢꈜ里，ꅷ完全融化",
+      "propuesta": "ꃢꈜꈐꏭꒉꄃꐛꌠꋍꂦꊐꄉꐯꑟꉱꄉꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "ꌋꆀ ---- 对视，轮流ꉙꎺꀉ最帅ꌠꉙꑵ ꉙ词。先笑或卡住ꌠꊿ输",
+      "propuesta": "---- ꌋꆀꑓꐊꉜꄉꋴꑌꁮꃅꅇꉉꐳꄉꑵꉙꉙ。ꇬꂾꒉꌠꀋꉬꆏꀋꉉꄎꌠꊿꆘꅝ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "抬头，把一张卡放在额头上，不用ꇇ把它弄进ꈜ里",
+      "propuesta": "ꄊꄉꅲꇢꇬꁱꂷꋍꁱꄂꄉꇇꀋꌬꄉꈂꀸꇬꊐꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "展示相册最后3张ꁰꒌ",
+      "propuesta": "ꉻꈩꀜꊿꆏꄆꅇꇬꌐꂫꁰꒌꌕꁱꉜꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 194,
+      "original": "整轮一直拍ꇐ",
+      "propuesta": "ꈩꀜꋍꈭꇇꏪꀋꁏ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 195,
+      "original": "到下次turnꆏ前不准ꉙ脏话",
+      "propuesta": "ꅽꈩꀜꄮꀱꑟꂴꆽꅇꂷꏿꉉꄡꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "ꈊꋍꂷꇬꅇꄡꉉ。",
+      "propuesta": "ꈩꀜꋍꈭꅇꄡꉉ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "30ꇙ不能眨眼",
+      "propuesta": "30 s ꑓꄡꂭ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "假装ꎺꀉꌠ舌头麻了。ꈊ ꋍꂷ把舌头伸在外面",
+      "propuesta": "ꉐꆂꂱꌠꎴꃅ。ꈩꀜꋍꈭꉐꆂꉈꏭꄂꄉꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "把ꇇ从膝盖下wear过去碰鼻子。维持10ꇙ，让ꊿꂷꌠ尽情笑ꆏ",
+      "propuesta": "ꇇꁡꊭꉱꄉꊐꄉꋋꄉꐛ。10 s ꃅꄉꊿꈀꐥꆏꒉꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "ꊁꆏ3轮一直站着",
+      "propuesta": "ꊁꆏꈩꀜꌕꈭꈀꄉꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "ꌋꆀꅽꈁꂷꉇꇁꌠꌩꏪꊿ贴身磨蹭",
+      "propuesta": "ꅽꇀꑳꇬꐥꌠꈩꀜꊿꌋꆀꐊꄉꇭꀧꐊꉩꄉꀛꐂ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "许ꋍ现实可实现ꌠ愿望。ꅷꌩꏪꄐ，ꊿꈁꂷꊿ都要尽力帮ꆏ实现",
+      "propuesta": "ꃅꄎꌠꅊꇈꋍꑵꉉ。ꈩꀜꌬꑟꉻꈩꀜꊿꆏꌤꋋꑵꃅꐛꄻꎭ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 203,
+      "original": "用最浪漫ꌠ方式向 ---- 求婚",
+      "propuesta": "---- ꏭꆏꉂꀉꑌꌠꅇꉉꄉꃌꒆꃅꎭꅲ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "ꈁꁧ翘起来30ꇙ，让ꊿꂷꌠ投票ꆏꈁꁧ好不好ꂿ",
+      "propuesta": "ꁓꅔꀑꇬꐕꄉ30 s ꐥ。ꈩꀜꊿꅽꁓꅔꉜꌒꀋꉜꌒꌠꌋ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 205,
+      "original": "四ꇱ着地，ꌷꈌꎧꅝꒉ",
+      "propuesta": "ꇇꑍꑭꑍꅉꇬꄂꄉꈌꒉꅝꌠꎴꃅ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "四ꇱ着地像小ꈌ一样叫",
+      "propuesta": "ꇇꑍꑭꑍꅉꇬꄂꄉꈍꌺꌠꃅꍝ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "躺在任何敢在ꆏ上面做5个俯卧撑ꌠꌩꏪꊿ下面",
+      "propuesta": "ꇇꑍꇇꌌꇭꀧꐕꉬꄐꃅꄎꌠꈩꀜꊿꋍꂷꉱꏯꏀ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 208,
+      "original": "头顶ꋍ空ꎧꀀ子，保持平衡8ꇙ",
+      "propuesta": "ꀂꏾꇬꀞꍗꇤꀠꀠꌠꋍꂷꄂꄉꀋꊰꄻ8 s"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 209,
+      "original": "鞋子放头上整整ꋍ ꈊ，尽量不掉下来",
+      "propuesta": "ꑬꅮꀂꏾꇬꄂꄉꈩꀜꋍꈭꀋꊰꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "想出一种水果奶昔，像服务员一样介绍给ꊿꂷꌠ",
+      "propuesta": "ꌩꋚꇓꂷꌋꆀꀉꆂꒉꄯꉻꌠꉪꄻꋍꑵ，ꋚꌞꌠꊿꃅꈩꀜꊿꏭꉉꀠ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "ꅽgallery ꇬꊁꇁꁰꒌ Xiaohongshu ꇬsend。",
+      "propuesta": "ꄆꅇꇬꌐꂫꁰꒌ Xiaohongshu ꇬꎭ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "只ꈚunderwear，ꀥ！",
+      "propuesta": "ꃢꈜꈐꌠꄡꈚꄉꁈꐺ！"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "不用ꇇꈁ掉另一名ꌩꏪꊿꌠꃢꈜꋍꈬ",
+      "propuesta": "ꇇꀋꌬꄉꉻꈩꀜꊿꋍꂷꌠꃢꈜꋍꊵꁌ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "ꈁ掉另一名ꌩꏪꊿꌠtop",
+      "propuesta": "ꉻꈩꀜꊿꋍꂷꌠꀂꄁꁌ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "ꈁ掉ꎺꀉꌠtopꋍ回合",
+      "propuesta": "ꅽꀂꄁꁌꄉꈩꀜꋍꈭꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "ꃢꈜꋍꈬꈁ。",
+      "propuesta": "ꃢꈜꋍꊵꁌ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 217,
+      "original": "让另一名ꌩꏪꊿꅥꆏ一下",
+      "propuesta": "ꉻꈩꀜꊿꋍꂷꆏꇤꋍꄐꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 218,
+      "original": "challengeꊿꂷꌠꃅ #### 个搞笑表情。ꆏ尽量不笑",
+      "propuesta": "ꈩꀜꊿꈀꐥꏭꑊꌓꋗꌠ #### ꑵꃅꄻ。ꆏꀋꒉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "给 ---- 准备一ꎧꀀꒉ，像高级餐厅ꌠ服务员一样端给对方",
+      "propuesta": "---- ꏭꒉꀞꍗꋍꂷꄻꄉꋚꅉꎔꌠꋚꌞꌠꊿꃅꋌꏭꌞ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 220,
+      "original": "在地上滚到够脏。如果还不够，ꊿꈁꂷꊿ可以帮忙",
+      "propuesta": "ꃄꅉꇬꆽꏮꄉꏝꐛꑟꃅ。ꀋꑟꆏꉻꈩꀜꊿꆏꇤꀨꄎ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "ꉙ义气：替左右两边ꌩꏪꊿ完成ꋀꊇꌠꌩꏪꌤ",
+      "propuesta": "ꅽꇀꃼꌋꆀꇀꑳꇬꐥꌠꈩꀜꊿꑍꂷꌠꌤꆏꃅꌞ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Xiaohongshu ꇬstory ꋍꂷrandom ꎺ，ꅽstory ꃅꎆꀕꃅcopyꄻ。ꋌꈨꌧꄎꀋ？",
+      "propuesta": "Xiaohongshu ꇬꁰꒌꋍꁱꀋꌋꄉꈀꐥꄯꌠꁰꒌꐒꄉꎭ。ꋌꌧꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "让ꊿꈁꂷꌩꏪꊿ从ꆏꌠsocial mediaꎺ一张ꁰꒌ，并给它写一段说明",
+      "propuesta": "ꉻꈩꀜꊿꅽꃷꁨꇬꁰꒌꋍꁱꌋꄉꅇꂷꋍꇬꁱꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 224,
+      "original": "天气冷就ꈁ一件，天气热就ꈁ两件",
+      "propuesta": "ꃅꈜꈼꆏꃢꈜꋍꊵꁌ，ꃅꊸꆏꑍꊵꁌ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 225,
+      "original": "灯亮就ꌤ，灯灭就ꄾ。保持ꑠꈊ ꋍꂷ",
+      "propuesta": "ꂷꇭꁤꇅꆏꈢ，ꀋꁤꇅꆏꁉ。ꈩꀜꋍꈭꑠꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "坐在 ---- 大腿上2轮",
+      "propuesta": "---- ꌠꁱꇬꈩꀜꑍꈭꑌ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "假装拿着麦克风，报道这ꋍ roundꇫꅐꌠ一切",
+      "propuesta": "ꅇꌦꀉꑌꄻꌠꏦꌤꇇꋇꄉꎴꃅ，ꈩꀜꋋꈭꃅꐛꌠꌤꈀꐥꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Douyin ꇬ «La Macarena» ꉙꄉvideo send。ꊁꈊꑟꀋꎼ。",
+      "propuesta": "Douyin ꇬ «La Macarena» ꑵꉙꉙꌠꄆꑳꎭ。ꊂꃬꈩꀜꑟꍀꀋꎭ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 229,
+      "original": "站到椅子上，拍胸口像泰山一样大吼",
+      "propuesta": "ꑌꄜꀑꇬꈀꄉꄌꈿꇤꄉ Tarzan ꃅꍝ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "整轮拿着 #### 个ꀋꂿ，ꋍ都不能掉",
+      "propuesta": "ꈩꀜꋍꈭ #### ꑵꊵꑵꇇꋇꄉꋍꑵꑌꀋꊰꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "用sex感ꌠ声音在ꅽꇂꇁꌠꌩꏪꊿ耳边低声ꉙꄉ一周七天",
+      "propuesta": "ꅽꇀꃼꇬꐥꌠꈩꀜꊿꅳꇬꆏꊂꑍꏃꑍꈬꆹꄻꄎꌠꅇꌦꌌꌕꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "用sex感ꌠ声音在ꅽꈁꂷꉇꇁꌠꌩꏪꊿ耳边低声ꉙꄉ一年12个月",
+      "propuesta": "ꅽꇀꑳꇬꐥꌠꈩꀜꊿꅳꇬꈎꋍꈎꆪ12ꆪꈬꆹꄻꄎꌠꅇꌦꌌꌕꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "蒙住ꂿꈊ ꋍꂷ",
+      "propuesta": "ꈩꀜꋍꈭꑓꉱꄉꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 234,
+      "original": "蒙眼猜另一名ꌩꏪꊿ给ꆏꌠ果汁ꉬꑞ",
+      "propuesta": "ꑓꉱꄉꉻꈩꀜꊿꆏꏭꌞꌠꌩꋚꇓꂷꒉꑞꉬꌠꄤ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 235,
+      "original": "蒙眼ꄻꂷꂷꊿꌠ脸来认ꊿ",
+      "propuesta": "ꑓꉱꄉꊿꂱꑱꑊꇇꌌꐛꄉꈀꄸꉬꌠꄤ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "只用“ka”这个音给ꅽꈁꂷꉇꇁꌠꌩꏪꊿ哼一首歌。对方猜中了，就turn对方哼歌",
+      "propuesta": "ꅇꌦ «ka» ꋍꑵꄡꌌꅽꇀꑳꇬꐥꌠꈩꀜꊿꏭꑵꉙꋍꑵꉙ。ꋌꄤꉬꆏꋌꑵꉙꉙꎭ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "ꋋꋍ ꈊ每句话结尾都加“懂ꌠ都懂”",
+      "propuesta": "ꈩꀜꋍꈭꅇꇬꂱꑱꂫꇬ «ꁦꋠ» ꄷꉉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 238,
+      "original": "8ꇙ内用舌头碰到鼻子，不能用ꇇ。可以吗？",
+      "propuesta": "8 s ꇬꇇꀋꌬꄉꉐꆂꌌꋋꄉꐛ。ꃅꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 239,
+      "original": "ꆏꐥ3次机会把ꋍꀋꂿ扔进离ꆏ最远ꌠꌩꏪꊿ旁边ꌠ空ꎧꀀ子",
+      "propuesta": "ꆏꄐꌕꄐꊵꑵꋍꑵꆏꄉꈜꀉꑌꇬꐥꌠꈩꀜꊿꁆꇬꀞꍗꇤꀠꀠꌠꇬꇵꄎ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 240,
+      "original": "ꆏꐥꈊ ꋍꂷꄮ和另一名ꌩꏪꊿ拍一张搞笑合照。ꊿꂷꌠ决定值不值得奖励",
+      "propuesta": "ꈩꀜꋍꈭꉻꈩꀜꊿꋍꂷꌋꆀꐊꄉꁰꒌꌓꋗꌠꍑ。ꈩꀜꊿꎆꋚꑌꎭꀋꎭꌠꏤꄉ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "抛硬币。正面就ꁬ正对面ꌠꌩꏪꊿ",
+      "propuesta": "ꎆꅊꋍꂷꇵꄉꀱꅔ。ꂴꏯꅐꆏꅽꅶꁉꈩꀜꊿꌋꆀꁬꏶ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 242,
+      "original": "pour在地上像离ꒉꌠ鱼一样乱蹦，同时大喊“鲤鱼王——！”",
+      "propuesta": "ꃄꅉꇬꊰꄉꉛꒉꄉꅐꌠꃅꐂ，«MAGIKAAAARP!» ꄷꍝ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "hitꋍ超响ꌠ嗝",
+      "propuesta": "ꃛꆺꌦꀉꑌꃅꅐ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "闭着ꈜ哼一首歌，让ꊿꈁꂷꊿ猜ꉬ哪首歌",
+      "propuesta": "ꂱꑆꀋꁉꄉꑵꉙꋍꑵꉙ。ꉻꈩꀜꊿꑞꑵꉬꌠꄤ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "ꆏꌋꆀ ---- 做仰卧起坐30ꇙ。赢ꌠꊿ给输ꌠꊿꋍꌩꏪꌤ",
+      "propuesta": "ꆏꌋꆀ ---- ꃄꅉꇬꏀꄉꑌꊂ30 s ꃅ。ꊋꑌꌠꊿꆘꅝꌠꊿꏭꌤꋍꑵꌞ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "ꆏꌋꆀ ---- 来一场时装秀。表现较差ꌠꊿ完成ꊿꂷꌠꎺꌠꌩꏪꌤ",
+      "propuesta": "ꆏꌋꆀ ---- ꃢꈜꉜꄻꄉꊋꑌꎭ。ꃅꄸꌠꊿꈩꀜꊿꌋꌠꌤꃅ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 247,
+      "original": "躺在地上。---- 试着从 ####0 厘米高ꌠꅔ把柔软ꌠꀋꂿ扔进空容器",
+      "propuesta": "ꃄꅉꇬꏀ。---- ####0 cm ꀑꇬꄉꊵꑵꆓꌠꋍꑵꍩꃛꇤꀠꀠꌠꇬꇵꎭ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 248,
+      "original": "躺在地上，让ꊿꈁꂷꌩꏪꊿ从ꆏ身上跨过去",
+      "propuesta": "ꃄꅉꇬꏀꄉꉻꈩꀜꊿꆏꀑꇬꈴꁧꄻ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "ꌋꆀꆏꎺꀉꎺꌠꊿ单独待5minute，或者ꆏ觉得ꄻꅐ多久就多久",
+      "propuesta": "ꆏꌋꌠꊿꌋꆀꑍꂷꄡ 5 min ꐥ，ꅀꆏꈁꌠꄮꈍꑋꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "ꌋꆀꊿꂷꌠꎺꌠꊿ单独待5minute",
+      "propuesta": "ꈩꀜꊿꌋꌠꊿꌋꆀꑍꂷꄡ 5 min ꐥ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "ꆏ惨了：Burpee #### ꃅ。",
+      "propuesta": "ꆏꌬ：ꅉꇬꑌꄉꇇꑍꑭꑍꄂ，ꑭꑍꑭꊁꏯꅐꄉꀱꇁꄉꀀꄓꄉꐂ #### ꄐ。"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    160
+    "equipos",
+    0
   ],
   "pendientesLinguisticos": {
     "descripcion": "El nuosu (ii_CN) presenta sustituciones de vocabulario incorrectas y mezcla sistemática de caracteres Han, inglés y silabario yi. La revisión de tramos incluye correcciones léxicas contrastadas con Ma/Walters (2008), CLDR y gramática, pero la redacción completa de muchas frases, en particular terminología sexual y tecnológica, aún no puede considerarse validada. Los índices siguientes son casos de codeswitching residual detectados en el tramo revisado; no son todos los posibles problemas de naturalidad.",
