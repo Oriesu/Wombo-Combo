@@ -221,6 +221,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -18795,11 +18801,368 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "ژٕ پھَسِتھ: #### burpees کَر",
       "propuesta": "ژٕ پھَسِتھ: #### برپی کَر"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----، پَننہِ team ہٕنٛد ہر single شخص خٲطرٕ 1 گھوٗنٛٹ چَو",
+      "propuesta": "----، پَننِہ ٹیمِہ ہٕنٛد ہر بنا دِلبَر شخص خٲطرٕ 1 گھوٗنٛٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----، ژےٚ team خراج دِی: team مَنٛز ہر cracked/broken phone screen خٲطرٕ 1 گھوٗنٛٹ چَو",
+      "propuesta": "----، ژےٚ ٹیمَس پٮ۪ٹھ چھُ انحصار: ٹیمِہ مَنٛز ہر ژٕٹمُت یا کھروٚچمُت فون سکرین خٲطرٕ 1 گھوٗنٛٹ چَو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----، اَکھ minute مخالف team ہٕنٛد کپٕر غور سان وُچھ۔ پَتہٕ باہر نیر ییلہِ تِم outfit پٮ۪ٹھ 6 سوال تیار کَرَن۔ 3 صحیح جواب تہٕ ژےٚ team زِیٖتِ۔",
+      "propuesta": "----، اَکھ مِنٹ وُچھ غور سان مُخٲلِف ٹیمِہ ہٕنٛدۍ پَلَو۔ پتہٕ نیر باقین نِش دور۔ تِم کَرَن پَننِس لِباسَس پٮ۪ٹھ شے سُوال تیار۔ ترٛیَن ہُنٛد صحیح جواب دِکھ تہٕ ژِنہِ ژٕنۍ ٹیم۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----، ژےٚ team ژارِ: ژٕ پنُن گلاس ختم کَرِکھ یا ہر teammate 1 گھوٗنٛٹ چَیِہ۔ وۄنۍ پتہٕ چَلِ اصل دوست کُس",
+      "propuesta": "----، ژٕنۍ ٹیم طے کَرِ: ژٕ پنُن گلاس ختم کَرِکھ یا ہر کھِلاڑی 1 گھوٗنٛٹ چَیِہ۔ وۄنۍ پتہٕ چَلِ اصل دوست کُس چھُ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "----، دوٚیمِہ ٹیمِہ مَنٛز ژار اَکھ کھِلاڑی۔ تَس دِ ترٛے چیٖز یِم سُہ اَچھ بَنٛد کٔرِتھ اَتھ لاگٲوِتھ پرٛزناوِ۔ کانٛہہ اَکھ تہِ نہٕ پرٛزناوِ تہٕ ہارِ تَسٕنۍ ٹیم، ترٛشوے پرٛزناوِ تہٕ ژٕنۍ۔",
+      "propuesta": "----، دوٚیمِہ ٹیمِہ مَنٛز ژار اَکھ کھِلاڑی۔ تَس دِ ترٛے چیٖز یِم سُہ اَچھ بَنٛد کٔرِتھ اَتھ لاگٲوِتھ پرٛزناوِ۔ اَکھ تہِ غلط کَرِ تہٕ ہارِ تَسٕنۍ ٹیم، ترٛشوے پرٛزناوِ تہٕ ژٕنۍ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "ہر team shot نِنہٕ خٲطرٕ اَکھ کھِلاڑی ژارِ۔ shot ختم کٔرِتھ گلاس الٹا تھاو، اَکھ انگلی پٮ۪ٹھ تہٕ 5 چکر لگاو۔ ساروٕے جلدی زِیٖتِ۔",
+      "propuesta": "ہر ٹیم ژارِ اَکھ کھِلاڑی شاٹ چاونہٕ خٲطرٕ۔ شاٹ ختم کٔرِتھ گلاس اُلٹہٕ تھاو تہٕ اَکھ اَنگہٕ تَتھ پٮ۪ٹھ تھٲوِتھ 5 چکر لاگاو۔ یُس گوڈٕ پوٗرٕ کَرِ سُہ ژِنہِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "ہر team اَکھ کھِلاڑی ژارِ یُس room نِش نیرِ۔ پَتہٕ ہر team پَننہِ members ہٕنٛد body پٮ۪ٹھ 3 چیز لُکایِ۔ blindfold representative 2 minute مَنٛز مخالف team ہٕنٛد چیز لَبَن۔ ساروٕے زیادٕ لَبن وول زِیٖتِ۔",
+      "propuesta": "ہر ٹیم ژارِ اَکھ نُمایِنٛدٕ یُس کمرٕ نِش نیرِ۔ پتہٕ لُکاوِ ہر ٹیم پَننٮ۪ن کھِلاڑین ہِنٛدِس جِسمَس پٮ۪ٹھ ترٛے چیٖز۔ نُمایِنٛدَن ہِنٛزٕ اَچھ بَنٛد کَرِو۔ تِمن چھِ زٕ مِنٹ مُخٲلِف ٹیمِہ ہٕنٛدۍ چیٖز لَبنہٕ خٲطرٕ۔ یۄسہٕ ٹیم زیادٕ چیٖز لَبِہ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "ہر team پنُن ساروٕے بٔڈ smoker ژارِ۔ دۄنٛوے 1 گھوٗنٛٹ warning خٲطرٕ چَیِن",
+      "propuesta": "ہر ٹیم پَنُن ساروٕے زیادٕ سگریٹ چاون وول کھِلاڑی ژارِ۔ دۄنٛوے خبردار گژھنہٕ خٲطرٕ 1 گھوٗنٛٹ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "ہر team ساروٕے اچھۍ thighs وول کھِلاڑی ژارِ۔ 20 second مَنٛز جِتہٕ squat ہیکن کَرَن۔",
+      "propuesta": "ہر ٹیم ژارِ ساروٕے جان رانٕ وول کھِلاڑی۔ دۄشوے نُمایِنٛدٕ کَرَن بیٚٹھک۔ یُس وُہن سیکنڈن مَنٛز زیادٕ بیٚٹھک کَرِ، سُہ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "ہر team اَکھ representative ژارِ تہٕ دۄنٛوے پنُن گلاس بھرن۔ یُس گوڈٕ drink ختم کَرِ تہٕ flip cup کامیاب کَرِ سُہ زِیٖتِ۔",
+      "propuesta": "ہر ٹیم اَکھ نمائندٕ ژارِ تہٕ دۄنٛوے پنُن گلاس بھرن۔ یُس گوڈٕ گلاس ختم کَرِ تہٕ گلاس ہواہَس مَنٛز پلٹٲوِتھ اُلٹہٕ کھساوِ سُہ ژِنہِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "کٲنٛز team آخری لَٹہِ چٔیہِ؟ perfect، سُہ بیٚیہِ چَیِہ",
+      "propuesta": "کٲنٛز ٹیم آخری لَٹہِ چٔیہِ؟ ٹھیک، سُہ بیٚیہِ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "یَتھ team ہُنٛد member سُنٛد birthday ساروٕے نٔزدیک آسِہ، سُہ زِیٖتِ۔",
+      "propuesta": "یَمۍ سُنٛد زٲژ دۄہ ساروٕے نزدِیٖک چھُ، تَسٕنۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "ساروٕے زیادٕ single وٲلۍ team اچھِ زندگی خٲطرٕ toast تہٕ drink کَرِ",
+      "propuesta": "ساروٕے زیادٕ بنا دِلبَر آدمۍ وٲلۍ ٹیم اچھِ زندگی خٲطرٕ جام تُلِ تہٕ چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "ہر ٹیم گَنِ پَننٮ۪ن کھِلاڑین ہِنٛدۍ سوشل میٖڈیا فالَوَر رَلٲوِتھ۔ ساروٕے بٔڈ تعداد وٲلۍ ٹیم ژِنہِ۔",
+      "propuesta": "ہر ٹیم گَنِ پَننٮ۪ن کھِلاڑین ہِنٛدۍ Instagram فالَوَر رَلٲوِتھ۔ ساروٕے بٔڈ تعداد وٲلۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "یَتھ team ہٕنٛد گلاس ساروٕے بھرے آسن، تِم ختم کَرَن۔ teammate اَکھ اَکِس مدد کَرِتھ ہیکن",
+      "propuesta": "یَتھ ٹیمِہ ہٕنٛدۍ گلاس ساروٕے بھرِتھ آسن، تِم ختم کَرَن۔ کھِلاڑی اَکھ اَکِس مدد کَرِتھ ہیکن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "ساروٕے زیادٕ piercing total وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ ہِنٛدٮ۪ن کھِلاڑین ہِنٛزِ جِسمَس پٮ۪ٹھ زیٖور لاگنہٕ خٲطرٕ ساروٕے زیادٕ سوٗراخ آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "یَتھ team مَنٛز ساروٕے زیادٕ member dating app install کٔرمٕژ آسن، تِم love خٲطرٕ toast تہٕ drink کَرَن",
+      "propuesta": "یَتھ ٹیمِہ مَنٛز ساروٕے زیادٕ کھِلاڑین نِش ڈیٹنگ ایپ فونَس مَنٛز آسِہ، تِم محبت خٲطرٕ جام تُلن تہٕ چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "یَتھ ٹیمِہ مَنٛز ساروٕے زیادٕ TikTok پٮ۪ٹھ پوسٹ کرمٕتۍ کھِلاڑی آسَن، سُہ ٹیم ہارِ۔",
+      "propuesta": "یَتھ ٹیمِہ ہِنٛدٮ۪و ساروٕے زیادٕ کھِلاڑیو Instagram Reels پٮ۪ٹھ ویڈیو تراومُت آسِہ، سۄ ہارِ یِہ دَور۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "یَتھ team مَنٛز کانٛہہ حالَس مَنٛز نوٚو job شروع کرمُت آسِہ، سُہ team تَس خٲطرٕ toast تہٕ drink کَرِ۔ مبارک!",
+      "propuesta": "یَتھ ٹیمِہ مَنٛز کانٛہہ حالَس مَنٛز نٔو نوکری شروع کٔرمٕژ آسِہ، سۄ ٹیم تَس خٲطرٕ جام تُلِ تہٕ چَیِہ۔ مبارک!"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "مُخٲلِف ٹیم لیٖکھِ رازٕ پٲٹھۍ پانٛژھ لَفظ، ہر لَفظ ژورَن یا پَنژن حرفن ہُنٛد۔ ----، ژار پننِہ ٹیمِہ ہُنٛد اَکھ کھِلاڑی۔ سُہ بناوِ ہر لَفظُک اَکھ اَکھ حَرف ہَوَس مَنٛز پَننِہ چُتھِ سۭتۍ۔ زٕ مِنٹن مَنٛز سارے لَفظ پرٛزناوَکھ تہٕ ہارِ دوٚیِم ٹیم، نتہٕ ژٕنۍ۔",
+      "propuesta": "مُخٲلِف ٹیم لیٖکھِ رازٕ پٲٹھۍ پانٛژھ لَفظ، ہر لَفظ ژورَن یا پَنژن حرفن ہُنٛد۔ ----، ژار پننِہ ٹیمِہ ہُنٛد اَکھ کھِلاڑی۔ سُہ بناوِ ہر لَفظُک اَکھ اَکھ حَرف ہَوَس مَنٛز پَننٮ۪ن گاٹھَن سۭتۍ۔ زٕ مِنٹن مَنٛز سارے لَفظ پرٛزناوَکھ تہٕ ہارِ دوٚیِم ٹیم، نتہٕ ژٕنۍ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "ساروٕے زیادٕ cash وول کھِلاڑی یَتھ team مَنٛز آسِہ، سُہ زِیٖتِ۔",
+      "propuesta": "یَس کھِلاڑِس نِش ساروٕے زیادٕ نَقد پونٛسہٕ آسن، تَسٕنۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "ساروٕے زیادٕ jeans وٲلۍ team pant ہُنٛد button کھولِ تہٕ comfort خٲطرٕ toast کَرِ",
+      "propuesta": "ساروٕے زیادٕ جینز وٲلۍ ٹیم پتلونُک بٹن کھولِ تہٕ آرام خٲطرٕ جام تُلِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "C، M تہٕ T سۭتۍ شروع گژھن وٲلۍ 3 چیز گوڈٕ لَبن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یۄسہٕ ٹیم گوڈٕ ترٛے چیٖز لَبِہ، اَکھ ک سۭتۍ، بیٛاکھ م سۭتۍ تہٕ ترٛیٚیم ت سۭتۍ شروٗع گژھن وول، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "ساروٕے زیادٕ member یِم وۄنۍ تہِ ex Instagram پٮ۪ٹھ follow کَران آسن تِمَن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ ہٕنٛدۍ ساروٕے زیادٕ کھِلاڑی وۄنۍ تہِ پَننِس پَرٲنِس دِلبَرَس اِنسٹاگرامَس پٮ۪ٹھ فالو کَران چھِ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "یَس phone مَنٛز ساروٕے زیادٕ storage occupied آسِہ، تَسُنٛد team زِیٖتِ۔",
+      "propuesta": "یَمۍ سُنٛدِس فونَس مَنٛز ساروٕے زیادٕ گیگابایٹ بَرتھ آسن، تَسٕنۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "ہر team ہُنٛد ساروٕے بٔڈ shoe-size وول کھِلاڑی چَیِہ",
+      "propuesta": "ہر ٹیمِہ ہُنٛد ساروٕے بٔڈ نمبرُک جوتہٕ وول کھِلاڑی چَیِہ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "یُس گوڈٕ گھرُک pet اَتھ لاگاوِ سُہ پننہِ team زِیٖتٲوِ۔ pet نہٕ آسِہ تہٕ یِہ پڑھَن وٲلِس اَتھ لاگاو۔",
+      "propuesta": "یُس گوڈٕ گھرٕکِس پٲلۍ مَتِس جاناوارَس پیارٕ سان اَتھ لاگاوِ، تَسٕنۍ ٹیم ژِنہِ۔ جاناوار نہٕ آسِہ تہٕ یُس یِہ پَران چھُ تَس لاگٲیِو اَتھ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "یُس پننِہ زِبان سۭتۍ ناک اَتھ لاگاوِ سُہ پننہِ team زِیٖتٲوِ۔",
+      "propuesta": "یُس پننِہ زٮ۪وِ سۭتۍ پننِہ نَسہِ اَتھ لاگاوِ، تَسٕنۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "یُس یِتھ یِنہٕ خٲطرٕ ساروٕے دوٗر سفر کرمُت آسِہ، سُہ مخالف team کُن 5 گھوٗنٛٹ دِی",
+      "propuesta": "یُس یِتھ یِنہٕ خٲطرٕ ساروٕے دوٗر سفر کرمُت آسِہ، سُہ مخالف ٹیمِہ ہِنٛدٮ۪ن کھِلاڑین 5 گھوٗنٛٹ دِی"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "یَس ساروٕے حالَس مَنٛز sex گومُت آسِہ، تَسُنٛد team زِیٖتِ۔",
+      "propuesta": "یَمۍ ساروٕے حالَس مَنٛز جِنسی تَعلُق تھوومُت آسِہ، تَسٕنۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "گوڈٕ group selfie نِن وٲلۍ team یَتھ سارِے اَکھے gesture کَرَن، زِیٖتِ۔",
+      "propuesta": "یۄسہٕ ٹیم گوڈٕ اَتھہٕ سۭتۍ سارنے ہٕنٛز رَلٕ مِلٕ تَصویٖر تُلِ یَتھ مَنٛز سارے اَکھے اِشارٕ کَران آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "گوڈٕ پَننہِ دۄن members بوٚٹھ پٮ۪ٹھ kiss کَرٲوَن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ ہٕنٛدۍ زٕ کھِلاڑی گوڈٕ اَکھ اَکِس وُٹھن پٮ۪ٹھ بوٚسہٕ دِن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "گوڈٕ سارۍ members ہٕنٛد بال پورٕ mess کَرَن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ ہِنٛدٮ۪ن سارنے کھِلاڑین ہٕنٛدۍ مَس گوڈٕ پوٗرٕ پٲٹھۍ بگڑِتھ آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "گوڈٕ cute childhood photo دکھاون وول شخص پننہِ team زِیٖتٲوِ۔",
+      "propuesta": "یُس گوڈٕ شُرِ پَنُک پنُن کیوٗٹھ فوٹو ہاوِ، تَسٕنۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "ساروٕے زیادٕ total pet وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ ہِنٛدٮ۪ن کھِلاڑین رَلٲوِتھ ساروٕے زیادٕ پٲلۍ مَتۍ جاناوار آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "ساروٕے زیادٕ left-handed member وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ مَنٛز ساروٕے زیادٕ کھِلاڑی کھوورِ اَتھہٕ سۭتۍ کٲم کَران آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "ساروٕے زیادٕ lighter وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ نِش ساروٕے زیادٕ لایٹر آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "members یِم ساروٕے زیادٕ مختلف sport کَران آسن تِمَن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یَتھ ٹیمِہ ہٕنٛدۍ کھِلاڑی ساروٕے زیادٕ قِسمَن ہِنٛدۍ گِنٛد گِنٛدان آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "یَتھ team «Happy Birthday» ساروٕے آہستہٕ تہٕ dramatic گاوِ سُہ زِیٖتِ۔",
+      "propuesta": "یۄسہٕ ٹیم «ہیپی برتھ ڈے» ساروٕے آہستہٕ تہٕ ساروٕے زیادہ ناٹکی اَندازَس مَنٛز گاوِ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "گوڈٕ height order مَنٛز line بناون وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یۄسہٕ ٹیم گوڈٕ پَننِہ قَدٕ مُطٲبِق قَطارَس مَنٛز کھڑا گژھِ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "30 second مَنٛز ساروٕے زیادٕ کشمیری/ہندوستانی artist ہٕنٛد song لیکھن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یۄسہٕ ٹیم ترٛٮ۪ہہ سیکنڈن مَنٛز ساروٕے زیادٕ اریجیت سنگھ سٕنٛدٮ۪ن گیٖتن ہِنٛدۍ ناو لیٖکھِ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1 minute مَنٛز «drink/چُن» لفظ وٲلۍ ساروٕے زیادٕ song لیکھن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "1 منٹ مَنٛز «چُن» لفظ وٲلۍ ساروٕے زیادٕ گانٕ لیکھن وٲلۍ ٹیم ژِنہِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "سارنٕے زانن وٲلۍ party song ہٕنٛد ساروٕے زیادٕ chorus گاون وٲلۍ team زِیٖتِ۔",
+      "propuesta": "سارنے نش زاننہٕ یِنہٕ وٲلۍ محفلَن ہٕنٛدۍ گیٖت ژارِو۔ یۄسہٕ ٹیم ساروٕے زیادٕ گیٖتن ہٕنٛدۍ بار بار یِنہٕ وٲلۍ بَنٛد رَلِتھ گاوِ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "مخالف team ہٕنٛد ساروٕے زیادٕ surname وَنِتھ ہیکن وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یۄسہٕ ٹیم مُخٲلِف ٹیمِہ ہِنٛدٮ۪ن ساروٕے زیادٕ کھِلاڑین ہِنٛدۍ خاندٲنی ناو وَنہِ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "یَتھ ٹیمِہ ہِنٛدٮ۪ن کھِلاڑین نِش گَھڑۍ تہٕ اَنگٕٹھۍ رَلٲوِتھ ساروٕے زیادٕ آسن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "ساروٕے مہنگا outfit وول شخص یَتھ team مَنٛز آسِہ، سُہ زِیٖتِ۔",
+      "propuesta": "یَمۍ سُنٛد لِباس ساروٕے مہنگہٕ آسِہ، تَسٕنۍ ٹیم ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "گوڈٕ surname alphabetical order مَنٛز line بناون وٲلۍ team زِیٖتِ۔",
+      "propuesta": "یۄسہٕ ٹیم گوڈٕ خاندٲنی ناون ہِنٛدِ اَلف بے مُطٲبِق قَطار بناوِ، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "اَتھ کھڑا کر اگر اَز راتہٕ برونٛہہ Wombo Combo کَدہِ کھٮ۪لمُت چھُ۔ ساروٕے زیادٕ اَتھ وٲلۍ team زِیٖتِ۔",
+      "propuesta": "اگر اَز راتہٕ برونٛہہ توہہِ Wombo Combo گِنٛدمُت چھُ، اَتھ تُلِو۔ یَتھ ٹیمِہ مَنٛز ساروٕے زیادٕ اَتھ تُلن، سۄ ژِنہِ۔"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "یِم کھِلاڑی پننِس partner سۭتۍ اَکھے team مَنٛز چھِ تِم چَیِن",
+      "propuesta": "یِم کھِلاڑی پننِس ساتھی سۭتۍ اَکھے ٹیمِہ مَنٛز چھِ تِم چَیِن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "سارِے 1 گھوٗنٛٹ چَیِو تہٕ group hug کَرِو، یاد تھاونہٕ خٲطرٕ زِ game مَنٛز یُس گژھِ سُہ game مَنٛز روزِ",
+      "propuesta": "سارِے 1 گھوٗنٛٹ چَیِو تہٕ اَکھ اَکِس گلے لاگٲیِو، یاد تھاونہٕ خٲطرٕ زِ گیمَس مَنٛز یُس گژھِ سُہ گیمَس مَنٛز روزِ"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: دۄن team مَنٛز تقسیم گژھِو، اَکھ اَکِس برونٛہہ، تہٕ drinks ختم کرنہٕ خٲطرٕ relay race کَرِو۔ گوڈٕ ختم کرن وٲلۍ team game زِیٖتِ",
+      "propuesta": "Valar Drinkghulis: دۄن ٹیمَن مَنٛز تقسیم گژھِو، اَکھ اَکِس برونٛہہ کھڑا گژھِو تہٕ باری باری گلاس ختم کرنُک مقابلہٕ کَرِو۔ گوڈٕ ختم کرن وٲلۍ ٹیم گیم ژِنہِ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
