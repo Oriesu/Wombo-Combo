@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          149
+          199
         ]
       ]
     }
@@ -7236,12 +7236,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 146,
       "original": "ແກ້ງ ຈຸດສຸດຍອດ ຫຼືດື່ມ 3 ຈິບ.",
       "propuesta": "ແກ້ງເຮັດທ່າເຖິງຈຸດສຸດຍອດ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "ກ່ອນຮອດວາລະເຈົ້າອີກ ໃຫ້ຮ້ອງ «GRENADE!» ຕອນໃດກໍໄດ້. ຄົນສຸດທ້າຍທີ່ປິດຫົວ ດື່ມ.",
+      "propuesta": "ກ່ອນຮອດຮອບເຈົ້າອີກເທື່ອ ໃຫ້ຮ້ອງ «ລະເບີດ!» ຕອນໃດກໍໄດ້. ຄົນສຸດທ້າຍທີ່ເອົາມືປິດຫົວຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "ເວົ້າດ້ວຍ ສຳນຽງ ຕ່າງປະເທດ 1 ຮອບ. ບໍ່ຍອມ ຫຼືລືມ ດື່ມ.",
+      "propuesta": "ເວົ້າດ້ວຍສຳນຽງຕ່າງປະເທດ 1 ຮອບ. ຖ້າບໍ່ຍອມຫຼືລືມ ໃຫ້ດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "ເຮັດ ບາພີ #### ຄັ້ງ ຫຼືດື່ມຈິບເທົ່າກັບເຄິ່ງໜຶ່ງ ປັດຂຶ້ນ.",
+      "propuesta": "ເຮັດທ່າບາພີ #### ຄັ້ງ ຫຼືດື່ມຈິບເທົ່າກັບເຄິ່ງໜຶ່ງຂອງຈຳນວນນັ້ນ (ປັດຂຶ້ນ)."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "ເຮັດ ວິດພື້ນ 5 ຄັ້ງ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ວິດພື້ນ 5 ຄັ້ງ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 156,
+      "original": "ເຮັດ ວິດພື້ນ 5 ຄັ້ງ ໂດຍໃຫ້ຜູ້ຫຼິ້ນຄົນໜຶ່ງນອນຢູ່ລຸ່ມ. ທຸກເທື່ອທີ່ລົງ ຈູບເຂົາ.",
+      "propuesta": "ວິດພື້ນ 5 ຄັ້ງໂດຍໃຫ້ຜູ້ຫຼິ້ນຄົນໜຶ່ງນອນຢູ່ລຸ່ມ. ທຸກເທື່ອທີ່ຍໍ່ລົງ ໃຫ້ຈູບລາວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 157,
+      "original": "ເຕັ້ນ ຫຸ່ນຍົນ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ເຕັ້ນແບບຫຸ່ນຍົນ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 158,
+      "original": "ເຮັດ ຄຳທ້າທາຍ ຫຍັງກໍໄດ້ທີ່ຄົນອື່ນໃຫ້ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ເຮັດຄຳທ້າທາຍທີ່ຜູ້ຫຼິ້ນຄົນອື່ນເລືອກໃຫ້ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 161,
+      "original": "ຫຼິ້ນ ເປົ່າຍິງສຸບ ກັບຜູ້ຫຼິ້ນຂ້າງຊ້າຍ. ຄົນແພ້ດື່ມ!",
+      "propuesta": "ຫຼິ້ນເປົ່າຍິງສຸບກັບຜູ້ຫຼິ້ນຂ້າງຊ້າຍ. ຄົນແພ້ຕ້ອງດື່ມ!"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "ເຕັ້ນສ່າຍກົ້ນແບບ ເຕັ້ນສ່າຍກົ້ນ!",
+      "propuesta": "ເຕັ້ນເທີກ (ສ່າຍກົ້ນ)!"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "ແຂ່ງ ແຂ່ງງັດແຂນ ກັບ ----. ຄົນແພ້ດື່ມ 3 ຈິບ.",
+      "propuesta": "ແຂ່ງງັດແຂນກັບ ----. ຄົນແພ້ດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "ແຣັບ ໂດຍໃຊ້ 5 ຄຳທີ່ຄົນອື່ນເລືອກ. ພວກເຂົາຕັດສິນວ່າເຈົ້າລອດ ຫຼືຕ້ອງດື່ມ.",
+      "propuesta": "ແຣັບໂດຍໃຊ້ 5 ຄຳທີ່ຄົນອື່ນເລືອກ. ພວກເຂົາຕັດສິນວ່າເຈົ້າລອດຫຼືຕ້ອງດື່ມ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "ແຂ່ງ ຟຣີສະຕາຍ ກັບ ----.",
+      "propuesta": "ແຂ່ງແຣັບຟຣີສະຕາຍກັບ ----."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "ເຮັດ ສະຄວອດ ພ້ອມວາງຂອງ 1 ຊິ້ນເທິງຫົວ. ຖ້າຕົກ ດື່ມ 2 ຈິບ.",
+      "propuesta": "ເຮັດສະຄວອດພ້ອມວາງຂອງ 1 ຊິ້ນເທິງຫົວໃຫ້ສົມດຸນ. ຖ້າພາດ ດື່ມ 2 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "ຖ່າຍ ເຊວຟີ ກັບເຄື່ອງດື່ມ ແລ້ວສົ່ງໃຫ້ແມ່ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ຖ່າຍເຊວຟີກັບແກ້ວເຫຼົ້າປະສົມຂອງເຈົ້າແລ້ວສົ່ງໃຫ້ແມ່ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "ຖ່າຍຮູບໃຫ້ເຫັນຄາງສອງຊັ້ນ ແລ້ວສົ່ງໃຫ້ ຄົນທີ່ແອບມັກ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ຖ່າຍຮູບໃຫ້ເຫັນຄາງສອງຊັ້ນ ແລ້ວສົ່ງໃຫ້ຄົນທີ່ເຈົ້າແອບມັກ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 179,
+      "original": "ເຮັດຄື ຊອມບີ ຫຼືດື່ມ 2 ຈິບ.",
+      "propuesta": "ເຮັດທ່າເປັນຊອມບີ ຫຼືດື່ມ 2 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "ຮຽນສຽງ ຈຸດສຸດຍອດ ເປັນພາສາເຢຍລະມັນ.",
+      "propuesta": "ຮຽນສຽງຄົນເຖິງຈຸດສຸດຍອດແບບພາສາເຢຍລະມັນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "ສາທິດໜັງດັງເລື່ອງໜຶ່ງ. ຄົນທາຍຖືກກ່ອນສາມາດໃຫ້ 3 ຈິບ.",
+      "propuesta": "ຮຽນແບບໜັງດັງເລື່ອງໜຶ່ງ. ຄົນທີ່ທາຍຖືກກ່ອນໄດ້ແຈກ 3 ຈິບໃຫ້ຄົນອື່ນ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "ແຕ່ງສົດ ແຣັບ 10 ວິນາທີ.",
+      "propuesta": "ແຕ່ງແຣັບສົດໆ 10 ວິນາທີ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "ແຕ່ງເລື່ອງ «Little Red Riding Hood ສະບັບ ວາບຫວິວ». ຜູ້ຫຼິ້ນຕັດສິນວ່າເຈົ້າຕ້ອງດື່ມບໍ.",
+      "propuesta": "ແຕ່ງນິທານ «ໜູນ້ອຍໝວກແດງສະບັບເຊັກຊີ». ຜູ້ຫຼິ້ນຕັດສິນວ່າເຈົ້າຕ້ອງດື່ມບໍ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "ຊວນໝູ່ 1 ຄົນມາ ງານປາຕີ້. ຖ້າເຂົາບໍ່ມາ ດື່ມ 3 ຈິບ.",
+      "propuesta": "ຊວນໝູ່ 1 ຄົນມາງານປາຕີ້. ຖ້າລາວບໍ່ມາ ເຈົ້າດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "ເລຍສອກຂອງ ----.",
+      "propuesta": "ເລຍສອກຂອງ ----"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 198,
+      "original": "ໂຍນຫຼຽນ. ກ້ອຍ: ດື່ມ 4 ຈິບ. ຫົວ: ດື່ມ 5. ໂຊກຮ້າຍ.",
+      "propuesta": "ໂຍນຫຼຽນ: ອອກກ້ອຍ ດື່ມ 4 ຈິບ; ອອກຫົວ ດື່ມ 5 ຈິບ. ຊວຍແລ້ວ!"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    150
+    200
   ]
 }
 <!-- AUDIT-END -->
