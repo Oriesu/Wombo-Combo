@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          249
         ]
       ]
     },
@@ -229,12 +229,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Nefndu 3 setningar sem gleðja þig jafn mikið og „ég borga í kvöld“.",
       "propuesta": "Nefndu 3 setningar sem gleðja þig jafn mikið og „þetta er á kostnað hússins“."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Nefndu 3 klikkaða hluti sem þú myndir gera fyrir eina almennilega kynlífsnótt.",
+      "propuesta": "Nefndu 3 klikkaða hluti sem þú myndir gera til að fá að ríða."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Nefndu 3 mismunandi leiðir til að gefa munnmök.",
+      "propuesta": "Nefndu 3 mismunandi leiðir til að sjúga typpi."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Nefndu 3 dæmigerða kennarasiði.",
+      "propuesta": "Nefndu 3 pirrandi ávana sem kennarar hafa."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Nefndu 3 skipti þegar þú hefur látið stefnumótið borga reikninginn.",
+      "propuesta": "Nefndu 3 aðstæður þar sem þú myndir láta manneskjuna sem þú ert á stefnumóti með borga."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Nefndu 3 ástæður fyrir því að sleikja á sér fingurinn.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að sjúga á sér fingurinn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Nefndu 3 ástæður fyrir því að taka heiðurshring í partýi svo allir taki eftir þér.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að rölta um skemmtistað í leit að einhverjum til að sofa hjá."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Nefndu 3 ástæður fyrir því að fara á stefnumót með 85 ára manneskju.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fara á stefnumót með 85 ára karlmanni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Nefndu 3 hluti sem væri hægt að troða milli rasskinnanna.",
+      "propuesta": "Nefndu 3 hluti sem væri hægt að stinga í rassaskoru iðnaðarmanns sem beygir sig niður."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nefndu 3 manneskjur sem ættu að fara til Tyrklands í hárígræðslu.",
+      "propuesta": "Nefndu 3 manneskjur sem sárvantar hárígræðslu."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Nefndu 3 hluti sem eru jafn slæmir og að skíta á sig þegar ekkert klósettpappír er til.",
+      "propuesta": "Nefndu 3 hluti sem eru jafn slæmir og að kúka og uppgötva að klósettpappírinn er búinn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nefndu 3 ástæður fyrir því að eyða myndunum með fyrrverandi.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að eyða ekki myndunum af þér og fyrrverandi."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nefndu 3 ástæður fyrir því að fela Instagram-story frá einhverjum.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fela Instagram-sögurnar þínar fyrir einhverjum."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nefndu 3 ástæður fyrir því að þú myndir breyta um kynhneigð.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að þú myndir fara á stefnumót með manneskju af sama kyni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nefndu 3 rauð flögg sem þú tekur eftir þegar þú kynnist nýrri manneskju.",
+      "propuesta": "Nefndu 3 viðvörunarmerki sem þú tekur eftir þegar þú kynnist nýrri manneskju."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "Nefndu 3 rök fyrir því að María mey hafi ekki verið svona púrítönsk.",
+      "propuesta": "Nefndu 3 rök fyrir því að María mey hafi kannski ekki verið svona saklaus."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Nefndu 3 ástæður fyrir einu fljótlegu „hér og nú“.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að taka einn snöggan hér og nú."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Nefndu 3 ástæður fyrir því að fara í sólbað án topps.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að vera ber að ofan."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Nefndu 3 ástæður fyrir því að fela sig á klósetti í lest.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fela sig á klósetti í rútu eða ferju."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Nefndu 3 ástæður fyrir því að gerast nektarsinni.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að vera nakin á almannafæri."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Nefndu 3 ástæður fyrir því að fara í raunveruleikaþátt þegar þú ert á lausu.",
+      "propuesta": "Nefndu 3 ástæður fyrir því að fara í raunveruleikaþátt og þykjast vera á lausu."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Nefndu 3 viðbrögð ef makinn gefur þér strap-on.",
+      "propuesta": "Nefndu 3 viðbrögð ef makinn gefur þér óladildó."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nefndu 3 hluti sem eru raunverulegri en brjóst í raunveruleikaþáttum.",
+      "propuesta": "Nefndu 3 hluti sem eru raunverulegri en gervibrjóst í stefnumótaþætti."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Nefndu 3 hluti sem endast skemur en kosningaloforð.",
+      "propuesta": "Nefndu 3 hluti sem endast skemur en hjónaband frægs fólks."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Nefndu 3 hluti sem þú myndir aldrei segja við foreldra makans.",
+      "propuesta": "Nefndu 3 hluti sem þú myndir aldrei segja við tengdamömmu þína."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    250
   ]
 }
 <!-- AUDIT-END -->
