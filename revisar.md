@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          179
+          251
         ]
       ]
     },
@@ -1653,12 +1653,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 175,
       "original": "Inuk umilik amerlanerpaanik umeqarnersoq umea alutiguk",
       "propuesta": "Inuup umiginnerpaap umea alutiguk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "Inummut nipitalimmik nalunaarut nassiuguk orgasmeqarnerpaamik pisuusaarlutit",
+      "propuesta": "WhatsApp-ikkut inummut nipitalimmik nalunaarut nassiuguk orgasmeqarnerpaamik pisuusaarlutit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "---- isaanut qiviarlutit nikittaallusi kajumissaarutit cheesy-t sapinngisassinnik oqaatigisigit. Siullermik illartoq imaluunniit isumassarsiaajunnaartoq ajorsassaaq",
+      "propuesta": "---- isaanut qiviarlutit nikittaallusi reggaeton-erinarsortartut oqaasii pitsaanerpaat oqaatigisigit. Siullermik illartoq imaluunniit isumassarsiaajunnaartoq ajorsassaaq"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Talerpiatungaaniittumut timit attuuallallugu",
+      "propuesta": "Pinnguartoq talerpiatungaaniittoq peqatigalugu qitigit, siffissat imminnut attuutsillugit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Sekundini 30-ni rassi nuisillugu nikorfagit, eqimattallu kusanarnersoq taasissutigissavaat",
+      "propuesta": "Sekundini 30-ni seeqqut pissaallugit rassit tunumut nuisiguk, eqimattallu kusanarnersoq taasissutigissavaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Galleriinni assit kingulleq inoqatinut attaveqaatinut saqqummiuguk",
+      "propuesta": "Galleriinni assit kingulleq Instagram-imut saqqummiuguk"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Inoqatinut attaveqaatini story nalaatsortumik toqqaruk nammineq story-liullutit sapinngisamik assingutitillugu. Kialuunniit malugissavaa?",
+      "propuesta": "Instagram-imi story nalaatsortumik toqqaruk nammineq story-liullutit sapinngisamik assingutitillugu. Kialuunniit malugissavaa?"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "---- sanimut rundi marluk issigit",
+      "propuesta": "---- quttoraanut rundini marlunni issigit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Inoqatinut attaveqaatinut stuttvideo-mik 'Macarena' erinarsorlutit saqqummiuguk. Rundi tulleq tikillugu tassaniitillugu",
+      "propuesta": "TikTok-imut videomik 'Macarena' erinarsorlutit saqqummiuguk. Rundi tulleq tikillugu tassaniitillugu"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Rundi ataaseq isivit matoqqassapput",
+      "propuesta": "Rundi ataaseq isit assersukkit"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "Qarlutit ammarnagit erinarsorit. Allat erinarsuut sorliunersoq eqqoriassavaat",
+      "propuesta": "Siggutit ammarnagit erinarsorit. Allat erinarsuut sorliunersoq eqqoriassavaat"
+    },
+    {
+      "ruta": "ios/game_data_kl.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Ajorsarputit: #### burpees suliakkit",
+      "propuesta": "Ajorsarputit: #### burpees suliakkit!"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    180
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
