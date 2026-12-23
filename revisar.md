@@ -182,6 +182,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -1600,12 +1606,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 102,
       "original": "Paceliet rokas, kuri Wombo Combo bija spēlējuši jau pirms šodienas. Komanda ar vairāk rokām uzvar.",
       "propuesta": "Paceliet rokas, ja esat spēlējuši Wombo Combo jau pirms šī vakara. Komanda ar vairāk paceltām rokām uzvar."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Man nekad nav teikuši, ka man ir mazs.",
+      "propuesta": "Man nekad nav teikuši, ka man ir mazs krāns."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Es nekad neesmu ēdis brokastis agri no rīta laikā, kad citi cilvēki jau sāka dienu.",
+      "propuesta": "Man nekad nav sanācis pēc ballītes ēst brokastis brīdī, kad citi jau sāk savu dienu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "Nekad nav sanācis pēc ballītes nonākt policijas iecirknī.",
+      "propuesta": "Man nekad nav gadījies nonākt policijas iecirknī."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Es nekad neesmu pievienojis \"burtiski\" kaut ko, kas nav burtiski patiess.",
+      "propuesta": "Es nekad neesmu lietojis vārdu «burtiski», runājot par kaut ko, kas nav burtiski patiess."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "Nekad nav sanācis likt naudu uz spēli.",
+      "propuesta": "Man nekad nav gadījies saderēt uz naudu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "Nekad nav sanācis seksa laikā kādu saskrāpēt un arī saņemt skrāpējumus.",
+      "propuesta": "Nekad nav gadījies seksa laikā kādu saskrāpēt vai pašam tikt saskrāpētam."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Es nekad neesmu pamājis ar galvu sarunas laikā par tēmu, par kuru man nebija ne mazākās nojausmas.",
+      "propuesta": "Es nekad neesmu mājis ar galvu sarunā par tēmu, no kuras es ne sūda nesapratu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Nekad nav gadījies vienā vakarā izdzert vairāk par 5 stiprajiem dzērieniem.",
+      "propuesta": "Nekad nav gadījies vienā vakarā izdzert vairāk nekā 5 alkoholiskos kokteiļus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Es nekad neesmu meklējis sērijas beigas pirms tās pabeigšanas.",
+      "propuesta": "Es nekad neesmu sameklējis seriāla beigas, pirms esmu to noskatījies."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Es nekad neesmu mainījis savu profila attēlu, gaidot, ka kāds to redzēs.",
+      "propuesta": "Es nekad neesmu mainījis profila bildi, cerot, ka to pamanīs kāds konkrēts cilvēks."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Nekad nav gadījies salīdzināt savu krānu vai krūtis ar draugu.",
+      "propuesta": "Man nekad nav gadījies salīdzināt savu krānu vai krūtis ar draugu krāniem vai krūtīm."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "Nekad nav sanācis pirkt alkoholu pirms 18 gadu vecuma.",
+      "propuesta": "Man nekad nav sanācis pirkt alkoholu, pirms sasniegts likumā atļautais vecums."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Es nekad neesmu iegādājies sporta apģērbu ar lielāku nolūku valkāt to uz ielas, nevis sportot.",
+      "propuesta": "Es nekad neesmu pircis sporta apģērbu vairāk valkāšanai ikdienā nekā sportošanai."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Es nekad neesmu braucis pēc citas automašīnas, jo man nebija ne jausmas, kā tur nokļūt, un es kritu panikā, kad to pazaudēju.",
+      "propuesta": "Es nekad neesmu braucis aiz cita auto, jo man nebija ne jausmas, kā nokļūt galā, un kritis panikā, kad tas pazudis no redzesloka."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Es nekad neesmu stāstījis anekdoti \"nesaucot vārdus\", sniedzot pietiekami daudz informācijas, lai lieliski zinātu, par ko es runāju.",
+      "propuesta": "Man nekad nav gadījies izstāstīt atgadījumu «bez vārdu nosaukšanas», bet ar tik daudz detaļām, ka tāpat skaidrs, par ko runāju."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Es nekad neesmu stāstījis stāstu un pusceļā sapratu, ka jau esmu to pastāstījis tam cilvēkam.",
+      "propuesta": "Man nekad nav gadījies stāsta vidū saprast, ka jau esmu to šim cilvēkam stāstījis."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Es nekad neesmu kritizējis kāda muzikālo gaumi, lai gan manos paša atskaņošanas sarakstos ir īsts draņķis.",
+      "propuesta": "Es nekad neesmu kritizējis kāda muzikālo gaumi, kaut gan manās playlistēs ir īsts draņķis."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Es nekad neesmu vairākus apļus meklējis stāvvietu tikai tāpēc, lai nemaksātu 2 €.",
+      "propuesta": "Es nekad neesmu metis vairākus apļus, meklējot stāvvietu, tikai lai nemaksātu 1,80 €."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Nekad neesmu parādā mazāk par diviem eiro un klusībā esmu cerējusi, ka otrs to aizmirsīs.",
+      "propuesta": "Man nekad nav gadījies būt parādā mazāk nekā 1,80 € un klusībā cerēt, ka otrs par to aizmirsīs."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Es nekad neesmu aizstāvējis vienu kakao pulvera zīmolu pār citu ar tādu intensitāti, ko ir grūti attaisnot.",
+      "propuesta": "Es nekad neesmu tik kaismīgi aizstāvējis vienu kakao pulvera zīmolu pret citu, ka to būtu grūti attaisnot."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "Es nekad neesmu atstājusi ziņu neatbildētu, jo bija pagājis pārāk daudz laika un es biju samulsis.",
+      "propuesta": "Man nekad nav gadījies neatbildēt uz ziņu, jo pagājis tik daudz laika, ka jau kauns atbildēt."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
