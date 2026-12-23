@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -2054,11 +2060,123 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Ou nan kaka: fè #### burpees",
       "propuesta": "Ou nan kaka: fè #### bèpi (desann atè, fè ponp, leve epi sote)"
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Chak ekip chwazi yon jwè pou yon defile mòd. Jwè ki gen pi move fason mache sou podium nan fè ekip li pèdi wonn nan.",
+      "propuesta": "Chak ekip chwazi yon jwè pou yon defile mòd. Jwè ki pi mal mache sou pis defile a fè ekip li pèdi wonn nan."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Chak ekip chwazi jwè ki gen pi bèl kwis la. Yo konpetisyon pou fè plis squat nan 20 segonn.",
+      "propuesta": "Chak ekip chwazi jwè ki gen pi bèl kwis la. Moun ki fè plis akoupi epi leve nan 20 segonn genyen."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Chak ekip chwazi yon jwè pou yon konkou push-up. Jwè ki fè mwens push-up la fè ekip li pèdi wonn nan.",
+      "propuesta": "Chak ekip chwazi yon jwè pou yon konkou ponp. Jwè ki fè mwens ponp lan fè ekip li pèdi wonn nan."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Chak jwè di siy zodiac li. Ekip ki gen plis siy diferan genyen.",
+      "propuesta": "Chak jwè di siy zodyak li. Ekip ki gen plis siy diferan genyen."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Ekip ki gen plis piercing genyen.",
+      "propuesta": "Ekip ki gen plis twou pèse pou mete bijou genyen."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Ekip ki gen plis manm ki gen yon aplikasyon randevou sou telefòn yo pèdi wonn nan.",
+      "propuesta": "Ekip ki gen plis manm ki gen yon aplikasyon pou chèche mennaj sou telefòn yo pèdi wonn nan."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Ekip ki gen plis jwè ki deja poste sou TikTok pèdi wonn nan.",
+      "propuesta": "Ekip ki gen plis jwè ki deja mete yon piblikasyon sou TikTok pèdi wonn nan."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Ekip ki gen plis tatoo bèt pèdi wonn nan. Si yo egal, wonn nan fini match nil.",
+      "propuesta": "Ekip ki gen plis tatouaj bèt pèdi wonn nan. Si yo egal, wonn nan fini match nil."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Lòt ekip la ekri an sekrè 5 mo ki gen 4 oswa 5 lèt. ----, chwazi yon moun nan ekip ou pou eple yo pandan l ap trase lèt yo ak bounda li. Ou gen 2 minit pou devine yo tout. Si w reyisi, lòt ekip la pèdi wonn nan. Sinon, ekip ou pèdi.",
+      "propuesta": "Lòt ekip la ekri an sekrè 5 mo ki gen 4 oswa 5 lèt. ----, chwazi yon moun nan ekip ou pou eple yo pandan l ap trase lèt yo ak bouda li. Ou gen 2 minit pou devine yo tout. Si w reyisi, lòt ekip la pèdi wonn nan. Sinon, ekip ou pèdi."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Ekip ki gen plis moun ki mete jeans pèdi wonn nan.",
+      "propuesta": "Ekip ki gen plis moun ki mete djin pèdi wonn nan."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Premye ekip ki jwenn yon bagay ki kòmanse ak C, yon lòt ak M epi yon lòt ak T genyen.",
+      "propuesta": "Premye ekip ki jwenn yon bagay ki kòmanse ak K, yon lòt ak M epi yon lòt ak T genyen."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Jwè ki gen plis espas depo telefòn li okipe fè ekip li genyen.",
+      "propuesta": "Jwè ki itilize plis espas nan memwa telefòn li fè ekip li genyen."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Jwè ki poste pi resamman sou Instagram fè ekip li pèdi wonn nan.",
+      "propuesta": "Dènye jwè ki mete yon piblikasyon sou Instagram fè ekip li pèdi wonn nan."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Premye ekip ki pran yon selfie gwoup kote tout moun fè menm figi oswa menm jès genyen.",
+      "propuesta": "Premye ekip ki pran pwòp foto gwoup li kote tout moun fè menm figi oswa menm jès genyen."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Ekip ki gen plis moun goch genyen.",
+      "propuesta": "Ekip ki gen plis moun ki sèvi ak men goch yo plis genyen."
+    },
+    {
+      "ruta": "ios/game_data_ht.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Ekip ki ka chante ansanm plis refren chante Eurovision genyen.",
+      "propuesta": "Ekip ki ka chante ansanm plis refren chante Koup di Mond foutbòl la genyen."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
