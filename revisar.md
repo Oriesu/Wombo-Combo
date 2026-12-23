@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          139
+          219
         ]
       ]
     },
@@ -364,12 +364,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 137,
       "original": "Ասա 3 ուտեստ, որ միշտ պատրաստում ես, բայց հայտնի շեֆ-խոհարարը համտեսելուն պես կթքեր",
       "propuesta": "Ասա 3 ուտեստ, որ միշտ պատրաստում ես, բայց Գորդոն Ռամզին համտեսելուն պես կթքեր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "Ասա 3 վատություն, որ նույնքան դաժան է, որքան զուգարանում հասկանալը, որ թուղթ չկա",
+      "propuesta": "Ասա 3 բան, որոնք նույնքան ահավոր են, որքան կղելուց հետո հասկանալը, որ զուգարանի թուղթ չկա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Ասա եկեղեցի թոնգով գնալու 3 պատճառ",
+      "propuesta": "Ասա եկեղեցի զոլավոր նեղ ներքնաշորով գնալու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Ասա Tinder-ի հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։",
+      "propuesta": "Ասա ծանոթությունների հավելվածով կազմակերպած հաջորդ ժամադրությանը կարագ տանելու 3 պատճառ։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Ասա պենիսը շոկոլադե շատրվանի մեջ մտցնելու 3 պատճառ",
+      "propuesta": "Ասա առնանդամդ շոկոլադե շատրվանի մեջ մտցնելու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Ասա նախկինիդ հետ լուսանկարները ջնջելու 3 պատճառ",
+      "propuesta": "Ասա նախկինիդ հետ ունեցած լուսանկարները չջնջելու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Ասա 3 պատճառ՝ Instagram-ի սթորիներդ մեկից թաքցնելու համար։",
+      "propuesta": "Ասա 3 պատճառ՝ սոցցանցում ժամանակավոր հրապարակումներդ մեկից թաքցնելու համար։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը մեծ պոտենցիալ կունենար։",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու ձախիդ խաղացողի OnlyFans հաշիվը կարող էր մեծ հաջողություն ունենալ։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Ասա 3 պատճառ, թե ինչու փողոցի մյուս կողմը կանցնեիր",
+      "propuesta": "Ասա 3 պատճառ, թե ինչու քո սեռի ներկայացուցչի հետ ժամադրության կգնայիր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Ասա 3 ռեդ ֆլագ, երբ նոր մեկի հետ ես ծանոթանում",
+      "propuesta": "Ասա 3 նախազգուշացնող նշան, երբ նոր մեկի հետ ես ծանոթանում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Ասա 3 իրավիճակ, երբ լուբրիկանտը պարտադիր է",
+      "propuesta": "Ասա 3 իրավիճակ, երբ քսայուղն անհրաժեշտ է"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Ասա հորդ հետ բորդել գնալու 3 առավելություն",
+      "propuesta": "Ասա հորդ հետ հասարակաց տուն գնալու 3 առավելություն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Խոստովանիր 3 պատմություն, որի մեջ ընկել ես ու հետո փոշմանել",
+      "propuesta": "Խոստովանիր 3 անհաջող արարք, որոնց մեջ խճճվել ես ու հետո փոշմանել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Տուր 3 խորհուրդ՝ երկու գնդակն էլ միաժամանակ բերանդ վերցնելու համար",
+      "propuesta": "Տուր 3 խորհուրդ՝ երկու ամորձին էլ միաժամանակ բերանդ վերցնելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Տուր 3 արդարացում՝ երեխայիդ համոզելու համար, որ դուռը բացելիս դուք օրալ սեքս չէիք անում",
+      "propuesta": "Տուր 3 արդարացում՝ երեխայիդ համոզելու համար, որ իր կողմից դուռը բացելու պահին դուք բերանային սեքս չէիք անում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Տուր թոփլես անելու 3 պատճառ",
+      "propuesta": "Տուր կիսամերկ՝ կուրծքը բաց թողնելու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Տուր 3 պատճառ՝ հեռախոսում ինկոգնիտո ռեժիմ միացնելու համար",
+      "propuesta": "Տուր 3 պատճառ՝ հեռախոսով գաղտնի զննման ռեժիմն օգտագործելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Տուր նուդիզմ անելու 3 պատճառ",
+      "propuesta": "Տուր հանրային վայրում մերկանալու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "Տուր 3 պատճառ՝ լողափում դա չանելու համար",
+      "propuesta": "Տուր 3 պատճառ՝ լողափում սեքս չանելու համար"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    140
+    220
   ]
 }
 <!-- AUDIT-END -->
