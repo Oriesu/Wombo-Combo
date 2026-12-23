@@ -122,7 +122,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          109
+          179
         ]
       ]
     },
@@ -1129,12 +1129,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 102,
       "original": "რა არის ყველაზე გაბედული რამ, რაც ფართიზე გაგიკეთებია?",
       "propuesta": "რა არის ყველაზე გაბედული რამ, რაც წვეულებაზე გაგიკეთებია?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "რას იზამდი, სამ ტყუპს ელოდებიო რომ ეთქვათ?",
+      "propuesta": "რას იზამდი, რომ გეთქვათ, სამი ბავშვის მშობელი გახდები ერთდროულადო?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "რას იზამდი, თუ აღმოაჩენდი, რომ გაუცნობიერებლად შენს მეორე ბიძაშვილთან დაწექი?",
+      "propuesta": "რას იზამდი, თუ აღმოაჩენდი, რომ გაუცნობიერებლად შენს მეორე ხარისხის ბიძაშვილთან დაწექი?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "რას იზამდი, სიმამრისა და სიდედრის სახლში პირველად მისულს ტუალეტი რომ გაგეჭედა?",
+      "propuesta": "რას იზამდი, პარტნიორის მშობლების სახლში პირველად მისულს ტუალეტი რომ გაგეჭედა?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "რას ფიქრობ სამეულზე?",
+      "propuesta": "რას ფიქრობ სამკაციან სექსზე?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "შენი ექსი პორნოს რომ იღებდეს, უყურებდი?",
+      "propuesta": "შენი ყოფილი შეყვარებული პორნოს რომ იღებდეს, უყურებდი?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "მოგწონს ანალური სექსის მიმღები მხარე?",
+      "propuesta": "მოგწონს, როცა შენთან ანალური სექსით კავდებიან?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "ოდესმე გიმასტურბირია ექსის ფოტოზე?",
+      "propuesta": "ოდესმე გიმასტურბირია ყოფილი შეყვარებულის ფოტოზე?"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "ყველანი ფართიზე მიდიხართ: ვინ დაიძინებს პირველი, ვინ მოიწამლება ალკოჰოლით და ვინ დაწვება მასპინძელთან?",
+      "propuesta": "ყველანი წვეულებაზე მიდიხართ: ვინ დაიძინებს პირველი, ვინ მოიწამლება ალკოჰოლით და ვინ დაწვება მასპინძელთან?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    110
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
