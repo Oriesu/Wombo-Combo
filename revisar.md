@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          419
+          479
         ]
       ]
     },
@@ -3800,12 +3800,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 418,
       "original": "ຂ້ອຍບໍ່ເຄີຍລັກແກ້ວຈາກ ຜັບ.",
       "propuesta": "ຂ້ອຍບໍ່ເຄີຍລັກແກ້ວຈາກຜັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 427,
+      "original": "ຂ້ອຍບໍ່ເຄີຍອອກ ໂທລະພາບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍອອກໂທລະທັດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "ຂ້ອຍບໍ່ເຄີຍສົງສານຜູ້ນຳເຜດັດການ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຮູ້ສຶກນິຍົມຜູ້ນຳເຜດັດການຄົນໃດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຖືກໄລ່ອອກຈາກ ຜັບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຖືກໄລ່ອອກຈາກຜັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເປັນຄົນສຸດທ້າຍທີ່ອອກຈາກ ຜັບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເປັນຄົນສຸດທ້າຍທີ່ອອກຈາກຜັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຖືກຈັບໄດ້ຕອນກັບບ້ານແບບ ເມົາຢາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຖືກຈັບໄດ້ຕອນກັບບ້ານທັງທີ່ຍັງເມົາກັນຊາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ສ່ອງ ຄົນຢູ່ນີ້ອອນລາຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍແອບສ່ອງໂຊຊຽວຂອງຄົນໃດຢູ່ນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໂພສຫຍັງລົງ ໂຊຊຽວມີເດຍ ເພື່ອໃຫ້ ຄົນທີ່ແອບມັກ ຕອບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໂພສຫຍັງໃນໂຊຊຽວເພື່ອໃຫ້ຄົນທີ່ແອບມັກຕອບຂ້ອຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເຫຼົ້າເປັນພິດຈົນຕ້ອງໄດ້ຮັບການຊ່ວຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເມົາເຫຼົ້າຈົນໝົດສະຕິ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "ຂ້ອຍບໍ່ເຄີຍອ້ອນວອນ ແຟນເກົ່າ ໃຫ້ກັບມາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍອ້ອນວອນແຟນເກົ່າໃຫ້ກັບມາຄົບກັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຈິນຕະນາການເຖິງເຈົ້າຂອງໂທລະສັບເຄື່ອງນີ້.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈິນຕະນາການທາງເພດກ່ຽວກັບເຈົ້າຂອງໂທລະສັບເຄື່ອງນີ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີ ຈິນຕະນາການທາງເພດ ກ່ຽວກັບໃຜໃນກຸ່ມ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈິນຕະນາການທາງເພດກ່ຽວກັບໃຜໃນກຸ່ມ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "ຂ້ອຍບໍ່ເຄີຍເປີດແທັບໃນ ບຣາວເຊີ ເກີນ 50 ແທັບ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເປີດແທັບໃນບຣາວເຊີເກີນ 50 ແທັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີ ຫຼືເຄີຍຢູ່ກັບຄົນທີ່ມີອະໄວຍະວະເພດຊາຍຍາວເກີນ 15 cm.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີອະໄວຍະວະເພດຊາຍຍາວເກີນ 15 ຊັງຕີແມັດ ຫຼືເຄີຍນອນກັບຄົນທີ່ມີແບບນັ້ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີບັນຫາກັບການແກະ ບຣາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີບັນຫາກັບການແກະເສື້ອຊ້ອນໃນຜູ້ຍິງ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຖືກຫ້າມເຂົ້າ ຜັບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຖືກຫ້າມເຂົ້າຜັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຕ້ອງສອນໃຜແກະ ບຣາ ຫຼືໃຫ້ໃຜສອນຂ້ອຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຕ້ອງສອນໃຜແກະເສື້ອຊ້ອນໃນຜູ້ຍິງ ຫຼືຕ້ອງໃຫ້ໃຜສອນຂ້ອຍ."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    420
+    480
   ]
 }
 <!-- AUDIT-END -->
