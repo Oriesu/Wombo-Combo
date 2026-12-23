@@ -264,6 +264,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -8884,12 +8890,113 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 268,
       "original": "Takas",
       "propuesta": "Taco"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "Skardis",
+      "propuesta": "Griova"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "Užutėkis",
+      "propuesta": "Didžioji įlanka"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "Citrininis limonadas",
+      "propuesta": "Citrinų gaivusis gėrimas"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "Moliuskas",
+      "propuesta": "Valgomoji geldelė"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "Prekybos centras",
+      "propuesta": "Maisto prekių parduotuvė"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "Konditerija",
+      "propuesta": "Konditerijos parduotuvė"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "Pūkasnapis",
+      "propuesta": "Mormonas (paukštis)"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "Eglė",
+      "propuesta": "Kėnis"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "Kamštinis ąžuolas",
+      "propuesta": "Akmeninis ąžuolas"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "Saliamis",
+      "propuesta": "Chorizo"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "Kepurė",
+      "propuesta": "Kepurė su snapeliu"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "Buritas",
+      "propuesta": "Burrito"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "Pakaba",
+      "propuesta": "Skalbinių džiovinimo stovas"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "Brangakmenis",
+      "propuesta": "Papuošalas"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "Metropolitenas",
+      "propuesta": "Metro"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
