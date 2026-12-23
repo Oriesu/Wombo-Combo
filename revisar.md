@@ -348,7 +348,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 22,
       "original": "Gblɔ nu etɔ̃ siwo ŋu ele be nàlé risk kpɔ",
-      "propuesta": "Gblɔ nu etɔ̃ siwo ta nèli dzi ɖe ŋusẽ dzi kpɔ elabena vàɖe vi."
+      "propuesta": "Gblɔ nu etɔ̃ siwo ŋu ele be nàdo dzi kpɔ le, togbɔ be afɔku le eme hã."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -411,7 +411,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 37,
       "original": "Gblɔ nya etɔ̃ siwo nàgblɔ na wò cat ne wòkpɔ wò le masturbation me",
-      "propuesta": "Gblɔ nya etɔ̃ siwo nàgblɔ na wò detsi ne ekpɔ wò le ɖokuiwò ƒe gbɔdɔdɔ me."
+      "propuesta": "Gblɔ nya etɔ̃ siwo nàgblɔ na wò dadi ne ekpɔ wò le ɖokuiwò ƒe gbɔdɔdɔ me."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -453,7 +453,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 45,
       "original": "Gblɔ nu etɔ̃ siwo àte ŋu abe ɖe wò anus me",
-      "propuesta": "Gblɔ nu etɔ̃ siwo àte ŋu aɣla ɖe wò nuɖuƒe ƒe nu me."
+      "propuesta": "Gblɔ nu etɔ̃ siwo àte ŋu aɣla ɖe wò agɔme me."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -509,7 +509,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 53,
       "original": "Gblɔ nu etɔ̃ siwo àte ŋu awɔ atsɔ akpe ɖe micropenis ŋu",
-      "propuesta": "Gblɔ nu etɔ̃ siwo àte ŋu awɔ atsɔ adzra ŋutsinɔnu suetɔ kekeake ɖo."
+      "propuesta": "Gblɔ nu etɔ̃ siwo àte ŋu awɔ atsɔ adzra ŋutsu ƒe gbɔdɔdɔnu suetɔ kekeake ɖo."
     },
     {
       "ruta": "ios/game_data_ee.json",
@@ -607,7 +607,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 79,
       "original": "Gblɔ mɔ etɔ̃ siwo nàtsɔ ana wò anus nakeke",
-      "propuesta": "Gblɔ mɔ etɔ̃ siwo nàtsɔ ana wò nuɖuƒe ƒe nu nakeke."
+      "propuesta": "Gblɔ mɔ etɔ̃ siwo nàtsɔ ana wò agɔme nakeke."
     }
   ],
   "siguiente": [
