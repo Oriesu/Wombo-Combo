@@ -152,7 +152,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          89
+          133
         ]
       ]
     },
@@ -1313,12 +1313,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 84,
       "original": "ໃຜມີແນວໂນ້ມຈະເຈາະ ການເຈາະ ທີ່ອະໄວຍະວະເພດ?",
       "propuesta": "ໃຜມີແນວໂນ້ມຈະເຈາະຂອງລັບເພື່ອໃສ່ເຄື່ອງປະດັບ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "ໃຜມີແນວໂນ້ມຈະກາຍເປັນ ຊູກາເບບີ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະກາຍເປັນຊູກາເບບີ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "ໃຜມີແນວໂນ້ມຈະແອບເປັນ ຄົນລາມົກ ໜັກ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະແອບເປັນຄົນຫຼົງໄຫຼຫຍັງບາງຢ່າງຈົນເກີນເຫດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "ໃຜມີແນວໂນ້ມຈະຢູ່ລອດໃນ Squid ເກມ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະຢູ່ລອດໃນ Squid Game?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "ໃຜມີແນວໂນ້ມຈະມີ ດິລໂດ ໃຫຍ່ສຸດ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະມີດິລໂດໃຫຍ່ທີ່ສຸດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "ໃຜມີແນວໂນ້ມຈະຖືກຫ້າມເຂົ້າ ຜັບ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະຖືກຫ້າມເຂົ້າຜັບ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "ໃຜມີແນວໂນ້ມຈະມີການຖືພາໂດຍບໍ່ໄດ້ວາງແຜນ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະຖືພາ ຫຼືເຮັດໃຫ້ຄົນອື່ນຖືພາໂດຍບໍ່ໄດ້ຕັ້ງໃຈ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "ໃຜມີແນວໂນ້ມຈະມີ ລາຍການຣີອາລິຕີ ຂອງຕົນເອງ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະມີລາຍການຣີອາລິຕີຂອງຕົນເອງ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "ໃຜມີແນວໂນ້ມຈະໄປ ຜັບ ແລ້ວບໍ່ເຕັ້ນ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະໄປຜັບແລ້ວບໍ່ເຕັ້ນ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "ໃຜມີແນວໂນ້ມຈະເບິ່ງ ສື່ລາມົກ ຫຼາຍສຸດ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະເບິ່ງໜັງໂປ້ຫຼາຍທີ່ສຸດ?"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "ໃຜມີແນວໂນ້ມຈະກັບໄປຫາ ແຟນເກົ່າ?",
+      "propuesta": "ໃຜມີແນວໂນ້ມຈະກັບໄປຄົບກັບແຟນເກົ່າ?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    90
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
