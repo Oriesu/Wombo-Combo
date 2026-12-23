@@ -164,6 +164,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1183,12 +1189,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Karstas tējas krūze izkrīt no rokām: vai tu labāk uzlietu to savam jaunajam klēpjdatoram vai dzimumorgāniem?",
       "propuesta": "Tu apgāz krūzi ar verdošu tēju. Vai tu labāk to uzlietu uz sava jaunā datora vai uz dzimumorgāniem?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Par ko balsoji pēdējās vēlēšanās?",
+      "propuesta": "Par kuru partiju balsoji pēdējās vēlēšanās?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kura cilvēka sociālos tīklus tu slepus pārbaudi?",
+      "propuesta": "Kuru tu parasti stalko sociālajos tīklos?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "Vai tava dzīvība kādreiz ir bijusi briesmās? Kas notika?",
+      "propuesta": "Vai kādreiz esi bijis uz nāves sliekšņa? Kas notika?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Vai tev kādreiz ir gadījies piedalīties trijatā?",
+      "propuesta": "Vai tev kādreiz ir bijis sekss trijatā?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Ar kuru dziedātāju pavadītu vienu pilnīgi traku nakti?",
+      "propuesta": "Ar kuru mākslinieku pavadītu vienu pilnīgi traku nakti?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Vai tici spokiem?",
+      "propuesta": "Vai tici gariem?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Kura ir visapkaunojošākā vieta, kur tev nācies dirst?",
+      "propuesta": "Kura ir visneērtākā vieta, kur tev nācies dirst?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Kura ir visapkaunojošākā vieta, kur tev ir gadījies nodarboties ar seksu?",
+      "propuesta": "Kura ir visneērtākā vieta, kur tev ir gadījies nodarboties ar seksu?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Kāds būtu tavs pirmais jautājums, ja pamostos pēc 100 gadiem sasaldēts?",
+      "propuesta": "Kāds būtu tavs pirmais jautājums, ja pamostos pēc 100 gadiem, kas pavadīti sasaldētā stāvoklī?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Kad pēdējo reizi masturbējāties?",
+      "propuesta": "Kad pēdējo reizi masturbēji?"
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "---- stāv tev pretī. Cik dzērienu tev vajadzētu, lai ar šo cilvēku skūpstītos ar mēli?",
+      "propuesta": "Cik dzērienu tev vajadzētu, lai skūpstītos ar ---- ar mēli?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
