@@ -188,6 +188,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -5749,12 +5779,1366 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 279,
       "original": "Humiga sa sahig at hayaang lampasan ka ng ibang mga manlalaro.",
       "propuesta": "Humiga sa sahig at hayaang humakbang sa ibabaw mo ang ibang manlalaro."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "Si ---- uminom ng 1 lagok para sa bawat tao sa team mo.",
+      "propuesta": "----, uminom ng 1 lagok para sa bawat taong single sa team mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "Si ----, magbilang hanggang 100, dagdag 4 bawat numero. Kapag walang mali, talo ang kabilang team. Kapag nagkamali, talo ang team mo sa round at bibigyan ka ng hamon ng kabilang team.",
+      "propuesta": "----, magbilang hanggang 100, dagdag 4 sa bawat bilang. Kapag walang mali, talo ang kabilang team. Kapag nagkamali ka, talo ang team mo sa round at bibigyan ka ng hamon ng kabilang team."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "Nakasalalay sa team mo ang kapalaran ni ----: 1 lagok para sa bawat basag o sirang screen ng phone sa team.",
+      "propuesta": "----, nakasalalay sa team mo ang kapalaran mo: uminom ng 1 lagok para sa bawat basag o gasgas na screen ng cellphone sa team mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "Si ----, pumili ng isang tao sa team mo para mag-shot. Kapag tumanggi siya, talo ang team mo sa round.",
+      "propuesta": "----, pumili ng isang tao sa team mo para mag-shot. Kapag tumanggi siya, talo ang team mo sa round."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, kung pareho ninyong gusto ng isang teammate na maghalikan sa labi, panalo ang team ninyo. Kung pareho ninyong pipiliing lumaktaw, talo ang team ninyo sa round.",
+      "propuesta": "----, kung may teammate kang gustong makipaghalikan sa iyo sa labi at pareho kayong sang-ayon, panalo ang team ninyo. Kung pipiliin ninyong lumaktaw, talo ang team ninyo sa round."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "May isang minuto si ---- para kabisaduhin ang mga kasuotan ng kalabang koponan. Lalabas siya habang naghahanda sila ng 6 na tanong. Kapag 3 ang tama, panalo ang koponan mo.",
+      "propuesta": "----, may isang minuto ka para kabisaduhin ang mga kasuotan ng kalabang team. Lumabas habang naghahanda sila ng 6 na tanong tungkol sa suot nila. Kapag hindi bababa sa 3 ang tama mong sagot, panalo ang team mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "Si ----, pipili ang team mo: ubusin mo ang inumin mo o tig-1 lagok ang lahat ng teammates. Malalaman natin kung sino ang tunay mong kaibigan.",
+      "propuesta": "----, pipili ang team mo: ubusin mo ang inumin mo o tig-1 lagok ang lahat ng teammate mo. Malalaman natin kung sino ang tunay mong kaibigan."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Pipili ang bawat koponan ng isang taong iinom ng shot. Pagkatapos, baligtarin ang baso, ipatong ang isang daliri sa ibabaw at umikot dito nang 5 beses. Panalo ang pinakamabilis.",
+      "propuesta": "Pipili ang bawat team ng isang taong iinom ng shot. Pagkatapos, itataob ng bawat kinatawan ang baso, ipapatong ang isang daliri rito at iikutan ito nang 5 beses. Panalo ang team ng pinakamabilis."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Bawat team magpalabas ng 1 tao sa kuwarto. Tapos magtago ng 3 bagay sa mga miyembro. May 2 minuto ang mga kinatawang nakapiring para hanapin ang mga itinago ng kabilang team. Panalo ang mas maraming nahanap.",
+      "propuesta": "Magpapalabas ng tig-isang manlalaro sa kuwarto ang bawat team. Pagkatapos, magtatago sila ng 3 bagay sa katawan ng mga miyembro nila. May 2 minuto ang mga kinatawang nakapiring para hanapin ang mga bagay ng kalabang team. Panalo ang team na may mas maraming nahanap."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Bawat team pumili ng may pinakamagandang hita. Mag-squat sa loob ng 20 segundo.",
+      "propuesta": "Pumili ang bawat team ng manlalarong may pinakamagandang hita. Ang kinatawang makakagawa ng pinakamaraming squat sa loob ng 20 segundo ang panalo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Bawat team pumili ng kinatawan at punuin ang baso niya. Panalo ang unang makaubos at makapag-flip cup.",
+      "propuesta": "Pipili ang bawat team ng tig-isang kinatawan. Punuin ng dalawa ang kani-kanilang baso. Panalo ang unang makaubos ng inumin at makataob ng baso sa isang pitik."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Team na mas maraming walang jowa, mag-toast para sa kalayaan at uminom.",
+      "propuesta": "Ang team na pinakamaraming single ay mag-toast para sa magandang buhay."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Kailangang ubusin ng team ang pinakapunô nitong baso. Puwedeng tumulong ang mga kakampi.",
+      "propuesta": "Uubusin ng team na may pinakapunong mga baso ang lahat ng inumin nila. Puwedeng tumulong ang mga kakampi."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Team na mas maraming gumagamit ng dating app, mag-toast at uminom para sa buhay pag-ibig.",
+      "propuesta": "Ang team na may pinakamaraming manlalarong may naka-install na dating app ay mag-toast at uminom para sa pag-ibig."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Magsulat ng 5 pamagat ng kanta ang kabilang team. Pumili si ---- ng teammate na ihuhuni ang lahat gamit lamang ang “arf” na parang aso. May 2 minuto ka para hulaan lahat. Kapag tama lahat, talo ang kabilang team. Kung hindi, talo ang team mo.",
+      "propuesta": "Magsusulat ang kalabang team ng 5 kanta. ----, pumili ng teammate na huhuni ng mga kanta gamit lang ang tunog na «aw-aw» na parang aso. May 2 minuto ka para hulaan lahat. Kapag tama lahat, talo ang kabilang team. Kung hindi, talo ang team mo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Panalo ang team ng unang makahaplos ng hayop sa bahay. Walang alaga? Haplusin ang nagbabasa nito.",
+      "propuesta": "Panalo ang team ng unang makahaplos ng alaga sa bahay. Walang alaga? Haplusin ang nagbabasa nito."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Sinumang kayang dilaan sariling ilong, panalo team niya.",
+      "propuesta": "Panalo ang team ng manlalarong kayang maabot ng dila ang sariling ilong."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Taong pinakamalayong bumiyahe papunta rito, mamigay ng 5 lagok sa kabilang team.",
+      "propuesta": "Ang manlalarong pinakamalayong bumiyahe para makarating dito ay mamimigay ng 5 lagok sa kabilang team."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Panalo ang team ng unang magpakita ng nakakatuwang litrato noong bata pa siya.",
+      "propuesta": "Panalo ang team ng unang magpakita ng cute na litrato niya noong bata pa siya."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Mga manlalarong may jowa at nasa iisang team, inom.",
+      "propuesta": "Iinom ang mga manlalarong nasa parehong team ng kani-kanilang jowa."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "Oras nang mag-refill. Panalo ang koponang unang mapunan ang lahat ng sariling baso.",
+      "propuesta": "Oras nang mag-refill. Panalo ang unang team na makapuno sa lahat ng baso ng mga miyembro nito."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "Ikaw at si ---- mag-bottle flip. Unang makapagpatayo ng bote, panalo; ang talo iinom.",
+      "propuesta": "Ikaw at si ---- ay maghahagis ng bote para lumapag itong nakatayo. Ang unang makagawa nito ay magpapainom sa isa."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "Pinaka-haggard tingnan ngayong araw, inom.",
+      "propuesta": "Pinakapangit ang hitsura, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "Pinaka-fresh tingnan ngayong araw, inom.",
+      "propuesta": "Pinakamaganda o pinakaguwapo, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Pinaka-gustong makipag-sex, inom.",
+      "propuesta": "Pinakadesperadong makipag-sex, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Pinaka-seloso o selosa, inom.",
+      "propuesta": "Pinakamadaling matawa, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Pinakahuling humalik sa tatlong tao sa isang gabi, inom.",
+      "propuesta": "Pinakahuling nakipaghalikan nang tatluhan, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Pinakamaraming dine-date, inom.",
+      "propuesta": "Pinakasuwerte sa panliligaw o paglandi, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Sinumang may bigote o balbas, inom.",
+      "propuesta": "Sinumang may anumang uri ng balbas, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Lava ang sahig: ang huling makapag-angat ng buong katawan mula sa sahig ay dapat ubusin ang inumin.",
+      "propuesta": "Lava ang sahig: ang huling hindi na nakadikit sa sahig ay kailangang umubos ng inumin."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Sinumang umiibig, inom.",
+      "propuesta": "Sinumang may jowa, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Pinakamaputi ang kutis, inom.",
+      "propuesta": "Sinumang maputi ang kutis, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "Magpalitan sa pagsabi ng 1 bagay na hindi mo pa nagagawa. Kung nagawa mo na, inom.",
+      "propuesta": "Salitan kayong magsabi ng isang bagay na hindi pa ninyo nagagawa. Kung nagawa mo na iyon, inom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "Hindi pa kailanman napunit condom habang ginagamit ko.",
+      "propuesta": "Hindi pa kailanman napunit ang condom habang ginagamit ko ito."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "Hindi pa ako kailanman umatake ng police officer.",
+      "propuesta": "Hindi pa ako kailanman umatake ng pulis."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Hindi pa ako nagpatay at nagbukas ulit ng isang bagay para magkunwaring marunong ako sa computer.",
+      "propuesta": "Hindi pa ako nagpatay at nagbukas ulit ng isang device, umaasang magmumukha akong marunong sa computer."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Hindi pa ako tumango-tango sa usapan tungkol sa bagay na wala talaga akong kaalam-alam.",
+      "propuesta": "Hindi pa ako tumango-tango sa usapan tungkol sa bagay na wala talaga akong kaalam-alam, ni katiting."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "Hindi pa ako kailanman nagtali ng partner ko sa kama.",
+      "propuesta": "Hindi pa ako kailanman nagtali ng jowa ko habang nakikipag-sex."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "Hindi pa ako kailanman dumumi outdoors.",
+      "propuesta": "Hindi pa ako kailanman dumumi sa labas."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Hindi pa ako naghapunan ng sobrang lungkot na pagkain dahil tinamad akong magluto.",
+      "propuesta": "Hindi pa ako naghapunan ng napakaabang pagkain dahil tinamad akong magluto."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Hindi ko pa kailanman binilang kung ilan na ang nakalandian ko.",
+      "propuesta": "Hindi ko pa kailanman binilang kung ilan na ang nakahalikan ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Hindi pa ako kailanman nang-ghost sa isang date.",
+      "propuesta": "Hindi pa ako kailanman hindi sumipot sa napagkasunduang date."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "Hindi pa ako kailanman iniwang bitin na gusto pa ng ka-sex ko.",
+      "propuesta": "Hindi ko pa kailanman iniwang bitin ang isang tao na gusto pa niya."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "Hindi ko pa sinabing “I love you” nang hindi ko iyon sinasadya.",
+      "propuesta": "Hindi ko pa sinabing “I love you” kahit hindi ko naman iyon ibig sabihin."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Hindi pa ako nagsabi ng “gaya ng sinabi ng kasama ko” dahil wala talaga akong maisip na idagdag.",
+      "propuesta": "Hindi pa ako nagsabi ng “gaya ng ipinaliwanag ng kaklase ko” dahil wala talaga akong maisip na idagdag."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Hindi pa ako nagsabi ng “parating na ako” kahit hindi pa ako umaalis ng bahay.",
+      "propuesta": "Hindi pa ako nagsabi ng “malapit na ako” kahit hindi pa ako umaalis ng bahay."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Hindi pa ako nagsabi ng “hindi sa nangko-criticize...” kahit malinaw na mangki-criticize talaga ako.",
+      "propuesta": "Hindi pa ako nagsabi ng “Hindi sa nanghuhusga ako, pero...” bago mismo manghusga."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Hindi pa ako nagsabi ng “ang pangit ng phone na ’to” kahit halatang ako naman ang may mali.",
+      "propuesta": "Hindi pa ako nagsabi ng “Ang basurang cellphone na ’to” kahit halatang ako naman ang may mali."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Hindi pa ako nagsabi ng “kaya ko rin ’yan” habang nanonood ng pro sports mula sa sofa.",
+      "propuesta": "Hindi pa ako nagsabi ng “Ginagawa ko rin ’yan dati” habang nanonood ng pro sports mula sa sofa."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "Hindi pa ako kailanman hindi sure kung naka-sex ko ba talaga ang isang tao.",
+      "propuesta": "Hindi pa ako kailanman nag-alinlangan kung naka-sex ko nga ba ang isang tao."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "Hindi pa ako kailanman hindi sure kung nakapasok ba talaga.",
+      "propuesta": "Hindi pa ako kailanman nag-alinlangan kung nakapasok na ba talaga."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Hindi pa ako nag-GCash transfer na may note na puwedeng gawing ebidensiya sa korte.",
+      "propuesta": "Hindi pa ako nag-transfer ng pera gamit ang cellphone na may note na puwedeng gawing ebidensiya sa korte."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "Hindi pa ako kailanman nanilip sa bihisan ng mga taong kapareho ng kasariang kinahuhumalingan ko.",
+      "propuesta": "Hindi pa ako kailanman nanilip sa bihisan ng mga taong may kasariang kinagigiliwan ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "Hindi pa ako kailanman lumipas nang mahigit dalawang araw nang hindi naliligo.",
+      "propuesta": "Hindi pa ako kailanman tumagal nang mahigit dalawang araw na hindi naliligo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Hindi pa ako kailanman naka-sex habang may period.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex habang may regla ako o ang katalik ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Hindi pa ako kailanman naka-sex ng kamag-anak. +2 lagok kung magtanong ang grupo ng mga detalye at ikukuwento mo.",
+      "propuesta": "Hindi pa ako kailanman naka-sex ng kamag-anak. +2 lagok kung taga-maliit na bayan ka."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "Hindi pa ako kailanman naka-sex sa cinema.",
+      "propuesta": "Hindi pa ako kailanman naka-sex sa sinehan."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "Hindi pa ako kailanman naka-sex sa workplace.",
+      "propuesta": "Hindi pa ako kailanman naka-sex sa trabaho."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Hindi pa ako kailanman gumawa ng listahan ng lahat ng nakalandian ko.",
+      "propuesta": "Hindi pa ako kailanman gumawa ng listahan ng lahat ng nakahalikan ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 243,
+      "original": "Hindi pa ako kailanman tumakbo palayo sa police.",
+      "propuesta": "Hindi pa ako kailanman tumakbo palayo sa mga pulis."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "Hindi pa ako nagtangkang mag-ayos ng gamit sa bahay, mas nasira ko pa, tapos nagkunwaring ganoon na talaga iyon.",
+      "propuesta": "Hindi pa ako nagtangkang mag-ayos ng gamit sa bahay, lalo itong nasira, tapos nagkunwaring ganoon na talaga iyon."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "Hindi pa ako kailanman sumubok mag-contact ng spirit (+3 lagok kung gumana).",
+      "propuesta": "Hindi pa ako kailanman sumubok magpatawag ng espiritu (+3 lagok kung nagtagumpay)."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "Hindi pa ako kailanman naglaro ng role-playing laro.",
+      "propuesta": "Hindi pa ako kailanman naglaro ng role-playing game."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Hindi pa ako naglaro ng “soggy biscuit”.",
+      "propuesta": "Hindi pa ako naglaro ng malaswang dare na may kasangkot na pagkain."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 279,
+      "original": "Hindi pa ako kailanman itinaas nang todo phone ko para lang makakuha ng signal.",
+      "propuesta": "Hindi pa ako kailanman nagtaas ng cellphone ko hangga't kaya para lang makakuha ng signal."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Hindi pa ako kailanman lumandi sa bartender.",
+      "propuesta": "Hindi pa ako kailanman nakipaglandian sa waiter o bartender."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 299,
+      "original": "Hindi pa ako kailanman nagpa-orgasm sa isang tao gamit paa.",
+      "propuesta": "Hindi pa ako kailanman nagsalsal ng isang tao gamit ang mga paa ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 300,
+      "original": "Hindi pa ako kailanman nagpa-orgasm sa isang tao habang nagmamaneho.",
+      "propuesta": "Hindi pa ako kailanman nagsalsal ng isang tao habang nagmamaneho ako."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 301,
+      "original": "Hindi pa ako kailanman nagpa-orgasm sa isang tao hanggang climax.",
+      "propuesta": "Hindi pa ako kailanman nagsalsal ng isang tao hanggang labasan siya."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Hindi pa ako kailanman nagsinungaling sa larong ito ng “Hindi Ko Pa Nagawa”.",
+      "propuesta": "Hindi pa ako kailanman nagsinungaling sa ikot na ito ng “Hindi Ko Pa Nagawa”."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Hindi pa ako kailanman nagsinungaling tungkol sa dami ng nakalandian ko.",
+      "propuesta": "Hindi pa ako kailanman nagsinungaling tungkol sa dami ng nakahalikan ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 315,
+      "original": "Hindi pa ako kailanman nagpasok ng daliri sa butas ng puwit ng iba o pinagawa iyon sa akin habang nakikipagtalik.",
+      "propuesta": "Hindi pa ako kailanman nagpasok ng daliri sa butas ng puwit ng iba o nagpasok ang iba sa akin habang nakikipagtalik."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Hindi pa ako kailanman kinailangang paalalahanan kung sino ang nakalandian ko kagabi dahil hindi ko na maalala.",
+      "propuesta": "Hindi pa ako kailanman kinailangang paalalahanan kung sino ang nakahalikan ko dahil hindi ko na maalala."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "Hindi pa ako suminghot ng pagkain para magdesisyon kung “legal” pa itong kainin.",
+      "propuesta": "Hindi pa ako umamoy ng pagkain para malaman kung ligtas pa itong kainin."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Hindi pa ako nagbayad para sa grupo at nagsabi ng “i-GCash n’yo na lang ako” kahit alam kong hahabulin ko sila nang ilang linggo.",
+      "propuesta": "Hindi pa ako nagbayad para sa grupo at nagsabi ng “I-transfer n'yo na lang sa akin” kahit alam kong hahabulin ko sila nang ilang linggo."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Hindi pa ako kailanman nagbayad o nag-trial ng Pornhub Premium.",
+      "propuesta": "Hindi pa ako kailanman nagbayad o nag-trial ng premium account sa isang porn site."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 341,
+      "original": "Hindi pa ako kailanman nag-isip ng non-sexy stuff para ma-delay orgasm.",
+      "propuesta": "Hindi pa ako kailanman nag-isip ng mga bagay na hindi nakakapukaw ng pagnanasa para maantala ang orgasm ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "Hindi pa ako kailanman natiketan dahil sa paglabag sa batas-trapiko.",
+      "propuesta": "Hindi pa ako kailanman nabawasan ng puntos sa driver's license dahil sa paglabag sa batas-trapiko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "Hindi pa ako kailanman naka-sex ng taong mahigit 10 taon ang tanda sa akin.",
+      "propuesta": "Hindi pa ako kailanman naka-sex ng taong 10 taon ang tanda sa akin."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "Hindi pa ako kailanman naka-sex ng taong mahigit 10 taon ang bata sa akin.",
+      "propuesta": "Hindi pa ako kailanman naka-sex ng taong 10 taon ang bata sa akin."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "Hindi pa ako kailanman nagsagawa ng sex gamit ang bibig sa taong hindi inalis ang buhok sa ari.",
+      "propuesta": "Hindi pa ako kailanman nag-oral sex sa taong hindi ahit ang buhok sa ari."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 376,
+      "original": "Hindi pa ako kailanman sinubukang alamin gaano kalalim kaya kong lunukin ang isang bagay.",
+      "propuesta": "Hindi pa ako kailanman sumubok kung gaano kalalim ang kaya kong ipasok sa lalamunan."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 380,
+      "original": "Hindi pa ako kailanman tumikim ng sarili kong semen.",
+      "propuesta": "Hindi pa ako kailanman tumikim ng sarili kong semilya."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "Hindi pa ako may sinunog tapos pinilit kumbinsihin ang iba na “toasted lang”.",
+      "propuesta": "Hindi pa ako nakasunog ng pagkain tapos sinubukang kumbinsihin ang iba na “toasted lang”."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "Hindi pa ako kailanman gustong matulog kasama kapatid ng friend.",
+      "propuesta": "Hindi pa ako kailanman gustong makipag-sex sa kapatid ng kaibigan ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "Hindi pa ako kailanman gustong matulog kasama jowa ng friend.",
+      "propuesta": "Hindi pa ako kailanman gustong makipag-sex sa jowa ng kaibigan ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "Hindi pa ako kailanman gustong matulog kasama parent ng friend.",
+      "propuesta": "Hindi pa ako kailanman gustong makipag-sex sa nanay o tatay ng kaibigan ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "Hindi pa ako kailanman nagka-hickey.",
+      "propuesta": "Hindi pa ako kailanman nagka-tsikinini."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "Hindi pa ako kailanman nag-book ng hotel para lang mag-sex.",
+      "propuesta": "Hindi pa ako kailanman nag-reserve ng kuwarto sa hotel para lang makipag-sex."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Hindi pa ako nag-triple-check ng pangalan bago mag-GCash dahil takot akong mapadalhan ang maling tao.",
+      "propuesta": "Hindi pa ako nag-triple-check ng pangalan bago mag-transfer ng pera sa cellphone dahil takot akong mapadalhan ang maling tao."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "Hindi pa ako kailanman nakapunit ng condom.",
+      "propuesta": "Hindi ko pa kailanman napunit ang isang condom."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 424,
+      "original": "Hindi pa ako kailanman lumabas ng bahay na baligtad ang pang-itaas kong damit.",
+      "propuesta": "Hindi pa ako kailanman lumabas ng bahay na nakabaligtad ang damit ko, nasa labas ang loob nito."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "Hindi pa ako kailanman umalis ng Pilipinas.",
+      "propuesta": "Hindi pa ako kailanman nakalabas ng sarili kong bansa."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "Hindi pa ako kailanman naging presidente ng klase.",
+      "propuesta": "Hindi pa ako kailanman naging kinatawan ng klase."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 443,
+      "original": "Hindi pa ako kailanman na-fine.",
+      "propuesta": "Hindi pa ako kailanman namultahan."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "Hindi pa ako kailanman nakasama ng taong may penis na over 15 cm.",
+      "propuesta": "Hindi pa ako kailanman nagkaroon ng titi na mahigit 15 cm ang haba o nakasama ng taong mayroon nito."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "Hindi pa ako kailanman nagturo sa tao magtanggal ng bra o tinuruan.",
+      "propuesta": "Hindi pa ako kailanman nagturo sa ibang tao o tinuruang magtanggal ng bra."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Hindi pa ako kailanman naka-sex habang may reggaeton.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex habang nakikinig sa reggaeton."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Hindi pa ako kailanman hindi tinigasan nang gusto ko.",
+      "propuesta": "Hindi pa ako kailanman nabigong patigasin ang ari ko kung kailan ko gusto."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 504,
+      "original": "Hindi pa ako kailanman natakot na baka buntis ako.",
+      "propuesta": "Hindi pa ako kailanman kinabahang may hindi planadong pagbubuntis."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 513,
+      "original": "Hindi pa ako kailanman naospital pagkatapos ng isang gabing pamamasyal.",
+      "propuesta": "Hindi pa ako kailanman nauwi sa ospital pagkatapos gumimik sa gabi."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "Hindi pa ako kailanman sumubok ng matapang na droga.",
+      "propuesta": "Hindi pa ako kailanman uminom o gumamit ng matapang na droga."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 544,
+      "original": "Hindi pa ako ginamit ang pananakit ng muscles pagkatapos mag-workout bilang dahilan para hindi gumalaw buong araw.",
+      "propuesta": "Hindi ko pa ginamit na dahilan ang pananakit ng muscles para hindi kumilos buong araw."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 550,
+      "original": "Hindi pa ako bumiyahe nang mahigit isang oras para lang makipagtalik.",
+      "propuesta": "Hindi pa ako bumiyahe nang isang oras o higit pa para lang makipagtalik."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Hindi pa ako nakakita ng tinawag na “paella” at naisip na dapat krimen ang tawagin iyong paella.",
+      "propuesta": "Hindi pa ako nakakita ng pagkaing ipinipilit na tradisyonal na lutuin at naisip kong dapat krimen ang tawagin itong ganoon."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Hindi pa ako kailanman nagsuka o umihi sa kaibigan ko.",
+      "propuesta": "Hindi pa ako kailanman nagsuka o umihi sa katawan ng ibang tao."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "Hindi pa ako kailanman nagtanggal ng ari pagkatapos makipagtalik sa puwit na may kasamang dumi.",
+      "propuesta": "Hindi pa ako kailanman may dumi sa ari nang hugutin ito pagkatapos ng anal sex."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Hindi pa ako kailanman nakahanap ng kalandian para sa kaibigan ko.",
+      "propuesta": "Hindi pa ako kailanman tumulong sa kaibigan kong humanap ng makakahalikan."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "Hindi pa ako kailanman nagsabi sa bata na hindi totoo si Santa Claus, Tooth Fairy o similar.",
+      "propuesta": "Hindi pa ako kailanman nagsabi sa bata ng totoo tungkol kay Santa Claus, Tooth Fairy o iba pang katulad nito."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "Hindi pa ako kailanman naka-sex habang may ibang tao nearby. Kasama ang pusa.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex habang may ibang tao sa malapit (kasama ang pusa)."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Hindi pa ako kailanman nakipag-sex kahit wala talaga akong gana.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex nang ayaw ko naman talaga."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Hindi pa ako kailanman natulog kasama stranger.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex sa isang hindi ko kilala."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Hindi pa ako kailanman nagpigil ng utot habang nakikipagtalik gamit ang bibig.",
+      "propuesta": "Hindi pa ako kailanman nagpigil ng utot habang binibigyan ako ng oral sex."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "Hindi pa ako kailanman skinny-dipping.",
+      "propuesta": "Hindi pa ako kailanman lumangoy nang hubo't hubad sa dagat."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Hindi pa ako kailanman nagsagawa ng sex gamit ang bibig sa higit sa 1 babae sa iisang gabi.",
+      "propuesta": "Hindi pa ako kailanman humimod ng puke ng higit sa isang babae sa iisang gabi."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Hindi pa ako kailanman sumubo ng 2 titi nang sabay.",
+      "propuesta": "Hindi pa ako kailanman sumubo ng higit sa isang titi nang sabay."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Hindi pa ako kailanman nag-orgasm nang hindi sinasabi sa partner.",
+      "propuesta": "Hindi pa ako kailanman nag-orgasm nang hindi sinasabihan ang katalik ko bago iyon."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Hindi pa ako kailanman nalaman later na may nanonood pala habang nagse-sex ako. Kasama ang pusa.",
+      "propuesta": "Hindi ko pa kailanman nalaman na may nanonood pala sa akin habang nakikipag-sex ako. Kasama ang pusa."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "Hindi pa ako kailanman nagsuot ng costume habang nakikipag-sex.",
+      "propuesta": "Hindi pa ako kailanman nagbihis na parang ibang tauhan habang nakikipag-sex."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 631,
+      "original": "Hindi pa ako kailanman naka-sex ng neighbor.",
+      "propuesta": "Hindi pa ako kailanman naka-sex ng kapitbahay."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Hindi pa ako kailanman nakalimot na may date ako.",
+      "propuesta": "Hindi pa ako kailanman nakalimot na may napagkasunduan akong lakad kasama ang isang tao."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Hindi pa ako kailanman kinamot pwet ko tapos inamoy daliri.",
+      "propuesta": "Hindi pa ako kailanman nangamot ng puwit tapos inamoy ang mga daliri ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Hindi pa ako kailanman napunit ang frenulum habang sex.",
+      "propuesta": "Hindi pa ako kailanman napunitan ng frenulum (balat sa ilalim ng ulo ng titi) habang nakikipag-sex."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Hindi pa ako kailanman natulog kasama ex.",
+      "propuesta": "Hindi pa ako kailanman nakipag-sex sa ex ko."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Since nagsimula ang laro, hindi pa ako dumighay o umutot.",
+      "propuesta": "Mula nang magsimula ang laro, hindi pa ako dumighay o umutot."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Hindi pa ako kailanman nag-silent fart.",
+      "propuesta": "Hindi pa ako kailanman umutot nang walang tunog."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Hindi pa ako kailanman umutot tapos sinisi iba.",
+      "propuesta": "Hindi pa ako kailanman umutot tapos ibinintang ito sa iba."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "Talampas sa baybayin",
+      "propuesta": "Bangin sa baybayin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "Pintang tubig",
+      "propuesta": "Watercolor painting"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Alpombra",
+      "propuesta": "Alpombrang maliit"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "Astronauta",
+      "propuesta": "Astronaut"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Headphone",
+      "propuesta": "Headphones"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "Barko",
+      "propuesta": "Bangka"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "Baterya ng sasakyan",
+      "propuesta": "Rechargeable na baterya"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "Bandana sa leeg",
+      "propuesta": "Scarf"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "Susong may bahay",
+      "propuesta": "Susong panlupa"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "Aparador na may drawer",
+      "propuesta": "Kaban na may mga drawer"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "Burol na buhangin",
+      "propuesta": "Dune ng buhangin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "Eklipse",
+      "propuesta": "Solar eclipse"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "Salamin sa mukha",
+      "propuesta": "Salamin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "Litrato",
+      "propuesta": "Potograpiya"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "Biskwit",
+      "propuesta": "Cookie"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "Yelong ulan",
+      "propuesta": "Butil ng yelo mula sa ulan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "Kiwi",
+      "propuesta": "Prutas na kiwi"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "Mailap na kuneho",
+      "propuesta": "Hare"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "Pulot-pukyutan",
+      "propuesta": "Pulot"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "Ulap na hamog",
+      "propuesta": "Makapal na hamog"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Oso",
+      "propuesta": "Itim na oso"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "Arroz caldo",
+      "propuesta": "Sinangag"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Palmera",
+      "propuesta": "Punong datiles"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Screen",
+      "propuesta": "Projection screen"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Damo sa kaparangan",
+      "propuesta": "Parang na madamo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "Recess",
+      "propuesta": "Recess sa paaralan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "Larawang-anyo",
+      "propuesta": "Portrait"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "Marker",
+      "propuesta": "Felt-tip pen"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "Kumot na manipis",
+      "propuesta": "Sapin sa kama"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "Sopas",
+      "propuesta": "Sabaw"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "Bangko",
+      "propuesta": "Bangkitong walang sandalan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "Traktora",
+      "propuesta": "Traktor"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "Klouber",
+      "propuesta": "Clover"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Sapatos",
+      "propuesta": "Pormal na sapatos"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "Bangin",
+      "propuesta": "Lambak na matarik"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "Pintang langis",
+      "propuesta": "Oil painting"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Karpet",
+      "propuesta": "Karpet na pantakip sa sahig"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "Pila",
+      "propuesta": "Disposable na baterya"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "Susong walang bahay",
+      "propuesta": "Slug"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Kabinet na may drawer",
+      "propuesta": "Mesa sa tabi ng kama"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "Trianggulong ruler",
+      "propuesta": "Triangle ruler"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "Pilipit",
+      "propuesta": "Churros"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "Aurora",
+      "propuesta": "Aurora borealis"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "Salaming bintana",
+      "propuesta": "Salamin na bintana"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "Tindahan ng gamot",
+      "propuesta": "Botikang tradisyonal"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "Mamon",
+      "propuesta": "Muffin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Sugpo",
+      "propuesta": "Crayfish"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "Nilaga",
+      "propuesta": "Tinola"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Mittens",
+      "propuesta": "Mitten"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "Turkey ham",
+      "propuesta": "Karne ng pabo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Orange juice",
+      "propuesta": "Orange soda"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "Anemone",
+      "propuesta": "Sea anemone"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "Burol na lupa",
+      "propuesta": "Maliit na bundok"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Malabong hamog",
+      "propuesta": "Manipis na hamog"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "Brown bear",
+      "propuesta": "Kayumangging oso"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "Monitor",
+      "propuesta": "Computer monitor"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "Manlalakbay",
+      "propuesta": "Eksplorador"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "Pantalan",
+      "propuesta": "Pier"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Breaktime",
+      "propuesta": "Break sa trabaho"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "Sariling larawan",
+      "propuesta": "Self-portrait"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Highlighter",
+      "propuesta": "Permanent marker"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "Makapal na kumot",
+      "propuesta": "Kumot"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "Barkong pandigma",
+      "propuesta": "Barko"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "Torta",
+      "propuesta": "Pastry"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "Larong de-tabla",
+      "propuesta": "Board game"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "Sneakers",
+      "propuesta": "Running shoes"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Milkshake"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
