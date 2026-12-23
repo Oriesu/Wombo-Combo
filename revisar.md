@@ -242,7 +242,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          64
+          124
         ]
       ]
     }
@@ -3901,12 +3901,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "Apstaigā galdu uz vienas kājas. Ja nesanāk, izdzer 3 malkus.",
       "propuesta": "Aplec apkārt galdam uz vienas kājas. Ja nesanāk, izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 75,
+      "original": "Pasaki vārdu “ANNA” otrādi. Ja nesanāk, izdzer lielu glāzi ūdens; ja sanāk, izdzer 3 malkus alkohola.",
+      "propuesta": "Nosauc vārda «ANNA» burtus pretējā secībā. Ja nesanāk, izdzer lielu glāzi ūdens; ja sanāk, izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 90,
+      "original": "Pasaki savu vārdu otrādi. Ja kļūdies, dzer.",
+      "propuesta": "Nosauc sava vārda burtus pretējā secībā. Ja kļūdies, dzer."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "Sacentieties sliktu joku stāstīšanā. Kurš pirmais iesmejas, izdzer 3 malkus.",
+      "propuesta": "Izaicini paša izvēlētu spēlētāju uz sliktu joku dueli. Kurš pirmais iesmejas, izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Sacentieties, kurš pirmais samirkšķinās. Zaudētājs izdzer 3 malkus.",
+      "propuesta": "Izaicini paša izvēlētu spēlētāju: skatieties viens otram acīs. Kurš pirmais samirkšķina, izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "Uzzīmē vienu spēlētāju! Ja neviens neatpazīst, dzer tu. Ja atpazīst, dzer tas, kuru zīmēji.",
+      "propuesta": "Uzzīmē paša izvēlētu spēlētāju! Ja neviens neatpazīst, dzer tu. Ja atpazīst, dzer uzzīmētais spēlētājs."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Uzzīmē pēc iespējas reālistiskāku dzimumlocekli.",
+      "propuesta": "Uzzīmē pēc iespējas reālistiskāku krānu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Vienu kārtu komentē visu, kas notiek, vai izdzer 2 malkus.",
+      "propuesta": "Vienu kārtu esi spēles komentētājs: komentē visu, kas notiek, vai izdzer 2 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 112,
+      "original": "Katru reizi, kad spēlētājs pa kreisi dzer, jutekliski iečuksti viņa vārdu.",
+      "propuesta": "Vienu kārtu katru reizi, kad spēlētājs pa kreisi dzer, jutekliski iečuksti viņa vārdu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "Pārējie izvēlas vienu video. Ja noskaties līdz galam nesmejoties, dzer visi pārējie. Ja iesmejies, dzer tu.",
+      "propuesta": "Pārējie izvēlas vienu video. Ja noskaties līdz galam nesmejoties, dzer visi. Ja iesmejies, dzer tu."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    65
+    125
   ]
 }
 <!-- AUDIT-END -->
