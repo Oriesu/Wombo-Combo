@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -1583,12 +1583,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Bir raund shepińdegi oyınshı hár sóylegeninde onıń atın qulaǵına seksual túrde sıbırla",
       "propuesta": "Bir raund shepińdegi oyınshı hár sóylegeninde onıń atın qulaǵına seksual dawıs penen sıbırla"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "Bir raund hár gápińdi «bunı Nókiste de biledi» dep juwmaqlap tur",
+      "propuesta": "Bir raund hár gápińdi «bunı Marsta da biledi» dep juwmaqlap tur"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 104,
+      "original": "Bir raund dawamında birew «túkir» dese, bir ıdısqa túkiriwiń kerek",
+      "propuesta": "Bir raund dawamında birew «túkir» dese, hár saparı bir ıdısqa túkiriwiń kerek"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Topar kimge DM arqalı «Kórisemiz be?» dep jazıwıńdı tańlaydı",
+      "propuesta": "Topar kimge jeke xabarda «Kórisemiz be?» dep jazıwıńdı tańlaydı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Topar storiyalarıń ushın bir súwret tańlaydı. Oyın pitkenshe óshirme",
+      "propuesta": "Topar qısqa múddetli járiyalawıń ushın bir súwret tańlaydı. Oyın pitkenshe óshirme"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "Ońıńdaǵı oyınshı san, shepińdegi hárip tańlaydı. Kontaktlardan sol háripti izle, tańlanǵan san kadar tómengi túsip, sol adamǵa «Úyde jalǵızban. Keleseń be?» dep jaz",
+      "propuesta": "Ońıńdaǵı oyınshı san, shepińdegi hárip tańlaydı. Kontaktlardan sol háripten baslanǵan attı tap, tańlanǵan sanǵa shekem tómen sanap, sol adamǵa «Úyde jalǵızban. Keleseń be?» dep jaz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Úsh adamlıq súyisiw ushın eki adam tańla",
+      "propuesta": "Eki adam tańla hám úshew bolıp súyisińler"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Qalǵanlar tańlaǵan jabıq Instagram akkauntına follow request jiber. Oyın pitkenshe qabıl etse, bir adamdı tańlap, oǵan bir nárseni eliklet",
+      "propuesta": "Qalǵanlar tańlaǵan jabıq Instagram betine jazılıw ushın soraw jiber. Oyın pitkenshe qabıl etse, bir adamdı tańlap, oǵan bir nárseni eliklet"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Exińe selfi jiber",
+      "propuesta": "Burınǵı súyiklińe ózińniń súwretińdi jiber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 127,
+      "original": "Exińe onı saǵınǵanıńdı jaz",
+      "propuesta": "Burınǵı súyiklińe onı saǵınǵanıńdı jaz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 128,
+      "original": "Exińe «Mende xlamidiya bar» dep jaz",
+      "propuesta": "Burınǵı súyiklińe «Mende xlamidiya bar» dep jaz"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 129,
+      "original": "Basıńnan ótken bir jınıslıq waqıyanı ayıp ber",
+      "propuesta": "Basıńnan ótken bir jınıslıq waqıyanı aytıp ber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Bir raund GPS dawısında sóyle",
+      "propuesta": "Bir raund jol kórsetetuǵın qurılma dawısında sóyle"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "#### burpee qıl",
+      "propuesta": "#### ret burpi shınıǵıwın orınla"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 138,
+      "original": "5 otjimaniya qıl",
+      "propuesta": "Qollarıńa súyenip deneńdi 5 ret kóterip-túsir"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Astında bir oyınshı jatqanda 5 otjimaniya qıl. Hár tómen túskenińde onı súy",
+      "propuesta": "Astıńda bir oyınshı jatqanda qollarıńa súyenip deneńdi 5 ret kóterip-túsir. Hár tómen túskenińde onı súy"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "Twerk et!",
+      "propuesta": "Artıńdı ritm menen silkiltip biyle!"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "---- menen qol gúres qıl. Jeńimpaz jeńilgen adam xirgoyi etetuǵın qosıqtı tańlaydı",
+      "propuesta": "---- menen qol gúres qıl. Jeńimpaz jeńilgen adam ıńıldap aytatuǵın qosıqtı tańlaydı"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "---- menen freestyle battle qıl",
+      "propuesta": "---- menen sol waqıtta oylap tabılǵan rep qosıqların aytıp jarıs"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Eki iyegińdi shıǵarıp selfi túsir hám crushıńa jiber",
+      "propuesta": "Eki iyegińdi shıǵarıp súwretke tús hám óziń unatatuǵın adamǵa jiber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 155,
+      "original": "Topardaǵılardıń hámmesiniń demine iyislep, eń jamanın ayt",
+      "propuesta": "Topardaǵılardıń hámmesiniń demin iyisle hám eń jaman iyis kimde ekenin ayt"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Bir dosıńdı partyge shaqır. Keliwine kóndiriwge urın",
+      "propuesta": "Bir dosıńdı otırısqa shaqır. Keliwine kóndiriwge urın"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "---- niń kózine qarap gezek penen eń zor reggaeton gáplerińdi aytıńlar. Birinshi kúlgen yamasa gáp taba almaǵan jeńiledi",
+      "propuesta": "---- niń kózine qarap, gezek penen reggeton qosıqlarınıń eń jaqsı sózlerin aytıńlar. Birinshi kúlgen yamasa gáp taba almaǵan jeńiledi"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
