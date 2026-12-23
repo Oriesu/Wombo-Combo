@@ -87,7 +87,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          54
+          133
         ]
       ]
     },
@@ -3075,12 +3075,565 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 54,
       "original": "འཇིགས་སྐྲག་གློག་བརྙན་ནང་དང་པ་ཤི འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
       "propuesta": "འཇིགས་སྐྲག་གློག་བརྙན་ནང་དང་པ་ཤིནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 55,
+      "original": "ལས་གླེན་པ་འབད་དེ་ཤི འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ལས་གླེན་པ་འབད་དེ་ཤིནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "འཁྲིག་པ་མ་འབད་བར་ཤི འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཁྲིག་པ་མ་འབད་བར་ཤིནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "ད་རུང་ཧུབ་གཅིག་དགོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཆང་ཕོརཔ་གང་ཐེབས་དགོ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "མཆིན་པ་གསརཔ་དགོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཕྲལ་མྱུར་དུ་མཆིན་པ་གསརཔ་དགོ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "འཕྲིན་ལན་མ་བྱིན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཕྲིན་ལན་མ་བྱིནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "གྲོས་གླེང་ནང་གཞན་ལུ་ཁ་མ་སླབ་བཅུག འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གྲོས་གླེང་ནང་གཞན་ལུ་ཁ་མ་སླབ་བཅུགནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "ཉལ་ཁྲི་གུ་སྐར་ཆ་ཉུང་ཤོས་བསྡད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཉལ་ཁྲི་གུ་སྐར་ཆ་ཉུང་ཤོས་བསྡདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "ནང་གོས་མ་བཀོན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ནང་གོས་མ་བཀོནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "མཚན་མོ་ཕྱི་ཁར་འགྱོ་བའི་ཤུལ་ལས་ག་ཅི་ཡང་མ་དྲན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མཚན་མོ་ཕྱི་ཁར་འགྱོ་བའི་ཤུལ་ལས་ག་ཅི་ཡང་མ་དྲནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 64,
+      "original": "ནམ་ཡང་གཉེན་མ་རྐྱབ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ནམ་ཡང་གཉེན་མ་རྐྱབནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "ཁ་པར་བརླག འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཁ་པར་བརླགནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "ལྟ་བཤལ་ལུ passport བརླག འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ལྟ་བཤལ་འགྱོཝ་ད་འགྲུལ་ཡིག་བརླག་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "འཁྲིག་པ་དང་པ་ཕྱི་ཤོས་འབད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཁྲིག་པ་དང་པ་ཕྱི་ཤོས་འབདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "ཁ་གཞན་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རང་གི་དགའ་རོགས་ལུ་སྙིང་མེདཔ་འབད་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "རང་གི་ཨ་ལུའི་མིང་གློག་བརྙན་ཡང་ན game གི་མི་སྣ་ལས་བཏགས འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རང་གི་ཨ་ལུའི་མིང་གློག་བརྙན་ རྒྱང་མཐོང་བརྙན་རིམ་ ཡང་ན་གློག་འཕྲུལ་རྩེདམོ་གི་མི་སྣ་ལས་བཏགས་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "ཕྱི་ཁར་འགྱོ་ནི་གྲོས་འཆར་བཀོད་ཞིནམ་ལས་རང་ལེ་ལོ་བརྐྱབ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཕྱི་ཁར་འགྱོ་ནི་གྲོས་འཆར་བཀོད་ཞིནམ་ལས་རང་ལེ་ལོ་བརྐྱབནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "འཁྲིག་པ་འབད་དེ་ཚ་དྲོད་མང་ཤོས་བཏོན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཁྲིག་པ་འབད་དེ་ཚ་དྲོད་མང་ཤོས་བཏོནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "སྲུང་ཤུབས་ལོག་སྟེ་སྤྱོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྲུང་ཤུབས་ལོག་སྟེ་སྤྱོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "ནཱ་ཡོད་པའི་མི་ཅིག་གི་ཨའི་ཡང་ན་ཨ་པ་དང་ཉལ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ནཱ་ཡོད་པའི་མི་ཅིག་གི་ཨའི་ཡང་ན་ཨ་པ་དང་ཉལནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "འཆར་གཞི་ག་ཅི་ལུ་ཡང་ཨིན་ཟེར འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཆར་གཞི་ག་ཅི་ལུ་ཡང་ཨིན་ཟེརནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "མིང་བསྒྱུར་ཏེ་རྒྱལ་ཁབ་གཞན་ལུ་སྤོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མིང་བསྒྱུར་ཏེ་རྒྱལ་ཁབ་གཞན་ལུ་སྤོནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "དང་པ་གཉེན་རྐྱབ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དང་པ་གཉེན་རྐྱབནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "ཨ་ཎེ་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཨ་ཎེ་འགྱོནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 78,
+      "original": "stripper འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཞབས་ཁྲ་རྐྱབ་བཞིན་དུ་གོ་ལ་ཕུད་མི་འགྱོ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "མི་མང་གི་གདོང་ཁར་གཅེར་བུ་སྦེ་སྡོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མི་མང་གི་གདོང་ཁར་གཅེར་བུ་སྦེ་སྡོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "སློབ་ཁང་ནང་གཉིད་ཐལ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སློབ་ཁང་ནང་གཉིད་ཐལནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "མཚན་མོ་ཕྱི་ཁར་མི་ངོ་མ་ཤེསཔ་དང་ཆ་རོགས་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མཚན་མོ་ཕྱི་ཁར་མི་ངོ་མ་ཤེསཔ་དང་ཆ་རོགས་འགྱོནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "སྐད་གྲགས་ཅན་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྐད་གྲགས་ཅན་འགྱོནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "casino ནང་ཕྱུགཔོ་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རྒྱན་རྩེ་སའི་ཁང་ནང་ཕྱུགཔོ་འགྱོ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "མཚན་མ་ལུ piercing བཟོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མཚན་མ་ལུ་དོང་རྐྱབ་སྟེ་རྒྱན་བཏགས་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "སྲུང་ཤུབས་དུས་ཚོད་ཡོལ་བཅུག འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྲུང་ཤུབས་དུས་ཚོད་ཡོལ་བཅུགནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "གསང་བ་མ་ཤེས་པར་ཕྱིར་བཏོན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གསང་བ་མ་ཤེས་པར་ཕྱིར་བཏོནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "ག་ཅི་སླབ་རུང་བདེན་པ་སྦེ་རྩི འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ག་ཅི་སླབ་རུང་བདེན་པ་སྦེ་རྩིནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "མི་མང་གི་གདོང་ཁར་རང་གི་མཚན་མ་སྤྱད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མི་མང་གི་གདོང་ཁར་རང་གི་མཚན་མ་སྤྱདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "རང་གི་མཚན་མ་སྤྱོད་ཐེངས་མང་ཤོས་ཡོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རང་གི་མཚན་མ་སྤྱོད་ཐེངས་མང་ཤོས་ཡོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "འཐབ་འཛིང་ནང་ཚུད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཐབ་འཛིང་ནང་ཚུདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "གཞན་གྱི་སྐྱེས་སྐར་བརྗེད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གཞན་གྱི་སྐྱེས་སྐར་བརྗེདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "དགའ་རོགས་ཀྱི་སྐྱེས་སྐར་བརྗེད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དགའ་རོགས་ཀྱི་སྐྱེས་སྐར་བརྗེདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "སྐྱ་བྱི འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྐྱ་བྱིནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "སྐབས་མ་འོསཔ་ལུ་དགོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྐབས་མ་འོསཔ་ལུ་དགོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "བདུན་ཕྲག་གཅིག་ཧེ་མ་མཇལ་མིའི་མིང tattoo བརྐྱབ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "བདུན་ཕྲག་གཅིག་ཧེ་མ་མཇལ་མིའི་མིང་པགས་ཀོ་གུ་རྒྱན་རིས་སྦེ་བརྐྱབ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "རླུང་བཏང་ཞིནམ་ལས་རང་མེན་ཟེར འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རླུང་བཏང་ཞིནམ་ལས་རང་མེན་ཟེརནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "དོ་ནུབ་དང་པ་ལོག་ཁྱིམ་ལུ་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དོ་ནུབ་དང་པ་ལོག་ཁྱིམ་ལུ་འགྱོནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "གསོ་སྐྱོང་འབད་དེ་ཨ་ལུ་སྦེ་བསྐྱངས འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གསོ་སྐྱོང་འབད་དེ་ཨ་ལུ་སྦེ་བསྐྱངསནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "brothel གི VIP ཚོང་མགྲོན་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྨད་ཚོང་ཁང་གི་དམིགས་བསལ་ཚོང་མགྲོན་འགྱོ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "གཞན་ལུ་ཚད་འཛིན་དྲགས་འབད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གཞན་ལུ་ཚད་འཛིན་དྲགས་འབདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "ཉེན་རྟོག་པ་གིས་བཟུང འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཉེན་རྟོག་པ་གིས་བཟུངནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "དང་པ་ཨ་ལུ་སྐྱེ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དང་པ་ཨ་ལུ་སྐྱེནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "བློ་གཏད་མེད་པ་འབད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རང་གི་དགའ་རོགས་ལུ་སྙིང་མེདཔ་འབད་མི་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "དགའ་རོགས་ཀྱིས་དངུལ་རྩིས་གཉེར འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རང་གི་དགའ་རོགས་ཀྱིས་ཁ་གསོ་དགོ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 105,
+      "original": "སྤྱང་ཀ་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྤྱང་ཀ་འགྱོནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "འོ་བྱིན་ནི་ལས་གཟུར་མཁས་ཤོས་འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འོ་བྱིན་ནི་ལས་གཟུར་མཁས་ཤོས་འགྱོནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "sugar baby འགྱོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དངུལ་ཡོད་མི་རྒས་ཤོས་ཅིག་དང་དངུལ་གྱི་དོན་ལུ་དགའ་རོགས་འབད་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "འཁྲིག་པའི་སྐབས་གཞན་གྱི་དབང་འོག་ལུ་སྡོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཁྲིག་པའི་སྐབས་གཞན་གྱི་དབང་འོག་ལུ་སྡོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "གསང་བ་སྦེ་འཁྲིག་སྤྱོད་ལུ་སེམས་ཤོར་དྲགས འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གསང་བ་སྦེ་གོམས་གཤིས་ཐལ་དྲགས་ཅན་འོང་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Squid Game ནང་གསོན་པོ་ཐོན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "Squid Game ནང་གསོན་པོ་ཐོནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "གཞན་ཚུ་ག་ནི་བ་སྐྱོ་སྦེ་ཐོན་རུང་མ་འཛེམ་པར་པར་བཀོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གཞན་ཚུ་ག་ནི་བ་སྐྱོ་སྦེ་ཐོན་རུང་མ་འཛེམ་པར་པར་བཀོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "དོ་ནུབ་ནཱ་ཡོད་པའི་སྐོར་ཕམ་དང་རྙོགས་དྲ་ཐོན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དོ་ནུབ་ནཱ་སྡོད་མི་ལུ་ཕམ་གྱིས་ཉེས་ཆད་བཀལ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "འཕྲིན་ལན་བྱིན་ནི་ལུ་བདུན་ཕྲག་གཉིས་འགོར འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཕྲིན་ལན་བྱིན་ནི་ལུ་བདུན་ཕྲག་གཉིས་འགོརནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "ཁྱོད་ཆབ་གསང་ཕོརཔ་འཁྱུད་དེ་སྡོད་དུས་གྲོགས་འབད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཁྱོད་ཆབ་གསང་ཕོརཔ་འཁྱུད་དེ་སྡོད་དུས་གྲོགས་འབདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "dildo སྦོམ་ཤོས་བདག་ཏུ་བཟུང འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཕོ་མཚན་རྫུན་མའི་རྩེད་ཆས་སྦོམ་ཤོས་ཡོད་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "nightclub ནང་འཛུལ་མ་ཆོགཔ་བཟོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སའི་ཁང་ནང་འཛུལ་མ་ཆོག་པའི་བཀག་ཆར་བཏང་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "ཉིནམ་གཅིག་ནང་འཁྲིག་པ་ཐེངས་མང་ཤོས་འབད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཉིནམ་གཅིག་ནང་འཁྲིག་པ་ཐེངས་མང་ཤོས་འབདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "མཚན་སྤུ་མང་ཤོས་ཡོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མཚན་སྤུ་མང་ཤོས་ཡོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "རྐུབ་ལེགས་ཤོས་ཡོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རྐུབ་ལེགས་ཤོས་ཡོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "ཕམ་གཉིས་སྤུན་ཆ་ཨིན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཕམ་གཉིས་སྤུན་ཆ་ཨིནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "གླུ་གཞས་དགའ་མོས་སྐྱོ་ཤོས་ཡོད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "གླུ་གཞས་དགའ་མོས་སྐྱོ་ཤོས་ཡོདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "འཁྲིག་པའི་ནུས་པ་ལུ་དཀའ་ངལ་ཐོན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཁྲིག་པའི་ནུས་པ་ལུ་དཀའ་ངལ་ཐོནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "བལྟ་ནི་སྐྱོ་བའི་མི་དང་འཁྲིག་པ་འབད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "བལྟ་ནི་སྐྱོ་བའི་མི་དང་འཁྲིག་པ་འབདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "སྐུགས་ལེགས་ཤོམ་དོན་ལུ་སློབ་དཔོན་དང་ཉལ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "སྐུགས་ལེགས་ཤོམ་དོན་ལུ་སློབ་དཔོན་དང་ཉལནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "མ་འཆར་བའི་ཨ་ལུ་སྦྲུམ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "མ་འཆར་བར་ཨ་ལུ་སྦྲུམ་ནི་ ཡང་ན་མི་གཞན་ལུ་ཨ་ལུ་སྦྲུམ་བཅུག་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "རང་གི reality show ཐོབ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "རང་གི་མི་ཚེ་ངོ་མ་སྟོན་མི་རྒྱང་མཐོང་ལས་རིམ་ཐོབ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "དགའ་རོགས་དང་དང་པ་ཁ་བྱལ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དགའ་རོགས་དང་དང་པ་ཁ་བྱལནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "དོ་ནུབ་མཇུག་ལུ་སྐྱུག འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དོ་ནུབ་མཇུག་ལུ་སྐྱུགནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra ལེན འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "Viagra ལེནནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "ཞིང་ཁ་ནང་ལཱ་འབད འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ཞིང་ཁ་ནང་ལཱ་འབདནི་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "nightclub ལུ་འགྱོ་ཞིནམ་ལས་གར་མ་རྐྱབ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "ནུབ་མོའི་ཞབས་ཁྲ་རྐྱབ་སར་འགྱོ་ཞིནམ་ལས་ཞབས་ཁྲ་མ་རྐྱབ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "porn མང་ཤོས་བལྟ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "འཁྲིག་པའི་པར་བརྙན་མང་ཤོས་བལྟ་ཉེ་ཤོས་ག་ཨིན་མས?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "ex དང་ལོག་མཐུན་ལམ་བཟོ འབད་ནི་ཉེ་ཤོས་ག་ཨིན་མས?",
+      "propuesta": "དགའ་རོགས་ཧེ་མམ་དང་ལོག་གཅིག་ཁར་འོང་ཉེ་ཤོས་ག་ཨིན་མས?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    55
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
