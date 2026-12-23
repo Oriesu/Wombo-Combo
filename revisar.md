@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -131,11 +137,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       ]
     }
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "ಎಲ್ಲರಿಗೂ ಲಿರಿಕ್ಸ್ ಗೊತ್ತಿರುವ 3 ಕೆಟ್ಟ ಹಾಡುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಎಲ್ಲರಿಗೂ ಸಾಹಿತ್ಯ ಬಾಯಿಪಾಠವಾಗಿರುವ 3 ಕೆಟ್ಟ ಹಾಡುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "ಸಾಮಾಜಿಕ ಜಾಲತಾಣದಲ್ಲಿ ಉಚಿತ iPhone ಕೊಡುವುದಾಗಿ ಹೇಳುವ ನಕಲಿ ಜಾಹೀರಾತಿಗಿಂತಲೂ ನಂಬಲಾಗದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "Instagramನಲ್ಲಿ ಮೊಬೈಲ್ ಗೆಲ್ಲಬಹುದು ಎನ್ನುವ ನಕಲಿ ಗಿವ್‌ಅವೇಗಳಿಗಿಂತಲೂ ಸುಳ್ಳಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "ಕ್ಯಾಶುವಲ್ ಸೀನ್ ಇರುವ ವ್ಯಕ್ತಿಗೆ ಕೊಡಬಹುದಾದ 3 ಗಿಫ್ಟ್‌ಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ನೀನು ಫ್ಲರ್ಟ್ ಮಾಡುತ್ತಿರುವ ವ್ಯಕ್ತಿಗೆ ಕೊಡಬಹುದಾದ 3 ಉಡುಗೊರೆಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "ಫೇಶಿಯಲ್ ಮಾಡುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಮುಖದ ಮೇಲೆ ವೀರ್ಯ ಬೀಳಿಸುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳು ಬಗ್ಗೆ ಲೈವ್ ಸ್ಟ್ರೀಮ್ ಮಾಡುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಲೈಂಗಿಕ ಕಲ್ಪನೆಗಳ ಬಗ್ಗೆ ಲೈವ್ ಸ್ಟ್ರೀಮ್ ಮಾಡುವಾಗ ತಪ್ಪಾಗಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "ಮೈಕ್ರೋಪೀನಿಸ್‌ಗೆ ಕಾಂಪೆನ್ಸೇಟ್ ಮಾಡಲು ಮಾಡಬಹುದಾದ 3 ವಿಷಯಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಚಿಕ್ಕ ಶಿಶ್ನವಿರುವುದನ್ನು ಸರಿದೂಗಿಸಲು ಮಾಡಬಹುದಾದ 3 ಕೆಲಸಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "ಟ್ಯಾಕ್ಸಿಯಲ್ಲೂ ಹಾಸಿಗೆಯಲ್ಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು",
+      "propuesta": "Uberನಲ್ಲೂ ಹಾಸಿಗೆಯಲ್ಲೂ ಹೇಳಬಹುದಾದ 3 ಮಾತುಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "ಕೊನೆಯ ಮೆಸೇಜ್‌ಗೆ ಉತ್ತರಿಸದಿರಲು 3 ನೆಪಗಳನ್ನು ಹೇಳು",
+      "propuesta": "ಕೊನೆಯ WhatsApp ಮೆಸೇಜ್‌ಗೆ ಉತ್ತರಿಸದಿರಲು 3 ನೆಪಗಳನ್ನು ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "«ತುಂಬಾ ಜೋರಾಗಿ ಮಲಬದ್ಧತೆ ಬಂದಿದೆ» ಅನ್ನುವುದನ್ನು ಹೇಳುವ 3 ಬೇರೆ ರೀತಿಗಳನ್ನು ಹೇಳು",
+      "propuesta": "«ಈಗಲೇ ಕಕ್ಕಸ್ಸಿಗೆ ಹೋಗಬೇಕು» ಅನ್ನುವುದನ್ನು ಹೇಳುವ 3 ಬೇರೆ ರೀತಿಗಳನ್ನು ಹೇಳು"
+    }
+  ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
