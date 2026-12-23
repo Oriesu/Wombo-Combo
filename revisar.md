@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -1293,11 +1299,116 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Paska mäihä: tee #### burpeeta",
       "propuesta": "Ei auta valittaa: tee #### yleisliikettä (burpeeta)"
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, sinulla on 1 minuutti aikaa tutkia vastustajajoukkueen vaatteita. Mene sitten ulos, kun he keksivät niistä 6 kysymystä. Jos vastaat oikein kolmeen, joukkueesi voittaa.",
+      "propuesta": "----, sinulla on minuutti aikaa tutkia vastustajajoukkueen vaatteita. Poistu sitten huoneesta, kun he keksivät niistä 6 kysymystä. Jos vastaat oikein vähintään kolmeen, joukkueesi voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, joukkueesi pitää olla täysin hiljaa 1 minuutin ajan. Jos joku puhuu, joukkueesi häviää kierroksen. Jos kaikki ovat hiljaa, vastustajajoukkue häviää.",
+      "propuesta": "----, joukkueesi pitää pysyä täysin hiljaa minuutin ajan. Jos joku puhuu, joukkueesi häviää kierroksen. Jos kaikki ovat hiljaa, vastustajajoukkue häviää."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Kumpikin joukkue valitsee edustajan muotinäytökseen. Huonoimman catwalk-tyylin esittäneen pelaajan joukkue häviää kierroksen.",
+      "propuesta": "Kumpikin joukkue valitsee edustajan muotinäytökseen. Huonoimmin näytöslavalla kävelevän pelaajan joukkue häviää kierroksen."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Molemmat joukkueet valitsevat edustajan, joka poistuu huoneesta. Sen jälkeen joukkueet piilottavat 3 esinettä joukkuetovereidensa vaatteisiin tai aivan kehon lähelle. Silmät sidottuina edustajilla on 2 minuuttia aikaa löytää vastustajan esineet. Eniten löytänyt voittaa.",
+      "propuesta": "Kumpikin joukkue valitsee edustajan, joka poistuu huoneesta. Sen jälkeen joukkueet piilottavat 3 esinettä omien jäsentensä vaatteisiin tai keholle. Silmät sidottuina edustajilla on 2 minuuttia aikaa löytää vastustajan esineet. Eniten esineitä löytänyt joukkue voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Molemmat joukkueet valitsevat pelaajan, jolla on vahvimmat reidet. He kilpailevat kyykyissä. Eniten 20 sekunnissa tehnyt voittaa.",
+      "propuesta": "Kumpikin joukkue valitsee pelaajan, jolla on parhaat reidet. Edustajat kilpailevat kyykyissä. Eniten kyykkyjä 20 sekunnissa tehnyt voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Joukkue, jolla on yhteensä eniten Instagram-seuraajia, voittaa.",
+      "propuesta": "Valitkaa kaikille yhteinen somepalvelu. Joukkue, jonka jäsenillä on siellä yhteensä eniten seuraajia, voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Joukkue, jossa useammalla pelaajalla on deittisovellus asennettuna, häviää kierroksen.",
+      "propuesta": "Joukkue, jonka pelaajista useimmilla on deittisovellus asennettuna, häviää kierroksen."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Joukkue, jossa useampi pelaaja on joskus julkaissut TikTokissa, häviää kierroksen.",
+      "propuesta": "Joukkue, jonka pelaajista useimmat ovat joskus julkaisseet videon lyhytvideopalvelussa, häviää kierroksen."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Joukkue, jossa useampi seuraa edelleen eksäänsä Instagramissa, voittaa.",
+      "propuesta": "Valitkaa kaikille yhteinen somepalvelu. Joukkue, jonka pelaajista useimmat seuraavat siellä edelleen eksäänsä, voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Viimeksi Instagramissa julkaisseen pelaajan joukkue häviää kierroksen.",
+      "propuesta": "Valitkaa kaikille yhteinen somepalvelu. Viimeksi siellä julkaisseen pelaajan joukkue häviää kierroksen."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Ensimmäinen, joka onnistuu silittämään talossa olevaa lemmikkiä, tuo joukkueelleen voiton. Jos lemmikkiä ei ole, hän voi silittää lukijaa.",
+      "propuesta": "Ensimmäinen pelaaja, joka silittää talossa olevaa lemmikkiä, tuo joukkueelleen voiton. Jos lemmikkiä ei ole, silitä tätä ääneen lukevaa henkilöä."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Ensimmäinen joukkue, joka ottaa ryhmäselfien, jossa kaikki tekevät saman eleen tai ilmeen, voittaa.",
+      "propuesta": "Ensimmäinen joukkue, joka ottaa itsestään ryhmäkuvan, jossa kaikki tekevät saman eleen tai ilmeen, voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Ensimmäinen joukkue, joka saa kaksi omaa pelaajaansa suutelemaan suulle, voittaa.",
+      "propuesta": "Ensimmäinen joukkue, jonka kaksi pelaajaa suutelee toisiaan suulle yhteisestä suostumuksesta, voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Joukkue, joka osaa nimetä eniten Käärijän biisejä 30 sekunnissa, voittaa.",
+      "propuesta": "Joukkue, joka kirjoittaa 30 sekunnissa eniten Käärijän kappaleiden nimiä, voittaa."
+    },
+    {
+      "ruta": "ios/game_data_fi.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Joukkue, joka pystyy yhdessä laulamaan eniten Euroviisu-kappaleiden kertosäkeitä, voittaa.",
+      "propuesta": "Joukkue, joka pystyy yhdessä laulamaan eniten jalkapallon MM-kisakappaleiden kertosäkeitä, voittaa."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
