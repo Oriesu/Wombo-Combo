@@ -1,1 +1,1 @@
-game_data_makhuwa.json
+game_data_man_GN_GM.json
