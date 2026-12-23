@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -983,11 +989,74 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "Termine toutes tes phrases par « bite » pendant un tour",
       "propuesta": "Termine toutes tes phrases par « mec » pendant un tour"
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, tu as 1 minute pour bien observer les vêtements de l'équipe adverse. Ensuite, quitte la pièce pendant qu'elle prépare 6 questions sur ses tenues. Si tu réponds correctement à 3, ton équipe gagne.",
+      "propuesta": "----, tu as 1 minute pour bien observer les vêtements de l'équipe adverse. Ensuite, quitte la pièce pendant qu'elle prépare 6 questions sur ses tenues. Si tu réponds correctement à 3 d'entre elles, ton équipe gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "L'équipe adverse écrit 5 chansons. ----, choisis quelqu'un de ton équipe pour les fredonner en faisant « ouaf » comme un petit chien. Tu as 2 minutes pour toutes les deviner. Si tu les devines toutes, l'autre équipe perd. Sinon, la tienne perd.",
+      "propuesta": "L'équipe adverse note les titres de 5 chansons. ----, choisis quelqu'un de ton équipe pour les fredonner en faisant uniquement « ouaf » comme un petit chien. Tu as 2 minutes pour toutes les deviner. Si tu les devines toutes, l'autre équipe perd. Sinon, la tienne perd."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "L'équipe qui compte le plus de joueurs suivant encore leur ex sur un réseau social gagne.",
+      "propuesta": "L'équipe qui compte le plus de joueurs suivant encore leur ex sur Instagram gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "La personne dont le téléphone contient le plus de gigaoctets utilisés fait gagner son équipe.",
+      "propuesta": "La personne qui utilise le plus d'espace de stockage sur son téléphone fait gagner son équipe."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "La première équipe à prendre un selfie de groupe où tout le monde fait le même geste gagne.",
+      "propuesta": "La première équipe à prendre un selfie de groupe où tout le monde fait la même grimace ou le même geste gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "L’équipe qui peut écrire le plus de chansons de Kalash en 30 secondes gagne.",
+      "propuesta": "L'équipe qui peut noter le plus de titres de chansons de Kalash en 30 secondes gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "L'équipe capable de chanter le plus de refrains de zouk ou de tubes antillais gagne.",
+      "propuesta": "L'équipe capable de chanter ensemble le plus de refrains de zouk ou de tubes antillais gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "L'équipe dont les membres possèdent le plus de montres et de bagues au total gagne",
+      "propuesta": "L'équipe dont les membres possèdent le plus de montres et de bagues au total gagne."
+    },
+    {
+      "ruta": "ios/game_data_fr_ANTILLES.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Relais final de mime ! Chaque équipe écrit trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de mime après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux.",
+      "propuesta": "Relais final de mime ! Chaque équipe note trois animaux différents pour l'autre. À tour de rôle, chaque équipe a une minute pour les deviner. Changez de personne chargée de mimer après chaque bonne réponse. L'équipe qui devine le plus d'animaux gagne la partie. En cas d'égalité, recommencez avec trois autres animaux."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
