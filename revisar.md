@@ -198,7 +198,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "impostorComunes": [
         [
           0,
-          149
+          299
         ]
       ]
     },
@@ -11201,12 +11201,1062 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 149,
       "original": "a la siirano",
       "propuesta": "tisane"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "ñiŋ siirano",
+      "propuesta": "jooyee"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "siirano kiling",
+      "propuesta": "sangalo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "n na laaronjo",
+      "propuesta": "jambon"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "a la laaronjo",
+      "propuesta": "jardinier"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "ñiŋ laaronjo",
+      "propuesta": "girafe"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "laaronjo kiling",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "n na pajaasoo",
+      "propuesta": "joojoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "a la pajaasoo",
+      "propuesta": "kiwi"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "ñiŋ pajaasoo",
+      "propuesta": "laboratoire"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "pajaasoo kiling",
+      "propuesta": "lampoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "n na kunlaarano",
+      "propuesta": "crayon"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "a la kunlaarano",
+      "propuesta": "machine à laver"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ñiŋ kunlaarano",
+      "propuesta": "noonoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "kunlaarano kiling",
+      "propuesta": "jatoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "n na daraboo",
+      "propuesta": "bukoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "a la daraboo",
+      "propuesta": "lièvre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "ñiŋ daraboo",
+      "propuesta": "lemuna-kumuño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "daraboo kiling",
+      "propuesta": "limonade"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "n na dendikoo",
+      "propuesta": "sanjoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "a la dendikoo",
+      "propuesta": "jooboo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ñiŋ dendikoo",
+      "propuesta": "luciole"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "dendikoo kiling",
+      "propuesta": "kaloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "n na kurutoo",
+      "propuesta": "pomme"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "a la kurutoo",
+      "propuesta": "carte"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ñiŋ kurutoo",
+      "propuesta": "firifiroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "kurutoo kiling",
+      "propuesta": "dokitaroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "n na samatoo",
+      "propuesta": "méduse"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "a la samatoo",
+      "propuesta": "moule"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "ñiŋ samatoo",
+      "propuesta": "melon"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "samatoo kiling",
+      "propuesta": "clé USB"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "n na naafoo",
+      "propuesta": "marisee"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "a la naafoo",
+      "propuesta": "microphone"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ñiŋ naafoo",
+      "propuesta": "microscope"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "naafoo kiling",
+      "propuesta": "liyo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "n na doorosoo",
+      "propuesta": "sac à dos"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "a la doorosoo",
+      "propuesta": "moka"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ñiŋ doorosoo",
+      "propuesta": "skateboard"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "doorosoo kiling",
+      "propuesta": "konkoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "n na kawaasoo",
+      "propuesta": "suusuulaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "a la kawaasoo",
+      "propuesta": "telefonoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "ñiŋ kawaasoo",
+      "propuesta": "tonsoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "kawaasoo kiling",
+      "propuesta": "musée"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "n na faanoo",
+      "propuesta": "saraasoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "a la faanoo",
+      "propuesta": "newuño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ñiŋ faanoo",
+      "propuesta": "vaisseau spatial"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "faanoo kiling",
+      "propuesta": "Salibaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "n na santiranjo",
+      "propuesta": "frigo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "a la santiranjo",
+      "propuesta": "tuutuwo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "ñiŋ santiranjo",
+      "propuesta": "neige"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "santiranjo kiling",
+      "propuesta": "fankaasoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "n na muroo",
+      "propuesta": "opéra"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "a la muroo",
+      "propuesta": "ordinateur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "ñiŋ muroo",
+      "propuesta": "ours noir"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "muroo kiling",
+      "propuesta": "bennacinoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "n na koojaaroo",
+      "propuesta": "kunjunkoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "a la koojaaroo",
+      "propuesta": "mbuuroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "ñiŋ koojaaroo",
+      "propuesta": "boulangerie"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "koojaaroo kiling",
+      "propuesta": "bulansee"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "n na miranjo",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "a la miranjo",
+      "propuesta": "écran de projection"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ñiŋ miranjo",
+      "propuesta": "kurutoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "miranjo kiling",
+      "propuesta": "faroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "n na kunanjo",
+      "propuesta": "parc"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "a la kunanjo",
+      "propuesta": "pomme de terre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "ñiŋ kunanjo",
+      "propuesta": "boucle d'oreille"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "kunanjo kiling",
+      "propuesta": "kakumba"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "n na booloo",
+      "propuesta": "journaliste"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "a la booloo",
+      "propuesta": "wuloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "ñiŋ booloo",
+      "propuesta": "poisson-clown"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "booloo kiling",
+      "propuesta": "piano"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "n na palaatoo",
+      "propuesta": "manchot"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "a la palaatoo",
+      "propuesta": "pin"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "ñiŋ palaatoo",
+      "propuesta": "penturulaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "palaatoo kiling",
+      "propuesta": "pirate"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "n na kaleroo",
+      "propuesta": "tableau noir"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "a la kaleroo",
+      "propuesta": "pizza"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "ñiŋ kaleroo",
+      "propuesta": "planète"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "kaleroo kiling",
+      "propuesta": "banaanoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "n na kaasoo",
+      "propuesta": "baadaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "a la kaasoo",
+      "propuesta": "place"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "ñiŋ kaasoo",
+      "propuesta": "poliisoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "kaasoo kiling",
+      "propuesta": "prairie"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "n na siipaanoo",
+      "propuesta": "karamoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "a la siipaanoo",
+      "propuesta": "koncoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "ñiŋ siipaanoo",
+      "propuesta": "port"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "siipaanoo kiling",
+      "propuesta": "jaatakoloo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "n na pootoo",
+      "propuesta": "poulpe"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "a la pootoo",
+      "propuesta": "bracelet"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ñiŋ pootoo",
+      "propuesta": "ciisoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "pootoo kiling",
+      "propuesta": "jaabeeroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "n na feeroo",
+      "propuesta": "souris ordinateur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "a la feeroo",
+      "propuesta": "récréation"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "ñiŋ feeroo",
+      "propuesta": "règle"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "feeroo kiling",
+      "propuesta": "montre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "n na kandiyoo",
+      "propuesta": "restaurant"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "a la kandiyoo",
+      "propuesta": "portrait"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "ñiŋ kandiyoo",
+      "propuesta": "mansakee"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "kandiyoo kiling",
+      "propuesta": "baatintoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "n na juloo",
+      "propuesta": "chêne"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "a la juloo",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "ñiŋ juloo",
+      "propuesta": "rose"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "juloo kiling",
+      "propuesta": "feutre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "n na sitoo",
+      "propuesta": "routeur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "a la sitoo",
+      "propuesta": "rugby"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ñiŋ sitoo",
+      "propuesta": "drapoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "sitoo kiling",
+      "propuesta": "saucisse"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "n na bootoo",
+      "propuesta": "saumon"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "a la bootoo",
+      "propuesta": "sardine"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "ñiŋ bootoo",
+      "propuesta": "poêle"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "bootoo kiling",
+      "propuesta": "kesoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "n na mbuusoo",
+      "propuesta": "sofa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "a la mbuusoo",
+      "propuesta": "naafoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "ñiŋ mbuusoo",
+      "propuesta": "duuraño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "mbuusoo kiling",
+      "propuesta": "sous-marin"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "n na sinsinjo",
+      "propuesta": "super-héros"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "a la sinsinjo",
+      "propuesta": "surf"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ñiŋ sinsinjo",
+      "propuesta": "sushi"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "sinsinjo kiling",
+      "propuesta": "tabouret"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "n na keesoo",
+      "propuesta": "taco"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "a la keesoo",
+      "propuesta": "gâteau"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "ñiŋ keesoo",
+      "propuesta": "takisoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "keesoo kiling",
+      "propuesta": "téléphérique"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "n na kaboo",
+      "propuesta": "corde à linge"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "a la kaboo",
+      "propuesta": "tennis"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ñiŋ kaboo",
+      "propuesta": "thermomètre"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "kaboo kiling",
+      "propuesta": "trésor"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "n na barigoo",
+      "propuesta": "laafoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "a la barigoo",
+      "propuesta": "menteño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ñiŋ barigoo",
+      "propuesta": "tonic"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "barigoo kiling",
+      "propuesta": "omelette"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "n na pakeetoo",
+      "propuesta": "kutoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "a la pakeetoo",
+      "propuesta": "tracteur"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "ñiŋ pakeetoo",
+      "propuesta": "trèfle"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "pakeetoo kiling",
+      "propuesta": "tereño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "n na kartonjo",
+      "propuesta": "trompette"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "a la kartonjo",
+      "propuesta": "raisin"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "ñiŋ kartonjo",
+      "propuesta": "niisoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "kartonjo kiling",
+      "propuesta": "voilier"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "n na dumboo",
+      "propuesta": "palanteeroo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "a la dumboo",
+      "propuesta": "robe"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ñiŋ dumboo",
+      "propuesta": "vétérinaire"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "dumboo kiling",
+      "propuesta": "video game"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "n na balootoo",
+      "propuesta": "suusaa"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "a la balootoo",
+      "propuesta": "volcan"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "ñiŋ balootoo",
+      "propuesta": "karootoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "balootoo kiling",
+      "propuesta": "sankoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "n na peesariranjoo",
+      "propuesta": "zoo"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "a la peesariranjoo",
+      "propuesta": "bambaño"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ñiŋ peesariranjoo",
+      "propuesta": "sabot"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "peesariranjoo kiling",
+      "propuesta": "jiridenjiyo"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
-    150
+    "impostorSimilares",
+    0
   ]
 }
 <!-- AUDIT-END -->
