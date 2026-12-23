@@ -174,7 +174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          159
+          239
         ]
       ]
     },
@@ -2280,12 +2280,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 159,
       "original": "Мен эч качан friendzone'до болгон эмесмин",
       "propuesta": "Мен эч качан жактырган адамым мени жөн гана дос катары көргөн абалда калган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Мен анекдот техникалык жактан ойдон чыгарылганга чейин эч качан апыртып айткан эмесмин.",
+      "propuesta": "Мен эч качан окуяны ушунчалык апыртып айтып, аягында ал ойдон чыгарылган жомок болуп кеткен эмес."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "Мен эч качан сабакты калтырган эмесмин, андан кийин алар маанилүү нерсени түшүндүрүшкөндүктөн ачууланчумун.",
+      "propuesta": "Мен эч качан сабакка барбай коюп, анан маанилүү нерсени түшүндүрүшкөнүнө ачууланган эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "Мен эч качан механиктин мага эмнени түшүндүрүп жатканын түшүнүп жаткандай түр көрсөткөн эмесмин, ошондуктан алар мени оңой эле алдагандай сезилбесин.",
+      "propuesta": "Мен эч качан оңой алдап кетсе болот деп ойлошпосун үчүн механиктин түшүндүргөнүн түшүнгөнсүп түр көрсөтпөгөн эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "Мен эч качан жасабаган нерсени актоо үчүн техникалык көйгөйлөрдү жасаган эмесмин.",
+      "propuesta": "Мен эч качан жасабаган ишимди актоо үчүн техникалык көйгөй бар деп калп айткан эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Мени так тааныган адамды эч качан тааныган эмесмин жана алардын ким экенин билбейм.",
+      "propuesta": "Мен эч качан мени тааныган, бирок ким экенин билбеген адамды тааныгандай түр көрсөтпөгөн эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "Мен эч качан менструация учурунда секс кылган эмесмин",
+      "propuesta": "Мен эч качан айыз учурунда секс кылган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "Мен эч качан ажырашкандан кийин эксим менен секс кылган эмесмин",
+      "propuesta": "Мен эч качан ажырашкандан кийин мурунку сүйүктүүм менен секс кылган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Мен эч качан күлкүлүү күч-аракетти сактап калуу үчүн акча короткон эмесмин.",
+      "propuesta": "Мен эч качан болбогон кичинекей аракеттен кутулуш үчүн акча короткон эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Мен эч качан бир күндө кийимге 40 000 сомдон көп короткон эмесмин",
+      "propuesta": "Мен эч качан бир күндө кийимге 20 000 сомдон көп короткон эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "Мен эч качан кайра иштейби деп күткөн нерсени таптаган эмесмин.",
+      "propuesta": "Мен эч качан кайра иштеп кетет деген үмүт менен бир нерсени акырын урган эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "Мен эч качан порно видеону favorites'ке сактаган эмесмин",
+      "propuesta": "Мен эч качан порно видеону тандап алынган видеолорго сактаган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Мен башка азык-түлүк баштыгына эч качан азык-түлүк баштыгын сактаган эмесмин.",
+      "propuesta": "Мен эч качан «Фрунзе» супермаркетинин пакетин ошол эле супермаркеттин башка пакетине салып сактаган эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Мен эч качан үй жаныбары менен сүйлөшкөн эмесмин, алар менин бардык көйгөйлөрүмдү жакшы түшүнүшкөн.",
+      "propuesta": "Мен эч качан үй жаныбарым менен менин бардык көйгөйлөрүмдү түшүнгөндөй сүйлөшкөн эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Мен эч качан биринчисин жүктөө үчүн дээрлик 30 окшош сүрөт тарткан эмесмин.",
+      "propuesta": "Мен эч качан дээрлик бирдей 30 сүрөт тартып, акырында биринчисин жүктөгөн эмесмин."
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Мен эч качан titjob кылган эмесмин жана мага да кылышкан эмес",
+      "propuesta": "Мен эч качан пенисти эмчектин ортосунда кысып мастурбация кылган эмесмин жана меникине да муну кылышкан эмес"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 226,
+      "original": "Мен эч качан парашюттан секирген эмесмин",
+      "propuesta": "Мен эч качан парашют менен секирген эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Мен эч качан банги секиринг менен машыгып көргөн эмесмин",
+      "propuesta": "Мен эч качан арканга байланып бийик жерден секирген эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Мен эч качан sexting кылган эмесмин",
+      "propuesta": "Мен эч качан секстинг кылган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "Мен эч качан snowboard тепкен эмесмин",
+      "propuesta": "Мен эч качан сноуборд тепкен эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 230,
+      "original": "Мен эч качан surf кылган эмесмин",
+      "propuesta": "Мен эч качан сёрфинг менен алектенген эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Мен эч качан topless жүргөн эмесмин",
+      "propuesta": "Мен эч качан топлесс жүргөн эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Мен эч качан Twitchте түз эфир кылган эмесмин",
+      "propuesta": "Мен эч качан Твичте түз эфир кылган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "Мен эч качан striptease кылган эмесмин",
+      "propuesta": "Мен эч качан стриптиз кылган эмесмин"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Тамактын сүрөтүн эч качан тарткан эмесмин, тартып бүткөндө суук болуп калыптыр.",
+      "propuesta": "Мен эч качан тамактын сүрөтүн ушунчалык көпкө тартып, ал муздап калган эмес."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    160
+    240
   ]
 }
 <!-- AUDIT-END -->
