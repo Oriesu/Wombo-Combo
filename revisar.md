@@ -1372,13 +1372,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "propuesta": "Tenis deportivo"
     },
     {
-      "ruta": "ios/game_data_es_CARIBE.json",
-      "lista": "impostorSimilares",
-      "indice": 298,
-      "original": "Chancleta",
-      "propuesta": "Sandalia de dedo"
-    },
-    {
       "ruta": "non_ios/game_data_es_CARIBE.json",
       "lista": "rules",
       "indice": 23,
@@ -2609,13 +2602,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 295,
       "original": "Tenis deportivos",
       "propuesta": "Tenis deportivo"
-    },
-    {
-      "ruta": "non_ios/game_data_es_CARIBE.json",
-      "lista": "impostorSimilares",
-      "indice": 298,
-      "original": "Chancleta",
-      "propuesta": "Sandalia de dedo"
     }
   ],
   "siguiente": null
