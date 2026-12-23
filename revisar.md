@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          159
+          249
         ]
       ]
     },
@@ -280,12 +280,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "לציין 3 סיבות לחצות את הכביש לצד השני",
       "propuesta": "לציין 3 סיבות לצאת עם מישהו או מישהי מאותו המין שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "לציין 3 תשובות למלצר ששואל «מה תרצו?»",
+      "propuesta": "לציין 3 תשובות לברמן ששואל «מה תרצו לשתות?»"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "לציין 3 שימושים לבידה",
+      "propuesta": "לציין 3 שימושים לראש המקלחת"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 177,
+      "original": "לציין את 3 החסרונות הכי גדולים של האדם שמימינך",
+      "propuesta": "לציין את 3 הפגמים הכי גדולים של האדם שמימינך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "לתת לילד 3 הסברים למה מה שהוא ראה כשפתח את הדלת לא היה סקס אוראלי",
+      "propuesta": "לתת לילד שלך 3 תירוצים שישכנעו אותו שמה שראה כשפתח את הדלת לא היה סקס אוראלי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "לציין 3 סיבות לשלוח ניוד שלך",
+      "propuesta": "לציין 3 סיבות לשלוח תמונת עירום שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "תן/י 3 סיבות להסתובב עירום/ה בבית אבות",
+      "propuesta": "לציין 3 סיבות להסתובב עירום/ה בבית אבות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "לציין 3 סיבות לצאת עם האקס/ית של חבר/ה",
+      "propuesta": "לציין 3 סיבות להיפגש עם האקס/ית של חבר/ה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "לציין 3 סיבות להחזיק חבר מכוער",
+      "propuesta": "לציין 3 סיבות שיהיו לך חברים מכוערים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 210,
+      "original": "לציין 3 סיבות להכין אלבום של הניודים שלך",
+      "propuesta": "לציין 3 סיבות להכין אלבום תמונות עירום שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "לציין 3 סיבות להתחבא בשירותים של רכבת או רכבת קלה",
+      "propuesta": "לציין 3 סיבות להתחבא בשירותים של רכבת או של תחנת רכבת"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "לציין 3 סיבות להיות נודיסט/ית",
+      "propuesta": "לציין 3 סיבות להסתובב עירום/ה בפומבי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "לציין 3 סיבות לקחת מלצר/ית הביתה",
+      "propuesta": "לציין 3 סיבות לקחת ברמן/ית הביתה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "לציין 3 סיבות לשכב גם עם האב וגם עם הבן, אבל לא עם רוח הקודש",
+      "propuesta": "לציין 3 סיבות לשכב גם עם האב וגם עם הבן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "לציין 3 דברים יותר אמיתיים מהגוף של משתתפי ריאליטי",
+      "propuesta": "לציין 3 דברים יותר אמיתיים מהציצים המזויפים של משתתפות בריאליטי דייטים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "לציין 3 דברים שבחיים לא תגיד/י לחמות או לחם",
+      "propuesta": "לציין 3 דברים שבחיים לא תגיד/י לחמותך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 244,
+      "original": "לציין 3 דברים שבלעדיהם קשה לך להירדם",
+      "propuesta": "לציין 3 דברים שבלעדיהם לא ישנים טוב"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 247,
+      "original": "לציין 3 דברים שאפשר לנשוך",
+      "propuesta": "לציין 3 דברים שאפשר לחתוך"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    160
+    250
   ]
 }
 <!-- AUDIT-END -->
