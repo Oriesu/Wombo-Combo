@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          479
         ]
       ]
     },
@@ -2036,12 +2036,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 355,
       "original": "მე არასოდეს დამიჭერია ვინმე მასტურბირებით",
       "propuesta": "მე არასოდეს წამისწრია ვინმესთვის მასტურბაციის დროს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "მე არასოდეს მიმიცია სიგნალი სხვა მანქანისთვის მაშინ, როცა სინამდვილეში მე ვაკეთებდი სისულელეს.",
+      "propuesta": "მე არასოდეს დამისიგნალებია სხვა მანქანისთვის მაშინ, როცა შეცდომას სინამდვილეში მე ვუშვებდი."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 361,
+      "original": "მე არასოდეს მიკეთებია რაიმე სახის მოხალისეობა",
+      "propuesta": "მე არასოდეს მიმუშავია მოხალისედ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 372,
+      "original": "არასოდეს გამიკეთებია ორალური სექსი ადამიანზე, რომელიც არ იყო გაპარსული.",
+      "propuesta": "მე არასოდეს გამიკეთებია ორალური სექსი ადამიანისთვის, რომელსაც ინტიმური ადგილები გაპარსული არ ჰქონდა."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 387,
+      "original": "მე არასოდეს გამიკეთებია პრეზერვატივი პირით",
+      "propuesta": "მე არასოდეს ჩამომიცვამს პრეზერვატივი პირით"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 395,
+      "original": "საჯაროდ არასდროს დამიკაწრავს ინტიმურ ნაწილებს",
+      "propuesta": "მე არასოდეს მომიფხანია ინტიმური ადგილები საჯაროდ"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "მე არასოდეს მითქვამს უარი სამეულზე",
+      "propuesta": "მე არასოდეს მითქვამს უარი სამკაციან სექსზე"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "მე არასოდეს შემსხმია ჭიქის შიგთავსი სახეში",
+      "propuesta": "არავის არასოდეს შემოუსხამს სასმელი ჩემთვის სახეში"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 399,
+      "original": "მე არასოდეს მიმიღია საყვედურები მეზობლებისგან ფართის დროს",
+      "propuesta": "მე არასოდეს მიმიღია საყვედური მეზობლებისგან წვეულების დროს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "მე არასოდეს გამიკეთეს ორალური სექსი",
+      "propuesta": "არასოდეს გაუკეთებიათ ჩემთვის ორალური სექსი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "მე არასოდეს გამიკეთეს ორალური ვიდეო თამაშების თამაშისას",
+      "propuesta": "არასოდეს გაუკეთებიათ ჩემთვის ორალური სექსი ვიდეოთამაშების თამაშისას"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "მე არასოდეს გადამიმოწმებია სახელი სამჯერ მობილბანკით გადარიცხვამდე იმის შიშით, რომ უცნობს არ დავფინანსებდი.",
+      "propuesta": "მე არასოდეს გადამიმოწმებია ადრესატის სახელი სამჯერ მობილბანკით გადარიცხვამდე იმის შიშით, რომ ფულს უცნობს გადავურიცხავდი."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "მე არასოდეს დამისრულებია ურთიერთობა მესიჯით",
+      "propuesta": "მე არასოდეს დამისრულებია ურთიერთობა შეტყობინებით"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "მე არასოდეს ვყოფილვარ სიახლეებში",
+      "propuesta": "მე არასოდეს გამოვჩენილვარ საინფორმაციო გამოშვებაში"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "მე არასოდეს გამიკეთებია ოპერაცია",
+      "propuesta": "მე არასოდეს გავუკეთებივარ ქირურგიულ ოპერაციას"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "მე არასოდეს ამიტვირთავს რამე სოციალურ ქსელში, რომ ჩემს ქრაშს ეპასუხა",
+      "propuesta": "მე არასოდეს ამიტვირთავს რამე სოციალურ ქსელში მხოლოდ იმისთვის, რომ იმ ადამიანს ეპასუხა, რომელიც მომწონს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "მე არასოდეს ამიტვირთავს Story და მერე რამდენჯერმე არ შემიმოწმებია ვინ ნახა.",
+      "propuesta": "მე არასოდეს გამომიქვეყნებია ისტორია და მერე რამდენჯერმე არ შემიმოწმებია, ვინ ნახა."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "მე არასოდეს ჩავვარდნილვარ ალკოჰოლურ კომაში",
+      "propuesta": "მე არასოდეს მოვწამლულვარ ალკოჰოლით"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "მე არასოდეს მქონია ფანტაზიები ტელეფონის მფლობელზე",
+      "propuesta": "მე არასოდეს მქონია ფანტაზიები ამ ტელეფონის მფლობელზე"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "მე არასოდეს მქონია ან არ ვყოფილვარ ისეთთან, ვისაც 15 სმ-ზე დიდი პენისი ჰქონდა",
+      "propuesta": "მე არასოდეს მქონია 15 სმ-ზე გრძელი პენისი და არც ვყოფილვარ ადამიანთან, რომელსაც ასეთი ჰქონდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "მე არასოდეს ამკრძალვია კლუბში შესვლა",
+      "propuesta": "მე არასოდეს ამკრძალვია ღამის კლუბში შესვლა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "მე არასოდეს დამჭირვებია ტუალეტში წასვლა ზედმეტად ცხარეს ჭამის მერე",
+      "propuesta": "მე არასოდეს გავქცეულვარ ტუალეტში ზედმეტად ცხარე საჭმლის ჭამის შემდეგ"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    360
+    480
   ]
 }
 <!-- AUDIT-END -->
