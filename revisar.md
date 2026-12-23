@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          74
+          179
         ]
       ]
     },
@@ -5282,12 +5282,747 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 74,
       "original": "ꆏ ... ꃅꄧꀐ？ 考试cheatꀐ？",
       "propuesta": "ꆏꌷꌠꎖꄮꅇꈱꃅꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꈨ或ꂿꊊꀉꂿꀉꄉꉌꂵꃅ？",
+      "propuesta": "ꆏꀿꃀꑍꂷꂣꌠꈨꀋꉬꆏꉜꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꎧ醉后做ꀐꀃꑍ后悔的事？",
+      "propuesta": "ꆏꎧꑱꄮꃅꀐꌠꌤꀃꑍꉌꂵꄸꊰꌠꐥ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "ꆏ ... ꃅꄧꀐ？ 参加ꀐgroup sex？没参加ꀐ的话ꉌꂵꄎ吗？",
+      "propuesta": "ꆏꊿꀉꑌꌋꆀꐊꄉꂣꄧꀐ？ꀋꃅꄧꆏ，ꆏꃅꈁ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꌋꆀonline认识的ꊿdateꀐ？",
+      "propuesta": "ꆏꃷꁨꇬꌧꌠꊿꌋꆀꉂꄉꌥꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꎹꀐ东西？",
+      "propuesta": "ꆏꊵꑵꈐꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "ꆏ ... ꃅꄧꀐ？ cheatꀐ？ꌋꆀꈀꂷ？",
+      "propuesta": "ꆏꅽꉂꌠꊿꏭꅇꈱꄉꉻꊿꐊꄉꂣꄧꀐ？ꈀꄸꌋꆀ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "玩ꀐ电话sex？有就ꉙꉙ。",
+      "propuesta": "ꆏꄆꅇꌌꂣꄧꀐ？ꄧꀐꆏ，ꉪꊇꏭꉉꄡ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "ꆏ ... ꃅꄧꀐ？ 和同sexꃅꀐꉌꂵ？",
+      "propuesta": "ꆏꌺꃰꉬꄮꌺꃰꌋꆀꂣ，ꌋꅪꉬꄮꌋꅪꌋꆀꂣꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꌋꆀꋋꅉ任何ꊿꃅꀐꉌꂵ？",
+      "propuesta": "ꆏꋋꅉꇬꊿꋍꂷꌋꆀꐊꄉꂣꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꇬꀉꂿꀉꄉꌠꇖꀕ ꇬꃅꀐꉌꂵ？",
+      "propuesta": "ꆏꀿꃀꌠꀀꈤꇬꂣꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "ꆏ ... ꃅꄧꀐ？ 在岳ꀉꂿꀉꄉ/公婆的ꇖꀕ ꇬꃅꀐꉌꂵ？",
+      "propuesta": "ꆏꀀꁈꀀꃀꌠꀀꈤꇬꂣꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "ꀐ去一周ꆏꉌꂵꃅ超ꀐ两次吗？",
+      "propuesta": "ꉻꆏꊂꋍꆏꇬꆏꉻꊿꐊꄉꂣꌠꄐꑍꑍꑎꆹꀉꑌꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "ꆏ ... ꃅꄧꀐ？ 在公共场所做ꀐꉌꂵ？",
+      "propuesta": "ꆏꊿꈀꐥꉜꄎꌠꅉꇬꂣꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꃅꀐ关于ꋋꅉ某个ꊿ的春梦？",
+      "propuesta": "ꆏꋋꅉꇬꊿꋍꂷꌋꆀꂣꌠꀀꂼꃅꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "ꋋꅉ... ꐥꀐ？ ꆏꉌꂵꄎꉌꂵꃅꌠꊿ？",
+      "propuesta": "ꋋꅉꇬꆏꂣꏾꌠꊿꐥ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "ꆏ ... ꃅꄧꀐ？ 经常对别ꊿ撒的、关于自己的谎？",
+      "propuesta": "ꆏꅽꀋꏭꅇꈱꍅꃅꉉꌠꐥ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "ꆏ ... ꃅꄧꀐ？ 吸ꀐ别ꊿ的脚？",
+      "propuesta": "ꆏꉻꊿꑭꅿꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "丧尸入侵：ꈀꂷ有地下堡垒，ꈀꂷ最先ꌦ，ꈀꂷ会跟丧尸ꉌꂵꃅ？",
+      "propuesta": "ꂿꀱꄉꇁꌠꊿꅐꇁꀐ：ꈀꄸꃄꈐꏭꉘꅉꐥ，ꈀꄸꇬꂾꌗ，ꈀꄸꂿꀱꄉꇁꌠꊿꌋꆀꂣꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "ꀋꄐ 能付ꎆ回到ꀐ去某个时刻，ꆏꉌꂵꄎ吗？ꈍꑋꎆ、哪个时刻、ꎁꃅꑞ？",
+      "propuesta": "ꆏꎆꎭꄉꀎꈓꄮꋍꄮꀱꄎꆏꈁ？ꎆꈍꑋ、ꑞꄮ、ꒉꄸꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "ꀋꄐ partnerꌋꆀꆏꌠ 好的ꃅꐯcheat，ꆏ 原谅吗？",
+      "propuesta": "ꅽꉂꌠꊿꅽꐋꀨꈻꌠꌋꆀꐊꄉꂣꀐꆏ，ꆏꎳꉆꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "给ꈍꑋꎆꆏ才ꉌꂵꄎ杀一个完全不认识的ꊿ？",
+      "propuesta": "ꆏꊽꋍꂷꌉꌗꄻꎭꌠꎆꈍꑋꈁ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "给ꈍꑋꎆꆏ才ꉌꂵꄎ把眉毛全剃掉？",
+      "propuesta": "ꆏꑓꑐꈀꐥꇖꎭꌠꎆꈍꑋꈁ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "哪一种sex actꆏ觉得自己绝对不会尝试？",
+      "propuesta": "ꉻꊿꐊꄉꂣꄮꌤꑞꑵꆏꈍꄮꑌꀋꃅꎭꄷꉪ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "ꀋꄐ ꆏ是色情演员，会给自己取ꑞ艺名？",
+      "propuesta": "ꆏꉻꊿꂣꌠꄆꑳꇬꎴꃅꌠꊿꉬꆏ，ꂓꎘꑞꑵꄻꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "ꀋꄐ 能回到10年前，ꆏ 改变ꑞ？",
+      "propuesta": "ꆏ10ꈎꂴꆽꀱꄎꆏ，ꑞꄺꀱꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "别ꊿ对ꆏꌠ 哪个印象其实是假的？",
+      "propuesta": "ꉻꊿꆏꅇꂷꅇꑇꌠꑞꑵꏧꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "ꆏꂴꐯꁬ时几岁？",
+      "propuesta": "ꆏꇬꂾꃢꌠꁬꏶꄮꈍꑋꈎꑟꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "ꆏꇬparty上做ꀐ最大胆的事是ꑞ？",
+      "propuesta": "ꆏꊿꐯꏑꎧꅝꈩꀜꄮꈄꀉꑌꃅꀐꌠꌤꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "ꆏ在公共场合做ꀐ最恶心的事是ꑞ？",
+      "propuesta": "ꆏꊿꈀꐥꂴꆽꃅꀐꌠꌤꉌꀋꌒꀉꑌꌠꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "ꆏꅝ醉时做ꀐembarrassing ꀉꑌ的事是ꑞ？",
+      "propuesta": "ꆏꎧꑱꄮꃅꀐꌠꌤꎲꄏꀉꑌꌠꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "别ꊿ要求ꆏꇬꇖꀕ ꇬꃅꀐstrange ꀉꑌ的事是ꑞ？",
+      "propuesta": "ꀀꈤꇬꂣꄮꊿꆏꏭꃅꄻꌠꌤꉌꋲꀕꌠꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "ꆏꌠ 搜索记录里最丢脸的内容ꋭ是ꑞ？",
+      "propuesta": "ꅽꄆꅇꇬꎹꀐꌠꌤꈧꌠꇬꎲꄏꀉꑌꌠꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "ꆏꉌꂵꃅ时发生ꀐembarrassing ꀉꑌ的事是ꑞ？",
+      "propuesta": "ꆏꉻꊿꐊꄉꂣꄮꃅꐛꀐꌠꌤꎲꄏꀉꑌꌠꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "ꀋꄐ 中彩票，ꆏ第一件会做ꑞ？",
+      "propuesta": "ꆏꎆꅰꃅꈩꀜꄉꎆꑌꆏ，ꇬꂾꃅꎭꌠꌤꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "ꑞ最能让ꆏ兴奋？",
+      "propuesta": "ꑞꆏꈬꆹꄻꀉꑌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "ꆏꌠ 近一次ꎹꀐꑞ？怎么ꎹꌠ？",
+      "propuesta": "ꆏꌐꂫꈐꀐꌠꊵꑵꑞꉬ？ꈍꃅꈐꌠ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "ꆏꌠ 近一次在ꄆꅇ上搜的是ꑞ？",
+      "propuesta": "ꆏꄆꅇꇬꌐꂫꎹꀐꌠꊵꑵꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "ꀋꄐ  ---- 身上很臭，ꆏ 怎么办？",
+      "propuesta": "---- ꏝꅿꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "ꀋꄐ 发现ꌊꁈ对ꆏ有意思，ꆏ 怎么办？",
+      "propuesta": "ꅽꈌꑌꆏꉂꌠꆏꌧꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "ꀋꄐ 发现对面邻居每晚都在ꎹꂿꆏ，ꆏ 怎么办？",
+      "propuesta": "ꅽꅶꁉꌠꃷꇎꌋꂱꑱꆏꉘꄉꉜꌠꆏꌧꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "ꀋꄐ ꇬꀉꂿꇖꀕ头柜里发现vibrator，ꆏ 怎么办？",
+      "propuesta": "ꅽꀉꂿꀀꈤꁆꇬꊜꌠꂣꌠꏦꌤꎹꑌꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "ꀋꄐ ꇬnightclub里撞见ꆏꀉꂿ，ꆏ 怎么办？",
+      "propuesta": "ꆏꌋꎧꅝꀛꐂꌠꑳꇬꅽꀉꂿꌥꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "ꀋꄐ ꆏ误把nude发进班级群或ꌤꃅ群，而且删不掉，ꆏ 怎么办？",
+      "propuesta": "ꆏꅽꀠꅪꁰꒌꌷꐋꁥꀋꉬꆏꑘꁨꁥꏭꀋꉪꄉꎭꀐꄉꍀꀋꄎꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "ꀋꄐ 半夜躺在ꇖꀕ ꇬꈨ有ꊿꇬꀉꄉꂷ里ꎹ东西，ꆏ 怎么办？",
+      "propuesta": "ꌊꁁꄮꆏꀀꈤꇬꏀꄉꅽꀁꇬꊿꊵꑵꈐꌠꈨꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "ꀋꄐ ꆏ有一天变成另一个sex别，ꆏ ꃅꑞ？",
+      "propuesta": "ꑍꋍꑍꆏꌺꃰꉬꄉꌋꅪꐛ，ꌋꅪꉬꄉꌺꃰꐛꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "ꀋꄐ ꆏꌠ 兄弟姐妹的partner来撩ꆏ，ꆏ 怎么办？",
+      "propuesta": "ꅽꄂꆏꄂꃀꌠꉂꌠꊿꆏꏭꉂꄻꎭꃅꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "ꀋꄐ 抓到ꀉꂿꀉꄉ其中一方cheat，ꆏ 怎么办？",
+      "propuesta": "ꆏꀿꃀꑍꂷꇬꋍꂷꉻꊿꐊꄉꂣꌠꉜꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "ꀋꄐ ꐥꊿ拿ꆏꌠ 大的secret勒索ꆏꋍꆪ薪ꒉ，ꆏ 怎么办？",
+      "propuesta": "ꊿꋍꂷꅽꅇꂷꉘꌠꀉꒉꌠꉻꊿꏭꉉꎭꄷꉉꄉꆏꎆ 67,000 CNY ꀋꎭꆏꉉꎭꄷꉉꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "ꀋꄐ ꐥꊿ告诉ꆏ要生三胞胎，ꆏ 怎么办？",
+      "propuesta": "ꊿꋍꂷꆏꌺꌕꂷꐊꄉꒆꎭꄷꉉꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "ꀋꄐ 发现自己在不知情的情况下和二代表ꁬꑌꀐ，ꆏ 怎么办？",
+      "propuesta": "ꆏꀋꌧꄉꅽꀊꎆꈧꌠꋍꂷꌋꆀꐊꄉꂣꀐꌠꌧꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "ꀋꄐ 拿到远方的梦想ꌤꃅ、必须放下一切搬ꀐ去，ꆏ 怎么办？",
+      "propuesta": "ꆏꈜꀉꑌꇬꅽꑘꁨꉂꀉꑌꌠꑌꄉꊵꑵꈀꐥꄉꌊꁧꑟꌶꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "ꀋꄐ ꐥꊿ给ꆏꋍꆪ薪ꒉ，让ꆏꇬ100个ꊿ面前脱衣舞，ꆏ 怎么办？",
+      "propuesta": "ꊿꋍꂷꆏꏭꎆ 33,500 CNY ꌞꄉꊿ100ꂷꂴꆽꃢꈜꁌꄉꀛꐂꄻꎭꄷꉉꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "ꀋꄐ ꃅꐯꎆꀕꌠꏯꆏ告白，ꆏ 怎么办？",
+      "propuesta": "ꅽꐋꀨꈻꌠꆏꉂꄷꉉꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "ꀋꄐ partner要ꆏ纹ꋍꂓ，ꆏ 怎么办？",
+      "propuesta": "ꅽꉂꌠꊿꋌꂓꅽꇭꀧꇬꁱꄻꎭꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "ꀋꄐ ꂴꐯ去岳ꀉꂿꀉꄉ/公婆ꀉꄉꂷ就把ꉜꊰꅉ堵了，ꆏ 怎么办？",
+      "propuesta": "ꆏꇬꂾꃢꌠꀀꁈꀀꃀꌠꀁꇬꁧꄮꅊꁧꒉꅉꇬꇉꄻꆏ，ꆏꃅꑞ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "ꆏꌠ ꅊꇈ哪个ꌩꏪꊿ安静一阵子？",
+      "propuesta": "ꈩꀜꊿꈀꄸꄮꋍꄮꅇꀋꉉꄻꏾ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "哪个ꌩꏪꊿꄡꑟ关进ꑌꊂ园？",
+      "propuesta": "ꈩꀜꊿꈀꄸꇙꇙꉜꅉꇬꎤꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "ꃅꊭ哪个部位最能让ꆏ兴奋？",
+      "propuesta": "ꇭꀧꇬꅉꑞꑵꆏꈬꆹꄻꀉꑌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "为了救其他ꊿ，ꆏ 牺牲ꋋꅉꈀꂷ？",
+      "propuesta": "ꉻꊿꈀꐥꎴꎆꃅꆏꋋꅉꇬꈀꄸꌗꄻꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "ꆏ怎么ꂿthreesome？",
+      "propuesta": "ꊿꌕꂷꐊꄉꂣꌠꆏꈍꃅꉪ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "ꆏ觉得 ---- 宁愿每句话结尾都骂ꊿ，还是每句话都打一个嗝？",
+      "propuesta": "---- ꅇꇬꂱꑱꂫꇬꏿꉉꌠꑎꆹꅇꇬꂱꑱꇬꃛꆺꌦꅐꌠꈀꑵꌋꎭꄷꆏꉪ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "ꆏ宁愿为了没做ꀐ的事坐牢，还是让ꃅꐯ为了ꆏꃅꀐ的事坐牢？",
+      "propuesta": "ꆏꀋꃅꀋꉆꌠꌤꎆꃅꏦꑳꇬꐥꌠꑎꆹꅽꐋꀨꆏꃅꀐꌠꌤꎆꃅꏦꑳꇬꐥꄻꌠꈀꑵꌋꎺ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "ꋋꌩꏪ里ꆏꌠ 怕抽到ꑞꅲ题？",
+      "propuesta": "ꈩꀜꋋꂷꇬꅇꂷꑞꑵꅲꎭꌠꆏꏸꏦꀉꑌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "ꆏ 选ꑞ超能力？",
+      "propuesta": "ꆏꊋꑌꀋꂿꑘꌠꑞꑵꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "ꆏꉌꂵ别ꊿꇖꀕ ꇬ对ꆏꉙꑞ？",
+      "propuesta": "ꀀꈤꇬꂣꄮꉻꊿꆏꏭꅇꂷꑞꑵꉉꌠꆏꉂ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "ꆏꉌꂵꑞ类型的色情内容？",
+      "propuesta": "ꉻꊿꂣꌠꄆꑳꑞꑵꆏꉂ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "ꆏ觉得ꋋꅉꈀꂷ的最大、ꈀꂷ的最小、ꈀꂷ的最丑？",
+      "propuesta": "ꈩꀜꊿꋋꈨꇬꈀꄸꌠꀉꒉꀉꑌ，ꈀꄸꌠꀄꊭꀉꑌ，ꈀꄸꌠꃠꀉꑌꄷꆏꉪ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "这群ꊿ里ꈀꂷ最聪明、ꈀꂷ最好ꂿ、ꈀꂷ最好ꇢ？",
+      "propuesta": "ꊿꋋꁥꇬꈀꄸꀑꁮ，ꈀꄸꉜꌒ，ꈀꄸꌓꋗꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "ꈀꂷ最ꋭ第一个ꌦ？会怎么ꌦ？",
+      "propuesta": "ꈀꄸꇬꂾꌗꎭꄷꆏꉪ？ꑞꃅꌗꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "ꀋꄐ 给ꆏ足以改变ꊿ生的一大笔ꎆ，ꆏ ꌋꆀpartnerbreak up吗？",
+      "propuesta": "ꆏꏭꎆ 6,700,000 CNY ꌞꆏ，ꅽꉂꌠꊿꌋꆀꎼꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "指出ꆏ觉得身材最好的ꌩꏪꊿ",
+      "propuesta": "ꇭꀧꉜꌒꀉꑌꌠꈩꀜꊿꏭꇇꏸꐕꄡ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "ꀋꄐ ꑞꍮꊪ都买得起，ꆏ 选哪一辆？",
+      "propuesta": "ꆏꍮꊪꑞꑌꃼꄎꆏ，ꑞꂷꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "ꀋꄐ 对ꌊꁈꉙꑞ都不会有后果，ꆏ ꉙꑞ？",
+      "propuesta": "ꆏꅽꈌꑌꏭꑞꉉꑌꊂꐨꀋꐥꆏ，ꑞꉉꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "ꀋꄐ 能当其他ꌩꏪꊿ中的一个ꊿ一天，ꆏ 选ꈀꂷ？",
+      "propuesta": "ꆏꉻꈩꀜꊿꋍꂷꃅꑍꋍꑍꐥꄎꆏ，ꈀꄸꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "ꀋꄐ 现实中的任何ꑌꊂ都能当宠物，ꆏ 选ꑞ？ꎁꃅꑞ？",
+      "propuesta": "ꆏꇙꇙꑞꑌꑌꃅꐥꄎꆏ，ꑞꑵꌋꎭ？ꒉꄸꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "ꀋꄐ 能和任何名ꊿꉌꂵꃅ，ꆏ选ꈀꂷ？",
+      "propuesta": "ꆏꂓꅑꌠꊿꈀꄸꌋꆀꑌꂣꄎꆏ，ꈀꄸꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "ꀋꄐ 余生只能ꋩ一道菜，ꆏ选ꑞ？",
+      "propuesta": "ꆏꈎꊂꇬꋚꋍꑵꄡꋠꄎꆏ，ꑞꑵꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "ꀋꄐ 要困在一座岛上3天，ꆏ 带哪个ꌩꏪꊿ？",
+      "propuesta": "ꆏꄄꁁꎰꆈꇬꊿꀋꐥꌠꃅꄷꋍꂷꇬꑍꌕꑍꐥꑟꌶꆏ，ꈩꀜꊿꈀꄸꌊꁧꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "ꀋꄐ ex拍porno，ꆏ ꂿ吗？",
+      "propuesta": "ꅽꉻꉂꌠꊿꂣꌠꄆꑳꍑꆏ，ꆏꉜꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "ꀋꄐ 必须和一名ꌩꏪꊿdate，ꆏ 选ꈀꂷ？",
+      "propuesta": "ꆏꈩꀜꊿꋍꂷꌋꆀꉂꄉꌥꄎꆏ，ꈀꄸꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "ꀋꄐ 必须开一ꀉꄉꂷ店，ꆏ 卖ꑞ？",
+      "propuesta": "ꆏꊵꑵꃼꅉꋍꅉꁉꑟꌶꆏ，ꑞꑵꃼꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "ꀋꄐ 五感必须失去一种，ꆏ 选哪一种？",
+      "propuesta": "ꆏꑓ、ꅳ、ꉐꆂ、ꇇꌋꆀꆹꅫꄎꌠꉬꑵꇬꋍꑵꀋꐥꄉꐥꑟꌶꆏ，ꑞꑵꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "ꀋꄐ 必须靠违法方式赚ꎆ，ꆏ 怎么做？",
+      "propuesta": "ꆏꏦꃤꀋꉈꊪꄉꎆꑌꑟꌶꆏ，ꈍꃅꃅꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "ꀋꄐ 必须舔ꋋꅉ一名ꌩꏪꊿ的乳头，ꆏ选ꈀꂷ？",
+      "propuesta": "ꈩꀜꊿꋍꂷꌠꀉꆂꀑꉐꆂꌌꐛꑟꌶꆏ，ꈀꄸꌠꌋꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "ꀋꄐ ꌺꇖ可以取ꃅꄷ上任何ꂓ，ꆏ 取ꑞ？",
+      "propuesta": "ꆏꋧꃅꇬꃅꄷꋍꂷꂓꌌꅽꀉꑳꂓꄻꑟꌶꆏ，ꑞꂓꄻꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "ꀋꄐ 必须和一名ꌩꏪꊿꑌ，ꆏ 选ꈀꂷ？ꎁꃅꑞ？",
+      "propuesta": "ꆏꈩꀜꊿꋍꂷꌋꆀꐊꄉꂣꑟꌶꆏ，ꈀꄸꌋꎭ？ꒉꄸꑞꉬ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "ꀋꄐ 每搞ꀐ一个ꊿ就能拿到8ꎆꃀ，ꆏꀃꑍ买得起ꑞ？",
+      "propuesta": "ꆏꊿꋍꂷꌋꆀꁬꏶꀐꄮꑌꎆ 7 CNY ꑌꆏ，ꀃꑍꑞꃼꄎ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "ꀋꄐ ꆏ有一项吉尼斯ꃅꄷ纪录，会是ꑞ？",
+      "propuesta": "ꆏ Guinness World Records ꌋꆀꋧꃅꌐꋍꑵꐥꆏ，ꑞꑵꉬꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "给ꆏ一周salary，ꆏꉌꂵꄎꋩ一只蟑螂吗？最低ꈍꑋꎆ肯ꋩ？",
+      "propuesta": "ꆏꏭꎆ 2,000 CNY ꌞꆏ，ꁮꋍꂷꋠꈁ？ꎆꈍꑋꌞꆏꋠꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "ꆏꉌꂵ被anal sex吗？",
+      "propuesta": "ꆏꁓꅔꐬꇬꁜꊐꌠꉂ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "ꉌꂵꃅ时... ꐥꀐ？ ꊿvomitꀐ口ꒉꇬꆏ身上，或者ꆏvomitꀐ别ꊿ？",
+      "propuesta": "ꉻꊿꐊꄉꂣꄮꊿꆏꏭꈂꒉꁌꄧꀐ，ꀋꉬꆏꆏꉻꊿꏭꈂꒉꁌꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "ꆏ ... ꃅꄧꀐ？ 被school开除ꀐ？",
+      "propuesta": "ꆏꌷꅉꇬꄉꅐꁧꄻꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꂿporno时被抓ꀐ？",
+      "propuesta": "ꆏꉻꊿꂣꌠꄆꑳꉜꄮꊿꆏꉜꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "ꆏ ... ꃅꄧꀐ？ 把东西塞进ꀐꈁꁧ？",
+      "propuesta": "ꆏꁓꅔꐬꇬꊵꑵꊐꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "ꆏ ... ꃅꄧꀐ？ ꂿ着exꌠphotomasturbateꀐ？",
+      "propuesta": "ꆏꉻꉂꌠꊿꁰꒌꉜꄉꀋꏭꇇꌌꈬꆹꄻꄧꀐ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "ꀋꄐ partner是色情演员，ꆏ介意吗？",
+      "propuesta": "ꅽꉂꌠꊿꉻꊿꂣꌠꄆꑳꇬꎴꃅꌠꉬꆏ，ꆏꉌꂵꄸ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "ꆏ每次ꇁꄿꉜꊰꅉ前都会洗手吗？",
+      "propuesta": "ꆏꅊꁧꒉꅉꄉꅐꁧꂴꆽꍅꃅꇇꋌ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "ꆏ 在洗澡时pee吗？",
+      "propuesta": "ꆏꒈꋌꄮꍂꄻ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "在公共场合ꉌꂵꃅ会让ꆏ兴奋吗？",
+      "propuesta": "ꊿꈀꐥꂴꆽꉻꊿꐊꄉꂣꌠꆏꈬꆹꄻ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "给ꆏꋍꈨ薪ꒉ，ꆏꉌꂵꄎ把 ---- 的脸纹在身上吗？",
+      "propuesta": "ꆏꏭꎆ 335,000 CNY ꌞꆏ，---- ꌠꑊꅽꇭꀧꇬꑴꁱꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "ꆏ ꌋꆀꃅꐯꌠpartnerꉌꂵꃅ吗？",
+      "propuesta": "ꆏꅽꐋꀨꋍꂷꌠꉂꌠꊿꌋꆀꂣꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "ꆏ 和同sexꉌꂵꃅ吗？",
+      "propuesta": "ꆏꌺꃰꉬꄮꌺꃰꌋꆀꂣ，ꌋꅪꉬꄮꌋꅪꌋꆀꂣꎭ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "ꆏ ... ꃅꄧꀐ？ 一个ꈀꂷ都不ꌧꌠsecret？",
+      "propuesta": "ꆏꅇꂷꉘꌠꈀꄸꑌꀋꌧꌠꐥ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "ꆏ们一起去party：ꈀꂷ最先ꑌ着，ꈀꂷ会ꎧ精中毒，ꈀꂷ会和主ꊿꉌꂵꃅ？",
+      "propuesta": "ꆏꊇꈀꐥꊿꐯꏑꎧꅝꈩꀜꅉꁧ：ꈀꄸꇬꂾꏀ，ꈀꄸꎧꅝꀉꑌꄉꆅꐥ，ꈀꄸꑌꂾꌋꆀꐊꄉꂣ？"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "ꆏ porno ꂿꅀ？",
+      "propuesta": "ꆏꉻꊿꂣꌠꄆꑳꉜꅀ？"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    75
+    "retos",
+    0
   ],
   "pendientesLinguisticos": {
     "descripcion": "El nuosu (ii_CN) presenta sustituciones de vocabulario incorrectas y mezcla sistemática de caracteres Han, inglés y silabario yi. La revisión de tramos incluye correcciones léxicas contrastadas con Ma/Walters (2008), CLDR y gramática, pero la redacción completa de muchas frases, en particular terminología sexual y tecnológica, aún no puede considerarse validada. Los índices siguientes son casos de codeswitching residual detectados en el tramo revisado; no son todos los posibles problemas de naturalidad.",
