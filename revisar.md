@@ -258,6 +258,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -11461,11 +11467,298 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "हम यात्रा दिखावा करबाक लेल सोशल मीडिया कहियो इस्तेमाल नहि करैत",
       "propuesta": "हम अपन यात्राक देखाबा करबाक लेल सोशल मीडिया कहियो इस्तेमाल नहि करैत छी"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "तोँ आ ---- बोतल उलट करू। जे पहिने कर ले ओ दोसर केँ पिआबय",
+      "propuesta": "तोँ आ ---- बोतल फ्लिप करू: बोतल उछालि सीधा खड़ा करू। जे पहिने करि लेत ओ दोसर केँ पियाओत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "सभ सांस रोकें। जे सभसँ अन्तिम मे फेर सांस लेब शुरू करय, ओकर अलावा सभ पिउ",
+      "propuesta": "सभ साँस रोकू। जे सभसँ अन्तिम मे फेर साँस लेत ओकर अलावा सभ पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "जँ तोरा लगैत अछि एतय कोनोक नाम बहुत बेवकूफ़ अछि तँ 3 घूँट पिउ",
+      "propuesta": "जँ तोरा लगैत अछि जे एतय केकरो नाम बहुत घटिया अछि तँ 3 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "फोनक सभसँ पैघ आदी पिउ",
+      "propuesta": "फोनक सभसँ पैघ लती खेलाड़ी पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "सभसँ छोट खेलाड़ी पिउ—छोट पैकेट, पैघ धमाका",
+      "propuesta": "सभसँ छोट कद वला खेलाड़ी पीयत—शायद किछु नमहर भऽ जाय"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "सभसँ पैघ जुआरी पिउ",
+      "propuesta": "सभसँ बेसी मुकाबला करय वला खेलाड़ी पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "सभसँ अनाकर्षक खेलाड़ी पिउ",
+      "propuesta": "सभसँ बदसूरत खेलाड़ी पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "सभसँ खराब संगीत स्वाद वला पिउ",
+      "propuesta": "जेकर संगीतक पसिन सभसँ खराब अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "सभसँ नीक संगीत स्वाद वला पिउ",
+      "propuesta": "जेकर संगीतक पसिन सभसँ नीक अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "जे अपन पार्टनरक अलावा कोनो लोक केँ सभसँ हाल मे चुम्मा केने छी ओ पिउ",
+      "propuesta": "जे अपन पार्टनरक अलावा केकरो सभसँ हाल मे चुम्मा कएने अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "जे सभसँ हाल मे कंडोम खरीदे अछि ओ पिउ",
+      "propuesta": "जे सभसँ हाल मे कंडोम कीनने अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "जे सभसँ हाल मे मेसेज भेजा अछि ओ पिउ",
+      "propuesta": "जे सभसँ हाल मे मेसेज पठौने अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "जे सभसँ हाल मे कार मे सेक्स केने छी ओ पिउ",
+      "propuesta": "जे सभसँ हाल मे कार मे सेक्स कएने अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "जे सभसँ हाल मे तीनगुना चुम्मा केने छी ओ पिउ",
+      "propuesta": "जे सभसँ हाल मे तीन लोक मिलि चुम्मा कएने अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "सभसँ गुदगुदीदार खेलाड़ी पिउ",
+      "propuesta": "जेकरा सभसँ बेसी गुदगुदी लगैत अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "जकर एक्स सभसँ डरावना अछि ओ पिउ",
+      "propuesta": "जेकर एक्स सभसँ बदसूरत अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "क्रिकेट प्रशंसक पिउ",
+      "propuesta": "फुटबॉलक प्रशंसक सभ पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "धूम्रपान करयवला पीबैत अछि।",
+      "propuesta": "जे सिगरेट पीबैत अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "मीन राशिक लोक पीबैत छथि।",
+      "propuesta": "मीन राशिक लोक पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "175 cm सँ लंबे सभ लोक पिउ",
+      "propuesta": "175 सेंटीमीटर सँ नमहर सभ लोक पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "175 cm सँ छोट सभ लोक पिउ",
+      "propuesta": "175 सेंटीमीटर सँ छोट सभ लोक पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "जिनकर चेहरे पर कोनो सेहो फेशियल बाल अछि ओ पिउ",
+      "propuesta": "कोनो किसिमक दाढ़ी वला सभ लोक पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "जिनकर पास गाड़ी चलाब लाइसेंस अछि ओ पिउ",
+      "propuesta": "जेकरा लग ड्राइविंग लाइसेंस अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "जिनकर मोबाइल स्क्रीन टूटल वा खरोंचल अछि ओ पीबैत छथि।",
+      "propuesta": "जेकर मोबाइलक स्क्रीन टूटल वा खरोंचल अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "जिनकर पालतू अछि ओ पिउ",
+      "propuesta": "जेकरा लग पालतू जनावर अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "अविवाहित लोक पीबैत अछि।",
+      "propuesta": "जे सिंगल अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "जकर नाम मे «अ» अछि ओ पिउ",
+      "propuesta": "जेकर नाम मे अ वा आ केर आवाज अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "जकर नाम मे «आ» अछि ओ पिउ",
+      "propuesta": "जेकर नाम मे ए केर आवाज अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "जकर नाम मे «इ» अछि ओ पिउ",
+      "propuesta": "जेकर नाम मे इ वा ई केर आवाज अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "जकर नाम मे «ई» अछि ओ पिउ",
+      "propuesta": "जेकर नाम मे ओ केर आवाज अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "जकर नाम मे «उ» अछि ओ पिउ",
+      "propuesta": "जेकर नाम मे उ वा ऊ केर आवाज अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "अगिला बारी मे जे हंसे आ जे कोनो आ केँ हंसाए, दुनू पिउ",
+      "propuesta": "अगिला बारी मे जे हँसत आ जे केकरो हँसाओत—दुनू पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "काले बाल वला पिउ",
+      "propuesta": "करिया वा गाढ़ रंगक केश वला सभ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "80 kg सँ बेसी वजन वला अपन गिलास खत्म करय",
+      "propuesta": "80 किलो सँ बेसी वजन वला अपन पूरा गिलास पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "70 kg सँ कम वजन वला पिउ",
+      "propuesta": "70 किलो सँ कम वजन वला सभ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "हल्की त्वचा रंग वला पिउ",
+      "propuesta": "गोर चमड़ी वला सभ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "सभ खेलाड़ीक उपनाम कहू। हर गलती पर 1 घूँट",
+      "propuesta": "सभ खेलाड़ीक सरनेम कहू। हर गलती पर 1 घूँट पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "कोनो फिल्म बाजू। जे नहि देखी ओ पिउ",
+      "propuesta": "कोनो फिल्मक नाम बाजू। जे नहि देखने अछि ओ पीयत"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "घड़ी पहनी अछि तँ पिउ",
+      "propuesta": "घड़ी पहिरने छह तँ पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "अंगूठी पहनी अछि तँ पिउ",
+      "propuesta": "आँगुर मे अँगूठी पहिरने छह तँ पीबू"
+    },
+    {
+      "ruta": "non_ios/game_data_mai.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "फोन सामने दिखाई दे रहल अछि तँ पिउ",
+      "propuesta": "तोहर फोन सामने देखाइ दैत अछि तँ पीबू"
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "impostorComunes",
     0
   ]
 }
