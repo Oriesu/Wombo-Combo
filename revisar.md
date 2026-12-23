@@ -146,7 +146,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -1247,11 +1284,466 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 278,
       "original": "Ingveriõlu",
       "propuesta": "Ingverilimonaad"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "Maksu- ja Tolliamet kehtestas erimaksu: iga mängija võtab ühe riideeseme seljast ja on ilma selleta mängu lõpuni.",
+      "propuesta": "Maksuamet kehtestas erimaksu: iga mängija võtab ühe riideeseme seljast ja on ilma selleta mängu lõpuni."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Öelge kordamööda animeid.",
+      "propuesta": "Nimetage kordamööda animesarju."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Öelge kordamööda reklaamlauseid.",
+      "propuesta": "Nimetage kordamööda reklaamlauseid."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Öelge kordamööda alkoholibrände.",
+      "propuesta": "Nimetage kordamööda alkoholimarke."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Öelge kordamööda esemeid, mida võiks voodis kasutada.",
+      "propuesta": "Nimetage kordamööda esemeid, mida saaks voodis kasutada."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Öelge kordamööda videomängusarju.",
+      "propuesta": "Nimetage kordamööda videomängusarju."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Meenuta eelmise 3 vooru küsimusi, lauseid või ülesandeid.",
+      "propuesta": "Meenuta viimase kolme mängukorra küsimusi, väiteid või ülesandeid."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Nimeta 3 halba laulu, mille sõnu kõik teavad.",
+      "propuesta": "Nimeta 3 sitaks halba laulu, mille sõnu kõik teavad."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nimeta 3 asja, mis on võltsimad kui Instagrami telefoniloos.",
+      "propuesta": "Nimeta 3 asja, mis on võltsimad kui Instagrami tasuta telefonide loosimised."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Nimeta 3 asja, mida kingiksid inimesele, kes sulle meeldib.",
+      "propuesta": "Nimeta 3 asja, mida kingiksid inimesele, kellega oled kohtamas käinud."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 45,
+      "original": "Nimeta 3 asja, mida võiksid oma tagumikku peita.",
+      "propuesta": "Nimeta 3 asja, mida võiksid oma pärakusse peita."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Nimeta 3 väljendit selle kohta, et sul on räme sitt häda.",
+      "propuesta": "Nimeta 3 väljendit selle kohta, et sul on räigelt sitahäda."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Nimeta 3 viisi, kuidas väljas tasuta juua saada.",
+      "propuesta": "Nimeta 3 viisi, kuidas peol tasuta juua saada."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nimeta 3 märki, mille järgi tunned ära mehe, kes teeskleb huvi ainult seksi pärast, või naistemehe.",
+      "propuesta": "Nimeta 3 viisi, kuidas naistemeest ära tunda."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nimeta 3 tüüpilist lauset, mida baarmen õlut kraanist lastes ütleb.",
+      "propuesta": "Nimeta 3 tüüpilist lauset, mida üks suur flirtija kasutab."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "Nimeta 3 sama suurt valet nagu „ma juba tulen“.",
+      "propuesta": "Nimeta 3 sama suurt valet nagu „ma juba hakkan tulema“."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Nimeta 3 põhjust, miks matustel kõvaks minna.",
+      "propuesta": "Nimeta 3 põhjust, miks matusebüroos kõvaks minna."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Nimeta 3 eset, mida võiksid tagumikuvahesse toppida.",
+      "propuesta": "Nimeta 3 eset, mida võiksid torumehe tagumikuvahesse pista."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Nimeta 3 inimest, kes peaksid minema Türki juuksesiirdamisele.",
+      "propuesta": "Nimeta 3 inimest, kes peaksid Türgis juuksesiirdamisel käima."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nimeta 3 põhjust, miks oma Instagrami story'd kellegi eest peita.",
+      "propuesta": "Nimeta 3 põhjust, miks oma Instagrami lugusid kellegi eest peita."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nimeta 3 põhjust, miks muudaksid oma seksuaalset orientatsiooni.",
+      "propuesta": "Nimeta 3 põhjust, miks käiksid kohtamas samast soost inimesega."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Nimeta 3 testi, mille negatiivne tulemus teeb sind õnnelikuks.",
+      "propuesta": "Nimeta 3 testi, mille tulemus peaks olema negatiivne."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Nimeta 3 põhjust, miks palja ülakehaga päevitada.",
+      "propuesta": "Nimeta 3 põhjust, miks palja ülakehaga ringi käia."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Nimeta 3 põhjust, miks vallalisena tõsielusaatesse minna.",
+      "propuesta": "Nimeta 3 põhjust, miks minna tõsielusaatesse, teeseldes, et oled vallaline."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Nimeta 3 põhjust, miks magada nii isa kui pojaga, aga mitte Püha Vaimuga.",
+      "propuesta": "Nimeta 3 põhjust, miks magada nii isa kui ka pojaga."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Nimeta 3 reaktsiooni, kui partner kingib sulle strap-on'i.",
+      "propuesta": "Nimeta 3 reaktsiooni, kui partner kingib sulle vööle kinnitatava dildo."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Näita 3 mängijat, kes vajavad kõige rohkem seksi.",
+      "propuesta": "Nimeta 3 mängijat, kes vajavad kõige rohkem seksi."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Nimeta 3 asja, mis võivad kasvada ilma, et neid puudutaksid.",
+      "propuesta": "Nimeta 3 asja, mida saad ilma puudutamata suuremaks teha."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "Nimeta 3 asja, mida sulle meeldib, kui sinuga tehakse.",
+      "propuesta": "Nimeta 3 asja, mida sulle meeldib lasta endaga teha."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Nimeta pornostaar olemise 3 miinust.",
+      "propuesta": "Nimeta pornostaariks olemise 3 miinust."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "Nimeta 3 märki, et tal on väike.",
+      "propuesta": "Nimeta 3 märki, et tal on väike peenis."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "Nimeta 3 märki, et tal on hiiglaslik.",
+      "propuesta": "Nimeta 3 märki, et tal on hiiglaslik peenis."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Kes on like'ide pärast kõige rohkem kinnisidees?",
+      "propuesta": "Kes on sotsiaalmeedias meeldimiste kogumisest kõige rohkem kinnisidees?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Kes laseks kõige tõenäolisemalt genitaalidesse piercing'u teha?",
+      "propuesta": "Kes laseks kõige tõenäolisemalt endale suguelunditesse needi panna?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kes hakkaks kõige tõenäolisemalt sugar baby'ks?",
+      "propuesta": "Kes hakkaks kõige tõenäolisemalt jõuka inimese ülalpeetavaks armukeseks?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Kes jääks kõige tõenäolisemalt „Squid Game'is“ ellu?",
+      "propuesta": "Kes jääks kõige tõenäolisemalt „Kalmaarimängus“ ellu?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Kellel on kõige tõenäolisemalt seksuaalfunktsiooni häire?",
+      "propuesta": "Kellel on kõige tõenäolisemalt seksuaalprobleeme?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Kas jooksid pigem shot'i karvasest nabast või suudleksid keelega hambutut inimest?",
+      "propuesta": "Kas jooksid pigem pitsi kanget jooki karvasest nabast või suudleksid keelega hambutut inimest?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Kas paneksid pigem kogemata like'i oma eksi vanale pildile või saadaksid kogemata alastipildi töö WhatsAppi gruppi?",
+      "propuesta": "Kas märgiksid pigem kogemata oma eksi vana pildi meeldivaks või saadaksid kogemata alastipildi töö WhatsAppi gruppi?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Kas oleksid pigem väga hästi tasustatud tutvuste kaudu tööle saanud tüüp, keda kõik vihkavad, või rügaksid Aafrikas lapsi päästes sandikopikate eest, ilma et keegi su tööd tunnustaks?",
+      "propuesta": "Kas oleksid pigem tänu tutvustele väga hästi tasustatud tööl, kus kõik sind vihkavad, või rügaksid abivajavaid lapsi päästes sandikopikate eest, ilma et keegi su tööd tunnustaks?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Kas sa eelistaksid magada kaheksa tundi kümne minuti jooksul, kuid ärkaksid üles hüüdes \"Ma olen röster!\" vahetpidamata järgmised kolmkümmend minutit või ei pea kunagi magama, vaid pead iga päev kaks tundi paigal lamama nagu mannekeen?",
+      "propuesta": "Kas magaksid pigem kümne minutiga kaheksa tundi und täis, kuid peaksid ärgates veel kolmkümmend minutit karjuma „Ma olen röster!“, või ei peaks sa kunagi magama, kuid peaksid iga päev kaks tundi mannekeenina liikumatult seisma?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Kas saate muutuda nähtamatuks millal iganes soovite, kuid teie riided on endiselt nähtavad, või kas saate kõndida läbi seinte, kuid anda seda tehes häirekella?",
+      "propuesta": "Kas saaksid pigem muutuda nähtamatuks, millal tahad, kuid su riided jääksid nähtavaks, või kõndida läbi seinte, kuid iga kord käivituks häire?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Kas teil on võimalus kord päevas viis minutit ajas tagasi minna, kuid tibu jälitab teid järgmised 24 tundi või saate viis minutit päevas aega peatada, kuid jääte seda tehes täiesti paljaks?",
+      "propuesta": "Kas saaksid pigem kord päevas viis minutit ajas tagasi minna, kuid kana jälitaks sind järgmised 24 tundi, või saaksid viis minutit päevas aega peatada, kuid kaotaksid iga kord kõik kehakarvad?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Lennata, kuid ainult kõndiva inimese kiirusega või teleportreeruda, kuid alati kanana riietatuna ilmuda?",
+      "propuesta": "Kas saaksid pigem lennata, kuid ainult kõndiva inimese kiirusega, või teleportreeruda, kuid ilmuksid alati kanakostüümis?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Et iga kord, kui ruumi sisenete, mängib tsirkusemuusika või iga kord, kui lahkute, kõik kohalviibijad aplodeerivad kergendatult?",
+      "propuesta": "Kas iga kord ruumi sisenedes mängiks pigem tsirkusemuusika või aplodeeriksid kõik ruumist lahkudes kergendatult?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Et iga kord, kui aevastad, kukuvad püksid alla või et iga kord haigutades karjud nagu kits?",
+      "propuesta": "Kas sul kukuksid pigem iga aevastusega püksid alla või karjuksid iga haigutuse ajal nagu kits?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Kas su riigi järgmine president oleks pigem usufanaatik või ei pääseks Eesti jalgpallikoondis enam kunagi MM-ile?",
+      "propuesta": "Kas su riigi järgmine president oleks pigem usufanaatik või ei pääseks su riigi jalgpallikoondis mitte kunagi MM-ile?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Et kõik väikesed lapsed näitavad sulle otsa ja hakkavad nutma või et kõik vanemad inimesed peavad sind ekslikult kellekski, kes on neile raha võlgu?",
+      "propuesta": "Kas kõik väikesed lapsed osutaksid pigem sulle ja hakkaksid nutma või peaksid kõik vanemad inimesed sind ekslikult kellekski, kes on neile raha võlgu?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Kas eelistaksite, et teie vari prooviks teid kolm korda päevas tappa või kannataksite ise munandite väände all?",
+      "propuesta": "Kas su vari prooviks sind pigem kolm korda päevas tappa või kannataksid munandi väändumise all?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "Kas teeksid pigem tagumikule tätoveeringu või keelde piercing'u? Miks?",
+      "propuesta": "Kas laseksid pigem tagumikule tätoveeringu teha või keelde needi panna? Miks?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Kas peate suhtlema ainult väljamõeldud vanasõnade kaudu või kõik teie vestlused lõppevad absurdse moraaliga?",
+      "propuesta": "Kas peaksid pigem suhtlema ainult väljamõeldud vanasõnade abil või lõpetama iga vestluse absurdse moraaliga?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Kas peate magama alati sooja padjaga või dušši all dušiotsaga, mis solvab teid seebi tõmbamise ajal?",
+      "propuesta": "Kas peaksid pigem magama alati kuuma padjaga või käima duši all, mille otsik sind seebitamise ajal solvab?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Kas sind saadetaks pigem Eestist välja või ei tohiks sa kunagi Eestist lahkuda?",
+      "propuesta": "Kas sind saadetaks pigem oma riigist välja või ei tohiks sa enam kunagi oma riigist lahkuda?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Kas peate igal tööintervjuul kandma dinosauruse kostüümi või ilmuma igasse pulma klouniks riietatuna?",
+      "propuesta": "Kas peaksid pigem igal tööintervjuul kandma dinosaurusekostüümi või ilmuma igasse pulma klouniriietuses?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "Kas su hammaste asemel kasvaksid pigem karvad või häbemekarvade asemel hambad?",
+      "propuesta": "Kas sul kasvaksid pigem hammaste asemel häbemekarvad või häbemekarvade asemel hambad?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 149,
+      "original": "Kas vaataksid pigem iga päev oma vanemaid seksimas või ühineksid nendega ühe korra?",
+      "propuesta": "Kas vaataksid pigem iga päev elu lõpuni oma vanemaid seksimas või ühineksid nendega ühe korra?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Kas oksendaksid pigem iga kord ärgates või oleksid pidamatu?",
+      "propuesta": "Kas oksendaksid pigem iga kord ärgates või kannataksid pidamatuse all?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Mis on suurim arv kordi, mil oled ühe päeva jooksul masturbeerinud?",
+      "propuesta": "Mitu korda oled kõige rohkem ühe päeva jooksul masturbeerinud?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Mitu korda oled ühe päeva jooksul kõige rohkem masturbeerinud?",
+      "propuesta": "Mis on su ühe päeva masturbeerimisrekord?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Mis oleks su esimene küsimus, kui ärkaksid pärast 100 aastat külmutatuna?",
+      "propuesta": "Mis oleks su esimene küsimus, kui ärkaksid pärast sajandit külmutatuna?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Räägi enda kohta üks lugu, mis võib olla tõsi või väljamõeldis. Teised arvavad. Kui nad ära arvavad, jood.",
+      "propuesta": "Räägi enda kohta üks lugu, mis võib olla tõsi või väljamõeldis. Teised peavad ära arvama, kas see on tõsi. Kui nad ära arvavad, jood."
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Kas oled kunagi seksiga seotud eseme ostnud? Millise?",
+      "propuesta": "Kas oled kunagi sekslelusid ostnud? Milliseid?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Mida teeksid, kui lamaksid öösel voodis ja kuuleksid, et keegi murdis majja sisse?",
+      "propuesta": "Mida teeksid, kui lamaksid öösel voodis ja kuuleksid, et keegi varastab su kodus asju?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Kas läheksid pigem ise süütuna vangi või laseksid sõbral minna vangi millegi eest, mida sina tegid?",
+      "propuesta": "Kas läheksid pigem ise vangi millegi eest, mida sa ei teinud, või laseksid sõbral vangi minna millegi eest, mida sina tegid?"
+    },
+    {
+      "ruta": "non_ios/game_data_et.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Kui läheksid 3 päevaks üksikule saarele, millise mängija kaasa võtaksid?",
+      "propuesta": "Kui jääksid kolmeks päevaks üksikule saarele lõksu, millise mängija kaasa võtaksid?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
