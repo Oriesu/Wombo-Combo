@@ -192,6 +192,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          149
+        ]
       ]
     },
     "non_ios": {}
@@ -10024,12 +10030,1062 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 719,
       "original": "Miyo nkinrowa opaka sexo ni mutthu va.",
       "propuesta": "Miyo nkinrowa orupihana ni mutthu va."
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "maasi",
+      "propuesta": "enuwi"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ettsuwa",
+      "propuesta": "casaco"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "enettha",
+      "propuesta": "penhasco"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "epula",
+      "propuesta": "acordeão"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "etthaya",
+      "propuesta": "actor"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "mwaako",
+      "propuesta": "aguarela"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "maama",
+      "propuesta": "ADN"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "mutthu",
+      "propuesta": "maasi"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "muru",
+      "propuesta": "xawawe"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "nittho",
+      "propuesta": "alyu"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "ephula",
+      "propuesta": "ettheere"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "nino",
+      "propuesta": "aplicação"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "nikhono",
+      "propuesta": "esquilo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "nikhuva",
+      "propuesta": "harpa"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "mwalapwa",
+      "propuesta": "arquitecto"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "ehopa",
+      "propuesta": "recife"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "nikuruthu",
+      "propuesta": "musoro"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "ekhavalo",
+      "propuesta": "aspirador"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "eleeti",
+      "propuesta": "astronauta"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "maakha",
+      "propuesta": "astrónomo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "maasi ni ehopa",
+      "propuesta": "atletismo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "maasi ni ettsuwa",
+      "propuesta": "átomo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "maasi ni epula",
+      "propuesta": "auscultadores"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "maasi ni nluku",
+      "propuesta": "autocarro"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "maasi ni mwalapwa",
+      "propuesta": "avestruz"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "moro ni ehopa",
+      "propuesta": "avião"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "moro ni ettsuwa",
+      "propuesta": "bactéria"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "moro ni epula",
+      "propuesta": "baía"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "moro ni nluku",
+      "propuesta": "dançarino"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "moro ni mwalapwa",
+      "propuesta": "ballet"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "ettsuwa ni maasi",
+      "propuesta": "andebol"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "ettsuwa ni ehopa",
+      "propuesta": "ekalawa"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ettsuwa ni epula",
+      "propuesta": "bateria musical"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ettsuwa ni nluku",
+      "propuesta": "bateria eléctrica"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "ettsuwa ni mwalapwa",
+      "propuesta": "beisebol"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "mweri ni maasi",
+      "propuesta": "biblioteca"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "mweri ni ehopa",
+      "propuesta": "bicicleta"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "mweri ni epula",
+      "propuesta": "bombeiro"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "mweri ni nluku",
+      "propuesta": "etakhwa"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "mweri ni mwalapwa",
+      "propuesta": "bota"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "enettha ni maasi",
+      "propuesta": "boxe"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "enettha ni ettsuwa",
+      "propuesta": "cachecol"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "enettha ni epula",
+      "propuesta": "ekhavalo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "enettha ni nluku",
+      "propuesta": "cacto"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "enettha ni mwalapwa",
+      "propuesta": "ekafe"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "ohiyu ni maasi",
+      "propuesta": "meia"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "ohiyu ni ettsuwa",
+      "propuesta": "olili"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "ohiyu ni epula",
+      "propuesta": "namanriya"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ohiyu ni nluku",
+      "propuesta": "câmara fotográfica"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "ohiyu ni mwalapwa",
+      "propuesta": "camião"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "epula ni maasi",
+      "propuesta": "camiseta"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "epula ni ettsuwa",
+      "propuesta": "ekhala"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "epula ni ehopa",
+      "propuesta": "canguru"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "epula ni nluku",
+      "propuesta": "nikula"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "epula ni mwalapwa",
+      "propuesta": "capuccino"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "nxotte ni maasi",
+      "propuesta": "ekhoropa"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "nxotte ni ettsuwa",
+      "propuesta": "carpinteiro"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "nxotte ni epula",
+      "propuesta": "cascata"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "nxotte ni nluku",
+      "propuesta": "castelo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "nxotte ni mwalapwa",
+      "propuesta": "chocolate"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "epheyo ni maasi",
+      "propuesta": "chocolate quente"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "epheyo ni ettsuwa",
+      "propuesta": "impermeável"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "epheyo ni ehopa",
+      "propuesta": "ciclismo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "epheyo ni nluku",
+      "propuesta": "veado"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "epheyo ni mwalapwa",
+      "propuesta": "cinema"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "etthaya ni maasi",
+      "propuesta": "cinto"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "etthaya ni ettsuwa",
+      "propuesta": "aula"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "etthaya ni epula",
+      "propuesta": "motokari"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "etthaya ni nluku",
+      "propuesta": "cozinheiro"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "etthaya ni mwalapwa",
+      "propuesta": "coco"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "nluku ni maasi",
+      "propuesta": "foguetão"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "nluku ni ettsuwa",
+      "propuesta": "almofada de sofá"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "nluku ni epula",
+      "propuesta": "Coca-Cola"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "nluku ni ehopa",
+      "propuesta": "escola"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "nluku ni mwalapwa",
+      "propuesta": "banda desenhada"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "mwaako ni maasi",
+      "propuesta": "cómoda"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "mwaako ni ettsuwa",
+      "propuesta": "compasso"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "mwaako ni epula",
+      "propuesta": "concerto"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "mwaako ni ehopa",
+      "propuesta": "consola"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "mwaako ni mwalapwa",
+      "propuesta": "palavra-passe"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ephareya ni maasi",
+      "propuesta": "e-mail"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ephareya ni ettsuwa",
+      "propuesta": "cortina"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ephareya ni epula",
+      "propuesta": "croquete"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ephareya ni nluku",
+      "propuesta": "caderno"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "ephareya ni mwalapwa",
+      "propuesta": "niikho"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "maama ni maasi",
+      "propuesta": "caverna"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "maama ni ettsuwa",
+      "propuesta": "nihiku nooyariwa"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "maama ni epula",
+      "propuesta": "golfinho"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "maama ni nluku",
+      "propuesta": "dentista"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "maama ni mwalapwa",
+      "propuesta": "othako"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "paapa ni maasi",
+      "propuesta": "despedida"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "paapa ni ettsuwa",
+      "propuesta": "dicionário"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "paapa ni epula",
+      "propuesta": "diploma"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "paapa ni nluku",
+      "propuesta": "donut"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "paapa ni mwalapwa",
+      "propuesta": "dragão"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "mwaana mwa muthiyana ni maasi",
+      "propuesta": "drone"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "mwaana mwa muthiyana ni ettsuwa",
+      "propuesta": "chuveiro"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "mwaana mwa muthiyana ni epula",
+      "propuesta": "duna"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "mwaana mwa muthiyana ni nluku",
+      "propuesta": "ovariwa wa mweri"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "mwaana mwa muthiyana ni mwalapwa",
+      "propuesta": "etthepo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "nsina ni maasi",
+      "propuesta": "salada"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "nsina ni ettsuwa",
+      "propuesta": "escalada"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "nsina ni epula",
+      "propuesta": "walisi"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "nsina ni nluku",
+      "propuesta": "secretária"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "nsina ni mwalapwa",
+      "propuesta": "esgrima"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "mutthu ni maasi",
+      "propuesta": "esparguete"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "mutthu ni ettsuwa",
+      "propuesta": "espelho"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "mutthu ni epula",
+      "propuesta": "esqui"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "mutthu ni nluku",
+      "propuesta": "estação ferroviária"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "mutthu ni mwalapwa",
+      "propuesta": "estádio"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "muru ni maasi",
+      "propuesta": "estante"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "muru ni ettsuwa",
+      "propuesta": "exame"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "muru ni epula",
+      "propuesta": "nakuru"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "muru ni nluku",
+      "propuesta": "farmácia"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "muru ni mwalapwa",
+      "propuesta": "feira"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "nittho ni maasi",
+      "propuesta": "flamingo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "nittho ni ettsuwa",
+      "propuesta": "pudim"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "nittho ni epula",
+      "propuesta": "ephivi"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "nittho ni nluku",
+      "propuesta": "fotografia"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "nittho ni mwalapwa",
+      "propuesta": "fotógrafo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "niyaru ni maasi",
+      "propuesta": "lava-loiça"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "niyaru ni ettsuwa",
+      "propuesta": "morango"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "niyaru ni epula",
+      "propuesta": "osikha"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "niyaru ni nluku",
+      "propuesta": "carrinha"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "niyaru ni mwalapwa",
+      "propuesta": "futebol"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ephula ni maasi",
+      "propuesta": "bolacha"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ephula ni ettsuwa",
+      "propuesta": "mwalyakhu"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ephula ni epula",
+      "propuesta": "mixoxo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "ephula ni nluku",
+      "propuesta": "kwaatu"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "ephula ni mwalapwa",
+      "propuesta": "matapa"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "eyano ni maasi",
+      "propuesta": "ginásio"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "eyano ni ettsuwa",
+      "propuesta": "glaciar"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "eyano ni epula",
+      "propuesta": "graduação"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "eyano ni nluku",
+      "propuesta": "granizado"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "eyano ni mwalapwa",
+      "propuesta": "granizo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "nino ni maasi",
+      "propuesta": "torneira"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "nino ni ettsuwa",
+      "propuesta": "yipo"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "nino ni epula",
+      "propuesta": "luva"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "nino ni nluku",
+      "propuesta": "guitarra"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "nino ni mwalapwa",
+      "propuesta": "hambúrguer"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "nlumi ni maasi",
+      "propuesta": "gelado"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "nlumi ni ettsuwa",
+      "propuesta": "tthomotto"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "nlumi ni epula",
+      "propuesta": "hóquei"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "nlumi ni nluku",
+      "propuesta": "eneneele"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "nlumi ni mwalapwa",
+      "propuesta": "forno"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "nikhono ni maasi",
+      "propuesta": "hospital"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "nikhono ni ettsuwa",
+      "propuesta": "hotel"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "nikhono ni epula",
+      "propuesta": "íman"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "nikhono ni nluku",
+      "propuesta": "impressora"
+    },
+    {
+      "ruta": "ios/game_data_makhuwa.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "nikhono ni mwalapwa",
+      "propuesta": "infusão"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    0
+    150
   ]
 }
 <!-- AUDIT-END -->
