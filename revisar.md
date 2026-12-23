@@ -176,6 +176,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          91
+        ]
       ]
     }
   },
@@ -1544,12 +1550,54 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Would you tattoo ----'s face on yourself for 50 grand?",
       "propuesta": "Would you tattoo ----'s face on yourself for $50,000?"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- gives you a hickey anywhere they choose or you drink 3 sips",
+      "propuesta": "---- gives you a hickey anywhere they choose. If they don't, you drink 3 sips."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "You and ---- stand back to back and pretend to have phone sex. If the group does not approve, both drink 3 sips",
+      "propuesta": "You and ---- stand back to back and pretend to have phone sex. If the group doesn't approve, both of you drink 3 sips each"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Dance tango with ----. If either of you refuses, drink 2 sips",
+      "propuesta": "Dance tango with ----. Whoever refuses drinks 2 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Every other player gives you one slap on any body part they choose, or you drink 1 sip for each player",
+      "propuesta": "Every other player gives you one slap on a body part of their choice, or you drink 1 sip per other player."
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Whenever a girl wants to go to the toilet, carry her there and back on your back or drink 3 sips",
+      "propuesta": "Whenever a girl wants to go to the toilet, give her a piggyback ride there and back or drink 3 sips"
+    },
+    {
+      "ruta": "non_ios/game_data_en_AU_NZ.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Let ---- grab your arse for 7 seconds. If either person refuses, drink 3 sips",
+      "propuesta": "Let ---- grab your arse for 7 seconds. Whoever refuses drinks 3 sips"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    92
   ]
 }
 <!-- AUDIT-END -->
