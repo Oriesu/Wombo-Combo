@@ -206,6 +206,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -24184,11 +24196,977 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "Nang hkrit mat sai: burpees #### galaw u",
       "propuesta": "Shakut u: burpees #### galaw u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, na team hta single player shagu matu 1 sip lu u",
+      "propuesta": "----, na hpung kaw tsawra ai wa n nga ai masha shagu matu langai lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, na team matu: team hta cracked shing n rai scratched phone screen shagu matu lu u",
+      "propuesta": "----, na hpung gaw na lu na zat hpe lata na: hpung kaw hkyek mat ai shing n rai hkrat mat ai masat nga ai phone screen shagu matu langai lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, na hpung na masha langai hpe lata u. Shi shot langai lu ra ai. N lu mayu yang na hpung ndai lang shum na.",
+      "propuesta": "----, na hpung na masha langai lata u. Shi shot langai lu ra ai. N hkap yang na hpung ndai lang shum na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, opposite team a hpun palaw ni hpe 1 minute careful yu u. Hpang de pru u; shanhte outfit a lam question 6 prepare galaw na. 3 hpe hkrak htan lu yang na team win.",
+      "propuesta": "----, minit langai laman kaga hpung a hpun palaw ni hpe atsawm yu u. Hpang de pru mat u. Shanhte gaw shanhte a hpun palaw a lam san ga kru hkyen da na. Masum hpe teng sha htan lu yang na hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, na team lata na: nang na glass hpe ngut hkra lu na, shing n rai shanhte shagu 1 sip lu na. Friend real rai n rai ya chye na",
+      "propuesta": "----, na hpung gaw nang na gawm hpe ngut hkra lu na, shing n rai shanhte shagu langai lang lu na lata ra ai. Ndai kaw nang na teng ai manang ni gara wa ni rai hpe chye na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Hpung ni langai ngut langai shada a tinang lam ni san nna htan mu. Htan na matu yak dik ai san ga san ai hpung awng na.",
+      "propuesta": "Hpung ni langai ngut langai shada a tinang lam ni san nna htan mu. Htan na matu shara hkum lu dik ai san ga san ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Team shagu shot lu na player langai lata na. Lu ngut jang glass hpe npu de reverse da, finger ntsa da nna 5 lang spin galaw na. Hkyak ngut ai wa win.",
+      "propuesta": "Hpung shagu shot lu na ginsup ai wa langai lata mu. Lu ngut jang shi gawm hpe myi nwai da nna lata n-dau langai hpe gawm ntsa tawn nna gawm hpe manga lang grup mu. Shawng ngut ai wa awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Hpung shagu hpun palaw madun na malai langai lata mu. Madun ai lam ntsa e hpun palaw n tsawm dik ai wa a hpung shum na.",
+      "propuesta": "Hpung shagu hpun palaw madun na malai langai lata mu. Madun ai lam kaw hkawm sa hku n tsawm dik ai wa a hpung shum na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Team shagu representative langai room kaw na pru shangun na. Hpang de team member ni a hkum hta object 3 makoi da na. Myi hkum da ai representative ni 2 minutes hta opposite team a object ni tam na.",
+      "propuesta": "Hpung shagu malai langai lata nna gawk shinggan de pru shangun mu. Hpung shagu tinang a masha ni a hkum hta arung arai masum makoi da mu. Malai ni myi hpe gyit da nna minit lahkawng laman kaga hpung makoi ai arai ni hpe tam mu. Arai grau law tam lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Team shagu smoke gra law ai player hpe lata na. Shanhte lahkawng yan reminder hku 1 sip lu mu",
+      "propuesta": "Hpung shagu grau mawn dik ai ginsup ai wa hpe lata mu. Malai lahkawng gaw sadi jaw ai hku langai lang lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Team shagu thigh muscle gra strong ai player hpe lata na. 20 seconds hta squat gra law galaw ai wa win.",
+      "propuesta": "Hpung shagu labang kaja dik ai wa hpe lata mu. Malai lahkawng yan sekan 20 laman grau law lang dung nna rawt lu ai wa awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Team shagu representative lata nna glass hpe hpring shangun na. Shawng drink ngut nna flip-cup successful galaw ai wa win.",
+      "propuesta": "Hpung shagu malai langai lata nna shan a gawm lahkawng hpring shangun mu. Shawng tissit ngut hkra lu nna gawm hpe langai lang kat dat ai hte myi nwai hkrat shangun lu ai wa awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Hpung shagu sekan sumshi laman «drink» ngu ai ga shang ai mahkawn ni a mying ka mu. Mahkawn grau yawm ka ai hpung shum na.",
+      "propuesta": "Hpung shagu sekan sumshi laman «lu» ngu ai ga shang ai mahkawn ni a mying ka mu. Mahkawn grau yawm ka ai hpung shum na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Hpang jahtum gara team lu sai? Dai team bai lu u",
+      "propuesta": "Hpang jahtum gara hpung lu sai? Kaja ai. Dai hpung bai lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Birthday gra close ai player nga ai team win.",
+      "propuesta": "Shangai nhtoi ni dik ai wa a hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Single player gra law ai team good life matu toast galaw nna lu na",
+      "propuesta": "Tsawra ai wa n nga ai masha grau law ai hpung asak hkrung kaja ai lam a matu gawm shatsaw nna lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Masha yawng a Instagram hpang hkan ai ni hpe pawng yu mu. Law dik ai hpung awng na.",
+      "propuesta": "Masha yawng a Telegram hpang hkan ai ni hpe pawng yu mu. Law dik ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Glass gra hpring ai team gaw yawng hpe ngut hkra lu na. Team kata shada garum mai ai",
+      "propuesta": "Gawm grau hpring ai hpung gaw gawm ni yawng ngut hkra lu ra ai. Hpung kata kaw shada garum mai ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Piercing total gra law ai team win.",
+      "propuesta": "Masha yawng a piercing hpe pawng hti yang grau law ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Dating app nga ai phone owner gra law ai team love matu toast galaw nna lu na",
+      "propuesta": "Phone kaw tsawra ai wa tam na app bang da ai masha grau law ai hpung tsawra lam matu gawm shatsaw nna lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Recently new job shuru sai player nga ai team shi hpe congratulate toast galaw nna lu na",
+      "propuesta": "Bungli nnan hpang yu sai masha nga ai hpung shi hpe shagrau nna gawm shatsaw lu ra ai. Kabu gara lu u ga!"
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Kaga hpung mahkawn manga a mying ka mu. ----, na hpung na masha langai hpe lata u. Shi gaw gwi kasha zawn «haw» ngu nna mahkawn a nsen hpe shabra na. Minit lahkawng laman yawng hpe mying tsun lu yang kaga hpung shum na. N tsun lu yang na hpung shum na.",
+      "propuesta": "Kaga hpung mahkawn manga a mying ka mu. ----, na hpung na masha langai hpe lata u. Shi gaw gwi kasha zawn «haw haw» ngu nna mahkawn a nsen hpe shabra na. Minit lahkawng laman yawng hpe mying tsun lu yang kaga hpung shum na. N tsun lu yang na hpung shum na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Cash gra law la sa ai player nga ai team win.",
+      "propuesta": "Lata hta gumhpraw law dik nga ai wa a hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Jeans hpun ai player gra law ai team button hpaw nna comfort matu toast galaw na",
+      "propuesta": "Jeans bu hpun ai masha grau law ai hpung shanhte a jeans a mak dum hpaw nna myit simsa lam matu gawm shatsaw lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "C, M hte T letter hte hpaw ai object langai shagu shawng tam lu ai team win.",
+      "propuesta": "C, M hte T hte hpang ai arung arai langai shagu shawng tam lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Ya shinggan kaw gade hkru nga ai hpe teng ai de ni dik tsun lu ai hpung awng na.",
+      "propuesta": "Ya shinggan kaw kade katsi ai shing n rai chik ai hpe teng ai de ni dik tsun lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Instagram hta ex hpe still follow galaw ai player gra law ai team win.",
+      "propuesta": "Telegram hta shawng na tsawra manang a hpang hkan nga ai masha grau law ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Phone storage GB gra law jai ai player gaw tinang a team hpe win shangun na.",
+      "propuesta": "Phone hta GB law dik jai lang da ai wa a hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Instagram hta hpang jahtum shachyam da ai wa a hpung shum na.",
+      "propuesta": "Telegram hta hpang jahtum sumla shachyam da ai wa a hpung shum na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Team shagu hta shoe size gra kaba ai player lu na",
+      "propuesta": "Hpung shagu kaw lagaw hpai grau kaba ai ginsup ai wa lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Pet hpe shawng pet galaw ai player gaw tinang a team hpe win shangun na. Pet n nga yang card hti nga ai wa hpe pet galaw mu.",
+      "propuesta": "Nta kaw bau da ai dusat hpe shawng hkra shaw ai wa a hpung awng na. Dusat n nga yang ndai laika hti nga ai wa hpe hkra shaw mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Tongue hpe nose du shawng shangun lu ai player gaw team hpe win shangun na.",
+      "propuesta": "Tinang a shinglet hte tinang a lutsin hpe hkra lu ai wa a hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Ndai kaw du na distance gra tsan sa ai player gaw opposite team hpe 5 sip garan jaw na",
+      "propuesta": "Ndai kaw du na matu grau tsan dik ai shara kaw na sa ai ginsup ai wa gaw kaga hpung hpe 5 lang lu na jaw u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Recently sex galaw sai player gaw tinang a team hpe win shangun na.",
+      "propuesta": "Hpang jahtum hta sex galaw yu ai wa a hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Yawng same face galaw ai group selfie hpe shawng la ai team win.",
+      "propuesta": "Yawng bung ai hku galaw madun let hpung a sumla shawng la ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Tinang a team kata person lahkawng hpe lip kiss shawng galaw shangun lu ai team win.",
+      "propuesta": "N-gup hta shada pup ai masha lahkawng nga ai shawng dik ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Member yawng a hair hpe fully mess-up shawng galaw ai team win.",
+      "propuesta": "Masha yawng a kara yawng hpyen mat hkra shawng galaw lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Favorite childhood photo shawng show galaw ai player gaw team hpe win shangun na.",
+      "propuesta": "Kasha rai nga ai shaloi na tsawm ai sumla hpe shawng madun ai wa a hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Pet total gra law ai team win.",
+      "propuesta": "Nta kaw bau da ai dusat ni hpe pawng hti yang grau law ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Left-handed player gra law ai team win.",
+      "propuesta": "Lata pai jai lang ai masha grau law ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Lighter gra law ai team win.",
+      "propuesta": "Wan jat na arai grau law nga ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Member ni sport hpan gra hkyen galaw ai team win.",
+      "propuesta": "Hkum shamyit ginsup amyu myu grau law galaw ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "«Happy Birthday» song hpe gra slow hte dramatic hku hkawn ai team win.",
+      "propuesta": "«Happy Birthday» hpe grau shalai let myit hkra hkra mahkawn ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Height order hte line-up shawng ngut ai team win.",
+      "propuesta": "Hkum tsaw lam hku kaja sha shawng jut lang lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "30 seconds hta notes hta famous Myanmar/Kachin song gra law ka ai team win.",
+      "propuesta": "Sekan sumshi laman mying hkung ai Myen hte Jinghpaw mahkawn a mying grau law ka lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1 minute hta «drink» ga nga ai song gra law ka ai team win.",
+      "propuesta": "Minit langai laman «lu» ngu ai ga shang ai mahkawn a mying grau law ka ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Team hku famous Myanmar/Kachin song chorus gra law hkawn lu ai team win.",
+      "propuesta": "World Cup mahkawn ni a bai bai mahkawn ai daw hpe rau grau law mahkawn lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Opposite team player ni a surname gra law tsun lu ai team win.",
+      "propuesta": "Kaga hpung na masha ni a amyu mying grau law tsun lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "Total hta member ni watch hte ring law dik ai team gaw awng dang ai",
+      "propuesta": "Masha yawng a lata hta pat ai nari hte lata suhtun ni hpe pawng hti yang grau law ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Outfit gra expensive ai player nga ai team win.",
+      "propuesta": "Hpun palaw manu kaba dik hpun da ai wa a hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Surname alphabet order hte shawng line-up ngut ai team win.",
+      "propuesta": "Amyu mying hpe laika majing a aten hku shawng jut lang lu ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Ndai shani shawng Wombo Combo galaw yu sai rai yang lata shatsaw u. Lata gra law shatsaw ai team win.",
+      "propuesta": "Ndai shana a shawng e Wombo Combo ginsup yu sai yang na lata shatsaw u. Lata grau law shatsaw ai hpung awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Tinang a partner same team hta nga ai player ni lu na",
+      "propuesta": "Tinang a tsawra ai wa hte hpung langai kaw nga ai ginsup ai wa ni lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Yawng 1 sip lu nna group hug galaw mu: game hta byin ai gaw game hta sha nga na",
+      "propuesta": "Yawng langai lang lu nna rau shada hpawt da mu. Ginsup hta byin ai lam gaw ginsup hta sha nga u ga."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: team lahkawng de divide galaw nna opposite hku nga mu. Drink ngut relay galaw mu. Shawng ngut ai team game win na",
+      "propuesta": "Valar Drinkghulis: hpung lahkawng de garan nna shada shawng de yap mu. Langai ngut langai tinang a gawm hpe ngut hkra lu mu. Gawm yawng shawng ngut ai hpung ginsup hpe awng na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- hte bottle flip galaw mu. Shawng successful ai wa gaw kaga wa hpe lu shangun na",
+      "propuesta": "Nang hte ---- palang hpe ding yang hkrat wa hkra jahkrat yu mu. Shawng galaw lu ai wa gaw kaga wa hpe lu shangun na."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Yawng breath hkum da mu. Hpang jahtum breath la ai wa n rai yawng lu mu",
+      "propuesta": "Yawng n-sin hpe rim da mu. Hpang jahtum n-sin la ai wa n rai yawng lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "#### sip lu u. Right maga langai 1 yawm, hpang langai bai 1 yawm, dai hku 0 du hkra",
+      "propuesta": "#### lang lu u. Hkra maga langai lang yawm, hpang wa bai langai lang yawm, dai hku 0 du hkra."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Tinang a n rai ai glass kaw na 2 sip lu u",
+      "propuesta": "Tinang a n rai ai gawm kaw na lahkawng lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Ndai kaw person langai a mying gra bad ai ngu nang myit yang 3 sip lu u",
+      "propuesta": "Ndai kaw masha langai a mying grai n kaja ai ngu myit yang masum lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "6 sip lu u. Left maga player 5, hpang langai 4, dai hku 0 du hkra",
+      "propuesta": "6 lang lu u. Letawng maga na wa 5 lang, hpang wa 4 lang, dai hku 0 du hkra."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Phone hpe grau addicted rai ai wa lu u",
+      "propuesta": "Phone hpe n da lu ai grau dik wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "Height gra tsaw ai wa lu u",
+      "propuesta": "Hkum grau tsaw dik ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Height gra yawm ai wa lu u — «fertilizer» rai na",
+      "propuesta": "Hkum grau gadun dik ai wa lu u — kaja ai hpan ni gaw kaji ai hku pru ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 9,
+      "original": "Gra competitive ai wa lu u",
+      "propuesta": "Shingjawng ai hta grau awng mayu ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 10,
+      "original": "Gra n tsawm ai wa lu u",
+      "propuesta": "Grau n tsawm ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "Gra tsawm ai wa lu u",
+      "propuesta": "Grau tsawm ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 12,
+      "original": "Gra jealous ai wa lu u",
+      "propuesta": "Gumhpraw jaw na grau n mayu ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "Song gra bad hkawn ai wa lu u",
+      "propuesta": "Mahkawn grau n kaja hkawn ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "Food gra law sha ai wa lu u",
+      "propuesta": "Lusha grau law sha ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Sex hpe gra ra ai wa lu u",
+      "propuesta": "Sex hpe grau ra ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Recently breakup galaw sai wa lu u",
+      "propuesta": "Hpang jahtum tsawra ai wa hte daw hka mat sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "Music taste gra bad ai wa lu u",
+      "propuesta": "N kaja ai mahkawn ni hpe grau ra ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Hkyak hkrung ai wa lu u",
+      "propuesta": "Grau lawan ngwi ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Always «5 minutes hta du na» ngu tsun ai wa lu u",
+      "propuesta": "Aten shagu «Minit 5 laman du na» ngu tsun ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Plan hpa rai tim always join ai wa lu u",
+      "propuesta": "Sa na lam hpa rai tim hkap ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "Music taste gra kaja ai wa lu u",
+      "propuesta": "Kaja ai mahkawn ni hpe grau ra ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Birthday gra close ai wa lu u",
+      "propuesta": "Shangai nhtoi ni dik ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Single person hpe hpang jahtum kiss galaw sai wa lu u",
+      "propuesta": "Shi a tsawra ai wa n rai ai masha hte hpang jahtum n-gup hta pup yu sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Condom hpang jahtum mari sai wa lu u",
+      "propuesta": "Condom hpang jahtum mari sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Message hpang jahtum send sai wa lu u",
+      "propuesta": "Laika hpang jahtum jaw sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Car hta recently sex galaw sai wa lu u",
+      "propuesta": "Mawda kaw hpang jahtum sex galaw sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "Porno recently yu sai wa lu u",
+      "propuesta": "Porno hpang jahtum yu sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Three-person kiss recently galaw sai wa lu u",
+      "propuesta": "Masha masum rau n-gup hta hpang jahtum pup yu sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 29,
+      "original": "Gra drunk ai wa lu u",
+      "propuesta": "Charu grau nang ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 30,
+      "original": "Gra yawm drunk ai wa lu u",
+      "propuesta": "Charu grau yawm nang ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Na phone hta unread notification shagu matu 1 sip lu u",
+      "propuesta": "Na phone kaw n hti shi ai notification shagu matu langai lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Smell gra bad ai wa lu u",
+      "propuesta": "Nam grau hpu dik ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Person gra law flirt galaw lu ai wa lu u",
+      "propuesta": "Tsawra ai wa tam ai lam kaw gam grau kaja ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "White sock hpun ai ni lu mu",
+      "propuesta": "Hpraw ai mawng din hpun da ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Flip-flop hpun ai ni lu mu",
+      "propuesta": "Flip-flop hpun da ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Outfit gra expensive ai wa lu u",
+      "propuesta": "Bu hpun manu kaba dik bu da ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Underwear gra bad ai wa lu u",
+      "propuesta": "Kata bu hpun grau n tsawm ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Underwear gra sexy ai wa lu u",
+      "propuesta": "Kata bu hpun sex myit grau shangun ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Sex n galaw ai ten gra long sai wa lu u",
+      "propuesta": "Sex n galaw ai aten grau na sai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Ticklish gra rai ai wa lu u",
+      "propuesta": "Kajiwi galaw yang grau ngwi ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 42,
+      "original": "Hair gra long ai wa lu u",
+      "propuesta": "Kara grau galu ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "N-gup gra sexy ai wa lu u",
+      "propuesta": "N-gup sex myit grau shangun ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "Forehead gra kaba ai wa lu u",
+      "propuesta": "Man ntsa grau kaba ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "Ear gra kaba ai wa lu u",
+      "propuesta": "Na grau kaba ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Ex ni gra n tsawm ai wa lu u",
+      "propuesta": "Moi tsawra lai wa sai wa ni grau n tsawm ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "Clothes gra bad hpun ai wa lu u",
+      "propuesta": "Bu hpun grau n kaja bu ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Football fan ni lu mu",
+      "propuesta": "Baw ginsup hpe ra ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Si htu ai ni gaw lu sha ai",
+      "propuesta": "Mawn ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Gymbro ni lu mu",
+      "propuesta": "Hkum hkring n-gun jaw ai shara kaw aten shagu sa ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Ndai shani sex galaw mayu ai ni lu mu; byin na ngu kam yang 2 sip lu mu",
+      "propuesta": "Daini sex galaw mayu ai ni lu mu. Teng sha byin na ngu kam yang lahkawng lang lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces sign masha ni gaw lu sha ai",
+      "propuesta": "Pisces — nga ni a zodiac masat — hta shangai ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "1.75 m hta height tsaw ai ni lu mu",
+      "propuesta": "1.75 m hta hkum grau tsaw ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "1.75 m hta height yawm ai ni lu mu",
+      "propuesta": "1.75 m hta hkum grau gadun ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Beard hpan hpa rai tim nga ai ni lu mu",
+      "propuesta": "N-gup npu hpun nga ai ni yawng lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Driving licence nga ai ni lu mu",
+      "propuesta": "Mawda shawng na ahkang laika nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Curly hair nga ai ni lu mu",
+      "propuesta": "Kara hkrang raung ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "Brother shing n rai sister nga ai ni lu mu",
+      "propuesta": "Hpu nau shing n rai na ni nga ai masha ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Mobile screen hkrat sum ai (sh) n-gun n rawng ai ni lu sha na",
+      "propuesta": "Phone screen hkyek mat ai shing n rai hkrat mat ai masat nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Pet nga ai ni lu mu",
+      "propuesta": "Nta kaw bau da ai dusat nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Dinghku n nga ai ni lu sha ai",
+      "propuesta": "Tsawra ai wa n nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Long-distance relationship nga ai wa lu u",
+      "propuesta": "Tsawra ai wa hte shada tsan tsan nga yu ai wa lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "Mying hta A letter nga ai ni lu mu",
+      "propuesta": "Mying hta A laika si nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "Mying hta E letter nga ai ni lu mu",
+      "propuesta": "Mying hta E laika si nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "Mying hta I letter nga ai ni lu mu",
+      "propuesta": "Mying hta I laika si nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "Mying hta O letter nga ai ni lu mu",
+      "propuesta": "Mying hta O laika si nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "Mying hta U letter nga ai ni lu mu",
+      "propuesta": "Mying hta U laika si nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Ndai party kaja hpe mark galaw nna yawng toast galaw ga",
+      "propuesta": "Ndai tsawm ai zup hpawng hpe myit mada nna yawng gawm shatsaw lu ga."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Hpang na turn laman hkrung ai mung, hkrung shangun ai mung lu u",
+      "propuesta": "Hpang na lang laman ngwi ai mung, ngwi shangun ai mung lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Floor gaw lava: high place de hpang jahtum rawt lu ai wa glass hpe ngut hkra lu u",
+      "propuesta": "Ga gaw lava rai sai: ga kaw na ntsa de hpang jahtum rawt lu ai wa gaw gawm hpe ngut hkra lu ra ai."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Black hair nga ai ni lu mu",
+      "propuesta": "Chyang ai kara nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "80 kg hta grau heavy ai ni drink hpe ngut hkra lu mu",
+      "propuesta": "80 kg hta grau ai ni tissit yawng ngut hkra lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "70 kg hta yawm ai ni lu mu",
+      "propuesta": "70 kg hta yawm ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Partner nga ai ni lu mu",
+      "propuesta": "Tsawra ai wa nga ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Skin light ai ni lu mu",
+      "propuesta": "Shan hpraw ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Blond hair nga ai ni lu mu",
+      "propuesta": "Kara htoi ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Player yawng a surname hpe tsun u. Mistake shagu lu u",
+      "propuesta": "Ginsup ai wa yawng a amyu mying hpe tsun u. Shut ai lang shagu langai lang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "Film title langai tsun u. N yu yu shi ai ni lu mu",
+      "propuesta": "Sumla ga mying langai tsun u. N yu yu shi ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "High heel hpun ai ni lu mu",
+      "propuesta": "Lagaw hpai hpang maga tsaw ai hpan hpun ai ni lu mu."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 84,
+      "original": "Watch hpun da yang lu u",
+      "propuesta": "Lata nari hpun da yang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "Ring hpun da yang lu u",
+      "propuesta": "Lata suhtun hpun da yang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "Na phone mu nga yang lu u",
+      "propuesta": "Na phone mu nga yang lu u."
+    },
+    {
+      "ruta": "non_ios/game_data_kac.json",
+      "lista": "beber",
+      "indice": 87,
+      "original": "Yawng hpang round hta gara law lu sai, dai law bai lu mu",
+      "propuesta": "Yawng hpang na ginsup lang kaw kade lang lu sai, dai zat bai lu mu."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
