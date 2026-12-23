@@ -125,7 +125,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -237,6 +244,125 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "ruta": "ios/game_data_ks.json",
       "lista": "frikiQuestions",
       "indice": 21,
+      "original": "وارٕ وارٕ فلمَن ہِنٛد villains وَنِو",
+      "propuesta": "وارٕ وارٕ فلمَن ہِنٛدۍ وِلن وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "وارٕ وارٕ anime ہِنٛد ناوٕ وَنِو",
+      "propuesta": "وارٕ وارٕ اینِمے ہِنٛدۍ ناوٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "وارٕ وارٕ ہندوستانکۍ دارالحکومت/ریاستی دارالحکومت وَنِو",
+      "propuesta": "وارٕ وارٕ ہندوستانکۍ ریاستی دارالحکومت وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "وارٕ وارٕ کٔشیٖرِ ہِنٛدۍ کھٮ۪نہٕ یا خاص ڈِش وَنِو",
+      "propuesta": "وارٕ وارٕ کٔشیٖرِ ہِنٛدۍ مشہوٗر کھٮ۪نہٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "وارٕ وارٕ زِیادٕ شراب چاونہٕ یا hangover ہِنٛد اثر وَنِو",
+      "propuesta": "وارٕ وارٕ زِیادٕ شراب چاونہٕ یا خُمارُک اثر وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "وارٕ وارٕ مشہور advertising slogans وَنِو",
+      "propuesta": "وارٕ وارٕ مشہوٗر اشتہاری نعرٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "وارٕ وارٕ جاناور/پَکھۍ ہِنٛد قسم وَنِو",
+      "propuesta": "وارٕ وارٕ پَکھین ہِنٛدۍ قِسم وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "وارٕ وارٕ باہر نیرنُک plan cancel کرنہٕ خٲطرٕ بہانٕ وَنِو",
+      "propuesta": "وارٕ وارٕ باہَر نیرنُک پروگرام رَد کرنہٕ خٲطرٕ بہانٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "وارٕ وارٕ مشہور TV/OTT series ہنٛز لائنہٕ وَنِو",
+      "propuesta": "وارٕ وارٕ مشہوٗر ٹی وی سیریز ہنٛزٕ ڈائیلاگ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "وارٕ وارٕ مشہور ہندوستانی یا کشمیری football/cricket کھِلاڑی وَنِو",
+      "propuesta": "وارٕ وارٕ مشہوٗر ہندوستانی کرکٹ کھِلاڑی وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "وارٕ وارٕ board games ہِنٛد ناوٕ وَنِو",
+      "propuesta": "وارٕ وارٕ بورڈ گیمَن ہِنٛدۍ ناوٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "وارٕ وارٕ alcohol brand ہِنٛد ناوٕ وَنِو",
+      "propuesta": "وارٕ وارٕ شرابہٕ ہِنٛدۍ برانڈ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "وارٕ وارٕ یِم چیز وَنِو یِم bed پٮ۪ٹھ استعمال گژھن",
+      "propuesta": "وارٕ وارٕ یِم چیز وَنِو یِم بِسترَس پٮ۪ٹھ استعمال گژھن"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "وارٕ وارٕ alphabet حسابہٕ ملکَن ہِنٛد ناوٕ وَنِو",
+      "propuesta": "وارٕ وارٕ حروٗفِ تہجی ہِنٛدِ ترتیٖبہٕ مُلکَن ہِنٛدۍ ناوٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "وارٕ وارٕ Kamasutra ہِنٛد position وَنِو",
+      "propuesta": "وارٕ وارٕ Kamasutra ہٕنٛزٕ پوزِشن وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "وارٕ وارٕ video game series ہِنٛد ناوٕ وَنِو",
+      "propuesta": "وارٕ وارٕ ویڈیو گیم سیریز ہِنٛدۍ ناوٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "وارٕ وارٕ superheroes ہِنٛد ناوٕ وَنِو",
+      "propuesta": "وارٕ وارٕ سپر ہیروَن ہِنٛدۍ ناوٕ وَنِو"
+    },
+    {
+      "ruta": "non_ios/game_data_ks.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
       "original": "وارٕ وارٕ فلمَن ہِنٛد villains وَنِو",
       "propuesta": "وارٕ وارٕ فلمَن ہِنٛدۍ وِلن وَنِو"
     }
