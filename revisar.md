@@ -118,6 +118,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -1186,12 +1192,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 140,
       "original": "Basqalardı seks qılıp atırǵanda kóriw me, ya olardıń seni kóriwi me?",
       "propuesta": "Basqalardıń seks qılıp atırǵanın kóriw me, ya sen seks qılıp atırǵanda olardıń seni kóriwi me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Ádette kimdi stalk eteseń?",
+      "propuesta": "Ádette internette kimdi jasırın baqlaysań?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Erotik tús kórip kórdiń be? Ayıp ber",
+      "propuesta": "Túsińde jınıslıq lazzat alıp, orgazm bolǵan ba? Aytıp ber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "Neshe adam menen jattıń?",
+      "propuesta": "Neshe adam menen seks qıldıń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Eń jaqsı seksiń kim menen bolǵan? Ayıp ber!",
+      "propuesta": "Eń jaqsı seksiń kim menen bolǵan? Aytıp ber!"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Marafon juwırıp atırsızlar: kim birinshi keledi, kimniń demı birinshi tawsıladı, kim jolın qısqartıp aldaydı?",
+      "propuesta": "Marafon juwırıp atırsızlar: kim birinshi keledi, kimniń demi tawsılıwǵa jaqın boladı, kim aldap ketedi?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Bir kunda eng ko'p necha marta onanizm qildingiz?",
+      "propuesta": "Bir kúnde eń kóp neshe ret masturbatsiya qılıp kórdiń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Súyikli alkogollı ishimligiń qaysı?",
+      "propuesta": "Eń jaqsı kóretuǵın alkogollı kokteyliń qaysı?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Hesh kimge aytpaytuǵın ádetiń ne?",
+      "propuesta": "Óziń jaqsı kóretuǵın, biraq moyınlawǵa uyalatuǵın nárseń ne?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "Telefonıńdaǵı eń jaqsı 3 app qaysılar?",
+      "propuesta": "Telefonıńdaǵı eń jaqsı 3 qosımsha qaysılar?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Oxirgi marta qachon onanizm qilgansiz?",
+      "propuesta": "Aqırǵı ret qashan masturbatsiya qıldıń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Exińniń social tarmaqların aqırǵı ret qashan qaradıń?",
+      "propuesta": "Burınǵı súyiklińniń sociallıq tarmaqların aqırǵı ret qashan qaradıń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Aqırǵı seksiń qalay bolǵanın ayıp ber",
+      "propuesta": "Aqırǵı seksiń qalay bolǵanın aytıp ber"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Qaysı qosıqtıń barlıq sózin bilesen?",
+      "propuesta": "Qaysı qosıqtıń barlıq sózin bileseń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Súyip qalǵan waqıtıń bolǵan ba? Kimge?",
+      "propuesta": "Házir birewdi súyeseń be? Kimdi?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Telefon arqalı seks qılǵan ba? Awa bolsa, ayıp ber.",
+      "propuesta": "Telefon arqalı seks qılǵan ba? Awa bolsa, aytıp ber."
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Bul jerde otırǵanlardan biri haqqında erotik tús kórgen ba?",
+      "propuesta": "Bul jerdegi birew haqqında erotik tús kórip, orgazm bolǵan ba?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Birewdiń ayaǵın jalap kórdiń be?",
+      "propuesta": "Birewdiń ayaǵın sorıp kórdiń be?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
