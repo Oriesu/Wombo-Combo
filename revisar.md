@@ -198,6 +198,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -16385,11 +16391,403 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 412,
       "original": "Mɛni 3 ɓe e save e pɛrɛ su siŋ fire a kɛ?",
       "propuesta": "Mɛni 3 ɓe e save e pɛrɛ su siŋ ŋɔŋ a kɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Nuu ɓe e fe e child tɛɛ a yee su?",
+      "propuesta": "Nuu ɓe e fe e lôlon tɛɛ a yee su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 8,
+      "original": "Nuu ɓe a pɛli year tamaa survive deserted island ma?",
+      "propuesta": "Nuu ɓe a pɛli káraŋ tamaa survive deserted island ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Nuu ɓe a pɛli reality TV su gbɛli?",
+      "propuesta": "Nuu ɓe a pɛli Big Brother reality TV su gbɛli?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Nuu ɓe a pɛli nɔ e parent-ŋai pɛrɛ su nɔ age 40?",
+      "propuesta": "Nuu ɓe a pɛli nɔ a lee da a nân pɛrɛ su nɔ káraŋ 40?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 12,
+      "original": "Nuu ɓe a pɛli alcohol kpele yɔɔ morning?",
+      "propuesta": "Nuu ɓe a pɛli alcohol kpele yele-waa ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Nuu ɓe a pɛli work gɛ circus su?",
+      "propuesta": "Nuu ɓe a pɛli tii gɛ circus su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Nuu ɓe a pɛli joke bɔ da nuu gbi fe laugh?",
+      "propuesta": "Nuu ɓe a pɛli joke bɔ da nuu gbi fe yɛle?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Nuu ɓe a pɛli « nyii ŋa fe kpele » bɔ da a drunk pulu?",
+      "propuesta": "Nuu ɓe a pɛli «saa ŋa fe kpele» bɔ da a drunk pulu?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Nuu ɓe a pɛli e partner ma bored kɛ?",
+      "propuesta": "Nuu ɓe a pɛli a partner ma-lìn kpɔ siŋ dí fe nɔ díkîe-ni?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Nuu ɓe a pɛli nɔ best bed su?",
+      "propuesta": "Nuu ɓe a pɛli sex kɛ nɛlɛɛ ɓuri?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Nuu ɓe a pɛli nɔ worst bed su?",
+      "propuesta": "Nuu ɓe a pɛli sex kɛ nyɔ ɓuri?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "Nuu ɓe a pɛli nɔ child nyɔ-ɲɛɛ kɛtɛ ɓuri?",
+      "propuesta": "Nuu ɓe a pɛli nɔ lôlon nyɔ-ɲɛɛ kɛtɛ ɓuri?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Nuu ɓe a pɛli nɔ happy ɓuri 1980s su?",
+      "propuesta": "Nuu ɓe a pɛli nɔ nɛɛ ɓuri nɔ káraŋ 1980-ŋai su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Nuu ɓe a pɛli laa abe starfish sex time?",
+      "propuesta": "Nuu ɓe a pɛli laa abe starfish sex tãi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Nuu ɓe a pɛli noise kɛ bed ma ɓuri?",
+      "propuesta": "Nuu ɓe a pɛli noise kɛ gbìŋ ma ɓuri?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Nuu ɓe a pɛli question lɛɛ movie loo series time?",
+      "propuesta": "Nuu ɓe a pɛli marê-kɛ movie loo series tãi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 38,
+      "original": "Nuu ɓe a pɛli stupid question lɛɛ?",
+      "propuesta": "Nuu ɓe a pɛli marê nyɔ kɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Nuu ɓe a pɛli vagina tamaa le xoxo ɓuri?",
+      "propuesta": "Nuu ɓe a pɛli ɓóló tamaa le xoxo ɓuri?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Nuu ɓe a pɛli penis tamaa suck xoxo ɓuri?",
+      "propuesta": "Nuu ɓe a pɛli tògɔ tamaa kpele xoxo ɓuri?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Nuu ɓe a pɛli pretend gɛɛ a kpele nɔ game tɔŋ?",
+      "propuesta": "Nuu ɓe a pɛli pretend gɛɛ a kpele nɔ pèle tɔŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 43,
+      "original": "Nuu ɓe a pɛli kitchen fire tɔŋ nɔ cooking?",
+      "propuesta": "Nuu ɓe a pɛli ŋɔŋ tɔŋ pɛrɛ ma nɔ yili?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Nuu ɓe a pɛli e friend wɔ partner yã?",
+      "propuesta": "Nuu ɓe a pɛli a wɔ barân wɔ partner yã?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Nuu ɓe a pɛli jacket taa « just in case » nɔ heat kɛtɛ?",
+      "propuesta": "Nuu ɓe a pɛli jacket taa «just in case» nɔ 30°C?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 53,
+      "original": "Nuu ɓe a pɛli ku first zombie apocalypse su?",
+      "propuesta": "Nuu ɓe a pɛli ku file zombie apocalypse su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Nuu ɓe a pɛli ku first horror film su?",
+      "propuesta": "Nuu ɓe a pɛli ku file horror film su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Nuu ɓe a pɛli drink gbɛtɛ maakpaa?",
+      "propuesta": "Nuu ɓe a pɛli kɔpu gbɛtɛ maakpaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Nuu ɓe a pɛli message ma answer fe?",
+      "propuesta": "Nuu ɓe a pɛli wèlêê ma fâa fe?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Nuu ɓe a pɛli time kɛdɛ nɔ bed su?",
+      "propuesta": "Nuu ɓe a pɛli tãi kuro-te nɔ gbìŋ ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Nuu ɓe a pɛli e child daa tɛɛ series, film loo game character pɔɔ?",
+      "propuesta": "Nuu ɓe a pɛli a lôlon laa tɛɛ series, film loo video-game character pɔɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Nuu ɓe a pɛli calorie tamaa burn sex time?",
+      "propuesta": "Nuu ɓe a pɛli calorie tamaa burn sex tãi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Nuu ɓe a pɛli sex kɛ nuu ɓe a kaa ɓɛ wɔ mother loo father da?",
+      "propuesta": "Nuu ɓe a pɛli sex kɛ nuu ɓe a kaa ɓɛ wɔ lee loo nân da?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "Nuu ɓe a pɛli marriage first kɛ?",
+      "propuesta": "Nuu ɓe a pɛli marriage file kɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "Nuu ɓe a pɛli sleep kɛ class su?",
+      "propuesta": "Nuu ɓe a pɛli nyii class su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Nuu ɓe a pɛli stranger da friend kɛ party su?",
+      "propuesta": "Nuu ɓe a pɛli nɔya da barân kɛ party su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 90,
+      "original": "Nuu ɓe a pɛli fight su li?",
+      "propuesta": "Nuu ɓe a pɛli namu su li?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "Nuu ɓe a pɛli bald kɛ?",
+      "propuesta": "Nuu ɓe a pɛli kpólaaŋ kɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 94,
+      "original": "Nuu ɓe a pɛli laugh moment nyɔ kɛtɛ su?",
+      "propuesta": "Nuu ɓe a pɛli yɛle moment nyɔ kɛtɛ su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Nuu ɓe a pɛli tattoo kɛ nuu daa ma ɓe a gɛɛ week 1 tɔnɔ?",
+      "propuesta": "Nuu ɓe a pɛli tattoo kɛ nuu laa ma ɓe a gɛɛ lɔku 1 tɔnɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "Nuu ɓe a pɛli li first nyii?",
+      "propuesta": "Nuu ɓe a pɛli li file nyii?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "Nuu ɓe a pɛli arrest gɛ?",
+      "propuesta": "Nuu ɓe police-ŋai pɛli arrest kɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "Nuu ɓe a pɛli child first ya?",
+      "propuesta": "Nuu ɓe a pɛli lôlon file ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Nuu ɓe a pɛli live e partner wɔ money ma?",
+      "propuesta": "Nuu ɓe a pɛli live e partner wɔ sɛŋ-kau ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Nuu ɓe a pɛli sugar baby kɛ?",
+      "propuesta": "Nuu ɓe a pɛli sugar lôkuro kɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Nuu ɓe a pɛli submissive kɛ sex time?",
+      "propuesta": "Nuu ɓe a pɛli submissive kɛ sex tãi?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Nuu ɓe a pɛli Squid Game survive?",
+      "propuesta": "Nuu ɓe a pɛli Squid Pèle survive?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Nuu ɓe a pɛli problem gɛ e parent-ŋai da kula a kaa ɓɛ nyii?",
+      "propuesta": "Nuu ɓe a pɛli punishment gɛ a lee da a nân da kula a kaa ɓɛ nyii?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Nuu ɓe a pɛli week 2 tɔŋ nɔ message answer?",
+      "propuesta": "Nuu ɓe a pɛli lɔku 2 tɔŋ nɔ wèlêê fâa?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Nuu ɓe a pɛli e kpɔ siŋ e toilet hug kɛi vomit ma? Angel-ŋai pɛli a wɔ drink tɛɛ nuu gbɛtɛ ma.",
+      "propuesta": "Nuu ɓe a pɛli e kpɔ siŋ e kpó-pɛrɛ hug kɛi vomit ma? Angel-ŋai pɛli a wɔ drink tɛɛ nuu gbɛtɛ ma."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Nuu ɓe a pɛli sex kɛ tamaa day 1 su?",
+      "propuesta": "Nuu ɓe a pɛli sex kɛ tamaa yele 1 su?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Nuu ɓe a pɛli butt lɛlɛ ɓuri ya?",
+      "propuesta": "Nuu ɓe a pɛli kpála lɛlɛ ɓuri ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Nuu ɓe a pɛli parent-ŋai nɔ brother da sister?",
+      "propuesta": "Nuu ɓe a pɛli a lee da a nân nɔ brother da sister?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Nuu ɓe a pɛli sex kɛ teacher da nɔ grade lɛlɛ gɛ?",
+      "propuesta": "Nuu ɓe a pɛli sex kɛ sen-lé-nuu da nɔ grade lɛlɛ gɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Nuu ɓe a pɛli unwanted pregnancy gɛ?",
+      "propuesta": "Nuu ɓe a pɛli unwanted pregnancy gɛ loo a kɛ nuu gbɛtɛ ma nɔ plan fe?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Nuu ɓe a pɛli e self reality-show ya?",
+      "propuesta": "Nuu ɓe a pɛli e kpɔɔ reality-show ya?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "Nuu ɓe a pɛli work kɛ farm ma?",
+      "propuesta": "Nuu ɓe a pɛli tii kɛ kpâlan ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Nuu ɓe a pɛli club su li da dance fe?",
+      "propuesta": "Nuu ɓe a pɛli club su li da mala fe?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
