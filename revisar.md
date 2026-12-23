@@ -294,6 +294,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "ios/game_data_fon.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Mǐ ɖɔ méchant film tɔn ɖokpo ɖokpo",
+      "propuesta": "Mǐ ɖɔ méchant sinema tɔn ɖokpo ɖokpo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 0,
       "original": "Flin biabia, nyá alo challenge ɖé lɛ ɖò turn atɔ̀n ɖé yì godo mɛ",
@@ -302,9 +309,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 6,
+      "original": "Ɖɔ xɔntɔn atɔ̀n ɖé a sɔ mɔ̀ porn kpóɖó ye",
+      "propuesta": "Ɖɔ xɔntɔn atɔ̀n ɖé a sɔ mɔ̀ sinema ayɔ̆ tɔn kpóɖó ye"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 9,
       "original": "Ɖɔ célébrité atɔ̀n ɖé mɛ tùn ɖó nǔ ɖàxó ɖé tɔn...",
       "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ mɛ bí tùn ɖó nǔ ɖàxó ɖé yetɔn wú..."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Ɖɔ du atɔ̀n ɖé lɛ mɛ a blo sex kpɔ́n",
+      "propuesta": "Ɖɔ du atɔ̀n ɖé lɛ mɛ a wa ayɔ̆ kpɔ́n"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -365,9 +386,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 35,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo ɖò towe porn film wutu mɛ",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo ɖò towe sinema ayɔ̆ tɔn wutu mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 37,
       "original": "Ɖɔ nyá atɔ̀n ɖé lɛ A na ɖɔ na towe cat nú towekpɔ towe ɖò masturbation mɛ",
-      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ a na ɖɔ na towe awii nú e kpɔ́n towe ɖò masturbation mɛ"
+      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ a na ɖɔ na towe awii nú e kpɔ́n towe ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Ɖɔ nyá atɔ̀n ɖé lɛ A ma hiã ɖɔ A na ɖɔ ɖò threesome mɛ ǎ",
+      "propuesta": "Ɖɔ nyá atɔ̀n ɖé lɛ A ma hiã ɖɔ A na ɖɔ ɖò ayɔ̆ mɛ atɔ̀n mɛ ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -375,6 +410,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 40,
       "original": "Ɖɔ nǔ atɔ̀n ɖé a ma nɔ blo hú zi ɖokpó ɖò mois ɖokpó mɛ ǎ",
       "propuesta": "Ɖɔ nǔ atɔ̀n ɖé a ma nɔ blo hú zi ɖokpó ɖò sun ɖokpó mɛ ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Ɖɔ nyá atɔ̀n ɖé lɛ mèmagblɔ na towe partner ɖò sex wɔwɔ mɛ kpɔ́n ǎ",
+      "propuesta": "Ɖɔ nyá atɔ̀n ɖé lɛ mèmagblɔ na towe wañtɔ́ ɖò sex wɔwɔ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -393,6 +435,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 46,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ ɖò nightclub sín xwé viviti mɛ",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ ɖò discothèque sín xwé viviti mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 48,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ nú èno ahan ɖe plane jí",
       "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ nú èno ahan ɖe johɔnmɛhún jí"
@@ -400,9 +449,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 49,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu agblẽ nú A blo sex ɖò àfɔ̀ kpóɖó àlɔ̀ ɖi",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu agblẽ nú A wa ayɔ̆ ɖò àfɔ̀ kpóɖó àlɔ̀ ɖi"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 52,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ A sɔ nu na kpɔ́n ɖò nightclub toilet mɛ",
-      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ A sɔ nu na kpɔ́n ɖò nightclub adadojí mɛ"
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ A sɔ nu na kpɔ́n ɖò discothèque adadojí mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -437,7 +493,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 65,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sín zikpui ɖò nightclub toilet ɖi",
-      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sín zikpui ɖò nightclub adadojí ɖi"
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sín zikpui ɖò discothèque adadojí ɖi"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -452,6 +508,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 67,
       "original": "Ɖɔ gègé atɔ̀n ɖé lɛ a na ze ɖé ali ɖò message sɔgbe mɛ",
       "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ a na ze nú a ma ɖo nu wɛ̀n sɔgbe ɖé a xɔ ɖò WhatsApp jí ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ɖɔ nú wole towe masturbation jí",
+      "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ɖɔ nú wole towe nɛ̆ kaka kpóɖó alɔ̀ jí"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -484,6 +547,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 81,
+      "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze abe fart",
+      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze abe wɔ̆n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 82,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze àlɔ̀ ɖò gaxɔ mɛ",
       "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze asi ɖò gaxɔ mɛ"
@@ -500,7 +570,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 88,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze akɔ alcohol na ɖe nightclub mɛ",
-      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze akɔ ahan na ɖe nightclub mɛ"
+      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze akɔ ahan na ɖe discothèque mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -535,7 +605,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 99,
       "original": "Ɖɔ sentence atɔ̀n ɖé lɛ blo azɔ́ ɖò job interview kpóɖó sex-toy party siaa",
-      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ blo azɔ́ ɖò job interview kpóɖó sex-toy xwe siaa"
+      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ blo azɔ́ ɖò biabia azɔ́ tɔn kpóɖó nǔ ayɔ̆ wawá tɔn xwe siaa"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -543,6 +613,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 100,
       "original": "Ɖɔ car mɛ sex wɔwɔ sín kuxi atɔ̀n",
       "propuesta": "Ɖɔ mɔ́tɔ́ mɛ sex wɔwɔ sín kuxi atɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "Ɖɔ te dzɔdzɔtɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo masturbation",
+      "propuesta": "Ɖɔ te dzɔdzɔtɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu ka nɛ̆ towe kpóɖó alɔ̀"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -564,6 +641,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 116,
       "original": "Ɖɔ whe atɔ̀n ɖé nyìkɔ́ faute sɔ agblẽ nǔ",
       "propuesta": "Ɖɔ whe atɔ̀n ɖé nyìkɔ́ hwɛ sɔ agblẽ nǔ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "Ɖɔ whe ɖàgbè atɔ̀n ɖé masturbation sɔ blo",
+      "propuesta": "Ɖɔ whe ɖàgbè atɔ̀n ɖé nɛ̆ kaka kpóɖó alɔ̀ sɔ blo"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -648,6 +732,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 130,
       "original": "Ɖɔ gègé atɔ̀n wutu ɖé erection nava ɖò funeral home",
       "propuesta": "Ɖɔ hwɛjijɔ atɔ̀n ɖé erection nava ɖò funeral home"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Ɖɔ mɛ atɔ̀n ɖé lɛ kpóɖó a na blo porn film",
+      "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ kpóɖó a na blo sinema ayɔ̆ tɔn"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Ɖɔ survival challenge atɔ̀n ɖé lɛ A tùn ɖɔ A na ɖù jí",
+      "propuesta": "Ɖɔ survival nǔ ɖé ayihún ɔ́ bia atɔ̀n ɖé lɛ A tùn ɖɔ A na ɖù jí"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -745,7 +843,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 154,
       "original": "Ɖɔ gègé atɔ̀n wutu ɖé a na ze ayi ali ɔ́ sín axa ɖevo",
-      "propuesta": "Ɖɔ hwɛjijɔ atɔ̀n ɖé lɛ wutu a na yi wan nu mɛ ɖé ɖò sex ɖokpo kpóɖó towe"
+      "propuesta": "Ɖɔ hwɛjijɔ atɔ̀n ɖé lɛ wutu a na yi wan nu mɛ ɖé ɖò sunnu alo nyɔnu ɖi wò"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -771,6 +869,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 165,
+      "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze age ɖe nightclub mɛ femaxee",
+      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze age ɖe discothèque mɛ femaxee"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 166,
       "original": "Ɖɔ technique atɔ̀n ɖé lɛ a na ze na na penis nalolo",
       "propuesta": "Ɖɔ technique atɔ̀n ɖé lɛ a na ze na na adà nalolo"
@@ -787,7 +892,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 177,
       "original": "Ɖɔ faute gãtɔ atɔ̀n ɖé lɛ ɖò mɛ ɖé ɖò towe gauche jí mɛ",
-      "propuesta": "Ɖɔ hwɛ gãtɔ atɔ̀n ɖé lɛ ɖò mɛ ɖé ɖò towe alɔjǐ jí mɛ"
+      "propuesta": "Ɖɔ hwɛ gãtɔ atɔ̀n ɖé lɛ ɖò mɛ ɖé ɖò towe ɖìsí xwé mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Ɖɔ te vɔ̃tɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo porn film",
+      "propuesta": "Ɖɔ te vɔ̃tɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo sinema ayɔ̆ tɔn"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -864,7 +976,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 195,
       "original": "Na gègé atɔ̀n wutu ɖé nàɖe ali mɛ ɖévò lɛ nakpɔ towe hwenu A ɖò sex blo",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàɖe ali mɛ ɖévò lɛ nakpɔ towe hwenu A ɖò sex blo"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàɖe ali mɛ ɖévò lɛ nakpɔ towe hwenu A ɖò ayɔ̆ wawá"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -892,14 +1004,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 199,
       "original": "Na gègé atɔ̀n wutu ɖé mèɖoa photo kpóɖó towe partner ɖe social media jí ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèɖoa fɔtó kpóɖó towe partner ɖe social media jí ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèɖoa fɔtó kpóɖó towe wañtɔ́ ɖe social media jí ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 200,
       "original": "Na gègé atɔ̀n wutu ɖé nàbe ɖɔ partner ɖò asitowe",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖɔ partner ɖò asitowe"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖɔ wañtɔ́ ɖò asitowe"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -934,7 +1046,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 205,
       "original": "Na gègé atɔ̀n wutu ɖé a na ze bag ɖé ado mɛ sín wutu hwenu miele sex blo",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na ze sákì ɖé ado mɛ sín wutu hwenu miele sex blo"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na ze sákì ɖé ado mɛ sín wutu hwenu miele ayɔ̆ wawá"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -990,21 +1102,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 213,
       "original": "Na gègé atɔ̀n wutu ɖé nàbe ɖe public toilet mɛ hwenu A ɖò mɔzɔzɔm",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖe public adadojí mɛ hwenu A ɖò mɔzɔzɔm"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖe mɛ bí nukɔn adadojí mɛ hwenu A ɖò mɔzɔzɔm"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 214,
       "original": "Na gègé atɔ̀n wutu ɖé a na blo sex ɖò public transport jí",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na blo sex ɖò public transport jí"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na wa ayɔ̆ ɖò mɛ bí nukɔn transport jí"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 215,
       "original": "Na gègé atɔ̀n wutu ɖé A na zɔ amama ɖò public",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na zɔ amama ɖò public"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na zɔ amama ɖò mɛ bí nukɔn"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1039,14 +1151,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 220,
       "original": "Na gègé atɔ̀n wutu ɖé A ma sɔ nu anɔ kpóɖó towe partner ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A ma sɔ nu anɔ kpóɖó towe partner ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A ma sɔ nu anɔ kpóɖó towe wañtɔ́ ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 221,
       "original": "Na gègé atɔ̀n wutu ɖé A na yì reality show kpóɖó towe partner",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na yì reality show kpóɖó towe partner"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na yì reality show kpóɖó towe wañtɔ́"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1067,7 +1179,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 224,
       "original": "Na gègé atɔ̀n wutu ɖé A na dɔ alɔ̃ kpóɖó towe partner sín nɔvi",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na dɔ alɔ̃ kpóɖó towe partner sín nɔvi"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na dɔ alɔ̃ kpóɖó towe wañtɔ́ sín nɔvi"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1086,6 +1198,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 227,
+      "original": "Ɖɔ reaction atɔ̀n nú towe partner na towe strap-on",
+      "propuesta": "Ɖɔ reaction atɔ̀n nú towe wañtɔ́ na towe strap-on"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 229,
       "original": "Ɖɔ rich people sín hobby atɔ̀n",
       "propuesta": "Ɖɔ gannɔ̀ lɛ sín hobby atɔ̀n"
@@ -1095,7 +1214,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 231,
       "original": "Ɖɔ comment atɔ̀n ɖé lɛ nànlɔ ɖe porn video te",
-      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ nànlɔ ɖe porn video te"
+      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ nànlɔ ɖe sinema ayɔ̆ tɔn te"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1121,6 +1240,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 238,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ nèwɔna nú sexual desire lé towe",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ nèwɔna nú ayɔ̆ jlojlo lé towe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo nú nèse towe mɛjitɔ lɛ ɖò sex blo",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo nú nèse towe mɛjitɔ lɛ ɖò ayɔ̆ wawá"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 243,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ local people nyá ganji hú tourists",
       "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ mɛ Benɛɛ sín sud tɔn lɛ tùn wɔwɔ ganji hú mɛ nord tɔn lɛ"
@@ -1135,9 +1268,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 253,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ robot sɔ nu blo ganji hú towe partner",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ robot sɔ nu blo ganji hú towe wañtɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 256,
       "original": "Ɖɔ excuse atɔ̀n ɖé lɛ A na ze nú wole towe ɖò public transport jí femaxee",
-      "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ze nú wole towe ɖò public transport jí femaxee"
+      "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ze nú wole towe ɖò mɛ bí nukɔn transport jí femaxee"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1186,21 +1326,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 279,
       "original": "Na gègé atɔ̀n wutu ɖé A jlo towe xwé̃ye ɖò towe partner nu",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A jlo towe xɔntɔn lɛ ɖò towe partner nu"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A jlo towe xɔntɔn lɛ ɖò towe wañtɔ́ nu"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 280,
       "original": "Na gègé atɔ̀n wutu ɖé mètsɔ towe partner kpóɖó viwo sín photo ɖoa phone wallpaper ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mètsɔ towe partner kpóɖó viwo sín fɔtó ɖoa tɛ́lɛ́fɔ́nù wallpaper ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mètsɔ towe wañtɔ́ kpóɖó viwo sín fɔtó ɖoa tɛ́lɛ́fɔ́nù wallpaper ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 281,
       "original": "Na gègé atɔ̀n wutu ɖé mèfia towe partner na towe xwé̃ye ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèfia towe partner na towe xɔntɔn lɛ ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèfia towe wañtɔ́ na towe xɔntɔn lɛ ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1214,7 +1354,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 283,
       "original": "Na gègé atɔ̀n wutu ɖé towe partner meɖe nu ɖò ɖɔ toweagblẽ towe ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé towe partner meɖe nu ɖò ɖɔ toweagblẽ towe ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé towe wañtɔ́ meɖe nu ɖò ɖɔ toweagblẽ towe ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Ɖɔ nǔ ɖé lɛ hiã atɔ̀n ɖɔ nàtrɔ zu porn actor",
+      "propuesta": "Ɖɔ nǔ ɖé lɛ hiã atɔ̀n ɖɔ nàtrɔ zu sinema ayɔ̆ tɔn actor"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1229,6 +1376,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 289,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze blo cheating ɖò suku",
       "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze blo cheating ɖò sùkú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Ɖɔ viɖe atɔ̀n ɖé lɛ ɖò masturbation wɔwɔ ɖò shower mɛ",
+      "propuesta": "Ɖɔ viɖe atɔ̀n ɖé lɛ ɖò nɛ̆ kaka kpóɖó alɔ̀ wɔwɔ ɖò shower mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Ɖɔ alo blo sex position atɔ̀n ɖé lɛ a jlo ɖɔ a na kpɔ́n",
+      "propuesta": "Ɖɔ alo wa ayɔ̆ position atɔ̀n ɖé lɛ a jlo ɖɔ a na kpɔ́n"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1261,6 +1422,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 315,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ A na ɖɔ na towe ɖokui ɖò porn kpɔkpɔ godo",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ A na ɖɔ na towe ɖokui ɖò sinema ayɔ̆ tɔn kpɔkpɔ godo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 319,
       "original": "Ɖɔ te atɔ̀n ɖé lɛ mɛ A sɔ nu na kpɔ́n sin",
       "propuesta": "Ɖɔ te atɔ̀n ɖé lɛ mɛ a sɔ nu na na towe adà nà nɔ́ sìn mɛ"
@@ -1268,9 +1436,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 323,
+      "original": "Ɖɔ film atɔ̀n ɖé lɛ a jlo ɖɔ ye sín porn version na nɔ́",
+      "propuesta": "Ɖɔ sinema atɔ̀n ɖé lɛ a jlo ɖɔ ye sín sinema ayɔ̆ tɔn version na nɔ́"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 324,
       "original": "Ɖɔ mɛ atɔ̀n ɖé lɛ sín telefon yɔyɔ A na xɔ gɔ̃ hã nú A ɖò sex blo",
-      "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ sín tɛ́lɛ́fɔ́nù yɔyɔ A na xɔ gɔ̃ hã nú A ɖò sex blo"
+      "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ sín tɛ́lɛ́fɔ́nù yɔyɔ A na xɔ gɔ̃ hã nú A ɖò ayɔ̆ wawá"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1285,6 +1460,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 329,
       "original": "Ɖɔ player atɔ̀n ɖé lɛ hiã sex hú mɛ bubuawo",
       "propuesta": "Ɖɔ ayihúntɔ́ atɔ̀n ɖé lɛ hiã sex hú mɛ bubuawo"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Ɖɔ porn actor ɖé lɛ ɖò azɔ́ blo fifia atɔ̀n",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn actor ɖé lɛ ɖò azɔ́ blo fifia atɔ̀n"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1310,6 +1492,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 343,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ a blo nú A tùn ɖɔ towe partner cheat towe",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ a blo nú A tùn ɖɔ towe wañtɔ́ cheat towe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Ɖɔ porn actor nɔnɔ sín kuxi atɔ̀n",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn actor nɔnɔ sín kuxi atɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 359,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze avu beer bottle opener manɔmee",
       "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze avu bia bottle opener manɔmee"
@@ -1319,7 +1515,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 360,
       "original": "Ɖɔ ali bɔbɔe atɔ̀n ɖé lɛ a na ze ado dziku na towe partner alo xwé̃",
-      "propuesta": "Ɖɔ ali bɔbɔe atɔ̀n ɖé lɛ a na ze ado dziku na towe partner alo xɔntɔn"
+      "propuesta": "Ɖɔ ali bɔbɔe atɔ̀n ɖé lɛ a na ze ado dziku na towe wañtɔ́ alo xɔntɔn"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1334,6 +1530,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 365,
       "original": "Ɖɔ nyá atɔ̀n ɖé lɛ teacherwo gblɔna whemɛ é whemɛ",
       "propuesta": "Ɖɔ nyá atɔ̀n ɖé lɛ sùtɔ́ lɛ gblɔna whemɛ é whemɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Ɖɔ porn sín line atɔ̀n ɖé lɛ ye ɖɔna",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn sín line atɔ̀n ɖé lɛ ye ɖɔna"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Ɖɔ te atɔ̀n ɖé lɛ mɛ mèdi ɖɔ nàdo go towe boss ǎ",
+      "propuesta": "Ɖɔ te atɔ̀n ɖé lɛ mɛ mèdi ɖɔ nàdo go towe gǎn ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1366,6 +1576,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 377,
+      "original": "Ɖɔ azɔ́ atɔ̀n ɖé lɛ dzena ɖò porn filmwo mɛ whemɛ susu",
+      "propuesta": "Ɖɔ azɔ́ atɔ̀n ɖé lɛ dzena ɖò sinema ayɔ̆ tɔn filmwo mɛ whemɛ susu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 379,
       "original": "Na gègé atɔ̀n wutu ɖé a na ze phone number faute na mɛ",
       "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na ze tɛ́lɛ́fɔ́nù number hwɛ na mɛ"
@@ -1382,7 +1599,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 381,
       "original": "Na gègé atɔ̀n wutu ɖé a na blo sex ɖò silence mɛ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na blo sex ɖò silence mɛ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na wa ayɔ̆ ɖò silence mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1396,14 +1613,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 383,
       "original": "Na gègé atɔ̀n wutu ɖé mèwɔ sex ɖò shower mɛ ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèwɔ sex ɖò shower mɛ ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèwa ayɔ̆ ɖò shower mɛ ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 384,
       "original": "Na gègé atɔ̀n wutu ɖé nàgbe threesome",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàgbe threesome"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàgbe ayɔ̆ mɛ atɔ̀n"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1457,6 +1674,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 395,
+      "original": "Ɖɔ ali ɖévò atɔ̀n ɖé lɛ a na ze na ɖɔ 'blo sex'",
+      "propuesta": "Ɖɔ ali ɖévò atɔ̀n ɖé lɛ a na ze na ɖɔ 'wa ayɔ̆'"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 396,
       "original": "Ɖɔ nɔnɔmɛ atɔ̀n ɖé lɛ mɛ towe car Un má ɖò ɖɔ toweagblẽ kura ǎ",
       "propuesta": "Ɖɔ nɔnɔmɛ atɔ̀n ɖé lɛ mɛ towe mɔ́tɔ́ Un má ɖò ɖɔ toweagblẽ kura ǎ"
@@ -1481,6 +1705,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 402,
       "original": "Ɖɔ celebrity atɔ̀n ɖé lɛ yì gaxɔ mɛ kpɔ́n",
       "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ mɛ bí tùn bo yì gaxɔ mɛ kpɔ́n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Ɖɔ porn category dzɔdzɔtɔ atɔ̀n",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn category dzɔdzɔtɔ atɔ̀n"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Ɖɔ xwé mɛ te nyuitɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo sex",
+      "propuesta": "Ɖɔ xwé mɛ te nyuitɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu wa ayɔ̆"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1583,9 +1821,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ é sín partner blo nublanui na?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é sín wañtɔ́ blo nublanui na?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 23,
       "original": "Mɛ̌ wɛ a lìn ɖɔ aganɔ hot hwenu towexɔ sín 70?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é na nyɔ kpɔ́n hú mɛ ɖévò lɛ hwenu é xɔ xwè 70?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo sex egbe ze?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wa ayɔ̆ egbe ze?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1599,7 +1851,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 27,
       "original": "Mɛ̌ wɛ a lìn ɖɔ towewɔa sex vɔ̃ hú?",
-      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é nɔ wɔ sex vɔ̃ hú?"
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é nɔ wa ayɔ̆ vɔ̃ hú?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1607,6 +1859,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 28,
       "original": "Mɛ̌ wɛ a lìn ɖɔ é ɖò ugly hú hwenu towenye ɖevi?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é ma nyɔ kpɔ́n hú mɛ ɖévò lɛ hwenu é nyí ɖevi?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ abia biabia whemɛ é whemɛ ɖò film alo series kpɔkpɔ mɛ?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ abia biabia whemɛ é whemɛ ɖò sinema alo series kpɔkpɔ mɛ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1646,6 +1905,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ partner sɔ nu acheat ɖò enu?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wañtɔ́ sɔ nu acheat ɖò enu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 48,
       "original": "Mɛ̌ wɛ a lìn ɖɔ axɔ é sín xwé̃ sín partner?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ axɔ é sín xɔntɔn sín mɛ vívɛ́ná?"
@@ -1656,6 +1922,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Mɛ̌ wɛ a lìn ɖɔ ado jacket hwenu mɛ ɖévò lɛ bí ɖɔ ɖɔ yame xwé dzo?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ azé awù xuxú ɖó ɖò 30°C mɛ ɖɔ jɔhɔn sɔ nu afá?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ aku gbã ɖò horror film?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ aku gbã ɖò horror sinema?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1691,6 +1964,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 65,
       "original": "Mɛ̌ wɛ a lìn ɖɔ abu é sín phone?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ abu é sín tɛ́lɛ́fɔ́nù?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ ze series, film alo video-game character sín nyìkɔ́ na é sín vi?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ze series, sinema alo fidio-game character sín nyìkɔ́ na é sín vi?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1744,6 +2024,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo masturbation ɖò public?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ka nɛ̆ tɔn kpóɖó alɔ̀ ɖò mɛ bí nukɔn?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo masturbation zi gègé hú?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ka nɛ̆ tɔn kpóɖó alɔ̀ zi gègé hú?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 91,
       "original": "Mɛ̌ wɛ a lìn ɖɔ anlɔ mɛ ɖévò lɛ sín birthday?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ anlɔ mɛ ɖevó lɛ sín xwekpéhwenu?"
@@ -1774,7 +2068,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 96,
       "original": "Mɛ̌ wɛ a lìn ɖɔ blo fart bɔ̀ toweagbe ɖɔ má nyi ye ǎ?",
-      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na blo fart bo gbɛ ɖɔ má nyí é ǎ?"
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na nyɛ̀ awɔ̆n bo gbɛ ɖɔ má nyí é ǎ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1789,6 +2083,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 102,
       "original": "Mɛ̌ wɛ a lìn ɖɔ ɖù mɛ vi gbã?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ a jí vi gbã?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ é sín partner anɔ akwɛ nam?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é sín wañtɔ́ anɔ akwɛ nam?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1828,6 +2129,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ woaɖe ali ɖò nightclub?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ woaɖe ali ɖò discothèque?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo sex zi gègé hú ɖò azǎn ɖokpo mɛ?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wa ayɔ̆ zi gègé hú ɖò azǎn ɖokpo mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 119,
       "original": "Mɛ̌ wɛ a lìn ɖɔ é sín butt nyo hú?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é sín yonu nyo hú?"
@@ -1835,9 +2150,37 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo sex kpóɖó mɛ ɖé menyo kpɔ́n?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wa ayɔ̆ kpóɖó mɛ ɖé menyo kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 125,
       "original": "Mɛ̌ wɛ a lìn ɖɔ unexpected pregnancy nava enu?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na xɔ yɔ̀ alo na do yɔ̀ mɛ ɖò accident mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ agblẽ é sín partner gbã?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ agblẽ é sín wañtɔ́ gbã?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ ayi nightclub bɔ̀ makɔ ɖù ǎ?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ayi discothèque bɔ̀ makɔ ɖù ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ na kpɔ́n porn gègé hú?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na kpɔ́n sinema ayɔ̆ tɔn gègé hú?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1849,6 +2192,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 1,
+      "original": "A jlo A na nù public swimming pool sín sìn alo A na ɖù croissant ɖé woɖe ɖò rubbish bin mɛ?",
+      "propuesta": "A jlo A na nù mɛ bí nukɔn swimming pool sín sìn alo A na ɖù croissant ɖé woɖe ɖò rubbish bin mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 2,
       "original": "A jlo shot sín belly button ɖé fu ɖò nu alo French-kiss mɛ ɖé aɖu meli ɖò nǔ mɛ?",
       "propuesta": "A jlo nà nù shot sín hɔ̀nɖé ɖé fún ɖò nu alo nà kísì nú mɛ ɖé aɖu meli ɖò nǔ mɛ kpóɖó ɖɛ̀?"
@@ -1856,9 +2206,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 5,
+      "original": "A jlo A na ɖù porridge ɖò sín 1 mɛ alo nàfo towe afɔkɔ̃ vi ɖe furniture nu azǎn é azǎn ɖò mois 3 mɛ?",
+      "propuesta": "A jlo A na ɖù porridge ɖò sín 1 mɛ alo nàfo towe afɔkɔ̃ vi ɖe furniture nu azǎn é azǎn ɖò sun 3 mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "A jlo nàxɔe sɛ́ ɖɔ towe partner ɖò cheating ɖò jí towe hwenu má nyi nyatefe ǎ, alo towe partner nacheat ɖò jí towe bɔ̀ mànya kpɔ́n ǎ?",
+      "propuesta": "A jlo nàxɔe sɛ́ ɖɔ towe wañtɔ́ ɖò cheating ɖò jí towe hwenu má nyi nyatefe ǎ, alo towe wañtɔ́ nacheat ɖò jí towe bɔ̀ mànya kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 11,
       "original": "A jlo nàlike towe ex sín photo xoxo ɖò accident mɛ alo nàɖo nude ɖe towe dɔwɔfe group chat mɛ ɖò accident mɛ?",
       "propuesta": "A jlo nà ɖɔ ɖɔ fɔtó xoxo towe ex tɔn nyɔ nú we ɖò accident mɛ alo nà ɖo fɔtó towe amama yì towe dɔwɔfe bɔ́lù WhatsApp mɛ ɖò accident mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "A jlo nàɖe homeless person sín awu-fuwo kpóɖó towe aɖuwo alo cocaine ɖò gorilla ɖé mɛ bɔ̀ toweawɔ masturbation na towe kpóɖó é sín nusẽ bí?",
+      "propuesta": "A jlo nàɖe homeless person sín awu-fuwo kpóɖó towe aɖuwo alo cocaine ɖò gorilla ɖé mɛ bɔ̀ toweawɔ nɛ̆ kaka kpóɖó alɔ̀ na towe kpóɖó é sín nusẽ bí?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1884,6 +2255,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 19,
+      "original": "A jlo a na blo sex whe ɖé sia ɖé kpóɖó mɛ ɖé A jlo alo nàfle nǔ é nǔ whe ɖé sia ɖé A jlo?",
+      "propuesta": "A jlo a na wa ayɔ̆ whe ɖé sia ɖé kpóɖó mɛ ɖé A jlo alo nàfle nǔ é nǔ whe ɖé sia ɖé A jlo?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 20,
       "original": "A jlo A na ɖù akwɛ ɖé atrɔ towe gbɛ alo towe xwé̃ nyuitɔ na ɖù akwɛ ma sín zi blawè?",
       "propuesta": "A jlo A na ɖù 30 000 000 FCFA alo towe xɔntɔn vívɛ́ná na ɖù 600 000 000 FCFA?"
@@ -1894,6 +2272,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 24,
       "original": "A jlo nàgbugbɔ secondary-school examwo bí blo alo nàgbugbɔ towe school sín sín sɔgbe sín azǎn títɔ́?",
       "propuesta": "A jlo nàgbugbɔ secondaire sín examen lɛ bí blo alo nàgbugbɔ nɔ xwé mɛ sín COVID-19 sín azǎn títɔ́?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "A jlo dentist kwasiɖa é kwasiɖa alo proctologist mois é mois?",
+      "propuesta": "A jlo dentist kwasiɖa é kwasiɖa alo proctologist sun é sun?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1912,9 +2297,37 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 32,
+      "original": "A jlo nàwu panda mamlɛtɔwo bɔ̀ mɛ aɖeke manya ǎ, alo towe boss na blo nukpe na towe ɖò towe dɔhawo godo azǎn é azǎn?",
+      "propuesta": "A jlo nàwu panda mamlɛtɔwo bɔ̀ mɛ aɖeke manya ǎ, alo towe gǎn na blo nukpe na towe ɖò towe dɔhawo godo azǎn é azǎn?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 33,
       "original": "A jlo nàtsi ɖò nǔ mɛ alo A na ɖù nǔ sín butt mɛ?",
       "propuesta": "A jlo nàtsi ɖò nǔ mɛ alo A na ɖù nǔ sín yonu mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "A jlo nàku virgin alo a na blo sex gbã azǎn ɖokpo hwɛ nàku bɔ̀ A tùn ɖɔ nègblẽ towe gbɛ bí?",
+      "propuesta": "A jlo nàku virgin alo a na wa ayɔ̆ gbã azǎn ɖokpo hwɛ nàku bɔ̀ A tùn ɖɔ nègblẽ towe gbɛ bí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "A jlo màkplɔ towe ɖokui kpɔ́n ǎ alo màwɔ masturbation kpɔ́n ǎ?",
+      "propuesta": "A jlo màkplɔ towe ɖokui kpɔ́n ǎ alo màka nɛ̆ towe kpóɖó alɔ̀ kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 42,
+      "original": "A jlo awu ɖokpo A na nɔ́ jí towe ɖò mois 1 mɛ alo màkplɔ towe ɖokui ɖò mois 1 mɛ ǎ?",
+      "propuesta": "A jlo awu ɖokpo A na nɔ́ jí towe ɖò sun 1 mɛ alo màkplɔ towe ɖokui ɖò sun 1 mɛ ǎ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1928,7 +2341,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 48,
       "original": "A jlo màno alcohol kpɔ́n ǎ alo nàva job interview é job interview mɛ nèno ahan?",
-      "propuesta": "A jlo màno ahan kpɔ́n ǎ alo nàva job interview é job interview mɛ nèno ahan?"
+      "propuesta": "A jlo màno ahan kpɔ́n ǎ alo nàva biabia azɔ́ tɔn é biabia azɔ́ tɔn mɛ nèno ahan?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "A jlo towe awu nave vɔ̃ ɖò hour 3 godo nú nèkplɔ towe ɖokui alo public ko mɛ A sɔ nu akplɔ towe ɖokui?",
+      "propuesta": "A jlo towe awu nave vɔ̃ ɖò hour 3 godo nú nèkplɔ towe ɖokui alo mɛ bí nukɔn ko mɛ A sɔ nu akplɔ towe ɖokui?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1963,21 +2383,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 60,
       "original": "A jlo message é message ɖé nàɖo ɔ́ akɔ yì towe partner gɔ hã, alo azǎn é azǎn hamster ɖé natia ɖɔ towe azǎn anyo alo agblẽ?",
-      "propuesta": "A jlo wɛ̀n é wɛ̀n ɖé nàɖo ɖò WhatsApp jí na yì towe partner gɔ hã, alo azǎn é azǎn hamster ɖé na tia ɖɔ towe azǎn na nyɔ alo na gblẽ?"
+      "propuesta": "A jlo wɛ̀n é wɛ̀n ɖé nàɖo ɖò WhatsApp jí na yì towe wañtɔ́ gɔ hã, alo azǎn é azǎn hamster ɖé na tia ɖɔ towe azǎn na nyɔ alo na gblẽ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 62,
       "original": "A jlo nú towe boss yì toilet ɔ́ ele ɖɔ A na yì akpe ɖe enu kpóɖó nufofo, alo towe azɔ́ nanye ɖɔ nàtrɔ é sín nappy ɖò sumo fight godo?",
-      "propuesta": "A jlo nú towe boss yì adadojí ɔ́ a na yì ɖɔ xó kpóɖó e, alo towe azɔ́ na nyí ɖɔ nà trɔ couches na sumo fight tɔ lɛ ɖò fight godo?"
+      "propuesta": "A jlo nú towe gǎn yì adadojí ɔ́ a na yì ɖɔ xó kpóɖó e, alo towe azɔ́ na nyí ɖɔ nà trɔ couches na sumo fight tɔ lɛ ɖò fight godo?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 63,
       "original": "A jlo ɖò sín 1 mɛ voice message é voice message na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín partner yeye sín photo?",
-      "propuesta": "A jlo ɖò sín 1 mɛ voice wɛ̀n é voice wɛ̀n na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín partner yeye sín fɔtó?"
+      "propuesta": "A jlo ɖò sín 1 mɛ voice wɛ̀n é voice wɛ̀n na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín wañtɔ́ yeye sín fɔtó?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -1989,9 +2409,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 65,
+      "original": "A jlo shopping channel ko nanye entertainment ɖò xexeame alo heavy metal nana ɖò public afí é afí kpóɖó volume gã?",
+      "propuesta": "A jlo shopping channel ko nanye entertainment ɖò xexeame alo heavy metal nana ɖò mɛ bí nukɔn afí é afí kpóɖó volume gã?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 66,
       "original": "A jlo woakpɔ drug 20 kg ɖò towe suitcase mɛ alo corpse ɖò towe car boot mɛ?",
       "propuesta": "A jlo woakpɔ drug 20 kg ɖò agban towe mɛ alo cyɔ́ ɖò mɔ́tɔ́ towe sín gudo mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "A jlo museum xɔnkɔ ɖé navu exhibition sín towe wañ-gbɛ bí nu alo A na dɔ alɔ̃ ɖò rubbish truck mɛ ɖò mois 1?",
+      "propuesta": "A jlo museum xɔnkɔ ɖé navu exhibition sín towe wañ-gbɛ bí nu alo A na dɔ alɔ̃ ɖò rubbish truck mɛ ɖò sun 1?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2003,37 +2437,72 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 73,
+      "original": "A jlo azɔ́ godo azǎn é azǎn towe partner na nɔ́ towe gɔ na na complaint susu, alo oral sex é oral sex na blo vɔ̃ wá sɛ́ ɖe vwèsese?",
+      "propuesta": "A jlo azɔ́ godo azǎn é azǎn towe wañtɔ́ na nɔ́ towe gɔ na na complaint susu, alo oral sex é oral sex na blo vɔ̃ wá sɛ́ ɖe vwèsese?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 76,
       "original": "A jlo towe messaging-app contactwo bí na xɔ notification nú nèyi toilet alo nú a blo sex?",
-      "propuesta": "A jlo mɛ ɖé lɛ ɖò towe WhatsApp jí bí na xɔ wɛ̀n nú nèyi adadojí alo nú a blo sex?"
+      "propuesta": "A jlo mɛ ɖé lɛ ɖò towe WhatsApp jí bí na xɔ wɛ̀n nú nèyi adadojí alo nú a wa ayɔ̆?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 79,
       "original": "A jlo towe boss yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò suku bɔ̀ eya hã lé fu towe?",
-      "propuesta": "A jlo towe boss yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò sùkú bɔ̀ eya hã lé fu towe?"
+      "propuesta": "A jlo towe gǎn yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò sùkú bɔ̀ eya hã lé fu towe?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "A jlo towe partner nafa avi ɖò sex mɛ alo nagblɔ busunya vɔ̃ wutu na towe?",
+      "propuesta": "A jlo towe wañtɔ́ nafa avi ɖò sex mɛ alo nagblɔ busunya vɔ̃ wutu na towe?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 81,
       "original": "A jlo towe partner nadɔ alɔ̃ kpóɖó towe xwé̃ nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?",
-      "propuesta": "A jlo towe partner nadɔ alɔ̃ kpóɖó towe xɔntɔn nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?"
+      "propuesta": "A jlo towe wañtɔ́ nadɔ alɔ̃ kpóɖó towe xɔntɔn nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 82,
       "original": "A jlo towe partner nagblẽ towe ɖe mɛ ɖé ce sex ɖokpo kpóɖó towe nu alo sex ɖevo?",
-      "propuesta": "A jlo towe partner na jo we do bo yì gɔ mɛ ɖé ɖò sex ɖokpo kpóɖó é alo ɖò sex ɖevó?"
+      "propuesta": "A jlo towe wañtɔ́ na jo we do bo yì gɔ mɛ ɖé ɖò sex ɖokpo kpóɖó é alo ɖò sex ɖevó?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "A jlo towe partner nayɔ towe 'my little love bug' ɖò mɛ é mɛ godo whemɛ é whemɛ alo toweanɔ voodoo doll tɔtowe bɔ̀ toweazãe nú miedze agbagba?",
+      "propuesta": "A jlo towe wañtɔ́ nayɔ towe 'my little love bug' ɖò mɛ é mɛ godo whemɛ é whemɛ alo toweanɔ voodoo doll tɔtowe bɔ̀ toweazãe nú miedze agbagba?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 84,
       "original": "A jlo towe partner natsɔ bag ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?",
-      "propuesta": "A jlo towe partner natsɔ sákì ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?"
+      "propuesta": "A jlo towe wañtɔ́ natsɔ sákì ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "A jlo towe partner na nɔ́ ex sín nyìkɔ́ sín tattoo bɔ̀ toweagbe ɖɔ yemagblẽé ǎ, alo toweakaka towe ɖɔ a na blo é sín nyìkɔ́ sín tattoo?",
+      "propuesta": "A jlo towe wañtɔ́ na nɔ́ ex sín nyìkɔ́ sín tattoo bɔ̀ toweagbe ɖɔ yemagblẽé ǎ, alo toweakaka towe ɖɔ a na blo é sín nyìkɔ́ sín tattoo?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "A jlo towe partner na nɔ́ lover ɖokpo ɖé towelɔ̃ alo lover gègé wutu ɖé lɛ melɔ̃ ǎ?",
+      "propuesta": "A jlo towe wañtɔ́ na nɔ́ lover ɖokpo ɖé towelɔ̃ alo lover gègé wutu ɖé lɛ melɔ̃ ǎ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2048,6 +2517,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 90,
       "original": "A jlo woagbugbɔ ɖù mɛ towe abe towe ex sín baby ɖi alo abe avu ɖé ɖò dzidzɔ mɛ hú ɖò xexeame ɖi?",
       "propuesta": "A jlo woagbugbɔ ji we abe towe ex sín vi ɖi alo abe avu ɖé ɖò dzidzɔ mɛ hú ɖò xexeame ɖi?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "A jlo A tùn whe ɖé sia ɖé towe mɛjitɔ lɛ ɖò sex blo alo woanya whe ɖé sia ɖé towenye ɖò sex blo?",
+      "propuesta": "A jlo A tùn whe ɖé sia ɖé towe mɛjitɔ lɛ ɖò ayɔ̆ wawá alo woanya whe ɖé sia ɖé towenye ɖò ayɔ̆ wawá?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2068,14 +2544,28 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 96,
       "original": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi toilet alo nú a blo masturbation?",
-      "propuesta": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi adadojí alo nú a blo masturbation?"
+      "propuesta": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi adadojí alo nú a ka nɛ̆ towe kpóɖó alɔ̀?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 97,
       "original": "A jlo woacancel towe ɖò public ɖò faute mɛ alo màxɔ oral sex kpɔ́n ǎ?",
-      "propuesta": "A jlo woacancel towe ɖò public ɖò hwɛ mɛ alo màxɔ oral sex kpɔ́n ǎ?"
+      "propuesta": "A jlo woacancel towe ɖò mɛ bí nukɔn ɖò hwɛ mɛ alo màxɔ oral sex kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "A jlo nànye servant na millionaire dɔmenyotɔ alo partner na mɛ vɔ̃ wutu?",
+      "propuesta": "A jlo nànye servant na millionaire dɔmenyotɔ alo wañtɔ́ na mɛ vɔ̃ wutu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "A jlo nànye cult sín leader alo drug cartel sín boss? Ɖe towe nuɖoɖo mɛ",
+      "propuesta": "A jlo nànye cult sín leader alo drug cartel sín gǎn? Ɖe towe nuɖoɖo mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2122,6 +2612,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 127,
+      "original": "A jlo hand puppet jí nàfo nǔ whemɛ é whemɛ alo silicone sex doll nanye towe partner ɖokpo pɛ?",
+      "propuesta": "A jlo hand puppet jí nàfo nǔ whemɛ é whemɛ alo silicone sex doll nanye towe wañtɔ́ ɖokpo pɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 129,
       "original": "A jlo beetle lolo ɖé nafo xlã towe abe mois ɖi whemɛ é whemɛ alo nàɖe towe xwé sín keys sín sɔ sín anus mɛ nú a jlo ɖɔ nàdzo?",
       "propuesta": "A jlo bumblebee ɖé nafo xlã we abe sun ɖi whemɛ é whemɛ alo nàɖe towe xwé sín keys sín sɔ sín adigwè mɛ nú a jlo ɖɔ nàdzo?"
@@ -2145,21 +2642,28 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 139,
       "original": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò mois 3 mɛ ɖò faute wutu?",
-      "propuesta": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò mois 3 mɛ ɖò hwɛ wutu?"
+      "propuesta": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò sun 3 mɛ ɖò hwɛ wutu?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 140,
       "original": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé nakpɔ towe?",
-      "propuesta": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé na kpɔ́n we hwenu a ɖò sex blo?"
+      "propuesta": "A jlo a na kpɔ́n mɛ ɖò ayɔ̆ wawá alo mɛ ɖé na kpɔ́n we hwenu a ɖò ayɔ̆ wawá?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 143,
+      "original": "A jlo xexeame ɖé porn meli ǎ alo xexeame ɖé mɛ The Purge dzɔna zi ɖokpo ɖò sín mɛ?",
+      "propuesta": "A jlo xexeame ɖé sinema ayɔ̆ tɔn meli ǎ alo xexeame ɖé mɛ The Purge dzɔna zi ɖokpo ɖò sín mɛ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
       "indice": 1,
       "original": "Cartoon character tɛ́ a na blo sex kpóɖó?",
-      "propuesta": "Mɛ tɛ́ ɖò cartoon mɛ ɔ́ kpóɖó a na blo sex?"
+      "propuesta": "Mɛ tɛ́ ɖò cartoon mɛ ɔ́ kpóɖó a na wa ayɔ̆?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2199,6 +2703,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 17,
+      "original": "Mɛ nenie kpóɖó a blo sex kpɔ́n?",
+      "propuesta": "Mɛ nenie kpóɖó a wa ayɔ̆ kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 18,
       "original": "Mɛ nenie kpóɖó nèhook up kpɔ́n?",
       "propuesta": "Mɛ nenie wɛ a ko kísì nú?"
@@ -2208,7 +2719,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 19,
       "original": "Fe nenie A xɔ hwenu a blo sex gbã?",
-      "propuesta": "Xwè nabí a xɔ hwenu a blo sex gbã?"
+      "propuesta": "Xwè nabí a xɔ hwenu a wa ayɔ̆ gbã?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2222,7 +2733,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 22,
       "original": "Celebrity tɛ́ kpóɖó a na blo sex?",
-      "propuesta": "Mɛ tɛ́ ɖé mɛ bí tùn ɔ́ kpóɖó a na blo sex?"
+      "propuesta": "Mɛ tɛ́ ɖé mɛ bí tùn ɔ́ kpóɖó a na wa ayɔ̆?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2230,6 +2741,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 24,
       "original": "Mi bí miele marathon jí: mɛ tɛ́ axɔ godo, mɛ tɛ́ àfɔ̀ nu wutu, bɔ̀ mɛ tɛ́ blo cheating?",
       "propuesta": "Mǐ bí mǐ ɖò marathon jí: mɛ tɛ́ axɔ nukɔn, mɛ tɛ́ gbɔjɛ na, bɔ̀ mɛ tɛ́ blo cheating?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "Tefe dzɔdzɔtɔ tɛ́ mɛ a blo sex kpɔ́n?",
+      "propuesta": "Tefe dzɔdzɔtɔ tɛ́ mɛ a wa ayɔ̆ kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Tefe vɔ̃tɔ tɛ́ mɛ a blo masturbation kpɔ́n?",
+      "propuesta": "Tefe vɔ̃tɔ tɛ́ mɛ a ka nɛ̆ towe kpóɖó alɔ̀ kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Porn video dzɔdzɔtɔ tɛ́ A kpɔ́n kpɔ́n?",
+      "propuesta": "sinema ayɔ̆ tɔn dzɔdzɔtɔ tɛ́ A kpɔ́n kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Sex position dzɔdzɔtɔ tɛ́ a blo kpɔ́n?",
+      "propuesta": "ali ayɔ̆ wawá tɔn dzɔdzɔtɔ tɛ́ a blo kpɔ́n?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2255,6 +2794,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 39,
+      "original": "Zi nenie a blo masturbation ɖò azǎn ɖokpo mɛ hú?",
+      "propuesta": "Zi nenie a ka nɛ̆ towe kpóɖó alɔ̀ ɖò azǎn ɖokpo mɛ hú?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 41,
       "original": "Tefe sesẽtɔ tɛ́ mɛ nèyi toilet kpɔ́n?",
       "propuesta": "Tefe sesẽtɔ tɛ́ mɛ nèyi adadojí kpɔ́n?"
@@ -2262,9 +2808,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 42,
+      "original": "Tefe sesẽtɔ tɛ́ mɛ a blo sex kpɔ́n?",
+      "propuesta": "Tefe sesẽtɔ tɛ́ mɛ a wa ayɔ̆ kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 48,
       "original": "App nyuitɔ atɔ̀n kawoe ɖò towe phone jí?",
       "propuesta": "App nyuitɔ atɔ̀n kawoe ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Hwetɛ́nu a blo sex sɔgbe?",
+      "propuesta": "Hwetɛ́nu a wa ayɔ̆ sɔgbe?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2285,14 +2845,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 59,
       "original": "Player tɛ́ a na kpɔ́n ɖò XXX video mɛ?",
-      "propuesta": "Ayihúntɔ́ tɛ́ a na kpɔ́n ɖò XXX video mɛ?"
+      "propuesta": "Ayihúntɔ́ tɛ́ a na kpɔ́n ɖò XXX fidio mɛ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
       "indice": 61,
       "original": "Ɖɔ player ɖé kpóɖó a na blo sex, hwenu kpóɖó nàɖe srɔ̃, kpóɖó hwenu nàwu",
-      "propuesta": "Ɖɔ ayihúntɔ́ tɛ́ kpóɖó a na blo sex, mɛ tɛ́ kpóɖó nàɖe srɔ̃, bo mɛ tɛ́ nàwu"
+      "propuesta": "Ɖɔ ayihúntɔ́ tɛ́ kpóɖó a na wa ayɔ̆, mɛ tɛ́ kpóɖó nàɖe srɔ̃, bo mɛ tɛ́ nàwu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Afika a blo sex gbã?",
+      "propuesta": "Afika a wa ayɔ̆ gbã?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2325,9 +2892,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 69,
+      "original": "Nàwɔ threesome kpóɖó mɛ wè ɖé lɛ ɖò afisia?",
+      "propuesta": "Nàwɔ ayɔ̆ mɛ atɔ̀n kpóɖó mɛ wè ɖé lɛ ɖò afisia?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 70,
       "original": "Ègbugbɔ nǔ kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe kpɔ́n?",
-      "propuesta": "A ko kísì nú mɛ ɖé ɖò sex ɖokpo kpóɖó towe kpɔ́n à?"
+      "propuesta": "A ko kísì nú mɛ ɖé ɖò sunnu alo nyɔnu ɖi wò kpɔ́n à?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2346,23 +2920,93 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 73,
+      "original": "Èfle sex toy kpɔ́n? Esi tɛ́?",
+      "propuesta": "Èfle nǔ ayɔ̆ wawá tɔn kpɔ́n? Esi tɛ́?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Èse alo kpɔ́n towe mɛjitɔ lɛ ɖò sex blo kpɔ́n?",
+      "propuesta": "Èse alo kpɔ́n towe mɛjitɔ lɛ ɖò ayɔ̆ wawá kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Ècheat ɖò towe partner nu kpɔ́n? Mɛ tɛ́ kpóɖó?",
+      "propuesta": "Ècheat ɖò towe wañtɔ́ nu kpɔ́n? Mɛ tɛ́ kpóɖó?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 81,
       "original": "Èwɔ phone sex kpɔ́n? Ne ee ɔ́, ɖɔ enu nyá.",
-      "propuesta": "A ko blo sex ɖò tɛ́lɛ́fɔ́nù jí kpɔ́n à? Nú ɛɛn ɔ́, ɖɔ enu xó."
+      "propuesta": "A ko wa ayɔ̆ ɖò tɛ́lɛ́fɔ́nù jí kpɔ́n à? Nú ɛɛn ɔ́, ɖɔ enu xó."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Èwɔ sex kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ kpóɖó mɛ ɖé ce sunnu alo nyɔnu ɖi wò kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Èwɔ sex kpóɖó mɛ ɖé ɖé ɖò afisia kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ kpóɖó mɛ ɖé ɖé ɖò afisia kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Èwɔ sex ɖò towe mɛjitɔ lɛ sín aba jí kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ ɖò towe mɛjitɔ lɛ sín aba jí kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Èwɔ sex ɖò towe in-laws sín aba jí kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ ɖò towe in-laws sín aba jí kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Èwɔ sex hú zi wè ɖò kwasiɖa ɖé wá yì mɛ?",
+      "propuesta": "Èwa ayɔ̆ hú zi wè ɖò kwasiɖa ɖé wá yì mɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Èwɔ sex ɖò public place kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ ɖò mɛ bí nukɔn place kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Mɛ ɖé ɖò afisia ɖé kpóɖó a na blo sex ɖò?",
+      "propuesta": "Mɛ ɖé ɖò afisia ɖé kpóɖó a na wa ayɔ̆ ɖò?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
       "indice": 92,
       "original": "Zombiewo wá: player tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?",
-      "propuesta": "Zombiewo wá: ayihúntɔ́ tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?"
+      "propuesta": "Zombiewo wá: ayihúntɔ́ tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ wa ayɔ̆ kpóɖó zombie?"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
       "indice": 94,
       "original": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xwé̃ nyuitɔ?",
-      "propuesta": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xɔntɔn nyuitɔ?"
+      "propuesta": "Nàtsɔke towe wañtɔ́ nú towecheat ɖò jí towe kpóɖó towe xɔntɔn nyuitɔ?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2370,6 +3014,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 96,
       "original": "Ga nenie woatsɔ na na towe hwɛ nànlɔ towe eyebrowwo?",
       "propuesta": "Akwɛ́ nenie ye na na we hwɛ nà xwlɛ́ towe nǔkúnfún lɛ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Nickname tɛ́ a jlo nú nènye porn star?",
+      "propuesta": "Nickname tɛ́ a jlo nú nènye sinema ayɔ̆ tɔn star?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2402,9 +3053,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 109,
+      "original": "Nǔ tɛ́ nana sexual desire lé towe hú?",
+      "propuesta": "Nǔ tɛ́ nana ayɔ̆ jlojlo lé towe hú?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 111,
       "original": "Nǔ sɔgbe tɛ́ nèsearch ɖò towe phone jí?",
       "propuesta": "Nǔ sɔgbe tɛ́ nèba ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Nǔ tɛ́ a na blo nú A tùn ɖɔ towe boss lɔ̃ towe?",
+      "propuesta": "Nǔ tɛ́ a na blo nú A tùn ɖɔ towe gǎn lɔ̃ towe?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Nǔ tɛ́ a na blo nú A kpɔ́n towe nɔ̀ ɖò nightclub?",
+      "propuesta": "Nǔ tɛ́ a na blo nú A kpɔ́n towe nɔ̀ ɖò discothèque?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2416,9 +3088,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 120,
+      "original": "Nǔ tɛ́ a na blo nú towe nɔvi sín partner dze flirting kpóɖó towe?",
+      "propuesta": "Nǔ tɛ́ a na blo nú towe nɔvi sín wañtɔ́ dze flirting kpóɖó towe?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 122,
       "original": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ yeafia towe secret gãtɔ negbe nèxe akwɛ ɖé sɔ nu atrɔ towe gbɛ?",
       "propuesta": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ ye na ɖe towe secret gãtɔ afia nú a ma xe 6 000 000 FCFA ǎ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Nǔ tɛ́ a na blo nú A xɔ towe dream job ɖò te didi bɔ̀ ele ɖɔ nàgblẽ nǔ é nǔ ɖe godo?",
+      "propuesta": "Nǔ tɛ́ a na blo nú A xɔ towe dream azɔ́ ɖò te didi bɔ̀ ele ɖɔ nàgblẽ nǔ é nǔ ɖe godo?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2433,6 +3119,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 127,
       "original": "Nǔ tɛ́ a na blo nú towe xwé̃ nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?",
       "propuesta": "Nǔ tɛ́ a na blo nú towe xɔntɔn nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Nǔ tɛ́ a na blo nú towe partner bia ɖɔ a na blo é sín nyìkɔ́ sín tattoo?",
+      "propuesta": "Nǔ tɛ́ a na blo nú towe wañtɔ́ bia ɖɔ a na blo é sín nyìkɔ́ sín tattoo?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2458,6 +3151,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 132,
+      "original": "Wò awu sín akpa tɛ́ nana sexual desire lé towe hú?",
+      "propuesta": "Wò awu sín akpa tɛ́ nana ayɔ̆ jlojlo lé towe hú?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Nǔ tɛ́ A lìn sín threesome nu?",
+      "propuesta": "Nǔ tɛ́ A lìn sín ayɔ̆ mɛ atɔ̀n nu?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 135,
       "original": "Nǔ tɛ́ ---- atia: sentence é sentence na blo busunya sín nǔwuwu alo belch na blo ɖò sentence é sentence mɛ?",
       "propuesta": "Nǔ tɛ́ ---- atia: xó é xó na fó kpóɖó busunya alo belch na blo ɖò xó é xó mɛ?"
@@ -2472,9 +3179,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 140,
+      "original": "Porn fomevi tɛ́ nèlɔ̃?",
+      "propuesta": "sinema ayɔ̆ tɔn fomevi tɛ́ nèlɔ̃?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 144,
       "original": "Nàgblẽ towe partner ɖò akwɛ ɖé sɔ nu atrɔ towe gbɛ wutu?",
-      "propuesta": "Nà jo towe partner do nú 600 000 000 FCFA wutu?"
+      "propuesta": "Nà jo towe wañtɔ́ do nú 600 000 000 FCFA wutu?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2493,6 +3207,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 147,
+      "original": "Ne A sɔ nu na ɖɔ nǔ ɖe é ɖe na towe boss consequence manɔmee ɔ́, nǔ tɛ́ A na ɖɔ?",
+      "propuesta": "Ne A sɔ nu na ɖɔ nǔ ɖe é ɖe na towe gǎn consequence manɔmee ɔ́, nǔ tɛ́ A na ɖɔ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 148,
       "original": "Ne A sɔ nu atrɔ zu player ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?",
       "propuesta": "Ne A sɔ nu atrɔ zu ayihúntɔ́ ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?"
@@ -2500,9 +3221,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 150,
+      "original": "Ne A sɔ nu blo sex kpóɖó celebrity ɖe é ɖe ɔ́, mɛ tɛ́?",
+      "propuesta": "Ne A sɔ nu wa ayɔ̆ kpóɖó celebrity ɖe é ɖe ɔ́, mɛ tɛ́?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 152,
       "original": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, player tɛ́ nàkplɔ?",
       "propuesta": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, ayihúntɔ́ tɛ́ nàkplɔ?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Ne towe ex blo porn ɔ́, nàkpɔe?",
+      "propuesta": "Ne towe ex blo sinema ayɔ̆ tɔn ɔ́, nàkpɔe?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2577,6 +3312,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 167,
+      "original": "Wole towe porn kpɔkpɔ jí kpɔ́n?",
+      "propuesta": "Wole towe sinema ayɔ̆ tɔn kpɔkpɔ jí kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 168,
       "original": "Ètsɔ nǔ ɖé de towe butt mɛ kpɔ́n?",
       "propuesta": "A ko tsɔ nǔ ɖé de towe adigwè mɛ kpɔ́n à?"
@@ -2586,7 +3328,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 169,
       "original": "Èwɔ masturbation kpóɖó towe ex sín photo kpɔ́n?",
-      "propuesta": "Èwɔ masturbation kpóɖó towe ex sín fɔtó kpɔ́n?"
+      "propuesta": "Èka nɛ̆ towe kpóɖó alɔ̀ kpóɖó towe ex sín fɔtó kpɔ́n?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Aɖe fu na towe nú towe partner ce porn actor?",
+      "propuesta": "Aɖe fu na towe nú towe wañtɔ́ ce sinema ayɔ̆ tɔn actor?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2594,6 +3343,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 171,
       "original": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò toilet?",
       "propuesta": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò adadojí?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Sex ɖò public nana sexual desire lé towe?",
+      "propuesta": "Sex ɖò mɛ bí nukɔn nana ayɔ̆ jlojlo lé towe?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2607,7 +3363,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 175,
       "original": "Nàwɔ sex kpóɖó towe xwé̃ye mɛ ɖé ɖokpo sín partner?",
-      "propuesta": "Nàwɔ sex kpóɖó towe xɔntɔn lɛ mɛ ɖé ɖokpo sín partner?"
+      "propuesta": "Nàwa ayɔ̆ kpóɖó towe xɔntɔn lɛ mɛ ɖé ɖokpo sín wañtɔ́?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Nàwɔ sex kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe?",
+      "propuesta": "Nàwa ayɔ̆ kpóɖó mɛ ɖé ce sunnu alo nyɔnu ɖi wò?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2615,6 +3378,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Mi bí mieyi party: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ axɔ alcohol poisoning, bɔ̀ mɛ tɛ́ adɔ alɔ̃ kpóɖó host?",
       "propuesta": "Mǐ bí mǐ yì ɖu xwe: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ ahan na gblẽ, bo mɛ tɛ́ awà ayɔ̆ kpóɖó xwégán?"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Èkpɔa porn?",
+      "propuesta": "Èkpɔa sinema ayɔ̆ tɔn?"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2628,7 +3398,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 1,
       "original": "---- natia te bɔ̀ ---- natia position. Nɔ afima ɖò position ma mɛ ɖò round ɖokpo, kpóɖó awu kpóɖó decoration ɖé player ɖévò lɛ tia",
-      "propuesta": "---- natia te bɔ̀ ---- natia nɔnɔmɛ. Nɔ afima ɖò nɔnɔmɛ ma mɛ ɖò round ɖokpo, kpóɖó awù ɖé ayihúntɔ́ ɖevó lɛ tia"
+      "propuesta": "---- natia te bɔ̀ ---- natia nɔnɔmɛ. Nɔ afima ɖò nɔnɔmɛ ma mɛ ɖò akpa ɖokpo, kpóɖó awù ɖé ayihúntɔ́ ɖevó lɛ tia"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2642,7 +3412,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 3,
       "original": "Wò kpóɖó ---- miatrɔ Mǐ godo na l'un l'autre bɔ̀ Mǐ blo abe miele phone sex blo ɖi. Ne group ɔ́ melɔ̃ ǎ ɔ́, Mǐ mɛ ɖé wè na nù sip 3",
-      "propuesta": "Wò kpóɖó ---- miatrɔ mi godo nú miɖéé bo blo abe miele sex blo ɖò tɛ́lɛ́fɔ́nù jí ɖi. Ayihúntɔ́ lɛ na kpɔn ale mi bloe gbɔn"
+      "propuesta": "Wò kpóɖó ---- miatrɔ mi godo nú miɖéé bo blo abe miele ayɔ̆ wawá ɖò tɛ́lɛ́fɔ́nù jí ɖi. Ayihúntɔ́ lɛ na kpɔn ale mi bloe gbɔn"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2670,7 +3440,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 7,
       "original": "Nù ---- sín drink ɔ́ bí",
-      "propuesta": "Blo challenge ɖé gbɔna ɖé ---- na xɔ"
+      "propuesta": "Blo nǔ ɖé ayihún ɔ́ bia ɖé gbɔna ɖé ---- na xɔ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2699,6 +3469,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 11,
       "original": "Lé towe gbɔgbɔ ɖò second 30",
       "propuesta": "Lé towe gbɔgbɔ ɖò nukún hwihwe 30"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Dze klo ɖe anyi bɔ̀ nàkafu ---- ɖò round ɔ́ bí mɛ",
+      "propuesta": "Dze klo ɖe anyi bɔ̀ nàkafu ---- ɖò akpa ɔ́ bí mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2761,7 +3538,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 25,
       "original": "Gbugbɔ nǔ kpóɖó player ɖé ce sex ɖokpo kpóɖó towe",
-      "propuesta": "Kísì nú ayihúntɔ́ ɖé ɖò sex ɖokpo kpóɖó towe"
+      "propuesta": "Kísì nú ayihúntɔ́ ɖé ɖò sunnu alo nyɔnu ɖi wò"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2817,7 +3594,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 33,
       "original": "Dzi ha ɖé sín chorus. Ne player ɖévò lɛ mate nu ade ha ɔ́ dzesi ǎ ɔ́, nù sip 3",
-      "propuesta": "Dzi hàn ɖé sín chorus. Nú ayihúntɔ́ ɖevó lɛ ma de hàn ɔ́ dzesi ǎ ɔ́, nɔ te ɖò round wè mɛ"
+      "propuesta": "Dzi hàn ɖé sín chorus. Nú ayihúntɔ́ ɖevó lɛ ma de hàn ɔ́ dzesi ǎ ɔ́, nɔ te ɖò akpa wè mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2838,7 +3615,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 38,
       "original": "Wildcard! Na challenge mɛ ɖe é ɖe ɖò group ɔ́ mɛ kpóɖó challenge ɖé A jlo",
-      "propuesta": "Wildcard! Na challenge mɛ ɖe é ɖe ɖò kplékplé ɔ́ mɛ kpóɖó challenge ɖé A jlo"
+      "propuesta": "Wildcard! Na nǔ ɖé ayihún ɔ́ bia mɛ ɖe é ɖe ɖò kplékplé ɔ́ mɛ kpóɖó nǔ ɖé ayihún ɔ́ bia ɖé A jlo"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2873,7 +3650,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 46,
       "original": "Ɖɔ player ɖévò sín secret ɖokpo alo nù sip 3",
-      "propuesta": "Ɖɔ akpá ɖokpo nú ayihúntɔ́ ɖé ɖò towe alɔjǐ jí. É nyɔ hú nú amyɔ̀ jí tɔ́n wɛ"
+      "propuesta": "Ɖɔ akpá ɖokpo nú ayihúntɔ́ ɖé ɖò towe ɖìsí xwé. É nyɔ hú nú amyɔ̀ jí tɔ́n wɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2901,7 +3678,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 52,
       "original": "Lé àlɔ̀ kpóɖó player ɖé ɖò towe gauche wá sɛ́ ɖe towe tour ɖévò alo nù sip 4",
-      "propuesta": "Lé àlɔ̀ kpóɖó ayihúntɔ́ ɖé ɖò towe alɔjǐ jí wá sɛ́ ɖe towe kàn ɖevó, ɖɔ é ma na bu ǎ"
+      "propuesta": "Lé àlɔ̀ kpóɖó ayihúntɔ́ ɖé ɖò towe ɖìsí xwé wá sɛ́ ɖe towe kàn ɖevó, ɖɔ é ma na bu ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -2929,7 +3706,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 56,
       "original": "Na quick kiss mɛ é mɛ ɖé ce sex ɖokpo kpóɖó towe",
-      "propuesta": "Kísì nú mɛ bí ɖé ɖò sex ɖokpo kpóɖó we"
+      "propuesta": "Kísì nú mɛ bí ɖé ɖò sunnu alo nyɔnu ɖi wò"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3139,7 +3916,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 89,
       "original": "Le round 2 mɛ, towe kpóɖó player ɖé ɖò towe godo ɔ́ Mǐ blo Mǐ l'un l'autre sín challengewo",
-      "propuesta": "Le round wè mɛ, we kpóɖó ayihúntɔ́ ɖé ɖò towe nukɔn nu, mǐ mɛ wè bí na blo challenge wè ma lɛ"
+      "propuesta": "Le akpa wè mɛ, we kpóɖó ayihúntɔ́ ɖé ɖò towe nukɔn nu, mǐ mɛ wè bí na blo nǔ ɖé ayihún ɔ́ bia wè ma lɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3158,58 +3935,93 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 92,
+      "original": "Le round 2 ɖé lɛ gbɔna mɛ, zɔ ɖò slow motion mɛ",
+      "propuesta": "Le akpa 2 ɖé lɛ gbɔna mɛ, zɔ ɖò slow motion mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 93,
       "original": "Le round ɖokpo mɛ, towe kpóɖó ---- miafo lã whemɛ ɔ́ bí alo Mǐ mɛ ɖé wè na nù sip 3",
-      "propuesta": "Le round ɖokpo mɛ, we kpóɖó ---- mǐ lé miɖéé ɖò abɔ mɛ"
+      "propuesta": "Le akpa ɖokpo mɛ, we kpóɖó ---- mǐ lé miɖéé ɖò abɔ mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 94,
       "original": "Le round ɖokpo mɛ, ze àlɔ̀ ɖokpo ɖo player ɖé ɖò towe gauche sín abɔta jí bɔ̀ àfɔ̀ ɖokpo ɖo player ɖé ɖò towe droite nu. Ne nèdzudzɔ ɔ́, nù sip 4",
-      "propuesta": "Le round ɖokpo mɛ, ze àlɔ̀ ɖokpo ɖo ayihúntɔ́ ɖé ɖò towe alɔjǐ sín abɔta jí bo àfɔ̀ ɖokpo ɖo ayihúntɔ́ ɖé ɖò towe amyɔ̀ jí"
+      "propuesta": "Le akpa ɖokpo mɛ, ze àlɔ̀ ɖokpo ɖo ayihúntɔ́ ɖé ɖò towe ɖìsí xwé sín abɔta jí bo àfɔ̀ ɖokpo ɖo ayihúntɔ́ ɖé ɖò towe amyɔ̀ jí"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 95,
+      "original": "Le round ɖokpo mɛ, nyi commentator. Ɖɔ nǔ é nǔ ɖé dzɔna",
+      "propuesta": "Le akpa ɖokpo mɛ, nyi commentator. Ɖɔ nǔ é nǔ ɖé dzɔna"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 96,
+      "original": "Le round ɖokpo mɛ, nyi T-Rex. Lé towe abɔtawo ɖe towe awu nu",
+      "propuesta": "Le akpa ɖokpo mɛ, nyi T-Rex. Lé towe abɔtawo ɖe towe awu nu"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 97,
+      "original": "Le round ɖokpo mɛ, fo nǔ kpóɖó towe sexy gbe hú",
+      "propuesta": "Le akpa ɖokpo mɛ, fo nǔ kpóɖó towe sexy gbe hú"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Le round ɖokpo mɛ, do àlɔ̀ jí whe ɖé sia ɖé a jlo ɖɔ nàfo nǔ bɔ̀ nɔ́ ali kpɔm ɖɔ woana permission",
+      "propuesta": "Le akpa ɖokpo mɛ, do àlɔ̀ jí whe ɖé sia ɖé a jlo ɖɔ nàfo nǔ bɔ̀ nɔ́ ali kpɔm ɖɔ woana permission"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 99,
       "original": "Le round ɖokpo mɛ, whisper player ɖé ɖò towe droite sín nyìkɔ́ kpóɖó sexy gbe whe ɖé sia ɖé toweano",
-      "propuesta": "Le round ɖokpo mɛ, ɖɔ ayihúntɔ́ ɖé ɖò towe amyɔ̀ sín nyìkɔ́ blɛwu kpóɖó sexy gbe whe ɖé sia ɖé é ɖɔ xó"
+      "propuesta": "Le akpa ɖokpo mɛ, ɖɔ ayihúntɔ́ ɖé ɖò towe amyɔ̀ sín nyìkɔ́ blɛwu kpóɖó sexy gbe whe ɖé sia ɖé é ɖɔ xó"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 100,
       "original": "Le round ɖokpo mɛ, wuwu sentence é sentence kpóɖó 'bɔ Mars jí amewo gɔ̃ hã nyá esia'. Nù sip 1 nú nènlɔ",
-      "propuesta": "Le round ɖokpo mɛ, wuwu xó é xó kpóɖó 'bɔ Mars jí amewo gɔ̃ hã nyá esia'"
+      "propuesta": "Le akpa ɖokpo mɛ, wuwu xó é xó kpóɖó 'bɔ Mars jí amewo gɔ̃ hã nyá esia'"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 101,
       "original": "Le round ɖokpo mɛ, nú èno whe ɖé sia ɖé ɔ́, wuwu kpóɖó moan. Ne nènlɔ ɔ́, nù ake",
-      "propuesta": "Le round ɖokpo mɛ, wuwu xó é xó kpóɖó moan"
+      "propuesta": "Le akpa ɖokpo mɛ, wuwu xó é xó kpóɖó moan"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 102,
       "original": "Le round ɖokpo mɛ, nú èno whe ɖé sia ɖé ɔ́, ɖɔ 'Melɔ̃ sex'",
-      "propuesta": "Le round ɖokpo mɛ, nú towe kàn jɛ ɔ́, ɖɔ 'Melɔ̃ sex'"
+      "propuesta": "Le akpa ɖokpo mɛ, nú towe kàn jɛ ɔ́, ɖɔ 'Melɔ̃ sex'"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 103,
       "original": "Le round ɖokpo mɛ, nú ele ɖɔ A na nù ɔ́, player ɖé ɖò towe gauche naana drink ɔ́ towe",
-      "propuesta": "Le round ɖokpo mɛ, ayihúntɔ́ ɖé ɖò towe alɔjǐ jí na xlẽ challenge towe lɛ bí ɖò gbe gã mɛ"
+      "propuesta": "Le akpa ɖokpo mɛ, ayihúntɔ́ ɖé ɖò towe ɖìsí xwé na xlẽ nǔ ɖé ayihún ɔ́ bia towe lɛ bí ɖò gbe gã mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 104,
       "original": "Le round ɖokpo mɛ, nú player ɖé ɖɔ ɖɔ nàtu ɔ́, tu ɖe container ɖokpo ma mɛ whe ɖé sia ɖé",
-      "propuesta": "Le round ɖokpo mɛ, nú ayihúntɔ́ ɖé ɖɔ ɖɔ nàtu ɔ́, tu ɖe zɛ̆n ɖokpo ma mɛ whe ɖé sia ɖé"
+      "propuesta": "Le akpa ɖokpo mɛ, nú ayihúntɔ́ ɖé ɖɔ ɖɔ nàtu ɔ́, tu ɖe zɛ̆n ɖokpo ma mɛ whe ɖé sia ɖé"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3244,14 +4056,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 109,
       "original": "Player ɖé ɖò towe gauche natia number bɔ̀ hwenu ɖò towe droite natia letter. Vu contacts, jlo letter ɔ́, xlẽ yì anyi kpóɖó number ma bɔ̀ ɖo message na mɛ ma: 'Ce ɖokpo ɖò xwé. Èle vava?'",
-      "propuesta": "Ayihúntɔ́ ɖé ɖò towe alɔjǐ natia xexlɛ́ bɔ̀ ayihúntɔ́ ɖé ɖò towe amyɔ̀ natia leta. Vu contacts, ba leta ɔ́, xlẽ yì anyi kpóɖó xexlɛ́ ma bo ɖo wɛ̀n nú mɛ ma: 'Un ɖokpo ɖò xwé. A na wa à?'"
+      "propuesta": "Ayihúntɔ́ ɖé ɖò towe ɖìsí xwé natia xexlɛ́ bɔ̀ ayihúntɔ́ ɖé ɖò towe amyɔ̀ natia leta. Vu contacts, ba leta ɔ́, xlẽ yì anyi kpóɖó xexlɛ́ ma bo ɖo wɛ̀n nú mɛ ma: 'Un ɖokpo ɖò xwé. A na wa à?'"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 110,
       "original": "Player ɖévò lɛ natia video. Ne A sɔ nu akpɔe makom nǔ ǎ ɔ́, ye bí na nù; nú nèko nǔ ɔ́, towe na nù",
-      "propuesta": "Ayihúntɔ́ ɖevó lɛ natia video. Tɛn kpɔn bo kpɔ́ video ɔ́ bí màko nǔ ǎ"
+      "propuesta": "Ayihúntɔ́ ɖevó lɛ natia fidio. Tɛn kpɔn bo kpɔ́ fidio ɔ́ bí màko nǔ ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3293,7 +4105,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 116,
       "original": "Tia player ɖé ɖé ano alo blo towe challengewo ɖe towe te ɖò round 2 mɛ",
-      "propuesta": "Tia ayihúntɔ́ ɖé na blo towe challenge lɛ ɖe towe te ɖò round wè mɛ"
+      "propuesta": "Tia ayihúntɔ́ ɖé na blo towe nǔ ɖé ayihún ɔ́ bia lɛ ɖe towe te ɖò akpa wè mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3314,7 +4126,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 120,
       "original": "Ɖo 'Mebu ɖɔ mawɔ threesome egbe ze' bɔ̀ emegbe 'Oops, mɛ faute' na mɛ ɖé ---- tia",
-      "propuesta": "Ɖo 'Mebu ɖɔ mawɔ threesome egbe ze' bɔ̀ emegbe 'Oops, mɛ hwɛ' na mɛ ɖé ---- tia"
+      "propuesta": "Ɖo 'Mebu ɖɔ mawɔ ayɔ̆ mɛ atɔ̀n egbe ze' bɔ̀ emegbe 'Oops, mɛ hwɛ' na mɛ ɖé ---- tia"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3375,16 +4187,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 134,
+      "original": "Fo nǔ kpóɖó hadzidzi ɖò round 1 mɛ",
+      "propuesta": "Fo nǔ kpóɖó hadzidzi ɖò akpa 1 mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 135,
       "original": "Fo nǔ kpóɖó foreign accent ɖò round ɖokpo. Ne nègbe alo nènlɔ ɔ́, nù",
-      "propuesta": "Fo xó abe mɛ ɖò dukɔ ɖevó mɛ ɖi ɖò round ɖokpo mɛ"
+      "propuesta": "Fo xó abe mɛ ɖò dukɔ ɖevó mɛ ɖi ɖò akpa ɖokpo mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 136,
       "original": "Fo nǔ abe GPS ɖi ɖò round ɖokpo. Ne nènlɔ ɔ́, nù sip 3",
-      "propuesta": "Fo xó abe GPS ɖi ɖò round ɖokpo mɛ"
+      "propuesta": "Fo xó abe GPS ɖi ɖò akpa ɖokpo mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3405,21 +4224,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 141,
       "original": "Blo challenge ɖé player ɖévò lɛ na towe",
-      "propuesta": "Blo challenge ɖé ayihúntɔ́ ɖévò lɛ na towe"
+      "propuesta": "Blo nǔ ɖé ayihún ɔ́ bia ɖé ayihúntɔ́ ɖévò lɛ na towe"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 142,
       "original": "Blo team kpóɖó player ɖé A jlo. Ne Mǐ mɛ ɖé ɖokpo nù ɔ́, wèlia hã na nù",
-      "propuesta": "Tia ayihúntɔ́ ɖé A jlo bo blo team kpóɖó é. Le round ɖokpo mɛ, mǐ mɛ wè na blo challenge lɛ ɖò kplé"
+      "propuesta": "Tia ayihúntɔ́ ɖé A jlo bo blo team kpóɖó é. Le akpa ɖokpo mɛ, mǐ mɛ wè na blo nǔ ɖé ayihún ɔ́ bia lɛ ɖò kplé"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 143,
       "original": "Blo mímica ali atɔ̀n ɖé lɛ a na ze aka towe butt àlɔ̀ manɔmee",
-      "propuesta": "Blo mímica ali atɔ̀n ɖé lɛ a na ze aka towe yonu àlɔ̀ manɔmee"
+      "propuesta": "Blo nɔnɔmɛ ali atɔ̀n ɖé lɛ a na ze aka towe yonu àlɔ̀ manɔmee"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3447,7 +4266,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 150,
       "original": "Blo abe A ɖò masturbation blo na nǔ títɔ́ ɖé a na kpɔ́n ɖò second 10 mɛ",
-      "propuesta": "Blo abe A ɖò masturbation blo na nǔ títɔ́ ɖé a na kpɔ́n ɖò nukún hwihwe 10 mɛ"
+      "propuesta": "Blo abe A ɖò nɛ̆ kaka kpóɖó alɔ̀ blo na nǔ títɔ́ ɖé a na kpɔ́n ɖò nukún hwihwe 10 mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3524,21 +4343,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 165,
       "original": "Blo lã ɖé player ɖé ɖò towe gauche tia sín nɔnɔmɛ",
-      "propuesta": "Blo lã ɖé ayihúntɔ́ ɖé ɖò towe alɔjǐ tia sín nɔnɔmɛ"
+      "propuesta": "Blo lã ɖé ayihúntɔ́ ɖé ɖò towe ɖìsí xwé tia sín nɔnɔmɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 167,
       "original": "Blo film ɖé sín scene. Ne mɛ aɖeke mate nu aguess ǎ ɔ́, nù!",
-      "propuesta": "Blo film ɖé sín scene. Ayihúntɔ́ ɖevó lɛ na ɖɔ film tɛ́ wɛ"
+      "propuesta": "Blo sinema ɖé sín scene. Ayihúntɔ́ ɖevó lɛ na ɖɔ sinema tɛ́ wɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 168,
       "original": "Blo film xɔnkɔ ɖé sín nɔnɔmɛ. Mɛ títɔ́ ɖé aguess ɔ́ nana sip 3",
-      "propuesta": "Blo film xɔnkɔ ɖé sín nɔnɔmɛ. Mɛ títɔ́ ɖé na nya ɔ́ na tia film ɖé gbɔna"
+      "propuesta": "Blo sinema xɔnkɔ ɖé sín nɔnɔmɛ. Mɛ títɔ́ ɖé na nya ɔ́ na tia sinema ɖé gbɔna"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3559,7 +4378,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 171,
       "original": "Bu nutinya ɖé sín player ɖé ɖò towe gauche nu",
-      "propuesta": "Bu nutinya ɖé sín ayihúntɔ́ ɖé ɖò towe gauche nu"
+      "propuesta": "Bu nutinya ɖé sín ayihúntɔ́ ɖé ɖò towe ɖìsí xwé nu"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3573,7 +4392,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 173,
       "original": "Mɛ ɖé ɖò towe gauche natia awu ɖokpo ɖé nàɖe",
-      "propuesta": "Mɛ ɖé ɖò towe alɔjǐ natia awu ɖokpo ɖé nàɖe"
+      "propuesta": "Mɛ ɖé ɖò towe ɖìsí xwé natia awu ɖokpo ɖé nàɖe"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3594,7 +4413,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 179,
       "original": "Xlẽ message é message ɖé A na xɔ ɖò gbe gã mɛ ɖò round 3 mɛ",
-      "propuesta": "Xlẽ wɛ̀n é wɛ̀n ɖé A na xɔ ɖò gbe gã mɛ ɖò round 3 mɛ"
+      "propuesta": "Xlẽ wɛ̀n é wɛ̀n ɖé A na xɔ ɖò gbe gã mɛ ɖò akpa 3 mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3655,6 +4474,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 189,
+      "original": "Tu towe nkuwo ɖò round ɖokpo mɛ",
+      "propuesta": "Tu towe nkuwo ɖò akpa ɖokpo mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 190,
       "original": "Tsɔ ice cube de towe shirt mɛ bɔ̀ ɖe ali na nɔ́ afima wá sɛ́ ɖe hwenu toweablanu",
       "propuesta": "Tsɔ ice cube de towe cɛmísì mɛ bɔ̀ ɖe ali na nɔ́ afima wá sɛ́ ɖe hwenu toweablanu"
@@ -3683,6 +4509,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 194,
+      "original": "Yi edzi nàfo àlɔ̀ ɖò round ɖokpo mɛ",
+      "propuesta": "Yi edzi nàfo àlɔ̀ ɖò akpa ɖokpo mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 196,
+      "original": "Mefo nǔ ɖò round ɖokpo mɛ ǎ",
+      "propuesta": "Mefo nǔ ɖò akpa ɖokpo mɛ ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 197,
       "original": "Meɖe nku ɖò second 30 mɛ ǎ",
       "propuesta": "Meɖe nku ɖò nukún hwihwe 30 mɛ ǎ"
@@ -3692,7 +4532,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 198,
       "original": "Blo abe allergy ɖò jí towe na alcohol bɔ̀ towe ɖé ɖe lolo ɖi. Blo game ɖò round ɖokpo mɛ kpóɖó ɖé ɖe go alo nù sip 5",
-      "propuesta": "Blo abe towe ɖɛ̀ kú ɖi. Blo ayihún ɔ́ ɖò round ɖokpo mɛ kpóɖó ɖɛ̀ towe ɖe go"
+      "propuesta": "Blo abe towe ɖɛ̀ kú ɖi. Blo ayihún ɔ́ ɖò akpa ɖokpo mɛ kpóɖó ɖɛ̀ towe ɖe go"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3704,9 +4544,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 200,
+      "original": "Nɔ tsitre ɖò round 3 ɖé lɛ gbɔna mɛ",
+      "propuesta": "Nɔ tsitre ɖò akpa 3 ɖé lɛ gbɔna mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 201,
       "original": "Blo grind kpóɖó player ɖé ɖò towe gauche",
-      "propuesta": "Blo grind kpóɖó ayihúntɔ́ ɖé ɖò towe alɔjǐ"
+      "propuesta": "Blo grind kpóɖó ayihúntɔ́ ɖé ɖò towe ɖìsí xwé"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3748,7 +4595,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 209,
       "original": "Tsɔ afɔkpa ɖo towe wutu jí ɖò round ɖokpo mɛ. Ne edze ɔ́, nù sip 4",
-      "propuesta": "Tsɔ afɔkpa ɖo ta towe jí ɖò round ɖokpo mɛ bo tɛn kpɔn bo é ma dze ǎ"
+      "propuesta": "Tsɔ afɔkpa ɖo ta towe jí ɖò akpa ɖokpo mɛ bo tɛn kpɔn bo é ma dze ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3825,7 +4672,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 221,
       "original": "Blo dɔmenyo: blo challenge na player ɖé ɖò towe droite kpóɖó hwenu ɖò towe gauche ɖe ye te",
-      "propuesta": "Blo dɔmenyo: blo challenge na ayihúntɔ́ ɖé ɖò towe droite kpóɖó hwenu ɖò towe gauche ɖe ye te"
+      "propuesta": "Blo dɔmenyo: blo nǔ ɖé ayihún ɔ́ bia na ayihúntɔ́ ɖé ɖò towe amyɔ̀ xwé kpóɖó hwenu ɖò towe ɖìsí xwé ɖe ye te"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3851,9 +4698,37 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 225,
+      "original": "Ne light ɔ́ ɖò nu ɔ́, tsɔe; nú Un má ɖò nu ǎ ɔ́, xɔe. Nɔ alea ɖò round ɖokpo mɛ",
+      "propuesta": "Ne light ɔ́ ɖò nu ɔ́, tsɔe; nú Un má ɖò nu ǎ ɔ́, xɔe. Nɔ alea ɖò akpa ɖokpo mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 226,
+      "original": "Nɔ ---- sín klo jí ɖò round 2 mɛ",
+      "propuesta": "Nɔ ---- sín klo jí ɖò akpa 2 mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Blo abe microphone ɖò asitowe ɖi bɔ̀ ɖɔ nǔ é nǔ ɖé dzɔna ɖò round é mɛ",
+      "propuesta": "Blo abe microphone ɖò asitowe ɖi bɔ̀ ɖɔ nǔ é nǔ ɖé dzɔna ɖò akpa é mɛ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 228,
       "original": "Ɖo short video ɖé mɛ nèdzi 'Macarena'. Nɔ ɖe edzi wá sɛ́ ɖe round ɖé gbɔna",
-      "propuesta": "Ɖo video ɖé ɖò TikTok jí ɖé mɛ nèdzi 'Macarena'. Nɔ ɖe edzi wá sɛ́ ɖe round ɖé gbɔna"
+      "propuesta": "Ɖo fidio ɖé ɖò TikTok jí ɖé mɛ nèdzi 'Macarena'. Nɔ ɖe edzi wá sɛ́ ɖe akpa ɖé gbɔna"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Lé nǔ #### ɖò round é bí mɛ magblẽ ɖokpo ǎ",
+      "propuesta": "Lé nǔ #### ɖò akpa é bí mɛ magblẽ ɖokpo ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3867,7 +4742,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 232,
       "original": "Whisper sín sín mois lɛ ɖe player ɖé ɖò towe gauche sín to mɛ kpóɖó sexy gbe",
-      "propuesta": "Ɖɔ xwè sín sun lɛ blɛwu ɖe ayihúntɔ́ ɖé ɖò towe alɔjǐ sín to mɛ kpóɖó sexy gbe"
+      "propuesta": "Ɖɔ xwè sín sun lɛ blɛwu ɖe ayihúntɔ́ ɖé ɖò towe ɖìsí xwé sín to mɛ kpóɖó sexy gbe"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Xɔ towe nkuwo jí ɖò round ɖokpo mɛ",
+      "propuesta": "Xɔ towe nkuwo jí ɖò akpa ɖokpo mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3888,14 +4770,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 236,
       "original": "Hum ha ɖé A jlo kpóɖó 'ka' gbe ko na player ɖé ɖò towe gauche. Ne toweguess ɔ́, na sip 3; nú ao ɔ́, nù ye",
-      "propuesta": "Dzi hàn ɖé a jlo kpóɖó 'ka' gbe ko na ayihúntɔ́ ɖé ɖò towe alɔjǐ. Nú é ɖɔ hàn ɔ́ nyìkɔ́ sɔ ɔ́, é sín kàn wɛ na dzi hàn"
+      "propuesta": "Dzi hàn ɖé a jlo kpóɖó 'ka' gbe ko na ayihúntɔ́ ɖé ɖò towe ɖìsí xwé. Nú é ɖɔ hàn ɔ́ nyìkɔ́ sɔ ɔ́, é sín kàn wɛ na dzi hàn"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 237,
       "original": "Wuwu sentence é sentence kpóɖó 'bro' ɖò round ɖokpo mɛ. Ne nènlɔ ɔ́, nù!",
-      "propuesta": "Wuwu xó é xó kpóɖó 'xɔntɔn ce' ɖò round ɖokpo mɛ"
+      "propuesta": "Wuwu xó é xó kpóɖó 'xɔntɔn ce' ɖò akpa ɖokpo mɛ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3916,7 +4798,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 240,
       "original": "Round ɖokpo ɖò asitowe ɖɔ nàɖe player ɖévò sín photo towemanya ǎ. Ne ète nu ɔ́, toweano sip 2; nú towenya ɔ́, towe na nù",
-      "propuesta": "Round ɖokpo ɖò asitowe ɖɔ nàɖe fɔtó nukokoetɔ ɖé kpóɖó ayihúntɔ́ ɖevó. Kplékplé ɔ́ na ɖɔ ɖɔ fɔtó ɔ́ ɖó ajɔ̀ xɔ à"
+      "propuesta": "akpa ɖokpo ɖò asitowe ɖɔ nàɖe fɔtó nukokoetɔ ɖé kpóɖó ayihúntɔ́ ɖevó. Kplékplé ɔ́ na ɖɔ ɖɔ fɔtó ɔ́ ɖó ajɔ̀ xɔ à"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -3937,14 +4819,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 245,
       "original": "Wò kpóɖó ---- Mǐ blo sit-up ɖò second 30 mɛ. Mɛ ɖé aɖu jí ɔ́ na challenge wèlia",
-      "propuesta": "Wò kpóɖó ---- Mǐ blo sit-up ɖò nukún hwihwe 30 mɛ. Mɛ ɖé aɖu jí ɔ́ na challenge wèlia"
+      "propuesta": "Wò kpóɖó ---- Mǐ blo sit-up ɖò nukún hwihwe 30 mɛ. Mɛ ɖé aɖu jí ɔ́ na nǔ ɖé ayihún ɔ́ bia wèlia"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "retos",
       "indice": 246,
       "original": "Wò kpóɖó ---- Mǐ blo fashion show. Mɛ ɖé awɔe vɔ̃ hú ɔ́ na blo challenge ɖé group ɔ́ tia",
-      "propuesta": "Wò kpóɖó ---- Mǐ blo fashion show. Mɛ ɖé awɔe vɔ̃ hú ɔ́ na blo challenge ɖé kplékplé ɔ́ tia"
+      "propuesta": "Wò kpóɖó ---- Mǐ blo fashion show. Mɛ ɖé awɔe vɔ̃ hú ɔ́ na blo nǔ ɖé ayihún ɔ́ bia ɖé kplékplé ɔ́ tia"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4133,7 +5015,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 7,
       "original": "Nyemaɖu nǔ ɖe player ɖé ɖò ce nuɖusi nu kpɔ́n ǎ",
-      "propuesta": "Un ma na kísì nú ayihúntɔ́ ɖé ɖò ce alɔjǐ jí gbeɖé ǎ"
+      "propuesta": "Un ma na kísì nú ayihúntɔ́ ɖé ɖò ce ɖìsí xwé gbeɖé ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4196,7 +5078,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 25,
       "original": "Un má ce partner bla ɖò sex mɛ kpɔ́n",
-      "propuesta": "Un má ce partner bla ɖò sex mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ce wañtɔ́ bla ɖò sex mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4301,7 +5183,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 45,
       "original": "Un má sex position trɔ elabena cramp xwé ce kpɔ́n",
-      "propuesta": "Un má sex position trɔ elabena cramp xwé ce kpɔ́n ǎ"
+      "propuesta": "Un má ali ayɔ̆ wawá tɔn trɔ elabena cramp xwé ce kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4399,7 +5281,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 66,
       "original": "Un má nǔ fle ɖò sex shop kpɔ́n",
-      "propuesta": "Un má nǔ fle ɖò sex shop kpɔ́n ǎ"
+      "propuesta": "Un má nǔ fle ɖò cɔ́fù nǔ ayɔ̆ wawá tɔn kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4476,7 +5358,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 87,
       "original": "Un má mɛ ɖé sín wutu fo hwenu míele sex from behind kpɔ́n",
-      "propuesta": "Un ma xo mɛ ɖé sín yonu hwenu míele sex blo ɖò gudo nu kpɔ́n ǎ"
+      "propuesta": "Un ma xo mɛ ɖé sín yonu hwenu míele ayɔ̆ wawá ɖò gudo nu kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4539,7 +5421,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 103,
       "original": "Un má ce mɛ ɖé sín sexual partner títɔ́ kpɔ́n",
-      "propuesta": "Un má ce mɛ ɖé sín sexual partner títɔ́ kpɔ́n ǎ"
+      "propuesta": "Un má ce mɛ ɖé sín sexual wañtɔ́ títɔ́ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4679,7 +5561,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 140,
       "original": "Un má mɛ ɖévò sín sex toys kpɔ́n kpɔ́n",
-      "propuesta": "Un má mɛ ɖévò sín sex toys kpɔ́n kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖévò sín nǔ ayɔ̆ wawá tɔn kpɔ́n kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4721,14 +5603,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 150,
       "original": "Un má mɛ ɖé ɖò afí é blo sex sín gbe sɛ́ kpɔ́n",
-      "propuesta": "Un má mɛ ɖé ɖò afí é blo sex sín gbe sɛ́ kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé ɖò afí é wa ayɔ̆ sín gbe sɛ́ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 151,
       "original": "Un má xɔntɔñ wè blo sex sín gbe sɛ́ kpɔ́n",
-      "propuesta": "Un má xɔntɔñ wè blo sex sín gbe sɛ́ kpɔ́n ǎ"
+      "propuesta": "Un má xɔntɔñ wè wa ayɔ̆ sín gbe sɛ́ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4826,7 +5708,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 177,
       "original": "Un má blo abe mɛ ɖé sín partner ɖi kpɔ́n",
-      "propuesta": "Un má blo abe mɛ ɖé sín partner ɖi kpɔ́n ǎ"
+      "propuesta": "Un má blo abe mɛ ɖé sín wañtɔ́ ɖi kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -4840,182 +5722,182 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 179,
       "original": "Un má sex blo kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 180,
       "original": "Un má sex blo kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 181,
       "original": "Un má sex blo kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 182,
       "original": "Un má sex blo kpóɖó mɛ ɖé blo viwo kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé blo viwo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé blo viwo kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 183,
       "original": "Un má sex blo kpóɖó mɛ ɖé player ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ayihúntɔ́ ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ayihúntɔ́ ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 184,
       "original": "Un má sex blo ɖò menstruation whemɛ kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu ce alo ce partner ɖò menstruation mɛ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu ce alo ce wañtɔ́ ɖò menstruation mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 185,
       "original": "Un má sex blo kpóɖó ex ɖò breakup godo kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó ex ɖò breakup godo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó ex ɖò breakup godo kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 186,
       "original": "Un má sex blo hwenu ce pet ɖò xwé ɔ́ mɛ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu ce xwélàn ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu ce xwélàn ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 187,
       "original": "Un má sex blo kpóɖó colleague kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó colleague kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó colleague kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 188,
       "original": "Un má sex blo kpóɖó family member kpɔ́n.",
-      "propuesta": "Un má sex blo kpóɖó family member kpɔ́n ǎ."
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó family member kpɔ́n ǎ."
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 189,
       "original": "Un má sex blo kpóɖó tourist kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó tourist kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó tourist kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 190,
       "original": "Un má sex blo ɖò xɔntɔñ sín xwé kpɔ́n",
-      "propuesta": "Un má sex blo ɖò xɔntɔñ sín xwé kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò xɔntɔñ sín xwé kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 191,
       "original": "Un má sex blo ɖò ave mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò ave mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò ave mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 192,
       "original": "Un má sex blo ɖò car bonnet jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò mɔ́tɔ́ bonnet jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɔ́tɔ́ bonnet jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 193,
       "original": "Un má sex blo ɖò cinema kpɔ́n",
-      "propuesta": "Un má sex blo ɖò cinema kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò cinema kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 194,
       "original": "Un má sex blo ɖò car mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò mɔ́tɔ́ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɔ́tɔ́ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 195,
       "original": "Un má sex blo ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n",
-      "propuesta": "Un má sex blo ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 196,
       "original": "Un má sex blo ɖò dɔwɔfe kpɔ́n",
-      "propuesta": "Un má sex blo ɖò dɔwɔfe kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò dɔwɔfe kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 197,
       "original": "Un má sex blo ɖò swimming pool kpɔ́n",
-      "propuesta": "Un má sex blo ɖò swimming pool kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò swimming pool kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 198,
       "original": "Un má sex blo ɖò beach jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò xu to jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò xu to jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 199,
       "original": "Un má sex blo ɖò public kpɔ́n",
-      "propuesta": "Un má sex blo ɖò public kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɛ bí nukɔn kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 200,
       "original": "Un má sex blo ɖò tent mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò tent mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò tent mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 201,
       "original": "Un má sex blo ɖò table jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò tɛ́bù jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò tɛ́bù jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 202,
       "original": "Un má sex blo hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 203,
       "original": "Un má sex blo hwenu Un má ɖò porn kpɔm kpɔ́n",
-      "propuesta": "Un má sex blo hwenu Un má ɖò porn kpɔm kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu Un má ɖò sinema ayɔ̆ tɔn kpɔm kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 204,
       "original": "Un má sex blo hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5078,7 +5960,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 215,
       "original": "Un má porn video save ɖò favourites kpɔ́n",
-      "propuesta": "Un má porn video save ɖò favourites kpɔ́n ǎ"
+      "propuesta": "Un má sinema ayɔ̆ tɔn save ɖò favourites kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5092,7 +5974,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 221,
       "original": "Un má xɔntɔñ yeye blo ɖò nightclub bathroom kpɔ́n",
-      "propuesta": "Un má xɔntɔñ yeye blo ɖò nightclub wŭlɛ̀xɔ́sá kpɔ́n ǎ"
+      "propuesta": "Un má xɔntɔñ yeye blo ɖò discothèque wŭlɛ̀xɔ́sá kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5204,7 +6086,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 237,
       "original": "Un má threesome blo kpɔ́n",
-      "propuesta": "Un má threesome blo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ mɛ atɔ̀n blo kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5316,7 +6198,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 258,
       "original": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín partner ɖò ce nusẽ mɛ kpɔ́n",
-      "propuesta": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín partner ɖò ce nusẽ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín wañtɔ́ ɖò ce nusẽ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5344,7 +6226,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 263,
       "original": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín sexual desire na do kpɔ́n",
-      "propuesta": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín sexual desire na do kpɔ́n ǎ"
+      "propuesta": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín ayɔ̆ jlojlo na do kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5421,7 +6303,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 274,
       "original": "Un má video game ɖokpo blo hú hour 500 kpɔ́n",
-      "propuesta": "Un ma video ayihún ɖokpo blo hú ganxixo 500 kpɔ́n ǎ"
+      "propuesta": "Un ma fidio ayihún ɖokpo blo hú ganxixo 500 kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5610,14 +6492,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 305,
       "original": "Un má avatso ɖò Nwèr Have I Ever é mɛ kpɔ́n",
-      "propuesta": "Un ma gblɔ alakpa ɖò round é mɛ sín ayihún 'Un ma blo kpɔ́n ǎ' kpɔ́n ǎ"
+      "propuesta": "Un ma gblɔ alakpa ɖò akpa é mɛ sín ayihún 'Un ma blo kpɔ́n ǎ' kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 306,
       "original": "Un má avatso ɖò job interview mɛ kpɔ́n",
-      "propuesta": "Un má avatso ɖò job interview mɛ kpɔ́n ǎ"
+      "propuesta": "Un má avatso ɖò biabia azɔ́ tɔn mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5841,7 +6723,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 346,
       "original": "Un má lìn ɖɔ mɛ ɖé dance ganji ɔ́ blo sex ganji hã kpɔ́n",
-      "propuesta": "Un ma lin ɖɔ mɛ ɖé nɔ kɔ ɖù ganji ɔ́ blo sex ganji hã kpɔ́n ǎ"
+      "propuesta": "Un ma lin ɖɔ mɛ ɖé nɔ kɔ ɖù ganji ɔ́ wa ayɔ̆ ganji hã kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5890,7 +6772,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 355,
       "original": "Un má mɛ ɖé kpɔ́n hwenu é ɖò masturbation blo kpɔ́n",
-      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò masturbation blo kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò nɛ̆ kaka kpóɖó alɔ̀ blo kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5904,14 +6786,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 357,
       "original": "Un má mɛ ɖé kpɔ́n hwenu é ɖò sex blo kpɔ́n",
-      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò sex blo kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 358,
       "original": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole sex blo kpɔ́n",
-      "propuesta": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole sex blo kpɔ́n ǎ"
+      "propuesta": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -5946,56 +6828,56 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 364,
       "original": "Un má anal sex blo kpɔ́n",
-      "propuesta": "Un má anal sex blo kpɔ́n ǎ"
+      "propuesta": "Un má anal ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 365,
       "original": "Un má sex blo kpóɖó mɛ 5 alo hú 5 ɖò ce gbɛ mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ 5 alo hú 5 ɖò ce gbɛ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ 5 alo hú 5 ɖò ce gbɛ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 366,
       "original": "Un má sex blo kpóɖó mɛ ɖé tsitsi hú ce sín 10 alo hú kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé xwè 10 tsitsi hú ce kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé xwè 10 tsitsi hú ce kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 367,
       "original": "Un má sex blo kpóɖó mɛ ɖé ce tsitsi hú sín 10 alo hú kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé xwè 10 ɖevi hú ce kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé xwè 10 ɖevi hú ce kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 368,
       "original": "Un má sex blo ɖò mirror nkume kpɔ́n",
-      "propuesta": "Un má sex blo ɖò nukpɛ́n nkume kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò nukpɛ́n nkume kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 369,
       "original": "Un má sex blo ɖò nightclub bathroom kpɔ́n",
-      "propuesta": "Un má sex blo ɖò nightclub wŭlɛ̀xɔ́sá kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò discothèque wŭlɛ̀xɔ́sá kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 370,
       "original": "Un má sex blo ɖò gbedzi alo farm area kpɔ́n",
-      "propuesta": "Un má sex blo ɖò gbedzi alo farm area kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò gbedzi alo farm area kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 371,
       "original": "Un má sex blo ɖò lift mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò lift mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò lift mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6009,7 +6891,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 373,
       "original": "Un má sex blo condom manɔme kpɔ́n",
-      "propuesta": "Un má sex blo condom manɔme kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá condom manɔme kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6114,7 +6996,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 392,
       "original": "Un má jlo ɖɔ mawɔ sex kpóɖó xɔntɔñ ɖé sín partner kpɔ́n",
-      "propuesta": "Un má jlo ɖɔ mawɔ sex kpóɖó xɔntɔn ɖé sín partner kpɔ́n ǎ"
+      "propuesta": "Un má jlo ɖɔ mawɔ sex kpóɖó xɔntɔn ɖé sín wañtɔ́ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6142,7 +7024,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 397,
       "original": "Un má threesome gbe kpɔ́n",
-      "propuesta": "Un má threesome gbe kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ mɛ atɔ̀n gbe kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6177,7 +7059,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 402,
       "original": "Un má oral sex xwé hwenu Un má ɖò video game blo kpɔ́n",
-      "propuesta": "Un má oral sex xwé hwenu Un má ɖò video ayihún blo kpɔ́n ǎ"
+      "propuesta": "Un má oral sex xwé hwenu Un má ɖò fidio ayihún blo kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6226,7 +7108,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 412,
       "original": "Un má ce partner sín last-seen check kpɔ́n",
-      "propuesta": "Un má ce partner sín last-seen check kpɔ́n ǎ"
+      "propuesta": "Un má ce wañtɔ́ sín last-seen check kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6261,7 +7143,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 418,
       "original": "Un má glass ɖé fi ɖò nightclub kpɔ́n",
-      "propuesta": "Un má vɛ̀rɛ̀ ɖé fi ɖò nightclub kpɔ́n ǎ"
+      "propuesta": "Un má vɛ̀rɛ̀ ɖé fi ɖò discothèque kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6366,7 +7248,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 434,
       "original": "Un má kpe ɖe mɛ ɖé nu ɖɔ toweatrɔ àlɔ̀ ɖò é sín partner nu kpɔ́n",
-      "propuesta": "Un má kpe ɖe mɛ ɖé nu ɖɔ toweatrɔ àlɔ̀ ɖò é sín partner nu kpɔ́n ǎ"
+      "propuesta": "Un má kpe ɖe mɛ ɖé nu ɖɔ toweatrɔ àlɔ̀ ɖò é sín wañtɔ́ nu kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6401,7 +7283,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 439,
       "original": "Un má nightclub dzoe ɖe kpɔ́n",
-      "propuesta": "Un má nightclub dzoe ɖe kpɔ́n ǎ"
+      "propuesta": "Un má discothèque dzoe ɖe kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6415,14 +7297,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 441,
       "original": "Un má trɔ àlɔ̀ ɖò partner nu alo partner trɔ àlɔ̀ ɖò ce nu kpɔ́n",
-      "propuesta": "Un má trɔ àlɔ̀ ɖò partner nu alo partner trɔ àlɔ̀ ɖò ce nu kpɔ́n ǎ"
+      "propuesta": "Un má trɔ àlɔ̀ ɖò wañtɔ́ nu alo wañtɔ́ trɔ àlɔ̀ ɖò ce nu kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 442,
       "original": "Un má ce mɛ sɔgbe ɖé dzo ɖò nightclub kpɔ́n",
-      "propuesta": "Un má ce mɛ sɔgbe ɖé dzo ɖò nightclub kpɔ́n ǎ"
+      "propuesta": "Un má ce mɛ sɔgbe ɖé dzo ɖò discothèque kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6443,7 +7325,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 445,
       "original": "Un má mɛ ɖé kpɔ́n ce hwenu Un má ɖò sex blo kpɔ́n",
-      "propuesta": "Mɛ aɖeke ma kpɔ́n ce hwenu un ɖò sex blo wɛ kpɔ́n ǎ"
+      "propuesta": "Mɛ aɖeke ma kpɔ́n ce hwenu un ɖò ayɔ̆ wawá wɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6485,7 +7367,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 451,
       "original": "Un má ce in-laws kɔ ce hwenu Un má ɖò sex blo kpɔ́n",
-      "propuesta": "Ce srɔ̃ sín mɛjitɔ lɛ ma wli ce hwenu un ɖò sex blo wɛ kpɔ́n ǎ"
+      "propuesta": "Ce srɔ̃ sín mɛjitɔ lɛ ma wli ce hwenu un ɖò ayɔ̆ wawá wɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6611,7 +7493,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 473,
       "original": "Un má nightclub mɛ gege Un má ɖò sɛ́ ce ǎ kpɔ́n",
-      "propuesta": "Un má nightclub mɛ gege Un má ɖò sɛ́ ce ǎ kpɔ́n ǎ"
+      "propuesta": "Un má discothèque mɛ gege Un má ɖò sɛ́ ce ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6646,7 +7528,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 478,
       "original": "Un má hiã ɖɔ makpɔ movie ɖokpo zi wè elabena mewɔ sex ɖò títɔ́ mɛ kpɔ́n",
-      "propuesta": "Un ma hiã na kpɔ sinema ɖokpo zi wè ɖó un blo sex ɖò kpɔkpɔ títɔ́ mɛ wutu kpɔ́n ǎ"
+      "propuesta": "Un ma hiã na kpɔ sinema ɖokpo zi wè ɖó un wa ayɔ̆ ɖò kpɔkpɔ títɔ́ mɛ wutu kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6674,84 +7556,84 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 482,
       "original": "Un má sex blo kpóɖó mɛ ɖé ɖò relationship mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ɖò relationship mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ɖò relationship mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 483,
       "original": "Un má sex blo hwenu socks ɖò afɔnye kpɔ́n",
-      "propuesta": "Un má sex blo hwenu socks ɖò afɔnye kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu socks ɖò afɔnye kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 484,
       "original": "Un má sex blo kpóɖó xɔntɔñ ɖé sín brother alo sister kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó ce xɔntɔn ɖé sín hɛnnu tɔn ɖé kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó ce xɔntɔn ɖé sín hɛnnu tɔn ɖé kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 485,
       "original": "Un má sex blo kpóɖó costume kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó costume kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó costume kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 486,
       "original": "Un má sex blo ɖò sìn mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò sìn mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò sìn mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 487,
       "original": "Un má sex blo ɖò plane jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò johɔnmɛhún jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò johɔnmɛhún jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 488,
       "original": "Un má sex blo ɖò hot tub kpɔ́n",
-      "propuesta": "Un má sex blo ɖò hot tub kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò hot tub kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 489,
       "original": "Un má sex blo hwenu Afrobeats ɖò sesẽ wutu wá sɛ́ ɖe hwenu neighbours sɔ nu ase kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu un ɖò reggaeton hàn se wɛ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu un ɖò reggaeton hàn se wɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 490,
       "original": "Un má sex blo hwenu mehigh kpɔ́n",
-      "propuesta": "Un má sex blo hwenu mehigh kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu mehigh kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 491,
       "original": "Un má sex blo hwenu Un má ɖò smoke blo kpɔ́n",
-      "propuesta": "Un má sex blo hwenu Un má ɖò smoke blo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu Un má ɖò smoke blo kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 492,
       "original": "Un má sexual activity blo ɖò video call mɛ kpɔ́n",
-      "propuesta": "Un má sexual activity blo ɖò video call mɛ kpɔ́n ǎ"
+      "propuesta": "Un má sexual activity blo ɖò fidio call mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 493,
       "original": "Un má phone sex blo kpɔ́n",
-      "propuesta": "Un má tɛ́lɛ́fɔ́nù sex blo kpɔ́n ǎ"
+      "propuesta": "Un má tɛ́lɛ́fɔ́nù ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6856,7 +7738,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 511,
       "original": "Un má nɔ́ open relationship mɛ kpɔ́n",
-      "propuesta": "Un ma nɔ wanwǎn kpóɖó mɛ ɖé bɔ̀ mǐ sɔ gbe ɖɔ mí sɔ nu blo sex kpóɖó mɛ ɖevó lɛ kpɔ́n ǎ"
+      "propuesta": "Un ma nɔ wanwǎn kpóɖó mɛ ɖé bɔ̀ mǐ sɔ gbe ɖɔ mí sɔ nu wa ayɔ̆ kpóɖó mɛ ɖevó lɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -6933,7 +7815,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 522,
       "original": "Un má cough ze cache fart kpɔ́n",
-      "propuesta": "Un ma kpɛ́n ɖɔ ma be fart kpɔ́n ǎ"
+      "propuesta": "Un ma kpɛ́n ɖɔ ma be wɔ̆n kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7073,7 +7955,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 545,
       "original": "Un má sex toy ze kpɔ́n",
-      "propuesta": "Un má sex toy ze kpɔ́n ǎ"
+      "propuesta": "Un má nǔ ayɔ̆ wawá tɔn ze kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7129,7 +8011,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 555,
       "original": "Un má gay porn kpɔ́n kpɔ́n",
-      "propuesta": "Un má gay porn kpɔ́n kpɔ́n ǎ"
+      "propuesta": "Un má gay sinema ayɔ̆ tɔn kpɔ́n kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7227,7 +8109,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 570,
       "original": "Un má alakpa sín ce sex experience nu na partner yeye kpɔ́n",
-      "propuesta": "Un má alakpa sín ce sex experience nu na partner yeye kpɔ́n ǎ"
+      "propuesta": "Un má alakpa sín ce sex experience nu na wañtɔ́ yeye kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7297,91 +8179,91 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 580,
       "original": "Un má sex blo kpóɖó mɛ ɖé ce virgin kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ce virgin kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ce virgin kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 581,
       "original": "Un má sex blo kpóɖó mɛ hú 1 ɖò azǎn ɖokpo mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ hú 1 ɖò azǎn ɖokpo mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ hú 1 ɖò azǎn ɖokpo mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 582,
       "original": "Un má sex blo hwenu mɛ ɖévò lɛ ɖò gɔ kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu mɛ ɖevó lɛ ɖò gɔ kpɔ́n ǎ (awii hã ɖò mɛ)"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu mɛ ɖevó lɛ ɖò gɔ kpɔ́n ǎ (awii hã ɖò mɛ)"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 583,
       "original": "Un má sex blo ɖò shower mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò wŭlɛ̀xɔ́sá mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò wŭlɛ̀xɔ́sá mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 584,
       "original": "Un má sex blo ɖò missionary position mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò missionary position mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò missionary position mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 585,
       "original": "Un má sex blo ɖò public transport jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò mɛ bí nukɔn transport jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɛ bí nukɔn transport jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 586,
       "original": "Un má sex blo hwenu ce wutu nyemelɔ̃ ɖɔ mawɔe ǎ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu ce wutu nyemelɔ̃ ɖɔ mawɔe ǎ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu ce wutu nyemelɔ̃ ɖɔ mawɔe ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 587,
       "original": "Un má azɔ́ kpóɖó mɛ ɖé ɖò first date jí kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé ɖò date títɔ́ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé ɖò date títɔ́ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 588,
       "original": "Un má blo sex kpóɖó mɛ ɖé Un kpɔ́n ɖò dating app jí kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé un kpɔ́n ɖò Tinder jí kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé un kpɔ́n ɖò Tinder jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 589,
       "original": "Un má azɔ́ kpóɖó mɛ ɖé hwenu nyemenya é sín nyìkɔ́ ǎ kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé hwenu un ma tùn nyìkɔ́ tɔn ǎ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé hwenu un ma tùn nyìkɔ́ tɔn ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 590,
       "original": "Un má alɔ̃ azɔ́ kpóɖó ce xɔntɔñ nyuitɔ kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó xɔntɔn ce vívɛ́ná kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó xɔntɔn ce vívɛ́ná kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 591,
       "original": "Un má alɔ̃ azɔ́ kpóɖó mɛ ɖé nyemenya ǎ kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé un ma tùn ǎ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé un ma tùn ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 592,
       "original": "Un má fart ɖo ɖe mɛ hwenu Un má ɖò oral sex xɔm kpɔ́n",
-      "propuesta": "Un má fart ɖo ɖe mɛ hwenu Un má ɖò oral sex xɔm kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n ɖo ɖe mɛ hwenu Un má ɖò oral sex xɔm kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7409,7 +8291,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 597,
       "original": "Un má regret ɖɔ mebreak up kpóɖó partner ɖé kpɔ́n",
-      "propuesta": "Un má regret ɖɔ mebreak up kpóɖó partner ɖé kpɔ́n ǎ"
+      "propuesta": "Un má regret ɖɔ mebreak up kpóɖó wañtɔ́ ɖé kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7430,7 +8312,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 600,
       "original": "Un má nu ku ɖò mɛ ɖé kplim sex blo wutu kpɔ́n",
-      "propuesta": "Un má nu ku ɖò mɛ ɖé kplim sex blo wutu kpɔ́n ǎ"
+      "propuesta": "Un má nu ku ɖò mɛ ɖé kplim ayɔ̆ wawá wutu kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7528,7 +8410,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 614,
       "original": "Un má porn magazine fle kpɔ́n",
-      "propuesta": "Un má porn magazine fle kpɔ́n ǎ"
+      "propuesta": "Un má sinema ayɔ̆ tɔn magazine fle kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7563,7 +8445,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 619,
       "original": "Un má kpɔ́n ɖɔ mɛ ɖé ɖò nku lém hwenu Un má ɖò sex blo kpɔ́n. Cat hã xwé",
-      "propuesta": "Un ma mɔ ɖɔ mɛ ɖé ɖò ce kpɔ́n wɛ hwenu un ɖò sex blo kpɔ́n ǎ. Awii hã xwé"
+      "propuesta": "Un ma mɔ ɖɔ mɛ ɖé ɖò ce kpɔ́n wɛ hwenu un ɖò ayɔ̆ wawá kpɔ́n ǎ. Awii hã xwé"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7584,7 +8466,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 622,
       "original": "Un má costume do ɖò sex mɛ kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu un do awù mɛ ɖevó tɔn kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu un do awù mɛ ɖevó tɔn kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7633,7 +8515,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 629,
       "original": "Un má dɔmedzoe ɖò video game wɔwɔ wutu kpɔ́n",
-      "propuesta": "Un má dɔmedzoe ɖò video ayihún wɔwɔ wutu kpɔ́n ǎ"
+      "propuesta": "Un má dɔmedzoe ɖò fidio ayihún wɔwɔ wutu kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7647,7 +8529,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 631,
       "original": "Un má sex blo kpóɖó ce neighbour kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó ce xwékpánù kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó ce xwékpánù kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7661,7 +8543,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 633,
       "original": "Un má nǔ vevim blo ɖe ce wutu nu ɖò masturbation mɛ kpɔ́n",
-      "propuesta": "Un má nǔ vevim blo ɖe ce wutu nu ɖò masturbation mɛ kpɔ́n ǎ"
+      "propuesta": "Un má nǔ vevim blo ɖe ce wutu nu ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7689,7 +8571,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 637,
       "original": "Un má lìn mɛ wè ɖé ɖò afisia ɖò sex blo ɖò gègé mɛ kpɔ́n",
-      "propuesta": "Un má lìn mɛ wè ɖé ɖò afisia ɖò sex blo ɖò gègé mɛ kpɔ́n ǎ"
+      "propuesta": "Un má lìn mɛ wè ɖé ɖò afisia ɖò ayɔ̆ wawá ɖò gègé mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7829,14 +8711,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 657,
       "original": "Un má hook up alo azɔ́ kpóɖó mɛ ɖé sín dukɔ ɖévò mɛ kpɔ́n",
-      "propuesta": "Un ma kísì nú alo sex blo kpóɖó mɛ ɖé sín dukɔ ɖevó tɔn kpɔ́n ǎ"
+      "propuesta": "Un ma kísì nú alo ayɔ̆ wawá kpóɖó mɛ ɖé sín dukɔ ɖevó tɔn kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 658,
       "original": "Un má hook up alo azɔ́ kpóɖó ce xɔntɔñ ɖé sín ex kpɔ́n",
-      "propuesta": "Un ma kísì nú alo sex blo kpóɖó xɔntɔn ce sín ex kpɔ́n ǎ"
+      "propuesta": "Un ma kísì nú alo ayɔ̆ wawá kpóɖó xɔntɔn ce sín ex kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7871,7 +8753,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 663,
       "original": "Un má nuɖuɖu ze ɖò masturbation mɛ kpɔ́n",
-      "propuesta": "Un má nuɖuɖu ze ɖò masturbation mɛ kpɔ́n ǎ"
+      "propuesta": "Un má nuɖuɖu ze ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -7885,14 +8767,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 665,
       "original": "Un má nǔ ɖé mewɔ na sex ǎ ze ɖò masturbation mɛ kpɔ́n",
-      "propuesta": "Un má nǔ ɖé mewɔ na sex ǎ ze ɖò masturbation mɛ kpɔ́n ǎ"
+      "propuesta": "Un má nǔ ɖé mewɔ na sex ǎ ze ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 666,
       "original": "Un má masturbate hwenu Un má ɖò movie ɖé má nyi porn ǎ kpɔm kpɔ́n",
-      "propuesta": "Un má masturbate hwenu Un má ɖò sinema ɖé má nyi porn ǎ kpɔm kpɔ́n ǎ"
+      "propuesta": "Un má masturbate hwenu Un má ɖò sinema ɖé má nyi sinema ayɔ̆ tɔn ǎ kpɔm kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -8144,7 +9026,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 703,
       "original": "Un má ce partner sín xɔntɔñ dzɔ ce jí kpɔ́n",
-      "propuesta": "Un má ce partner sín xɔntɔn dzɔ ce jí kpɔ́n ǎ"
+      "propuesta": "Un má ce wañtɔ́ sín xɔntɔn dzɔ ce jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -8172,56 +9054,56 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 707,
       "original": "Un má azɔ́ kpóɖó ce ex kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó ex ce kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó ex ce kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 708,
       "original": "Tso hwenu game ɔ́ dze egɔme ɔ́, Un má belch alo fart kpɔ́n",
-      "propuesta": "Tso hwenu ayihún ɔ́ dze egɔme ɔ́, Un má belch alo fart kpɔ́n ǎ"
+      "propuesta": "Tso hwenu ayihún ɔ́ dze egɔme ɔ́, Un má belch alo wɔ̆n kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 709,
       "original": "Un má fart ɖò swimming pool mɛ kpɔ́n",
-      "propuesta": "Un má fart ɖò swimming pool mɛ kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n ɖò swimming pool mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 710,
       "original": "Un má fart hwenu Un má ɖò nǔ ɖum kpɔ́n",
-      "propuesta": "Un má fart hwenu Un má ɖò nǔ ɖum kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n hwenu Un má ɖò nǔ ɖum kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 711,
       "original": "Un má fart hwenu Un má ɖò exercise blo kpɔ́n",
-      "propuesta": "Un má fart hwenu Un má ɖò exercise blo kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n hwenu Un má ɖò exercise blo kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 712,
       "original": "Un má silent fart ɖe kpɔ́n",
-      "propuesta": "Un má silent fart ɖe kpɔ́n ǎ"
+      "propuesta": "Un má silent wɔ̆n ɖe kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 713,
       "original": "Un má fart bɔ̀ metsɔe de mɛ ɖévò jí kpɔ́n",
-      "propuesta": "Un má fart bɔ̀ metsɔe de mɛ ɖévò jí kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n bɔ̀ metsɔe de mɛ ɖévò jí kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 714,
       "original": "Un má sexy do ɖò job interview mɛ kpɔ́n",
-      "propuesta": "Un má sexy do ɖò job interview mɛ kpɔ́n ǎ"
+      "propuesta": "Un má sexy do ɖò biabia azɔ́ tɔn mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -8236,6 +9118,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Un má na hook up kpóɖó mɛ ɖé ɖò fí ǎ",
       "propuesta": "Un ma na kísì nú mɛ ɖé ɖò afí é tawun gbeɖé ǎ"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Un má na blo sex kpóɖó mɛ ɖé ɖò fí ǎ",
+      "propuesta": "Un má na wa ayɔ̆ kpóɖó mɛ ɖé ɖò fí ǎ"
     },
     {
       "ruta": "ios/game_data_fon.json",
@@ -12747,6 +13636,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "non_ios/game_data_fon.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Mǐ ɖɔ méchant film tɔn ɖokpo ɖokpo",
+      "propuesta": "Mǐ ɖɔ méchant sinema tɔn ɖokpo ɖokpo"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 0,
       "original": "Flin biabia, nyá alo challenge ɖé lɛ ɖò turn atɔ̀n ɖé yì godo mɛ",
@@ -12755,9 +13651,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 6,
+      "original": "Ɖɔ xɔntɔn atɔ̀n ɖé a sɔ mɔ̀ porn kpóɖó ye",
+      "propuesta": "Ɖɔ xɔntɔn atɔ̀n ɖé a sɔ mɔ̀ sinema ayɔ̆ tɔn kpóɖó ye"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 9,
       "original": "Ɖɔ célébrité atɔ̀n ɖé mɛ tùn ɖó nǔ ɖàxó ɖé tɔn...",
       "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ mɛ bí tùn ɖó nǔ ɖàxó ɖé yetɔn wú..."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Ɖɔ du atɔ̀n ɖé lɛ mɛ a blo sex kpɔ́n",
+      "propuesta": "Ɖɔ du atɔ̀n ɖé lɛ mɛ a wa ayɔ̆ kpɔ́n"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12818,9 +13728,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 35,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo ɖò towe porn film wutu mɛ",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo ɖò towe sinema ayɔ̆ tɔn wutu mɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 37,
       "original": "Ɖɔ nyá atɔ̀n ɖé lɛ A na ɖɔ na towe cat nú towekpɔ towe ɖò masturbation mɛ",
-      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ a na ɖɔ na towe awii nú e kpɔ́n towe ɖò masturbation mɛ"
+      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ a na ɖɔ na towe awii nú e kpɔ́n towe ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Ɖɔ nyá atɔ̀n ɖé lɛ A ma hiã ɖɔ A na ɖɔ ɖò threesome mɛ ǎ",
+      "propuesta": "Ɖɔ nyá atɔ̀n ɖé lɛ A ma hiã ɖɔ A na ɖɔ ɖò ayɔ̆ mɛ atɔ̀n mɛ ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12828,6 +13752,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 40,
       "original": "Ɖɔ nǔ atɔ̀n ɖé a ma nɔ blo hú zi ɖokpó ɖò mois ɖokpó mɛ ǎ",
       "propuesta": "Ɖɔ nǔ atɔ̀n ɖé a ma nɔ blo hú zi ɖokpó ɖò sun ɖokpó mɛ ǎ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Ɖɔ nyá atɔ̀n ɖé lɛ mèmagblɔ na towe partner ɖò sex wɔwɔ mɛ kpɔ́n ǎ",
+      "propuesta": "Ɖɔ nyá atɔ̀n ɖé lɛ mèmagblɔ na towe wañtɔ́ ɖò sex wɔwɔ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12846,6 +13777,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 46,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ ɖò nightclub sín xwé viviti mɛ",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ ɖò discothèque sín xwé viviti mɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 48,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ nú èno ahan ɖe plane jí",
       "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu adzɔ nú èno ahan ɖe johɔnmɛhún jí"
@@ -12853,9 +13791,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 49,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu agblẽ nú A blo sex ɖò àfɔ̀ kpóɖó àlɔ̀ ɖi",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sɔ nu agblẽ nú A wa ayɔ̆ ɖò àfɔ̀ kpóɖó àlɔ̀ ɖi"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 52,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ A sɔ nu na kpɔ́n ɖò nightclub toilet mɛ",
-      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ A sɔ nu na kpɔ́n ɖò nightclub adadojí mɛ"
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ A sɔ nu na kpɔ́n ɖò discothèque adadojí mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12890,7 +13835,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 65,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ sín zikpui ɖò nightclub toilet ɖi",
-      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sín zikpui ɖò nightclub adadojí ɖi"
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ sín zikpui ɖò discothèque adadojí ɖi"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12905,6 +13850,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 67,
       "original": "Ɖɔ gègé atɔ̀n ɖé lɛ a na ze ɖé ali ɖò message sɔgbe mɛ",
       "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ a na ze nú a ma ɖo nu wɛ̀n sɔgbe ɖé a xɔ ɖò WhatsApp jí ǎ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ɖɔ nú wole towe masturbation jí",
+      "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ɖɔ nú wole towe nɛ̆ kaka kpóɖó alɔ̀ jí"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12937,6 +13889,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 81,
+      "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze abe fart",
+      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze abe wɔ̆n"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 82,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze àlɔ̀ ɖò gaxɔ mɛ",
       "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze asi ɖò gaxɔ mɛ"
@@ -12953,7 +13912,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 88,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze akɔ alcohol na ɖe nightclub mɛ",
-      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze akɔ ahan na ɖe nightclub mɛ"
+      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze akɔ ahan na ɖe discothèque mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12988,7 +13947,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 99,
       "original": "Ɖɔ sentence atɔ̀n ɖé lɛ blo azɔ́ ɖò job interview kpóɖó sex-toy party siaa",
-      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ blo azɔ́ ɖò job interview kpóɖó sex-toy xwe siaa"
+      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ blo azɔ́ ɖò biabia azɔ́ tɔn kpóɖó nǔ ayɔ̆ wawá tɔn xwe siaa"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -12996,6 +13955,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 100,
       "original": "Ɖɔ car mɛ sex wɔwɔ sín kuxi atɔ̀n",
       "propuesta": "Ɖɔ mɔ́tɔ́ mɛ sex wɔwɔ sín kuxi atɔ̀n"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "Ɖɔ te dzɔdzɔtɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo masturbation",
+      "propuesta": "Ɖɔ te dzɔdzɔtɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu ka nɛ̆ towe kpóɖó alɔ̀"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13017,6 +13983,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 116,
       "original": "Ɖɔ whe atɔ̀n ɖé nyìkɔ́ faute sɔ agblẽ nǔ",
       "propuesta": "Ɖɔ whe atɔ̀n ɖé nyìkɔ́ hwɛ sɔ agblẽ nǔ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "Ɖɔ whe ɖàgbè atɔ̀n ɖé masturbation sɔ blo",
+      "propuesta": "Ɖɔ whe ɖàgbè atɔ̀n ɖé nɛ̆ kaka kpóɖó alɔ̀ sɔ blo"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13101,6 +14074,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 130,
       "original": "Ɖɔ gègé atɔ̀n wutu ɖé erection nava ɖò funeral home",
       "propuesta": "Ɖɔ hwɛjijɔ atɔ̀n ɖé erection nava ɖò funeral home"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Ɖɔ mɛ atɔ̀n ɖé lɛ kpóɖó a na blo porn film",
+      "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ kpóɖó a na blo sinema ayɔ̆ tɔn"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Ɖɔ survival challenge atɔ̀n ɖé lɛ A tùn ɖɔ A na ɖù jí",
+      "propuesta": "Ɖɔ survival nǔ ɖé ayihún ɔ́ bia atɔ̀n ɖé lɛ A tùn ɖɔ A na ɖù jí"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13198,7 +14185,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 154,
       "original": "Ɖɔ gègé atɔ̀n wutu ɖé a na ze ayi ali ɔ́ sín axa ɖevo",
-      "propuesta": "Ɖɔ hwɛjijɔ atɔ̀n ɖé lɛ wutu a na yi wan nu mɛ ɖé ɖò sex ɖokpo kpóɖó towe"
+      "propuesta": "Ɖɔ hwɛjijɔ atɔ̀n ɖé lɛ wutu a na yi wan nu mɛ ɖé ɖò sunnu alo nyɔnu ɖi wò"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13224,6 +14211,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 165,
+      "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze age ɖe nightclub mɛ femaxee",
+      "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze age ɖe discothèque mɛ femaxee"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 166,
       "original": "Ɖɔ technique atɔ̀n ɖé lɛ a na ze na na penis nalolo",
       "propuesta": "Ɖɔ technique atɔ̀n ɖé lɛ a na ze na na adà nalolo"
@@ -13240,7 +14234,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 177,
       "original": "Ɖɔ faute gãtɔ atɔ̀n ɖé lɛ ɖò mɛ ɖé ɖò towe gauche jí mɛ",
-      "propuesta": "Ɖɔ hwɛ gãtɔ atɔ̀n ɖé lɛ ɖò mɛ ɖé ɖò towe alɔjǐ jí mɛ"
+      "propuesta": "Ɖɔ hwɛ gãtɔ atɔ̀n ɖé lɛ ɖò mɛ ɖé ɖò towe ɖìsí xwé mɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Ɖɔ te vɔ̃tɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo porn film",
+      "propuesta": "Ɖɔ te vɔ̃tɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo sinema ayɔ̆ tɔn"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13317,7 +14318,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 195,
       "original": "Na gègé atɔ̀n wutu ɖé nàɖe ali mɛ ɖévò lɛ nakpɔ towe hwenu A ɖò sex blo",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàɖe ali mɛ ɖévò lɛ nakpɔ towe hwenu A ɖò sex blo"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàɖe ali mɛ ɖévò lɛ nakpɔ towe hwenu A ɖò ayɔ̆ wawá"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13345,14 +14346,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 199,
       "original": "Na gègé atɔ̀n wutu ɖé mèɖoa photo kpóɖó towe partner ɖe social media jí ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèɖoa fɔtó kpóɖó towe partner ɖe social media jí ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèɖoa fɔtó kpóɖó towe wañtɔ́ ɖe social media jí ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 200,
       "original": "Na gègé atɔ̀n wutu ɖé nàbe ɖɔ partner ɖò asitowe",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖɔ partner ɖò asitowe"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖɔ wañtɔ́ ɖò asitowe"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13387,7 +14388,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 205,
       "original": "Na gègé atɔ̀n wutu ɖé a na ze bag ɖé ado mɛ sín wutu hwenu miele sex blo",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na ze sákì ɖé ado mɛ sín wutu hwenu miele sex blo"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na ze sákì ɖé ado mɛ sín wutu hwenu miele ayɔ̆ wawá"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13443,21 +14444,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 213,
       "original": "Na gègé atɔ̀n wutu ɖé nàbe ɖe public toilet mɛ hwenu A ɖò mɔzɔzɔm",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖe public adadojí mɛ hwenu A ɖò mɔzɔzɔm"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàbe ɖe mɛ bí nukɔn adadojí mɛ hwenu A ɖò mɔzɔzɔm"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 214,
       "original": "Na gègé atɔ̀n wutu ɖé a na blo sex ɖò public transport jí",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na blo sex ɖò public transport jí"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na wa ayɔ̆ ɖò mɛ bí nukɔn transport jí"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 215,
       "original": "Na gègé atɔ̀n wutu ɖé A na zɔ amama ɖò public",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na zɔ amama ɖò public"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na zɔ amama ɖò mɛ bí nukɔn"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13492,14 +14493,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 220,
       "original": "Na gègé atɔ̀n wutu ɖé A ma sɔ nu anɔ kpóɖó towe partner ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A ma sɔ nu anɔ kpóɖó towe partner ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A ma sɔ nu anɔ kpóɖó towe wañtɔ́ ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 221,
       "original": "Na gègé atɔ̀n wutu ɖé A na yì reality show kpóɖó towe partner",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na yì reality show kpóɖó towe partner"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na yì reality show kpóɖó towe wañtɔ́"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13520,7 +14521,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 224,
       "original": "Na gègé atɔ̀n wutu ɖé A na dɔ alɔ̃ kpóɖó towe partner sín nɔvi",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na dɔ alɔ̃ kpóɖó towe partner sín nɔvi"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A na dɔ alɔ̃ kpóɖó towe wañtɔ́ sín nɔvi"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13539,6 +14540,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 227,
+      "original": "Ɖɔ reaction atɔ̀n nú towe partner na towe strap-on",
+      "propuesta": "Ɖɔ reaction atɔ̀n nú towe wañtɔ́ na towe strap-on"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 229,
       "original": "Ɖɔ rich people sín hobby atɔ̀n",
       "propuesta": "Ɖɔ gannɔ̀ lɛ sín hobby atɔ̀n"
@@ -13548,7 +14556,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 231,
       "original": "Ɖɔ comment atɔ̀n ɖé lɛ nànlɔ ɖe porn video te",
-      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ nànlɔ ɖe porn video te"
+      "propuesta": "Ɖɔ xó atɔ̀n ɖé lɛ nànlɔ ɖe sinema ayɔ̆ tɔn te"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13574,6 +14582,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 238,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ nèwɔna nú sexual desire lé towe",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ nèwɔna nú ayɔ̆ jlojlo lé towe"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo nú nèse towe mɛjitɔ lɛ ɖò sex blo",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ a na blo nú nèse towe mɛjitɔ lɛ ɖò ayɔ̆ wawá"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 243,
       "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ local people nyá ganji hú tourists",
       "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ mɛ Benɛɛ sín sud tɔn lɛ tùn wɔwɔ ganji hú mɛ nord tɔn lɛ"
@@ -13588,9 +14610,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 253,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ robot sɔ nu blo ganji hú towe partner",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ robot sɔ nu blo ganji hú towe wañtɔ́"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 256,
       "original": "Ɖɔ excuse atɔ̀n ɖé lɛ A na ze nú wole towe ɖò public transport jí femaxee",
-      "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ze nú wole towe ɖò public transport jí femaxee"
+      "propuesta": "Ɖɔ numeɖeɖe atɔ̀n ɖé lɛ A na ze nú wole towe ɖò mɛ bí nukɔn transport jí femaxee"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13639,21 +14668,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 279,
       "original": "Na gègé atɔ̀n wutu ɖé A jlo towe xwé̃ye ɖò towe partner nu",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A jlo towe xɔntɔn lɛ ɖò towe partner nu"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé A jlo towe xɔntɔn lɛ ɖò towe wañtɔ́ nu"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 280,
       "original": "Na gègé atɔ̀n wutu ɖé mètsɔ towe partner kpóɖó viwo sín photo ɖoa phone wallpaper ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mètsɔ towe partner kpóɖó viwo sín fɔtó ɖoa tɛ́lɛ́fɔ́nù wallpaper ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mètsɔ towe wañtɔ́ kpóɖó viwo sín fɔtó ɖoa tɛ́lɛ́fɔ́nù wallpaper ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 281,
       "original": "Na gègé atɔ̀n wutu ɖé mèfia towe partner na towe xwé̃ye ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèfia towe partner na towe xɔntɔn lɛ ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèfia towe wañtɔ́ na towe xɔntɔn lɛ ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13667,7 +14696,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 283,
       "original": "Na gègé atɔ̀n wutu ɖé towe partner meɖe nu ɖò ɖɔ toweagblẽ towe ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé towe partner meɖe nu ɖò ɖɔ toweagblẽ towe ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé towe wañtɔ́ meɖe nu ɖò ɖɔ toweagblẽ towe ǎ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "Ɖɔ nǔ ɖé lɛ hiã atɔ̀n ɖɔ nàtrɔ zu porn actor",
+      "propuesta": "Ɖɔ nǔ ɖé lɛ hiã atɔ̀n ɖɔ nàtrɔ zu sinema ayɔ̆ tɔn actor"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13682,6 +14718,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 289,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze blo cheating ɖò suku",
       "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze blo cheating ɖò sùkú"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Ɖɔ viɖe atɔ̀n ɖé lɛ ɖò masturbation wɔwɔ ɖò shower mɛ",
+      "propuesta": "Ɖɔ viɖe atɔ̀n ɖé lɛ ɖò nɛ̆ kaka kpóɖó alɔ̀ wɔwɔ ɖò shower mɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Ɖɔ alo blo sex position atɔ̀n ɖé lɛ a jlo ɖɔ a na kpɔ́n",
+      "propuesta": "Ɖɔ alo wa ayɔ̆ position atɔ̀n ɖé lɛ a jlo ɖɔ a na kpɔ́n"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13714,6 +14764,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 315,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ A na ɖɔ na towe ɖokui ɖò porn kpɔkpɔ godo",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ A na ɖɔ na towe ɖokui ɖò sinema ayɔ̆ tɔn kpɔkpɔ godo"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 319,
       "original": "Ɖɔ te atɔ̀n ɖé lɛ mɛ A sɔ nu na kpɔ́n sin",
       "propuesta": "Ɖɔ te atɔ̀n ɖé lɛ mɛ a sɔ nu na na towe adà nà nɔ́ sìn mɛ"
@@ -13721,9 +14778,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 323,
+      "original": "Ɖɔ film atɔ̀n ɖé lɛ a jlo ɖɔ ye sín porn version na nɔ́",
+      "propuesta": "Ɖɔ sinema atɔ̀n ɖé lɛ a jlo ɖɔ ye sín sinema ayɔ̆ tɔn version na nɔ́"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 324,
       "original": "Ɖɔ mɛ atɔ̀n ɖé lɛ sín telefon yɔyɔ A na xɔ gɔ̃ hã nú A ɖò sex blo",
-      "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ sín tɛ́lɛ́fɔ́nù yɔyɔ A na xɔ gɔ̃ hã nú A ɖò sex blo"
+      "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ sín tɛ́lɛ́fɔ́nù yɔyɔ A na xɔ gɔ̃ hã nú A ɖò ayɔ̆ wawá"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13738,6 +14802,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 329,
       "original": "Ɖɔ player atɔ̀n ɖé lɛ hiã sex hú mɛ bubuawo",
       "propuesta": "Ɖɔ ayihúntɔ́ atɔ̀n ɖé lɛ hiã sex hú mɛ bubuawo"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "Ɖɔ porn actor ɖé lɛ ɖò azɔ́ blo fifia atɔ̀n",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn actor ɖé lɛ ɖò azɔ́ blo fifia atɔ̀n"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13763,6 +14834,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 343,
+      "original": "Ɖɔ nǔ atɔ̀n ɖé lɛ a blo nú A tùn ɖɔ towe partner cheat towe",
+      "propuesta": "Ɖɔ nǔ atɔ̀n ɖé lɛ a blo nú A tùn ɖɔ towe wañtɔ́ cheat towe"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "Ɖɔ porn actor nɔnɔ sín kuxi atɔ̀n",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn actor nɔnɔ sín kuxi atɔ̀n"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 359,
       "original": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze avu beer bottle opener manɔmee",
       "propuesta": "Ɖɔ ali atɔ̀n ɖé lɛ a na ze avu bia bottle opener manɔmee"
@@ -13772,7 +14857,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 360,
       "original": "Ɖɔ ali bɔbɔe atɔ̀n ɖé lɛ a na ze ado dziku na towe partner alo xwé̃",
-      "propuesta": "Ɖɔ ali bɔbɔe atɔ̀n ɖé lɛ a na ze ado dziku na towe partner alo xɔntɔn"
+      "propuesta": "Ɖɔ ali bɔbɔe atɔ̀n ɖé lɛ a na ze ado dziku na towe wañtɔ́ alo xɔntɔn"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13787,6 +14872,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 365,
       "original": "Ɖɔ nyá atɔ̀n ɖé lɛ teacherwo gblɔna whemɛ é whemɛ",
       "propuesta": "Ɖɔ nyá atɔ̀n ɖé lɛ sùtɔ́ lɛ gblɔna whemɛ é whemɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 366,
+      "original": "Ɖɔ porn sín line atɔ̀n ɖé lɛ ye ɖɔna",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn sín line atɔ̀n ɖé lɛ ye ɖɔna"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 368,
+      "original": "Ɖɔ te atɔ̀n ɖé lɛ mɛ mèdi ɖɔ nàdo go towe boss ǎ",
+      "propuesta": "Ɖɔ te atɔ̀n ɖé lɛ mɛ mèdi ɖɔ nàdo go towe gǎn ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13819,6 +14918,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 377,
+      "original": "Ɖɔ azɔ́ atɔ̀n ɖé lɛ dzena ɖò porn filmwo mɛ whemɛ susu",
+      "propuesta": "Ɖɔ azɔ́ atɔ̀n ɖé lɛ dzena ɖò sinema ayɔ̆ tɔn filmwo mɛ whemɛ susu"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 379,
       "original": "Na gègé atɔ̀n wutu ɖé a na ze phone number faute na mɛ",
       "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na ze tɛ́lɛ́fɔ́nù number hwɛ na mɛ"
@@ -13835,7 +14941,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 381,
       "original": "Na gègé atɔ̀n wutu ɖé a na blo sex ɖò silence mɛ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na blo sex ɖò silence mɛ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé a na wa ayɔ̆ ɖò silence mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13849,14 +14955,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 383,
       "original": "Na gègé atɔ̀n wutu ɖé mèwɔ sex ɖò shower mɛ ǎ",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèwɔ sex ɖò shower mɛ ǎ"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé mèwa ayɔ̆ ɖò shower mɛ ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
       "indice": 384,
       "original": "Na gègé atɔ̀n wutu ɖé nàgbe threesome",
-      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàgbe threesome"
+      "propuesta": "Na hwɛjijɔ atɔ̀n ɖé nàgbe ayɔ̆ mɛ atɔ̀n"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -13910,6 +15016,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "challenges123",
+      "indice": 395,
+      "original": "Ɖɔ ali ɖévò atɔ̀n ɖé lɛ a na ze na ɖɔ 'blo sex'",
+      "propuesta": "Ɖɔ ali ɖévò atɔ̀n ɖé lɛ a na ze na ɖɔ 'wa ayɔ̆'"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
       "indice": 396,
       "original": "Ɖɔ nɔnɔmɛ atɔ̀n ɖé lɛ mɛ towe car Un má ɖò ɖɔ toweagblẽ kura ǎ",
       "propuesta": "Ɖɔ nɔnɔmɛ atɔ̀n ɖé lɛ mɛ towe mɔ́tɔ́ Un má ɖò ɖɔ toweagblẽ kura ǎ"
@@ -13934,6 +15047,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 402,
       "original": "Ɖɔ celebrity atɔ̀n ɖé lɛ yì gaxɔ mɛ kpɔ́n",
       "propuesta": "Ɖɔ mɛ atɔ̀n ɖé lɛ mɛ bí tùn bo yì gaxɔ mɛ kpɔ́n"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "Ɖɔ porn category dzɔdzɔtɔ atɔ̀n",
+      "propuesta": "Ɖɔ sinema ayɔ̆ tɔn category dzɔdzɔtɔ atɔ̀n"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "challenges123",
+      "indice": 405,
+      "original": "Ɖɔ xwé mɛ te nyuitɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu blo sex",
+      "propuesta": "Ɖɔ xwé mɛ te nyuitɔ atɔ̀n ɖé lɛ mɛ Ye sɔ nu wa ayɔ̆"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14036,9 +15163,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ é sín partner blo nublanui na?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é sín wañtɔ́ blo nublanui na?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 23,
       "original": "Mɛ̌ wɛ a lìn ɖɔ aganɔ hot hwenu towexɔ sín 70?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é na nyɔ kpɔ́n hú mɛ ɖévò lɛ hwenu é xɔ xwè 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo sex egbe ze?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wa ayɔ̆ egbe ze?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14052,7 +15193,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 27,
       "original": "Mɛ̌ wɛ a lìn ɖɔ towewɔa sex vɔ̃ hú?",
-      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é nɔ wɔ sex vɔ̃ hú?"
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é nɔ wa ayɔ̆ vɔ̃ hú?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14060,6 +15201,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 28,
       "original": "Mɛ̌ wɛ a lìn ɖɔ é ɖò ugly hú hwenu towenye ɖevi?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é ma nyɔ kpɔ́n hú mɛ ɖévò lɛ hwenu é nyí ɖevi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 37,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ abia biabia whemɛ é whemɛ ɖò film alo series kpɔkpɔ mɛ?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ abia biabia whemɛ é whemɛ ɖò sinema alo series kpɔkpɔ mɛ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14099,6 +15247,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ partner sɔ nu acheat ɖò enu?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wañtɔ́ sɔ nu acheat ɖò enu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 48,
       "original": "Mɛ̌ wɛ a lìn ɖɔ axɔ é sín xwé̃ sín partner?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ axɔ é sín xɔntɔn sín mɛ vívɛ́ná?"
@@ -14109,6 +15264,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 49,
       "original": "Mɛ̌ wɛ a lìn ɖɔ ado jacket hwenu mɛ ɖévò lɛ bí ɖɔ ɖɔ yame xwé dzo?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ azé awù xuxú ɖó ɖò 30°C mɛ ɖɔ jɔhɔn sɔ nu afá?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 54,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ aku gbã ɖò horror film?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ aku gbã ɖò horror sinema?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14144,6 +15306,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 65,
       "original": "Mɛ̌ wɛ a lìn ɖɔ abu é sín phone?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ abu é sín tɛ́lɛ́fɔ́nù?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ ze series, film alo video-game character sín nyìkɔ́ na é sín vi?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ze series, sinema alo fidio-game character sín nyìkɔ́ na é sín vi?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14204,6 +15373,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo masturbation ɖò public?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ka nɛ̆ tɔn kpóɖó alɔ̀ ɖò mɛ bí nukɔn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo masturbation zi gègé hú?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ka nɛ̆ tɔn kpóɖó alɔ̀ zi gègé hú?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 91,
       "original": "Mɛ̌ wɛ a lìn ɖɔ anlɔ mɛ ɖévò lɛ sín birthday?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ anlɔ mɛ ɖevó lɛ sín xwekpéhwenu?"
@@ -14234,7 +15417,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 96,
       "original": "Mɛ̌ wɛ a lìn ɖɔ blo fart bɔ̀ toweagbe ɖɔ má nyi ye ǎ?",
-      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na blo fart bo gbɛ ɖɔ má nyí é ǎ?"
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na nyɛ̀ awɔ̆n bo gbɛ ɖɔ má nyí é ǎ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14249,6 +15432,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 102,
       "original": "Mɛ̌ wɛ a lìn ɖɔ ɖù mɛ vi gbã?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ a jí vi gbã?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ é sín partner anɔ akwɛ nam?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é sín wañtɔ́ anɔ akwɛ nam?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14288,6 +15478,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ woaɖe ali ɖò nightclub?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ woaɖe ali ɖò discothèque?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo sex zi gègé hú ɖò azǎn ɖokpo mɛ?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wa ayɔ̆ zi gègé hú ɖò azǎn ɖokpo mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 119,
       "original": "Mɛ̌ wɛ a lìn ɖɔ é sín butt nyo hú?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ é sín yonu nyo hú?"
@@ -14295,9 +15499,37 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ blo sex kpóɖó mɛ ɖé menyo kpɔ́n?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ wa ayɔ̆ kpóɖó mɛ ɖé menyo kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
       "indice": 125,
       "original": "Mɛ̌ wɛ a lìn ɖɔ unexpected pregnancy nava enu?",
       "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na xɔ yɔ̀ alo na do yɔ̀ mɛ ɖò accident mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ agblẽ é sín partner gbã?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ agblẽ é sín wañtɔ́ gbã?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ ayi nightclub bɔ̀ makɔ ɖù ǎ?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ ayi discothèque bɔ̀ makɔ ɖù ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Mɛ̌ wɛ a lìn ɖɔ na kpɔ́n porn gègé hú?",
+      "propuesta": "Mɛ̌ wɛ a lìn ɖɔ na kpɔ́n sinema ayɔ̆ tɔn gègé hú?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14316,9 +15548,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 2,
+      "original": "A jlo A na nù public swimming pool sín sìn alo A na ɖù croissant ɖé woɖe ɖò rubbish bin mɛ?",
+      "propuesta": "A jlo A na nù mɛ bí nukɔn swimming pool sín sìn alo A na ɖù croissant ɖé woɖe ɖò rubbish bin mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 3,
       "original": "A jlo shot sín belly button ɖé fu ɖò nu alo French-kiss mɛ ɖé aɖu meli ɖò nǔ mɛ?",
       "propuesta": "A jlo nà nù shot sín hɔ̀nɖé ɖé fún ɖò nu alo nà kísì nú mɛ ɖé aɖu meli ɖò nǔ mɛ kpóɖó ɖɛ̀?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "A jlo A na ɖù porridge ɖò sín 1 mɛ alo nàfo towe afɔkɔ̃ vi ɖe furniture nu azǎn é azǎn ɖò mois 3 mɛ?",
+      "propuesta": "A jlo A na ɖù porridge ɖò sín 1 mɛ alo nàfo towe afɔkɔ̃ vi ɖe furniture nu azǎn é azǎn ɖò sun 3 mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "A jlo nàxɔe sɛ́ ɖɔ towe partner ɖò cheating ɖò jí towe hwenu má nyi nyatefe ǎ, alo towe partner nacheat ɖò jí towe bɔ̀ mànya kpɔ́n ǎ?",
+      "propuesta": "A jlo nàxɔe sɛ́ ɖɔ towe wañtɔ́ ɖò cheating ɖò jí towe hwenu má nyi nyatefe ǎ, alo towe wañtɔ́ nacheat ɖò jí towe bɔ̀ mànya kpɔ́n ǎ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14333,6 +15586,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 13,
       "original": "A jlo a na blo anal sex kpóɖó gɔ̃ bɔ̀ mɛ aɖeke manya ǎ, alo mèwɔe ǎ amɔ mɛ é mɛ na lìn ɖɔ nèwɔe? Mía dome ɔ́, sex ce sex...",
       "propuesta": "A jlo nà wa ayɔ̆ kpóɖó gbɔ̃ ɖò adigwè mɛ bɔ mɛ ɖokpo ma nya gbede ǎ, alo ma wa é ǎ bɔ mɛ bí na lìn ɖɔ a wa é? Mǐ dome, ayɔ̆ wɛ ayɔ̆..."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "A jlo nàɖe homeless person sín awu-fuwo kpóɖó towe aɖuwo alo cocaine ɖò gorilla ɖé mɛ bɔ̀ toweawɔ masturbation na towe kpóɖó é sín nusẽ bí?",
+      "propuesta": "A jlo nàɖe homeless person sín awu-fuwo kpóɖó towe aɖuwo alo cocaine ɖò gorilla ɖé mɛ bɔ̀ toweawɔ nɛ̆ kaka kpóɖó alɔ̀ na towe kpóɖó é sín nusẽ bí?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14372,6 +15632,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 23,
+      "original": "A jlo a na blo sex whe ɖé sia ɖé kpóɖó mɛ ɖé A jlo alo nàfle nǔ é nǔ whe ɖé sia ɖé A jlo?",
+      "propuesta": "A jlo a na wa ayɔ̆ whe ɖé sia ɖé kpóɖó mɛ ɖé A jlo alo nàfle nǔ é nǔ whe ɖé sia ɖé A jlo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 24,
       "original": "A jlo A na ɖù akwɛ ɖé atrɔ towe gbɛ alo towe xwé̃ nyuitɔ na ɖù akwɛ ma sín zi blawè?",
       "propuesta": "A jlo A na ɖù 30 000 000 FCFA alo towe xɔntɔn vívɛ́ná na ɖù 600 000 000 FCFA?"
@@ -14382,6 +15649,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 28,
       "original": "A jlo nàgbugbɔ secondary-school examwo bí blo alo nàgbugbɔ towe school sín sín sɔgbe sín azǎn títɔ́?",
       "propuesta": "A jlo nàgbugbɔ secondaire sín examen lɛ bí blo alo nàgbugbɔ nɔ xwé mɛ sín COVID-19 sín azǎn títɔ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "A jlo dentist kwasiɖa é kwasiɖa alo proctologist mois é mois?",
+      "propuesta": "A jlo dentist kwasiɖa é kwasiɖa alo proctologist sun é sun?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14400,9 +15674,37 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 36,
+      "original": "A jlo nàwu panda mamlɛtɔwo bɔ̀ mɛ aɖeke manya ǎ, alo towe boss na blo nukpe na towe ɖò towe dɔhawo godo azǎn é azǎn?",
+      "propuesta": "A jlo nàwu panda mamlɛtɔwo bɔ̀ mɛ aɖeke manya ǎ, alo towe gǎn na blo nukpe na towe ɖò towe dɔhawo godo azǎn é azǎn?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 37,
       "original": "A jlo nàtsi ɖò nǔ mɛ alo A na ɖù nǔ sín butt mɛ?",
       "propuesta": "A jlo nàtsi ɖò nǔ mɛ alo A na ɖù nǔ sín yonu mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "A jlo nàku virgin alo a na blo sex gbã azǎn ɖokpo hwɛ nàku bɔ̀ A tùn ɖɔ nègblẽ towe gbɛ bí?",
+      "propuesta": "A jlo nàku virgin alo a na wa ayɔ̆ gbã azǎn ɖokpo hwɛ nàku bɔ̀ A tùn ɖɔ nègblẽ towe gbɛ bí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 45,
+      "original": "A jlo màkplɔ towe ɖokui kpɔ́n ǎ alo màwɔ masturbation kpɔ́n ǎ?",
+      "propuesta": "A jlo màkplɔ towe ɖokui kpɔ́n ǎ alo màka nɛ̆ towe kpóɖó alɔ̀ kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "A jlo awu ɖokpo A na nɔ́ jí towe ɖò mois 1 mɛ alo màkplɔ towe ɖokui ɖò mois 1 mɛ ǎ?",
+      "propuesta": "A jlo awu ɖokpo A na nɔ́ jí towe ɖò sun 1 mɛ alo màkplɔ towe ɖokui ɖò sun 1 mɛ ǎ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14416,7 +15718,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 52,
       "original": "A jlo màno alcohol kpɔ́n ǎ alo nàva job interview é job interview mɛ nèno ahan?",
-      "propuesta": "A jlo màno ahan kpɔ́n ǎ alo nàva job interview é job interview mɛ nèno ahan?"
+      "propuesta": "A jlo màno ahan kpɔ́n ǎ alo nàva biabia azɔ́ tɔn é biabia azɔ́ tɔn mɛ nèno ahan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "A jlo towe awu nave vɔ̃ ɖò hour 3 godo nú nèkplɔ towe ɖokui alo public ko mɛ A sɔ nu akplɔ towe ɖokui?",
+      "propuesta": "A jlo towe awu nave vɔ̃ ɖò hour 3 godo nú nèkplɔ towe ɖokui alo mɛ bí nukɔn ko mɛ A sɔ nu akplɔ towe ɖokui?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14451,21 +15760,21 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 64,
       "original": "A jlo message é message ɖé nàɖo ɔ́ akɔ yì towe partner gɔ hã, alo azǎn é azǎn hamster ɖé natia ɖɔ towe azǎn anyo alo agblẽ?",
-      "propuesta": "A jlo wɛ̀n é wɛ̀n ɖé nàɖo ɖò WhatsApp jí na yì towe partner gɔ hã, alo azǎn é azǎn hamster ɖé na tia ɖɔ towe azǎn na nyɔ alo na gblẽ?"
+      "propuesta": "A jlo wɛ̀n é wɛ̀n ɖé nàɖo ɖò WhatsApp jí na yì towe wañtɔ́ gɔ hã, alo azǎn é azǎn hamster ɖé na tia ɖɔ towe azǎn na nyɔ alo na gblẽ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 66,
       "original": "A jlo nú towe boss yì toilet ɔ́ ele ɖɔ A na yì akpe ɖe enu kpóɖó nufofo, alo towe azɔ́ nanye ɖɔ nàtrɔ é sín nappy ɖò sumo fight godo?",
-      "propuesta": "A jlo nú towe boss yì adadojí ɔ́ a na yì ɖɔ xó kpóɖó e, alo towe azɔ́ na nyí ɖɔ nà trɔ couches na sumo fight tɔ lɛ ɖò fight godo?"
+      "propuesta": "A jlo nú towe gǎn yì adadojí ɔ́ a na yì ɖɔ xó kpóɖó e, alo towe azɔ́ na nyí ɖɔ nà trɔ couches na sumo fight tɔ lɛ ɖò fight godo?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 67,
       "original": "A jlo ɖò sín 1 mɛ voice message é voice message na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín partner yeye sín photo?",
-      "propuesta": "A jlo ɖò sín 1 mɛ voice wɛ̀n é voice wɛ̀n na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín partner yeye sín fɔtó?"
+      "propuesta": "A jlo ɖò sín 1 mɛ voice wɛ̀n é voice wɛ̀n na xɔ minute hú 10, alo kwasiɖa é kwasiɖa a na kpɔ́n towe ex kpóɖó é sín wañtɔ́ yeye sín fɔtó?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14473,6 +15782,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 68,
       "original": "A jlo political leader ɖé gbɔna nanye religious extremist alo towe team favorite magaɖu tournament gã kpɔ́n ǎ?",
       "propuesta": "A jlo Benɛɛ sín gán ɖé gbɔna na nyí mɛ ɖé nɔ ɖò sinsɛn mɛ hú ali ɔ́, alo Benɛɛ sín football team ma na yì World Cup kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "A jlo shopping channel ko nanye entertainment ɖò xexeame alo heavy metal nana ɖò public afí é afí kpóɖó volume gã?",
+      "propuesta": "A jlo shopping channel ko nanye entertainment ɖò xexeame alo heavy metal nana ɖò mɛ bí nukɔn afí é afí kpóɖó volume gã?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14498,9 +15814,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 77,
+      "original": "A jlo azɔ́ godo azǎn é azǎn towe partner na nɔ́ towe gɔ na na complaint susu, alo oral sex é oral sex na blo vɔ̃ wá sɛ́ ɖe vwèsese?",
+      "propuesta": "A jlo azɔ́ godo azǎn é azǎn towe wañtɔ́ na nɔ́ towe gɔ na na complaint susu, alo oral sex é oral sex na blo vɔ̃ wá sɛ́ ɖe vwèsese?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 80,
       "original": "A jlo towe messaging-app contactwo bí na xɔ notification nú nèyi toilet alo nú a blo sex?",
-      "propuesta": "A jlo mɛ ɖé lɛ ɖò towe WhatsApp jí bí na xɔ wɛ̀n nú nèyi adadojí alo nú a blo sex?"
+      "propuesta": "A jlo mɛ ɖé lɛ ɖò towe WhatsApp jí bí na xɔ wɛ̀n nú nèyi adadojí alo nú a wa ayɔ̆?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14521,28 +15844,56 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 85,
       "original": "A jlo towe boss yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò suku bɔ̀ eya hã lé fu towe?",
-      "propuesta": "A jlo towe boss yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò sùkú bɔ̀ eya hã lé fu towe?"
+      "propuesta": "A jlo towe gǎn yeye nanye ex ɖé lé fu towe alo mɛ ɖé a blo bullying ɖò sùkú bɔ̀ eya hã lé fu towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "A jlo towe partner nafa avi ɖò sex mɛ alo nagblɔ busunya vɔ̃ wutu na towe?",
+      "propuesta": "A jlo towe wañtɔ́ nafa avi ɖò sex mɛ alo nagblɔ busunya vɔ̃ wutu na towe?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 87,
       "original": "A jlo towe partner nadɔ alɔ̃ kpóɖó towe xwé̃ nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?",
-      "propuesta": "A jlo towe partner nadɔ alɔ̃ kpóɖó towe xɔntɔn nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?"
+      "propuesta": "A jlo towe wañtɔ́ nadɔ alɔ̃ kpóɖó towe xɔntɔn nyuitɔ alo mɛ ɖé ɖò towe fome mɛ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 88,
       "original": "A jlo towe partner nagblẽ towe ɖe mɛ ɖé ce sex ɖokpo kpóɖó towe nu alo sex ɖevo?",
-      "propuesta": "A jlo towe partner na jo we do bo yì gɔ mɛ ɖé ɖò sex ɖokpo kpóɖó é alo ɖò sex ɖevó?"
+      "propuesta": "A jlo towe wañtɔ́ na jo we do bo yì gɔ mɛ ɖé ɖò sex ɖokpo kpóɖó é alo ɖò sex ɖevó?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "A jlo towe partner nayɔ towe 'my little love bug' ɖò mɛ é mɛ godo whemɛ é whemɛ alo toweanɔ voodoo doll tɔtowe bɔ̀ toweazãe nú miedze agbagba?",
+      "propuesta": "A jlo towe wañtɔ́ nayɔ towe 'my little love bug' ɖò mɛ é mɛ godo whemɛ é whemɛ alo toweanɔ voodoo doll tɔtowe bɔ̀ toweazãe nú miedze agbagba?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 90,
       "original": "A jlo towe partner natsɔ bag ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?",
-      "propuesta": "A jlo towe partner natsɔ sákì ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?"
+      "propuesta": "A jlo towe wañtɔ́ natsɔ sákì ado towe wutu sex é sex mɛ alo toweawɔ performance review na towe emegbe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 91,
+      "original": "A jlo towe partner na nɔ́ ex sín nyìkɔ́ sín tattoo bɔ̀ toweagbe ɖɔ yemagblẽé ǎ, alo toweakaka towe ɖɔ a na blo é sín nyìkɔ́ sín tattoo?",
+      "propuesta": "A jlo towe wañtɔ́ na nɔ́ ex sín nyìkɔ́ sín tattoo bɔ̀ toweagbe ɖɔ yemagblẽé ǎ, alo toweakaka towe ɖɔ a na blo é sín nyìkɔ́ sín tattoo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "A jlo towe partner na nɔ́ lover ɖokpo ɖé towelɔ̃ alo lover gègé wutu ɖé lɛ melɔ̃ ǎ?",
+      "propuesta": "A jlo towe wañtɔ́ na nɔ́ lover ɖokpo ɖé towelɔ̃ alo lover gègé wutu ɖé lɛ melɔ̃ ǎ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14557,6 +15908,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 96,
       "original": "A jlo woagbugbɔ ɖù mɛ towe abe towe ex sín baby ɖi alo abe avu ɖé ɖò dzidzɔ mɛ hú ɖò xexeame ɖi?",
       "propuesta": "A jlo woagbugbɔ ji we abe towe ex sín vi ɖi alo abe avu ɖé ɖò dzidzɔ mɛ hú ɖò xexeame ɖi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 97,
+      "original": "A jlo A tùn whe ɖé sia ɖé towe mɛjitɔ lɛ ɖò sex blo alo woanya whe ɖé sia ɖé towenye ɖò sex blo?",
+      "propuesta": "A jlo A tùn whe ɖé sia ɖé towe mɛjitɔ lɛ ɖò ayɔ̆ wawá alo woanya whe ɖé sia ɖé towenye ɖò ayɔ̆ wawá?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14584,14 +15942,28 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 103,
       "original": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi toilet alo nú a blo masturbation?",
-      "propuesta": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi adadojí alo nú a blo masturbation?"
+      "propuesta": "A jlo nàse abe mɛ ɖò nku ɖò jí towe nú nèyi adadojí alo nú a ka nɛ̆ towe kpóɖó alɔ̀?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
       "indice": 104,
       "original": "A jlo woacancel towe ɖò public ɖò faute mɛ alo màxɔ oral sex kpɔ́n ǎ?",
-      "propuesta": "A jlo woacancel towe ɖò public ɖò hwɛ mɛ alo màxɔ oral sex kpɔ́n ǎ?"
+      "propuesta": "A jlo woacancel towe ɖò mɛ bí nukɔn ɖò hwɛ mɛ alo màxɔ oral sex kpɔ́n ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "A jlo nànye servant na millionaire dɔmenyotɔ alo partner na mɛ vɔ̃ wutu?",
+      "propuesta": "A jlo nànye servant na millionaire dɔmenyotɔ alo wañtɔ́ na mɛ vɔ̃ wutu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 113,
+      "original": "A jlo nànye cult sín leader alo drug cartel sín boss? Ɖe towe nuɖoɖo mɛ",
+      "propuesta": "A jlo nànye cult sín leader alo drug cartel sín gǎn? Ɖe towe nuɖoɖo mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14638,6 +16010,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "preferencias",
+      "indice": 134,
+      "original": "A jlo hand puppet jí nàfo nǔ whemɛ é whemɛ alo silicone sex doll nanye towe partner ɖokpo pɛ?",
+      "propuesta": "A jlo hand puppet jí nàfo nǔ whemɛ é whemɛ alo silicone sex doll nanye towe wañtɔ́ ɖokpo pɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
       "indice": 136,
       "original": "A jlo beetle lolo ɖé nafo xlã towe abe mois ɖi whemɛ é whemɛ alo nàɖe towe xwé sín keys sín sɔ sín anus mɛ nú a jlo ɖɔ nàdzo?",
       "propuesta": "A jlo bumblebee ɖé nafo xlã we abe sun ɖi whemɛ é whemɛ alo nàɖe towe xwé sín keys sín sɔ sín adigwè mɛ nú a jlo ɖɔ nàdzo?"
@@ -14661,7 +16040,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 146,
       "original": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò mois 3 mɛ ɖò faute wutu?",
-      "propuesta": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò mois 3 mɛ ɖò hwɛ wutu?"
+      "propuesta": "A jlo nàklɔ prison toiletwo ɖò sín 1 mɛ alo A na nɔ́ psychiatric hospital mɛ ɖò sun 3 mɛ ɖò hwɛ wutu?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14675,7 +16054,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "preferencias",
       "indice": 148,
       "original": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé nakpɔ towe?",
-      "propuesta": "A jlo a na kpɔ́n mɛ ɖò sex blo alo mɛ ɖé na kpɔ́n we hwenu a ɖò sex blo?"
+      "propuesta": "A jlo a na kpɔ́n mɛ ɖò ayɔ̆ wawá alo mɛ ɖé na kpɔ́n we hwenu a ɖò ayɔ̆ wawá?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14686,10 +16065,17 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     },
     {
       "ruta": "non_ios/game_data_fon.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "A jlo xexeame ɖé porn meli ǎ alo xexeame ɖé mɛ The Purge dzɔna zi ɖokpo ɖò sín mɛ?",
+      "propuesta": "A jlo xexeame ɖé sinema ayɔ̆ tɔn meli ǎ alo xexeame ɖé mɛ The Purge dzɔna zi ɖokpo ɖò sín mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
       "indice": 1,
       "original": "Cartoon character tɛ́ a na blo sex kpóɖó?",
-      "propuesta": "Mɛ tɛ́ ɖò cartoon mɛ ɔ́ kpóɖó a na blo sex?"
+      "propuesta": "Mɛ tɛ́ ɖò cartoon mɛ ɔ́ kpóɖó a na wa ayɔ̆?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14736,6 +16122,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 17,
+      "original": "Mɛ nenie kpóɖó a blo sex kpɔ́n?",
+      "propuesta": "Mɛ nenie kpóɖó a wa ayɔ̆ kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 18,
       "original": "Mɛ nenie kpóɖó nèhook up kpɔ́n?",
       "propuesta": "Mɛ nenie wɛ a ko kísì nú?"
@@ -14745,7 +16138,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 19,
       "original": "Fe nenie A xɔ hwenu a blo sex gbã?",
-      "propuesta": "Xwè nabí a xɔ hwenu a blo sex gbã?"
+      "propuesta": "Xwè nabí a xɔ hwenu a wa ayɔ̆ gbã?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14759,7 +16152,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 22,
       "original": "Celebrity tɛ́ kpóɖó a na blo sex?",
-      "propuesta": "Mɛ tɛ́ ɖé mɛ bí tùn ɔ́ kpóɖó a na blo sex?"
+      "propuesta": "Mɛ tɛ́ ɖé mɛ bí tùn ɔ́ kpóɖó a na wa ayɔ̆?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14771,9 +16164,37 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 26,
+      "original": "Tefe dzɔdzɔtɔ tɛ́ mɛ a blo sex kpɔ́n?",
+      "propuesta": "Tefe dzɔdzɔtɔ tɛ́ mɛ a wa ayɔ̆ kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Tefe vɔ̃tɔ tɛ́ mɛ a blo masturbation kpɔ́n?",
+      "propuesta": "Tefe vɔ̃tɔ tɛ́ mɛ a ka nɛ̆ towe kpóɖó alɔ̀ kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Porn video dzɔdzɔtɔ tɛ́ A kpɔ́n kpɔ́n?",
+      "propuesta": "sinema ayɔ̆ tɔn dzɔdzɔtɔ tɛ́ A kpɔ́n kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 31,
       "original": "Nǔ vɔ̃tɔ tɛ́ a blo hwenu nènye ɖevi? Ne mewɔ nǔ wutu ǎ ɔ́, nù!",
       "propuesta": "Nǔ vɔ̃tɔ tɛ́ a blo hwenu a nyi ɖevi? Nú e ma vɔ̃ hú ǎ, nù!"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Sex position dzɔdzɔtɔ tɛ́ a blo kpɔ́n?",
+      "propuesta": "ali ayɔ̆ wawá tɔn dzɔdzɔtɔ tɛ́ a blo kpɔ́n?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14806,6 +16227,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 40,
+      "original": "Zi nenie a blo masturbation ɖò azǎn ɖokpo mɛ hú?",
+      "propuesta": "Zi nenie a ka nɛ̆ towe kpóɖó alɔ̀ ɖò azǎn ɖokpo mɛ hú?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 42,
       "original": "Tefe sesẽtɔ tɛ́ mɛ nèyi toilet kpɔ́n?",
       "propuesta": "Tefe sesẽtɔ tɛ́ mɛ nèyi adadojí kpɔ́n?"
@@ -14813,9 +16241,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 43,
+      "original": "Tefe sesẽtɔ tɛ́ mɛ a blo sex kpɔ́n?",
+      "propuesta": "Tefe sesẽtɔ tɛ́ mɛ a wa ayɔ̆ kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 49,
       "original": "App nyuitɔ atɔ̀n kawoe ɖò towe phone jí?",
       "propuesta": "App nyuitɔ atɔ̀n kawoe ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Hwetɛ́nu a blo sex sɔgbe?",
+      "propuesta": "Hwetɛ́nu a wa ayɔ̆ sɔgbe?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14843,7 +16285,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 60,
       "original": "Player tɛ́ a na kpɔ́n ɖò XXX video mɛ?",
-      "propuesta": "Ayihúntɔ́ tɛ́ a na kpɔ́n ɖò XXX video mɛ?"
+      "propuesta": "Ayihúntɔ́ tɛ́ a na kpɔ́n ɖò XXX fidio mɛ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14851,6 +16293,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 62,
       "original": "Ɖɔ player ɖé kpóɖó a na blo sex, hwenu kpóɖó nàɖe srɔ̃, kpóɖó hwenu nàwu alo nù sip 3",
       "propuesta": "Ɖɔ ayihúntɔ́ ɖé kpóɖó a na wa ayɔ̆, mɛ ɖé a na ɖe srɔ̃, bo mɛ ɖé a na hu alo nù gŏ atɔ̀n."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Afika a blo sex gbã?",
+      "propuesta": "Afika a wa ayɔ̆ gbã?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14890,9 +16339,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 70,
+      "original": "Nàwɔ threesome kpóɖó mɛ wè ɖé lɛ ɖò afisia?",
+      "propuesta": "Nàwɔ ayɔ̆ mɛ atɔ̀n kpóɖó mɛ wè ɖé lɛ ɖò afisia?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 71,
       "original": "Ègbugbɔ nǔ kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe kpɔ́n?",
-      "propuesta": "A ko kísì nú mɛ ɖé ɖò sex ɖokpo kpóɖó towe kpɔ́n à?"
+      "propuesta": "A ko kísì nú mɛ ɖé ɖò sunnu alo nyɔnu ɖi wò kpɔ́n à?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14911,6 +16367,27 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 74,
+      "original": "Èfle sex toy kpɔ́n? Esi tɛ́?",
+      "propuesta": "Èfle nǔ ayɔ̆ wawá tɔn kpɔ́n? Esi tɛ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Èse alo kpɔ́n towe mɛjitɔ lɛ ɖò sex blo kpɔ́n?",
+      "propuesta": "Èse alo kpɔ́n towe mɛjitɔ lɛ ɖò ayɔ̆ wawá kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Ècheat ɖò towe partner nu kpɔ́n? Mɛ tɛ́ kpóɖó?",
+      "propuesta": "Ècheat ɖò towe wañtɔ́ nu kpɔ́n? Mɛ tɛ́ kpóɖó?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 82,
       "original": "Èwɔ phone sex kpɔ́n? Ne ee ɔ́, ɖɔ enu nyá. Ne ao ɔ́, nù!",
       "propuesta": "A ko wa ayɔ̆ gbɔn tɛ́lɛ́fɔ́nù jí kpɔ́n à? Nú ɛɛn, ɖɔ enu xó. Nú ao, nù!"
@@ -14918,9 +16395,58 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 83,
+      "original": "Èwɔ sex kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ kpóɖó mɛ ɖé ce sunnu alo nyɔnu ɖi wò kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Èwɔ sex kpóɖó mɛ ɖé ɖé ɖò afisia kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ kpóɖó mɛ ɖé ɖé ɖò afisia kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Èwɔ sex ɖò towe mɛjitɔ lɛ sín aba jí kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ ɖò towe mɛjitɔ lɛ sín aba jí kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Èwɔ sex ɖò towe in-laws sín aba jí kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ ɖò towe in-laws sín aba jí kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Èwɔ sex hú zi wè ɖò kwasiɖa ɖé wá yì mɛ?",
+      "propuesta": "Èwa ayɔ̆ hú zi wè ɖò kwasiɖa ɖé wá yì mɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Èwɔ sex ɖò public place kpɔ́n?",
+      "propuesta": "Èwa ayɔ̆ ɖò mɛ bí nukɔn place kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Mɛ ɖé ɖò afisia ɖé kpóɖó a na blo sex ɖò?",
+      "propuesta": "Mɛ ɖé ɖò afisia ɖé kpóɖó a na wa ayɔ̆ ɖò?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 93,
       "original": "Zombiewo wá: player tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?",
-      "propuesta": "Zombiewo wá: ayihúntɔ́ tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ blo sex kpóɖó zombie?"
+      "propuesta": "Zombiewo wá: ayihúntɔ́ tɛ́ nɔ́ bunker, mɛ tɛ́ aku gbã, bɔ̀ mɛ tɛ́ wa ayɔ̆ kpóɖó zombie?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14934,7 +16460,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 96,
       "original": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xwé̃ nyuitɔ?",
-      "propuesta": "Nàtsɔke towe partner nú towecheat ɖò jí towe kpóɖó towe xɔntɔn nyuitɔ?"
+      "propuesta": "Nàtsɔke towe wañtɔ́ nú towecheat ɖò jí towe kpóɖó towe xɔntɔn nyuitɔ?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14942,6 +16468,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 98,
       "original": "Ga nenie woatsɔ na na towe hwɛ nànlɔ towe eyebrowwo?",
       "propuesta": "Akwɛ́ nenie ye na na we hwɛ nà xwlɛ́ towe nǔkúnfún lɛ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Nickname tɛ́ a jlo nú nènye porn star?",
+      "propuesta": "Nickname tɛ́ a jlo nú nènye sinema ayɔ̆ tɔn star?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14974,9 +16507,30 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 111,
+      "original": "Nǔ tɛ́ nana sexual desire lé towe hú?",
+      "propuesta": "Nǔ tɛ́ nana ayɔ̆ jlojlo lé towe hú?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 113,
       "original": "Nǔ sɔgbe tɛ́ nèsearch ɖò towe phone jí?",
       "propuesta": "Nǔ sɔgbe tɛ́ nèba ɖò towe tɛ́lɛ́fɔ́nù jí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Nǔ tɛ́ a na blo nú A tùn ɖɔ towe boss lɔ̃ towe?",
+      "propuesta": "Nǔ tɛ́ a na blo nú A tùn ɖɔ towe gǎn lɔ̃ towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Nǔ tɛ́ a na blo nú A kpɔ́n towe nɔ̀ ɖò nightclub?",
+      "propuesta": "Nǔ tɛ́ a na blo nú A kpɔ́n towe nɔ̀ ɖò discothèque?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -14988,9 +16542,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 122,
+      "original": "Nǔ tɛ́ a na blo nú towe nɔvi sín partner dze flirting kpóɖó towe?",
+      "propuesta": "Nǔ tɛ́ a na blo nú towe nɔvi sín wañtɔ́ dze flirting kpóɖó towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 124,
       "original": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ yeafia towe secret gãtɔ negbe nèxe akwɛ ɖé sɔ nu atrɔ towe gbɛ?",
       "propuesta": "Nǔ tɛ́ a na blo nú mɛ ɖé ɖɔ ɖɔ ye na ɖe towe secret gãtɔ afia nú a ma xe 6 000 000 FCFA ǎ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Nǔ tɛ́ a na blo nú A xɔ towe dream job ɖò te didi bɔ̀ ele ɖɔ nàgblẽ nǔ é nǔ ɖe godo?",
+      "propuesta": "Nǔ tɛ́ a na blo nú A xɔ towe dream azɔ́ ɖò te didi bɔ̀ ele ɖɔ nàgblẽ nǔ é nǔ ɖe godo?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15005,6 +16573,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 129,
       "original": "Nǔ tɛ́ a na blo nú towe xwé̃ nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?",
       "propuesta": "Nǔ tɛ́ a na blo nú towe xɔntɔn nyuitɔ ɖɔ na towe ɖɔ yelɔ̃ towe?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Nǔ tɛ́ a na blo nú towe partner bia ɖɔ a na blo é sín nyìkɔ́ sín tattoo?",
+      "propuesta": "Nǔ tɛ́ a na blo nú towe wañtɔ́ bia ɖɔ a na blo é sín nyìkɔ́ sín tattoo?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15030,6 +16605,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 134,
+      "original": "Wò awu sín akpa tɛ́ nana sexual desire lé towe hú?",
+      "propuesta": "Wò awu sín akpa tɛ́ nana ayɔ̆ jlojlo lé towe hú?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Nǔ tɛ́ A lìn sín threesome nu?",
+      "propuesta": "Nǔ tɛ́ A lìn sín ayɔ̆ mɛ atɔ̀n nu?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 137,
       "original": "Nǔ tɛ́ ---- atia: sentence é sentence na blo busunya sín nǔwuwu alo belch na blo ɖò sentence é sentence mɛ? Ne nèguess faute ɔ́, nù",
       "propuesta": "Nǔ tɛ́ ---- na tia: ɖɔ busunya ɖò xóɖíɖɔ́ ɖokpo kpo ɖokpo sín godo alo xɔ̀ ɖò xóɖíɖɔ́ ɖokpo kpo ɖokpo mɛ? Nú a ma ɖɔ xó sɔgbe ǎ, nù."
@@ -15044,9 +16633,16 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 142,
+      "original": "Porn fomevi tɛ́ nèlɔ̃?",
+      "propuesta": "sinema ayɔ̆ tɔn fomevi tɛ́ nèlɔ̃?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 146,
       "original": "Nàgblẽ towe partner ɖò akwɛ ɖé sɔ nu atrɔ towe gbɛ wutu?",
-      "propuesta": "Nà jo towe partner do nú 600 000 000 FCFA wutu?"
+      "propuesta": "Nà jo towe wañtɔ́ do nú 600 000 000 FCFA wutu?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15065,6 +16661,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 149,
+      "original": "Ne A sɔ nu na ɖɔ nǔ ɖe é ɖe na towe boss consequence manɔmee ɔ́, nǔ tɛ́ A na ɖɔ?",
+      "propuesta": "Ne A sɔ nu na ɖɔ nǔ ɖe é ɖe na towe gǎn consequence manɔmee ɔ́, nǔ tɛ́ A na ɖɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 150,
       "original": "Ne A sɔ nu atrɔ zu player ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?",
       "propuesta": "Ne A sɔ nu atrɔ zu ayihúntɔ́ ɖévò mɛ ɖé ɖokpo ɖò azǎn ɖokpo mɛ ɔ́, mɛ tɛ́ nànye?"
@@ -15072,9 +16675,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 152,
+      "original": "Ne A sɔ nu blo sex kpóɖó celebrity ɖe é ɖe ɔ́, mɛ tɛ́?",
+      "propuesta": "Ne A sɔ nu wa ayɔ̆ kpóɖó celebrity ɖe é ɖe ɔ́, mɛ tɛ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 154,
       "original": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, player tɛ́ nàkplɔ?",
       "propuesta": "Ne nàla ɖe island jí ɖò azǎn 3 mɛ ɔ́, ayihúntɔ́ tɛ́ nàkplɔ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Ne towe ex blo porn ɔ́, nàkpɔe?",
+      "propuesta": "Ne towe ex blo sinema ayɔ̆ tɔn ɔ́, nàkpɔe?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15149,6 +16766,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "verdades",
+      "indice": 169,
+      "original": "Wole towe porn kpɔkpɔ jí kpɔ́n?",
+      "propuesta": "Wole towe sinema ayɔ̆ tɔn kpɔkpɔ jí kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
       "indice": 170,
       "original": "Ètsɔ nǔ ɖé de towe butt mɛ kpɔ́n?",
       "propuesta": "A ko tsɔ nǔ ɖé de towe adigwè mɛ kpɔ́n à?"
@@ -15158,7 +16782,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 171,
       "original": "Èwɔ masturbation kpóɖó towe ex sín photo kpɔ́n?",
-      "propuesta": "Èwɔ masturbation kpóɖó towe ex sín fɔtó kpɔ́n?"
+      "propuesta": "Èka nɛ̆ towe kpóɖó alɔ̀ kpóɖó towe ex sín fɔtó kpɔ́n?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Aɖe fu na towe nú towe partner ce porn actor?",
+      "propuesta": "Aɖe fu na towe nú towe wañtɔ́ ce sinema ayɔ̆ tɔn actor?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15166,6 +16797,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 173,
       "original": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò toilet?",
       "propuesta": "Èklɔa towe àlɔ̀ whe ɖé sia ɖé hwɛ nàdzo ɖò adadojí?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Sex ɖò public nana sexual desire lé towe?",
+      "propuesta": "Sex ɖò mɛ bí nukɔn nana ayɔ̆ jlojlo lé towe?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15186,7 +16824,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "verdades",
       "indice": 178,
       "original": "Nàwɔ sex kpóɖó towe xwé̃ye mɛ ɖé ɖokpo sín partner?",
-      "propuesta": "Nàwɔ sex kpóɖó towe xɔntɔn lɛ mɛ ɖé ɖokpo sín partner?"
+      "propuesta": "Nàwa ayɔ̆ kpóɖó towe xɔntɔn lɛ mɛ ɖé ɖokpo sín wañtɔ́?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Nàwɔ sex kpóɖó mɛ ɖé ce sex ɖokpo kpóɖó towe?",
+      "propuesta": "Nàwa ayɔ̆ kpóɖó mɛ ɖé ce sunnu alo nyɔnu ɖi wò?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15194,6 +16839,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Mi bí mieyi party: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ axɔ alcohol poisoning, bɔ̀ mɛ tɛ́ adɔ alɔ̃ kpóɖó host?",
       "propuesta": "Mǐ bí mǐ yì ɖu xwe: mɛ tɛ́ adɔ alɔ̃ gbã, mɛ tɛ́ ahan na gblẽ, bo mɛ tɛ́ awà ayɔ̆ kpóɖó xwégán?"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "verdades",
+      "indice": 182,
+      "original": "Èkpɔa porn?",
+      "propuesta": "Èkpɔa sinema ayɔ̆ tɔn?"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15368,7 +17020,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 24,
       "original": "Nù sip 3 nú a blo sex kpóɖó mɛ hú 10 xoxo",
-      "propuesta": "Nù gŏ 3 nú a blo sex kpóɖó mɛ hú 10 xoxo"
+      "propuesta": "Nù gŏ 3 nú a wa ayɔ̆ kpóɖó mɛ hú 10 xoxo"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15417,7 +17069,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 32,
       "original": "Gbugbɔ nǔ kpóɖó player ɖé ce sex ɖokpo kpóɖó towe alo nù sip 3",
-      "propuesta": "Kísì nú ayihúntɔ́ ɖé ce sex ɖokpo kpóɖó towe alo nù gŏ 3"
+      "propuesta": "Kísì nú ayihúntɔ́ ɖé ce sunnu alo nyɔnu ɖi wò alo nù gŏ 3"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15529,7 +17181,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 49,
       "original": "Wildcard! Na challenge mɛ ɖe é ɖe ɖò group ɔ́ mɛ kpóɖó challenge ɖé A jlo",
-      "propuesta": "Wildcard! Na challenge mɛ ɖe é ɖe ɖò kplékplé ɔ́ mɛ kpóɖó challenge ɖé A jlo"
+      "propuesta": "Wildcard! Na nǔ ɖé ayihún ɔ́ bia mɛ ɖe é ɖe ɖò kplékplé ɔ́ mɛ kpóɖó nǔ ɖé ayihún ɔ́ bia ɖé A jlo"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15886,7 +17538,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 102,
       "original": "Le round 2 mɛ, towe kpóɖó player ɖé ɖò towe godo ɔ́ Mǐ blo Mǐ l'un l'autre sín challengewo",
-      "propuesta": "Le round wè mɛ, we kpóɖó ayihúntɔ́ ɖé ɖò towe nukɔn nu, mǐ mɛ wè bí na blo challenge wè ma lɛ"
+      "propuesta": "Le akpa wè mɛ, we kpóɖó ayihúntɔ́ ɖé ɖò towe nukɔn nu, mǐ mɛ wè bí na blo nǔ ɖé ayihún ɔ́ bia wè ma lɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -15940,6 +17592,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 110,
+      "original": "Le round ɖokpo mɛ, fo nǔ kpóɖó towe sexy gbe hú",
+      "propuesta": "Le akpa ɖokpo mɛ, fo nǔ kpóɖó towe sexy gbe hú"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 111,
       "original": "Le round ɖokpo mɛ, do àlɔ̀ jí whe ɖé sia ɖé a jlo ɖɔ nàfo nǔ bɔ̀ nɔ́ ali kpɔm ɖɔ woana permission alo nù sip 3",
       "propuesta": "Ɖò akpa ɖokpo mɛ, sɔ àlɔ̀ do jí hwenu a jlo ɖɔ xó, bo nɔ ali kpɔm nú ye na ɖe ali nú we alo nù gŏ atɔ̀n."
@@ -15984,7 +17643,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 117,
       "original": "Le round ɖokpo mɛ, nú player ɖé ɖɔ ɖɔ nàtu ɔ́, tu ɖe container ɖokpo ma mɛ whe ɖé sia ɖé",
-      "propuesta": "Le round ɖokpo mɛ, nú ayihúntɔ́ ɖé ɖɔ ɖɔ nàtu ɔ́, tu ɖe zɛ̆n ɖokpo ma mɛ whe ɖé sia ɖé"
+      "propuesta": "Le akpa ɖokpo mɛ, nú ayihúntɔ́ ɖé ɖɔ ɖɔ nàtu ɔ́, tu ɖe zɛ̆n ɖokpo ma mɛ whe ɖé sia ɖé"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16026,7 +17685,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 123,
       "original": "Player ɖé ɖò towe gauche natia number bɔ̀ hwenu ɖò towe droite natia letter. Vu contacts, jlo letter ɔ́, xlẽ yì anyi kpóɖó number ma bɔ̀ ɖo message na mɛ ma: 'Ce ɖokpo ɖò xwé. Èle vava?'",
-      "propuesta": "Ayihúntɔ́ ɖé ɖò towe alɔjǐ natia xexlɛ́ bɔ̀ ayihúntɔ́ ɖé ɖò towe amyɔ̀ natia leta. Vu contacts, ba leta ɔ́, xlẽ yì anyi kpóɖó xexlɛ́ ma bo ɖo wɛ̀n nú mɛ ma: 'Un ɖokpo ɖò xwé. A na wa à?'"
+      "propuesta": "Ayihúntɔ́ ɖé ɖò towe ɖìsí xwé natia xexlɛ́ bɔ̀ ayihúntɔ́ ɖé ɖò towe amyɔ̀ natia leta. Vu contacts, ba leta ɔ́, xlẽ yì anyi kpóɖó xexlɛ́ ma bo ɖo wɛ̀n nú mɛ ma: 'Un ɖokpo ɖò xwé. A na wa à?'"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16278,7 +17937,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 160,
       "original": "Blo mímica ali atɔ̀n ɖé lɛ a na ze aka towe butt àlɔ̀ manɔmee",
-      "propuesta": "Blo mímica ali atɔ̀n ɖé lɛ a na ze aka towe yonu àlɔ̀ manɔmee"
+      "propuesta": "Blo nɔnɔmɛ ali atɔ̀n ɖé lɛ a na ze aka towe yonu àlɔ̀ manɔmee"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16313,7 +17972,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 167,
       "original": "Blo abe A ɖò masturbation blo na nǔ títɔ́ ɖé a na kpɔ́n ɖò second 10 mɛ",
-      "propuesta": "Blo abe A ɖò masturbation blo na nǔ títɔ́ ɖé a na kpɔ́n ɖò nukún hwihwe 10 mɛ"
+      "propuesta": "Blo abe A ɖò nɛ̆ kaka kpóɖó alɔ̀ blo na nǔ títɔ́ ɖé a na kpɔ́n ɖò nukún hwihwe 10 mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16418,7 +18077,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 182,
       "original": "Blo lã ɖé player ɖé ɖò towe gauche tia sín nɔnɔmɛ",
-      "propuesta": "Blo lã ɖé ayihúntɔ́ ɖé ɖò towe alɔjǐ tia sín nɔnɔmɛ"
+      "propuesta": "Blo lã ɖé ayihúntɔ́ ɖé ɖò towe ɖìsí xwé tia sín nɔnɔmɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16481,7 +18140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 192,
       "original": "Mɛ ɖé ɖò towe gauche natia awu ɖokpo ɖé nàɖe",
-      "propuesta": "Mɛ ɖé ɖò towe alɔjǐ natia awu ɖokpo ɖé nàɖe"
+      "propuesta": "Mɛ ɖé ɖò towe ɖìsí xwé natia awu ɖokpo ɖé nàɖe"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16643,6 +18302,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 218,
       "original": "Fia photo sɔgbe atɔ̀n ɖò towe gallery",
       "propuesta": "Fia fɔtó sɔgbe atɔ̀n ɖò towe gallery"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 219,
+      "original": "Yi edzi nàfo àlɔ̀ ɖò round ɖokpo mɛ",
+      "propuesta": "Yi edzi nàfo àlɔ̀ ɖò akpa ɖokpo mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16871,9 +18537,23 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "retos",
+      "indice": 254,
+      "original": "Ne light ɔ́ ɖò nu ɔ́, tsɔe; nú Un má ɖò nu ǎ ɔ́, xɔe. Nɔ alea ɖò round ɖokpo mɛ",
+      "propuesta": "Ne light ɔ́ ɖò nu ɔ́, tsɔe; nú Un má ɖò nu ǎ ɔ́, xɔe. Nɔ alea ɖò akpa ɖokpo mɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "retos",
       "indice": 255,
       "original": "Nɔ ---- sín klo jí ɖò round 2 mɛ alo nù sip 4",
       "propuesta": "Nɔ ---- sín klo jí ɖò akpa 2 mɛ alo nù gŏ 4"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "Blo abe microphone ɖò asitowe ɖi bɔ̀ ɖɔ nǔ é nǔ ɖé dzɔna ɖò round é mɛ",
+      "propuesta": "Blo abe microphone ɖò asitowe ɖi bɔ̀ ɖɔ nǔ é nǔ ɖé dzɔna ɖò akpa é mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16887,7 +18567,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 258,
       "original": "Ɖo short video ɖé mɛ nèdzi 'Macarena'. Nɔ ɖe edzi wá sɛ́ ɖe round ɖé gbɔna",
-      "propuesta": "Ɖo video ɖé ɖò TikTok jí ɖé mɛ nèdzi 'Macarena'. Nɔ ɖe edzi wá sɛ́ ɖe round ɖé gbɔna"
+      "propuesta": "Ɖo fidio ɖé ɖò TikTok jí ɖé mɛ nèdzi 'Macarena'. Nɔ ɖe edzi wá sɛ́ ɖe akpa ɖé gbɔna"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16909,6 +18589,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 262,
       "original": "Whisper sín sín mois lɛ ɖe player ɖé ɖò towe gauche sín to mɛ kpóɖó sexy gbe alo nù sip 3",
       "propuesta": "Ɖɔ xwè sín sun lɛ blɛwu ɖò to ayihúntɔ́ ɖé ɖò ɖìsí xwé towe mɛ kpóɖó gbe vívɛ́ alo nù gŏ atɔ̀n."
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "retos",
+      "indice": 263,
+      "original": "Xɔ towe nkuwo jí ɖò round ɖokpo mɛ",
+      "propuesta": "Xɔ towe nkuwo jí ɖò akpa ɖokpo mɛ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -16999,14 +18686,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 276,
       "original": "Wò kpóɖó ---- Mǐ blo sit-up ɖò second 30 mɛ. Mɛ ɖé aɖu jí ɔ́ na challenge wèlia",
-      "propuesta": "Wò kpóɖó ---- Mǐ blo sit-up ɖò nukún hwihwe 30 mɛ. Mɛ ɖé aɖu jí ɔ́ na challenge wèlia"
+      "propuesta": "Wò kpóɖó ---- Mǐ blo sit-up ɖò nukún hwihwe 30 mɛ. Mɛ ɖé aɖu jí ɔ́ na nǔ ɖé ayihún ɔ́ bia wèlia"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "retos",
       "indice": 277,
       "original": "Wò kpóɖó ---- Mǐ blo fashion show. Mɛ ɖé awɔe vɔ̃ hú ɔ́ na blo challenge ɖé group ɔ́ tia",
-      "propuesta": "Wò kpóɖó ---- Mǐ blo fashion show. Mɛ ɖé awɔe vɔ̃ hú ɔ́ na blo challenge ɖé kplékplé ɔ́ tia"
+      "propuesta": "Wò kpóɖó ---- Mǐ blo fashion show. Mɛ ɖé awɔe vɔ̃ hú ɔ́ na blo nǔ ɖé ayihún ɔ́ bia ɖé kplékplé ɔ́ tia"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -17503,7 +19190,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "equipos",
       "indice": 93,
       "original": "Player ɖé blo sex ɖò whemɛ ɖé te kpɔ́n hú ɔ́ na na é sín team ɖù mɛ.",
-      "propuesta": "ayihúntɔ́ ɖé blo sex ɖò whemɛ ɖé te kpɔ́n hú ɔ́ na na é sín gbɛ̀tá ɖù mɛ."
+      "propuesta": "ayihúntɔ́ ɖé wa ayɔ̆ ɖò whemɛ ɖé te kpɔ́n hú ɔ́ na na é sín gbɛ̀tá ɖù mɛ."
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18147,7 +19834,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 7,
       "original": "Nyemaɖu nǔ ɖe player ɖé ɖò ce nuɖusi nu kpɔ́n ǎ",
-      "propuesta": "Un ma na kísì nú ayihúntɔ́ ɖé ɖò ce alɔjǐ jí gbeɖé ǎ"
+      "propuesta": "Un ma na kísì nú ayihúntɔ́ ɖé ɖò ce ɖìsí xwé gbeɖé ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18210,7 +19897,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 25,
       "original": "Un má ce partner bla ɖò sex mɛ kpɔ́n",
-      "propuesta": "Un má ce partner bla ɖò sex mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ce wañtɔ́ bla ɖò sex mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18315,7 +20002,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 45,
       "original": "Un má sex position trɔ elabena cramp xwé ce kpɔ́n",
-      "propuesta": "Un má sex position trɔ elabena cramp xwé ce kpɔ́n ǎ"
+      "propuesta": "Un má ali ayɔ̆ wawá tɔn trɔ elabena cramp xwé ce kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18413,7 +20100,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 66,
       "original": "Un má nǔ fle ɖò sex shop kpɔ́n",
-      "propuesta": "Un má nǔ fle ɖò sex shop kpɔ́n ǎ"
+      "propuesta": "Un má nǔ fle ɖò cɔ́fù nǔ ayɔ̆ wawá tɔn kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18490,7 +20177,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 87,
       "original": "Un má mɛ ɖé sín wutu fo hwenu míele sex from behind kpɔ́n",
-      "propuesta": "Un ma xo mɛ ɖé sín yonu hwenu míele sex blo ɖò gudo nu kpɔ́n ǎ"
+      "propuesta": "Un ma xo mɛ ɖé sín yonu hwenu míele ayɔ̆ wawá ɖò gudo nu kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18553,7 +20240,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 103,
       "original": "Un má ce mɛ ɖé sín sexual partner títɔ́ kpɔ́n",
-      "propuesta": "Un má ce mɛ ɖé sín sexual partner títɔ́ kpɔ́n ǎ"
+      "propuesta": "Un má ce mɛ ɖé sín sexual wañtɔ́ títɔ́ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18693,7 +20380,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 140,
       "original": "Un má mɛ ɖévò sín sex toys kpɔ́n kpɔ́n",
-      "propuesta": "Un má mɛ ɖévò sín sex toys kpɔ́n kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖévò sín nǔ ayɔ̆ wawá tɔn kpɔ́n kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18735,14 +20422,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 150,
       "original": "Un má mɛ ɖé ɖò afí é blo sex sín gbe sɛ́ kpɔ́n",
-      "propuesta": "Un má mɛ ɖé ɖò afí é blo sex sín gbe sɛ́ kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé ɖò afí é wa ayɔ̆ sín gbe sɛ́ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 151,
       "original": "Un má xɔntɔñ wè blo sex sín gbe sɛ́ kpɔ́n",
-      "propuesta": "Un má xɔntɔñ wè blo sex sín gbe sɛ́ kpɔ́n ǎ"
+      "propuesta": "Un má xɔntɔñ wè wa ayɔ̆ sín gbe sɛ́ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18840,7 +20527,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 177,
       "original": "Un má blo abe mɛ ɖé sín partner ɖi kpɔ́n",
-      "propuesta": "Un má blo abe mɛ ɖé sín partner ɖi kpɔ́n ǎ"
+      "propuesta": "Un má blo abe mɛ ɖé sín wañtɔ́ ɖi kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18854,63 +20541,63 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 179,
       "original": "Un má sex blo kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ɖò srɔ̃ɖeɖe mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 180,
       "original": "Un má sex blo kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé sín gender sɔ kpóɖó ce tɔ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 181,
       "original": "Un má sex blo kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé menya azǎn ma jí ko kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 182,
       "original": "Un má sex blo kpóɖó mɛ ɖé blo viwo kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé blo viwo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé blo viwo kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 183,
       "original": "Un má sex blo kpóɖó mɛ ɖé player ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ayihúntɔ́ ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ayihúntɔ́ ɖévò ɖò afí é hã azɔ́ alɔ̃ kplii kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 184,
       "original": "Un má sex blo ɖò menstruation whemɛ kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu ce alo ce partner ɖò menstruation mɛ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu ce alo ce wañtɔ́ ɖò menstruation mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 185,
       "original": "Un má sex blo kpóɖó ex ɖò breakup godo kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó ex ɖò breakup godo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó ex ɖò breakup godo kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 186,
       "original": "Un má sex blo hwenu ce pet ɖò xwé ɔ́ mɛ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu ce xwélàn ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu ce xwélàn ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 187,
       "original": "Un má sex blo kpóɖó colleague kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó colleague kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó colleague kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -18924,112 +20611,112 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 189,
       "original": "Un má sex blo kpóɖó tourist kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó tourist kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó tourist kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 190,
       "original": "Un má sex blo ɖò xɔntɔñ sín xwé kpɔ́n",
-      "propuesta": "Un má sex blo ɖò xɔntɔñ sín xwé kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò xɔntɔñ sín xwé kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 191,
       "original": "Un má sex blo ɖò ave mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò ave mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò ave mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 192,
       "original": "Un má sex blo ɖò car bonnet jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò mɔ́tɔ́ bonnet jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɔ́tɔ́ bonnet jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 193,
       "original": "Un má sex blo ɖò cinema kpɔ́n",
-      "propuesta": "Un má sex blo ɖò cinema kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò cinema kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 194,
       "original": "Un má sex blo ɖò car mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò mɔ́tɔ́ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɔ́tɔ́ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 195,
       "original": "Un má sex blo ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n",
-      "propuesta": "Un má sex blo ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò ce mɛjitɔ lɛ sín bedroom kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 196,
       "original": "Un má sex blo ɖò dɔwɔfe kpɔ́n",
-      "propuesta": "Un má sex blo ɖò dɔwɔfe kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò dɔwɔfe kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 197,
       "original": "Un má sex blo ɖò swimming pool kpɔ́n",
-      "propuesta": "Un má sex blo ɖò swimming pool kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò swimming pool kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 198,
       "original": "Un má sex blo ɖò beach jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò xu to jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò xu to jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 199,
       "original": "Un má sex blo ɖò public kpɔ́n",
-      "propuesta": "Un má sex blo ɖò public kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɛ bí nukɔn kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 200,
       "original": "Un má sex blo ɖò tent mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò tent mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò tent mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 201,
       "original": "Un má sex blo ɖò table jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò tɛ́bù jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò tɛ́bù jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 202,
       "original": "Un má sex blo hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu mɛ ɖévò ɖò xwé ɔ́ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 203,
       "original": "Un má sex blo hwenu Un má ɖò porn kpɔm kpɔ́n",
-      "propuesta": "Un má sex blo hwenu Un má ɖò porn kpɔm kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu Un má ɖò sinema ayɔ̆ tɔn kpɔm kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 204,
       "original": "Un má sex blo hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu nyemedi ɖɔ mawɔe ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19092,7 +20779,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 215,
       "original": "Un má porn video save ɖò favourites kpɔ́n",
-      "propuesta": "Un má porn video save ɖò favourites kpɔ́n ǎ"
+      "propuesta": "Un má sinema ayɔ̆ tɔn save ɖò favourites kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19106,7 +20793,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 221,
       "original": "Un má xɔntɔñ yeye blo ɖò nightclub bathroom kpɔ́n",
-      "propuesta": "Un má xɔntɔñ yeye blo ɖò nightclub wŭlɛ̀xɔ́sá kpɔ́n ǎ"
+      "propuesta": "Un má xɔntɔñ yeye blo ɖò discothèque wŭlɛ̀xɔ́sá kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19218,7 +20905,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 237,
       "original": "Un má threesome blo kpɔ́n",
-      "propuesta": "Un má threesome blo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ mɛ atɔ̀n blo kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19330,7 +21017,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 258,
       "original": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín partner ɖò ce nusẽ mɛ kpɔ́n",
-      "propuesta": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín partner ɖò ce nusẽ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé dze agbagba ɖɔ toweagblẽ é sín wañtɔ́ ɖò ce nusẽ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19358,7 +21045,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 263,
       "original": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín sexual desire na do kpɔ́n",
-      "propuesta": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín sexual desire na do kpɔ́n ǎ"
+      "propuesta": "Un má dze agbagba ɖɔ mana xɔntɔñ ɖé sín ayɔ̆ jlojlo na do kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19435,7 +21122,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 274,
       "original": "Un má video game ɖokpo blo hú hour 500 kpɔ́n",
-      "propuesta": "Un ma video ayihún ɖokpo blo hú ganxixo 500 kpɔ́n ǎ"
+      "propuesta": "Un ma fidio ayihún ɖokpo blo hú ganxixo 500 kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19624,14 +21311,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 305,
       "original": "Un má avatso ɖò Nwèr Have I Ever é mɛ kpɔ́n",
-      "propuesta": "Un ma gblɔ alakpa ɖò round é mɛ sín ayihún 'Un ma blo kpɔ́n ǎ' kpɔ́n ǎ"
+      "propuesta": "Un ma gblɔ alakpa ɖò akpa é mɛ sín ayihún 'Un ma blo kpɔ́n ǎ' kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 306,
       "original": "Un má avatso ɖò job interview mɛ kpɔ́n",
-      "propuesta": "Un má avatso ɖò job interview mɛ kpɔ́n ǎ"
+      "propuesta": "Un má avatso ɖò biabia azɔ́ tɔn mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19855,7 +21542,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 346,
       "original": "Un má lìn ɖɔ mɛ ɖé dance ganji ɔ́ blo sex ganji hã kpɔ́n",
-      "propuesta": "Un ma lin ɖɔ mɛ ɖé nɔ kɔ ɖù ganji ɔ́ blo sex ganji hã kpɔ́n ǎ"
+      "propuesta": "Un ma lin ɖɔ mɛ ɖé nɔ kɔ ɖù ganji ɔ́ wa ayɔ̆ ganji hã kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19904,7 +21591,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 355,
       "original": "Un má mɛ ɖé kpɔ́n hwenu é ɖò masturbation blo kpɔ́n",
-      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò masturbation blo kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò nɛ̆ kaka kpóɖó alɔ̀ blo kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19918,14 +21605,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 357,
       "original": "Un má mɛ ɖé kpɔ́n hwenu é ɖò sex blo kpɔ́n",
-      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò sex blo kpɔ́n ǎ"
+      "propuesta": "Un má mɛ ɖé kpɔ́n hwenu é ɖò ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 358,
       "original": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole sex blo kpɔ́n",
-      "propuesta": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole sex blo kpɔ́n ǎ"
+      "propuesta": "Un má ce mɛjitɔ lɛ kpɔ́n hwenu wole ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -19960,56 +21647,56 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 364,
       "original": "Un má anal sex blo kpɔ́n",
-      "propuesta": "Un má anal sex blo kpɔ́n ǎ"
+      "propuesta": "Un má anal ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 365,
       "original": "Un má sex blo kpóɖó mɛ 5 alo hú 5 ɖò ce gbɛ mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ 5 alo hú 5 ɖò ce gbɛ mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ 5 alo hú 5 ɖò ce gbɛ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 366,
       "original": "Un má sex blo kpóɖó mɛ ɖé tsitsi hú ce sín 10 alo hú kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé xwè 10 tsitsi hú ce kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé xwè 10 tsitsi hú ce kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 367,
       "original": "Un má sex blo kpóɖó mɛ ɖé ce tsitsi hú sín 10 alo hú kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé xwè 10 ɖevi hú ce kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé xwè 10 ɖevi hú ce kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 368,
       "original": "Un má sex blo ɖò mirror nkume kpɔ́n",
-      "propuesta": "Un má sex blo ɖò nukpɛ́n nkume kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò nukpɛ́n nkume kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 369,
       "original": "Un má sex blo ɖò nightclub bathroom kpɔ́n",
-      "propuesta": "Un má sex blo ɖò nightclub wŭlɛ̀xɔ́sá kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò discothèque wŭlɛ̀xɔ́sá kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 370,
       "original": "Un má sex blo ɖò gbedzi alo farm area kpɔ́n",
-      "propuesta": "Un má sex blo ɖò gbedzi alo farm area kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò gbedzi alo farm area kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 371,
       "original": "Un má sex blo ɖò lift mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò lift mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò lift mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20023,7 +21710,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 373,
       "original": "Un má sex blo condom manɔme kpɔ́n",
-      "propuesta": "Un má sex blo condom manɔme kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá condom manɔme kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20128,7 +21815,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 392,
       "original": "Un má jlo ɖɔ mawɔ sex kpóɖó xɔntɔñ ɖé sín partner kpɔ́n",
-      "propuesta": "Un má jlo ɖɔ mawɔ sex kpóɖó xɔntɔn ɖé sín partner kpɔ́n ǎ"
+      "propuesta": "Un má jlo ɖɔ mawɔ sex kpóɖó xɔntɔn ɖé sín wañtɔ́ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20156,7 +21843,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 397,
       "original": "Un má threesome gbe kpɔ́n",
-      "propuesta": "Un má threesome gbe kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ mɛ atɔ̀n gbe kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20191,7 +21878,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 402,
       "original": "Un má oral sex xwé hwenu Un má ɖò video game blo kpɔ́n",
-      "propuesta": "Un má oral sex xwé hwenu Un má ɖò video ayihún blo kpɔ́n ǎ"
+      "propuesta": "Un má oral sex xwé hwenu Un má ɖò fidio ayihún blo kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20240,7 +21927,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 412,
       "original": "Un má ce partner sín last-seen check kpɔ́n",
-      "propuesta": "Un má ce partner sín last-seen check kpɔ́n ǎ"
+      "propuesta": "Un má ce wañtɔ́ sín last-seen check kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20275,7 +21962,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 418,
       "original": "Un má glass ɖé fi ɖò nightclub kpɔ́n",
-      "propuesta": "Un má vɛ̀rɛ̀ ɖé fi ɖò nightclub kpɔ́n ǎ"
+      "propuesta": "Un má vɛ̀rɛ̀ ɖé fi ɖò discothèque kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20380,7 +22067,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 434,
       "original": "Un má kpe ɖe mɛ ɖé nu ɖɔ toweatrɔ àlɔ̀ ɖò é sín partner nu kpɔ́n",
-      "propuesta": "Un má kpe ɖe mɛ ɖé nu ɖɔ toweatrɔ àlɔ̀ ɖò é sín partner nu kpɔ́n ǎ"
+      "propuesta": "Un má kpe ɖe mɛ ɖé nu ɖɔ toweatrɔ àlɔ̀ ɖò é sín wañtɔ́ nu kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20415,7 +22102,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 439,
       "original": "Un má nightclub dzoe ɖe kpɔ́n",
-      "propuesta": "Un má nightclub dzoe ɖe kpɔ́n ǎ"
+      "propuesta": "Un má discothèque dzoe ɖe kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20429,14 +22116,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 441,
       "original": "Un má trɔ àlɔ̀ ɖò partner nu alo partner trɔ àlɔ̀ ɖò ce nu kpɔ́n",
-      "propuesta": "Un má trɔ àlɔ̀ ɖò partner nu alo partner trɔ àlɔ̀ ɖò ce nu kpɔ́n ǎ"
+      "propuesta": "Un má trɔ àlɔ̀ ɖò wañtɔ́ nu alo wañtɔ́ trɔ àlɔ̀ ɖò ce nu kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 442,
       "original": "Un má ce mɛ sɔgbe ɖé dzo ɖò nightclub kpɔ́n",
-      "propuesta": "Un má ce mɛ sɔgbe ɖé dzo ɖò nightclub kpɔ́n ǎ"
+      "propuesta": "Un má ce mɛ sɔgbe ɖé dzo ɖò discothèque kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20457,7 +22144,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 445,
       "original": "Un má mɛ ɖé kpɔ́n ce hwenu Un má ɖò sex blo kpɔ́n",
-      "propuesta": "Mɛ aɖeke ma kpɔ́n ce hwenu un ɖò sex blo wɛ kpɔ́n ǎ"
+      "propuesta": "Mɛ aɖeke ma kpɔ́n ce hwenu un ɖò ayɔ̆ wawá wɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20499,7 +22186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 451,
       "original": "Un má ce in-laws kɔ ce hwenu Un má ɖò sex blo kpɔ́n",
-      "propuesta": "Ce srɔ̃ sín mɛjitɔ lɛ ma wli ce hwenu un ɖò sex blo wɛ kpɔ́n ǎ"
+      "propuesta": "Ce srɔ̃ sín mɛjitɔ lɛ ma wli ce hwenu un ɖò ayɔ̆ wawá wɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20625,7 +22312,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 473,
       "original": "Un má nightclub mɛ gege Un má ɖò sɛ́ ce ǎ kpɔ́n",
-      "propuesta": "Un má nightclub mɛ gege Un má ɖò sɛ́ ce ǎ kpɔ́n ǎ"
+      "propuesta": "Un má discothèque mɛ gege Un má ɖò sɛ́ ce ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20660,7 +22347,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 478,
       "original": "Un má hiã ɖɔ makpɔ movie ɖokpo zi wè elabena mewɔ sex ɖò títɔ́ mɛ kpɔ́n",
-      "propuesta": "Un ma hiã na kpɔ sinema ɖokpo zi wè ɖó un blo sex ɖò kpɔkpɔ títɔ́ mɛ wutu kpɔ́n ǎ"
+      "propuesta": "Un ma hiã na kpɔ sinema ɖokpo zi wè ɖó un wa ayɔ̆ ɖò kpɔkpɔ títɔ́ mɛ wutu kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20688,84 +22375,84 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 482,
       "original": "Un má sex blo kpóɖó mɛ ɖé ɖò relationship mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ɖò relationship mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ɖò relationship mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 483,
       "original": "Un má sex blo hwenu socks ɖò afɔnye kpɔ́n",
-      "propuesta": "Un má sex blo hwenu socks ɖò afɔnye kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu socks ɖò afɔnye kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 484,
       "original": "Un má sex blo kpóɖó xɔntɔñ ɖé sín brother alo sister kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó ce xɔntɔn ɖé sín hɛnnu tɔn ɖé kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó ce xɔntɔn ɖé sín hɛnnu tɔn ɖé kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 485,
       "original": "Un má sex blo kpóɖó costume kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó costume kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó costume kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 486,
       "original": "Un má sex blo ɖò sìn mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò sìn mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò sìn mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 487,
       "original": "Un má sex blo ɖò plane jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò johɔnmɛhún jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò johɔnmɛhún jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 488,
       "original": "Un má sex blo ɖò hot tub kpɔ́n",
-      "propuesta": "Un má sex blo ɖò hot tub kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò hot tub kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 489,
       "original": "Un má sex blo hwenu Afrobeats ɖò sesẽ wutu wá sɛ́ ɖe hwenu neighbours sɔ nu ase kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu un ɖò reggaeton hàn se wɛ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu un ɖò reggaeton hàn se wɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 490,
       "original": "Un má sex blo hwenu mehigh kpɔ́n",
-      "propuesta": "Un má sex blo hwenu mehigh kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu mehigh kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 491,
       "original": "Un má sex blo hwenu Un má ɖò smoke blo kpɔ́n",
-      "propuesta": "Un má sex blo hwenu Un má ɖò smoke blo kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu Un má ɖò smoke blo kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 492,
       "original": "Un má sexual activity blo ɖò video call mɛ kpɔ́n",
-      "propuesta": "Un má sexual activity blo ɖò video call mɛ kpɔ́n ǎ"
+      "propuesta": "Un má sexual activity blo ɖò fidio call mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 493,
       "original": "Un má phone sex blo kpɔ́n",
-      "propuesta": "Un má tɛ́lɛ́fɔ́nù sex blo kpɔ́n ǎ"
+      "propuesta": "Un má tɛ́lɛ́fɔ́nù ayɔ̆ wawá kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20870,7 +22557,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 511,
       "original": "Un má nɔ́ open relationship mɛ kpɔ́n",
-      "propuesta": "Un ma nɔ wanwǎn kpóɖó mɛ ɖé bɔ̀ mǐ sɔ gbe ɖɔ mí sɔ nu blo sex kpóɖó mɛ ɖevó lɛ kpɔ́n ǎ"
+      "propuesta": "Un ma nɔ wanwǎn kpóɖó mɛ ɖé bɔ̀ mǐ sɔ gbe ɖɔ mí sɔ nu wa ayɔ̆ kpóɖó mɛ ɖevó lɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -20947,7 +22634,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 522,
       "original": "Un má cough ze cache fart kpɔ́n",
-      "propuesta": "Un ma kpɛ́n ɖɔ ma be fart kpɔ́n ǎ"
+      "propuesta": "Un ma kpɛ́n ɖɔ ma be wɔ̆n kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21087,7 +22774,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 545,
       "original": "Un má sex toy ze kpɔ́n",
-      "propuesta": "Un má sex toy ze kpɔ́n ǎ"
+      "propuesta": "Un má nǔ ayɔ̆ wawá tɔn ze kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21143,7 +22830,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 555,
       "original": "Un má gay porn kpɔ́n kpɔ́n",
-      "propuesta": "Un má gay porn kpɔ́n kpɔ́n ǎ"
+      "propuesta": "Un má gay sinema ayɔ̆ tɔn kpɔ́n kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21241,7 +22928,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 570,
       "original": "Un má alakpa sín ce sex experience nu na partner yeye kpɔ́n",
-      "propuesta": "Un má alakpa sín ce sex experience nu na partner yeye kpɔ́n ǎ"
+      "propuesta": "Un má alakpa sín ce sex experience nu na wañtɔ́ yeye kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21311,91 +22998,91 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 580,
       "original": "Un má sex blo kpóɖó mɛ ɖé ce virgin kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ ɖé ce virgin kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ ɖé ce virgin kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 581,
       "original": "Un má sex blo kpóɖó mɛ hú 1 ɖò azǎn ɖokpo mɛ kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó mɛ hú 1 ɖò azǎn ɖokpo mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó mɛ hú 1 ɖò azǎn ɖokpo mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 582,
       "original": "Un má sex blo hwenu mɛ ɖévò lɛ ɖò gɔ kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu mɛ ɖevó lɛ ɖò gɔ kpɔ́n ǎ (awii hã ɖò mɛ)"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu mɛ ɖevó lɛ ɖò gɔ kpɔ́n ǎ (awii hã ɖò mɛ)"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 583,
       "original": "Un má sex blo ɖò shower mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò wŭlɛ̀xɔ́sá mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò wŭlɛ̀xɔ́sá mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 584,
       "original": "Un má sex blo ɖò missionary position mɛ kpɔ́n",
-      "propuesta": "Un má sex blo ɖò missionary position mɛ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò missionary position mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 585,
       "original": "Un má sex blo ɖò public transport jí kpɔ́n",
-      "propuesta": "Un má sex blo ɖò mɛ bí nukɔn transport jí kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá ɖò mɛ bí nukɔn transport jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 586,
       "original": "Un má sex blo hwenu ce wutu nyemelɔ̃ ɖɔ mawɔe ǎ kpɔ́n",
-      "propuesta": "Un má sex blo hwenu ce wutu nyemelɔ̃ ɖɔ mawɔe ǎ kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá hwenu ce wutu nyemelɔ̃ ɖɔ mawɔe ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 587,
       "original": "Un má azɔ́ kpóɖó mɛ ɖé ɖò first date jí kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé ɖò date títɔ́ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé ɖò date títɔ́ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 588,
       "original": "Un má blo sex kpóɖó mɛ ɖé Un kpɔ́n ɖò dating app jí kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé un kpɔ́n ɖò Tinder jí kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé un kpɔ́n ɖò Tinder jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 589,
       "original": "Un má azɔ́ kpóɖó mɛ ɖé hwenu nyemenya é sín nyìkɔ́ ǎ kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé hwenu un ma tùn nyìkɔ́ tɔn ǎ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé hwenu un ma tùn nyìkɔ́ tɔn ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 590,
       "original": "Un má alɔ̃ azɔ́ kpóɖó ce xɔntɔñ nyuitɔ kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó xɔntɔn ce vívɛ́ná kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó xɔntɔn ce vívɛ́ná kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 591,
       "original": "Un má alɔ̃ azɔ́ kpóɖó mɛ ɖé nyemenya ǎ kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó mɛ ɖé un ma tùn ǎ kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó mɛ ɖé un ma tùn ǎ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 592,
       "original": "Un má fart ɖo ɖe mɛ hwenu Un má ɖò oral sex xɔm kpɔ́n",
-      "propuesta": "Un má fart ɖo ɖe mɛ hwenu Un má ɖò oral sex xɔm kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n ɖo ɖe mɛ hwenu Un má ɖò oral sex xɔm kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21423,7 +23110,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 597,
       "original": "Un má regret ɖɔ mebreak up kpóɖó partner ɖé kpɔ́n",
-      "propuesta": "Un má regret ɖɔ mebreak up kpóɖó partner ɖé kpɔ́n ǎ"
+      "propuesta": "Un má regret ɖɔ mebreak up kpóɖó wañtɔ́ ɖé kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21444,7 +23131,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 600,
       "original": "Un má nu ku ɖò mɛ ɖé kplim sex blo wutu kpɔ́n",
-      "propuesta": "Un má nu ku ɖò mɛ ɖé kplim sex blo wutu kpɔ́n ǎ"
+      "propuesta": "Un má nu ku ɖò mɛ ɖé kplim ayɔ̆ wawá wutu kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21542,7 +23229,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 614,
       "original": "Un má porn magazine fle kpɔ́n",
-      "propuesta": "Un má porn magazine fle kpɔ́n ǎ"
+      "propuesta": "Un má sinema ayɔ̆ tɔn magazine fle kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21577,7 +23264,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 619,
       "original": "Un má kpɔ́n ɖɔ mɛ ɖé ɖò nku lém hwenu Un má ɖò sex blo kpɔ́n. Cat hã xwé",
-      "propuesta": "Un ma mɔ ɖɔ mɛ ɖé ɖò ce kpɔ́n wɛ hwenu un ɖò sex blo kpɔ́n ǎ. Awii hã xwé"
+      "propuesta": "Un ma mɔ ɖɔ mɛ ɖé ɖò ce kpɔ́n wɛ hwenu un ɖò ayɔ̆ wawá kpɔ́n ǎ. Awii hã xwé"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21598,7 +23285,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 622,
       "original": "Un má costume do ɖò sex mɛ kpɔ́n",
-      "propuesta": "Un ma sex blo hwenu un do awù mɛ ɖevó tɔn kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá hwenu un do awù mɛ ɖevó tɔn kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21647,7 +23334,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 629,
       "original": "Un má dɔmedzoe ɖò video game wɔwɔ wutu kpɔ́n",
-      "propuesta": "Un má dɔmedzoe ɖò video ayihún wɔwɔ wutu kpɔ́n ǎ"
+      "propuesta": "Un má dɔmedzoe ɖò fidio ayihún wɔwɔ wutu kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21661,7 +23348,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 631,
       "original": "Un má sex blo kpóɖó ce neighbour kpɔ́n",
-      "propuesta": "Un má sex blo kpóɖó ce xwékpánù kpɔ́n ǎ"
+      "propuesta": "Un má ayɔ̆ wawá kpóɖó ce xwékpánù kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21675,7 +23362,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 633,
       "original": "Un má nǔ vevim blo ɖe ce wutu nu ɖò masturbation mɛ kpɔ́n",
-      "propuesta": "Un má nǔ vevim blo ɖe ce wutu nu ɖò masturbation mɛ kpɔ́n ǎ"
+      "propuesta": "Un má nǔ vevim blo ɖe ce wutu nu ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21703,7 +23390,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 637,
       "original": "Un má lìn mɛ wè ɖé ɖò afisia ɖò sex blo ɖò gègé mɛ kpɔ́n",
-      "propuesta": "Un má lìn mɛ wè ɖé ɖò afisia ɖò sex blo ɖò gègé mɛ kpɔ́n ǎ"
+      "propuesta": "Un má lìn mɛ wè ɖé ɖò afisia ɖò ayɔ̆ wawá ɖò gègé mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21843,14 +23530,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 657,
       "original": "Un má hook up alo azɔ́ kpóɖó mɛ ɖé sín dukɔ ɖévò mɛ kpɔ́n",
-      "propuesta": "Un ma kísì nú alo sex blo kpóɖó mɛ ɖé sín dukɔ ɖevó tɔn kpɔ́n ǎ"
+      "propuesta": "Un ma kísì nú alo ayɔ̆ wawá kpóɖó mɛ ɖé sín dukɔ ɖevó tɔn kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 658,
       "original": "Un má hook up alo azɔ́ kpóɖó ce xɔntɔñ ɖé sín ex kpɔ́n",
-      "propuesta": "Un ma kísì nú alo sex blo kpóɖó xɔntɔn ce sín ex kpɔ́n ǎ"
+      "propuesta": "Un ma kísì nú alo ayɔ̆ wawá kpóɖó xɔntɔn ce sín ex kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21885,7 +23572,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 663,
       "original": "Un má nuɖuɖu ze ɖò masturbation mɛ kpɔ́n",
-      "propuesta": "Un má nuɖuɖu ze ɖò masturbation mɛ kpɔ́n ǎ"
+      "propuesta": "Un má nuɖuɖu ze ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -21899,14 +23586,14 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 665,
       "original": "Un má nǔ ɖé mewɔ na sex ǎ ze ɖò masturbation mɛ kpɔ́n",
-      "propuesta": "Un má nǔ ɖé mewɔ na sex ǎ ze ɖò masturbation mɛ kpɔ́n ǎ"
+      "propuesta": "Un má nǔ ɖé mewɔ na sex ǎ ze ɖò nɛ̆ kaka kpóɖó alɔ̀ mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 666,
       "original": "Un má masturbate hwenu Un má ɖò movie ɖé má nyi porn ǎ kpɔm kpɔ́n",
-      "propuesta": "Un má masturbate hwenu Un má ɖò sinema ɖé má nyi porn ǎ kpɔm kpɔ́n ǎ"
+      "propuesta": "Un má masturbate hwenu Un má ɖò sinema ɖé má nyi sinema ayɔ̆ tɔn ǎ kpɔm kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -22158,7 +23845,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 703,
       "original": "Un má ce partner sín xɔntɔñ dzɔ ce jí kpɔ́n",
-      "propuesta": "Un má ce partner sín xɔntɔn dzɔ ce jí kpɔ́n ǎ"
+      "propuesta": "Un má ce wañtɔ́ sín xɔntɔn dzɔ ce jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -22186,56 +23873,56 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 707,
       "original": "Un má azɔ́ kpóɖó ce ex kpɔ́n",
-      "propuesta": "Un ma sex blo kpóɖó ex ce kpɔ́n ǎ"
+      "propuesta": "Un ma ayɔ̆ wawá kpóɖó ex ce kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 708,
       "original": "Tso hwenu game ɔ́ dze egɔme ɔ́, Un má belch alo fart kpɔ́n",
-      "propuesta": "Tso hwenu ayihún ɔ́ dze egɔme ɔ́, Un má belch alo fart kpɔ́n ǎ"
+      "propuesta": "Tso hwenu ayihún ɔ́ dze egɔme ɔ́, Un má belch alo wɔ̆n kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 709,
       "original": "Un má fart ɖò swimming pool mɛ kpɔ́n",
-      "propuesta": "Un má fart ɖò swimming pool mɛ kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n ɖò swimming pool mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 710,
       "original": "Un má fart hwenu Un má ɖò nǔ ɖum kpɔ́n",
-      "propuesta": "Un má fart hwenu Un má ɖò nǔ ɖum kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n hwenu Un má ɖò nǔ ɖum kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 711,
       "original": "Un má fart hwenu Un má ɖò exercise blo kpɔ́n",
-      "propuesta": "Un má fart hwenu Un má ɖò exercise blo kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n hwenu Un má ɖò exercise blo kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 712,
       "original": "Un má silent fart ɖe kpɔ́n",
-      "propuesta": "Un má silent fart ɖe kpɔ́n ǎ"
+      "propuesta": "Un má silent wɔ̆n ɖe kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 713,
       "original": "Un má fart bɔ̀ metsɔe de mɛ ɖévò jí kpɔ́n",
-      "propuesta": "Un má fart bɔ̀ metsɔe de mɛ ɖévò jí kpɔ́n ǎ"
+      "propuesta": "Un má wɔ̆n bɔ̀ metsɔe de mɛ ɖévò jí kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
       "lista": "yoNuncaFrases",
       "indice": 714,
       "original": "Un má sexy do ɖò job interview mɛ kpɔ́n",
-      "propuesta": "Un má sexy do ɖò job interview mɛ kpɔ́n ǎ"
+      "propuesta": "Un má sexy do ɖò biabia azɔ́ tɔn mɛ kpɔ́n ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
@@ -22250,6 +23937,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Un má na hook up kpóɖó mɛ ɖé ɖò fí ǎ",
       "propuesta": "Un ma na kísì nú mɛ ɖé ɖò afí é tawun gbeɖé ǎ"
+    },
+    {
+      "ruta": "non_ios/game_data_fon.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Un má na blo sex kpóɖó mɛ ɖé ɖò fí ǎ",
+      "propuesta": "Un má na wa ayɔ̆ kpóɖó mɛ ɖé ɖò fí ǎ"
     },
     {
       "ruta": "non_ios/game_data_fon.json",
