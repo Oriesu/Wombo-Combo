@@ -134,7 +134,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          79
+          133
         ]
       ]
     },
@@ -2617,7 +2617,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 29,
       "original": "80sांत जल्म जालो/जाली आसल्यार सगळ्यांत खुश कोण रावलो आसतलो?",
-      "propuesta": "80 च्या दशकांत जल्म जालो न्हय, तर त्या वेळार जियेलो आसल्यार सगळ्यांत खुश कोण रावलो आसतलो?"
+      "propuesta": "80 च्या दशकांत रावलो/रावली आसतलो तर सगळ्यांत खुश कोण आसतलो?"
     },
     {
       "ruta": "ios/game_data_kok.json",
@@ -2863,12 +2863,334 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 79,
       "original": "publicांत nude कोण जावं शकता?",
       "propuesta": "लोकां मुखार नागो कोण जावंक शकता?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 80,
+      "original": "classांत कोण न्हिदतलो?",
+      "propuesta": "वर्गांत कोण न्हिदतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "एका रातच्या partyंत strangerाक best friend कोण करतलो?",
+      "propuesta": "रातच्या पार्टींत एका अनवळखी मनशाक इश्ट कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "famous कोण जातलो?",
+      "propuesta": "प्रसिद्ध कोण जातलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "casinoांत गिरेस्त जावपाचो प्रयत्न कोण करतलो?",
+      "propuesta": "कॅसिनोंत गिरेस्त कोण जातलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "genital piercing कोण करून घेवूं शकता?",
+      "propuesta": "गुप्तांगांचेर पिअर्सिंग कोण करून घेतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "कोणाचे condoms expire जावपाची सगळ्यांत चड शक्यता आसा?",
+      "propuesta": "कोणाचे कंडोम वापरचे पयलींच जुने जातले?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "चुकून कोणाचें secret कोण उगड करतलो?",
+      "propuesta": "चुकून कोणाचें गुपीत कोण उगड करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "publicांत masturbate कोण करूं शकता?",
+      "propuesta": "लोकां मुखार हस्तमैथुन कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "सगळ्यांत चड masturbate कोण करता आसतलो?",
+      "propuesta": "सगळ्यांत चड हस्तमैथुन कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 91,
+      "original": "हेरांचे birthdays सगळ्यांत चड कोण विसरता?",
+      "propuesta": "हेरांचे वाडदिस कोण विसरतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "partnerाचो birthday कोण विसरतलो?",
+      "propuesta": "आपल्या पार्टनाराचो वाडदीस कोण विसरतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "फकत आठवडोभर वळख आशिल्ल्या मनशाचें नांव tattoo कोण करून घेतलो?",
+      "propuesta": "फकत आठवडोभर वळख आशिल्ल्या मनशाचें नांव टॅटू कोण करून घेतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "पादून «हांव नाशिल्लों/नाशिल्लें» कोण म्हणतलो?",
+      "propuesta": "पादून «हांव न्हय» कोण म्हणतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "adopted आसपाची सगळ्यांत चड शक्यता कोणाची दिसता?",
+      "propuesta": "दत्तक घेतिल्लो आसपाची सगळ्यांत चड शक्यता कोणाची आसा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "brothelाचो VIP customer कोण आसूं शकता?",
+      "propuesta": "वेश्यागृहाचो VIP गिऱ्हायक कोण आसतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "सगळ्यांत व्हड control freak कोण आसा?",
+      "propuesta": "सगळ्यांचेर ताबो दवरपाक कोणाक चड आवडटा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "सगळ्यांत पयलीं arrest कोण जावं शकता?",
+      "propuesta": "सगळ्यांत पयलीं कोणाक अटक जातली?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "partnerाशी unfaithful कोण जावं शकता?",
+      "propuesta": "आपल्या पार्टनाराक कोण फटोवतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "partnerाच्या पैशांचेर कोण जिवूंक शकता?",
+      "propuesta": "पार्टनाराच्या पैशांचेर कोण जियेतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "kiss टाळपांत सगळ्यांत expert कोण आसा?",
+      "propuesta": "किस दिवपाक येता तेन्ना तकली पयस करपांत सगळ्यांत हुशार कोण?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "sugar baby कोण जावं शकता?",
+      "propuesta": "शुगर बेबी कोण जातलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "sexांत submissive रावपाक कोणाक सगळ्यांत चड आवडटलें?",
+      "propuesta": "सेक्सांत दुबळो न्हय, दुसऱ्याच्या ताब्यांत रावपाक कोणाक चड आवडटलें?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "secretly सगळ्यांत kinky कोण आसा?",
+      "propuesta": "गुपीतपणान सगळ्यांत विचित्र लैंगिक आवडी कोणाक आसतल्यो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "«Squid Game»ांत कोण survive करतलो?",
+      "propuesta": "«Squid Game»ांत कोण जियेतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "photo upload करतना हेर सगळे वायट दिसतात हें कोणाच्या लक्षांतच येवचें ना?",
+      "propuesta": "हेर सगळे वायट दिसले तरी सोशल मिडियाचेर फोटो कोण घालतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "आयज हांगा आयिल्ल्या खातीर parents सगळ्यांत चड कोणाक ओरडतले?",
+      "propuesta": "आयज हांगा आयिल्ल्या खातीर आवय-बापूय कोणाक ख्यास्त दितले?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "messageाक दोन आठवड्यांनी reply कोण दितलो?",
+      "propuesta": "मेसेजाक जाप दिवपाक दोन आठवडे कोण लायतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "तूं toilet धरून ओकारी करतना मजत कोण करतलो?",
+      "propuesta": "तूं संडास धरून ओकारी करतना तुका मजत कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "सगळ्यांत व्हड dildo कोणाकडेन आसपाची शक्यता आसा?",
+      "propuesta": "सगळ्यांत व्हड डिल्डो कोणाकडेन आसतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "एखाद्या clubांत entry banned आसपाची सगळ्यांत चड शक्यता कोणाची आसा?",
+      "propuesta": "खंयच्याय क्लबांत भितर सरपाक बंदी कोणाक मेळटली?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "एका दिसांत सगळ्यांत चड फावट sex कोण करूं शकता?",
+      "propuesta": "एका दिसांत सगळ्यांत चड फावटीं सेक्स कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "सगळ्यांत चड pubic hair कोणाचे आसतले?",
+      "propuesta": "गुप्तांगांभोंवतणी सगळ्यांत चड केंस कोणाचे आसतले?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "सगळ्यांत sexy butt कोणाची आसा?",
+      "propuesta": "सगळ्यांत मस्त गांड कोणाची आसा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "जाचे parents भाव-भयण आसात अशी vibe कोण दिता?",
+      "propuesta": "जाची आवय आनी बापूय भाव-भयण आसात अशें कोणाक पळोवन दिसता?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "सगळ्यांत वायट music taste कोणाचो आसा?",
+      "propuesta": "संगीताची सगळ्यांत वायट आवड कोणाची आसा?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "sexual-function problem कोणाक आसपाची सगळ्यांत चड शक्यता आसा?",
+      "propuesta": "लैंगिक कार्यांत अडचणी कोणाक आसतल्यो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "unattractive मनशाबरोबर कोण निजूंक शकता?",
+      "propuesta": "दिसपाक सोबीत नाशिल्ल्या मनशा बरोबर सेक्स कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "better marks खातीर teacherाबरोबर कोण निजूंक शकता?",
+      "propuesta": "चड गुण मेळोवपाक शिक्षकाबरोबर सेक्स कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "unplanned pregnancy जावपाची सगळ्यांत चड शक्यता कोणाची आसा?",
+      "propuesta": "नियोजन नासतना कोण गरोदर जातलो वा दुसऱ्याक गरोदर करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "आपलो reality show कोणाक मेळूं शकता?",
+      "propuesta": "आपलो रिअॅलिटी शो कोणाक मेळटलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "relationship सगळ्यांत पयलीं कोण सोंपोवतलो?",
+      "propuesta": "आपल्या पार्टनारा बरोबर नातें कोण पयलीं सोंपोवतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "आय रातीं toilet आनी ओकारीबरोबर कोणाचो शेवट जातलो?",
+      "propuesta": "आय रातीं शेवटाक ओकारी कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "farmार काम करपाची सगळ्यांत चड शक्यता कोणाची आसा?",
+      "propuesta": "शेतार काम कोण करतलो?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "clubांत वचूनय अजिबात dance न करपी कोण?",
+      "propuesta": "क्लबांत वचून नाचचो ना तो कोण?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "सगळ्यांत चड porn कोण पळयता?",
+      "propuesta": "सगळ्यांत चड पॉर्न कोण पळयता?"
+    },
+    {
+      "ruta": "ios/game_data_kok.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 133,
+      "original": "exाबरोबर परत patch-up कोण करतलो?",
+      "propuesta": "आपल्या एक्साकडेन परत कोण वचतलो?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    80
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
