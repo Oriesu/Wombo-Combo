@@ -1,1 +1,1 @@
-game_data_en_world.json
+game_data_es_ANDINO.json
