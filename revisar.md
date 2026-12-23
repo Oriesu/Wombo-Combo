@@ -124,6 +124,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          125
+        ]
       ]
     },
     "non_ios": {}
@@ -1696,12 +1702,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 178,
       "original": "Andate tutti a una festa: chi si addormenta per primo, chi finisce in intossicazione alcolica e chi si fa la persona che ha organizzato la festa?",
       "propuesta": "Andate tutti a una festa: chi si addormenta per primo, chi si prende un'intossicazione da alcol e chi va a letto con chi ha organizzato la festa?"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ti rovescia addosso un contenitore pieno d'acqua",
+      "propuesta": "---- ti rovescia addosso l'acqua di un recipiente"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Balla un tango con ----.",
+      "propuesta": "Balla la salsa con ----."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Tutti gli altri giocatori ti danno uno schiaffo sulla parte del corpo che vogliono oppure fanno uno squat per ogni giocatore",
+      "propuesta": "Tutti gli altri giocatori ti danno uno schiaffo a testa sulla parte del corpo che preferiscono, oppure fai tu uno squat per ogni altro giocatore"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Commenta 'Madonna che HOT' sotto la prima foto che vedi aprendo Instagram",
+      "propuesta": "Commenta 'Madonna, che schianto!' sotto la prima foto che vedi aprendo Instagram"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "Fai ai tuoi amici una masterclass su come trovare il clitoride",
+      "propuesta": "Fai ai tuoi amici una lezione su come trovare il clitoride"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Dai un bacio veloce alla persona più grande",
+      "propuesta": "Dai un bacio veloce alla persona più anziana"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Fai lo spelling della parola 'kayak' al contrario. Se fallisci, bevi un bicchiere d'acqua; se ci riesci, fai lo stesso",
+      "propuesta": "Scandisci le lettere della parola 'kayak' al contrario. Se fallisci, bevi un bicchiere d'acqua; se ci riesci, fai lo stesso"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "Dichiara il tuo amore alla prima chat WhatsApp della lista, esclusi familiari e gruppi",
+      "propuesta": "Dichiara il tuo amore alla prima persona nella lista delle chat di WhatsApp, esclusi familiari e gruppi"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Fai lo spelling del tuo nome al contrario. Se sbagli, ricomincia",
+      "propuesta": "Scandisci le lettere del tuo nome al contrario. Se sbagli, ricomincia"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "Per 2 turni, tu e il giocatore di fronte fate le sfide l'uno dell'altro",
+      "propuesta": "Per 2 turni, tu e il giocatore di fronte a te dovete fare entrambe le sfide, sia la tua sia la sua"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Il gruppo sceglie a chi devi mandare in DM 'Ci vediamo?'",
+      "propuesta": "Il gruppo sceglie a chi devi mandare un messaggio privato con scritto 'Ci vediamo?'"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 113,
+      "original": "Scegli due persone per un bacio a tre",
+      "propuesta": "Scegli due persone per darvi un bacio a tre"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "Manda 'Credo che stasera farò un threesome' e poi 'Ops, persona sbagliata' alla persona scelta da ----",
+      "propuesta": "Manda 'Credo che stasera farò sesso a tre' e poi 'Ops, persona sbagliata' alla persona scelta da ----"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 121,
+      "original": "Manda un messaggio proponendo di fare sesso alla terza persona nella tua lista WhatsApp",
+      "propuesta": "Manda alla terza persona nella lista delle chat di WhatsApp un messaggio in cui proponi di fare sesso"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "Manda una richiesta di follow a un profilo Instagram privato scelto dagli altri. Se ti accetta prima della fine della partita, scegli qualcuno che faccia un'imitazione",
+      "propuesta": "Manda una richiesta per seguire un profilo privato su Instagram scelto dagli altri. Se ti accetta prima della fine della partita, scegli qualcuno che faccia un'imitazione"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    126
   ]
 }
 <!-- AUDIT-END -->
