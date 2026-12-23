@@ -347,7 +347,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 234,
       "original": "Name 3 things more real than the boobs you see on reality TV",
-      "propuesta": "Name 3 things more real than the boobs you see on Love Island"
+      "propuesta": "Name 3 things more real than the boobs you see on reality dating shows"
     },
     {
       "ruta": "ios/game_data_en_FK.json",
@@ -1754,7 +1754,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 234,
       "original": "Name 3 things more real than the boobs you see on reality TV",
-      "propuesta": "Name 3 things more real than the boobs you see on Love Island"
+      "propuesta": "Name 3 things more real than the boobs you see on reality dating shows"
     },
     {
       "ruta": "non_ios/game_data_en_FK.json",
