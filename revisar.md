@@ -174,7 +174,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          239
+          251
         ]
       ]
     },
@@ -1510,12 +1510,26 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 236,
       "original": "Dungo spēlētājam pa labi vienu dziesmu, izmantojot tikai “la-la”. Ja uzmin, tagad ir viņa kārta dungot.",
       "propuesta": "Dungo spēlētājam pa labi vienu dziesmu, izmantojot tikai skaņu «ka». Ja uzmin, tagad ir viņa kārta dungot."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Tu un ---- ejat pa improvizētu mēli kā modes skatē. Kurš uzstājas sliktāk, pilda kompānijas izvēlētu uzdevumu.",
+      "propuesta": "Tu un ---- ejat pa improvizētu podiumu kā modes skatē. Kurš uzstājas sliktāk, pilda kompānijas izvēlētu uzdevumu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Nepaveicās: izpildi #### burpijus",
+      "propuesta": "Nu gan ieberzies: izpildi #### burpijus."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    240
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
