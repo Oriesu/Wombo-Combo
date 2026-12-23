@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -189,12 +189,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 68,
       "original": "לציין 3 סיבות משכנעות למה אוראלי לא נחשב בגידה",
       "propuesta": "לציין 3 סיבות משכנעות למה סקס אוראלי לא נחשב בגידה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "לציין 3 דרכים לדעת שזה נכנס עמוק מדי",
+      "propuesta": "לציין 3 דרכים לדעת שזה נכנס ממש עמוק"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "לציין 3 משפטים טיפוסיים של ברמן שמוזג בירה",
+      "propuesta": "לציין 3 משפטי פתיחה טיפוסיים של פלרטטן/ית"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "לציין 3 מקומות שאליהם היית מכניס/ה את הפין שלך הלילה",
+      "propuesta": "לציין 3 מקומות שבהם בכוונתך להכניס את הזין שלך הלילה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "לציין 3 רגעים מתאימים לצלם בהם ניוד שלך",
+      "propuesta": "לציין 3 רגעים מתאימים לצלם בהם תמונת עירום שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "לציין 3 מותגים שמתחילים באות ג׳",
+      "propuesta": "לציין 3 מדינות שמתחילות באות ג׳"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "ציינו 3 דברים נוראים כמו לעשות קקי ואז לגלות שאין נייר טואלט",
+      "propuesta": "לציין 3 דברים נוראים כמו לחרבן ואז לגלות שאין נייר טואלט"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "לציין 3 סיבות לקחת חמאה לדייט הבא מאפליקציית היכרויות",
+      "propuesta": "לציין 3 סיבות לקחת חמאה לדייט הבא שלך מטינדר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "לציין 3 סיבות להסתיר ממישהו את הסטוריז שלך",
+      "propuesta": "לציין 3 סיבות להסתיר ממישהו את הסטוריז שלך באינסטגרם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "לציין 3 סיבות לפתוח חשבון OnlyFans",
+      "propuesta": "לציין 3 סיבות לפתוח חשבון אונליפאנס"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "לציין 3 סיבות להפוך למוכר/ת צמידים זמניים בחוף",
+      "propuesta": "לציין 3 סיבות לעבוד באופן זמני במכירת צמידים בשוק על החוף"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "לציין 3 סיבות שה-OnlyFans של השחקן משמאלך יעוף",
+      "propuesta": "לציין 3 סיבות שחשבון האונליפאנס של השחקן/ית משמאלך יכול להצליח בגדול"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "לציין 3 סיבות להשאיר את ההודעה שלך על seen",
+      "propuesta": "לציין 3 סיבות שמישהו יקרא את ההודעה שלך ולא יענה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "לציין 3 סיבות לחצות את הכביש לצד השני",
+      "propuesta": "לציין 3 סיבות לצאת עם מישהו או מישהי מאותו המין שלך"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
