@@ -187,6 +187,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          91
+        ]
       ]
     }
   },
@@ -4887,12 +4893,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Kalian pergi party bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa tidur dengan tuan rumah?",
       "propuesta": "Kalian pergi ke pesta bareng: siapa tidur duluan, siapa keracunan alkohol, dan siapa berhubungan seks dengan tuan rumah?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "Biarkan ---- memberi cupang di mana pun dia mau atau minum 3 teguk",
+      "propuesta": "Biarkan ---- memberi cupang di mana pun dia mau. Kalau dia nggak melakukannya, kamu minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "Kamu dan ---- berdiri saling membelakangi dan pura-pura phone sex. Kalau grup nggak puas, kalian berdua minum 3 teguk",
+      "propuesta": "Kamu dan ---- berdiri saling membelakangi dan pura-pura melakukan seks lewat telepon. Kalau grup nggak puas, kalian berdua masing-masing minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- dan kamu buat 5 squat serempak sambil berpegangan tangan. Setiap turun, bilang 'oh, iya'",
+      "propuesta": "----, ---- dan kamu jongkok lalu berdiri 5 kali serempak sambil berpegangan tangan. Setiap turun, bilang 'oh, iya'"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "Breakdance atau minum 2 teguk",
+      "propuesta": "Tunjukkan gerakan breakdance atau minum 2 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "Joget berpasangan dengan ---- mengikuti lagu yang semua orang tahu. Kalau salah satu menolak, minum 2 teguk",
+      "propuesta": "Menarilah tango dengan ----. Siapa yang menolak harus minum 2 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Minum sebanyak jumlah gelas kosong di meja",
+      "propuesta": "Minum sebanyak jumlah gelas kosong di meja dalam tegukan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Minum satu shot dari pusar ---- atau minum 3 teguk",
+      "propuesta": "Minum segelas kecil minuman keras dari pusar ---- atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Minum satu shot cuka",
+      "propuesta": "Minum segelas kecil cuka"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Cium pemain dengan gender yang sama atau minum 3 teguk",
+      "propuesta": "Cium pemain yang berjenis kelamin sama denganmu atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Setiap pemain memilih bahan yang harus dikandung minuman Anda berikutnya.",
+      "propuesta": "Setiap pemain memilih satu bahan yang harus ada dalam minumanmu berikutnya."
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Setiap pemain lain boleh menggigit satu bagian tubuhmu pilihannya. Yang menolak minum 3 teguk. Jangan keterlaluan",
+      "propuesta": "Setiap pemain lain harus menggigit satu bagian tubuhmu pilihannya. Yang menolak minum 3 teguk. Jangan keterlaluan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Setiap pemain lain boleh menampar satu bagian tubuhmu pilihannya. Atau kamu boleh minum 1 teguk untuk setiap pemain",
+      "propuesta": "Setiap pemain lain menampar satu bagian tubuhmu pilihannya sekali, atau kamu harus minum 1 teguk untuk setiap pemain lain"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Setiap pemain lain boleh menjilat satu bagian tubuhmu pilihannya. Yang menolak minum 3 teguk. Jangan keterlaluan",
+      "propuesta": "Setiap pemain lain harus menjilat satu bagian tubuhmu pilihannya. Yang menolak minum 3 teguk. Jangan keterlaluan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "Nyanyikan reff sebuah lagu. Kalau yang lain nggak kenal, minum 3 teguk",
+      "propuesta": "Nyanyikan bagian ulangan dari sebuah lagu. Kalau yang lain nggak kenal, minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Buka Instagram dan komentari foto pertama yang muncul dengan 'Damn, HOT'",
+      "propuesta": "Buka Instagram dan komentari foto pertama yang muncul dengan 'Wih, SEKSI!'"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Wildcard! Tantang siapa pun di grup dengan tantangan pilihanmu",
+      "propuesta": "Kartu bebas! Tantang siapa pun di grup dengan tantangan pilihanmu"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Pilih satu story secara acak lalu balas dengan apa pun yang ditentukan grup atau minum 3 teguk",
+      "propuesta": "Pilih satu cerita di media sosial secara acak lalu balas dengan apa pun yang ditentukan grup atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Setiap kali ada pemain perempuan mau ke toilet, gendong dia pergi dan kembali atau minum 3 teguk",
+      "propuesta": "Setiap kali ada pemain perempuan mau ke toilet, gendong dia di punggung untuk pergi dan kembali atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Ceritakan lelucon paling ofensif yang kamu tahu atau minum 2 teguk",
+      "propuesta": "Ceritakan lelucon paling menyinggung yang kamu tahu atau minum 2 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Kasih masterclass ke teman-teman tentang cara menemukan klitoris",
+      "propuesta": "Kasih teman-teman pelajaran tingkat ahli tentang cara menemukan klitoris"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Cium singkat semua pemain dengan gender yang sama atau minum 3 teguk",
+      "propuesta": "Cium singkat semua pemain yang berjenis kelamin sama denganmu atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Cium singkat semua pemain dengan gender berbeda atau minum 3 teguk",
+      "propuesta": "Cium singkat semua pemain yang berjenis kelamin berbeda denganmu atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Buka profil orang biasa pertama yang muncul di Instagram lalu like 5 fotonya atau minum 3 teguk",
+      "propuesta": "Sukai 5 foto dari orang biasa pertama yang muncul di Instagram atau minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "Sambil berdiri, masukkan tangan di bawah lutut dan coba sentuh hidung. Kalau nggak kuat 6 detik, kamu nggak perlu minum selama 3 ronde berikutnya",
+      "propuesta": "Sambil berdiri, masukkan tangan di bawah lutut dan coba sentuh hidung. Kalau nggak kuat 6 detik, kamu nggak boleh minum selama 3 ronde berikutnya"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Nyatakan cinta di chat pribadi pertama WhatsApp-mu, bukan keluarga dan bukan grup, atau minum 4 teguk",
+      "propuesta": "Nyatakan cinta kepada orang pertama dalam daftar percakapan pribadi WhatsApp-mu, kecuali keluarga atau grup, atau minum 4 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "Biarkan ---- upload story dari akun Instagram-mu. Jangan hapus sampai permainan selesai",
+      "propuesta": "Biarkan ---- mengunggah cerita dari akun Instagram-mu. Jangan hapus sampai permainan selesai"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Biarkan ---- memegang bokongmu selama 7 detik. Kalau salah satu menolak, minum 3 teguk",
+      "propuesta": "Biarkan ---- memegang bokongmu selama 7 detik. Siapa yang menolak harus minum 3 teguk"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "Tantang ---- teriak 'MIIINUUUM!' selama mungkin. Yang berhenti duluan minum 3 teguk",
+      "propuesta": "Tantang ---- teriak 'BIIIR!' selama mungkin. Yang berhenti duluan minum 3 teguk"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    92
   ]
 }
 <!-- AUDIT-END -->
