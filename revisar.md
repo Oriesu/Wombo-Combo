@@ -230,6 +230,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          65
+        ]
       ]
     }
   },
@@ -12413,12 +12419,173 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Soki bokeyi soirée: nani akolala liboso, nani akokota coma éthylique mpe nani akosiba na moto abongisaki soirée?",
       "propuesta": "Soki bokeyi soirée: nani akolala liboso, nani akozwa coma éthylique mpe nani akosiba na moto oyo abongisaki soirée?"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- asengeli kosala yo suçon na eteni ya nzoto oyo aponi, to mela ba gorgées 3",
+      "propuesta": "---- asengeli kosala yo suçon na eteni ya nzoto oyo aponi. Soki asali yango te, yo mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "---- asengeli kosopela yo récipient moko ya mai likolo",
+      "propuesta": "---- asengeli kosopela yo mai nyonso ya récipient moko likolo"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "---- apona zone moko mpe ---- apona position moko. Tikala na zone mpe position wana tour mobimba, balatisa mpe babongisa yo ndenge groupe elingi, to mela ba gorgées 4",
+      "propuesta": "---- apona esika moko mpe ---- apona position moko. Tikala wana na position wana ngala mobimba, na bilamba mpe biloko oyo basani mosusu baponi, to mela ba gorgées 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- atuna yo motuna na litoyi. Yanola na mongongo makasi mpo bato nyonso bayoka réponse. Moto oyo alingi koyeba motuna amela ba gorgées 5; yebisa ye na litoyi",
+      "propuesta": "---- atuna yo motuna na litoyi. Yanola na mongongo makasi mpo bato nyonso bayoka eyano. Mosani oyo alingi koyeba motuna amela ba gorgées 5; yebisa ye motuna na litoyi"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- mpe yo bozongisana mokongo mpe bosala lokola bozali kosala sexe par téléphone. Soki groupe endimi te, bomela ba gorgées 3",
+      "propuesta": "---- mpe yo bopesa mokongo na mokongo mpe bosala lokola bozali kosiba na téléphone. Soki groupe endimi te, bomela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- mpe yo bosala squats 5 na rythme moko ntango bosimbani maboko. Mbala nyonso bokiti, boloba 'oh, ee'",
+      "propuesta": "----, ---- mpe yo bofanda mpe botelema mbala 5 na rythme moko ntango bosimbani maboko. Mbala nyonso bokiti, boloba 'oh, ee'"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 19,
+      "original": "Bina ndombolo to mela ba gorgées 2",
+      "propuesta": "Bina Macarena to mela ba gorgées 2"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 23,
+      "original": "Mela ba gorgées 2 sans kosalela maboko. Soki okosi, mela 4 ya punition",
+      "propuesta": "Mela ba gorgées 2 kozanga kosalela maboko. Soki obungi, mela 4 ya punition"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Mela shot na nombril ya ----, to mela ba gorgées 3",
+      "propuesta": "Mela shot na mototu ya ----, to mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 29,
+      "original": "Mela gorgée moko sans maboko",
+      "propuesta": "Mela gorgée moko kozanga maboko"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "Pesa moto moko ya groupe kiss secondes 5",
+      "propuesta": "Pesa moto moko ya groupe lipwepwe secondes 5"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 31,
+      "original": "Pesa moto oyo groupe eponi kiss to mela ba gorgées 4",
+      "propuesta": "Pesa moto oyo groupe eponi lipwepwe to mela ba gorgées 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "Pesa mosani ya genre moko na yo kiss to mela ba gorgées 3",
+      "propuesta": "Pesa lipwepwe na mosani oyo azali mwasi lokola yo to mobali lokola yo to mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Pesa ---- kiss na mokongo mpe sala dessin na monoko. Soki osali te to akoki koyeba dessin te, mela ba gorgées 3",
+      "propuesta": "Pesa ---- lipwepwe na mokongo mpe sala dessin na monoko. Soki osali te to ayebi dessin te, mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Mosani mokomoko aponaka eloko oyo esengeli kozala na masanga na yo ya nsima.",
+      "propuesta": "Mosani mokomoko apona ingrédient oyo esengeli kozala na masanga na yo ya nsima."
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Basani mosusu nyonso basengeli kobeta yo mbata na eteni ya nzoto oyo baponi, to mela gorgée 1 mpo na mosani nyonso",
+      "propuesta": "Basani mosusu nyonso basengeli kobeta yo mbata na eteni ya nzoto oyo baponi, to yo mela gorgée moko mpo na mosani mokomoko"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "Bobongola photo ya profil na WhatsApp mpo na butu mobimba na photo oyo basani mosusu baponi, to mela ba gorgées 4",
+      "propuesta": "Bongola photo ya profil na yo na WhatsApp mpo na butu mobimba na photo oyo basani mosusu baponi, to mela ba gorgées 4"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "Kanga miso mpe tika moto apesa yo kiss. Kanisa nani azalaki, to mela ba gorgées 3",
+      "propuesta": "Kanga miso mpe tika moto apesa yo lipwepwe. Kanisa nani azalaki, to mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "Yebisa secret ya mosani mosusu, to mela ba gorgées 3",
+      "propuesta": "Yebisa sekele ya mosani mosusu, to mela ba gorgées 3"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Yebisa anecdote moko mpo na yo. Basani basengeli kokata soki ezali solo to lokuta. Soki majorité ezwi, mela ba gorgées 2; soki te, baoyo bakosi bamela",
+      "propuesta": "Yebisa lisolo moko mpo na yo. Basani basengeli kokata soki ezali solo to lokuta. Soki mingi bazwi eyano, yo mela ba gorgées 2; soki te, baoyo bazwi eyano te bamela"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "Yebisa moko ya ba rêves érotiques na yo",
+      "propuesta": "Yebisa moko ya bandoto na yo oyo ozwi orgasme ntango olali"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "Pesa baninga na yo masterclass ya ndenge ya kozwa clitoris",
+      "propuesta": "Lakisa baninga na yo malamu mpenza ndenge ya kozwa esongo (clitoris)"
+    },
+    {
+      "ruta": "non_ios/game_data_ln.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "Kanga loboko ya mosani ya mopanzi na yo ya mobali tii tour na yo ekoya lisusu, to mela ba gorgées 4",
+      "propuesta": "Simba loboko ya mosani oyo azali na droite na yo tii ngala na yo ezonga, to mela ba gorgées 4"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    66
   ]
 }
 <!-- AUDIT-END -->
