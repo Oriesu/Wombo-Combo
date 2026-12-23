@@ -190,6 +190,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          199
+        ]
       ]
     },
     "non_ios": {}
@@ -9014,12 +9020,1223 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "ߝߊߙߌߞߏߟߏ ߕߊߊߡߊߛߌߢߏߟߎ ߟߊ ߟߊߓߊߢ߭! ߞߊߝߏ ߓߋߋ ߞߊ ߓߊߜ߭ߊߣ ߛߊߓߊ ߘߊߣߝߊߟߎ ߕߏߏ ߛߋߓߋߣ ߞߊߝߏ ߥߋߙߋ ߡߊ. ߞߊߝߏ ߓߋߋ ߓߋ ߊ ߕߊ ߕߊ, ߡߌߣߌߕ ߞߌߟߌߢ߭ ߞߊ ߓߊߜ߭ߊߣߟߎ ߟߏߢ߭ ߣߌ ߕߊߊߡߊߛߌߢߏߟߎ ߘߏߙߏߢ߭ ߦߋ. ߖߊߊߓߌ ߢߎߡߊ ߓߋߋ ߞߏߏߟߊ, ߡߏߏ ߥߋߙߋ ߞߊ ߕߊߊߡߊߛߌߢߏߟߎ ߞߋ. ߞߊߝߏ ߡߌߣ ߦߋ ߓߊߜ߭ߊߣ ߗߊߡߊߢ߭ ߟߏߢ߭, ߏ ߓߋ ߛߋ ߛߏߕߏ ߕߎߟߏߢ߭ ߣߊ. ߣߌ ߖߊߕߋ ߞߊߊߢߊߣߕߊ, ߊ ߞߋ ߞߏߞߎߙߊ ߣߌ ߓߊߜ߭ߊߣ ߞߎߙߊ ߛߊߓߊ ߦߋ.",
       "propuesta": "ߝߊ߬ߘߌߞߏߟߏ ߕߊߊߡߊߛߌߢߏߟߎ ߟߊ ߟߊߓߊ߲! ߞߊߝߏ ߓߍ߯ ߞߊ߬ ߘߊߒߕߊ߲ ߛߓߊ߬ ߘߊߣߝߊߟߎ ߕߐ߮ ߛߋߓߋߣ ߞߊߝߏ ߥߋߙߋ ߡߊ. ߞߊߝߏ ߓߍ߯ ߓߍ߫ ߊ߬ ߕߊ ߕߊ߸ ߡߣߌߕߌ ߞߋߟߋ߲ ߞߊ߬ ߘߊߒߕߊ߲ߟߎ ߟߐ߲߫ ߣߌ ߕߊߊߡߊߛߌߢߏߟߎ ߘߏߙߏ߲ ߦߋ. ߖߋ߬ߓߌ߬ ߢߎߡߊ ߓߍ߯ ߞߏߏߟߊ߸ ߡߐ߱ ߥߋߙߋ ߞߊ߬ ߕߊߊߡߊߛߌߢߏߟߎ ߞߋ. ߞߊߝߏ ߡߍ߲ ߦߋ ߘߊߒߕߊ߲ ߗߊߡߊ߫ ߟߐ߲߫߸ ߏ ߓߍ߫ ߛߋ ߛߐ߬ߘߐ߲߬ ߕߏߟߏ߲ ߣߊ. ߣߌ ߖߊߕߋ ߞߊߊߢߊߣߕߊ߸ ߊ߬ ߞߍ߫ ߞߏߞߎߙߊ ߣߌ ߘߊߒߕߊ߲ ߞߎߙߊ ߛߓߊ߬ ߦߋ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "ߕߏߎߙ ߟߊ, ߊߟߌ ߓߋߋ ߦߋ ߝߋߢ߭ ߞߌߟߌߢ߭ ߝߏ ߊߟߌ ߡߊ ߊ ߞߋ ߊߓߊߘߊ.",
+      "propuesta": "ߊߟߎ߫ ߓߍ߯ ߦߋ߫ ߝߋ߲ ߞߋߟߋ߲ ߝߐ߫ ߞߋߟߋ߲-ߞߋߟߋ߲߸ ߊߟߎ߫ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߞߍ߫. ߕߏߟߏ߲ߠߊ ߟߎ߬ ߡߍ߲ ߠߎ߬ ߦߋ߫ ߊ߬ ߞߍ߫߸ ߊ߬ߟߎ߬ ߞߊ߬ ߊ߬ߟߎ߬ ߓߟߏ ߟߎ߬ ߞߙߐߕߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߡߋߣ ߊ ߓߋ ߝߏ ߒߕߋ ߡߊ ߞߏ ߒ ߕߊ ߞߊ ߡߌߛߋߣ ߣߋߣߋ",
+      "propuesta": "ߡߐ߱ ߛߌ߫ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ ߒ ߡߊ߫ ߞߏ߫ ߒ ߠߊ߫ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߞߊ߬ ߡߌߛߋ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߡߋߣ ߊ ߓߋ ߝߏ ߞߏ ߒ ߓߋ ߙߏߣߝߟߋߙ ߣߋߣߋ",
+      "propuesta": "ߡߐ߱ ߛߌ߫ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ ߒ ߡߊ߫ ߞߏ߫ ߒ ߓߍ߫ ߙߏ߲ߝߟߋߙ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 3,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߡߋߣ ߊ ߓߋ ߒ ߢߌߣߌ ߞߊ ߛߎߡߊߦߊ ߓߊߙߌߛߊ ߒ ߓߋ ߕߊߊ ߕߋߟߌ ߞߏߛߋߓߋ ߣߋߣߋ",
+      "propuesta": "ߡߐ߱ ߛߌ߫ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߢߣߌ ߒ ߝߍ߬ ߞߊ߬ ߛߎߡߊߦߊ ߓߊߏ߬ ߒ ߕߎ߲ ߓߍ߫ ߕߊ߯ ߕߋߟߌ ߞߐߛߓߍ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "ߒ ߡߊߢ߭ ߒ ߕߋߟߋߝߏߣߏߏ ߓߋߣ ߕߏߌߟߋߕ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߣߍ߰ߖߟߎ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߓߋ߲ ߢߍ߲߮ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 5,
+      "original": "ߒ ߞߊ ߗߏߣߘߏߡ ߡߊ ߗߌ ߊߓߊߘߊ",
+      "propuesta": "ߒ ߞߊ߬ ߞߏ߲ߘߏߡߏ߯ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߗߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "ߒ ߕߋߣߊ ߡߏߏ ߛߌ ߛߎߡߓߎ ߦߊߣ ߊߓߊߘߊ",
+      "propuesta": "ߒ ߕߍ߫ ߘߌ߫ ߡߐ߱ ߛߌ߫ ߛߎ߲ߓߎ߫ ߦߊ߲ ߤߓߊߘߊ߲߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "ߒ ߕߋߣߊ ߡߏߏ ߡߌߣ ߓߋ ߒ ߞߌߣߌߣߝߋ ߛߎߡߓߎ ߊߓߊߘߊ",
+      "propuesta": "ߒ ߕߍ߫ ߘߌ߫ ߡߐ߱ ߡߍ߲ ߓߍ߫ ߒ ߞߌߣߌ߲ߝߍ߬ ߛߎ߲ߓߎ߫ ߤߓߊߘߊ߲߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "ߒ ߓߎߞߊ ߡߏߏߟߎ ߖߎߘߜ߭ߋ ߎ ߟߊ ߕߊߛߕߋ ߞߏߛߏߏ",
+      "propuesta": "ߒ ߕߍ߫ ߡߐ߱ ߟߎ߬ ߖߊߟߊߦ ߝߋ߲ ߡߍ߲ ߠߎ߬ ߞߊ߬ ߘߌ ߊ߬ߟߎ߬ ߦߋ߫ ߞߏߛߏ߯."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "ߒ ߓߎߞߊ ߕߏߌߟߋߕ ߘߊߊ ߕߏ ߘߊߦߋߟߋߟߋߣ ߒ ߥߊߙߊ",
+      "propuesta": "ߒ ߕߍ߫ ߢߍ߲߮ ߘߊ ߟߊ߫ ߘߊߦߋߟߋߟߋ߲ ߒ ߓߏ߲ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߙߌߜ߭ߏ ߘߊ ߢߍߟߍ߲ ߛߌߢߍ߲ ߗߊߡߊ߲ ߞߊ߬ ߘߡߎߣߌ ߞߎߙߊߥߵ ߓߐ ߡߊߞߣߐ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߙߌߜ߭ߏ ߘߊ ߟߐ߬ ߛߋ߲߬ߧߊ߫ ߗߊߡߊ߲ ߞߊ߬ ߘߊߥߎ߲ߠߌ߲ ߞߎߙߊ ߡߊߞߏߣߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߡߎߣߌ ߞߍ߫ ߘߙߞߊ ߟߊ ߛߜ߭ߐߡߘߊ ߖߐߣߊ߫ ߥߊ߯ߕߌ ߡߌߣߊ ߡߐ߬ߜ߭ߐ ߥߙߍߥߵ ߞߎ߲߬ ߓߋ߫ ߞߊ߬ ߥߊ߯ߕߌ ߘߊߡߌ߬ߣߍ߬ ߞߊ߬ ߓߊ߲.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߓߊ߲߫ ߞߊ߬ ߓߋߌߜ߭ߣߋߕ ߘߊߥߎ߲߬ ߛߏߜ߭ߏߡߊߘߊ ߖߏ߯ߣߊ ߝߍ߬ ߟߐ߯ߕߍ ߡߍ߲ ߣߊ߬ ߡߐ߱ ߟߎ߬ ߕߏ߯ߟߎ ߕߎ߲ ߦߋ߫ ߕߋߟߋ ߘߊߡߌ߬ߣߍ߬ ߞߊߓߊ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "ߒ ߡߊߢ߭ ߓߊߣ ߔߏߟߌߗߋ ߔߏߛߕߋ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߓߊ߲߫ ߔߏߟߌߗߋ ߔߏߛߕߋ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "ߒ ߡߊߢ߭ ߗߊߡߔߌߣߜ߭ ߞߋ ߞߎߟߎ ߞߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߗߊߡߔߌ߲ߜ߭ ߞߍ߫ ߞߎߟߎ ߞߊ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "ߣߋ ߡߊ߫ ߛߐ߲߬ ߞߎߞߌߥߵ ߡߊ߬ ߊߓߘߊ ߒ ߡߊ߫ ߤߊߞߟߌߣߊ ߝߕߌߣߌ ߘߐ߫ ߛߙߐ߬ ߒ ߞߎ߲ ߓߋ߫ ߛߐ߲߬ ߡߌ߲ ߡߊ߬.",
+      "propuesta": "ߒ ߡߊ߫ ߛߐ߲߬ ߞߎߞߌ ߟߎ߬ ߡߊ߬ ߊߓߘߊ ߒ ߡߊ߫ ߤߊߞߟߌߣߊ ߝߕߌߣߌ ߘߐ߫ ߛߙߐ߬ ߒ ߞߎ߲ ߓߋ߫ ߛߐ߲߬ ߡߌ߲ ߡߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߥߋߙߋ ߔߙߌߝ߭ߊߕߋ ߔߊߙߕߛ ߞߎߣߛߌߜ߭ߌ ߓߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߥߋߙߋ ߝߊ߬ߘߌ ߜ߭ߎ߲ߘߏ ߦߏߞߏߟߎ ߛߌ߯ߜ߭ߏߟߎ ߓߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "ߒ ߡߊߢ߭ ߔߏߟߌߗߌߋߙ ߘߏߏ ߊߜ߭ߙߋߛߛߋߙ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߔߏߟߌ߯ߛߏ߯ ߘߏ߫ ߜ߭ߏߛߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "ߣߋ ߡߊ߫ \"literally\" ߝߙߊ߬ ߞߏ ߘߐ߫ ߞߊ߲ ߡߌ߲ ߕߋ߫ ߕߌߢߍ ߦߋ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ « ߕߎ߬ߢߊ ߟߊ߫ » ߝߊߙߊ ߞߎߡߊ ߞߊ߲߬ ߡߍ߲ ߕߍ߫ ߕߎ߬ߢߊ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߍ߲ ߘߐ߫ ߟߊߝߌߦߊ ߊ߬ߣߌ߫ ߞߊ߬ ߡߌ߬ߣߍ߬ ߒ ߖߜ߭ߌߦߊ ߟߊ߫ ߏ߬ ߓߴߊ߬ ߦߌ߬ߙߊ߬ ߞߏ߫ ߣߋ ߓߋ߫ ߏߙߋߡߎ ߘߐ߲߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߋ߲ ߘߏ߫ ߝߊߜ߭ߊ ߞߊ߬ ߊ߬ ߘߊߦߋߟߋ ߞߏߞߎߙߊ߸ ߞߊ߬ ߤߊߞߟߌ ߞߏ߫ ߏ ߓߍ߫ ߖߌߙߊ ߒ ߓߍ߫ ߏߙߘߌߣߊߕߋߎߙ ߓߊ߯ߙߊ ߞߋߗߏߜ߭ߏ ߟߐ߲߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "ߒ ߡߊߢ߭ ߥߊߙߌ ߔߊߙߌ ߞߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߥߊߘߌ ߔߊߙߌ ߞߍ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߜ߭ߙߌߝߝߋߙ ߥߊߟߌߡߊ ߡߏߏ ߡߊ ߒߕߋ ߜ߭ߙߌߝߝߋߙ ߛߋߞ߭ ߕߎߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߢߊ߲ߌ ߥߟߊ߫ ߡߐ߱ ߡߊ߫ ߒ ߢߊ߲ߌ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "ߒ ߡߊߢ߭ ߒ ߞߎߣ ߟߊߡߊߜ߭ߊ ߞߊ ߞߋ ߞߏ ߒ ߓߋ ߡߏߏ ߘߏߏ ߟߊߡߋߣ ߣߌ ߒ ߕߋ ߊ ߟߊߡߋߣ ߕߌߢߋ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߞߎ߲ ߟߊߡߊߜ߭ߊ ߞߊ߬ ߞߍ߫ ߞߏ߫ ߒ ߓߍ߫ ߡߐ߱ ߘߏ߫ ߟߊߡߋ߲ ߣߌ߫ ߒ ߕߍ߫ ߊ߬ ߟߊߡߋ߲ ߕߎ߬ߢߊ ߣߊ߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "ߒ ߡߊߢ߭ ߒ ߔߊߙߕߣߋߙ ߛߌߙߌ ߛߋߞ߭ ߕߎߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߛߌߙߌ ߣߌ߫ ߖߎߙߏ߯ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "ߒ ߡߊߢ߭ ߘߊߣߛߋ ߞߋ ߒ ߝߊߙߌߞߏߟߏ ߓߏߟߋߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߐ߲ ߒ ߝߊ߬ߘߌ ߓߏߟߋ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "ߒ ߡߊߢ߭ ߘߊߣߛߋ ߞߋ ߒ ߝߊߙߌߞߏߟߏ ߓߏߟߋߣ ߢߋߣߊߟߊߖߋ ߢߊߊ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߐ߲ ߒ ߝߊ߬ߘߌ ߓߏߟߋ߲ ߢߋߣߊߟߊߖߋ ߢߊ ߣߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߞߏߔߔߏ ߡߌߣ ߣߌ ߊ ߡߊ ߊ ߟߏߢ߭ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߞߏߔߔߏ ߡߍ߲ ߣߌ߫ ߊ߬ ߡߊ߫ ߊ߬ ߟߐ߲߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "ߒ ߡߊߢ߭ ߘߏߟߏ ߞߏߔߔߏ ߟߎߎߟߎ ߞߊ ߗߊ ߡߌߣ ߔߊߙߕߦ ߞߌߟߌߢ߭ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߟߐ߬ ߞߏߔߏ߯ ߟߏ߯ߟߎ߫ ߞߊ߬ ߗߊ ߡߍ߲ ߛߎ ߞߋߟߋ߲ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "ߒ ߡߊߢ߭ ߛ߭ߏߕ ߡߌߣ ߡߌߣ ߕߊߛߎߡߊ ߓߋ ߊ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛ߭ߏߕ ߡߌ߲߬ ߡߍ߲ ߕߊߛߎߡߊ ߓߍ߫ ߊ߬ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߡߌߣ ߊߔߔߊߙߋߌߟ ߘߋߣߕߊߌߙߋ ߓߋ ߊ ߢߌߣ ߣߊ ߛߎߡߓߎ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߊߔߔߊߙߋߌߟ ߘߋ߲ߕߊߌߙߋ ߓߍ߫ ߊ߬ ߢߌ߲ ߣߊ߬ ߛߎ߲ߓߎ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߡߌߣ ߒ ߓߋ ߞߏߣߌߦߊ ߛߎߡߓߎ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߒ ߓߍ߫ ߞߏߣߌߦߊ ߛߎ߲ߓߎ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߍ߲ ߘߐ߫ ߢߣߌ ߜ߭ߎߜ߭ߐߟߌ ߟߊ߫ ߢߐ߲ߜ߭ߐ߲ߘߡߍ ߗߡߊߗߍ ߟߊ߫ ߥߟߊߛߊ߫ ߞߊ߬ ߦߌ߬ߙߊ߬ ߞߏ߫ ߣߋ ߞߎ߲ ߞߊߢߌ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߋ߲ ߘߏ߫ ߢߣߌ Google ߞߊ߲߬ ߢߏ߯ߛߏߛߏ ߗߋߡߊ ߥߊߟߊߛߊ ߞߊ߬ ߖߌߙߊ ߒ ߕߎ߲ ߓߍ߫ ߕߎ߬ߢߊ ߝߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "ߒ ߡߊߢ߭ ߌߣߕߋߙߣߋߕ ߢߌߣߌ ߞߊ ߡߏߏ ߘߙߊߜ߭ߎߋߙ ߗߏߜ߭ߏ ߞߊߟߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߌ߲ߕߍߙߣߍߕߌ ߞߊ߬ ߡߐ߱ ߞߊߣߎ ߗߏ߮ ߢߣߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߖߊߓߌ ߘߐ ߟߊߓߊ߲ ߢߣߌ ߛߊߣߌ ߊ߬ ߞߊ߫ ߓߊ߲߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߋߙߌߋ ߘߏ߫ ߟߊߓߊ߲ ߢߣߌ ߛߊߣߌ ߒ ߓߴߊ߬ ߟߊߖߍ߫ ߞߊ߬ ߓߊ߲߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒߞߊ߫ ߣߜ߭ߍߖߙߎ ߢߣߌ ߞߵߊ߬ ߛߙߐ߬ ߊ ߓߋ߫ ߣߋ ߓߟߏ ߟߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߣߍ߰ߖߟߎ ߢߣߌ ߊ߬ ߕߎ߲ ߓߍ߫ ߒ ߓߟߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "ߒ ߡߊߢ߭ ߌߣߕߋߙߣߋߕ ߢߌߣߌ ߞߊ ߛߋߞ߭ߋ ߏߙߊߟ ߞߋ ߞߊ ߢߌ ߗߏߜ߭ߏ ߞߊߟߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߌ߲ߕߍߙߣߍߕߌ ߢߣߌ ߞߊ߬ ߛߋߞߛߋ ߏߙߊߟ ߞߍ߫ ߞߊ߬ ߢߌ ߗߏ߮ ߞߊߟߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "ߒ ߡߊߢ߭ ߒ ߦߋߙߋ ߕߏߏ ߢߌߣߌ Google ߞߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߕߐ߮ ߢߣߌ Google ߞߊ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "ߒ ߡߊߢ߭ ߓߏߟߌ ߞߋ ߞߋߣߋߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߐߡߊߕߊ߮ ߞߍ߫ ߞߣߍߡߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "ߒ ߡߊߢ߭ ߓߏߟߌ ߞߋ ߔߟߊߜ߭ߋ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߐߡߊߕߊ߮ ߞߍ߫ ߔߟߊߜ߭ߋ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "ߕߏߌߟߋߕߕߋ ߖߌ ߡߊ ߓߏߣ ߒ ߞߊߣ ߓߏߟߌ ߞߏߏߟߊ ߊߓߊߘߊ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߐߡߊߕߊ߮ ߞߍ߫ ߞߊ߬ ߢߍ߲߮ ߖߌ ߓߏ߲ ߒ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "ߣߋ ߡߊ߫ ߖߊ߬ߕߋߓߐ ߊߓߘߊ ߒ ߞߊߞߊ߲ ߞߊ߬ ߖߊߕߋߓߐ ߡߌ߲ ߡߌ߬ߣߍ߬ ߒ ߞߊߞߊ߲ ߞߊ߬ ߖߊߕߋߓߐ ߢߎߡߊ߲ ߛߙߐ߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߣߏߕߋ ߡߌߛߋ߲ ߡߍ߲ ߒ ߡߊߞߏ ߓߍ߫ ߊ߬ ߟߊ߫ ߞߊ߬ ߛߋ߫ ߖߊߕߋ ߞߊ߬ ߓߏ ߣߏߕߋ ߢߌߡߊ ߢߣߌ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "ߒ ߡߊߢ߭ ߔߏߛߌߕߌߏߣ ߦߋߟߋߡߊ ߛߋߞ߭ ߕߎߡߊ ߗߙߊߡߔߋ ߞߏߛߏߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߔߏߛߌߕߌߏ߲ ߡߊߝߊ߬ߟߋ߲߬ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ ߗߙߊߡߔߋ ߞߏߛߏ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "ߒ ߡߊߢ߭ ߗߏߣߕߊߗߕ ߕߏߏ ߦߋߟߋߡߊ ߞߊ ߊ ߌߘߋߣߕߌߕߋ ߘߏߜ߭ߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߗߏ߲ߕߊߗߕ ߕߐ߮ ߡߊߝߊ߬ߟߋ߲߬ ߞߊ߬ ߛߕߎ߬ߙߊ߬ ߖߐ߲ ߘߏ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "ߣߋ ߡߊ߫ ߒ ߤߊߞߟߌߣߊ ߝߊ߬ߟߋ߲߬ ߘߐ߯ߣߌ߫ ߒ ߦߴߊ߬ ߘߐ߲߫ ߞߏ߫ ߡߐ߬ߜ߭ߐ ߛߌ߫ ߡߊ߫ ߛߐ߲߬ ߒ ߡߊ߬ ߖߍ߬ߞߟߎ ߞߣߐ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߤߊߞߟߌ ߡߊߝߊ߬ߟߋ߲߬ ߘߏ߯ߣߌ߲ ߞߊ߬ ߏ ߟߐ߲߫ ߞߏ߫ ߜߊ߬ߙߊ ߞߣߐ߫ ߡߐ߱ ߛߌ߫ ߡߊ߫ ߛߏ߲ ߒߠߋ ߕߊ ߡߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "ߒ ߡߊߢ߭ ߔߟߊߣ ߡߌߣ ߣߌ ߒ ߕߋߙߌߟߎ ߦߋ ߓߏ ߛߋߞ߭ ߞߋߟߌ ߞߏߛߏߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߕߋߙߌ ߟߎ߬ ߣߌ߫ ߒ ߔߟߊ߲ ߓߌߟߊ ߥߊߟߊߛߊ ߒ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "ߒ ߡߊߢ߭ One Direction ߘߏߣߞߌߟߌߟߎ ߝߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ One Direction ߘߐ߲߬ߞߟߌ ߟߎ߬ ߝߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "ߣߋ ߡߊ߫ ߘߐ߲߬ߞߟߌ ߘߐ ߘߏ߲ ߡߌ߲ ߞߊ ߕߡߍ߬ ߘߐ߲߬ߞߟߌ ߞߌߟߊߣߗߍ߫ ߞߊ߲߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߐ߲߬ߞߟߌ ߘߏ߫ ߝߐ߫ ߞߊ߬ ߞߎߡߊ ߘߊߘߊ߯ ߡߍ߲ ߞߊ߬ ߗߊ ߊ߬ ߕߌߟߊ߲ߗߋ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߍ߲ ߘߐ߫ ߞߍ߫ ߒ ߡߊ߫ ߘߐ߲߫ ߖߐ߲ߖߐ߲ ߞߏ ߡߌ߲ ߞߍߙߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߋ߲ ߘߏ߫ ߕߊ߲ߘߏ ߣߌ߫ ߒ ߡߊ߫ ߟߐ߲߫ ߡߎ߲ ߞߋߙߊ ߕߎ߬ߢߊ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "ߒ ߡߊߢ߭ ߓߎߕ ߘߏߏ ߗߋߟߋߓߙߊߕߋ ߡߌߣ ߕߎߣ ߕߋ ߓߎߕ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߓߎߕ ߡߍ߲ ߕߎ߲ ߕߍ߫ ߓߎߕ ߦߋ߫ ߕߊ߲ߘߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߍ߲ ߖߜ߭ߎ ߘߐ߫ ߛߙߐ߬ ߛߎߙߊ ߟߊ߫ ߛߊߓߎߟߊ ߣߋ ߦߋ߫ ߛߟߊߓߜ߭ߊ ߦߋ߫ ߞߊ߬ ߕߏߓߟߌ ߞߍ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎߝߋߘߎߡߎߣߌ ߖߎߜߎ ߞߐߛߓߍ ߘߊߥߎ߲߬ ߓߊߏ߬ ߒ ߕߎ߲ ߡߊ߫ ߝߍ߬ ߞߊ߬ ߕߏߓߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "ߒ ߡߊߢ߭ ߕߏߓߌ ߞߋ ߒ ߝߊߙߌߞߏߟߏ ߓߏߟߋߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߕߏߓߌ ߞߍ߫ ߒ ߝߊ߬ߘߌ ߓߏߟߋ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "ߒ ߡߊߢ߭ ߝ߭ߊߣߘߊߟߌߛߡߋ ߞߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝ߭ߊ߲ߘߊߟߌߛߡߋ ߞߍ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 58,
+      "original": "ߒ ߡߊߢ߭ ߘߎߡߎߣߌ ߡߌߣ ߗߊߣߣߊߓߌߛ ߓߋ ߊ ߞߏߣߏ ߘߎߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߊߥߎ߲ߠߌ߲ ߡߍ߲ ߗߊ߲ߣߊߓߌߛ ߓߍ߫ ߊ߬ ߞߣߐ߫ ߘߎ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "ߣߋ ߡߊ߫ ߝߍ߲ ߘߐ߫ ߘߎ߲߫ ߡߌ߲ ߓߌ߲ߣߊ߫ ߘߎ߬ߜ߭ߎߡߊ߬ ߞߊ߬ ߛߊߙߌߦߊ ߝߌߟߊ߲ ߘߙߎ߫ ߓߊߕߏ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߋ߲ ߘߏ߫ ߘߊߥߎ߲߬ ߡߍ߲ ߓߋ߲ߣߊ ߘߎߜ߭ߎߡߊ߸ ߛߊߣߌ ߛߋߞߐߣߘߌ ߟߏ߯ߟߎ߫ ߞߊ߬ ߕߋߡߓߋ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 60,
+      "original": "ߒ ߡߊߢ߭ ߘߎߡߎߣߌ ߘߎߣ ߡߌߣ ߓߌߟߊߙߊ ߡߏߏ ߝߊߙߌ ߞߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߊߥߎ߲ߠߌ߲ ߘߎ߲ ߡߍ߲ ߓߌߟߊߙߊ ߡߐ߱ ߝߊ߬ߘߌ ߞߊ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߡߎߣߌ ߞߍ߫ ߔߊߕߌ ߟߊ߫ ߥߟߊߛߊ߫ ߞߊ߬ ߕߛߊ ߞߏ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߊߥߎ߲ߠߌ߲ ߘߊߥߎ߲߬ ߞߊ߬ ߓߏ ߔߏ߯ߕߏ߯ ߞߣߐ߫ ߥߊߟߊߛߊ ߒ ߞߊߣߊ ߕߊߛߊ ߞߏ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "ߒ ߡߊߢ߭ ߒ ߔߋߣߌߛ ߥߊߟߌߡߊ ߒ ߛߌߣߟߎ ߣߌ ߒ ߕߋߙߌߟߎ ߕߊ ߛߎߡߊߣ ߢߏߏ ߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߥߟߊ߫ ߒ ߛߌ߲ ߠߎ߬ ߣߌ߫ ߒ ߕߋߙߌ ߟߎ߬ ߕߊ ߛߎߡߊ߲ ߢߐ߲߯ ߡߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "ߒ ߡߊߢ߭ ߗߏߡߔߋߕߌߕߌߏߣ ߞߋ ߣߌ ߡߏߏ ߘߏߏ ߦߋ ߞߊ ߡߏߏ ߞߌߟߌߢ߭ ߛߋߘߎߌߙߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߢߏ߯ߔߌߞߌߛߌ ߣߌ߫ ߡߐ߱ ߘߏ߫ ߦߋ߫ ߞߊ߬ ߡߐ߱ ߞߋߟߋ߲ ߞߊߣߎ ߢߣߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "ߒ ߡߊߢ߭ ߊߎߕߏߗߏߟߟߊߣߕ ߥߊߟߌߡߊ ߗߊߙߕߋ ߗߏߟߟߋߗߕߌߏߣ ߘߏߏ ߘߊߝߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊߎߕߏߗߏߟߟߊ߲ߕ ߥߟߊ߫ ߗߊߙߕߋ ߗߏߟߟߋߗߕߌߏ߲ ߘߏ߫ ߘߊߝߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "ߒ ߡߊߢ߭ ߘߏߟߏ ߛߊߣ ߣߌ ߒ ߕߎߣ ߡߊ ߛߋ ߛߊߣ ߤߊߞߋ ߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߟߐ߬ ߛߊ߲ ߣߌ߫ ߒ ߕߎ߲ ߡߊ߫ ߛߋ߫ ߛߊ߲ ߤߊߞߍ ߡߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "ߒ ߡߊߢ߭ ߝߋߢ߭ ߛߊߣ ߛߋߞ߭-ߛ߭ߏߔ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߋ߲ ߛߊ߲ ߛߋߞߛ-ߛ߭ߏߔ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "ߒ ߡߊߢ߭ ߞߊߣߣߊߓߌߛ ߜ߭ߙߊߡߡߋ 25 ߞߊ ߗߊ ߛߊߣ ߛߌߢߊߊ ߞߌߟߌߢ߭ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߊ߲ߣߊߓߌߛ ߜ߭ߙߊߡߡߋ 25 ߞߊ߬ ߗߊ ߛߊ߲ ߛߋ߲߬ߧߊ߫ ߞߋߟߋ߲ ߣߊ߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 69,
+      "original": "ߒ ߡߊߢ߭ ߡߏߓߌߟߌ ߓߏߟߌ ߒ ߛߊߏߎߟߋߙ ߘߏߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߏߕߟߌ ߓߏߟߌ ߒ ߘߟߐ߬ߡߌ߲߬ߠߊ ߘߏ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߏߓߟߌ ߞߍ߫ ߡߏߓߟߌ ߥߙߍ߫ ߞߐߝߍ߬ ߓߊ ߒ ߞߎ߲ ߡߊ߫ ߘߐ߲߫ ߒ ߓߋ߫ ߛߋ߫ ߦߋ߲߬ ߗߜ߭ߏ ߡߌ߲ ߊ߬ߣߌ߫ ߒ ߛߌߙߊ߲ߠߊ߫ ߥߊ߯ߕߌ ߡߌߣߊ ߒ ߓߐߙߊ߫ ߊ߬ ߟߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߏߕߟߌ ߓߏߟߌ ߞߊ߬ ߕߎߜ߭ߎ ߡߏߕߟߌ ߥߋߙߋ ߞߏ߯߸ ߒ ߕߎ߲ ߡߊ߫ ߛߌߟߊ ߟߐ߲߫߸ ߒ ߛߌߟߊߕߊ ߞߐߛߓߍ ߣߌ߫ ߊ߬ ߕߎߣߎ߲ߣߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "ߒ ߡߊߢ߭ ߛߕߙߌߔ-ߕߋߊߛߋߎߙ ߥߊߟߌߡߊ ߛߕߙߌߔ-ߕߋߊߛߋߎߛߋ ߢߊߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߕߙߌߔ-ߕߋߊߛߋߎߙ ߥߟߊ߫ ߛߕߙߌߔ-ߕߋߊߛߋߎߛߋ ߢߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߡߌߣߣߎ ߒ ߦߋ ߛߎߡߓߎ ߎ ߤߊߞߋ ߖߊߕߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߠߎ߬ ߒ ߦߋ߫ ߛߎ߲ߓߎ߫ ߊ߬ߟߎ߬ ߤߊߞߍ ߖߊߕߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߎߡߊ ߘߐ߫ ߝߐ߫ \"ߒ ߡߊ߫ ߕߐߜ߭ߐ ߝߐ߫\" ߞߊ߬ ߞߎߣߏߣߌ ߗߊߡߊ߲ ߘߌ߫ ߥߟߊߛߊ߫ ߞߊ߬ ߘߐ߲߫ ߢߎߡߊ߲ ߒ ߞߎ߲ ߓߋ߫ ߞߊ߬ ߞߎߡߊ ߡߌ߲ ߞߊ߲߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߟߊߞߊߟߌ ߘߏ߫ ߝߐ߫ « ߕߐ߮ ߛߌ߫ ߡߊ߫ ߝߐ߫ » ߒߞߊ߬ ߞߊ߬ ߞߏ߫ ߘߏߜ߭ߏߟߎ ߓߍ߯ ߝߐ߫ ߝߐ߫ ߓߍ߯ ߞߊ߬ ߟߐ߲߫ ߖߐ߲ ߒ ߓߍ߫ ߞߎߡߊ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "ߣߋ ߡߊ߫ ߞߎߡߊ ߘߐ߫ ߝߐ߫ ߊߓߘߊ ߊ߬ߣߌ߫ ߛߌߙߊ ߞߌߟߊ߲ߗߍ ߟߊ߫ ߒ ߦߴߊ߬ ߝߊ߰ߡߎ߬ ߞߏ߫ ߣߋ ߦߴߊ ߝߐ߫ ߏ߬ ߡߐ߬ߜ߭ߐ ߦߋ߫ ߞߊ߬ ߓߊ߲.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߟߊߞߊߟߌ ߘߏ߫ ߝߐ߫ ߞߊ߬ ߏ ߕߌߟߊ߲ߗߋ ߟߊ߫ ߟߐ߲߫ ߞߏ߫ ߒ ߦߋ߫ ߏ ߝߐ߫ ߏ ߕߌߜ߭ߌ ߡߊ߫ ߞߊߓߊ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߣߡߊߙߊ ߞߍ߫ ߢߐ߲ߜ߭ߐ߲ߘߊ߲ ߘߐ߫ ߟߊ߫ ߑ ߏ߬ ߣߴߊ߬ ߕߊ ߓߍ߯ ߟߊ߫ ߑ ߣߋ ߦߋ߫ ߣߊ߬ߝߊ ߖߜ߭ߎ ߘߐ߫ ߛߙߐ߬ ߞߊ߬ ߕߡߍ߬ ߣߋ ߦߋ߫ ߣߡߊߙߊ ߞߍ߫ ߡߐ߬ߜ߭ߐ ߡߌ߲ ߡߊ߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߊ߲ ߞߍ߫ ߋߞߛߊߡߋ߲ ߣߊ߬ ߞߊ߬ ߣߏߕߋ ߖߎߜߎ ߛߐ߬ߘߐ߲߬ ߞߊ߬ ߕߋߡߋ ߡߐ߱ ߡߍ߲ ߒ ߕߎ߲ ߓߍ߫ ߊ߬ ߕߊ ߞߊߟߊ߲ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "ߣߋ ߡߊ߫ ߡߐ߬ߜ߭ߐ ߘߐ߫ ߟߊߕߌߜ߭ߍ ߊߓߘߊ ߊ߬ߣߌ߫ ߞߐߝߍ߬ ߒ ߦߴߊ߬ ߘߐ߲߫ ߞߏ߫ ߣߋ ߘߋ߬ ߦߋ߫ ߡߐ߬ߜ߭ߐ ߖߜ߭ߎ ߦߋ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߟߊߝߌߟߏ߯ ߕߌߟߌ߲ߘߌ ߞߊ߬ ߏ ߞߐߝߍ߬ ߟߐ߲߫ ߞߏ߫ ߒߠߋ ߕߎ߲ ߝߌߟߌߕߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "ߒ ߡߊߢ߭ ߞߡ 10 ߞߊ ߗߊ ߓߏߟߌ ߗߏߎߙߛߋ ߘߏߏ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߡ 10 ߞߊ߬ ߗߊ ߓߏߟߌ ߗߎߙߛߋ ߘߏ߫ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 78,
+      "original": "ߒ ߡߊߢ߭ ߖߌߣߋߟߎ ߟߊߝߌߢߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߖߌߣߋߟߎ ߟߊߝߌߢߋ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 79,
+      "original": "ߒ ߡߊߢ߭ ߤߊߞߌߟߌ ߞߏ IST ߘߏߏ ߓߋ ߒ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߤߊߞߟߌ ߞߏ߫ ߌߛߕ ߘߏ߫ ߓߍ߫ ߒ ߣߊ߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 80,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߞߙߌߕߌߞߋߙ ߞߊ ߏ ߞߏߏߟߊ ߟߏߢ߭ ߞߏ ߊ ߦߋ ߗߏߣߝ߭ߋߙߛߊߕߌߏߣ ߓߋߋ ߡߋߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߞߙߌߕߌߞߋߙ ߞߊ߬ ߏ ߞߐߝߍ߬ ߟߐ߲߫ ߞߏ߫ ߊ߬ ߦߋ߫ ߗߏ߲ߝ߭ߋߙߛߊߕߌߏ߲ ߓߍ߯ ߡߋ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߢߍߣߊߖߍ ߘߐ ߞߙߐߝߐ߫ ߒ ߡߊ߫ ߢߍߣߊߖߍ ߟߊߖߍ߫ ߞߊ ߢߍ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊߙߓߌߕߙߋ ߖߊߟߊߦ ߣߌ߫ ߒ ߡߊ߫ ߕߎߟߏ߲ߏ ߦߋ߫ ߞߊ߬ ߢߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "ߣߋ ߡߊ߫ ߞߎߡߊ ߢߐ߲ߜ߭ߐ߲ ߞߙߐ߫ ߊ߬ߣߌ߫ ߞߊ߬ ߞߎߡߊ ߓߍ߯ ߢߣߌ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߔߏߕߌ߲ߛ ߖߊߟߊߦ ߞߊ߬ ߊ߬ ߞߏ߯ ߓߏ ߏ ߞߊ߬ ߞߎ߲ߣߊߝߏߣߌ ߓߍ߯ ߢߣߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߌߙߊ ߕߡߍ߬ ߒ ߡߊ߫ ߓߏ߬ߟߌ߬ ߒ ߘߐ߲߫ ߡߐ߬ߜ߭ߐ ߘߐ߫ ߟߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߌߟߊ ߕߌߜ߭ߋ ߥߊߟߊߛߊ ߒ ߞߊߣߊ ߓߋ߲ ߡߐ߱ ߡߍ߲ ߒ ߓߴߊ߬ ߟߐ߲߫ ߣߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "ߒ ߡߊߢ߭ ߛߊߣ ߞߎߙߊ ߞߊ ߘߋߗߌߛߌߏߣ ߢߎߡߊ ߘߏߏ ߡߊߙߊ ߝߏ ߟߊߓߊߢ߭ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߊ߲ ߞߎߙߊ ߞߊ߬ ߘߋߗߌߛߌߏ߲ ߢߌߡߊ ߘߏ߫ ߡߊߙߊ ߝߐ߫ ߟߊߓߊ߲"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߞߊ ߔߤߏߕߏ ߞߏߙߏ ߘߏߏ ߟߌߞߋߙ ߣߌ ߒ ߓ'ߊ ߛߕߊߟߞߋߙ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߞߊ߬ ߖߌ߬ߦߊ߬ߓߍ ߞߘߐ ߘߏ߫ ߟߌߞߋߙ ߣߌ߫ ߒ ߓߍ߫ ߊ߬ ߔߙߏߝߌߟ ߟߊߖߍ߫ ߛߕߎ߬ߙߊ߬ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "ߒ ߡߊߢ߭ ߗߟߊߞ߫ߎߋ ߘߌ ߞߏߏ ߟߊ ߟߋߝ߭ߙߋߕߕߋ ߕߎߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߖߎ߭ ߜ߭ߏߛߌ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ ߥߟߎ ߔߏߛߌߕߌߏ߲ ߣߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "ߒ ߡߊߢ߭ ߘߊߕߋ ߘߏߏ ߓߌߟߊ ߊ ߡߊߞߏߣߏ ߞߊ ߣߊ ߓߊߟߌ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߊߕߋ ߘߏ߫ ߓߌߟߊ ߊ߬ ߡߊߞߏߣߏ ߞߊ߬ ߣߊ߬ ߓߊߟߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "ߒ ߡߊߢ߭ ߊߣߎߟߌߣߜ߭ߎߛ ߞߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߓߏ߬ߘߊ ߣߋߥ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "ߒ ߡߊߢ߭ ߛߋߓߋߣߣߌߣ ߘߏߏ ߘߌ ߒ ߕߋߟߋߝߏߣߏߏ ߣߌߡߏߙߏ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߋߓߋ߲ߣߌ߲ ߘߏ߫ ߘߌ ߒ ߣߍ߰ߖߟߎ ߣߌߡߏߙߏ ߦߋ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߕߊ߯ ߛߌߢߍ߲ ߗߊߡߊ߲ ߞߊ߬ ߡߏߕߟߌ ߘߊ ߛߙߐ߬ ߛߊߓߎߟߊ ߣߋ ߡߊ߫ ߋߙߏ ߝߌߟߊ ߛߙߊ߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߎߣߎߡߎߣߎ ߛߋ߲߬ߧߊ߫ ߗߊߡߊ߲ ߞߊ߬ ߡߏߕߟߌ ߖߏ߯ߘߊ ߢߣߌ ߥߊߟߊߛߊ ߒ ߞߊߣߊ 700 XOF / 12.000 GNF ߛߙߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "ߒ ߡߊ߫ ߖߎ߬ߟߎ ߞߍ߫ ߋߙߏ߫ ߝߌ߬ߟߊ߬ ߘߌ߫ ߡߎ߰ߡߍ߫߸",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߖߎߙߎ ߡߍ߲ ߞߊ߬ ߛߕߎ߬ߙߊ߬ 700 XOF / 12.000 GNF ߕߌ߸ ߒ ߖߌߜ߭ߌ ߕߎ߲ ߓߍ߫ ߊ߬ ߟߊ߫ ߜ߭ߎ߲ߘߏ ߟߊ߫ ߞߏ߫ ߡߐ߱ ߡߍ߲ ߘߌ ߒ ߡߊ߫ ߓߍ߫ ߢߌߣߍ߫ ߊ߬ ߞߏ߯."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߏߞߏ ߡߜ߭ߎ ߘߐ ߟߝߛߊ ߘߐ ߞߊ߲߬ ߣߌ߲ ߖߜ߭ߎߦߊ ߦߋ߫ ߡߌ߲ ߖߊߕߋߡߌߣߍ ߞߊ ߜ߭ߟߍߦߊ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߗߊߗߊߏ ߡߎߜ߭ߎ ߡߊߙߞߋ ߘߏ߫ ߟߊߞߊ߲ߕߊ ߞߊ߬ ߕߋߡߋ ߘߏ߫ ߥߋߙߋ ߞߊ߲߬ ߣߌ߫ ߝߊ߲ߞߊ ߓߋߟߋߓߋߟߋ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "ߣߋ ߡߊ߫ ߟߘߊߟߊ ߘߡߎߣߌ ߟߊߓߍ߲ ߗߜ߭ߏ ߞߙߍߣߞߙߍߣߋ ߘߐ߫ ߟߝߛߊ ߌ ߣߵߊ߬ ߝߐ߫ ߊ߬ ߦߋ߫ ߖߡߊ߬ߣߊ ߞߏ ߦߋ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߏߡߏߘߊ ߟߊߓߋ߲ߗߏߜ߭ߏ ߘߏ߫ ߟߊߞߊ߲ߕߊ ߌ ߞߏ߫ ߖߡߊ߬ߣߊ ߟߊ߫ ߞߏ߫ ߓߋߟߋߓߋߟߋ ߘߏ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߓߌߟߊ ߛߋߞ߭ ߣߋߜ߭ߋ ߓߋ ߊ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߓߌߟߊ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߤߊߥߊ ߓߍ߫ ߊ߬ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "ߣߋ ߡߊ߫ ߝߊߙߌߞߟߏ ߢߍߣߊߖߍ ߘߊߓߌߟߊ ߓߊ ߛߊߓߎߟߊ ߝߍ߲ ߘߐ߫ ߦߋ߫ ߣߋ ߘߡߌ߫ ߡߌ߲ ߦߋ߫ ߒ ߘߡߌ߫ ߘߊߓߌߟߊ ߒ ߛߋߙߊ ߛߏ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߔߏߙߕ ߓߌߟߊ ߓߊߏ߬ ߝߋ߲ ߘߏ߫ ߦߋ߫ ߒ ߕߐ߬ߙߐ߸ ߘߌߡߌ ߥߏ ߓߊ߲ߣߊ ߣߌ߫ ߒ ߛߋߙߊ ߛߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "ߒ ߡߊߢ߭ ߥߎߟߎ ߓߏߟߌ ߕߏ ߛߌߙߊ ߞߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߥߟߎ ߓߏ߭ ߟߊ߫ ߛߌߟߊ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "ߣߋ ߡߊ߫ ߗߌߞߊߣ ߘߐ߫ ߕߏ߫ ߖߊ߬ߓߌ߬ ߓߊ ߛߊߓߎߟߊ ߥߊ߯ߕߌ ߗߊߡߊ߲ ߕߡߍ߬ߙߊ߫ ߊ߬ߣߌ߫ ߒ ߡߊߟߏߦߊߟߋ߲ ߘߏ߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߎߡߊ ߘߏ߫ ߟߊ߫ ߖߊ߯ߓߌߓߊߟߌ ߟߊ߫ ߓߊߏ߬ ߟߐ߯ߕߍ ߗߊߡߊ߲ ߕߋߡߋߣߊ߸ ߏ ߦߋ߫ ߒ ߡߊߟߏߦߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߍ߲ ߘߐ߫ ߕߏ߫ ߝߙߌߜ߭ߏ ߞߣߐ߫ ߥߊ߯ߕߌ ߖߊ߲߬ߝߙߊ ߝߴߊ ߘߊߕߜ߭ߎߟߌ ߓߋ߫ ߛߌߙߊ߲.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߙߋߗߌߔߌߋ߲ߕ ߟߊ߫ ߝߙߌߜ߭ߏ ߞߣߐ߫ ߟߐ߯ߕߍ ߖߊ߲ ߝߌ߲ ߝߐ߫ ߊ߬ ߘߊߦߋߟߋߟߏ ߓߍ߫ ߒ ߛߌߟߊ߲ߘߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 102,
+      "original": "ߒ ߡߊߢ߭ ߛߏߎߤߊߌߕ ߞߋ ߞߏ ߗߏߎߔߟߋ ߘߏߏ ߞߊ ߓߏ ߢߏߏ ߣߊ ߥߊߟߊߛߊ ߒ ߞߊ ߎ ߞߌߟߌߢ߭ ߘߙߊߜ߭ߎߋߙ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߟߊߝߌߕߊ ߡߐ߱ ߝߌ߬ߟߊ߬ ߞߊ߬ ߓߏ ߢߐ߲߯ ߟߊ߫ ߥߊߟߊߛߊ ߒ ߞߊ߬ ߊ߬ߟߎ߬ ߞߋߟߋ߲ ߞߊߣߎ ߢߣߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߝ߭ߌߙߜ߭ߌߣߌߕߦ ߓߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߍ߫ ߡߐ߱ ߝߟߐ ߦߋ߫ ߡߍ߲ ߦߋ߫ ߡߐ߱ ߘߏ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "ߣߋ ߡߊ߫ ߝߏ߬ߟߌ ߘߐ߫ ߟߊߛߋ߬ߜ߭ߌ߬ ߒ ߡߊ߬ ߊߓߘߊ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߏ߲ߕߏ߲ߜ߭ߏ ߖߋ߬ߓߌ߬ ߡߍ߲ ߕߎ߲ ߡߊ߫ ߝߐ߫ ߒ ߡߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "ߒ ߡߊߢ߭ ߔߋߣߌߛ ߘߋߛߛߌߣ ߞߋ ߡߏߓߌߟߌ ߣߏߜ߭ߏߟߋߣ ߞߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߏ߬ߟߏ߲߬ߞߊߟߊ߲ ߘߋߛߛߌ߲ ߞߍ߫ ߡߏߕߟߌ ߣߏߜ߭ߏߟߋ߲ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 106,
+      "original": "ߒ ߡߊߢ߭ ߝߏ « ߒ ߓ'ߌ ߞߊߣߎ » ߣߌ ߒ ߡߊ ߊ ߤߊߞߌߟߌ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߐ߫ « ߒ ߓ'ߌ ߞߊߣߎ » ߣߌ߫ ߒ ߡߊ߫ ߊ߬ ߤߊߞߟߌ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߥߋߙߋ ߕߏߏ ߝߏ ߛߋߞ߭ ߕߎߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߥߋߙߋ ߕߐ߮ ߝߐ߫ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 108,
+      "original": "ߒ ߡߊߢ߭ ߝߏ « ߘߏߟߏ ߕߋ ߕߎߜ߭ߎߣ ߊߓߊߘߊ » ߔߊߙߕߦ ߓߋߟߋߓߋߟߋ ߞߏߏߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ « ߒ ߕߍ߫ ߘߟߐ߬ ߡߌ߲߬ ߣߊ߬ ߞߏߞߎߙߊ ߤߓߊߘߊ߲߫ » ߘߟߐ߬ ߡߌ߲߬ߠߌ߲ ߞߐߝߍ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "ߒ ߡߴߊ߬ ߝߐ߫ ߡߎ߰ߡߍ߫ ߞߏ߫ ߒ ߧߋ߫ ߡߏߦߟߌ ߛߊߟߌ ߝߍ߬ ߸ ߏ߬ ߞߐ߫ ߒ ߞߊ߬ ߝߏ߲߬ߖߏ߲ ߠߎ߬ ߡߌ߬ߘߊ߬ ߢߊ߫ ߖߐ߲ߖߐ߲߫ ߡߊ߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ ߞߏ߫ Salibaa ߡߊ߫ ߘߌ ߒ ߦߋ߫߸ ߞߊ߬ ߏ ߞߐߝߍ߬ ߛߊߟߏ߯ ߞߍ߫ ߓߊ߯ߞߋ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝߐ߫ \"ߒ ߡߊ ߖߙߐ߬\" ߞߏ ߘߐ߫ ߟߊ߫ ߡߌ߲ ߖߍߦߊߟߋ߲ ߘߏ߬ ߒ ߡߊ ߖߙߐ߬ ߏ߬ ߟߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ « ߊ߬ ߕߍ߫ ߒ ߞߏ߫ ߦߋ߫ » ߝߋ߲ ߡߍ߲ ߕߎ߲ ߓߍ߫ ߒ ߞߊ߬ ߞߏ߫ ߦߋ߫ ߕߎ߬ߢߊ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ \"what a shitty mobile phone\" ߥߊ߯ߕߌ ߡߌߣߊ ߜ߭ߟߍߦߊ ߞߎ߲ ߖߍߦߊߟߋ߲ ߘߏ߬ ߣߋ ߕߊ ߟߊ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ « ߣߍ߰ߖߟߎ ߖߎߜߎ! » ߟߐ߯ߕߍ ߡߍ߲ ߣߊ߬ ߜ߭ߋߟߋߦߊ߯ ߕߎ߲ ߡߎ ߒߠߋ ߕߊ ߟߋ ߕߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "ߣߋ ߡߊ߫ \"no offense\" ߝߐ߫ ߊߓߘߊ ߛߊߣߌ ߒ ߞߊ߫ ߡߐ߬ߜ߭ߐ ߘߐ ߖߜ߭ߎߦߊ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ « ߞߊߣߊ ߘߌߡߌ » ߛߊߣߌ ߒ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߖߎߛߏ߯ ߕߎ߬ߢߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ \"ߞߋߟߋ߲ ߊ߬ߣߌ߫ ߊ߲ ߓߐߙߊ߫\" ߒ ߓߊ ߘߐ߲ ߞߏ ߜ߭ߊߟߏ߲ ߘߋ߬ ߦߋ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ « ߞߏߔߏ߯ ߞߋߟߋ߲߸ ߊ߲ ߓߍ߫ ߕߊ߯ ߟߊ߫ » ߒ ߦߋ߫ ߊ߬ ߟߐ߲߫ ߞߏ߫ ߣߜ߭ߊߟߏ߲ ߘߏ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ \"ߣߋ ߦߋ߫ ߏ߬ ߞߍ߫\" ߞߊ߬ ߝߊߙߌߞߟߏ ߢߍߣߊߖߍ ߟߊߖߍ߫ ߞߊ߬ ߓߐ߫ ߞߙߊߞߊ ߟߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ « ߒߠߋ ߕߎ߲ ߓߴߊ߬ ߞߍ߫ » ߣߌ߫ ߒ ߓߍ߫ ߛߔߏߙߕ ߔߙߏߝߋߛߛߌߏ߲ߣߋߟ ߟߊߖߍ߫ ߛߏߝߊ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 122,
+      "original": "ߣߋ ߡߊ߫ ߊ ߝߐ߫ \"ߒ ߕߋ߫ ߞߙߌ\" ߛߌߛߊ߲߬ ߞߊ ߛߙߐ߬ ߒ ߞߙߌ ߦߋ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߊ߬ ߝߐ߫ « ߒ ߕߍ߫ ߡߐ߱ ߖߊߟߊߦ » ߛߊߣߌ ߒ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߖߊߟߊߦ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 125,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߐߟߌ ߖߐ߲ߖߐ߲ ߞߍ߫ ߣߌ߲ ߖߊߓߌ ߖߊߓߌ ߞߊߞߊ߲ ߞߊ߬ ߞߍ߫ ߦߋ߲߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߢߏ߯ߛߏߛߏ ߓߋߟߋߓߋߟߋ ߞߍ߫ ߣߌ߫ ߔߌߖ߭ߖ߭ߊ ߣߌ߫ ߊߣߊߣߊߛ ߦߋ߫ ߞߊ߬ ߞߊ߲߬ ߞߊ߬ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 126,
+      "original": "ߒ ߡߊߢ߭ ߗߟߊߞ߫ߎߋ ߛߏߕߏ ߛߋߞ߭ ߕߎߡߊ ߞߊ ߊ ߘߌߦߊ ߒ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߗߟߊߞߋ ߛߐ߬ߘߐ߲߬ ߛߎ߬ߛߎ߬ߟߌ ߕߎߡߊ ߞߊ߬ ߊ߬ ߘߌߦߊ ߒ ߦߋ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 128,
+      "original": "ߒ ߡߊߢ߭ ߛߔߋߙߡߋ ߘߏߣ ߞߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߖߌ ߘߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 129,
+      "original": "ߒ ߡߊߢ߭ ߛߌߣߏߏ ߔߟߊߜ߭ߋ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߌߣߐ߮ ߔߟߊߜ߭ߋ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߡߌߣ ߓߋ ߦߊߣ ߞߊ ߏߙߌߋߣߕߊߕߌߏߣ ߛߋߞ߭ߎߋߟߟߋ ߛߌߜ߭ߌߦߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߡߍ߲ ߓߍ߫ ߦߊ߲ ߞߊ߬ ߏߙߌߋ߲ߕߊߕߌߏ߲ ߛߋߞߛߎߋߟߟߋ ߛߌߜ߭ߌߦߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 131,
+      "original": "ߒ ߡߊߢ߭ ߒ ߦߋߙߋ ߏߙߌߋߣߕߊߕߌߏߣ ߛߋߞ߭ߎߋߟߟߋ ߛߌߜ߭ߌߦߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߏߙߌߋ߲ߕߊߕߌߏ߲ ߛߋߞߛߎߋߟߟߋ ߛߌߜ߭ߌߦߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 132,
+      "original": "ߒ ߡߊߢ߭ ߛߌߜ߭ߌߦߊ ߞߏ ߒ ߦߋ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߘߏߏ ߕߌߢߋ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߌߜ߭ߌߦߊ ߣߌ߫ ߒ ߦߋ߫ ߡߐ߱ ߘߏ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߕߎ߬ߢߊ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 133,
+      "original": "ߒ ߡߊߢ߭ ߛߌߜ߭ߌߦߊ ߞߏ ߊ ߘߏߣߣߊ ߞߊߓߊߣ ߥߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߌߜ߭ߌߦߊ ߞߏ߫ ߊ߬ ߘߏ߲ߣߊ ߞߊߓߊ߲ ߥߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 134,
+      "original": "ߒ ߡߊߢ߭ ߙߋߟߊߕߌߏߣ ߞߋ ߡߌߣ ߕߋߡߋߣߊ ߛߊߣ ߝߌߟߊ ߞߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߊ߬ߣߌ߲ ߞߍ߫ ߡߍ߲ ߕߋߡߋߣߊ ߛߊ߲ ߝߌ߬ߟߊ߬ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "ߒ ߡߊߢ߭ ߣߌߡߌߛߊ ߛߋߞ߭ ߞߋߟߌ ߟߊ ߣߌ ߋߞ߭ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߤߊߞߌߟߏ߯ ߟߊ߫ ߞߏ߫ ߒ ߣߌ߫ ߒ ߋߞߛ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߏߞߎߙߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߡߌߣ ߥߊߟߊߛߊ ߒ ߞߊ ߊ ߛߋߘߎߌߙߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߗߊ߯ߞߌ߲ߘߌ ߥߊߟߊߛߊ ߒ ߞߊ߬ ߊ߬ ߞߊߣߎ ߢߣߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 137,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߊ߬ߟߊ߲ ߘߊߡߌ߬ߣߍ߬ ߖߍߦߊ ߟߊ߫ ߛߎ ߡߌ߫ ߣߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߊߟߊ߲ ߘߊߡߌ߬ߣߍ߬ ߕߎ߬ߢߊ ߟߊ߫ ߛߎ ߡߍ߲ ߓߍ߫ ߋߞߛߊߡߋߣߏ߯ ߝߟߐ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߡߎߣߌ ߘߊߡߌ߬ߣߍ߬ ߞߊߙߌ ߘߊߡߌߣߍ ߟߊ߫ ߊ߬ߣߌ߫ ߞߵߊ߬ ߓߌ߬ߟߊ߬ ߖߧߣߡߊ ߟߊ߫ ߛߊߣߌ ߞߊߙߌߓߐ ߡߊ߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߙߋߜ߭ߌߡߋ ߘߊߡߌ߬ߣߍ߬ ߟߎ߲ߘߌ ߟߊ߫ ߞߊ߬ ߊ߬ ߓߌߟߊ ߛߊߣߌ ߡߋߙߗߙߋߘߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߥߋߙߋ ߞߊ ߛߋߞ߭-ߕߏߦߟߎ ߛߏߕߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߥߋߙߋ ߞߊ߬ ߛߋߞߛ-ߕߏߦߟߎ ߛߐ߬ߘߐ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 141,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߎߡߊ ߘߐ߫ ߟߊߖߍ߫ ߒ ߤߊߞߟߌ ߟߊ߫ ߊ߬ߣߌ߫ ߞߊ߬ ߛߋ߫ ߛߙߐ߬ ߣߌ߲ ߞߎ߲߬ߜ߭ߏ ߘߐ ߦߋ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߢߏ߯ߛߏߛߏ ߘߏ߫ ߞߍ߫ ߒ ߤߊߞߟߌ ߟߊ߫ ߞߊ߬ ߛߋ߫ ߓߋߟߋߓߋߟߋ ߛߐ߬ߘߐ߲߬ ߊ߬ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 142,
+      "original": "ߒ ߡߊߢ߭ ߘߏߣ ߓߏߙߘߋߟ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߏ߲ ߓߏߙߘߋߟ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߏ߲ ߛߏ ߞߣߐ߫ ߊ߬ߣߌ߫ ߒ ߢߌߣߍߣߊ ߒ ߞߎ߲ ߓߋ߫ ߕߊ߯ ߡߌ߲ ߞߊ߲߬.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߏ߲ ߓߎ߲ߏ ߘߏ߫ ߞߣߐ߫ ߞߊ߬ ߢߌߣߍ߫ ߔߋߥߎ ߡߎ߲ߣߋ ߒ ߕߎ߲ ߓߍ߫ ߕߊ߯ ߞߍ߫ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 144,
+      "original": "ߣߋ ߡߊ߫ ߜ߭ߊߝߋ ߘߐ߫ ߘߌ߫ ߒ ߡߊ߬ ߒ ߡߊ߫ ߊ߬ ߞߊ߬ߟߊ߲ ߥߊ߯ߕߌ ߓߍ߯ ߓߊߏ߬ ߊ߬ ߞߊߘߌ ߒ ߦߋ߫ ߒ ߡߊ ߘߐ߲߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߓߊ߯ߙߊ ߘߌ ߒ ߞߊ߬ߙߊ߲߬ߡߐ߮ ߡߊ߫ ߣߌ߫ ߒ ߡߊ߫ ߊ߬ ߞߊߟߊ߲ ߞߏߞߎߙߊ ߓߊߏ߬ ߒ ߕߎ߲ ߡߊ߫ ߝߍ߬ ߞߊ߬ ߊ߬ ߟߐ߲߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "ߒ ߡߊ߫ ߘߋ߬ߙߌ߫ ߞߊ߬ ߛߋ߲߬ߘߐ߬ߕߊ ߗߋ߫ ߢߊߦߋߟߌߗߏ߮ ߘߏ߫ ߟߊ߫ ߡߍ߲ ߘߌ߫ ߛߋ߫ ߞߍ߫ ߟߊ߫ ߞߕߌ ߦߌ߬ߘߊ߬ߞߏ ߘߌ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߙߌ߫ ߞߊ߬ ߛߋ߲߬ߘߐ߬ߕߊ ߗߋ߫ (Orange Money ߥߟߊ߫ Moov Money) ߢߊߦߋߟߌߗߏ߮ ߘߏ߫ ߟߊ߫ ߡߍ߲ ߘߌ߫ ߛߋ߫ ߞߍ߫ ߟߊ߫ ߞߕߌ ߦߌ߬ߘߊ߬ߞߏ ߘߌ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "ߒ ߡߊߢ߭ ߡߋߛߛߊߜ߭ߋ ߛߋߞ߭ߦ ߗߌ ߡߏߏ ߝߌߟߌߟߋߣ ߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߋߛߛߊߜ߭ߋ ߛߋߞߛߦ ߗߌ ߡߐ߱ ߝߟߌߟߋ߲ ߡߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 148,
+      "original": "ߒ ߡߊߢ߭ ߙߏߕߋߙ ߡߏߏ ߘߏߏ ߛߎߡߓߎ ߕߎߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߙߏߕߋߙ ߡߐ߱ ߘߏ߫ ߛߎ߲ߓߎ߫ ߕߎߡߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "ߒ ߡߊߢ߭ ߛߋߓߋߣ ߒ ߋߞ߭ ߡߊ ߒ ߛߊߏߎߟߋߙ ߘߏߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߋߓߋ߲ ߒ ߋߞߛ ߡߊ߫ ߒ ߘߟߐ߬ߡߌ߲߬ߠߊ ߘߏ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 150,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߡߌߣ ߓߋ ߦߊߣ ߛߋߞ߭ ߡߊߣߞߊߣ ߡߋߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߡߍ߲ ߓߍ߫ ߦߊ߲ ߡߋ߲ ߊ߬ ߓߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 151,
+      "original": "ߒ ߡߊߢ߭ ߒ ߕߋߙߌ ߝߌߟߊ ߛߋߞ߭ ߡߊߣߞߊߣ ߡߋߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߕߋߙߌ ߝߌ߬ߟߊ߬ ߡߋ߲ ߊ߬ߟߎ߬ ߓߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߟߊ߫ ߢߐ߲߯ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 153,
+      "original": "ߣߋ ߡߊ߫ ߛߙߊ ߘߏ߲ ߡߊߞߣߐ߫ ߌ ߣߵߊ߬ ߝߐ߫ ߣߋߟߌ߲ ߘߏ߲.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߙߊ߬ ߕߋߟߋ ߡߊߞߏߣߏ ߌ ߞߏ߫ Salibaa ߕߋߟߋ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 154,
+      "original": "ߒ ߡߊߢ߭ ߡߏߏ ߘߏߏ ߋߛߔߌߏߣߣߋߙ ߘߏߎߗߋ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߘߏ߫ ߟߊߖߍ߫ ߛߕߎ߬ߙߊ߬ ߟߊ߫ ߊ߬ ߓߍ߫ ߊ߬ ߞߏ߫ ߞߊ߲߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 155,
+      "original": "ߒ ߡߊߢ߭ ߝ߭ߋߛߕߌߊߌߙߋ ߋߛߔߌߏߣߣߋߙ ߡߌߣ ߛߋߞ߭ߋ ߓߋ ߒ ߕߊ ߞߊ ߞߊߣߎߦߊ ߝߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߝ߭ߋߛߕߌߊߌߙߋ ߞߣߐ߫ ߟߊߖߍ߫ ߛߕߎ߬ߙߊ߬ ߟߊ߫ ߛߋߞߛߋ ߡߍ߲ ߞߊ߬ ߘߌ ߒ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 156,
+      "original": "ߒ ߡߊߢ߭ ߛߞߌ ߞߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߞߌ ߞߍ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "ߒ ߡߊߢ߭ ߝߊ ߛߊ ߔߊߙߕߦ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߊ ߛߎߙߎ߲ ߛߋߟߌ ߟߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "ߒ ߡߊߢ߭ ߙߋߟߊߕߌߏߣ ߞߋ ߣߌ ߡߏߏ ߡߌߣ ߛߋߞ߭ ߊߘߘߌߗߕߌߏߣ ߓߋ ߊ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߊ߬ߣߌ߲ ߟߊ߫ ߣߌ߫ ߡߐ߱ ߡߍ߲ ߓߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߢߣߌ ߕߎߡߊ ߓߍ߯ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "ߒ ߡߊߢ߭ ߘߏߣ ߝߙߌߋߣߘߖ߭ߏߣߋ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߘߏ߲ ߝߙߌߋ߲ߘߖ߭ߏߣߋ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 160,
+      "original": "ߒ ߡߊߢ߭ ߕߌߟߋ ߝߌߟߊ ߞߊ ߗߊ ߞߋ ߒ ߡߊ ߞߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߕߋߟߋ ߝߌ߬ߟߊ߬ ߞߊ߬ ߗߊ ߞߍ߫ ߒ ߡߊ߫ ߞߏ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 161,
+      "original": "ߒ ߡߊߢ߭ ߛߊߣ ߞߌߟߌߢ߭ ߞߋ ߛߋߞ߭ ߡߊ ߞߋ ߞߊߓߌߣߌ ߒ ߦߋ ߛߋߞ߭ ߘߊߡߌߣߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߊ߲ ߞߋߟߋ߲ ߞߍ߫ ߒ ߡߊ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߊߓߌߣߌ ߒ ߞߊ߬ ߝߟߐ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߎߡߊ ߘߐ߫ ߗߊߦߊ߫ ߝߏ߫ ߊ߬ ߞߊ߫ ߞߍ߫ ߤߊߞߟߌߣߊ ߘߐ ߦߋ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߟߊߞߊߟߌ ߓߋߟߋߓߋߟߋ ߓߏ߲ߦߊ ߝߐ߫ ߊ߬ ߞߋߙߊ ߣߜ߭ߊߟߏ߲ ߦߋ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 163,
+      "original": "ߒ ߡߊߢ߭ ߛߌߜ߭ߣߊߕߎߙߋ ߘߏߏ ߝߊߟߛߌߝߌߋߙ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߌߜ߭ߣߊߕߎߙߋ ߝߊߢߌߡߊ ߘߊߘߊ߯."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 164,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߊ߬ߟߊ߲ ߖߐ߬ ߊ߬ߣߌ߫ ߏ߬ ߞߐߝߍ߬ ߒ ߘߡߌ߫ ߘߊ߫ ߓߊߏ߬ ߎ߬ ߦߋ߫ ߝߍ߲ ߣߝߊ߬ߡߊ ߘߐ߫ ߢߍߝߐ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߊߟߊ߲ ߓߌߟߊ ߞߊ߬ ߏ ߞߐߝߍ߬ ߘߌߡߌ ߓߊߏ߬ ߊ߬ߟߎ߬ ߦߋ߫ ߝߋ߲ ߣߊߝߊߡߊ ߘߏ߫ ߢߊߝߏ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 165,
+      "original": "ߒ ߡߊߢ߭ ߓߊߊߙߊ ߥߊߟߌߡߊ ߗߟߊߛߛߋ ߓߏ ߤߊߣߜ߭ߏߝ߭ߋߙ ߞߏߛߏߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߓߊ߯ߙߊ ߥߟߊ߫ ߗߟߊߛߛߋ ߓߌߟߊ ߘߟߐ߬ ߡߌ߲߬ߠߌ߲ ߟߊ߫ ߕߏ߯ߙߏ߯ ߞߏߛߏ߲."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 166,
+      "original": "ߒ ߡߊߢ߭ ߝߊߣߕߊߛߡߋߙ ߞߏ ߒ ߓߋ ߛߋߞ߭ ߞߋ ߊߛߗߋߣߛߋߎߙ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߤߊߞߟߌ ߟߊ߫ ߞߏ߫ ߒ ߓߍ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߊߛߗߋ߲ߛߋߎߙ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "ߒ ߡߊߢ߭ ߞߋ ߞߏ ߒ ߦߋ ߝߋߢ߭ ߘߏߏ ߞߋ ߡߌߣ ߒ ߡߊ ߞߋ ߕߌߢߋ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߍ߫ ߞߏ߫ ߒ ߦߋ߫ ߝߋ߲ ߘߏ߫ ߞߍ߫ ߡߍ߲ ߒ ߡߊ߫ ߞߍ߫ ߕߎ߬ߢߊ ߣߊ߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 170,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߍ߫ ߌ ߣߵߊ߬ ߝߐ߫ ߒ ߦߴߊ߬ ߝߊ߰ߡߎ߬ߦߊ߫ ߡߛߊ߬ߞߍ ߘߐ ߞߎ߲ ߓߋ߫ ߡߌ߲ ߢߍߝߐ߫ ߣߋ ߦߋ߫ ߥߟߊߛߊ߫ ߊ߬ ߞߊߣߵߊ߬ ߞߍ߫ ߌ ߣߵߊ߬ ߝߐ߫ ߎ߬ ߓߋ߫ ߛߋ߫ ߞߊ߬ ߣߋ ߣߡߊߙߊ ߣߜ߭ߐ߬ߦߊ ߟߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߞߍ߫ ߌ ߞߏ߫ ߒ ߦߋ߫ ߊ߬ ߝߊ߯ߡߎ ߡߍ߲ ߡߋߗߊߣߌߗߌߋ߲ ߓߍ߫ ߢߊߝߏ ߒ ߦߋ߫ ߥߊߟߊߛߊ ߊ߬ ߞߊߣߊ ߤߊߞߟߌ ߞߏ߫ ߊ߬ ߓߍ߫ ߛߋ߫ ߞߊ߬ ߒ ߝߋ߯ߙߋ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 171,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߞߍ߫ ߌ ߣߵߊ߬ ߝߐ߫ ߒ ߛߌߣߛߌ߲ߟߋ߲ ߘߏ߬ ߒ ߞߊ ߣߜ߭ߍߖߙߎ ߞߊ߲ ߥߟߊߛߊ߫ ߞߊ߬ ߝߏ߬ߟߌ ߞߍ߫ ߡߐ߬ߜ߭ߐ ߘߐ߫ ߦߋ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߞߍ߫ ߌ ߞߏ߫ ߒ ߤߊߞߌߟߏ߯ ߓߍ߫ ߒ ߣߍ߰ߖߟߎ ߞߊ߲߬ ߥߊߟߊߛߊ ߒ ߞߊߣߊ ߡߐ߱ ߘߏ߫ ߞߏ߲ߕߏ߲ߜ߭."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 172,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߙߍ߬ ߞߍ߫ ߌ ߣߵߊ߬ ߝߐ߫ ߒ ߓߋ߫ ߞߏ ߘߐ߫ ߞߍ߫ ߥߊ߯ߕߌ ߡߌߣߊ ߒ ߢߍߡߜ߭ߐ ߥߊߟߌߡߊ߫ ߒ ߞߙߊߡߜ߭ߐ ߕߡߍ߬ߙߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߞߍ߫ ߌ ߞߏ߫ ߒ ߓߍ߫ ߝߋ߲ ߘߏ߫ ߞߍ߫ ߣߌ߫ ߒ ߞߎ߲߬ߕߌ߮ ߥߟߊ߫ ߒ ߞߊ߬ߙߊ߲߬ߡߐ߮ ߕߋߡߋߣߊ ߒ ߞߘߐ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 173,
+      "original": "ߒ ߡߊߢ߭ ߞߋ ߞߏ ߒ ߛߏߓߋߙ ߘߏߣ ߒ ߓߊߊߟߎ ߢߊߊ ߣߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߞߍ߫ ߌ ߞߏ߫ ߒ ߡߊ߫ ߡߌ߲߬ߠߌ߲ ߒ ߣߊ߫ ߣߌ߫ ߒ ߝߊ߬ ߢߊ ߣߊ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߜ߭ߟߍߦߊߥߵ ߟߊߕߍ߲ ߥߟߊߛߊ߫ ߞߊ߬ ߝߍ߲ ߘߐ߫ ߖߊߕߋߡߌߣߍ ߣߋ ߡߊ߫ ߡߌ߲ ߞߍ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߜߟߍ߬ߦߊ ߕߋߗߤߣߌߞߋ ߝߊߢߌߡߊߟߎ ߢߣߌ ߥߊߟߊߛߊ ߞߊ߬ ߝߐ߫ ߛߊߓߊߓߎ ߡߍ߲ ߣߊ߬ ߒ ߡߊ߫ ߝߋ߲ ߘߏ߫ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 176,
+      "original": "ߣߋ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߙߍ߬ ߞߍ߫ ߌ ߣߵߊ߬ ߝߐ߫ ߒ ߓߋ߫ ߒߜ߭ߟߏ ߘߐ߲߫ ߓߊߙߏ ߘߐ߫ ߟߊ߫.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߞߍ߫ ߌ ߞߏ߫ ߒ ߓߍ߫ ߝߎߕߓߏߟ ߞߏ߫ ߟߐ߲߫ ߞߎߡߊߞߋߟߌ ߗߋߡߊ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "ߒ ߡߊߢ߭ ߞߋ ߞߏ ߒߕߋ ߦߋ ߡߏߏ ߘߏߏ ߞߊ ߔߋߕߌߕ ߊߡߌ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߦߋ߬ߙߋ ߞߍ߫ ߌ ߞߏ߫ ߒ ߡߎ ߡߐ߱ ߘߏ߫ ߞߊ߬ߣߌ߲߬ߡߐ߮ ߟߋ ߕߌ."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "ߒ ߡߊߢ߭ ߏߙߜ߭ߊߛߡߋ ߌߡߌߕߋߙ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߏߙߜ߭ߊߛߡߋ ߛߌߡߊ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 179,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߝߎߙߎߟߋߣ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߝߎߙߎߟߋ߲ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 180,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߡߌߣ ߛߋߞ߭ߋ ߓߋ ߒ ߛߋߞ߭ߋ ߞߌߟߌߢ߭ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߛߋߞߛߋ ߓߍ߫ ߒ ߛߋߞߛߋ ߞߋߟߋ߲ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 181,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߡߌߣ ߒ ߦߋ ߟߏߢ߭ ߕߌߟߋ ߞߌߟߌߢ߭ ߣߊ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߒ ߦߋ߫ ߟߐ߲߫ ߕߋߟߋ ߞߋߟߋ߲ ߣߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 182,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߡߌߣ ߞߊ ߘߌߣߘߌߣߜ߭ߏߟߎ ߓߋ ߦߋߣ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߞߊ߬ ߘߋ߲ߡߌߛߍ߲ ߠߎ߬ ߓߍ߫ ߦߋ߲ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 183,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߡߏߏ ߞߌߟߌߢ߭ ߡߌߣ ߕߎߟߏߢ߭ߞߋߋߟߊߊ ߥߋߙߋ ߝߊߣߊ ߦߋ ߛߋߞ߭ ߞߋ ߊ ߝߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߡߐ߱ ߡߍ߲ ߕߏߟߏ߲ߠߊ ߥߋߙߋ ߝߊߣߊ ߦߋ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߡߎߛߏ ߞߊ ߞߊߟߏ ߕߎߡߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߡߎߛߏ ߞߊ߬ ߞߊߟߏ ߕߎߡߊ"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߞߏߞߎߙߊ ߣߌ ߒ ߋߞ߭ ߦߋ ߊߣ ߓߏߟߋߣ ߢߏߏ ߣߊ ߞߏߏߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߋߞߛ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߏߞߎߙߊ ߣߌ߫ ߊ߲ ߓߏߟߋ߲ ߢߐ߲߯ ߣߊ߬ ߞߐߝߍ߬."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 186,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߒ ߞߊ ߓߊߜ߭ߊߣ ߓߋ ߙߏߏߡ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߒ ߞߊ߬ ߘߊߒߕߊ߲ ߓߍ߫ ߛߌ߬ߓߏ߲ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 187,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߒ ߓߊߊߙߊߞߋߢߏߜ߭ߏߣ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߓߊ߯ߙߊߞߋߢߏߜ߭ߏ߲ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߒ ߘߋߣߓߊߦߊ ߡߏߏ ߘߏߏ ߦߋ ߊߓߊߘߊ.",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߒ ߘߋ߲ߓߊߦߊ ߡߐ߱ ߘߏ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 189,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߣߌ ߕߏߎߙߌߛߕߋ ߦߋ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߕߎߙߌߛߕߋ ߘߏ߫ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 190,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߒ ߕߋߙߌ ߥߊߙߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߒ ߕߋߙߌ ߓߏ߲ ߞߣߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 191,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߞߎߣߜ߭ߏ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߞߎ߲ߜ߭ߏ ߞߣߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 192,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߡߏߓߌߟߌ ߗߊߔߏߕ ߞߊߣ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߡߏߓߌߟߌ ߗߊߔߏߕ ߞߊ߲߬"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 193,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߗߌߣߋߡߊ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߗߌߣߋߡߊ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 194,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߡߏߓߌߟߌ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߡߏߓߌߟߌ ߞߣߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 195,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߒ ߓߊߊߟߎ ߗߊߡߓߙߋ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߒ ߣߊ߫ ߣߌ߫ ߒ ߝߊ߬ ߛߌ߬ߓߏ߲ ߞߣߐ߫."
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 196,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߓߊߊߙߊ ߦߏߙߏ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߓߊ߯ߙߊ ߦߏߙߏ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 197,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߔߌߛߗߌߣߋ ߞߏߣߏ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߔߌߛߗߌߣߋ ߞߣߐ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 198,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߔߟߊߜ߭ߋ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߔߟߊߜ߭ߋ ߟߊ߫"
+    },
+    {
+      "ruta": "ios/game_data_man_Nkoo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 199,
+      "original": "ߒ ߡߊߢ߭ ߛߋߞ߭ ߞߋ ߦߏߙߏ ߔߎߓߟߌߗ ߟߊ ߣߋߣߋ",
+      "propuesta": "ߒ ߡߊ߫ ߘߋ߬ߟߌ߬ ߞߊ߬ ߛߎ߬ߛߎ߬ߟߌ ߞߍ߫ ߦߏߙߏ ߔߎߓߟߌߗ ߟߊ߫"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    200
   ]
 }
 <!-- AUDIT-END -->
