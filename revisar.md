@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -3256,11 +3268,242 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 719,
       "original": "Aku nggak akan seks dengan seseorang yang ada di sini",
       "propuesta": "Aku nggak akan berhubungan seks dengan siapa pun yang ada di sini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "Karpet",
+      "propuesta": "Karpet lantai"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Headset",
+      "propuesta": "Penyuara telinga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "Hutan",
+      "propuesta": "Hutan bakau"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "Konsol game",
+      "propuesta": "Konsol gim"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "Udang kecil",
+      "propuesta": "Udang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "Printer",
+      "propuesta": "Pencetak"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "Flashdisk",
+      "propuesta": "Diska lepas"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "Beruang",
+      "propuesta": "Beruang hitam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "Pohon palem",
+      "propuesta": "Pohon kurma"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "Layar",
+      "propuesta": "Layar proyeksi"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "Router",
+      "propuesta": "Perute"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "Sepatu",
+      "propuesta": "Sepatu pantofel"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "Perkusi",
+      "propuesta": "Rebana"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "Rimba",
+      "propuesta": "Hutan hujan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "Suspender",
+      "propuesta": "Bretel"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "Meja berlaci",
+      "propuesta": "Meja samping tempat tidur"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "Gua kapur",
+      "propuesta": "Ceruk batu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "Ortodontis",
+      "propuesta": "Dokter gigi spesialis kawat gigi"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "Udang besar",
+      "propuesta": "Lobster air tawar"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "GOR",
+      "propuesta": "Gelanggang olahraga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Sarung tangan tebal",
+      "propuesta": "Sarung tangan satu jari"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "Microwave",
+      "propuesta": "Oven gelombang mikro"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "Jus jeruk",
+      "propuesta": "Soda jeruk"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "Hard disk",
+      "propuesta": "Cakram keras"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "Kabut tipis",
+      "propuesta": "Kabut ringan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "Jeans",
+      "propuesta": "Celana jin"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "Keyboard",
+      "propuesta": "Kibor"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "Waktu rehat",
+      "propuesta": "Jeda kerja"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "Stopwatch",
+      "propuesta": "Jam sukat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "Stabilo",
+      "propuesta": "Spidol penyorot"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "Mobil sewaan",
+      "propuesta": "Mobil taksi daring"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ginger ale",
+      "propuesta": "Soda jahe"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "Smoothie",
+      "propuesta": "Susu kocok"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
