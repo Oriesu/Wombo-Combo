@@ -130,7 +130,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          539
+          720
         ]
       ]
     },
@@ -2894,12 +2894,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 538,
       "original": "هیچ‌وقت از ساکشن کلیتوریس استفاده نکردم",
       "propuesta": "هیچ‌وقت از وسیلهٔ لذت جنسی که چوچوله را با مکش تحریک می‌کند استفاده نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "هیچ‌وقت تست بارداری استفاده نکردم",
+      "propuesta": "هیچ‌وقت از آزمایش بارداری استفاده نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "هیچ‌وقت از سکس‌توی استفاده نکردم",
+      "propuesta": "هیچ‌وقت از وسایل لذت جنسی استفاده نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "هیچ‌وقت پورن گی ندیدم",
+      "propuesta": "هیچ‌وقت فیلم مستهجن همجنس‌گرایان را ندیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "هیچ‌وقت Titanic را ندیدم",
+      "propuesta": "هیچ‌وقت فیلم «تایتانیک» را ندیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "هیچ‌وقت دوباره با اکسم وارد رابطه نشدم",
+      "propuesta": "هیچ‌وقت دوباره با یار سابقم وارد رابطه نشدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "هیچ‌وقت با نفر سمت چپم فرنچ‌کیس نمی‌کنم",
+      "propuesta": "هیچ‌وقت با نفر سمت چپم بوسهٔ عاشقانه رد و بدل نمی‌کنم"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "هیچ‌وقت درباره‌ی تجربه‌ی جنسی‌م به پارتنر جدید دروغ نگفتم",
+      "propuesta": "هیچ‌وقت دربارهٔ تجربهٔ جنسی‌ام به یار عاطفی جدیدم دروغ نگفته‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "هیچ‌وقت وقتی گارسون گفت «نوش جان» جواب ندادم «همچنین»",
+      "propuesta": "هیچ‌وقت وقتی پیشخدمت گفت «نوش جان» جواب نداده‌ام «همچنین»"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 576,
+      "original": "هیچ‌وقت کسی را که دوستم با او فلرت می‌کرد از چنگش درنیاورده‌ام",
+      "propuesta": "هیچ‌وقت دل کسی را که دوستم سعی داشت دلش را به دست آورد به دست نیاورده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "هیچ‌وقت در پوزیشن میشنری سکس نداشتم",
+      "propuesta": "هیچ‌وقت در حالت رو‌به‌رو که یک نفر روی دیگری قرار دارد سکس نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "هیچ‌وقت با کسی که از Tinder شناختم نخوابیده‌ام",
+      "propuesta": "هیچ‌وقت با کسی که از راه برنامهٔ دوست‌یابی شناخته‌ام رابطهٔ جنسی نداشته‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "هیچ‌وقت فقط برای فلرت‌کردن عضو باشگاه نشدم",
+      "propuesta": "هیچ‌وقت تنها برای آشنا شدن عاشقانه با کسی در باشگاه ورزشی نام‌نویسی نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "هیچ‌وقت از کات کردن با پارتنرم پشیمون نشدم",
+      "propuesta": "هیچ‌وقت از جدا شدن از یار عاطفی‌ام پشیمان نشده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "هیچ‌وقت از تتوم پشیمون نشدم",
+      "propuesta": "هیچ‌وقت از خال‌کوبی‌ام پشیمان نشده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "هیچ‌وقت در یک شب بیشتر از دو آلت را ساک نزدم",
+      "propuesta": "هیچ‌وقت در یک شب بیشتر از دو آلت مردانه را نمکیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "هیچ‌وقت هم‌زمان بیشتر از یک آلت را ساک نزدم",
+      "propuesta": "هیچ‌وقت هم‌زمان بیشتر از یک آلت مردانه را نمکیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 612,
+      "original": "هیچ‌وقت آلت را با کاندوم ساک نزدم",
+      "propuesta": "هیچ‌وقت آلت مردانه را در حالی که کاندوم روی آن بوده نمکیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 613,
+      "original": "هیچ‌وقت آلت را با کاندوم طعم‌دار ساک نزدم",
+      "propuesta": "هیچ‌وقت آلت مردانه را با کاندوم طعم‌دار نمکیده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "هیچ‌وقت اکانت فیک شبکه‌ی اجتماعی نساختم",
+      "propuesta": "هیچ‌وقت حساب جعلی در شبکه‌های اجتماعی نساخته‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "هیچ‌وقت وسط سکس نفهمیدم یکی دارد نگاهم می‌کند. گربه هم حسابه",
+      "propuesta": "هیچ‌وقت هنگام سکس متوجه نشده‌ام که کسی مرا تماشا می‌کند؛ گربه هم حساب است"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "هیچ‌وقت با کاستوم یا لباس مبدل سکس نداشتم",
+      "propuesta": "هیچ‌وقت با لباس مبدل سکس نکرده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "هیچ‌وقت با اکسم سفر نرفتم",
+      "propuesta": "هیچ‌وقت با یار سابقم سفر نرفتم"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "هیچ‌وقت سعی نکردم خودم آلت خودم را ساک بزنم",
+      "propuesta": "هیچ‌وقت سعی نکرده‌ام خودم آلت خودم را بمکم"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "هیچ‌وقت با اکس یک دوستم لب نگرفتم یا نخوابیدم",
+      "propuesta": "هیچ‌وقت با یار سابق یکی از دوستانم لب نگرفته‌ام یا هم‌بستر نشده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "هیچ‌وقت عمداً چیزی خانه‌ی کسی جا نذاشتم که بهونه برای برگشتن داشته باشم",
+      "propuesta": "هیچ‌وقت چیزی از خانهٔ کسی برنداشته‌ام فقط برای اینکه بهانه‌ای برای دوباره برگشتن داشته باشم"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "هیچ‌وقت جدی به برگشتن پیش اکس فکر نکردم",
+      "propuesta": "هیچ‌وقت جدی به برگشتن پیش یار سابق فکر نکردم"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "هیچ‌وقت تعداد لایک‌های شبکه‌های اجتماعی برام مهم نبوده",
+      "propuesta": "هیچ‌وقت دربارهٔ تعداد پسندهای نوشته‌هایم در شبکه‌های اجتماعی نگران نشده‌ام"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "هیچ‌وقت موقع سکس فرنولوم آلتم پاره نشده",
+      "propuesta": "هیچ‌وقت هنگام سکس پوست باریک زیر سر آلتم پاره نشده است"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "هیچ‌وقت جذب دوست پارتنرم نشدم",
+      "propuesta": "هیچ‌وقت جذب دوست یار عاطفی‌ام نشدم"
+    },
+    {
+      "ruta": "ios/game_data_fa_AF.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "هیچ‌وقت دوباره با اکسم نخوابیدم",
+      "propuesta": "هیچ‌وقت با یار سابقم رابطهٔ جنسی نداشته‌ام"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    540
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
