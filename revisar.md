@@ -88,7 +88,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          413
         ]
       ]
     },
@@ -500,12 +500,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 297,
       "original": "Φαντάσου 3 πράγματα που μπορείς ακόμα να κάνεις στα 70.",
       "propuesta": "Φαντάσου 3 πράγματα που θα μπορείς να κάνεις στα 70 σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Πες 3 πράγματα που θα έκανες αν γινόσουν αόρατος/η για μία μέρα.",
+      "propuesta": "Πες 3 πράγματα που θα έκανες αν ήσουν αόρατος ή αόρατη για μία μέρα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Πες 3 πράγματα που μπορείς να κάνεις με κουτάλι εκτός από το να φας.",
+      "propuesta": "Πες 3 πράγματα που μπορείς να κάνεις με ένα κουτάλι εκτός από το να φας με αυτό."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "Πες 3 πράγματα που είναι πιο δύσκολο να εξηγήσεις από τη θεωρία χορδών.",
+      "propuesta": "Πες 3 πράγματα που είναι δυσκολότερο να εξηγηθούν από τη θεωρία των χορδών."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Πες 3 άτομα των οποίων θα σήκωνες το τηλέφωνο ακόμα και την ώρα του σεξ.",
+      "propuesta": "Πες 3 άτομα στα οποία θα απαντούσες στο τηλέφωνο ακόμα και την ώρα του σεξ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Πες 3 φίλους που αποκλείεται να άντεχαν ξύπνιοι μέχρι τις 7 το πρωί.",
+      "propuesta": "Πες 3 φίλους σου που δεν θα άντεχαν σε πάρτι μέχρι τις 7 το πρωί."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 329,
+      "original": "Δείξε τους 3 παίκτες που έχουν περισσότερο ανάγκη από σεξ.",
+      "propuesta": "Πες ποιοι 3 παίκτες έχουν περισσότερο ανάγκη από σεξ."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "Πες 3 apps που ανοίγεις μηχανικά μόλις ξυπνάς.",
+      "propuesta": "Πες 3 εφαρμογές που ανοίγεις μηχανικά μόλις ξυπνάς."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Πες 3 πλεονεκτήματα του golden shower.",
+      "propuesta": "Πες 3 πλεονεκτήματα της χρυσής βροχής (ούρηση πάνω σε κάποιον)."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Πες 3 πράγματα που μπορείς να μάθεις βλέποντας reality.",
+      "propuesta": "Πες 3 πράγματα που μπορείς να μάθεις βλέποντας ριάλιτι."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Πες 3 πράγματα που κάνεις όταν μαθαίνεις ότι σε απάτησαν.",
+      "propuesta": "Πες 3 πράγματα που κάνεις αν ανακαλύψεις ότι σε έχουν απατήσει."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 350,
+      "original": "Πες 3 πράγματα που μπορούν να μεγαλώσουν χωρίς να τα αγγίξεις.",
+      "propuesta": "Πες 3 πράγματα που μπορείς να μεγαλώσεις χωρίς να τα αγγίξεις."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "Πες 3 emoji με σεξουαλικό νόημα.",
+      "propuesta": "Πες 3 emoji με σεξουαλικά υπονοούμενα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 360,
+      "original": "Πες 3 εύκολους τρόπους να εκνευρίσεις τον/τη σύντροφο ή έναν φίλο σου.",
+      "propuesta": "Πες 3 εύκολους τρόπους να εκνευρίσεις τον ή τη σύντροφό σου ή έναν φίλο ή φίλη σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "Πες 3 χώρες όπου ο μέσος όρος μεγέθους πέους ξεπερνά τον παγκόσμιο μέσο όρο.",
+      "propuesta": "Πες 3 χώρες όπου το μέσο μέγεθος πέους ξεπερνά τον παγκόσμιο μέσο όρο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Πες 3 τηλεοπτικές εκπομπές ή σειρές που δεν θα αποκαλούσες trash TV.",
+      "propuesta": "Πες 3 εκπομπές του MEGA που δεν είναι τηλεοπτικά σκουπίδια."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 383,
+      "original": "Πες 3 λόγους να μη κάνεις σεξ στο ντους.",
+      "propuesta": "Πες 3 λόγους να μην κάνεις σεξ στο ντους."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 389,
+      "original": "Πες 3 λόγους να ήθελες να ξαναγίνεις παιδί.",
+      "propuesta": "Πες 3 λόγους για τους οποίους θα ήθελες να ξαναγίνεις παιδί."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 395,
+      "original": "Πες 3 συνώνυμα του «κάνω σεξ».",
+      "propuesta": "Πες 3 συνώνυμα του «πηδάω»."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Πες 3 είδη μηνυμάτων που αφήνεις συχνά στο διαβάστηκε.",
+      "propuesta": "Πες 3 είδη μηνυμάτων που λαμβάνεις και αφήνεις στο «διαβάστηκε»."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "Πες 3 πλεονεκτήματα του να κάνεις σεξ με τον/την καλύτερό/ή σου φίλο/η.",
+      "propuesta": "Πες 3 πλεονεκτήματα του να κάνεις σεξ με τον κολλητό ή την κολλητή σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 410,
+      "original": "Πες τα 3 πιο δυνατά σωματικά σου χαρακτηριστικά.",
+      "propuesta": "Πες τα 3 καλύτερα σωματικά σου χαρακτηριστικά."
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    300
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
