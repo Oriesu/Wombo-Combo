@@ -242,7 +242,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          184
+          242
         ]
       ]
     }
@@ -4013,12 +4013,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 183,
       "original": "Atdarini vācu orgasmu.",
       "propuesta": "Atdarini orgasmu vācu valodā."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "Met monētu. Ģerbonis: novelc vienu apģērba gabalu. Cipars: liec paša izvēlētam spēlētājam novilkt vienu.",
+      "propuesta": "Met monētu. Ģerbonis: novelc vienu apģērba gabalu. Cipars: novelc vienu apģērba gabalu paša izvēlētam spēlētājam."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "Atrodi pirmo kontaktu uz M — mamma neskaitās — un nodziedi “Daudz baltu dieniņu”. Ja izdari, izvēlies kādu, kurš izdzer savu dzērienu līdz galam.",
+      "propuesta": "Piezvani pirmajam kontaktam, kura vārds sākas ar M (mamma neskaitās), un nodziedi «Daudz baltu dieniņu». Ja izdari, izvēlies spēlētāju, kurš izdzer savu glāzi līdz galam."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 212,
+      "original": "Parādi pantomīmā: tu pamosties ar rīta erekciju.",
+      "propuesta": "Pantomīma! Attēlo šo frāzi, lai pārējie to uzmin: pamosties ar erekciju."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 213,
+      "original": "Parādi pantomīmā: tu laizi vienu sēklinieku.",
+      "propuesta": "Pantomīma! Attēlo šo frāzi, lai pārējie to uzmin: laizīt sēklinieku."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "Parādi pantomīmā: tu uzvelc prezervatīvu.",
+      "propuesta": "Pantomīma! Attēlo šo frāzi, lai pārējie to uzmin: uzvilkt prezervatīvu."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "---- skatās tev acīs. Pamīšus sakiet savas labākās pieciršanas frāzes. Kurš pirmais iesmejas vai paliek bez idejām, dzer.",
+      "propuesta": "Skaties ---- acīs un pamīšus sakiet savas labākās reggaetona dziedātāju pieciršanas frāzes. Kurš pirmais iesmejas vai paliek bez idejām, dzer."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 216,
+      "original": "Skaties uz augšu, uzliec papīra lapu uz pieres un mēģini bez rokām dabūt to mutē. Ja nokrīt, dzer.",
+      "propuesta": "Skaties uz augšu, uzliec kārti uz pieres un mēģini bez rokām dabūt to mutē. Ja nokrīt, dzer."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Nodejo erotisku deju spēlētājam pa labi vai izdzer 3 malkus.",
+      "propuesta": "Dejo ar spēlētāju pa labi, seksīgi berzējoties gar viņu reggaetona ritmā, vai izdzer 3 malkus."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "30 sekundes rādi savu dibenu, lai kompānija var novērtēt, vai tas ir labs. Ja saka “nē”, izdzer 2 malkus; ja “jā”, 3.",
+      "propuesta": "30 sekundes atliec dibenu, lai kompānija var nobalsot, vai tev ir lielisks dibens. Ja saka «nē», izdzer 2 malkus; ja «jā», 3."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    185
+    243
   ]
 }
 <!-- AUDIT-END -->
