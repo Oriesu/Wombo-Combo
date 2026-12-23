@@ -214,6 +214,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           22
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
       ]
     }
   },
@@ -4739,11 +4745,536 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 20,
       "original": "बारी-बारी «पीए» के अलग-अलग चलताऊ शब्द बोलऽ। अभिव्यक्ति भी चलेतइ",
       "propuesta": "बारी-बारी «पीए» के पर्यायवाची शब्द बोलऽ। मुहावरा भी चलतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "पिछला 3 बारी के सवाल, लाइन कि चुनौती याद करके बोलऽ",
+      "propuesta": "पिछला 3 बारी के सवाल, बात कि चुनौती याद करके बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 3,
+      "original": "3 जगह बतावऽ जहाँ तोर गोड़ घुस चुकल हइ",
+      "propuesta": "3 छेद बतावऽ जेकरा में तोर गोड़ घुस चुकल हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 15,
+      "original": "ब्यूटी सैलून में हो सके वाला 3 मजेदार घटना बतावऽ",
+      "propuesta": "ब्यूटी पार्लर में तोरा साथ हो सके वाला 3 मजेदार बात बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "सार्वजनिक में तोरा साथ हो सके वाला 3 बेइज्जती वाला घटना बतावऽ",
+      "propuesta": "सबके सामने तोरा साथ हो सके वाला 3 बेइज्जती के बात बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "सेक्स शॉप से खरीदे लायक 3 चीज बतावऽ",
+      "propuesta": "सेक्स टॉय के दुकान से खरीदे लायक 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "नीचे जाके मछरी जइसन गंध आवे त 3 बात का बोलबऽ",
+      "propuesta": "ओरल सेक्स खातिर नीचे गेलऽ आउ मछरी जइसन गंध आए, त 3 बात का बोलबऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "बहुत Viagra खा लेलऽ आउर डेट रद्द हो गेल त 3 काम का करबऽ",
+      "propuesta": "बहुत वियाग्रा ले लेलऽ आउ डेट रद्द हो गेल, त 3 काम का करबऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "बिल्ली तोरा हस्तमैथुन कर करते देख ले त ओकरा से 3 बात का बोलबऽ",
+      "propuesta": "बिल्ली तोरा हस्तमैथुन करत देख ले त ओकरा से 3 बात का बोलबऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "फेशियल करत 3 चीज का गड़बड़ हो सके हइ",
+      "propuesta": "चेहरा पर वीर्य गिरावे वाला यौन क्रिया में 3 चीज का गड़बड़ हो सके हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "यौन लाइव स्ट्रीम करते 3 चीज का गड़बड़ हो सके हइ",
+      "propuesta": "अपन यौन कल्पना पर लाइव वीडियो करत 3 चीज का गड़बड़ हो सके हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "माइक्रोपेनिस भरपाई करे के 3 तरीका बतावऽ",
+      "propuesta": "बहुत छोट लिंग के कमी पूरा करे के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "बहुत जोर से टॉयलेट लागल हइ—ई कहे के 3 तरीका बतावऽ",
+      "propuesta": "जोर से पाखाना लागल हइ—ई कहे के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "पटना के बेली रोड पर 100 km के ट्रैफिक जाम लगावे के 3 तरीका बोलऽ",
+      "propuesta": "पटना के बेली रोड पर 100 किलोमीटर के जाम लगावे के 3 तरीका बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "एक्स पर अपन निशान छोड़े के 3 तरीका बतावऽ",
+      "propuesta": "अपन पुरान प्रेमी कि प्रेमिका के देह पर निशान छोड़े के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 83,
+      "original": "दुर्घटना नकली करे के 3 तरीका बतावऽ",
+      "propuesta": "दुर्घटना के नाटक करे के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "कट्टर कट्टर दक्षिणपंथी किसिम आदमी पहचाने के 3 तरीका बतावऽ",
+      "propuesta": "कट्टर दक्षिणपंथी आदमी पहचाने के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "ऊ बहुत गहिरा तक पहुँचऽ हइ—ई जाने के 3 तरीका बतावऽ",
+      "propuesta": "ऊ तोरा में अपन लिंग पूरा घुसा देलके हइ—ई जाने के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "विंडशील्ड में छेद ढँके के 3 तरीका बतावऽ",
+      "propuesta": "गाड़ी के आगे वाला शीशा में छेद ढँके के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "बहुत फ्लर्ट करे वाला आदमी के 3 आम लाइन बोलऽ",
+      "propuesta": "बहुत पटावे वाला लइका के 3 आम लाइन बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "3 जगह बतावऽ जहाँ आज रात अपन सदस्य घुसावे वाला हउ",
+      "propuesta": "3 जगह बतावऽ जहाँ आज रात अपन लिंग घुसइबऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 106,
+      "original": "हस्तमैथुन कर करे के 3 अजीब जगह बतावऽ",
+      "propuesta": "हस्तमैथुन करे के 3 अजीब जगह बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "टॉयलेट में मिले वाला 3 सुखद पल बतावऽ",
+      "propuesta": "टॉयलेट में मिले वाला 3 सुकून के पल बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 117,
+      "original": "हस्तमैथुन कर करे के 3 सही समय बतावऽ",
+      "propuesta": "हस्तमैथुन करे के 3 सही समय बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "अंत्येष्टि में इरेक्शन हो जाए के 3 कारण बतावऽ",
+      "propuesta": "अंतिम संस्कार के जगह पर लिंग खड़ा हो जाए के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "प्लंबर वाली गुल्लक में घुसावे लायक 3 चीज बतावऽ",
+      "propuesta": "प्लंबर के झुकला पर ओकर गांड़ के दरार में घुसावे लायक 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 133,
+      "original": "G से शुरू होवे वाला 3 देश बतावऽ",
+      "propuesta": "ग से शुरू होवे वाला 3 देश बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "3 खाना बतावऽ जे तू बनावऽ हउ लेकिन Ranveer Brar चखके थूक देतइ",
+      "propuesta": "3 पकवान बतावऽ जे तू हमेशा बनावऽ हउ लेकिन रणवीर बरार चखके थूक देतइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "टॉयलेट कागज बिना टॉयलेट हो जाए से भी बड़का 3 मुसीबत बतावऽ",
+      "propuesta": "टॉयलेट पेपर बिना पाखाना करे से भी बड़का 3 मुसीबत बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 142,
+      "original": "अपन हाथ में टॉयलेट करे के 3 कारण बतावऽ",
+      "propuesta": "अपन हाथ में पाखाना करे के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "अंडरवियर में मंदिर जाए के 3 कारण बतावऽ",
+      "propuesta": "थॉन्ग पहिन के मंदिर जाए के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "एक्स के साथ वाला फोटो हटाव करे के 3 कारण बतावऽ",
+      "propuesta": "एक्स के साथ वाला फोटो नइ हटावे के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "सड़क के दोसरा तरफ चल जाए के 3 कारण बतावऽ",
+      "propuesta": "अपन जइसन लिंग वाला केहू के साथ डेट पर जाए के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "ऑर्जी शामिल करे के 3 कारण बतावऽ",
+      "propuesta": "ऑर्जी में शामिल होवे के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "सेक्स के बाद शरीर दर्द नइ हो—ए खातिर 3 तरीका बतावऽ",
+      "propuesta": "सेक्स के बाद मांसपेशी में दर्द नइ हो—ए खातिर 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "शावर मुँह के 3 इस्तेमाल बतावऽ",
+      "propuesta": "शावर के मुँह के 3 इस्तेमाल बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "अपन बाप के साथ स्ट्रिप क्लब जाए के 3 फायदा बतावऽ",
+      "propuesta": "अपन बाप के साथ वेश्यालय जाए के 3 फायदा बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 180,
+      "original": "Vaseline के 3 मुख्य इस्तेमाल बतावऽ",
+      "propuesta": "वैसलीन के 3 मुख्य इस्तेमाल बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "वर्जिन मैरी एतना मासूम नइ रहली—ए बात के 3 दलील देऽ",
+      "propuesta": "वर्जिन मैरी एतना पाक-साफ नइ रहली—ए बात के 3 दलील देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "«एक आखिरी पेय आउर घर» मना करे के 3 ठोस बहाना देऽ",
+      "propuesta": "«एक आखिरी ड्रिंक आउ घर» मना करे के 3 ठोस बहाना देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "नग्न भेजे के 3 कारण देऽ",
+      "propuesta": "नग्न फोटो भेजे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "इरेक्शन नाकाम हो जाए त माफ करे कि बहाना देवे के 3 कारण देऽ",
+      "propuesta": "लिंग खड़ा नइ हो पाए त माफ करे कि बहाना देवे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "अपन दोस्त के एक्स से मिले के 3 कारण देऽ",
+      "propuesta": "अपन दोस्त के एक्स से भेंट करे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "सार्वजनिक यातायात में सेक्स करे के 3 कारण देऽ",
+      "propuesta": "बस-ट्रेन जइसन सार्वजनिक सवारी में सेक्स करे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "नग्नतावाद करे के 3 कारण देऽ",
+      "propuesta": "नंगा घूमे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "पिता आउर पुत्र दुनू के साथ सेक्स करे के—लेकिन पवित्र आत्मा के साथ नइ—3 कारण बोलऽ",
+      "propuesta": "बाप आउ बेटा दुनू के साथ सेक्स करे के 3 कारण बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Bigg बॉस के रोमांस से भी जादे असली 3 चीज बतावऽ",
+      "propuesta": "बिग बॉस में दिखे वाला नकली रोमांस से भी जादे असली 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "2-मिनट Maggi से भी कम टिके वाला 3 चीज बतावऽ",
+      "propuesta": "2-मिनट मैगी से भी कम टिके वाला 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "टॉयलेट करते करे लायक 3 काम बतावऽ",
+      "propuesta": "पाखाना करत करे लायक 3 काम बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "3 छात्र विनिमय जगह बतावऽ जहाँ तोरा लागऽ हइ जादे सेक्स होई",
+      "propuesta": "पढ़ाई खातिर दोसरा देश जाए के 3 जगह बतावऽ जहाँ तोरा सबले जादे सेक्स मिले के उम्मीद हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "साल के 3 दिन बतावऽ जब तू पक्का नइ नहइबऽ",
+      "propuesta": "साल के 3 दिन बतावऽ जब तू नइ नहइबऽ, ई पक्का हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "3 पूरा देसी/छपरी किसिम नाम बतावऽ",
+      "propuesta": "3 छपरी किसिम के नाम बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "आपस में बिलकुल असंबंधित 3 शब्द बोलऽ",
+      "propuesta": "आपस में कोनो संबंध नइ रहे वाला 3 शब्द बोलऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "अतियौन-आसक्त के साथ डेट करे के 3 समस्या बतावऽ",
+      "propuesta": "सेक्स के लत लागल आदमी के साथ डेट करे के 3 समस्या बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "3 पेशा बतावऽ जेकरा सोचके कल्पना आवऽ हइ",
+      "propuesta": "3 पेशा बतावऽ जेकर बारे में तोरा यौन कल्पना आवऽ हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "फुलावे वाला गुड़िया रखे के 3 कारण देऽ",
+      "propuesta": "फुलावे वाला सेक्स गुड़िया रखे के 3 कारण देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "तोर पार्टनर तोरा छोड़ना काहे नइ चाही—3 कारण देऽ",
+      "propuesta": "तोर पार्टनर तोरा काहे नइ छोड़े के चाही—3 कारण देऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "जिनगी के 3 जरूरी महीने के सदस्यता बतावऽ",
+      "propuesta": "जिनगी में हर महीना जरूरी 3 सब्सक्रिप्शन बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "स्कूल में धोखा करे के 3 तरीका बतावऽ",
+      "propuesta": "स्कूल में नकल करे के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "शावर में हस्तमैथुन कर करे के 3 फायदा बतावऽ",
+      "propuesta": "शावर में हस्तमैथुन करे के 3 फायदा बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 303,
+      "original": "3 जगह बतावऽ जहाँ «निषेध प्रवेश» संकेत होना चाही",
+      "propuesta": "3 जगह बतावऽ जहाँ «भीतर जाए के मनाही» वाला बोर्ड होना चाही"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "स्ट्रिंग थ्योरी से भी कठिन समझावे वाला 3 चीज बतावऽ",
+      "propuesta": "स्ट्रिंग थ्योरी से भी कठिन समझावे वाला 3 बात बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "दैनिक धारावाहिक के अंत से भी जादे पहिले से बूझाए वाला 3 चीज बतावऽ",
+      "propuesta": "टीवी सीरियल के अंत से भी जादे पहिले से बूझाए वाला 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "3 लोग बतावऽ जेकर फोन सेक्स करत घड़ी भी उठा सकऽ हउ",
+      "propuesta": "3 लोग बतावऽ जेकर फोन तू सेक्स करत घड़ी भी उठा सकऽ हउ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "3 बिना सोचल खरीदारी बतावऽ",
+      "propuesta": "बिना सोचे-समझे खरीदल 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "3 चीज बतावऽ जे पैसा बदल नइ कर सके हइ",
+      "propuesta": "3 चीज बतावऽ जेकर जगह पैसा नइ ले सके हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "धोखा के पता चले त करे वाला 3 काम बतावऽ",
+      "propuesta": "पार्टनर के बेवफाई पता चले त 3 काम का करबऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 सेक्सी पोशाक बतावऽ",
+      "propuesta": "सेक्सी फैंसी ड्रेस के 3 रूप बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "खोलनी बिना बियर खोले के 3 तरीका बतावऽ",
+      "propuesta": "बोतल खोले वाला ओपनर बिना बियर खोले के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Covid-19 पकड़ लेवे के 3 कारण बतावऽ",
+      "propuesta": "कोविड-19 हो जाए के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "3 भारतीय टीवी शो बतावऽ जे पूरा कचरा नइ हइ",
+      "propuesta": "कलर्स टीवी के 3 शो बतावऽ जे पूरा कचरा नइ हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "अपन सदस्य पर सीज़र सॉस लगावे के 3 कारण बतावऽ",
+      "propuesta": "अपन लिंग पर सीज़र सॉस लगावे के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 संकेत बतावऽ जेसे बुझाए कि ओकर छोट हइ",
+      "propuesta": "3 संकेत बतावऽ जेसे बुझाए कि ओकर लिंग छोट हइ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "डंडा के 3 इस्तेमाल बतावऽ",
+      "propuesta": "पुलिस के डंडा के 3 इस्तेमाल बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "पोर्न के 3 सबसे अजीब श्रेणी बतावऽ",
+      "propuesta": "पोर्न के 3 सबसे अजीब किसिम बतावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "A से शुरू होवे वाला एक शहर, एक फल आउर एक जानवर बतावऽ",
+      "propuesta": "अ से शुरू होवे वाला एक शहर, एक फल आउ एक जानवर बतावऽ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "challenges123",
+    "quienMasProbableFrases",
     0
   ]
 }
