@@ -123,7 +123,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          251
         ]
       ]
     },
@@ -1669,12 +1669,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "Ambil foto double chin lalu kirim ke crush",
       "propuesta": "Ambil foto dirimu sampai kelihatan dagu berlipat lalu kirim ke gebetan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Tirukan suara orgasme dengan aksen Jerman",
+      "propuesta": "Tirukan orgasme dalam bahasa Jerman"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Freestyle rap selama 10 detik",
+      "propuesta": "Buat rap spontan selama 10 detik"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "Tukar atasan dengan pemain dengan gender berbeda",
+      "propuesta": "Tukar atasan dengan pemain yang berjenis kelamin berbeda"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 172,
+      "original": "Ajak satu teman datang ke party. Coba bujuk dia supaya datang",
+      "propuesta": "Ajak satu teman datang ke pesta. Coba bujuk dia supaya datang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Lempar koin. Gambar: kamu lepas satu pakaian. Angka: pilih pemain lain untuk melepas satu pakaian",
+      "propuesta": "Lempar koin. Gambar: kamu lepas satu pakaian. Angka: kamu lepas satu pakaian dari pemain lain pilihanmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "Berdiri dan pura-pura jadi Cupid, panah dua pemain pilihanmu. Mereka harus berciuman",
+      "propuesta": "Berdiri dan pura-pura jadi dewa cinta yang memanah dua pemain pilihanmu. Mereka harus berciuman"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "Telepon orang secara acak dan tirukan orang tua sedang orgasme",
+      "propuesta": "Telepon orang secara acak dan tirukan seorang lansia sedang orgasme"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "Telepon kontak pertama yang namanya diawali M, kecuali Mama, lalu nyanyikan 'Happy Birthday'. Kalau berhasil, pilih seseorang untuk menyanyikan lagu lain",
+      "propuesta": "Telepon kontak pertama yang namanya diawali M, kecuali Mama, lalu nyanyikan 'Selamat Ulang Tahun'. Kalau berhasil, pilih seseorang untuk menyanyikan lagu lain"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Grinding dengan pemain di kanan",
+      "propuesta": "Joget dengan menggoyangkan pinggul sambil menempel ke pemain di kanan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "Berbaring di bawah pemain mana pun yang berani melakukan 5 push-up di atasmu",
+      "propuesta": "Berbaring di bawah pemain mana pun yang berani melakukan 5 kali gerakan naik turun dengan tangan dalam posisi telungkup di atasmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Ciptakan resep milkshake dan perkenalkan kepada grup seperti seorang pelayan restoran",
+      "propuesta": "Ciptakan resep jus buah kental dan perkenalkan kepada grup seperti seorang pelayan restoran"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "Upload foto terakhir di galeri ke Instagram",
+      "propuesta": "Unggah foto terakhir di galeri ke Instagram"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 221,
+      "original": "Jadi supporter: jalankan tantangan pemain di kiri dan kanan menggantikan mereka",
+      "propuesta": "Bantu temanmu: jalankan tantangan pemain di kiri dan kanan menggantikan mereka"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Pilih story Instagram acak lalu upload story sendiri yang menirunya semirip mungkin. Kira-kira dia sadar nggak?",
+      "propuesta": "Pilih cerita Instagram secara acak lalu unggah cerita sendiri yang menirunya semirip mungkin. Kira-kira dia sadar nggak?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 223,
+      "original": "Biarkan pemain lain memilih satu foto dari media sosialmu dan membuat caption untuk foto itu",
+      "propuesta": "Biarkan pemain lain memilih satu foto dari media sosialmu dan membuat keterangan untuk foto itu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Upload video TikTok sambil menyanyikan 'Macarena'. Biarkan sampai ronde berikutnya",
+      "propuesta": "Unggah video di TikTok sambil menyanyikan 'Macarena'. Biarkan sampai ronde berikutnya"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Selama satu ronde, akhiri semua kalimat dengan 'kontol'",
+      "propuesta": "Selama satu ronde, akhiri semua kalimat dengan 'bro'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "Kamu dan ---- adu fashion show. Yang tampil paling parah harus ngerjain tantangan pilihan grup",
+      "propuesta": "Kamu dan ---- adu peragaan busana. Yang tampil paling parah harus ngerjain tantangan pilihan grup"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Apes banget: lakukan #### burpee",
+      "propuesta": "Apes banget: lakukan #### kali gerakan jongkok, ambil posisi telungkup dan lakukan tolakan, lalu bangkit sambil melompat"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    160
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
