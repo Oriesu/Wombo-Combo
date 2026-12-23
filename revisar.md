@@ -151,7 +151,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2071,11 +2108,718 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Tu es désormais le séducteur ou la séductrice. Fais un clin d'œil à la personne de ton choix : elle doit te répondre par un compliment. Sinon, elle boit 1 gorgée",
+      "propuesta": "Tu es désormais le dragueur ou la dragueuse officielle du groupe. Fais un clin d'œil à la personne de ton choix quand tu veux : elle doit te répondre par un compliment. Sinon, elle boit 1 gorgée"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "Pendant 3 tours, interdiction de vous retourner quand on vous appelle. Quiconque le fait boit 1 gorgée",
+      "propuesta": "Pendant 3 tours, interdiction de te retourner quand on t'appelle. Si tu le fais, bois 1 gorgée"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Pendant deux tours, vous devez parler en prononçant tous les R comme un R espagnol fort.",
+      "propuesta": "Pendant 2 tours, prononce tous les R en les roulant comme en espagnol."
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Personne ne touche à son téléphone, sauf pour jouer à Wombo Combo ou relever un défi. Le premier qui le fait boit 3 gorgées",
+      "propuesta": "Personne ne touche à son téléphone, sauf pour jouer à Wombo Combo ou relever un défi. Le premier qui enfreint cette règle boit 3 gorgées"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Toi et la personne en face de toi devez relever les défis l'un de l'autre",
+      "propuesta": "Toi et la personne en face de toi devez tous les deux relever chacun de vos deux défis"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "À tour de rôle, citez des anime",
+      "propuesta": "À tour de rôle, citez des séries d'animation japonaises"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Cite 3 choses plus bidon que les concours douteux pour gagner un téléphone sur les réseaux",
+      "propuesta": "Cite 3 choses plus bidon qu'un concours Instagram pour gagner un téléphone"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Cite 3 choses que tu fais après avoir pris trop de Viagra quand ton rendez-vous annule",
+      "propuesta": "Cite 3 choses que tu fais quand la personne avec qui tu as rendez-vous annule après que tu as pris trop de Viagra"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Cite 3 choses qu'on peut faire dans un lieu de culte à part prier",
+      "propuesta": "Cite 3 choses qu'on peut faire dans une église à part prier"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Cite 3 choses qui peuvent se passer dans la backroom d'un club",
+      "propuesta": "Cite 3 choses qui peuvent se passer dans la chambre noire d'une boîte de nuit"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Cite 3 choses qui peuvent mal tourner pendant une faciale",
+      "propuesta": "Cite 3 choses qui peuvent mal tourner pendant une éjaculation faciale"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Cite 3 excuses pour ne pas répondre au dernier message reçu",
+      "propuesta": "Cite 3 excuses pour ne pas répondre au dernier message WhatsApp reçu"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme tromper",
+      "propuesta": "Cite 3 excuses valables pour expliquer pourquoi le sexe oral ne compte pas comme une infidélité"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Cite 3 signes qui montrent qu'il ou elle aime aller très profond",
+      "propuesta": "Cite 3 signes qui montrent que c'est rentré très profond"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Cite 3 phrases qui te rendent aussi heureux que « c'est ma tournée ! »",
+      "propuesta": "Cite 3 phrases qui te rendent aussi heureux que « C'est offert par la maison ! »"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée sex-toys",
+      "propuesta": "Cite 3 phrases qui fonctionnent aussi bien en entretien d'embauche que pendant une soirée de vente de sextoys"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Cite 3 fois où tu as laissé ton rendez-vous payer",
+      "propuesta": "Cite 3 fois où tu as laissé la personne avec qui tu avais rendez-vous payer"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Cite 3 raisons de te lécher le doigt",
+      "propuesta": "Cite 3 raisons de te sucer le doigt"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Cite 3 raisons de faire un tour juste pour trouver un plan cul",
+      "propuesta": "Cite 3 raisons de faire le tour d'une boîte de nuit juste pour trouver un plan cul"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Cite 3 personnes qui devraient changer complètement de coiffure",
+      "propuesta": "Cite 3 personnes qui auraient bien besoin d'une greffe de cheveux"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 143,
+      "original": "Cite 3 raisons d'aller dans un lieu de culte en string",
+      "propuesta": "Cite 3 raisons d'aller à l'église en string"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Cite 3 raisons d’accepter un petit boulot temporaire sur un marché ou près de la plage",
+      "propuesta": "Cite 3 raisons de prendre un petit boulot de vente de bracelets sur un marché au bord de l'eau"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Cite 3 raisons de changer de trottoir en voyant quelqu'un arriver",
+      "propuesta": "Cite 3 raisons qui te feraient sortir avec quelqu'un du même sexe que toi"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Complète de 3 façons : L'autre jour, je suis allé dans un lieu de culte pour…",
+      "propuesta": "Complète de 3 façons : L'autre jour, je suis allé à l'église pour…"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Donne 3 raisons de faire du topless",
+      "propuesta": "Donne 3 raisons de te mettre seins nus"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Donne 3 raisons de te cacher dans les toilettes d'une gare routière",
+      "propuesta": "Donne 3 raisons de te cacher dans les toilettes d'un bus ou d'un bateau-bus"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Donne 3 raisons de coucher avec le père et le fils, mais pas avec le Saint-Esprit",
+      "propuesta": "Donne 3 raisons de coucher avec le père et le fils (mais pas avec le Saint-Esprit)"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Dis 3 choses plus vraies que les histoires d'amour dans une émission de téléréalité",
+      "propuesta": "Dis 3 choses plus vraies que les faux seins dans une émission de téléréalité de rencontres"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Dis 3 villes où partir étudier si ton vrai objectif est surtout de faire la fête",
+      "propuesta": "Dis 3 villes où partir étudier si ton vrai objectif est surtout de coucher avec un maximum de personnes"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Dis 3 façons de partir sans payer",
+      "propuesta": "Dis 3 façons de quitter un restaurant sans payer"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Dis 3 prénoms que tu trouves vraiment ringards",
+      "propuesta": "Dis 3 prénoms qu'on associe aux fêtards et aux fêtardes"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Dis 3 problèmes à sortir avec une personne nymphomane",
+      "propuesta": "Dis 3 problèmes à sortir avec une personne accro au sexe"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Dis ou mime 3 positions que tu aimerais essayer",
+      "propuesta": "Dis ou mime 3 positions sexuelles que tu aimerais essayer"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Cite 3 choses plus prévisibles que la fin d'une série mal écrite",
+      "propuesta": "Cite 3 choses plus prévisibles que la fin d'un feuilleton"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Cite 3 endroits où tu peux la mouiller",
+      "propuesta": "Cite 3 endroits où tu peux mouiller ta bite"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Nomme 3 choses que tu ferais si tu devenais du genre opposé",
+      "propuesta": "Nomme 3 choses que tu ferais si tu devenais du sexe opposé"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nomme 3 sélections nationales qui ont déjà gagné une grande compétition internationale",
+      "propuesta": "Nomme 3 rois ou reines de pays différents"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Qui est le plus susceptible d'être la première personne que tu appellerais pour faire disparaître un cadavre ?",
+      "propuesta": "Qui appellerais-tu en premier pour t'aider à faire disparaître un cadavre ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 3,
+      "original": "Qui est le plus susceptible d'être exclu d'un braquage imaginaire ?",
+      "propuesta": "Qui serait la dernière personne que tu prendrais dans ton équipe pour un braquage imaginaire ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 4,
+      "original": "Qui est le plus susceptible d'être la dernière personne à qui tu confierais ton enfant ?",
+      "propuesta": "À qui serais-tu le moins susceptible de confier ton enfant ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Qui est le plus susceptible de participer à une émission de téléréalité ?",
+      "propuesta": "Qui est le plus susceptible de participer à une émission de téléréalité comme Secret Story ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Qui est le plus susceptible d'embrasser vraiment bien ?",
+      "propuesta": "Qui est le plus susceptible d'être la personne qui embrasse le mieux ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Qui est le plus susceptible de conduire vraiment mal ?",
+      "propuesta": "Qui est le plus susceptible d'être la personne qui conduit le plus mal ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Qui est le plus susceptible d'être obsédé par les likes sur les réseaux sociaux ?",
+      "propuesta": "Qui est le plus susceptible d'être obsédé par les mentions « J'aime » sur les réseaux sociaux ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Qui est le plus susceptible de ne tenir absolument pas longtemps au lit ?",
+      "propuesta": "Qui est le plus susceptible de jouir en quelques secondes au lit ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Qui est le plus susceptible de brûler énormément de calories en faisant l'amour ?",
+      "propuesta": "Qui est le plus susceptible de brûler le plus de calories en faisant l'amour ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Qui est le plus susceptible de tout quitter pour une vie religieuse ?",
+      "propuesta": "Qui est le plus susceptible de devenir bonne sœur ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "Qui est le plus susceptible de se masturber très souvent ?",
+      "propuesta": "Qui est le plus susceptible de se masturber le plus souvent ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Qui est le plus susceptible d'être un sugar baby ?",
+      "propuesta": "Qui est le plus susceptible de sortir avec quelqu'un de riche en échange d'argent ou de cadeaux ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Qui est le plus susceptible d'être secrètement obsédé par le sexe ?",
+      "propuesta": "Qui est le plus susceptible d'être secrètement obsessionnel à propos de tout ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Qui est le plus susceptible de poster une photo sans se soucier de savoir si les autres sont horribles dessus ?",
+      "propuesta": "Qui est le plus susceptible de publier une photo sur les réseaux sociaux sans se soucier de savoir si les autres sont horribles dessus ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "Qui est le plus susceptible de regarder énormément de porno ?",
+      "propuesta": "Qui est le plus susceptible de regarder le plus de porno ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Boire l'eau d'une piscine publique ou manger un beignet récupéré dans une poubelle ?",
+      "propuesta": "Boire l'eau d'une piscine publique ou manger un croissant récupéré dans une poubelle ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Jouir chaque fois que quelqu'un te demande « Tu vas où ? » ou vomir sur toi dès qu'un tube que tout le monde connaît passe ?",
+      "propuesta": "Jouir chaque fois que quelqu'un te demande « Tu vas où ? » ou vomir sur toi dès qu'une chanson de Shakira passe ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Liker par accident une vieille photo de ton ex ou envoyer par erreur un nude dans le groupe de discussion du travail ?",
+      "propuesta": "Aimer par accident une vieille photo de ton ex ou envoyer par erreur une photo de toi à poil dans le groupe WhatsApp du travail ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Découvrir que tes parents organisent tous les week-ends des orgies de plus de 10 personnes ou qu'ils pratiquent le sadomasochisme ?",
+      "propuesta": "Découvrir que tes parents organisent tous les week-ends des orgies de plus de 10 personnes ou qu'ils pratiquent le BDSM ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Rater le dernier penalty d'une finale de Coupe du monde ou travailler en annonçant aux petits enfants que leur personnage préféré n'existe pas ?",
+      "propuesta": "Rater le dernier penalty d'une finale de Coupe du monde ou travailler en annonçant aux petits enfants que le père Noël n'existe pas ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Gagner une grosse somme ou voir ton meilleur ami gagner vingt fois plus ?",
+      "propuesta": "Gagner 50 000 € ou voir ton meilleur ami gagner 1 million d'euros ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "Repasser tous les examens de ta scolarité ou recommencer depuis le début le confinement de la pandémie ?",
+      "propuesta": "Repasser tous tes examens du lycée ou recommencer le confinement de la pandémie depuis le premier jour ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Préféreriez-vous dormir huit heures en dix minutes, mais vous réveiller en criant « Je suis un grille-pain ! » non-stop pendant les trente prochaines minutes, ou ne jamais avoir besoin de dormir, mais devoir rester allongé comme un mannequin pendant deux heures chaque jour ?",
+      "propuesta": "Dormir huit heures en dix minutes, mais te réveiller en criant « Je suis un grille-pain ! » pendant les trente minutes suivantes, ou ne plus jamais avoir besoin de dormir, mais devoir rester debout, immobile comme un mannequin, pendant deux heures chaque jour ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Pouvoir devenir invisible quand vous le souhaitez, mais vos vêtements restent visibles, ou pouvoir traverser les murs, mais déclencher une alarme en le faisant ?",
+      "propuesta": "Pouvoir devenir invisible quand tu le souhaites, mais tes vêtements restent visibles, ou pouvoir traverser les murs en déclenchant une alarme à chaque fois ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Être capable de remonter le temps cinq minutes une fois par jour, mais se laisser poursuivre par un poulet pendant les 24 heures suivantes, ou être capable d'arrêter le temps cinq minutes par jour, tout en restant complètement nu ?",
+      "propuesta": "Pouvoir remonter le temps de cinq minutes une fois par jour, mais te faire poursuivre par une poule pendant les 24 heures suivantes, ou pouvoir arrêter le temps cinq minutes par jour, mais perdre tous tes poils et tes cheveux à chaque fois ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Qu'à chaque fois que vous entrez dans une pièce, une musique de cirque retentit ou qu'à chaque fois que vous en sortez, toutes les personnes présentes applaudissent avec soulagement ?",
+      "propuesta": "Qu'une musique de cirque retentisse chaque fois que tu entres dans une pièce ou que tout le monde applaudisse de soulagement chaque fois que tu en sors ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Que chaque message que tu envoies soit automatiquement copié à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?",
+      "propuesta": "Que chaque message WhatsApp que tu envoies soit automatiquement transmis à ton ou ta partenaire, ou que ton destin quotidien dépende d'un hamster qui décide si ta journée sera bonne ou horrible ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Que le prochain dirigeant de ton pays soit un extrémiste religieux ou que ton équipe ou sportif préféré ne gagne plus jamais de grande compétition ?",
+      "propuesta": "Que le prochain dirigeant de ton pays soit un extrémiste religieux ou que ton équipe nationale de football ne se qualifie plus jamais pour la Coupe du monde ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Que la publicité soit le seul divertissement disponible ou que du heavy metal passe à fond dans tous les lieux publics ?",
+      "propuesta": "Que les émissions de téléachat soient le seul divertissement disponible ou que du heavy metal passe à fond dans tous les lieux publics ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Qu'un grand musée de ton pays consacre une exposition entière à ta vie amoureuse ou dormir pendant un mois dans un camion-poubelle ?",
+      "propuesta": "Qu'un grand musée d'art de ton pays consacre une exposition entière à ta vie amoureuse ou dormir pendant un mois dans un camion-poubelle ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Que tous les petits enfants vous montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées vous prennent pour quelqu'un qui leur doit de l'argent ?",
+      "propuesta": "Que tous les petits enfants te montrent du doigt et se mettent à pleurer ou que toutes les personnes âgées te prennent pour quelqu'un qui leur doit de l'argent ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Que tous tes contacts reçoivent une notification chaque fois que tu chies ou chaque fois que tu baises ?",
+      "propuesta": "Que tous tes contacts WhatsApp reçoivent une notification chaque fois que tu chies ou chaque fois que tu baises ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 82,
+      "original": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents aient un portrait de toi à poil dans leur salon ?",
+      "propuesta": "Que ta mère écrive des histoires érotiques dont tu es le personnage principal ou que tes beaux-parents aient un portrait de toi à poil dans leur salle à manger ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Préféreriez-vous que votre propre ombre essaie de vous tuer trois fois par jour, ou que vous subissiez vous-même une torsion testiculaire ?",
+      "propuesta": "Que ta propre ombre essaie de te tuer trois fois par jour ou subir une torsion testiculaire ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Faire six mois de prison ou te laisser baiser par un agent de sécurité du même sexe et sortir le jour même ?",
+      "propuesta": "Faire six mois de prison ou coucher avec un gardien du même sexe que toi et sortir le jour même ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Être victime d'un énorme bad buzz par erreur ou ne plus jamais recevoir de sexe oral ?",
+      "propuesta": "Te faire lyncher sur les réseaux à tort ou ne plus jamais recevoir de sexe oral ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Être un sans-abri heureux ou être Hitler deux ans avant son suicide ?",
+      "propuesta": "Être un sans-abri heureux dans une grande ville ou être Hitler deux ans avant son suicide ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 126,
+      "original": "Avoir les cheveux de Trump ou les sourcils d'un politicien de ton pays ?",
+      "propuesta": "Avoir les cheveux de Trump ou les sourcils de Frida Kahlo ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Devoir communiquer exclusivement à travers des proverbes inventés ou voir toutes vos conversations se terminer par une morale absurde ?",
+      "propuesta": "Ne pouvoir communiquer qu'avec des proverbes inventés ou devoir terminer chacune de tes conversations par une morale absurde ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Devoir dormir avec un oreiller toujours chaud ou se doucher avec un pommeau de douche qui vous insulte pendant que vous vous savonnez ?",
+      "propuesta": "Dormir avec un oreiller toujours chaud ou te doucher avec un pommeau de douche qui t'insulte pendant que tu te savonnes ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec de la pâte à tartiner au chocolat ?",
+      "propuesta": "Avoir un poil de nez de 6 cm, épais et indestructible, ou ne pouvoir manger des pizzas qu'avec du Nutella ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Qui stalkes-tu le plus souvent ?",
+      "propuesta": "De qui scrutes-tu le plus souvent les profils sur Internet ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "T'as déjà fait un rêve érotique ? Raconte",
+      "propuesta": "T'as déjà eu un orgasme en dormant ? Raconte"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Combien de fois vous êtes-vous masturbé dans une journée ?",
+      "propuesta": "Combien de fois au maximum t'es-tu masturbé en une journée ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Quelle est ta boisson alcoolisée préférée ?",
+      "propuesta": "Quel est ton cocktail préféré ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "À quand remonte la dernière fois que vous vous êtes masturbé ?",
+      "propuesta": "À quand remonte la dernière fois que tu t'es masturbé ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "T'as déjà embrassé quelqu'un du même genre que toi ?",
+      "propuesta": "T'as déjà embrassé quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "T'as déjà acheté un sex-toy ? Lequel ?",
+      "propuesta": "T'as déjà acheté un sextoy ? Lequel ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "T'as déjà rencontré quelqu'un connu sur Internet ?",
+      "propuesta": "T'as déjà eu un rendez-vous amoureux avec quelqu'un rencontré sur Internet ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "T'as déjà eu du sexe au téléphone ? Si oui, raconte. Sinon, bois !",
+      "propuesta": "T'as déjà fait l'amour au téléphone ? Si oui, raconte. Sinon, bois !"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "T'as déjà couché avec quelqu'un du même genre que toi ?",
+      "propuesta": "T'as déjà couché avec quelqu'un du même sexe que toi ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "T'as déjà fait un rêve érotique avec quelqu'un ici ?",
+      "propuesta": "T'as déjà eu un orgasme en dormant en rêvant de quelqu'un ici ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Tu ferais quoi si tu envoyais par erreur un nude dans le groupe de ta classe ou du travail et que tu pouvais pas le supprimer ?",
+      "propuesta": "Tu ferais quoi si tu envoyais par erreur une photo de toi à poil dans le groupe de ta classe ou du travail et que tu pouvais pas la supprimer ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Tu ferais quoi si tu étais du genre opposé pendant une journée ?",
+      "propuesta": "Tu ferais quoi si tu étais du sexe opposé pendant une journée ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Tu ferais quoi si quelqu'un te faisait chanter en menaçant de révéler ton plus gros secret si tu lui donnais une grosse somme d'argent ?",
+      "propuesta": "Tu ferais quoi si quelqu'un te menaçait de révéler ton plus gros secret à moins que tu lui verses 10 000 € ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Tu ferais quoi si tu découvrais que tu as couché sans le savoir avec un cousin ou une cousine éloignée ?",
+      "propuesta": "Tu ferais quoi si tu découvrais que tu as couché sans le savoir avec un cousin issu de germains ou une cousine issue de germains ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Tu ferais quoi si on te proposait une grosse somme pour faire un strip-tease devant 100 personnes ?",
+      "propuesta": "Tu ferais quoi si on te proposait 5 000 € pour faire un strip-tease devant 100 personnes ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Parmi les joueurs, qui penses-tu avoir la plus grosse, la plus petite et la plus moche ?",
+      "propuesta": "Parmi les joueurs, qui a selon toi la plus grosse, la plus petite et la plus moche ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Tu quitterais ton ou ta partenaire pour une fortune ?",
+      "propuesta": "Tu quitterais ton ou ta partenaire pour 1 million d'euros ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Tu mangerais un cafard pour de l'argent ? Et pour combien exactement ?",
+      "propuesta": "Tu mangerais un cafard pour 300 € ? Et pour combien exactement ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Tu aimes te faire prendre par derrière ?",
+      "propuesta": "Tu aimes recevoir une pénétration anale ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Tu te ferais tatouer le visage de ---- pour une grosse somme ?",
+      "propuesta": "Tu te ferais tatouer le visage de ---- pour 50 000 € ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Tu avalerais le sperme d'un inconnu pour de l'argent ? Et pour combien exactement ?",
+      "propuesta": "Tu avalerais le sperme d'un inconnu pour 500 € ? Et pour combien exactement ?"
+    },
+    {
+      "ruta": "non_ios/game_data_fr_ANTILLES.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Tu coucherais avec quelqu'un du même genre que toi ?",
+      "propuesta": "Tu coucherais avec quelqu'un du même sexe que toi ?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
