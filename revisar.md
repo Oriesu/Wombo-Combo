@@ -92,6 +92,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          49
+        ]
       ]
     },
     "non_ios": {}
@@ -3099,12 +3105,299 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Ame kae nàbu be agbugbɔ ayi eƒe ex gbɔ?",
       "propuesta": "Ame kae nàbu be agbugbɔ ayi eƒe lɔlɔ̃tɔ tsã gbɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 0,
+      "original": "Nàtia cold shower le winter 3 me alo be ame etɔ̃ siwo nàlɔ̃ emegbe nagbe wò?",
+      "propuesta": "Nàtia be nàle tsi kple tsifafa le ƒe etɔ̃ ƒe avuvɔɣi me alo be ame etɔ̃ siwo nàlɔ̃ emegbe nagbe wò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Nàtia be nàno public swimming pool ƒe tsi alo nàɖu croissant si woɖe le rubbish bin me?",
+      "propuesta": "Nàtia be nàno tsileƒe si ame sia ame zãna ƒe tsi alo nàɖu akpɔnɔ si woɖe le aƒuƒudzenu me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 2,
+      "original": "Nàtia shot tso belly button si fu le ŋu alo French-kiss ame si aɖu meli le nu me?",
+      "propuesta": "Nàtia be nàno aha kpluvi ɖeka tso ƒomevi si fu le ŋu me alo nàtu nu kple aɖe na ame si aɖu aɖeke mele nu me o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Nàtia be wò sex natrɔ ne ètsi ene alo be màte ŋu ade baby kple cupcake dzesi o?",
+      "propuesta": "Nàtia be nàtrɔ zu nyɔnu alo ŋutsu ɣe sia ɣe si nètsi, alo be màte ŋu ade ɖevi sue kple abolo vivi sue dzesi o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Nàtia be nàte ŋu azɔ ko esi nètsia asi alo nàzɔ le afɔ kple asi dzi ko?",
+      "propuesta": "Nàtia be nàzɔ le anyi dzi esi nèle trɔtrɔm alo nàzɔ le afɔ kple asi dzi ko?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Nàtia be nàɖu porridge le ƒe 1 me alo nàƒo wò afɔkɔ̃ sue ɖe furniture ŋu ŋkeke sia ŋkeke le ɣleti 3 me?",
+      "propuesta": "Nàtia be nàɖu koko le ƒe ɖeka me alo nàƒo wò afɔbivi sue ɖe akpata ƒe xɔmenuwo ŋu gbe sia gbe le ɣleti etɔ̃ me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "Nàtia be salad ko nàɖu le wò agbe katã alo nàɖu amegbetɔ ƒe lã zi ɖeka?",
+      "propuesta": "Nàtia be nàɖu amamama nuɖuɖu ko le wò agbe katã me alo nàɖu amegbetɔ ƒe lã zi ɖeka?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 7,
+      "original": "Nàtia be nàɖu wò pet alo wò pet naɖu wò?",
+      "propuesta": "Nàtia be nàɖu wò aƒelã alo wò aƒelã naɖu wò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Nàtia be orgasm nava ne ame aɖe bia 'Afika nèle yiyim?' alo nàtu ɖe wò ɖokui dzi ne Shakira ƒe ha ɖe?",
+      "propuesta": "Nàtia be gbɔdɔdɔ ƒe dzidzɔ gãtɔ nava ne ame aɖe bia «Afika nèle yiyim?» alo nàɖe xe ɖe ɖokuiwò dzi ne Shakira ƒe ha aɖe ɖi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Nàtia be nàxɔe se be wò partner le cheating le ŋuwò esi menye nyateƒe o, alo wò partner nacheat le ŋuwò eye mànya gbeɖe o?",
+      "propuesta": "Nàtia be nàxɔe se be wò lɔlɔ̃tɔ mewɔ nuteƒe na wò o esi menye nyateƒe o, alo wò lɔlɔ̃tɔ mawɔ nuteƒe na wò o eye mànya gbeɖe o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Nàtia be nàlike wò ex ƒe photo xoxo le accident me alo nàɖo nude ɖe wò dɔwɔƒe WhatsApp group me le accident me?",
+      "propuesta": "Nàtia be nàde lɔ̃lɔ̃ ƒe dzesi ɖe wò lɔlɔ̃tɔ tsã ƒe foto xoxo dzi màdi o alo nàɖo wò foto amama ɖe dɔwɔƒe ƒe WhatsApp ƒuƒoƒo me màdi o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Nàtia be nàɖe homeless person ƒe ŋutilã-fuwo kple wò aɖuwo alo cocaine le gorilla aɖe me eye wòawɔ masturbation na wò kple eƒe ŋusẽ katã?",
+      "propuesta": "Nàtia be nàɖe ame si aƒe mele esi o ƒe ŋutilãfuwo kple wò aɖuwo alo gorila si noa kokain la nawɔ gbɔdɔdɔ na wò kple asi le eƒe ŋusẽ katã me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "Nàtia be nàfɔ le car boot me eye mànya ale si nège afima o, alo nàʋu wò ŋutɔ ƒe boot eye nàkpɔ ame aɖe le alɔ̃ dɔm le eme?",
+      "propuesta": "Nàtia be nàfɔ le ʋu ƒe nudzraɖoƒe le megbe eye mànya ale si nège afima o, alo nàʋu wò ŋutɔ ƒe ʋu ƒe nudzraɖoƒe eye nàkpɔ ame aɖe le alɔ̃ dɔm le eme?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Nàtia dominate alo submissive?",
+      "propuesta": "Nàtia be nàkpɔ ŋusẽ ɖe ame dzi alo nàɖo to ame bubu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Nàtia dɔ si ga le ŋu ŋutɔ gake connection ko ta nèxɔe eye ame sia ame lé fu wò, alo nàwɔ dɔ sesẽ le Africa le ɖeviwo xɔm tso afɔku me, kple ga sue eye ame aɖeke maɖo ŋkɔ wò o?",
+      "propuesta": "Nàtia be nàxɔ dɔ si me woxea ga geɖe le tso ame si nènya la dzi eye ame sia ame lé fu wò, alo nàwɔ dɔ sesẽ le Afrika le ɖeviwo xɔm tso afɔku me, kple ga sue eye ame aɖeke makafu wò dɔ o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Nàtia constipation le ƒe 1 me alo diarrhoea le ƒe 1 me?",
+      "propuesta": "Nàtia be mi maɖe o le ƒe ɖeka me alo dɔme ƒe dɔ nana tsi nadze le wò nu me le ƒe ɖeka me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Nàtia be nàmiss penalty mamlɛtɔ le World Cup final alo nàwɔ dɔ si me nàgblɔ na ɖevi suewo be Santa Claus nye woƒe dzilawoe?",
+      "propuesta": "Nàtia be nàblɔ ɖe xexea katã ƒe fubɔl ƒe nuwuwu fefe ƒe fuxo mamlɛtɔ dzi alo nàwɔ dɔ si me nàgblɔ na ɖevi suewo be Santa Claus nye woƒe dzilawoe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Nàtia be nàwɔ sex ɣesiaɣi kple ame si nèdi alo nàƒle nu sia nu ɣesiaɣi nèdi?",
+      "propuesta": "Nàtia be nàwɔ gbɔdɔdɔ ɣesiaɣi kple ame si nèdi alo nàƒle nu sia nu ɣesiaɣi nèdi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 20,
+      "original": "Nàtia be nàxɔ euro 50,000 alo wò xɔ̃ nyuitɔ naxɔ euro 1,000,000?",
+      "propuesta": "Nàtia be nàxɔ dola 50,000 alo wò xɔ̃ nyuitɔ naxɔ dola 1,000,000?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 21,
+      "original": "Nàtia be nàɖu lottery alo wò futɔ gãtɔ nabu eƒe ga katã?",
+      "propuesta": "Nàtia be nàɖu ga ƒe fefe dzi alo wò futɔ gãtɔ nabu eƒe ga katã?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Nàtia be nàdo gbe 'Waka Waka' orgasm sia orgasm me alo orgasm nava ne Shakira ƒe ha ɖe?",
+      "propuesta": "Nàtia be nàdo gbe «Waka Waka» ɣesiaɣi si gbɔdɔdɔ ƒe dzidzɔ gãtɔ va, alo dzidzɔ ma nava ne Shakira ƒe ha aɖe ɖi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Nàtia be nàƒo nu kple Mickey Mouse ƒe gbe alo nàse wò susuwo kple truck driver si xɔ ƒe 50 eye wònoa smoke ƒe gbe?",
+      "propuesta": "Nàtia be nàƒo nu kple Mickey Mouse ƒe gbe alo nàse wò susuwo kple ʋu gã kula si xɔ ƒe 50 eye wònoa atama ƒe gbe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Nàtia be nàgbugbɔ secondary-school examwo katã awɔ alo nàgbugbɔ pandemic quarantine tso ŋkeke gbãtɔ?",
+      "propuesta": "Nàtia be nàgbugbɔ asrɔ̃gbalẽ dzesiwo katã awɔ le suku gã me alo nàgbugbɔ dɔvɔ̃ ƒe ɣeyiɣi si woɖe ame ɖa le ame bubuwo gbɔ la dze egɔme?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Nàtia dentist kwasiɖa sia kwasiɖa alo proctologist ɣleti sia ɣleti?",
+      "propuesta": "Nàtia be nàyi aɖudɔwɔla gbɔ kwasiɖa sia kwasiɖa alo nàyi agɔmedɔwɔla gbɔ ɣleti sia ɣleti?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "Nàtia be woayɔ wò Adolf Hitler alo nànɔ eƒe ŋkume kple moustache?",
+      "propuesta": "Nàtia be woayɔ wò Adolf Hitler alo nànɔ eƒe ŋkume kple eƒe nu ƒe fuwo?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 29,
+      "original": "Nàtia be nàva hour 1 hafi ɣeyiɣi sia ɣeyiɣi alo nàva hour 1 le megbe ɣeyiɣi sia ɣeyiɣi?",
+      "propuesta": "Nàtia be nàva gaƒoƒo ɖeka hafi ɣeyiɣi sia ɣeyiɣi alo nàva gaƒoƒo ɖeka le megbe ɣeyiɣi sia ɣeyiɣi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 30,
+      "original": "Nàtia be nàfa avi orgasm sia orgasm me alo orgasm nava ne nèfa avi?",
+      "propuesta": "Nàtia be nàfa avi ɣesiaɣi si gbɔdɔdɔ ƒe dzidzɔ gãtɔ va alo dzidzɔ ma nava ɣesiaɣi si nèfa avi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 31,
+      "original": "Nàtia be nàwɔ fight kple bull 50 siwo ƒe lolome abe chihuahua ene alo chihuahua ɖeka si lolo abe bull ene?",
+      "propuesta": "Nàtia be nàwɔ aʋa kple nyitsu 50 siwo ƒe lolome abe chihuahua ene alo chihuahua ɖeka si lolo abe nyitsu ene?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 32,
+      "original": "Nàtia be nàwu panda mamlɛtɔwo eye ame aɖeke manya o, alo wò boss nawɔ ŋukpe na wò le wò dɔhawo ŋgɔ ŋkeke sia ŋkeke?",
+      "propuesta": "Nàtia be nàwu panda mamlɛtɔwo eye ame aɖeke manya o, alo wò dɔmegã nawɔ ŋukpe na wò le wò dɔhawo ƒe ŋkume gbe sia gbe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 33,
+      "original": "Nàtia be nàɖɔ adudɔ tso wò nu me alo nàɖu nu tso butt me?",
+      "propuesta": "Nàtia be nàɖɔ adudɔ tso nuwò me alo nàɖu nu tso agɔme?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Nàtia be nàɖɔ adudɔ eye grape nado tso eme alo nà-nye mí eye pineapple nado tso eme?",
+      "propuesta": "Nàtia be nàɖɔ adudɔ eye waintikutsetse ɖeka nado tso eme alo nàɖe mi eye atɔti ɖeka nado tso eme?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Nàtia be nàɖɔ adudɔ ɖe wò ɖokui dzi ne nèko nu alo nà-nye mí ɖe wò ɖokui dzi ne nèvɔ̃?",
+      "propuesta": "Nàtia be nàɖɔ adudɔ ɖe ɖokuiwò dzi ne nèko nu alo nàɖe mi ɖe ɖokuiwò dzi ne nèvɔ̃?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Nàtia be nàku virgin alo nàwɔ sex gbã ŋkeke ɖeka hafi nàku eye nànya be nègblẽ wò agbe katã?",
+      "propuesta": "Nàtia be nàku màwɔ gbɔdɔdɔ kpɔ o alo nàwɔ gbɔdɔdɔ zi gbãtɔ ŋkeke ɖeka hafi nàku eye nànya be nègblẽ wò agbe katã?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Nàtia be woado wò le ga me eye nàbu nu sia nu esi nèxɔ ƒe 50, alo woado wò le hiahiã me eye nàɖu lottery esi nèxɔ ƒe 50?",
+      "propuesta": "Nàtia be woadzi wò le kesinɔnu me eye nàbu nu sia nu ne èxɔ ƒe 50 alo woadzi wò le hiahiã me eye nàɖu ga ƒe fefe dzi ne èxɔ ƒe 50?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 40,
+      "original": "Battery hiã wò be nànɔ agbe: nàtia hour 4 battery life alo battery unlimited gake nàku esi nèxɔ ƒe 50?",
+      "propuesta": "Ele be elektrik ƒe ŋusẽ ɖoƒe nanɔ asiwò hafi nànɔ agbe. Nàtia gaƒoƒo 4 ko ƒe ŋusẽ alo ŋusẽ si mevoa nu o gake nàku ne èxɔ ƒe 50?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Nàtia be màkplɔ wò ɖokui gbeɖe o alo màwɔ masturbation gbeɖe o?",
+      "propuesta": "Nàtia be màle tsi gbeɖe o alo màwɔ ɖokuiwò ƒe gbɔdɔdɔ gbeɖe o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Nàtia be màte ŋu abu wò abɔtawo o alo nàdo Nazi salute ɣesiaɣi nèdo go ame?",
+      "propuesta": "Nàtia be màte ŋu aɣi wò abɔtawo o alo nàdo Nazi ƒe gbeɖeɖe ɣesiaɣi si nèdo go ame?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 46,
+      "original": "Nàtia be màde lɔlɔ̃ me gbeɖe o alo nàbu taste sense?",
+      "propuesta": "Nàtia be màgade lɔlɔ̃ me gbeɖe o alo nàbu nu ƒe vivisese ƒe ŋutete?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 47,
+      "original": "Nàtia be holiday manɔ asiwò gbeɖe o alo nàse Fidel Castro ƒe political speech hour 1 ŋdi sia ŋdi?",
+      "propuesta": "Nàtia be dzudzɔɣi maganɔ asiwò gbeɖe o alo nàse Fidel Castro ƒe dukɔdzikpɔkpɔ ƒe nya gaƒoƒo ɖeka ŋdi sia ŋdi?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Nàtia be màno alcohol gbeɖe o alo nàva job interview sia job interview me nèno aha?",
+      "propuesta": "Nàtia be màno aha gbeɖe o alo nàva dɔxɔxɔ ƒe biabia sia biabia teƒe esi aha mu wò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "preferencias",
+      "indice": 49,
+      "original": "Nàtia be wò ŋutilã naʋe vɔ̃ le hour 3 megbe ne nèkplɔ wò ɖokui alo public ko me nàte ŋu akplɔ wò ɖokui?",
+      "propuesta": "Nàtia be wò ŋutilã naʋe vɔ̃ gaƒoƒo etɔ̃ le tsilele megbe alo amewo ƒe ŋkume ko nàte ŋu ale tsi le?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    50
   ]
 }
 <!-- AUDIT-END -->
