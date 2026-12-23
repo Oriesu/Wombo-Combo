@@ -142,6 +142,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2253,11 +2265,88 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "ここにいる誰かとは絶対イチャつかない",
       "propuesta": "ここにいる誰かとは絶対ディープキスしない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "じゅうたん",
+      "propuesta": "玄関マット"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "クマ",
+      "propuesta": "ツキノワグマ"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "画面",
+      "propuesta": "テレビ"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "沼",
+      "propuesta": "池"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "グラフィックノベル",
+      "propuesta": "漫画単行本"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "チェスト",
+      "propuesta": "収納棚"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "クルマエビ",
+      "propuesta": "ザリガニ"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "モニター",
+      "propuesta": "パソコン用モニター"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "パフィン",
+      "propuesta": "ツノメドリ"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "休憩",
+      "propuesta": "昼休み"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "配車サービス",
+      "propuesta": "ハイヤー"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
