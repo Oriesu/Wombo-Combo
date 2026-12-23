@@ -416,7 +416,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 18,
       "original": "Magbanggit ng 3 maliliit na bagay na nakaka-amaze pa rin.",
-      "propuesta": "Magbanggit ng 3 maliliit na bagay na humahanga ka pa rin"
+      "propuesta": "Magbanggit ng 3 maliliit na bagay na nagpapahanga pa rin sa iyo"
     },
     {
       "ruta": "ios/game_data_fil.json",
@@ -563,7 +563,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 101,
       "original": "Magbanggit ng 3 liquids na pwede mong paliguan ang sarili mo.",
-      "propuesta": "Magbanggit ng 3 likidong puwede mong paliguan"
+      "propuesta": "Magbanggit ng 3 likidong puwede mong pagliguan"
     },
     {
       "ruta": "ios/game_data_fil.json",
@@ -1004,7 +1004,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 304,
       "original": "Sabihing “Fuck off” sa 3 different languages.",
-      "propuesta": "Sabihing “Lumayas ka” sa 3 iba't ibang wika"
+      "propuesta": "Sabihan ang isang tao ng “Putang ina mo” sa 3 iba't ibang wika"
     },
     {
       "ruta": "ios/game_data_fil.json",
@@ -1067,7 +1067,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 322,
       "original": "Magbanggit ng 3 pagkakataong gumapang ka nang nakadapa sa mga kamay at tuhod.",
-      "propuesta": "Magbanggit ng 3 pagkakataong nauuwi ka sa pagkakadapa sa kamay at tuhod"
+      "propuesta": "Magbanggit ng 3 pagkakataong napapaluhod ka at napapasandal sa mga kamay"
     },
     {
       "ruta": "ios/game_data_fil.json",
@@ -1809,7 +1809,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 31,
       "original": "Bawat ibang manlalaro ay dilaan ang isang bahagi ng katawan mo na gusto niya (huwag sobra).",
-      "propuesta": "Dilaan ka ng bawat ibang manlalaro sa bahagi ng katawan na pipiliin niya (huwag sobra)."
+      "propuesta": "Kailangang dilaan ka ng bawat ibang manlalaro sa parte ng katawan na pipiliin niya (huwag sobra)."
     },
     {
       "ruta": "ios/game_data_fil.json",
@@ -3062,7 +3062,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 106,
       "original": "Salamin sa mukha",
-      "propuesta": "Salamin"
+      "propuesta": "Salamin sa dingding"
     },
     {
       "ruta": "ios/game_data_fil.json",
@@ -3678,7 +3678,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 18,
       "original": "Magbanggit ng 3 maliliit na bagay na nakaka-amaze pa rin.",
-      "propuesta": "Magbanggit ng 3 maliliit na bagay na humahanga ka pa rin"
+      "propuesta": "Magbanggit ng 3 maliliit na bagay na nagpapahanga pa rin sa iyo"
     },
     {
       "ruta": "non_ios/game_data_fil.json",
@@ -3825,7 +3825,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 101,
       "original": "Magbanggit ng 3 liquids na pwede mong paliguan ang sarili mo.",
-      "propuesta": "Magbanggit ng 3 likidong puwede mong paliguan"
+      "propuesta": "Magbanggit ng 3 likidong puwede mong pagliguan"
     },
     {
       "ruta": "non_ios/game_data_fil.json",
@@ -4266,7 +4266,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 304,
       "original": "Sabihing “Fuck off” sa 3 different languages.",
-      "propuesta": "Sabihing “Lumayas ka” sa 3 iba't ibang wika"
+      "propuesta": "Sabihan ang isang tao ng “Putang ina mo” sa 3 iba't ibang wika"
     },
     {
       "ruta": "non_ios/game_data_fil.json",
@@ -4329,7 +4329,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 322,
       "original": "Magbanggit ng 3 pagkakataong gumapang ka nang nakadapa sa mga kamay at tuhod.",
-      "propuesta": "Magbanggit ng 3 pagkakataong nauuwi ka sa pagkakadapa sa kamay at tuhod"
+      "propuesta": "Magbanggit ng 3 pagkakataong napapaluhod ka at napapasandal sa mga kamay"
     },
     {
       "ruta": "non_ios/game_data_fil.json",
@@ -5134,7 +5134,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 38,
       "original": "Bawat ibang manlalaro dilaan ang isang body part mo na gusto nila. Tumanggi sila, 3 lagok. Huwag OA.",
-      "propuesta": "Dilaan ka ng bawat ibang manlalaro sa bahagi ng katawan na pipiliin niya. Ang sinumang tumanggi ay iinom ng 3 lagok. Huwag sobra."
+      "propuesta": "Kailangang dilaan ka ng bawat ibang manlalaro sa parte ng katawan na pipiliin niya. Ang sinumang tumanggi ay iinom ng 3 lagok. Huwag sobra."
     },
     {
       "ruta": "non_ios/game_data_fil.json",
@@ -6758,7 +6758,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorComunes",
       "indice": 106,
       "original": "Salamin sa mukha",
-      "propuesta": "Salamin"
+      "propuesta": "Salamin sa dingding"
     },
     {
       "ruta": "non_ios/game_data_fil.json",
@@ -7137,6 +7137,20 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "Magbigay ng 3 dahilan kung bakit puwedeng sumakit ang penis.",
+      "propuesta": "Magbigay ng 3 dahilan kung bakit puwedeng sumakit ang titi mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "Magbigay ng 3 dahilan kung bakit puwedeng sumakit ang penis.",
+      "propuesta": "Magbigay ng 3 dahilan kung bakit puwedeng sumakit ang titi mo"
     }
   ],
   "siguiente": null
