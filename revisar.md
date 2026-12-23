@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          639
+          720
         ]
       ]
     },
@@ -11586,12 +11586,558 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 639,
       "original": "Ọ dịtụbeghị mgbe m tried ịsuck penis m onwe m",
       "propuesta": "Ọ dịbeghị mgbe m nwara ịṅụ amụ m onwe m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 640,
+      "original": "Ọ dịtụbeghị mgbe m pretended na m na-arịa ọrịa iji avoid sex",
+      "propuesta": "Ọ dịbeghị mgbe m mere ka à ga-asị na ahụ adịghị m mma iji zere mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na onye age difference anyị karịrị afọ 10",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye ọdịiche afọ anyị karịrị afọ iri susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na onye age difference anyị karịrị afọ 5",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye ọdịiche afọ anyị karịrị afọ ise susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na mmadụ naanị iji hurt onye nke atọ",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ susuru ọnụ n’ụzọ ịhụnanya naanị iji kpasuo onye ọzọ iwe"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na mmadụ n’ihi desperation",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ susuru ọnụ n’ụzọ ịhụnanya n’ihi enweghị olileanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na mmadụ n’ihi pity",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ susuru ọnụ n’ụzọ ịhụnanya n’ihi ọmịiko"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na onye nọ ebe a",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye nọ ebe a susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na onye vomited obere oge tupu ya",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye ka gborochara agbọ susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na onye na-adịghị amasị m",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye na-adịghị amasị m susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na onye nọ na relationship",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye nwere onye ya na ya na-akpa susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na mmadụ ma regretted ya ozugbo",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ susuru ọnụ n’ụzọ ịhụnanya ma kwaa ụta ozugbo"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na mmadụ 2 ma ọ bụ karịa nke genders dị iche n’otu abalị",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ abụọ ma ọ bụ karịa nke okike dị iche iche susuru ọnụ n’ụzọ ịhụnanya n’otu abalị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na mmadụ 2 ma ọ bụ karịa n’otu abalị",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ abụọ ma ọ bụ karịa susuru ọnụ n’ụzọ ịhụnanya n’otu abalị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na mmadụ abụọ n’otu oge",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ abụọ susuru ọnụ n’ụzọ ịhụnanya n’otu oge"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na otu onye friend m hooked up na ya",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye enyi m susuburu ọnụ n’ụzọ ịhụnanya susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na best friend m",
+      "propuesta": "Ọ dịbeghị mgbe mụ na ezigbo enyi m susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Ọ dịtụbeghị mgbe m hooked up na onye na-agụ nke a",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye na-agụ ihe a susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Ọ dịtụbeghị mgbe m hooked up ma ọ bụ slept with onye si mba ọzọ",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye si mba ọzọ susuru ọnụ n’ụzọ ịhụnanya ma ọ bụ nwee mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Ọ dịtụbeghị mgbe m hooked up ma ọ bụ slept with ex nke friend m",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye enyi m na ya kpaburu susuru ọnụ n’ụzọ ịhụnanya ma ọ bụ nwee mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 659,
+      "original": "Ọ dịtụbeghị mgbe toilet paper tore ka m na-ehicha ike m ruo finger m metụrụ anus m",
+      "propuesta": "Ọ dịbeghị mgbe m hichara ike m nke ukwuu ruo mgbe akwụkwọ ihicha ụlọ mposi dọwara ma mkpịsị aka m metụ oghere ike m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Ọ dịtụbeghị mgbe m cleaned semen n’elu bedsheet",
+      "propuesta": "Ọ dịbeghị mgbe m hichara mmiri nwoke dị n’elu akwa e ji ekpuchi matarasị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "Ọ dịtụbeghị mgbe m hapụrụ ihe n’ụlọ mmadụ on purpose ka m nwee excuse ịlaghachi",
+      "propuesta": "Ọ dịbeghị mgbe m wepụtara ihe n’ụlọ mmadụ naanị ka m nwee ngọpụ ịlaghachi ebe ahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 662,
+      "original": "Ọ dịtụbeghị mgbe m masturbated ugboro 4 n’otu ụbọchị",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ ugboro anọ n’otu ụbọchị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 663,
+      "original": "Ọ dịtụbeghị mgbe m jiri food masturbate",
+      "propuesta": "Ọ dịbeghị mgbe m jiri nri gboo onwe m agụụ mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 664,
+      "original": "Ọ dịtụbeghị mgbe m masturbated na friend",
+      "propuesta": "Ọ dịbeghị mgbe mụ na enyi m gboro onwe anyị agụụ mmekọahụ ọnụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 665,
+      "original": "Ọ dịtụbeghị mgbe m jiri ihe na-abụghị sex toy masturbate",
+      "propuesta": "Ọ dịbeghị mgbe m jiri ihe a na-emeghị maka mmekọahụ gboo onwe m agụụ mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 666,
+      "original": "Ọ dịtụbeghị mgbe m jiri movie na-abụghị porn masturbate",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ mgbe m na-ekiri ihe nkiri na-abụghị ihe nkiri mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 667,
+      "original": "Ọ dịtụbeghị mgbe m masturbated n’ụlọ friend",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’ụlọ enyi m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 668,
+      "original": "Ọ dịtụbeghị mgbe m masturbated na class ma ọ bụ work",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’ime klas ma ọ bụ n’ọrụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 669,
+      "original": "Ọ dịtụbeghị mgbe m masturbated na cinema",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’ụlọ ikiri ihe nkiri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 670,
+      "original": "Ọ dịtụbeghị mgbe m masturbated n’ime car",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’ime ụgbọala"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 671,
+      "original": "Ọ dịtụbeghị mgbe m masturbated n’otu group",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’etiti otu mmadụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 672,
+      "original": "Ọ dịtụbeghị mgbe m masturbated n’ime awa 24 gara aga",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’ime awa iri abụọ na anọ gara aga"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 673,
+      "original": "Ọ dịtụbeghị mgbe m masturbated n’ihu ọha",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’ebe ọha na eze nọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 674,
+      "original": "Ọ dịtụbeghị mgbe m masturbate ozugbo m tetara",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ ozugbo m tetara"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 675,
+      "original": "Ọ dịtụbeghị mgbe m thought about onye nọ ebe a ka m na-masturbate",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ ka m na-eche banyere onye nọ ebe a"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 676,
+      "original": "Ọ dịtụbeghị mgbe m masturbated n’ihi boredom",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ n’ihi na enweghị m ihe m ga-eme"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 677,
+      "original": "Ọ dịtụbeghị mgbe m finished masturbating ma ghara ịsa aka m",
+      "propuesta": "Ọ dịbeghị mgbe m gboro onwe m agụụ mmekọahụ ma ghara ịsa aka m mgbe m mechara"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 678,
+      "original": "Ọ dịtụbeghị mgbe m piss n’ime trousers m",
+      "propuesta": "Ọ dịbeghị mgbe m mamịrị n’uwe m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 679,
+      "original": "Ọ dịtụbeghị mgbe m measured penis m",
+      "propuesta": "Ọ dịbeghị mgbe m tụrụ ogologo amụ m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 680,
+      "original": "Ọ dịtụbeghị mgbe m tinyere finger n’ime butt m onwe m",
+      "propuesta": "Ọ dịbeghị mgbe m tinyere mkpịsị aka n’oghere ike m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 681,
+      "original": "Ọ dịtụbeghị mgbe m tinyere ihe n’ime body m nke a na-emeghị maka ya",
+      "propuesta": "Ọ dịbeghị mgbe m tinyere ihe a na-emeghị maka ya n’ime ahụ m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 682,
+      "original": "Ọ dịtụbeghị mgbe m tara fingernails m",
+      "propuesta": "Ọ dịbeghị mgbe m tara mbọ aka m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 683,
+      "original": "Ọ dịtụbeghị mgbe m moved gaa ụlọ ọhụrụ",
+      "propuesta": "Ọ dịbeghị mgbe m kwagara n’ụlọ ọhụrụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Ọ dịtụbeghị mgbe m chefuru onye m hooked up na ya",
+      "propuesta": "Ọ dịbeghị mgbe m chefuru onye mụ na ya susuru ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 685,
+      "original": "Ọ dịtụbeghị mgbe m chefuru na m nwere plans na mmadụ",
+      "propuesta": "Ọ dịbeghị mgbe m chefuru na mụ na mmadụ nwere atụmatụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 687,
+      "original": "Ọ dịtụbeghị mgbe m exchanged chewing gum mouth-to-mouth na mmadụ",
+      "propuesta": "Ọ dịbeghị mgbe m si n’ọnụ m nyefee chịngọm n’ọnụ onye ọzọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 688,
+      "original": "Ọ dịtụbeghị mgbe m banye ezigbo fist fight",
+      "propuesta": "Ọ dịbeghị mgbe mụ na mmadụ lụrụ ọgụ n’aka"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 689,
+      "original": "Ọ dịtụbeghị mgbe m compared weight m tupu na mgbe m gachara toilet",
+      "propuesta": "Ọ dịbeghị mgbe m tụrụ ịdị arọ m tupu na mgbe m gachara ụlọ mposi"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "Ọ dịtụbeghị mgbe m seriously considered ịlaghachikwuru ex m",
+      "propuesta": "Ọ dịbeghị mgbe m chesiri echiche ike banyere ịlaghachikwuru onye mụ na ya kpaburu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "Ọ dịtụbeghị mgbe m cared nke ukwuu gbasara likes ole m na-enweta na social media",
+      "propuesta": "Ọ dịbeghị mgbe m na-echegbu onwe m banyere ọnụ ọgụgụ akara mmasị m na-enweta na mgbasa ozi mmekọrịta mmadụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 692,
+      "original": "Ọ dịtụbeghị mgbe m zoro erection site n’ịdina n’afọ na beach",
+      "propuesta": "Ọ dịbeghị mgbe m dinara n’afọ n’akụkụ osimiri iji zoo amụ m kwụrụ ọtọ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 694,
+      "original": "Ọ dịtụbeghị mgbe m slept n’oge sex",
+      "propuesta": "Ọ dịbeghị mgbe m rahụrụ ụra n’oge mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 695,
+      "original": "Ọ dịtụbeghị mgbe m felt unsatisfied after sex",
+      "propuesta": "Ọ dịbeghị mgbe m chere na afọ ejughị m mgbe mmekọahụ gasịrị"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 696,
+      "original": "Ọ dịtụbeghị mgbe m gbara onwe m ọkụ ka m na-cook",
+      "propuesta": "Ọ dịbeghị mgbe m gbara onwe m ọkụ ka m na-esi nri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Ọ dịtụbeghị mgbe m wanted ịhook up na onye nọ ebe a",
+      "propuesta": "Ọ dịbeghị mgbe m chọrọ ka mụ na onye nọ ebe a susuo ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 698,
+      "original": "Ọ dịtụbeghị mgbe m scratched butt m ma sụọ fingers m isi",
+      "propuesta": "Ọ dịbeghị mgbe m kọrọ ike m ma nụ isi mkpịsị aka m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 699,
+      "original": "Ọ dịtụbeghị mgbe m laughed na funeral",
+      "propuesta": "Ọ dịbeghị mgbe m chịrị ọchị n’oge olili ozu"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "Ọ dịtụbeghị mgbe m tore skin dị n’okpuru penis m n’oge sex",
+      "propuesta": "Ọ dịbeghị mgbe akpụkpọ ahụ dị n’okpuru isi amụ m dọwara n’oge mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 701,
+      "original": "Ọ dịtụbeghị mgbe m took provocative photo nke onwe m",
+      "propuesta": "Ọ dịbeghị mgbe m sere foto onwe m nke na-akpali agụụ mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 702,
+      "original": "Ọ dịtụbeghị mgbe m felt attracted to friend",
+      "propuesta": "Ọ dịbeghị mgbe enyi m masịrị m n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "Ọ dịtụbeghị mgbe m felt attracted to friend nke partner m",
+      "propuesta": "Ọ dịbeghị mgbe enyi onye mụ na ya na-akpa masịrị m n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 704,
+      "original": "Ọ dịtụbeghị mgbe m felt attracted to family member",
+      "propuesta": "Ọ dịbeghị mgbe onye ikwu m masịrị m n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 705,
+      "original": "Ọ dịtụbeghị mgbe m felt attracted to cartoon character",
+      "propuesta": "Ọ dịbeghị mgbe agwa ihe nkiri eserese masịrị m n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 706,
+      "original": "Ọ dịtụbeghị mgbe m felt sexually attracted to father ma ọ bụ mother nke onye nọ ebe a",
+      "propuesta": "Ọ dịbeghị mgbe nne ma ọ bụ nna onye nọ ebe a masịrị m n’ụzọ mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "Ọ dịtụbeghị mgbe m slept with ex m ọzọ",
+      "propuesta": "Ọ dịbeghị mgbe mụ na onye mụ na ya kpaburu nwere mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 708,
+      "original": "Kemgbe game malitere, eburubeghị m burp ma ọ bụ fart",
+      "propuesta": "Kemgbe egwuregwu a malitere, ikuku esitebeghị n’afọ m pụta n’ọnụ ma ọ bụ n’ike"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 709,
+      "original": "Ọ dịtụbeghị mgbe m farted n’ime swimming pool",
+      "propuesta": "Ọ dịbeghị mgbe ikuku si n’ike m pụta n’ime ọdọ mmiri igwu mmiri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 710,
+      "original": "Ọ dịtụbeghị mgbe m farted ka m na-eri nri",
+      "propuesta": "Ọ dịbeghị mgbe ikuku si n’ike m pụta ka m na-eri nri"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 711,
+      "original": "Ọ dịtụbeghị mgbe m farted ka m na-eme sport",
+      "propuesta": "Ọ dịbeghị mgbe ikuku si n’ike m pụta ka m na-emega ahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 712,
+      "original": "Ọ dịtụbeghị mgbe m let out silent fart",
+      "propuesta": "Ọ dịbeghị mgbe ikuku si n’ike m pụta n’enweghị ụda"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 713,
+      "original": "Ọ dịtụbeghị mgbe m farted ma blamed ya n’ahụ onye ọzọ",
+      "propuesta": "Ọ dịbeghị mgbe ikuku si n’ike m pụta ma m boro onye ọzọ ebubo"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 714,
+      "original": "Ọ dịtụbeghị mgbe m chose sexy outfit specifically maka job interview",
+      "propuesta": "Ọ dịbeghị mgbe m họọrọ uwe na-akpali agụụ mmekọahụ kpọmkwem maka ajụjụ ọnụ ọrụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 715,
+      "original": "Ọ dịtụbeghị mgbe m vomited n’ahụ m",
+      "propuesta": "Ọ dịbeghị mgbe m gbọrọ agbọ n’ahụ m"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Agaghị m hook up na onye nọ ebe a",
+      "propuesta": "Agaghị mụ na onye nọ ebe a esusu ọnụ n’ụzọ ịhụnanya"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 718,
+      "original": "Anaghị m ahọrọ ezigbo nri karịa sex",
+      "propuesta": "Anaghị m ahọrọ ezigbo nri karịa mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 719,
+      "original": "Agaghị m enwe sex na onye nọ ebe a",
+      "propuesta": "Agaghị mụ na onye nọ ebe a enwe mmekọahụ"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "yoNuncaFrases",
+      "indice": 720,
+      "original": "Anaghị m eji social media show off trips m",
+      "propuesta": "Anaghị m eji mgbasa ozi mmekọrịta mmadụ etu ọnụ banyere njem m"
     }
   ],
   "siguiente": [
     "ios",
-    "yoNuncaFrases",
-    640
+    "impostorComunes",
+    0
   ]
 }
 <!-- AUDIT-END -->
