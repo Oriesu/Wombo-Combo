@@ -222,6 +222,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -5468,11 +5474,361 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 132,
       "original": "Kas greičiausiai žiūri daugiausia pornografijos?",
       "propuesta": "Kas greičiausiai žiūri daugiausia porno?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "3 žiemas praustumeisi tik šaltu dušu ar būtum atstumtas kitų 3 žmonių, kuriuos įsimylėsi?",
+      "propuesta": "3 žiemas praustumeisi tik šaltu vandeniu ar būtum atstumtas kitų 3 žmonių, kuriuos įsimylėsi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Sužinotum, kad tėvai kiekvieną savaitgalį dalyvauja orgijose su daugiau nei 10 žmonių, ar kad jie rimtai užsiima BDSM?",
+      "propuesta": "Sužinotum, kad tėvai kiekvieną savaitgalį rengia orgijas, kuriose dalyvauja daugiau nei 10 žmonių, ar kad jie užsiima BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Neįmuštum lemiamo baudinio pasaulio čempionato finale ar dirbtum pasakodamas mažiems vaikams, kad Kalėdų Senelio nėra?",
+      "propuesta": "Neįmuštum lemiamo baudinio pasaulio čempionato finale ar dirbtum pasakodamas mažiems vaikams, kad Kalėdų Senelis iš tiesų yra jų tėvai?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 23,
+      "original": "Turėtum sekso kada nori ir su kuo nori ar galėtum kada nori nusipirkti ką tik nori?",
+      "propuesta": "Galėtum dulkintis kada nori ir su kuo nori ar galėtum kada nori nusipirkti ką tik nori?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Laimėtum 50 000 € ar tavo geriausias draugas laimėtų 1 milijoną €?",
+      "propuesta": "Laimėtum 45 000 € ar tavo geriausias draugas laimėtų 900 000 €?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "Kaskart per orgazmą sušuktum „Waka Waka“ ar patirtum orgazmą kaskart suskambus Shakirai?",
+      "propuesta": "Kaskart baigdamas sušuktum „Waka Waka“ ar baigtum kaskart suskambus Shakiros dainai?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Kautumeisi su 50 jaučių čihuahua dydžio ar su viena čihuahua jaučio dydžio?",
+      "propuesta": "Kautumeisi su 50 čihuahua dydžio jaučių ar vienu jaučio dydžio čihuahua?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Šlapintumeisi per burną ar valgytum per užpakalį?",
+      "propuesta": "Myžtum per burną ar valgytum per šikną?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "Išsišlapintum vynuogę ar išsituštintum ananasą?",
+      "propuesta": "Išmyžtum vynuogę ar iššiktum ananasą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 39,
+      "original": "Apsišlapintum kaskart juokdamasis ar apsikakotum kaskart išsigandęs?",
+      "propuesta": "Apsimyžtum kaskart juokdamasis ar apsišiktum kaskart išsigandęs?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Mirtum dar iki pirmojo sekso ar pirmą kartą pasimylėtum dieną prieš mirtį ir suprastum, kiek daug praleidai?",
+      "propuesta": "Mirtum dar nepatyręs sekso ar pirmą kartą pasidulkintum dieną prieš mirtį ir suprastum, kad iššvaistei savo gyvenimą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Gyvybei palaikyti tau reikia baterijos: rinktumeisi 4 valandų bateriją ar neribotą bateriją, bet gyventum tik iki 50-ies?",
+      "propuesta": "Gyvybei palaikyti tau reikia baterijos: rinktumeisi bateriją, kurios užtenka 4 valandoms, ar neišsenkančią bateriją, bet gyventum tik iki 50-ies?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Ar norėtumėte miegoti aštuonias valandas per dešimt minučių, bet pabusti šaukdamas „Aš esu skrudintuvas! be perstojo kitas trisdešimt minučių, ar niekada nereikia miegoti, o kasdien dvi valandas gulėti ramiai kaip manekenei?",
+      "propuesta": "Galėtum išsimiegoti už 8 valandas vos per 10 minučių, bet pabudęs dar pusvalandį rėktum „Aš skrudintuvas!“, ar tau niekada nereikėtų miegoti, bet kasdien 2 valandas turėtum būti nejudrus kaip manekenas?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Galimybė tapti nematomu, kai tik nori, bet tavo drabužiai vis tiek matomi, ar gali vaikščioti per sienas, bet tai darant skambėti aliarmu?",
+      "propuesta": "Galėtum tapti nematomas kada nori, bet tavo drabužiai liktų matomi, ar galėtum eiti kiaurai sienas, bet kaskart suveiktų signalizacija?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Kartą per dieną grįžti į laiką penkias minutes atgal, bet kitas 24 valandas persekioti viščiuką, ar sugebėti sustabdyti laiką penkias minutes per dieną, bet tai darydami likti visiškai be plaukų?",
+      "propuesta": "Kartą per dieną galėtum atsukti laiką 5 minutėmis, bet kitas 24 valandas tave persekiotų višta, ar galėtum kasdien 5 minutėms sustabdyti laiką, bet kaskart tai padaręs netektum visų kūno plaukų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Mokėti skristi, bet tik vaikščiojančio žmogaus greičiu, ar sugebėti teleportuotis, bet visada pasirodyti apsirengusiu kaip višta?",
+      "propuesta": "Galėtum skristi, bet tik einančio žmogaus greičiu, ar teleportuotis, bet visada pasirodytum apsirengęs vištos kostiumu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Kad kiekvieną kartą įėjus į kambarį groja cirko muzika ar kaskart išėjus, visi susirinkusieji ploja su palengvėjimu?",
+      "propuesta": "Kaskart tau įėjus į kambarį grotų cirko muzika ar kaskart tau išėjus visi susirinkusieji iš palengvėjimo plotų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Kaskart Lietuvos futbolo rinktinei įmušus įvartį artimiausias žmogus tau stipriai trenktų ar gyventum pasaulyje, kuriame Messi gimė Brazilijoje ir Brazilija laimėjo 2010 m. pasaulio čempionatą?",
+      "propuesta": "Kaskart Lietuvos futbolo rinktinei įmušus įvartį arčiausiai esantis žmogus tau skaudžiai trenktų ar gyventum pasaulyje, kuriame Messi gimė Brazilijoje ir Brazilija laimėjo 2022 m. pasaulio čempionatą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Kitas šalies prezidentas būtų religinis ekstremistas ar Lietuvos futbolo rinktinė daugiau niekada nepatektų į pasaulio čempionatą?",
+      "propuesta": "Kitas šalies prezidentas būtų religinis ekstremistas ar Lietuvos futbolo rinktinė niekada nepatektų į pasaulio čempionatą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "Visi manytų, kad esi kvailas, ar visi manytų, kad lovoje esi tragedija?",
+      "propuesta": "Pasklistų gandas, kad esi kvailas, ar gandas, kad blogai dulkiniesi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Visada pasirinktum lėčiausią eilę ar kaskart prispyrus į tualetą jis būtų užimtas?",
+      "propuesta": "Visada pasirinktum lėčiausią eismo juostą ar eilę ar kaskart prispyrus į tualetą jis būtų užimtas?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Ant tavęs kas nors nusišlapintų ar apsivemtų?",
+      "propuesta": "Kas nors apmyžtų tave ar privemtų ant tavęs?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Kasdien po darbo partneris pasodintų tave valandos skundų sąrašui ar kiekvienas oralinis seksas būtų toks blogas, kad skaudėtų?",
+      "propuesta": "Kasdien grįžus iš darbo partneris pasodintų tave klausytis priekaištų ar kaskart tau darytų oralinį seksą taip prastai, kad skaudėtų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Ar visi maži vaikai rodo į tave ir pradeda verkti arba kad visi vyresni žmonės tave laiko asmeniu, kuris jiems skolingas?",
+      "propuesta": "Visi maži vaikai, tave pamatę, rodytų į tave pirštu ir pradėtų verkti ar visi vyresni žmonės painiotų tave su žmogumi, kuris jiems skolingas?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Visi tavo „WhatsApp“ kontaktai gautų pranešimą kaskart, kai tuštiniesi, ar kaskart, kai užsiimi seksu?",
+      "propuesta": "Visi tavo „WhatsApp“ kontaktai gautų pranešimą kaskart, kai šiki, ar kaskart, kai dulkiniesi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 81,
+      "original": "Tavo vaikas taptų pornografijos žvaigžde ar turėtum jam prisipažinti, kad kadaise ir tu tuo užsiėmei?",
+      "propuesta": "Tavo vaikas taptų porno žvaigžde ar turėtum jam prisipažinti, kad kadaise pats tokia žvaigžde buvai?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "Geriausias draugas turėtų seksą trise su tavo partneriu ir vienu iš tavo tėvų ar apgautų tave per jūsų kartu įkurtą įmonę ir paliktų be cento?",
+      "propuesta": "Geriausias draugas pasimylėtų trise su tavo partneriu ir vienu iš tavo tėvų ar apgautų tave jūsų kartu įkurtoje įmonėje ir paliktų be cento?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Partneris visur viešai vadintų tave „mano meilės vabaliuku“ ar turėtų tavo vudu lėlę ir naudotų per kiekvieną ginčą?",
+      "propuesta": "Partneris prie visų nuolat vadintų tave „mano meilyte“ ar turėtų tavo vudu lėlę ir naudotų ją, kai susipykstate?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Ar norėtumėte, kad jūsų šešėlis bandytų jus nužudyti tris kartus per dieną, ar pats patirtumėte sėklidžių sukimąsi?",
+      "propuesta": "Tavo šešėlis bandytų tave nužudyti 3 kartus per dieną ar patirtum sėklidės užsisukimą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "Vienas iš uošvių tavęs nekęstų visa širdimi ar būtų beprotiškai tavimi susižavėjęs ir akivaizdžiai tai rodytų?",
+      "propuesta": "Vienas iš uošvių tavęs nekęstų visa širdimi ar jaustų tau akivaizdžią fizinę trauką?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Susitikinėtum su ne itin patraukliu kaimynu, kuris prausiasi ir turi automobilį, ar važiuotum dviem autobusais, metro ir traukiniu pas savo gyvenimo meilę?",
+      "propuesta": "Susitikinėtum su ne itin patraukliu kaimynu, kuris prausiasi ir turi automobilį, ar turėtum persėsti į kelis autobusus ir traukinį, kad pamatytum savo gyvenimo meilę?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "Praleistum 6 mėnesius kalėjime ar leistum tos pačios lyties apsauginiui su tavimi permiegoti ir tą pačią dieną išeitum?",
+      "propuesta": "Praleistum 6 mėnesius kalėjime ar leistum tokios pat lyties kaip tu apsauginiui su tavimi pasidulkinti ir tą pačią dieną išeitum?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "Būtum malonaus milijonieriaus tarnas ar visiško šikniaus partneris?",
+      "propuesta": "Būtum geros širdies milijonieriaus vergas ar visiško šikniaus partneris?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Būtum laimingas benamis demokratų valdomoje JAV Vidurio Vakarų valstijoje ar Hitleris likus dvejiems metams iki jo savižudybės?",
+      "propuesta": "Būtum laimingas benamis savo mieste ar Hitleris likus dvejiems metams iki jo savižudybės?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 120,
+      "original": "Užpakalį galėtum valytis tik medžių lapais ar kas savaitę žiūrėtum 10 valandų garsenybių paskalų laidų?",
+      "propuesta": "Šikną galėtum valytis tik medžių lapais ar kas savaitę turėtum žiūrėti 10 valandų garsenybių paskalų laidų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Galėtum šlapintis tik gulėdamas ar kaskart norėdamas sekso pildytum prašymą ir valandą praleistum valstybinėje įstaigoje?",
+      "propuesta": "Galėtum myžti tik gulėdamas ar kaskart prieš dulkindamasis turėtum užpildyti prašymą ir valandą tvarkyti reikalus pas notarą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "Pasidarytum tatuiruotę ant penio ar išsitatuiruotum eks vardą?",
+      "propuesta": "Išsitatuiruotum penį ar savo eks vardą?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Turite bendrauti tik per sugalvotas patarles ar visi jūsų pokalbiai baigiasi absurdišku moralu?",
+      "propuesta": "Bendrautum tik išgalvotomis patarlėmis ar kiekvieną pokalbį turėtum užbaigti absurdišku moralu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Turite miegoti su pagalve, kuri visada šilta, arba duše su dušo galvute, kuri jus įžeidžia, kol muilinatės?",
+      "propuesta": "Miegotum su visada karšta pagalve ar praustumeisi po dušo galvute, kuri tave įžeidinėja, kol muiliniesi?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 134,
+      "original": "Visada kalbėtum per rankinę lėlę ar silikoninė sekso lėlė būtų vienintelis tavo partneris?",
+      "propuesta": "Visada kalbėtum per ant rankos užmaunamą lėlę ar silikoninė sekso lėlė būtų vienintelis tavo partneris?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Ar per kiekvieną darbo pokalbį turite vilkėti dinozauro kostiumą ar pasirodyti kiekvienose vestuvėse apsirengę klounu?",
+      "propuesta": "Į kiekvieną darbo pokalbį eitum vilkėdamas dinozauro kostiumą ar į visas vestuves atvyktum persirengęs klounu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Iš nosies augtų vienas 6 cm storas nenulaužiamas plaukas ar galėtum valgyti picą tik su „Nutella“?",
+      "propuesta": "Iš nosies augtų vienas 6 cm ilgio storas, nenutraukiamas plaukas ar galėtum valgyti picą tik su „Nutella“?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "Turėtum negražų veidą ir nuostabų kūną ar gražų veidą ir tragišką kūną?",
+      "propuesta": "Turėtum užpakalio baisumo veidą ir nuostabų kūną ar nuostabų veidą ir tragišką kūną?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 140,
+      "original": "Turėtum santykius su visišku pasitikėjimu, bet be aistros, ar beprotišką aistrą, bet jokio pasitikėjimo?",
+      "propuesta": "Turėtum santykius, kuriuose visiškai pasitikite vienas kitu, bet nėra jaudulio, ar santykius, kupinus aistros, bet be pasitikėjimo?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Turėtum tragišką preliudiją su draugais ar nuostabią preliudiją su seneliais?",
+      "propuesta": "Turėtum tragiškas glamones prieš seksą su draugais ar nuostabias glamones prieš seksą su seneliais?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Tavo partneris ir vienas iš tėvų apsikeičia kūnais, o atkeisti galima tik permiegojus su vienu iš jų. Miegotum su partneriu tavo tėvo ar mamos kūne ar su tėvu ar mama partnerio kūne?",
+      "propuesta": "Tavo partneris ir vienas iš tėvų apsikeičia kūnais, o sukeisti juos atgal galima tik permiegojus su vienu iš jų. Dulkinsiesi su partneriu tėvo ar mamos kūne ar su tėvu ar mama partnerio kūne?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 148,
+      "original": "Stebėtum, kaip kas nors užsiima seksu, ar leistum stebėti save?",
+      "propuesta": "Stebėtum, kaip kas nors dulkinasi, ar leistum kitiems stebėti, kaip dulkiniesi tu?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 152,
+      "original": "Gyventum pasaulyje be pornografijos ar pasaulyje, kuriame kartą per metus vyksta „The Purge“?",
+      "propuesta": "Gyventum pasaulyje be porno ar pasaulyje, kuriame kartą per metus vyksta „The Purge“?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Kiekvieną rytą pabudęs vemtum ar kentėtum nuo šlapimo nelaikymo?",
+      "propuesta": "Kaskart pabudęs vemtum ar negalėtum sulaikyti šlapimo arba išmatų?"
+    },
+    {
+      "ruta": "non_ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 154,
+      "original": "Išpili puodelį verdančios arbatos. Geriau ji nukristų ant naujo kompiuterio ar ant tavo genitalijų?",
+      "propuesta": "Apvertei puodelį verdančios arbatos. Norėtum, kad ji užsipiltų ant naujo kompiuterio ar ant tavo lytinių organų?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
