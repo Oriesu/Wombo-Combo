@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          299
         ]
       ]
     },
@@ -656,12 +656,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 239,
       "original": "Nena myanda 3 uno ulonganga bibi bya binebine",
       "propuesta": "Nena myanda 3 yolonganga bibi bya binebine."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "Nena myanda 3 uno ukalonga shi oyoki bambutwile nobe badi kusambakena",
+      "propuesta": "Nena myanda 3 yokalonga shi wayuka bambutwile bobe badi kulala pamo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 244,
+      "original": "Nena bintu 3 uno ufwaninwe na kyo mwanda ulala biyampe",
+      "propuesta": "Nena bintu 3 byusakanga mwanda wa kulala biyampe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Nena myanda 3 uno ubwanya kulonga kitatyi udi kulonga besoin",
+      "propuesta": "Nena myanda 3 yobwanya kulonga kitatyi udi kukunya."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Nena bintu 3 uno ubwanya kutula na se ya oreiller kumeso ya kusambakena ne kubimisa kitatyi mudi kulonga kyo",
+      "propuesta": "Nena bintu 3 byobwanya kutula ku nshi ya oreiller kumeso kwa kulala na muntu ne kubifumya kitatyi mudi kulala pamo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Nena destinations ya études 3 uno ulanga ukekala na ba rapports sexuels bininge",
+      "propuesta": "Nena matanda 3 mwokaya kusambilila na kuyuka ete ukalala na bantu bavule."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Nena ba excuses 3 uno osalelaka shi bakwata abe na transport pampikwa ticket",
+      "propuesta": "Nena ba excuses 3 yosadilanga shi bakukwata mu train pampikwa billet."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Nena muswelo 3 ya kunyema facture pampikwa kufuta",
+      "propuesta": "Nena miswelo 3 ya kufuma mu restaurant pampikwa kufuta facture."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Nena binenwa 3 uno nkoko nobe alobaka nobe kitatyi kyonso",
+      "propuesta": "Nena binenwa 3 nkambo obe wa mukaji ukwambanga kitatyi kyonso."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Nena buzoba 3 uno wālongele kitatyi wadi adolescent",
+      "propuesta": "Nena myanda 3 ya buzoba yolonga kitatyi wadi mwana wa myaka ya bulumbulume."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 262,
+      "original": "Nena bafinga 3 na kanwa mukwabo",
+      "propuesta": "Nena bafinga 3 mu ludimi lukwabo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Nena muswelo 3 ya kulondolola meilleur ami nobe ete usaka kusambakena na aye",
+      "propuesta": "Nena miswelo 3 ya kulondolola mulunda obe mutambe bonso ete usaka kulala nandi."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 273,
+      "original": "Nena binenwa 3 uno idi na boyokani umo ke",
+      "propuesta": "Nena binenwa 3 bya kudibandakana ke."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Nena mikakatano 3 ya kwikala na relation na muntu uno usakanga sexe bininge bya binebine",
+      "propuesta": "Nena mikakatano 3 ya kwikala na bulunda bwa bolingo na muntu udi na dépendance ya sexe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Nena bubinga 3 ya kulondolola balunda nobe partenaire nobe ke",
+      "propuesta": "Nena bubinga 3 bwa kuleka kulombola partenaire obe ku balunda bobe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Nena bubinga 3 ya kwikala na poupée gonflable",
+      "propuesta": "Nena bubinga 3 bwa kwikala na poupée gonflable."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Nena bilembo 3 ete muntu uno udi kusolola na aye usaka kusambakena",
+      "propuesta": "Nena bilembo 3 bilombola ete muntu wosolola nandi usaka kulala nobe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "Nena situations 3 uno idi biyampe kumikómisa bu olali",
+      "propuesta": "Nena myanda 3 mu idi biyampe kumilombola bu muntu ulala."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Nena ba avantages 3 ya relation à distance",
+      "propuesta": "Nena biyampe 3 bya bulunda bwa bolingo na muntu udi kulampe."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    300
   ]
 }
 <!-- AUDIT-END -->
