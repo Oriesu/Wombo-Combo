@@ -120,6 +120,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -3876,11 +3882,116 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 250,
       "original": "Nɔ towe ɖokpo ɖò minute 5 mɛ kpóɖó mɛ ɖé group ɔ́ tia",
       "propuesta": "Nɔ towe ɖokpo ɖò cɛju 5 mɛ kpóɖó mɛ ɖé kplékplé ɔ́ tia"
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, ne hiɛ kpó mɛ ɖokpó ɖò gbɛ̀ towe mɛ kpó mi wè bǐ jlo ɖɔ míanɔ nǔ mɛɖemɛɖe tɔn nǔ ɔ́, gbɛ̀ mitɔn na ɖù. Ne mi ma jlo ǎ ɔ́, gbɛ̀ mitɔn na jɛ́.",
+      "propuesta": "----, nú we kpó mɛ ɖokpó ɖò gbɛ̀ towe mɛ kpó mi wè bí jlo ɖɔ mǐ na kísì nú miɖéé ɔ́, gbɛ̀ mitɔn na ɖù. Nú mǐ ma jlo ǎ ɔ́, gbɛ̀ mitɔn na jɛ́."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, kpɔ́n awù gbɛ̀ ɖévò tɔn lɛ ganji ɖò miniti 1 mɛ. Emegbe tɔn sín mɛ lɛ dè, bɔ yé na ɖo biabia 6 ɖò awù yetɔn lɛ nu. Ne a ɖo 3 ganji ɔ́, gbɛ̀ towe na ɖù.",
+      "propuesta": "----, kpɔ́n awù gbɛ̀ ɖevó tɔn lɛ ganji ɖò cɛju 1 mɛ. Emegbe tɔn sín xɔ ɔ́ mɛ, bɔ̀ ye na ɖo biabia 6 ɖò awù yetɔn lɛ nu. Nú a ɖo 3 alo hú ganji ɔ́, gbɛ̀ towe na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Gbɛ̀ ɖokpó ɖokpó ní tia mɛ ɖokpó bo ze kɔ́pù ɖokpó ɖò tábili jí, nǔ ɔ́ ɖò anyigba. Mɛ lɛ ní ze asibí ɖokpó ɖò kɔ́pù ɔ́ jí bo trɔ́ ɖò enu zi atɔ́n. Mɛ e wú azɔ̌ ɔ́ títɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ ɖokpó ɖokpó ní tia mɛ ɖokpó bo ze kɔ́pù ɖokpó ɖò tɛ́bù jí, nǔ ɔ́ ɖò anyigba. Mɛ lɛ ní ze alɔví ɖokpó ɖò kɔ́pù ɔ́ jí bo trɔ́ ɖò enu zi 5. Mɛ e wú azɔ̌ ɔ́ títɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Gbɛ̀ ɖokpó ɖokpó ní tia mɛ ɖokpó ɖɔ é ní tɔn ɖò xɔ ɔ́ mɛ. Emegbe gbɛ̀ ɖokpó ɖokpó ní ɖè nǔ 3 sín mɛ etɔn lɛ sín wutu alo awù mɛ. Mɛ ɖé yé tia lɛ ɔ́ nukún na sún; yé ní jló nǔ gbɛ̀ ɖévò tɔn lɛ ɖò miniti 2 mɛ. Gbɛ̀ e mọ nǔ lɛ gègě hú ɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ ɖokpó ɖokpó ní tia mɛ ɖokpó ɖɔ é ní tɔn ɖò xɔ ɔ́ mɛ. Emegbe gbɛ̀ ɖokpó ɖokpó ní be nǔ 3 ɖò mɛ etɔn lɛ sín wutu alo awù mɛ. Mɛ ɖé yé tia lɛ ɔ́ nukún na sún; ye ní ba nǔ gbɛ̀ ɖevó tɔn lɛ ɖò cɛju 2 mɛ. Gbɛ̀ e mɔ nǔ lɛ gègě hú ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Gbɛ̀ ɖokpó ɖokpó ní tia mɛ e sín ata nyɔ́ hú ɔ́. Mɛ wè ɔ́ ní jɛ ayi bo fɔn zi gègě ɖò segɔ̀n 20 mɛ. Mɛ e wɔ e zi gègě hú ɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ ɖokpó ɖokpó ní tia mɛ e sín ata nyɔ́ hú ɔ́. Mɛ wè ɔ́ ní jɛ ayi bo fɔn zi gègě ɖò nukún hwihwe 20 mɛ. Mɛ e wɔ e zi gègě hú ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Gbɛ̀ ɖokpó ɖokpó ní kan ha e mɛ nyǎ «ɖu wè» ɖò ɔ́ sín nkɔ lɛ ɖò segɔ̀n 30 mɛ. Gbɛ̀ e kan ha lɛ kpɛví hú ɔ́ na jɛ́.",
+      "propuesta": "Gbɛ̀ ɖokpó ɖokpó ní kan ha e mɛ nyǎ «ɖu wè» ɖò ɔ́ lɛ gègé hú ɖò nukún hwihwe 30 mɛ. Gbɛ̀ e kan ha lɛ kpɛví hú ɔ́ na jɛ́."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Gbɛ̀ e mɛ mɛ e kplɔ hagbɛ́ etɔn lɛ ɖò Instagram jí lɛ sín xexlẽme bǐ sɔ gɔ hú ɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ e mɛ hagbɛ́ etɔn lɛ sín followers ɖò Instagram jí sín xexlẽme bǐ sɔ gɔ hú ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Gbɛ̀ ɖévò ní kan nyǎ 5 e lɛta 4-5 ɖò mɛ lɛ ɖò adzámɛ. ----, tia mɛ ɖokpó ɖò gbɛ̀ towe mɛ, é ní yí gudo tɔn kan lɛta lɛ ɖò jɔhɔn mɛ. A ɖò miniti 2 ɖɔ a na tuun nyǎ lɛ bǐ. Ne a tuun yé bǐ ɔ́, gbɛ̀ ɖévò na jɛ́; ne a ma tuun yé bǐ ǎ ɔ́, gbɛ̀ towe na jɛ́.",
+      "propuesta": "Gbɛ̀ ɖevó ní kan nyǎ 5 e lɛta 4-5 ɖò mɛ lɛ ɖò adzámɛ. ----, tia mɛ ɖokpó ɖò gbɛ̀ towe mɛ, é ní yí yonu tɔn kan lɛta lɛ ɖò jɔhɔn mɛ. A ɖò cɛju 2 ɖɔ a na tuun nyǎ lɛ bí. Nú a tuun ye bí ɔ́, gbɛ̀ ɖevó na jɛ́; nú a ma tuun ye bí ǎ ɔ́, gbɛ̀ towe na jɛ́."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Gbɛ̀ e mɛ mɛ e gbé wǎn kplɔ mɛ e yé wǎn ɖayi ɖò Instagram jí lɛ gègě hú ɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ e mɛ mɛ e kpó ɖò mɛ e ye wǎn ɖayi kplɔ wɛ ɖò Instagram jí lɛ gègě hú ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Mɛ e sɔ nu yí ɖɛ́ tɔn ka nɔti tɔn nu ɔ́ na hɛn gbɛ̀ etɔn ɖù.",
+      "propuesta": "Mɛ e sɔ nu yí ɖɛ́ tɔn ka awɔntín tɔn nu ɔ́ na hɛn gbɛ̀ etɔn ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Gbɛ̀ títɔ́ e sɔ aworan hagbɛ́ etɔn lɛ bǐ tɔn, bɔ mɛ lɛ bǐ wɔ wutu sín nɔnɔmɛ ɖokpó ɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ títɔ́ e sɔ fɔtó hagbɛ́ etɔn lɛ bí tɔn, bɔ̀ mɛ lɛ bí wɔ nkume alo wutu sín nɔnɔmɛ ɖokpó ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Gbɛ̀ títɔ́ e hɛn mɛ wè ɖò hagbɛ́ etɔn lɛ mɛ nɔ nǔ mɛɖemɛɖe tɔn nǔ ɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ títɔ́ e hɛn mɛ wè ɖò hagbɛ́ etɔn lɛ mɛ kísì nú yeɖéé ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Gbɛ̀ e sɔ nu han ha e mɛ lɛ tuun ɖò tòmɛ é lɛ sín akpa e yé nɔ gbugbɔ han lɛ kplé ɖokpó gègě hú ɔ́ na ɖù.",
+      "propuesta": "Gbɛ̀ e sɔ nu han World Cup sín ha lɛ sín akpa e ye nɔ gbugbɔ han lɛ kplé ɖokpó gègě hú ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Hùn asì towe ɖe jí ne a wɔ Wombo Combo kpɔ́n hwɛ zǎn é ǎ. Gbɛ̀ e mɛ asì e yé hùn ɖe jí lɛ gègě hú ɔ́ na ɖù.",
+      "propuesta": "Hùn asì towe ɖe jí nú a wɔ Wombo Combo kpɔ́n hwɛ zǎn é. Gbɛ̀ e mɛ asì e ye hùn ɖe jí lɛ gègě hú ɔ́ na ɖù."
+    },
+    {
+      "ruta": "ios/game_data_fon.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Mi bǐ ní hɛn yé ɖée ɖò asì mɛ! Nǔ e dzɔ ɖò ahwan é mɛ ɔ́ ní nɔ̀ ɖò ahwan é mɛ.",
+      "propuesta": "Mǐ bí ní kplá así kɔ̀ nú miɖéé! Nǔ e dzɔ ɖò ayihún é mɛ ɔ́ ní nɔ̀ ɖò ayihún é mɛ."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
