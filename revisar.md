@@ -245,6 +245,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -27324,12 +27330,2108 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "yele-kɔlɔŋ kpɔlu",
       "propuesta": "Wuru-ba ya"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "kɔ̃a",
+      "propuesta": "gbɔ́mɔŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "kɔŋɔ",
+      "propuesta": "Jacket"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "kpini",
+      "propuesta": "ɓòlôoŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "fǎa",
+      "propuesta": "Harmonica"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "pɔrɔ",
+      "propuesta": "Wúle too-nuu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "laai",
+      "propuesta": "Oil-paint"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "nyiŋ",
+      "propuesta": "Chromosome"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "lâa",
+      "propuesta": "Soda-nyai"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "kɔɔ",
+      "propuesta": "kpáaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "ngama",
+      "propuesta": "yǎɓa"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "lɔɔ",
+      "propuesta": "Carpet"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "gbele",
+      "propuesta": "Website"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "pɔni",
+      "propuesta": "wɔ́ɓɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "kɛlen",
+      "propuesta": "Lyre"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "kwɛli",
+      "propuesta": "Engineer"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "sane",
+      "propuesta": "Coral"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "sɔɔ",
+      "propuesta": "Pasta"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "wāa",
+      "propuesta": "Táŋaŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "kômo",
+      "propuesta": "Kooŋ-keleŋ sia-nuu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "manaŋ",
+      "propuesta": "Weather scientist"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ya keni",
+      "propuesta": "Marathon"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "ya nyɔ̀mɔ",
+      "propuesta": "Molecule"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ya polo",
+      "propuesta": "Speaker"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ya lai",
+      "propuesta": "Tram"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "ya kole",
+      "propuesta": "Emu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "kɔ̃a keni",
+      "propuesta": "Helicopter"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "kɔ̃a nyɔ̀mɔ",
+      "propuesta": "Virus"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "kɔ̃a polo",
+      "propuesta": "Gulf"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "kɔ̃a lai",
+      "propuesta": "Gymnast"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "kɔ̃a kole",
+      "propuesta": "Modern dance"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "pelei keni",
+      "propuesta": "Volleyball"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "pelei nyɔ̀mɔ",
+      "propuesta": "Yacht"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "pelei polo",
+      "propuesta": "Percussion"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "pelei lai",
+      "propuesta": "Dry cell"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "pelei kole",
+      "propuesta": "Cricket"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "kɔŋɔ keni",
+      "propuesta": "Kɔlɔ yã-pɛrɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "kɔŋɔ nyɔ̀mɔ",
+      "propuesta": "Scooter"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "kɔŋɔ polo",
+      "propuesta": "Lifeguard"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "kɔŋɔ lai",
+      "propuesta": "Gbàŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "kɔŋɔ kole",
+      "propuesta": "Ankle boots"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ɓɔ̀lɔ̀ŋ keni",
+      "propuesta": "Karate"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ɓɔ̀lɔ̀ŋ nyɔ̀mɔ",
+      "propuesta": "Kwànayɛ́lî"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ɓɔ̀lɔ̀ŋ polo",
+      "propuesta": "Wele-soo"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ɓɔ̀lɔ̀ŋ lai",
+      "propuesta": "Aloe vera"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "ɓɔ̀lɔ̀ŋ kole",
+      "propuesta": "Tea"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "kpini keni",
+      "propuesta": "Stockings"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "kpini nyɔ̀mɔ",
+      "propuesta": "Lúɠu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "kpini polo",
+      "propuesta": "Wólodolu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "kpini lai",
+      "propuesta": "Binoculars"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "kpini kole",
+      "propuesta": "Trailer"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "túna keni",
+      "propuesta": "Polo shirt"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "túna nyɔ̀mɔ",
+      "propuesta": "Lobster"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "túna polo",
+      "propuesta": "Koala"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "túna lai",
+      "propuesta": "Kayak"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "túna kole",
+      "propuesta": "Latte"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "fǎa keni",
+      "propuesta": "Slug"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "fǎa nyɔ̀mɔ",
+      "propuesta": "Furniture maker"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "fǎa polo",
+      "propuesta": "Yátôŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "fǎa lai",
+      "propuesta": "Palace"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "fǎa kole",
+      "propuesta": "Candy"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "lɔii keni",
+      "propuesta": "Cocoa"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "lɔii nyɔ̀mɔ",
+      "propuesta": "Wɛ̀ɛlɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "lɔii polo",
+      "propuesta": "Triathlon"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "lɔii lai",
+      "propuesta": "Tɛɛ̂"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "lɔii kole",
+      "propuesta": "Theatre"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ngaa keni",
+      "propuesta": "Suspenders"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ngaa nyɔ̀mɔ",
+      "propuesta": "Seminar"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ngaa polo",
+      "propuesta": "Nɔsɔo-kɔli"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ngaa lai",
+      "propuesta": "Waiter"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ngaa kole",
+      "propuesta": "Ɓɔ́tɔ̂ wuru-ba"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "laai keni",
+      "propuesta": "Space probe"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "laai nyɔ̀mɔ",
+      "propuesta": "Pillow"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "laai polo",
+      "propuesta": "Lemon soda"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "laai lai",
+      "propuesta": "University"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "laai kole",
+      "propuesta": "Graphic novel"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "lóŋ-nɛni keni",
+      "propuesta": "Drawer cabinet"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "lóŋ-nɛni nyɔ̀mɔ",
+      "propuesta": "Set square"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "lóŋ-nɛni polo",
+      "propuesta": "Festival"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "lóŋ-nɛni lai",
+      "propuesta": "Game controller"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "lóŋ-nɛni kole",
+      "propuesta": "PIN"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "lâa keni",
+      "propuesta": "Text message"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "lâa nyɔ̀mɔ",
+      "propuesta": "Window blind"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "lâa polo",
+      "propuesta": "Cassava fritter"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "lâa lai",
+      "propuesta": "Diary"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "lâa kole",
+      "propuesta": "Fork"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "ngɛ keni",
+      "propuesta": "Grotto"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "ngɛ nyɔ̀mɔ",
+      "propuesta": "Hwúlu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "ngɛ polo",
+      "propuesta": "Whale"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ngɛ lai",
+      "propuesta": "Orthodontist"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ngɛ kole",
+      "propuesta": "Gbálî"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "nyiŋ keni",
+      "propuesta": "Welcome"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "nyiŋ nyɔ̀mɔ",
+      "propuesta": "Encyclopedia"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "nyiŋ polo",
+      "propuesta": "Certificate"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "nyiŋ lai",
+      "propuesta": "Fried sweet dough"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "nyiŋ kole",
+      "propuesta": "Dinosaur"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "nɛŋ keni",
+      "propuesta": "Robot vacuum"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "nɛŋ nyɔ̀mɔ",
+      "propuesta": "Bathtub"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "nɛŋ polo",
+      "propuesta": "Oasis"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "nɛŋ lai",
+      "propuesta": "Aurora"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "nɛŋ kole",
+      "propuesta": "Rhinoceros"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "yee keni",
+      "propuesta": "Roasted vegetables"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "yee nyɔ̀mɔ",
+      "propuesta": "Hiking"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "yee polo",
+      "propuesta": "Hìiŋwǒlo"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "yee lai",
+      "propuesta": "Mii-sɛŋ têebele"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "yee kole",
+      "propuesta": "Archery"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "kɔɔ keni",
+      "propuesta": "Macaroni"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "kɔɔ nyɔ̀mɔ",
+      "propuesta": "Glass"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "kɔɔ polo",
+      "propuesta": "Snowboarding"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "kɔɔ lai",
+      "propuesta": "Airport"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "kɔɔ kole",
+      "propuesta": "Indoor arena"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "lii keni",
+      "propuesta": "Clothes cupboard"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "lii nyɔ̀mɔ",
+      "propuesta": "Homework"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "lii polo",
+      "propuesta": "Zombie"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "lii lai",
+      "propuesta": "Herbal shop"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "lii kole",
+      "propuesta": "Street market"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "kau keni",
+      "propuesta": "Heron"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "kau nyɔ̀mɔ",
+      "propuesta": "Custard cream"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "kau polo",
+      "propuesta": "Clarinet"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "kau lai",
+      "propuesta": "Illustration"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "kau kole",
+      "propuesta": "Video kɛ-nuu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "ngama keni",
+      "propuesta": "Bathroom basin"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "ngama nyɔ̀mɔ",
+      "propuesta": "Raspberry"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "ngama polo",
+      "propuesta": "Wake"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "ngama lai",
+      "propuesta": "Pickup truck"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ngama kole",
+      "propuesta": "Basketball"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "gboma keni",
+      "propuesta": "Muffin"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "gboma nyɔ̀mɔ",
+      "propuesta": "Kwii-tɛɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "gboma polo",
+      "propuesta": "Kùnúŋgbàɠa"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "gboma lai",
+      "propuesta": "Tiger"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "gboma kole",
+      "propuesta": "Cold cucumber soup"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "woo keni",
+      "propuesta": "Sports centre"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "woo nyɔ̀mɔ",
+      "propuesta": "Iceberg"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "woo polo",
+      "propuesta": "Prize ceremony"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "woo lai",
+      "propuesta": "Rice drink"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "woo kole",
+      "propuesta": "Frost"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "nyila keni",
+      "propuesta": "Hose"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "nyila nyɔ̀mɔ",
+      "propuesta": "Pònûŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "nyila polo",
+      "propuesta": "Mittens"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "nyila lai",
+      "propuesta": "Ukulele"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "nyila kole",
+      "propuesta": "Hot dog"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "gbele keni",
+      "propuesta": "Sorbet"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "gbele nyɔ̀mɔ",
+      "propuesta": "Làŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "gbele polo",
+      "propuesta": "Lacrosse"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "gbele lai",
+      "propuesta": "Ɲíniiŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "gbele kole",
+      "propuesta": "Microwave"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "nyɛ keni",
+      "propuesta": "Clinic"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "nyɛ nyɔ̀mɔ",
+      "propuesta": "Guesthouse"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "nyɛ polo",
+      "propuesta": "Electromagnet"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "nyɛ lai",
+      "propuesta": "Scanner"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "nyɛ kole",
+      "propuesta": "Chamomile tea"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "pere keni",
+      "propuesta": "Peninsula"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "pere nyɔ̀mɔ",
+      "propuesta": "Ɓòi"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "pere polo",
+      "propuesta": "Turkey meat"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "pere lai",
+      "propuesta": "Tii-ké-nuu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "pere kole",
+      "propuesta": "Zebra"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "kpolo keni",
+      "propuesta": "Taekwondo"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "kpolo nyɔ̀mɔ",
+      "propuesta": "Lawyer"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "kpolo polo",
+      "propuesta": "Màgólôŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "kpolo lai",
+      "propuesta": "Observatory"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "kpolo kole",
+      "propuesta": "Hwɛ̀ɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "kwɛli keni",
+      "propuesta": "Pen"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "kwɛli nyɔ̀mɔ",
+      "propuesta": "Dishwasher"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "kwɛli polo",
+      "propuesta": "Yogurt"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "kwɛli lai",
+      "propuesta": "Kwɛ́li"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "kwɛli kole",
+      "propuesta": "Magazine"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "kofe keni",
+      "propuesta": "Rabbit"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "kofe nyɔ̀mɔ",
+      "propuesta": "Lime fruit"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "kofe polo",
+      "propuesta": "Orange juice"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "kofe lai",
+      "propuesta": "Storm"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "kofe kole",
+      "propuesta": "Parakeet"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "pumu keni",
+      "propuesta": "Beetle"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "pumu nyɔ̀mɔ",
+      "propuesta": "Hwólo"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "pumu polo",
+      "propuesta": "Pear"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "pumu lai",
+      "propuesta": "Compass"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "pumu kole",
+      "propuesta": "Dragonfly"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "sɔɔ keni",
+      "propuesta": "Nurse"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "sɔɔ nyɔ̀mɔ",
+      "propuesta": "Sea anemone"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "sɔɔ polo",
+      "propuesta": "Clam"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "sɔɔ lai",
+      "propuesta": "Watermelon"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "sɔɔ kole",
+      "propuesta": "Hard drive"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "yuɔ keni",
+      "propuesta": "Supermarket"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "yuɔ nyɔ̀mɔ",
+      "propuesta": "Recorder"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "yuɔ polo",
+      "propuesta": "Telescope"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "yuɔ lai",
+      "propuesta": "Jam"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "yuɔ kole",
+      "propuesta": "Suitcase"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "bɔrɔ keni",
+      "propuesta": "Espresso"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "bɔrɔ nyɔ̀mɔ",
+      "propuesta": "Roller skates"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "bɔrɔ polo",
+      "propuesta": "Kpúkpù"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "bɔrɔ lai",
+      "propuesta": "Lìilî"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "bɔrɔ kole",
+      "propuesta": "Smartwatch"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "gôi keni",
+      "propuesta": "Owl"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "gôi nyɔ̀mɔ",
+      "propuesta": "Art gallery"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "gôi polo",
+      "propuesta": "Mandarin"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "gôi lai",
+      "propuesta": "Diving"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "gôi kole",
+      "propuesta": "Satellite"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "kômo keni",
+      "propuesta": "New Year"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "kômo nyɔ̀mɔ",
+      "propuesta": "Freezer"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "kômo polo",
+      "propuesta": "Mist"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "kômo lai",
+      "propuesta": "Ice"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "kômo kole",
+      "propuesta": "Sea"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "tɔɔ keni",
+      "propuesta": "Musical"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "tɔɔ nyɔ̀mɔ",
+      "propuesta": "Tablet"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "tɔɔ polo",
+      "propuesta": "Brown bear"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "tɔɔ lai",
+      "propuesta": "Rice porridge"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "tɔɔ kole",
+      "propuesta": "Kòkówùlu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "gbìŋ keni",
+      "propuesta": "Toasted kpólo"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "gbìŋ nyɔ̀mɔ",
+      "propuesta": "Cake shop"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "gbìŋ polo",
+      "propuesta": "Cake baker"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "gbìŋ lai",
+      "propuesta": "Polar bear"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "gbìŋ kole",
+      "propuesta": "Monitor"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "soo-kɔli keni",
+      "propuesta": "Jeans"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "soo-kɔli nyɔ̀mɔ",
+      "propuesta": "Wetland"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "soo-kɔli polo",
+      "propuesta": "Sùa"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "soo-kɔli lai",
+      "propuesta": "Yáu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "soo-kɔli kole",
+      "propuesta": "Gbôno"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "pɔni keni",
+      "propuesta": "Courgette"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "pɔni nyɔ̀mɔ",
+      "propuesta": "Kɔlɔ-pɔye-nuu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "pɔni polo",
+      "propuesta": "Wolf"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "pɔni lai",
+      "propuesta": "Pufferfish"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "pɔni kole",
+      "propuesta": "Music keyboard"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "kɛlen keni",
+      "propuesta": "Puffin"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "kɛlen nyɔ̀mɔ",
+      "propuesta": "Fir tree"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "kɛlen polo",
+      "propuesta": "Sculptor"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "kɛlen lai",
+      "propuesta": "Explorer"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "kɛlen kole",
+      "propuesta": "Projector"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "kɔlɔ keni",
+      "propuesta": "Calzone"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "kɔlɔ nyɔ̀mɔ",
+      "propuesta": "Péleng̀òù"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "kɔlɔ polo",
+      "propuesta": "Kwí-tou"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "kɔlɔ lai",
+      "propuesta": "Swimming pool"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "kɔlɔ kole",
+      "propuesta": "Main street"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "sane keni",
+      "propuesta": "Detective"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "sane nyɔ̀mɔ",
+      "propuesta": "Kpâlan"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "sane polo",
+      "propuesta": "Student"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "sane lai",
+      "propuesta": "Gate"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "sane kole",
+      "propuesta": "Pier"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "gāla keni",
+      "propuesta": "Tick"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "gāla nyɔ̀mɔ",
+      "propuesta": "Squid"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "gāla polo",
+      "propuesta": "Kwɛyɛŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "gāla lai",
+      "propuesta": "Butter"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "gāla kole",
+      "propuesta": "Ɓéɠeŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "bara keni",
+      "propuesta": "Mouse mat"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "bara nyɔ̀mɔ",
+      "propuesta": "Rest"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "bara polo",
+      "propuesta": "Protractor"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "bara lai",
+      "propuesta": "Stopwatch"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "bara kole",
+      "propuesta": "Coffee shop"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "wāa keni",
+      "propuesta": "Self-portrait"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "wāa nyɔ̀mɔ",
+      "propuesta": "Emperor"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "wāa polo",
+      "propuesta": "Púa"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "wāa lai",
+      "propuesta": "Holm oak"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "wāa kole",
+      "propuesta": "Alien"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "bɔ́ki keni",
+      "propuesta": "Tulip"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "bɔ́ki nyɔ̀mɔ",
+      "propuesta": "Highlighter"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "bɔ́ki polo",
+      "propuesta": "Modem"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "bɔ́ki lai",
+      "propuesta": "American football"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "bɔ́ki kole",
+      "propuesta": "Ɓáyɔ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "lɔɔ keni",
+      "propuesta": "Chorizo"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "lɔɔ nyɔ̀mɔ",
+      "propuesta": "Tuna"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "lɔɔ polo",
+      "propuesta": "Anchovy"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "lɔɔ lai",
+      "propuesta": "Lǒu"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "lɔɔ kole",
+      "propuesta": "Kpûŋ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "soo-faleŋ keni",
+      "propuesta": "Armchair"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "soo-faleŋ nyɔ̀mɔ",
+      "propuesta": "Baseball cap"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "soo-faleŋ polo",
+      "propuesta": "Thick soup"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "soo-faleŋ lai",
+      "propuesta": "Warship"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "soo-faleŋ kole",
+      "propuesta": "Villain"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "manaŋ keni",
+      "propuesta": "Windsurfing"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "manaŋ nyɔ̀mɔ",
+      "propuesta": "Sashimi"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "manaŋ polo",
+      "propuesta": "Siɛ"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "manaŋ lai",
+      "propuesta": "Burrito"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "manaŋ kole",
+      "propuesta": "Cheesecake"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "siɛ keni",
+      "propuesta": "Ride-hailing car"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "siɛ nyɔ̀mɔ",
+      "propuesta": "Funicular"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "siɛ polo",
+      "propuesta": "Clothes hanger"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "siɛ lai",
+      "propuesta": "Padel"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "siɛ kole",
+      "propuesta": "Barometer"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "tɛɛ keni",
+      "propuesta": "Jewellery"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "tɛɛ nyɔ̀mɔ",
+      "propuesta": "Stingray"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "tɛɛ polo",
+      "propuesta": "Bell pepper"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "tɛɛ lai",
+      "propuesta": "Ginger ale"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "tɛɛ kole",
+      "propuesta": "Scrambled egg"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "kálon keni",
+      "propuesta": "Hwǎli"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "kálon nyɔ̀mɔ",
+      "propuesta": "Excavator"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "kálon polo",
+      "propuesta": "Fern"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "kálon lai",
+      "propuesta": "Metro"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "kálon kole",
+      "propuesta": "Saxophone"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "pɔrɔ keni",
+      "propuesta": "Cherry"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "pɔrɔ nyɔ̀mɔ",
+      "propuesta": "Ɓɛ́laa"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "pɔrɔ polo",
+      "propuesta": "Catamaran"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "pɔrɔ lai",
+      "propuesta": "Balcony"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "pɔrɔ kole",
+      "propuesta": "Yili maa seye"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "seye keni",
+      "propuesta": "Biologist"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "seye nyɔ̀mɔ",
+      "propuesta": "Board game"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "seye polo",
+      "propuesta": "Cello"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "seye lai",
+      "propuesta": "Geyser"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "seye kole",
+      "propuesta": "Téa"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "yele-kɔlɔŋ keni",
+      "propuesta": "Sports shoes"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "yele-kɔlɔŋ nyɔ̀mɔ",
+      "propuesta": "Aquarium"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "yele-kɔlɔŋ polo",
+      "propuesta": "Jackal"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "yele-kɔlɔŋ lai",
+      "propuesta": "Kpiri-kolo"
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "yele-kɔlɔŋ kole",
+      "propuesta": "Milkshake"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
