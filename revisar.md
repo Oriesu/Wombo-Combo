@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          499
         ]
       ]
     },
@@ -5748,12 +5748,502 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 398,
       "original": "કોઈએ ક્યારેય મારા ચહેરા પર ડ્રિંક ફેંક્યું નથી",
       "propuesta": "કોઈએ ક્યારેય મારા ચહેરા પર પીણું ફેંક્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "મને ક્યારેય ઓરલ સેક્સ મળ્યું નથી",
+      "propuesta": "મને ક્યારેય મુખમૈથુન મળ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "મને ક્યારેય હિકી થયો નથી",
+      "propuesta": "મારા શરીર પર ક્યારેય પ્રેમભર્યા ચુંબનનું નિશાન પડ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "વીડિયો ગેમ રમતાં મને ક્યારેય ઓરલ સેક્સ મળ્યું નથી",
+      "propuesta": "વીડિયો રમત રમતી વખતે મને ક્યારેય મુખમૈથુન મળ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 403,
+      "original": "સેક્સ દરમિયાન કોઈએ ક્યારેય મારા ચહેરો પર થપ્પડ કર્યું નથી",
+      "propuesta": "સેક્સ દરમિયાન કોઈએ ક્યારેય મારા ચહેરા પર થપ્પડ મારી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 404,
+      "original": "મને પ્રશાસન તરફથી ક્યારેય કોઈ પત્ર મળ્યો નથી અને તેને ખોલતા પહેલા મેં કંઈક ખોટું કર્યું હોવાનું માની લીધું છે.",
+      "propuesta": "સરકારી વિભાગ તરફથી પત્ર મળતાં એને ખોલતાં પહેલાં જ મેં ક્યારેય એવું માન્યું નથી કે મારાથી કંઈ ખોટું થયું છે."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "કોઈ પર લાઇન મારવાના પ્રયાસમાં મને ક્યારેય થપ્પડ પડ્યો નથી",
+      "propuesta": "કોઈને પટાવવાના પ્રયત્નમાં મને ક્યારેય થપ્પડ પડી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "બીજા કોઈએ તેને \"ખોટી રીતે\" ભર્યા પછી મેં ક્યારેય ડીશવોશરનું પુનર્ગઠન કર્યું નથી.",
+      "propuesta": "બીજા કોઈએ વાસણ ધોવાના મશીનમાં વાસણ «ખોટી રીતે» મૂક્યાં હોવાથી મેં ક્યારેય એ ફરીથી ગોઠવ્યાં નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 407,
+      "original": "મેં ક્યારેય ફક્ત સેક્સ માટે હોટેલ રૂમ reserve કર્યો નથી",
+      "propuesta": "મેં ક્યારેય ફક્ત સેક્સ કરવા માટે હોટેલનો ઓરડો અનામત રાખ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 409,
+      "original": "મેં ક્યારેય સેક્સ દરમિયાન ફોન કૉલ જવાબ કર્યો નથી",
+      "propuesta": "સેક્સ દરમિયાન મેં ક્યારેય ફોન ઉપાડ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "મેં ક્યારેય સોશિયલ મીડિયા પર પોસ્ટ કરતાં પહેલાં ફોટો retouch કરી નથી",
+      "propuesta": "સોશિયલ મીડિયા પર મૂકતાં પહેલાં મેં ક્યારેય ફોટો સુધાર્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 411,
+      "original": "જ્યાં સુધી મારું શરીર સ્પષ્ટ ન કરે કે વાટાઘાટો એ હવે કોઈ વિકલ્પ નથી ત્યાં સુધી મેં ડૉક્ટર/દંત ચિકિત્સક પાસે જવામાં ક્યારેય વિલંબ કર્યો નથી.",
+      "propuesta": "શરીરે સ્પષ્ટ જણાવી દીધું હોય કે હવે બહાનાં નહીં ચાલે ત્યાં સુધી મેં ક્યારેય ડૉક્ટર કે દાંતના ડૉક્ટર પાસે જવાનું ટાળ્યું નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "મેં ક્યારેય જેને ડેટ કરતો/કરતી હતો તેનો છેલ્લો-સીન ચેક કર્યો નથી",
+      "propuesta": "મારો પ્રેમી છેલ્લે ક્યારે ઓનલાઇન હતો એ મેં ક્યારેય તપાસ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "કોઈ અજાણી વ્યક્તિને ધિરાણ આપવાના ડરથી મેં મોબાઈલ ટ્રાન્સફર મોકલતા પહેલા નામની ત્રણ વખત તપાસ કરી નથી.",
+      "propuesta": "અજાણી વ્યક્તિને પૈસા મોકલી બેસવાના ડરથી યુપીઆઇ પર પૈસા મોકલતાં પહેલાં મેં ક્યારેય પ્રાપ્તકર્તાનું નામ ત્રણ વાર તપાસ્યું નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 414,
+      "original": "નોંધ જોયા પહેલા મેં ક્યારેય આસ્તિક થયા વિના પ્રાર્થના કરી નથી.",
+      "propuesta": "હું ધાર્મિક ન હોવા છતાં પરીક્ષાના ગુણ જોતાં પહેલાં મેં ક્યારેય પ્રાર્થના કરી નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 417,
+      "original": "મેં ક્યારેય shoplifting કરી નથી",
+      "propuesta": "મેં ક્યારેય દુકાનમાંથી ચોરી કરી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 420,
+      "original": "મેં ક્યારેય કંડોમ જાણીને ફાડ્યો નથી",
+      "propuesta": "મેં ક્યારેય કંડોમ ફાડ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "મેં ક્યારેય text મેસેજથી બ્રેકઅપ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય સંદેશ મોકલીને પ્રેમસંબંધ તોડ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "મને ક્યારેય કોઈ સંગીતના instrument વગાડવું આવડતું નહોતું",
+      "propuesta": "મને ક્યારેય કોઈ વાદ્ય વગાડતાં આવડ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 423,
+      "original": "મેં ક્યારેય dirty-laundry basketમાંથી કપડું કાઢીને ફરી પહેર્યું નથી",
+      "propuesta": "મેં ક્યારેય ધોવાનાં કપડાંની ટોપલીમાંથી કપડું કાઢીને ફરી પહેર્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 425,
+      "original": "હું ક્યારેય ટોયલેટમાંથી એવું ચહેરો બનાવીને નીકળ્યો/નીકળી નથી કે બધાને લાગે ખરાબ વાસ પહેલાંથી હતી",
+      "propuesta": "શૌચાલયમાંથી બહાર આવતાં મેં ક્યારેય એવો ઘૃણાભર્યો ચહેરો કર્યો નથી કે બાકીનાને લાગે ખરાબ વાસ પહેલેથી હતી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 428,
+      "original": "હું ક્યારેય newsમાં આવ્યો/આવી નથી",
+      "propuesta": "હું ક્યારેય સમાચારમાં આવ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 430,
+      "original": "મેં ક્યારેય કોઈને એવું વિચારીને અભિવાદન કર્યું નથી કે તે કોઈ બીજું છે.",
+      "propuesta": "બીજી કોઈ વ્યક્તિ સમજીને મેં ક્યારેય ખોટી વ્યક્તિને અભિવાદન કર્યું નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 431,
+      "original": "મેં ક્યારેય ડાન્સ કરતાં કોઈ બીજાની ઇરેકશન feel કરી નથી",
+      "propuesta": "કોઈની સાથે નાચતી વખતે મેં ક્યારેય એના ઊભા થયેલા શિશ્નનો સ્પર્શ અનુભવ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 432,
+      "original": "મેં ક્યારેય કોઈ dictatorને પસંદ કર્યો નથી",
+      "propuesta": "મને ક્યારેય કોઈ તાનાશાહ પ્રત્યે સહાનુભૂતિ થઈ નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "મેં ક્યારેય કોઈનો દગો છુપાવ્યો નથી",
+      "propuesta": "કોઈને પોતાના પ્રેમી સાથે દગો કરવામાં મેં ક્યારેય મદદ કરી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 435,
+      "original": "હું ક્યારેય ક્લાસ monitor/પ્રતિનિધિ રહ્યો/રહી નથી",
+      "propuesta": "હું ક્યારેય વર્ગનો પ્રતિનિધિ રહ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 436,
+      "original": "પોલીસએ મને ક્યારેય detain કર્યો નથી",
+      "propuesta": "પોલીસે મારી ક્યારેય ધરપકડ કરી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "હું ક્યારેય કોઈનો રહસ્ય પ્રેમી રહ્યો/રહી નથી",
+      "propuesta": "હું ક્યારેય કોઈનો ગુપ્ત પ્રેમી રહ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 438,
+      "original": "મને ક્યારેય બેડ સાથે handcuffsથી બાંધવામાં આવ્યો નથી",
+      "propuesta": "મને ક્યારેય પથારી સાથે હાથકડીથી બાંધવામાં આવ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 440,
+      "original": "મને ક્યારેય કોઈ જાહેર venueમાંથી બહાર કાઢવામાં આવ્યો નથી",
+      "propuesta": "મને ક્યારેય કોઈ જાહેર સ્થળેથી કાઢી મૂકવામાં આવ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "મેં ક્યારેય દગો કર્યું નથી અને મારી સાથે પણ દગો થયું નથી",
+      "propuesta": "મેં ક્યારેય પ્રેમસંબંધમાં દગો કર્યો નથી અને મારી સાથે પણ દગો થયો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "મારી ક્યારેય surgery થઈ નથી",
+      "propuesta": "મારું ક્યારેય શસ્ત્રક્રિયા દ્વારા ઑપરેશન થયું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "માતા-પિતાએ મને ક્યારેય હાઈ થઈને ઘરે આવતાં પકડ્યો નથી",
+      "propuesta": "માદક પદાર્થોના નશામાં ઘરે આવતાં મને ક્યારેય પકડવામાં આવ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "પાર્ટનરના માતા-પિતાએ મને ક્યારેય સેક્સ કરતાં પકડ્યો નથી",
+      "propuesta": "સાસુ-સસરાએ મને ક્યારેય સેક્સ કરતાં પકડ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "મને ક્યારેય બીજા લોકો સામે નકાર કરવામાં આવ્યો નથી",
+      "propuesta": "કોઈએ ક્યારેય બીજા લોકો સામે મને નકાર્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "એક રાતમાં 2 કે વધારે લોકોએ મને ક્યારેય નકાર કર્યો નથી",
+      "propuesta": "એક જ રાતમાં બે કે વધારે લોકોએ મને ક્યારેય નકાર્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "હું ક્યારેય voyeur રહ્યો/રહી નથી",
+      "propuesta": "મેં ક્યારેય જાતીય આનંદ મેળવવા કોઈને છૂપી રીતે જોયું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "મેં ક્યારેય કોઈ જૂથને શાંત પાડ્યું નથી કારણ કે તેના સભ્યો મને અસહ્ય લાગતા હતા.",
+      "propuesta": "જૂથમાં લોકો અસહ્ય હોવાથી મેં ક્યારેય એ જૂથની સંદેશસૂચનાઓ બંધ કરી નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "મેં ક્યારેય સપનું જોયું નથી કે હું fictional worldમાં જન્મ્યો/જન્મી છું",
+      "propuesta": "હું કાલ્પનિક દુનિયામાં જન્મ્યો છું એવું મેં ક્યારેય સપનું જોયું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 457,
+      "original": "મેં સત્તાવાર સમારકામ પદ્ધતિ તરીકે ઇલેક્ટ્રોનિક ઉપકરણ પર ક્યારેય ફૂંક્યું નથી.",
+      "propuesta": "ઉપકરણ સુધારવાનો સત્તાવાર ઉપાય હોય એમ મેં ક્યારેય કોઈ ઇલેક્ટ્રોનિક ઉપકરણ પર ફૂંક મારી નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 458,
+      "original": "મેં ક્યારેય suspect કર્યું નથી કે માતા-પિતા એકબીજાને દગો કરે છે",
+      "propuesta": "માતા-પિતા એકબીજા સાથે દગો કરે છે એવી મને ક્યારેય શંકા થઈ નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "મેં ક્યારેય અહીં હાજર કોઈ વ્યક્તિને સ્ટૉક કર્યો નથી",
+      "propuesta": "અહીં હાજર કોઈ વ્યક્તિની ઓનલાઇન પ્રવૃત્તિ પર મેં ક્યારેય છૂપી નજર રાખી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "મેં ક્યારેય સોશિયલ મીડિયા પર મારા ડ્રિંકની ફોટો મૂકી નથી",
+      "propuesta": "મેં ક્યારેય ઇન્સ્ટાગ્રામ પર પોતાના પીણાનો ફોટો મૂક્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "મેં ક્યારેય ફક્ત ક્રશ પાસેથી જવાબ મેળવવા સોશિયલ મીડિયા પર કંઈ પોસ્ટ કર્યું નથી",
+      "propuesta": "ફક્ત મને ગમતી વ્યક્તિનો જવાબ મળે એ માટે મેં ક્યારેય સોશિયલ મીડિયા પર કંઈ મૂક્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "મેં ક્યારેય સ્ટોરી અપલોડ કરી નથી અને મેં ઘણી વખત તપાસ કરી છે કે કોણે તેને જોઈ છે.",
+      "propuesta": "સ્ટોરી મૂકીને એને કોણે જોઈ છે એ મેં ક્યારેય વારંવાર તપાસ્યું નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "હું ક્યારેય દારૂ comaમાં ગયો/ગઈ નથી",
+      "propuesta": "મને ક્યારેય દારૂને કારણે ઝેરી અસર થઈ નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "મેં ક્યારેય એક્સને પાછા આવવા માટે ભીખ માંગી નથી",
+      "propuesta": "ભૂતપૂર્વ પ્રેમીને પાછા આવવા મેં ક્યારેય વિનંતીઓ કરી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 465,
+      "original": "મેં ખાવા કરતાં બિલ વહેંચવામાં વધુ સમય લીધો નથી.",
+      "propuesta": "ખાવામાં લાગેલા સમયથી પણ વધારે સમય મેં ક્યારેય બિલની રકમ વહેંચવામાં લગાડ્યો નથી."
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 466,
+      "original": "મારો ક્યારેય criminal record રહ્યો નથી",
+      "propuesta": "મારી સામે ક્યારેય ગુનાનો રેકોર્ડ રહ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "મને ક્યારેય આ ફોનના માલિક વિશે ફૅન્ટસી થઈ નથી",
+      "propuesta": "આ ફોનના માલિક વિશે મેં ક્યારેય કામુક કલ્પનાઓ કરી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "મને ક્યારેય આ ગ્રુપમાં કોઈ વિશે સેક્સ્યુઅલ ફૅન્ટસી થઈ નથી",
+      "propuesta": "આ જૂથમાં કોઈ વ્યક્તિ વિશે મેં ક્યારેય જાતીય કલ્પનાઓ કરી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 471,
+      "original": "મારો લિંગ ક્યારેય 15 cmથી લાંબો રહ્યો નથી, અને હું ક્યારેય 15 cmથી લાંબા લિંગવાળા વ્યક્તિ સાથે રહ્યો/રહી નથી",
+      "propuesta": "મારું શિશ્ન ક્યારેય 15 સેન્ટિમીટરથી લાંબું રહ્યું નથી અને 15 સેન્ટિમીટરથી લાંબું શિશ્ન હોય એવી વ્યક્તિ સાથે પણ હું ક્યારેય રહ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 472,
+      "original": "મને ક્યારેય bra ખોલવામાં મુશ્કેલી પડી નથી",
+      "propuesta": "મને ક્યારેય બ્રા ખોલવામાં મુશ્કેલી પડી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "મારી ક્લબમાં પ્રવેશ ક્યારેય ban થઈ નથી",
+      "propuesta": "મારા નાઇટક્લબમાં પ્રવેશ પર ક્યારેય પ્રતિબંધ લાગ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 474,
+      "original": "મને ક્યારેય કોઈને bra ખોલવું શીખવવું કે પોતે શીખવું પડ્યું નથી",
+      "propuesta": "મારે ક્યારેય કોઈને બ્રા ખોલતાં શીખવવું પડ્યું નથી કે કોઈ પાસે એ શીખવું પડ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 475,
+      "original": "બહુ સ્પાઇસી ખાધા પછી મને ક્યારેય તરત ટોયલેટ દોડવું પડ્યું નથી",
+      "propuesta": "બહુ તીખું ખાધા પછી મને ક્યારેય તરત શૌચાલય દોડવું પડ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 476,
+      "original": "મને ક્યારેય ટોયલેટ bowlના પાણીમાં હાથ નાખવો પડ્યો નથી",
+      "propuesta": "મારે ક્યારેય શૌચાલયના પાણીમાં હાથ નાખવો પડ્યો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 479,
+      "original": "મને ક્યારેય plot સમજવા ફિલ્મ ફરી જોવી પડી નથી",
+      "propuesta": "વાર્તા સમજવા માટે મારે ક્યારેય ફિલ્મ બે વાર જોવી પડી નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 481,
+      "original": "મારા ચહેરો પર ક્યારેય વીર્ય આવ્યું નથી",
+      "propuesta": "મારા ચહેરા પર ક્યારેય વીર્ય લાગ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "મેં ક્યારેય મિત્રના સગો સાથે સેક્સ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય મિત્રના કોઈ સગા સાથે સેક્સ કર્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "મેં ક્યારેય કોસ્ચ્યુમ/role આઉટફિટ પહેરીને સેક્સ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય કોઈ ખાસ વેશ પહેરીને સેક્સ કર્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "મેં ક્યારેય jacuzziમાં સેક્સ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય ગરમ પાણીના ટબમાં સેક્સ કર્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "મેં ક્યારેય reggaeton પર સેક્સ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય રેગેટોન સંગીત સાંભળતાં સેક્સ કર્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "મેં ક્યારેય હાઈ થઈને સેક્સ કર્યું નથી",
+      "propuesta": "મેં ક્યારેય માદક પદાર્થોના નશામાં સેક્સ કર્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 494,
+      "original": "મારો ક્યારેય કાર અકસ્મત થયો નથી",
+      "propuesta": "મારો ક્યારેય ગાડીનો અકસ્માત થયો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "ગાંજો પીને મારો ક્યારેય બહુ ખરાબ trip થયો નથી",
+      "propuesta": "મેં ક્યારેય એટલો નશો કર્યો નથી કે મારી તબિયત બહુ ખરાબ થઈ જાય"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "મને ક્યારેય unusual જગ્યાએ હિકી મળ્યો નથી",
+      "propuesta": "મને ક્યારેય વિચિત્ર જગ્યાએ પ્રેમભર્યા ચુંબનનું નિશાન પડ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "મારી ગરદન સિવાય ક્યાંય હિકી થયો નથી",
+      "propuesta": "મારી ગરદન સિવાય બીજી જગ્યાએ ક્યારેય પ્રેમભર્યા ચુંબનનું નિશાન પડ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "મેં ક્યારેય dildo હાથમાં પકડ્યો નથી",
+      "propuesta": "મેં ક્યારેય શિશ્નના આકારનું જાતીય રમકડું હાથમાં પકડ્યું નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "મને ક્યારેય મિત્રના ભાઈ/બહેન પર ક્રશ થયો નથી",
+      "propuesta": "મને ક્યારેય મિત્રના ભાઈ કે બહેન પ્રત્યે આકર્ષણ થયું નથી"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    500
   ]
 }
 <!-- AUDIT-END -->
