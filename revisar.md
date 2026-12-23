@@ -162,6 +162,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -1985,7 +1991,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 50,
       "original": "콘돔을 들고 다닐 것 같은 사람은?",
-      "propuesta": "피임기구을 들고 다닐 것 같은 사람은?"
+      "propuesta": "피임용 고무주머니을 들고 다닐 것 같은 사람은?"
     },
     {
       "ruta": "ios/game_data_ko_KP.json",
@@ -2055,7 +2061,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 72,
       "original": "콘돔을 재사용할 것 같은 사람은?",
-      "propuesta": "피임기구을 재사용할 것 같은 사람은?"
+      "propuesta": "피임용 고무주머니을 재사용할 것 같은 사람은?"
     },
     {
       "ruta": "ios/game_data_ko_KP.json",
@@ -2083,7 +2089,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "quienMasProbableFrases",
       "indice": 85,
       "original": "콘돔을 유통기한 지나게 방치할 것 같은 사람은?",
-      "propuesta": "피임기구을 유통기한 지나게 방치할 것 같은 사람은?"
+      "propuesta": "피임용 고무주머니을 유통기한 지나게 방치할 것 같은 사람은?"
     },
     {
       "ruta": "ios/game_data_ko_KP.json",
@@ -5842,7 +5848,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 228,
       "original": "섹스팅해본 적 없어.",
-      "propuesta": "성교팅해본 적 없어."
+      "propuesta": "성적인 문자통보문을 주고받은 적 없어."
     },
     {
       "ruta": "ios/game_data_ko_KP.json",
@@ -6556,7 +6562,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 405,
       "original": "플러팅하다 뺨 맞은 적 없어.",
-      "propuesta": "이성 꼬시기하다 뺨 맞은 적 없어."
+      "propuesta": "이성을 꼬시다가 뺨을 맞은 적 없어."
     },
     {
       "ruta": "ios/game_data_ko_KP.json",
@@ -6689,7 +6695,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 452,
       "original": "사람들 앞에서 고백하거나 플러팅하다 거절당한 적 없어.",
-      "propuesta": "사람들 앞에서 고백하거나 이성 꼬시기하다 거절당한 적 없어."
+      "propuesta": "사람들 앞에서 사랑을 고백하거나 상대를 꼬시다가 거절당한 적 없어."
     },
     {
       "ruta": "ios/game_data_ko_KP.json",
@@ -6983,7 +6989,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 516,
       "original": "장난으로 플러팅했는데 생각보다 너무 잘 먹힌 적 없어.",
-      "propuesta": "장난으로 이성 꼬시기했는데 생각보다 너무 잘 먹힌 적 없어."
+      "propuesta": "장난으로 상대를 꼬셨는데 생각보다 일이 너무 잘 풀린 적 없어."
     },
     {
       "ruta": "ios/game_data_ko_KP.json",
@@ -7663,11 +7669,32 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "평소 여행을 자랑하려고 교제망을 쓰지는 않아.",
       "propuesta": "려행을 자랑하려고 손전화기로 사진을 공유하지 않아."
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "후미",
+      "propuesta": "작은 만"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "곰",
+      "propuesta": "검은곰"
+    },
+    {
+      "ruta": "ios/game_data_ko_KP.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "화면",
+      "propuesta": "영사막"
     }
   ],
   "siguiente": [
     "ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
