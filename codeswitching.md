@@ -3359,3 +3359,7 @@ Revisar el contexto, especialmente en formas con prefijos o sufijos locales (`ng
 ## Transliteraciones coloquiales detectadas en georgiano
 
 Buscar también equivalentes fonéticos y flexionados, sin reemplazo mecánico. Ejemplos corregidos: `ფართი` (party), `რენდომ` (random), `სთორი` (story), `ფეიქ ექაუნთი` (fake account), `ქრაში` (crush), `რედ ფლეგი` (red flag), `ბენეფიტი` (benefit), `სქილი` (skill), `რუმმეითი` (roommate), `ფეილდება` (fail), `რემატჩი` (rematch), `დარეჯექტოს` (reject), `დაქენსელონ` (cancel), `ჯიმბროები` (gym bros), `ნოუთები` (notes), `პრე-ფართი` (pre-party), `სთოლქვა` (stalking). No confundir con préstamos establecidos, abreviaturas o marcas legítimas disponibles en el público del bloque.
+
+## Interferencia de lenguas próximas: karakalpako (`kaa`)
+
+Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `partyge`, `fart qılmaǵanman`, `friendzone'da`, `follow request`, `outfiti`, `freestyle battle`), buscar frases enteras en uzbeko: `hech qachon`, `qildingiz`, `qilmaganman`, `bo'lgan`, `ko'rmaganman`, `boshqa odam`, `o'yinchi`, `marta`, `qanday`, `do'stlarim`. Confirmar por frase completa: son lenguas túrquicas próximas y algunas formas comparten raíces. Para Impostor, detectar plantillas repetidas del tipo adjetivo + sustantivo (p. ej. `úlken`, `kishkene`, `bul`, `sol`) que aparentan unicidad, pero no constituyen palabras diferenciadas y jugables.

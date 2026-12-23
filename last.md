@@ -1,1 +1,1 @@
-game_data_ka.json
+game_data_kaa.json
