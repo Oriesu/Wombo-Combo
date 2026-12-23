@@ -104,7 +104,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          139
+          279
         ]
       ]
     },
@@ -236,12 +236,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 136,
       "original": "植毛のためトルコへ行った方がよさそうな人を3人挙げて",
       "propuesta": "植毛が本当に必要そうな人を3人挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "元恋人との写真を消す理由を3つ挙げて",
+      "propuesta": "元恋人との写真を消さない理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "誰かにInstagramのストーリーズを非表示にする理由を3つ挙げて",
+      "propuesta": "Instagramのストーリーズを特定の人に見せない理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "同性もアリかもと思う理由を3つ挙げて",
+      "propuesta": "自分と同性の人と付き合いたいと思う理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "店員に「何にします？」と聞かれた時の答えを3つ挙げて",
+      "propuesta": "バーテンダーに「何にします？」と聞かれた時の答えを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "3通りで完成させて：「死んでも○○だけは…」",
+      "propuesta": "3通りで完成させて：「○○するくらいなら死んだ方がマシ」"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "巻き込まれて後悔したやらかしを3つ白状して",
+      "propuesta": "自分から首を突っ込んで後悔したやらかしを3つ白状して"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "タマ2つを同時に舐めるコツを3つ教えて",
+      "propuesta": "タマ2つを同時に口に入れるコツを3つ教えて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "子どもにドアを開けられた時、「オーラルセックスじゃなかった」と納得させる言い訳を3つ挙げて",
+      "propuesta": "子どもにドアを開けられた時、「オーラルセックスじゃなかった」と信じてもらうための言い訳を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "途中で萎えてしまっても許される理由を3つ挙げて",
+      "propuesta": "勃たなかった時に許してもらえる理由や言い訳を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "ヌーディストになりたくなる理由を3つ挙げて",
+      "propuesta": "人前で裸になる理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "店員を家にお持ち帰りする理由を3つ挙げて",
+      "propuesta": "バーテンダーを家にお持ち帰りする理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "恋愛リアリティ番組に独身として応募する理由を3つ挙げて",
+      "propuesta": "恋人がいるのにフリーのふりをして恋愛リアリティ番組に出る理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "恋人のきょうだいと寝る理由を3つ挙げて",
+      "propuesta": "恋人のきょうだいとセックスする理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "父と子の両方と寝る理由を3つ挙げて（ただし聖霊はなし）",
+      "propuesta": "父親と息子の両方と寝る理由を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "恋愛リアリティ番組の「全部天然です」より本当なことを3つ挙げて",
+      "propuesta": "恋愛リアリティ番組の豊胸した胸よりも本物っぽいものを3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "留学したら遊びまくれそうな行き先を3つ挙げて",
+      "propuesta": "留学したらもっとセックスできそうな行き先を3つ挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "絶対シャワーを浴びなさそうな日を年の中から3日挙げて",
+      "propuesta": "絶対にシャワーを浴びないと思う日を1年の中から3日挙げて"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "性欲が強すぎる人と付き合う問題点を3つ挙げて",
+      "propuesta": "セックス依存症の人と付き合う時の問題点を3つ挙げて"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    140
+    280
   ]
 }
 <!-- AUDIT-END -->
