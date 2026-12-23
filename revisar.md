@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -1880,12 +1880,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 88,
       "original": "Ka taɓa yin mafarkin jima'i wasa da wani a nan?",
       "propuesta": "Ka taɓa yin mafarkin jima'i da ya sa maniyyi ya fito game da wani a nan?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Akwai ƙaryar da kake yawan yi wasa da kanka?",
+      "propuesta": "Akwai wata ƙarya da kake yawan faɗa game da kanka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Zombies sun mamaye: wane ɗan wasa yana da bunker, wa zai mutu na farko, wa kuma zai yi jima'i da zombie?",
+      "propuesta": "Aljanun matattu sun mamaye duniya: wane ɗan wasa yana da mafakar ƙarƙashin ƙasa, wa zai mutu na farko, wa kuma zai yi jima'i da ɗaya daga cikinsu?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Nawa za a biya ka ka kashe cikakken baƙo?",
+      "propuesta": "Nawa za a biya ka don ka kashe mutumin da ba ka taɓa sani ba?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Me mutane suke yarda wasa da kai alhali ba gaskiya ba ne?",
+      "propuesta": "Me mutane suke ɗauka game da kai alhali ba gaskiya ba ne?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "Shekarunka nawa lokacin sumbatarka ta farko?",
+      "propuesta": "Kana da shekara nawa lokacin da ka fara sumbatar wani?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Menene abu mafi ban mamaki da wani ya taɓa roƙon ka ka yi a gado?",
+      "propuesta": "Mene ne abu mafi ban mamaki da wani ya taɓa roƙon ka ka yi yayin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Menene abu na farko da za ka yi idan ka ci lottery?",
+      "propuesta": "Mene ne abu na farko da za ka yi idan ka ci caca ta tikiti?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Me za ka yi idan ka samu vibrator a teburin gefen gadon mahaifiyarka?",
+      "propuesta": "Me za ka yi idan ka samu na'urar jima'i mai jijjiga a teburin gefen gadon mahaifiyarka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Me za ka yi idan ka zama jinsin da ba naka ba na kwana ɗaya?",
+      "propuesta": "Me za ka yi idan ka zama ɗaya jinsin na kwana ɗaya?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Me za ka yi idan wani ya ce zai tona babban sirrinka sai ka biya $10,000?",
+      "propuesta": "Me za ka yi idan wani ya yi barazanar tona babban sirrinka sai ka biya kuɗin da ya kai dala dubu 10 na Amurka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Me za ka yi idan ka gano cewa ba tare da sani ba ka kwana da ɗan uwanka na nesa?",
+      "propuesta": "Me za ka yi idan ka gano cewa ba tare da sani ba ka yi jima'i da ɗan uwanka na nesa, wanda kuke da kaka ɗaya a mataki na uku?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Me za ka yi idan aka ba ka $5,000 ka yi rawar tsiraici gaban mutane 100?",
+      "propuesta": "Me za ka yi idan aka ba ka kuɗin da ya kai dala dubu 5 na Amurka don ka yi rawar cire tufafi a gaban mutane 100?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Me za ka yi idan masoyinka ya ce sai ka yi tattoo na sunansa?",
+      "propuesta": "Me za ka yi idan masoyinka ya roƙe ka ka zana sunansa a jikinka har abada?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Me za ka yi idan ka fara ziyartar surukanka kuma ka toshe bayan gida ɗinsu?",
+      "propuesta": "Me za ka yi idan ka fara ziyartar surukanka kuma ka toshe bandakinsu?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Wane ɗan wasa ya kamata a kulle a zoo?",
+      "propuesta": "Wane ɗan wasa ya kamata a kulle a gidan namun daji?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Me kake tunani wasa da threesome?",
+      "propuesta": "Me kake tunani game da jima'i na mutum uku?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Wane superpower za ka zaɓa?",
+      "propuesta": "Wane iko na ban mamaki za ka zaɓa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Wa ne mai hankali, wa ne hot, wa ne mai ban dariya a rukuni?",
+      "propuesta": "Wa ne mafi wayo, wa ne mafi jan hankalin jima'i, wa ne kuma mafi ban dariya a rukuni?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Za ka rabu da masoyinka saboda dala miliyan ɗaya?",
+      "propuesta": "Za ka rabu da masoyinka saboda kuɗin da ya kai dala miliyan ɗaya na Amurka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Idan dole ka buɗe shago, me zai sayar?",
+      "propuesta": "Idan dole ka buɗe shago, me za ka sayar a ciki?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Idan dole ka rayu ba tare da ɗaya daga senses biyar ba, wanne za ka zaɓa?",
+      "propuesta": "Idan dole ka rayu ba tare da ɗaya daga hanyoyin ji guda biyar ba, wanne za ka zaɓa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Idan dole ka lasa nonon ɗan wasa ɗaya, na wa?",
+      "propuesta": "Idan dole ka lasa kan nonon ɗan wasa ɗaya, na wa za ka lasa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Idan dole ka ba ɗanka kowane suna a duniya, wanne za ka zaɓa?",
+      "propuesta": "Idan dole ka sa wa ɗanka sunan wani wuri a duniya, wane wuri za ka zaɓa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Idan dole ka kwana da ɗan wasa ɗaya, wa za ka zaɓa kuma me ya sa?",
+      "propuesta": "Idan dole ka yi jima'i da ɗan wasa ɗaya, wa za ka zaɓa kuma me ya sa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Idan ka samu $1 ga kowane mutumin da ka yi ɗan soyayya da shi, me za ka iya saya yanzu?",
+      "propuesta": "Idan ka samu kuɗin da ya kai dala ɗaya ta Amurka ga kowane mutumin da ka sumbata ta soyayya, me za ka iya saya yanzu?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Idan kana da Guinness World rikodi, na me zai zama?",
+      "propuesta": "Idan kana da bajintar da aka rubuta a littafin Guinness, ta me ce?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Za ka ci kyankyaso saboda $300? Menene mafi ƙarancin kuɗin da za ka amince?",
+      "propuesta": "Za ka ci kyankyaso saboda kuɗin da ya kai dala 300 na Amurka? Nawa za ka amince a ba ka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Ka taɓa saka wani abu a ɗuwawunka?",
+      "propuesta": "Ka taɓa saka wani abu a duburarka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Kana yin fitsari a shawa?",
+      "propuesta": "Kana yin fitsari lokacin wanka?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Za ka yi tattoo na fuskar ---- a jikinka saboda $50,000?",
+      "propuesta": "Za ka zana fuskar ---- a jikinka har abada saboda kuɗin da ya kai dala dubu 50 na Amurka?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
