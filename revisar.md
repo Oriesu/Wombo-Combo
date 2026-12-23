@@ -156,7 +156,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2342,11 +2379,949 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 270,
       "original": "配車サービス",
       "propuesta": "ハイヤー"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "これからグループ公認のナンパ師。好きな時に誰かへウインクして、相手は口説き文句で返す。返せなければ1口飲む",
+      "propuesta": "これからグループ公認のナンパ師。好きな時に誰かへウインクして、その相手は君を褒めること。褒めなかった相手は1口飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "他のプレイヤーにできるだけダサくて変な格好にしてもらう。ゲーム終了までそのまま",
+      "propuesta": "他のプレイヤーにできるだけ着心地が悪くて恥ずかしい格好にしてもらう。ゲーム終了までそのまま"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "rules",
+      "indice": 18,
+      "original": "次の2ラウンドの間、君と目が合ったプレイヤーは、その度胸に免じて1口飲むこと",
+      "propuesta": "次の2ラウンドの間、君と目が合ったプレイヤーは、その度胸に対して1口飲むこと"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Wombo Comboを操作する時かチャレンジをこなす時以外、スマホ禁止。最初に触った人は3口",
+      "propuesta": "Wombo Comboを操作する時かチャレンジをこなす時以外、スマホに触るのは禁止。最初にルールを破った人は3口飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "自分と向かいの人は、お互いのチャレンジを代わりにやる",
+      "propuesta": "自分と向かいの人は、それぞれ自分のチャレンジと相手のチャレンジの両方をやる"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "順番にセックスの体位を挙げる",
+      "propuesta": "順番にカーマ・スートラに出てくる体位を挙げる"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "直近3ターンの質問・セリフ・チャレンジを思い出して",
+      "propuesta": "直近3ターンの質問・お題・チャレンジを思い出して"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "SNSの「スマホ当選キャンペーン」より信用できないものを3つ挙げて",
+      "propuesta": "Instagramの「スマホが無料で当たるキャンペーン」より信用できないものを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "小さすぎるのにテンションが上がるものを3つ挙げて",
+      "propuesta": "ものすごく小さいのに驚かされるものを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 21,
+      "original": "69を断る理由を3つ挙げて",
+      "propuesta": "シックスナインを断る理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 43,
+      "original": "下手したら逮捕されることを3つ挙げて",
+      "propuesta": "刑務所行きになりそうなことを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "エロ配信中に起こりそうなトラブルを3つ挙げて",
+      "propuesta": "性癖や性的な妄想を語るライブ配信中に起こりそうなトラブルを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "自分のセクシュアリティを考え直しそうになるものを3つ挙げて",
+      "propuesta": "自分の性的指向を疑ってしまいそうなことを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "首都高で100km級の渋滞を起こす方法を3つ挙げて",
+      "propuesta": "混雑した高速道路で100km級の渋滞を起こす方法を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "クラブに酒を持ち込む方法を3つ挙げて",
+      "propuesta": "クラブにこっそり酒を持ち込む方法を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "居酒屋の店員が言いそうなセリフを3つ挙げて",
+      "propuesta": "ナンパ好きな人がよく使う口説き文句を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 103,
+      "original": "親に見つからないコンドームの隠し場所を3つ挙げて",
+      "propuesta": "母親に見つからないコンドームの隠し場所を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "今夜、自分のアレを入れたい場所を3つ挙げて",
+      "propuesta": "今夜、自分のアレを入れるつもりの場所を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "先生にありがちな癖を3つ挙げて",
+      "propuesta": "先生のイラッとする癖を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "裸の写真を撮るのにちょうどいいタイミングを3つ挙げて",
+      "propuesta": "自分の裸の写真を撮るのにちょうどいいタイミングを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "色気全開でフロアを一周したくなる理由を3つ挙げて",
+      "propuesta": "クラブでナンパ相手を探してフロアを歩き回る理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "ケツの割れ目に入れられそうなものを3つ挙げて",
+      "propuesta": "かがんだ配管工のズボンから見えるお尻の割れ目に入れられそうなものを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "植毛のためトルコへ行った方がよさそうな人を3人挙げて",
+      "propuesta": "植毛が本当に必要そうな人を3人挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "元恋人との写真を消す理由を3つ挙げて",
+      "propuesta": "元恋人との写真を消さない理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "誰かにInstagramのストーリーズを非表示にする理由を3つ挙げて",
+      "propuesta": "Instagramのストーリーズを特定の人に見せない理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "同性もアリかもと思う理由を3つ挙げて",
+      "propuesta": "自分と同性の人と付き合いたいと思う理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "店員に「何にします？」と聞かれた時の答えを3つ挙げて",
+      "propuesta": "バーテンダーに「何にします？」と聞かれた時の答えを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 181,
+      "original": "3通りで完成させて：「死んでも○○だけは…」",
+      "propuesta": "3通りで完成させて：「○○するくらいなら死んだ方がマシ」"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "巻き込まれて後悔したやらかしを3つ白状して",
+      "propuesta": "自分から首を突っ込んで後悔したやらかしを3つ白状して"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "タマ2つを同時に舐めるコツを3つ教えて",
+      "propuesta": "タマ2つを同時に口に入れるコツを3つ教えて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "子どもにドアを開けられた時、「オーラルセックスじゃなかった」と納得させる言い訳を3つ挙げて",
+      "propuesta": "子どもにドアを開けられた時、「オーラルセックスじゃなかった」と信じてもらうための言い訳を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "途中で萎えてしまっても許される理由を3つ挙げて",
+      "propuesta": "勃たなかった時に許してもらえる理由や言い訳を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "ヌーディストになりたくなる理由を3つ挙げて",
+      "propuesta": "人前で裸になる理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "店員を家にお持ち帰りする理由を3つ挙げて",
+      "propuesta": "バーテンダーを家にお持ち帰りする理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "恋愛リアリティ番組に独身として応募する理由を3つ挙げて",
+      "propuesta": "恋人がいるのにフリーのふりをして恋愛リアリティ番組に出る理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "恋人のきょうだいと寝る理由を3つ挙げて",
+      "propuesta": "恋人のきょうだいとセックスする理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "父と子の両方と寝る理由を3つ挙げて（ただし聖霊はなし）",
+      "propuesta": "父親と息子の両方と寝る理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "恋愛リアリティ番組の「全部天然です」より本当なことを3つ挙げて",
+      "propuesta": "恋愛リアリティ番組の豊胸した胸よりも本物っぽいものを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "留学したら遊びまくれそうな行き先を3つ挙げて",
+      "propuesta": "留学したらもっとセックスできそうな行き先を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "絶対シャワーを浴びなさそうな日を年の中から3日挙げて",
+      "propuesta": "絶対にシャワーを浴びないと思う日を1年の中から3日挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "性欲が強すぎる人と付き合う問題点を3つ挙げて",
+      "propuesta": "セックス依存症の人と付き合う時の問題点を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "ダッチワイフを持つ理由を3つ挙げて",
+      "propuesta": "空気で膨らませるタイプのダッチワイフを持つ理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "1年間セックスを断ったら起こりそうなことを3つ想像して",
+      "propuesta": "1年間セックスしなかったら起こりそうなことを3つ想像して"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "絶対に何の結果も責任もないならやることを3つ挙げて",
+      "propuesta": "何をしても絶対におとがめも悪い結果もないならやることを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "AVを見終わった直後、自分に言い聞かせることを3つ挙げて",
+      "propuesta": "AVを見終わった直後に自分に言うことを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "今この世界に今すぐ必要な発明を3つ挙げて",
+      "propuesta": "世界が今すぐ必要としている発明を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "アソコを濡らせそうな場所を3つ挙げて",
+      "propuesta": "チンコを濡らせそうな場所を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "四つんばいで終わる場面を3つ挙げて",
+      "propuesta": "四つんばいになることがある場面を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "朝7時まで起きていられなさそうな友達を3人挙げて",
+      "propuesta": "朝7時まで遊び歩いていられなさそうな友達を3人挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "裸を見たことがある、または見てもいい友達を3人挙げて",
+      "propuesta": "裸を見たことがある、または見てみたい友達を3人挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "黄金シャワーのメリットを3つ挙げて",
+      "propuesta": "聖水プレイのメリットを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "恋愛リアリティ番組を見て学べることを3つ挙げて",
+      "propuesta": "リアリティ番組を見て学べることを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 346,
+      "original": "歳を取るとキツくなるものを3つ挙げて",
+      "propuesta": "時間がたつと魅力がなくなるものを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 353,
+      "original": "人にされると好きなことを3つ挙げて",
+      "propuesta": "人にしてもらうのが好きなことを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 373,
+      "original": "平均よりペニスが大きいと言われる国を3つ挙げて",
+      "propuesta": "世界平均よりもペニスが大きいと言われる国を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 382,
+      "original": "アナル漂白をする理由を3つ挙げて",
+      "propuesta": "肛門の色を漂白する理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 388,
+      "original": "友達の母親と寝るべき理由を3つ挙げて",
+      "propuesta": "友達の母親とセックスするべき理由を3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "歴代の天皇を3人挙げて",
+      "propuesta": "世界の国王や女王を3人挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "小さいかもと思うサインを3つ挙げて",
+      "propuesta": "チンコが小さいかもと思うサインを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 393,
+      "original": "めちゃくちゃデカいと分かるサインを3つ挙げて",
+      "propuesta": "チンコがめちゃくちゃデカいと分かるサインを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "challenges123",
+      "indice": 400,
+      "original": "親友と寝るメリットを3つ挙げて",
+      "propuesta": "親友とセックスするメリットを3つ挙げて"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "誰が一番ちょっと抜けてそう？",
+      "propuesta": "この中で一番抜けてそうなのは誰？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "誰が一番SNSで盛ってそう？",
+      "propuesta": "SNSで一番自慢ばかりしてそうなのは誰？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "誰が一番「差別する気はないけど…」と言いそう？",
+      "propuesta": "誰が一番「人種差別主義者じゃないけど…」と言いそう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "誰が一番、恋人がいないと寂しがりそう？",
+      "propuesta": "誰が一番、恋人に会いたくて寂しがりそう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "誰が一番、80年代に生まれてたら幸せそう？",
+      "propuesta": "誰が一番、80年代を生きていた方が幸せだったと思う？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "誰が一番オーラルが上手そう？",
+      "propuesta": "誰が一番オーラルセックスが上手そう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "誰が一番デカそう？",
+      "propuesta": "誰が一番アレがデカそう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 51,
+      "original": "誰が一番、事故で人を殺してしまいそう？",
+      "propuesta": "誰が一番、はずみで人を殺してしまいそう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 58,
+      "original": "誰が一番、今すぐ新しい肝臓が必要そう？",
+      "propuesta": "誰が一番、今すぐ肝移植が必要そう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "誰が一番「実は養子かも」と言われても納得できそう？",
+      "propuesta": "誰が一番、実は養子だった可能性が高そう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "誰が一番、実は隠れ変態そう？",
+      "propuesta": "誰が一番、実は何事にもこだわりが強そう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "誰が一番、出禁になってる店がありそう？",
+      "propuesta": "誰が一番、クラブを出禁になってそう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "誰が一番、両親がきょうだいでも驚かなそう？",
+      "propuesta": "誰が一番、両親がきょうだいだったとしても驚かない？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "誰が一番、自分のリアリティ番組を持ちそう？",
+      "propuesta": "誰が一番、自分が主役のリアリティ番組を持ちそう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 132,
+      "original": "誰が一番AVを見る量が多そう？",
+      "propuesta": "誰が一番AVをたくさん見てそう？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "毛むくじゃらのへそでショットを飲むのと、歯が一本もない人とディープキスするの、どっち？",
+      "propuesta": "毛むくじゃらのへそからお酒を一気に飲むのと、歯が一本もない人とディープキスするの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "誰かに「どこ行くの？」と言われるたびイくのと、YOASOBIの曲が流れるたび自分に吐くの、どっち？",
+      "propuesta": "誰かに「どこ行くの？」と聞かれるたびにイくのと、シャキーラの曲が流れるたび自分の体に吐くの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 13,
+      "original": "ヤギとアナルセックスして誰にも知られないのと、何もしてないのに全員からやったと思われるの、どっち？ まあ、ヤれれば何でも…",
+      "propuesta": "ヤギとアナルセックスして誰にも知られないのと、何もしてないのに全員からやったと思われるの、どっち？ ここだけの話、セックスはセックスだし…"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "攻める側と受ける側、どっち？",
+      "propuesta": "セックスで主導権を握る側と、相手に委ねる側、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "両親が毎週11人以上で乱交してると知るのと、ガチのSMをしてると知るの、どっち？",
+      "propuesta": "両親が毎週末10人超で乱交してると知るのと、BDSMをしてると知るの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "コネ入社で高給だけど全員から嫌われるのと、低賃金で人命救助を続けても誰にも評価されないの、どっち？",
+      "propuesta": "コネだけで高給の仕事に就いてみんなから嫌われるのと、わずかな給料で子どもを救うために死ぬほど働いても誰にも評価されないの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "自分が500万円もらうのと、親友が1億円もらうの、どっち？",
+      "propuesta": "自分が800万円もらうのと、親友が1億6000万円もらうの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 26,
+      "original": "イくたびに「Waka Waka！」と叫ぶのと、Shakiraが流れるたびイくの、どっち？",
+      "propuesta": "イくたびに「Waka Waka！」と叫ぶのと、シャキーラの曲が流れるたびにイくの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 27,
+      "original": "一生ミッキーの声で話すのと、自分の頭の中の声が50歳のヘビースモーカーのおっさんになるの、どっち？",
+      "propuesta": "一生ミッキーの声で話すのと、自分の頭の中の声がタバコを吸う50歳のトラック運転手のおっさんの声になるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 28,
+      "original": "高校までの試験を全部もう一度受けるのと、コロナ禍の自粛生活を最初からやり直すの、どっち？",
+      "propuesta": "高校の試験を全部もう一度受けるのと、コロナ禍の自粛生活を初日からやり直すの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "8時間眠って10分で寝て、目が覚めて「トースターだ！」と叫びたいですか？次の30分間ノンストップで過ごすのか、それとも寝る必要はないのに、毎日2時間マネキンのようにじっと横たわっていなければならないのか？",
+      "propuesta": "10分で8時間分眠れるけど、目が覚めてから30分間ずっと「私はトースターだ！」と叫ぶのと、睡眠は一切不要だけど毎日2時間マネキンのように立ったまま動けないの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "いつでも透明になれるのに服は見える、あるいは壁を通り抜けることができるが、その際に警報が鳴る、といったことはありますか?",
+      "propuesta": "好きな時に透明人間になれるけど服だけは見えるのと、壁をすり抜けられるけどそのたびに警報が鳴るの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "1日1回5分間時間を遡ることができるが、次の24時間ニワトリに追いかけられるのか、それとも1日5分間時間を止めることができるが、そうすることで髪の毛がまったくない状態になるのか？",
+      "propuesta": "1日1回、時間を5分巻き戻せるけどその後24時間メンドリに追いかけられるのと、1日5分だけ時間を止められるけどそのたびに全身の体毛が抜けるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "空は飛べるけど人間の歩く速度しかないとか、テレポートはできるけど常にニワトリの格好をしているとか？",
+      "propuesta": "歩くくらいの速度でしか飛べないのと、どこへでも瞬間移動できるけど必ずニワトリの着ぐるみ姿で到着するの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "あなたが部屋に入るたびにサーカスの音楽が流れること、あるいはあなたが部屋を出るたびにその場にいた全員が安堵の表情で拍手を送ることはありますか？",
+      "propuesta": "部屋に入るたびにサーカスの音楽が流れるのと、部屋を出るたびにみんながホッとして拍手するの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "くしゃみをするたびにズボンがずり落ちたり、あくびをするたびにヤギのような叫び声を上げたりすることはありますか？",
+      "propuesta": "くしゃみのたびにズボンがずり落ちるのと、あくびのたびにヤギみたいに叫ぶの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "日本代表がゴールするたび一番近い人に全力で殴られるのと、日本がW杯に一度も出たことのない世界で暮らすの、どっち？",
+      "propuesta": "日本代表がゴールするたび一番近い人に思いっきりビンタされるのと、日本がW杯に一度も出たことのない世界で暮らすの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "小さな子供たちがみんなあなたを指さして泣き始めるとか、年配の人たちがあなたをお金を借りている人だと勘違いするとか？",
+      "propuesta": "小さな子どもたち全員に指をさされて泣かれるのと、お年寄り全員にお金を貸した相手と間違えられるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 84,
+      "original": "親友が自分の恋人と自分の親の1人を含む3Pをするのと、一緒に作った会社で親友に騙されて破産するの、どっち？",
+      "propuesta": "親友が自分の恋人と親のどちらかを相手に3Pするのと、一緒に作った会社で親友に騙されて一文無しになるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "恋人が自分の親友と寝るのと、自分の家族の誰かと寝るの、どっち？",
+      "propuesta": "恋人が自分の親友とセックスするのと、自分の家族の誰かとセックスするの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "恋人が同性の相手のために自分を振るのと、異性の相手のために振るの、どっち？",
+      "propuesta": "恋人が自分と同性の相手のために自分を振るのと、自分と異性の相手のために振るの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "自分の影が1日に3回あなたを殺そうとするのと、自分自身が精巣捻転に苦しむのとどちらがいいですか?",
+      "propuesta": "自分の影が1日に3回自分を殺そうとするのと、精巣捻転になるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "徒歩5分のまあまあな相手と付き合うのと、運命の相手に会うたびバス2本、地下鉄、電車を乗り継ぐの、どっち？",
+      "propuesta": "見た目はイマイチでもちゃんとシャワーを浴びて車も持ってる近所の人と付き合うのと、運命の相手に会うたびバス2本、地下鉄、電車を乗り継ぐの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "身に覚えがないのにSNSで大炎上するのと、一生オーラルセックスなし、どっち？",
+      "propuesta": "身に覚えがないのにSNSで大炎上するのと、一生オーラルセックスをしてもらえなくなるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "ハワイで幸せなホームレスになるのと、自殺する2年前のヒトラーになるの、どっち？",
+      "propuesta": "大都市で幸せなホームレスになるのと、自殺する2年前のヒトラーになるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "寝転がらないとおしっこできないのと、セックスするたび書類を埋めて役所で1時間手続きしないといけないの、どっち？",
+      "propuesta": "寝転がらないとおしっこできないのと、セックスしたくなるたび書類を埋めて役所で1時間手続きしないといけないの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "でっち上げられたことわざだけを使ってコミュニケーションをとらなければならないのか、それともすべての会話が不条理な教訓で終わってしまうのか?",
+      "propuesta": "でっち上げたことわざだけで会話するのと、どんな会話もくだらない教訓で締めくくらなきゃいけないの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "常に温かい枕で寝たり、石鹸を付けるときにあなたを侮辱するようなシャワーヘッドでシャワーを浴びたりしなければなりませんか?",
+      "propuesta": "いつも熱い枕で寝るのと、体を洗っている間ずっと悪口を言ってくるシャワーヘッドでシャワーを浴びるの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "就職面接のたびに恐竜の衣装を着たり、結婚式にピエロの格好で出席しなければなりませんか?",
+      "propuesta": "就職面接のたびに恐竜の着ぐるみを着るのと、結婚式のたびにピエロの格好で出席するの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "鼻の中に太さ6cmで絶対切れない毛が1本生えるのと、ピザにチョコスプレッドを塗らないと食べられないの、どっち？",
+      "propuesta": "鼻から長さ6cmで太くて絶対切れない毛が1本生えるのと、ヌテラを塗ったピザしか食べられないの、どっち？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "自分のセクシュアリティに迷ったことある？",
+      "propuesta": "自分の性的指向に迷ったことある？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "裸の写真を送ったことある？",
+      "propuesta": "自分の裸の写真を送ったことある？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "今まで何人とキスしたりいい感じになった？",
+      "propuesta": "今まで何人とディープキスした？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "一日にマスターベーションをした回数は何回ですか?",
+      "propuesta": "1日にオナニーした回数で一番多いのは何回？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "最長で何日風呂に入らなかった？",
+      "propuesta": "最長でどれくらいシャワーを浴びなかった？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "一番好きなお酒は？",
+      "propuesta": "一番好きなカクテルや割りものは？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "一番の性的ファンタジーは？",
+      "propuesta": "一番してみたいエッチな妄想は？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "最後に自慰行為をしたのはいつですか?",
+      "propuesta": "最後にオナニーしたのはいつ？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "親がセックスしてるところを聞いたり見たりしたことある？",
+      "propuesta": "親がセックスしているところを見たり、声を聞いたりしたことある？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "ネットで知り合った人と実際に会ったことある？",
+      "propuesta": "ネットで知り合った人とデートしたことある？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "恋人の実家のベッドでセックスしたことある？",
+      "propuesta": "義理の親のベッドでセックスしたことある？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "この中の誰かと寝るためにお金を払える？ いくらで、誰に？",
+      "propuesta": "この中の誰かとセックスするためにお金を払う？ いくらで、誰に？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "過去のある瞬間に戻るためならお金を払う？ いくらで、いつに戻って何する？",
+      "propuesta": "過去のある瞬間に戻るためならお金を払う？ いくら払って、いつに戻りたい？ それはなぜ？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "初キスは何歳？ その数字の半分だけ飲んで",
+      "propuesta": "初キスは何歳？ その数字の半分の口数だけ飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "スマホの履歴で見つかったら一番恥ずかしいものは？",
+      "propuesta": "検索履歴で見つかったら一番恥ずかしいものは？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "最近最後に盗んだものは？ どうやった？",
+      "propuesta": "最後に盗んだものは何？ どうやった？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "母親のベッド脇からバイブを見つけたらどうする？",
+      "propuesta": "母親のベッド脇の引き出しからバイブを見つけたらどうする？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "学校・職場のグループに間違えて裸写真を送って、削除できなかったらどうする？",
+      "propuesta": "クラスや職場のグループチャットに間違えて自分の裸写真を送り、削除できなかったらどうする？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "親の片方がもう片方に浮気してるところを見つけたらどうする？",
+      "propuesta": "両親のどちらかが浮気しているところを見つけたらどうする？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "一番の秘密をバラされたくなければ150万円払えと脅されたらどうする？",
+      "propuesta": "一番の秘密をバラされたくなければ160万円払えと脅されたらどうする？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "初めて恋人の実家に行ってトイレを詰まらせたらどうする？",
+      "propuesta": "初めて義理の親の家に行ってトイレを詰まらせたらどうする？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "スーパーパワーを1つ持てるなら何？",
+      "propuesta": "超能力を1つ持てるなら何がいい？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "1億円もらえるなら恋人と別れる？",
+      "propuesta": "1億6000万円もらえるなら恋人と別れる？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "絶対に怒られないなら上司に何て言う？",
+      "propuesta": "何を言っても一切おとがめがないなら上司に何て言う？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "この中の誰かと絶対に寝ないといけないなら誰？ なんで？",
+      "propuesta": "この中の誰かとセックスしないといけないなら誰を選ぶ？ なんで？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "今までキスしたりイチャついた相手1人につき100円もらえるなら、今何を買える？",
+      "propuesta": "今までディープキスした相手1人につき160円もらえるなら、今何を買える？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "アナルを攻められるのは好き？",
+      "propuesta": "アナルセックスで挿入される側になるのは好き？"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "学校を退学・停学になったことある？",
+      "propuesta": "学校を退学させられたことある？"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
