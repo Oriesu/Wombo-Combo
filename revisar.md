@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          149
         ]
       ]
     },
@@ -540,12 +540,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 97,
       "original": "Tanga bafraze 3 ya serveur ya bar oyo azali ko draguer",
       "propuesta": "Tanga bafraze 3 oyo moto oyo alingaka kolanda basi to mibali alobaka mingi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 102,
+      "original": "Tanga ba folies 3 oyo okoki kosala mpo na kozwa rapport sexuel",
+      "propuesta": "Tanga makambo ya bozoba 3 oyo okoki kosala mpo na kosiba"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Tanga bisika 3 oyo okotia membre na yo lelo na butu",
+      "propuesta": "Tanga bisika 3 oyo okotisa libolo na yo lelo na butu"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 107,
+      "original": "Tanga ndenge 3 ya kosala fellation",
+      "propuesta": "Tanga ndenge 3 ya komela libolo ya moto"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 109,
+      "original": "Tanga ba habitudes ya ba professeurs 3",
+      "propuesta": "Tanga bizaleli 3 ya balakisi oyo etungisaka yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 110,
+      "original": "Tanga makambo ya kokamwa 3 oyo osila komona",
+      "propuesta": "Tanga makamwisi 3 oyo osila komona na miso na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "Tanga lokuta minene 3 lokola 'nazali déjà na nzela'",
+      "propuesta": "Tanga lokuta minene 3 lokola 'nabimi déjà'"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 113,
+      "original": "Tanga ba moments 3 oyo ezali malamu koleka kokanga suki",
+      "propuesta": "Tanga bantango 3 oyo eleki malamu kokanga suki"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Tanga ba moments 3 oyo okoganga 'Biso nde!'",
+      "propuesta": "Tanga bantango 3 oyo okoganga 'Congo eloko ya makasi!'"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "Tanga ba moments 3 oyo otikaki rendez-vous na yo afuta",
+      "propuesta": "Tanga bantango 3 oyo otikaki moto oyo obimaki na ye afuta facture"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Tanga ba moments 3 oyo osengeli mpenza te kobunga kombo ya moto",
+      "propuesta": "Tanga bantango 3 oyo osengeli mpenza te kobunga nkombo ya moto"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Tanga bantina 3 ya kokende na émission ya dating",
+      "propuesta": "Tanga bantina 3 ya kokende na émission ya koluka partenaire"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Tanga biloko 3 oyo okoki kotia na tirelire ya plombier",
+      "propuesta": "Tanga biloko 3 oyo okoki kotia na molala ya masoko oyo emonanaka ntango plombier agumbami"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 135,
+      "original": "Tanga bato 3 oyo okosalela mpo na kosala film porno",
+      "propuesta": "Tanga bato 3 oyo okosala film porno elongo na bango"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Tanga bato 3 oyo basengeli kokende kosala greffe ya suki",
+      "propuesta": "Tanga bato 3 oyo basengeli kokende na Turquie mpo na kosala greffe ya suki"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Tanga bantina 3 ya kotia goro na fontaine ya chocolat",
+      "propuesta": "Tanga bantina 3 ya kotia libolo na fontaine ya chocolat"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Tanga bantina 3 ya ko supprimer ba photos na ex na yo",
+      "propuesta": "Tanga bantina 3 ya koboma te ba photos na ex na yo"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "Tanga bantina 3 ya kolemba kobɛta monoko na libele",
+      "propuesta": "Tanga bantina 3 ya koleka monoko te na songe ya libele"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "Tanga bantina 3 ya koyoka nsolo ya loboko nsima ya komikɔta na lisoko",
+      "propuesta": "Tanga bantina 3 ya koyoka nsolo ya loboko na yo nsima ya kokweya lisoko"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    150
   ]
 }
 <!-- AUDIT-END -->
