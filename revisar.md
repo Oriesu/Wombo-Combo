@@ -95,6 +95,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -127,12 +133,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 20,
       "original": "Bergiliran sebut superhero",
       "propuesta": "Bergiliran sebut pahlawan super"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Sebut 3 hal yang lebih palsu daripada giveaway HP gratis di Instagram",
+      "propuesta": "Sebut 3 hal yang lebih palsu daripada undian HP gratis di Instagram"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Sebut 3 benda yang bakal kamu beli di sex shop",
+      "propuesta": "Sebut 3 benda yang bakal kamu beli di toko perlengkapan seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Sebut 3 hal yang waktu kecil kamu benci tapi sekarang kamu suka",
+      "propuesta": "Sebut 3 hal yang waktu kecil bikin kamu jijik tapi sekarang kamu suka"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Sebut 3 kalimat yang kamu ucapkan saat turun ke bawah dan kecium bau amis",
+      "propuesta": "Sebut 3 kalimat yang kamu ucapkan saat mau melakukan seks oral dan tercium bau amis"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "Sebut 3 kalimat saat bangun dalam keadaan hangover",
+      "propuesta": "Sebut 3 kalimat saat bangun dengan kepala pusing akibat mabuk"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Sebut 3 hal yang kamu lakukan setelah minum terlalu banyak Viagra lalu teman kencanmu membatalkan",
+      "propuesta": "Sebut 3 hal yang kamu lakukan setelah minum terlalu banyak Viagra lalu teman kencanmu membatalkan kencan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Sebut 3 benda yang bakal kamu kasih ke gebetan",
+      "propuesta": "Sebut 3 benda yang bakal kamu kasih ke orang yang sedang dekat denganmu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Sebut 3 hal yang jangan diucapkan saat threesome",
+      "propuesta": "Sebut 3 hal yang jangan diucapkan saat seks bertiga"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Sebut 3 hal yang bisa terjadi di ruangan gelap saat party",
+      "propuesta": "Sebut 3 hal yang bisa terjadi di ruangan gelap klub malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Sebut 3 hal yang bisa kacau saat facial",
+      "propuesta": "Sebut 3 hal yang bisa kacau saat ejakulasi di wajah"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Sebut 3 hal yang bisa kacau saat live soal fantasi seksual",
+      "propuesta": "Sebut 3 hal yang bisa kacau saat siaran langsung soal fantasi seksual"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Sebut 3 benda yang bisa ditemukan di toilet klub atau tempat party",
+      "propuesta": "Sebut 3 benda yang bisa ditemukan di toilet klub malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 63,
+      "original": "Sebut 3 benda yang datang berpasangan",
+      "propuesta": "Sebut 3 benda yang selalu berpasangan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Sebut 3 alasan kenapa oral nggak dianggap selingkuh",
+      "propuesta": "Sebut 3 alasan masuk akal kenapa seks oral nggak dianggap selingkuh"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 71,
+      "original": "Sebut 3 fetish seksual",
+      "propuesta": "Sebut 3 fetisisme seksual"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Sebut 3 cara menghancurkan pernikahan sendiri",
+      "propuesta": "Sebut 3 cara mengacaukan pesta pernikahan sendiri"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Sebut 3 cara dapat minuman gratis saat party",
+      "propuesta": "Sebut 3 cara dapat minuman gratis saat pesta"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Sebut 3 cara mengenali siapa yang masih perjaka/perawan di party",
+      "propuesta": "Sebut 3 cara mengenali siapa yang masih perjaka atau perawan di pesta"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 88,
+      "original": "Sebut 3 cara menyelundupkan alkohol ke tempat yang melarangnya",
+      "propuesta": "Sebut 3 cara menyelundupkan alkohol ke dalam klub malam"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Sebut 3 kalimat yang mungkin diucapkan bartender atau pelayan minuman",
+      "propuesta": "Sebut 3 gombalan khas orang yang hobi merayu"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 99,
+      "original": "Sebut 3 kalimat yang cocok di wawancara kerja dan di pesta sex toy",
+      "propuesta": "Sebut 3 kalimat yang cocok di wawancara kerja dan di pesta mainan seks"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
