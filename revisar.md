@@ -122,6 +122,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          99
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -11067,12 +11079,1412 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "Nyemetsɔ social media ɖe nye tsaƒewo afia be ma show off o",
       "propuesta": "Nyemezã internet ƒe ƒomedodoƒewo atsɔ awɔ dada le nye mɔzɔzɔwo ŋu kpɔ o."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "aƒe",
+      "propuesta": "anyi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "ʋɔtrɔ",
+      "propuesta": "awu dzotɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "kplɔ̃",
+      "propuesta": "to ƒe go sesẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "agbalẽ",
+      "propuesta": "akɔdiɔŋ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "nuŋlɔɖi",
+      "propuesta": "sinitata me fefewɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "gaʋu",
+      "propuesta": "tsitata"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "mɔ",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "suku",
+      "propuesta": "tsi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "agble",
+      "propuesta": "hɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "asime",
+      "propuesta": "ayo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "avɔ",
+      "propuesta": "anyigbavɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "alẽfu",
+      "propuesta": "telefon ƒe dɔwɔnu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "aƒeme",
+      "propuesta": "adɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "gbadzaƒe",
+      "propuesta": "haƒokaƒonu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "ati",
+      "propuesta": "xɔtuƒe tatawɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "ave",
+      "propuesta": "atsiaƒu me nu ƒuƒoƒo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "atikutsetse",
+      "propuesta": "mɔli"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "abolo",
+      "propuesta": "mɔ̃ si noa ɖi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "bli",
+      "propuesta": "yameʋu me yamekɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "dzomi",
+      "propuesta": "ɣletivinyala"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ayo",
+      "propuesta": "duƒoƒo fefe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "nagoti",
+      "propuesta": "atom"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "tɔmelã",
+      "propuesta": "togbeɖoƒenuwo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "koklo",
+      "propuesta": "ametsɔʋu gã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "sɔ̃",
+      "propuesta": "ɔstrits"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "kese",
+      "propuesta": "yameʋu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ako",
+      "propuesta": "bakteria"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "adoglo",
+      "propuesta": "ƒuta ƒe tsigɔme"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "dzata",
+      "propuesta": "ɣeɖula"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "ŋutsuvi",
+      "propuesta": "bale"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "vi",
+      "propuesta": "asifubɔl"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "asi",
+      "propuesta": "tɔdziʋu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "ŋku",
+      "propuesta": "ʋuƒoƒonu ƒuƒoƒo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ã",
+      "propuesta": "elektrik-kpe gã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "ɣe",
+      "propuesta": "besbɔl"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "dzo",
+      "propuesta": "agbalẽxɔƒe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "tɔ",
+      "propuesta": "gasɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "ya",
+      "propuesta": "dzotsila"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "gatsi",
+      "propuesta": "ave"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "ŋutsu",
+      "propuesta": "afɔkpa didi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "aƒe gã",
+      "propuesta": "asiƒoƒo fefe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "aƒe yeye",
+      "propuesta": "kɔvɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "aƒe nyui",
+      "propuesta": "sɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "aƒe yibɔ",
+      "propuesta": "kaktus"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "xɔ gã",
+      "propuesta": "kafe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "xɔ yeye",
+      "propuesta": "afɔwu kpui"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "xɔ nyui",
+      "propuesta": "aba"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "xɔ yibɔ",
+      "propuesta": "litsa"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "ʋɔtrɔ gã",
+      "propuesta": "fotomɔ̃"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "ʋɔtrɔ yeye",
+      "propuesta": "ʋukpe gã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "ʋɔtrɔ nyui",
+      "propuesta": "ŋgɔwu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "ʋɔtrɔ yibɔ",
+      "propuesta": "agalã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "glĩ gã",
+      "propuesta": "kangaru"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "glĩ yeye",
+      "propuesta": "aklo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "glĩ nyui",
+      "propuesta": "kafe kple notsi ƒe ʋuʋu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "glĩ yibɔ",
+      "propuesta": "abɔbɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "kplɔ̃ gã",
+      "propuesta": "atikpala"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "kplɔ̃ yeye",
+      "propuesta": "tsidzeƒe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "kplɔ̃ nyui",
+      "propuesta": "aʋaxɔ gã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "kplɔ̃ yibɔ",
+      "propuesta": "tsɔkolat"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "zikpui gã",
+      "propuesta": "tsɔkolat nono dzotɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "zikpui yeye",
+      "propuesta": "tsiwuwuawu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "zikpui nyui",
+      "propuesta": "gasɔkuƒe fefe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "zikpui yibɔ",
+      "propuesta": "gbagbã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "agbalẽ gã",
+      "propuesta": "sinitata kpɔƒe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "agbalẽ yeye",
+      "propuesta": "alidziblanu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "agbalẽ nyui",
+      "propuesta": "sukuxɔme"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "agbalẽ yibɔ",
+      "propuesta": "ʋu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "nuŋlɔti gã",
+      "propuesta": "nuɖala"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "nuŋlɔti yeye",
+      "propuesta": "yovone"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "nuŋlɔti nyui",
+      "propuesta": "yameƒuʋu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "nuŋlɔti yibɔ",
+      "propuesta": "zikpui ƒe avɔnu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "lɛta gã",
+      "propuesta": "kola"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "lɛta yeye",
+      "propuesta": "suku"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "lɛta nyui",
+      "propuesta": "nɔnɔmetata agbalẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "lɛta yibɔ",
+      "propuesta": "awudzraɖoaɖaka"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "gaʋu gã",
+      "propuesta": "kliɖoɖonu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "gaʋu yeye",
+      "propuesta": "haƒoƒo ƒe azã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "gaʋu nyui",
+      "propuesta": "vidiofefemɔ̃"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "gaʋu yibɔ",
+      "propuesta": "gɔmenya ɣaɣla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ʋunɔƒe gã",
+      "propuesta": "internet gbedeasi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ʋunɔƒe yeye",
+      "propuesta": "ʋɔtru avɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ʋunɔƒe nyui",
+      "propuesta": "nuɖuɖu si woƒo le ami me"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ʋunɔƒe yibɔ",
+      "propuesta": "nuŋlɔgbalẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "mɔ gã",
+      "propuesta": "nudzenu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "mɔ yeye",
+      "propuesta": "to me do"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "mɔ nyui",
+      "propuesta": "dzigbe ŋkekenyui"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "mɔ yibɔ",
+      "propuesta": "dɔlfin"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "mɔdodo gã",
+      "propuesta": "aɖudɔwɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "mɔdodo yeye",
+      "propuesta": "gbegblẽ ƒuƒu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "mɔdodo nyui",
+      "propuesta": "mɔzɔgbe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "mɔdodo yibɔ",
+      "propuesta": "nyagɔmeɖegbalẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "suku gã",
+      "propuesta": "nusɔsrɔ̃ ƒe nyaɖasegbalẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "suku yeye",
+      "propuesta": "abolo vivi gli"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "suku nyui",
+      "propuesta": "drago"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "suku yibɔ",
+      "propuesta": "yameƒumɔ̃ sue"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "kɔledzi gã",
+      "propuesta": "tsileƒe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "kɔledzi yeye",
+      "propuesta": "anyigba ƒuƒu ƒe to"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "kɔledzi nyui",
+      "propuesta": "ɣe xɔxɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "kɔledzi yibɔ",
+      "propuesta": "atiglinyi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "xɔ",
+      "propuesta": "adzadza"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "glĩ",
+      "propuesta": "dzaket"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "zikpui",
+      "propuesta": "tɔgodo goglo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "nuŋlɔti",
+      "propuesta": "numehaƒonu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "lɛta",
+      "propuesta": "hadzila"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "ʋunɔƒe",
+      "propuesta": "amitata"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "mɔdodo",
+      "propuesta": "kromosom"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "kɔledzi",
+      "propuesta": "tsi si me ya le"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "agbleɖo",
+      "propuesta": "aʋako"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "fiase",
+      "propuesta": "sabala"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "awu",
+      "propuesta": "xɔme anyigbavɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ka",
+      "propuesta": "internet axa"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "agblexɔ",
+      "propuesta": "hamsta"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "abɔ",
+      "propuesta": "lira"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "seƒoƒo",
+      "propuesta": "mɔ̃ɖaŋudɔwɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "gbe",
+      "propuesta": "kɔral"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "nuku",
+      "propuesta": "pasta"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "notsi",
+      "propuesta": "kuxɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "akple",
+      "propuesta": "yameʋukula"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "sabala",
+      "propuesta": "yamenɔnɔme ŋutinunyala"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "tomatre",
+      "propuesta": "maraton"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "gumetakui",
+      "propuesta": "molekul"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "lã",
+      "propuesta": "gbedodonu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "koklozi",
+      "propuesta": "gaƒeʋu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "tedzi",
+      "propuesta": "emu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "fɔmizi",
+      "propuesta": "helikɔpta"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "ahɔnɔe",
+      "propuesta": "vairus"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "akpɔkplɔ",
+      "propuesta": "ƒuta ƒe tsigɔme gã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "hɔ̃",
+      "propuesta": "ŋutilãkpekpeɖeŋu fefewɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "nyɔnuvi",
+      "propuesta": "egbeɣeɖuɖu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "dzila",
+      "propuesta": "volibɔl"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "afɔ",
+      "propuesta": "dzidzɔɖuʋu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "tome",
+      "propuesta": "ʋuƒoƒo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "nu",
+      "propuesta": "elektrik-kpe sue"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "ɣleti",
+      "propuesta": "kriket"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "tsi",
+      "propuesta": "agbalẽdzraƒe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "atsiaƒu",
+      "propuesta": "afɔtsɔgasɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "lilikpo",
+      "propuesta": "tsime ame xɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "agba",
+      "propuesta": "avegbã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "nyɔnu",
+      "propuesta": "afɔkpa si ɖoa afɔ ƒe ʋeta"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "aƒe sue",
+      "propuesta": "karate"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "aƒe xoxo",
+      "propuesta": "kɔka"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "aƒe vɔ̃",
+      "propuesta": "tedzi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "aƒe ɣie",
+      "propuesta": "aloevera"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "xɔ sue",
+      "propuesta": "ti"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "xɔ xoxo",
+      "propuesta": "afɔwu didi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "xɔ vɔ̃",
+      "propuesta": "alɔ̃vɔ si wobla ɖe dzi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "xɔ ɣie",
+      "propuesta": "igwana"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "ʋɔtrɔ sue",
+      "propuesta": "ŋukpɔmɔ̃ eve"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "ʋɔtrɔ xoxo",
+      "propuesta": "ʋukpe si wokplɔna"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "ʋɔtrɔ vɔ̃",
+      "propuesta": "kɔnu si le ŋgɔwu me"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "ʋɔtrɔ ɣie",
+      "propuesta": "lobsta"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "glĩ sue",
+      "propuesta": "koala"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "glĩ xoxo",
+      "propuesta": "kayak"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "glĩ vɔ̃",
+      "propuesta": "kafe kple notsi geɖe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "glĩ ɣie",
+      "propuesta": "abɔbɔ si akpa mele ŋu o"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "kplɔ̃ sue",
+      "propuesta": "xɔmenu ƒe atiwɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "kplɔ̃ xoxo",
+      "propuesta": "tsidoƒe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "kplɔ̃ vɔ̃",
+      "propuesta": "fiagã ƒe xɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "kplɔ̃ ɣie",
+      "propuesta": "sukli si wode dzo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "zikpui sue",
+      "propuesta": "koko"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "zikpui xoxo",
+      "propuesta": "tsihatifo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "zikpui vɔ̃",
+      "propuesta": "gasɔkuku-tsitsilele-duƒoƒo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "zikpui ɣie",
+      "propuesta": "renda"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "agbalẽ sue",
+      "propuesta": "agbalẽme fefe kpɔƒe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "agbalẽ xoxo",
+      "propuesta": "awu léka si woɖo abɔ dzi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "agbalẽ vɔ̃",
+      "propuesta": "nusɔsrɔ̃ me ƒuƒoƒo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "agbalẽ ɣie",
+      "propuesta": "mɔtosɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "nuŋlɔti sue",
+      "propuesta": "nuɖuƒe dɔwɔla"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "nuŋlɔti xoxo",
+      "propuesta": "peya"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "nuŋlɔti vɔ̃",
+      "propuesta": "yame nutɔ didimɔ̃"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "nuŋlɔti ɣie",
+      "propuesta": "takpanu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "lɛta sue",
+      "propuesta": "lɛmɔn nono"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "lɛta xoxo",
+      "propuesta": "yunivɛsiti"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "lɛta vɔ̃",
+      "propuesta": "ŋutinya didi le tata me"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "lɛta ɣie",
+      "propuesta": "nudzraɖoaɖaka si me aɖakaviwo le"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "gaʋu sue",
+      "propuesta": "kɔnu si me ɖoɖo le"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "gaʋu xoxo",
+      "propuesta": "azã gã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "gaʋu vɔ̃",
+      "propuesta": "vidiofefe dziɖoɖonu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "gaʋu ɣie",
+      "propuesta": "PIN dzesi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ʋunɔƒe sue",
+      "propuesta": "telefon gbedeasi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ʋunɔƒe xoxo",
+      "propuesta": "ʋɔtru ƒe kekeli xɔnu"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ʋunɔƒe vɔ̃",
+      "propuesta": "akpɔnɔ me lã"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ʋunɔƒe ɣie",
+      "propuesta": "ɣeyiɣiɖoɖogbalẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "mɔ sue",
+      "propuesta": "fɔk"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "mɔ xoxo",
+      "propuesta": "to me xɔ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "mɔ vɔ̃",
+      "propuesta": "srɔ̃ɖeɣi"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "mɔ ɣie",
+      "propuesta": "boso"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "mɔdodo sue",
+      "propuesta": "aɖuɖoɖola"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "mɔdodo xoxo",
+      "propuesta": "gbeƒe anyigba"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "mɔdodo vɔ̃",
+      "propuesta": "gbɔxɔgbe"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "mɔdodo ɣie",
+      "propuesta": "nunya gbagbalẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "suku sue",
+      "propuesta": "nyaɖasegbalẽ"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "suku xoxo",
+      "propuesta": "abolo didi si woƒo le ami me"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "suku vɔ̃",
+      "propuesta": "dinosaur"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "suku ɣie",
+      "propuesta": "ɖinoxɔmɔ̃ si zɔa eɖokui"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "kɔledzi sue",
+      "propuesta": "tsileze"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "kɔledzi xoxo",
+      "propuesta": "tsinɔƒe le gbegblẽ me"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "kɔledzi vɔ̃",
+      "propuesta": "yame kekeli dziƒo"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "kɔledzi ɣie",
+      "propuesta": "dzotsinyi"
     }
   ],
   "siguiente": [
     "ios",
     "impostorComunes",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
