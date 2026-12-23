@@ -153,7 +153,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          99
+          149
         ]
       ]
     },
@@ -1692,12 +1692,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 86,
       "original": "Te qet wet dream bi kesekî li vir re dîtiye?",
       "propuesta": "Te qet xewneke şil bi kesekî li vir re dîtiye?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Tiştê herî cesaretane ku te di partyê de kiriye çi ye?",
+      "propuesta": "Tiştê herî cesaretane ku te di şahiyê de kiriye çi ye?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Tiştê herî şermdar ku em dikarin di historya browserê te de bibînin çi ye?",
+      "propuesta": "Tiştê herî şermdar ku em dikarin di dîroka lêgerînên te yên li internetê de bibînin çi ye?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Çi tişt te herî zêde seksî dike?",
+      "propuesta": "Çi tişt şehweta te herî zêde radike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Heke fêm bikî patronê te ji te hez dike, çi dikî?",
+      "propuesta": "Heke fêm bikî ku bala patronê te bi te ve tê kişandin, çi dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Heke bi xeletî nude-eke xwe bişînî grupa klasê/karê û nikarî jê bibî, çi dikî?",
+      "propuesta": "Heke bi xeletî wêneyê xwe yê tazî bişînî koma polê an karê û nikaribî jê bibî, çi dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Heke partnerê xwişk/birayê te bi te re flirt bike, çi dikî?",
+      "propuesta": "Heke partnerê xwişk an birayê te hewl bide dilê te bi dest bixe, çi dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Heke kesek bi eşkerekirina sırra te ya herî mezin te şantaj bike û 10,000 dollar bixwaze, çi dikî?",
+      "propuesta": "Heke kesek bi eşkerekirina raza te ya herî mezin te şantaj bike û 300 hezar lîreyên Tirkî bixwaze, çi dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Heke ji te bixwazin li ber 100 kesan striptease bikî ji bo 5,000 dollar, çi dikî?",
+      "propuesta": "Heke ji te bixwazin li ber 100 kesan striptease bikî ji bo 150 hezar lîre, çi dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Heke hevala/hevalê herî baş ê te qebûl bike ku ji te hez dike, çi dikî?",
+      "propuesta": "Heke hevala/hevalê herî baş ê te eşkere bike ku evîndarê te ye, çi dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Heke partnerê te bixwaze navê wî/wê tattoo bikî, çi dikî?",
+      "propuesta": "Heke partnerê te bixwaze navê wî/wê li laşê xwe neqiş bikî, çi dikî?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Kîjan beşê laşê te herî zêde te seksî dike?",
+      "propuesta": "Kîjan beşê laşê mirov şehweta te herî zêde radike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Li gorî te ---- kîjan tercîh dike: her hevok bi fêşekê biqedîne yan di her hevokê de eruktasyon bike?",
+      "propuesta": "Li gorî te ---- kîjan tercîh dike: her hevok bi heqaretekê biqedîne yan di her hevokê de bi gêr bike?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Heke superpower-ek te hebû, çi bû?",
+      "propuesta": "Heke hêzeke super a te hebû, ew çi bû?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Di komê de kesê zîrek, bedew û qeşmer kî ne?",
+      "propuesta": "Di komê de kesê zîrek, bedew û henekbaz kî ne?"
+    },
+    {
+      "ruta": "ios/game_data_ku_KURMANJI.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Tu ji bo 1 milyon dollar ji partnerê xwe veqetî?",
+      "propuesta": "Tu ji bo 30 milyon lîreyên Tirkî ji partnerê xwe veqetî?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    100
+    150
   ]
 }
 <!-- AUDIT-END -->
