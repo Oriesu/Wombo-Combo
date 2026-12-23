@@ -152,7 +152,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          69
+          133
         ]
       ]
     },
@@ -1215,12 +1215,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "I ani ubwanya bininge kubala nansha dimo?",
       "propuesta": "I ani ubwanya bininge kubulwapo kulonga dibala?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "I ani ubwanya bininge kupa idée ya kulupuka na soirée ne kunyuma alɛmba?",
+      "propuesta": "I ani ubwanya bininge kupana dilango dya kwenda ku fête ne kupwa wabulwa mpusa?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "I ani ubwanya bininge kwingidija capote umo musunsa ibidi?",
+      "propuesta": "I ani ubwanya bininge kwingidija capote umo misunsa ibidi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 75,
+      "original": "I ani ubwanya bininge kushinta dijina ne kwenda kushikata na ntanda mukwabo?",
+      "propuesta": "I ani ubwanya bininge kushintulula dijina dyandi ne kwenda kufunda ku ntanda mukwabo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 76,
+      "original": "I ani ubwanya bininge kubala kumeso?",
+      "propuesta": "I ani ubwanya bininge kulonga dibala wa kumpala?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "I ani ubwanya bininge kufika mulunda ya muntu uyukile ke na bufuku ya soirée?",
+      "propuesta": "I ani ubwanya bininge kukwata bulunda na muntu keyukile ke pa bufuku bwa fête?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "I ani ubwanya bininge kuleka ba capotes na aye yamana date?",
+      "propuesta": "I ani ubwanya bininge kuleka ba capotes bandi bapita date ya expiration?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "I ani ubwanya bininge kubimisa secret na kubulwa kuyuka?",
+      "propuesta": "I ani ubwanya bininge kunena myanda ya bufyame pampikwa kuyuka?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 93,
+      "original": "I ani ubwanya bininge kufika chauve?",
+      "propuesta": "I ani ubwanya bininge kufika pampikwa misuki ku mutwe?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "I ani ubwanya bininge kutula pet ne kwitabija ke ete idi aye?",
+      "propuesta": "I ani ubwanya bininge kutula pet ino waboya kutabija ete i aye?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 97,
+      "original": "I ani ubwanya bininge kujokela njibo kumeso dyalelo?",
+      "propuesta": "I ani ubwanya bininge kujokela ku njibo wa kumpala dyalelo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 102,
+      "original": "I ani ubwanya bininge kwikala premier na kukwata bana?",
+      "propuesta": "I ani ubwanya bininge kwikala na bana wa kumpala?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "I ani ubwanya bininge kubatelama na argent ya partenaire na aye?",
+      "propuesta": "I ani ubwanya bininge kufundishibwa na makuta a partenaire wandi?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "I ani ubwanya bininge kubika na Squid Game?",
+      "propuesta": "I ani ubwanya bininge kupanduka mu «Squid Game»?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "I ani ubwanya bininge kupa bambutwile na aye kanda mwanda udi pano dyalelo na bufuku?",
+      "propuesta": "I ani ubwanya bininge kupunibwa na bambutwile bandi mwanda udi pano dyalelo bufuku?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "I ani ubwanya bininge kukwata poso ibidi kumeso ya kuzongisela abe message?",
+      "propuesta": "I ani ubwanya bininge kupita milingo ibidi kumeso kwa kukuandamuna pa message?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "I ani ubwanya bininge kulonga rapports sexuels bininge na difuku umo?",
+      "propuesta": "I ani ubwanya bininge kulala na bantu misunsa mivule mu difuku dimo?"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "I ani ubwanya bininge kukwata grossesse uno alingaki ke?",
+      "propuesta": "I ani ubwanya bininge kwikala na difu dyɔkadi musaka ke nansha kupana muntu difu pampikwa kubongolola?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    70
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
