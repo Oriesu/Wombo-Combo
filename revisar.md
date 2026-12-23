@@ -137,6 +137,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -7239,11 +7251,179 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 718,
       "original": "હું ક્યારેય સારા ખાવાને સેક્સ કરતાં વધારે પસંદ નથી કરતો/કરતી",
       "propuesta": "હું ક્યારેય સેક્સ કરતાં સરસ ભોજનને વધારે પસંદ કરતો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "જંગલ",
+      "propuesta": "વન"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "મોજાં",
+      "propuesta": "ટૂંકાં મોજાં"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "રેતીનો ઢગલો",
+      "propuesta": "રેતીનો ટીબો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "ગ્રહણ",
+      "propuesta": "સૂર્યગ્રહણ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "ફોટોગ્રાફ",
+      "propuesta": "ફોટોગ્રાફી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "લીંબુ",
+      "propuesta": "પીળું લીંબુ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "રીંછ",
+      "propuesta": "કાળું રીંછ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "સ્ક્રીન",
+      "propuesta": "પડદા પર પ્રક્ષેપણની સ્ક્રીન"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "તુરી",
+      "propuesta": "તુરાઈ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "જૂતું",
+      "propuesta": "ઔપચારિક પગરખાં"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "શિયાળ",
+      "propuesta": "લોમડી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "છાલ વગરની ગોકળગાય",
+      "propuesta": "કવચ વગરની ગોકળગાય"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "કોકો પીણું",
+      "propuesta": "કોકો પાઉડર"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "અવકાશયાન શોધક",
+      "propuesta": "અવકાશ સંશોધક યાન"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ખાનાવાળું કબાટ",
+      "propuesta": "પલંગ પાસેનું મેજ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "મોટું ઝીંગું",
+      "propuesta": "નદીનો ઝીંગો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ઊનનું મિટન",
+      "propuesta": "આંગળીઓ માટે એક જ ખાનું ધરાવતું હાથમોજું"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "સંતરાનો રસ",
+      "propuesta": "સંતરાનું સોડા પીણું"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "દરવાજો",
+      "propuesta": "ફાટક"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "જહાજનો ધક્કો",
+      "propuesta": "જહાજનો ઘાટ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "સદાબહાર ઓક",
+      "propuesta": "મહોગનીનું ઝાડ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "સેક્સોફોન",
+      "propuesta": "સૅક્સોફોન"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "સ્પોર્ટ્સ શૂઝ",
+      "propuesta": "દોડવાનાં પગરખાં"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "જંગલી શિયાળ",
+      "propuesta": "શિયાળ"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
