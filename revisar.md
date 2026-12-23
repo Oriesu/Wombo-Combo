@@ -172,7 +172,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          59
+          113
         ]
       ]
     },
@@ -3720,12 +3720,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 58,
       "original": "Équipe oyo ezali na mosani oyo anniversaire na ye ezali pene koleka elongi.",
       "propuesta": "Ekipi oyo ezali na mosani oyo anniversaire na ye ezali pene koleka elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Équipe oyo ezali na piercings mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na piercings mingi elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Équipe oyo ezali na mosani na cash mingi koleka elongi.",
+      "propuesta": "Ekipi oyo ezali na mosani oyo azali na mbongo ya cash mingi koleka elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Équipe ya liboso kokuta eloko ebandi na C, mosusu na M mpe mosusu na T elongi.",
+      "propuesta": "Ekipi ya liboso kokuta eloko ebandi na C, mosusu na M mpe mosusu na T elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Équipe oyo ezali na basani mingi oyo balandaka ex na bango na Instagram elongi.",
+      "propuesta": "Ekipi oyo ezali na basani mingi oyo balandaka ex na bango na Instagram elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Mosani oyo téléphone na ye ezali na GB mingi ya espace occupé atinda équipe na ye elongi.",
+      "propuesta": "Mosani oyo mémoire ya téléphone na ye etondi na ba gigas mingi koleka alongiseli ekipi na ye."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Mosani ya liboso kosimba animal de compagnie ya ndako atinda équipe na ye elongi. Soki nyama ezali te, bosimba moto oyo azali kotanga.",
+      "propuesta": "Mosani ya liboso kosimba mpe kopangusa nyama ya ndako na loboko alongiseli ekipi na ye. Soki nyama ezali te, bosimba moto oyo azali kotanga."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Mosani oyo akoki kosimba zolo na lolemo atinda équipe na ye elongi.",
+      "propuesta": "Mosani oyo akoki kosimba zolo na lolemo alongiseli ekipi na ye."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Mosani oyo asalaki sexe kala mingi te atinda équipe na ye elongi.",
+      "propuesta": "Mosani oyo asibaki kala mingi te alongiseli ekipi na ye."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Équipe ya liboso kozwa selfie ya groupe oyo moto nyonso asali signe moko elongi.",
+      "propuesta": "Ekipi ya liboso kozwa selfie ya groupe oyo moto nyonso asali signe moko elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Équipe ya liboso kosala ete basani mibale na yango bapesana kiss na monoko elongi.",
+      "propuesta": "Ekipi ya liboso kosala ete basani mibale na yango bapesana lipwepwe na monoko elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Équipe ya liboso kosala ete basani nyonso bazala na suki mobulu mpenza elongi.",
+      "propuesta": "Ekipi ya liboso kosala ete basani nyonso bazala na suki mobulu mpenza elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Équipe oyo ezali na total ya ba animaux de compagnie mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na total ya ba animaux de compagnie mingi elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Équipe oyo ezali na ba gauchers mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na bato mingi koleka oyo basalelaka loboko ya gauche elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Équipe oyo ezali na ba briquets mingi elongi.",
+      "propuesta": "Ekipi oyo ezali na ba briquets mingi elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Équipe oyo basani na yango basalaka mitindo ya sports mingi elongi.",
+      "propuesta": "Ekipi oyo basani na yango basalaka mitindo ya sports mingi elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Équipe oyo eyembi 'Joyeux anniversaire' lent mpe dramatique koleka elongi.",
+      "propuesta": "Ekipi oyo eyembi 'Joyeux anniversaire' lent mpe dramatique koleka elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Équipe oyo etandi basani na ordre ya taille noki koleka elongi.",
+      "propuesta": "Ekipi oyo etandi basani na ordre ya taille noki koleka elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Équipe oyo ekoki kokoma na notes banzembo mingi ya rumba congolaise na secondes 30 elongi.",
+      "propuesta": "Ekipi oyo ekoki kokoma na notes banzembo mingi koleka ya Fally Ipupa na secondes 30 elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Équipe oyo ekoki koyemba elongo ba refrains mingi koleka ya ba hits africains elongi.",
+      "propuesta": "Ekipi oyo ekoki koyemba elongo ba refrains mingi koleka ya ba hits africains elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Équipe oyo ekoki kotanga ba noms de famille ya basani ya équipe mosusu mingi elongi.",
+      "propuesta": "Ekipi oyo ekoki kotanga ba noms de famille ya basani ya ekipi mosusu mingi elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Équipe oyo ezali na mosani na tenue ya ntalo mingi koleka elongi.",
+      "propuesta": "Ekipi oyo ezali na mosani oyo alati bilamba ya ntalo mingi koleka elongi."
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Équipe ya liboso kotandama na ordre alphabétique ya noms de famille elongi.",
+      "propuesta": "Ekipi ya liboso kotandama na molɔngɔ ya balɛtrɛ ya bankombo ya libota elongi."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    60
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
