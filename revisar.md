@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          559
+          639
         ]
       ]
     },
@@ -3634,12 +3634,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 557,
       "original": "Ես երբեք չեմ տեսել ֆիլմի ամփոփում, քանի որ շատ ծույլ էի դիտել այն ամբողջությամբ։",
       "propuesta": "Ես երբեք ֆիլմի ամփոփումը չեմ նայել միայն այն պատճառով, որ ծուլանում էի այն ամբողջությամբ դիտել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Ես երբեք ընկերոջս վրա չեմ փսխել կամ միզել",
+      "propuesta": "Ես երբեք որևէ մեկի վրա չեմ փսխել կամ միզել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Ես երբեք ընկերոջս չեմ օգնել մեկի հետ կապվել",
+      "propuesta": "Ես երբեք ընկերոջս չեմ օգնել գտնել մեկին, ում հետ նա կրքոտ համբուրվեր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "Ես երբեք մեկի հետ միայն ինչ-որ բան ստանալու համար չեմ ֆլիրտ արել",
+      "propuesta": "Ես երբեք մեկի հետ միայն ինչ-որ բան ստանալու համար սիրախաղ չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "Ես երբեք Tinder-ով ծանոթացած մարդու հետ սեքս չեմ արել։",
+      "propuesta": "Ես երբեք Տինդերով ծանոթացած մարդու հետ սեքս չեմ արել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Ես երբեք լավագույն ընկերոջս հետ նույն անկողնում չեմ քնել",
+      "propuesta": "Ես երբեք լավագույն ընկերոջս հետ սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Ես երբեք անծանոթի հետ չեմ քնել",
+      "propuesta": "Ես երբեք անծանոթի հետ սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Ես երբեք օրալ սեքս ստանալիս տռոցս չեմ պահել",
+      "propuesta": "Ես երբեք բերանային սեքս ստանալիս տռոցս չեմ պահել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "Ես երբեք ինձ չեմ պահել պարտքով տված մի բան",
+      "propuesta": "Ես երբեք ինձ ժամանակավոր տրված բան չեմ պահել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Ես երբեք մարզասրահ չեմ գրանցվել մեկի հետ ֆլիրտ անելու համար",
+      "propuesta": "Ես երբեք մարզասրահ չեմ գրանցվել միայն մեկի հետ սիրային կապ հաստատելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Ես երբեք չեմ միացել մարզասրահին և հինգ անգամ էլ քիչ եմ գնացել։",
+      "propuesta": "Ես երբեք մարզասրահ չեմ գրանցվել ու հինգ անգամից էլ քիչ գնացել։"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Ես երբեք տակը չեմ արել",
+      "propuesta": "Ես երբեք շալվարիս մեջ չեմ կղել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Ես երբեք նույն գիշերը մեկից ավելի հեշտոց չեմ լիզել",
+      "propuesta": "Ես երբեք նույն գիշերը մեկից ավելի կնոջ բերանային սեքս չեմ արել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Ես երբեք առանց զգուշացնելու չեմ վերջացրել",
+      "propuesta": "Ես երբեք առանց դիմացինին զգուշացնելու օրգազմի չեմ հասել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Ես երբեք վիդեոխաղ խաղալիս չեմ բարկացել",
+      "propuesta": "Ես երբեք տեսախաղ խաղալիս չեմ բարկացել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "Ես երբեք չեմ փորձել սեփական պենիսս ծծել",
+      "propuesta": "Ես երբեք չեմ փորձել սեփական առնանդամս ծծել"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    560
+    640
   ]
 }
 <!-- AUDIT-END -->
