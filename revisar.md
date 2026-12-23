@@ -156,7 +156,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          239
+          319
         ]
       ]
     },
@@ -1261,12 +1261,257 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "Feŋ saba fo minnu i be ke ni i excité don",
       "propuesta": "Feŋ saba fo minnu i be ke ni i la same hawa wulita."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 240,
+      "original": "Feŋ saba fo minnu i bena ke ni i ye i baalu sex mankan men",
+      "propuesta": "Feŋ saba fo minnu i bena ke ni i ye i baa ni i faa men u be same la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Feŋ saba fo minnu i tena fo i belle-mère ma abada",
+      "propuesta": "Feŋ saba fo minnu i tena fo i bitanmusoo ma abada."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Feŋ saba fo minnu Senegambia ni Guinea moolu be feŋ minnu ke ka ñi ka teme ñoo kan",
+      "propuesta": "Feŋ saba fo minnu worodugu fanka moolu be ke ka ñi ka teme sahel fanka moolu kan."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Feŋ saba fo minnu i be se ka ke ni i be boli ke",
+      "propuesta": "Feŋ saba fo minnu i be se ka ke ni i be i buu la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Feŋ saba fo minnu i be se ka dogo oreiller jukoro sex ñaa, ka u bo acte tuma",
+      "propuesta": "Feŋ saba fo minnu i be se ka dogo kunsilanŋo jukoro same ñaa, ka u bo same tuma."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Feŋ saba fo minnu robot bena ke ka ñi ka teme i partner kan",
+      "propuesta": "Feŋ saba fo minnu robot bena ke ka ñi ka teme i kanuntee kan"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Dugu saba fo minnu na i be se ka taa kalan, ni i ka kuntilenna ye party doroŋ ye",
+      "propuesta": "Dugu saba fo minnu na i be se ka taa kalan jamana were la, ni i be loŋ ko i bena same siyaama jee."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Sababu saba fo minnu i be fo ni contrôleur ye i soto transport kono ticket te i bolo",
+      "propuesta": "Sababu saba fo minnu i be fo ni tiketi kolosilaa ye i soto trenoo kono tiketi te i bulu."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Cogo saba fo ka sperme tache saniya",
+      "propuesta": "Cogo saba fo ka maniyo noo saniyaa."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "Yoro ñuma saba fo date ma",
+      "propuesta": "Yoro ñuma saba fo i ni i kanuntee beŋ ma."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Cogo saba fo ka i teri ñuma ma se ko i b'a fe ka sex ke a fe",
+      "propuesta": "Cogo saba fo ka i teri ñuma ma se ko i lafita same la a la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "Cogo saba fo ka i yere kunben ni i trompéra",
+      "propuesta": "Cogo saba fo ka i monee bo ni i kanuntee ye i janfaa."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Waati saba fo minnu na i be i koo ta ke gelen",
+      "propuesta": "Waati saba fo minnu na i be i juwo siri ka gelen."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Too saba fo minnu i b'u laje ka koro",
+      "propuesta": "Too saba fo minnu ka noŋuya ñaa la moo caamaan na."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Feŋ saba fo minnu i b'u baara ke tile bee nka u be i exciter",
+      "propuesta": "Feŋ saba fo minnu i b'u baara ke tile bee nka u be i la same hawa wuli."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Geleya saba fo relation keli la ni nymphomane ye",
+      "propuesta": "Geleya saba fo kanuya la ni moo min be same ñini tuma bee ye."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "Sababu saba fo ka i terilu sugandi ka teme i partner kan",
+      "propuesta": "Sababu saba fo ka i terilu sugandi ka teme i kanuntee kan"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Sababu saba fo ka i partner ni i dindingolu photo ma ke i telefonoo fond d'écran ye",
+      "propuesta": "Sababu saba fo ka i kanuntee ni i dindingolu foto ma ke i telefonoo ka fond d'écran ye."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Sababu saba fo ka i partner jira i terilu la bali",
+      "propuesta": "Sababu saba fo ka i kanuntee jira i terilu la bali"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "Sababu saba fo minnu na i partner ma kan ka i bila",
+      "propuesta": "Sababu saba fo minnu na i kanuntee ma kan ka i bila"
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Taamasiyen saba fo minnu be jira ko moo min ni i be kuma b'a fe ka sex ke i fe",
+      "propuesta": "Taamasiyen saba fo minnu be jira ko moo min ni i be kuma lafita same la i la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "Situation saba fo minnu na ka i yere ke i be sinoo ka fisa",
+      "propuesta": "Waati saba fo minnu na ka i yere ke i be sinoo ka fisa."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Technique saba fo ka dolo don party kono ni moolu ma a ye",
+      "propuesta": "Cogo saba fo ka dolo don feeto kono ni moolu ma a je."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "Technique saba fo ka tricher kalan yoro la",
+      "propuesta": "Cogo saba fo ka fan ke kalan yoro la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Relation à distance nafaba saba fo",
+      "propuesta": "Nafaa saba fo i ni i kanuntee be yoro jan na ñoo la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Position saba fo walima u imiter, minnu i b'a fe ka thử",
+      "propuesta": "Same cogo saba fo walima u sanka, minnu i lafita ka u kiliŋ-kiliŋ karan."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "I hakili la feŋ saba fo minnu be se ka ke san kiliŋ sex abstinence koola",
+      "propuesta": "I hakili la feŋ saba fo minnu be se ka ke san kiliŋ ni i ma same."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Kuma saba fo ni moo ye i soto i pénis be confiture pot kono",
+      "propuesta": "Kuma saba fo ni moo ye i soto i jakaroo be confiture pot kono."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 300,
+      "original": "Cogo extrême saba fo ka baara bee tiñe",
+      "propuesta": "Cogo jaw belebele saba fo ka i ka baara bee tiñe."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Crasse saba fo minnu i be se ka ke i colocataire la",
+      "propuesta": "Feŋ jaw saba fo minnu i be se ka ke moo min ni i be buŋ kiliŋ kono la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Date maloya situation jugu saba hakili la",
+      "propuesta": "Maloya waati jugu saba hakili la i ni i kanuntee beŋ tuma."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Feŋ saba fo minnu be se ka ke ni cuillère ye ka dumuni bo a la",
+      "propuesta": "Feŋ saba fo minnu be se ka ke ni domorilaŋo ye ka dumuni bo a la."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Feŋ saba fo minnu ka maloya ka teme ascenseur kono herekan te",
+      "propuesta": "Feŋ saba fo minnu ka maloya ka teme ascenseur kono kumabaliyaa kan."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Talent nafama te saba fo minnu be i bolo nka i b'u bonya",
+      "propuesta": "Feŋ nafama te saba fo minnu i be se ka ke nka i b'u bonya."
+    },
+    {
+      "ruta": "ios/game_data_man_GN_GM.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Yoro saba fo minnu na i be se ka a mun",
+      "propuesta": "Yoro saba fo minnu na i be se ka i jakaroo monto."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    240
+    320
   ]
 }
 <!-- AUDIT-END -->
