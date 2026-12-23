@@ -244,6 +244,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           180
         ]
+      ],
+      "retos": [
+        [
+          0,
+          64
+        ]
       ]
     }
   },
@@ -17845,12 +17851,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "Ali be taa party la: jumaa be sinoo foloo, jumaa be ban coma éthylique la, niŋ jumaa be sex ke party kuntigi fe?",
       "propuesta": "Ali be taa feeto la: jumaa be sinoo foloo, jumaa be ban coma éthylique la, niŋ jumaa be feeto kuntigi same?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- ka suçon doo ke i farikolo fan min a b'a fe la walima minni saba min",
+      "propuesta": "---- ka suçon doo ke i farikolo fan min a b'a fe la. Ni a ma son, i ka minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- ñininkali doo ke i ma i tulo la. Jaabi ni kanba ye. Moo min b'a fe ka ñininkali loŋ ka minni luulu min, o koola i b'a fo a tulo la",
+      "propuesta": "---- ñininkali doo ke i ma i tulo la. Jaabi ni kaŋ belebele ye walasa bee ka a men. Moo min b'a fe ka ñininkali loŋ ka minni luulu min, o koola i b'a fo a tulo la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "---- ni i ali koo di ñoo ma ka phone sex imiter. Ni group ma lafiñe, ali ka minni saba min",
+      "propuesta": "---- ni i, ali koo di ñoo ma ka sameroo ke telefonoo kaŋ sanka. Ni tuloŋkeelaalu ma lafiñe, ali ka minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 11,
+      "original": "Moo toolu ka sac walima sac à dos min u sugandi kono, feŋ luulu diviner. Minni kiliŋ min filili o filili",
+      "propuesta": "Moo toolu ka saakoo min u sugandi kono, feŋ luulu loŋ. Minni kiliŋ min filili o filili."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "Tuloŋkeelaa bee ka underwear couleur diviner. Minni kiliŋ filili bee la. Walasa ka segesege, u ka a jira i la",
+      "propuesta": "Tuloŋkeelaa bee ka fanoo kuuroo loŋ. Minni kiliŋ filili bee la. Walasa ka segesege, u ka a jira i la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 13,
+      "original": "Tuloŋkeelaa bee ka shoe pointure diviner. Minni kiliŋ filili bee la",
+      "propuesta": "Tuloŋkeelaa bee ka sankoo pointure loŋ. Minni kiliŋ filili bee la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "Moo min group ye sugandi, o koo ta ke walima minni saba min",
+      "propuesta": "Moo min tuloŋkeelaalu ye sugandi, o juwo gosi walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 18,
+      "original": "Danse ke cogo naloma bee la walima minni saba min",
+      "propuesta": "Doŋo ke cogo naloma bee la walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "Danse ke donkili min group ye sugandi kan",
+      "propuesta": "Doŋo ke donkili min tuloŋkeelaalu ye sugandi kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 24,
+      "original": "Ni i ye sex ke ni moo 10 ka ca, minni saba min",
+      "propuesta": "Ni i ye moo 10 ka ca same, minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 26,
+      "original": "Minni ke koppo dafalen minnu be table kan hake kadar",
+      "propuesta": "Kopoolu minnu kono feŋ te tabuloo kaŋ, minni ke o hake kadar."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Shot kiliŋ min ---- koni kono walima minni saba min",
+      "propuesta": "Shot kiliŋ min ---- baatiriroo kono walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Feŋ o feŋ i b'a fe dessiner ni i da ye ---- koo la. Ni i ma son walima a ma loŋ a ye mun, minni saba min",
+      "propuesta": "---- koo la feŋ o feŋ i b'a fe dessiner ni i daa ye. Ni i ma son walima a ma loŋ a ye mun, minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Tulonkɛla kelen-kelen bɛɛ bɛ fɛn dɔ sugandi min ka kan ka kɛ i ka minfɛn nata la.",
+      "propuesta": "Tuloŋkeelaa kiliŋ-kiliŋ bee ka feŋ doo sugandi min be don i ka kopoo nata kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Tuloŋkeelaa toolu bee ka i yalayala farikolo fan min u b'a fe. Moo min ma son, o ka minni saba min. Kana juguya",
+      "propuesta": "Tuloŋkeelaa toolu bee ka i new farikolo fan min u b'a fe. Moo min ma son, o ka minni saba min. Kana juguya."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "I ka message app profil photo yelema party bee kono ni photo min moo toolu ye sugandi ye, walima minni naani min",
+      "propuesta": "I ka WhatsApp profil foto yelema suwo bee kono ni foto min moo toolu ye sugandi ye, walima minni naani min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "I bolo koni sucer cogo sexy la",
+      "propuesta": "I bulu konoo boosi cogo sexy la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 47,
+      "original": "I ñaa datugu ka moo doo to a ka i sumbu. Jumaa tun don, o diviner walima minni saba min",
+      "propuesta": "I ñaa datugu ka moo doo to a ka i sumbu. Jumaa tun don, o loŋ walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "« Ouh là, c'est HOT » comment bila photo foloo jukoro min be bo ni i ye i social media kanulen dayele",
+      "propuesta": "« Ouh là, c'est HOT » comment bila foto foloo jukoro min be bo ni i ye Instagram dayele."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Joker! Group moo doo sugandi ka défi min i b'a fe bila a kan",
+      "propuesta": "Joker! Tuloŋkeelaa doo sugandi ka défi min i b'a fe bila a kaŋ."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 51,
+      "original": "I ñaa datugulen, tuloŋkeelaa min moo toolu sugandi koo maga niŋ jumaa don diviner, walima minni saba min",
+      "propuesta": "I ñaa datugulen, tuloŋkeelaa min moo toolu sugandi juwo maga niŋ jumaa don loŋ, walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "Story doo sugandi hasard la ka message min group ye sugandi ci a ma, walima minni saba min",
+      "propuesta": "Story doo sugandi hasard la ka kuma min tuloŋkeelaalu ye sugandi ci a ma, walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 53,
+      "original": "Muso nata min be taa toilet la, a ta i koo kan ka taa niŋ ka na, walima minni saba min",
+      "propuesta": "Muso nata min be taa kabinee to, a ta i koo kaŋ ka taa niŋ ka na, walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 55,
+      "original": "Negesiran toñoli jugu bee min i loŋ lakali walima minni fila min",
+      "propuesta": "Jelendimaa kuma toñoli jaw bee min i loŋ lakali walima minni fila min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "I ka sex expérience jugu bee lakali walima minni luulu min",
+      "propuesta": "I ka sameroo lakali min ka jugu bee fo walima minni luulu min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "Anecdote doo lakali i kan, tiñe walima inventé. Moo toolu ka loŋ. Ni majorité donna, minni fila min; ni o te, minnu filira olu be min",
+      "propuesta": "Anecdote doo lakali i kaŋ, tiñe walima inventé. Moo toolu ka loŋ. Ni moo siyaama donna, minni fila min; ni o te, minnu filira olu be min."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    65
   ]
 }
 <!-- AUDIT-END -->
