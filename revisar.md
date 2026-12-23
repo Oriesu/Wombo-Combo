@@ -142,6 +142,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -2379,11 +2391,102 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 707,
       "original": "მე არასოდეს დამიძინია ჩემს ყოფილთან",
       "propuesta": "მე არასოდეს მქონია სექსი ჩემს ყოფილ შეყვარებულთან"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ავტომობილი",
+      "propuesta": "სატვირთო მანქანა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "კავშირი",
+      "propuesta": "როუტერი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "ხილის წვენი",
+      "propuesta": "კეფირი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ხუმრობა",
+      "propuesta": "ანეკდოტი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "გრძნობა",
+      "propuesta": "ეჭვი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "წარმოსახვა",
+      "propuesta": "სიზმარი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "მეპატრონე",
+      "propuesta": "გამქირავებელი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "კომუნიკაცია",
+      "propuesta": "მოდემი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "სასმელი",
+      "propuesta": "აირანი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "იუმორი",
+      "propuesta": "გამოცანა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "ემოცია",
+      "propuesta": "ნდობა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ფანტაზია",
+      "propuesta": "კოშმარი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "მასპინძელი",
+      "propuesta": "დამქირავებელი"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
