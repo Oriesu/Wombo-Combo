@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          479
+          539
         ]
       ]
     },
@@ -3912,12 +3912,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 474,
       "original": "ຂ້ອຍບໍ່ເຄີຍຕ້ອງສອນໃຜແກະ ບຣາ ຫຼືໃຫ້ໃຜສອນຂ້ອຍ.",
       "propuesta": "ຂ້ອຍບໍ່ເຄີຍຕ້ອງສອນໃຜແກະເສື້ອຊ້ອນໃນຜູ້ຍິງ ຫຼືຕ້ອງໃຫ້ໃຜສອນຂ້ອຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີເຊັກຕອນ ເມົາຢາ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີເຊັກຕອນເມົາກັນຊາ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີເຊັກຜ່ານ ໂທວິດີໂອ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີເຊັກຜ່ານການໂທວິດີໂອ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີ ເຊັກທາງໂທລະສັບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີເຊັກທາງໂທລະສັບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ເມົາຢາ ໜັກຈົນຮູ້ສຶກປ່ວຍຫຼາຍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍເມົາກັນຊາຈົນໜ້າຊີດ ແລະປ່ວຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "ບໍ່ເຄີຍມີໃຜເຮັດ ຮອຍດູດ ໃຫ້ຂ້ອຍຢູ່ຈຸດແປກໆ.",
+      "propuesta": "ບໍ່ເຄີຍມີໃຜດູດຈົນເປັນຮອຍຢູ່ບ່ອນແປກໆຂອງຮ່າງກາຍຂ້ອຍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີ ຮອຍດູດ ຢູ່ບ່ອນອື່ນນອກຈາກຄໍ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີຮອຍດູດຢູ່ບ່ອນອື່ນນອກຈາກຄໍ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "ຂ້ອຍບໍ່ເຄີຍຈັບ ດິລໂດ ດ້ວຍມື.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈັບດິລໂດດ້ວຍມື."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຄົນທີ່ແອບມັກ ກັບນ້ອງ ຫຼືອ້າຍເອື້ອຍຂອງໝູ່.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍແອບມັກອ້າຍເອື້ອຍຫຼືນ້ອງຂອງໝູ່."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຄົນທີ່ແອບມັກ ກັບອາຈານ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍແອບມັກອາຈານ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 506,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໄປ ນັດພົບ ກັບໃຜພຽງເພື່ອທຳຮ້າຍອີກຄົນ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໄປເດດກັບໃຜພຽງເພື່ອເຮັດໃຫ້ອີກຄົນເສຍໃຈ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີ ຈິນຕະນາການທາງເພດ ກັບອາຈານ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈິນຕະນາການທາງເພດກ່ຽວກັບອາຈານ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "ຂ້ອຍບໍ່ເຄີຍມີ ລາຍການເພງ ທີ່ຊື່ຂອງມັນເຮັດໃຫ້ຂ້ອຍອາຍຖ້າຄົນອື່ນເຫັນ",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍມີເພລລິສທີ່ຊື່ຂອງມັນເຮັດໃຫ້ຂ້ອຍອາຍຖ້າຄົນອື່ນເຫັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 516,
+      "original": "ຂ້ອຍບໍ່ເຄີຍ ຈີບ ຫຼິ້ນໆແລ້ວດັນໄດ້ຜົນດີເກີນຄາດ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍຈີບໃຜຫຼິ້ນໆແລ້ວດັນໄດ້ຜົນດີເກີນຄາດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "ຂ້ອຍບໍ່ເຄີຍໃຊ້ ຫາຄູ່ ແອັບ.",
+      "propuesta": "ຂ້ອຍບໍ່ເຄີຍໃຊ້ແອັບຫາຄູ່."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    480
+    540
   ]
 }
 <!-- AUDIT-END -->
