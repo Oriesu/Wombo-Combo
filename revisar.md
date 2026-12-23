@@ -122,7 +122,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          99
+          179
         ]
       ]
     },
@@ -1311,12 +1311,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 91,
       "original": "Birewdiń ayaǵın jalap kórdiń be?",
       "propuesta": "Birewdiń ayaǵın sorıp kórdiń be?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Partyde qılǵan eń batıl isiń ne?",
+      "propuesta": "Otırısta qılǵan eń batıl isiń ne?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Brauzer tariyxıńnan tabıwımız múmkin bolǵan eń uyatlı nárse ne?",
+      "propuesta": "Internette izlegenlerimiz tariyxınan tabıwımız múmkin bolǵan eń uyatlı nárse ne?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Jaqında urlagan aqırǵı nárseń ne? Qalay qıldıń?",
+      "propuesta": "Aqırǵı ret urlaǵan nárseń ne? Qalay urlań?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Baslıǵıń seni jaqsı kóretuǵının bilseń ne qılar ediń?",
+      "propuesta": "Baslıǵıń saǵan jınıslıq qızıǵıw bildiretuǵının bilseń ne qılar ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Jalańash súwretińdi qáte etip klas yamasa jumıstaǵı Telegram toparına jiberip, óshire almasañ ne qılar ediń?",
+      "propuesta": "Jalańash súwretińdi tosattan klassıńnıń yamasa jumısıńnıń Telegram toparına jiberip, óshire almasań ne qılar ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Túnde tóseginde jatıp, úyińe urı kirgenin esitseń ne qılar ediń?",
+      "propuesta": "Túnde tósegińde jatıp, úyińde birew nárse urlaǵanın esitseń ne qılar ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Eń úlken sırdı ashıp qoyamız dep qorqıtıp, 15 000 dollar talap etse ne qılar ediń?",
+      "propuesta": "Eń úlken sırdı ashıp qoyamız dep qorqıtıp, 10 000 dollar talap etse ne qılar ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "100 adam aldında striptiz qılıw ushın 7 500 dollar usınılsa ne qılar ediń?",
+      "propuesta": "100 adam aldında striptiz qılıw ushın 5 000 dollar usınılsa ne qılar ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Exiń porno túsirse, kórer ma ediń?",
+      "propuesta": "Burınǵı súyikliń porno túsirse, kórer me ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Oyınshılardıń biriniń emishegin jalawıń kerek bolsa, kimdi tańlar ediń?",
+      "propuesta": "Oyınshılardıń biriniń emishek ushın jalawıń kerek bolsa, kimdi tańlar ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "500 dollar ushın tarakan jer ma ediń? Qanşa pulǵa keliser ediń?",
+      "propuesta": "300 dollar ushın tarakan jer me ediń? Qanşa pulǵa keliser ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Anal seksti jaqsı kóreseń be?",
+      "propuesta": "Saǵan anal seks qılǵanda jaqsı kóreseń be?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Exińniń súwretine qarap masturbatsiya qılǵan ba?",
+      "propuesta": "Burınǵı súyiklińniń súwretine qarap masturbatsiya qılǵan ba?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "75 000 dollar ushın ---- niń júzin tatu qıldırar ma ediń?",
+      "propuesta": "50 000 dollar ushın ---- niń júzin tatu qıldırar ma ediń?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Partyge keldińler: kim birinshi uyıqlap qaladı, kim alkogolden esinen tanadı hám kim party iyesi menen jatadı?",
+      "propuesta": "Bárińiz otırısqa keldińler: kim birinshi uyıqlap qaladı, kim alkogolden záhárlenedi hám kim otırıs iyesi menen jatadı?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    100
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
