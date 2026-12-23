@@ -3134,6 +3134,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 298,
       "original": "Sandal",
       "propuesta": "Flip-flop"
+    },
+    {
+      "ruta": "non_ios/game_data_en_KIRIBATI_NAURU.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "Look ---- in the eyes and take turns saying your best reggaeton lyrics. The first to laugh or get stuck drinks",
+      "propuesta": "Look ---- in the eyes and take turns saying your best lines from rappers. The first to laugh or get stuck drinks"
     }
   ],
   "siguiente": null
