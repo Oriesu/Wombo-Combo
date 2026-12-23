@@ -145,6 +145,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {
@@ -3243,12 +3249,278 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Hot tea cup fall: a fall e new computer ma loo e genital ma?",
       "propuesta": "Hot tea kɔpu fall: a fall e new computer ma loo e genital ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- kaa animal ɓe a nɛɛ abe?",
+      "propuesta": "---- kaa sua ɓe a boloŋ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "E nude-photo send xoxo?",
+      "propuesta": "E nude-photo tɛɛ xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "Nuu e tie bed ma xoxo?",
+      "propuesta": "Nuu e yiri gbìŋ ma xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "E nuu tamaa kiss loo pécho kɛ night tɔnɔ xoxo?",
+      "propuesta": "E nuu tamaa kiss loo pécho kɛ kpíni tɔnɔ xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "E song kɛ shower mu?",
+      "propuesta": "E wúle too siŋ e waa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Nickname ɓe e tɛɛ e genital ma?",
+      "propuesta": "Laa gbɛtɛ ɓe e tɛɛ e genital ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "E lìn gɛɛ ---- nɔ ɲa bed su?",
+      "propuesta": "E lìn gɛɛ ---- nɔ ɲa gbìŋ su?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "E age kaa ɲa e first sex time?",
+      "propuesta": "E káraŋ kaa ɲa e file sex tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Artist ɓe e bɔ crazy night kɛ a da?",
+      "propuesta": "Artist ɓe e bɔ crazy kpíni kɛ a da?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "E age kaa ɲa e first kiss time?",
+      "propuesta": "E káraŋ kaa ɲa e file kiss tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Ka kele marathon run: nuu ɓe a first, nuu ɓe a almost lung tu, da nuu ɓe a cheat?",
+      "propuesta": "Ka kele marathon run: nuu ɓe a file, nuu ɓe a lung tu, da nuu ɓe a cheat?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Nyii tɔnɔ su e masturbate kɛ siŋ ɲa ɓe a ɓuri?",
+      "propuesta": "Yele tɔnɔ su e masturbate kɛ siŋ ɲa ɓe a ɓuri?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Time long kɛtɛ ɓe shower fe e ya kaa ɲa?",
+      "propuesta": "Tãi long kɛtɛ ɓe e fe waa kaa ɲa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Stupid-mɛni nyɔ kɛtɛ ɓe e kɛ child-time?",
+      "propuesta": "Stupid-mɛni nyɔ kɛtɛ ɓe e kɛ lôlon-tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Hour tamaa kɛtɛ ɓe e nɔ nɔ sleep fe?",
+      "propuesta": "Hour tamaa kɛtɛ ɓe e nɔ nɔ nyii fe?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Day 1 su e masturbation record kaa ɲa tamaa?",
+      "propuesta": "Yele 1 su e masturbation record kaa ɲa tamaa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Mɛni dirty kɛtɛ ɓe e kɛ bed ma?",
+      "propuesta": "Mɛni libi kɛtɛ ɓe e kɛ gbìŋ ma?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "Night tɔnɔ e da a price kaa ɲa?",
+      "propuesta": "Kpíni tɔnɔ e da a price kaa ɲa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "E first question kaa mɛni siŋ e wake after year 100 frozen?",
+      "propuesta": "E file marê kaa mɛni siŋ e ŋaa-bɔ after káraŋ 100 frozen?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "E last sex time kaa siŋ ɲa?",
+      "propuesta": "E last sex tãi kaa siŋ ɲa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Drink ɲa e maakpaa nɔ e ---- french-kiss?",
+      "propuesta": "Kɔpu ɲa e maakpaa nɔ e ---- french-kiss?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "E earn seo-kau ɲa?",
+      "propuesta": "E sɛŋ-kau ɲa sɔlɔ-bɔɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Since e virginity lose, time long kɛtɛ ɓe sex fe e ya kaa ɲa?",
+      "propuesta": "Since e virginity lose, tãi long kɛtɛ ɓe sex fe e ya kaa ɲa?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Time ɲa pai nɔ e ex social media gɛɛ?",
+      "propuesta": "Tãi ɲa pai nɔ e ex social media gɛɛ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Story tɔnɔ bɔ ɓe a kɛ e ma... loo maybe fe. Player gbɛtɛ-ŋai lɛɛ guess true loo lie.",
+      "propuesta": "Kwèlèŋ tɔnɔ bɔ ɓe a kɛ e ma... loo maybe fe. Player gbɛtɛ-ŋai lɛɛ guess true loo lie."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "E last sex story bɔ.",
+      "propuesta": "E last sex kwèlèŋ bɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "1-10 su, grade ɲa e tɛɛ e self bed su?",
+      "propuesta": "1-10 su, grade ɲa e tɛɛ e kpɔɔ sex tãi?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "E first sex kɛ place ɓe?",
+      "propuesta": "E file sex kɛ place ɓe?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Group-ŋai question tɔnɔ lɛɛ e ma. Truth tɔnɔ bɔ.",
+      "propuesta": "Group-ŋai marê-kɛ e ma. Truth tɔnɔ bɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Year 2040: nuu ɓe a rich, nuu ɓe a drive flying-car, da nuu ɓe a nɔ bridge mu?",
+      "propuesta": "Káraŋ 2040: nuu ɓe a rich, nuu ɓe a flying-kélen sia, da nuu ɓe a nɔ kpáwɔ mu?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "E nɔ danger su da e player 2 call: nuu ɓe a answer tɔɔ, da nuu ɓe a call pulu week 1?",
+      "propuesta": "E nɔ danger su da e player 2 call: nuu ɓe a fâa tɔɔ, da nuu ɓe a call pulu lɔku 1?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "E shit kɛ place ɓe fe toilet xoxo? ɲa?",
+      "propuesta": "E shit kɛ place ɓe fe kpó-pɛrɛ xoxo? Kɔɔ?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "E butt le loo nuu e butt le xoxo?",
+      "propuesta": "E kpála le loo nuu e kpála le xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "E parent-ŋai sex maŋ loo gɛɛ xoxo?",
+      "propuesta": "E lee da e nân sex maŋ loo gɛɛ xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "E drunk-time mɛni kɛ da regret a pulu xoxo?",
+      "propuesta": "E drunk-tãi mɛni kɛ da regret a pulu xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "E sex kɛ e parent-ŋai wɔ bed su xoxo?",
+      "propuesta": "E sex kɛ e lee da e nân wɔ gbìŋ ma xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "E sex kɛ e in-law-ŋai wɔ bed su xoxo?",
+      "propuesta": "E sex kɛ e in-law-ŋai wɔ gbìŋ su xoxo?"
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Last week su e sex kɛ ɓuri siŋ 2?",
+      "propuesta": "Last lɔku su e sex kɛ ɓuri siŋ 2?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
