@@ -119,6 +119,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          84
+        ]
       ]
     },
     "non_ios": {}
@@ -1243,12 +1249,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "היית עושה סקס עם אדם מאותו מגדר?",
       "propuesta": "היית עושה סקס עם אדם מאותו המין שלך?"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 12,
+      "original": "להישאר סיבוב שלם על הברכיים ולהשתחוות ל----",
+      "propuesta": "להישאר על הברכיים סיבוב שלם ולהלל את ----"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 16,
+      "original": "לרקוד Macarena",
+      "propuesta": "לרקוד מקרנה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "לרקוד טנגו עם ----",
+      "propuesta": "לרקוד סלסה עם ----"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 25,
+      "original": "לנשק שחקן מאותו מגדר",
+      "propuesta": "לנשק שחקן או שחקנית מאותו המין שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "כל שחקן בוחר מילה אחת. שלח למישהו הודעה שמכילה את כל המילים האלה",
+      "propuesta": "כל שחקן בוחר מילה אחת. לשלוח למישהו הודעה שמכילה את כל המילים האלה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "כל שחקן אחר נותן לך סטירה במקום בגוף שהוא בוחר או עושה סקוואט אחד על כל שחקן",
+      "propuesta": "כל שחקן אחר נותן לך סטירה במקום בגוף שהוא בוחר, או שאת/ה עושה סקוואט אחד על כל שחקן אחר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 35,
+      "original": "שיר/י שיר ילדים בקול הכי חזק שאפשר",
+      "propuesta": "לשיר שיר ילדים בקול הכי חזק שאפשר"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "להגיב «אוףףף, HOT» לפוסט הראשון שמופיע ברשת חברתית",
+      "propuesta": "להגיב «וואו, איזה סקסי!» לתמונה הראשונה שמופיעה כשפותחים את אינסטגרם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 45,
+      "original": "לספר על החוויה המינית הכי עלובה שלך",
+      "propuesta": "לספר על החוויה המינית הכי גרועה שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "לספר על חלום אירוטי שהיה לך",
+      "propuesta": "לספר לכולם על אחד החלומות הרטובים שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 50,
+      "original": "לתת לחברים מאסטרקלאס איך למצוא את הדגדגן",
+      "propuesta": "לתת לחברים שיעור מושקע באיך למצוא את הדגדגן"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 56,
+      "original": "לנשק על השפתיים את כל מי שמאותו מגדר",
+      "propuesta": "לתת נשיקה קצרה לכל מי שמאותו המין שלך"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 57,
+      "original": "לנשק על השפתיים את כל מי שממגדר אחר",
+      "propuesta": "לתת נשיקה קצרה לכל מי מהמין השני"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "לעשות לייק ל-5 תמונות של האדם הלא-מפורסם הראשון שמופיע לך ברשת",
+      "propuesta": "לעשות לייק ל־5 תמונות של האדם הלא־מפורסם הראשון שמופיע לך באינסטגרם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 63,
+      "original": "לאיית «kayak» הפוך. לא הצלחת? לשתות כוס גדולה של מים. הצלחת? לשתות אותה בכל זאת",
+      "propuesta": "לאיית «מילים» הפוך. לא הצלחת? לשתות כוס מים. הצלחת? לשתות אותה בכל זאת"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 65,
+      "original": "להתוודות על אהבה בצ׳אט הפרטי הראשון בוואטסאפ (לא משפחה ולא קבוצות)",
+      "propuesta": "להתוודות על אהבה בפני האדם הראשון ברשימת הצ׳אטים שלך בוואטסאפ (לא משפחה ולא קבוצות)"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 67,
+      "original": "לתת ל---- להעלות סטורי מהחשבון שלך. הוא חייב להישאר עד סוף המשחק",
+      "propuesta": "לתת ל---- להעלות סטורי מחשבון האינסטגרם שלך. הוא חייב להישאר עד סוף המשחק"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "לתת למישהו לכתוב מילה על המצח עם ליפסטיק ולהישאר ככה עד סוף המשחק",
+      "propuesta": "לתת למישהו לכתוב מילה על המצח עם שפתון ולהישאר ככה עד סוף המשחק"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "לתת את הטלפון ל---- ל-30 שניות ולעשות בו מה שבא לו",
+      "propuesta": "לתת את הטלפון ל---- ל־30 שניות כדי שיעשה/תעשה בו מה שבא לו/ה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "retos",
+      "indice": 84,
+      "original": "להגיד שובר שיניים בלי לטעות",
+      "propuesta": "להגיד משפט שובר לשון בלי לטעות"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    85
   ]
 }
 <!-- AUDIT-END -->
