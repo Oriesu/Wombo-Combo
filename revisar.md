@@ -117,7 +117,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          89
+          179
         ]
       ]
     },
@@ -1362,12 +1362,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 85,
       "original": "Jesi li ikad imao/imala seks u krevetu svojih punca/punice ili svekra/svekrve?",
       "propuesta": "Jesi li ikad imao/imala seks u krevetu roditelja svog partnera/partnerice?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "Što bi napravio/napravila kada bi otkrio/otkrila da je šef zagrijan za tebe?",
+      "propuesta": "Što bi napravio/napravila kada bi otkrio/otkrila da je šef/šefica zagrijan/zagrijana za tebe?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Što bi napravio/napravila kada bi našao/našla vibrator na noćnom stočiću svoje mame?",
+      "propuesta": "Što bi napravio/napravila kada bi našao/našla vibrator u noćnom ormariću svoje mame?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Što bi napravio/napravila kad bi greškom poslao/poslala golu fotografiju u grupu s fakulteta ili posla i ne možeš je obrisati?",
+      "propuesta": "Što bi napravio/napravila kad bi greškom poslao/poslala svoju golu fotografiju u grupu s nastave ili posla, a ne bi je mogao/mogla obrisati?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Što bi napravio/napravila kada bi noću u krevetu čuo/čula da ti netko provaljuje u kuću?",
+      "propuesta": "Što bi napravio/napravila kada bi noću u krevetu čuo/čula da ti netko krade stvari u kući?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Što bi napravio/napravila kada bi partner/partnerica tražio/tražila da istetoviraš njegovo/njeno ime?",
+      "propuesta": "Što bi napravio/napravila kada bi partner/partnerica tražio/tražila da istetoviraš njegovo/njezino ime?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Što bi napravio/napravila kad bi prvi put bio/bila kod punca/punice ili svekra/svekrve i začepio/začepila WC?",
+      "propuesta": "Što bi napravio/napravila kad bi prvi put bio/bila kod roditelja svoga partnera/partnerice i začepio/začepila WC?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Kojem igraču bi rado začepio/začepila usta na kratko?",
+      "propuesta": "Kojeg bi igrača rado nakratko ušutkao/ušutkala?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Koja zona na tebi te najviše pali?",
+      "propuesta": "Koji te dio tijela najviše pali?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Što bi ---- radije: da svaku rečenicu završava uvredom ili podrigivanjem?",
+      "propuesta": "Što bi ---- radije: da svaku rečenicu završava uvredom ili da podrigne usred svake rečenice?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Biti uhićen/uhićena zbog nečega što nisi napravio/napravila ili pustiti prijatelja da bude uhićen zbog nečega što si ti napravio/napravila?",
+      "propuesta": "Otići u zatvor za nešto što nisi napravio/napravila ili pustiti da prijatelj/prijateljica ode u zatvor za nešto što si napravio/napravila?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Kojeg pitanja se plašiš da će se pojaviti u ovoj igri?",
+      "propuesta": "Kojeg se pitanja bojiš u ovoj igri?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Bi li ostavio/ostavila partnera/partnericu za milijun dolara?",
+      "propuesta": "Bi li ostavio/ostavila partnera/partnericu za milijun eura?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Pokaži na igrača za kojeg misliš da ima najbolju građu",
+      "propuesta": "Pokaži na igrača za kojeg misliš da ima najbolje tijelo"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Kad bi bio/bila izoliran/izolirana na otoku 3 dana, kojeg bi igrača poveo/povela?",
+      "propuesta": "Kad bi zapeo/zapela na otoku 3 dana, kojeg bi igrača poveo/povela?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Kad bi imao/imala priliku da izađeš s jednim igračem, koga bi izabrao/izabrala?",
+      "propuesta": "Kad bi imao/imala priliku otići na spoj s jednim igračem, koga bi izabrao/izabrala?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Kad bi dobio/dobila 1 € za svaku osobu s kojom si se spetljao/spetljala, što bi sada mogao/mogla kupiti?",
+      "propuesta": "Kad bi dobio/dobila 1 € za svaku osobu s kojom si se ljubio/ljubila, što bi sada mogao/mogla kupiti?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Kad bi držao/držala Guinnessov rekord, u čemu bi bio?",
+      "propuesta": "Kad bi bio/bila Guinnessov rekorder/rekorderka, u čemu bi držao/držala rekord?"
+    },
+    {
+      "ruta": "ios/game_data_hr.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Voliš li primati analno?",
+      "propuesta": "Voliš li biti primatelj/primateljica u analnom seksu?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    90
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
