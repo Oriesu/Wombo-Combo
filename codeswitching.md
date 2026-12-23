@@ -3322,3 +3322,16 @@ Detectados al revisar catálogos con contacto lingüístico francés. Solo consi
 ## Escrituras no latinas: préstamos transliterados
 
 En adlam (`ff_EAST`), buscar también las formas fonéticas de las palabras de esta lista, no solo el alfabeto latino. Ejemplos reales: `turn`, `turno`, `challenge`, `posture`, `bacƙack`, `whisper`, `partner`, `hookup`, `fing`, `fetišes`, `punišment`, `perdedor`, `cerveza`, `dating app`, `relationšip`, `push-ups`, `puš-ups`, `flip cup`, `staring contest`, `sex toy`, `job interview`, `body parts`, `follow request`, `ñemmbu` (esta última sí es una forma local, no corregir por coincidencia con palabras externas). Una transliteración reversible puede ayudar a localizar casos; confirmar el sentido en su contexto. Distinguir préstamos y títulos legítimos de calcos no adaptados. En Impostor, comprobar además que cada pareja sea realmente de términos relacionados: la unicidad por sí sola no detecta catálogos con frases arbitrarias repetitivas.
+
+## Anglicismos flexionados en francés
+
+Comprobar el sentido, el registro coloquial y la naturalidad regional antes de sustituirlos: también pueden ser préstamos propios de la lengua y no todos requieren corrección.
+
+- stalker
+- stalké
+- stalkant
+- stalkes
+- liker
+- liké
+- streamé
+- battle de freestyle
