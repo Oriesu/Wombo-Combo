@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          359
+          539
         ]
       ]
     },
@@ -1847,12 +1847,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 353,
       "original": "パチンコ・パチスロで1万5000円超負けたことない",
       "propuesta": "パチンコ・パチスロで1万6000円超負けたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 370,
+      "original": "野外でセックスしたことない",
+      "propuesta": "田舎でセックスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 382,
+      "original": "ハードドラッグを試したことない",
+      "propuesta": "依存性や作用の強いドラッグを試したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 391,
+      "original": "友達のきょうだいと寝たいと思ったことない",
+      "propuesta": "友達のきょうだいとセックスしたいと思ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "友達の恋人と寝たいと思ったことない",
+      "propuesta": "友達の恋人とセックスしたいと思ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 393,
+      "original": "友達の親と寝たいと思ったことない",
+      "propuesta": "友達の親とセックスしたいと思ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "ナンパしていて殴られたことない",
+      "propuesta": "ナンパしていてビンタされたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "人が「間違った」入れ方をした食洗機を、あとから全部並べ直したことない",
+      "propuesta": "他の人が食洗機に「間違った」入れ方をした食器を、あとから全部並べ直したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "恋人のSNSのオンライン状況を確認したことない",
+      "propuesta": "恋人が最後にオンラインだった時刻を確認したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 422,
+      "original": "楽器を演奏したことない",
+      "propuesta": "楽器を演奏できたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "友達の浮気を手伝ったことない",
+      "propuesta": "誰かの浮気を手伝ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 437,
+      "original": "不倫相手・浮気相手になったことない",
+      "propuesta": "誰かの秘密の恋人になったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "真っ最中を見つかったことない",
+      "propuesta": "セックスの真っ最中を見つかったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "ハイな状態で帰宅して親にバレたことない",
+      "propuesta": "薬物でハイになって帰宅したところを見つかったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "恋人の親にセックス現場を見つかったことない",
+      "propuesta": "義理の親にセックス現場を見つかったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 456,
+      "original": "フィクションの世界に生まれたかったと夢見たことない",
+      "propuesta": "自分が架空の世界に生まれた夢を見たことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "元恋人に復縁を泣いて頼んだことない",
+      "propuesta": "元恋人に復縁を懇願したことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "ブラウザのタブを50個以上開きっぱなしにしたことない",
+      "propuesta": "ブラウザのタブを50個より多く開いたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "ハイな状態でセックスしたことない",
+      "propuesta": "薬物でハイな状態でセックスしたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "大麻で真っ青になるほど気分が悪くなったことない",
+      "propuesta": "薬物でハイになりすぎてひどく気分が悪くなったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "勃たなくなったことない",
+      "propuesta": "勃ってほしい時に勃たなかったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 507,
+      "original": "同棲中、誰がゴミを出すかで揉めたことない",
+      "propuesta": "一緒に暮らしている人と、誰がゴミを出すかで揉めたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 511,
+      "original": "オープンリレーションシップをしたことない",
+      "propuesta": "お互いに他の人と付き合うことを認めた恋愛関係になったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 519,
+      "original": "ハードドラッグを使ったことない",
+      "propuesta": "依存性や作用の強いドラッグを使ったことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "サングラス越しに誰かをこっそり見たことない",
+      "propuesta": "誰かをじっくり見たくてサングラスをかけたことない"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "胸や体型を盛るパッドを使ったことない",
+      "propuesta": "何かを大きく見せるために詰め物をしたことない"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    360
+    540
   ]
 }
 <!-- AUDIT-END -->
