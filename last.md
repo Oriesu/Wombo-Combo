@@ -1,1 +1,1 @@
-game_data_fr_MG.json
+game_data_fr_MU_RE_SC.json
