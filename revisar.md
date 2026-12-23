@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -1128,12 +1128,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 92,
       "original": "Soha nem tartoztam 800 forintnál kevesebbel úgy, hogy titokban reméltem, a másik elfelejti.",
       "propuesta": "Soha nem tartoztam 680 forintnál kevesebbel úgy, hogy titokban reméltem, a másik elfelejti."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Soha nem töltöttem le egy appot, nyitottam meg egyszer, majd felejtettem el teljesen.",
+      "propuesta": "Soha nem töltöttem le olyan alkalmazást, amit csak egyszer nyitottam meg, majd teljesen elfelejtettem."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Soha nem viszonoztam olyan üdvözlést, amely valójában ne nekem szólt.",
+      "propuesta": "Soha nem köszöntem vissza valakinek, aki valójában másnak köszönt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Soha nem mondtam azt, hogy „ahogy a kollégám már elmagyarázta”, mert fogalmam sem volt, mit tehetnék hozzá.",
+      "propuesta": "Soha nem mondtam azt, hogy „ahogy az osztálytársam már elmagyarázta”, mert rohadtul nem tudtam, mit tehetnék még hozzá."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 121,
+      "original": "Soha nem mondtam, hogy \"én ezt tettem\", miközben a kanapéról nézem a profi sportokat.",
+      "propuesta": "Soha nem mondtam azt, hogy „régen én is ezt csináltam”, miközben a kanapéról néztem a profi sportolókat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "Soha nem szerettem igazán olyan drámát, aminek semmi köze nem volt hozzám.",
+      "propuesta": "Soha nem élveztem túlságosan egy olyan balhét, amihez semmi közöm nem volt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 136,
+      "original": "Én még soha nem itattam le valakit szándékosan azért, hogy felszedjem.",
+      "propuesta": "Én még soha nem itattam le valakit szándékosan azért, hogy összejöjjek vele."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 138,
+      "original": "Soha nem kezdtem el egy diétát hétfőn, és még szerda előtt elküldtem a pokolba.",
+      "propuesta": "Soha nem kezdtem el hétfőn egy diétát, hogy már szerda előtt azt mondjam: baszok rá."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "Soha nem mentem be egy szobába, és teljesen elfelejtettem, hogy mire megyek.",
+      "propuesta": "Soha nem mentem be egy szobába, majd felejtettem el teljesen, miért mentem oda."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 157,
+      "original": "Én még soha nem voltam majdnem életveszélyben bulizás közben.",
+      "propuesta": "Én még soha nem kerültem közel a halálhoz egy bulis éjszakán."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Én még soha nem kerültem friendzone-ba.",
+      "propuesta": "Én még soha nem jártam úgy, hogy valaki, aki tetszett nekem, csak barátként tekintett rám."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 168,
+      "original": "Soha nem tettem úgy, mintha ismernék egy dalt, nehogy úgy nézzek ki, mint egy nagypapa.",
+      "propuesta": "Soha nem tettem úgy, mintha ismernék egy dalt, nehogy vén trottynak tűnjek."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 175,
+      "original": "Soha nem tettem úgy, mintha felismernék valakit, aki egyértelműen ismert engem, miközben fogalmam sem volt, ki volt.",
+      "propuesta": "Soha nem tettem úgy, mintha felismernék valakit, aki nyilvánvalóan ismert engem, miközben rohadtul nem tudtam, ki az."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
