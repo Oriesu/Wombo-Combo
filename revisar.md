@@ -169,6 +169,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          65
+        ]
       ]
     }
   },
@@ -19660,12 +19666,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 182,
       "original": "ཁྱོད་རའི་དངུལ་སྐོར་གྱི་གསང་བ ག་ཅི་ཨིན?",
       "propuesta": "འཁྲིག་པའི་པར་བརྙན་བལྟཝ་ཨིན་ན?"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "---- གིས་ཁྱོད་ཀྱི་རྣམ་ཅོ་ནང་དྲི་བ་ཅིག་སྐད་ཆུང་ཀུ་སྦེ་འདྲི། ལན་སྐད་སྦོམ་སྦེ་བྱིན། དྲི་བ་ཤེས་དགོ་མི་གིས་ཧུབ་ 5 འཐུང་ཞིནམ་ལས་ཁྱོད་ཀྱིས་སྐད་ཆུང་ཀུ་སྦེ་སླབ།",
+      "propuesta": "---- གིས་རང་གི་རྣམ་ཅོ་ནང་དྲི་བ་ཅིག་སྐད་ཆུང་ཀུ་སྦེ་འདྲི། ག་ར་གིས་གོ་ཚུགསཔ་སྦེ་ལན་སྐད་སྦོམ་སྦེ་བྱིན། དྲི་བ་ཤེས་དགོ་མི་གིས་ཧུབ་5 འཐུང་དགོ། དེ་ལས་ཁོང་གི་རྣམ་ཅོ་ནང་དྲི་བ་སླབ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "----, ---- དང་ཁྱོད་གསུམ་གྱིས་ལགཔ་བཟུང་སྟེ squat 5 གཅིག་ཁར་འབད། མར་བབས་རེ་བབས་ཚེ་ ‘oh, yes’ ཟེར་སླབ།",
+      "propuesta": "----, ---- དང་རང་གསུམ་གྱིས་ལགཔ་བཟུང་སྟེ་པུས་མོ་བཀུག་སྟེ་མར་སྡོད་ཞིནམ་ལས་ཡར་ལོང་ནི་ཚར་5 གཅིག་ཁར་འབད། མར་བབས་རེ་རེ་ «ཨོ་ ཨིན་» ཟེར་སླབ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "breakdance ཨ་ཙི་འབད། ཡང་ན་ཧུབ་ 2 འཐུང་།",
+      "propuesta": "ས་གུ་ལགཔ་བཙུགས་ཏེ་འཁོར་བའི་ཞབས་ཁྲ་རྐྱབ། ཡང་ན་ཧུབ་2 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "---- དང tango གར་རྐྱབ། ཁྱེད་གཉིས་ལས་གཅིག་གིས་མ་འབད་བ་ཅིན་ཧུབ་ 2 འཐུང་།",
+      "propuesta": "---- དང་གཅིག་ཁར་ཊེང་གོ་ཞབས་ཁྲ་རྐྱབ། ཁྱེད་གཉིས་ལས་མ་འབད་མི་གིས་ཧུབ་2 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "---- གི་ལྟེ་བ་ལས shot གཅིག་འཐུང་། ཡང་ན་ཧུབ་ 3 འཐུང་།",
+      "propuesta": "---- གི་ལྟེ་བ་ལས་ཆང་ཕོརཔ་ཆུང་ཀུ་གང་འཐུང་། ཡང་ན་ཧུབ་3 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "སྐྱུར་ཁུ་གི shot གཅིག་འཐུང་།",
+      "propuesta": "སྐྱུར་ཁུ་ཕོརཔ་ཆུང་ཀུ་གང་འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "Each player chooses an ingredient that your next drink should contain.",
+      "propuesta": "རྩེད་མི་རེ་རེ་གིས་རང་གི་ཤུལ་མའི་འཐུང་ཆས་ནང་བླུག་དགོ་པའི་རྒྱུ་ཆ་རེ་གདམ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 42,
+      "original": "མཚན་མོ་གང་ར་ཁྱོད་ཀྱི WhatsApp profile photo གཞན་ཚུ་གིས་གདམ་པའི་པར་ལུ་བསྒྱུར། ཡང་ན་ཧུབ་ 4 འཐུང་།",
+      "propuesta": "མཚན་མོ་གང་ར་རང་གི་WhatsApp གྱི་ངོ་སྤྲོད་པར་གཞན་ཚུ་གིས་གདམ་པའི་པར་ལུ་བསྒྱུར། ཡང་ན་ཧུབ་4 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 43,
+      "original": "གླུ་གཞས་ཅིག་གི chorus འཐེན། གཞན་ཚུ་གིས་ངོ་མ་ཤེས་པ་ཅིན་ཧུབ་ 3 འཐུང་།",
+      "propuesta": "གླུ་གཞས་ཅིག་གི་ལན་རེ་ལོག་སྟེ་འཐེན་མི་ཆ་ཤས་འཐེན། གཞན་ཚུ་གིས་ངོ་མ་ཤེས་པ་ཅིན་ཧུབ་3 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 44,
+      "original": "opera འཐེན། ཡང་ན་ཧུབ་ 3 འཐུང་།",
+      "propuesta": "ཨོ་པེ་ར་གི་གླུ་གཞས་འཐེན། ཡང་ན་ཧུབ་3 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 46,
+      "original": "རང་གི་མཛུབ་མོ་འཁྲིག་འདོད་ཅན་སྦེ་ཁ་གིས་བཙིར།",
+      "propuesta": "རང་གི་མཛུབ་མོ་འཁྲིག་འདོད་ཅན་སྦེ་འཇིབ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Instagram ཕྱེ་སྟེ་མཐོང་པའི་པར་དང་པ་གུ་ ‘Damn, HOT’ ཟེར comment བཀོད།",
+      "propuesta": "Instagram ཕྱེ་སྟེ་མཐོང་མི་པར་དང་པ་གུ་ «ཨ་ཙི་ ག་དེམ་ཅིག་སྒེག་ཆེ་དྲགས་སྨོ་!» ཟེར་བསམ་འཆར་བཀོད།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 49,
+      "original": "Wildcard! སྡེ་ཚན་ནང་ག་ཅིག་ལུ་ཡང་ཁྱོད་རང་གདམ་པའི་གདོང་ལེན་བྱིན།",
+      "propuesta": "རང་གི་གོ་སྐབས་དམིགས་བསལ! སྡེ་ཚན་ནང་རང་གིས་གདམ་པའི་མི་ལུ་རང་དགའ་བའི་གདོང་ལེན་བྱིན།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "story གང་རུང་ཅིག་ལུ་སྡེ་ཚན་གྱིས་གདམ་པའི་ལན་བྱིན། ཡང་ན་ཧུབ་ 3 འཐུང་།",
+      "propuesta": "མི་སྡེའི་བརྡ་བརྒྱུད་གུ་ཉིནམ་གཅིག་གི་དོན་ལུ་བཀོད་མི་པར་གང་རུང་ཅིག་ལུ་སྡེ་ཚན་གྱིས་གདམ་པའི་ལན་བྱིན། ཡང་ན་ཧུབ་3 འཐུང་།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 59,
+      "original": "རང་གི་རློན་རྨི་གཅིག་གི་སྐོར་ལས་ག་ར་ལུ་སླབ།",
+      "propuesta": "རང་གིས་འཁྲིག་འདོད་ཀྱི་རྨི་ལམ་རྨི་སྟེ་ཁུ་བ་ཐོན་མྱོང་བའི་སྐོར་ལས་ག་ར་ལུ་སླབ།"
+    },
+    {
+      "ruta": "non_ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 61,
+      "original": "clitoris ག་དེ་སྦེ་འཚོལ་ནི་ཨིན་ན་ཆ་རོགས་ཚུ་ལུ masterclass བྱིན།",
+      "propuesta": "མོ་མཚན་གྱི་རྩ་ཏོ་ཆུང་ཀུ་ག་དེ་སྦེ་འཚོལ་ནི་ཨིན་ན་ཆ་རོགས་ཚུ་ལུ་སློབ་ཁྲིད་ལེགས་ཤོམ་ཅིག་འབད།"
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    0
+    66
   ]
 }
 <!-- AUDIT-END -->
