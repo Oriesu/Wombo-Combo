@@ -196,7 +196,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          141
+          283
         ]
       ]
     }
@@ -3456,12 +3456,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 131,
       "original": "自分が歌い始め、----が続きを歌う。知らなければ3口飲む",
       "propuesta": "自分が歌い始め、----が続きを歌う。曲を知らなければ相手が3口飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 146,
+      "original": "オーガズムのふりをするか、3口飲んで",
+      "propuesta": "イったふりをするか、3口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "トゥワークして！",
+      "propuesta": "お尻を振ってトゥワークを踊って！"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "最初に目に入った物を10秒手コキして",
+      "propuesta": "最初に目に入った物を10秒間手コキするふりをして"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 192,
+      "original": "右隣の人が、自分から脱がせる服を1枚選ぶ",
+      "propuesta": "右隣の人が選んだ服を自分が1枚脱ぐ"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 211,
+      "original": "服の中に氷を1個入れて、溶けるまでそのまま",
+      "propuesta": "シャツの中に氷を1個入れて、溶けるまでそのまま"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "----と見つめ合い、レゲトンの歌詞にありそうなセリフを交互に言う。先に笑うか詰まった方が飲む",
+      "propuesta": "----と見つめ合い、レゲトンの実際の歌詞を交互に言う。先に笑うか詰まった方が飲む"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "右隣の人と腰を密着させて踊るか、3口飲んで",
+      "propuesta": "右隣の人と腰を密着させて、腰をこすり合わせるように踊るか、3口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "現実的な願いを1つ言う。ゲーム終了までに、みんなはそれをかなえること",
+      "propuesta": "現実的な願いを1つ言って。ゲーム終了までに他の全員がそれをかなえようとする"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "腕立て5回できる勇者の下に寝転んで",
+      "propuesta": "腕立て5回に挑戦する勇者の下に寝転んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "1ターン上半身裸になるか、3口飲んで",
+      "propuesta": "次の自分の番までシャツを脱いだままでいるか、3口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 253,
+      "original": "寒いなら服を1枚、暑いなら2枚脱ぐ。やらないなら3口",
+      "propuesta": "周りが寒ければ服を1枚、暑ければ2枚脱いで。やらないなら3口飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "1ラウンド、全部の文末に「チンコ」を付ける。忘れたら飲んで",
+      "propuesta": "1ラウンド、全部の文末に「な、相棒」を付けて。忘れたら飲んで"
+    },
+    {
+      "ruta": "non_ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "1ラウンドの間、誰かに気づかれず写真を撮る。成功したらその人が2口、バレたら自分が2口",
+      "propuesta": "1ラウンドの間、他のプレイヤー1人に気づかれないようにその人の写真を撮って。成功したら撮られた人が2口、バレたら自分が2口飲む"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    142
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
