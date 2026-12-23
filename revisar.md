@@ -139,6 +139,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          119
+        ]
       ]
     },
     "non_ios": {}
@@ -6212,12 +6218,698 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "Relais aneggaru n mime! Yal tarbaɛt ad taru kraḍ n yiɣersiwen yemgaraden i terbaɛt-nniḍen. S nnuba, yal tarbaɛt tesɛa yiwet n tseddit ad tɛqel iɣersiwen s leḥrakat kan. Beddlet win ixeddmen mime seld yal tiririt iṣeḥḥan. Tarbaɛt i iɛeqlen iɣersiwen ugar ad terbeḥ urar. Ma ɛedlent, ɛawdet s kraḍ n yiɣersiwen imaynuten.",
       "propuesta": "Amizwer aneggaru n tigawin war awal! Yal tarbaɛt ad taru kraḍ n yiɣersiwen yemgaraden i terbaɛt-nniḍen. S nnuba, yal tarbaɛt tesɛa yiwet n ddqiqa ad d-taf iɣersiwen s leḥrakat kan. Beddlet win ixeddmen tigawin seld yal tiririt iṣeḥḥan. Tarbaɛt i d-yufan iɣersiwen ugar ad terbeḥ urar. Ma ɛedlent, ɛawdet s kraḍ n yiɣersiwen imaynuten."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 0,
+      "original": "S tour par tour, inimet-d lḥaǧa i ur txeddmem ara werǧin.",
+      "propuesta": "S nnuba, init-d lḥaǧa i ur txeddmem ara werǧin. Win i tt-ixedmen ad yerfed afus-is."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 4,
+      "original": "Werǧin téléphone-iw yeɣli deg toilette.",
+      "propuesta": "Werǧin tilifun-iw yeɣli deg lkas n tazeqfaɣt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "Ur smeɣreɣ ara ula d yiwen seg wid i yellan dagi.",
+      "propuesta": "Ur sudneɣ ara ula d yiwen seg wid i yellan dagi."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "Ur smeɣreɣ ara amurar ɣer uyeffus-iw.",
+      "propuesta": "Ur sudneɣ ara amurar ɣer uyeffus-iw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 9,
+      "original": "Mi lliɣ deg uxxam, ur ǧǧiɣ ara tawwurt n toilette teldi.",
+      "propuesta": "Mi lliɣ deg uxxam, ur ǧǧiɣ ara tawwurt n tazeqfaɣt teldi."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 10,
+      "original": "Werǧin fkeɣ tasemzelt-nni aṭas n tikwal, bɣiɣ ad d-yeffeɣ učči amaynut.",
+      "propuesta": "Werǧin ldiɣ tasemmadant n lmakla aṭas n tikkal s usirem ad d-iban učči amaynut."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Werǧin i d-uɣaleɣ ad d-rreɣ lqut n ṣṣbeḥ deg yiwet n teswiεt anda llan wiyaḍ i d-yebdan yakan ass-nni.",
+      "propuesta": "Werǧin fukkeɣ tafaska n yiḍ s učči n ṣṣbeḥ mi ara d-bdun wiyaḍ ass-nsen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "Werǧin kecmeɣ commissariat.",
+      "propuesta": "Werǧin kecmeɣ ɣer umkan n temsulta."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 14,
+      "original": "Werǧin qebleɣ cookies ur ẓriɣ ara d acu i d-yeqbel.",
+      "propuesta": "Werǧin qebleɣ cookies deg Internet war ma ẓriɣ d acu i qebleɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 15,
+      "original": "Werǧin qebleɣ kra n temsalt ur d-ɣriɣ ula d tazwara n tefyar.",
+      "propuesta": "Werǧin qebleɣ ilugan war ma ɣriɣ ula d tafyirt tamezwarut."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 16,
+      "original": "Werǧin ḥeffeɣ parties intimes n yiwen.",
+      "propuesta": "Werǧin ḥeffeɣ ccɛer n yiḥricen n tuzzuft n yiwen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 17,
+      "original": "Werǧin ḍrbeɣ policier.",
+      "propuesta": "Werǧin wteɣ yiwen seg temsulta."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Werǧin i d-rnuɣ \"s wawal\" i kra ur d-yeεni ara s wawal.",
+      "propuesta": "Werǧin rniɣ «s tidet n wawal» ɣer wayen ur nelli d tidet s wawal."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 19,
+      "original": "Werǧin i d-ssekneɣ d-ssekneɣ kra, bɣiɣ ad d-sbeggneɣ belli ssneɣ tasensit.",
+      "propuesta": "Werǧin ssenseɣ yiwet n tɣawsa u ɛawdeɣ serɣeɣ-tt s usirem ad d-sbeggneɣ belli ssneɣ iselkimen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "Werǧin ṭṭfeɣ pari s leflus.",
+      "propuesta": "Werǧin urareɣ ɣef yidrimen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 21,
+      "original": "Werǧin i d-ssutreɣ timɣart kan imi i d-tefken.",
+      "propuesta": "Werǧin ḍefreɣ tarbaɛt kan ɣef sebba n rrebaḥ-is."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "Werǧin ḥukkeɣ yiwen deg sex neɣ ḥukken-iyi.",
+      "propuesta": "Werǧin ḥukkeɣ yiwen s yiccaren deg wassaɣ n tuzzuft neɣ ḥukken-iyi s yiccaren."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 24,
+      "original": "Werǧin i d-ssekleɣ deg yiwet n temsalt ɣef yiwet n temsalt ur s-sεiɣ ara tafat.",
+      "propuesta": "Werǧin ḥerrkeɣ aqerru-iw deg umeslay ɣef usentel ur ssineɣ ara fell-as kra."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "Werǧin rziɣ partenaire-iw deg sex.",
+      "propuesta": "Werǧin qqneɣ win yid-i deg tayri deg wakud n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Werǧin i d-rnuɣ tafyirt neɣ tiɣriwin akken ad d-iban leqdic d amennuɣ.",
+      "propuesta": "Werǧin semɣureɣ isekkilen neɣ tilisa n usebter iwakken ad d-iban leqdic d aɣezfan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 27,
+      "original": "Werǧin rqiṣeɣ nu.",
+      "propuesta": "Werǧin rqiṣeɣ ɛaryan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 28,
+      "original": "Werǧin rqiṣeɣ nu zdat miroir.",
+      "propuesta": "Werǧin rqiṣeɣ ɛaryan zdat lemri."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 29,
+      "original": "Werǧin swiɣ seg verre n yiwen bla ma yeẓra.",
+      "propuesta": "Werǧin swiɣ seg lkas n yiwen war ma yeẓra."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 32,
+      "original": "Werǧin smeɣreɣ yiwen yesɛan appareil dentaire.",
+      "propuesta": "Werǧin sudneɣ yiwen yesɛan appareil n tuɣmas."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 33,
+      "original": "Werǧin smeɣreɣ yiwen i kreheɣ.",
+      "propuesta": "Werǧin sudneɣ yiwen i kreheɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "Werǧin i d-afeɣ kra deg Google deg tlemmast n temsalt kan akken ad d-sbeggneɣ d tidet.",
+      "propuesta": "Werǧin nudaɣ kra deg Google deg tlemmast n umennuɣ kan iwakken ad d-sbeggneɣ belli ɣur-i lḥeqq."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "Werǧin qellebeɣ deg internet amek ara d-afeɣ quelqu'un/ad sedduɣ yiwen.",
+      "propuesta": "Werǧin nudaɣ deg Internet amek ara ssneɣ yiwen deg tayri."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "Werǧin i d-ḥeṛṛbeɣ taggara n usaru uqbel ad t-qqareɣ.",
+      "propuesta": "Werǧin nudaɣ taggara n usray uqbel ad t-fakkeɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 37,
+      "original": "Werǧin i d-awiɣ deg tilifun-nni mi t-ṭṭef deg ufus-iw.",
+      "propuesta": "Werǧin qellebeɣ ɣef tilifun-iw mi t-ṭṭfeɣ deg ufus-iw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "Werǧin qellebeɣ deg internet amek ara xedmeɣ oral sex xir.",
+      "propuesta": "Werǧin nudaɣ deg Internet amek ara xedmeɣ assaɣ n tuzzuft s uqemmum xir."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 40,
+      "original": "Werǧin i d-awiɣ tiṭ n tceṭṭiḍen mi t-ssekneɣ.",
+      "propuesta": "Werǧin qellebeɣ ɣef ttwaḍer-iw mi ten-elseɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 41,
+      "original": "Werǧin xedmeɣ grand besoin deg berra.",
+      "propuesta": "Werǧin xedmeɣ lḥaǧa-iw tameqqrant berra."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 42,
+      "original": "Werǧin xedmeɣ grand besoin deg plage.",
+      "propuesta": "Werǧin xedmeɣ lḥaǧa-iw tameqqrant deg rrif n yilel."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 43,
+      "original": "Werǧin xedmeɣ éclaboussure n waman mi xedmeɣ grand besoin.",
+      "propuesta": "Werǧin ssuffɣen-d waman n tazeqfaɣt ɣur-i mi xedmeɣ lḥaǧa-iw tameqqrant."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Werǧin ḥesbeɣ acḥal n yiswiyen i ḥwaǧeɣ ad d-ssekneɣ, wala ad d-nεawed ad d-sekkreɣ s lxiṛ.",
+      "propuesta": "Werǧin ḥesbeɣ acḥal n tneqqiḍin drus ilaq-iyi iwakken ad ɛeddiɣ, deg umkan ad ɛerḍeɣ ad d-awiɣ taneqqiḍt yelhan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "Werǧin teṭṭef-iyi tazmert deg sex u beddleɣ position.",
+      "propuesta": "Werǧin beddleɣ amek i qqimeɣ deg wassaɣ n tuzzuft acku yeṭṭef-iyi uqraḥ n yiɣallen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 46,
+      "original": "Werǧin beddleɣ isem n contact iwakken ad ferreɣ d anwa.",
+      "propuesta": "Werǧin beddleɣ isem n yiwen deg tilifun-iw iwakken ad t-ffreɣ d anwa."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 47,
+      "original": "Werǧin beddel-iyi-d tizlit i d-yessers yiwen, acku ttwaliɣ-tt d tin yelhan ugar.",
+      "propuesta": "Werǧin beddleɣ ccna i d-yessers yiwen, acku ttwaliɣ win-iw yelha ugar."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "Werǧin beddel-iyi-d tikelt-nni mi d-fkiɣ yiwen deg terbaɛt ur yeqbel ara yid-i.",
+      "propuesta": "Werǧin beddleɣ cwiṭ tikti-w mi d-ufiɣ belli ula d yiwen deg ugraw ur yeqbil ara yid-i."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Werǧin beddel lfoto n umezruy-iw akken ad tt-iẓer yiwen.",
+      "propuesta": "Werǧin beddleɣ tugna n umiḍan-iw s usirem ad tt-iẓer yiwen kan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "Werǧin cancel-iɣ plan d yimdukal-iw iwakken ad xedmeɣ sex d yiwen.",
+      "propuesta": "Werǧin sefsexɣ aɣawas akked yimdukal-iw iwakken ad teṭṭseɣ akked yiwen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "Werǧin ɣenniɣ chansons n One Direction.",
+      "propuesta": "Werǧin ɣenniɣ ccna n One Direction."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 52,
+      "original": "Werǧin i d-cnuɣ yiwet n tezlit s tmuɣli n ugar n uzgen n wawal.",
+      "propuesta": "Werǧin ɣenniɣ yiwen n ccna s wawalen i d-snulfaɣ ugar n uzgen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 53,
+      "original": "Werǧin i d-ssekneɣ kra ur ẓriɣ ara akken ilaq d acu yeḍran.",
+      "propuesta": "Werǧin ferḥeɣ ɣef kra n wayen yeḍran war ma ẓriɣ d acu yeḍran."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Werǧin celebrate-iɣ but ur nelli ara d but.",
+      "propuesta": "Werǧin ferḥeɣ ɣef ubut i yettwaḥesben ur nelli d ubut."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Werǧin i d-ččiɣ d ayen i d-yeǧǧan leḥzen s tidet imi d ayen i yi-yeǧǧan ad d-sssewweɣ.",
+      "propuesta": "Werǧin ččiɣ lmakla diri aṭas deg imensi acku ɛegzeɣ ad ssewweɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 56,
+      "original": "Werǧin sewwiɣ lmakla lliɣ nu.",
+      "propuesta": "Werǧin sewwiɣ lmakla lliɣ ɛaryan."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Werǧin ččiɣ kra i d-yeɣli ɣef lqaεa s uḍris n xemsa sseknan.",
+      "propuesta": "Werǧin ččiɣ kra i d-yeɣlin ɣef lqaɛa s lqanun n semmus n tasinin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "Werǧin ččiɣ s lbaṭel akken ur ilaq ara ad d-sseɣceɣ usegzaw.",
+      "propuesta": "Werǧin ččiɣ srid seg teccuyt iwakken ur ssirideɣ ara aḍebsi."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Werǧin sɛedleɣ parties intimes neɣ ṣṣder-iw d wid n yimdukal-iw.",
+      "propuesta": "Werǧin sɛedleɣ uzuf-iw neɣ idmaren-iw d wid n yimdukal-iw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 63,
+      "original": "Werǧin nemraceɣ d yiwen iwakken ad sedduɣ yiwen n umdan.",
+      "propuesta": "Werǧin xedmeɣ amizwer akked yiwen iwakken ad sɛuɣ yiwen n umdan deg tayri."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "Werǧin kemleɣ collection n stickers neɣ cartes.",
+      "propuesta": "Werǧin jemɛeɣ akk tiqarḍiwin n wurar neɣ tugniwin yettwaḍeqqren ɣer taggara n ugraw-nsent."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "Werǧin ɣriɣ alcool uqbel ad ili leɛmer-iw légal.",
+      "propuesta": "Werǧin uɣeɣ ccrab uqbel ad awḍeɣ leɛmer i as-yefka lqanun."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Werǧin ɣriɣ lḥaǧa seg sex-shop.",
+      "propuesta": "Werǧin uɣeɣ lḥaǧa seg tḥanut n wuraren n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 67,
+      "original": "Werǧin ɣriɣ ugar n 25 g n marijuana s yiwet n tikelt.",
+      "propuesta": "Werǧin uɣeɣ ugar n 25 g n marijuana s yiwet n tikkelt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 68,
+      "original": "Werǧin d-aɣeɣ kra n tneṭṭa n tneṭṭa s lmeɛna ugar n tneṭṭa n tneṭṭa n tewwurt wala n tneṭṭa n tneṭṭa n tneṭṭa.",
+      "propuesta": "Werǧin uɣeɣ leḥwayej n waddal iwakken ad ten-lseɣ deg ubrid ugar n waddal."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Werǧin d-wwleɣ s uḍar n tkeṛṛust nniḍen acku ur ẓriɣ ara amek ara d-awiɣ, dɣa rriɣ-t deg lqaεa mi tt-wwet.",
+      "propuesta": "Werǧin d-ḍefreɣ tomobil-nniḍen acku ur ssineɣ ara abrid, sakin nnejlaɣ mi tt-ǧǧiɣ seg wallen-iw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Werǧin ḥesbeɣ d acḥal n yimdanen i smeɣreɣ neɣ qarbeɣ.",
+      "propuesta": "Werǧin ḥesbeɣ acḥal n yimdanen i sudneɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 73,
+      "original": "Werǧin ḥesbeɣ yiwet n tmeslayt ur d-ssineɣ isem, s ayen i d-yefkan ayen ara d-nini akken ad ẓreɣ anwa i d-yettmeslay.",
+      "propuesta": "Werǧin ḥkiɣ-d taḥkayt war ma nniɣ ismawen, maca fkiɣ-d ayen ilaq iwakken medden akk ad ẓren anwa ɣef i d-ttmeslayeɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Werǧin i d-nniɣ yiwet n temsalt, dɣa ufiɣ-d deg tlemmast-iw belli i tt-id-nniɣ yakan i yiwen n wemdan.",
+      "propuesta": "Werǧin ḥkiɣ-d taḥkayt u fehmeɣ deg tlemmast belli ḥkiɣ-as-tt-id yakan i umdan-nni."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Werǧin i d-kkimeɣ deg unadi, maca mazal-iyi-d unar i yi-d-yefkan ugar n win i d-kkimeɣ.",
+      "propuesta": "Werǧin neqleɣ deg ukayad maca wwiɣ-d taneqqiḍt ddaw n tin n win i ɣer neqleɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 76,
+      "original": "Werǧin i d-ssekneɣ ḥedd, dɣa ufiɣ d nekk i d win ur nelli ara.",
+      "propuesta": "Werǧin seɣteɣ-d tuccḍa n yiwen sakin ufiɣ-d belli d nekk i yeɣleḍen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 77,
+      "original": "Werǧin rriɣ ugar n 10 km deg course.",
+      "propuesta": "Werǧin uzleɣ ugar n 10 km deg umizwer."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 81,
+      "original": "Werǧin i d-kkreɣ d ameslay ur ẓriɣ ara akken ilaq taḥewwa.",
+      "propuesta": "Werǧin ɛaybɣ win ixeddmen d aḥkam deg waddal war ma waliɣ akken ilaq ayen yeḍran."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Werǧin i d-kkreɣ ɣef lxiṛ n ccna n yiwen s lbaṭel n tidet deg yisaruyen-iw.",
+      "propuesta": "Werǧin ɛaybɣ lḥemmal n ccna n yiwen mi teččur tebdart n ccna-w s yir ccna."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "Werǧin i d-kkreɣ d ameslay, dɣa ssutreɣ ɣef yal tinfa.",
+      "propuesta": "Werǧin ɛaybɣ tburjit sakin sutreɣ akk ayen yeḍran s telqayt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "Werǧin i d-rziɣ abrid akken ur d-tuɣ ara yiwen i ẓriɣ.",
+      "propuesta": "Werǧin ɛeddiɣ ɣer tama tayeḍ n ubrid iwakken ur d-temlileɣ ara yiwen i ssneɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 85,
+      "original": "Werǧin kemleɣ résolution n Nouvel An ar taggara.",
+      "propuesta": "Werǧin kemleɣ lɛahd n useggas amaynut ar taggara."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Werǧin stalk-iɣ yiwen u par erreur fkiɣ like i photo taqburt-is.",
+      "propuesta": "Werǧin ɛusseɣ yiwen s tuffra deg Internet u s tuccḍa smenyifeɣ tugna taqburt-is."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 87,
+      "original": "Werǧin ḍrbeɣ derrière n yiwen deg position doggy.",
+      "propuesta": "Werǧin wteɣ aqerqur n yiwen mi xedmeɣ assaɣ n tuzzuft seg deffir."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Werǧin ǧǧiɣ rendez-vous bla ma ruḥeɣ.",
+      "propuesta": "Werǧin ǧǧiɣ timlilit n tayri war ma ruḥeɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Werǧin xedmeɣ rimming.",
+      "propuesta": "Werǧin lleseɣ asekkun n yiwen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 90,
+      "original": "Werǧin fkiɣ i yiwen taferrawt yesɛan numéro téléphone-iw.",
+      "propuesta": "Werǧin fkiɣ i yiwen lkaɣeḍ yesɛan uṭṭun n tilifun-iw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Werǧin i d-uɣaleɣ aṭas n tikli akken ad naf tafekka n umeskan imi ur d-tuɣ ara sin yidura.",
+      "propuesta": "Werǧin zzziɣ d tomobil-iw iwakken ad afeɣ amkan n tmaḍin n tomobil baṭel, war ma xellṣeɣ 280 DA."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Werǧin i d-ssutreɣ ugar n sin yidura, dɣa ṛǧiɣ s tkerḍit ad t-tettuḍ win nniḍen.",
+      "propuesta": "Werǧin sɛiɣ areṭṭal n drus n 280 DA i yiwen u s tuffra ssirmeɣ ad t-yettu."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Werǧin i d-ssekneɣ yiwet n tfaska n tẓawit n lqahwa ɣef tin-nniḍen s tezla i yuεren ad t-id-yeḥseb.",
+      "propuesta": "Werǧin ḍefreɣ yiwet n tmarca n cacao ɣef tayeḍ s waṭas n lebɣi ugar n wayen ilaq."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Werǧin i d-ssekneɣ abrid s tidet n tlelli n tnefri tamaneɣt am akken d taluft n tmurt.",
+      "propuesta": "Werǧin ḥarḅeɣ ɣef tarrayt n usewwi n seksu amzun d taluft n tmurt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 96,
+      "original": "Werǧin ḥebseɣ ad xedmeɣ tajmilt imi d ayen i yi-yeḥzen, i d-yeḥzen s tmagit mi d-uɣaleɣ s axxam.",
+      "propuesta": "Werǧin ḥebseɣ addal acku yeqreḥ-iyi kra, u aqraḥ-nni iruḥ mi d-uɣaleɣ ɣer uxxam."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 97,
+      "original": "Werǧin ǧǧiɣ crotte n uqjun deg ubrid.",
+      "propuesta": "Werǧin ǧǧiɣ ixummuyen n uqjun deg ubrid war ma kkseɣ-ten."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 98,
+      "original": "Werǧin ǧǧiɣ yiwen n yizen ur d-rriɣ ara, acku aṭas aya iεedda, yerna d ayen i yi-yeǧǧan lxisa.",
+      "propuesta": "Werǧin ǧǧiɣ izen war tiririt acku yeɛdda aṭas n wakud yerna ḥecmeɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Werǧin fkiɣ tapert deg tzefrizt aṭas aya armi ugadeɣ ad tt-id-fkeɣ.",
+      "propuesta": "Werǧin ǧǧiɣ yiwet n teqbuct deg tasmadant n lmakla aṭas n wakud armi ugadeɣ ad tt-ldiɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Werǧin ǧǧiɣ yiwet n tkerḍawt neɣ n tneẓruḍ ur tt-id-tesseḥluḍ ara kra n wayyuren imi mazal-it teddu.",
+      "propuesta": "Werǧin ǧǧiɣ kra yerẓan kra n wayyuren war ma seɣtiɣ-t imi «mazal-it ixeddem»."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "Werǧin i d-ddreɣ yiwen uselkim, ۡɣareɣ-t tikelt d urǧin.",
+      "propuesta": "Werǧin d-ssuliɣ asnas deg tilifun, ldiɣ-t yiwet n tikkelt, sakin werǧin sseqdaceɣ-t."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Werǧin lliɣ premier partenaire sexuel n yiwen.",
+      "propuesta": "Werǧin lliɣ d win i yesɛan assaɣ amezwaru n tuzzuft akked yiwen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Werǧin i d-rreɣ sslam ur d-yettwaεeddi ara s tidet ɣur-i.",
+      "propuesta": "Werǧin rriɣ azul i yiwen i d-yeslem i umdan-nniḍen, mačči i nekk."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 105,
+      "original": "Werǧin ṣṣwreɣ dessin n parties intimes ɣef machine à laver.",
+      "propuesta": "Werǧin ṣṣwreɣ uzuf ɣef tomobil ixemǧen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 107,
+      "original": "Werǧin nniɣ isem n umdan-nniḍen deg sex.",
+      "propuesta": "Werǧin nniɣ isem n umdan-nniḍen deg wassaɣ n tuzzuft."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Werǧin nniɣ ur ḥemmleɣ ara azekka n Lmalay, dɣa εawdeɣ ad ṭṭfeɣ timlilit-nni mliḥ.",
+      "propuesta": "Werǧin nniɣ ur ḥemmleɣ ara aseggas amaynut sakin heggiɣ i tmeɣra s lǧehd."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 110,
+      "original": "Werǧin nniɣ-d belli ḥemmleɣ tasaruft acku ur bɣiɣ ara ad d-smektiɣ d yiwen.",
+      "propuesta": "Werǧin nniɣ ḥemmleɣ asaru kan acku ur bɣiɣ ara ad nemennuɣ akked ḥedd."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 111,
+      "original": "Werǧin nniɣ akken i d-yefhem umeddakel-iw imi ur ẓriɣ ara d acu ara d-nniɣ.",
+      "propuesta": "Werǧin nniɣ «akken i d-yessegza umeddukel-iw n tneɣrit» acku ur ẓriɣ ara d acu ara rnuɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 112,
+      "original": "Werǧin nniɣ-d d-uɣaleɣ werǧin d-wwiɣ seg uxxam.",
+      "propuesta": "Werǧin nniɣ «qrib ad awḍeɣ» mi mazal ur d-ffɣeɣ ara seg uxxam."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 113,
+      "original": "Werǧin i d-nniɣ \"azekka ad bduɣ\" ugar n tlata wussan i d-yekkan.",
+      "propuesta": "Werǧin nniɣ «azekka ad bduɣ» ugar n kraḍ n wussan mseḍfaren."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 114,
+      "original": "Werǧin nniɣ-d \"Iεeǧeb-iyi\" ɣef kra ur yi-yeεǧeb ara s tidet.",
+      "propuesta": "Werǧin nniɣ «ur iyi-yeɛni ara» ɣef kra i yi-yeɛnan aṭas."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 115,
+      "original": "Werǧin nniɣ-as-d \"s-tt-id-ssawḍeɣ\" uqbel ad xedmeɣ yiwet n tefratit n yidrimen i d-yeǧǧan leḥzen.",
+      "propuesta": "Werǧin nniɣ «sɛiɣ lḥeqq deg-s» uqbel ad xedmeɣ yiwet n tefrant n yidrimen iɣef ara nedmeɣ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Werǧin nniɣ \"ur d-yefk ara\" imi d ayen i d-yefkan s tidet i d-yefk ad yefk.",
+      "propuesta": "Werǧin nniɣ «ur ssarameɣ ara ad k-ɛaybeɣ, maca...» uqbel ad ɛaybeɣ yiwen."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 117,
+      "original": "Werǧin nniɣ \"d aya i d-tuɣaleɣ azref\" ɣef kra ur d-yeεli ara d azref-iw.",
+      "propuesta": "Werǧin nniɣ «d ɣef waya i xelleṣeɣ taẓribt» ɣef kra ur nesɛi assaɣ d teẓribt-iw."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 118,
+      "original": "Werǧin nniɣ-d \" ayen i d-yeffɣen s tilifun\" mi yella d nekk i d aɣbel.",
+      "propuesta": "Werǧin nniɣ «tilifun diri!» mi yella ugur d nekk i t-id-yettawin."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "yoNuncaFrases",
+      "indice": 119,
+      "original": "Werǧin i d-nniɣ \" ur d-neḥḥesbeɣ ara \" uqbel ad neḥesbeɣ ḥedd.",
+      "propuesta": "Werǧin nniɣ «ur qqar ara d rregmat» uqbel ad regmeɣ yiwen."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    120
   ]
 }
 <!-- AUDIT-END -->
