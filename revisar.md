@@ -238,6 +238,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          180
+        ]
       ]
     }
   },
@@ -17139,11 +17145,711 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "Ni thé kalan tasse benna, i b'a fe a ka ben i ordinateur kura kan walima i private parts kan?",
       "propuesta": "Ni thé konden kopoo benna, i b'a fe a ka ben i ordinateur kura kaŋ walima i fari gundo yoro kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- be bagan jumaa cogo la?",
+      "propuesta": "---- be daafeño jumaa cogo la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "I bena sex ke dessin animé personnage jumaa fe?",
+      "propuesta": "Dessin animé kono moo jumaa i bena same?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "I tun be san joli ni i ka virginity bora, niŋ a kera ni jumaa ye?",
+      "propuesta": "I tun be san joli ni i ye moo same siñaa folo, ni jumaa ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "I be jumaa stalker ka ca ka teme bee kan?",
+      "propuesta": "I be jumaa ka profil juubee tuma bee Internet kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "I ye i yere photo farikolo bolen ci kaban wa?",
+      "propuesta": "I ye i yere foto farikolo bolen ci kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "I ye plan à trois ke kaban wa? Ni ayi, min: o be se ka i deme ka kiliŋ ke",
+      "propuesta": "I ye sameroo ke moo saba la kaban wa? Ni ayi, min: o be se ka i deme ka kiliŋ ke."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "U ye i siri sinoo yoro la kaban wa?",
+      "propuesta": "U ye i siri laaraŋo kaŋ kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "I ye moo caman sumbu party kiliŋ kono kaban wa?",
+      "propuesta": "I ye moo siyaama sumbu su kiliŋ kono kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Toola jumaa i bena di i private parts ma?",
+      "propuesta": "Toola jumaa i bena di i fari gundo yoro ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "I hakili la, ---- ka cogo di sinoo yoro la?",
+      "propuesta": "I hakili la, ---- ka cogo di laaraŋo kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "I ka sex labanlu kera cogo di?",
+      "propuesta": "I ka sameroo labanlu kera cogo di?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "I ye sex ke ni moo joli ye?",
+      "propuesta": "I ye moo joli same?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "I tun be san joli i ka sex foloo tuma?",
+      "propuesta": "I tun be san joli i ka sameroo foloo tuma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "I bena sex ke celebrity jumaa fe?",
+      "propuesta": "Moo loŋnen jumaa i bena same?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "I ka sex ñuma bee kera ni jumaa ye? A lakali!",
+      "propuesta": "I ka sameroo ñuma bee kera ni jumaa ye? A lakali!"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Ali be marathon boli: jumaa be se foloo, jumaa be a nyenama bo, niŋ jumaa be tricher?",
+      "propuesta": "Ali be marathon boli: jumaa be se foloo, jumaa be a fooroolu bo ni a taata teli, ni jumaa be fan ke?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Yoro kabakoma jumaa na i ye sex ke?",
+      "propuesta": "Yoro kabakoma jumaa na i ye sameroo ke?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Sex position kabakoma jumaa i ye essayer?",
+      "propuesta": "Same cogo kabakoma jumaa i ye ke?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "Sex position jumaa ka di i ye ka teme bee kan? A jira!",
+      "propuesta": "Same cogo jumaa ka di i ye ka teme bee kan? A jira!"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Yoro gelen bee jumaa na i ka kan ka boli ke?",
+      "propuesta": "Yoro gelen bee jumaa na i ka kan ka i buu?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Yoro gelen bee jumaa na i ye sex ke?",
+      "propuesta": "Yoro gelen bee jumaa na i ye sameroo ke?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Feŋ nogolen bee jumaa i ye ke sinoo yoro la?",
+      "propuesta": "Feŋ nogolen bee jumaa i ye ke laaraŋo kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "I ka date jugu bee jumaa ye? Mun na?",
+      "propuesta": "I ka beŋoo kanuya la min ka jugu bee, wo jumaa ye? Mun na?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "I ye i yɛrɛ minɛ siɲɛ laban min na, o kɛra tuma jumɛn?",
+      "propuesta": "I ye masturbation ke siñaa laban min na, o kera waati jumaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "I ye sex ke labaŋ waati jumaa?",
+      "propuesta": "I ye sameroo ke labaŋ waati jumaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "I be wari joli soto?",
+      "propuesta": "I be kodoo joli soto baara la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "I ye waati jan bee joli ke sex te kabini i ka foloo?",
+      "propuesta": "I ye waati jan bee joli ke sameroo te kabini i ka foloo?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Lakali doo ke min kera i la tiñe na… walima a ma ke. Moo toolu ka loŋ i be ngalon fo wa. Ni u donna, i be min!",
+      "propuesta": "Lakali doo ke min kera i la tiñe na… walima a ma ke. Tuloŋkeelaalu ka loŋ ko i be ngalon fo walima tiñe. Ni u donna, i be min!"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "I ka sex labaŋ lakali an ye",
+      "propuesta": "I ka sameroo labaŋ lakali an ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "10 kan, note joli i bena di i yere ma sinoo yoro la?",
+      "propuesta": "Folo 1 fo 10 kan, note joli i bena di i yere ma sameroo la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Tuloŋkeelaa jumaa ni i bena sex ke, jumaa ni i bena furu, niŋ jumaa i bena faga? Fo walima minni saba min",
+      "propuesta": "Tuloŋkeelaa jumaa i bena same, jumaa ni i bena furu, niŋ jumaa i bena faga? Fo walima minni saba min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "I ka sex foloo kera min?",
+      "propuesta": "I ka sameroo foloo kera min?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Group bena ñininkali doo ke i ma. I ka kan ka tiñe fo bee la walima minni fila min",
+      "propuesta": "Tuloŋkeelaalu bena ñininkali doo ke i ma. I ka kan ka tiñe bee fo walima minni fila min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Bonya be compte ke tiñe na wa? Mun na?",
+      "propuesta": "Bonya be nafaa don tiñe na wa? Mun na?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Drogue minnu i ye essayer kaban, u bee too fo. Ni i ma feŋ si fo, min!",
+      "propuesta": "Drogue minnu i ye ta kaban, u bee too fo. Ni i ma feŋ si fo, min!"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "I be son ka plan à trois ke ni moo fila minnu be yan wa?",
+      "propuesta": "I be son ka sameroo ke moo saba la ni moo fila minnu be yan wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "I ye boli ke yoro were la toilet ma ke kaban wa? Min?",
+      "propuesta": "I ye i buu yoro were la min te kabinee ye kaban wa? Min?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "I ye anus yalayala walima moo ye i ta yalayala kaban wa?",
+      "propuesta": "I ye moo doo juudaa new walima moo ye i ta new kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "I ye tricher examen na kaban wa?",
+      "propuesta": "I ye fan ke examen na kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "I ye i baalu sex mankan men walima u ye sex keli ye kaban wa?",
+      "propuesta": "I ye i baa ni i faa men walima u je u be same la kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "I ye feŋ doo ke min i nimisara a la ni i saouler tun don wa?",
+      "propuesta": "I ye feŋ doo ke min i nimisara a la ni i caakiriŋ tun don wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "I ye infidèle ke kaban wa? Ni jumaa ye?",
+      "propuesta": "I ye i kanuntee janfaa kaban wa? Ni jumaa ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "I ye phone sex ke kaban wa? Ni haa, a lakali. Ni hani, min!",
+      "propuesta": "I ye sameroo ke telefonoo kaŋ kaban wa? Ni owo, a lakali. Ni ayi, min!"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "I ye sex ke ni moo min sexe be i sexe kiliŋ ye kaban wa?",
+      "propuesta": "I ye moo min sexe be i sexe kiliŋ ye same kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "I ye sex ke ni moo doo min be yan kaban wa?",
+      "propuesta": "I ye moo doo min be yan same kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "I ye sex ke i baalu ka sinoo yoro la kaban wa?",
+      "propuesta": "I ye sameroo ke i baa ni i faa ka laaraŋo kaŋ kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "I ye sex ke i beau-parentlu ka sinoo yoro la kaban wa?",
+      "propuesta": "I ye sameroo ke i bitankewo ni i bitanmusoo ka laaraŋo kaŋ kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "I ye sex ke siñaa fila ka teme o dogokun temenen kono wa?",
+      "propuesta": "I ye sameroo ke siñaa fila ka teme dogokun temenen kono wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "I ye sex ke yoro public la kaban wa?",
+      "propuesta": "I ye sameroo ke jama ñaa na kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Moo doo be yan min ni i bena sex ke wa?",
+      "propuesta": "Moo doo be yan min i bena same wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "I ye moo doo sen sucer kaban wa?",
+      "propuesta": "I ye moo doo siŋolu boosi kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Zombielu be na an kan: jumaa ka bunker be yen, jumaa be sa foloo, niŋ jumaa be sex ke zombie fe?",
+      "propuesta": "Zombielu be na an kan: jumaa ka bunker be yen, jumaa be sa foloo, niŋ jumaa be zombie same?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "I be wari sara ka sex ke ni moo doo min be yan wa? Joli? Ni jumaa ye?",
+      "propuesta": "I be kodoo sara ka moo doo min be yan same wa? Joli? Ni jumaa ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "I bena i partner yafa ni a ye i tromper i teri ñuma fe wa?",
+      "propuesta": "I bena i kanuntee yafa ni a ye i janfaa ni i teri ñuma ye wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Sex baarakeli jumaa i hakili la i tena essayer abada?",
+      "propuesta": "Sameroo sugu jumaa i hakili la i tena ke abada?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Pseudo jumaa i b'a fe ka soto ni i tun ye porno star ye?",
+      "propuesta": "Toola jumaa i b'a fe ka soto ni i tun ye porno acteur loŋnen ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Feŋ courageux bee jumaa i ye ke party la?",
+      "propuesta": "Feŋ fatiŋo belebele jumaa i ye ke feeto la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Feŋ maloya bee jumaa i ye ke ni i saouler tun don?",
+      "propuesta": "Feŋ maloya bee jumaa i ye ke ni i caakiriŋ tun don?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Ñinini kabakoma bee jumaa u ye ke i ma sinoo yoro la?",
+      "propuesta": "Ñinini kabakoma bee jumaa u ye ke i ma laaraŋo kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Feŋ maloya bee jumaa kera i la sex tuma?",
+      "propuesta": "Feŋ maloya bee jumaa kera i la same tuma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Ni i ye loto gagner, feŋ foloo jumaa i bena ke?",
+      "propuesta": "Ni i ye loteriwo se, feŋ foloo jumaa i bena ke?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Mun be i exciter ka teme bee kan?",
+      "propuesta": "Mun be i la same hawa wuli ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "I bena mun ke ni i donna ko i boss b'a fe i?",
+      "propuesta": "I bena mun ke ni i ye a loŋ ko i kuntii ka i fe?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "I bena mun ke ni i donna ko i ñefe sigiñogon be i espionner su bee?",
+      "propuesta": "I bena mun ke ni i ye a loŋ ko i ñefe sigiñogon be i juubee dogo la su bee?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "I bena mun ke ni i ye i ba ye club la?",
+      "propuesta": "I bena mun ke ni i ye i baa je disco la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "I bena mun ke ni i ye nude doo ci i classe walima baara group kono filili la niŋ i te se ka a bo?",
+      "propuesta": "I bena mun ke ni i ye i yere foto farikolo bolen ci i classe walima baara group kono filili la niŋ i te se ka a bo?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "I bena mun ke ni i be i sinoo yoro la su fe ka moo men a be i wara son?",
+      "propuesta": "I bena mun ke ni i be i laaraŋo kaŋ su fe ka moo men a be i wara son?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "I bena mun ke ni i balimake walima balimamuso partner daminena ka i draguer?",
+      "propuesta": "I bena mun ke ni i balimake walima balimamuso kanuntee lafita ka i kanu?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "I bena mun ke ni i ye i bama kiliŋ soto a be too kiliŋ tromper?",
+      "propuesta": "I bena mun ke ni i ye i baa walima i faa soto a be toowo janfaa la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "I bena mun ke ni moo doo be i faire chanter ka fo ko a bena i gundo belebele fo ni i ma wari belebele di a ma?",
+      "propuesta": "I bena mun ke ni moo doo be i silandi ko a bena i gundo belebele fo ni i ma 330.000 GMD / 60.000.000 GNF di a ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "I bena mun ke ni i donna ko i ye sex ke ni i cousin walima cousine janya doo ye i ma a loŋ?",
+      "propuesta": "I bena mun ke ni i ye a loŋ ko i ye i ni i cousin walima cousine janya doo same i ma a loŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "I bena mun ke ni u ye wari belebele di i ma walasa i ka strip-tease ke moo 100 ñaa na?",
+      "propuesta": "I bena mun ke ni u ye 165.000 GMD / 30.000.000 GNF di i ma walasa i ka strip-tease ke moo 100 ñaa na?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "I bena mun ke ni i partner y'a ñini i fe i ka a too tatouer?",
+      "propuesta": "I bena mun ke ni i kanuntee y'a ñini i fe i ka a too tatouer?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "I bena mun ke ni i ye beau-parentlu toilet datugu i taa foloo la?",
+      "propuesta": "I bena mun ke ni i ye i bitankewo ni bitanmusoo ka kabinee datugu i taa foloo la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "I farikolo fan jumaa be i exciter ka teme bee kan?",
+      "propuesta": "I farikolo fan jumaa be i la same hawa wuli ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "I hakili ye mun ye plan à trois kan?",
+      "propuesta": "I hakili ye mun ye sameroo moo saba kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Mun i ka di moo ka fo i ma sinoo yoro la?",
+      "propuesta": "Mun i ka di moo ka fo i ma laaraŋo kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Tulonkelalu kono, i hakili la jumaa ta ka bon ka teme bee kan, jumaa ta ka misen, niŋ jumaa ta ka nyagami?",
+      "propuesta": "Tulonkelalu kono, i hakili la jumaa la jakaroo ka bon ka teme bee kan, jumaa ta ka misen, niŋ jumaa ta ka nyagami?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Group kono jumaa ye hakilitigi bee ye, jumaa ka joli bee, niŋ jumaa ka nege bee?",
+      "propuesta": "Tuloŋkeelaalu kono jumaa ye hakilitigi ye, jumaa ñaa ka di bee ti, niŋ jumaa ka jelendimaa bee ti?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "I bena i partner bila nafoloba koson wa?",
+      "propuesta": "I bena i kanuntee bila 33.000.000 GMD / 6.000.000.000 GNF koson wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Ni i be se ka feŋ o feŋ fo i boss ma ni kolosi te, i bena mun fo?",
+      "propuesta": "Ni i be se ka feŋ o feŋ fo i kuntii ma ni kolosi te, i bena mun fo?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Ni i be se ka sex ke celebrity o celebrity fe, jumaa i bena sugandi?",
+      "propuesta": "Ni i be se ka moo loŋnen o moo loŋnen same, jumaa i bena sugandi?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Ni i tun ye i kiliŋ ye kungo dingira kan tile saba, tuloŋkeelaa jumaa i bena ta?",
+      "propuesta": "Ni i tun ye i kiliŋ ye jooyee kaŋ tile saba, tuloŋkeelaa jumaa i bena ta?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Ni i ka kan ka tuloŋkeelaa doo téton yalayala, jumaa i bena sugandi?",
+      "propuesta": "Ni i ka kan ka tuloŋkeelaa doo téton new, jumaa i bena sugandi?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Ni i ka kan ka sex ke tulonkelalu kono moo doo fe, jumaa i bena sugandi niŋ mun na?",
+      "propuesta": "Ni i ka kan ka tulonkelalu kono moo doo same, jumaa i bena sugandi niŋ mun na?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ni balle kiliŋ be i bolo i ye moo min sumbu bee koson, sisan i be se ka mun san ni olu ye?",
+      "propuesta": "Ni 33 GMD / 6.000 GNF be i bulu i ye moo min sumbu bee koson, sisan i be se ka mun san ni olu ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "I bena cafard doo dun wari koson wa? Wari joli tiñe na?",
+      "propuesta": "I bena cafard doo domo 9.900 GMD / 1.800.000 GNF koson wa? Kodoo joli tiñe na?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "I ka di moo ka i ta koola sex tuma wa?",
+      "propuesta": "I ka di moo ka same i juudaa fe wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Moo doo ye tufe i kan sex tuma walima i ye tufe moo doo kan kaban wa?",
+      "propuesta": "Moo doo ye tufe i kaŋ same tuma walima i ye tufe moo doo kaŋ kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "I ye feŋ doo don i anus kono kaban wa?",
+      "propuesta": "I ye feŋ doo don i juudaa kono kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "I ye masturbation ke ni i ex photo ye kaban wa?",
+      "propuesta": "I ye masturbation ke ni i ex foto ye kaban wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "A be i toro ni i partner ye porno acteur walima actrice ye wa?",
+      "propuesta": "A be i toro ni i kanuntee ye porno acteur walima actrice ye wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "I be i bolo ko tuma bee ni i bora toilet la wa?",
+      "propuesta": "I be i bulolu ko tuma bee janniŋ i be bo kabinee to wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "I be pisser douche kono wa?",
+      "propuesta": "I be suwo ke i ko tuma wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Sex keli jama ñaa na hakili be i exciter wa?",
+      "propuesta": "Sameroo ke jama ñaa na be i la same hawa wuli wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "I be son ka ---- ñaa tatouer i fari la wari belebele koson wa?",
+      "propuesta": "I be son ka ---- ñadaa tatouer i fari la 1.650.000 GMD / 300.000.000 GNF koson wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "I bena moo min i ma loŋ sperme yelen wari koson wa? Joli tiñe na?",
+      "propuesta": "I bena moo min i ma loŋ ka maniyo kunuŋ 16.500 GMD / 3.000.000 GNF koson wa? Joli tiñe na?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "I bena sex ke i teri doo partner fe wa?",
+      "propuesta": "I bena i teri doo kanuntee same wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "I bena sex ke ni moo min sexe be i sexe kiliŋ ye wa?",
+      "propuesta": "I bena moo min sexe be i sexe kiliŋ ye same wa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Ali be taa party la: jumaa be sinoo foloo, jumaa be ban coma éthylique la, niŋ jumaa be sex ke party kuntigi fe?",
+      "propuesta": "Ali be taa feeto la: jumaa be sinoo foloo, jumaa be ban coma éthylique la, niŋ jumaa be feeto kuntigi same?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
