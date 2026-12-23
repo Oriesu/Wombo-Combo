@@ -200,6 +200,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
       ]
     }
   },
@@ -3962,11 +3968,235 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "계획에 없던 임신을 할 것 같은 사람은?",
       "propuesta": "계획에 없던 임신을 하거나 상대를 임신시킬 것 같은 사람은?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 6,
+      "original": "1년 내내 매일 죽 먹기 vs 3개월 동안 매일 새끼발가락 찧기?",
+      "propuesta": "1년 내내 매일 죽 먹기 vs 3개월 동안 매일 가구에 새끼발가락 찧기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "애인이 안 바람펴도 항상 의심하기 vs 실제로 바람피지만 평생 모르게 살기?",
+      "propuesta": "애인이 바람을 안 피워도 항상 의심하기 vs 실제로 바람을 피우지만 모르고 살기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "부모님이 매주 10명 넘는 오르지에 참가한다는 걸 알기 vs BDSM을 즐긴다는 걸 알기?",
+      "propuesta": "부모님이 주말마다 10명 넘게 모이는 집단 섹스를 주최한다는 걸 알기 vs BDSM을 즐긴다는 걸 알기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "100만 위안 받기 vs 베프가 2,000만 위안 받기?",
+      "propuesta": "35만 위안 받기 vs 베프가 700만 위안 받기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 38,
+      "original": "포도알 크기로 오줌 누기 vs 파인애플 크기로 똥 싸기?",
+      "propuesta": "오줌으로 포도알 내보내기 vs 파인애플을 똥으로 내보내기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "마약 소굴에서 주사기 밟기 vs 점거된 폐건물에서 일주일 살기?",
+      "propuesta": "크랙 더미에 놓인 주사기를 밟기 vs 무단으로 점거된 집에서 일주일 살기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "10분 안에 8시간을 자고 일어나서 \"나는 토스터야!\"라고 외치며 일어나시겠습니까? 30분 동안 쉬지 않고 잠을 자지 않아도 되지만 매일 2시간 동안 마네킹처럼 가만히 누워 있어야 합니까?",
+      "propuesta": "10분 만에 8시간 동안 잔 효과를 보지만 깰 때마다 30분 동안 ‘난 토스터야!’라고 소리치기 vs 잠이 전혀 필요 없지만 매일 2시간씩 마네킹처럼 꼼짝 않고 있기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "원할 때마다 투명화될 수 있지만 옷은 여전히 ​​보이거나, 벽을 통과할 수 있지만 그렇게 하면 경보가 울리나요?",
+      "propuesta": "언제든 투명인간이 될 수 있지만 옷은 그대로 보이기 vs 벽을 통과할 수 있지만 그때마다 경보가 울리기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "하루에 한 번 5분씩 시간을 되돌릴 수 있는데 닭이 24시간 동안 쫓아다니거나, 하루에 5분씩 시간을 멈출 수 있는데 머리카락이 완전히 벗겨진 채로 있는 것?",
+      "propuesta": "하루 한 번 5분 전으로 돌아갈 수 있지만 그 뒤 24시간 동안 닭이 쫓아오기 vs 하루 5분씩 시간을 멈출 수 있지만 그때마다 온몸의 털이 다 빠지기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "날 수 있지만 사람이 걷는 속도로만 움직일 수 있다는 것, 아니면 순간이동이 가능하지만 항상 닭 옷을 입고 나타난다는 것?",
+      "propuesta": "날 수 있지만 걷는 속도로만 날기 vs 순간이동할 수 있지만 항상 닭 복장으로 나타나기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "방에 들어갈 때마다 서커스 음악이 흘러나오고, 떠날 때마다 참석한 모든 사람들이 안도의 박수를 보낸다고요?",
+      "propuesta": "방에 들어갈 때마다 서커스 음악 나오기 vs 방에서 나올 때마다 사람들이 안도하며 박수 치기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "재채기를 할 때마다 바지가 흘러내린다거나 하품을 할 때마다 염소처럼 비명을 지른다고?",
+      "propuesta": "재채기할 때마다 바지가 벗겨지기 vs 하품할 때마다 염소처럼 소리 지르기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "중국 축구대표팀이 골 넣을 때마다 가장 가까운 사람이 세게 한 대 때리기 vs 메시가 프랑스 태생이고 프랑스가 2022 월드컵 우승한 세계에서 살기?",
+      "propuesta": "중국 축구대표팀이 골을 넣을 때마다 가장 가까운 사람에게 세게 한 대 맞기 vs 류샹이 미국에서 태어나 미국 대표로 2004년 올림픽 금메달을 딴 세계에서 살기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "상사가 화장실 갈 때마다 따라가 대화하기 vs 스모선수 경기 후 기저귀 갈아주는 직업?",
+      "propuesta": "상사가 화장실 갈 때마다 따라가 대화해 주기 vs 상사가 스모 경기 끝날 때마다 기저귀 갈아주는 걸 직업으로 삼기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 71,
+      "original": "모두가 널 바보라고 생각하기 vs 모두가 널 침대에서 못한다고 생각하기?",
+      "propuesta": "네가 바보라는 소문 퍼지기 vs 침대에서 못한다는 소문 퍼지기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "루브르에서 네 연애·성생활 전체를 전시하기 vs 쓰레기차에서 한 달 자기?",
+      "propuesta": "중국미술관에서 네 연애 이력 전체를 전시하기 vs 쓰레기차에서 한 달 자기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "상어한테 공격받는데 수영장 튜브만 무기이기 vs 곰한테 공격받는데 물풍선만 있기?",
+      "propuesta": "상어한테 공격받는데 수영용 폼 막대만으로 방어하기 vs 곰한테 공격받는데 물풍선으로만 방어하기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "어린 아이들이 모두 당신을 가리키며 울기 시작하거나, 나이 많은 사람들이 당신을 돈을 빚진 사람으로 오해하는 것인가요?",
+      "propuesta": "모든 어린애가 널 가리키며 울기 vs 모든 노인이 널 자기한테 돈 빌린 사람으로 착각하기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 88,
+      "original": "애인이 동성에게 너를 버리기 vs 이성에게 너를 버리기?",
+      "propuesta": "애인이 동성을 만나려고 널 떠나기 vs 이성을 만나려고 널 떠나기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "애인이 사랑하는 애인 한 명 두기 vs 사랑은 안 하지만 수많은 애인 두기?",
+      "propuesta": "애인에게 진심으로 사랑하는 내연 상대가 한 명 있기 vs 사랑하지 않는 내연 상대가 엄청 많이 있기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "하루에 세 번씩 자신의 그림자가 당신을 죽이려고 하거나 고환 염전을 겪게 하시겠습니까?",
+      "propuesta": "네 그림자가 하루에 세 번씩 널 죽이려고 하기 vs 고환이 꼬이기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 95,
+      "original": "애인 가족 중 한 명이 널 죽도록 싫어하기 vs 너한테 성적으로 너무 끌려 티를 팍팍 내기?",
+      "propuesta": "장인·장모나 시부모 중 한 명이 널 죽도록 싫어하기 vs 너한테 성적으로 끌려 티를 팍팍 내기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "별로 매력 없지만 깔끔하고 차 있는 이웃과 데이트하기 vs 환승 여러 번 해서 인생의 사랑 만나러 가기?",
+      "propuesta": "별로 매력 없지만 샤워도 하고 차도 있는 이웃과 데이트하기 vs 버스 두 번, 지하철, 기차를 타고 인생의 사랑을 만나러 가기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 101,
+      "original": "감옥 6개월 vs 같은 성별 간수가 너와 섹스해주고 당일 석방?",
+      "propuesta": "감옥에서 6개월 보내기 vs 동성인 교도관과 섹스하고 당일 석방되기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 105,
+      "original": "착한 백만장자의 하인 되기 vs 완전 쓰레기의 연인 되기?",
+      "propuesta": "착한 백만장자의 노예 되기 vs 완전 쓰레기의 연인 되기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 106,
+      "original": "진짜 불운하지만 아무도 모르기 vs 실제론 아닌데 모두가 네가 불운하다고 믿기?",
+      "propuesta": "남에게 불운을 부르는 사람인데 아무도 모르기 vs 실제론 아닌데 모두가 네가 불운을 부른다고 믿기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 124,
+      "original": "성기에 문신 vs 전 애인 이름 문신?",
+      "propuesta": "자지 그림 문신하기 vs 전 애인 이름 문신하기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "꾸며낸 속담으로만 소통해야 하나요, 아니면 모든 대화가 터무니없는 교훈으로 끝나야 하나요?",
+      "propuesta": "지어낸 속담으로만 대화하기 vs 모든 대화를 터무니없는 교훈으로 끝내기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "항상 따뜻한 베개를 베고 자야 하거나 비누칠을 하는 동안 모욕을 주는 샤워 헤드로 샤워해야 합니까?",
+      "propuesta": "항상 따뜻한 베개를 베고 자기 vs 비누칠할 때마다 샤워기가 널 모욕하기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "면접 때마다 공룡 의상을 입어야 하거나 광대 복장을 하고 결혼식에 참석해야 합니까?",
+      "propuesta": "모든 면접에 공룡 복장으로 가기 vs 모든 결혼식에 광대 복장으로 가기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "거대한 벌레가 달처럼 항상 주위를 돌기 vs 외출할 때마다 말 항문에서 열쇠 꺼내기?",
+      "propuesta": "큰 호박벌이 달처럼 항상 네 주위를 돌기 vs 외출할 때마다 말 항문에서 집 열쇠 꺼내기?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "preferencias",
+      "indice": 139,
+      "original": "얼굴은 별로인데 몸은 완벽 vs 얼굴은 완벽인데 몸은 별로?",
+      "propuesta": "얼굴은 엉덩이처럼 못생겼지만 몸매는 완벽하기 vs 얼굴은 완벽하지만 몸매는 엉망인 상태로 살기?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "preferencias",
+    "verdades",
     0
   ]
 }
