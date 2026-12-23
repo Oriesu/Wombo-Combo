@@ -543,7 +543,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 227,
       "original": "Πες 3 αντιδράσεις αν ο/η σύντροφός σου σου κάνει δώρο strap-on.",
-      "propuesta": "Πες 3 αντιδράσεις αν ο ή η σύντροφός σου σού κάνει δώρο έναν δονητή ή ψεύτικο πέος με ζώνη."
+      "propuesta": "Πες 3 αντιδράσεις αν ο ή η σύντροφός σου σού κάνει δώρο ένα ψεύτικο πέος με ζώνη."
     },
     {
       "ruta": "ios/game_data_el.json",
@@ -1831,7 +1831,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 215,
       "original": "Βγάλε την μπλούζα σου για μία σειρά σου.",
-      "propuesta": "Βγάλε την μπλούζα σου για έναν γύρο σου."
+      "propuesta": "Βγάλε την μπλούζα σου μέχρι να ξανάρθει η σειρά σου."
     },
     {
       "ruta": "ios/game_data_el.json",
@@ -2468,7 +2468,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 225,
       "original": "Ποτέ δεν έχω κάνει ή δεχτεί titjob.",
-      "propuesta": "Ποτέ δεν έχω κάνει ή δεχτεί σεξουαλική διέγερση με το στήθος."
+      "propuesta": "Ποτέ δεν έχω κάνει ή δεχτεί σεξ ανάμεσα στα στήθη."
     },
     {
       "ruta": "ios/game_data_el.json",
@@ -2979,7 +2979,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 516,
       "original": "Ποτέ δεν έχω την πέσει σε κάποιον για πλάκα και τελικά να πάει καλύτερα απ’ όσο περίμενα.",
-      "propuesta": "Ποτέ δεν έχω πέσει σε κάποιον για πλάκα και τελικά τα έχω πάει καλύτερα απ’ όσο περίμενα."
+      "propuesta": "Ποτέ δεν έχω την πέσει σε κάποιον για πλάκα και στο τέλος τα έχω πάει καλύτερα απ’ όσο περίμενα."
     },
     {
       "ruta": "ios/game_data_el.json",
@@ -3329,7 +3329,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorSimilares",
       "indice": 205,
       "original": "Φρυγανιά",
-      "propuesta": "Ψημένο ψωμί"
+      "propuesta": "Φρυγανισμένο ψωμί"
     },
     {
       "ruta": "ios/game_data_el.json",
@@ -3784,7 +3784,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "challenges123",
       "indice": 227,
       "original": "Πες 3 αντιδράσεις αν ο/η σύντροφός σου σου κάνει δώρο strap-on.",
-      "propuesta": "Πες 3 αντιδράσεις αν ο ή η σύντροφός σου σού κάνει δώρο έναν δονητή ή ψεύτικο πέος με ζώνη."
+      "propuesta": "Πες 3 αντιδράσεις αν ο ή η σύντροφός σου σού κάνει δώρο ένα ψεύτικο πέος με ζώνη."
     },
     {
       "ruta": "non_ios/game_data_el.json",
@@ -5128,7 +5128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "retos",
       "indice": 230,
       "original": "Βγάλε τον κώλο σου για 30 δευτερόλεπτα ώστε η παρέα να αποφασίσει αν είναι καλός. Αν πει όχι, πιες 2 γουλιές· αν πει ναι, 3.",
-      "propuesta": "Στήσου με τον κώλο προς τα έξω για 30 δευτερόλεπτα ώστε η παρέα να ψηφίσει αν έχεις κορμάρα στα οπίσθια. Αν ψηφίσει όχι, πιες 2 γουλιές· αν ναι, πιες 3."
+      "propuesta": "Στήσου με τον κώλο προς τα έξω για 30 δευτερόλεπτα ώστε η παρέα να ψηφίσει αν έχεις ωραίο κώλο. Αν ψηφίσει όχι, πιες 2 γουλιές· αν ναι, πιες 3."
     },
     {
       "ruta": "non_ios/game_data_el.json",
@@ -5856,7 +5856,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 225,
       "original": "Ποτέ δεν έχω κάνει ή δεχτεί titjob.",
-      "propuesta": "Ποτέ δεν έχω κάνει ή δεχτεί σεξουαλική διέγερση με το στήθος."
+      "propuesta": "Ποτέ δεν έχω κάνει ή δεχτεί σεξ ανάμεσα στα στήθη."
     },
     {
       "ruta": "non_ios/game_data_el.json",
@@ -6374,7 +6374,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "yoNuncaFrases",
       "indice": 516,
       "original": "Ποτέ δεν έχω την πέσει σε κάποιον για πλάκα και τελικά να πάει καλύτερα απ’ όσο περίμενα.",
-      "propuesta": "Ποτέ δεν έχω πέσει σε κάποιον για πλάκα και τελικά τα έχω πάει καλύτερα απ’ όσο περίμενα."
+      "propuesta": "Ποτέ δεν έχω την πέσει σε κάποιον για πλάκα και στο τέλος τα έχω πάει καλύτερα απ’ όσο περίμενα."
     },
     {
       "ruta": "non_ios/game_data_el.json",
@@ -6724,7 +6724,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "lista": "impostorSimilares",
       "indice": 205,
       "original": "Φρυγανιά",
-      "propuesta": "Ψημένο ψωμί"
+      "propuesta": "Φρυγανισμένο ψωμί"
     },
     {
       "ruta": "non_ios/game_data_el.json",
@@ -6760,6 +6760,510 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 271,
       "original": "Οδοντωτός σιδηρόδρομος",
       "propuesta": "Κεκλιμένος σιδηρόδρομος"
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Ποτέ δεν έχω ψωνίσει σε sex shop.",
+      "propuesta": "Ποτέ δεν έχω ψωνίσει σε κατάστημα ερωτικών ειδών."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Πες 3 πράγματα που θα αγόραζες από sex shop.",
+      "propuesta": "Πες 3 πράγματα που θα αγόραζες από κατάστημα ερωτικών ειδών."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "Ποτέ δεν έχω ψωνίσει σε sex shop.",
+      "propuesta": "Ποτέ δεν έχω ψωνίσει σε κατάστημα ερωτικών ειδών."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 23,
+      "original": "Πες 3 πράγματα που θα αγόραζες από sex shop.",
+      "propuesta": "Πες 3 πράγματα που θα αγόραζες από κατάστημα ερωτικών ειδών."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "non_ios/game_data_el.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για ****",
+      "propuesta": "Κάθε ομάδα διαλέγει έναν εκπρόσωπο για τη δοκιμασία ****."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "Στείλε selfie στον/στην πρώην σου.",
+      "propuesta": "Στείλε μια φωτογραφία του εαυτού σου στον/στην πρώην σου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "retos",
+      "indice": 152,
+      "original": "Βγάλε selfie με το πιο παράξενο αντικείμενο που θα βρεις και στείλ’ τη στη μάνα σου.",
+      "propuesta": "Βγάλε μια φωτογραφία του εαυτού σου με το πιο παράξενο αντικείμενο που θα βρεις και στείλ’ τη στη μάνα σου."
     }
   ],
   "siguiente": null
