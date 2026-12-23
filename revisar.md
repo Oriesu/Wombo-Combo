@@ -162,6 +162,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {
@@ -211,6 +223,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         [
           0,
           720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
         ]
       ]
     }
@@ -9672,11 +9696,8411 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "ខ្ញុំមិនប្រើ បណ្ដាញសង្គម ដើម្បីអួតដំណើរកម្សាន្តរបស់ខ្ញុំជាទម្លាប់ទេ។",
       "propuesta": "ខ្ញុំមិនដែលប្រើបណ្ដាញសង្គមដើម្បីអួតដំណើរកម្សាន្តរបស់ខ្ញុំទេ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ផ្ទះ",
+      "propuesta": "ឃ្មុំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "បង្អួច",
+      "propuesta": "អាវធំរដូវត្រជាក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "តុ",
+      "propuesta": "ច្រាំងថ្មចោត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "គ្រែ",
+      "propuesta": "អាកក័រដេអុង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "កែវ",
+      "propuesta": "តារាសម្តែង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "ស្លាបព្រា",
+      "propuesta": "គំនូរពណ៌ទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "កាំបិត",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "ដប",
+      "propuesta": "ទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "បង្គន់",
+      "propuesta": "ឥន្ទ្រី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "សាប៊ូ",
+      "propuesta": "ខ្ទឹមស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "ច្រាសដុសធ្មេញ",
+      "propuesta": "កម្រាលព្រំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "ស្បែកជើង",
+      "propuesta": "កម្មវិធីទូរស័ព្ទ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "អាវ",
+      "propuesta": "កំប្រុក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "មួក",
+      "propuesta": "ពិណ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "ក្រដាស",
+      "propuesta": "ស្ថាបត្យករ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "សៀវភៅ",
+      "propuesta": "ជួរថ្មប៉ប្រះទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "កុំព្យូទ័រ",
+      "propuesta": "បាយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "ទូរទស្សន៍",
+      "propuesta": "ម៉ាស៊ីនបូមធូលី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "នាឡិកា",
+      "propuesta": "អវកាសយានិក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "រូបភាព",
+      "propuesta": "តារាវិទូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ឆ្មា",
+      "propuesta": "អត្តពលកម្ម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "គោ",
+      "propuesta": "អាតូម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "ដំរី",
+      "propuesta": "កាសស្តាប់ត្រចៀក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "តោ",
+      "propuesta": "ឡានក្រុង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "ទន្សាយ",
+      "propuesta": "បក្សីអូទ្រីស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "ពស់",
+      "propuesta": "យន្តហោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ត្រី",
+      "propuesta": "បាក់តេរី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "មាន់",
+      "propuesta": "ឆ្នេរសមុទ្រកោង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "ផ្លែប៉ោម",
+      "propuesta": "អ្នករាំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "ក្រូច",
+      "propuesta": "របាំបាឡេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "ការ៉ុត",
+      "propuesta": "បាល់ដោយដៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "ប៉េងប៉ោះ",
+      "propuesta": "កប៉ាល់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "អំបិល",
+      "propuesta": "ឈុតស្គរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ទឹក",
+      "propuesta": "អាគុយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "កាហ្វេ",
+      "propuesta": "បេសបល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "អង្ករ",
+      "propuesta": "បណ្ណាល័យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "រថយន្ត",
+      "propuesta": "កង់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "រថភ្លើង",
+      "propuesta": "អ្នកពន្លត់អគ្គីភ័យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ព្រះអាទិត្យ",
+      "propuesta": "ព្រៃឈើ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "ថ្ងៃ",
+      "propuesta": "ស្បែកជើងកវែង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ផ្ទះធំ",
+      "propuesta": "ប្រដាល់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ផ្ទះថ្មី",
+      "propuesta": "កន្សែងបង់ក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "ផ្ទះស",
+      "propuesta": "សេះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "ផ្ទះស្អាត",
+      "propuesta": "ដើមដំបងយក្ស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "បន្ទប់ធំ",
+      "propuesta": "កាហ្វេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "បន្ទប់ថ្មី",
+      "propuesta": "ស្រោមជើង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "បន្ទប់ស",
+      "propuesta": "គ្រែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "បន្ទប់ស្អាត",
+      "propuesta": "ជីងចក់ប្តូរពណ៌"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "បន្ទប់ងូតទឹកធំ",
+      "propuesta": "ម៉ាស៊ីនថតរូប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "បន្ទប់ងូតទឹកថ្មី",
+      "propuesta": "ឡានដឹកទំនិញ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "បន្ទប់ងូតទឹកស",
+      "propuesta": "អាវយឺត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "បន្ទប់ងូតទឹកស្អាត",
+      "propuesta": "ក្តាមសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "បន្ទប់ដេកធំ",
+      "propuesta": "កង់ហ្គូរូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "បន្ទប់ដេកថ្មី",
+      "propuesta": "ទូកកាណូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "បន្ទប់ដេកស",
+      "propuesta": "កាពូឈីណូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "បន្ទប់ដេកស្អាត",
+      "propuesta": "ខ្យង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "ផ្ទះបាយធំ",
+      "propuesta": "ជាងឈើ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "ផ្ទះបាយថ្មី",
+      "propuesta": "ទឹកជ្រោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "ផ្ទះបាយស",
+      "propuesta": "ប្រាសាទ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "ផ្ទះបាយស្អាត",
+      "propuesta": "សូកូឡា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "បង្គន់ធំ",
+      "propuesta": "សូកូឡាក្តៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "បង្គន់ថ្មី",
+      "propuesta": "អាវភ្លៀង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "បង្គន់ស",
+      "propuesta": "ប្រណាំងកង់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "បង្គន់ស្អាត",
+      "propuesta": "ក្តាន់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "ដំបូលធំ",
+      "propuesta": "រោងកុន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "ដំបូលថ្មី",
+      "propuesta": "ខ្សែក្រវាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "ដំបូលស",
+      "propuesta": "ថ្នាក់រៀន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "ដំបូលស្អាត",
+      "propuesta": "ឡាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ពិដានធំ",
+      "propuesta": "ចុងភៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ពិដានថ្មី",
+      "propuesta": "ដូង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "ពិដានស",
+      "propuesta": "រ៉ុក្កែត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "ពិដានស្អាត",
+      "propuesta": "ខ្នើយតុបតែង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "ជញ្ជាំងធំ",
+      "propuesta": "កូឡា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "ជញ្ជាំងថ្មី",
+      "propuesta": "សាលារៀន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "ជញ្ជាំងស",
+      "propuesta": "សៀវភៅកំប្លែង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ជញ្ជាំងស្អាត",
+      "propuesta": "ទូថត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "បង្អួចធំ",
+      "propuesta": "ដែកឈាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "បង្អួចថ្មី",
+      "propuesta": "ការប្រគំតន្ត្រី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "បង្អួចស",
+      "propuesta": "ម៉ាស៊ីនលេងហ្គេម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "បង្អួចស្អាត",
+      "propuesta": "ពាក្យសម្ងាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ទ្វារធំ",
+      "propuesta": "អ៊ីមែល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ទ្វារថ្មី",
+      "propuesta": "វាំងនន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ទ្វារស",
+      "propuesta": "នំក្រូកែត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ទ្វារស្អាត",
+      "propuesta": "សៀវភៅកត់ត្រា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "គ្រែធំ",
+      "propuesta": "ស្លាបព្រា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "គ្រែថ្មី",
+      "propuesta": "រូងភ្នំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "គ្រែស",
+      "propuesta": "ថ្ងៃកំណើត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "គ្រែស្អាត",
+      "propuesta": "ផ្សោត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "ទូទឹកកកធំ",
+      "propuesta": "ពេទ្យធ្មេញ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "ទូទឹកកកថ្មី",
+      "propuesta": "វាលខ្សាច់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "ទូទឹកកកស",
+      "propuesta": "លាគ្នា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "ទូទឹកកកស្អាត",
+      "propuesta": "វចនានុក្រម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "តុធំ",
+      "propuesta": "សញ្ញាបត្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "តុថ្មី",
+      "propuesta": "នំដូណាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "តុស",
+      "propuesta": "នាគ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "តុស្អាត",
+      "propuesta": "ដ្រូន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "កែវធំ",
+      "propuesta": "ផ្កាឈូកងូតទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "កែវថ្មី",
+      "propuesta": "ភ្នំខ្សាច់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "កែវស",
+      "propuesta": "សូរ្យគ្រាស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "កែវស្អាត",
+      "propuesta": "ដំរី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ពែងធំ",
+      "propuesta": "សាឡាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ពែងថ្មី",
+      "propuesta": "ឡើងភ្នំចោត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ពែងស",
+      "propuesta": "ខ្យាដំរី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ពែងស្អាត",
+      "propuesta": "តុសរសេរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "កាំបិតធំ",
+      "propuesta": "កីឡាចាក់ដាវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "កាំបិតថ្មី",
+      "propuesta": "ស្ប៉ាហ្គេតទី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "កាំបិតស",
+      "propuesta": "កញ្ចក់ឆ្លុះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "កាំបិតស្អាត",
+      "propuesta": "ជិះស្គី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ស្លាបព្រាធំ",
+      "propuesta": "ស្ថានីយរថភ្លើង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "ស្លាបព្រាថ្មី",
+      "propuesta": "កីឡដ្ឋាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ស្លាបព្រាស",
+      "propuesta": "ធ្នើដាក់ឥវ៉ាន់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ស្លាបព្រាស្អាត",
+      "propuesta": "ការប្រឡង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ចានធំ",
+      "propuesta": "ខ្មោច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ចានថ្មី",
+      "propuesta": "ឱសថស្ថាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ចានស",
+      "propuesta": "ពិព័រណ៍"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ចានស្អាត",
+      "propuesta": "បក្សីផ្លាមីងហ្គោ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "កៅអីធំ",
+      "propuesta": "នំពងមាន់ការ៉ាមែល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "កៅអីថ្មី",
+      "propuesta": "ខ្លុយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "កៅអីស",
+      "propuesta": "រូបថត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "កៅអីស្អាត",
+      "propuesta": "អ្នកថតរូប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "តុសរសេរធំ",
+      "propuesta": "អាងលាងចាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "តុសរសេរថ្មី",
+      "propuesta": "ស្ត្របឺរី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "តុសរសេរស",
+      "propuesta": "ពិធីបុណ្យសព"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "តុសរសេរស្អាត",
+      "propuesta": "ឡានវ៉ែន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ទូរស័ព្ទធំ",
+      "propuesta": "បាល់ទាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ទូរស័ព្ទថ្មី",
+      "propuesta": "នំប៊ីស្គីត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ទូរស័ព្ទស",
+      "propuesta": "មេមាន់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ទូរស័ព្ទស្អាត",
+      "propuesta": "បង្គា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "កាសែតធំ",
+      "propuesta": "ឆ្មា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "កាសែតថ្មី",
+      "propuesta": "ស៊ុបប៉េងប៉ោះត្រជាក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "កាសែតស",
+      "propuesta": "កន្លែងហាត់ប្រាណ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "កាសែតស្អាត",
+      "propuesta": "ផ្ទាំងទឹកកកភ្នំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "ប៊ិចធំ",
+      "propuesta": "ពិធីបញ្ចប់ការសិក្សា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "ប៊ិចថ្មី",
+      "propuesta": "ទឹកកកក្រឡុក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "ប៊ិចស",
+      "propuesta": "ព្រឹល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "ប៊ិចស្អាត",
+      "propuesta": "ក្បាលរ៉ូប៊ីណេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "ក្រដាសធំ",
+      "propuesta": "ចង្រិត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "ក្រដាសថ្មី",
+      "propuesta": "ស្រោមដៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "ក្រដាសស",
+      "propuesta": "ហ្គីតា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "ក្រដាសស្អាត",
+      "propuesta": "ហាំប៊ឺហ្គឺ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "កន្ត្រៃធំ",
+      "propuesta": "ការ៉េម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "កន្ត្រៃថ្មី",
+      "propuesta": "ដំរីទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "កន្ត្រៃស",
+      "propuesta": "ហុកគី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "កន្ត្រៃស្អាត",
+      "propuesta": "ស្រមោច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "រូបភាពធំ",
+      "propuesta": "ឡដុត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "រូបភាពថ្មី",
+      "propuesta": "មន្ទីរពេទ្យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "រូបភាពស",
+      "propuesta": "សណ្ឋាគារ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "រូបភាពស្អាត",
+      "propuesta": "មេដែក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "អាវភ្លៀងធំ",
+      "propuesta": "ម៉ាស៊ីនបោះពុម្ព"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "អាវភ្លៀងថ្មី",
+      "propuesta": "តែរុក្ខជាតិ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "អាវភ្លៀងស",
+      "propuesta": "កោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "អាវភ្លៀងស្អាត",
+      "propuesta": "ជ្រូកព្រៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "មួកធំ",
+      "propuesta": "ហាំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "មួកថ្មី",
+      "propuesta": "អ្នកថែសួន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "មួកស",
+      "propuesta": "សត្វហ្ស៊ីរ៉ាហ្វ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "មួកស្អាត",
+      "propuesta": "យូដូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "អាវយឺតធំ",
+      "propuesta": "ចៅក្រម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "អាវយឺតថ្មី",
+      "propuesta": "គីវី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "អាវយឺតស",
+      "propuesta": "មន្ទីរពិសោធន៍"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "អាវយឺតស្អាត",
+      "propuesta": "ចង្កៀង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ខោធំ",
+      "propuesta": "ខ្មៅដៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ខោថ្មី",
+      "propuesta": "ម៉ាស៊ីនបោកខោអាវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ខោស",
+      "propuesta": "ទឹកដោះគោ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ខោស្អាត",
+      "propuesta": "តោ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ស្បែកជើងធំ",
+      "propuesta": "សៀវភៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "ស្បែកជើងថ្មី",
+      "propuesta": "ទន្សាយព្រៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "ស្បែកជើងស",
+      "propuesta": "ក្រូចឆ្មាលឿង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "ស្បែកជើងស្អាត",
+      "propuesta": "ទឹកក្រូចឆ្មា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "ឆ័ត្រធំ",
+      "propuesta": "ភ្លៀង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "ឆ័ត្រថ្មី",
+      "propuesta": "សេក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ឆ័ត្រស",
+      "propuesta": "អំពិលអំពែក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "ឆ័ត្រស្អាត",
+      "propuesta": "ព្រះចន្ទ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ស្រោមជើងធំ",
+      "propuesta": "ផ្លែប៉ោម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ស្រោមជើងថ្មី",
+      "propuesta": "ផែនទី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ស្រោមជើងស",
+      "propuesta": "មេអំបៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "ស្រោមជើងស្អាត",
+      "propuesta": "គ្រូពេទ្យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "កុំព្យូទ័រធំ",
+      "propuesta": "សត្វចាហួយសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "កុំព្យូទ័រថ្មី",
+      "propuesta": "គ្រំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "កុំព្យូទ័រស",
+      "propuesta": "ត្រសក់ស្រូវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "កុំព្យូទ័រស្អាត",
+      "propuesta": "USB"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ភួយធំ",
+      "propuesta": "ផ្សារ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "ភួយថ្មី",
+      "propuesta": "មីក្រូហ្វូន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ភួយស",
+      "propuesta": "មីក្រូទស្សន៍"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "ភួយស្អាត",
+      "propuesta": "ទឹកឃ្មុំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ដបធំ",
+      "propuesta": "កាបូបស្ពាយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "ដបថ្មី",
+      "propuesta": "ម៉ូកា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ដបស",
+      "propuesta": "ស្គីក្តារ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "ដបស្អាត",
+      "propuesta": "ភ្នំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ប្រអប់ធំ",
+      "propuesta": "មូស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "ប្រអប់ថ្មី",
+      "propuesta": "ទូរស័ព្ទដៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "ប្រអប់ស",
+      "propuesta": "ប្រចៀវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "ប្រអប់ស្អាត",
+      "propuesta": "សារមន្ទីរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ឥដ្ឋធំ",
+      "propuesta": "ក្រូចពោធិ៍សាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ឥដ្ឋថ្មី",
+      "propuesta": "ហែលទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ឥដ្ឋស",
+      "propuesta": "យានអវកាស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ឥដ្ឋស្អាត",
+      "propuesta": "បុណ្យណូអែល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "អំបោសធំ",
+      "propuesta": "ទូរទឹកកក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "អំបោសថ្មី",
+      "propuesta": "អ័ព្ទ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "អំបោសស",
+      "propuesta": "ព្រិល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "អំបោសស្អាត",
+      "propuesta": "មហាសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "ជក់ធំ",
+      "propuesta": "អូប៉េរ៉ា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "ជក់ថ្មី",
+      "propuesta": "កុំព្យូទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "ជក់ស",
+      "propuesta": "ខ្លាឃ្មុំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "ជក់ស្អាត",
+      "propuesta": "បាយប៉ាអេយ៉ា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "កន្សែងធំ",
+      "propuesta": "ដើមត្នោត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "កន្សែងថ្មី",
+      "propuesta": "នំប៉័ង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "កន្សែងស",
+      "propuesta": "ហាងនំប៉័ង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "កន្សែងស្អាត",
+      "propuesta": "អ្នកធ្វើនំប៉័ង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ជ័រលុបធំ",
+      "propuesta": "ខ្លាឃ្មុំផេនដា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ជ័រលុបថ្មី",
+      "propuesta": "អេក្រង់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ជ័រលុបស",
+      "propuesta": "ខោ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ជ័រលុបស្អាត",
+      "propuesta": "វាលភក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ផ្ទះល្វែងធំ",
+      "propuesta": "សួនសាធារណៈ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "ផ្ទះល្វែងថ្មី",
+      "propuesta": "ដំឡូងបារាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "ផ្ទះល្វែងស",
+      "propuesta": "ក្រវិល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "ផ្ទះល្វែងស្អាត",
+      "propuesta": "ត្រសក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ម៉ាស៊ីនត្រជាក់ធំ",
+      "propuesta": "អ្នកកាសែត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "ម៉ាស៊ីនត្រជាក់ថ្មី",
+      "propuesta": "ឆ្កែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "ម៉ាស៊ីនត្រជាក់ស",
+      "propuesta": "ត្រីត្លុក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "ម៉ាស៊ីនត្រជាក់ស្អាត",
+      "propuesta": "ព្យាណូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "សន្លឹកគ្រែធំ",
+      "propuesta": "បក្សីភេនឃ្វីន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "សន្លឹកគ្រែថ្មី",
+      "propuesta": "ដើមស្រល់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "សន្លឹកគ្រែស",
+      "propuesta": "វិចិត្រករ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "សន្លឹកគ្រែស្អាត",
+      "propuesta": "ចោរសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "វាំងននធំ",
+      "propuesta": "ក្តារខៀន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "វាំងននថ្មី",
+      "propuesta": "ភីហ្សា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "វាំងននស",
+      "propuesta": "ភព"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "វាំងននស្អាត",
+      "propuesta": "ចេក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "ទូដាក់ចានធំ",
+      "propuesta": "ឆ្នេរសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "ទូដាក់ចានថ្មី",
+      "propuesta": "ទីលាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "ទូដាក់ចានស",
+      "propuesta": "ប៉ូលិស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "ទូដាក់ចានស្អាត",
+      "propuesta": "វាលស្មៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "កញ្ចក់ធំ",
+      "propuesta": "គ្រូបង្រៀន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "កញ្ចក់ថ្មី",
+      "propuesta": "ទ្វារ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "កញ្ចក់ស",
+      "propuesta": "កំពង់ផែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "កញ្ចក់ស្អាត",
+      "propuesta": "ចៃឆ្កែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ទូរទស្សន៍ធំ",
+      "propuesta": "មឹកដៃប្រាំបី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ទូរទស្សន៍ថ្មី",
+      "propuesta": "ខ្សែដៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ទូរទស្សន៍ស",
+      "propuesta": "ឈីស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ទូរទស្សន៍ស្អាត",
+      "propuesta": "ឫស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ទូខោអាវធំ",
+      "propuesta": "កណ្ដុរកុំព្យូទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "ទូខោអាវថ្មី",
+      "propuesta": "ម៉ោងលេង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "ទូខោអាវស",
+      "propuesta": "បន្ទាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "ទូខោអាវស្អាត",
+      "propuesta": "នាឡិកា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "នាឡិកាធំ",
+      "propuesta": "ភោជនីយដ្ឋាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "នាឡិកាថ្មី",
+      "propuesta": "រូបគំនូរមនុស្ស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "នាឡិកាស",
+      "propuesta": "ព្រះមហាក្សត្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "នាឡិកាស្អាត",
+      "propuesta": "ទន្លេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "អាវផាយធំ",
+      "propuesta": "ដើមអូក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "អាវផាយថ្មី",
+      "propuesta": "រ៉ូបូត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "អាវផាយស",
+      "propuesta": "ផ្កាកុលាប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "អាវផាយស្អាត",
+      "propuesta": "ប៊ិចពណ៌"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ម៉ាស៊ីនលាយធំ",
+      "propuesta": "រ៉ោតទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "ម៉ាស៊ីនលាយថ្មី",
+      "propuesta": "រ៉ាក់ប៊ី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ម៉ាស៊ីនលាយស",
+      "propuesta": "កម្រាលគ្រែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "ម៉ាស៊ីនលាយស្អាត",
+      "propuesta": "សាច់ក្រកតូច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "ចង្កឹះធំ",
+      "propuesta": "ត្រីសាម៉ុង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "ចង្កឹះថ្មី",
+      "propuesta": "ត្រីសាឌីន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "ចង្កឹះស",
+      "propuesta": "ខ្ទះឆា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "ចង្កឹះស្អាត",
+      "propuesta": "គ្រាប់ពូជ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "បន្ទះកាត់ធំ",
+      "propuesta": "សាឡុង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "បន្ទះកាត់ថ្មី",
+      "propuesta": "មួកមានគែម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "បន្ទះកាត់ស",
+      "propuesta": "ស៊ុប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "បន្ទះកាត់ស្អាត",
+      "propuesta": "នាវាមុជទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ខ្ទះឆាធំ",
+      "propuesta": "វីរបុរសមានអំណាច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ខ្ទះឆាថ្មី",
+      "propuesta": "ជិះក្តារលើរលក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ខ្ទះឆាស",
+      "propuesta": "ស៊ូស៊ី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ខ្ទះឆាស្អាត",
+      "propuesta": "កៅអីគ្មានបង្អែក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "កន្ត្រកផ្លែឈើធំ",
+      "propuesta": "តាកូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "កន្ត្រកផ្លែឈើថ្មី",
+      "propuesta": "នំខេក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "កន្ត្រកផ្លែឈើស",
+      "propuesta": "តាក់ស៊ី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "កន្ត្រកផ្លែឈើស្អាត",
+      "propuesta": "រថខ្សែកាប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "កំសៀវធំ",
+      "propuesta": "ស្នួលហាលខោអាវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "កំសៀវថ្មី",
+      "propuesta": "តេនីស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "កំសៀវស",
+      "propuesta": "ទែម៉ូម៉ែត្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "កំសៀវស្អាត",
+      "propuesta": "កំណប់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ចង្ក្រានធំ",
+      "propuesta": "ត្រីឆ្លាម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "ចង្ក្រានថ្មី",
+      "propuesta": "ប៉េងប៉ោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ចង្ក្រានស",
+      "propuesta": "ទឹកតូនិក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "ចង្ក្រានស្អាត",
+      "propuesta": "ពងទាចៀន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ក្រណាត់តុធំ",
+      "propuesta": "អណ្តើក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "ក្រណាត់តុថ្មី",
+      "propuesta": "ត្រាក់ទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "ក្រណាត់តុស",
+      "propuesta": "រុក្ខជាតិក្លូវើរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "ក្រណាត់តុស្អាត",
+      "propuesta": "រថភ្លើង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ធ្នើសៀវភៅធំ",
+      "propuesta": "ត្រែត្រុំប៉ែត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "ធ្នើសៀវភៅថ្មី",
+      "propuesta": "ទំពាំងបាយជូរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "ធ្នើសៀវភៅស",
+      "propuesta": "គោ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "ធ្នើសៀវភៅស្អាត",
+      "propuesta": "ទូកក្ដោង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "សាឡុងធំ",
+      "propuesta": "បង្អួច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "សាឡុងថ្មី",
+      "propuesta": "រ៉ូប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "សាឡុងស",
+      "propuesta": "ពេទ្យសត្វ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "សាឡុងស្អាត",
+      "propuesta": "វីដេអូហ្គេម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ថូផ្កាធំ",
+      "propuesta": "វីយូឡុង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ថូផ្កាថ្មី",
+      "propuesta": "ភ្នំភ្លើង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "ថូផ្កាស",
+      "propuesta": "ការ៉ុត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ថូផ្កាស្អាត",
+      "propuesta": "ស្បែកជើងស៊ក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ចង្កៀងធំ",
+      "propuesta": "សួនសត្វ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "ចង្កៀងថ្មី",
+      "propuesta": "កញ្ជ្រោង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ចង្កៀងស",
+      "propuesta": "ស្បែកជើងឈើ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ចង្កៀងស្អាត",
+      "propuesta": "ទឹកផ្លែឈើ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ទ្វារ",
+      "propuesta": "ឪម៉ាល់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ជញ្ជាំង",
+      "propuesta": "អាវក្រៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "កៅអី",
+      "propuesta": "ជ្រលងភ្នំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "ភួយ",
+      "propuesta": "អាម៉ូនីកា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "ចាន",
+      "propuesta": "តារាចម្រៀង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "សម",
+      "propuesta": "គំនូរពណ៌ប្រេង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "ខ្ទះឆា",
+      "propuesta": "ក្រូម៉ូសូម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "ពែង",
+      "propuesta": "ទឹកមានហ្គាស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "អាងងូតទឹក",
+      "propuesta": "ស្ទាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "កន្សែង",
+      "propuesta": "ខ្ទឹមបារាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "ថ្នាំដុសធ្មេញ",
+      "propuesta": "ព្រំក្រាលពេញបន្ទប់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ស្រោមជើង",
+      "propuesta": "គេហទំព័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "ខោ",
+      "propuesta": "ហាមស្ទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "ឆ័ត្រ",
+      "propuesta": "ពិណលីរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "ខ្មៅដៃ",
+      "propuesta": "វិស្វករ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "កាសែត",
+      "propuesta": "ផ្កាថ្ម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ទូរស័ព្ទ",
+      "propuesta": "ប៉ាស្តា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "វិទ្យុ",
+      "propuesta": "អំបោស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ប្រតិទិន",
+      "propuesta": "អ្នកបើកយន្តហោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "គំនូរ",
+      "propuesta": "ឧតុនិយមវិទូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ឆ្កែ",
+      "propuesta": "ម៉ារ៉ាតុង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "សេះ",
+      "propuesta": "ម៉ូលេគុល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ស្វា",
+      "propuesta": "ឧបករណ៍បំពងសំឡេង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ខ្លា",
+      "propuesta": "រថភ្លើងត្រាំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "កណ្តុរ",
+      "propuesta": "បក្សីអេមូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "ក្រពើ",
+      "propuesta": "ឧទ្ធម្ភាគចក្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "សាច់",
+      "propuesta": "វីរុស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "ទា",
+      "propuesta": "ឈូងសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "ចេក",
+      "propuesta": "អ្នកហាត់កាយសម្ព័ន្ធ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "ស្វាយ",
+      "propuesta": "របាំសហសម័យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ដំឡូង",
+      "propuesta": "បាល់ទះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "ខ្ទឹមបារាំង",
+      "propuesta": "ទូកកម្សាន្ត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "ស្ករ",
+      "propuesta": "ឧបករណ៍តន្ត្រីគោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ទឹកដោះគោ",
+      "propuesta": "ថ្មពិល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "តែ",
+      "propuesta": "កីឡាគ្រីកឃីត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "នំប៉័ង",
+      "propuesta": "ហាងលក់សៀវភៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ម៉ូតូ",
+      "propuesta": "ស្គូតឺរឈរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "យន្តហោះ",
+      "propuesta": "អ្នកសង្គ្រោះជីវិត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ព្រះចន្ទ",
+      "propuesta": "ព្រៃត្រូពិច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "យប់",
+      "propuesta": "ស្បែកជើងកខ្លី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ផ្ទះតូច",
+      "propuesta": "ការ៉ាតេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ផ្ទះចាស់",
+      "propuesta": "ក្រវាត់ក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ផ្ទះខ្មៅ",
+      "propuesta": "លា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ផ្ទះកខ្វក់",
+      "propuesta": "ប្រទាលកន្ទុយក្រពើ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "បន្ទប់តូច",
+      "propuesta": "តែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "បន្ទប់ចាស់",
+      "propuesta": "ស្រោមជើងវែង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "បន្ទប់ខ្មៅ",
+      "propuesta": "អង្រឹង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "បន្ទប់កខ្វក់",
+      "propuesta": "អ៊ីហ្គូអាណា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "បន្ទប់ងូតទឹកតូច",
+      "propuesta": "កែវយឹត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "បន្ទប់ងូតទឹកចាស់",
+      "propuesta": "រ៉ឺម៉កដឹកទំនិញ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "បន្ទប់ងូតទឹកខ្មៅ",
+      "propuesta": "អាវប៉ូឡូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "បន្ទប់ងូតទឹកកខ្វក់",
+      "propuesta": "បង្កងសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "បន្ទប់ដេកតូច",
+      "propuesta": "កូអាឡា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "បន្ទប់ដេកចាស់",
+      "propuesta": "ទូកកាយ៉ាក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "បន្ទប់ដេកខ្មៅ",
+      "propuesta": "ឡាតេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "បន្ទប់ដេកកខ្វក់",
+      "propuesta": "ខ្យងគ្មានសំបក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ផ្ទះបាយតូច",
+      "propuesta": "ជាងធ្វើគ្រឿងសង្ហារឹម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "ផ្ទះបាយចាស់",
+      "propuesta": "ប្រភពទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "ផ្ទះបាយខ្មៅ",
+      "propuesta": "ព្រះរាជវាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "ផ្ទះបាយកខ្វក់",
+      "propuesta": "ស្ករគ្រាប់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "បង្គន់តូច",
+      "propuesta": "កាកាវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "បង្គន់ចាស់",
+      "propuesta": "ឆ័ត្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "បង្គន់ខ្មៅ",
+      "propuesta": "កីឡាទ្រីយ៉ាត្លុង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "បង្គន់កខ្វក់",
+      "propuesta": "សត្វរមាំងអឺរ៉ុប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ដំបូលតូច",
+      "propuesta": "រោងល្ខោន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ដំបូលចាស់",
+      "propuesta": "ខ្សែព្យួរខោ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ដំបូលខ្មៅ",
+      "propuesta": "សិក្ខាសាលា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ដំបូលកខ្វក់",
+      "propuesta": "ម៉ូតូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ពិដានតូច",
+      "propuesta": "អ្នកបម្រើភោជនីយដ្ឋាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ពិដានចាស់",
+      "propuesta": "អាវ៉ូកាដូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "ពិដានខ្មៅ",
+      "propuesta": "យានស្ទង់អវកាស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ពិដានកខ្វក់",
+      "propuesta": "ខ្នើយកើយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ជញ្ជាំងតូច",
+      "propuesta": "ទឹកក្រូចឆ្មាមានហ្គាស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ជញ្ជាំងចាស់",
+      "propuesta": "សាកលវិទ្យាល័យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ជញ្ជាំងខ្មៅ",
+      "propuesta": "ប្រលោមលោកគំនូរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ជញ្ជាំងកខ្វក់",
+      "propuesta": "ទូចំហៀងមានថត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "បង្អួចតូច",
+      "propuesta": "បន្ទាត់ត្រីកោណ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "បង្អួចចាស់",
+      "propuesta": "មហោស្រព"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "បង្អួចខ្មៅ",
+      "propuesta": "ដៃបញ្ជាហ្គេម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "បង្អួចកខ្វក់",
+      "propuesta": "លេខកូដ PIN"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ទ្វារតូច",
+      "propuesta": "សារអក្សរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ទ្វារចាស់",
+      "propuesta": "វាំងននបន្ទះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ទ្វារខ្មៅ",
+      "propuesta": "នំប៉ាវបំពង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ទ្វារកខ្វក់",
+      "propuesta": "សៀវភៅកំណត់ពេល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "គ្រែតូច",
+      "propuesta": "សម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "គ្រែចាស់",
+      "propuesta": "ល្អាង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "គ្រែខ្មៅ",
+      "propuesta": "មង្គលការ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "គ្រែកខ្វក់",
+      "propuesta": "ត្រីបាឡែន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ទូទឹកកកតូច",
+      "propuesta": "ពេទ្យពត់ធ្មេញ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ទូទឹកកកចាស់",
+      "propuesta": "វាលស្មៅសាវ៉ាណា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "ទូទឹកកកខ្មៅ",
+      "propuesta": "ស្វាគមន៍"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "ទូទឹកកកកខ្វក់",
+      "propuesta": "សព្វវចនាធិប្បាយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "តុតូច",
+      "propuesta": "វិញ្ញាបនបត្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "តុចាស់",
+      "propuesta": "នំចាខ្វៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "តុខ្មៅ",
+      "propuesta": "ដាយណូស័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "តុកខ្វក់",
+      "propuesta": "រ៉ូបូតបូមធូលី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "កែវតូច",
+      "propuesta": "អាងងូតទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "កែវចាស់",
+      "propuesta": "អូអាស៊ីស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "កែវខ្មៅ",
+      "propuesta": "ពន្លឺប៉ូលខាងជើង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "កែវកខ្វក់",
+      "propuesta": "រមាស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ពែងតូច",
+      "propuesta": "បន្លែអាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ពែងចាស់",
+      "propuesta": "ដើរលេងតាមភ្នំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ពែងខ្មៅ",
+      "propuesta": "ពីងពាង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ពែងកខ្វក់",
+      "propuesta": "តុបាយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "កាំបិតតូច",
+      "propuesta": "បាញ់ធ្នូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "កាំបិតចាស់",
+      "propuesta": "ម៉ាការ៉ូនី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "កាំបិតខ្មៅ",
+      "propuesta": "កញ្ចក់ថ្លា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "កាំបិតកខ្វក់",
+      "propuesta": "ស្នូប័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ស្លាបព្រាតូច",
+      "propuesta": "ព្រលានយន្តហោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ស្លាបព្រាចាស់",
+      "propuesta": "សាលកីឡា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ស្លាបព្រាខ្មៅ",
+      "propuesta": "ទូខោអាវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ស្លាបព្រាកខ្វក់",
+      "propuesta": "កិច្ចការផ្ទះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ចានតូច",
+      "propuesta": "ខ្មោចឆៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ចានចាស់",
+      "propuesta": "ហាងឱសថបុរាណ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ចានខ្មៅ",
+      "propuesta": "ផ្សារណាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ចានកខ្វក់",
+      "propuesta": "កុក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "កៅអីតូច",
+      "propuesta": "ក្រែមពងមាន់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "កៅអីចាស់",
+      "propuesta": "ក្លារីណែត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "កៅអីខ្មៅ",
+      "propuesta": "គំនូរបង្ហាញ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "កៅអីកខ្វក់",
+      "propuesta": "អ្នកថតវីដេអូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "តុសរសេរតូច",
+      "propuesta": "អាងលាងដៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "តុសរសេរចាស់",
+      "propuesta": "រ៉ាស្បឺរី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "តុសរសេរខ្មៅ",
+      "propuesta": "ពិធីកំដរពេលយប់មុនបូជាសព"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "តុសរសេរកខ្វក់",
+      "propuesta": "ឡានភីកអាប់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ទូរស័ព្ទតូច",
+      "propuesta": "បាល់បោះ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ទូរស័ព្ទចាស់",
+      "propuesta": "នំម៉ាហ្វិន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ទូរស័ព្ទខ្មៅ",
+      "propuesta": "ទា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ទូរស័ព្ទកខ្វក់",
+      "propuesta": "បង្គាធំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "កាសែតតូច",
+      "propuesta": "ខ្លា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "កាសែតចាស់",
+      "propuesta": "ស៊ុបប៉េងប៉ោះត្រជាក់ខាប់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "កាសែតខ្មៅ",
+      "propuesta": "មជ្ឈមណ្ឌលកីឡា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "កាសែតកខ្វក់",
+      "propuesta": "ភ្នំទឹកកកអណ្តែត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ប៊ិចតូច",
+      "propuesta": "ពិធីប្រគល់រង្វាន់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "ប៊ិចចាស់",
+      "propuesta": "ទឹកដោះគោស្រូវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ប៊ិចខ្មៅ",
+      "propuesta": "ទឹកសន្សើមកក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "ប៊ិចកខ្វក់",
+      "propuesta": "ទុយោទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ក្រដាសតូច",
+      "propuesta": "កណ្ដូប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ក្រដាសចាស់",
+      "propuesta": "ស្រោមដៃរួមម្រាម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "ក្រដាសខ្មៅ",
+      "propuesta": "យូគូលេលេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "ក្រដាសកខ្វក់",
+      "propuesta": "ហតដក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "កន្ត្រៃតូច",
+      "propuesta": "ការ៉េមផ្លែឈើគ្មានទឹកដោះគោ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "កន្ត្រៃចាស់",
+      "propuesta": "ក្របី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "កន្ត្រៃខ្មៅ",
+      "propuesta": "ឡាក្រូស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "កន្ត្រៃកខ្វក់",
+      "propuesta": "កណ្តៀរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "រូបភាពតូច",
+      "propuesta": "ឡមីក្រូវ៉េវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "រូបភាពចាស់",
+      "propuesta": "គ្លីនិក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "រូបភាពខ្មៅ",
+      "propuesta": "ផ្ទះសំណាក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "រូបភាពកខ្វក់",
+      "propuesta": "មេដែកអគ្គិសនី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "អាវភ្លៀងតូច",
+      "propuesta": "ម៉ាស៊ីនស្កេន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "អាវភ្លៀងចាស់",
+      "propuesta": "តែផ្កាកាម៉ូម៉ាយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "អាវភ្លៀងខ្មៅ",
+      "propuesta": "ឧបទ្វីប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "អាវភ្លៀងកខ្វក់",
+      "propuesta": "ជ្រូក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "មួកតូច",
+      "propuesta": "សាច់មាន់ទួរគី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "មួកចាស់",
+      "propuesta": "កសិករ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "មួកខ្មៅ",
+      "propuesta": "សេះបង្កង់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "មួកកខ្វក់",
+      "propuesta": "តេក្វាន់ដូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "អាវយឺតតូច",
+      "propuesta": "មេធាវី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "អាវយឺតចាស់",
+      "propuesta": "ស្វាយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "អាវយឺតខ្មៅ",
+      "propuesta": "កន្លែងសង្កេតតារា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "អាវយឺតកខ្វក់",
+      "propuesta": "គោម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ខោតូច",
+      "propuesta": "ប៊ិច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ខោចាស់",
+      "propuesta": "ម៉ាស៊ីនលាងចាន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ខោខ្មៅ",
+      "propuesta": "យ៉ាអួ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ខោកខ្វក់",
+      "propuesta": "ខ្លារខិន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ស្បែកជើងតូច",
+      "propuesta": "ទស្សនាវដ្តី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ស្បែកជើងចាស់",
+      "propuesta": "ទន្សាយចិញ្ចឹម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "ស្បែកជើងខ្មៅ",
+      "propuesta": "ក្រូចឆ្មាបៃតង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ស្បែកជើងកខ្វក់",
+      "propuesta": "ទឹកក្រូចពោធិ៍សាត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ឆ័ត្រតូច",
+      "propuesta": "ព្យុះភ្លៀង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "ឆ័ត្រចាស់",
+      "propuesta": "សេកតូច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ឆ័ត្រខ្មៅ",
+      "propuesta": "សត្វល្អិតស្លាបរឹង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ឆ័ត្រកខ្វក់",
+      "propuesta": "ព្រះអាទិត្យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ស្រោមជើងតូច",
+      "propuesta": "ផ្លែសារី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ស្រោមជើងចាស់",
+      "propuesta": "ត្រីវិស័យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "ស្រោមជើងខ្មៅ",
+      "propuesta": "កន្ទុំរុយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "ស្រោមជើងកខ្វក់",
+      "propuesta": "គិលានុបដ្ឋាក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "កុំព្យូទ័រតូច",
+      "propuesta": "អាណេម៉ូនសមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "កុំព្យូទ័រចាស់",
+      "propuesta": "ងាវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "កុំព្យូទ័រខ្មៅ",
+      "propuesta": "ឪឡឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "កុំព្យូទ័រកខ្វក់",
+      "propuesta": "ថាសរឹង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ភួយតូច",
+      "propuesta": "ផ្សារទំនើប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ភួយចាស់",
+      "propuesta": "ម៉ាស៊ីនថតសំឡេង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ភួយខ្មៅ",
+      "propuesta": "តេឡេស្កុប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ភួយកខ្វក់",
+      "propuesta": "យៈសាពូនមី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ដបតូច",
+      "propuesta": "វ៉ាលី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ដបចាស់",
+      "propuesta": "អេស្ព្រេសូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ដបខ្មៅ",
+      "propuesta": "ស្បែកជើងកង់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "ដបកខ្វក់",
+      "propuesta": "កូនភ្នំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ប្រអប់តូច",
+      "propuesta": "រុយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "ប្រអប់ចាស់",
+      "propuesta": "នាឡិកាឆ្លាតវៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "ប្រអប់ខ្មៅ",
+      "propuesta": "ទីទុយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "ប្រអប់កខ្វក់",
+      "propuesta": "វិចិត្រសាល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ឥដ្ឋតូច",
+      "propuesta": "ក្រូចឃ្វិច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ឥដ្ឋចាស់",
+      "propuesta": "ជ្រមុជទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ឥដ្ឋខ្មៅ",
+      "propuesta": "ផ្កាយរណប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ឥដ្ឋកខ្វក់",
+      "propuesta": "ចូលឆ្នាំ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "អំបោសតូច",
+      "propuesta": "ទូបង្កក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "អំបោសចាស់",
+      "propuesta": "អ័ព្ទស្តើង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "អំបោសខ្មៅ",
+      "propuesta": "ទឹកកក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "អំបោសកខ្វក់",
+      "propuesta": "សមុទ្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ជក់តូច",
+      "propuesta": "ល្ខោនតន្ត្រី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "ជក់ចាស់",
+      "propuesta": "ថេប្លេត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "ជក់ខ្មៅ",
+      "propuesta": "ខ្លាឃ្មុំពណ៌ត្នោត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "ជក់កខ្វក់",
+      "propuesta": "បាយរីសូតូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "កន្សែងតូច",
+      "propuesta": "ដើមដូង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "កន្សែងចាស់",
+      "propuesta": "នំប៉័ងអាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "កន្សែងខ្មៅ",
+      "propuesta": "ហាងនំផ្អែម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "កន្សែងកខ្វក់",
+      "propuesta": "អ្នកធ្វើនំផ្អែម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ជ័រលុបតូច",
+      "propuesta": "ខ្លាឃ្មុំប៉ូល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ជ័រលុបចាស់",
+      "propuesta": "ម៉ូនីទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ជ័រលុបខ្មៅ",
+      "propuesta": "ខោខូវប៊យ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ជ័រលុបកខ្វក់",
+      "propuesta": "តំបន់ដីសើម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ផ្ទះល្វែងតូច",
+      "propuesta": "សួនច្បារ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ផ្ទះល្វែងចាស់",
+      "propuesta": "ដំឡូងជ្វា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "ផ្ទះល្វែងខ្មៅ",
+      "propuesta": "ចិញ្ចៀន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "ផ្ទះល្វែងកខ្វក់",
+      "propuesta": "ហ្ស៊ូគីនី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ម៉ាស៊ីនត្រជាក់តូច",
+      "propuesta": "អ្នកនិពន្ធ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ម៉ាស៊ីនត្រជាក់ចាស់",
+      "propuesta": "ចចក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "ម៉ាស៊ីនត្រជាក់ខ្មៅ",
+      "propuesta": "ត្រីក្រពត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ម៉ាស៊ីនត្រជាក់កខ្វក់",
+      "propuesta": "ឃីប៊តតន្ត្រី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "សន្លឹកគ្រែតូច",
+      "propuesta": "បក្សីផាហ្វីន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "សន្លឹកគ្រែចាស់",
+      "propuesta": "ដើមស្រល់ហ្វឺ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "សន្លឹកគ្រែខ្មៅ",
+      "propuesta": "ជាងចម្លាក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "សន្លឹកគ្រែកខ្វក់",
+      "propuesta": "អ្នករុករក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "វាំងននតូច",
+      "propuesta": "ម៉ាស៊ីនបញ្ចាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "វាំងននចាស់",
+      "propuesta": "កាល់ហ្សូនេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "វាំងននខ្មៅ",
+      "propuesta": "ផ្កាយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "វាំងននកខ្វក់",
+      "propuesta": "ម្នាស់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ទូដាក់ចានតូច",
+      "propuesta": "អាងហែលទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ទូដាក់ចានចាស់",
+      "propuesta": "មហាវិថី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "ទូដាក់ចានខ្មៅ",
+      "propuesta": "អ្នកស៊ើបអង្កេត"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ទូដាក់ចានកខ្វក់",
+      "propuesta": "វាលស្រែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "កញ្ចក់តូច",
+      "propuesta": "សិស្ស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "កញ្ចក់ចាស់",
+      "propuesta": "ខ្លោងទ្វារ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "កញ្ចក់ខ្មៅ",
+      "propuesta": "ចំណតទូក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "កញ្ចក់កខ្វក់",
+      "propuesta": "ដង្កែ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ទូរទស្សន៍តូច",
+      "propuesta": "មឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ទូរទស្សន៍ចាស់",
+      "propuesta": "ខ្សែក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ទូរទស្សន៍ខ្មៅ",
+      "propuesta": "ប៊ឺ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ទូរទស្សន៍កខ្វក់",
+      "propuesta": "មែក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ទូខោអាវតូច",
+      "propuesta": "កម្រាលកណ្ដុរកុំព្យូទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ទូខោអាវចាស់",
+      "propuesta": "ពេលសម្រាក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "ទូខោអាវខ្មៅ",
+      "propuesta": "ប្រូត្រាក់ទ័រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ទូខោអាវកខ្វក់",
+      "propuesta": "នាឡិកាកំណត់ពេល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "នាឡិកាតូច",
+      "propuesta": "ហាងកាហ្វេ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "នាឡិកាចាស់",
+      "propuesta": "រូបគំនូរខ្លួនឯង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "នាឡិកាខ្មៅ",
+      "propuesta": "អធិរាជ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "នាឡិកាកខ្វក់",
+      "propuesta": "បឹង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "អាវផាយតូច",
+      "propuesta": "ដើមអូកស្លឹកបៃតងជានិច្ច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "អាវផាយចាស់",
+      "propuesta": "មនុស្សភពផ្សេង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "អាវផាយខ្មៅ",
+      "propuesta": "ផ្កាទូលីប"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "អាវផាយកខ្វក់",
+      "propuesta": "ប៊ិចម៉ាកឺរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ម៉ាស៊ីនលាយតូច",
+      "propuesta": "ម៉ូដឹម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ម៉ាស៊ីនលាយចាស់",
+      "propuesta": "បាល់ទាត់អាមេរិក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "ម៉ាស៊ីនលាយខ្មៅ",
+      "propuesta": "ភួយ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ម៉ាស៊ីនលាយកខ្វក់",
+      "propuesta": "សាច់ក្រកអេស្ប៉ាញ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ចង្កឹះតូច",
+      "propuesta": "ត្រីធូណា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ចង្កឹះចាស់",
+      "propuesta": "ត្រីអង់សូវី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ចង្កឹះខ្មៅ",
+      "propuesta": "ឆ្នាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "ចង្កឹះកខ្វក់",
+      "propuesta": "ពន្លក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "បន្ទះកាត់តូច",
+      "propuesta": "កៅអីអង្គុយមានដៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "បន្ទះកាត់ចាស់",
+      "propuesta": "មួកកីឡា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "បន្ទះកាត់ខ្មៅ",
+      "propuesta": "ស៊ុបខាប់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "បន្ទះកាត់កខ្វក់",
+      "propuesta": "នាវាចម្បាំង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ខ្ទះឆាតូច",
+      "propuesta": "តួអាក្រក់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ខ្ទះឆាចាស់",
+      "propuesta": "ជិះក្តារមានក្ដោងលើទឹក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ខ្ទះឆាខ្មៅ",
+      "propuesta": "សាស៊ីមី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ខ្ទះឆាកខ្វក់",
+      "propuesta": "កៅអី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "កន្ត្រកផ្លែឈើតូច",
+      "propuesta": "ប៊ូរីតូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "កន្ត្រកផ្លែឈើចាស់",
+      "propuesta": "នំផ្អែមដុំតូច"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "កន្ត្រកផ្លែឈើខ្មៅ",
+      "propuesta": "ឡានជួលមានអ្នកបើក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "កន្ត្រកផ្លែឈើកខ្វក់",
+      "propuesta": "រថភ្លើងខ្សែកាបលើជម្រាល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "កំសៀវតូច",
+      "propuesta": "ឈ្នួរព្យួរខោអាវ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "កំសៀវចាស់",
+      "propuesta": "កីឡាប៉ាឌែល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "កំសៀវខ្មៅ",
+      "propuesta": "បារ៉ូម៉ែត្រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "កំសៀវកខ្វក់",
+      "propuesta": "គ្រឿងអលង្ការ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ចង្ក្រានតូច",
+      "propuesta": "ត្រីបបែល"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ចង្ក្រានចាស់",
+      "propuesta": "ម្ទេសប្លោក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "ចង្ក្រានខ្មៅ",
+      "propuesta": "ទឹកខ្ញីមានហ្គាស"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ចង្ក្រានកខ្វក់",
+      "propuesta": "ពងទាកូរ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ក្រណាត់តុតូច",
+      "propuesta": "ក្រពើ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ក្រណាត់តុចាស់",
+      "propuesta": "គ្រឿងចក្រជីកដី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ក្រណាត់តុខ្មៅ",
+      "propuesta": "រុក្ខជាតិហ្វើន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ក្រណាត់តុកខ្វក់",
+      "propuesta": "រថភ្លើងក្រោមដី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ធ្នើសៀវភៅតូច",
+      "propuesta": "សាក់សូហ្វូន"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ធ្នើសៀវភៅចាស់",
+      "propuesta": "ឆឺរី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "ធ្នើសៀវភៅខ្មៅ",
+      "propuesta": "ចៀម"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ធ្នើសៀវភៅកខ្វក់",
+      "propuesta": "ទូកក្ដោងពីរតួ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "សាឡុងតូច",
+      "propuesta": "យ៉រ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "សាឡុងចាស់",
+      "propuesta": "សំពត់"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "សាឡុងខ្មៅ",
+      "propuesta": "ជីវវិទូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "សាឡុងកខ្វក់",
+      "propuesta": "ហ្គេមក្តារ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ថូផ្កាតូច",
+      "propuesta": "សែលឡូ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ថូផ្កាចាស់",
+      "propuesta": "ប្រភពទឹកក្តៅផុសឡើង"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ថូផ្កាខ្មៅ",
+      "propuesta": "ល្ពៅ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ថូផ្កាកខ្វក់",
+      "propuesta": "ស្បែកជើងប៉ាតា"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ចង្កៀងតូច",
+      "propuesta": "អាងតាំងត្រី"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ចង្កៀងចាស់",
+      "propuesta": "ឆ្កែព្រៃ"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "ចង្កៀងខ្មៅ",
+      "propuesta": "ស្បែកជើងសង្រែក"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ចង្កៀងកខ្វក់",
+      "propuesta": "ទឹកក្រឡុក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "ផ្ទះ",
+      "propuesta": "ឃ្មុំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "បង្អួច",
+      "propuesta": "អាវធំរដូវត្រជាក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "តុ",
+      "propuesta": "ច្រាំងថ្មចោត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "គ្រែ",
+      "propuesta": "អាកក័រដេអុង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "កែវ",
+      "propuesta": "តារាសម្តែង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "ស្លាបព្រា",
+      "propuesta": "គំនូរពណ៌ទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "កាំបិត",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "ដប",
+      "propuesta": "ទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "បង្គន់",
+      "propuesta": "ឥន្ទ្រី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "សាប៊ូ",
+      "propuesta": "ខ្ទឹមស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "ច្រាសដុសធ្មេញ",
+      "propuesta": "កម្រាលព្រំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "ស្បែកជើង",
+      "propuesta": "កម្មវិធីទូរស័ព្ទ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "អាវ",
+      "propuesta": "កំប្រុក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "មួក",
+      "propuesta": "ពិណ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "ក្រដាស",
+      "propuesta": "ស្ថាបត្យករ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "សៀវភៅ",
+      "propuesta": "ជួរថ្មប៉ប្រះទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "កុំព្យូទ័រ",
+      "propuesta": "បាយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "ទូរទស្សន៍",
+      "propuesta": "ម៉ាស៊ីនបូមធូលី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "នាឡិកា",
+      "propuesta": "អវកាសយានិក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "រូបភាព",
+      "propuesta": "តារាវិទូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "ឆ្មា",
+      "propuesta": "អត្តពលកម្ម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "គោ",
+      "propuesta": "អាតូម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "ដំរី",
+      "propuesta": "កាសស្តាប់ត្រចៀក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "តោ",
+      "propuesta": "ឡានក្រុង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "ទន្សាយ",
+      "propuesta": "បក្សីអូទ្រីស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "ពស់",
+      "propuesta": "យន្តហោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "ត្រី",
+      "propuesta": "បាក់តេរី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "មាន់",
+      "propuesta": "ឆ្នេរសមុទ្រកោង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "ផ្លែប៉ោម",
+      "propuesta": "អ្នករាំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "ក្រូច",
+      "propuesta": "របាំបាឡេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "ការ៉ុត",
+      "propuesta": "បាល់ដោយដៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "ប៉េងប៉ោះ",
+      "propuesta": "កប៉ាល់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "អំបិល",
+      "propuesta": "ឈុតស្គរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "ទឹក",
+      "propuesta": "អាគុយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "កាហ្វេ",
+      "propuesta": "បេសបល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "អង្ករ",
+      "propuesta": "បណ្ណាល័យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "រថយន្ត",
+      "propuesta": "កង់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "រថភ្លើង",
+      "propuesta": "អ្នកពន្លត់អគ្គីភ័យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ព្រះអាទិត្យ",
+      "propuesta": "ព្រៃឈើ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "ថ្ងៃ",
+      "propuesta": "ស្បែកជើងកវែង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "ផ្ទះធំ",
+      "propuesta": "ប្រដាល់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "ផ្ទះថ្មី",
+      "propuesta": "កន្សែងបង់ក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "ផ្ទះស",
+      "propuesta": "សេះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "ផ្ទះស្អាត",
+      "propuesta": "ដើមដំបងយក្ស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "បន្ទប់ធំ",
+      "propuesta": "កាហ្វេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "បន្ទប់ថ្មី",
+      "propuesta": "ស្រោមជើង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "បន្ទប់ស",
+      "propuesta": "គ្រែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "បន្ទប់ស្អាត",
+      "propuesta": "ជីងចក់ប្តូរពណ៌"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "បន្ទប់ងូតទឹកធំ",
+      "propuesta": "ម៉ាស៊ីនថតរូប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "បន្ទប់ងូតទឹកថ្មី",
+      "propuesta": "ឡានដឹកទំនិញ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "បន្ទប់ងូតទឹកស",
+      "propuesta": "អាវយឺត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "បន្ទប់ងូតទឹកស្អាត",
+      "propuesta": "ក្តាមសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "បន្ទប់ដេកធំ",
+      "propuesta": "កង់ហ្គូរូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "បន្ទប់ដេកថ្មី",
+      "propuesta": "ទូកកាណូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "បន្ទប់ដេកស",
+      "propuesta": "កាពូឈីណូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "បន្ទប់ដេកស្អាត",
+      "propuesta": "ខ្យង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "ផ្ទះបាយធំ",
+      "propuesta": "ជាងឈើ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "ផ្ទះបាយថ្មី",
+      "propuesta": "ទឹកជ្រោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "ផ្ទះបាយស",
+      "propuesta": "ប្រាសាទ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "ផ្ទះបាយស្អាត",
+      "propuesta": "សូកូឡា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "បង្គន់ធំ",
+      "propuesta": "សូកូឡាក្តៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "បង្គន់ថ្មី",
+      "propuesta": "អាវភ្លៀង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "បង្គន់ស",
+      "propuesta": "ប្រណាំងកង់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "បង្គន់ស្អាត",
+      "propuesta": "ក្តាន់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "ដំបូលធំ",
+      "propuesta": "រោងកុន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "ដំបូលថ្មី",
+      "propuesta": "ខ្សែក្រវាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "ដំបូលស",
+      "propuesta": "ថ្នាក់រៀន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "ដំបូលស្អាត",
+      "propuesta": "ឡាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "ពិដានធំ",
+      "propuesta": "ចុងភៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "ពិដានថ្មី",
+      "propuesta": "ដូង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "ពិដានស",
+      "propuesta": "រ៉ុក្កែត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "ពិដានស្អាត",
+      "propuesta": "ខ្នើយតុបតែង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "ជញ្ជាំងធំ",
+      "propuesta": "កូឡា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "ជញ្ជាំងថ្មី",
+      "propuesta": "សាលារៀន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "ជញ្ជាំងស",
+      "propuesta": "សៀវភៅកំប្លែង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ជញ្ជាំងស្អាត",
+      "propuesta": "ទូថត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "បង្អួចធំ",
+      "propuesta": "ដែកឈាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "បង្អួចថ្មី",
+      "propuesta": "ការប្រគំតន្ត្រី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "បង្អួចស",
+      "propuesta": "ម៉ាស៊ីនលេងហ្គេម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "បង្អួចស្អាត",
+      "propuesta": "ពាក្យសម្ងាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "ទ្វារធំ",
+      "propuesta": "អ៊ីមែល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "ទ្វារថ្មី",
+      "propuesta": "វាំងនន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "ទ្វារស",
+      "propuesta": "នំក្រូកែត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "ទ្វារស្អាត",
+      "propuesta": "សៀវភៅកត់ត្រា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "គ្រែធំ",
+      "propuesta": "ស្លាបព្រា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "គ្រែថ្មី",
+      "propuesta": "រូងភ្នំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "គ្រែស",
+      "propuesta": "ថ្ងៃកំណើត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "គ្រែស្អាត",
+      "propuesta": "ផ្សោត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "ទូទឹកកកធំ",
+      "propuesta": "ពេទ្យធ្មេញ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "ទូទឹកកកថ្មី",
+      "propuesta": "វាលខ្សាច់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "ទូទឹកកកស",
+      "propuesta": "លាគ្នា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "ទូទឹកកកស្អាត",
+      "propuesta": "វចនានុក្រម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "តុធំ",
+      "propuesta": "សញ្ញាបត្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "តុថ្មី",
+      "propuesta": "នំដូណាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "តុស",
+      "propuesta": "នាគ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "តុស្អាត",
+      "propuesta": "ដ្រូន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "កែវធំ",
+      "propuesta": "ផ្កាឈូកងូតទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "កែវថ្មី",
+      "propuesta": "ភ្នំខ្សាច់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "កែវស",
+      "propuesta": "សូរ្យគ្រាស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "កែវស្អាត",
+      "propuesta": "ដំរី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "ពែងធំ",
+      "propuesta": "សាឡាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "ពែងថ្មី",
+      "propuesta": "ឡើងភ្នំចោត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ពែងស",
+      "propuesta": "ខ្យាដំរី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ពែងស្អាត",
+      "propuesta": "តុសរសេរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "កាំបិតធំ",
+      "propuesta": "កីឡាចាក់ដាវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "កាំបិតថ្មី",
+      "propuesta": "ស្ប៉ាហ្គេតទី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "កាំបិតស",
+      "propuesta": "កញ្ចក់ឆ្លុះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "កាំបិតស្អាត",
+      "propuesta": "ជិះស្គី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "ស្លាបព្រាធំ",
+      "propuesta": "ស្ថានីយរថភ្លើង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "ស្លាបព្រាថ្មី",
+      "propuesta": "កីឡដ្ឋាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "ស្លាបព្រាស",
+      "propuesta": "ធ្នើដាក់ឥវ៉ាន់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "ស្លាបព្រាស្អាត",
+      "propuesta": "ការប្រឡង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "ចានធំ",
+      "propuesta": "ខ្មោច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "ចានថ្មី",
+      "propuesta": "ឱសថស្ថាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "ចានស",
+      "propuesta": "ពិព័រណ៍"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "ចានស្អាត",
+      "propuesta": "បក្សីផ្លាមីងហ្គោ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "កៅអីធំ",
+      "propuesta": "នំពងមាន់ការ៉ាមែល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "កៅអីថ្មី",
+      "propuesta": "ខ្លុយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "កៅអីស",
+      "propuesta": "រូបថត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "កៅអីស្អាត",
+      "propuesta": "អ្នកថតរូប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "តុសរសេរធំ",
+      "propuesta": "អាងលាងចាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "តុសរសេរថ្មី",
+      "propuesta": "ស្ត្របឺរី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "តុសរសេរស",
+      "propuesta": "ពិធីបុណ្យសព"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "តុសរសេរស្អាត",
+      "propuesta": "ឡានវ៉ែន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "ទូរស័ព្ទធំ",
+      "propuesta": "បាល់ទាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "ទូរស័ព្ទថ្មី",
+      "propuesta": "នំប៊ីស្គីត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "ទូរស័ព្ទស",
+      "propuesta": "មេមាន់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "ទូរស័ព្ទស្អាត",
+      "propuesta": "បង្គា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "កាសែតធំ",
+      "propuesta": "ឆ្មា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "កាសែតថ្មី",
+      "propuesta": "ស៊ុបប៉េងប៉ោះត្រជាក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "កាសែតស",
+      "propuesta": "កន្លែងហាត់ប្រាណ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "កាសែតស្អាត",
+      "propuesta": "ផ្ទាំងទឹកកកភ្នំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "ប៊ិចធំ",
+      "propuesta": "ពិធីបញ្ចប់ការសិក្សា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "ប៊ិចថ្មី",
+      "propuesta": "ទឹកកកក្រឡុក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "ប៊ិចស",
+      "propuesta": "ព្រឹល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "ប៊ិចស្អាត",
+      "propuesta": "ក្បាលរ៉ូប៊ីណេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "ក្រដាសធំ",
+      "propuesta": "ចង្រិត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "ក្រដាសថ្មី",
+      "propuesta": "ស្រោមដៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "ក្រដាសស",
+      "propuesta": "ហ្គីតា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "ក្រដាសស្អាត",
+      "propuesta": "ហាំប៊ឺហ្គឺ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "កន្ត្រៃធំ",
+      "propuesta": "ការ៉េម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "កន្ត្រៃថ្មី",
+      "propuesta": "ដំរីទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "កន្ត្រៃស",
+      "propuesta": "ហុកគី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "កន្ត្រៃស្អាត",
+      "propuesta": "ស្រមោច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "រូបភាពធំ",
+      "propuesta": "ឡដុត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "រូបភាពថ្មី",
+      "propuesta": "មន្ទីរពេទ្យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "រូបភាពស",
+      "propuesta": "សណ្ឋាគារ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "រូបភាពស្អាត",
+      "propuesta": "មេដែក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "អាវភ្លៀងធំ",
+      "propuesta": "ម៉ាស៊ីនបោះពុម្ព"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "អាវភ្លៀងថ្មី",
+      "propuesta": "តែរុក្ខជាតិ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "អាវភ្លៀងស",
+      "propuesta": "កោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "អាវភ្លៀងស្អាត",
+      "propuesta": "ជ្រូកព្រៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "មួកធំ",
+      "propuesta": "ហាំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "មួកថ្មី",
+      "propuesta": "អ្នកថែសួន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "មួកស",
+      "propuesta": "សត្វហ្ស៊ីរ៉ាហ្វ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "មួកស្អាត",
+      "propuesta": "យូដូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "អាវយឺតធំ",
+      "propuesta": "ចៅក្រម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "អាវយឺតថ្មី",
+      "propuesta": "គីវី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "អាវយឺតស",
+      "propuesta": "មន្ទីរពិសោធន៍"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "អាវយឺតស្អាត",
+      "propuesta": "ចង្កៀង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "ខោធំ",
+      "propuesta": "ខ្មៅដៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "ខោថ្មី",
+      "propuesta": "ម៉ាស៊ីនបោកខោអាវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "ខោស",
+      "propuesta": "ទឹកដោះគោ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "ខោស្អាត",
+      "propuesta": "តោ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "ស្បែកជើងធំ",
+      "propuesta": "សៀវភៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "ស្បែកជើងថ្មី",
+      "propuesta": "ទន្សាយព្រៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "ស្បែកជើងស",
+      "propuesta": "ក្រូចឆ្មាលឿង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "ស្បែកជើងស្អាត",
+      "propuesta": "ទឹកក្រូចឆ្មា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "ឆ័ត្រធំ",
+      "propuesta": "ភ្លៀង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "ឆ័ត្រថ្មី",
+      "propuesta": "សេក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "ឆ័ត្រស",
+      "propuesta": "អំពិលអំពែក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "ឆ័ត្រស្អាត",
+      "propuesta": "ព្រះចន្ទ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "ស្រោមជើងធំ",
+      "propuesta": "ផ្លែប៉ោម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ស្រោមជើងថ្មី",
+      "propuesta": "ផែនទី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "ស្រោមជើងស",
+      "propuesta": "មេអំបៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "ស្រោមជើងស្អាត",
+      "propuesta": "គ្រូពេទ្យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "កុំព្យូទ័រធំ",
+      "propuesta": "សត្វចាហួយសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "កុំព្យូទ័រថ្មី",
+      "propuesta": "គ្រំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "កុំព្យូទ័រស",
+      "propuesta": "ត្រសក់ស្រូវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "កុំព្យូទ័រស្អាត",
+      "propuesta": "USB"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "ភួយធំ",
+      "propuesta": "ផ្សារ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "ភួយថ្មី",
+      "propuesta": "មីក្រូហ្វូន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "ភួយស",
+      "propuesta": "មីក្រូទស្សន៍"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "ភួយស្អាត",
+      "propuesta": "ទឹកឃ្មុំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "ដបធំ",
+      "propuesta": "កាបូបស្ពាយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "ដបថ្មី",
+      "propuesta": "ម៉ូកា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "ដបស",
+      "propuesta": "ស្គីក្តារ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "ដបស្អាត",
+      "propuesta": "ភ្នំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "ប្រអប់ធំ",
+      "propuesta": "មូស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "ប្រអប់ថ្មី",
+      "propuesta": "ទូរស័ព្ទដៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "ប្រអប់ស",
+      "propuesta": "ប្រចៀវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "ប្រអប់ស្អាត",
+      "propuesta": "សារមន្ទីរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "ឥដ្ឋធំ",
+      "propuesta": "ក្រូចពោធិ៍សាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "ឥដ្ឋថ្មី",
+      "propuesta": "ហែលទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "ឥដ្ឋស",
+      "propuesta": "យានអវកាស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "ឥដ្ឋស្អាត",
+      "propuesta": "បុណ្យណូអែល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "អំបោសធំ",
+      "propuesta": "ទូរទឹកកក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "អំបោសថ្មី",
+      "propuesta": "អ័ព្ទ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "អំបោសស",
+      "propuesta": "ព្រិល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "អំបោសស្អាត",
+      "propuesta": "មហាសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "ជក់ធំ",
+      "propuesta": "អូប៉េរ៉ា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "ជក់ថ្មី",
+      "propuesta": "កុំព្យូទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "ជក់ស",
+      "propuesta": "ខ្លាឃ្មុំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "ជក់ស្អាត",
+      "propuesta": "បាយប៉ាអេយ៉ា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "កន្សែងធំ",
+      "propuesta": "ដើមត្នោត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "កន្សែងថ្មី",
+      "propuesta": "នំប៉័ង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "កន្សែងស",
+      "propuesta": "ហាងនំប៉័ង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "កន្សែងស្អាត",
+      "propuesta": "អ្នកធ្វើនំប៉័ង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "ជ័រលុបធំ",
+      "propuesta": "ខ្លាឃ្មុំផេនដា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "ជ័រលុបថ្មី",
+      "propuesta": "អេក្រង់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "ជ័រលុបស",
+      "propuesta": "ខោ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "ជ័រលុបស្អាត",
+      "propuesta": "វាលភក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "ផ្ទះល្វែងធំ",
+      "propuesta": "សួនសាធារណៈ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "ផ្ទះល្វែងថ្មី",
+      "propuesta": "ដំឡូងបារាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "ផ្ទះល្វែងស",
+      "propuesta": "ក្រវិល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "ផ្ទះល្វែងស្អាត",
+      "propuesta": "ត្រសក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "ម៉ាស៊ីនត្រជាក់ធំ",
+      "propuesta": "អ្នកកាសែត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "ម៉ាស៊ីនត្រជាក់ថ្មី",
+      "propuesta": "ឆ្កែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "ម៉ាស៊ីនត្រជាក់ស",
+      "propuesta": "ត្រីត្លុក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "ម៉ាស៊ីនត្រជាក់ស្អាត",
+      "propuesta": "ព្យាណូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "សន្លឹកគ្រែធំ",
+      "propuesta": "បក្សីភេនឃ្វីន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "សន្លឹកគ្រែថ្មី",
+      "propuesta": "ដើមស្រល់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "សន្លឹកគ្រែស",
+      "propuesta": "វិចិត្រករ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "សន្លឹកគ្រែស្អាត",
+      "propuesta": "ចោរសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "វាំងននធំ",
+      "propuesta": "ក្តារខៀន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "វាំងននថ្មី",
+      "propuesta": "ភីហ្សា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "វាំងននស",
+      "propuesta": "ភព"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "វាំងននស្អាត",
+      "propuesta": "ចេក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "ទូដាក់ចានធំ",
+      "propuesta": "ឆ្នេរសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "ទូដាក់ចានថ្មី",
+      "propuesta": "ទីលាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "ទូដាក់ចានស",
+      "propuesta": "ប៉ូលិស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "ទូដាក់ចានស្អាត",
+      "propuesta": "វាលស្មៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "កញ្ចក់ធំ",
+      "propuesta": "គ្រូបង្រៀន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "កញ្ចក់ថ្មី",
+      "propuesta": "ទ្វារ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "កញ្ចក់ស",
+      "propuesta": "កំពង់ផែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "កញ្ចក់ស្អាត",
+      "propuesta": "ចៃឆ្កែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ទូរទស្សន៍ធំ",
+      "propuesta": "មឹកដៃប្រាំបី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ទូរទស្សន៍ថ្មី",
+      "propuesta": "ខ្សែដៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ទូរទស្សន៍ស",
+      "propuesta": "ឈីស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ទូរទស្សន៍ស្អាត",
+      "propuesta": "ឫស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ទូខោអាវធំ",
+      "propuesta": "កណ្ដុរកុំព្យូទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "ទូខោអាវថ្មី",
+      "propuesta": "ម៉ោងលេង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "ទូខោអាវស",
+      "propuesta": "បន្ទាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "ទូខោអាវស្អាត",
+      "propuesta": "នាឡិកា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "នាឡិកាធំ",
+      "propuesta": "ភោជនីយដ្ឋាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "នាឡិកាថ្មី",
+      "propuesta": "រូបគំនូរមនុស្ស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "នាឡិកាស",
+      "propuesta": "ព្រះមហាក្សត្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "នាឡិកាស្អាត",
+      "propuesta": "ទន្លេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "អាវផាយធំ",
+      "propuesta": "ដើមអូក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "អាវផាយថ្មី",
+      "propuesta": "រ៉ូបូត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "អាវផាយស",
+      "propuesta": "ផ្កាកុលាប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "អាវផាយស្អាត",
+      "propuesta": "ប៊ិចពណ៌"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ម៉ាស៊ីនលាយធំ",
+      "propuesta": "រ៉ោតទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "ម៉ាស៊ីនលាយថ្មី",
+      "propuesta": "រ៉ាក់ប៊ី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ម៉ាស៊ីនលាយស",
+      "propuesta": "កម្រាលគ្រែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "ម៉ាស៊ីនលាយស្អាត",
+      "propuesta": "សាច់ក្រកតូច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "ចង្កឹះធំ",
+      "propuesta": "ត្រីសាម៉ុង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "ចង្កឹះថ្មី",
+      "propuesta": "ត្រីសាឌីន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "ចង្កឹះស",
+      "propuesta": "ខ្ទះឆា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "ចង្កឹះស្អាត",
+      "propuesta": "គ្រាប់ពូជ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "បន្ទះកាត់ធំ",
+      "propuesta": "សាឡុង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "បន្ទះកាត់ថ្មី",
+      "propuesta": "មួកមានគែម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "បន្ទះកាត់ស",
+      "propuesta": "ស៊ុប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "បន្ទះកាត់ស្អាត",
+      "propuesta": "នាវាមុជទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ខ្ទះឆាធំ",
+      "propuesta": "វីរបុរសមានអំណាច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ខ្ទះឆាថ្មី",
+      "propuesta": "ជិះក្តារលើរលក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ខ្ទះឆាស",
+      "propuesta": "ស៊ូស៊ី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ខ្ទះឆាស្អាត",
+      "propuesta": "កៅអីគ្មានបង្អែក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "កន្ត្រកផ្លែឈើធំ",
+      "propuesta": "តាកូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "កន្ត្រកផ្លែឈើថ្មី",
+      "propuesta": "នំខេក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "កន្ត្រកផ្លែឈើស",
+      "propuesta": "តាក់ស៊ី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "កន្ត្រកផ្លែឈើស្អាត",
+      "propuesta": "រថខ្សែកាប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "កំសៀវធំ",
+      "propuesta": "ស្នួលហាលខោអាវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "កំសៀវថ្មី",
+      "propuesta": "តេនីស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "កំសៀវស",
+      "propuesta": "ទែម៉ូម៉ែត្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "កំសៀវស្អាត",
+      "propuesta": "កំណប់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ចង្ក្រានធំ",
+      "propuesta": "ត្រីឆ្លាម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "ចង្ក្រានថ្មី",
+      "propuesta": "ប៉េងប៉ោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ចង្ក្រានស",
+      "propuesta": "ទឹកតូនិក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "ចង្ក្រានស្អាត",
+      "propuesta": "ពងទាចៀន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ក្រណាត់តុធំ",
+      "propuesta": "អណ្តើក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "ក្រណាត់តុថ្មី",
+      "propuesta": "ត្រាក់ទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "ក្រណាត់តុស",
+      "propuesta": "រុក្ខជាតិក្លូវើរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "ក្រណាត់តុស្អាត",
+      "propuesta": "រថភ្លើង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ធ្នើសៀវភៅធំ",
+      "propuesta": "ត្រែត្រុំប៉ែត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "ធ្នើសៀវភៅថ្មី",
+      "propuesta": "ទំពាំងបាយជូរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "ធ្នើសៀវភៅស",
+      "propuesta": "គោ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "ធ្នើសៀវភៅស្អាត",
+      "propuesta": "ទូកក្ដោង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "សាឡុងធំ",
+      "propuesta": "បង្អួច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "សាឡុងថ្មី",
+      "propuesta": "រ៉ូប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "សាឡុងស",
+      "propuesta": "ពេទ្យសត្វ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "សាឡុងស្អាត",
+      "propuesta": "វីដេអូហ្គេម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ថូផ្កាធំ",
+      "propuesta": "វីយូឡុង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ថូផ្កាថ្មី",
+      "propuesta": "ភ្នំភ្លើង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "ថូផ្កាស",
+      "propuesta": "ការ៉ុត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ថូផ្កាស្អាត",
+      "propuesta": "ស្បែកជើងស៊ក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ចង្កៀងធំ",
+      "propuesta": "សួនសត្វ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "ចង្កៀងថ្មី",
+      "propuesta": "កញ្ជ្រោង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ចង្កៀងស",
+      "propuesta": "ស្បែកជើងឈើ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ចង្កៀងស្អាត",
+      "propuesta": "ទឹកផ្លែឈើ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "ទ្វារ",
+      "propuesta": "ឪម៉ាល់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "ជញ្ជាំង",
+      "propuesta": "អាវក្រៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "កៅអី",
+      "propuesta": "ជ្រលងភ្នំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "ភួយ",
+      "propuesta": "អាម៉ូនីកា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "ចាន",
+      "propuesta": "តារាចម្រៀង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "សម",
+      "propuesta": "គំនូរពណ៌ប្រេង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "ខ្ទះឆា",
+      "propuesta": "ក្រូម៉ូសូម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "ពែង",
+      "propuesta": "ទឹកមានហ្គាស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "អាងងូតទឹក",
+      "propuesta": "ស្ទាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "កន្សែង",
+      "propuesta": "ខ្ទឹមបារាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "ថ្នាំដុសធ្មេញ",
+      "propuesta": "ព្រំក្រាលពេញបន្ទប់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "ស្រោមជើង",
+      "propuesta": "គេហទំព័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "ខោ",
+      "propuesta": "ហាមស្ទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "ឆ័ត្រ",
+      "propuesta": "ពិណលីរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "ខ្មៅដៃ",
+      "propuesta": "វិស្វករ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "កាសែត",
+      "propuesta": "ផ្កាថ្ម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "ទូរស័ព្ទ",
+      "propuesta": "ប៉ាស្តា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "វិទ្យុ",
+      "propuesta": "អំបោស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "ប្រតិទិន",
+      "propuesta": "អ្នកបើកយន្តហោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "គំនូរ",
+      "propuesta": "ឧតុនិយមវិទូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "ឆ្កែ",
+      "propuesta": "ម៉ារ៉ាតុង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "សេះ",
+      "propuesta": "ម៉ូលេគុល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "ស្វា",
+      "propuesta": "ឧបករណ៍បំពងសំឡេង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "ខ្លា",
+      "propuesta": "រថភ្លើងត្រាំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "កណ្តុរ",
+      "propuesta": "បក្សីអេមូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "ក្រពើ",
+      "propuesta": "ឧទ្ធម្ភាគចក្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "សាច់",
+      "propuesta": "វីរុស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "ទា",
+      "propuesta": "ឈូងសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "ចេក",
+      "propuesta": "អ្នកហាត់កាយសម្ព័ន្ធ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "ស្វាយ",
+      "propuesta": "របាំសហសម័យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "ដំឡូង",
+      "propuesta": "បាល់ទះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "ខ្ទឹមបារាំង",
+      "propuesta": "ទូកកម្សាន្ត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "ស្ករ",
+      "propuesta": "ឧបករណ៍តន្ត្រីគោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "ទឹកដោះគោ",
+      "propuesta": "ថ្មពិល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "តែ",
+      "propuesta": "កីឡាគ្រីកឃីត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "នំប៉័ង",
+      "propuesta": "ហាងលក់សៀវភៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ម៉ូតូ",
+      "propuesta": "ស្គូតឺរឈរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "យន្តហោះ",
+      "propuesta": "អ្នកសង្គ្រោះជីវិត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "ព្រះចន្ទ",
+      "propuesta": "ព្រៃត្រូពិច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "យប់",
+      "propuesta": "ស្បែកជើងកខ្លី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "ផ្ទះតូច",
+      "propuesta": "ការ៉ាតេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "ផ្ទះចាស់",
+      "propuesta": "ក្រវាត់ក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ផ្ទះខ្មៅ",
+      "propuesta": "លា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "ផ្ទះកខ្វក់",
+      "propuesta": "ប្រទាលកន្ទុយក្រពើ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "បន្ទប់តូច",
+      "propuesta": "តែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "បន្ទប់ចាស់",
+      "propuesta": "ស្រោមជើងវែង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "បន្ទប់ខ្មៅ",
+      "propuesta": "អង្រឹង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "បន្ទប់កខ្វក់",
+      "propuesta": "អ៊ីហ្គូអាណា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "បន្ទប់ងូតទឹកតូច",
+      "propuesta": "កែវយឹត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "បន្ទប់ងូតទឹកចាស់",
+      "propuesta": "រ៉ឺម៉កដឹកទំនិញ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "បន្ទប់ងូតទឹកខ្មៅ",
+      "propuesta": "អាវប៉ូឡូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "បន្ទប់ងូតទឹកកខ្វក់",
+      "propuesta": "បង្កងសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "បន្ទប់ដេកតូច",
+      "propuesta": "កូអាឡា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "បន្ទប់ដេកចាស់",
+      "propuesta": "ទូកកាយ៉ាក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "បន្ទប់ដេកខ្មៅ",
+      "propuesta": "ឡាតេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "បន្ទប់ដេកកខ្វក់",
+      "propuesta": "ខ្យងគ្មានសំបក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "ផ្ទះបាយតូច",
+      "propuesta": "ជាងធ្វើគ្រឿងសង្ហារឹម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "ផ្ទះបាយចាស់",
+      "propuesta": "ប្រភពទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "ផ្ទះបាយខ្មៅ",
+      "propuesta": "ព្រះរាជវាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "ផ្ទះបាយកខ្វក់",
+      "propuesta": "ស្ករគ្រាប់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "បង្គន់តូច",
+      "propuesta": "កាកាវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "បង្គន់ចាស់",
+      "propuesta": "ឆ័ត្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "បង្គន់ខ្មៅ",
+      "propuesta": "កីឡាទ្រីយ៉ាត្លុង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "បង្គន់កខ្វក់",
+      "propuesta": "សត្វរមាំងអឺរ៉ុប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "ដំបូលតូច",
+      "propuesta": "រោងល្ខោន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "ដំបូលចាស់",
+      "propuesta": "ខ្សែព្យួរខោ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "ដំបូលខ្មៅ",
+      "propuesta": "សិក្ខាសាលា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "ដំបូលកខ្វក់",
+      "propuesta": "ម៉ូតូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "ពិដានតូច",
+      "propuesta": "អ្នកបម្រើភោជនីយដ្ឋាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "ពិដានចាស់",
+      "propuesta": "អាវ៉ូកាដូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "ពិដានខ្មៅ",
+      "propuesta": "យានស្ទង់អវកាស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "ពិដានកខ្វក់",
+      "propuesta": "ខ្នើយកើយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "ជញ្ជាំងតូច",
+      "propuesta": "ទឹកក្រូចឆ្មាមានហ្គាស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "ជញ្ជាំងចាស់",
+      "propuesta": "សាកលវិទ្យាល័យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "ជញ្ជាំងខ្មៅ",
+      "propuesta": "ប្រលោមលោកគំនូរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "ជញ្ជាំងកខ្វក់",
+      "propuesta": "ទូចំហៀងមានថត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "បង្អួចតូច",
+      "propuesta": "បន្ទាត់ត្រីកោណ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "បង្អួចចាស់",
+      "propuesta": "មហោស្រព"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "បង្អួចខ្មៅ",
+      "propuesta": "ដៃបញ្ជាហ្គេម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "បង្អួចកខ្វក់",
+      "propuesta": "លេខកូដ PIN"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "ទ្វារតូច",
+      "propuesta": "សារអក្សរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ទ្វារចាស់",
+      "propuesta": "វាំងននបន្ទះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "ទ្វារខ្មៅ",
+      "propuesta": "នំប៉ាវបំពង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "ទ្វារកខ្វក់",
+      "propuesta": "សៀវភៅកំណត់ពេល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "គ្រែតូច",
+      "propuesta": "សម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "គ្រែចាស់",
+      "propuesta": "ល្អាង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "គ្រែខ្មៅ",
+      "propuesta": "មង្គលការ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "គ្រែកខ្វក់",
+      "propuesta": "ត្រីបាឡែន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "ទូទឹកកកតូច",
+      "propuesta": "ពេទ្យពត់ធ្មេញ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ទូទឹកកកចាស់",
+      "propuesta": "វាលស្មៅសាវ៉ាណា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "ទូទឹកកកខ្មៅ",
+      "propuesta": "ស្វាគមន៍"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "ទូទឹកកកកខ្វក់",
+      "propuesta": "សព្វវចនាធិប្បាយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "តុតូច",
+      "propuesta": "វិញ្ញាបនបត្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "តុចាស់",
+      "propuesta": "នំចាខ្វៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "តុខ្មៅ",
+      "propuesta": "ដាយណូស័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "តុកខ្វក់",
+      "propuesta": "រ៉ូបូតបូមធូលី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "កែវតូច",
+      "propuesta": "អាងងូតទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "កែវចាស់",
+      "propuesta": "អូអាស៊ីស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "កែវខ្មៅ",
+      "propuesta": "ពន្លឺប៉ូលខាងជើង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "កែវកខ្វក់",
+      "propuesta": "រមាស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "ពែងតូច",
+      "propuesta": "បន្លែអាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "ពែងចាស់",
+      "propuesta": "ដើរលេងតាមភ្នំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ពែងខ្មៅ",
+      "propuesta": "ពីងពាង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "ពែងកខ្វក់",
+      "propuesta": "តុបាយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "កាំបិតតូច",
+      "propuesta": "បាញ់ធ្នូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "កាំបិតចាស់",
+      "propuesta": "ម៉ាការ៉ូនី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "កាំបិតខ្មៅ",
+      "propuesta": "កញ្ចក់ថ្លា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "កាំបិតកខ្វក់",
+      "propuesta": "ស្នូប័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "ស្លាបព្រាតូច",
+      "propuesta": "ព្រលានយន្តហោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "ស្លាបព្រាចាស់",
+      "propuesta": "សាលកីឡា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "ស្លាបព្រាខ្មៅ",
+      "propuesta": "ទូខោអាវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "ស្លាបព្រាកខ្វក់",
+      "propuesta": "កិច្ចការផ្ទះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "ចានតូច",
+      "propuesta": "ខ្មោចឆៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "ចានចាស់",
+      "propuesta": "ហាងឱសថបុរាណ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "ចានខ្មៅ",
+      "propuesta": "ផ្សារណាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "ចានកខ្វក់",
+      "propuesta": "កុក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "កៅអីតូច",
+      "propuesta": "ក្រែមពងមាន់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "កៅអីចាស់",
+      "propuesta": "ក្លារីណែត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "កៅអីខ្មៅ",
+      "propuesta": "គំនូរបង្ហាញ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "កៅអីកខ្វក់",
+      "propuesta": "អ្នកថតវីដេអូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "តុសរសេរតូច",
+      "propuesta": "អាងលាងដៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "តុសរសេរចាស់",
+      "propuesta": "រ៉ាស្បឺរី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "តុសរសេរខ្មៅ",
+      "propuesta": "ពិធីកំដរពេលយប់មុនបូជាសព"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "តុសរសេរកខ្វក់",
+      "propuesta": "ឡានភីកអាប់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "ទូរស័ព្ទតូច",
+      "propuesta": "បាល់បោះ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "ទូរស័ព្ទចាស់",
+      "propuesta": "នំម៉ាហ្វិន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ទូរស័ព្ទខ្មៅ",
+      "propuesta": "ទា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "ទូរស័ព្ទកខ្វក់",
+      "propuesta": "បង្គាធំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "កាសែតតូច",
+      "propuesta": "ខ្លា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "កាសែតចាស់",
+      "propuesta": "ស៊ុបប៉េងប៉ោះត្រជាក់ខាប់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "កាសែតខ្មៅ",
+      "propuesta": "មជ្ឈមណ្ឌលកីឡា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "កាសែតកខ្វក់",
+      "propuesta": "ភ្នំទឹកកកអណ្តែត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ប៊ិចតូច",
+      "propuesta": "ពិធីប្រគល់រង្វាន់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "ប៊ិចចាស់",
+      "propuesta": "ទឹកដោះគោស្រូវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "ប៊ិចខ្មៅ",
+      "propuesta": "ទឹកសន្សើមកក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "ប៊ិចកខ្វក់",
+      "propuesta": "ទុយោទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "ក្រដាសតូច",
+      "propuesta": "កណ្ដូប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "ក្រដាសចាស់",
+      "propuesta": "ស្រោមដៃរួមម្រាម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "ក្រដាសខ្មៅ",
+      "propuesta": "យូគូលេលេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "ក្រដាសកខ្វក់",
+      "propuesta": "ហតដក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "កន្ត្រៃតូច",
+      "propuesta": "ការ៉េមផ្លែឈើគ្មានទឹកដោះគោ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "កន្ត្រៃចាស់",
+      "propuesta": "ក្របី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "កន្ត្រៃខ្មៅ",
+      "propuesta": "ឡាក្រូស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "កន្ត្រៃកខ្វក់",
+      "propuesta": "កណ្តៀរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "រូបភាពតូច",
+      "propuesta": "ឡមីក្រូវ៉េវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "រូបភាពចាស់",
+      "propuesta": "គ្លីនិក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "រូបភាពខ្មៅ",
+      "propuesta": "ផ្ទះសំណាក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "រូបភាពកខ្វក់",
+      "propuesta": "មេដែកអគ្គិសនី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "អាវភ្លៀងតូច",
+      "propuesta": "ម៉ាស៊ីនស្កេន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "អាវភ្លៀងចាស់",
+      "propuesta": "តែផ្កាកាម៉ូម៉ាយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "អាវភ្លៀងខ្មៅ",
+      "propuesta": "ឧបទ្វីប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "អាវភ្លៀងកខ្វក់",
+      "propuesta": "ជ្រូក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "មួកតូច",
+      "propuesta": "សាច់មាន់ទួរគី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "មួកចាស់",
+      "propuesta": "កសិករ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "មួកខ្មៅ",
+      "propuesta": "សេះបង្កង់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "មួកកខ្វក់",
+      "propuesta": "តេក្វាន់ដូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "អាវយឺតតូច",
+      "propuesta": "មេធាវី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "អាវយឺតចាស់",
+      "propuesta": "ស្វាយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "អាវយឺតខ្មៅ",
+      "propuesta": "កន្លែងសង្កេតតារា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "អាវយឺតកខ្វក់",
+      "propuesta": "គោម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "ខោតូច",
+      "propuesta": "ប៊ិច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "ខោចាស់",
+      "propuesta": "ម៉ាស៊ីនលាងចាន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ខោខ្មៅ",
+      "propuesta": "យ៉ាអួ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "ខោកខ្វក់",
+      "propuesta": "ខ្លារខិន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "ស្បែកជើងតូច",
+      "propuesta": "ទស្សនាវដ្តី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ស្បែកជើងចាស់",
+      "propuesta": "ទន្សាយចិញ្ចឹម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "ស្បែកជើងខ្មៅ",
+      "propuesta": "ក្រូចឆ្មាបៃតង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "ស្បែកជើងកខ្វក់",
+      "propuesta": "ទឹកក្រូចពោធិ៍សាត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "ឆ័ត្រតូច",
+      "propuesta": "ព្យុះភ្លៀង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "ឆ័ត្រចាស់",
+      "propuesta": "សេកតូច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "ឆ័ត្រខ្មៅ",
+      "propuesta": "សត្វល្អិតស្លាបរឹង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "ឆ័ត្រកខ្វក់",
+      "propuesta": "ព្រះអាទិត្យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "ស្រោមជើងតូច",
+      "propuesta": "ផ្លែសារី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "ស្រោមជើងចាស់",
+      "propuesta": "ត្រីវិស័យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "ស្រោមជើងខ្មៅ",
+      "propuesta": "កន្ទុំរុយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "ស្រោមជើងកខ្វក់",
+      "propuesta": "គិលានុបដ្ឋាក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "កុំព្យូទ័រតូច",
+      "propuesta": "អាណេម៉ូនសមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "កុំព្យូទ័រចាស់",
+      "propuesta": "ងាវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "កុំព្យូទ័រខ្មៅ",
+      "propuesta": "ឪឡឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "កុំព្យូទ័រកខ្វក់",
+      "propuesta": "ថាសរឹង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "ភួយតូច",
+      "propuesta": "ផ្សារទំនើប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "ភួយចាស់",
+      "propuesta": "ម៉ាស៊ីនថតសំឡេង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "ភួយខ្មៅ",
+      "propuesta": "តេឡេស្កុប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "ភួយកខ្វក់",
+      "propuesta": "យៈសាពូនមី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "ដបតូច",
+      "propuesta": "វ៉ាលី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "ដបចាស់",
+      "propuesta": "អេស្ព្រេសូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ដបខ្មៅ",
+      "propuesta": "ស្បែកជើងកង់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "ដបកខ្វក់",
+      "propuesta": "កូនភ្នំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "ប្រអប់តូច",
+      "propuesta": "រុយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "ប្រអប់ចាស់",
+      "propuesta": "នាឡិកាឆ្លាតវៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "ប្រអប់ខ្មៅ",
+      "propuesta": "ទីទុយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "ប្រអប់កខ្វក់",
+      "propuesta": "វិចិត្រសាល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "ឥដ្ឋតូច",
+      "propuesta": "ក្រូចឃ្វិច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "ឥដ្ឋចាស់",
+      "propuesta": "ជ្រមុជទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "ឥដ្ឋខ្មៅ",
+      "propuesta": "ផ្កាយរណប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "ឥដ្ឋកខ្វក់",
+      "propuesta": "ចូលឆ្នាំ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "អំបោសតូច",
+      "propuesta": "ទូបង្កក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "អំបោសចាស់",
+      "propuesta": "អ័ព្ទស្តើង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "អំបោសខ្មៅ",
+      "propuesta": "ទឹកកក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "អំបោសកខ្វក់",
+      "propuesta": "សមុទ្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "ជក់តូច",
+      "propuesta": "ល្ខោនតន្ត្រី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "ជក់ចាស់",
+      "propuesta": "ថេប្លេត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "ជក់ខ្មៅ",
+      "propuesta": "ខ្លាឃ្មុំពណ៌ត្នោត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "ជក់កខ្វក់",
+      "propuesta": "បាយរីសូតូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "កន្សែងតូច",
+      "propuesta": "ដើមដូង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "កន្សែងចាស់",
+      "propuesta": "នំប៉័ងអាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "កន្សែងខ្មៅ",
+      "propuesta": "ហាងនំផ្អែម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "កន្សែងកខ្វក់",
+      "propuesta": "អ្នកធ្វើនំផ្អែម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "ជ័រលុបតូច",
+      "propuesta": "ខ្លាឃ្មុំប៉ូល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "ជ័រលុបចាស់",
+      "propuesta": "ម៉ូនីទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "ជ័រលុបខ្មៅ",
+      "propuesta": "ខោខូវប៊យ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "ជ័រលុបកខ្វក់",
+      "propuesta": "តំបន់ដីសើម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "ផ្ទះល្វែងតូច",
+      "propuesta": "សួនច្បារ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "ផ្ទះល្វែងចាស់",
+      "propuesta": "ដំឡូងជ្វា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "ផ្ទះល្វែងខ្មៅ",
+      "propuesta": "ចិញ្ចៀន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "ផ្ទះល្វែងកខ្វក់",
+      "propuesta": "ហ្ស៊ូគីនី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "ម៉ាស៊ីនត្រជាក់តូច",
+      "propuesta": "អ្នកនិពន្ធ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "ម៉ាស៊ីនត្រជាក់ចាស់",
+      "propuesta": "ចចក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "ម៉ាស៊ីនត្រជាក់ខ្មៅ",
+      "propuesta": "ត្រីក្រពត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "ម៉ាស៊ីនត្រជាក់កខ្វក់",
+      "propuesta": "ឃីប៊តតន្ត្រី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "សន្លឹកគ្រែតូច",
+      "propuesta": "បក្សីផាហ្វីន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "សន្លឹកគ្រែចាស់",
+      "propuesta": "ដើមស្រល់ហ្វឺ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "សន្លឹកគ្រែខ្មៅ",
+      "propuesta": "ជាងចម្លាក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "សន្លឹកគ្រែកខ្វក់",
+      "propuesta": "អ្នករុករក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "វាំងននតូច",
+      "propuesta": "ម៉ាស៊ីនបញ្ចាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "វាំងននចាស់",
+      "propuesta": "កាល់ហ្សូនេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "វាំងននខ្មៅ",
+      "propuesta": "ផ្កាយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "វាំងននកខ្វក់",
+      "propuesta": "ម្នាស់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "ទូដាក់ចានតូច",
+      "propuesta": "អាងហែលទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ទូដាក់ចានចាស់",
+      "propuesta": "មហាវិថី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "ទូដាក់ចានខ្មៅ",
+      "propuesta": "អ្នកស៊ើបអង្កេត"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ទូដាក់ចានកខ្វក់",
+      "propuesta": "វាលស្រែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "កញ្ចក់តូច",
+      "propuesta": "សិស្ស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "កញ្ចក់ចាស់",
+      "propuesta": "ខ្លោងទ្វារ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "កញ្ចក់ខ្មៅ",
+      "propuesta": "ចំណតទូក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "កញ្ចក់កខ្វក់",
+      "propuesta": "ដង្កែ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ទូរទស្សន៍តូច",
+      "propuesta": "មឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ទូរទស្សន៍ចាស់",
+      "propuesta": "ខ្សែក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "ទូរទស្សន៍ខ្មៅ",
+      "propuesta": "ប៊ឺ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ទូរទស្សន៍កខ្វក់",
+      "propuesta": "មែក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ទូខោអាវតូច",
+      "propuesta": "កម្រាលកណ្ដុរកុំព្យូទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ទូខោអាវចាស់",
+      "propuesta": "ពេលសម្រាក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "ទូខោអាវខ្មៅ",
+      "propuesta": "ប្រូត្រាក់ទ័រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ទូខោអាវកខ្វក់",
+      "propuesta": "នាឡិកាកំណត់ពេល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "នាឡិកាតូច",
+      "propuesta": "ហាងកាហ្វេ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "នាឡិកាចាស់",
+      "propuesta": "រូបគំនូរខ្លួនឯង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "នាឡិកាខ្មៅ",
+      "propuesta": "អធិរាជ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "នាឡិកាកខ្វក់",
+      "propuesta": "បឹង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "អាវផាយតូច",
+      "propuesta": "ដើមអូកស្លឹកបៃតងជានិច្ច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "អាវផាយចាស់",
+      "propuesta": "មនុស្សភពផ្សេង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "អាវផាយខ្មៅ",
+      "propuesta": "ផ្កាទូលីប"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "អាវផាយកខ្វក់",
+      "propuesta": "ប៊ិចម៉ាកឺរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ម៉ាស៊ីនលាយតូច",
+      "propuesta": "ម៉ូដឹម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ម៉ាស៊ីនលាយចាស់",
+      "propuesta": "បាល់ទាត់អាមេរិក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "ម៉ាស៊ីនលាយខ្មៅ",
+      "propuesta": "ភួយ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ម៉ាស៊ីនលាយកខ្វក់",
+      "propuesta": "សាច់ក្រកអេស្ប៉ាញ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ចង្កឹះតូច",
+      "propuesta": "ត្រីធូណា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ចង្កឹះចាស់",
+      "propuesta": "ត្រីអង់សូវី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ចង្កឹះខ្មៅ",
+      "propuesta": "ឆ្នាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "ចង្កឹះកខ្វក់",
+      "propuesta": "ពន្លក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "បន្ទះកាត់តូច",
+      "propuesta": "កៅអីអង្គុយមានដៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "បន្ទះកាត់ចាស់",
+      "propuesta": "មួកកីឡា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "បន្ទះកាត់ខ្មៅ",
+      "propuesta": "ស៊ុបខាប់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "បន្ទះកាត់កខ្វក់",
+      "propuesta": "នាវាចម្បាំង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ខ្ទះឆាតូច",
+      "propuesta": "តួអាក្រក់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ខ្ទះឆាចាស់",
+      "propuesta": "ជិះក្តារមានក្ដោងលើទឹក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "ខ្ទះឆាខ្មៅ",
+      "propuesta": "សាស៊ីមី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ខ្ទះឆាកខ្វក់",
+      "propuesta": "កៅអី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "កន្ត្រកផ្លែឈើតូច",
+      "propuesta": "ប៊ូរីតូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "កន្ត្រកផ្លែឈើចាស់",
+      "propuesta": "នំផ្អែមដុំតូច"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "កន្ត្រកផ្លែឈើខ្មៅ",
+      "propuesta": "ឡានជួលមានអ្នកបើក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "កន្ត្រកផ្លែឈើកខ្វក់",
+      "propuesta": "រថភ្លើងខ្សែកាបលើជម្រាល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "កំសៀវតូច",
+      "propuesta": "ឈ្នួរព្យួរខោអាវ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "កំសៀវចាស់",
+      "propuesta": "កីឡាប៉ាឌែល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "កំសៀវខ្មៅ",
+      "propuesta": "បារ៉ូម៉ែត្រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "កំសៀវកខ្វក់",
+      "propuesta": "គ្រឿងអលង្ការ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ចង្ក្រានតូច",
+      "propuesta": "ត្រីបបែល"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ចង្ក្រានចាស់",
+      "propuesta": "ម្ទេសប្លោក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "ចង្ក្រានខ្មៅ",
+      "propuesta": "ទឹកខ្ញីមានហ្គាស"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ចង្ក្រានកខ្វក់",
+      "propuesta": "ពងទាកូរ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ក្រណាត់តុតូច",
+      "propuesta": "ក្រពើ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ក្រណាត់តុចាស់",
+      "propuesta": "គ្រឿងចក្រជីកដី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "ក្រណាត់តុខ្មៅ",
+      "propuesta": "រុក្ខជាតិហ្វើន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ក្រណាត់តុកខ្វក់",
+      "propuesta": "រថភ្លើងក្រោមដី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ធ្នើសៀវភៅតូច",
+      "propuesta": "សាក់សូហ្វូន"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ធ្នើសៀវភៅចាស់",
+      "propuesta": "ឆឺរី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "ធ្នើសៀវភៅខ្មៅ",
+      "propuesta": "ចៀម"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ធ្នើសៀវភៅកខ្វក់",
+      "propuesta": "ទូកក្ដោងពីរតួ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "សាឡុងតូច",
+      "propuesta": "យ៉រ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "សាឡុងចាស់",
+      "propuesta": "សំពត់"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "សាឡុងខ្មៅ",
+      "propuesta": "ជីវវិទូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "សាឡុងកខ្វក់",
+      "propuesta": "ហ្គេមក្តារ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ថូផ្កាតូច",
+      "propuesta": "សែលឡូ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ថូផ្កាចាស់",
+      "propuesta": "ប្រភពទឹកក្តៅផុសឡើង"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "ថូផ្កាខ្មៅ",
+      "propuesta": "ល្ពៅ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ថូផ្កាកខ្វក់",
+      "propuesta": "ស្បែកជើងប៉ាតា"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ចង្កៀងតូច",
+      "propuesta": "អាងតាំងត្រី"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ចង្កៀងចាស់",
+      "propuesta": "ឆ្កែព្រៃ"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "ចង្កៀងខ្មៅ",
+      "propuesta": "ស្បែកជើងសង្រែក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ចង្កៀងកខ្វក់",
+      "propuesta": "ទឹកក្រឡុក"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
