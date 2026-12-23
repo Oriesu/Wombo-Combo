@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          204
+          264
         ]
       ]
     },
@@ -593,12 +593,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 202,
       "original": "Duok 3 priežastis atleisti arba pateisinti tai, kad „nestovi“.",
       "propuesta": "Duok 3 priežastis atleisti žmogui arba pasiteisinti, kai „nestovi“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "Duok 3 priežastis, kodėl gali skaudėti makštį.",
+      "propuesta": "Duok 3 priežastis, kodėl gali skaudėti putę."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Duok 3 priežastis slėptis traukinio ar metro tualete.",
+      "propuesta": "Duok 3 priežastis slėptis priemiestinio traukinio tualete."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 214,
+      "original": "Duok 3 priežastis užsiimti seksu viešajame transporte.",
+      "propuesta": "Duok 3 priežastis dulkinantis viešajame transporte."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Duok 3 priežastis viešumoje būti be drabužių.",
+      "propuesta": "Duok 3 priežastis užsiimti nudizmu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 217,
+      "original": "Duok 3 priežastis, kodėl vyrai nešioja kepures.",
+      "propuesta": "Duok 3 priežastis, kodėl vyrai nešioja kepures su snapeliu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Duok 3 priežastis eiti į realybės šou apsimetant vienišu.",
+      "propuesta": "Duok 3 priežastis eiti į realybės šou apsimetant, kad neturi poros."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Duok 3 priežastis permiegoti ir su tėvu, ir su sūnumi, bet ne su Šventąja Dvasia.",
+      "propuesta": "Duok 3 priežastis permiegoti ir su tėvu, ir su sūnumi (bet ne su Šventąja Dvasia)."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Įvardyk 3 programėles, be kurių vienišam žmogui būtų sunku gyventi.",
+      "propuesta": "Įvardyk 3 programėles, be kurių neišsiverstum neturėdamas poros."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "Įvardyk 3 komentarus, kuriuos parašytum po pornografiniu vaizdo įrašu.",
+      "propuesta": "Įvardyk 3 komentarus, kuriuos parašytum po porno vaizdo įrašu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 232,
+      "original": "Įvardyk 3 dalykus, apie kuriuos galvoji tuštindamasis.",
+      "propuesta": "Įvardyk 3 dalykus, apie kuriuos galvoji šikdamas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Įvardyk 3 dalykus, tikresnius už krūtis realybės šou.",
+      "propuesta": "Įvardyk 3 dalykus, tikresnius už papus realybės šou."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 248,
+      "original": "Įvardyk 3 dalykus, kuriuos galima veikti tuštinantis.",
+      "propuesta": "Įvardyk 3 dalykus, kuriuos galima veikti šikant."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Įvardyk 3 „Erasmus“ kryptis, kuriose, tavo manymu, turėtum daugiausia sekso.",
+      "propuesta": "Įvardyk 3 „Erasmus“ kryptis, kuriose tikrai daugiausia dulkinsiesi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 261,
+      "original": "Įvardyk 3 kvailus dalykus, kuriuos darei paauglystėje.",
+      "propuesta": "Įvardyk 3 nesąmones, kurias darei paauglystėje."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 262,
+      "original": "Įvardyk 3 keiksmažodžius kita kalba.",
+      "propuesta": "Įvardyk 3 įžeidimus kita kalba."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    205
+    265
   ]
 }
 <!-- AUDIT-END -->
