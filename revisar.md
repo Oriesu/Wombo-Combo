@@ -212,6 +212,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
       ]
     }
   },
@@ -4394,11 +4400,431 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "우리 다 파티 가면 누가 먼저 자고, 누가 알코올중독으로 쓰러지고, 누가 집주인과 잘까?",
       "propuesta": "우리 다 파티에 가면 누가 먼저 자고, 누가 급성 알코올 중독으로 혼수상태에 빠지고, 누가 파티 주최자와 잘까?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "----가 원하는 곳에 키스 자국을 남기게 해. 싫으면 3모금.",
+      "propuesta": "----에게 원하는 곳에 키스 자국을 남기게 해. 상대가 안 하면 네가 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 1,
+      "original": "----가 물 한 주전자를 네 몸에 붓는다.",
+      "propuesta": "----에게 물 한 통을 네 몸에 붓게 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 2,
+      "original": "----가 장소를 고르고 ----가 자세를 고른다. 그 장소에서 그 자세로 한 라운드 버텨. 싫으면 4모금.",
+      "propuesta": "----에게 장소를, ----에게 자세를 정하게 해. 그 장소에서 그 자세로 한 라운드 동안 다른 사람들이 원하는 옷과 장식으로 꾸미고 있어. 아니면 4모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 3,
+      "original": "----가 네 귀에 질문을 속삭인다. 너는 답만 크게 말해. 질문이 궁금한 사람은 5모금 마셔야 들을 수 있어.",
+      "propuesta": "----에게 네 귀에 질문을 속삭이게 해. 답은 모두 들리게 말해. 질문이 궁금한 사람은 5모금을 마셔야 해. 그 사람의 귀에 질문을 속삭여 줘."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 4,
+      "original": "너와 ----가 서로 등을 대고 폰섹스 연기해. 그룹이 별로라고 하면 둘 다 3모금.",
+      "propuesta": "너와 ----, 둘이 서로 등을 대고 폰섹스 연기해. 그룹이 별로라고 하면 둘 다 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ----, ----가 각각 너를 한 번 때리거나 찰싹 친다. 각 사람에게 1, 2, 3모금 중 하나를 정해 줘.",
+      "propuesta": "----, ----, ----에게 각각 뺨 한 대씩 맞아. 각 사람에게 1, 2, 3모금 중 하나를 정해 줘."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 6,
+      "original": "너, ----, ----가 손잡고 스쿼트 5개를 동시에 해. 내려갈 때마다 ‘오, 예스’라고 말해.",
+      "propuesta": "너, ----, ----, 이렇게 세 명이 손을 잡고 동시에 스쿼트 5개를 해. 내려갈 때마다 ‘오, 예스’라고 말해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 7,
+      "original": "----, ----, ----, ----, ----가 각각 먹을 수 있는 것을 하나씩 가져온다. 마지막 혼합물을 네가 먹거나 마셔.",
+      "propuesta": "----, ----, ----, ----, ----에게 각각 먹을 수 있는 것을 하나씩 가져오게 해. 섞어서 네가 먹거나 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 15,
+      "original": "무릎 꿇고 ----를 한 라운드 동안 찬양해. 싫으면 4모금.",
+      "propuesta": "무릎을 꿇고 ----에게 한 라운드 동안 찬양을 바쳐. 싫으면 4모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 20,
+      "original": "----와 탱고 춰. 둘 중 하나가 거절하면 2모금.",
+      "propuesta": "----에게 탱고를 같이 추자고 해. 거절한 사람이 2모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "각 플레이어는 다음 음료에 포함될 성분을 선택합니다.",
+      "propuesta": "각 플레이어가 네 다음 술에 들어갈 재료를 하나씩 골라."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "다른 플레이어들이 네 몸 아무 데나 한 번씩 때리게 해. 아니면 사람 수만큼 네가 마셔.",
+      "propuesta": "다른 플레이어들이 각자 네 몸에서 원하는 곳을 한 번 때리게 하거나, 네가 다른 플레이어 한 명당 한 모금씩 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 39,
+      "original": "----가 마실 때마다 너도 마셔.",
+      "propuesta": "----의 차례에 술을 마실 때마다 너도 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 40,
+      "original": "----와 잔을 바꿔.",
+      "propuesta": "----에게 잔을 바꾸자고 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "더우인을 열고 처음 보이는 일반인 게시물에 “대박, 너무 핫해”라고 댓글 달아.",
+      "propuesta": "더우인을 열고 처음 보이는 사진에 ‘대박, 너무 핫해’라고 댓글 달아."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 52,
+      "original": "랜덤 모멘트/스토리에 그룹이 정한 내용으로 답장하거나 3모금.",
+      "propuesta": "랜덤 위챗 모멘트에 그룹이 정한 내용으로 답장하거나 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 58,
+      "original": "자기 이야기를 하나 해. 다른 사람들이 진짜인지 거짓인지 맞혀. 다수가 맞히면 네가 2모금, 못 맞힌 사람들은 마셔.",
+      "propuesta": "자기 이야기를 하나 해. 다른 사람들이 진짜인지 거짓인지 맞혀. 다수가 맞히면 네가 2모금, 그렇지 않으면 틀린 사람들이 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 74,
+      "original": "서서 손을 무릎 밑으로 넣고 그 손으로 코를 만져. 6초 버티면 앞으로 3라운드 마시기 면제.",
+      "propuesta": "서서 손을 무릎 밑으로 넣고 그 손으로 코를 만져. 6초 동안 못 버티면 앞으로 3라운드 동안 술을 마시지 마."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 78,
+      "original": "----가 네 술에 손을 담그게 해. 싫으면 4모금.",
+      "propuesta": "----에게 네 잔에 손을 담그게 해. 싫으면 4모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 79,
+      "original": "----가 네 더우인이나 모멘트에 게시물 하나 올리게 해. 게임 끝날 때까지 유지.",
+      "propuesta": "----에게 네 위챗 모멘트에 게시물 하나를 올리게 해. 게임이 끝날 때까지 유지해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 80,
+      "original": "----가 네게 침 뱉게 해. 싫으면 3모금.",
+      "propuesta": "----에게 네 몸에 침을 뱉게 해. 싫으면 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "----가 네 엉덩이를 7초 동안 주무르게 해. 둘 중 하나 거절하면 3모금.",
+      "propuesta": "----에게 네 엉덩이를 7초 동안 주무르게 해. 둘 중 하나라도 거절하면 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 82,
+      "original": "----가 차가운 물 한 잔을 네게 끼얹게 해.",
+      "propuesta": "----에게 차가운 물 한 잔을 네게 끼얹게 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 86,
+      "original": "다른 플레이어들이 원하는 대로 네 화장을 해준다.",
+      "propuesta": "플레이어 한 명에게 원하는 대로 네 화장을 하게 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 91,
+      "original": "----와 “BEEEEEEER!”를 누가 더 오래 외치나 대결. 먼저 멈추는 사람 3모금.",
+      "propuesta": "----에게 ‘맥주우우우!’라고 누가 더 오래 외치나 대결을 신청해. 먼저 멈추는 사람이 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "알파벳 각 글자로 시작하는 나라를 하나씩 말해. 못 찾는 글자 하나당 1모금.",
+      "propuesta": "한글 자음 ㄱ부터 ㅎ까지 각각으로 시작하는 나라를 하나씩 말해. 못 찾는 자음 하나당 한 모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "아무 플레이어나 그려! 아무도 못 맞히면 네가 마시고, 맞히면 그 플레이어는 안전.",
+      "propuesta": "원하는 플레이어를 그려! 아무도 못 맞히면 네가 마시고, 맞히면 그림에 그려진 플레이어가 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 100,
+      "original": "최대한 사실적인 성기를 그려.",
+      "propuesta": "최대한 사실적인 자지를 그려."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 101,
+      "original": "키르기스스탄 수도를 말하거나 2모금. 행운을 빌어.",
+      "propuesta": "키르기스스탄의 수도를 말하거나 2모금 마셔. 운도 없네."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "앞으로 2라운드 동안 너와 맞은편 플레이어는 서로의 미션을 대신해.",
+      "propuesta": "앞으로 2라운드 동안 너와 맞은편 플레이어는 두 사람에게 나오는 미션을 모두 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "한 라운드 동안 너와 ----는 계속 안고 있어야 해. 싫으면 둘 다 3모금.",
+      "propuesta": "한 라운드 동안 ----에게 꼭 붙어서 서로 껴안고 있어. 아니면 둘 다 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 109,
+      "original": "한 라운드 동안 T-Rex처럼 팔꿈치를 몸에 붙이고 있어. 풀면 3모금.",
+      "propuesta": "한 라운드 동안 티라노사우루스처럼 팔꿈치를 몸에 붙이고 있어. 풀면 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "노래를 시작해. ----가 이어 불러야 해. 모르면 3모금.",
+      "propuesta": "노래를 시작해. ----에게 이어 부르게 해. 상대가 모르면 3모금 마셔야 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 134,
+      "original": "----가 고른 사람에게 ‘오늘 쓰리섬 할지도’ 보내고 바로 ‘아 잘못 보냈다’라고 보내. 싫으면 3모금.",
+      "propuesta": "----에게 사람 한 명을 고르게 해. 그 사람에게 ‘오늘 쓰리섬 할 것 같아’라고 보내고 바로 ‘앗, 잘못 보냈다’라고 보내. 아니면 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "그룹이 고른 비공개 더우인/샤오홍슈 계정을 팔로우해. 게임 끝나기 전에 받아주면 3모금 나눠 줘.",
+      "propuesta": "그룹이 고른 비공개 더우인 계정에 팔로우 신청을 해. 게임이 끝나기 전에 받아 주면 3모금 나눠 줘."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "다음 네 차례 전 아무 때나 ‘GRENADE!’라고 외쳐. 제일 늦게 머리 가리는 사람 마셔.",
+      "propuesta": "다음 네 차례 전 아무 때나 ‘수류탄!’이라고 외쳐. 제일 늦게 머리를 가리는 사람이 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "----와 팔씨름. 진 사람 3모금.",
+      "propuesta": "----에게 팔씨름 대결을 신청해. 진 사람이 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 165,
+      "original": "다른 사람들이 고른 단어 5개로 랩해. 그들이 합격 여부를 정해.",
+      "propuesta": "다른 사람들이 고른 단어 5개로 랩해. 네가 마실지 안 마실지는 그 사람들이 정해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "----와 프리스타일 랩 배틀.",
+      "propuesta": "----에게 프리스타일 랩 배틀을 신청해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "처음 보이는 물건으로 10초 동안 자위하는 척해.",
+      "propuesta": "처음 보이는 물건을 10초 동안 손으로 자위시켜 주는 척해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 170,
+      "original": "모든 플레이어와 단체사진 찍거나 2모금.",
+      "propuesta": "모든 플레이어와 한 장씩 같이 사진을 찍거나 2모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 176,
+      "original": "고양이처럼 행동하고 네가 고른 사람이 쓰다듬게 해.",
+      "propuesta": "고양이처럼 행동하고 네가 고른 주인에게 쓰다듬어 달라고 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "----와 네가 좋아하는 체위를 연기하거나 3모금.",
+      "propuesta": "----에게 네가 좋아하는 체위를 같이 연기하자고 해. 아니면 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 189,
+      "original": "‘빨간 모자: 야한 버전’ 이야기를 만들어. 그룹이 마실지 말지 정해.",
+      "propuesta": "‘빨간 모자: 야한 버전’ 이야기를 만들어. 그룹이 네가 마실지 말지 정해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 197,
+      "original": "동전 던지기. 앞면: 네 옷 한 가지. 뒷면: 원하는 플레이어 옷 한 가지.",
+      "propuesta": "동전을 던져. 앞면이면 네 옷 한 벌을 벗고, 뒷면이면 네가 고른 플레이어의 옷 한 벌을 벗겨."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 206,
+      "original": "이름이 M으로 시작하는 첫 연락처에 전화해. 엄마는 제외. 생일축하 노래 불러. 성공하면 한 명 골라 원샷 시켜.",
+      "propuesta": "이름이 ㅁ으로 시작하는 첫 연락처에 전화해. 엄마는 제외야. 생일 축하 노래를 불러. 성공하면 한 명 골라 자기 잔을 비우게 해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 214,
+      "original": "몸짓으로 맞혀보게 해: 콘돔 씌우기.",
+      "propuesta": "몸짓으로 맞혀보게 해: 콘돔 끼기."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 215,
+      "original": "----와 눈 마주치고 번갈아 최고의 랩 라인을 말해. 먼저 웃거나 막히는 사람 마셔.",
+      "propuesta": "----의 눈을 보면서 번갈아 가장 멋진 작업 멘트를 날려. 먼저 웃거나 막히는 사람이 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "엉덩이를 30초 동안 보여주고 그룹이 평가한다. 별로면 2모금, 좋으면 3모금.",
+      "propuesta": "엉덩이를 뒤로 내밀고 30초 동안 있어. 그룹이 예쁜지 평가해. 별로면 2모금, 좋으면 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "갤러리 마지막 사진을 더우인이나 모멘트에 올려.",
+      "propuesta": "갤러리의 마지막 사진을 위챗 모멘트에 올려."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 244,
+      "original": "다른 플레이어에게 한 대 맞거나 3모금.",
+      "propuesta": "다른 플레이어에게 뺨 한 대 맞거나 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 246,
+      "original": "2초 안에 네 잔에 술을 따라.",
+      "propuesta": "네 잔에 2초 동안 술을 따라."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "랜덤 더우인 영상이나 모멘트 게시물을 골라 최대한 비슷하게 따라 올려. 상대가 알아챌까?",
+      "propuesta": "랜덤 위챗 모멘트 게시물을 골라 최대한 비슷하게 따라 올려. 상대가 알아챌까?"
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "‘라’ 소리만으로 노래 하나 흥얼거려 오른쪽 사람이 맞히게 해. 맞히면 3모금 나눠 주고, 못 맞히면 네가 3모금.",
+      "propuesta": "‘카’ 소리만으로 노래 하나를 흥얼거려 오른쪽 사람이 맞히게 해. 맞히면 3모금 나눠 주고, 못 맞히면 네가 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "한 라운드 동안 모든 문장을 ‘브로’로 끝내. 잊으면 마셔.",
+      "propuesta": "한 라운드 동안 모든 문장을 ‘야, 인마’로 끝내. 잊으면 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 272,
+      "original": "바닥에 엎어져 물고기처럼 퍼덕이며 ‘MAGIKAAAARP!’ 외치거나 3모금.",
+      "propuesta": "바닥에 엎드려 물 밖에 나온 물고기처럼 퍼덕이며 ‘잉어킹!’이라고 외치거나 3모금 마셔."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "한 모금 입에 머금고 노래해. 아무도 못 맞히면 다시 잔에 뱉어. 다음엔 잘해.",
+      "propuesta": "한 모금 입에 머금고 노래해. 아무도 못 맞히면 잔에 다시 뱉어. 다음에 마시면 되지."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "너와 ----가 30초 윗몸일으키기. 이긴 사람이 진 사람에게 미션 준다.",
+      "propuesta": "너와 ----, 둘이 30초 동안 윗몸일으키기를 해. 이긴 사람이 진 사람에게 미션을 줘."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "너와 ----가 캣워크 대결. 더 못한 사람이 그룹이 정한 미션 수행.",
+      "propuesta": "너와 ----, 둘이 캣워크 대결을 해. 더 못한 사람이 그룹이 정한 미션을 수행해."
+    },
+    {
+      "ruta": "non_ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 278,
+      "original": "바닥에 누워. ----가 ####0cm 높이에서 네 입으로 술을 따른다.",
+      "propuesta": "바닥에 누워. ----에게 ####0cm 높이에서 네 입으로 술을 따르게 해."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
+    "equipos",
     0
   ]
 }
