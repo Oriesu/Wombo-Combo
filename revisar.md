@@ -129,7 +129,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          59
+          113
         ]
       ]
     },
@@ -7485,12 +7485,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 58,
       "original": "Team nwere player birthday ya kacha nso merie.",
       "propuesta": "Otu onye ụbọchị ọmụmụ ya kacha nso nọ na ya emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Team nwere total piercings kacha ọtụtụ merie.",
+      "propuesta": "Otu ndị otu ya nwere oghere a mapuru n’ahụ maka ịchọ mma kacha ọtụtụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Otu ngụkọta ndị ha na ha na-emekọbu kacha elu adaala n’agba a.",
+      "propuesta": "Otu ndị otu ya nwere ndị ha na ha kpaburu kacha ọtụtụ adaala n’agba a."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Team nwere player mere bank ma ọ bụ mobile transfer last merie.",
+      "propuesta": "Otu onye nwere ego nkịtị kacha ukwuu nọ na ya emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "First team chọtara object ji C amalite, otu ji M, na otu ji T merie.",
+      "propuesta": "Otu mbụ chọtara otu ihe aha ya malitere na C, otu na M na otu na T emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Team nwere players kacha ọtụtụ ka na-follow ex ha na Instagram merie.",
+      "propuesta": "Otu nwere ndị egwuregwu ka na-eso ndị ha na ha kpaburu na Instagram kacha ọtụtụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Player phone storage used ya kacha ọtụtụ mee ka team ya merie.",
+      "propuesta": "Onye jirila ohere nchekwa kacha ukwuu n’ekwentị ya mee ka otu ya merie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "First person petere pet n’ụlọ mee ka team ya merie. Ọ bụrụ na pet adịghị, pet person na-agụ nke a.",
+      "propuesta": "Onye mbụ metụrụ anụ ụlọ ahụ nwayọọ nwayọọ mee ka otu ya merie. Ọ bụrụ na anụ ụlọ adịghị, metụ onye na-agụ ihe a nwayọọ nwayọọ."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "First person tongue ya metụrụ nose ya mee ka team ya merie.",
+      "propuesta": "Onye mbụ ji ire ya metụ imi ya mee ka otu ya merie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Player mere sex most recently mee ka team ya merie.",
+      "propuesta": "Onye nwere mmekọahụ n’oge kacha nso mee ka otu ya merie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "First team were group selfie ebe onye ọ bụla na-eme same gesture merie.",
+      "propuesta": "Otu mbụ sere onwe ha foto ọnụ ebe onye ọ bụla na-eme otu ihu ma ọ bụ otu mmegharị ahụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "First team mee ka members abụọ kiss n’ọnụ merie.",
+      "propuesta": "Otu mbụ mere ka mmadụ abụọ n’ime ya susuo ibe ha ọnụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "First team mee ka hair members ha niile mess up merie.",
+      "propuesta": "Otu mbụ mere ka ntutu ndị otu ya niile gbasasịa emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "First person gosi cute childhood photo mee ka team ya merie.",
+      "propuesta": "Onye mbụ gosiri foto ya mara mma mgbe ọ bụ nwata mee ka otu ya merie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Team nwere total pets kacha ọtụtụ merie.",
+      "propuesta": "Otu nwere anụ ụlọ kacha ọtụtụ na mkpokọta emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Team nwere left-handed players kacha ọtụtụ merie.",
+      "propuesta": "Otu nwere ndị ji aka ekpe arụ ọrụ kacha ọtụtụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Team nwere lighters kacha ọtụtụ merie.",
+      "propuesta": "Otu nwere ihe eji amụnye ọkụ kacha ọtụtụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Team members na-eme widest variety of sports merie.",
+      "propuesta": "Otu ndị otu ya na-egwu ụdị egwuregwu ahụ dị iche iche kacha ọtụtụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Team bụrụ 'Happy Birthday' slowest na most dramatic merie.",
+      "propuesta": "Otu bụrụ abụ ncheta ọmụmụ nwayọọ karịa ndị ọzọ, n’ụzọ pụrụ iche jupụtara na mmetụta, emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "First team kwụ n’height order merie.",
+      "propuesta": "Otu mbụ kwụ n’usoro ịdị ogologo ha emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Tupu unu amalite, họrọ Nigerian artist onye ọ bụla maara. Team nwere ike ide songs ya kacha ọtụtụ n’ime seconds 30 merie.",
+      "propuesta": "Otu dere aha abụ Taylor Swift kacha ọtụtụ n’ime sekọnd iri atọ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Team nwere ike ịbụ choruses Afrobeats, highlife ma ọ bụ party songs onye ọ bụla maara kacha ọtụtụ merie.",
+      "propuesta": "Otu nwere ike ịbụkọ ọnụ ukwe ugboro ugboro nke abụ iko mba ụwa kacha ọtụtụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Team nwere ike kpọọ surnames opponents kacha ọtụtụ merie.",
+      "propuesta": "Otu pụrụ ịkpọ aha ezinụlọ nke ndị nọ n’otu nke ọzọ kacha ọtụtụ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Team nwere player outfit ya kacha expensive merie.",
+      "propuesta": "Otu onye yi uwe kacha ọnụ ahịa nọ na ya emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "First team kwụ n’alphabetical order site na surnames merie.",
+      "propuesta": "Otu mbụ kwụ n’usoro mkpụrụedemede nke aha ezinụlọ ha emerie."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    60
+    "yoNuncaFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
