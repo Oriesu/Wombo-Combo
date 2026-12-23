@@ -105,7 +105,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "quienMasProbableFrases": [
         [
           0,
-          59
+          133
         ]
       ]
     },
@@ -1581,12 +1581,278 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "मैसेज का रिप्लाई सबसे कम कौन करता है?",
       "propuesta": "संदेशों का जवाब सबसे कम कौन देता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "अभी अंडरवियर न पहनने वाला सबसे लाइकली कौन है?",
+      "propuesta": "किसके अभी अंडरवियर न पहनने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "ट्रिप में पासपोर्ट कौन खो देगा?",
+      "propuesta": "छुट्टियों में घूमने जाते वक्त पासपोर्ट कौन खो देगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "सबसे देर से वर्जिनिटी कौन खोएगा?",
+      "propuesta": "सबसे देर से पहली बार सेक्स कौन करेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "पार्टनर को चीट कौन कर सकता है?",
+      "propuesta": "पार्टनर से बेवफ़ाई कौन कर सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 70,
+      "original": "बाहर चलने का प्लान बनाकर खुद ही आलस कौन करेगा?",
+      "propuesta": "बाहर जाने की बात करके खुद ही आलस कौन करेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "हर प्लान के लिए «मैं रेडी हूं» कौन कहता है?",
+      "propuesta": "हर योजना के लिए «मैं तैयार हूँ» कौन कहता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "कौन सन्यासी/मठवासी बनने निकल सकता है?",
+      "propuesta": "कौन संन्यास ले सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 79,
+      "original": "पब्लिक में न्यूड कौन हो सकता है?",
+      "propuesta": "सार्वजनिक जगह पर नग्न कौन हो सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "एक रात की पार्टी में स्ट्रेंजर से सबसे अच्छा दोस्त कौन बन जाएगा?",
+      "propuesta": "रात की पार्टी में किसी अजनबी से दोस्ती कौन कर लेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 82,
+      "original": "फेमस कौन होगा?",
+      "propuesta": "मशहूर कौन होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "कैसिनो में अमीर बनने की कोशिश में कौन लगेगा?",
+      "propuesta": "कैसिनो में अमीर किसके बनने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "किसके कंडोम एक्सपायर होने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "किसके कंडोम इस्तेमाल होने से पहले ही पुराने पड़ जाने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "गलती से किसी का सीक्रेट कौन खोल देगा?",
+      "propuesta": "गलती से किसी का राज़ कौन खोल देगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "पब्लिक में मास्टर्बेट कौन कर सकता है?",
+      "propuesta": "सार्वजनिक जगह पर हस्तमैथुन कौन कर सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "सबसे ज़्यादा मास्टर्बेट कौन करता होगा?",
+      "propuesta": "सबसे ज़्यादा हस्तमैथुन कौन करता होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "अपने पार्टनर का बर्थडे कौन भूल सकता है?",
+      "propuesta": "अपने पार्टनर का जन्मदिन कौन भूल सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "सिर्फ एक हफ्ते से जानने वाले इंसान का नाम टैटू कौन करवा सकता है?",
+      "propuesta": "एक हफ्ते पहले मिले इंसान के नाम का टैटू कौन बनवा सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 98,
+      "original": "किसके गोद लिया गया होने की सबसे ज़्यादा संभावना लगती है?",
+      "propuesta": "किसके गोद लिए गए होने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "ब्रॉथल का वीआईपी कस्टमर कौन हो सकता है?",
+      "propuesta": "वेश्यालय का खास ग्राहक कौन हो सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "कंट्रोल फ्रीक सबसे ज़्यादा कौन है?",
+      "propuesta": "कौन हर चीज़ अपने काबू में रखना चाहता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 101,
+      "original": "सबसे पहले अरेस्ट कौन हो सकता है?",
+      "propuesta": "सबसे पहले किसकी गिरफ्तारी हो सकती है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "शुगर बेबी कौन बन सकता है?",
+      "propuesta": "पैसों के लिए किसी अमीर प्रेमी के साथ रिश्ता कौन रख सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "सीक्रेटली सबसे किंकी कौन है?",
+      "propuesta": "कौन चुपके से हर चीज़ को लेकर हद से ज़्यादा जुनूनी होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "«Squid Game» कौन सर्वाइव करेगा?",
+      "propuesta": "«स्क्विड गेम» में कौन ज़िंदा बचेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "फोटो अपलोड करते समय बाकी सब खराब दिख रहे हैं यह कौन नोटिस नहीं करेगा?",
+      "propuesta": "सोशल मीडिया पर फोटो डालते समय किसे बाकी लोगों के खराब दिखने की परवाह नहीं होगी?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "मैसेज का रिप्लाई दो हफ्ते बाद कौन करेगा?",
+      "propuesta": "संदेश का जवाब दो हफ्ते बाद कौन देगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "किसकी किसी क्लब में एंट्री बैन होने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "किस पर नाइटक्लब में घुसने की पाबंदी लगने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 118,
+      "original": "सबसे ज़्यादा प्यूबिक बाल किसके होंगे?",
+      "propuesta": "जननांग के आसपास सबसे ज़्यादा बाल किसके होंगे?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "सबसे सेक्सी पिछवाड़ा किसकी है?",
+      "propuesta": "सबसे सेक्सी पिछवाड़ा किसका है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "किसके माता-पिता के भाई-बहन होने जैसी वाइब आती है?",
+      "propuesta": "किसे देखकर सबसे ज़्यादा लगता है कि उसके माता-पिता भाई-बहन हैं?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "सबसे खराब म्यूज़िक टेस्ट किसका है?",
+      "propuesta": "संगीत का सबसे खराब स्वाद किसका है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "कौन किसी अनअट्रैक्टिव इंसान के साथ सो सकता है?",
+      "propuesta": "कौन किसी बदसूरत इंसान के साथ सेक्स कर सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "बेहतर मार्क्स के लिए टीचर के साथ कौन सो सकता है?",
+      "propuesta": "बेहतर अंक पाने के लिए शिक्षक के साथ कौन सो सकता है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "अनप्लान्ड प्रेग्नेंसी किसके साथ होने की सबसे ज़्यादा संभावना है?",
+      "propuesta": "अनचाहे गर्भ की नौबत किसके साथ आने की सबसे ज़्यादा संभावना है?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "रिलेशनशिप सबसे पहले कौन खत्म करेगा?",
+      "propuesta": "अपना रिश्ता सबसे पहले कौन खत्म करेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "आज रात टॉयलेट और उल्टी के साथ कौन खत्म करेगा?",
+      "propuesta": "आज की रात उल्टी करते हुए कौन खत्म करेगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra कौन लेता होगा?",
+      "propuesta": "वियाग्रा कौन लेता होगा?"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 130,
+      "original": "फार्म पर काम करने वाला सबसे लाइकली कौन है?",
+      "propuesta": "किसके खेत में काम करने की सबसे ज़्यादा संभावना है?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
-    60
+    "preferencias",
+    0
   ]
 }
 <!-- AUDIT-END -->
