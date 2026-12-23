@@ -127,6 +127,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           21
         ]
+      ],
+      "challenges123": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -425,12 +431,348 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 18,
       "original": "Ka bɔ Kamasutra position-ŋai turn pɔɔ",
       "propuesta": "Ka Kamasutra position-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Ka bɔ video-game saga-ŋai turn pɔɔ",
+      "propuesta": "Ka video-game saga-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Ka bɔ woo gbɛtɛ-ŋai ɓe nuu zã nɔ a bɔ « kpele »",
+      "propuesta": "Ka woo gbɛtɛ-ŋai bɔ ɓe nuu zã nɔ a bɔ «kpele», tɛi-tɛi."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Ka bɔ superhero-ŋai turn pɔɔ",
+      "propuesta": "Ka superhero-ŋai laa bɔ tɛi-tɛi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Turn 3 gbɛli-ŋai wɔ question, sentence loo challenge-ŋai pulu bɔ.",
+      "propuesta": "Turn 3 pɔlɔi wɔ marê, woo-ŋai loo challenge-ŋai pulu bɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "Body-activity 3 bɔ ɓe e pɛli kɛ e room su.",
+      "propuesta": "Body-activity 3 bɔ ɓe e pɛli kɛ e lôm po su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Li-mɛni 3 bɔ ɓe e zã nɔ heat é gbo.",
+      "propuesta": "Mii-sɛŋ 3 bɔ ɓe e zã nɔ wéleeŋ é gbo."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 6,
+      "original": "E wɔ friend 3 bɔ ɓe ka pɛli porno gɛɛ díkîe-ni.",
+      "propuesta": "E wɔ barâa 3 bɔ ɓe ka pɛli porno gɛɛ díkîe-ni."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "Animal 3 bɔ ɓe e pɛli dí imitate kɛ bed ma. Dí imitate kɛ.",
+      "propuesta": "Sua 3 bɔ ɓe e pɛli dí imitate kɛ gbìŋ ma. Dí imitate kɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "Song nyɔ 3 bɔ ɓe nuu kele a woo-ŋai kɔlɔŋ.",
+      "propuesta": "Wúle nyɔ 3 bɔ ɓe nuu kɛlee a woo-ŋai kɔlɔŋ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 11,
+      "original": "Mɛni 3 bɔ ɓe a kaa white da salty.",
+      "propuesta": "Mɛni kòle 3 bɔ ɓe kpolo nɔ a ma."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 12,
+      "original": "Mɛni 3 bɔ ɓe e fe lìn a ma sex time.",
+      "propuesta": "Mɛni 3 bɔ ɓe e fe lìn a ma sex tãi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "Reason 3 bɔ ɓe single nɔ lɛlɛ ɓuri relationship.",
+      "propuesta": "Mɛni 3 bɔ ɓe single nɔ lɛlɛ ɓuri relationship."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 20,
+      "original": "Mɛni 3 bɔ ɓe e fe money tɛɛ a pɔɔ gbɛɣɛ.",
+      "propuesta": "Mɛni 3 bɔ ɓe e fe sɛŋ-kau tɛɛ a pɔɔ gbɛɣɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 21,
+      "original": "Reason 3 bɔ ɓe e pɛli 69 ma no bɔ.",
+      "propuesta": "Mɛni 3 bɔ ɓe e pɛli 69 ma no bɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Mɛni 3 bɔ ɓe a nyɔ e ɲɛɛ su esi e kaa child, kɛɛ tɔɔ e wɛli a ma.",
+      "propuesta": "Mɛni 3 bɔ ɓe a nyɔ e ɲɛɛ su esi e kaa lôlon, kɛɛ tɔɔ e wɛli a ma."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Woo 3 bɔ ɓe e lono siŋ e li mu kɛɛ fish-smell ma.",
+      "propuesta": "Woo 3 bɔ ɓe e lono siŋ e li mu kɛɛ nyɛɛ-smell ma."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Mɛni 3 bɔ ɓe a kpele nɔ a li first try su.",
+      "propuesta": "Mɛni 3 bɔ ɓe a kpele nɔ a li file try su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 31,
+      "original": "Mɛni 3 bɔ ɓe e kulu siŋ e parent-ŋai pai e pɛrɛ.",
+      "propuesta": "Mɛni 3 bɔ ɓe e kulu siŋ e lee da e nân pai e pɛrɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "Mɛni 3 bɔ ɓe nuu pɛli kɛ worship-place su prayer pɔɔ gbɛtɛ.",
+      "propuesta": "Mɛni 3 bɔ ɓe nuu pɛli kɛ yâla-pere su prayer pɔɔ gbɛtɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "Mɛni 3 bɔ ɓe e kɛ nɛlɛɛ ɓuri tɔɔ year 5 xoxo.",
+      "propuesta": "Mɛni 3 bɔ ɓe e kɛ nɛlɛɛ ɓuri tɔɔ káraŋ 5 xoxo."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 35,
+      "original": "Mɛni 3 bɔ ɓe e kɛ e self porno-film su.",
+      "propuesta": "Mɛni 3 bɔ ɓe e kɛ e kpɔɔ porno-film su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "Mɛni 3 bɔ ɓe e gbaa xoxo sex time.",
+      "propuesta": "Mɛni 3 bɔ ɓe e gbaa xoxo sex tãi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Gift 3 bɔ ɓe e tɛɛ nuu ɓe e da a dating.",
+      "propuesta": "Sama-sɛn 3 bɔ ɓe e tɛɛ nuu ɓe e da a dating."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "Woo 3 bɔ ɓe e fe lono threesome time.",
+      "propuesta": "Woo 3 bɔ ɓe e fe lono threesome tãi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 40,
+      "original": "Mɛni 3 bɔ ɓe e fe kɛ ɓuri siŋ 1 month tɔnɔ su.",
+      "propuesta": "Mɛni 3 bɔ ɓe e fe kɛ ɓuri siŋ 1 yálɔŋ tɔnɔ su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 41,
+      "original": "Woo 3 bɔ ɓe e fe lono e partner ma sex time gbɛɣɛ.",
+      "propuesta": "Woo 3 bɔ ɓe e fe lono e partner ma sex tãi gbɛɣɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 47,
+      "original": "Mɛni 3 bɔ ɓe a pɛli kɛ Ouija session time.",
+      "propuesta": "Mɛni 3 bɔ ɓe a pɛli kɛ Ouija session tãi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 48,
+      "original": "Mɛni 3 bɔ ɓe a pɛli kɛ siŋ e drunk kpɔ plane su.",
+      "propuesta": "Mɛni 3 bɔ ɓe a pɛli kɛ siŋ e drunk kpɔ kooŋ-keleŋ su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 49,
+      "original": "Mɛni nyɔ 3 bɔ ɓe a pɛli kɛ doggy-style time.",
+      "propuesta": "Mɛni nyɔ 3 bɔ ɓe a pɛli kɛ doggy-style tãi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Mɛni nyɔ 3 bɔ ɓe a pɛli kɛ facial time.",
+      "propuesta": "Mɛni nyɔ 3 bɔ ɓe a pɛli kɛ facial tãi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 52,
+      "original": "Mɛni 3 bɔ ɓe nuu pɛli gɛɛ club toilet su.",
+      "propuesta": "Mɛni 3 bɔ ɓe nuu pɛli gɛɛ club kpó-pɛrɛ su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Way 3 bɔ nɔ micropenis é compensate.",
+      "propuesta": "Peré 3 bɔ nɔ micropenis é compensate."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Woo 3 bɔ ɓe a pɛli lono taxi su da bed ma gbɛlimaŋ.",
+      "propuesta": "Woo 3 bɔ ɓe a pɛli lono taxi su da gbìŋ ma gbɛlimaŋ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "Mɛni 3 bɔ ɓe e lɛɛ yele siŋ e ma sex kɛ e best friend da.",
+      "propuesta": "Mɛni 3 bɔ ɓe e lɛɛ yele siŋ e lee sex kɛ e wɔ barân lɛlɛ kpɔ da."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 59,
+      "original": "Mɛni 3 bɔ ɓe e wɛli a wet kɛi.",
+      "propuesta": "Mɛni 3 bɔ ɓe e wɛli a yɔɔ kɛi."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 64,
+      "original": "Mɛni round 3 bɔ ɓe nuu pɛli a li.",
+      "propuesta": "Mɛni round 3 bɔ ɓe nuu pɛli a mii."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 65,
+      "original": "Mɛni dirty 3 bɔ ɓe a kaa club toilet pɔɔ.",
+      "propuesta": "Mɛni libi 3 bɔ ɓe a kaa club kpó-pɛrɛ pɔɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Excuse 3 bɔ nɔ e fe last WhatsApp answer.",
+      "propuesta": "Excuse 3 bɔ nɔ e fe last WhatsApp fâa."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Excuse 3 bɔ ɓe oral sex fe cheating pɔɔ.",
+      "propuesta": "Mɛni 3 bɔ a pɔɔ ɓe e pɛli lono gɛɛ oral sex fe cheating pɔɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 70,
+      "original": "Way 3 bɔ nɔ e lono gɛɛ e bɔ shit kɛ kpɔ.",
+      "propuesta": "Peré 3 bɔ nɔ e lono gɛɛ e bɔ shit kɛ kpɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Way 3 bɔ nɔ marriage é nyɔ.",
+      "propuesta": "Peré 3 bɔ nɔ marriage é nyɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 73,
+      "original": "Way 3 bɔ nɔ e gɛ free drink party su.",
+      "propuesta": "Peré 3 bɔ nɔ e gɛ free drink party su."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Way 3 bɔ nɔ traffic é taa Ganta loo Nzérékoré kpɔ.",
+      "propuesta": "Peré 3 bɔ nɔ traffic é kɛlen-peré pɔɔ 100 km kpɔ Ganta loo Nzérékoré."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Way 3 bɔ nɔ e kɛ nuu nɔ wait-kɛi nɔ e fe no bɔ.",
+      "propuesta": "Peré 3 bɔ nɔ e kɛ nuu nɔ wait-kɛi nɔ e fe no bɔ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 76,
+      "original": "Way 3 bɔ nɔ e lono nuu ma gɛɛ li-mɛni nɔ a teeth tɛɛ.",
+      "propuesta": "Peré 3 bɔ nɔ e lono nuu ma gɛɛ mii-sɛŋ nɔ a nyiiŋ tɛɛ."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Way 3 bɔ nɔ e lono nuu ma gɛɛ a zipper yɔɔ open.",
+      "propuesta": "Peré 3 bɔ nɔ e lono nuu ma gɛɛ a zipper yɔɔ open."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Way 3 bɔ nɔ e trace lɛɛ e ex ma.",
+      "propuesta": "Peré 3 bɔ nɔ e trace lɛɛ e ex ma."
+    },
+    {
+      "ruta": "ios/game_data_kpe.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "Way 3 bɔ nɔ anus é gbo.",
+      "propuesta": "Peré 3 bɔ nɔ anus é gbo."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
