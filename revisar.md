@@ -95,6 +95,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          39
+        ]
       ]
     },
     "non_ios": {}
@@ -4075,12 +4081,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "ཇ་ཚ་ཏོམ་ཕོརཔ་གཅིག་འཛགས་ཚེ computer གསརཔ་གུ་འབབ ཡང་ན་ རང་གི་མཚན་མ་གུ་འབབ — ག་དེ་གདམ་འོང?",
       "propuesta": "ཇ་ཚ་ཏོམ་ཕོརཔ་གཅིག་འཛགས་སོ་ཡི། གློག་རིག་འཕྲུལ་ཆས་གསརཔ་གུ་འབབ་ནི་ ཡང་ན་ རང་གི་མཚན་མ་གུ་འབབ་ནི་ — ག་དེ་གདམ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "cartoon གྱི་མི་སྣ་ག་དང་འཁྲིག་པ་འབད་འོང?",
+      "propuesta": "པར་རིས་འགུལ་བརྙན་གྱི་མི་སྣ་ག་དང་འཁྲིག་པ་འབད་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "online གུ་ཁྱོད་ཀྱིས་ག་ལུ་ཨ་རྟག་ར་ལྐོག་བལྟ་འབདཝ་སྨོ?",
+      "propuesta": "ཡོངས་འབྲེལ་གུ་རང་གིས་ག་ལུ་ཨ་རྟག་ར་ལྐོག་བལྟ་འབདཝ་སྨོ?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "threesome ནམ་ཡང་འབད་མྱོང་ཡོད་ག?",
+      "propuesta": "མི་གསུམ་གཅིག་ཁར་འཁྲིག་པ་འབད་མྱོང་ཡོད་ག?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "རློན་རྨི་ལམ་ནམ་ཡང་རྨི་མྱོང་ཡོད་ག? སྐོར་ལས་སླབ།",
+      "propuesta": "འཁྲིག་འདོད་ཀྱི་རྨི་ལམ་རྨི་སྟེ་ཁུ་བ་ཐོན་མྱོང་ཡོད་ག? སྐོར་ལས་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "སྐད་གྲགས་ཅན་ག་དང་མཚན་མོ་སྤྲོ་བ་ཅན་ཅིག་སྐྱེལ་འོང?",
+      "propuesta": "གླུ་གར་འཁྲབ་སྟོན་གྱི་མི་སྐད་གྲགས་ཅན་ག་དང་མཚན་མོ་སྤྲོ་བ་ཅན་ཅིག་སྐྱེལ་འོང?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "What is the most times you have masturbated in a day?",
+      "propuesta": "ཉིནམ་གཅིག་ནང་རང་གི་མཚན་མ་སྤྱད་ཐེངས་མང་ཤོས་ག་དེམ་ཅིག་ཨིན་ན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "བལྟ་མྱོང་བའི porn ཡ་མཚན་ཅན་ཤོས་ག་ཅི?",
+      "propuesta": "རང་གིས་བལྟ་མྱོང་བའི་འཁྲིག་པའི་པར་བརྙན་ཧ་ལས་སི་སི་ཤོས་ག་ཅི་སྨོ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    40
   ]
 }
 <!-- AUDIT-END -->
