@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -1211,11 +1217,361 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "પાર્ટીમાં પોતાના નામના પહેલા અક્ષરથી શરૂ થતી 3 વસ્તુઓ લાવવાની છે. શું લાવશો?",
       "propuesta": "તને પાર્ટીનું આમંત્રણ છે અને તારા નામના પહેલા અક્ષરથી શરૂ થતી 3 વસ્તુઓ લાવવાની છે. શું લાવીશ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "સોશિયલ મીડિયા પર influencer બનવાનો સૌથી વધારે નાટક કોણ કરે છે?",
+      "propuesta": "સોશિયલ મીડિયા પર સૌથી વધારે દેખાડો કોણ કરે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "કોણ રિયાલિટી શોમાં પહોંચવાની સૌથી વધારે શક્યતા ધરાવે છે?",
+      "propuesta": "«બિગ બૉસ» જેવા રિયાલિટી શોમાં દેખાવાની સૌથી વધારે શક્યતા કોની છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "કોણ હજી પણ સોફ્ટ ટોય લઈને સૂતું હશે?",
+      "propuesta": "કોણ હજી પણ રૂનું રમકડું લઈને સૂતું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "સૌથી સારું કિસ કોણ કરતું હશે?",
+      "propuesta": "સૌથી સારું ચુંબન કોણ કરતું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "કોને સર્કસમાં જૉબ મળવાની સૌથી વધારે શક્યતા છે?",
+      "propuesta": "કોને સરકસમાં નોકરી મળવાની સૌથી વધારે શક્યતા છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "કોણ એવો જોક મારશે જેના પર કોઈ નહીં હસે?",
+      "propuesta": "કોણ એવી મજાક કરશે જેના પર કોઈ નહીં હસે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "પોતાના પાર્ટનરને સૌથી વધારે કોણ ચૂક કરશે?",
+      "propuesta": "પોતાના પ્રેમી કે પ્રેમિકાની યાદ સૌથી વધારે કોને આવશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "70 વર્ષની ઉંમરે પણ હૉટ કોણ દેખાશે?",
+      "propuesta": "70 વર્ષની ઉંમરે પણ સૌથી આકર્ષક કોણ દેખાશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "સોશિયલ મીડિયા લાઇક્સનો સૌથી મોટો દીવાનો કોણ છે?",
+      "propuesta": "સોશિયલ મીડિયા પર મળતી પસંદગીઓનું સૌથી વધારે વળગણ કોને છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "બેડમાં સૌથી સારું કોણ છે?",
+      "propuesta": "સેક્સમાં સૌથી સારું કોણ છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "બેડમાં સૌથી ખરાબ કોણ છે?",
+      "propuesta": "સેક્સમાં સૌથી ખરાબ કોણ છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 28,
+      "original": "બાળપણમાં સૌથી ડરામણું દેખાતું કોણ હશે?",
+      "propuesta": "બાળપણમાં સૌથી કદરૂપું કોણ દેખાતું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "80sમાં જન્મ્યો હોત તો સૌથી ખુશ કોણ રહેત?",
+      "propuesta": "૧૯૮૦ના દાયકામાં જીવવાની તક મળી હોત તો સૌથી ખુશ કોણ હોત?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "«The Hunger Games» કોણ જીતશે?",
+      "propuesta": "«ધ હંગર ગેમ્સ»માં કોણ જીતશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "સેક્સ દરમિયાન starfish બનીને કોણ પડેલું રહેતું હશે?",
+      "propuesta": "સેક્સ દરમિયાન તારામાછલીની જેમ હાથપગ ફેલાવીને કોણ પડેલું રહેશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "બેડમાં સૌથી વધારે અવાજ કોણ કરે છે?",
+      "propuesta": "સેક્સ દરમિયાન સૌથી વધારે અવાજ કોણ કરે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "ઓરલ સેક્સ સૌથી સારું કોણ કરતું હશે?",
+      "propuesta": "મુખમૈથુન સૌથી સારું કોણ કરતું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "હવે સુધી સૌથી વધારે યોનિઓ કોણે ચાટ કરી હશે?",
+      "propuesta": "અત્યાર સુધી સૌથી વધારે યોનિઓ કોણે ચાટી હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "ગેમ શરૂ થઈ ત્યારથી ફક્ત પીવાનો નાટક કોણ કરી રહ્યું છે?",
+      "propuesta": "રમત શરૂ થઈ ત્યારથી ફક્ત પીવાનો દેખાડો કોણ કરે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "flirt કરતાં બધું બગાડનાર કોણ છે? આજે કોઈને પટાવે તો તેને ફરી તક મળશે",
+      "propuesta": "કોઈને પટાવતી વખતે બધું બગાડવાની સૌથી વધુ શક્યતા કોની છે? આજે રાતે કોઈને પટાવી લે તો તેને ફરી તક મળશે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 46,
+      "original": "પાર્ટી પર જતાં પહેલાં નખરા કોણ કરશે અને પછી ઘરે જવાનું નામ નહીં લે?",
+      "propuesta": "બહાર જતાં પહેલાં સૌથી વધારે આળસ કોણ કરશે અને પછી ઘરે જવાનું નામ નહીં લે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "વર્જિન રહીને કોણ મરી શકે?",
+      "propuesta": "ક્યારેય સેક્સ કર્યા વિના મરી જવાની સૌથી વધુ શક્યતા કોની છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "કોને તરત એક વધુ ડ્રિંક જોઈએ?",
+      "propuesta": "કોને તરત એક વધુ પીણું જોઈએ?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "મેસેજનો જવાબ સૌથી ઓછો કોણ કરે છે?",
+      "propuesta": "સંદેશાનો જવાબ આપવાનું સૌથી વધારે કોણ ટાળે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "બેડમાં બહુ જલદી કોણ પૂરું થઈ જશે?",
+      "propuesta": "સેક્સ દરમિયાન સૌથી જલદી કોણ પૂરું કરી દેશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "અત્યારે અન્ડરવેર ન પહેરેલો સૌથી શક્ય કોણ છે?",
+      "propuesta": "અત્યારે અંદરનાં કપડાં ન પહેર્યાં હોય એવી સૌથી વધુ શક્યતા કોની છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "સૌથી મોડું વર્જિનિટી કોણ ગુમાવશે?",
+      "propuesta": "સૌથી છેલ્લે કોણ પહેલી વાર સેક્સ કરશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "સેક્સ દરમિયાન સૌથી વધારે કેલરી કોણ બાળે કરતું હશે?",
+      "propuesta": "સેક્સ દરમિયાન સૌથી વધારે કૅલરી કોણ બાળતું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 74,
+      "original": "દરેક પ્લાન માટે «હું તૈયાર છું» કોણ કહે છે?",
+      "propuesta": "કોઈ પણ યોજના માટે «હું તૈયાર છું» કોણ કહે છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "એક રાતની પાર્ટીમાં અજાણ્યો સાથે બેસ્ટ ફ્રેન્ડ કોણ બની જશે?",
+      "propuesta": "એક જ પાર્ટીમાં અજાણી વ્યક્તિ સાથે પાકી મિત્રતા કોણ કરી લેશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 83,
+      "original": "કૅસિનોમાં અમીર બનવાની કોશિશ કોણ કરશે?",
+      "propuesta": "કૅસિનોમાં પૈસાદાર બનવાની સૌથી વધારે શક્યતા કોની છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "કોના કંડોમ મુદત પૂરી થવાની સૌથી વધારે શક્યતા છે?",
+      "propuesta": "કોના કંડોમની મુદત પૂરી થઈ જવાની સૌથી વધારે શક્યતા છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "જાહેરમાં માસ્ટરબેટ કોણ કરી શકે?",
+      "propuesta": "જાહેરમાં હસ્તમૈથુન કોણ કરી શકે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 89,
+      "original": "સૌથી વધારે માસ્ટરબેટ કોણ કરતું હશે?",
+      "propuesta": "સૌથી વધારે હસ્તમૈથુન કોણ કરતું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "કિસથી બચવામાં સૌથી નિષ્ણાત કોણ છે?",
+      "propuesta": "ચુંબનથી બચવામાં સૌથી નિષ્ણાત કોણ છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "sugar baby કોણ બની શકે?",
+      "propuesta": "પૈસાદાર સાથીના ખર્ચે રહેવાની શરતે પ્રેમસંબંધ કોણ બાંધશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "છૂપી રીતે સૌથી kinky કોણ છે?",
+      "propuesta": "છૂપી રીતે દરેક બાબતનું સૌથી વધુ વળગણ કોને હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "«Squid Game»માં કોણ બચી શકશે?",
+      "propuesta": "«સ્ક્વિડ ગેમ»માં કોણ બચી શકશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "ફોટો અપલોડ કરતાં બાકીના બધા ખરાબ દેખાય છે એ કોણ ખબર નહીં કરે?",
+      "propuesta": "બાકીના લોકો ફોટામાં સારા દેખાય છે કે નહીં એની પરવા કર્યા વગર સોશિયલ મીડિયા પર ફોટો કોણ મૂકી દેશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "મેસેજનો જવાબ બે અઠવાડિયા પછી કોણ કરશે?",
+      "propuesta": "સંદેશાનો જવાબ બે અઠવાડિયા પછી કોણ આપશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "સૌથી મોટો dildo કોના પાસે હોવાની શક્યતા છે?",
+      "propuesta": "શિશ્નના આકારનું સૌથી મોટું જાતીય રમકડું કોના પાસે હોવાની શક્યતા છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "કોઈ ક્લબમાં કોની પ્રવેશ પર પ્રતિબંધ હોવાની સૌથી વધારે શક્યતા છે?",
+      "propuesta": "કોઈ નાઇટક્લબમાં પ્રવેશ પર પ્રતિબંધ લાગવાની સૌથી વધારે શક્યતા કોની છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "સૌથી સેક્સી પાછળનો ભાગ કોની છે?",
+      "propuesta": "સૌથી આકર્ષક નિતંબ કોના છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "કોના માતા-પિતા ભાઈ-બહેન હોય એવી આભાસ થાય છે?",
+      "propuesta": "કોને જોઈને એવું લાગે કે એનાં માતા-પિતા ભાઈ-બહેન હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "સૌથી ખરાબ સંગીત સ્વાદ કોનો છે?",
+      "propuesta": "સંગીતની પસંદગી સૌથી ખરાબ કોની છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "અનિચ્છિત ગર્ભાવસ્થા કોની સાથે થવાની સૌથી વધારે શક્યતા છે?",
+      "propuesta": "અણધારી રીતે ગર્ભ રહી જવાની કે કોઈને ગર્ભવતી કરી બેસવાની સૌથી વધારે શક્યતા કોની છે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "સંબંધ સૌથી પહેલાં કોણ પૂરું કરશે?",
+      "propuesta": "પોતાનો પ્રેમસંબંધ સૌથી પહેલાં કોણ તોડશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "આજે રાતે ટોયલેટ અને ઊલટી સાથે કોણ પૂરું કરશે?",
+      "propuesta": "આજની રાત ઊલટી કરીને કોણ પૂરી કરશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 129,
+      "original": "Viagra કોણ લેતું હશે?",
+      "propuesta": "વાયગ્રા કોણ લેતું હશે?"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "ક્લબ જઈને પણ બિલકુલ ડાન્સ ન કરનાર કોણ છે?",
+      "propuesta": "ક્લબમાં જઈને પણ બિલકુલ નાચવાનું ટાળે એવું કોણ છે?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
