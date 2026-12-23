@@ -140,13 +140,70 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "बारी-बारी यूरोप के राजधानी के नाम बोलऽ",
+      "propuesta": "बारी-बारी यूरोप के राजधानी सभ के नाम बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी बिहार-झारखंड के मशहूर खाना के नाम बोलऽ",
+      "propuesta": "बारी-बारी बिहार-झारखंड के मशहूर पकवान के नाम बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "बारी-बारी «The Simpsons» के मशहूर डायलॉग बोलऽ",
+      "propuesta": "बारी-बारी «पंचायत» वेब सीरीज के मशहूर डायलॉग बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "बारी-बारी बिहार-झारखंड से जुड़ल भारतीय फुटबॉल खिलाड़ी के नाम बोलऽ",
+      "propuesta": "बारी-बारी भारतीय फुटबॉल खिलाड़ी के नाम बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी «The Simpsons» के पात्र के नाम बोलऽ",
+      "propuesta": "बारी-बारी «द सिम्पसन्स» के किरदार के नाम बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "बारी-बारी Kama Sutra के पोज़िशन के नाम बोलऽ",
+      "propuesta": "बारी-बारी कामसूत्र के आसन के नाम बोलऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "बारी-बारी «पीए» के अलग-अलग चलताऊ शब्द बोलऽ। अभिव्यक्ति भी चलेतइ",
+      "propuesta": "बारी-बारी «पीए» के पर्यायवाची शब्द बोलऽ। मुहावरा भी चलतइ"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
+    "challenges123",
     0
   ]
 }
