@@ -160,6 +160,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {
@@ -1459,12 +1465,75 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "팀원들의 시계와 반지를 합쳐 가장 많은 팀이 승리한다",
       "propuesta": "팀원들의 시계와 반지를 합쳐 가장 많은 팀이 이겨."
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "내 거 작다는 말을 들어본 적 없어",
+      "propuesta": "내 성기가 작다는 말을 들어본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 8,
+      "original": "나는 다른 사람 취향을 가지고 사람을 판단하지 않아",
+      "propuesta": "나는 다른 사람의 취향을 비난하지 않아"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 22,
+      "original": "섹스 중에 누군가를 할퀴거나 할퀴어진 적 없어",
+      "propuesta": "섹스 중에 누군가를 할퀴거나 할큄을 당한 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 48,
+      "original": "그룹에서 아무도 내 편이 아니어서 슬쩍 의견을 바꾼 적 없어",
+      "propuesta": "다들 내 의견에 동의하지 않아서 슬쩍 의견을 바꾼 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "골이 취소됐는데도 골인 줄 알고 세리머니한 적 없어",
+      "propuesta": "나중에 취소된 골을 보고 세리머니한 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 65,
+      "original": "법정 음주 가능 나이가 되기 전에 술을 사본 적 없어",
+      "propuesta": "미성년자일 때 술을 사본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "내가 몇 명과 후크업했는지 진지하게 세어 본 적 없어",
+      "propuesta": "몇 명과 키스하거나 진한 스킨십을 했는지 세어 본 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "시험에서 컨닝하고도 베낀 상대보다 점수가 낮았던 적 없어",
+      "propuesta": "시험에서 커닝하고도 베낀 상대보다 점수가 낮았던 적 없어"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "일부러 상대가 더 원하게 만든 채 끝낸 적 없어",
+      "propuesta": "상대가 더 하고 싶어 하는데 끝낸 적 없어"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
