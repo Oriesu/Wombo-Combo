@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          299
+          359
         ]
       ]
     },
@@ -609,12 +609,68 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Պատկերացրու 3 բացատրություն, եթե քեզ բռնեն՝ պենիսդ մուրաբայի բանկայի մեջ",
       "propuesta": "Պատկերացրու 3 բացատրություն, եթե քեզ բռնեն՝ առնանդամդ մուրաբայի տարայի մեջ մտցրած"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 312,
+      "original": "Ասա 3 բան, որ վերելակի լռությունից էլ անհարմար է",
+      "propuesta": "Ասա 3 բան, որոնք վերելակում տիրող լռությունից ավելի անհարմար են"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 314,
+      "original": "Ասա 3 բան, որ սերիալի վերջաբանից էլ կանխատեսելի է",
+      "propuesta": "Ասա 3 բան, որոնք սերիալի կանխատեսելի վերջաբանից էլ կանխատեսելի են"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Ասա 3 տեղ, որտեղ կարող ես այն թրջել",
+      "propuesta": "Ասա 3 տեղ, որտեղ կարող ես անդամդ թրջել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Ասա 3 ընկեր, որոնք մինչև առավոտյան 7-ը չեն դիմանա",
+      "propuesta": "Ասա 3 ընկեր, որոնք դրսում մինչև առավոտյան 7-ը չեն դիմանա"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "Անվանիր 3 բան, որ սովորում ես ռեալիթի շոու նայելով",
+      "propuesta": "Անվանիր 3 բան, որ սովորում ես իրական կյանքի հեռուստաշոուներ նայելով"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 340,
+      "original": "Անվանիր 3 բան, որ անում ես, երբ հասկանում ես՝ շատ փակ է",
+      "propuesta": "Անվանիր 3 բան, որ անում ես, երբ հասկանում ես՝ շատ նեղ է"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "Անվանիր 3 բան, որ անում ես, երբ իմանում ես, որ քեզ խաբել են",
+      "propuesta": "Անվանիր 3 բան, որ անում ես, երբ իմանում ես, որ քեզ դավաճանել են"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "Անվանիր 3 սեքսուալ կոստյում",
+      "propuesta": "Անվանիր 3 գայթակղիչ տարազ"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    300
+    360
   ]
 }
 <!-- AUDIT-END -->
