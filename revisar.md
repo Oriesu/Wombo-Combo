@@ -168,6 +168,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -10998,6 +11004,1224 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "ruta": "ios/game_data_kk_KZ.json",
       "lista": "verdades",
       "indice": 179,
+      "original": "Порно көресең бе?",
+      "propuesta": "Порно көресің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 0,
+      "original": "---- қайсы хайуанға уқсайды?",
+      "propuesta": "---- қай жануарға ұқсайды?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "Қайсы мултфілм қахарманы және жатар едің?",
+      "propuesta": "Қай мультфильм кейіпкерімен жатар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "Бокіралығыңды неше жаста және кім және жоғалттың?",
+      "propuesta": "Пәктігіңнен неше жаста және кіммен айырылдың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Ақырғы сайлауда қайсы партіәлдеға дауыс бердің?",
+      "propuesta": "Соңғы сайлауда қай партияға дауыс бердің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Әдетте кімді сталк етесең?",
+      "propuesta": "Әдетте кімді сталк жасайсың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "Жыныслық ориентацияң туралы күмәнланған уақытың болған ба?",
+      "propuesta": "Сексуалдық бағдарыңа күмәнданған кезің болды ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 7,
+      "original": "Өлімге жақын болып көрдің бе? Не болған?",
+      "propuesta": "Өлім аузында болған кезің бар ма? Не болды?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Үш адамлық секс істеп көрдің бе? Жоқ болса, іш — бәлкім жәрдем берер",
+      "propuesta": "Үшеулеп секс жасап көрдің бе? Жоқ болса, іш, бәлкім көмегі тиер"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Еротік түс көріп көрдің бе? Айып бер",
+      "propuesta": "Эротикалық түс көріп, ұйқыда бітіріп көрдің бе? Айтып бер"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Бір кеште бірнеше адам және сүйісіп немесе жақынласып көрдің бе?",
+      "propuesta": "Бір кеште бірнеше адаммен сүйісіп көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "Есапты төлемей шығып кеткен уақытың болған ба?",
+      "propuesta": "Есепті төлемей кетіп қалған кезің болды ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "Душта ән айтасаң ба?",
+      "propuesta": "Душта ән айтасың ба?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Жыныслық ағзаларыңа қандай лақап қоәлдер едің?",
+      "propuesta": "Жыныс мүшелеріңе қандай лақап ат қояр едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "Ақырғы секслерің қалай өтті?",
+      "propuesta": "Соңғы сексуалдық қатынастарың қалай өтті?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "Неше адам және жаттың?",
+      "propuesta": "Неше адаммен жаттың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Неше адам және сүйісіп немесе жақынласып жүрдің?",
+      "propuesta": "Неше адаммен сүйісіп, жақындастың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Бірінші рет неше жаста секс істедың?",
+      "propuesta": "Алғаш рет неше жаста секс жасадың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Қайсы артіст және бір ақмақшылықлы түн өткерер едің?",
+      "propuesta": "Қай әртіспен ессіз бір түн өткізер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "Қайсы белгілі адам және секс жасар едің?",
+      "propuesta": "Қай танымал адаммен секс жасар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "Ең жақсы сексің кім және болған? Айып бер!",
+      "propuesta": "Ең жақсы сексің кіммен болды? Айтып бер!"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Марафон жууырып атырсызлар: кім бірінші келеді, кімнің демы бірінші таусылады, кім жолын қысқартып алдайды?",
+      "propuesta": "Бәрің марафон жүгіресіңдер: кім бірінші келеді, кімнің демі таусылады, кім алдайды?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "Аруақларға ісенесең бе?",
+      "propuesta": "Аруақтарға сенесің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "Секс істеген ең ғалаті жерің қай жер?",
+      "propuesta": "Секс жасаған ең оғаш жерің қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Сіз бір күнде қанша рет мастурбация жасайсыз?",
+      "propuesta": "Бір күнде ең көбі қанша рет мастурбация жасадың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Ең көп қанşа уақыт душқа кірмей жүрдің?",
+      "propuesta": "Ең ұзақ қанша уақыт душқа түспей жүрдің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Мастурбация істеген ең жаман жерің қай жер?",
+      "propuesta": "Мастурбация жасаған ең қолайсыз жерің қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Көрген ең ғалаті порно відеоң қайсы?",
+      "propuesta": "Көрген ең оғаш порно видеоң қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Балалығыңда істеген ең үлкен шатағың не? Арзымайтуғын болса, ішесең!",
+      "propuesta": "Бала кезіңде жасаған ең үлкен бұзықтығың не? Онша жаман болмаса, ішесің!"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "Секс уақытында сынап көрген ең ғалаті позаң қайсы?",
+      "propuesta": "Секс кезінде сынаған ең оғаш позаң қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Сүйіклі алкоголлы ішімлігің қайсы?",
+      "propuesta": "Сүйікті алкогольді коктейлің қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "Жыныслық фантазіәлдең не?",
+      "propuesta": "Сексуалдық қиялың қандай?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "Ең көп неше саат уйықламай жүрдің?",
+      "propuesta": "Ең көбі неше сағат ұйықтамай жүрдің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Сүйіклі секс позаң қайсы? Көрсет!",
+      "propuesta": "Сүйікті секс позаң қайсы? Көрсет!"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Бір күнде мастурбатсіәлде істеу бойынша рекордің неше?",
+      "propuesta": "Бір күнде мастурбация жасаудан рекордың қанша рет?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Ешкімге айтпайтуғын әдетің не?",
+      "propuesta": "Мойындауға ұялатын жаман әдетің не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Улы хәжет істеуға туура келген ең қолайсыз жерің қай жер?",
+      "propuesta": "Дәретке отыруға мәжбүр болған ең ыңғайсыз жерің қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Секс істеген ең қолайсыз жерің қай жер?",
+      "propuesta": "Секс жасаған ең ыңғайсыз жерің қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "Төсекте істеген ең патас ісің не?",
+      "propuesta": "Төсекте жасаған ең лас ісің не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "Ең жаман ушырасыуың қайсы болған? Не үшін?",
+      "propuesta": "Ең жаман кездесуің қайсы болды? Неге?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "Ең уәлдетлы ләхзаң қайсы?",
+      "propuesta": "Ең ұятты сәтің қайсы?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Сен және бір түннің бахасы қанşа болар еді?",
+      "propuesta": "Сенімен бір түн өткізудің бағасы қанша болар еді?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "100 жыл музлатылған күйде жатып ойғансаң, бірінші сұрақың не болар еді?",
+      "propuesta": "100 жыл мұздатылып, оянсаң, бірінші сұрағың қандай болар еді?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Телефоныңдағы ең жақсы 3 апп қайсылар?",
+      "propuesta": "Телефоныңдағы ең жақсы 3 қосымша қандай?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "Сіз соңғы рет қашан мастурбация жасадыңыз?",
+      "propuesta": "Соңғы рет қашан мастурбация жасадың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Ақырғы рет қашан секс істедың?",
+      "propuesta": "Соңғы рет қашан секс жасадың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "---- және тіл қосып сүйісіу үшін неше бокал ішуің керек?",
+      "propuesta": "---- мен тіл қосып сүйісу үшін неше бокал ішу керек?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "Айлық кірісің қанşа?",
+      "propuesta": "Айлығың қанша?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Бокіралығыңды жоғалтқаннан кейін секссіз жүрген ең узын дәуірің қанşа?",
+      "propuesta": "Пәктігіңнен айырылғаннан кейін секссіз жүрген ең ұзақ уақытың қанша?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Ехіңнің әлеуметтік желілерын соңғы рет қашан қарадың?",
+      "propuesta": "Эксіңнің әлеуметтік желілерін соңғы рет қашан қарадың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "Біз білмейтуғын бір нәрсені айт немесе 2 жұтым іш",
+      "propuesta": "Өзің туралы біз білмейтін бір нәрсе айт немесе 2 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Басыңнан өткен немесе өзің ойлап тапқан бір уақыәлдены айт. Қалғанлар шын ба, өтірік пе табады. Тапса, ішесең!",
+      "propuesta": "Басыңнан өткен немесе ойдан шығарған бір оқиғаны айт. Қалғандары шындық па, өтірік пе екенін табады. Дұрыс тапса, сен ішесің!"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "Ақырғы сексің қалай болғанын айып бер",
+      "propuesta": "Соңғы сексің қалай болғанын айтып бер"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "Қайсы әнтың барлық сөзін білесен?",
+      "propuesta": "Қай әннің сөзін түгел білесің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Қайсы ойыншының ХХХ відеосын көрер едің?",
+      "propuesta": "Қай ойыншының XXX видеосын көрер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "1-ден 10-ға дейін, сексте өзіңе неше бал берер едің?",
+      "propuesta": "1-ден 10-ға дейін сексте өзіңе неше балл берер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "Қайсы ойыншы және жатар едің, қайсысы және үйленер/турға шығар едің және қайсысын өлтірер едің — айт немесе 3 жұтым іш",
+      "propuesta": "Қай ойыншымен жатар едің, қайсысымен отбасын құрар едің және қайсысын өлтірер едің — айт немесе 3 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Бірінші рет қай жерде секс істедың?",
+      "propuesta": "Алғаш рет қай жерде секс жасадың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "Топ саған бір сұрақ береді. Толыққ шын жауап бер немесе 2 жұтым іш",
+      "propuesta": "Топ саған бір сұрақ қояды. Шын жауап бер немесе 2 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "Өлшем шынында да әхмійетлі ме? Не үшін?",
+      "propuesta": "Өлшем шынымен маңызды ма? Неге?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Сынап көрген барлық есірткілеріңді санап бер. Біреуін де айтпасаң, ішесең!",
+      "propuesta": "Сынап көрген барлық есірткіні атап шық. Біреуін де атамасаң, ішесің!"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "2040-жыл: кім бай, кім ушатуғын машына айдап жүр, кім көпір астында жасайды?",
+      "propuesta": "2040 жыл: кім бай, кім ұшатын көлік жүргізіп жүр, кім көпір астында тұрады?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "Қәуіптесен және 2 ойыншыға қоңырау етесең: кім дәрхал көтереді, кім бір хәптеден кейін жауап береді?",
+      "propuesta": "Қауіптесің, 2 ойыншыға қоңырау шалдың: кім бірден көтереді, кім бір аптадан кейін жауап береді?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Сүйіп қалған уақытың болған ба? Кімге?",
+      "propuesta": "Ғашықсың ба? Кімге?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Бұл жерде отырған екі адам және үш адамлық секс жасар едің бе?",
+      "propuesta": "Осында отырған екі адаммен үштік секс жасар едің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "Хәжетханадан басқа жерде улы хәжет істеген ба? Қай жерде?",
+      "propuesta": "Дәретханадан басқа жерде тышып көрдің бе? Қайда?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Біреудің анусын жалап көрдің бе, әлде сеніңкін жалады ма?",
+      "propuesta": "Біреудің анусын жалап көрдің бе немесе біреу сенікіне солай жасады ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "Секс ойыншығын сатып алған ба? Қайсысын?",
+      "propuesta": "Секс-ойыншық сатып алғансың ба? Қайсысын?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "Імтіханда көшіріп көрдің бе?",
+      "propuesta": "Емтиханда көшіріп көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Ата-анаңның секс істеп атырғанын есіткен немесе көрген ба?",
+      "propuesta": "Ата-анаңның секс жасап жатқанын естіп немесе көріп қалдың ба?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Мас күйде кейін өкініп қалған нәрсе істеген ба?",
+      "propuesta": "Мас күйде кейін өкінген нәрсе істеп көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Оргіәлдеда қатнасып көрдің бе? Қатнасар ма едің?",
+      "propuesta": "Оргияға қатысып көрдің бе? Қатысар ма едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Інтернеттен танысқан адам және ушырасыуға барған ба?",
+      "propuesta": "Интернеттен танысқан адаммен кездесіп көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "Бір нәрсе урлап көрдің бе?",
+      "propuesta": "Бір нәрсе ұрлап көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Сатқынлық істеген ба? Кім мен?",
+      "propuesta": "Көзге шөп салып көрдің бе? Кіммен?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Телефон арқалы секс істеген ба? Иә болса, айып бер; жоқ болса, іш!",
+      "propuesta": "Телефон арқылы секс жасап көрдің бе? Иә болса, айтып бер; жоқ болса, іш!"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "Өз жынысыңдағы адам және секс істеген ба?",
+      "propuesta": "Өз жынысыңдағы адаммен секс жасап көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "Бұл жерде отырғанлардан бірі және секс істеген ба?",
+      "propuesta": "Осында отырғандардың біреуімен секс жасап көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "Ата-анаңның төсегінде секс істеген ба?",
+      "propuesta": "Ата-анаңның төсегінде секс жасадың ба?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "Қайын ата-анаңның төсегінде секс істеген ба?",
+      "propuesta": "Қайын ата-енеңнің төсегінде секс жасадың ба?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Ақырғы бір хәптеде екі реттен көп секс істеген ба?",
+      "propuesta": "Соңғы аптада екі реттен көп секс жасадың ба?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "Жәмійетлік жерде секс істеген ба?",
+      "propuesta": "Қоғамдық жерде секс жасап көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Бұл жерде отырғанлардан бірі туралы еротік түс көрген ба?",
+      "propuesta": "Осында отырған біреу туралы эротикалық түс көріп, ұйқыда бітірдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "Бұл жерде секс жасар едім деген адам бар ма?",
+      "propuesta": "Осында секс жасағың келетін адам бар ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 91,
+      "original": "Өзің туралы тез-тез айтатын өтірігің бар ма?",
+      "propuesta": "Өзің туралы жиі айтатын өтірігің бар ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Біреудің аәлдеғын жалап көрдің бе?",
+      "propuesta": "Біреудің аяғын сорып көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "Зомбілер басып келді: кімнің бункері бар, кім бірінші өледі, кім зомбі және жатады?",
+      "propuesta": "Зомбилер бізге шабуылдады: кімнің бункері бар, кім бірінші өледі, кім зомбимен жатады?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "Бұл жерде отырғанлардан бірі және жатыу үшін пул берер едің бе? Қанşа және кімге?",
+      "propuesta": "Осында отырған біреумен жату үшін ақша төлер едің бе? Қанша және кіммен?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "Өтміштегі бір ләхзаға қайтыу үшін пул берер едің бе? Қанşа, қайсы ләхза және не үшін?",
+      "propuesta": "Өткендегі бір сәтке қайту үшін ақша төлер едің бе? Қанша, қай сәтке және неге?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "Жұбың ең жақын досың және сатқынлық етсе, кешірер едің бе?",
+      "propuesta": "Жұбың ең жақын досыңмен көзіңе шөп салса, кешірер едің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "Бүкіллей танымайтуғын адамды өлтіріу үшін қанşа пул керек болар еді?",
+      "propuesta": "Мүлде танымайтын адамды қанша ақшаға өлтірер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "Қанşа пулға қасларыңды толық қырып таслар едің?",
+      "propuesta": "Қанша ақшаға қасыңды түгел қырып тастар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Қайсы жыныстық әмаліәлдетты ешқашан сынап көрмеймен деп ойлайсаң?",
+      "propuesta": "Қандай сексуалдық әрекетті ешқашан сынап көрмеймін деп ойлайсың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "Порно жулдыз болсаң, қандай сахна атын қәлер едің?",
+      "propuesta": "Порножұлдыз болсаң, қандай сахналық есім таңдар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 101,
+      "original": "10 жыл артқа қайтсаң, нені өзгертірер едің?",
+      "propuesta": "10 жыл артқа қайтсаң, нені өзгертер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 102,
+      "original": "Адамлар сен туралы нені қате ойлайды?",
+      "propuesta": "Адамдар сен туралы қандай қате ойда?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Бірінші сүйіскеніңде неше жаста едің? Сол санның әлдерымынша жұтым іш",
+      "propuesta": "Алғаш сүйіскенде неше жаста едің? Сол санның жартысына тең жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "Партйде істеген ең батыл ісің не?",
+      "propuesta": "Кеште жасаған ең батыл ісің не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "Жәмійетлік жерде істеген ең жійренішлі ісің не?",
+      "propuesta": "Қоғамдық жерде жасаған ең жиіркенішті ісің не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "Мас күйде істеген ең уәлдетлы ісің не?",
+      "propuesta": "Мас кезде жасаған ең ұят ісің не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "Төсекте сенен сораған ең ғалаті нәрсе не?",
+      "propuesta": "Төсекте сенен сұраған ең оғаш нәрсе не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "Браузер тарійхыңнан табыуымыз мүмкін болған ең уәлдетлы нәрсе не?",
+      "propuesta": "Браузер тарихыңнан табуымыз мүмкін ең ұят нәрсе не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Секс уақытында басыңа түскен ең уәлдетлы уақыәлде не?",
+      "propuesta": "Секс кезінде басыңнан өткен ең ұят оқиға не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "Лотереәлде утсаң бірінші не жасар едің?",
+      "propuesta": "Лотерея ұтып алсаң, ең бірінші не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "Сені ең көп не қозғайды?",
+      "propuesta": "Сені ең көп қоздыратын не?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 112,
+      "original": "Жақында урлаган соңғы нәрсең не? Қалай істедың?",
+      "propuesta": "Соңғы ұрлаған затың не? Қалай ұрладың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 114,
+      "original": "---- жаман ійіс шығарса не жасар едің?",
+      "propuesta": "---- жаман иіс шығарса, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "Баслығың сені жақсы көретуғынын білсең не жасар едің?",
+      "propuesta": "Бастығыңның сені ұнататынын білсең, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 116,
+      "original": "Қарама-қарсы қосны әр түн сені бақлайтуғынын білсең не жасар едің?",
+      "propuesta": "Қарсы беттегі көршіңнің сені әр түнде аңдитынын білсең, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Анаңның төсек жанындағы тартпасынан вібратор тапсаң не жасар едің?",
+      "propuesta": "Анаңның төсек жанындағы тартпасынан вибратор тапсаң, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "Анаңды түнгі клубта көріп қалсаң не жасар едің?",
+      "propuesta": "Анаңды түнгі клубта көріп қалсаң, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "Жалаңаш суретіңді қате етіп клас немесе жұмыстағы Telegram топына жіберіп, өшіре алмасаñ не жасар едің?",
+      "propuesta": "Нюдті сабақтағы немесе жұмыстағы Telegram тобына байқамай жіберіп, өшіре алмасаң, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Түнде төсегінде жатып, үйіңе уры кіргенін есітсең не жасар едің?",
+      "propuesta": "Түнде төсекте жатып, үйіңе ұры кіргенін естісең, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Бір күнге басқа жыныста болып қалсаң не жасар едің?",
+      "propuesta": "Бір күнге қарама-қарсы жыныстағы адам болып қалсаң, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Аға-інің немесе апа-сіңлісіңнің жупы сені іліндірмекші болса не жасар едің?",
+      "propuesta": "Ағаңның, ініңнің, әпкеңнің не сіңліңнің жұбы сенімен флирт жасаса, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Ата-анаңның біреуін екіншісіне сатқынлық етіп жатқанда устасаң не жасар едің?",
+      "propuesta": "Ата-анаңның біреуін екіншісінің көзіне шөп салып жатқанда ұстап алсаң, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Ең үлкен сырды ашып қоәлдемыз деп қорқытып, 15 000 доллар талап етсе не жасар едің?",
+      "propuesta": "Ең үлкен құпияңды жариялаймыз деп бопсалап, 4,6 млн теңге сұраса, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Саған үш егіз балаң болады десе не жасар едің?",
+      "propuesta": "Үшемді болатыныңды айтса, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Білмей турып узағырақ тууысқаның және жатып қойғаныңды білсең не жасар едің?",
+      "propuesta": "Білмей тұрып алыс туысыңмен жатып қойғаныңды білсең, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "Арманыңдағы жұмыс өте узақ жерден шығып, барыу үшін бәріңді таслап кетуің керек болса не жасар едің?",
+      "propuesta": "Армандаған жұмысың өте алыс жерден табылып, бәрін тастап кетуге тура келсе, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "100 адам алдында стріптіз істеу үшін 7 500 доллар усынылса не жасар едің?",
+      "propuesta": "100 адамның алдында стриптиз жасауға 2,3 млн теңге ұсынса, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Ең жақын досың саған ашық екенін мойынласа не жасар едің?",
+      "propuesta": "Ең жақын досың саған ғашық екенін мойындаса, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Жұбың оның атын тату істедырыуыңды сораса не жасар едің?",
+      "propuesta": "Жұбың оның есімін тату етіп салдыруды сұраса, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Қайын ата-анаңныкіне бірінші рет барып, унітазды бәнт етіп қойсаң не жасар едің?",
+      "propuesta": "Қайын ата-енеңнің үйіне алғаш барып, унитазды бітеп қойсаң, не істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Қайсы ойыншы біраз тыныш отырса жақсы болар еді?",
+      "propuesta": "Қай ойыншының біраз уақыт үндемей отырғанын қалар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "Қайсы ойыншыны хайуанат бағына қамау керек?",
+      "propuesta": "Қай ойыншыны хайуанаттар бағына қамау керек?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Денеңнің қайсы бөлімі сені ең көп қозғайды?",
+      "propuesta": "Дененің қай бөлігі сені ең қатты қоздырады?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Қалғанларды қутқарыу үшін бұл жерде кімді қурбан етер едің?",
+      "propuesta": "Қалғандарын құтқару үшін осында отырған кімнің өмірін құрбан етер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "Үш адамлық секс туралы не ойлайсаң?",
+      "propuesta": "Үштік секс туралы не ойлайсың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "---- қайсысын таңлар еді: әр сөзін хақарет және жуумақлау ма, әлде әр сөзтің арасында кекіріу ме? Таба алмасаñ, іш",
+      "propuesta": "---- нені таңдар еді: әр сөйлемін балағатпен аяқтау ма, әлде әр сөйлемде кекіру ме? Таба алмасаң, іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Қылмаған ісің үшін сен қамаққа түскенің жақсы ма, әлде сен істеген іс үшін досың қамаққа түскені жақсы ма?",
+      "propuesta": "Жасамаған ісің үшін түрмеге түсу ме, әлде өзің жасаған іс үшін досыңның түрмеге түсуі ме?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "Бұл ойында қайсы сұрақ түскеннен қорқасаң?",
+      "propuesta": "Осы ойында қандай сұрақ түскеннен қорқасың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Қайсы суперкүшті қәлер едің?",
+      "propuesta": "Қай суперқабілетке ие болғың келеді?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Төсекте саған не дегенін жақсы көресең?",
+      "propuesta": "Төсекте саған не айтқаны ұнайды?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Қайсы түрдегі порноды жақсы көресең?",
+      "propuesta": "Қандай порно ұнайды?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Ойыншылар арасында кімнікі ең үлкен, ең кіші және ең сықымсыз деп ойлайсаң?",
+      "propuesta": "Ойыншылардың арасында кімнің пенисі ең үлкен, ең кіші және ең ұсқынсыз деп ойлайсың?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Топда кім ең аістелы, кім ең сулыу және кім ең күлкілі?",
+      "propuesta": "Топта кім ақылды, кім сұлу, кім күлкілі?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Кім бірінші өліуі мүмкін және қалай?",
+      "propuesta": "Кім бірінші өлуі мүмкін және қалай?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "1 мілліон доллар үшін жупың және айрылысар ма едің?",
+      "propuesta": "460 млн теңге үшін жұбыңмен айырылысар ма едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Ең жақсы дене кімде деп ойласаң, сол ойыншыны көрсет немесе 3 жұтым іш",
+      "propuesta": "Денесі ең жақсы деп ойлайтын ойыншыны көрсет немесе 3 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Қалаған машынаны сатып ала алсаң, қайсысын алар едің?",
+      "propuesta": "Қалаған көлігіңді сатып ала алсаң, қайсысын алар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Баслығыңа салдарсыз қалаған сөзті айта алсаң, не дер едің?",
+      "propuesta": "Бастығыңа салдарсыз қалағаныңды айта алсаң, не дер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Бір күнге қалаған ойыншыға айлана алсаң, кім болар едің?",
+      "propuesta": "Бір күнге басқа ойыншылардың бірі бола алсаң, кім болар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "Қалаған бар хайуанды үй хайуаны ете алсаң, қайсысын және не үшін?",
+      "propuesta": "Кез келген жануарды үй жануары ретінде ұстай алсаң, қайсысын таңдар едің және неге?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Қалаған белгілі адам және секс істеа алсаң, кімді таңлар едің?",
+      "propuesta": "Кез келген танымал адаммен секс жасай алсаң, кімді таңдар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Өмір бойы тек бір тағам жеуің керек болса, қайсысын?",
+      "propuesta": "Өмір бойы тек бір тағам жей алсаң, қайсысын таңдар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "3 күн адам жоқ атауда қалсаң, қайсы ойыншыны өзің және алар едің?",
+      "propuesta": "Елсіз аралда 3 күн қалып қойсаң, қай ойыншыны өзіңмен алар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Ехің порно түсірсе, көрер ма едің?",
+      "propuesta": "Эксің порно түсірсе, көрер ме едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Ойыншылардың бірі және ушырасыу мүмкіншілігі болса, кімді таңлар едің?",
+      "propuesta": "Ойыншылардың біреуімен кездесуге мүмкіндігің болса, кімді таңдар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 157,
+      "original": "Дүкан ашыуың керек болса, не сатар едің?",
+      "propuesta": "Дүкен ашуға тура келсе, не сатар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Бес сезімдің біреуінсіз жасауың керек болса, қайсысынан бас тартар едің?",
+      "propuesta": "Бес сезімнің біреуінсіз өмір сүру керек болса, қайсысынан бас тартар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "Нызамсыз жол және ақша табыуың керек болса, қалай жасар едің?",
+      "propuesta": "Заңсыз жолмен ақша табуға тура келсе, қалай істер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Ойыншылардың бірінің емішегін жалауың керек болса, кімді таңлар едің?",
+      "propuesta": "Бір ойыншының емшек ұшын жалау керек болса, кімді таңдар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Балаңа дүнәлдедағы бір жердің атын қойыуың керек болса, қайсысын?",
+      "propuesta": "Балаңа әлемдегі бір жердің атын қою керек болса, қайсысын таңдар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "Ойыншылардың бірі және жатыуың сәрт болса, кімді және не үшін таңлар едің?",
+      "propuesta": "Бір ойыншымен жатуың керек болса, кімді және неге таңдар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Сүйісіп немесе жақынласып жүрген әр адамың үшін 1 доллар алсаң, хәзір не сатып ала алар едің?",
+      "propuesta": "Сүйіскен әр адамың үшін 500 теңге алсаң, қазір не сатып ала алар едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Гуіннесс рекордің болса, неден болар еді?",
+      "propuesta": "Гиннестің рекордын орнатсаң, қандай рекорд болар еді?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "500 доллар үшін таракан жер ма едің? Қанşа пулға келісер едің?",
+      "propuesta": "140 мың теңгеге тарақан жер ме едің? Қанша ақшаға келісер едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Анал сексті жақсы көресең бе?",
+      "propuesta": "Саған анал секс жасаған ұнай ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Секс уақытында сен біреудің үстіне түкірген ба, әлде саған түкірген бе?",
+      "propuesta": "Секс кезінде біреуге түкірдің бе немесе біреу саған түкірді ме?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Мектептен қууылған ба?",
+      "propuesta": "Мектептен қуылып көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Порно көріп атырғаныңда усталған ба?",
+      "propuesta": "Порно көріп жатқанда ұсталып қалдың ба?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Анусыңа бір нәрсе тығып көрген ба?",
+      "propuesta": "Анусыңа бір нәрсе тығып көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Ехіңнің суретіне қарап мастурбатсіәлде істеген ба?",
+      "propuesta": "Эксіңнің фотосына қарап мастурбация жасап көрдің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Жұбың порно актйор немесе актріса болса, қарсы болар ма едің?",
+      "propuesta": "Жұбың порноактер немесе порноактриса болса, қарсы болар ма едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Хәжетханадан шығардан алдын әр үнемі қолыңды жууасаң ба?",
+      "propuesta": "Дәретханадан шығарда үнемі қолыңды жуасың ба?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Душта сійесең бе?",
+      "propuesta": "Душта сиесің бе?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Жәмійетлік жерде секс жасау сені қозғай ма?",
+      "propuesta": "Қоғамдық жерде секс жасау сені қоздыра ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "75 000 доллар үшін ---- нің жүзін тату істедырар ма едің?",
+      "propuesta": "23 млн теңге үшін ---- нің бетін тату етіп салдырар ма едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "800 доллар үшін танымайтуғын адамның спермасын жутар ма едің? Қанşа пулға?",
+      "propuesta": "230 мың теңгеге бейтаныс адамның спермасын жұтар ма едің? Қанша ақшаға?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Досларыңның бірінің жупы және секс жасар ма едің?",
+      "propuesta": "Достарыңның біреуінің жұбымен секс жасар ма едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Өз жынысыңдағы адам және секс жасар ма едің?",
+      "propuesta": "Өз жынысыңдағы адаммен секс жасар ма едің?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "Ешкім білмейтуғын сырын бар ма?",
+      "propuesta": "Ешкім білмейтін құпияң бар ма?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "Партйге келдіңлер: кім бірінші уйықлап қалады, кім алкоголден есінен танады және кім партй ійесі және жатады?",
+      "propuesta": "Кешке келдіңдер: кім бірінші ұйықтап қалады, кім алкогольдік комаға түседі және кім кештің иесімен жатады?"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "verdades",
+      "indice": 182,
       "original": "Порно көресең бе?",
       "propuesta": "Порно көресің бе?"
     }
