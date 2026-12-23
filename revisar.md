@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          189
+          279
         ]
       ]
     },
@@ -1858,12 +1858,110 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 175,
       "original": "Es nekad neesmu izlikusies atpazīt kādu, kurš mani skaidri pazīst, un man nebija ne jausmas, kas viņi ir.",
       "propuesta": "Man nekad nav gadījies izlikties, ka atpazīstu cilvēku, kurš mani acīmredzami pazīst, kaut gan man nav ne sūda nojausmas, kas tas ir."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Es nekad neesmu tērējis naudu, lai ietaupītu sev smieklīgas pūles.",
+      "propuesta": "Es nekad neesmu tērējis naudu, lai izvairītos no smieklīgi niecīgas piepūles."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Man nekad nav sanācis vienā dienā apģērbam iztērēt vairāk par 400 €.",
+      "propuesta": "Man nekad nav sanācis vienā dienā apģērbam iztērēt vairāk par 360 €."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "Es nekad neesmu kaut kam pieskāries, gaidot, ka tas atkal darbosies.",
+      "propuesta": "Es nekad neesmu kaut kam viegli uzsitis, cerot, ka tas atsāks darboties."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Es nekad neesmu glabājis pārtikas preču maisiņu citā pārtikas maisiņā.",
+      "propuesta": "Es nekad neesmu glabājis Maxima maisiņu citā Maxima maisiņā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Es nekad neesmu runājis ar mājdzīvnieku tā, it kā viņi lieliski saprastu visas manas problēmas.",
+      "propuesta": "Es nekad neesmu runājis ar mājdzīvnieku tā, it kā tas lieliski saprastu visas manas problēmas."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 224,
+      "original": "Nekad nav gadījies būt nūdistu pludmalē.",
+      "propuesta": "Man nekad nav gadījies pludmalē uzturēties pilnīgi kailam."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Nekad nav sanācis taisīt vai saņēmis seksu starp krūtīm.",
+      "propuesta": "Man nekad nav sanācis sniegt vai saņemt seksuālu stimulāciju ar krūtīm."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Man nekad nav sanācis apmainīties ar seksuālām ziņām.",
+      "propuesta": "Man nekad nav sanācis nodarboties ar sekstingu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Nekad neesmu fotografējusi ēdienu un kad pabeidzu fotografēt, bija jau auksts.",
+      "propuesta": "Man nekad nav gadījies tik ilgi fotografēt ēdienu, ka tas pa to laiku atdzisis."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Nekad neesmu fotografējusies pēc treniņa, jo desmit minūtes likās, ka esmu stiprs.",
+      "propuesta": "Man nekad nav gadījies pēc treniņa uztaisīt bildi, jo uz desmit minūtēm izskatījos muskuļots."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 246,
+      "original": "Es nekad neesmu gājis uz stundu tikai tāpēc, ka viņi ņēma sarakstu.",
+      "propuesta": "Es nekad neesmu gājis uz nodarbību tikai tāpēc, ka tajā pārbauda apmeklējumu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "Nekad nav gadījies spēlēt netīru seksa spēli ar ēdienu.",
+      "propuesta": "Man nekad nav gadījies spēlēt «cepumiņa» spēli ar spermu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 276,
+      "original": "Man nekad nav sanācis laizīt kādam dibenu un ļaut laizīt savējo.",
+      "propuesta": "Man nekad nav gadījies kādam laizīt dibenu vai ļaut kādam laizīt savējo."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "Es nekad neesmu lasījis paziņojumu, neatverot ziņojumu, lai netiktu parādīts tiešsaistē.",
+      "propuesta": "Es nekad neesmu izlasījis ziņu paziņojumā, to neatverot, lai citi neredzētu, ka esmu tiešsaistē."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    190
+    280
   ]
 }
 <!-- AUDIT-END -->
