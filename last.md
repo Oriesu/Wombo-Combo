@@ -1,1 +1,1 @@
-game_data_fr_CENTRAL_AFRICA.json
+game_data_fr_DJ.json
