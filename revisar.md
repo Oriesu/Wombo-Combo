@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          144
+          204
         ]
       ]
     },
@@ -460,12 +460,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 143,
       "original": "Įvardyk 3 priežastis eiti į bažnyčią su stringais.",
       "propuesta": "Įvardyk 3 priežastis eiti į mišias su stringais."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Įvardyk 3 priežastis ištrinti nuotraukas su eks.",
+      "propuesta": "Įvardyk 3 priežastis, kodėl neištrintum nuotraukų su eks."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Įvardyk 3 priežastis slėpti savo „Instagram“ istorijas nuo žmogaus.",
+      "propuesta": "Įvardyk 3 priežastis, kodėl nuo kažko slėptum savo „Instagram“ stories."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Įvardyk 3 priežastis, dėl kurių pakeistum savo seksualinę orientaciją.",
+      "propuesta": "Įvardyk 3 priežastis, dėl kurių susitikinėtum su tos pačios lyties žmogumi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Įvardyk 3 įspėjamuosius ženklus, kuriuos pastebi susipažįstant su žmogumi.",
+      "propuesta": "Įvardyk 3 red flag'us, kai susipažįsti su žmogumi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Įvardyk 3 pagrindines taisykles, kad neįpareigojantys santykiai su seksu veiktų.",
+      "propuesta": "Įvardyk 3 pagrindines taisykles, kad veiktų draugystė su privalumais."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "Įvardyk 3 būdus išvengti kūno skausmo po sekso.",
+      "propuesta": "Įvardyk 3 būdus, kaip išvengti raumenų skausmo po dulkinimosi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "Įvardyk 3 bausmes, kurios tave jaudina.",
+      "propuesta": "Įvardyk 3 bausmių rūšis, kurios tave seksualiai jaudina."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "Įvardyk 3 privalumus turėti mažą krūtinę.",
+      "propuesta": "Įvardyk 3 privalumus turėti mažus papus."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 178,
+      "original": "Įvardyk 3 blogiausias vietas prisigerti.",
+      "propuesta": "Įvardyk 3 blogiausias vietas, kuriose gali būti girtas."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 179,
+      "original": "Įvardyk 3 blogiausias vietas filmuoti pornografiją.",
+      "propuesta": "Įvardyk 3 blogiausias vietas filmuoti porno."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "Užbaik 3 būdais: „Anądien nuėjau į bažnyčią, kad...“",
+      "propuesta": "Užbaik 3 būdais: „Anądien nuėjau į mišias, kad...“"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Prisipažink apie 3 nesąmones, į kurias įsivėlei ir vėliau gailėjaisi.",
+      "propuesta": "Prisipažink, į kokias 3 nesąmones buvai įsivėlęs ir dėl jų vėliau gailėjaisi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "Sugalvok 3 pasiteisinimus vaikui, kuris atidarė duris ir pamatė, kad užsiimi oraliniu seksu.",
+      "propuesta": "Sugalvok 3 pasiteisinimus, kaip įtikinti savo vaiką, kad atidarius duris jūs neužsiiminėjote oraliniu seksu."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "Sugalvok 3 rimtas priežastis atsisakyti „dar po vieną ir einam“.",
+      "propuesta": "Sugalvok 3 svarius pasiteisinimus atsisakyti „dar po vieną ir einam“."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "Duok 3 priežastis sekso metu užsimerkti.",
+      "propuesta": "Duok 3 priežastis dulkinantis užsimerkti."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Duok 3 priežastis leisti žmonėms stebėti, kaip užsiimi seksu.",
+      "propuesta": "Duok 3 priežastis leisti žmonėms stebėti, kaip dulkiniesi."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Duok 3 priežastis siųsti nuogą nuotrauką.",
+      "propuesta": "Duok 3 priežastis nusiųsti savo nuogą nuotrauką."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Duok 3 priežastis vaikščioti be viršutinės dalies.",
+      "propuesta": "Duok 3 priežastis degintis ar vaikščioti topless."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Duok 3 priežastis atleisti arba pateisinti tai, kad „nestovi“.",
+      "propuesta": "Duok 3 priežastis atleisti žmogui arba pasiteisinti, kai „nestovi“."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    145
+    205
   ]
 }
 <!-- AUDIT-END -->
