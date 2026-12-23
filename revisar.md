@@ -189,6 +189,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -22375,11 +22381,571 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "फसी गेआ: #### burpees कर",
       "propuesta": "फसी गेआ: #### बर्पी कसरतां कर।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, अपनी team दे हर single member आस्तै 1 घूंट पी",
+      "propuesta": "----, अपनी टीम दे हर बिना प्रेमी साथी आह्ले सदस्य आस्तै 1 घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, अपनी team दे हर टूटी जां खुरची phone screen आस्तै इक घूंट तूं पी",
+      "propuesta": "----, तेरी टीम पर तेरा पीना निर्भर ऐ: हर टूटे जां खरोंच लगे मोबाइल दे परदे आस्तै इक घूंट पी।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, 1 minute opponent team दे कपड़े ध्यान कन्नै दिक्ख। फ्ही बाहर जा, जदूं ओ outfit बारे 6 सवाल बनान।",
+      "propuesta": "----, इक मिंट तगर दूई टीम दे कपड़ें गी ध्यान कन्नै दिक्ख। फ्ही समूह थमां बाहर चली जा। दूई टीम अपने कपड़ें बारे छह् सुआल तैयार करग। जेकर त्रैऽ सुआलें दे स्हेई जवाब देई दित्ते तां तेरी टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, तेरी team decide करै: तूं पूरा glass मुकाए जां हर teammate 1 घूंट पीए। असली दोस्त हून पता लग्गन",
+      "propuesta": "----, तेरी टीम तय करै: तूं पूरा गिलास मुकाएं जां हर सदस्य 1 घूंट पीऐ। असली दोस्त हून पता लग्गन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "हर team shot पीने आस्तै इक player चुने। glass खाली करियै उल्टा रखो, उंगली ऊपर रखियै 5 चक्कर लगाओ।",
+      "propuesta": "हर टीम इक खिलाड़ी चुने जेह्ड़ा नन्हा पैग पीऐ। पीने दे बाद गिलास मेज पर उल्टा रखियै इक उंगली उप्पर रखै ते पंज चक्कर लाए। पैह्लें मुकाने आह्ला जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 18,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 19,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 20,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 21,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 22,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 23,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 24,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 25,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 26,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 27,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 28,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 29,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 30,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 31,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 32,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 33,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 34,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 35,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 36,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 37,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 38,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 39,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 40,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 41,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 42,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 43,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 44,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 45,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 46,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "हर team ****",
+      "propuesta": "हर टीम **** च मुकाबला करने आस्तै इक प्रतिनिधि चुनै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "हर team इक representative चुने ते room थमां बाहर भेजे। अंदर वाले अपनी bodies ते 3 चीजां hide करन। blindfold representatives कोल 2 मिनट होन opponent team दियां चीजां labhan आस्तै।",
+      "propuesta": "हर टीम इक प्रतिनिधि चुनियै कमरै थमां बाहर भेजै। उं’दे बाहर चली जाने पर हर टीम अपने किश सदस्यें दे शरीरै पर त्रै चीजां छपाए। प्रतिनिधियें दियां अक्खीं बन्नी देओ। ओह् दो मिंटें अंदर दूई टीम दियां सब्भै चीजां तुप्पन। सारें शा मती चीजां तुप्पने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "हर team सब थमां ज्यादा smoker player चुने। दोवें warning दे रूप च 1 घूंट पीन",
+      "propuesta": "हर टीम सभनें शा मती सिगरेट पीने आह्ला खिलाड़ी चुनै। दोवें चेतावनी दे रूप च 1 घूंट पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "हर team best thighs वाला representative चुने। 20-second squat duel।",
+      "propuesta": "हर टीम सारें शा बढ़िया पट्टें आह्ले खिलाड़ी गी प्रतिनिधि बनाए। दोऐ प्रतिनिधि उठक-बैठक लाने दी प्रतियोगिता करन। 20 सेकंडें च मती उठक-बैठक लाने आह्ला जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "हर team representative चुने। glasses भरो ते race करो: जेह्ड़ा पैह्लें drink मुकाइयै flip cup सफल करै ओ जित्ते।",
+      "propuesta": "हर टीम इक प्रतिनिधि चुनै। प्रतिनिधि अपने गिलास भरन, फ्ही मुकाबला करन: जेह्ड़ा पैह्लें पेय मुकाइयै गिलास गी इक झटके कन्नै उल्टा लैंड कराए ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "आखरी बारी किस team ने पीता हा? अच्छा, फ्ही ओही पीए",
+      "propuesta": "आखरी बारी किस टीम ने पीता हा? अच्छा, फ्ही ओह् गै पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "जिस player दा birthday सब थमां नेड़े ऐ, ओदी team जित्ते।",
+      "propuesta": "जिस खिलाड़ी दा जन्मदिन सभनें शा नेड़े ऐ, ओदी टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "जिस team च ज्यादा singles न, ओ good life दे नाम ते toast करियै पीए",
+      "propuesta": "जिस टीम च सभनें शा मते बिना प्रेमी साथी आह्ले सदस्य न, ओह् चंगी जिंदगी दे नांऽ पर गिलास चुक्कियै पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "जिस team दे glasses सब थमां full न, ओ सारे मुकान। teammates इक-दुए दी मदद करी सकदे न",
+      "propuesta": "जिस टीम दे गिलास सभनें शा मते भरे न, ओह् सारे मुकान। सदस्य इक-दुए दी मदद करी सकदे न।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "जिस team दे total piercings ज्यादा न, ओ जित्ते।",
+      "propuesta": "जिस टीम दे सदस्यें ने गह्ने पाने आस्तै शरीर च सभनें शा मते छेद कराए दे न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "जिस team च phone ते dating app वाले ज्यादा players न, ओ love दे नाम ते toast करियै पीए",
+      "propuesta": "जिस टीम च मोबाइल पर प्रेमी साथी लब्भने आह्ली ऐप आह्ले सभनें शा मते खिलाड़ी न, ओह् प्यार दे नांऽ पर गिलास चुक्कियै पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "जिस team च हाल च नमी job शुरू करने वाला player ऐ, ओ team ओदे नाम ते toast करियै पीए। Congratulations!",
+      "propuesta": "जिस टीम च हाल च नमीं नौकरी शुरू करने आह्ला खिलाड़ी ऐ, ओह् टीम ओदे नांऽ पर गिलास चुक्कियै पीऐ। नौकरी दी बद्हाई!"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "जिस team च इस बेल्लै सब थमां ज्यादा cash वाला player ऐ, ओ जित्ते।",
+      "propuesta": "जिस टीम दे कुसै खिलाड़ी कोल इस बेल्लै सभनें शा मते नकद पैसे न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "जिस team च ज्यादा jeans पाए players न, ओ buttons खोलियै comfort दे नाम ते toast करै",
+      "propuesta": "जिस टीम च सभनें शा मते जींस पाने आह्ले खिलाड़ी न, ओह् उं'दे बटन खोलियै आराम दे नांऽ पर गिलास चुक्कन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "जेह्ड़ी team पैह्लें क कन्नै इक, म कन्नै इक ते त कन्नै इक चीज labh लै, ओ जित्ते।",
+      "propuesta": "जेह्ड़ी टीम पैह्लें इक चीज तुप्पै जेह्दा नांऽ «क» कन्नै शुरू होऐ, इक «म» कन्नै ते इक «त» कन्नै, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "जिस team च अपने ex गी Instagram ते हून बी follow करने वाले ज्यादा players न, ओ जित्ते।",
+      "propuesta": "जिस टीम च अपने पुराने प्रेमी साथी गी Instagram पर अजें बी फॉलो करने आह्ले सभनें शा मते खिलाड़ी न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "जिस player दे phone च सब थमां ज्यादा GB used न, ओ अपनी team गी जितावै।",
+      "propuesta": "जिस खिलाड़ी दे फोन च सारें शा मते जीबी इस्तेमाल होए दे न, ओह् अपनी टीम गी जिताग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "हर team च सबसे बड्डा shoe size वाला player पीए",
+      "propuesta": "हर टीम च सभनें शा बड्डे जूते पाने आह्ला खिलाड़ी पीऐ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "घर दे pet गी पैह्लें सहलाने वाला अपनी team गी जितावै। pet नेईं तां card पढ़ने वाले गी सहलाओ।",
+      "propuesta": "घर दे पालतू जानवर गी पैह्लें सहलाने आह्ला अपनी टीम गी जिताग। जे पालतू नेईं ऐ तां एह् पढ़ने आह्ले गी सहलाओ।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "जीभ कन्नै नाक छू सकने वाला player अपनी team गी जितावै।",
+      "propuesta": "जीभ कन्नै नाक छू सकने आह्ला खिलाड़ी अपनी टीम गी जिताग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "इत्त्थै पुज्जने आस्तै सब थमां दूर travel करने वाला player opponent team गी 5 घूंट बांटै",
+      "propuesta": "इत्थै पुज्जने आस्तै सभनें शा दूर सफर करने आह्ला खिलाड़ी दूई टीम दे सदस्यें गी 5 घूंट बंडै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "सब थमां recently sex करने वाला player अपनी team गी जितावै।",
+      "propuesta": "सभनें शा पिच्छें हमबिस्तर होआ खिलाड़ी अपनी टीम गी जिताग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "जेह्ड़ी team पैह्लें group selfie लै जिथें सारे same gesture करन, ओ जित्ते।",
+      "propuesta": "जेह्ड़ी टीम पैह्लें सारे सदस्यें दी इक फोटो खिच्चै जित्थै सारे इक्क गै इशारा करन, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "जेह्ड़ी team पैह्लें अपने दो members गी मुंह ते kiss करा लै, ओ जित्ते।",
+      "propuesta": "जेह्ड़ी टीम पैह्लें अपने दो सदस्यें गी मुंह पर चुम्मी देआलै, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "जेह्ड़ी team पैह्लें सारे members दे बाल पूरी तरह messy करा लै, ओ जित्ते।",
+      "propuesta": "जेह्ड़ी टीम पैह्लें अपने सारे सदस्यें दे बाल पूरी तरह खलारी लै, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "अपनी cutest childhood photo पैह्लें दिखाने वाला player अपनी team गी जितावै।",
+      "propuesta": "अपने बचपन दी सभनें शा प्यारी फोटो पैह्लें दिखाने आह्ला खिलाड़ी अपनी टीम गी जिताग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "जिस team दे total pets ज्यादा न, ओ जित्ते।",
+      "propuesta": "जिस टीम दे सदस्यें कोल कुल मिलाइयै सभनें शा मते पालतू जानवर न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "जिस team च ज्यादा left-handed players न, ओ जित्ते।",
+      "propuesta": "जिस टीम च खब्बे हत्थ कन्नै कम्म करने आह्ले सभनें शा मते खिलाड़ी न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "जिस team कोल ज्यादा lighters न, ओ जित्ते।",
+      "propuesta": "जिस टीम कोल सभनें शा मते लाइटर न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "जिस team दे members ज्यादा अलग-अलग sports खेलदे न, ओ जित्ते।",
+      "propuesta": "जिस टीम दे सदस्य सारें शा मती बक्ख-बक्ख खेढां खेढदे न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "‘Happy Birthday’ सब थमां slow ते dramatic गाने वाली team जित्ते।",
+      "propuesta": "«Happy Birthday» सभनें शा हौली-हौली ते नाटकीय ढंग कन्नै गाने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "height order च पैह्लें line बनाने वाली team जित्ते।",
+      "propuesta": "कद दे हिसाब कन्नै पैह्लें कतार बनाने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "30 seconds च अरिजीत सिंह दे जित्ते ज्यादा गानें दे नांऽ लिखी सकदे ओ लिखो।",
+      "propuesta": "30 सेकंडें च अरिजीत सिंह दे सारें शा मते गानें दे नांऽ लिखने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "1 minute च ‘drink/पीना’ शब्द वाले ज्यादा गाने लिखने वाली team जित्ते।",
+      "propuesta": "इक मिंट च «पीना» शब्द आह्ले सभनें शा मते गाने लिखने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Indian Idol च गाए गानें दे ज्यादा मुखड़े मिलियै गा सकने वाली team जित्ते।",
+      "propuesta": "Indian Idol च गाए गानें दे सभनें शा मते मुखड़े इकट्ठे गाने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "opponents दे ज्यादा surnames सही दस्सने वाली team जित्ते।",
+      "propuesta": "दूई टीम दे खिलाड़ियें दे सभनें शा मते कुलनाम सही दस्सने आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "जिस टीम दे सदस्यें गी कुल मिलाइयै सारें शा मती घड़ी ते रिंग होंदी ऐ, ओह् जीतदी ऐ।",
+      "propuesta": "जिस टीम दे सदस्यें कोल कुल मिलाइयै सारें शा मतियां घड़ियां जां मुंदरियां न, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "सब थमां expensive outfit वाले member दी team जित्ते।",
+      "propuesta": "जिस टीम च सारें शा मैंह्गे कपड़े पाने आह्ला खिलाड़ी ऐ, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "surname दे alphabetical order च पैह्लें खड़ी होने वाली team जित्ते।",
+      "propuesta": "जेह्ड़ी टीम अपने सदस्यें दे कुलनामें गी वर्णमाला दे क्रम च पैह्लें लाए, ओह् जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "अज्ज थमां पैह्लें Wombo Combo खेढी चुके ओ तां हत्थ चुक्को। ज्यादा हत्थ वाली team जित्ते।",
+      "propuesta": "अज्ज रात थमां पैह्लें Wombo Combo खेढी चुके ओ तां हत्थ चुक्को। सभनें शा मते हत्थ आह्ली टीम जित्तग।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "जिनें players दा partner उसी team च ऐ, ओ पीन",
+      "propuesta": "जिनें खिलाड़ियें दा प्रेमी साथी उस्सै टीम च ऐ, ओह् पीन।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "सारे 1 घूंट पीओ ते group hug करो—game च जे होए ओ game च गै रौहै",
+      "propuesta": "सारे 1 घूंट पीओ ते मिलियै गलवकड़ी पाओ—खेढ च जे किश होऐ ओह् खेढ च गै रौह्वै।"
+    },
+    {
+      "ruta": "non_ios/game_data_doi.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: दो teams बनाओ ते आमने-सामने खड़ो। relay race च हर player अपना glass मुकाए। पैह्ली team जेह्ड़ी खत्म करै, game जित्ते",
+      "propuesta": "Valar Drinkghulis: दो टीमां बनाओ ते आमने-सामने खड़ो। बारी-बारी दौड़ च हर खिलाड़ी अपना गिलास मुकाए। पैह्ली टीम जेह्ड़ी मुकाए, खेढ जित्तग।"
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
