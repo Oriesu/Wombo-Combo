@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          499
+          599
         ]
       ]
     },
@@ -1506,12 +1506,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 499,
       "original": "Én még soha nem crusholtam rá egy barátom testvérére.",
       "propuesta": "Én még soha nem zúgtam bele egy barátom testvérébe."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "Én még soha nem crusholtam rá tanárra.",
+      "propuesta": "Én még soha nem zúgtam bele egy tanáromba."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Én még soha nem mondott csődöt a merevedésem pont akkor, amikor kellett volna.",
+      "propuesta": "Én még soha nem jártam úgy, hogy pont akkor nem állt fel, amikor szerettem volna."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "Én még soha nem használtam társkereső appot.",
+      "propuesta": "Én még soha nem használtam társkereső alkalmazást."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Én még soha nem használtam csiklóizgató eszközt.",
+      "propuesta": "Én még soha nem használtam csiklószívó szexjátékot."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 542,
+      "original": "Soha nem használtam régi fotót, mert mostanában rosszabbul sikerült.",
+      "propuesta": "Soha nem használtam régi fotót magamról azért, mert az újabbakon rosszabbul néztem ki."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Soha nem láttam valamit „gulyásnak” nevezni, és gondoltam azt, hogy ennek büntetendőnek kellene lennie.",
+      "propuesta": "Soha nem gondoltam azt valamire, amit „gulyásnak” neveztek, hogy ezért büntetés járna."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Én még soha nem hánytam vagy pisiltem rá egy haveromra.",
+      "propuesta": "Én még soha nem hánytam vagy pisiltem rá senkire."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "Én még soha nem smárolnék a bal oldali játékossal.",
+      "propuesta": "Soha nem smárolnék a bal oldali játékossal."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Én még soha nem hoztam össze egy barátomat valakivel.",
+      "propuesta": "Én még soha nem segítettem egy barátomnak találni valakit, akivel csókolózhat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 586,
+      "original": "Én még soha nem szexeltem akaratom ellenére.",
+      "propuesta": "Én még soha nem szexeltem úgy, hogy igazából nem akartam."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 590,
+      "original": "Én még soha nem aludtam együtt a legjobb barátommal.",
+      "propuesta": "Én még soha nem feküdtem le a legjobb barátommal."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 591,
+      "original": "Én még soha nem aludtam együtt egy idegennel.",
+      "propuesta": "Én még soha nem feküdtem le egy idegennel."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 593,
+      "original": "Én még soha nem sajátítottam ki olyat, amit kölcsönadtak.",
+      "propuesta": "Én még soha nem tartottam meg olyat, amit kölcsönadtak nekem."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    500
+    600
   ]
 }
 <!-- AUDIT-END -->
