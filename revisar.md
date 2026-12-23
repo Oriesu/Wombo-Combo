@@ -146,7 +146,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -3368,11 +3405,1621 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Milkshake"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Ikaw na ngayon ang opisyal na malandi ng tropa. Kumindat ka sa kahit sinong manlalaro kahit kailan; kailangan nilang sagutin ka ng pambobola. Kapag hindi, 1 lagok sila.",
+      "propuesta": "Ikaw na ngayon ang opisyal na malandi ng tropa. Kumindat ka sa kahit sinong manlalaro kahit kailan; kailangan ka niyang purihin. Kapag hindi, iinom siya ng 1 lagok."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "May bagong singil ang BIR: bawat manlalaro magtanggal ng isang pirasong suot at huwag nang isuot ulit hanggang matapos ang laro.",
+      "propuesta": "May bagong singil ang tanggapan ng buwis: maghubad ang bawat manlalaro ng isang piraso ng damit at huwag itong isuot ulit hanggang matapos ang laro."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Bawal gamitin ang isang bahagi ng katawan: takpan ang isang mata at huwag gamitin ang braso o binti sa panig na ’yon hanggang matapos ang laro.",
+      "propuesta": "Bawal gamitin ang isang panig ng katawan: takpan ang isang mata at huwag gamitin ang braso o binti sa panig na iyon hanggang matapos ang laro."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Kung nandito si Mary Jane ngayong gabi, sa susunod na 2 ikot bawat lagok ay magiging isang hithit. Kung wala siya o hindi ka humihithit, dodoble lang ang lagok mo ☺️",
+      "propuesta": "Kung may marijuana ngayong gabi, sa susunod na 2 ikot ay katumbas ng isang hithit ang bawat lagok. Kung wala nito o hindi ka humihithit, dodoble lang ang mga lagok mo ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Ikaw at ang manlalaro na kaharap mo ang gagawa ng mga hamon ng isa’t isa.",
+      "propuesta": "Ikaw at ang manlalarong kaharap mo ay parehong gagawa ng lahat ng hamong mapupunta sa inyong dalawa."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 0,
+      "original": "Magpalitan sa pagbibigay ng anime.",
+      "propuesta": "Salitan kayong magbanggit ng anime"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "Magpalitan sa pagbibigay ng mga kabisera sa Europa.",
+      "propuesta": "Salitan kayong magbanggit ng mga kabisera sa Europa"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "Magpalitan sa pagbibigay ng mga pagkaing Pilipino.",
+      "propuesta": "Salitan kayong magbanggit ng mga pagkaing Pilipino"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 3,
+      "original": "Magpalitan sa pagbibigay ng mga diktador.",
+      "propuesta": "Salitan kayong magbanggit ng mga diktador"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Magpalitan sa pagbibigay ng mga epekto ng pagkalasing o hangover.",
+      "propuesta": "Salitan kayong magbanggit ng mga epekto ng pagkalasing o hangover"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "Magpalitan sa pagbanggit ng mga islogan sa patalastas.",
+      "propuesta": "Salitan kayong magbanggit ng mga islogan sa patalastas"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 6,
+      "original": "Magpalitan sa pagbibigay ng mga uri ng ibon.",
+      "propuesta": "Salitan kayong magbanggit ng mga uri ng ibon"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "Magpalitan sa pagbanggit ng mga dahilan para kanselahin ang lakad.",
+      "propuesta": "Salitan kayong magbanggit ng mga palusot para kanselahin ang lakad"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Magpalitan sa pagbibigay ng mga sikat na linya mula sa SpongeBob SquarePants.",
+      "propuesta": "Salitan kayong magbanggit ng mga sikat na linya mula sa SpongeBob SquarePants"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "Magpalitan sa pagbanggit ng mga manlalarong Espanyol sa football.",
+      "propuesta": "Salitan kayong magbanggit ng mga sikat na manlalaro ng football mula sa iba't ibang bansa"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "Magpalitan sa pagbanggit ng mga instrumentong pangmusika.",
+      "propuesta": "Salitan kayong magbanggit ng mga instrumentong pangmusika"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 11,
+      "original": "Magpalitan sa pagbanggit ng mga larong de-tabla.",
+      "propuesta": "Salitan kayong magbanggit ng mga board game"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "Magpalitan sa pagbanggit ng mga tatak ng alak.",
+      "propuesta": "Salitan kayong magbanggit ng mga tatak ng alak"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 13,
+      "original": "Magpalitan sa pagbibigay ng mga bagay na puwedeng gamitin sa kama.",
+      "propuesta": "Salitan kayong magbanggit ng mga bagay na puwedeng gamitin sa kama"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 14,
+      "original": "Magpalitan sa pagbibigay ng mga bansa sa Timog Amerika.",
+      "propuesta": "Salitan kayong magbanggit ng mga bansa sa Timog Amerika"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 15,
+      "original": "Magpalitan sa pagbibigay ng mga bansa ayon sa alpabetikong pagkakasunod.",
+      "propuesta": "Salitan kayong magbanggit ng mga bansa ayon sa alpabetikong pagkakasunod"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "Magpalitan sa pagbanggit ng mga tauhan sa The Simpsons.",
+      "propuesta": "Salitan kayong magbanggit ng mga tauhan sa The Simpsons"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "Magpalitan sa pagbanggit ng mga karaniwang pagkaing Asyano.",
+      "propuesta": "Salitan kayong magbanggit ng mga karaniwang pagkaing Asyano"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "Magpalitan sa pagbibigay ng mga posisyon sa Kama Sutra.",
+      "propuesta": "Salitan kayong magbanggit ng mga posisyon sa Kama Sutra"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "Magpalitan sa pagbanggit ng mga serye ng video game.",
+      "propuesta": "Salitan kayong magbanggit ng mga serye ng video game"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Magpalitan sa pagbanggit ng iba’t ibang paraan ng pagsabi ng “inom”, kasama ang karaniwang salitang balbal.",
+      "propuesta": "Salitan kayong magbanggit ng iba’t ibang paraan ng pagsabi ng “inom”, kasama ang karaniwang salitang balbal"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "Magpalitan sa pagbanggit ng mga superhero.",
+      "propuesta": "Salitan kayong magbanggit ng mga superhero"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "frikiQuestions",
+      "indice": 22,
+      "original": "Magpalitan sa pagbanggit ng mga kontrabida sa pelikula.",
+      "propuesta": "Salitan kayong magbanggit ng mga kontrabida sa pelikula"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "Tandaan ang mga tanong, pangungusap o hamon sa nakaraang tatlong turno.",
+      "propuesta": "Alalahanin ang mga tanong, pahayag o hamon sa nakaraang 3 turn"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "Magbanggit ng 3 pagkain na gagamitin mo para painitin ang vibe.",
+      "propuesta": "Magbanggit ng 3 pagkain na gagamitin mo para mas uminit ang landian"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Magbanggit ng 3 alternatives sa Viagra.",
+      "propuesta": "Magbanggit ng 3 puwedeng ipalit sa Viagra"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 10,
+      "original": "Magbanggit ng 3 lungsod kung saan ka naka-sex.",
+      "propuesta": "Magbanggit ng 3 lungsod kung saan nakipag-sex ka na"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "Magbanggit ng 3 nakakahiya na puwedeng mangyari sa pampublikong lugar.",
+      "propuesta": "Magbanggit ng 3 nakakahiyang bagay na puwedeng mangyari sa pampublikong lugar"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 18,
+      "original": "Magbanggit ng 3 maliliit na bagay na nakaka-amaze pa rin.",
+      "propuesta": "Magbanggit ng 3 maliliit na bagay na humahanga ka pa rin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "Magbanggit ng 3 bagay na sana sinubukan mong i-risk.",
+      "propuesta": "Magbanggit ng 3 bagay na pinagsisisihan mong hindi mo sinubukan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Magbanggit ng 3 bagay na ayaw mo noong bata pero gusto mo ngayon.",
+      "propuesta": "Magbanggit ng 3 bagay na kinadirihan mo noong bata ka pero gustong-gusto mo ngayon"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Magbanggit ng 3 sasabihin mo kapag bumababa ka tapos amoy-isda.",
+      "propuesta": "Magbanggit ng 3 sasabihin mo kapag amoy-isda ang ari ng taong ino-oral sex mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Magbanggit ng 3 gagawin mo kapag sobra Viagra mo tapos nag-cancel date mo.",
+      "propuesta": "Magbanggit ng 3 gagawin mo kapag sumobra ang nainom mong Viagra tapos kinansela ang date mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 34,
+      "original": "Magbanggit ng 3 bagay na mas magaling ka 5 years ago.",
+      "propuesta": "Magbanggit ng 3 bagay na mas mahusay mong gawin 5 taon na ang nakaraan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 36,
+      "original": "Magbanggit ng 3 bagay na nasira mo habang sex.",
+      "propuesta": "Magbanggit ng 3 bagay na nasira mo habang nakikipag-sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 44,
+      "original": "Magbanggit ng 3 bagay na pine-prepare mo bago date.",
+      "propuesta": "Magbanggit ng 3 bagay na inihahanda mo bago ang date"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Magbanggit ng 3 linyang puwedeng sabihin sa Grab at sa kama.",
+      "propuesta": "Magbanggit ng 3 linyang puwedeng sabihin sa taxi at sa kama"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 66,
+      "original": "Magbanggit ng 3 mistakes na nagawa mo sa love.",
+      "propuesta": "Magbanggit ng 3 pagkakamaling nagawa mo sa pag-ibig"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "Magbigay ng 3 makatwirang palusot kung bakit hindi pangangaliwa ang pakikipagtalik gamit ang bibig.",
+      "propuesta": "Magbigay ng 3 palusot kung bakit hindi raw pangangaliwa ang oral sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 72,
+      "original": "Magbanggit ng 3 paraan para sirain ang sariling wedding.",
+      "propuesta": "Magbanggit ng 3 paraan para sirain ang sarili mong kasal"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Magbanggit ng 3 paraan para gumawa ng 100 km na traffic jam sa EDSA.",
+      "propuesta": "Magbanggit ng 3 paraan para magdulot ng 100 km na traffic sa isang pangunahing kalsada"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Magbanggit ng 3 paraan para laging i-postpone ang isang tao.",
+      "propuesta": "Magbanggit ng 3 paraan para laging ipagpaliban ang pakikipagkita sa isang tao"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Magbanggit ng 3 paraan para sabihing bukas zipper nila.",
+      "propuesta": "Magbanggit ng 3 paraan para sabihing bukas ang zipper ng pantalon ng isang tao"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 79,
+      "original": "Magbanggit ng 3 paraan para i-stretch ang anus.",
+      "propuesta": "Magbanggit ng 3 paraan para banatin ang butas ng puwit"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 82,
+      "original": "Magbanggit ng 3 paraan para tumakas sa prison.",
+      "propuesta": "Magbanggit ng 3 paraan para tumakas sa kulungan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 89,
+      "original": "Magbanggit ng 3 paraan para itago hickey.",
+      "propuesta": "Magbanggit ng 3 paraan para itago ang tsikinini"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 91,
+      "original": "Magbanggit ng 3 paraan para mawala virginity.",
+      "propuesta": "Magbanggit ng 3 paraan para mawala ang virginity mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Magbanggit ng 3 paraan para malamang deep talaga ang pasok.",
+      "propuesta": "Magbanggit ng 3 paraan para malaman kung talagang malalim ang pasok"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Magbanggit ng 3 linyang puwedeng sabihin ng bartender habang nagseserve ng beer.",
+      "propuesta": "Magbanggit ng 3 tipikal na banat ng isang mahilig lumandi"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 101,
+      "original": "Magbanggit ng 3 liquids na pwede mong paliguan ang sarili mo.",
+      "propuesta": "Magbanggit ng 3 likidong puwede mong paliguan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 105,
+      "original": "Magbanggit ng 3 lugar kung saan mo ilalagay ang maselang bahagi ng katawan mo ngayong gabi.",
+      "propuesta": "Magbanggit ng 3 lugar kung saan mo balak ipasok ang titi mo ngayong gabi"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 111,
+      "original": "Magbanggit ng 3 lies na kasing laki ng “Paalis na ako”.",
+      "propuesta": "Magbanggit ng 3 kasinungalingang kasing laki ng “Paalis na ako”"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Magbanggit ng 3 pagkakataon kung kailan sisigaw ka ng “Pilipinas!” o ibang patriotic line.",
+      "propuesta": "Magbanggit ng 3 pagkakataong sisigaw ka ng “Mabuhay ang Pilipinas!” o iba pang makabayang sigaw"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "Magbanggit ng 3 magandang pagkakataon para kumuha ng litrato nang hubad.",
+      "propuesta": "Magbanggit ng 3 magandang pagkakataon para kunan ng hubad na litrato ang sarili mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 119,
+      "original": "Magbanggit ng 3 sobrang nakakahiya na halos lahat ginawa noong bata.",
+      "propuesta": "Magbanggit ng 3 sobrang nakakahiyang bagay na halos lahat ay ginawa noong bata pa"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 120,
+      "original": "Magbigay ng 3 dahilan para sipsipin sariling daliri.",
+      "propuesta": "Magbigay ng 3 dahilan para sipsipin ang sarili mong daliri"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 128,
+      "original": "Magbigay ng 3 dahilan para magkaroon ng hemorrhoids.",
+      "propuesta": "Magbigay ng 3 dahilan para magkaroon ng almoranas"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "Magbanggit ng 3 bagay na puwedeng ipasok sa plumber’s crack.",
+      "propuesta": "Magbanggit ng 3 bagay na puwedeng ipasok sa siwang ng puwit ng tubero kapag nakayuko siya"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 134,
+      "original": "Magbanggit ng 3 sins na lagi mong ginagawa.",
+      "propuesta": "Magbanggit ng 3 kasalanang lagi mong ginagawa"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 136,
+      "original": "Magbanggit ng 3 taong kailangan na talaga ng paglilipat ng buhok.",
+      "propuesta": "Magbanggit ng 3 taong kailangang-kailangan ng hair transplant"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 137,
+      "original": "Magbanggit ng 3 dishes na lagi mong niluluto pero idudura ni Gordon Ramsay.",
+      "propuesta": "Magbanggit ng 3 pagkaing lagi mong niluluto pero idudura ni Gordon Ramsay"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "Magbanggit ng 3 pagsubok sa survival na tingin mong ikaw ang mauuna.",
+      "propuesta": "Magbanggit ng 3 pagsubok sa survival na sa tingin mo ay mapapanalunan mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "Magbigay ng 3 dahilan para isawsaw penis sa chocolate fountain.",
+      "propuesta": "Magbigay ng 3 dahilan para isawsaw ang titi mo sa chocolate fountain"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Magbigay ng 3 dahilan para itago pics kasama ex.",
+      "propuesta": "Magbigay ng 3 dahilan para huwag burahin ang mga litrato ninyong magkasama ng ex mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Magbigay ng 3 dahilan para mag-temporary job selling bracelets sa beach.",
+      "propuesta": "Magbigay ng 3 dahilan para pansamantalang magtrabaho sa pagbebenta ng pulseras sa tabing-dagat"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Magbigay ng 3 dahilan para tumawid sa kabilang panig ng kalye.",
+      "propuesta": "Magbigay ng 3 dahilan para makipag-date sa taong kapareho mo ng kasarian"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Magbanggit ng 3 palatandaan ng dapat ikabahala habang kinikilala ang isang tao.",
+      "propuesta": "Magbanggit ng 3 red flag habang kinikilala ang isang tao"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "Magbanggit ng 3 pangunahing tuntunin para gumana ang samahan ng magkaibigang nagtatalik pero hindi magjowa.",
+      "propuesta": "Magbanggit ng 3 pangunahing tuntunin para gumana ang pagiging friends with benefits"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "Magbanggit ng 3 series na deserve pa ng more seasons.",
+      "propuesta": "Magbanggit ng 3 seryeng dapat pang magkaroon ng bagong season"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 162,
+      "original": "Magbanggit ng 3 sitwasyon kung saan useful ang dila mo.",
+      "propuesta": "Magbanggit ng 3 sitwasyong mapapakinabangan ang dila mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "Magbanggit ng 3 sitwasyon kung saan essential ang lubricant.",
+      "propuesta": "Magbanggit ng 3 sitwasyong kailangang-kailangan ang lubricant"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "Magbanggit ng 3 techniques para gawing mas malaki ang penis.",
+      "propuesta": "Magbanggit ng 3 paraan para palakihin ang titi"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 170,
+      "original": "Magbanggit ng 3 paraan para gumamit lubid.",
+      "propuesta": "Magbanggit ng 3 gamit ng lubid"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "Magbanggit ng 3 paraan para gamitin ang shower.",
+      "propuesta": "Magbanggit ng 3 gamit ng shower head"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "Magbanggit ng 3 kalamangan ng pagpunta sa brothel kasama tatay mo.",
+      "propuesta": "Magbanggit ng 3 bentahe ng pagpunta sa bahay-aliwan kasama ang tatay mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "Umamin ng 3 gulo na pinasukan mo at pinagsisihan.",
+      "propuesta": "Umamin ng 3 kaguluhang pinasok mo at pinagsisihan mo rin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Magbigay ng 3 tips para magkasya sa bibig nang sabay ang dalawang balls.",
+      "propuesta": "Magbigay ng 3 tip para magkasya sa bibig ang parehong bayag nang sabay"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 190,
+      "original": "Magbanggit ng 3 pagkakataon na gusto mong hinihila buhok mo.",
+      "propuesta": "Magbanggit ng 3 pagkakataong gusto mong hinihila ang buhok mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "Magbigay ng 3 dahilan para ipikit mata habang sex.",
+      "propuesta": "Magbigay ng 3 dahilan para ipikit ang mga mata habang nakikipag-sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "Magbigay ng 3 dahilan para hayaan ang ibang tao panoorin kayong nagse-sex.",
+      "propuesta": "Magbigay ng 3 dahilan para hayaang panoorin kayo ng ibang tao habang nagse-sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Magbigay ng 3 dahilan para huwag mag-post ng pics kasama jowa sa social media.",
+      "propuesta": "Magbigay ng 3 dahilan para huwag mag-post ng mga litrato ninyong magkasama ng jowa mo sa social media"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Magbigay ng 3 palusot kapag hindi tumitigas.",
+      "propuesta": "Magbigay ng 3 dahilan para palampasin o ipaliwanag ang hindi pagtigas ng ari"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 203,
+      "original": "Magbigay ng 3 dahilan para butasan condom ng friend.",
+      "propuesta": "Magbigay ng 3 dahilan para butasan ang condom ng mga kaibigan mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "Magbigay ng 3 dahilan para lagyan ng bag ulo ng isang tao habang sex.",
+      "propuesta": "Magbigay ng 3 dahilan para lagyan ng supot ang ulo ng isang tao habang nakikipag-sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 209,
+      "original": "Magbigay ng 3 dahilan para magkaroon ng masasamang kaibigan.",
+      "propuesta": "Magbigay ng 3 dahilan para magkaroon ng mga pangit na kaibigan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Magbigay ng 3 dahilan para magtago sa CR ng tren.",
+      "propuesta": "Magbigay ng 3 dahilan para magtago sa CR ng tren o subway"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 220,
+      "original": "Magbigay ng 3 dahilan kung bakit ayaw mong tumira kasama jowa mo.",
+      "propuesta": "Magbigay ng 3 dahilan kung bakit ayaw mong tumira kasama ang jowa mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 224,
+      "original": "Magbigay ng 3 dahilan para matulog kasama kapatid ng jowa.",
+      "propuesta": "Magbigay ng 3 dahilan para makipagtalik sa kapatid ng jowa mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Magbigay ng 3 dahilan para matulog kasama ang Ama at ang Anak, pero hindi ang Espiritu Santo.",
+      "propuesta": "Magbigay ng 3 dahilan para makipagtalik sa ama pati na sa anak (pero hindi sa Espiritu Santo)"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Magbanggit ng 3 apps na essential para sa single.",
+      "propuesta": "Magbanggit ng 3 app na kailangan ng isang single"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Magbanggit ng 3 bagay na mas makatotohanan pa sa reality TV.",
+      "propuesta": "Magbanggit ng 3 bagay na mas totoo pa sa pekeng suso sa isang dating reality show"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Magbanggit ng 3 pagkaing kinakain mo pagkatapos ng magdamagang kasiyahan.",
+      "propuesta": "Magbanggit ng 3 pagkaing kinakain mo pagkatapos ng masayang party"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Magbanggit ng 3 bagay na mas maikli pa kaysa sa pag-aasawa ng mga sikat na artista.",
+      "propuesta": "Magbanggit ng 3 bagay na mas maikli pa ang itinatagal kaysa sa kasal ng isang artista"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 239,
+      "original": "Magbanggit ng 3 bagay na sobrang pangit mo gawin.",
+      "propuesta": "Magbanggit ng 3 bagay na sablay na sablay kang gawin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Magbanggit ng 3 bagay na mas mahusay gawin ng mga taga-Visayas kaysa taga-Luzon.",
+      "propuesta": "Magbanggit ng 3 bagay na mas mahusay gawin ng mga taga-timog kaysa mga taga-hilaga"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 249,
+      "original": "Magbanggit ng 3 bagay na puwedeng itago sa ilalim ng pillow bago sex tapos ilabas midway.",
+      "propuesta": "Magbanggit ng 3 bagay na puwede mong itago sa ilalim ng unan bago makipag-sex at ilabas habang ginagawa ito"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Magbanggit ng 3 bagay na mas mahusay gawin ng robot kaysa jowa mo.",
+      "propuesta": "Magbanggit ng 3 bagay na mas mahusay gawin ng robot kaysa sa jowa mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Magbanggit ng 3 paraan para linisin semen stain.",
+      "propuesta": "Magbanggit ng 3 paraan para linisin ang mantsa ng semilya"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Magbanggit ng 3 lines na laging sinasabi ng lola mo.",
+      "propuesta": "Magbanggit ng 3 linyang laging sinasabi ng lola mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Magbanggit ng 3 condom brands.",
+      "propuesta": "Magbanggit ng 3 tatak ng condom"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 269,
+      "original": "Magbanggit ng 3 seas sa mundo.",
+      "propuesta": "Magbanggit ng 3 dagat sa mundo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "Magbanggit ng 3 pagkakataon na kino-contract mo pwet mo.",
+      "propuesta": "Magbanggit ng 3 pagkakataong hinihigpitan mo ang mga pisngi ng puwit mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Magbigay ng 3 dahilan para kainin toenails ng ibang tao.",
+      "propuesta": "Magbigay ng 3 dahilan para kainin ang kuko sa paa ng ibang tao"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "Magbigay ng 3 dahilan para magkaroon ng manikang pangseksuwal na hinihipan ng hangin.",
+      "propuesta": "Magbigay ng 3 dahilan para magkaroon ng inflatable sex doll"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "Magbanggit ng 3 benefits ng malaking ilong.",
+      "propuesta": "Magbanggit ng 3 bentahe ng napakalaking ilong"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Magbanggit ng 3 bentahe ng relasyong malayo sa isa’t isa.",
+      "propuesta": "Magbanggit ng 3 bentahe ng long-distance relationship"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Magbanggit ng 3 pinakamalaking bagay na napasok mo sa bibig.",
+      "propuesta": "Magbanggit ng 3 pinakamalaking bagay na nakain mo na"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "Mag-imagine ng 3 gagawin mo kung magpalit tayo ng bodies.",
+      "propuesta": "Mag-isip ng 3 gagawin mo kung magpalit tayo ng katawan"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 297,
+      "original": "Mag-imagine ng 3 bagay na kaya mo pang gawin at 70.",
+      "propuesta": "Mag-isip ng 3 bagay na kaya mo pang gawin sa edad na 70"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Mag-isip ng 3 palusot kapag nahuling ipinapasok penis sa jar ng jam.",
+      "propuesta": "Mag-isip ng 3 palusot kapag nahuli kang nakasuksok ang titi sa garapon ng jam"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "Mag-isip ng 3 cruel pranks para sa roommate.",
+      "propuesta": "Mag-isip ng 3 malulupit na kalokohang gagawin mo sa roommate mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 302,
+      "original": "Mag-isip ng 3 pinaka-nakakahiya na puwedeng mangyari sa date.",
+      "propuesta": "Mag-isip ng 3 pinakanakakahiyang sitwasyon sa isang date"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 304,
+      "original": "Sabihing “Fuck off” sa 3 different languages.",
+      "propuesta": "Sabihing “Lumayas ka” sa 3 iba't ibang wika"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 305,
+      "original": "Magbanggit ng 3 gagawin mo kung hindi ka nakikita sa loob ng isang araw.",
+      "propuesta": "Magbanggit ng 3 gagawin mo kung naging invisible ka sa loob ng isang araw"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 307,
+      "original": "Magbanggit ng 3 gagawin mo kung sure kang zero consequences.",
+      "propuesta": "Magbanggit ng 3 gagawin mo kung siguradong walang anumang magiging kapalit"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 309,
+      "original": "Magbanggit ng 3 gamit ng cucumber bukod sa kainin.",
+      "propuesta": "Magbanggit ng 3 gamit ng pipino bukod sa pagkain nito"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 310,
+      "original": "Magbanggit ng 3 gamit ng spoon bukod sa pagkain.",
+      "propuesta": "Magbanggit ng 3 gamit ng kutsara bukod sa pagkain"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 316,
+      "original": "Magbanggit ng 3 useless skills na proud ka pa rin.",
+      "propuesta": "Magbanggit ng 3 walang silbing talento na ipinagmamalaki mo pa rin"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Magbanggit ng 3 lugar kung saan puwede kang mabasa.",
+      "propuesta": "Magbanggit ng 3 lugar kung saan puwede mong basain ang titi mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 320,
+      "original": "Magbanggit ng 3 lugar kung saan puwedeng ipasok fist.",
+      "propuesta": "Magbanggit ng 3 lugar kung saan puwede mong ipasok ang kamao mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 321,
+      "original": "Magbanggit ng 3 lugar kung saan puwedeng itali ka.",
+      "propuesta": "Magbanggit ng 3 lugar kung saan puwedeng may magtali sa iyo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 322,
+      "original": "Magbanggit ng 3 pagkakataong gumapang ka nang nakadapa sa mga kamay at tuhod.",
+      "propuesta": "Magbanggit ng 3 pagkakataong nauuwi ka sa pagkakadapa sa kamay at tuhod"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "Magbanggit ng 3 tao na sasagutin mo kahit nagse-sex ka.",
+      "propuesta": "Magbanggit ng 3 taong sasagutin mo ang tawag kahit nagse-sex ka"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Magbanggit ng 3 taong hindi kayang gumimik kasama ka hanggang alas-siyete ng umaga.",
+      "propuesta": "Magbanggit ng 3 kaibigang hindi kayang gumimik kasama ka hanggang alas-siyete ng umaga"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 331,
+      "original": "Magbanggit ng 3 taong nakita mo nang hubad o gusto mong makitang hubad.",
+      "propuesta": "Magbanggit ng 3 kaibigang nakita mo nang hubad o gusto mong makitang hubad"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Magbanggit ng 3 benefits ng golden shower.",
+      "propuesta": "Magbanggit ng 3 bentahe ng golden shower"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 339,
+      "original": "Magbanggit ng 3 bagay na puwedeng gawin habang sex.",
+      "propuesta": "Magbanggit ng 3 bagay na puwedeng gawin habang nakikipag-sex"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 344,
+      "original": "Magbanggit ng 3 gagawin mo kung magising kang ibang gender.",
+      "propuesta": "Magbanggit ng 3 gagawin mo kung magising kang kabaligtaran ng kasarian mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 351,
+      "original": "Magbanggit ng 3 gagawin mo para iwasan ang ticket o fine.",
+      "propuesta": "Magbanggit ng 3 gagawin mo para makaiwas sa multa"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 361,
+      "original": "Magbanggit ng 3 DIY handcuffs.",
+      "propuesta": "Magbanggit ng 3 paraan para gumawa ng sariling posas"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 363,
+      "original": "Magbanggit ng 3 paraan para gisingin ang neighbors.",
+      "propuesta": "Magbanggit ng 3 paraan para gisingin ang mga kapitbahay"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 369,
+      "original": "Magbanggit ng 3 wet places.",
+      "propuesta": "Magbanggit ng 3 basang lugar"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 376,
+      "original": "Magbanggit ng 3 tao na madalas lumalabas sa dreams mo.",
+      "propuesta": "Magbanggit ng 3 taong madalas lumalabas sa mga panaginip mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 381,
+      "original": "Magbigay ng 3 dahilan para silent sex.",
+      "propuesta": "Magbigay ng 3 dahilan para makipag-sex nang tahimik"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Magbigay ng 3 dahilan para pahiran ng Caesar dressing ang maselang bahagi ng katawan.",
+      "propuesta": "Magbigay ng 3 dahilan para pahiran ng Caesar dressing ang titi mo"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Magbanggit ng 3 reaksiyon kapag sinabi ng katalik mo na mayroon siyang chlamydia.",
+      "propuesta": "Magbanggit ng 3 reaksyon kapag matapos kayong mag-sex ay sinabi ng katalik mo na may chlamydia siya"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Magbanggit ng 3 kings o queens mula sa different countries.",
+      "propuesta": "Magbanggit ng 3 hari o reyna mula sa iba't ibang bansa"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 394,
+      "original": "Magbanggit ng 3 series na gusto mong mabuhay sa universe nila.",
+      "propuesta": "Magbanggit ng 3 seryeng gusto mong tirahan ang mundo nito"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 398,
+      "original": "Magbanggit ng 3 uri ng messages na sine-seen mo lang.",
+      "propuesta": "Magbanggit ng 3 uri ng mensaheng binabasa mo lang at hindi sinasagot"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "challenges123",
+      "indice": 412,
+      "original": "Kung nasusunog bahay mo, anong 3 bagay ang ililigtas mo?",
+      "propuesta": "Kung nasusunog ang bahay mo, anong 3 bagay ang ililigtas mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 2,
+      "original": "Kung kailangan mong tumawag sa isang tao para tumulong magtago ng bangkay, sino?",
+      "propuesta": "Sino ang pinakamalamang na tatawagan mo para tumulong na itapon ang bangkay?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Sino ang pinaka-ma-flex sa social media?",
+      "propuesta": "Sino ang pinakamatindi kung mag-flex sa social media?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 13,
+      "original": "Sino ang pinakamalamang na pinakamagaling humalik?",
+      "propuesta": "Sino sa tingin mo ang pinakamagaling humalik?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 14,
+      "original": "Sino ang pinakamalamang na pinakamasamang magmaneho?",
+      "propuesta": "Sino sa tingin mo ang pinakasablay magmaneho?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Sino ang pinakamalamang na akala niya mas seksi siya kaysa sa totoo?",
+      "propuesta": "Sino ang pinakamalamang na akalaing mas seksi siya kaysa sa totoo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 20,
+      "original": "Sino ang pinakamalamang na magsabing “Hindi naman ako homophobic, pero...”?",
+      "propuesta": "Sino ang pinakamalamang na magsabing “Hindi naman ako racist, pero...”?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Sino ang pinakamalamang na seksi pa rin sa edad na 70?",
+      "propuesta": "Sino sa tingin mo ang pinakaseksi sa edad na 70?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Sino ang pinakamalamang na magaling sa kama?",
+      "propuesta": "Sino sa tingin mo ang pinakamagaling sa kama?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 36,
+      "original": "Sino ang pinakamalamang na magaling sa pakikipagtalik gamit ang bibig?",
+      "propuesta": "Sino sa tingin mo ang pinakamagaling mag-oral sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Sino ang pinakamalamang na pinakamaraming beses nang humimod ng puke sa buong buhay?",
+      "propuesta": "Sino ang pinakamalamang na pinakamarami nang hinimod na puke sa buong buhay niya?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Sino ang pinakamalamang na pinakamaraming beses nang sumubo ng titi sa buong buhay?",
+      "propuesta": "Sino ang pinakamalamang na pinakamarami nang sinubong titi sa buong buhay niya?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Sino ang pinakamalamang na nagpapanggap lang uminom mula nang magsimula ang laro?",
+      "propuesta": "Sino ang pinakamalamang na nagpapanggap lang na umiinom mula nang magsimula ang laro?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Sino ang pinakamalamang na agawin ang jowa mo?",
+      "propuesta": "Sino ang pinakamalamang na agawin ang jowa ng isang kaibigan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Sino ang pinakamalamang na hindi nagpapa-singit sa usapan?",
+      "propuesta": "Sino ang pinakamalamang na hindi nagpapasalita ng iba sa usapan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 65,
+      "original": "Sino ang pinakamalamang na mawala ang phone?",
+      "propuesta": "Sino ang pinakamalamang na mawalan ng cellphone?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Sino ang pinakamalamang na sa mas matandang edad pa mawalan ng pagkabirhen?",
+      "propuesta": "Sino ang pinakamalamang na pinakahuling mawawalan ng virginity?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Sino ang pinakamalamang na ipangalan ang anak sa tauhan sa serye, pelikula o laro?",
+      "propuesta": "Sino ang pinakamalamang na pangalanan ang anak niya ayon sa tauhan sa serye, pelikula o video game?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 87,
+      "original": "Sino ang pinakamalamang na maniwala sa kahit ano? Uminom sila ng 3 lagok. Kung naniwala rin dito, buong 3; kung hindi, 1 lang.",
+      "propuesta": "Sino ang pinakamalamang na maniwala sa kahit ano? Iinom siya ng 3 lagok. Kung naniwala rin siya rito, buong 3; kung hindi, 1 lang."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Sino ang pinakamalamang na maging unfaithful?",
+      "propuesta": "Sino ang pinakamalamang na hindi maging tapat sa jowa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Sino ang pinakamalamang na mukhang normal pero lihim na sobrang kinky?",
+      "propuesta": "Sino ang pinakamalamang na lihim na obsesyonado sa lahat ng bagay?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Sino ang pinakamalamang na mabuhay sa Squid laro?",
+      "propuesta": "Sino ang pinakamalamang na mabuhay sa Squid Game?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Sino ang pinakamalamang na tutulungan ka habang nakayakap ka sa inidoro at sumusuka? Ang anghel na ’to ay puwedeng ipamigay ang mga lagok niya.",
+      "propuesta": "Sino ang pinakamalamang na tutulungan ka habang nakayakap ka sa inidoro? Puwedeng ipasa ng anghel na ito ang lagok niya sa ibang tao kung gusto niya."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Sino ang pinakamalamang na may mga magulang na magkamag-anak?",
+      "propuesta": "Sino ang pinakamalamang na magkapatid ang mga magulang niya?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Sino ang pinakamalamang na magkaroon ng hindi planadong pagbubuntis?",
+      "propuesta": "Sino ang pinakamalamang na mabuntis o makabuntis nang hindi planado?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 1,
+      "original": "Maligo lang sa malamig na tubig sa loob ng 3 taglamig o ma-reject ng susunod na 3 taong magugustuhan mo?",
+      "propuesta": "Maligo lang sa malamig na tubig sa loob ng 3 taglamig o ma-reject ng susunod na 3 taong mamahalin mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 5,
+      "original": "Makagalaw lang habang gumagapang-gapang o gumapang lang talaga?",
+      "propuesta": "Makakalakad lang nang padulas-dulas o makakagalaw lang nang pagapang?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Piliting bunutin gamit ang ngipin ang balahibo sa katawan ng taong walang tirahan o ipasalsal ang ari mo sa gorillang sabog sa cocaine?",
+      "propuesta": "Bunutin gamit ang ngipin ang balahibo sa katawan ng taong walang tirahan o ipasalsal nang buong lakas ang ari mo sa gorillang sabog sa cocaine?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 15,
+      "original": "Magising sa kompartimento ng kotse nang hindi alam kung paano ka napunta roon o buksan ito at may natutulog na tao sa loob?",
+      "propuesta": "Magising sa trunk ng kotse nang hindi alam kung paano ka napunta roon o buksan ang trunk ng sarili mong kotse at may makitang natutulog na tao sa loob?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 17,
+      "original": "Laging ikaw ang nangingibabaw o laging ikaw ang nagpapasakop?",
+      "propuesta": "Ikaw ang dominante o ikaw ang nagpapasakop?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Malaman na sumasali ang mga magulang mo sa orgy ng 10 tao tuwing katapusan ng linggo o malaman na mahilig sila sa BDSM?",
+      "propuesta": "Malaman na sumasali ang mga magulang mo sa orgy ng mahigit 10 tao tuwing weekend o malaman na mahilig sila sa BDSM?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Magkaroon ng sobrang taas na sahod dahil lang sa padrino at galit lahat sa’yo, o magtrabaho nang todo para tumulong sa mga bata pero mababa ang sahod at walang pagkilala?",
+      "propuesta": "Magkaroon ng sobrang taas na sahod dahil lang sa padrino at galit lahat sa iyo, o magkandakuba sa trabaho sa pagliligtas ng mga bata pero halos walang sahod at walang pagkilala?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 35,
+      "original": "Makipaglaban sa 50 bakang kasinglaki ng Chihuahua o 1 Chihuahua na kasinglaki ng baka?",
+      "propuesta": "Makipaglaban sa 50 torong kasinglaki ng Chihuahua o sa 1 Chihuahua na kasinglaki ng toro?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Umihi sa bibig o kumain gamit ang puwit?",
+      "propuesta": "Umihi sa pamamagitan ng bibig o kumain gamit ang puwit?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Mamatay na hindi pa nakikipagtalik, o unang makipagtalik sa araw bago ka mamatay at mapagtantong marami kang napalampas?",
+      "propuesta": "Mamatay na virgin o makipag-sex sa unang pagkakataon isang araw bago ka mamatay at mapagtantong nasayang ang buong buhay mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Hindi mo na maibaluktot ang iyong mga siko, o sa tuwing babati ka ay kailangan mong sumaludo na parang Nazi?",
+      "propuesta": "Hindi na maibaluktot ang mga siko o mapilitang sumaludo na parang Nazi tuwing bumabati ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 52,
+      "original": "Hindi na uminom ng alak o laging lasing sa bawat job interview?",
+      "propuesta": "Hindi na uminom ng alak kailanman o laging lasing sa bawat job interview habambuhay?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Matapakan ang syringe sa tambayan ng mga gumagamit ng crack o tumira nang isang linggo sa abandonadong gusali na may mga nakatira roon nang walang pahintulot?",
+      "propuesta": "Matapakan ang syringe na nasa ibabaw ng tumpok ng crack o tumira nang isang linggo sa abandonadong gusali na tinitirhan ng mga squatter?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Mas gugustuhin mo bang matulog ng walong oras sa loob ng sampung minuto, ngunit gumising na sumisigaw ng \"Toster ako!\" walang tigil sa susunod na tatlumpung minuto, o hindi na kailangang matulog, ngunit kailangang magsinungaling pa rin tulad ng isang mannequin sa loob ng dalawang oras araw-araw?",
+      "propuesta": "Makakatulog ng 8 oras sa loob lang ng 10 minuto pero sisigaw ng “Toaster ako!” nang tuloy-tuloy sa susunod na 30 minuto, o hindi na kailangang matulog pero kailangang tumayong parang mannequin nang 2 oras araw-araw?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Ang kakayahang bumalik sa nakaraan limang minuto isang beses sa isang araw, ngunit ang pagkakaroon ng manok ay humahabol sa iyo sa susunod na 24 na oras, o kaya mong ihinto ang oras ng limang minuto sa isang araw, ngunit naiwang ganap na walang buhok na ginagawa ito?",
+      "propuesta": "Maibalik ang oras nang 5 minuto isang beses sa isang araw pero hahabulin ka ng inahin sa susunod na 24 oras, o mapatigil ang oras nang 5 minuto bawat araw pero malalagas ang lahat ng buhok mo tuwing gagawin iyon?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Ang kakayahang lumipad, ngunit sa bilis lamang ng paglalakad ng isang tao, o ang kakayahang mag-teleport, ngunit laging lumalabas na nakadamit na parang manok?",
+      "propuesta": "Makakalipad ka pero kasingbilis lang ng paglalakad, o makakapag-teleport ka kahit saan pero laging darating na nakadamit na parang manok?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Na sa tuwing papasok ka sa isang silid ay tumutugtog ang musika sa sirko o sa tuwing aalis ka sa lahat ng naroroon ay pumapalakpak nang may kaluwagan?",
+      "propuesta": "May tutugtog na musika ng sirko tuwing papasok ka sa isang silid, o papalakpak sa ginhawa ang lahat tuwing aalis ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Na sa tuwing bumahing ka pantalon mo ay nahuhulog o sa tuwing humihikab ka sumisigaw ka na parang kambing?",
+      "propuesta": "Mahuhulog ang pantalon mo tuwing babahing ka o sisigaw ka na parang kambing tuwing hihikab ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Tuwing makaka-goal ang pambansang koponan ng Pilipinas, susuntukin ka nang malakas ng pinakamalapit na tao, o mabuhay sa mundong Pranses si Messi at France ang nanalo sa 2022 World Cup?",
+      "propuesta": "Sasampalin ka nang malakas ng pinakamalapit na tao tuwing makaka-goal ang pambansang football team, o mabuhay sa mundong Pranses si Messi at France ang nanalo sa 2022 World Cup?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Sa tuwing pupunta sa banyo ang boss mo, sasama ka para makipag-usap, o trabaho mong magpalit ng lampin ng mga sumo wrestler pagkatapos ng laban?",
+      "propuesta": "Sasamahan mong makipag-usap ang boss mo tuwing pupunta siya sa banyo, o trabaho mong magpalit ng diaper ng mga sumo wrestler pagkatapos ng laban?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Ang susunod na presidente ng Pilipinas ay isang panatikong ekstremista sa relihiyon o hindi kailanman makapasok sa World Cup ang pambansang koponan ng Pilipinas?",
+      "propuesta": "Maging relihiyosong ekstremista ang susunod na pinuno ng bansa mo o hindi na kailanman makapasok sa World Cup ang pambansang football team mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 70,
+      "original": "Mahulihan ng 20 kg na droga sa maleta o bangkay sa likuran ng kotse?",
+      "propuesta": "Mahulihan ng 20 kg na droga sa maleta o ng bangkay sa trunk ng kotse?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Magkaroon ang Louvre ng eksibit tungkol sa buong buhay-pag-ibig at buhay-seksuwal mo o matulog sa trak ng basura nang 1 buwan?",
+      "propuesta": "Magkaroon ang isang malaking pambansang art gallery ng exhibit tungkol sa buong buhay pag-ibig mo o matulog sa trak ng basura nang 1 buwan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Na ang lahat ng maliliit na bata ay tumuturo sa iyo at nagsimulang umiyak o na ang lahat ng matatandang tao ay napagkakamalan kang isang taong may utang sa kanila?",
+      "propuesta": "Ituturo ka ng lahat ng maliliit na bata at iiyak sila, o mapagkakamalan ka ng lahat ng matatanda na taong may utang sa kanila?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Ipasyal ka ng nanay mo na nakatali sa tali o kargahin ka buong araw?",
+      "propuesta": "Ipasyal ka ng nanay mo na nakatali na parang aso o kargahin ka niya palagi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Mas gugustuhin mo bang subukan ng sarili mong anino na patayin ka ng tatlong beses sa isang araw, o ikaw mismo ang magdusa ng testicular torsion?",
+      "propuesta": "Susubukang patayin ka ng sarili mong anino nang 3 beses sa isang araw o makaranas ng pagkapilipit ng bayag (testicular torsion)?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 100,
+      "original": "Makipag-date sa kapitbahay na hindi gaanong kaakit-akit pero malinis at may kotse, o bumiyaheng malayo para makilala ang pag-ibig ng buhay mo?",
+      "propuesta": "Makipag-date sa kapitbahay na hindi gaanong kaakit-akit pero naliligo at may kotse, o sumakay ng dalawang bus, subway at tren para makita ang pag-ibig ng buhay mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Maging masayang walang tirahan sa Maynila, o maging si Hitler dalawang taon bago siya magpakamatay?",
+      "propuesta": "Maging masayang walang tirahan sa isang malaking lungsod o maging si Hitler dalawang taon bago siya magpakamatay?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Kailangang makipag-usap nang eksklusibo sa pamamagitan ng mga imbentong salawikain o ang lahat ng iyong mga pag-uusap ay magtatapos sa isang walang katotohanang moral?",
+      "propuesta": "Makipag-usap gamit lang ang mga imbentong salawikain o tapusin ang bawat usapan sa isang katawa-tawang aral?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Kailangang matulog na may unan na laging mainit o shower na may shower head na iniinsulto ka habang nagsasabon ka?",
+      "propuesta": "Matulog sa unan na laging mainit o maligo gamit ang shower na iniinsulto ka habang naliligo ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 133,
+      "original": "Mapilitang umalis ng Pilipinas habambuhay o hindi na kailanman makaalis ng Pilipinas?",
+      "propuesta": "Mapilitang umalis ng sarili mong bansa habambuhay o hindi na kailanman makaalis dito?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 136,
+      "original": "May higanteng insekto na umiikot sa’yo na parang buwan o tuwing lalabas ka kukunin mo ang susi sa puwit ng kabayo?",
+      "propuesta": "May bubuyog na laging umiikot sa iyo na parang buwan o tuwing lalabas ka ay kukunin mo ang susi ng bahay sa butas ng puwit ng kabayo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "May 6 cm na makapal na buhok sa ilong na hindi mabunot o pizza na may Nutella lang ang puwedeng kainin?",
+      "propuesta": "May isang makapal na 6 cm na buhok sa ilong na hindi mabunot o pizza na may Nutella lang ang puwedeng kainin?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 142,
+      "original": "Pangit na paghahaplos at paglalambing bago makipagtalik kasama ang mga kaibigan mo o napakasarap na paghahaplos at paglalambing bago makipagtalik kasama ang mga lolo at lola mo?",
+      "propuesta": "Pangit na foreplay kasama ang mga kaibigan mo o napakasarap na foreplay kasama ang mga lolo at lola mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "preferencias",
+      "indice": 153,
+      "original": "Sumuka tuwing paggising o mawalan ng control sa ihi/dumi?",
+      "propuesta": "Sumuka tuwing paggising o hindi mapigilan ang pag-ihi o pagdumi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "Sino ang binoto mo sa pinakahuling pambansang halalan?",
+      "propuesta": "Anong partido ang binoto mo sa huling halalan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "May nakalandian ka na bang higit sa isang tao sa iisang gabi?",
+      "propuesta": "Nakipaghalikan ka na ba sa higit sa isang tao sa iisang gabi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Ilang tao na ang nakalandian mo?",
+      "propuesta": "Ilang tao na ang nakahalikan mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "Kung puwede kang pumili ng isang artista para sa isang gabing mainit na pakikipagtalik na walang kasunod na relasyon, sino?",
+      "propuesta": "Sinong artista ang gusto mong makasama sa isang ligaw na gabi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "Kung tatakbo ng marathon ang grupo: sino ang mauuna, sino ang halos mamamatay, at sino ang mandadaya?",
+      "propuesta": "Tatakbo kayong lahat ng marathon: sino ang mauuna sa finish line, sino ang halos maubusan ng hininga, at sino ang mandadaya?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "Saan ang pinakahindi angkop na lugar na kinailangan mong dumumi?",
+      "propuesta": "Saan ang pinakaabala o pinakahindi komportableng lugar na kinailangan mong dumumi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "Saan ang pinakahindi angkop na lugar na naka-sex mo?",
+      "propuesta": "Saan ang pinakahindi komportableng lugar na nakipag-sex ka?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Ilang lagok ang kailangan mong inumin bago mo i-French kiss si ----?",
+      "propuesta": "Ilang inumin ang kailangan mo bago mo halikan nang may dila si ----?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Sinong manlalaro ang gusto mong makita sa XXX video?",
+      "propuesta": "Sinong manlalaro ang gusto mong panoorin sa isang XXX video?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "Nakarinig o nakakita ka na ba sa mga magulang mo habang nagse-sex sila?",
+      "propuesta": "Nakarinig o nakakita ka na ba ng mga magulang mo habang nagse-sex sila?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "May nagawa ka na bang lasing na pinagsisihan mo?",
+      "propuesta": "May nagawa ka na ba habang lasing na pinagsisihan mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Nakasali ka na ba sa orgy? Kung hindi, gusto mo bang subukan?",
+      "propuesta": "Nakasali ka na ba sa orgy? Kung hindi pa, gusto mo bang subukan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "Naka-sex ka ba nang higit 2 beses nitong nakaraang linggo?",
+      "propuesta": "Nakipag-sex ka ba nang higit sa 2 beses nitong nakaraang linggo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Nakasipsip ka na ba ng paa?",
+      "propuesta": "Nakasipsip ka na ba ng paa ng ibang tao?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "Ilang taon ka noong una kang humalik? Uminom ng kalahati ng edad na iyon sa lagok, at bilugan pataas.",
+      "propuesta": "Ilang taon ka noong una kang humalik? Uminom ng bilang ng lagok na katumbas ng kalahati ng edad na iyon."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "Ano ang pinaka-nakakahiya na nangyari sa’yo habang sex?",
+      "propuesta": "Ano ang pinakanakakahiyang nangyari sa iyo habang nakikipag-sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Kung magiging ibang kasarian ka sa loob ng isang araw, ano ang gagawin mo?",
+      "propuesta": "Kung magiging kabaligtaran ng kasarian mo ang kasarian mo sa loob ng isang araw, ano ang gagawin mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Kung landi-in ka ng jowa ng kapatid mo, anong gagawin mo?",
+      "propuesta": "Kung landiin ka ng jowa ng kapatid mo, anong gagawin mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Kung malaman mong hindi mo sinasadyang nakatalik dati ang malayong kamag-anak mo, anong gagawin mo?",
+      "propuesta": "Kung malaman mong hindi mo sinasadyang nakatalik dati ang second cousin mo, anong gagawin mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Kung hilingin ng jowa mo na ipa-tattoo mo pangalan nila, anong gagawin mo?",
+      "propuesta": "Kung hilingin ng jowa mo na ipa-tattoo mo ang pangalan niya, anong gagawin mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Ano sa tingin mo ang pipiliin ni ----: tapusin bawat pangungusap sa mura o dumighay sa bawat pangungusap? Mali hulaan, inom.",
+      "propuesta": "Ano sa tingin mo ang pipiliin ni ----: tapusin ang bawat pangungusap sa insulto o dumighay sa bawat pangungusap? Kung mali ang hula mo, inom ka."
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Sa grupo, sino ang tingin mong may pinakamalaki, pinakamaliit, at pinakakakaibang ari?",
+      "propuesta": "Sa grupo, sino sa tingin mo ang may pinakamalaki, pinakamaliit, at pinakapangit na ari?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Kung puwede mong bigyan ang anak mo ng kahit anong pangalan, ano?",
+      "propuesta": "Kung kailangan mong ipangalan ang anak mo sa isang lugar sa mundo, anong pangalan ang pipiliin mo?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Kung makakakuha ka ng ₱50 sa bawat taong nakalandian mo, ano ang mabibili mo ngayon?",
+      "propuesta": "Kung makakakuha ka ng ₱50 sa bawat taong nakahalikan mo, ano ang mabibili mo ngayon?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "Gusto mo bang ikaw ang pasukan sa pakikipagtalik sa puwit?",
+      "propuesta": "Gusto mo bang ikaw ang tumatanggap ng anal sex?"
+    },
+    {
+      "ruta": "non_ios/game_data_fil.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Habang sex, may dumura na ba sa’yo o dumura ka na ba sa iba?",
+      "propuesta": "Habang nakikipag-sex, may dumura na ba sa iyo o dumura ka na ba sa katalik mo?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
