@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          239
+          359
         ]
       ]
     },
@@ -1924,12 +1924,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 237,
       "original": "მე არასოდეს მქონია სამეული",
       "propuesta": "მე არასოდეს მქონია სექსი სამ ადამიანად"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 253,
+      "original": "მე არასოდეს გავსულვარ ტუალეტში გადახდის დროს, რომ სხვებს დაეპატიჟებინათ",
+      "propuesta": "მე არასოდეს გავსულვარ ტუალეტში, როცა ანგარიში მოიტანეს, მხოლოდ იმისთვის, რომ სხვას გადაეხადა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 260,
+      "original": "მე არასოდეს მიცდია სახლში რაღაცის შეკეთება, უარესად გამიკეთებია და მერე არ მომიქცევია თავი ისე, თითქოს თავიდანვე ასე იყო.",
+      "propuesta": "მე არასოდეს მიცდია სახლში რაღაცის შეკეთება, უფრო გამიფუჭებია და მერე თავი მომიკატუნებია, თითქოს თავიდანვე ასე იყო."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 274,
+      "original": "მე არასოდეს მითამაშია 500 საათზე მეტი ერთი და იმავე თამაშისთვის",
+      "propuesta": "მე არასოდეს დამიხარჯავს ერთი და იმავე ვიდეოთამაშის თამაშზე 500 საათზე მეტი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 275,
+      "original": "მე არასოდეს განმიკითხავს ჩუმად ყველა ადამიანი საზოგადოებრივ ტრანსპორტში.",
+      "propuesta": "მე არასოდეს განმიკითხავს გულში ყველა მგზავრი საზოგადოებრივ ტრანსპორტში."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "მე არასოდეს წამიკითხავს შეტყობინების ტექსტი ნოტიფიკაციიდან ისე, რომ ჩატი არ გამეხსნა და ონლაინ არ გამოვჩენილიყავი.",
+      "propuesta": "მე არასოდეს წამიკითხავს მიღებული შეტყობინება ისე, რომ საუბარი არ გამეხსნა და ქსელში აქტიურად არ გამოვჩენილიყავი."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "მე არასოდეს მქონია კოცნაობა ბარმენთან",
+      "propuesta": "მე არასოდეს მქონია კოცნაობა მიმტანთან ან ბარმენთან"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "მე არასოდეს მივსულვარ მთვრალი 'პრე-ფართიზე'",
+      "propuesta": "მე არასოდეს მივსულვარ მთვრალი წვეულებამდე მოწყობილ შეკრებაზე"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 295,
+      "original": "მე არასოდეს გამიჩუმებია ვინმე სექსის დროს",
+      "propuesta": "მე არასოდეს მითქვამს ვინმესთვის, გაჩუმებულიყო სექსის დროს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "მე არასოდეს მომიტყუებია ამ 'მე არასოდეს'-ში",
+      "propuesta": "მე არასოდეს მომიტყუებია „მე არასოდეს“-ის ამ რაუნდში"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "მე არასოდეს დამიყნოსავს საჭმელი იმის გადასაწყვეტად, ჯერ კიდევ „კანონიერი“ იყო თუ არა მისი ჭამა.",
+      "propuesta": "მე არასოდეს დამიყნოსავს საჭმელი იმის გასაგებად, ჯერ კიდევ უსაფრთხო იყო თუ არა მისი ჭამა."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "მე არასოდეს გადამიხდია Pornhub Premium-ში ან მისი საცდელი პერიოდი არ გამომიცდია.",
+      "propuesta": "მე არასოდეს გადამიხდია Pornhub Premium-ისთვის ან გამომიცდია მისი უფასო საცდელი პერიოდი."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 337,
+      "original": "უცხო ადამიანს თამბაქო არასოდეს მითხოვია.",
+      "propuesta": "მე არასოდეს მითხოვია უცნობი ადამიანისთვის სიგარეტი."
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "მე არასოდეს მიფიქრია, როგორი იქნებოდა მენსტრუაციის გასინჯვა",
+      "propuesta": "მე არასოდეს მიფიქრია, როგორი გემო აქვს მენსტრუალურ სისხლს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "მე არასოდეს მიფიქრია, რომ ჩემი ცხოვრების საუკეთესო სექსი ექსთან მქონდა",
+      "propuesta": "მე არასოდეს მიფიქრია, რომ ჩემი ცხოვრების საუკეთესო სექსი ყოფილ შეყვარებულთან მქონდა"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "მე არასოდეს დავუჯარიმებივარ საგზაო წესების დარღვევისთვის",
+      "propuesta": "მე არასოდეს დამკლებია საჯარიმო ქულები მართვის მოწმობაზე"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 355,
+      "original": "მე არასოდეს დამიჭერია ვინმე მასტურბირებით",
+      "propuesta": "მე არასოდეს წამისწრია ვინმესთვის მასტურბაციის დროს"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    240
+    360
   ]
 }
 <!-- AUDIT-END -->
