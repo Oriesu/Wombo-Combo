@@ -247,6 +247,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -13774,11 +13780,2111 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 716,
       "original": "Ez qet bi kesekî li vir re hook up nakim",
       "propuesta": "Ez qet kesekî li vir maç nakim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "dayik",
+      "propuesta": "mêşa hingivê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "bira",
+      "propuesta": "palto"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "kur",
+      "propuesta": "zinarê kinarê behrê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "dapîr",
+      "propuesta": "akordeyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "mêr",
+      "propuesta": "lîstikvanê fîlmê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "zarok",
+      "propuesta": "boyaxa avî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "mamoste",
+      "propuesta": "DNA"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "bijîşk",
+      "propuesta": "av"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "heval",
+      "propuesta": "eylo"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "padîşah",
+      "propuesta": "sîr"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "malbat",
+      "propuesta": "xalî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "mêvandar",
+      "propuesta": "sepan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "ap",
+      "propuesta": "sincap"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "xal",
+      "propuesta": "harp"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "law",
+      "propuesta": "mîmar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "şagirt",
+      "propuesta": "zinarên binê behrê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "karker",
+      "propuesta": "birinc"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "se",
+      "propuesta": "makîneya tozkişandinê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "çêlek",
+      "propuesta": "astronot"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "mî",
+      "propuesta": "stêrnas"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "hesp",
+      "propuesta": "atletîzm"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "mirîşk",
+      "propuesta": "atom"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "werdek",
+      "propuesta": "guhgir"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "gur",
+      "propuesta": "otobûs"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "şêr",
+      "propuesta": "deveçûk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "kevok",
+      "propuesta": "balafir"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "hirç",
+      "propuesta": "bakterî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "pez",
+      "propuesta": "kendavê biçûk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "meymûn",
+      "propuesta": "reqskar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "zebra",
+      "propuesta": "bale"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "nehing",
+      "propuesta": "hendbol"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "mar",
+      "propuesta": "keştî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "mêş",
+      "propuesta": "baterîya muzîkê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "hêlîn",
+      "propuesta": "akû"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "roj",
+      "propuesta": "beyzbol"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "stêr",
+      "propuesta": "pirtûkxane"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "erd",
+      "propuesta": "bisiklêt"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "agir",
+      "propuesta": "agirkuj"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "ba",
+      "propuesta": "daristan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "baran",
+      "propuesta": "potîn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "çiya",
+      "propuesta": "boks"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "çem",
+      "propuesta": "şal"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "behr",
+      "propuesta": "hesp"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "çol",
+      "propuesta": "kaktûs"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "ewr",
+      "propuesta": "qehwe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "erdhej",
+      "propuesta": "gore"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "xiz",
+      "propuesta": "nivîn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "kevir",
+      "propuesta": "bukelamûn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "girav",
+      "propuesta": "kamera"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "deşt",
+      "propuesta": "kamyon"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "dar",
+      "propuesta": "tîşort"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "kulîlk",
+      "propuesta": "krab"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "fêkî",
+      "propuesta": "kangûrû"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "pelê darê",
+      "propuesta": "kano"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "tav",
+      "propuesta": "kapuçîno"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "havîn",
+      "propuesta": "salyangozê bi qalik"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "bihar",
+      "propuesta": "xerat"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "sibeh",
+      "propuesta": "şelale"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "îro",
+      "propuesta": "keleh"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "yekşem",
+      "propuesta": "çîkolata"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "sêşem",
+      "propuesta": "çîkolataya germ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "pêncşem",
+      "propuesta": "baranî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "şemî",
+      "propuesta": "bisiklêtvanî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "adar",
+      "propuesta": "xezal"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "gulan",
+      "propuesta": "sînema"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "tîrmeh",
+      "propuesta": "kemer"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "rezber",
+      "propuesta": "ders"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "sermawez",
+      "propuesta": "erebe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "saet",
+      "propuesta": "aşpêj"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "çirke",
+      "propuesta": "gûza hindî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "sal",
+      "propuesta": "roket"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "berî",
+      "propuesta": "balîfê kursiyê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "destpêk",
+      "propuesta": "kola"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "xanî",
+      "propuesta": "dibistan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "derî",
+      "propuesta": "çîroka bi wêne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "ode",
+      "propuesta": "komod"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "mêz",
+      "propuesta": "pergel"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "nivîn",
+      "propuesta": "konser"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "lampe",
+      "propuesta": "konsola lîstikê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "dîwar",
+      "propuesta": "şîfre"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "binî",
+      "propuesta": "e-name"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "derince",
+      "propuesta": "perde"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "balkon",
+      "propuesta": "kroket"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "kilît",
+      "propuesta": "defter"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "neynik",
+      "propuesta": "kevçî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "sabûn",
+      "propuesta": "şikeft"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "xawlî",
+      "propuesta": "rojbûn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "aman",
+      "propuesta": "delfîn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "kevçî",
+      "propuesta": "bijîşkê diranan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "kêr",
+      "propuesta": "çol"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "qedeh",
+      "propuesta": "xatirxwestin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "sarinc",
+      "propuesta": "ferheng"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "qutî",
+      "propuesta": "dîploma"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "perde",
+      "propuesta": "donut"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "dûş",
+      "propuesta": "ejderha"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "firaxê zibilê",
+      "propuesta": "dron"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "destşo",
+      "propuesta": "duş"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "firaqşok",
+      "propuesta": "gira qûmê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "pirtûk",
+      "propuesta": "rojgirtin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "qelem",
+      "propuesta": "fîl"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "kaxez",
+      "propuesta": "salata"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "dibistan",
+      "propuesta": "çiyagerî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "ders",
+      "propuesta": "dûpişk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "ziman",
+      "propuesta": "maseya nivîsandinê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "pirs",
+      "propuesta": "şûrbazî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "zanîn",
+      "propuesta": "spagetî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "ferheng",
+      "propuesta": "neynik"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "xwendin",
+      "propuesta": "ski"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "çîrok",
+      "propuesta": "stasyona trênê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "rojname",
+      "propuesta": "stad"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "zanist",
+      "propuesta": "ref"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "matematîk",
+      "propuesta": "îmtîhan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "kîmya",
+      "propuesta": "ruhê mirî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "dîrok",
+      "propuesta": "dermanxane"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "wêje",
+      "propuesta": "fûar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "çapxane",
+      "propuesta": "flamîngo"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "şîrove",
+      "propuesta": "flan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "kamera",
+      "propuesta": "bilûr"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "deng",
+      "propuesta": "wêne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "stran",
+      "propuesta": "wênegir"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "def",
+      "propuesta": "şûştgeha firaxan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "erbane",
+      "propuesta": "tifirengî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "hunermend",
+      "propuesta": "cenaze"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "sînema",
+      "propuesta": "mînîbûs"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "şîrovekar",
+      "propuesta": "futbol"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "nan",
+      "propuesta": "biskuvît"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "şîr",
+      "propuesta": "mirîşk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "rûn",
+      "propuesta": "karîdes"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "şekir",
+      "propuesta": "pisîk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "bîber",
+      "propuesta": "şorbeya mercîmekê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "sêv",
+      "propuesta": "salona fîtnesê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "mûz",
+      "propuesta": "qeşaya çiyayê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "leymûn",
+      "propuesta": "mezûnbûn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "tirî",
+      "propuesta": "granîta"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "xox",
+      "propuesta": "teyrok"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "alûçe",
+      "propuesta": "şîrê avê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "zebeş",
+      "propuesta": "cîrcîrok"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "xiyar",
+      "propuesta": "destik"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "kartol",
+      "propuesta": "gîtar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "pîvaz",
+      "propuesta": "hamburger"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "kelem",
+      "propuesta": "bastanî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "birinc",
+      "propuesta": "hespê çemê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "şorba",
+      "propuesta": "hokey"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "goşt",
+      "propuesta": "mûr"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "goştê mirîşkê",
+      "propuesta": "firin"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "qehwe",
+      "propuesta": "nexweşxane"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "avê fêkiyan",
+      "propuesta": "hotel"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "şerab",
+      "propuesta": "mîknatîs"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "paste",
+      "propuesta": "printer"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "pîzza",
+      "propuesta": "çaya giyayî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "gûz",
+      "propuesta": "girav"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "hêjîr",
+      "propuesta": "berazê kovî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "genim",
+      "propuesta": "goştê berazê hişkkirî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "fasûlî",
+      "propuesta": "baxçevan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "şîva sibehê",
+      "propuesta": "zirafe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "taştê",
+      "propuesta": "judo"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "goştê pijandî",
+      "propuesta": "hakim"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "tirş",
+      "propuesta": "kîwî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "tîj",
+      "propuesta": "laboratûar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "germ",
+      "propuesta": "lampe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "cil",
+      "propuesta": "qelemê reş"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "sol",
+      "propuesta": "makîneya cilşûştinê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "kiras",
+      "propuesta": "şîr"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "şapik",
+      "propuesta": "şêr"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "destik",
+      "propuesta": "pirtûk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "çantayê rêwîtiyê",
+      "propuesta": "keroşkê kovî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "kemer",
+      "propuesta": "lîmon"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "gerdanî",
+      "propuesta": "lîmonata"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "bîhnxweş",
+      "propuesta": "baran"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "berçavk",
+      "propuesta": "papagan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "pemû",
+      "propuesta": "mêşa ronak"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "qumaş",
+      "propuesta": "heyv"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "dugme",
+      "propuesta": "sêv"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "ceynik",
+      "propuesta": "nexşe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "şalwar",
+      "propuesta": "perperok"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "cilên zivistanê",
+      "propuesta": "bijîşk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "pêlav",
+      "propuesta": "masiyê medûza"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "erebe",
+      "propuesta": "midye"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "tren",
+      "propuesta": "qawûn"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "balafir",
+      "propuesta": "USB"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "keştî",
+      "propuesta": "bazar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "bisîklet",
+      "propuesta": "mîkrofon"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "rê",
+      "propuesta": "mîkroskop"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "bajar",
+      "propuesta": "hingiv"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "dikan",
+      "propuesta": "çenteyê piştê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "bank",
+      "propuesta": "moka"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "karxane",
+      "propuesta": "skateboard"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "nexweşxane",
+      "propuesta": "çiya"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "stasyon",
+      "propuesta": "mêşa xwînmij"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "pir",
+      "propuesta": "telefon"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "park",
+      "propuesta": "şevperik"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "bender",
+      "propuesta": "muzeyê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "hotel",
+      "propuesta": "porteqal"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "qehwexane",
+      "propuesta": "avjenî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "dadgeh",
+      "propuesta": "keştiya fezayê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "polîs",
+      "propuesta": "Noel"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "agirkuj",
+      "propuesta": "sarinc"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "dadwer",
+      "propuesta": "mij"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "wênekar",
+      "propuesta": "berf"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "stranbêj",
+      "propuesta": "okyanûs"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "cotkar",
+      "propuesta": "opera"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "ajokar",
+      "propuesta": "komputer"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "hemşîre",
+      "propuesta": "hirç"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "avahîkar",
+      "propuesta": "pilava goşt û sebzeyê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "xwarinçêker",
+      "propuesta": "dara xurme"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "rêber",
+      "propuesta": "nan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "rojhilat",
+      "propuesta": "nanpêjgeh"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "bakur",
+      "propuesta": "nanpêj"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "bajarê mezin",
+      "propuesta": "panda"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "şeqam",
+      "propuesta": "ekran"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "futbol",
+      "propuesta": "pantor"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "voleybol",
+      "propuesta": "bendava avê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "avjenî",
+      "propuesta": "park"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "gog",
+      "propuesta": "kartol"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "serkeftin",
+      "propuesta": "guhar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "tîm",
+      "propuesta": "xiyar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "stadyûm",
+      "propuesta": "rojnamevan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "madalya",
+      "propuesta": "kûçik"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "boks",
+      "propuesta": "masiyê palyaço"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "şetrenc",
+      "propuesta": "piyano"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "maraton",
+      "propuesta": "penguen"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "karate",
+      "propuesta": "sanobar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "badminton",
+      "propuesta": "neqeş"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "dest",
+      "propuesta": "korsan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "ser",
+      "propuesta": "textê dersê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "çav",
+      "propuesta": "pîzza"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "difin",
+      "propuesta": "gerstêrk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "lêv",
+      "propuesta": "mûz"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "tilî",
+      "propuesta": "perav"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "por",
+      "propuesta": "meydan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "dil",
+      "propuesta": "polîs"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "xwîn",
+      "propuesta": "çêrgah"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "pişt",
+      "propuesta": "mamoste"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "mil",
+      "propuesta": "derî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "çok",
+      "propuesta": "bender"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "can",
+      "propuesta": "pizik"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "tenduristî",
+      "propuesta": "ahtapot"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "êş",
+      "propuesta": "destbend"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "spî",
+      "propuesta": "penîr"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "sor",
+      "propuesta": "reh"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "kesk",
+      "propuesta": "mişka komputerê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "zêr",
+      "propuesta": "dema bêhnvedanê ya dibistanê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "hesin",
+      "propuesta": "rastkêş"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "mis",
+      "propuesta": "saet"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "xirab",
+      "propuesta": "restoran"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "mezin",
+      "propuesta": "portre"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "dirêj",
+      "propuesta": "padîşah"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "bilind",
+      "propuesta": "çem"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "zû",
+      "propuesta": "berû"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "nû",
+      "propuesta": "robot"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "hesan",
+      "propuesta": "gul"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "vekirî",
+      "propuesta": "qelema keçedar"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "nêzîk",
+      "propuesta": "router"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "rast",
+      "propuesta": "rugby"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "pêş",
+      "propuesta": "çarşef"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "jor",
+      "propuesta": "sosis"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "yekem",
+      "propuesta": "somon"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "bihêz",
+      "propuesta": "sardalya"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "jîr",
+      "propuesta": "tawa"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "dewlemend",
+      "propuesta": "tov"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ciwan",
+      "propuesta": "kanape"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "bêdeng",
+      "propuesta": "şapik"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "zêde",
+      "propuesta": "şorbe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "erê",
+      "propuesta": "keştiya binê avê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "yek",
+      "propuesta": "qehremanê super"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "sê",
+      "propuesta": "surf"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "pênc",
+      "propuesta": "suşî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "heft",
+      "propuesta": "kursiya bê pişt"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "neh",
+      "propuesta": "tako"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "sed",
+      "propuesta": "tarta"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "ketin",
+      "propuesta": "taksî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "sedem",
+      "propuesta": "teleferîk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "maf",
+      "propuesta": "rêsa cilhişkkirinê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "qanûn",
+      "propuesta": "tenîs"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "hikûmet",
+      "propuesta": "termometre"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "serok",
+      "propuesta": "xezîne"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "hilbijartin",
+      "propuesta": "masiyê şark"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "gel",
+      "propuesta": "firengî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "paytext",
+      "propuesta": "tonîk"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "koçber",
+      "propuesta": "omelet"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "rabirdû",
+      "propuesta": "kûsî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "niha",
+      "propuesta": "traktor"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "nêrîn",
+      "propuesta": "sêpel"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "gotûbêj",
+      "propuesta": "trên"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "tirs",
+      "propuesta": "trompet"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "aştî",
+      "propuesta": "tirî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "rastî",
+      "propuesta": "çêlek"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "hêvî",
+      "propuesta": "keştiya bi yelken"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "evîn",
+      "propuesta": "pace"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "ken",
+      "propuesta": "fîstan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "başî",
+      "propuesta": "veterîner"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "bawerî",
+      "propuesta": "lîstika vîdyoyê"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "xwestin",
+      "propuesta": "kemançe"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "çûn",
+      "propuesta": "volkan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "firotin",
+      "propuesta": "gizêr"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "dan",
+      "propuesta": "pêlav"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "vekirin",
+      "propuesta": "baxçeyê heywanan"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "destpêkirin",
+      "propuesta": "rovî"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "jidayikbûn",
+      "propuesta": "takunya"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_KURMANJI.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "dîtin",
+      "propuesta": "ava fêkiyan"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
