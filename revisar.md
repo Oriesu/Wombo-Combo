@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          249
+          339
         ]
       ]
     },
@@ -812,12 +812,194 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 249,
       "original": "સેક્સ પહેલાં તકીયા નીચે છુપાવી અને વચ્ચે કાઢી શકાય એવી 3 વસ્તુઓ કહો",
       "propuesta": "સેક્સ પહેલાં ઓશિકા નીચે છુપાવી શકાય અને સેક્સ વચ્ચે કાઢી શકાય એવી 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "વર્ષના 3 દિવસ કહો જ્યારે તું ચોક્કસ શાવર લેતો નથી",
+      "propuesta": "વર્ષના 3 દિવસ કહો જ્યારે તું ચોક્કસ નહાતો નથી"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "3 લાઇન્સ કહો જે તારી દાદી/નાની વારંવાર કહે છે",
+      "propuesta": "એવાં 3 વાક્યો કહો જે તારી દાદી કે નાની વારંવાર કહે છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "ડેટ માટેની 3 પરફેક્ટ જગ્યાઓ કહો",
+      "propuesta": "પ્રેમની મુલાકાત માટેની 3 ઉત્તમ જગ્યાઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "બેસ્ટ ફ્રેન્ડને ઇશારો કરવાની 3 રીત કહો કે તું એની સાથે સૂવા માંગે છે",
+      "propuesta": "પોતાના સૌથી નજીકના મિત્રને તું એની સાથે સૂવા માંગે છે એવો ઇશારો કરવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "અમીર પાર્ટી girlનાં 3 stereotypical નામ કહો",
+      "propuesta": "દેખાડો કરતા અને પાર્ટીના શોખીન છોકરા કે છોકરી સાથે જોડાતાં 3 રૂઢિગત નામ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 274,
+      "original": "પોતાના શરીરના 3 ભાગ કહો જેને મોટાં કરવા માંગે",
+      "propuesta": "પોતાના શરીરના 3 ભાગ કહો જેને તું મોટા કરવા માંગે છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "3 વ્યવસાયો કહો જેનાથી તને સેક્સ્યુઅલ ફૅન્ટસીઓ આવે છે",
+      "propuesta": "3 વ્યવસાયો કહો જેનાથી તને જાતીય કલ્પનાઓ આવે છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 283,
+      "original": "પાર્ટનરએ તારા સાથે બ્રેકઅપ કેમ ન કરવું જોઈએ તેના 3 કારણ કહો",
+      "propuesta": "તારા સાથીએ તારી સાથે સંબંધ કેમ ન તોડવો જોઈએ તેનાં 3 કારણ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "3 પરિસ્થિતિઓ કહો જ્યારે સૂવાનો નાટક કરવું સારું",
+      "propuesta": "3 પરિસ્થિતિઓ કહો જ્યારે ઊંઘવાનું નાટક કરવું સારું"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 289,
+      "original": "પરીક્ષામાં દગો કરવાની 3 રીત કહો",
+      "propuesta": "પરીક્ષામાં નકલ કરવાની 3 રીત કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "શાવરમાં માસ્ટરબેટ કરવાના 3 ફાયદા કહો",
+      "propuesta": "નાહતી વખતે હસ્તમૈથુન કરવાના 3 ફાયદા કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "બહુ મોટી નાકના 3 ફાયદા કહો",
+      "propuesta": "બહુ મોટા નાકના 3 ફાયદા કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "લૉન્ગ-ડિસ્ટન્સ સંબંધના 3 ફાયદા કહો",
+      "propuesta": "દૂર રહીને પ્રેમસંબંધ જાળવવાના 3 ફાયદા કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "3 સેક્સ પોઝિશન્સ કહો અથવા કરીને બતાવો જેને ટ્રાય કરવા માંગો છો",
+      "propuesta": "અજમાવવા ઇચ્છતા હોય એવાં 3 જાતીય આસનોનાં નામ કહો અથવા તેની નકલ કરો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "હવે સુધી મોઢામાં નાખેલી 3 સૌથી મોટી વસ્તુઓ કહો",
+      "propuesta": "અત્યાર સુધી ખાધેલી 3 સૌથી મોટી વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 296,
+      "original": "જો આપણે શરીર સ્વેપ કરીએ તો તું કરવાની 3 વસ્તુઓ કહો",
+      "propuesta": "જો આપણાં શરીર એકબીજા સાથે બદલાઈ જાય તો તું કરે એવાં 3 કામ કલ્પના કરીને કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "જો જૅમના બરણીમાં લિંગ સાથે પકડાઈ જાઓ તો 3 સમજાવટો બનાવો",
+      "propuesta": "જો તું જામની બરણીમાં શિશ્ન નાખતાં પકડાઈ જાય તો 3 બહાનાં બનાવ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 301,
+      "original": "સાથે રહેતા રૂમમેટ પર કરવાની 3 ક્રૂર મજાકો કહો",
+      "propuesta": "તારી સાથે રહેતી વ્યક્તિની મશ્કરી કરવા માટેની 3 ક્રૂર મજાકો કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 311,
+      "original": "string theory કરતાં પણ વધુ મુશ્કેલ સમજાવવાની 3 વસ્તુઓ કહો",
+      "propuesta": "તંતુ સિદ્ધાંત કરતાં પણ સમજાવવામાં વધુ મુશ્કેલ 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 313,
+      "original": "જાહેર Wi-Fi કરતાં પણ ધીમું 3 વસ્તુઓ કહો",
+      "propuesta": "જાહેર વાઇ-ફાઇ કરતાં પણ ધીમી 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 318,
+      "original": "3 જગ્યાઓ કહો જ્યાં બ્રશ ડૂબાડી શકાય",
+      "propuesta": "એવી 3 શોધો કહો જેની દુનિયાને તાત્કાલિક જરૂર છે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "3 જગ્યાઓ કહો જ્યાં તું ભીનો થઈ શકે",
+      "propuesta": "3 જગ્યાઓ કહો જ્યાં તું પોતાનું શિશ્ન ભીનું કરી શકે"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "3 ફિલ્મો કહો જેના પોર્ન આવૃત્તિ હોવા જોઈએ",
+      "propuesta": "3 ફિલ્મો કહો જેની અશ્લીલ આવૃત્તિ હોવી જોઈએ"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "ગોલ્ડન શાવરના 3 ફાયદા કહો",
+      "propuesta": "જાતીય આનંદ માટે કોઈના પર પેશાબ કરવાના 3 ફાયદા કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "ઉતાવળમાં કરેલી 3 ખરીદીઓ કહો",
+      "propuesta": "ઉતાવળમાં ખરીદેલી 3 વસ્તુઓ કહો"
+    },
+    {
+      "ruta": "ios/game_data_gu.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "3 વસ્તુઓ કહો જેને પૈસા બદલી કરી શકતા નથી",
+      "propuesta": "3 વસ્તુઓ કહો જેની જગ્યા પૈસા લઈ શકતા નથી"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    250
+    340
   ]
 }
 <!-- AUDIT-END -->
