@@ -160,7 +160,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          559
+          639
         ]
       ]
     },
@@ -3575,12 +3575,152 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 557,
       "original": "ನಾನು ಚಲನಚಿತ್ರದ ಸಾರಾಂಶವನ್ನು ನೋಡಿಲ್ಲ ಏಕೆಂದರೆ ನಾನು ಅದನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ನೋಡುವ ಸೋಮಾರಿಯಾಗಿದ್ದೆ.",
       "propuesta": "ಸಿನಿಮಾ ಪೂರ್ತಿ ನೋಡಲು ಸೋಮಾರಿತನದಿಂದ ಸಾರಾಂಶವನ್ನಷ್ಟೇ ನೋಡಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "ಫ್ರೆಂಡ್ ಮೇಲೆ ವಾಂತಿ ಮತ್ತು ಮೂತ್ರ ಎರಡನ್ನೂ ನಾನು ಎಂದಿಗೂ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಯಾರ ಮೇಲೂ ನಾನು ಎಂದಿಗೂ ವಾಂತಿ ಮಾಡಿಲ್ಲ ಅಥವಾ ಮೂತ್ರ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 565,
+      "original": "ಅನಲ್ ಸೆಕ್ಸ್ ನಂತರ ಡರ್ಟಿ ಪೆನಿಸ್ ಹೊರಗೆ ಬಂದ ಅನುಭವ ನನಗೆ ಎಂದಿಗೂ ಆಗಿಲ್ಲ",
+      "propuesta": "ಅನಲ್ ಸೆಕ್ಸ್ ನಂತರ ಲಿಂಗದ ಮೇಲೆ ಮಲ ಅಂಟಿಕೊಂಡು ಹೊರಬಂದಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "ಫ್ರೆಂಡ್ನ ಹುಕ್‌ಅಪ್ ಆಗಲು ಫುಲ್ ಸೆಟಪ್ ನಾನು ಎಂದಿಗೂ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಸ್ನೇಹಿತರಿಗೆ ಯಾರನ್ನಾದರೂ ಪಟಾಯಿಸಲು ಸೆಟ್ ಮಾಡಿಕೊಟ್ಟಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 571,
+      "original": "ಇಲ್ಲಿರುವ ಯಾರ ಬಟ್ನ್ನೂ ನಾನು ಎಂದಿಗೂ ದಿಟ್ಟಿಸಿ ನೋಡು ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಇಲ್ಲಿರುವ ಯಾರ ಕುಂಡಿಯನ್ನೂ ದಿಟ್ಟಿಸಿ ನೋಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 579,
+      "original": "ಕೇವಲ ಯಾವುದಾದರೂ ಲಾಭಕ್ಕಾಗಿ ಯಾರನ್ನೂ ನಾನು ಎಂದಿಗೂ ಮೋಹಿಸು ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಏನಾದರೂ ಲಾಭ ಪಡೆಯಲು ಯಾರೊಂದಿಗೂ ಫ್ಲರ್ಟ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 582,
+      "original": "ಹತ್ತಿರ ಬೇರೆ ಜನರು ಇದ್ದಾಗ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಸುತ್ತಲೂ ಬೇರೆಯವರು ಇರುವಾಗ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ (ಬೆಕ್ಕು ಕೂಡ ಲೆಕ್ಕಕ್ಕೆ ಬರುತ್ತದೆ)"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "ಡೇಟಿಂಗ್ ಆಪ್ನಲ್ಲಿ ಪರಿಚಯವಾದ ವ್ಯಕ್ತಿ ಜೊತೆ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "Tinderನಲ್ಲಿ ಪರಿಚಯವಾದ ವ್ಯಕ್ತಿಯ ಜೊತೆ ನಾನು ಎಂದಿಗೂ ಸೆಕ್ಸ್ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "ಕೇವಲ ಯಾರನ್ನಾದರೂ ಇಂಪ್ರೆಸ್ ಮಾಡಲು ಜಿಮ್ ಅನ್ನು ನಾನು ಎಂದಿಗೂ ಜಾಯಿನ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಯಾರನ್ನಾದರೂ ಪಟಾಯಿಸಲು ಜಿಮ್ ಸೇರಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "ನಾನು ಎಂದಿಗೂ ಜಿಮ್‌ಗೆ ಸೇರಿಲ್ಲ ಮತ್ತು ನಾನು ಐದು ಬಾರಿ ಕಡಿಮೆ ಬಾರಿ ಹೋಗಿದ್ದೇನೆ.",
+      "propuesta": "ಜಿಮ್‌ಗೆ ಸೇರಿ ಐದು ಬಾರಿಗಿಂತ ಕಡಿಮೆ ಹೋಗಿಲ್ಲ."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 601,
+      "original": "ನಾನು ಎಂದಿಗೂ ನ್ಯೂಡ್ ಆಗಿ ಸಮುದ್ರಗೆ ಹೋಗಿಲ್ಲ",
+      "propuesta": "ಬೀಚ್‌ನಲ್ಲಿ ನಾನು ಎಂದಿಗೂ ನಗ್ನವಾಗಿ ಸ್ನಾನ ಮಾಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 606,
+      "original": "ನನ್ನ ಕೂದಲು ಬಣ್ಣ ಅನ್ನು ನಾನು ಎಂದಿಗೂ ಬದಲಿಸಿಲ್ಲ",
+      "propuesta": "ನನ್ನ ಕೂದಲಿನ ಬಣ್ಣ ಬದಲಿಸಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 607,
+      "original": "ಗ್ಲಾಸ್ ಬಾಗಿಲುಗೆ ಮುಖ ಮೊದಲು ನಾನು ಎಂದಿಗೂ ಡಿಕ್ಕಿ ಹೊಡೆದಿಲ್ಲ",
+      "propuesta": "ಗಾಜಿನ ಬಾಗಿಲಿಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "ಒಂದೇ ರಾತ್ರಿ 2ಕ್ಕಿಂತ ಹೆಚ್ಚು ಶಿಶ್ನಗಳು ಅನ್ನು ನಾನು ಎಂದಿಗೂ ಸಕ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಒಂದೇ ರಾತ್ರಿ ಎರಡಕ್ಕಿಂತ ಹೆಚ್ಚು ಲಿಂಗಗಳನ್ನು ಚೀಪಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "ಒಂದೇ ರಾತ್ರಿ 1ಕ್ಕಿಂತ ಹೆಚ್ಚು ಯೋನಿಗಳು ಅನ್ನು ನಾನು ಎಂದಿಗೂ ಲಿಕ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಒಂದೇ ರಾತ್ರಿ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಯೋನಿಗಳನ್ನು ನೆಕ್ಕಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 616,
+      "original": "ಇಂಟಿಮೇಟ್ ಪ್ರದೇಶ ಶೇವ್ ಮಾಡುವಾಗ ನನ್ನನ್ನೇ ನಾನು ಎಂದಿಗೂ ಕತ್ತರಿಸು ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಖಾಸಗಿ ಅಂಗಗಳ ಸುತ್ತ ಶೇವ್ ಮಾಡುವಾಗ ಗಾಯ ಮಾಡಿಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 630,
+      "original": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ನಾನು ಎಂದಿಗೂ ತಪ್ಪು ರಂಧ್ರ ಮಿಸ್ ಮಾಡಿಲ್ಲ—ನನ್ನ ಜೊತೆಗೂ ಹಾಗಾಗಿಲ್ಲ",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ತಪ್ಪು ರಂಧ್ರಕ್ಕೆ ಹಾಕಿಲ್ಲ, ಹಾಕಿಸಿಕೊಂಡೂ ಇಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 632,
+      "original": "ಆಶ್‌ಟ್ರೇಯಿಂದ ಸಿಗರೇಟ್ ಬಟ್ ತೆಗೆದು ನಾನು ಎಂದಿಗೂ ಫಿನಿಷ್ ಮಾಡಿಲ್ಲ",
+      "propuesta": "ಆಶ್‌ಟ್ರೇಯಿಂದ ಸಿಗರೇಟ್ ತುಂಡು ತೆಗೆದು ಸೇದಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 633,
+      "original": "ಹಸ್ತಮೈಥುನ ಮಾಡುತ್ತಾ ನಾನು ಎಂದಿಗೂ ಗಾಯಗೊಂಡ ಆಗಿಲ್ಲ",
+      "propuesta": "ಹಸ್ತಮೈಥುನ ಮಾಡುತ್ತಾ ಗಾಯ ಮಾಡಿಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 634,
+      "original": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ನಾನು ಎಂದಿಗೂ ಗಾಯಗೊಂಡ ಆಗಿಲ್ಲ",
+      "propuesta": "ಸೆಕ್ಸ್ ಮಾಡುವಾಗ ಗಾಯ ಮಾಡಿಕೊಂಡಿಲ್ಲ"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "yoNuncaFrases",
+      "indice": 639,
+      "original": "ನನ್ನನ್ನೇ ನಾನು ಬ್ಲೋಜಾಬ್ ಕೊಡಲು ಎಂದಿಗೂ ಪ್ರಯತ್ನಿಸಿಲ್ಲ",
+      "propuesta": "ನನ್ನದೇ ಲಿಂಗವನ್ನು ಚೀಪಲು ಪ್ರಯತ್ನಿಸಿಲ್ಲ"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    560
+    640
   ]
 }
 <!-- AUDIT-END -->
