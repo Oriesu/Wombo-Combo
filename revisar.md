@@ -160,6 +160,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -1494,12 +1500,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Išpili puodelį verdančios arbatos. Geriau ji nukristų ant naujo kompiuterio ar ant tavo genitalijų?",
       "propuesta": "Apvertei puodelį verdančios arbatos. Norėtum, kad ji užsipiltų ant naujo kompiuterio ar ant tavo lytinių organų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Kieno profilį dažniausiai slapta seki internete?",
+      "propuesta": "Ką dažniausiai stalkini?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "Ar kada nors siuntei savo nuogų nuotraukų?",
+      "propuesta": "Ar kada nors siuntei savo nude'ų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Ar kada nors turėjai seksą trise?",
+      "propuesta": "Ar kada nors turėjai sekso trise?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Ar kada nors per vieną vakarą kabinaisi su keliais žmonėmis?",
+      "propuesta": "Ar kada nors per vieną vakarą bučiavaisi su keliais žmonėmis?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "Kokią pravardę duotum savo genitalijoms?",
+      "propuesta": "Kokią pravardę duotum savo lytiniams organams?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Su kiek žmonių esi kabinęsis?",
+      "propuesta": "Su kiek žmonių esi bučiavęsis?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "Kiek tau buvo metų pirmo sekso metu?",
+      "propuesta": "Kiek tau buvo metų, kai pirmą kartą pasimylėjai?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 28,
+      "original": "Koks keisčiausias pornografinis vaizdo įrašas, kurį matei?",
+      "propuesta": "Koks keisčiausias porno vaizdo įrašas, kurį matei?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "Koks blogiausias dalykas, kurį padarei vaikystėje?",
+      "propuesta": "Kokia didžiausia išdaiga, kurią iškrėtei vaikystėje?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Koks tavo mėgstamiausias kokteilis?",
+      "propuesta": "Koks tavo mėgstamiausias alkoholinis kokteilis?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Koks tavo ilgiausias laikas be miego?",
+      "propuesta": "Kiek ilgiausiai esi nemiegojęs?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "Kokia nepatogiausia vieta, kurioje teko tuštintis?",
+      "propuesta": "Kokia nepatogiausia vieta, kurioje tau teko šikti?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "Kada paskutinį kartą masturbavotės?",
+      "propuesta": "Kada paskutinį kartą masturbavaisi?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Kiek gėrimų reikėtų, kad prancūziškai pabučiuotum žaidėją, kurio vardas ----?",
+      "propuesta": "Kiek gėrimų reikėtų, kad pabučiuotum ---- su liežuviu?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Kiek laiko praėjo nuo tada, kai paskutinį kartą tikrinai eks socialinius tinklus?",
+      "propuesta": "Kiek laiko nestalkinai eks socialiniuose tinkluose?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "Papasakok istoriją, kuri tau nutiko... o gal ir ne. Kiti turi atspėti, ar ji tikra.",
+      "propuesta": "Papasakok istoriją, kuri tau nutiko... o gal ir ne. Kiti žaidėjai turi atspėti, ar meluoji."
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "Papasak, kaip praėjo paskutinis kartas, kai mylėjaisi.",
+      "propuesta": "Papasakok, kaip praėjo paskutinis kartas, kai mylėjaisi."
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
