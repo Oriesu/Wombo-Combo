@@ -250,6 +250,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
       ]
     }
   },
@@ -18684,11 +18690,683 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 280,
       "original": "Taa toilet la, sexy photo ta ka a ci ---- ma",
       "propuesta": "Taa kabinee to, foto sexy ta ka a ci ---- ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, minni kiliŋ min i team célibataire moo bee koson",
+      "propuesta": "----, minni kiliŋ min i kafoo moo min te kanuntee soto bee koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, jate naani naani fo 100. Ni i sera 100 ma filili te, ton were be tuloŋ nin filila. Ni i filira, i ka ton be tuloŋ nin filila niŋ ton were be baara doo di i ma.",
+      "propuesta": "----, jate naani naani fo 100. Ni i sera 100 ma filili te, kafoo were be tuloŋ nin filila. Ni i filira, i ka kafoo be tuloŋ nin filila niŋ kafoo were be baara doo di i ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, i team be sara: minni kiliŋ min telefonoo écran ci walima çizilen bee koson i team kono",
+      "propuesta": "----, i kafoo be sara: minni kiliŋ min telefonoo écran ci walima ñaŋirin bee koson i kafoo kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 3,
+      "original": "----, sekondi 10 kono jamana luulu fo minnu too be damine sebenni kiliŋ na. Ni i sera, ton were be tuloŋ nin filila. Ni ayi, i ta be tuloŋ nin filila",
+      "propuesta": "----, sekondi 10 kono jamana luulu fo minnu too be damine lettre kiliŋ na. Ni i sera, kafoo were be tour filila. Ni ayi, i ta be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, i ka ton moo doo sugandi min ka shot min. Ni a ma son, i ka ton be tuloŋ nin filila.",
+      "propuesta": "----, i ka kafoo moo doo sugandi min ka shot min. Ni a ma son, i ka kafoo be tuloŋ nin filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, room doo fili ka a don koppo kono ka bo i kun janmanya la. Essai saba be i bolo. Ni i sera, ton were be tuloŋ nin filila. Ni ayi, i ta be tuloŋ nin filila",
+      "propuesta": "----, kodoo pièce doo fili ka a don kopoo kono ka bo i kuŋo janmanya la. Essai saba be i bulu. Ni i sera, kafoo were be tour filila. Ni i ma se siñaa saba bee, i ta be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, ni i niŋ i ton moo doo bee sonta ka ñoo sumbu da la, i ton be se. Ni ali ma son, ali ton be tuloŋ nin filila.",
+      "propuesta": "----, ni i niŋ i kafoo moo doo bee sonta ka ñoo sumbu da la, ali kafoo be se la. Ni ali ma son, ali kafoo be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, minit kiliŋ be i bolo ka team were ka fini laje kosebe. O koola, bo room kono ni u be ñininkali wooro laben u ka fini kan. Ni i ye saba jaabi ñuma soto, i team gagner.",
+      "propuesta": "----, minit kiliŋ be i bulu ka kafoo were ka fini laje kosebe. O koola, bo buŋo kono ni u be ñininkali wooro laben u ka fini kaŋ. Ni i ye saba jaabi ñuma soto, i kafoo be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, i team ka sugandi: walima i ka i koppo ban, walima i équipier bee ka minni kiliŋ min. Teri tiñe be loŋ yan",
+      "propuesta": "----, i kafoo ka sugandi: walima i ka i kopoo ban, walima i kafoo moo bee ka minni kiliŋ min. Teri tiñe be loŋ yan."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "----, i ton ka alphabet fo koola ni filili te, sebenni kiliŋ tuloŋkeelaa bee ma. Ni moo doo filira, i ton be tuloŋ nin filila. Ni ali sera, ton were be tuloŋ nin filila",
+      "propuesta": "----, i kafoo ka alphabet fo koola ni filili te, lettre kiliŋ tuloŋkeelaa bee ma. Ni moo doo filira, i kafoo be tour filila. Ni ali sera, kafoo were be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "----, i ton ka to herekan te bee la minit kiliŋ. Ni moo doo kumara, ali be tuloŋ nin filila. Ni ayi, ton were be tuloŋ nin filila",
+      "propuesta": "----, i kafoo ka to herekan te bee la minit kiliŋ. Ni moo doo kumara, ali be tour filila. Ni ayi, kafoo were be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "----, ton were tuloŋkeelaa doo ñaa siri. A ka feŋ saba loŋ minnu i be di a ma. Ni a filira kiliŋ na, a ton be tuloŋ nin filila. Ni a ye saba bee loŋ, i ton be tuloŋ nin filila.",
+      "propuesta": "----, kafoo were tuloŋkeelaa doo sugandi. A ñaa siri, a ka feŋ saba loŋ minnu i be di a ma ni a be maga u la doroŋ. Ni a filira kiliŋ na, a kafoo be tour filila. Ni a ye saba bee loŋ, i kafoo be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Jate saba la, bee ka a niin mine. Moo foloo min be niin ta, a ka ton be tuloŋ nin filila.",
+      "propuesta": "Jate saba la, bee ka a niin mine. Moo foloo min be niin ta, a ka kafoo be tuloŋ nin filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 13,
+      "original": "Ton fila be ñoo ñininka ñininkalilu minnu te moo gundo ye. Moo foloo min ma jaabi loŋ, a ton be tuloŋ nin filila",
+      "propuesta": "Kafoo fila be ñoo ñininka ñininkalilu minnu te moo gundo ye. Moo foloo min ma jaabi loŋ, a kafoo be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 14,
+      "original": "Ton fila be ñoo ñininka ñininkali personnels. Ton min ye ñininkali maloya bee ke, o be se. Ñininkalilu ka kan ka jaabi",
+      "propuesta": "Kafoo fila be ñoo ñininka ñininkali personnels. Kafoo min ye ñininkali maloya bee ke, o be se la. Ñininkalilu ka kan ka jaabi"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 15,
+      "original": "Ton min kono moo doo ye san internet kan labaŋ ke, o be tuloŋ nin filila",
+      "propuesta": "Kafoo min kono moo doo ye san internet kan labaŋ ke, o be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 16,
+      "original": "Ton min kono moo surun bee be yen, o be tuloŋ nin filila",
+      "propuesta": "Kafoo min kono moo surun bee be yen, o be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Team bee moo doo sugandi shot min ma. Ni koppo banna, a bila da duguma, bolo koni kiliŋ bila a kan ka munu a lamini siñaa luulu. Min ka teli bee gagner.",
+      "propuesta": "Kafoo bee moo doo sugandi shot min ma. Ni koppo banna, a bila da duguma, bolo koni kiliŋ bila a kan ka munu a lamini siñaa luulu. Min ka teli bee be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Ton bee représentant doo sugandi défilé de mode ma. Min style ka jugu podium kan, a ton be tuloŋ nin filila",
+      "propuesta": "Kafoo bee représentant doo sugandi défilé de mode ma. Min style ka jugu podium kan, a kafoo be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Team bee représentant doo sugandi min be bo room kono. Teamlu be feŋ saba dogo u moo doolu fari kan. Représentantlu ñaa sirilen, minit fila be u bolo ka team were ka feŋolu soto. Team min sorora ka ca gagner.",
+      "propuesta": "Kafoo bee représentant doo sugandi min be bo room kono. Kafo olu be feŋ saba dogo u moo doolu fari kan. Représentantlu ñaa sirilen, minit fila be u bolo ka kafoo were ka feŋolu soto. Kafoo min sorora ka ca be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Team bee ka sigaretiminba sugandi. U fila ka minni kiliŋ min avertissement ye",
+      "propuesta": "Kafoo bee ka sigaretiminba sugandi. U fila ka minni kiliŋ min avertissement ye"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Team bee ka moo min ku ka ñi bee sugandi représentant ye. Squat duel: min be squat caman ke sekondi 20 la gagner.",
+      "propuesta": "Kafoo bee ka moo min ku ka ñi bee sugandi représentant ye. Squat duel: min be squat caman ke sekondi 20 la be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Ton bee représentant doo sugandi pompe concours ma. Min ye pompe dogoya bee ke, a ton be tuloŋ nin filila",
+      "propuesta": "Kafoo bee représentant doo sugandi pompe concours ma. Min ye pompe dogoya bee ke, a kafoo be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Team bee représentant doo sugandi. U ka u koppo dafa, ka course ke: min ye a koppo ban foloo ka flip cup ke ñuma na gagner.",
+      "propuesta": "Kafoo bee représentant doo sugandi. U ka u koppo dafa, ka course ke: min ye a koppo ban foloo ka flip cup ke ñuma na be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Ton bee ka moo min be se waati kooma tuma bee sugandi. U fila ka u ka koppolu kono minfen ban teliya la. Moo foloo min ye a ta ban be se.",
+      "propuesta": "Kafoo bee ka moo min be se waati kooma tuma bee sugandi. U fila ka u ka koppolu kono minfen ban teliya la. Moo foloo min ye a ta ban be se."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Ton bee ka moo min ex histoire ka dramatique bee sugandi. Bee ka bee lakali. Lakali min ka dimi bee be se",
+      "propuesta": "Kafoo bee ka moo min ex histoire ka dramatique bee sugandi. Bee ka bee lakali. Lakali min ka dimi bee be se la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Ton bee sekondi 30 be u bolo ka donkili too caman seben minnu kono «min» be yen. Ton min ye donkili dogoya bee seben be tuloŋ nin filila.",
+      "propuesta": "Kafoo bee sekondi 30 be u bolo ka donkili too caman seben minnu kono «min» be yen. Kafoo min ye donkili dogoya bee seben be tuloŋ nin filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Tuloŋkeelaa bee ka a signe astrologique fo. Ton min kono signe sugu caman be yen be se",
+      "propuesta": "Tuloŋkeelaa bee ka a signe astrologique fo. Kafoo min kono signe sugu caman be yen be se la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Team jumaa ye min labaŋ? A ka ñi, o ka min kokura",
+      "propuesta": "Kafoo jumaa ye min labaŋ? A ka ñi, o ka min kokura"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Ton min kono message lajebali caman tigi be yen, o be tuloŋ nin filila",
+      "propuesta": "Kafoo min kono message lajebali caman tigi be yen, o be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Ton min kono moo koro bee be yen be se",
+      "propuesta": "Kafoo min kono moo koro bee be yen be se la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Ton min kono moo min sinoo dogoya bee kera nin dogokun, o be tuloŋ nin filila",
+      "propuesta": "Kafoo min kono moo min sinoo dogoya bee kera nin dogokun, o be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Team min kono moo min bangetile ka surun bee be yen gagner.",
+      "propuesta": "Kafoo min kono moo min bangetile ka surun bee be yen be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Team min kono célibatairelu ka ca bee ka toast ke ñenamaya diya la",
+      "propuesta": "Kafoo min kono moo minnu te kanuntee soto ka ca bee ka brinde ke ñenamaya diya la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Ton min ka social media followers total ka bon bee be se",
+      "propuesta": "Kafoo min ka Instagram followers jate ka bon bee, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Ton min ka fini couleur sugu caman be yen be se",
+      "propuesta": "Kafoo min ka fini couleur sugu caman be yen be se la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Team min ka koppolu ka dafalen bee, olu ka u ban. Ali be se ka ñoo deme team kono",
+      "propuesta": "Kafoo min ka koppolu ka dafalen bee, olu ka u ban. Ali be se ka ñoo deme kafoo kono"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Ton min ka koppolu kono minni sugu caman be yen be se. Ton were be se ka minni sugu kura korobo siñaa nata.",
+      "propuesta": "Kafoo min ka koppolu kono minni sugu caman be yen be se. Kafoo were be se ka minni sugu kura korobo siñaa nata."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Team min ka piercing total ka ca bee gagner.",
+      "propuesta": "Kafoo min ka piercing total ka ca bee be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Ton min ka ex total ka ca bee, o be tuloŋ nin filila",
+      "propuesta": "Kafoo min ka ex total ka ca bee, o be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Team min kono moo minnu ka dating app be telefonoo kan ka ca bee, olu ka toast ke ka min kanuya koson",
+      "propuesta": "Kafoo min kono moo minnu ka kanuntee ñiniroolu app be telefonoo kaŋ ka ca bee, olu ka brinde ke ka min kanuya koson."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Ton min kono lunettes walima lentilles donbaga ka ca bee, o be tuloŋ nin filila",
+      "propuesta": "Kafoo min kono lunettes walima lentilles donbaga ka ca bee, o be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Ton min kono tuloŋkeelaa minnu ye video publier social media kan kaban ka ca bee, o be tuloŋ nin filila",
+      "propuesta": "Kafoo min kono tuloŋkeelaa minnu ye video publier TikTok kaŋ kaban ka ca bee, o be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Ton min ka bagan tatouage total ka ca bee, o be tuloŋ nin filila. Ni u ka jate kaañanta, tour ye égalité ye.",
+      "propuesta": "Kafoo min ka bagan tatouage total ka ca bee, o be tour filila. Ni u ka jate kaañanta, tour ye égalité ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Team min kono moo doo ye baara kura damine koronin, olu ka toast ke a keneya la ka min. Félicitations!",
+      "propuesta": "Kafoo min kono moo doo ye baara kura damine koronin, olu ka brinde ke a keneya la ka min. Félicitations!"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Ton were donkili luulu seben. ----, i ton moo doo sugandi min be u da ni « ouaf » doroŋ wulu cogo la. Minit fila be i bolo ka bee loŋ. Ni i sera, ton were be tuloŋ nin filila. Ni ayi, i ta be tuloŋ nin filila",
+      "propuesta": "Kafoo were donkili luulu seben. ----, i kafoo moo doo sugandi min be u fo ni « ouaf » doroŋ wuloo cogo la. Minit fila be i bulu ka bee loŋ. Ni i sera, kafoo were be tour filila. Ni ayi, i ta be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Ton were kuma luulu dogolen seben, sebenni 4 walima 5. ----, i ton moo doo sugandi min be sebenni jira ni a koo ye. Minit fila be i bolo ka bee loŋ. Ni i sera, ton were be tuloŋ nin filila. Ni ayi, i ta be tuloŋ nin filila",
+      "propuesta": "Kafoo were kuma luulu dogolen seben, letra 4 walima 5. ----, i kafoo moo doo sugandi min be letralu dessiner ni a juwo ye. Minit fila be i bulu ka bee loŋ. Ni i sera, kafoo were be tour filila. Ni ayi, i ta be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "Ton foloo min ye a ka minnilu bee ban be se. Ali be se ka ñoo deme.",
+      "propuesta": "Kafoo foloo min ye a ka minnilu bee ban be se. Ali be se ka ñoo deme."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Team min kono cash caman tigi be yen gagner.",
+      "propuesta": "Kafoo min kono moo min ka jiimaa kodoo ka ca bee be yen, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Team min kono jean donbaga ka ca bee, olu ka u pantalon bouton dayele ka toast ke comfort la",
+      "propuesta": "Kafoo min kono jeans donbaga ka ca bee, olu ka u pantalonoo bouton dayele ka brinde ke comfort la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Team foloo min feŋ doo soto too be damine C la, doo M la niŋ doo T la gagner.",
+      "propuesta": "Kafoo foloo min feŋ doo soto too be damine C la, doo M la niŋ doo T la be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Ton min ka guess ka surun bee sanfe température sisan ma be se",
+      "propuesta": "Kafoo min ka jaabi ka surun bee sanfe température sisan ma, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Team min kono tuloŋkeelaa minnu be u ex follow foloo social media kan ka ca bee gagner.",
+      "propuesta": "Kafoo min kono tuloŋkeelaa minnu be u ex follow foloo Instagram kaŋ ka ca bee, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Moo min telefonoo ye gigaoctet caman baara ke ka teme bee kan, o be a team gagner.",
+      "propuesta": "Moo min telefonoo ye gigaoctet caman baara ke ka teme bee kan, o be a kafoo be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Moo min ye post ke social media kan koronin bee, a ton be tuloŋ nin filila",
+      "propuesta": "Moo min ye foto walima video bila Instagram kaŋ koronin bee, a kafoo be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Team bee kono, moo min shoe pointure ka bon bee ka min",
+      "propuesta": "Kafoo bee kono, moo min sankoo pointure ka bon bee ka min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Moo foloo min ye so bagan maga, o be a team gagner. Ni bagan te yen, moo min be nin kalan maga.",
+      "propuesta": "Moo foloo min ye so daafeño maga, o be a kafoo seendi. Ni daafeño te yen, moo min be nin kalan maga."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Moo foloo min ye a nun maga a nen na be a team gagner.",
+      "propuesta": "Moo foloo min ye a nun maga a nen na be a kafoo be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Moo min ye sugun kabakoma bee ke nin dogokun ka a lakali. A ton be se",
+      "propuesta": "Moo min ye sugun kabakoma bee ke nin dogokun ka a lakali. A kafoo be se la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Moo min ye sira jan bee taama ka na yan, o ka minni luulu tila team were ma",
+      "propuesta": "Moo min ye sira jan bee taama ka na yan, o ka minni luulu tila kafoo were ma"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Moo min ye sex ke koronin bee be a team gagner.",
+      "propuesta": "Moo min ye sameroo ke koronin bee, o be a kafoo seendi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Moo min ka relation à distance tun ka jan bee be a ton be se",
+      "propuesta": "Moo min ka relation à distance tun ka jan bee be a kafoo be se la"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Team foloo min group selfie ta min na bee be signe kiliŋ ke gagner.",
+      "propuesta": "Kafoo foloo min group selfie ta min na bee be signe kiliŋ ke be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Team foloo min ye a moo fila ke ka ñoo sumbu da la gagner.",
+      "propuesta": "Kafoo foloo min ye a moo fila ke ka ñoo sumbu da la be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Team foloo min moo bee kunsigi be ke nyagami bee gagner.",
+      "propuesta": "Kafoo foloo min moo bee kunsigi be ke nyagami bee be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Moo foloo min ye a denmisenya photo diya doo jira be a team gagner.",
+      "propuesta": "Moo foloo min ye a denmisenya photo diya doo jira be a kafoo be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "Moo foloo min ye video call ke ñuma na ni moo min te yan ye be a ton be se",
+      "propuesta": "Moo foloo min ye videollamada ke ñuma na ni moo min te yan ye, o be a kafoo seendi."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "A ni ce hakilitigi min ye nin tuloŋ proposer ma. I ton be se automatique nin tour",
+      "propuesta": "Félicitations hakilitigi min ye nin tuloŋ proposer ma. I kafoo be se la automatique nin tour"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Team min ka so baganlu total ka ca bee gagner.",
+      "propuesta": "Kafoo min ka so baganlu total ka ca bee be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Team min kono numasenbolobaga ka ca bee gagner.",
+      "propuesta": "Kafoo min kono numasenbolobaga ka ca bee be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "Team min ka briquet ka ca bee gagner.",
+      "propuesta": "Kafoo min ka briquet ka ca bee be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "Team min moolu be sport sugu caman ke ka teme bee kan gagner.",
+      "propuesta": "Kafoo min moolu be sport sugu caman ke ka teme bee kan be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "Team min ye « San ka here » donkili fo sumaya ni drama la ka teme bee kan gagner.",
+      "propuesta": "Kafoo min ye « San ka here » donkili fo sumaya ni drama la ka teme bee kan be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Team foloo min ye a yerelu jo janmanya sirala gagner.",
+      "propuesta": "Kafoo foloo min ye a yerelu jo janmanya sirala be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Team min ye Manding artiste walima group too caman seben sekondi 30 la gagner.",
+      "propuesta": "Kafoo min ye Sékouba Bambino donkili too caman seben sekondi 30 la, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Team min ye donkili too caman seben minnu kono « min » be yen minit kiliŋ na gagner.",
+      "propuesta": "Kafoo min ye donkili too caman seben minnu kono « min » be yen minit kiliŋ na be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Team min be se ka Manding hitolu refrain caman fo gagner.",
+      "propuesta": "Kafoo min be se ka Eurovisión donkili refrain caman fo ñoo fe, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Team min be se ka adversairelu ka family name caman fo gagner.",
+      "propuesta": "Kafoo min be se ka kafoo were moolu la kontongolu caman fo, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Kafoo min moolu ka montre olu ni bulu siirangolu jate ka bon bee, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Team min kono moo min ka fini da ka bon bee be yen gagner.",
+      "propuesta": "Kafoo min kono moo min ka fini da ka bon bee be yen be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Team foloo min ye a yerelu jo family name alphabet sirala gagner.",
+      "propuesta": "Kafoo foloo min ye a yerelu jo kontongolu alifabeetoo la sirala, o be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 114,
+      "original": "Ali bolo korota ni ali ye Wombo Combo tuloŋ kaban sani bi su. Team min bolo korotalen ka ca bee gagner.",
+      "propuesta": "Ali bolo korota ni ali ye Wombo Combo tuloŋ kaban sani bi su. Kafoo min bolo korotalen ka ca bee be se la."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "Tuloŋkeelaa minnu partner be u team kono, olu be min",
+      "propuesta": "Tuloŋkeelaa minnu kanuntee be u kafoo kono, olu be min."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 116,
+      "original": "Tour la, ton bee ka ton were toño cogo creative la ni kuma segin te. Foloo min kuma te a bolo walima seginna, o be tuloŋ nin filila",
+      "propuesta": "Tour la, kafoo bee ka kafoo were toño cogo creative la ni kuma segin te. Foloo min kuma te a bolo walima seginna, o be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "Tuma ni tuma, ton bee ka cɛ ni muso ka ɲɔgɔn la cogo doo jira ni a moo doolu walima bee ye. Ton foloo min ye cogo kiliŋ jira tuŋ walima cogo kura te a bolo be tuloŋ nin filila.",
+      "propuesta": "Tuma ni tuma, kafoo bee ka sameroo cogo doo jira ni a moo doolu walima bee ye. Kafoo foloo min ye cogo kiliŋ jira tuŋ walima cogo kura te a bulu be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 118,
+      "original": "Tour la, teamlu ka sababu fo ka sortie doo bo. Foloo min seginna walima kuma te a bolo be tuloŋ nin filila",
+      "propuesta": "Tour la, kafo olu ka sababu fo ka sortie doo bo. Foloo min seginna walima kuma te a bolo be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 119,
+      "original": "Tour fila kono, kana i yere ton moo si maga. Ni moo fila ye ñoo maga, u ton be o tuloŋ nin filila.",
+      "propuesta": "Tour fila kono, kana i yere kafoo moo si maga. Ni moo fila ye ñoo maga, u kafoo be o tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "Jumaa ni a ka kanulen ye ñoo bila koronin bee? A ka ton be tuloŋ nin filila niŋ u ka a bali a kana seben a ka kanulen koro ma.",
+      "propuesta": "Jumaa ni a ka kanulen ye ñoo bila koronin bee? A ka kafoo be tuloŋ nin filila niŋ u ka a bali a kana seben a ka kanulen koro ma."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 121,
+      "original": "Jumaa réveil ka joona bee sini sogomada? A ton be tuloŋ nin filila",
+      "propuesta": "Jumaa réveil ka joona bee sini sogomada? A kafoo be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 122,
+      "original": "Moo labaŋ min taara toilet la , a ton be tuloŋ nin filila",
+      "propuesta": "Moo labaŋ min taara kabinee to, a kafoo be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 123,
+      "original": "Ni ton kiliŋ moo ka ca ka teme too kiliŋ kan, o be tuloŋ nin filila ka a avantage ben. Ni moo jate kaañanta, tour ye égalité ye.",
+      "propuesta": "Ni kafoo kiliŋ moo ka ca ka teme too kiliŋ kan, o be tour filila ka a avantage ben. Ni moo jate kaañanta, tour ye égalité ye."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 124,
+      "original": "Koppolu ka kan ka dafa. Ton foloo min ye a ka koppolu bee dafa be se.",
+      "propuesta": "Koppolu ka kan ka dafa. Kafoo foloo min ye a ka koppolu bee dafa be se."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 125,
+      "original": "Bee ka minni kiliŋ min, o koola group hug ke ka hakili bila ko feŋ min be ke tuloŋ kono be to tuloŋ kono",
+      "propuesta": "Bee ka minni kiliŋ min, o koola ali bee ka ñoo ta bulolu kono ka hakili bila ko feŋ min be ke tuloŋ kono be to tuloŋ kono."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 126,
+      "original": "Tuloŋkeelaa min ye feŋ wulen don, o be point kiliŋ di a ton ma. Ton min ka point ka doo, o be tuloŋ nin filila.",
+      "propuesta": "Tuloŋkeelaa min ye feŋ wulen don, o be point kiliŋ di a kafoo ma. Kafoo min ka point ka doo, o be tour filila."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 127,
+      "original": "Ton bee représentant doo glaçon mine a bolo koni datugulen kono fo a be yelen. Foloo min be a bila , a ton be tuloŋ nin filila",
+      "propuesta": "Kafoo bee représentant doo glaçon mine a bolo koni datugulen kono fo a be yelen. Foloo min be a bila , a kafoo be tour filila"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: teamlu ka u yere jo sirala ñoo ñefe ka relais course ke, tuloŋkeelaa bee ka a koppo ban. Team foloo min banna gagner tuloŋ",
+      "propuesta": "Valar Drinkghulis: kafo olu fila ka u yere jo sirala ñoo ñefe ka relais course ke, tuloŋkeelaa bee ka a kopoo ban. Kafoo foloo min banna be tuloŋo se la."
     }
   ],
   "siguiente": [
     "non_ios",
-    "equipos",
+    "beber",
     0
   ]
 }
