@@ -94,7 +94,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          109
+          209
         ]
       ]
     },
@@ -569,12 +569,481 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 109,
       "original": "𞤖𞤢𞥄𞤤 𞤥𞤢𞤲𞤭𞤴𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤥𞤫𞤼𞥆𞤭𞤲𞤯𞤭 𞤯𞤭 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤩𞤫 𞤲𞤶𞤮𞤺𞤭𞥅",
       "propuesta": "𞤖𞤢𞥄𞤤 𞤢𞥄𞤣𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤥𞤫𞤼𞥆𞤭𞤲𞤯𞤭 𞤯𞤭 𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤩𞤫 𞤲𞤶𞤮𞤺𞤭𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 112,
+      "original": "𞤖𞤢𞥄𞤤 𞤧𞤢𞤸𞤢𞥄 𞤼𞤢𞤼𞤭 𞤦𞤫𞤤𞤯𞤮 𞤲𞤣𞤫𞤪 𞤼𞤮𞤭𞤤𞤫𞤼",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤧𞤢𞤸𞤢𞥄 𞤼𞤢𞤼𞤭 𞤦𞤫𞤤𞤯𞤮 𞤲𞤣𞤫𞤪 𞤧𞤵𞥅𞤣𞤵 𞤷𞤢𞤷𞥆𞤭𞤪𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 115,
+      "original": "𞤖𞤢𞥄𞤤 𞤧𞤢𞤸𞤢𞥄 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤢𞤷𞥆𞤭 𞤣𞤢𞤼𞤫 𞤥𞤢𞥄 𞤴𞤮𞤩𞤢",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤧𞤢𞤸𞤢𞥄 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤢𞤷𞥆𞤭 𞤲𞤫𞤯𞥆𞤮 𞤥𞤮 𞤢 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤭 𞤲𞤺𞤢𞤥 𞤴𞤭𞤯𞤣𞤫 𞤴𞤮𞤩𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 118,
+      "original": "𞤖𞤢𞥄𞤤 𞤧𞤢𞤸𞤢𞥄 𞤼𞤢𞤼𞤭 𞤥𞤮𞤰𞥆𞤮 𞤲𞤺𞤢𞤥 𞤲𞤢𞤼𞥆𞤵𞤣𞤫 𞤧𞤫𞤤𞤬𞤭𞤫 𞤲𞤢𞤳𞤫𞤣",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤧𞤢𞤸𞤢𞥄 𞤼𞤢𞤼𞤭 𞤥𞤮𞤰𞥆𞤮 𞤲𞤺𞤢𞤥 𞤲𞤢𞤼𞥆𞤵𞤣𞤫 𞤬𞤮𞤼𞤮 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄 𞤼𞤢𞤱𞤢 𞤢 𞤩𞤮𞤪𞤲𞤢𞥄𞤳𞤭 𞤸𞤢𞤴 𞤸𞤵𞥅𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤨𞤢𞤪𞤼𞤴 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤸𞤮𞥅𞤳𞤵𞤨",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤲𞤮𞤳𞥆𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤶𞤫𞤥𞥆𞤢 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤲𞤫𞤯𞥆𞤮 𞤲𞤺𞤢𞤥 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 122,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤮𞤲𞤵𞤣𞤫 𞤲𞤢𞤳𞤫𞤣 𞤲𞤣𞤫𞤪 𞤥𞤵𞤧𞤫𞤵𞤥",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤮𞤲𞤵𞤣𞤫 𞤼𞤢𞤱𞤢 𞤢 𞤩𞤮𞤪𞤲𞤢𞥄𞤳𞤭 𞤸𞤢𞤴 𞤸𞤵𞥅𞤲𞤣𞤫 𞤫 𞤧𞤵𞥅𞤣𞤵 𞤶𞤭𞤴𞤫𞤴𞤢𞥄𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 123,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤪𞤵𞤣𞤫 𞤦𞤤𞤫𞤢𞤷𞤸",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤪𞤵𞤣𞤫 𞤲𞤣𞤭𞤴𞤢𞤥 𞤤𞤢𞥄𞤩𞤲𞤭𞤪𞤯𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 124,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤮𞤪𞤺𞤴 𞤫 𞤥𞤢𞥄𞤥𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤯𞤵𞥅𞤯𞤩𞤫 𞤫 𞤥𞤢𞥄𞤥𞤢 𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 125,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤷𞤮𞤥𞤨𞤫𞤼𞤭𞤼𞤭𞤮𞤲 𞤚𞤜",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤨𞤭𞤪𞤫 𞤫 𞤼𞤫𞤤𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤣𞤢𞤼𞤭𞤲𞤺 𞥃𞤮𞤱",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤨𞤮𞤪𞤮𞤺𞤢𞤪𞤢𞤥 𞤼𞤫𞤤𞤫 𞤲𞤺𞤢𞤥 𞤯𞤢𞤩𞥆𞤵𞤣𞤫 𞤺𞤭𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤣𞤢𞤼𞤫 𞤫 𞤺𞤮𞤪𞤳𞤮 𞤣𞤵𞥅𞤩𞤭 𞥘𞥕",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤫 𞤺𞤮𞤪𞤳𞤮 𞤣𞤵𞥅𞤩𞤭 𞥘𞥕 𞤲𞤺𞤢𞤥 𞤴𞤭𞤯𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤫𞤩𞤣𞤫 𞤫𞤪𞤫𞤷𞤼𞤭𞤮𞤲 𞤫 𞤬𞤵𞤲𞤫𞤪𞤢𞤪𞤭𞤵𞤥",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤵𞤥𞥆𞤵𞤺𞤮𞤤 𞥁𞤢𞤳𞤢𞤪𞤭 𞤫 𞤲𞤮𞤳𞥆𞤵 𞤶𞤢𞤲𞤢𞥄𞥁𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 131,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤱𞤢𞥄𞤱𞤭 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤦𞤵𞤼𞥆 𞤷𞤪𞤢𞤷𞤳 𞤨𞤤𞤵𞤥𞤦𞤫𞤪",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤶𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤱𞤢𞥄𞤱𞤭 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤩𞤢𞤤𞥆𞤭 𞤷𞤢𞤺𞥆𞤢𞤤 𞤺𞤮𞤤𞥆𞤮𞤼𞤮𞥅𞤯𞤮 𞤳𞤵𞥅𞤼𞤮𞤪𞤯𞤫 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 139,
+      "original": "𞤖𞤢𞥄𞤤 𞤨𞤪𞤮𞤨𞤮𞤧𞤢𞤤𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤶𞤢𞥄𞤦𞤮𞤼𞤮 '𞤫𞥅𞤴' 𞤤𞤢𞤱",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤰𞤢𞤩𞥆𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤶𞤢𞥄𞤦𞤮𞤼𞤮 '𞤫𞥅𞤴' 𞤤𞤢𞤱"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 140,
+      "original": "𞤖𞤢𞥄𞤤 𞤧𞤵𞤪𞤾𞤭𞤾𞤢𞤤 𞤼𞤫𞤧𞤼𞤧 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤶𞤢𞥄𞤤𞤮𞤼𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤰𞤫𞥅𞤱𞤲𞤣𞤫𞥅𞤶𞤭 𞤳𞤭𞤧𞤢𞤤 𞤲𞤺𞤵𞥅𞤪𞤲𞤣𞤢𞤥 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤶𞤢𞥄𞤤𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 141,
+      "original": "𞤖𞤢𞥄𞤤 𞤦𞤮𞤲𞥆𞤵𞤺𞤮𞤤 𞤼𞤢𞤼𞤭 𞤩𞤵𞤪𞤯𞤫 𞤷𞤢𞤷𞥆𞤵𞤣𞤫 𞤳𞤢𞤣𞤭 𞤼𞤢𞤱𞤢 𞤱𞤢𞤤𞤢𞥄 𞤼𞤮𞤭𞤤𞤫𞤼 𞤨𞤢𞤨𞤫𞤪",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤦𞤮𞤲𞥆𞤵𞤺𞤮𞤤 𞤼𞤢𞤼𞤭 𞤩𞤵𞤪𞤯𞤫 𞤷𞤢𞤷𞥆𞤵𞤣𞤫 𞤳𞤢𞤣𞤭 𞤼𞤢𞤱𞤢 𞤱𞤢𞤤𞤢𞥄 𞤳𞤢𞥄𞤴𞤭𞤼 𞤤𞤢𞥄𞤩𞤲𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤪𞤮𞥅𞤲𞤣𞤵𞤣𞤫 𞤦𞤵𞤼𞥆𞤫𞤪 𞤫 𞤚𞤭𞤲𞤣𞤫𞤪 𞤣𞤢𞤼𞤫 𞤥𞤢𞥄 𞤺𞤢𞤪𞤮𞥅𞤱𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤪𞤮𞥅𞤲𞤣𞤵𞤣𞤫 𞤲𞤫𞤦𞥆𞤢𞤲 𞤳𞤮𞤧𞤢𞤥 𞤫 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤴𞤭𞤯𞤣𞤫 𞤺𞤢𞤪𞤮𞤱𞤢𞤤 𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 145,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤨𞤫𞤲𞤭𞤧 𞤲𞤣𞤫𞤪 𞤷𞤸𞤮𞤷𞤮𞤤𞤢𞤼𞤫 𞤬𞤮𞤵𞤲𞤼𞤢𞤭𞤲",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭 𞤥𞤢𞥄 𞤲𞤣𞤫𞤪 𞤲𞤣𞤭𞤴𞤢𞤥 𞤧𞤮𞤳𞤮𞤤𞤢 𞤣𞤭𞤤𞥆𞤮𞤼𞤮𞥅𞤯𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤢𞥄𞤧𞤣𞤫 𞤥𞤮𞤥𞤼𞤵𞤣𞤫 𞤬𞤮𞤼𞤮𞥅𞤶𞤭 𞤫 𞤫𞤿 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤢𞥄𞤧𞤣𞤫 𞤥𞤮𞤥𞤼𞤵𞤣𞤫 𞤬𞤮𞤼𞤮𞥅𞤶𞤭 𞤫 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄 𞤩𞤫𞤲𞥆𞤵𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 147,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤧𞤢𞤤𞤢𞥄𞤣𞤫 𞤯𞤫𞤥𞤵𞤣𞤫 𞤲𞤭𞤨𞥆𞤤𞤫",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤧𞤢𞤤𞤢𞥄𞤣𞤫 𞤯𞤫𞤥𞤵𞤣𞤫 𞤸𞤮𞥅𞤪𞤫 𞤩𞤫𞤪𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤧𞤵𞥅𞤯𞤵𞤣𞤫 𞤋𞤲𞤧𞤼𞤢𞤺𞤪𞤢𞤥 𞤧𞤼𞤮𞤪𞤭𞤫𞤧 𞤥𞤢𞥄 𞤫 𞤺𞤮𞤯𞥆𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤧𞤵𞥅𞤯𞤵𞤣𞤫 𞤳𞤢𞤦𞤢𞤪𞤵𞥅𞤶𞤭 𞤥𞤢𞥄 𞤯𞤭 𞤩𞤫𞤲𞥆𞤢𞤼𞤢 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤫 𞤺𞤮𞤯𞥆𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 149,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤫𞤲𞥆𞤣𞤵𞤣𞤫 𞤶𞤵𞤲𞤺𞤮 𞤥𞤢𞥄 𞤩𞤢𞥄𞤱𞤮 𞤴𞤢𞤺𞥆𞤵𞤣𞤫 𞤦𞤵𞤼𞥆 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤫𞤲𞥆𞤣𞤵𞤣𞤫 𞤶𞤵𞤲𞤺𞤮 𞤥𞤢𞥄 𞤩𞤢𞥄𞤱𞤮 𞤴𞤢𞤺𞥆𞤵𞤣𞤫 𞤷𞤢𞤺𞥆𞤢𞤤 𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 150,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤵𞤣𞥆𞤭𞤼𞤣𞤫 𞤌𞤲𞤤𞤴𞤊𞤢𞤲𞤧 𞤢𞤷𞥆𞤮𞤵𞤲𞤼",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤵𞤣𞥆𞤭𞤼𞤣𞤫 𞤳𞤮𞤲𞤼𞤫 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤲𞤺𞤢𞤥 𞤴𞤫𞥅𞤴𞤣𞤫 𞤬𞤮𞤼𞤮𞥅𞤶𞤭 𞤫 𞤱𞤭𞤣𞤫𞤱𞤮𞥅𞤶𞤭 𞤥𞤢𞤱𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤶𞤢𞤩𞤵𞤣𞤫 𞤺𞤮𞤤𞥆𞤫 𞤼𞤫𞤥𞤨𞤮𞤪𞤢𞤪𞤴 𞤧𞤫𞤤𞤣𞤫 𞤦𞤪𞤢𞤷𞤫𞤤𞤫𞤼𞤧 𞤫 𞤦𞤫𞤢𞤷𞤸",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤶𞤢𞤩𞤵𞤣𞤫 𞤺𞤮𞤤𞥆𞤫 𞤧𞤢𞤸𞤢𞥄 𞤧𞤫𞥅𞤯𞤢 𞤴𞤫𞥅𞤴𞤣𞤫 𞤳𞤢𞤩𞤭𞤪𞤯𞤫 𞤶𞤵𞥅𞤯𞤫 𞤫 𞤤𞤵𞥅𞤥𞤮 𞤧𞤫𞤪𞤢 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 152,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤳𞤮 𞤱𞤢𞤯𞤭 𞤌𞤲𞤤𞤴𞤊𞤢𞤲𞤧 𞤢𞤷𞥆𞤮𞤵𞤲𞤼 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤺𞤮𞤲𞤯𞤮 𞤫 𞤲𞤢𞤲𞤮 𞤥𞤢𞥄 𞤱𞤢𞥄𞤱𞤣𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤨𞤮𞤼𞤫𞤲𞤼𞤭𞤫𞤤 𞤥𞤢𞤱𞤯𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤳𞤮 𞤱𞤢𞤯𞤭 𞤳𞤮𞤲𞤼𞤫 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤺𞤮𞤲𞤯𞤮 𞤫 𞤲𞤢𞤲𞤮 𞤥𞤢𞥄 𞤲𞤺𞤢𞤥 𞤴𞤫𞥅𞤴𞤣𞤫 𞤬𞤮𞤼𞤮𞥅𞤶𞤭 𞤥𞤢𞤱𞤩𞤫 𞤱𞤢𞥄𞤱𞤭 𞤸𞤫𞤩𞤣𞤫 𞤷𞤫𞥅𞤣𞤫 𞤯𞤵𞥅𞤯𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤳𞤮 𞤱𞤢𞤯𞤭 𞤩𞤫 𞤢𞤷𞥆𞤭 𞤥𞤫𞤧𞥆𞤢𞤺𞤫 𞤥𞤢𞥄 𞤼𞤢𞤱𞤢 𞤩𞤫 𞤴𞤭'𞤭𞥅 𞤯𞤵𞤥",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤳𞤮 𞤱𞤢𞤯𞤭 𞤩𞤫 𞤢𞤷𞥆𞤭 𞤩𞤢𞤼𞤢𞤳𞤵𞤪𞤵 𞤥𞤢𞥄 𞤼𞤢𞤱𞤢 𞤩𞤫 𞤴𞤭'𞤭𞥅 𞤲𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤥𞤦𞤢𞤯𞤢𞤼𞤢 𞤢 𞤤𞤵𞤼𞥆𞤮 𞤬𞤫𞥅𞤪𞤫 𞤤𞤢𞥄𞤱𞤮𞤤",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤥𞤦𞤢𞤯𞤢𞤼𞤢 𞤢 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤢 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤶𞤭𞤲𞤧𞤭 𞤥𞤢𞥄 𞤲𞤺𞤢𞤥 𞤴𞤭𞤯𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 155,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤥𞤦𞤢𞤯𞤢𞤼𞤢 𞤢 𞤲𞤢𞥄𞤼𞤢 𞤮𞤪𞤺𞤴",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤥𞤦𞤢𞤯𞤢𞤼𞤢 𞤢 𞤲𞤢𞥄𞤼𞤢 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤴𞤭𞤥𞤩𞤫 𞤯𞤵𞥅𞤯𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 157,
+      "original": "𞤖𞤢𞥄𞤤 𞤶𞤢𞥄𞤦𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤧𞤮 𞤩𞤫 𞤼𞤢𞤱𞤭 𞤥𞤢 𞤫 𞤭𞤲𞤬𞤭𞤣𞤫𞤤𞤭𞤼𞤴",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤶𞤢𞥄𞤦𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤧𞤮 𞤩𞤫 𞤼𞤢𞤱𞤭 𞤥𞤢 𞤶𞤢𞤲𞤬𞤢𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "𞤖𞤢𞥄𞤤 𞤪𞤫𞤣 𞤬𞤤𞤢𞤺𞤧 𞤼𞤢𞤼𞤭 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤢𞤲𞥆𞤣𞤮𞤲𞤣𞤭𞤪𞤢 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤳𞤫𞤧𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤥𞤢𞥄𞤲𞤣𞤫 𞤳𞤵𞤤𞤮𞤤 𞤼𞤢𞤼𞤭 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤢𞤲𞥆𞤣𞤮𞤲𞤣𞤭𞤪𞤢 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤳𞤫𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 159,
+      "original": "𞤖𞤢𞥄𞤤 𞤤𞤢𞥄𞤱𞤮𞤤 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤬𞤪𞤭𞤫𞤲𞤣𞤧-𞤱𞤭𞤼𞤸-𞤦𞤫𞤲𞤫𞤬𞤭𞤼𞤧 𞤪𞤫𞤤𞤢𞤼𞤭𞤮𞤲𞥃𞤭𞤨 𞤬𞤮𞤼𞤭 𞤼𞤮𞤳𞥆𞤵",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤤𞤢𞥄𞤦𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤩𞤫 𞤶𞤮𞤺𞤭𞥅𞤩𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤬𞤮𞤼𞤭 𞤼𞤮𞤳𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 160,
+      "original": "𞤖𞤢𞥄𞤤 𞤶𞤢𞥄𞤦𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤧𞤮 𞤱𞤢𞤭𞤼𞤫𞤪 𞤰𞤢𞤥𞤭𞥅 𞤥𞤢 '𞤑𞤮 𞤸𞤮𞤲𞤯𞤵𞤲 𞤥𞤭 𞤸𞤮𞤳𞥆𞤵 𞤥𞤢؟'",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤶𞤢𞥄𞤦𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤧𞤮 𞤸𞤮𞤳𞥆𞤮𞥅𞤱𞤮 𞤲𞤶𞤢𞤪𞤢𞤥 𞤰𞤢𞤥𞤭𞥅 𞤥𞤢 '𞤑𞤮 𞤸𞤮𞤲𞤯𞤵𞤲 𞤥𞤭 𞤸𞤮𞤳𞥆𞤵 𞤥𞤢؟'"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 161,
+      "original": "𞤖𞤢𞥄𞤤 𞤧𞤫𞤪𞤭𞤫𞤧 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤧𞤭𞤳𞥆𞤭 𞤯𞤫 𞤬𞤮𞤼𞤭 𞤩𞤫𞤴𞤣𞤫 𞤧𞤫𞤢𞤧𞤮𞤲",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤧𞤫𞥅𞤪𞤭𞥅 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤧𞤭𞤳𞥆𞤭 𞤯𞤫 𞤬𞤮𞤼𞤭 𞤩𞤫𞤴𞤣𞤫 𞤼𞤢𞤰𞤫 𞤳𞤫𞤧𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 164,
+      "original": "𞤖𞤢𞥄𞤤 𞤿𞤢𞥄𞤤𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤤𞤵𞤦𞤪𞤭𞤷𞤢𞤲𞤼 𞤬𞤮𞤼𞤢 𞤱𞤮𞤲𞤢𞥄𞤣𞤫",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤿𞤢𞥄𞤤𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤲𞤫𞤦𞥆𞤢𞤲 𞤯𞤮𞥅𞤬𞤲𞤭𞤪𞤯𞤮 𞤬𞤮𞤼𞤢 𞤱𞤮𞤲𞤢𞥄𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 165,
+      "original": "𞤖𞤢𞥄𞤤 𞤼𞤢𞤷𞤼𞤭𞤷 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤢𞥄𞤼𞤣𞤫 𞤷𞤤𞤵𞤦 𞤼𞤢𞤱𞤢 𞤢 𞤴𞤮𞤩𞤢𞥄𞤴",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤤𞤢𞥄𞤦𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤢𞥄𞤼𞤣𞤫 𞤲𞤮𞤳𞥆𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤶𞤫𞤥𞥆𞤢 𞤼𞤢𞤱𞤢 𞤢 𞤴𞤮𞤩𞤢𞥄𞤴"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 166,
+      "original": "𞤖𞤢𞥄𞤤 𞤼𞤫𞤷𞤸𞤲𞤭𞤹𞤵𞤫 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤩𞤫𞤴𞤣𞤵𞤣𞤫 𞤨𞤫𞤲𞤭𞤧",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤤𞤢𞥄𞤦𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤩𞤫𞤴𞤣𞤵𞤣𞤫 𞥁𞤢𞤳𞤢𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 167,
+      "original": "𞤖𞤢𞥄𞤤 𞤼𞤫𞤷𞤸𞤲𞤭𞤹𞤵𞤫 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤩𞤢𞤲𞤣𞤵 𞤥𞤫𞤼𞥆𞤢𞥄 𞤩𞤢𞥄𞤱𞤮 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤤𞤢𞥄𞤦𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤩𞤢𞤲𞤣𞤵 𞤥𞤫𞤼𞥆𞤢𞥄 𞤩𞤢𞥄𞤱𞤮 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "𞤖𞤢𞥄𞤤 𞤼𞤫𞤧𞤼𞤧 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤲𞤶𞤵𞥅𞤤𞤢𞤼𞤢 𞤲𞤫𞤺𞤢𞤼𞤭𞤾𞤫",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤰𞤫𞥅𞤱𞤲𞤣𞤫𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤨𞤮𞤼𞤭 𞤸𞤮𞤤𞥆𞤵𞤣𞤫 𞤳𞤮 𞤸𞤵𞥅𞤲𞤣𞤫 𞤲𞤣𞤫 𞤰𞤫𞥅𞤱𞤼𞤢𞤼𞤫𞥅 𞤲𞤣𞤫 𞤢𞤤𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 169,
+      "original": "𞤖𞤢𞥄𞤤 𞤭𞤪𞤭 𞤨𞤵𞤲𞤭𞥃𞤥𞤫𞤲𞤼 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤥𞤦𞤫𞤤𞤢𞤼𞤢 𞤥𞤢 𞤧𞤫𞤿𞤵𞤢𞤤𞥆𞤴",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤭𞤪𞤭 𞤤𞤫𞤨𞤼𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤥𞤦𞤫𞤤𞤢𞤼𞤢 𞤥𞤢 𞤫 𞤴𞤭𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 171,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤮𞤤 𞤼𞤢𞤼𞤭 𞤸𞤢𞥄𞤴𞤲𞤭𞥅𞤯𞤫 𞤲𞤺𞤢𞤥 𞤫𞤤𞤫𞤷𞤼𞤪𞤭𞤷 𞤼𞤮𞥅𞤼𞤸𞤦𞤪𞤵𞥃",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤮𞤤 𞤼𞤢𞤼𞤭 𞤸𞤢𞥄𞤴𞤲𞤭𞥅𞤯𞤫 𞤲𞤺𞤢𞤥 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤢𞤤 𞤤𞤮𞥅𞤼𞤭𞤪𞤺𞤢𞤤 𞤻𞤭𞥅𞤰𞤫 𞤫 𞤤𞤫𞤳𞤼𞤪𞤭𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 172,
+      "original": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤮𞤤 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞥃𞤮𞤱𞤫𞤪 𞤸𞤫𞤢𞤣",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤮𞤤 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤮𞥅𞤪𞤫 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤢𞤤 𞤤𞤮𞥅𞤼𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 173,
+      "original": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤴𞤢𞤸𞤣𞤫 𞤦𞤪𞤮𞤼𞤸𞤫𞤤 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤴𞤢𞤸𞤣𞤫 𞤧𞤵𞥅𞤣𞤵 𞤩𞤫 𞤲𞤶𞤫𞥅𞤴𞤢𞤼𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤣𞤢𞤼𞤫 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤣𞤢𞤩𞥆𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤪𞤢𞤩𞥆𞤮 𞤲𞤺𞤢𞤥 𞤴𞤭𞤯𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 175,
+      "original": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤣𞤢𞤼𞤫 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤦𞤵𞤥𞤯𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤦𞤵𞤥𞤯𞤮 𞤲𞤺𞤢𞤥 𞤴𞤭𞤯𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 176,
+      "original": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤦𞤪𞤫𞤢𞤧𞤼𞤧 𞤨𞤢𞤥𞤯𞤫",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤲𞤢𞤬𞤢𞥄 𞤼𞤢𞤼𞤭 𞤫 𞤱𞤮𞥅𞤣𞤵𞤣𞤫 𞤩𞤫𞤪𞤯𞤫 𞤨𞤢𞤥𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 178,
+      "original": "𞤖𞤢𞥄𞤤 𞤲𞤮𞤳𞥆𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤩𞤵𞤪𞤯𞤭 𞤦𞤮𞤲𞤵𞤣𞤫 𞤲𞤺𞤢𞤥 𞤱𞤮𞤲𞤵𞤣𞤫 𞤣𞤪𞤵𞤲𞤳",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤲𞤮𞤳𞥆𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤩𞤵𞤪𞤯𞤭 𞤦𞤮𞤲𞤵𞤣𞤫 𞤲𞤺𞤢𞤥 𞤱𞤮𞤲𞤵𞤣𞤫 𞤥𞤢𞤲𞥆𞤺𞤭𞥅𞤯𞤮 𞤢𞤤𞤳𞤮𞥅𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 184,
+      "original": "𞤏𞤮𞤨𞥆𞤵 𞤺𞤮𞥅𞤲𞤺𞤢 𞤣𞤮𞤱 𞤨𞤪𞤮𞤦𞤤𞤫𞤥𞤧 𞤼𞤢𞤼𞤭 𞤯𞤭 𞤢 𞤲𞤢𞥄𞤼𞤭 𞤳𞤢𞤣𞤭 𞤢 𞤪𞤫𞤺𞤪𞤫𞤼𞤭𞥅",
+      "propuesta": "𞤏𞤮𞤨𞥆𞤵 𞤺𞤮𞥅𞤲𞤺𞤢 𞤣𞤮𞤱 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤼𞤢𞤼𞤭 𞤯𞤫 𞤢 𞤲𞤢𞥄𞤼𞤭 𞤳𞤢𞤣𞤭 𞤢 𞤲𞤭𞤥𞤧𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 185,
+      "original": "𞤖𞤢𞥄𞤤 𞤢𞤪𞤺𞤵𞤥𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤳𞤮 𞤱𞤢𞤯𞤭 𞤲𞤫𞤯𞥆𞤮 𞤩𞤵𞤪𞤯𞤮 𞤭𞤲𞥆𞤮𞤷𞤫𞤲𞤼 𞤥𞤮 𞤢 𞤢𞤲𞥆𞤣𞤭 𞤱𞤮𞤲𞤢𞥄 𞤭𞤲𞥆𞤮𞤷𞤫𞤲𞤼 𞤲𞤮𞥅𞤲",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞥅𞤤𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤳𞤮 𞤱𞤢𞤯𞤭 𞤲𞤫𞤯𞥆𞤮 𞤩𞤵𞤪𞤯𞤮 𞤤𞤢𞥄𞤩𞤵𞤣𞤫 𞤥𞤮 𞤢 𞤢𞤲𞥆𞤣𞤭 𞤤𞤢𞥄𞤩𞤢𞥄 𞤲𞤮𞥅𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "𞤖𞤢𞥄𞤤 𞤷𞤮𞤲𞤧𞤫𞤭𞤤𞤧 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤦𞤢𞤤𞥆𞤧 𞤯𞤭𞤯𞤭 𞤲𞤣𞤫𞤪 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤫 𞤧𞤢𞤸𞤢𞥄 𞤺𞤮𞥅𞤼𞤮",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤱𞤢𞥄𞤶𞤵𞥅𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤢𞥄𞤼𞤲𞤵𞤣𞤫 𞤩𞤭𞤳𞥆𞤮𞤲 𞥁𞤢𞤳𞤢𞤪𞤭 𞤯𞤭𞤯𞤭 𞤲𞤣𞤫𞤪 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤫 𞤧𞤢𞤸𞤢𞥄 𞤺𞤮𞥅𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 187,
+      "original": "𞤖𞤢𞥄𞤤 𞤫𞤿𞤷𞤵𞤧𞤫𞤧 𞤼𞤢𞤼𞤭 𞤩𞤢𞥄𞤱𞤮 𞤮𞤪𞤺𞤢𞤧𞤥 𞤫 𞤧𞤫𞤷𞤮𞤲𞤣𞤧 𞤯𞤭𞤯𞤭",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤩𞤢𞥄𞤱𞤮 𞤸𞤫𞤩𞤣𞤫 𞤱𞤫𞤤𞤼𞤢𞥄𞤪𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤸𞤮𞤶𞤮𞤥𞤢𞥄𞤶𞤭 𞤼𞤮𞤳𞤮𞥅𞤧𞤭 𞤯𞤭𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 188,
+      "original": "𞤖𞤢𞥄𞤤 𞤫𞤿𞤷𞤵𞤧𞤫𞤧 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤬𞤢𞥄𞤥𞤲𞤵𞤣𞤫 𞤩𞤭𞤲𞥆𞤺𞤫𞤤 𞤥𞤢𞥄 𞤳𞤮 𞤮 𞤴𞤭'𞤭 𞤲𞤣𞤫 𞤮 𞤵𞤣𞥆𞤭𞤼𞤭 𞤣𞤢𞤥𞤢𞤤 𞤱𞤮𞤲𞤢𞥄 𞤮𞤪𞤢𞤤 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤬𞤢𞥄𞤥𞤲𞤵𞤣𞤫 𞤩𞤭𞤲𞥆𞤺𞤫𞤤 𞤥𞤢𞥄 𞤳𞤮 𞤮 𞤴𞤭'𞤭 𞤲𞤣𞤫 𞤮 𞤵𞤣𞥆𞤭𞤼𞤭 𞤣𞤢𞤥𞤢𞤤 𞤱𞤮𞤲𞤢𞥄 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 189,
+      "original": "𞤖𞤢𞥄𞤤 𞤫𞤿𞤷𞤵𞤧𞤫𞤧 𞤼𞤢𞤼𞤭 𞤥𞤮𞤰𞥆𞤭 𞤲𞤺𞤢𞤥 𞤧𞤢𞤤𞤢𞥄𞤣𞤫 '𞤺𞤮𞥅𞤼𞤫𞤤 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤫𞤤, 𞤲𞤣𞤫𞤲 𞤫𞤲 𞤲𞤶𞤢𞤸𞤢'",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤥𞤮𞤰𞥆𞤭 𞤲𞤺𞤢𞤥 𞤧𞤢𞤤𞤢𞥄𞤣𞤫 '𞤺𞤮𞥅𞤼𞤫𞤤 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤫𞤤, 𞤲𞤣𞤫𞤲 𞤫𞤲 𞤲𞤶𞤢𞤸𞤢'"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤹𞤵𞤭𞤷𞤳𞤭𞤫 𞤯𞤮𞥅 𞤫 𞤶𞤮𞥅𞤲𞤭",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤶𞤢𞥄𞤱𞤲𞤺𞤢𞤤 𞤯𞤮𞥅 𞤫 𞤶𞤮𞥅𞤲𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 192,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤳𞤭𞤧𞥆 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤥𞤵𞥅𞤧𞤣𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄 𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 193,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤵𞤣𞥆𞤵𞤣𞤫 𞤺𞤭𞤼𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤵𞤣𞥆𞤵𞤣𞤫 𞤺𞤭𞤼𞤫 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 195,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤢𞤷𞥆𞤵𞤣𞤫 𞤴𞤭𞤥𞤩𞤫 𞤴𞤭'𞤢 𞤥𞤢 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤢𞤷𞥆𞤵𞤣𞤫 𞤴𞤭𞤥𞤩𞤫 𞤴𞤭'𞤢 𞤥𞤢 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤱𞤢𞤯𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤫𞤤𞤣𞤵 𞤬𞤮𞤼𞤮 𞤲𞤢𞤳𞤫𞤣",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤲𞤫𞤤𞤣𞤵 𞤬𞤮𞤼𞤮 𞤼𞤢𞤱𞤢 𞤢 𞤩𞤮𞤪𞤲𞤢𞥄𞤳𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤣𞤫 𞤼𞤮𞤨𞤤𞤫𞤧𞥆",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤮𞤨𞥆𞤵𞤣𞤫 𞤩𞤫𞤪𞤯𞤫 𞤥𞤢𞥄 𞤼𞤢𞤱𞤢 𞤷𞤮𞤤𞤼𞤫 𞤢𞤤𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 198,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤼𞤮𞤭𞤤𞤫𞤼 𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤧𞤵𞥅𞤣𞤵 𞤷𞤢𞤷𞥆𞤭𞤪𞤣𞤵 𞤫 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤮𞤼𞤮 𞤱𞤢𞤯 𞤬𞤮𞤼𞤮 𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪 𞤥𞤢𞥄 𞤫 𞤧𞤮𞤷𞤭𞤢𞤤 𞤥𞤫𞤣𞤭𞤢",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤮𞤼𞤮 𞤱𞤢𞤯 𞤬𞤮𞤼𞤮 𞤫 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 200,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤧𞤵𞥅𞤯𞤵𞤣𞤫 𞤳𞤮 𞤢 𞤱𞤮𞥅𞤣𞤭 𞤨𞤢𞤪𞤼𞤲𞤫𞤪",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤧𞤵𞥅𞤯𞤵𞤣𞤫 𞤳𞤮 𞤢 𞤱𞤮𞥅𞤣𞤭 𞤺𞤭𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤢𞥄𞤣𞤫 𞤲𞤢𞤳𞤫𞤣 𞤲𞤣𞤫𞤪 𞤪𞤫𞤼𞤭𞤪𞤫𞤥𞤫𞤲𞤼 𞤸𞤮𞤥𞤫",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤢𞥄𞤣𞤫 𞤼𞤢𞤱𞤢 𞤢 𞤩𞤮𞤪𞤲𞤢𞥄𞤳𞤭 𞤲𞤣𞤫𞤪 𞤧𞤵𞥅𞤣𞤵 𞤸𞤮𞤯𞤮𞤪𞤲𞤣𞤫 𞤥𞤢𞤱𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞥄𞤬𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤧𞥆𞤭𞤪𞤵𞤣𞤫 𞤫𞤪𞤫𞤷𞤼𞤭𞤮𞤲 𞤨𞤪𞤮𞤦𞤤𞤫𞤥",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞥄𞤬𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤧𞥆𞤭𞤪𞤵𞤣𞤫 𞤳𞤮 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞥄𞤱𞤢𞥄 𞤵𞤥𞥆𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞥄𞤣𞤫 𞤨𞤪𞤭𞤾𞤢𞤼𞤫 𞤦𞤪𞤮𞤱𞤧𞤭𞤲𞤺 𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤭𞤴𞤤𞤢𞥄𞤣𞤫 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤫 𞤧𞤵𞥅𞤯𞤫 𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤥𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 205,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤣𞤫 𞤦𞤢𞤺 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤣𞤫 𞤮𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤧𞤫𞤿",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤱𞤢𞤯𞤣𞤫 𞤧𞤢𞥄𞤳 𞤣𞤮𞤱 𞤸𞤮𞥅𞤪𞤫 𞤺𞤮𞤯𞥆𞤮 𞤲𞤣𞤫 𞤮𞤲 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 206,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤾𞤢𞤺𞤭𞤲𞤢 𞤥𞤢𞥄 𞤥𞤫𞤼𞥆𞤢",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤬𞤢𞤪𞤶𞤭 𞤥𞤢𞥄 𞤥𞤫𞤼𞥆𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 207,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤨𞤫𞤲𞤭𞤧 𞤥𞤢𞥄 𞤥𞤫𞤼𞥆𞤢",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞥁𞤢𞤳𞤢𞤪𞤭 𞤥𞤢𞥄 𞤥𞤫𞤼𞥆𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤴𞤢𞤸𞤣𞤫 𞤣𞤢𞤼𞤫 𞤫 𞤫𞤿 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤣𞤢𞤤𞤭𞤤𞥆𞤢𞥄𞤶𞤭 𞤼𞤢𞤼𞤭 𞤲𞤺𞤢𞤥 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤫 𞤺𞤭𞤯𞤮 𞤩𞤫𞤲𞥆𞤵𞤯𞤮 𞤸𞤭𞤺𞤭𞤪𞤢𞥄𞤯𞤮 𞤥𞤢𞥄"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    110
+    210
   ]
 }
 <!-- AUDIT-END -->
