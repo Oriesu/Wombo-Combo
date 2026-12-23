@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          399
+          499
         ]
       ]
     },
@@ -2661,12 +2661,208 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 399,
       "original": "Aku belum pernah dapat komplain tetangga saat bikin party",
       "propuesta": "Aku belum pernah dapat keluhan tetangga saat bikin pesta"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 400,
+      "original": "Aku belum pernah menerima oral",
+      "propuesta": "Aku belum pernah menerima seks oral"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 402,
+      "original": "Aku belum pernah menerima oral sambil main video game",
+      "propuesta": "Aku belum pernah menerima seks oral sambil main gim video"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 405,
+      "original": "Aku belum pernah ditampar gara-gara flirting",
+      "propuesta": "Aku belum pernah ditampar gara-gara merayu seseorang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 406,
+      "original": "Aku nggak pernah membongkar ulang susunan mesin pencuci piring karena merasa orang lain memasukkannya \"salah\"",
+      "propuesta": "Aku nggak pernah menata ulang isi mesin pencuci piring setelah orang lain menyusunnya dengan cara yang menurutku 'salah'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "Aku belum pernah mengedit foto sebelum upload ke media sosial",
+      "propuesta": "Aku belum pernah menyunting foto sebelum mengunggahnya ke media sosial"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "Aku belum pernah mengecek status last seen pasangan",
+      "propuesta": "Aku belum pernah mengecek kapan terakhir kali pasanganku aktif di aplikasi pesan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Aku nggak pernah cek nama tiga kali sebelum transfer lewat e-wallet karena takut mengirim uang ke orang asing",
+      "propuesta": "Aku nggak pernah cek nama penerima tiga kali sebelum transfer lewat dompet digital karena takut mengirim uang ke orang asing"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "Aku belum pernah mencuri barang yang nilainya lebih dari Rp1 juta",
+      "propuesta": "Aku belum pernah mencuri barang yang nilainya lebih dari Rp920.000"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 421,
+      "original": "Aku belum pernah mengakhiri hubungan lewat chat",
+      "propuesta": "Aku belum pernah mengakhiri hubungan lewat pesan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 449,
+      "original": "Aku belum pernah ketahuan pulang dalam keadaan high oleh orang tua",
+      "propuesta": "Aku belum pernah ketahuan pulang dalam keadaan terpengaruh narkoba"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "Aku belum pernah jadi voyeur",
+      "propuesta": "Aku belum pernah diam-diam mengintip orang telanjang atau sedang berhubungan seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "Aku nggak pernah mute grup karena anggotanya terasa nggak tertahankan",
+      "propuesta": "Aku nggak pernah membisukan notifikasi grup percakapan karena anggotanya terasa nggak tertahankan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Aku belum pernah stalk seseorang yang ada di sini secara online",
+      "propuesta": "Aku belum pernah diam-diam kepoin akun media sosial seseorang yang ada di sini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "Aku belum pernah upload foto minuman yang lagi kuminum ke Instagram",
+      "propuesta": "Aku belum pernah mengunggah foto minuman yang lagi kuminum ke Instagram"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Aku belum pernah upload sesuatu ke media sosial cuma supaya crush membalas",
+      "propuesta": "Aku belum pernah mengunggah sesuatu ke media sosial cuma supaya gebetan membalas"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "Aku nggak pernah upload Story lalu berkali-kali cek siapa saja yang sudah melihat",
+      "propuesta": "Aku nggak pernah mengunggah cerita di media sosial lalu berkali-kali cek siapa saja yang sudah melihat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 463,
+      "original": "Aku belum pernah mengalami koma karena alkohol",
+      "propuesta": "Aku belum pernah keracunan alkohol"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 468,
+      "original": "Aku belum pernah berfantasi tentang pemilik HP ini",
+      "propuesta": "Aku belum pernah berfantasi seksual tentang pemilik HP ini"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "Aku nggak pernah punya lebih dari 50 tab terbuka di browser",
+      "propuesta": "Aku nggak pernah punya lebih dari 50 tab terbuka di peramban"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Aku belum pernah hangover",
+      "propuesta": "Aku belum pernah merasa pusing dan mual setelah mabuk"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 484,
+      "original": "Aku belum pernah seks dengan saudara teman",
+      "propuesta": "Aku belum pernah seks dengan kerabat teman"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 488,
+      "original": "Aku belum pernah seks di hot tub",
+      "propuesta": "Aku belum pernah seks di bak mandi air panas"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 489,
+      "original": "Aku belum pernah seks sambil memutar lagu dangdut remix keras-keras",
+      "propuesta": "Aku belum pernah seks sambil mendengarkan musik dangdut"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 490,
+      "original": "Aku belum pernah seks saat high",
+      "propuesta": "Aku belum pernah seks saat terpengaruh narkoba"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 492,
+      "original": "Aku belum pernah seks lewat video call",
+      "propuesta": "Aku belum pernah seks lewat panggilan video"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 493,
+      "original": "Aku belum pernah phone sex",
+      "propuesta": "Aku belum pernah melakukan seks lewat telepon"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Aku belum pernah terlalu high sampai merasa sangat nggak enak badan",
+      "propuesta": "Aku belum pernah memakai narkoba sampai merasa sangat nggak enak badan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "Aku belum pernah memegang dildo",
+      "propuesta": "Aku belum pernah memegang penis tiruan"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    400
+    500
   ]
 }
 <!-- AUDIT-END -->
