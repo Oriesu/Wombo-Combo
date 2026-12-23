@@ -129,7 +129,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "equipos": [
         [
           0,
-          59
+          113
         ]
       ]
     },
@@ -8199,12 +8199,390 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 59,
       "original": "单身ꊿ数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
       "propuesta": "ꉂꌠꊿꀋꐥꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Xiaohongshu ꇬ粉丝总数最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "Xiaohongshu ꇬꊂꈹꌠꊿꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "全ꌩꏪꊿꁥ衣服颜色种类最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꊿꁥꊿꃢꈜꑓꂄꑵꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "全ꌩꏪꊿꁥ穿孔饰品总数最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꇭꀧꇬꐬꂿꄉꅑꌠꊵꑵꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "前任总数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꉻꉂꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "装了交友软件ꌠꊿ最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꉂꌠꊿꎹꄎꌠꄆꅇꏦꌤꐥꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "戴眼镜或隐形眼镜ꊿ数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꑓꑳꈚꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Douyin ꇬ发过视频ꌠꌩꏪꊿ最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "Douyin ꇬꄆꑳꎭꀐꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "ꑌꊂ纹身总数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。一样多则本轮平局。",
+      "propuesta": "ꇙꇙꌐꇭꀧꇬꁱꌠꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。ꃷꁨꄯꌠꆏꊿꁥꑍꁥꊡꀋꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "ꀉꁮ刚换新ꌤꃅꌠꊿ所在队输掉本轮。",
+      "propuesta": "ꑘꁨꏀꌠꋍꑵꀋꃅꌠꄮꌋꆀꄹꀉꑌꃅꇬꂾꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "另一ꌩꏪꊿꁥ偷偷写下5首ꑵ。----，选ꋍꐋꀨ，只用ꈌꏅ“汪”来哼这些ꑵ。ꆏꐥ2ꃏ猜。全猜中则对方输掉本轮，否则本队输掉本轮。",
+      "propuesta": "ꉻꊿꁥꑵꉙꉬꑵꂓꁱ。----，ꅽꊿꁥꊿꋍꂷꌋꄉꈌꅇꌦꃅꑵꉙꋋꈨꉙꄻ。ꆏ2 min ꇬꄤ。ꈀꐥꄤꉬꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "另一ꌩꏪꊿꁥ偷偷写下5个由4或5个字母组成ꌠ单词。----，选ꋍꐋꀨ用ꈁꁧ在空中写字母。ꆏꐥ2ꃏ猜。全猜中则对方输掉本轮，否则本队输掉本轮。",
+      "propuesta": "ꉻꊿꁥꁱꂷꇖꂷꀋꉬꆏꉬꂷꐥꌠꅇꂷꉬꑵꉘꄉꁱ。----，ꅽꊿꁥꊿꋍꂷꌋꄉꁓꅔꌌꁱꂷꑴꄻ。ꆏ2 min ꇬꄤ。ꈀꐥꄤꉬꆏꉻꊿꁥꈩꀜꋋꈭꈔ，ꀋꉬꆏꅽꊿꁥꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "现场携带现金最多ꌠꊿ所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꌃꀉꑌꋇꇁꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "穿牛仔裤ꊿ数最多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꆞꃆꄻꌠꈚꌠꊿꀉꑌꐥꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "ꂴꐯꌩꏪꊿꁥ找到英文名称分别以C、M、T开头ꌠ3样ꀋꂿ就ꊋ。",
+      "propuesta": "ꊵꑵꑱꇩꉙꂓꌠ C、M、T ꂴꐯꅐꌠꌕꑵꇬꂾꎹꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "猜现在外面气温最接近实际数值ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꀋꃅꉈꏭꃅꊸꃷꁨꐯꌠꌋꆀꄹꀉꑌꃅꄤꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Xiaohongshu ꇬ仍关注前任ꌠꌩꏪꊿ最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "Xiaohongshu ꇬꉻꉂꌠꊿꊂꈹꐥꌠꊿꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "ꄆꅇ已使用储存空间GB数最多ꌠꊿ所在队ꊋ。",
+      "propuesta": "ꄆꅇꇬꊵꑵꉱꄉꌬꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Xiaohongshu ꇬ最近一次发帖时间最接近现在ꌠꌩꏪꊿ所在队输掉本轮。",
+      "propuesta": "Xiaohongshu ꇬꌐꂫꅇꂷꎭꀐꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "ꂴꐯ个摸到屋里宠物ꌠꊿ所在队ꊋ。没ꐥ宠物就摸正在读这句话ꌠꊿ。",
+      "propuesta": "ꀁꇬꑌꋍꂷꇬꂾꉩꌠꊿꊿꁥꊋ。ꑌꀋꐥꆏꅇꂷꋋꇬꀘꌠꊿꉩ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "能用舌头碰到ꎺꀉꅱꌠꊿ所在队ꊋ。",
+      "propuesta": "ꎺꀉꉐꆂꌌꋋꄉꐛꄎꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "这周做过最怪梦ꌠꊿ把梦ꉙ出来。他所在队ꊋ。",
+      "propuesta": "ꆏꊂꋋꆏꇬꀀꂼꉌꋲꀕꀉꑌꃅꌠꊿꀀꂼꅇꂷꉉ。ꋌꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "最近有过性行为ꌠꊿ所在ꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꉻꊿꐊꄉꂣꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "经历过最长异地恋ꌠꊿ所在队ꊋ。",
+      "propuesta": "ꉂꌠꊿꌋꆀꈜꀉꑌꇬꐥꌠꄮꀉꑌꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "ꂴꐯꌩꏪꊿꁥ拍出一张全员同一表情或动作ꌠ合照自拍就ꊋ。",
+      "propuesta": "ꊿꁥꈀꐥꑊꑵꄯꌠꋍꑵꃅꄉꁰꒌꋍꁱꇬꂾꍑꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "ꂴꐯꌩꏪꊿꁥ让两名同意的ꐋꀨꈜ对ꈜꁬ一下就ꊋ。",
+      "propuesta": "ꅽꊿꁥꊿꑍꂷꐊꄉꂱꑆꁬꏶꄻꇬꂾꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "ꂴꐯꌩꏪꊿꁥ把ꂷꌠꌩꏪꊿꌠꀍꑐ弄乱就ꊋ。",
+      "propuesta": "ꅽꊿꁥꊿꈀꐥꀍꑐꀒꇸꄻꇬꂾꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "ꂴꐯ个拿出ꎺꀉ可爱童年照ꌠꊿ所在队ꊋ。",
+      "propuesta": "ꎺꀉꀉꑳꄮꉜꌒꌠꁰꒌꇬꂾꉜꄻꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "ꂴꐯ个跟不在现场ꌠꊿ开启视频通话ꌠꊿ所在队ꊋ。",
+      "propuesta": "ꋋꅉꇬꀋꐥꌠꊿꌋꆀꄆꅇꌌꁰꒌꉜꄉꅇꉉꇬꂾꃅꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "恭喜提议玩这个ꌩꏪꌠ天才。ꅽꌩꏪꊿꁥ自动ꊋ这一轮。",
+      "propuesta": "ꈩꀜꋋꂷꃅꎭꄷꉉꌠꀑꁮꌠꊿꉜꌒ！ꅽꊿꁥꈩꀜꋋꈭꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "宠物总数最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꑌꃷꁨꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "左撇子最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꇀꃼꇇꌬꌠꊿꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "打火机最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꄔꄔꄎꌠꏦꌤꀉꑌꐥꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "ꌩꏪꊿ参与运动种类最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꎟꄜꑵꀉꑌꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "把《ꒆꑍ快乐》ꑵꉙ得最慢、最戏剧化ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "«ꒆꑍꉌꌒ» ꑵꉙꀉꇖꀉꑌꃅꌋꆀꌓꋗꃅꉙꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "最快按身高排好队伍ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꈯꄿꋴꑌꁮꃅꎆꄉꈀꌠꃅꐳꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "30ꇙ内写出最多华语歌手或组合的歌曲ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "30 s ꇬ Taylor Swift ꑵꉙꂓꀉꑌꁱꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "1ꃏ内写出歌词里有“夜晚”ꌠꑵ，写得最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "1 min ꇬ «ꌋ» ꅇꂷꐥꌠꑵꉙꂓꀉꑌꁱꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "能一起唱出最多首ꊿꊿ都会ꌠK歌副歌ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꋧꃅꐋꅥꊋꑌꈤꑵꉙꈀꐥꑵꀉꑌꉙꄎꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "能ꉙꄉ最多对方队员姓氏ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꉻꊿꁥꊿꊿꑫꀉꑌꉉꄎꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "全队手表和戒指合计最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꄮꉜꌠꇇꇬꅑꅍꌋꆀꇇꏸꇬꅑꅍꐯꏑꀉꑌꐥꌠꊿꁥꊋ"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "穿最贵衣服ꌠꌩꏪꊿ所在队ꊋ。",
+      "propuesta": "ꃢꈜꎆꀉꑌꌠꈚꌠꊿꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "ꂴꐯꌩꏪꊿꁥ按姓氏拼写字母顺序排好队伍就ꊋ。",
+      "propuesta": "ꊿꑫꌠꁱꂷꋴꑌꁮꃅꎆꄉꈀꌠꇬꂾꃅꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "ꋋꋐ之前玩过Wombo Comboꌠꊿ举手。举手最多ꌠꌩꏪꊿꁥꊋ。",
+      "propuesta": "ꀃꂰꂴꆽ Wombo Combo ꈩꀜꄧꀐꌠꊿꇇꐕ。ꇇꐕꀉꑌꌠꊿꁥꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "ꌩꏪꊿꁥꑍꂷ轮流创造性地骂对方，不能重复。最先想不出新花样ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꊿꁥꑍꁥꋴꑌꁮꃅꐊꏿꉉ，ꀱꄉꄡꉉ。ꇬꂾꅇꏀꌠꀋꉪꄎꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "轮流ꉙ取消外出计划ꌠ借口。最先重复或想不出新借口ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꋴꑌꁮꃅꌋꈊꃀꉈꏭꈩꀜꀋꁧꌠꎳꅉꉉ。ꇬꂾꎳꅉꀱꉉꀋꉬꆏꀋꉪꄎꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "接下来2轮，ꐋꀨ之间不能碰触。两名ꐋꀨ碰触时该队输掉当轮。",
+      "propuesta": "ꊁꆏꈩꀜꑍꈭꊿꁥꋍꁥꊿꐊꄉꀋꐛꀋꉆ。ꑍꂷꐊꐛꆏꋀꊇꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "ꈀꂷ最近刚分手？那个ꊿ所在队输掉本轮。",
+      "propuesta": "ꈀꄸꉂꌠꊿꌋꆀꊁꄉꎼꀐꌠꄮꀋꃅꌠꌋꆀꄹꀉꑌ？ꋌꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "ꈀꂷꃆꑍ早上闹钟最早？那个ꊿ所在队输掉本轮。",
+      "propuesta": "ꈀꄸꃆꑍꃅꄜꀀꄓꄻꌠꅇꌦꄮꇬꂾꄎ？ꋌꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "最后一个去ꉜꊰꅉꌠꌩꏪꊿ所在队输掉本轮。",
+      "propuesta": "ꅊꁧꒉꅉꌐꂫꁧꌠꈩꀜꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "人数较多ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ，以平衡优势。人数相同则平局。",
+      "propuesta": "ꊿꁥꋍꁥꊿꉻꊿꁥꑎꆹꀉꑌꐥꆏꈩꀜꋋꈭꈔ。ꊿꃷꁨꄯꌠꆏꑍꁥꊡꀋꊋ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "ꂷꌠꊿ一起拥抱！ꌩꏪ里发生ꌠ事就留在ꌩꏪ里。",
+      "propuesta": "ꊿꈀꐥꇇꐊꆽꉊ！ꈩꀜꇬꃅꐛꌠꌤꈩꀜꇬꐥ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "每个身上穿红色ꀋꂿꌠꊿ给自己队加1分。分数较少ꌠꌩꏪꊿꁥꈊꋋꂷꇬꀋꄿ。",
+      "propuesta": "ꃢꈜꅪꌠꈚꌠꊿꂱꑱꅽꊿꁥꌐꑌꋍꑌꇱ。ꌐꑌꀄꊭꀉꑌꌠꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "ꌩꏪꊿꁥꂷꂷ各派一ꊿ，把冰块紧紧握在手里直到融化。先松手ꌠꊿ所在队输掉本轮。",
+      "propuesta": "ꊿꁥꂱꑱꎃꊐꊿꋍꂷꌋꄉꒉꄃꐛꌠꋍꂦꇇꋇꄉꐯꑟꐥꄻ。ꇬꂾꇇꁉꌠꊿꊿꁥꈩꀜꋋꈭꈔ。"
+    },
+    {
+      "ruta": "ios/game_data_ii.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "最后一轮动物猜谜接力！各队为对方写下3种不同ꑌꊂ。ꌩꏪꊿꁥꑍꂷ轮流表演和猜，每队限时1ꃏ，猜对一个就换表演者。猜中最多的队赢得整场ꌩꏪ；平局就各写3种新动物再比。",
+      "propuesta": "ꈩꀜꌐꂫꈭꄮꇙꇙꎴꃅꄉꄤꌠꈩꀜ！ꊿꁥꂱꑱꉻꊿꁥꎆꃅꇙꇙꉻꉻꌠꌕꑵꂓꁱ。ꊿꁥꑍꁥꋴꑌꁮꃅꃅꄉꄤ，ꂱꑱ1 minꂷꐥ。ꋍꑵꄤꉬꄮꑌꎴꃅꌠꊿꏵꀠ。ꄤꉬꀉꑌꌠꊿꁥꈩꀜꊋ；ꄯꌠꆏꇙꇙꏀꌠꌕꑵꁱꄉꀱꄉꃅ。"
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
-    60
+    "yoNuncaFrases",
+    0
   ],
   "pendientesLinguisticos": {
     "descripcion": "El nuosu (ii_CN) presenta sustituciones de vocabulario incorrectas y mezcla sistemática de caracteres Han, inglés y silabario yi. La revisión de tramos incluye correcciones léxicas contrastadas con Ma/Walters (2008), CLDR y gramática, pero la redacción completa de muchas frases, en particular terminología sexual y tecnológica, aún no puede considerarse validada. Los índices siguientes son casos de codeswitching residual detectados en el tramo revisado; no son todos los posibles problemas de naturalidad.",
