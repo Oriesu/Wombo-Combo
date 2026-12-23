@@ -158,7 +158,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          49
+          99
         ]
       ]
     },
@@ -1256,12 +1256,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 40,
       "original": "Gyvybei palaikyti tau reikia baterijos: rinktumeisi 4 valandų bateriją ar neribotą bateriją, bet gyventum tik iki 50-ies?",
       "propuesta": "Gyvybei palaikyti tau reikia baterijos: rinktumeisi bateriją, kurios užtenka 4 valandoms, ar neišsenkančią bateriją, bet gyventum tik iki 50-ies?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Ar norėtumėte miegoti aštuonias valandas per dešimt minučių, bet pabusti šaukdamas „Aš esu skrudintuvas! be perstojo kitas trisdešimt minučių, ar niekada nereikia miegoti, o kasdien dvi valandas gulėti ramiai kaip manekenei?",
+      "propuesta": "Galėtum išsimiegoti už 8 valandas vos per 10 minučių, bet pabudęs dar pusvalandį rėktum „Aš skrudintuvas!“, ar tau niekada nereikėtų miegoti, bet kasdien 2 valandas turėtum būti nejudrus kaip manekenas?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Galimybė tapti nematomu, kai tik nori, bet tavo drabužiai vis tiek matomi, ar gali vaikščioti per sienas, bet tai darant skambėti aliarmu?",
+      "propuesta": "Galėtum tapti nematomas kada nori, bet tavo drabužiai liktų matomi, ar galėtum eiti kiaurai sienas, bet kaskart suveiktų signalizacija?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Kartą per dieną grįžti į laiką penkias minutes atgal, bet kitas 24 valandas persekioti viščiuką, ar sugebėti sustabdyti laiką penkias minutes per dieną, bet tai darydami likti visiškai be plaukų?",
+      "propuesta": "Kartą per dieną galėtum atsukti laiką 5 minutėmis, bet kitas 24 valandas tave persekiotų višta, ar galėtum kasdien 5 minutėms sustabdyti laiką, bet kaskart tai padaręs netektum visų kūno plaukų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Mokėti skristi, bet tik vaikščiojančio žmogaus greičiu, ar sugebėti teleportuotis, bet visada pasirodyti apsirengusiu kaip višta?",
+      "propuesta": "Galėtum skristi, bet tik einančio žmogaus greičiu, ar teleportuotis, bet visada pasirodytum apsirengęs vištos kostiumu?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Kad kiekvieną kartą įėjus į kambarį groja cirko muzika ar kaskart išėjus, visi susirinkusieji ploja su palengvėjimu?",
+      "propuesta": "Kaskart tau įėjus į kambarį grotų cirko muzika ar kaskart tau išėjus visi susirinkusieji iš palengvėjimo plotų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Kaskart Lietuvos futbolo rinktinei įmušus įvartį artimiausias žmogus tau stipriai trenktų ar gyventum pasaulyje, kuriame Messi gimė Brazilijoje ir Brazilija laimėjo 2010 m. pasaulio čempionatą?",
+      "propuesta": "Kaskart Lietuvos futbolo rinktinei įmušus įvartį arčiausiai esantis žmogus tau skaudžiai trenktų ar gyventum pasaulyje, kuriame Messi gimė Brazilijoje ir Brazilija laimėjo 2022 m. pasaulio čempionatą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Kitas šalies prezidentas būtų religinis ekstremistas ar Lietuvos futbolo rinktinė daugiau niekada nepatektų į pasaulio čempionatą?",
+      "propuesta": "Kitas šalies prezidentas būtų religinis ekstremistas ar Lietuvos futbolo rinktinė niekada nepatektų į pasaulio čempionatą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 67,
+      "original": "Visi manytų, kad esi kvailas, ar visi manytų, kad lovoje esi tragedija?",
+      "propuesta": "Pasklistų gandas, kad esi kvailas, ar gandas, kad blogai dulkiniesi?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Visada pasirinktum lėčiausią eilę ar kaskart prispyrus į tualetą jis būtų užimtas?",
+      "propuesta": "Visada pasirinktum lėčiausią eismo juostą ar eilę ar kaskart prispyrus į tualetą jis būtų užimtas?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Ant tavęs kas nors nusišlapintų ar apsivemtų?",
+      "propuesta": "Kas nors apmyžtų tave ar privemtų ant tavęs?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 73,
+      "original": "Kasdien po darbo partneris pasodintų tave valandos skundų sąrašui ar kiekvienas oralinis seksas būtų toks blogas, kad skaudėtų?",
+      "propuesta": "Kasdien grįžus iš darbo partneris pasodintų tave klausytis priekaištų ar kaskart tau darytų oralinį seksą taip prastai, kad skaudėtų?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Ar visi maži vaikai rodo į tave ir pradeda verkti arba kad visi vyresni žmonės tave laiko asmeniu, kuris jiems skolingas?",
+      "propuesta": "Visi maži vaikai, tave pamatę, rodytų į tave pirštu ir pradėtų verkti ar visi vyresni žmonės painiotų tave su žmogumi, kuris jiems skolingas?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 76,
+      "original": "Visi tavo „WhatsApp“ kontaktai gautų pranešimą kaskart, kai tuštiniesi, ar kaskart, kai užsiimi seksu?",
+      "propuesta": "Visi tavo „WhatsApp“ kontaktai gautų pranešimą kaskart, kai šiki, ar kaskart, kai dulkiniesi?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Partneris visur viešai vadintų tave „mano meilės vabaliuku“ ar turėtų tavo vudu lėlę ir naudotų per kiekvieną ginčą?",
+      "propuesta": "Partneris prie visų nuolat vadintų tave „mano meilyte“ ar turėtų tavo vudu lėlę ir naudotų ją, kai susipykstate?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Ar norėtumėte, kad jūsų šešėlis bandytų jus nužudyti tris kartus per dieną, ar pats patirtumėte sėklidžių sukimąsi?",
+      "propuesta": "Tavo šešėlis bandytų tave nužudyti 3 kartus per dieną ar patirtum sėklidės užsisukimą?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "Vienas iš uošvių tavęs nekęstų visa širdimi ar būtų beprotiškai tavimi susižavėjęs ir akivaizdžiai tai rodytų?",
+      "propuesta": "Vienas iš uošvių tavęs nekęstų visa širdimi ar jaustų tau akivaizdžią fizinę trauką?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 94,
+      "original": "Susitikinėtum su ne itin patraukliu kaimynu, kuris prausiasi ir turi automobilį, ar važiuotum dviem autobusais, metro ir traukiniu pas savo gyvenimo meilę?",
+      "propuesta": "Susitikinėtum su ne itin patraukliu kaimynu, kuris prausiasi ir turi automobilį, ar turėtum persėsti į kelis autobusus ir traukinį, kad pamatytum savo gyvenimo meilę?"
+    },
+    {
+      "ruta": "ios/game_data_lt.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "Būtum malonaus milijonieriaus tarnas ar visiško šikniaus partneris?",
+      "propuesta": "Būtum geros širdies milijonieriaus vergas ar visiško šikniaus partneris?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    50
+    100
   ]
 }
 <!-- AUDIT-END -->
