@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          125
+          251
         ]
       ]
     },
@@ -1807,12 +1807,61 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 122,
       "original": "Manda una richiesta di follow a un profilo Instagram privato scelto dagli altri. Se ti accetta prima della fine della partita, scegli qualcuno che faccia un'imitazione",
       "propuesta": "Manda una richiesta per seguire un profilo privato su Instagram scelto dagli altri. Se ti accetta prima della fine della partita, scegli qualcuno che faccia un'imitazione"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "Urla 'GRANATA!' quando vuoi prima che tocchi di nuovo a te. L'ultimo che si copre la testa perde",
+      "propuesta": "Urla 'GRANATA!' quando vuoi prima che tocchi di nuovo a te. L'ultimo che si copre la testa perde."
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Fai una sfida freestyle con ----",
+      "propuesta": "Sfida ---- a una gara di rap improvvisato"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Fatti una foto facendo il doppio mento e mandala alla persona che ti piace",
+      "propuesta": "Fatti una foto mettendo in mostra il doppio mento e mandala alla persona che ti piace"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Guarda ---- negli occhi e dite a turno le vostre migliori frasi da reggaeton. Il primo che ride o resta senza idee perde",
+      "propuesta": "Guarda ---- negli occhi e dite a turno i vostri migliori versi di reggaeton. Il primo che ride o resta senza idee perde"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Balla il reggaeton in modo provocante con il giocatore alla tua destra",
+      "propuesta": "Balla il reggaeton strusciandoti contro il giocatore alla tua destra"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 204,
+      "original": "Tieni il culo in fuori per 30 secondi mentre il gruppo vota se hai davvero un bel culo",
+      "propuesta": "Tieni il culo in fuori per 30 secondi mentre il gruppo vota per decidere se hai davvero un bel culo"
+    },
+    {
+      "ruta": "ios/game_data_it.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Finisci ogni frase con 'cazzo' per un turno",
+      "propuesta": "Finisci ogni frase con 'fra' per un turno"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    126
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
