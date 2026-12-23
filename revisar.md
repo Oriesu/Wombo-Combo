@@ -113,6 +113,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -1125,12 +1131,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "Kamu menumpahkan secangkir minuman mendidih. Mending kena laptop baru atau alat kelamin?",
       "propuesta": "Kamu menumpahkan secangkir teh mendidih. Mending kena laptop baru atau alat kelamin?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Siapa yang paling sering kamu stalk online?",
+      "propuesta": "Siapa yang paling sering kamu kepoin diam-diam di media sosial?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "Pernah threesome?",
+      "propuesta": "Pernah seks bertiga?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Pernah hook up dengan beberapa orang dalam satu malam?",
+      "propuesta": "Pernah bermesraan dengan beberapa orang dalam satu malam?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Sudah hook up dengan berapa orang?",
+      "propuesta": "Sudah bermesraan dengan berapa orang?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Berapa kali Anda paling sering melakukan masturbasi dalam sehari?",
+      "propuesta": "Rekor paling banyak kamu masturbasi berapa kali dalam sehari?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Hal paling buruk yang kamu lakukan waktu kecil apa?",
+      "propuesta": "Hal paling nakal yang kamu lakukan waktu kecil apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "Cocktail favoritmu apa?",
+      "propuesta": "Koktail favoritmu apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "Guilty pleasure rahasiamu apa?",
+      "propuesta": "Apa kesenangan rahasia yang bikin kamu malu mengakuinya?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "Kapan terakhir kali Anda melakukan masturbasi?",
+      "propuesta": "Kapan terakhir kali kamu masturbasi?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "Butuh berapa gelas sampai kamu mau French kiss ----?",
+      "propuesta": "Butuh berapa gelas sampai kamu mau ciuman pakai lidah sama ----?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "Grup akan kasih satu pertanyaan. Jawab sepenuhnya dan jujur",
+      "propuesta": "Grup akan kasih satu pertanyaan. Jawab dengan sejujur-jujurnya"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "Mau threesome dengan dua orang di sini?",
+      "propuesta": "Mau seks bertiga dengan dua orang di sini?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "Pernah mencium orang dengan gender yang sama?",
+      "propuesta": "Pernah mencium orang yang berjenis kelamin sama denganmu?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "Pernah beli sex toy? Apa?",
+      "propuesta": "Pernah beli mainan seks? Apa?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "Pernah ikut orgy? Kalau belum, mau?",
+      "propuesta": "Pernah ikut pesta seks? Kalau belum, mau?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "Pernah kencan dengan orang yang dikenal online?",
+      "propuesta": "Pernah kencan dengan orang yang dikenal lewat internet?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "Pernah phone sex? Kalau iya, ceritakan.",
+      "propuesta": "Pernah melakukan seks lewat telepon? Kalau iya, ceritakan."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "Pernah seks dengan orang dengan gender yang sama?",
+      "propuesta": "Pernah seks dengan orang yang berjenis kelamin sama denganmu?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
