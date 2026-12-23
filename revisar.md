@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -420,12 +420,145 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 199,
       "original": "Kasih 3 alasan nggak upload foto bareng pasangan di media sosial",
       "propuesta": "Kasih 3 alasan nggak mengunggah foto bareng pasangan di media sosial"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "Kasih 3 alasan memakai mode incognito di HP",
+      "propuesta": "Kasih 3 alasan memakai mode penjelajahan pribadi di HP"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Kasih 3 alasan ikut reality show bareng pasangan",
+      "propuesta": "Kasih 3 alasan ikut acara realitas bareng pasangan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Kasih 3 alasan ikut reality show sambil pura-pura jomblo",
+      "propuesta": "Kasih 3 alasan ikut acara realitas sambil pura-pura jomblo"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Kasih 3 alasan buat seks sama Bapa dan Anak (tapi bukan Roh Kudus)",
+      "propuesta": "Kasih 3 alasan buat seks sama ayah dan anaknya"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Kasih 3 alasan mulai chat lagi dengan mantan",
+      "propuesta": "Kasih 3 alasan mulai ngobrol lagi dengan mantan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Sebut 3 reaksi kalau pasangan memberimu strap-on",
+      "propuesta": "Sebut 3 reaksi kalau pasangan memberimu penis tiruan yang bisa dikenakan dengan tali pengikat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "Kasih 3 alasan yang benar-benar bikin kamu mau ke gym",
+      "propuesta": "Kasih 3 alasan yang benar-benar bikin kamu mau ke pusat kebugaran"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Sebut 3 hal yang lebih nyata daripada reality show",
+      "propuesta": "Sebut 3 hal yang lebih asli daripada payudara palsu di acara cari jodoh"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "Sebut 3 makanan yang kamu cari setelah semalaman party",
+      "propuesta": "Sebut 3 makanan yang kamu cari setelah pesta seru"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Sebut 3 hal yang kamu lakukan saat horny",
+      "propuesta": "Sebut 3 hal yang kamu lakukan saat lagi terangsang"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 241,
+      "original": "Sebut 3 hal yang nggak akan kamu bilang ke keluarga pasangan",
+      "propuesta": "Sebut 3 hal yang nggak akan kamu bilang ke ibu mertua"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 243,
+      "original": "Sebut 3 hal yang lebih dipahami orang lokal daripada turis",
+      "propuesta": "Sebut 3 hal yang dilakukan orang Indonesia timur lebih baik daripada orang Indonesia barat"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "Sebut 3 hal yang bisa terjadi saat anal",
+      "propuesta": "Sebut 3 hal yang bisa terjadi saat seks anal"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Sebut 3 alasan kalau tertangkap berkendara tanpa SIM",
+      "propuesta": "Sebut 3 alasan kalau ketahuan naik kereta tanpa tiket"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Sebut 3 nama yang terdengar banget kayak anak party",
+      "propuesta": "Sebut 3 nama yang terdengar banget kayak anak tukang pesta"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Sebut 3 alasan nggak memasang foto pasangan dan anak sebagai wallpaper HP",
+      "propuesta": "Sebut 3 alasan nggak memasang foto pasangan dan anak sebagai gambar latar HP"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 285,
+      "original": "Sebut 3 tanda orang yang lagi chat sama kamu ingin seks",
+      "propuesta": "Sebut 3 tanda orang yang lagi ngobrol sama kamu ingin seks"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Sebut 3 cara menyelundupkan alkohol ke party tanpa ketahuan",
+      "propuesta": "Sebut 3 cara menyelundupkan alkohol ke pesta tanpa ketahuan"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Sebut 3 benda terbesar yang pernah kamu masukkan ke mulut",
+      "propuesta": "Sebut 3 benda terbesar yang pernah kamu makan"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
