@@ -142,7 +142,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          249
+          299
         ]
       ]
     },
@@ -925,12 +925,138 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 243,
       "original": "Loba makambo 3 oyo bato ya sud basalaka malamu koleka bato ya nord",
       "propuesta": "Loba makambo 3 oyo bato ya sudi basalaka malamu koleka bato ya nɔrdi"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Loba destinations ya études 3 oyo okanisi okozala na ba rapports sexuels mingi",
+      "propuesta": "Loba bisika 3 oyo okoki kokende na échange ya bayekoli mpe oyebi ete okosiba mingi kuna"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 256,
+      "original": "Loba ba excuses 3 oyo osalelaka soki bakangi yo na transport sans ticket",
+      "propuesta": "Loba ba excuses 3 oyo osalelaka soki bakangi yo na engbunduka kozanga ticket"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 258,
+      "original": "Loba ndenge 3 ya kokima facture sans kofuta",
+      "propuesta": "Loba ndenge 3 ya kobima na restaurant kozanga kofuta facture"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 259,
+      "original": "Loba ndenge 3 ya kosukola tache ya sperme",
+      "propuesta": "Loba ndenge 3 ya kolongola litɔnɔ ya momboto"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 260,
+      "original": "Loba bafraze 3 oyo nkoko na yo alobaka na yo mbala nyonso",
+      "propuesta": "Loba bafraze 3 oyo nkoko na yo ya mwasi alobaka na yo mbala nyonso"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 262,
+      "original": "Loba bafinga 3 na monoko mosusu",
+      "propuesta": "Loba maloba 3 ya kofinga na monoko mosusu"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 266,
+      "original": "Loba ndenge 3 ya koyebisa meilleur ami na yo ete olingi kosiba na ye",
+      "propuesta": "Loba ndenge 3 ya koyebisa moninga na yo ya motema ete olingi kosiba na ye"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 267,
+      "original": "Loba ndenge 3 ya kozongisa mabe soki partenaire na yo asali infidélité",
+      "propuesta": "Loba ndenge 3 ya kozongisa mabe soki partenaire na yo akosi yo na moto mosusu"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "Loba biloko ya mokolo na mokolo 3 oyo epesaka yo posa",
+      "propuesta": "Loba biloko 3 ya mokolo na mokolo oyo epesaka yo posa ya kosiba"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Loba mikakatano 3 ya kozala na relation na moto oyo alingaka sexe mingi mpenza",
+      "propuesta": "Loba mikakatano 3 ya kozala na bolingo na moto oyo akoki kotika sexe te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 277,
+      "original": "Loba misala 3 oyo epesaka yo ba fantasmes",
+      "propuesta": "Loba misala 3 oyo epesaka yo fantasmes sexuels"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "Loba bantina 3 ya kotia te partenaire mpe bana na fond d'écran ya téléphone",
+      "propuesta": "Loba bantina 3 ya kotia foto ya partenaire mpe bana na yo te na fond d'écran ya téléphone"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 281,
+      "original": "Loba bantina 3 ya ko présenter partenaire na yo epai ya baninga na yo te",
+      "propuesta": "Loba bantina 3 ya kolakisa partenaire na yo epai ya baninga na yo te"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 286,
+      "original": "Loba situations 3 oyo ezali malamu komikómisa lokola olali",
+      "propuesta": "Loba makambo 3 oyo eleki malamu kosala lokola olali"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 290,
+      "original": "Loba ba avantages 3 ya komasturber na se ya douche",
+      "propuesta": "Loba matomba 3 ya komasturber na se ya douche"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 291,
+      "original": "Loba ba avantages 3 ya kozala na zolo monene",
+      "propuesta": "Loba matomba 3 ya kozala na zolo monene mpenza"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 292,
+      "original": "Loba ba avantages 3 ya relation à distance",
+      "propuesta": "Loba matomba 3 ya kozala na bolingo na moto oyo azali mosika"
+    },
+    {
+      "ruta": "ios/game_data_ln.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Kanisa makambo 3 oyo ekoki kosalema nsima ya mobu 1 sans sexe",
+      "propuesta": "Kanisa makambo 3 oyo ekoki kosalema nsima ya mobu 1 kozanga kosiba"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    250
+    300
   ]
 }
 <!-- AUDIT-END -->
