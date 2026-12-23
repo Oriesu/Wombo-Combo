@@ -138,7 +138,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -445,12 +445,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 173,
       "original": "Атаң менен стрип-клубга баруунун 3 артыкчылыгын ата",
       "propuesta": "Атаң менен сойкуканага баруунун 3 артыкчылыгын ата"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 182,
+      "original": "3 түрдүү улант: «Бир күнү ибадатканага бардым, анткени...»",
+      "propuesta": "3 түрдүү улант: «Бир күнү мечитке бардым, ... үчүн»"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 186,
+      "original": "Эки шарды бир убакта оозго батырууга 3 кеңеш бер",
+      "propuesta": "Эки энди бир убакта оозго батырууга 3 кеңеш бер"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 196,
+      "original": "Жылаңач сүрөт жөнөткөнгө 3 себеп айт",
+      "propuesta": "Өзүңдүн жылаңач сүрөтүңдү жөнөткөнгө 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "Досуңдун экси менен дейтке барганга 3 себеп айт",
+      "propuesta": "Досуңдун мурунку сүйүктүүсү менен жолукканга 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Өнөктөшүң менен reality show'го катышканга 3 себеп айт",
+      "propuesta": "Өнөктөшүң менен реалити-шоуго катышканга 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Reality show'го өзүңдү бойдок деп көрсөтүп катышканга 3 себеп айт",
+      "propuesta": "Реалити-шоуго өзүңдү бойдок деп көрсөтүп катышканга 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Атасы менен да, баласы менен да жатканыңдын 3 себебин айт — бирок Ыйык Рух менен эмес",
+      "propuesta": "Атасы менен да, баласы менен да жатканыңа 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "Эксиң менен кайра сүйлөшө баштаганга 3 себеп айт",
+      "propuesta": "Мурунку сүйүктүүң менен кайра сүйлөшө баштаганга 3 себеп айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Өнөктөшүң сага strap-on бергенде кыла турган 3 реакцияны айт",
+      "propuesta": "Өнөктөшүң сага белге тагылчу жасалма пенис (страпон) бергенде кыла турган 3 реакцияны айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Reality TVдеги эмчектерден да чыныгы 3 нерсени айт",
+      "propuesta": "Реалити-шоудогу эмчектерден да чыныгы 3 нерсени айт"
+    },
+    {
+      "ruta": "ios/game_data_ky.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "Козуп турганда кылган 3 нерсеңди айт",
+      "propuesta": "Сексуалдык жактан козуп турганда кылган 3 нерсеңди айт"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
