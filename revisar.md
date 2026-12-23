@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          219
+          299
         ]
       ]
     },
@@ -490,12 +490,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 218,
       "original": "Տուր 3 պատճառ՝ լողափում դա չանելու համար",
       "propuesta": "Տուր 3 պատճառ՝ լողափում սեքս չանելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "Տուր 3 պատճառ՝ զուգընկերոջդ հետ ռեալիթի շոու գնալու համար",
+      "propuesta": "Տուր 3 պատճառ՝ զուգընկերոջդ հետ իրական կյանքի հեռուստաշոուի մասնակցելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "Տուր 3 պատճառ՝ ռեալիթի շոուին որպես «ազատ» ներկայանալու համար",
+      "propuesta": "Տուր 3 պատճառ՝ իրական կյանքի հեռուստաշոուին իբր առանց զուգընկերոջ ներկայանալու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Ասա 3 արձագանք, երբ զուգընկերդ քեզ ստրապոն է նվիրում",
+      "propuesta": "Ասա 3 արձագանք, երբ զուգընկերդ քեզ ամրագոտիով արհեստական առնանդամ է նվիրում"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 229,
+      "original": "Ասա հարուստների 3 հոբբի",
+      "propuesta": "Ասա հարուստների 3 նախասիրություն"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "Ասա միայնակ մարդու համար պարտադիր 3 հավելված",
+      "propuesta": "Ասա առանց զուգընկերոջ ապրող մարդու համար պարտադիր 3 հավելված"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Ասա 3 բան, որ ռեալիթի շոուների «բնական» տեսքից էլ իրական են",
+      "propuesta": "Ասա 3 բան, որոնք ավելի իրական են, քան ծանոթությունների հեռուստաշոուներում արհեստական կրծքերը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 236,
+      "original": "Ասա 3 բան, որ սոցցանցային թրենդից էլ քիչ է տևում",
+      "propuesta": "Ասա 3 բան, որոնք ավելի քիչ են տևում, քան հայտնիների ամուսնությունը"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "Ասա 3 բան, որ ռոբոտը զուգընկերոջդից ավելի լավ կանի",
+      "propuesta": "Ասա 3 բան, որ ռոբոտը զուգընկերոջիցդ ավելի լավ կանի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 268,
+      "original": "Ասա պահպանակի 3 բրենդ",
+      "propuesta": "Ասա պահպանակի 3 ապրանքանիշ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 275,
+      "original": "Ասա 3 հարց, որ կտայիր սեքսոլոգին",
+      "propuesta": "Ասա 3 հարց, որ կտայիր սեռաբանի"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Ասա նիմֆոմանի հետ հանդիպելու 3 խնդիր",
+      "propuesta": "Ասա սեքսից կախվածություն ունեցող մարդու հետ հանդիպելու 3 խնդիր"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 278,
+      "original": "Ասա մեկի ոտքի եղունգները կրծելու 3 պատճառ",
+      "propuesta": "Ասա մեկի ոտքի եղունգներն ուտելու 3 պատճառ"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 279,
+      "original": "Ասա 3 պատճառ՝ ընկերներիդ զուգընկերոջդից վեր դասելու համար",
+      "propuesta": "Ասա 3 պատճառ՝ ընկերներիդ զուգընկերոջիցդ վեր դասելու համար"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "Ասա քեֆի մեջ ալկոհոլ գաղտնի մտցնելու 3 ձև",
+      "propuesta": "Ասա խնջույք ալկոհոլ գաղտնի մտցնելու 3 ձև"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Ասա կամ ցույց տուր 3 դիրք, որ կուզեիր փորձել",
+      "propuesta": "Ասա կամ ցույց տուր 3 սեքսի դիրք, որ կուզեիր փորձել"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 298,
+      "original": "Պատկերացրու 3 բան, որ կարող է պատահել մեկ տարվա սեքսուալ ժուժկալությունից հետո",
+      "propuesta": "Պատկերացրու 3 բան, որ կարող է պատահել մեկ տարի առանց սեքսի մնալուց հետո"
+    },
+    {
+      "ruta": "ios/game_data_hy.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Պատկերացրու 3 բացատրություն, եթե քեզ բռնեն՝ պենիսդ մուրաբայի բանկայի մեջ",
+      "propuesta": "Պատկերացրու 3 բացատրություն, եթե քեզ բռնեն՝ առնանդամդ մուրաբայի տարայի մեջ մտցրած"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    220
+    300
   ]
 }
 <!-- AUDIT-END -->
