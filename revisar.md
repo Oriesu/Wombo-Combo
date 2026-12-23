@@ -69,7 +69,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Español de España — game_data_es_ES.json (referencia inmutable)
 
-- `rules[32]` non_ios: la frase final «Si la partida acaba se pueden vengar» omite la condición (si no se ha hecho el reto ajeno obligatorio) y quién puede vengarse. Aclarar la consecuencia en la fuente cuando se autorice su edición.
 - `verdades[21,101]` iOS y [21,103] non_ios: dos preguntas casi idénticas sobre la edad del primer beso; en non_ios la segunda sí añade una penalización. En iOS [27,39] también se repite la pregunta sobre el récord de masturbaciones en un día. Confirmar si las repeticiones son intencionales.
 
 ## Fon — game_data_fon.json
