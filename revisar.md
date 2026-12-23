@@ -136,6 +136,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          179
+        ]
       ]
     },
     "non_ios": {}
@@ -1540,12 +1546,180 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 107,
       "original": "Hver hefur stillt vekjaraklukkuna fyrst á morgun? Lið viðkomandi tapar umferðinni.",
       "propuesta": "Hver er með vekjaraklukkuna stillta á elsta tímann á morgun? Lið viðkomandi tapar umferðinni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "Ég hef aldrei endað á lögreglustöð eftir djamm.",
+      "propuesta": "Ég hef aldrei endað á lögreglustöð."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 20,
+      "original": "Ég hef aldrei veðjað peningum á leik.",
+      "propuesta": "Ég hef aldrei veðjað peningum."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 23,
+      "original": "Ég hef aldrei þóst hlusta þegar ég var í raun alls ekki að hlusta.",
+      "propuesta": "Ég hef aldrei kinkað kolli án þess að hlusta á það sem viðmælandinn sagði."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 26,
+      "original": "Ég hef aldrei aukið leturstærð eða spássíur til að verkið virðist lengur.",
+      "propuesta": "Ég hef aldrei aukið leturstærð eða spássíur til þess að verkefni virtist lengra."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Ég hef aldrei drukkið fleiri en 5 sterka drykki á einu kvöldi.",
+      "propuesta": "Ég hef aldrei drukkið fleiri en 5 kokteila á einu kvöldi."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Ég hef aldrei breytt prófílmyndinni minni og búist við því að einhver sérstakur sjái hana.",
+      "propuesta": "Ég hef aldrei breytt prófílmyndinni minni í von um að ákveðin manneskja sæi hana."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "Ég hef aldrei afboðað plön með vinum til að eiga möguleika á kynlífi.",
+      "propuesta": "Ég hef aldrei hætt við áform með vinum til að stunda kynlíf með einhverjum."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "Ég hef aldrei skemmt opinberar eða annarra eigur viljandi.",
+      "propuesta": "Ég hef aldrei framið skemmdarverk."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 62,
+      "original": "Ég hef aldrei borið typpið mitt eða brjóstin saman við vini.",
+      "propuesta": "Ég hef aldrei borið typpið mitt eða brjóstin saman við typpi eða brjóst vina minna."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "Ég hef aldrei svindlað á prófi og samt fengið verri einkunn en manneskjan sem ég fékk að afrita hjá.",
+      "propuesta": "Ég hef aldrei svindlað á prófi og samt fengið verri einkunn en manneskjan sem ég skrifaði upp eftir."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Ég hef aldrei óvart lækað gamla mynd þegar ég var að stalk-a prófíl.",
+      "propuesta": "Ég hef aldrei óvart sett læk við gamla mynd þegar ég var að njósna um einhvern á samfélagsmiðlum."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Ég hef aldrei keyrt marga hringi til að finna bílastæði bara til að sleppa við að borga 300 kr.",
+      "propuesta": "Ég hef aldrei keyrt marga hringi í leit að ókeypis bílastæði bara til að sleppa við að borga 250 kr."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Ég hef aldrei skuldað minna en 300 kr. og vonað í laumi að hinn aðilinn gleymdi því.",
+      "propuesta": "Ég hef aldrei skuldað minna en 250 kr. og vonað í laumi að hinn aðilinn gleymdi skuldinni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Ég hef aldrei varið ColaCao eða Nesquik af meiri ákafa en hægt var að réttlæta.",
+      "propuesta": "Ég hef aldrei varið Nesquik eða Swiss Miss fram yfir hitt af meiri ákafa en nokkur ætti að gera."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Ég hef aldrei varið spænska kartöflueggjaköku með eða án lauks eins og um þjóðaröryggi væri að ræða.",
+      "propuesta": "Ég hef aldrei varið eina tiltekna aðferð við að elda hefðbundinn íslenskan rétt eins og um þjóðaröryggi væri að ræða."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 104,
+      "original": "Ég hef aldrei skilað kveðju sem var ekki beint til mín.",
+      "propuesta": "Ég hef aldrei veifað eða svarað kveðju sem var í raun ekki beint til mín."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 109,
+      "original": "Ég hef aldrei sagt að mér líki ekki jólin og þá hef ég tekið hátíðirnar nokkuð alvarlega.",
+      "propuesta": "Ég hef aldrei sagt að mér líki ekki jólin og svo tekið hátíðirnar mjög alvarlega."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 116,
+      "original": "Ég hef aldrei sagt „ekki það að ég sé að gagnrýna“ þegar það var alveg ljóst að ég var einmitt að fara að gagnrýna.",
+      "propuesta": "Ég hef aldrei sagt „ekki það að ég sé að dæma neinn, en…“ rétt áður en ég dæmdi einhvern."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 130,
+      "original": "Ég hef aldrei velt því fyrir mér hvort einhver hér laðist í raun að öðru kyni en viðkomandi segist gera.",
+      "propuesta": "Ég hef aldrei efast um kynhneigð einhvers hér."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Ég hef aldrei sent farsímaflutning með hugtaki sem gæti nýst sem réttargögn.",
+      "propuesta": "Ég hef aldrei millifært í símanum með skýringu á greiðslunni sem gæti nýst sem sönnunargagn fyrir dómi."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 158,
+      "original": "Ég hef aldrei deitað manneskju með kynlífsfíkn.",
+      "propuesta": "Ég hef aldrei verið í sambandi við manneskju með kynlífsfíkn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Ég hef aldrei lent í vinasvæðinu.",
+      "propuesta": "Ég hef aldrei lent í því að manneskja sem ég fílaði vildi bara vera vinur minn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 162,
+      "original": "Ég hef aldrei ýkt sögu fyrr en hún var tæknilega skáldskapur.",
+      "propuesta": "Ég hef aldrei ýkt sögu þar til hún varð nánast skáldskapur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "Ég hef aldrei feikað fullnægingu.",
+      "propuesta": "Ég hef aldrei gert mér upp fullnægingu."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    180
   ]
 }
 <!-- AUDIT-END -->
