@@ -123,13 +123,13 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "impostorComunes": [
         [
           0,
-          229
+          299
         ]
       ],
       "impostorSimilares": [
         [
           0,
-          229
+          299
         ]
       ]
     },
@@ -13792,12 +13792,992 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 229,
       "original": "ཁོང་གི་ཆུ་སྣོད",
       "propuesta": "ཁྲོམ་ལམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "ཁོ་གི་ཆུ་སྣོད",
+      "propuesta": "ཉེན་རྟོག་པ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "ཨ་ནི་ཆུ་སྣོད་འདི",
+      "propuesta": "སྤང་ཐང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "ངའི་མེ་ཏོག་སྣོད",
+      "propuesta": "སློབ་དཔོན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "ང་བཅས་ཀྱི་མེ་ཏོག་སྣོད",
+      "propuesta": "སྒོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "ཁོ་གི་མེ་ཏོག་སྣོད",
+      "propuesta": "གྲུ་འབབ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "ཨ་ནི་མེ་ཏོག་སྣོད་འདི",
+      "propuesta": "ཀི་ཤིག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "ངའི་ཁྲུ་མ",
+      "propuesta": "ཚིཝ་ར་རྡུགས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "ང་བཅས་ཀྱི་ཁྲུ་མ",
+      "propuesta": "ལག་གདུབ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "ཁོ་གི་ཁྲུ་མ",
+      "propuesta": "དར་ཚི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "ཨ་ནི་ཁྲུ་མ་འདི",
+      "propuesta": "རྩ་བ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "ངའི་ཆུ་སྦུག",
+      "propuesta": "གློག་རིག་ལག་རྟ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "ང་བཅས་ཀྱི་ཆུ་སྦུག",
+      "propuesta": "སློབ་གྲྭའི་བམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "ཁོ་གི་ཆུ་སྦུག",
+      "propuesta": "ཐིག་ཤིང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "ཨ་ནི་ཆུ་སྦུག་འདི",
+      "propuesta": "ཆུ་ཚོད་འཁོར་ལོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "ངའི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "ཟ་ཁང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "ང་བཅས་ཀྱི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "འདྲ་རིས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "ཁོ་གི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "མི་དབང་རྒྱལཔོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "ཨ་ནི་ཆུ་འདྲེན་ཆས་འདི",
+      "propuesta": "གཙང་ཆུ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "ངའི་ཆུ་རྐང་མ",
+      "propuesta": "སི་སི་ཤིང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "ང་བཅས་ཀྱི་ཆུ་རྐང་མ",
+      "propuesta": "འཕྲུལ་ཆས་མི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "ཁོ་གི་ཆུ་རྐང་མ",
+      "propuesta": "སེ་བའི་མེ་ཏོག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ཨ་ནི་ཆུ་རྐང་མ་འདི",
+      "propuesta": "ཚོན་སྨྱུག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "ངའི་གྲུམ",
+      "propuesta": "དྲ་ལམ་བསྒྱུར་ཆས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "ང་བཅས་ཀྱི་གྲུམ",
+      "propuesta": "རག་བི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "ཁོ་གི་གྲུམ",
+      "propuesta": "གདན་ཁེབས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "ཨ་ནི་གྲུམ་འདི",
+      "propuesta": "ཤ་རྒྱུན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "ངའི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "སེལ་མོན་ཉ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "ང་བཅས་ཀྱི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "སཱར་ཌིན་ཉ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "ཁོ་གི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "བརྔོ་སྣོད"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "ཨ་ནི་འཐུང་ཆུའི་ཆུ་དམ་འདི",
+      "propuesta": "ས་བོན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "ངའི་གློག་བཙུག་ས",
+      "propuesta": "འབོལ་ཁྲི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "ང་བཅས་ཀྱི་གློག་བཙུག་ས",
+      "propuesta": "ཞྭམོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "ཁོ་གི་གློག་བཙུག་ས",
+      "propuesta": "ཁུ་བ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "ཨ་ནི་གློག་བཙུག་ས་འདི",
+      "propuesta": "མཚོ་འོག་གྲུ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "ངའི་མལ་གཟན",
+      "propuesta": "ནུས་པ་ངོ་མཚར་ཅན་གྱི་དཔའ་བོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "ང་བཅས་ཀྱི་མལ་གཟན",
+      "propuesta": "རྦ་རླབས་གུ་པང་ལེབ་རྩེད"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "ཁོ་གི་མལ་གཟན",
+      "propuesta": "ཉ་ཤ་དང་འབྲས་སུ་ཤི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "ཨ་ནི་མལ་གཟན་འདི",
+      "propuesta": "ཨུབ་སྟེགས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "ངའི་ཕོ་ཁེབས",
+      "propuesta": "བག་ལེབ་བལྟབས་པའི་ཊ་ཀོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "ང་བཅས་ཀྱི་ཕོ་ཁེབས",
+      "propuesta": "མངར་ཁུར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "ཁོ་གི་ཕོ་ཁེབས",
+      "propuesta": "གླ་འཁོར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "ཨ་ནི་ཕོ་ཁེབས་འདི",
+      "propuesta": "ཐག་འཁོར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "ངའི་སྔས་འབོལ",
+      "propuesta": "གོ་ལ་སྐམ་སའི་ཐགཔ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "ང་བཅས་ཀྱི་སྔས་འབོལ",
+      "propuesta": "ཐང་རིལ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "ཁོ་གི་སྔས་འབོལ",
+      "propuesta": "ཚ་དྲོད་མི་ཊར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "ཨ་ནི་སྔས་འབོལ་འདི",
+      "propuesta": "གཏེར་མཛོད"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "ངའི་ཐོག་པང",
+      "propuesta": "ཤཱརཀ་ཉ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "ང་བཅས་ཀྱི་ཐོག་པང",
+      "propuesta": "བླམ་བན་ད"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "ཁོ་གི་ཐོག་པང",
+      "propuesta": "ཁ་ཁ་འཐུང་ཆས་ཝུ་བ་ཅན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "ཨ་ནི་ཐོག་པང་འདི",
+      "propuesta": "སྒོང་ལེབ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "ངའི་མེ་ཏོག",
+      "propuesta": "རུས་སྦལ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "ང་བཅས་ཀྱི་མེ་ཏོག",
+      "propuesta": "རྨོ་འཁོར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "ཁོ་གི་མེ་ཏོག",
+      "propuesta": "ཀོལོ་བཱ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "ཨ་ནི་མེ་ཏོག་འདི",
+      "propuesta": "རེལ་ལི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "ངའི་ལམ",
+      "propuesta": "དུང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "ང་བཅས་ཀྱི་ལམ",
+      "propuesta": "རྒུན་འབྲུམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "ཁོ་གི་ལམ",
+      "propuesta": "བ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "ཨ་ནི་ལམ་འདི",
+      "propuesta": "རླུང་དར་ཅན་གྱི་གྲུ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "ངའི་སྒོང་ང",
+      "propuesta": "སྒོ་སྒྲིག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "ང་བཅས་ཀྱི་སྒོང་ང",
+      "propuesta": "མོ་གོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "ཁོ་གི་སྒོང་ང",
+      "propuesta": "སེམས་ཅན་སྨན་པ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "ཨ་ནི་སྒོང་ང་འདི",
+      "propuesta": "བརྙན་རྩེད"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "ངའི་བག་ལེབ",
+      "propuesta": "ཝའི་ལིན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "ང་བཅས་ཀྱི་བག་ལེབ",
+      "propuesta": "མེ་རི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "ཁོ་གི་བག་ལེབ",
+      "propuesta": "ལ་ཕུག་དམརཔོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "ཨ་ནི་བག་ལེབ་འདི",
+      "propuesta": "ལྷམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "ངའི་དེབ",
+      "propuesta": "སེམས་ཅན་གླིང་ཁ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "ང་བཅས་ཀྱི་དེབ",
+      "propuesta": "འ་དོམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "ཁོ་གི་དེབ",
+      "propuesta": "ཤིང་ལྷམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "ཨ་ནི་དེབ་འདི",
+      "propuesta": "ཤིང་འབྲས་ཀྱི་ཁུ་བ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "མོ་གི་ཆུ་སྣོད",
+      "propuesta": "ནག་ཅན་ཞིབ་དཔྱོདཔ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "ཨ་ཕི་ཆུ་སྣོད་འདི",
+      "propuesta": "ཞིང་ཁ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "ཁྱོད་ཀྱི་མེ་ཏོག་སྣོད",
+      "propuesta": "སློབ་ཕྲུག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "ཁོང་གི་མེ་ཏོག་སྣོད",
+      "propuesta": "རྒྱལ་སྒོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "མོ་གི་མེ་ཏོག་སྣོད",
+      "propuesta": "གྲུའི་འབབ་སྟེགས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "ཨ་ཕི་མེ་ཏོག་སྣོད་འདི",
+      "propuesta": "ཀེན་ཙལ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "ཁྱོད་ཀྱི་ཁྲུ་མ",
+      "propuesta": "མཚོ་འབུཔ་རྐང་བཅུ་ཅན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "ཁོང་གི་ཁྲུ་མ",
+      "propuesta": "ཤལ་འཁོར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "མོ་གི་ཁྲུ་མ",
+      "propuesta": "མར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "ཨ་ཕི་ཁྲུ་མ་འདི",
+      "propuesta": "ཞལ་ལག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "ཁྱོད་ཀྱི་ཆུ་སྦུག",
+      "propuesta": "ལག་རྟའི་གདན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "ཁོང་གི་ཆུ་སྦུག",
+      "propuesta": "ངལ་གསོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "མོ་གི་ཆུ་སྦུག",
+      "propuesta": "ཟུར་ཁུག་འཇལ་ཆས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ཨ་ཕི་ཆུ་སྦུག་འདི",
+      "propuesta": "དུས་ཚོད་འཇལ་ཆས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "ཁྱོད་ཀྱི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "ཇ་ཁང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "ཁོང་གི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "རང་གི་འདྲ་རིས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "མོ་གི་ཆུ་འདྲེན་ཆས",
+      "propuesta": "གོང་མ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "ཨ་ཕི་ཆུ་འདྲེན་ཆས་འདི",
+      "propuesta": "མཚོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "ཁྱོད་ཀྱི་ཆུ་རྐང་མ",
+      "propuesta": "སི་སི་ཤིང་ལོ་ལྗང་རྟག་བརྟན་ཅན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "ཁོང་གི་ཆུ་རྐང་མ",
+      "propuesta": "འཇིག་རྟེན་གཞན་གྱི་མི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "མོ་གི་ཆུ་རྐང་མ",
+      "propuesta": "དྲིལ་བུ་མེ་ཏོག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "ཨ་ཕི་ཆུ་རྐང་མ་འདི",
+      "propuesta": "རྟགས་སྨྱུག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "ཁྱོད་ཀྱི་གྲུམ",
+      "propuesta": "འབྲེལ་རྟེན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "ཁོང་གི་གྲུམ",
+      "propuesta": "ཨ་མེ་རི་ཀའི་རྐང་རིལ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "མོ་གི་གྲུམ",
+      "propuesta": "མལ་ཆ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ཨ་ཕི་གྲུམ་འདི",
+      "propuesta": "ཤ་རྒྱུན་ཚ་དྲགས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "ཁྱོད་ཀྱི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "ཊུ་ན་ཉ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "ཁོང་གི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "ཨེན་ཆོ་ཝི་ཉ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "མོ་གི་འཐུང་ཆུའི་ཆུ་དམ",
+      "propuesta": "རྫ་མ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "ཨ་ཕི་འཐུང་ཆུའི་ཆུ་དམ་འདི",
+      "propuesta": "ལྕུག་ཀུ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "ཁྱོད་ཀྱི་གློག་བཙུག་ས",
+      "propuesta": "རྐང་ཁྲི་ལག་ཅནམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "ཁོང་གི་གློག་བཙུག་ས",
+      "propuesta": "ཉི་ཞྭ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "མོ་གི་གློག་བཙུག་ས",
+      "propuesta": "ཐུག་པ་སྟུག་པོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "ཨ་ཕི་གློག་བཙུག་ས་འདི",
+      "propuesta": "གྲུ་ཆེན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "ཁྱོད་ཀྱི་མལ་གཟན",
+      "propuesta": "བཀྲ་ཉེས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "ཁོང་གི་མལ་གཟན",
+      "propuesta": "རླུང་དར་ཅན་གྱི་པང་ལེབ་རྩེད"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "མོ་གི་མལ་གཟན",
+      "propuesta": "ཉ་ཤ་རྗེན་པའི་ས་ཤི་མི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "ཨ་ཕི་མལ་གཟན་འདི",
+      "propuesta": "རྐང་ཁྲི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "ཁྱོད་ཀྱི་ཕོ་ཁེབས",
+      "propuesta": "བག་ལེབ་དྲིལ་བའི་བུ་རི་ཊོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "ཁོང་གི་ཕོ་ཁེབས",
+      "propuesta": "བག་ལེབ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "མོ་གི་ཕོ་ཁེབས",
+      "propuesta": "ཁ་པར་ལས་མངག་པའི་གླ་འཁོར"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "ཨ་ཕི་ཕོ་ཁེབས་འདི",
+      "propuesta": "རི་གཟར་གྱི་ཐག་འདྲེན་རེལ་ལི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ཁྱོད་ཀྱི་སྔས་འབོལ",
+      "propuesta": "གོ་གདང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "ཁོང་གི་སྔས་འབོལ",
+      "propuesta": "རྩིགཔ་ཅན་གྱི་ཐང་རིལ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "མོ་གི་སྔས་འབོལ",
+      "propuesta": "རླུང་ཤུགས་ལྟ་ཆས"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "ཨ་ཕི་སྔས་འབོལ་འདི",
+      "propuesta": "རིན་ཆེན་རྡོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "ཁྱོད་ཀྱི་ཐོག་པང",
+      "propuesta": "ཉ་ལེབ་མཇུག་མ་ཚེར་མ་ཅན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "ཁོང་གི་ཐོག་པང",
+      "propuesta": "ཨེ་མ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "མོ་གི་ཐོག་པང",
+      "propuesta": "སྒ་འཐུང་ཆས་ཝུ་བ་ཅན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "ཨ་ཕི་ཐོག་པང་འདི",
+      "propuesta": "སྒོང་རྡོག་དཀྲུགས་བརྔོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "ཁྱོད་ཀྱི་མེ་ཏོག",
+      "propuesta": "ཆུ་སྲིན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "ཁོང་གི་མེ་ཏོག",
+      "propuesta": "ས་རྐོ་འཕྲུལ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "མོ་གི་མེ་ཏོག",
+      "propuesta": "ཀེརམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "ཨ་ཕི་མེ་ཏོག་འདི",
+      "propuesta": "ས་འོག་རེལ་ལི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "ཁྱོད་ཀྱི་ལམ",
+      "propuesta": "སེག་སོ་ཕོན"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "ཁོང་གི་ལམ",
+      "propuesta": "ཅེ་རི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "མོ་གི་ལམ",
+      "propuesta": "ལུག"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "ཨ་ཕི་ལམ་འདི",
+      "propuesta": "གྲུ་ཁོག་གཉིས་ཅན་གྱི་གྲུ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "ཁྱོད་ཀྱི་སྒོང་ང",
+      "propuesta": "རབ་གསལ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "ཁོང་གི་སྒོང་ང",
+      "propuesta": "སྨད་གོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "མོ་གི་སྒོང་ང",
+      "propuesta": "སྲོག་ཆགས་རིག་པའི་མཁས་པ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "ཨ་ཕི་སྒོང་ང་འདི",
+      "propuesta": "ཅོག་ཙེའི་རྩེདམོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "ཁྱོད་ཀྱི་བག་ལེབ",
+      "propuesta": "སེ་ལོ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "ཁོང་གི་བག་ལེབ",
+      "propuesta": "ཚ་ཆུ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "མོ་གི་བག་ལེབ",
+      "propuesta": "ཀ་ཀུ་རུ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ཨ་ཕི་བག་ལེབ་འདི",
+      "propuesta": "ལུས་རྩལ་ལྷམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "ཁྱོད་ཀྱི་དེབ",
+      "propuesta": "ཆུ་གནས་སྲོག་ཆགས་ཁང"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "ཁོང་གི་དེབ",
+      "propuesta": "ཤིའུ་ལི"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "མོ་གི་དེབ",
+      "propuesta": "རྐངམ་ཕྱི་ཁར་མཐོང་བའི་ལྷམ"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "ཨ་ཕི་དེབ་འདི",
+      "propuesta": "ཨོམ་བསྲེས་འཐུང་ཆས"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
-    230
+    "non_ios",
+    "rules",
+    0
   ]
 }
 <!-- AUDIT-END -->
