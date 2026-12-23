@@ -88,7 +88,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          99
+          199
         ]
       ]
     },
@@ -269,12 +269,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 99,
       "original": "Πες 3 φράσεις που ταιριάζουν και σε συνέντευξη για δουλειά και σε παρουσίαση sex toys.",
       "propuesta": "Πες 3 φράσεις που ταιριάζουν και σε συνέντευξη για δουλειά και σε παρουσίαση ερωτικών βοηθημάτων."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 108,
+      "original": "Πες 3 τρόπους να ξεπεράσεις την πρωινή στύση.",
+      "propuesta": "Πες 3 τρόπους να σου πέσει η πρωινή στύση."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 121,
+      "original": "Πες 3 λόγους να κάνεις μια βόλτα στο πάρτι για να σε δουν όλοι.",
+      "propuesta": "Πες 3 λόγους να κάνεις έναν γύρο στο μαγαζί ψάχνοντας κάποιον για φάσωμα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 126,
+      "original": "Πες 3 λόγους να μπεις σε reality γνωριμιών.",
+      "propuesta": "Πες 3 λόγους να συμμετάσχεις σε τηλεοπτική εκπομπή γνωριμιών."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 129,
+      "original": "Πες 3 λόγους να βγεις ραντεβού με κάποιον 85 χρονών.",
+      "propuesta": "Πες 3 λόγους να βγεις ραντεβού με έναν 85χρονο."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 130,
+      "original": "Πες 3 λόγους να σου σηκωθεί σε κηδεία.",
+      "propuesta": "Πες 3 λόγους να σου σηκωθεί στο γραφείο τελετών."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Πες 3 λόγους να πάρεις βούτυρο στο επόμενο Tinder date.",
+      "propuesta": "Πες 3 λόγους να πάρεις μαζί σου βούτυρο στο επόμενο ραντεβού σου μέσω Tinder."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Πες 3 λόγους να κρύψεις τα Instagram stories σου από κάποιον.",
+      "propuesta": "Πες 3 λόγους να κρύψεις τις ιστορίες σου στο Instagram από κάποιον."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 151,
+      "original": "Πες 3 λόγους να πιάσεις προσωρινή δουλειά πουλώντας βραχιολάκια σε τουριστικό μέρος.",
+      "propuesta": "Πες 3 λόγους να δεχτείς προσωρινή δουλειά πουλώντας βραχιολάκια στην παραλιακή."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 153,
+      "original": "Πες 3 λόγους που κάποιος σε άφησε στο διαβάστηκε.",
+      "propuesta": "Πες 3 λόγους που κάποιος σε άφησε στο «διαβάστηκε»."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Πες 3 λόγους για τους οποίους θα άλλαζες σεξουαλικό προσανατολισμό.",
+      "propuesta": "Πες 3 λόγους για τους οποίους θα έβγαινες με άτομο του ίδιου φύλου."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 168,
+      "original": "Πες 3 τεστ όπου χαίρεσαι αν το αποτέλεσμα βγει αρνητικό.",
+      "propuesta": "Πες 3 τεστ που θα έπρεπε να βγουν αρνητικά."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 174,
+      "original": "Πες 3 πλεονεκτήματα του να βγαίνεις με κοντό άτομο.",
+      "propuesta": "Πες 3 πλεονεκτήματα του να βγαίνεις με κάποιον που είναι κοντός."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 191,
+      "original": "Πες 3 λόγους για ένα γρήγορο «εδώ και τώρα».",
+      "propuesta": "Πες 3 λόγους να κάνεις ένα γρήγορο πήδημα εδώ και τώρα."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 197,
+      "original": "Πες 3 λόγους να κάνεις topless ηλιοθεραπεία.",
+      "propuesta": "Πες 3 λόγους να κυκλοφορείς με γυμνό στήθος."
+    },
+    {
+      "ruta": "ios/game_data_el.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Πες 3 λόγους να μην ανεβάσεις φωτογραφία με τον/τη σύντροφό σου.",
+      "propuesta": "Πες 3 λόγους να μην ανεβάζεις φωτογραφίες με τον ή τη σύντροφό σου στα κοινωνικά δίκτυα."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    100
+    200
   ]
 }
 <!-- AUDIT-END -->
