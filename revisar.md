@@ -188,6 +188,36 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           283
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -5238,12 +5268,1632 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 283,
       "original": "بد شانسی آوردی: #### تا برپی بزن",
       "propuesta": "بدشانسی آوردی: #### بار حرکت برپی انجام بده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----، به ازای هر صفحهٔ گوشی شکسته، ترک‌خورده یا خش‌دار توی تیمت ۱ جرعه بخور",
+      "propuesta": "----، تیمت سرنوشتت رو تعیین می‌کنه: به ازای هر صفحهٔ گوشی شکسته، ترک‌خورده یا خش‌دار توی تیمت ۱ جرعه بخور"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----، ۱ دقیقه وقت داری لباس‌های تیم مقابل رو خوب نگاه کنی. بعد برو بیرون تا ۶ سؤال درباره‌ی لباس‌ها آماده کنن.",
+      "propuesta": "----، ۱ دقیقه وقت داری لباس‌های تیم مقابل رو خوب نگاه کنی. بعد برو بیرون تا ۶ سؤال دربارهٔ لباس‌ها آماده کنن. اگه دست‌کم ۳ جواب درست بدی تیمت می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "هر تیم یه نفر رو برای شات انتخاب می‌کنه. بعد از خالی کردن لیوان، برعکسش کن، یه انگشت روش بذار و ۵ دور دورش بچرخ.",
+      "propuesta": "هر تیم یه نفر رو انتخاب می‌کنه که یه پیالهٔ کوچک نوشیدنی بخوره. بعد از خالی کردن لیوان، وارونه‌ش کنه، یه انگشت روش بذاره و ۵ دور دورش بچرخه. هرکس زودتر تموم کنه می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "هر تیم یه نماینده بیرون می‌فرسته، بعد ۳ وسیله روی بدن اعضاش قایم می‌کنه. نماینده‌ها با چشم بسته ۲ دقیقه وقت دارن وسایل تیم مقابل رو پیدا کنن.",
+      "propuesta": "هر تیم یه نماینده بیرون می‌فرسته، بعد ۳ وسیله روی بدن اعضاش قایم می‌کنه. نماینده‌ها با چشم بسته ۲ دقیقه وقت دارن وسایل تیم مقابل رو پیدا کنن. تیمی که بیشتر پیدا کنه می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "هر تیم کسی رو که بهترین ران‌ها رو داره انتخاب می‌کنه.",
+      "propuesta": "هر تیم کسی رو که بهترین ران‌ها رو داره به‌عنوان نماینده انتخاب کنه. هرکس توی ۲۰ ثانیه تعداد بیشتری نشست و برخاست انجام بده می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "هر تیم یک نماینده برای مسابقه شنا سوئدی انتخاب می‌کند. تیم کسی که تعداد کمتری انجام دهد این دور را می‌بازد.",
+      "propuesta": "هر تیم یک نماینده برای مسابقهٔ حرکت شنا روی زمین انتخاب می‌کند. تیم کسی که تعداد کمتری انجام دهد این دور را می‌بازد."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "هر تیم یه نماینده انتخاب می‌کنه و هر دو لیوان‌شون رو پر می‌کنن. هرکس زودتر تموم کنه و flip cup رو دربیاره می‌بره.",
+      "propuesta": "هر تیم یه نماینده انتخاب می‌کنه و هر دو لیوان‌هاشون رو پر می‌کنن. هرکس زودتر نوشیدنیش رو تموم کنه و بعد با یه ضربه لیوان رو توی هوا بچرخونه تا وارونه فرود بیاد می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "هر تیم کسی را که دراماتیک‌ترین داستان را درباره رابطه قبلی‌اش دارد انتخاب می‌کند. نماینده‌ها داستانشان را با جزئیات تعریف می‌کنند. کسی که غمگین‌ترین داستان را دارد می‌برد.",
+      "propuesta": "هر تیم کسی رو که پرماجراترین داستان رو دربارهٔ رابطهٔ قبلیش داره انتخاب کنه. نماینده‌ها داستانشون رو با جزئیات تعریف کنن. غم‌انگیزترین داستان برنده است."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "تیمی که مجموع دنبال‌کننده‌های اعضایش در روبینو بیشتر است می‌برد.",
+      "propuesta": "همه یه شبکهٔ اجتماعی مشترک انتخاب کنید. تیمی که مجموع دنبال‌کننده‌هاش توی اون شبکه بیشتره می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "تیمی که افراد بیشتری اپ دیتینگ روی گوشی دارن، به عشق به سلامتی می‌زنه و می‌خوره",
+      "propuesta": "تیمی که افراد بیشتری برنامهٔ دوست‌یابی روی گوشی دارن، به سلامتی عشق می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "تیمی که افراد بیشتری قبلاً در روبینو ویدیو منتشر کرده‌اند این دور را می‌بازد.",
+      "propuesta": "تیمی که افراد بیشتری قبلاً توی یه برنامهٔ انتشار ویدیوهای کوتاه ویدیو گذاشتن، این دور رو می‌بازه."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "تیمی که مجموع تتوهای حیوانات اعضایش بیشتر است این دور را می‌بازد. اگر تعداد برابر باشد، این دور مساوی می‌شود.",
+      "propuesta": "تیمی که مجموع خال‌کوبی‌های حیوانات اعضایش بیشتر است این دور را می‌بازد. اگر تعداد برابر باشد، این دور مساوی می‌شود."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "تیمی که افراد بیشتری هنوز اکس‌شون رو تو روبینو فالو می‌کنن می‌بره.",
+      "propuesta": "همه یه شبکهٔ اجتماعی مشترک انتخاب کنید. تیمی که افراد بیشتری هنوز شریک قبلی‌شون رو توی اون شبکه دنبال می‌کنن می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "تیم کسی که جدیدتر از همه در روبینو پست گذاشته این دور را می‌بازد.",
+      "propuesta": "همه یه شبکهٔ اجتماعی مشترک انتخاب کنید. تیم کسی که جدیدتر از همه توی اون شبکه مطلب یا عکس منتشر کرده این دور رو می‌بازه."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "اولین تیمی که دو نفر از اعضاش رو وادار کنه لب‌به‌لب همدیگه رو ببوسن می‌بره.",
+      "propuesta": "اولین تیمی که دو نفر از اعضاش با رضایت هم لب‌به‌لب همدیگه رو ببوسن می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "تیمی که «تولدت مبارک» رو کندتر و دراماتیک‌تر بخونه می‌بره.",
+      "propuesta": "تیمی که «تولدت مبارک» رو آهسته‌تر و احساسی‌تر بخونه می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "تیمی که بتونه ترجیع‌بندهای بیشتری از آهنگ‌های اجراشده در مسابقهٔ «صدای برتر» رو با هم بخونه می‌بره.",
+      "propuesta": "تیمی که بتونه بخش تکرارشوندهٔ آهنگ‌های بیشتری از جام جهانی فوتبال رو با هم بخونه می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 111,
+      "original": "تیمی که اعضای آن بیشترین ساعت و حلقه را در کل داشته باشند برنده می شود",
+      "propuesta": "تیمی که اعضاش در مجموع ساعت مچی و انگشتر بیشتری دارن می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 115,
+      "original": "بازیکن‌هایی که پارتنرشون توی همون تیمه می‌خورن",
+      "propuesta": "بازیکن‌هایی که شریک عاطفیشون توی همون تیمه می‌خورن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 117,
+      "original": "نوبتی، هر تیم با بعضی یا همه‌ی اعضاش یه «پوزیشن سکسی» درست می‌کنه. اولین تیمی که تکرار کنه یا ایده کم بیاره این دور را می‌بازد.",
+      "propuesta": "نوبتی، هر تیم با بعضی یا همهٔ اعضاش یه حالت سکس رو اجرا می‌کنه. اولین تیمی که تکرار کنه یا ایده کم بیاره این دور رو می‌بازه."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 120,
+      "original": "کی جدیدتر از همه کات کرده؟ تیم اون شخص این دور را می‌بازد و باید نذاره به اکسش پیام بده.",
+      "propuesta": "کی تازه‌تر از همه از شریکش جدا شده؟ تیم اون شخص این دور رو می‌بازه و باید نذاره به شریک قبلیش پیام بده."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "equipos",
+      "indice": 128,
+      "original": "Valar Drinkghulis: تیم‌ها روبه‌روی هم صف می‌بندن و مسابقه‌ی امدادی می‌دن؛ هر نفر باید نوشیدنی‌ش رو تموم کنه. اولین تیمی که کارش تموم شه کل بازی رو می‌بره",
+      "propuesta": "«همه باید بنوشند» (به سبک بازی تاج‌وتخت): تیم‌ها روبه‌روی هم صف ببندن و مسابقهٔ امدادی بدن؛ هر نفر باید نوشیدنیش رو تموم کنه. اولین تیمی که کارش تموم شه کل بازی رو می‌بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "تو و ---- bottle flip انجام بدید. اولین کسی که موفق بشه اون یکی رو مجبور می‌کنه بخوره",
+      "propuesta": "تو و ---- بطری رو توی هوا بچرخونید طوری که ایستاده فرود بیاد. اولین کسی که موفق بشه اون یکی رو مجبور می‌کنه بخوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "کسی که جدیدتر از همه کات کرده می‌خوره",
+      "propuesta": "کسی که تازه‌تر از همه از شریکش جدا شده می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "آخرین کسی که غیر از پارتنرش یه نفر رو بوسیده می‌خوره",
+      "propuesta": "آخرین کسی که غیر از شریک عاطفیش کسی رو بوسیده می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "به ازای هر نوتیفیکیشن نخونده روی گوشیت ۱ جرعه بخور",
+      "propuesta": "به ازای هر اعلان نخونده روی گوشیت ۱ جرعه بخور"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "کسی که بیشتر از همه مخ می‌زنه می‌خوره",
+      "propuesta": "کسی که توی مخ زدن از همه موفق‌تره می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "کسی که زشت‌ترین اکس‌ها رو داشته می‌خوره",
+      "propuesta": "کسی که زشت‌ترین شریک‌های قبلی رو داشته می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "سیگاری ها مشروب می نوشند",
+      "propuesta": "سیگاری‌ها می‌خورن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "افراد علامت ماهی می نوشند",
+      "propuesta": "متولدین برج ماهی می‌خورن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "کسانی که صفحه موبایلشان شکسته یا خراشیده شده است می نوشند",
+      "propuesta": "هرکس صفحهٔ گوشیش شکسته یا خط افتاده می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "هرکس تتو داره می‌خوره",
+      "propuesta": "هرکس خال‌کوبی داره می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "افراد مجرد مشروب می نوشند",
+      "propuesta": "مجردها می‌خورن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "هرکس بیشتر از ۳ تتو داره می‌خوره",
+      "propuesta": "هرکس بیشتر از ۳ خال‌کوبی داره می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "موتیره‌ها می‌خورن",
+      "propuesta": "هرکس موهای تیره داره می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "بلوندها می‌خورن",
+      "propuesta": "هرکس موهای بور داره می‌خوره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "فامیل همه‌ی بازیکن‌ها رو بگو. برای هر اشتباه ۱ جرعه بخور",
+      "propuesta": "نام خانوادگی همهٔ بازیکن‌ها رو بگو. برای هر اشتباه ۱ جرعه بخور"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 12,
+      "original": "هیچ‌وقت کارم به کلانتری نکشیده",
+      "propuesta": "هیچ‌وقت کارم به حوزهٔ پولیس نکشیده است"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 13,
+      "original": "هیچ‌وقت توی کوه کمپ نزدم",
+      "propuesta": "هیچ‌وقت توی کوه چادر نزدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 25,
+      "original": "هیچ‌وقت پارتنرم رو موقع سکس نبستم",
+      "propuesta": "هیچ‌وقت دست‌وپای شریکم رو موقع سکس نبستم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "هیچ‌وقت شات آتیشی نخوردم",
+      "propuesta": "هیچ‌وقت یک پیالهٔ کوچک مشروب شعله‌ور ننوشیده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 34,
+      "original": "هیچ‌وقت وسط بحث فقط برای ثابت کردن اینکه حق با منه چیزی رو گوگل نکردم.",
+      "propuesta": "هیچ‌وقت وسط بحث فقط برای ثابت کردن اینکه حق با منه چیزی رو توی اینترنت جست‌وجو نکردم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 35,
+      "original": "هیچ‌وقت توی اینترنت سرچ نکردم چطور مخ بزنم",
+      "propuesta": "هیچ‌وقت توی اینترنت دنبال راه‌های مخ زدن نگشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 36,
+      "original": "هیچ‌وقت قبل از تموم کردن یه سریال پایانش رو سرچ نکردم.",
+      "propuesta": "هیچ‌وقت قبل از تموم کردن یه سریال دنبال آخرش توی اینترنت نگشتم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 38,
+      "original": "هیچ‌وقت توی اینترنت سرچ نکردم چطور سکس دهانی رو بهتر انجام بدم",
+      "propuesta": "هیچ‌وقت توی اینترنت دنبال راهی برای بهتر انجام دادن سکس دهانی نگشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 39,
+      "original": "هیچ‌وقت اسم خودم رو گوگل نکردم",
+      "propuesta": "هیچ‌وقت اسم خودم رو توی اینترنت جست‌وجو نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 45,
+      "original": "هیچ‌وقت به‌خاطر گرفتگی عضله وسط سکس پوزیشن عوض نکردم",
+      "propuesta": "هیچ‌وقت به‌خاطر گرفتگی عضله وسط سکس حالت بدن عوض نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 50,
+      "original": "هیچ‌وقت برنامه با دوستام رو برای سکس با یکی کنسل نکردم",
+      "propuesta": "هیچ‌وقت قرارم با دوستام رو برای سکس با یکی به هم نزدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 51,
+      "original": "هیچ‌وقت آهنگ‌های One Direction رو نخوندم",
+      "propuesta": "هیچ‌وقت آهنگ‌های وان دایرکشن رو نخوندم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 57,
+      "original": "هیچ‌وقت خرابکاری و وندالیسم نکردم",
+      "propuesta": "هیچ‌وقت عمداً اموال مردم یا اموال عمومی را تخریب نکرده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 64,
+      "original": "هیچ‌وقت کلکسیون استیکر یا کارت رو کامل نکردم",
+      "propuesta": "هیچ‌وقت مجموعهٔ برچسب یا کارت‌هام رو کامل نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 66,
+      "original": "هیچ‌وقت از سکس‌شاپ چیزی نخریدم",
+      "propuesta": "هیچ‌وقت از فروشگاه وسایل جنسی چیزی نخریدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "هیچ‌وقت با یه استریپر از نزدیک آشنا نشدم",
+      "propuesta": "هیچ‌وقت با کسی که شغلش رقص برهنه است از نزدیک آشنا نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 75,
+      "original": "هیچ‌وقت توی امتحان تقلب نکردم و بازم از کسی که از روش تقلب می‌کردم نمرهٔ کمتری نگرفتم.",
+      "propuesta": "هیچ‌وقت پیش نیومده توی امتحان از کسی تقلب کنم و آخرش نمره‌ام از اون کمتر بشه."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "هیچ‌وقت سلیقهٔ موسیقی کسی رو مسخره نکردم وقتی پلی‌لیست خودم پر از آشغال واقعی بوده.",
+      "propuesta": "هیچ‌وقت سلیقهٔ موسیقی کسی رو مسخره نکردم درحالی‌که فهرست آهنگ‌های خودم پر از آهنگ‌های افتضاح بوده."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "هیچ‌وقت از غیبت کردن ایراد نگرفتم و بعد همهٔ جزئیاتش رو نپرسیدم.",
+      "propuesta": "هیچ‌وقت پیش نیومده از غیبت کردن بد بگم و بعد همهٔ جزئیاتش رو بپرسم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 84,
+      "original": "هیچ‌وقت برای اینکه به یه آشنا برنخورم از خیابون رد نشدم و مسیرم رو عوض نکردم.",
+      "propuesta": "هیچ‌وقت برای اینکه به یه آشنا برنخورم از عرض خیابون رد نشدم و مسیرم رو عوض نکردم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "هیچ‌وقت موقع استاک کردن یکی، عکس قدیمی‌ش رو لایک نکردم",
+      "propuesta": "هیچ‌وقت موقع سرک کشیدن توی صفحهٔ یکی، عکس قدیمیش رو پسند نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "هیچ‌وقت ریم‌جاب انجام ندادم",
+      "propuesta": "هیچ‌وقت مقعد کسی را نلیسیده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "هیچ‌وقت فقط برای اینکه دو یورو پول پارک ندم چند دور دنبال جای پارک نچرخیدم.",
+      "propuesta": "هیچ‌وقت فقط برای اینکه معادل ۲ دلار پول پارک ندم چند دور دنبال جای پارک رایگان نچرخیدم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "هیچ‌وقت کمتر از دو یورو بدهکار نبودم و ته دلم امیدوار نبوده‌ام طرف یادش بره.",
+      "propuesta": "هیچ‌وقت کمتر از معادل ۲ دلار به کسی بدهکار نبودم و ته دلم امیدوار نبودم یادش بره."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 95,
+      "original": "هیچ‌وقت کسی رو از نظر جنسی تشنه نگه نداشتم",
+      "propuesta": "هیچ‌وقت کسی رو مشتاق ادامهٔ رابطه نگه نداشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 101,
+      "original": "هیچ‌وقت یه اپ رو دانلود نکردم، یه بار بازش کنم و دیگه هیچ‌وقت سمتش نرم.",
+      "propuesta": "هیچ‌وقت یه برنامه رو نصب نکردم که فقط یه بار بازش کنم و دیگه سراغش نرم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 120,
+      "original": "هیچ‌وقت با اینکه خوب می‌دونستم دروغه نگفتم «یکی دیگه و بعد می‌ریم».",
+      "propuesta": "هیچ‌وقت با اینکه خوب می‌دونستم دروغه نگفتم «فقط یه لیوان دیگه و بعد می‌ریم»."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 127,
+      "original": "هیچ‌وقت زیادی از درامی که هیچ ربطی به من نداشته لذت نبردم.",
+      "propuesta": "هیچ‌وقت بیش از حد از دعوا و جنجالی که هیچ ربطی به من نداشت لذت نبردم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 135,
+      "original": "هیچ‌وقت دلم برای سکسی که با اکس داشتم تنگ نشده",
+      "propuesta": "هیچ‌وقت دلم برای رابطهٔ جنسی با یار سابقم تنگ نشده است"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 140,
+      "original": "هیچ‌وقت سکس‌توی یه نفر دیگه رو پیدا نکردم",
+      "propuesta": "هیچ‌وقت اسباب‌بازی جنسی یه نفر دیگه رو پیدا نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 143,
+      "original": "هیچ‌وقت وارد یه اتاق نشدم و کامل یادم نره برای چی اومده بودم.",
+      "propuesta": "هیچ‌وقت پیش نیومده وارد یه اتاق بشم و کلاً یادم بره برای چی اومدم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 149,
+      "original": "هیچ‌وقت مست به اکسم پیام ندادم",
+      "propuesta": "هیچ‌وقت مست به یار سابقم پیام ندادم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 167,
+      "original": "هیچ‌وقت وانمود نکردم کاری رو انجام دادم که واقعاً انجام نداده بودم",
+      "propuesta": "هیچ‌وقت پُز کاری رو ندادم که واقعاً انجام نداده بودم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 174,
+      "original": "هیچ‌وقت الکی مشکل فنی نساختم برای توجیه کاری که اصلاً انجام نداده بودم.",
+      "propuesta": "هیچ‌وقت برای توجیه کاری که اصلاً انجام نداده بودم بهانهٔ مشکل فنی نیاوردم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 177,
+      "original": "هیچ‌وقت وانمود نکردم پارتنر کسی‌ام",
+      "propuesta": "هیچ‌وقت وانمود نکردم یار عاطفی کسی‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 178,
+      "original": "هیچ‌وقت ارگاسم الکی نکردم",
+      "propuesta": "هیچ‌وقت وانمود نکرده‌ام که به اوج لذت جنسی رسیده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 184,
+      "original": "هیچ‌وقت موقع پریود سکس نداشتم",
+      "propuesta": "هیچ‌وقت در زمانی که خودم یا شریک جنسی‌ام عادت ماهانه داشتیم سکس نکرده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 185,
+      "original": "هیچ‌وقت بعد از کات دوباره با اکسم نخوابیدم",
+      "propuesta": "هیچ‌وقت بعد از جدایی دوباره با شریک قبلیم نخوابیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "هیچ‌وقت توی یه روز بیشتر از ۴۰۰ یورو خرج لباس نکردم",
+      "propuesta": "هیچ‌وقت توی یه روز بیشتر از معادل ۵۰۰ دلار خرج لباس نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 215,
+      "original": "هیچ‌وقت یه ویدیوی پورن رو فیوریت نکردم",
+      "propuesta": "هیچ‌وقت یه ویدیوی پورن رو به فهرست علاقه‌مندی‌هام اضافه نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "هیچ‌وقت ۳۰ تا عکس تقریباً یکسان نگرفتم که آخرش همون اولی رو پست کنم.",
+      "propuesta": "هیچ‌وقت ۳۰ تا عکس تقریباً یکسان نگرفتم که آخرش همون اولی رو منتشر کنم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 221,
+      "original": "هیچ‌وقت توی دستشویی کلاب با غریبه‌ها رفیق نشدم",
+      "propuesta": "هیچ‌وقت توی دستشویی یه باشگاه شبانه با غریبه‌ها رفیق نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "هیچ‌وقت تیت‌جاب ندادم یا نگرفتم",
+      "propuesta": "هیچ‌وقت آلت کسی رو بین سینه‌هام تحریک نکردم یا کسی این کار رو برای من نکرده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "هیچ‌وقت سکستینگ نکردم",
+      "propuesta": "هیچ‌وقت پیام جنسی ردوبدل نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 229,
+      "original": "هیچ‌وقت اسنوبرد نکردم",
+      "propuesta": "هیچ‌وقت با تختهٔ برفی از دامنه پایین نیامده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "هیچ‌وقت تاپ‌لس نشدم",
+      "propuesta": "هیچ‌وقت با بالاتنهٔ برهنه بیرون نرفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "هیچ‌وقت توی آپارات گیم لایو استریم نکردم",
+      "propuesta": "هیچ‌وقت توی یه برنامهٔ پخش زندهٔ اینترنتی بازی رایانه‌ای رو زنده پخش نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 236,
+      "original": "هیچ‌وقت استریپ‌تیز نکردم",
+      "propuesta": "هیچ‌وقت رقص همراه با درآوردن لباس انجام ندادم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 237,
+      "original": "هیچ‌وقت تری‌سام نداشتم",
+      "propuesta": "هیچ‌وقت سکس سه‌نفره نداشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "هیچ‌وقت از غذام عکس نگرفتم و اون‌قدر طولش ندادم که وقتی تموم شد غذا سرد شده باشه.",
+      "propuesta": "هیچ‌وقت اون‌قدر از غذام عکس نگرفتم که غذا سرد بشه."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "هیچ‌وقت از آدم‌هایی که باهاشون لب گرفتم لیست نساختم",
+      "propuesta": "هیچ‌وقت فهرستی از آدم‌هایی که باهاشون لب گرفتم درست نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 242,
+      "original": "هیچ‌وقت عمدی بالا نیاوردم که بتونم بیشتر بخورم",
+      "propuesta": "هیچ‌وقت عمداً استفراغ نکرده‌ام تا بتوانم بیشتر مشروب بنوشم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 247,
+      "original": "هیچ‌وقت برای یه کار اداری با اطمینان از اینکه همهٔ مدارک رو دارم نرفتم و بعد نفهمیدم دقیقاً همون مدرکی که لازم بوده همراهم نیست.",
+      "propuesta": "هیچ‌وقت پیش نیومده برای یه کار اداری با خیال راحت برم و بعد بفهمم دقیقاً همون مدرکی که لازم بوده همراهم نیست."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 249,
+      "original": "هیچ‌وقت پام به استریپ‌کلاب باز نشده",
+      "propuesta": "هیچ‌وقت به باشگاه رقص برهنه نرفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 251,
+      "original": "هیچ‌وقت فستیوال نرفتم",
+      "propuesta": "هیچ‌وقت به جشنواره نرفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "هیچ‌وقت روی تصمیم کسی برای جداشدن از پارتنرش تأثیر نذاشتم",
+      "propuesta": "هیچ‌وقت روی تصمیم کسی برای جداشدن از شریکش تأثیر نذاشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 261,
+      "original": "هیچ‌وقت سعی نکردم روح احضار کنم. اگه جواب داده ۳ جرعه اضافه بخور",
+      "propuesta": "هیچ‌وقت سعی نکردم روح احضار کنم. اگه نتیجه داده ۳ جرعه اضافه بخور"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 266,
+      "original": "هیچ‌وقت بازی نقش‌آفرینی یا RPG بازی نکردم",
+      "propuesta": "هیچ‌وقت بازی نقش‌آفرینی نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 267,
+      "original": "هیچ‌وقت بازی بطری انجام ندادم",
+      "propuesta": "هیچ‌وقت بازی چرخوندن بطری انجام ندادم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 268,
+      "original": "هیچ‌وقت بازی جنسی «بیسکویت» رو انجام ندادم",
+      "propuesta": "هیچ‌وقت بازی چندش‌آورِ چالش جنسی با خوراکی انجام ندادم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 271,
+      "original": "هیچ‌وقت beer pong بازی نکردم",
+      "propuesta": "هیچ‌وقت بازی پرتاب توپ پینگ‌پنگ توی لیوان‌های آبجو نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 272,
+      "original": "هیچ‌وقت پینت‌بال بازی نکردم",
+      "propuesta": "هیچ‌وقت بازی تیراندازی با گلوله‌های رنگی انجام نداده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "هیچ‌وقت strip poker بازی نکردم",
+      "propuesta": "هیچ‌وقت پوکر با شرط درآوردن لباس بازی نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 278,
+      "original": "هیچ‌وقت نوتیفیکیشن رو بدون باز کردن پیام نخوندم فقط برای اینکه آنلاین یا سین‌خورده به نظر نیام.",
+      "propuesta": "هیچ‌وقت اعلان یه پیام رو بدون باز کردنش نخوندم فقط برای اینکه معلوم نشه آنلاینم یا پیام رو خوندم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "هیچ‌وقت با بارتندر یا گارسون مخ نزدم",
+      "propuesta": "هیچ‌وقت با پیشخدمت یا کسی که نوشیدنی سرو می‌کنه وارد رابطه نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 286,
+      "original": "هیچ‌وقت مست به پیش‌مهمونی نرسیدم",
+      "propuesta": "هیچ‌وقت مست به دورهمی قبل از مهمونی نرسیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 297,
+      "original": "هیچ‌وقت موقع ادرار کردن ویس نفرستادم",
+      "propuesta": "هیچ‌وقت موقع ادرار کردن پیام صوتی نفرستادم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 298,
+      "original": "هیچ‌وقت یه کار رو یک دقیقه مونده به ددلاین نفرستادم.",
+      "propuesta": "هیچ‌وقت یه تکلیف رو یک دقیقه مونده به مهلتش نفرستادم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "هیچ‌وقت موجودی حسابم رو ندیدم و تصمیم نگرفتم بهتره اپ رو ببندم.",
+      "propuesta": "هیچ‌وقت موجودی حسابم رو ندیدم و تصمیم نگرفتم بهتره برنامهٔ بانک رو ببندم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "هیچ‌وقت برای Pornhub Premium پول ندادم یا امتحانش نکردم",
+      "propuesta": "هیچ‌وقت برای دسترسی ویژه به یه سایت پورن پول ندادم یا امتحانش نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "هیچ‌وقت اشتراک OnlyFans نخریدم",
+      "propuesta": "هیچ‌وقت اشتراک صفحهٔ پولی یه تولیدکنندهٔ محتوای بزرگسالان رو نخریدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 330,
+      "original": "من هرگز در نبرد هاله شرکت نکرده ام",
+      "propuesta": "هیچ‌وقت توی رقابت جذابیت و کاریزما شرکت نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 332,
+      "original": "هیچ‌وقت توی اورجی شرکت نکردم",
+      "propuesta": "هیچ‌وقت توی سکس گروهی شرکت نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "هیچ‌وقت از DJ آهنگ درخواست نکردم",
+      "propuesta": "هیچ‌وقت از کسی که توی مهمونی موسیقی پخش می‌کنه درخواست آهنگ نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 344,
+      "original": "هیچ‌وقت فکر نکردم بهترین سکس زندگیم با اکسم بوده",
+      "propuesta": "هیچ‌وقت فکر نکردم بهترین سکس زندگیم با شریک قبلیم بوده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 347,
+      "original": "هیچ‌وقت فکر نکردم شاید آ‌سکشوال باشم",
+      "propuesta": "هیچ‌وقت فکر نکردم شاید هیچ کشش جنسی‌ای به کسی ندارم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "هیچ‌وقت فکر نکردم ویس بیشتر از دو دقیقه باید غیرقانونی باشه.",
+      "propuesta": "هیچ‌وقت فکر نکردم پیام صوتی بیشتر از دو دقیقه باید غیرقانونی باشه."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "هیچ‌وقت تو کازینو بیشتر از ۱۰۰ یورو نباختم",
+      "propuesta": "هیچ‌وقت توی کازینو بیشتر از معادل ۱۰۰ دلار نباختم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "هیچ‌وقت فیستینگ امتحان نکردم",
+      "propuesta": "هیچ‌وقت وارد کردن تمام دست یا مشت به بدن رو در رابطهٔ جنسی امتحان نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 363,
+      "original": "هیچ‌وقت BDSM یا وسایل مربوط بهش رو امتحان نکردم",
+      "propuesta": "هیچ‌وقت رابطهٔ جنسی با بند و سلطه و تسلیم یا وسایل مخصوصش رو امتحان نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 369,
+      "original": "هیچ‌وقت توی دستشویی کلاب سکس نداشتم",
+      "propuesta": "هیچ‌وقت توی دستشویی باشگاه شبانه سکس نداشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "هیچ‌وقت قول ندادم یه راز رو نگه دارم و بعد برای یه آدم «مطمئن» تعریفش نکردم.",
+      "propuesta": "هیچ‌وقت پیش نیومده قول بدم رازی رو نگه دارم و بعد برای یه آدم «مطمئن» تعریفش کنم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 389,
+      "original": "هیچ‌وقت چیزی رو نسوزوندم و بعد سعی نکردم بقیه رو قانع کنم که فقط «برشته» شده.",
+      "propuesta": "هیچ‌وقت پیش نیومده چیزی رو بسوزونم و بعد بقیه رو قانع کنم که فقط «برشته» شده."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 392,
+      "original": "هیچ‌وقت نخواستم با پارتنر یه دوستم بخوابم",
+      "propuesta": "هیچ‌وقت نخواستم با شریک عاطفی یه دوستم بخوابم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "هیچ‌وقت قسمت کپک‌زدهٔ یه چیزی رو نبریدم و بقیه‌ش رو نخوردم.",
+      "propuesta": "هیچ‌وقت پیش نیومده قسمت کپک‌زدهٔ یه چیزی رو ببرم و بقیه‌ش رو بخورم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 397,
+      "original": "هیچ‌وقت تری‌سام رو رد نکردم",
+      "propuesta": "هیچ‌وقت پیشنهاد سکس سه‌نفره رو رد نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 401,
+      "original": "هیچ‌وقت هیکی نگرفتم",
+      "propuesta": "هیچ‌وقت جای مکیدن و کبودی عاشقانه روی بدنم نداشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 408,
+      "original": "من هرگز نفس نکشیده ام",
+      "propuesta": "من هیچ‌وقت نفس نکشیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 410,
+      "original": "هیچ‌وقت قبل از پست کردن عکس توی شبکه‌های اجتماعی روتوشش نکردم",
+      "propuesta": "هیچ‌وقت قبل از گذاشتن عکس توی شبکه‌های اجتماعی دستکاریش نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 412,
+      "original": "هیچ‌وقت آخرین زمان آنلاین بودن پارتنرم رو چک نکردم",
+      "propuesta": "هیچ‌وقت آخرین زمان آنلاین بودن شریکم رو بررسی نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "هیچ‌وقت قبل از انتقال پول اسم طرف رو سه بار چک نکردم از ترس اینکه پولم بره برای یه غریبه.",
+      "propuesta": "هیچ‌وقت قبل از انتقال پول اسم طرف رو سه بار بررسی نکردم از ترس اینکه پولم بره برای یه غریبه."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 416,
+      "original": "هیچ‌وقت چیزی به ارزش بیشتر از ۵۰ یورو ندزدیدم",
+      "propuesta": "هیچ‌وقت چیزی به ارزش بیشتر از معادل ۵۰ دلار ندزدیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "هیچ‌وقت لیوان از کلاب ندزدیدم",
+      "propuesta": "هیچ‌وقت لیوان از یه باشگاه شبانه ندزدیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 426,
+      "original": "هیچ‌وقت از ایران خارج نشدم",
+      "propuesta": "هیچ‌وقت از کشور خودم خارج نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 434,
+      "original": "هیچ‌وقت به کسی کمک نکردم به پارتنرش خیانت کنه",
+      "propuesta": "هیچ‌وقت به کسی کمک نکردم به شریک عاطفیش خیانت کنه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 439,
+      "original": "هیچ‌وقت از کلاب بیرونم نکردن",
+      "propuesta": "هیچ‌وقت از باشگاه شبانه بیرونم نکردن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 442,
+      "original": "هیچ‌وقت آخرین نفرِ بیرون‌اومده از کلاب نبودم",
+      "propuesta": "هیچ‌وقت آخرین کسی نبودم که از باشگاه شبانه بیرون اومده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 448,
+      "original": "هیچ‌وقت وسط کار غافلگیر نشدم",
+      "propuesta": "هیچ‌وقت مچم رو حین انجام کاری نگرفتن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 451,
+      "original": "هیچ‌وقت پدر و مادر پارتنرم منو وسط سکس نگرفتن",
+      "propuesta": "هیچ‌وقت پدر و مادر شریکم منو وسط سکس نگرفتن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 452,
+      "original": "هیچ‌وقت جلوی جمع ریجکت نشدم",
+      "propuesta": "هیچ‌وقت جلوی جمع جواب رد نگرفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 453,
+      "original": "هیچ‌وقت توی یه شب دو بار یا بیشتر ریجکت نشدم",
+      "propuesta": "هیچ‌وقت توی یه شب از دو نفر یا بیشتر جواب رد نگرفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 454,
+      "original": "هیچ‌وقت وویریسم نکردم",
+      "propuesta": "هیچ‌وقت یواشکی به بدن یا روابط خصوصی دیگران چشم‌چرونی نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 455,
+      "original": "هیچ‌وقت یه گروه رو فقط چون اعضاش برام غیرقابل‌تحمل بودن میوت نکردم.",
+      "propuesta": "هیچ‌وقت اعلان‌های یه گروه گفتگو رو فقط چون اعضاش برام غیرقابل‌تحمل بودن بی‌صدا نکردم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "هیچ‌وقت یکی از این جمع رو استاک نکردم",
+      "propuesta": "هیچ‌وقت یواشکی توی صفحه‌های اینترنتی یکی از این جمع سرک نکشیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 460,
+      "original": "هیچ‌وقت عکس نوشیدنی‌م رو توی اینستاگرام نذاشتم",
+      "propuesta": "هیچ‌وقت عکس نوشیدنیم رو توی یه شبکهٔ اجتماعی منتشر نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "هیچ‌وقت فقط برای اینکه کراشم جواب بده چیزی توی شبکه‌های اجتماعی پست نکردم",
+      "propuesta": "هیچ‌وقت فقط برای اینکه کسی که ازش خوشم میاد جواب بده چیزی توی شبکه‌های اجتماعی منتشر نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 462,
+      "original": "هیچ‌وقت استوری نذاشتم و بعد چند بار چک نکردم کیا دیدنش.",
+      "propuesta": "هیچ‌وقت مطلب موقتی توی شبکه‌های اجتماعی نذاشتم و بعد چند بار بررسی نکردم کی دیده."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 464,
+      "original": "هیچ‌وقت به اکسم التماس نکردم برگرده",
+      "propuesta": "هیچ‌وقت به شریک قبلیم التماس نکردم برگرده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 469,
+      "original": "هیچ‌وقت درباره‌ی یکی از این جمع فانتزی جنسی نداشتم",
+      "propuesta": "هیچ‌وقت دربارهٔ یکی از این جمع خیال جنسی نداشته‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 470,
+      "original": "هیچ‌وقت بیشتر از ۵۰ تب تو مرورگرم باز نداشتم.",
+      "propuesta": "هیچ‌وقت بیشتر از ۵۰ زبانه توی مرورگرم باز نداشتم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 473,
+      "original": "هیچ‌وقت ورودم به کلاب ممنوع نشده",
+      "propuesta": "هیچ‌وقت ورودم به باشگاه شبانه ممنوع نشده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 485,
+      "original": "هیچ‌وقت با لباس مبدل یا کاستوم سکس نداشتم",
+      "propuesta": "هیچ‌وقت با لباس مبدل سکس نداشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "هیچ‌وقت اون‌قدر نکشیدم که حالم خیلی بد شه",
+      "propuesta": "هیچ‌وقت آن‌قدر حشیش نکشیده‌ام که حالم بسیار بد شود"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 496,
+      "original": "هیچ‌وقت هیکی توی جای عجیب نگرفتم",
+      "propuesta": "هیچ‌وقت کسی جای مکیدن و کبودی عاشقانه روی جای عجیبی از بدنم نذاشته"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 497,
+      "original": "هیچ‌وقت جایی غیر از گردنم هیکی نگرفتم",
+      "propuesta": "هیچ‌وقت جایی غیر از گردنم جای مکیدن و کبودی عاشقانه نداشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 498,
+      "original": "هیچ‌وقت دیلدو دستم نگرفتم",
+      "propuesta": "هیچ‌وقت آلت مصنوعی دستم نگرفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 499,
+      "original": "هیچ‌وقت روی خواهر یا برادر یه دوستم کراش نداشتم",
+      "propuesta": "هیچ‌وقت از خواهر یا برادر یه دوستم خوشم نیومده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 500,
+      "original": "هیچ‌وقت روی معلم یا استاد کراش نداشتم",
+      "propuesta": "هیچ‌وقت از معلم یا استادم خوشم نیومده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "هیچ‌وقت وقتی می‌خواستم نعوظ نداشتم، برام پیش نیومده",
+      "propuesta": "هیچ‌وقت پیش نیومده بخوام نعوظ داشته باشم ولی نتونم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 508,
+      "original": "هیچ‌وقت درباره‌ی معلم یا استادم فانتزی جنسی نداشتم",
+      "propuesta": "هیچ‌وقت دربارهٔ معلم یا استادم خیال جنسی نداشته‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "هیچ‌وقت پلی‌لیستی نداشتم که از گفتن اسمش خجالت بکشم.",
+      "propuesta": "هیچ‌وقت فهرست آهنگی نداشتم که از گفتن اسمش خجالت بکشم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "هیچ‌وقت پاک‌کن رو تا ته مصرف نکردم",
+      "propuesta": "هیچ‌وقت یه پاک‌کن رو تا ته مصرف نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 520,
+      "original": "هیچ‌وقت قرص اورژانسی نخورد‌م",
+      "propuesta": "هیچ‌وقت تابلیت جلوگیری اضطراری از بارداری نخورده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 525,
+      "original": "هیچ‌وقت بدن کسی رو شکلاتی نکردم",
+      "propuesta": "هیچ‌وقت بدن کسی رو با شکلات نپوشوندم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 527,
+      "original": "هیچ‌وقت از اپ دیتینگ استفاده نکردم",
+      "propuesta": "هیچ‌وقت از برنامهٔ دوست‌یابی استفاده نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "هیچ‌وقت از پد یا چیزی برای بزرگ‌تر نشون دادن اندامم استفاده نکردم",
+      "propuesta": "هیچ‌وقت از بالشتک یا چیز دیگری برای بزرگ‌تر نشان دادن قسمتی از بدنم استفاده نکرده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 534,
+      "original": "هیچ‌وقت از Tinder استفاده نکردم",
+      "propuesta": "هیچ‌وقت با کسی از طریق یه برنامهٔ دوست‌یابی قرار عاشقانه نذاشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "هیچ‌وقت از ساکشن کلیتوریس استفاده نکردم",
+      "propuesta": "هیچ‌وقت از وسیلهٔ مکندهٔ تحریک کلیتوریس استفاده نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "هیچ‌وقت تست بارداری استفاده نکردم",
+      "propuesta": "هیچ‌وقت از آزمایش بارداری استفاده نکرده‌ام"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 545,
+      "original": "هیچ‌وقت از سکس‌توی استفاده نکردم",
+      "propuesta": "هیچ‌وقت از اسباب‌بازی جنسی استفاده نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 546,
+      "original": "هیچ‌وقت از ویبراتور استفاده نکردم",
+      "propuesta": "هیچ‌وقت از وسیلهٔ لرزانندهٔ جنسی استفاده نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 553,
+      "original": "هیچ‌وقت هنتای ندیدم",
+      "propuesta": "هیچ‌وقت انیمهٔ پورن ندیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 555,
+      "original": "هیچ‌وقت پورن گی ندیدم",
+      "propuesta": "هیچ‌وقت پورن همجنس‌گرایانه ندیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 556,
+      "original": "هیچ‌وقت Titanic رو ندیدم",
+      "propuesta": "هیچ‌وقت فیلم تایتانیک رو ندیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 559,
+      "original": "هیچ‌وقت خارج از ایران زندگی نکردم",
+      "propuesta": "هیچ‌وقت خارج از کشور خودم زندگی نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 564,
+      "original": "هیچ‌وقت دوباره با اکسم وارد رابطه نشدم",
+      "propuesta": "هیچ‌وقت دوباره با شریک قبلیم وارد رابطه نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 566,
+      "original": "هیچ‌وقت با نفر سمت چپم فرنچ‌کیس نمی‌کنم",
+      "propuesta": "هیچ‌وقت حاضر نیستم با نفر سمت چپم بوسهٔ عمیق بگیرم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 569,
+      "original": "هیچ‌وقت راز بابانوئل یا پری دندون رو برای یه بچه لو ندادم",
+      "propuesta": "هیچ‌وقت حقیقت رو دربارهٔ بابانوئل، پری دندون یا شخصیت خیالی مشابه به بچه‌ای نگفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 570,
+      "original": "هیچ‌وقت درباره‌ی تجربه‌ی جنسی‌م به پارتنر جدید دروغ نگفتم",
+      "propuesta": "هیچ‌وقت دربارهٔ تجربهٔ جنسیم به شریک جدیدم دروغ نگفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "هیچ‌وقت وقتی گارسون گفت «نوش جان» جواب ندادم «همچنین»",
+      "propuesta": "هیچ‌وقت وقتی پیشخدمت گفت «نوش جان» جواب ندادم «همچنین»"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 584,
+      "original": "هیچ‌وقت توی پوزیشن میشنری سکس نداشتم",
+      "propuesta": "هیچ‌وقت توی حالت سنتی سکس (یکی به پشت خوابیده و دیگری روش) سکس نداشتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 588,
+      "original": "هیچ‌وقت با کسی که از Tinder شناختم نخوابیدم",
+      "propuesta": "هیچ‌وقت با کسی که از طریق یه برنامهٔ دوست‌یابی شناختم نخوابیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "هیچ‌وقت باشگاه ثبت‌نام نکردم و بعد کمتر از پنج بار نرفتم.",
+      "propuesta": "هیچ‌وقت پیش نیومده باشگاه ثبت‌نام کنم ولی کمتر از پنج بار برم."
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 597,
+      "original": "هیچ‌وقت از کات کردن با پارتنرم پشیمون نشدم",
+      "propuesta": "هیچ‌وقت از جدا شدن از شریک عاطفیم پشیمون نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 599,
+      "original": "هیچ‌وقت از تتوم پشیمون نشدم",
+      "propuesta": "هیچ‌وقت از خال‌کوبیم پشیمون نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 617,
+      "original": "هیچ‌وقت اکانت فیک شبکه‌ی اجتماعی نساختم",
+      "propuesta": "هیچ‌وقت توی شبکه‌های اجتماعی حساب جعلی نساختم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 622,
+      "original": "هیچ‌وقت با کاستوم یا لباس مبدل سکس نداشتم",
+      "propuesta": "هیچ‌وقت موقع سکس لباس یه شخصیت دیگه رو نپوشیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 636,
+      "original": "هیچ‌وقت با اکسم سفر نرفتم",
+      "propuesta": "هیچ‌وقت با شریک قبلیم سفر نرفتم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "هیچ‌وقت با کسی لب نگرفتم و همون لحظه پشیمون نشدم",
+      "propuesta": "هیچ‌وقت پیش نیومده با کسی لب بگیرم و همون لحظه پشیمون بشم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "هیچ‌وقت با کسی از یه کشور دیگه لب نگرفتم یا نخوابیدم",
+      "propuesta": "هیچ‌وقت نه با کسی از یه کشور دیگه لب گرفتم و نه باهاش خوابیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "هیچ‌وقت با اکس یه دوستم لب نگرفتم یا نخوابیدم",
+      "propuesta": "هیچ‌وقت نه با شریک قبلی یه دوستم لب گرفتم و نه باهاش خوابیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 661,
+      "original": "هیچ‌وقت عمداً چیزی خونه‌ی کسی جا نذاشتم که بهونه برای برگشتن داشته باشم",
+      "propuesta": "هیچ‌وقت عمداً چیزی از خونهٔ کسی برنداشتم که بهونه‌ای برای برگشتن داشته باشم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 690,
+      "original": "هیچ‌وقت جدی به برگشتن پیش اکس فکر نکردم",
+      "propuesta": "هیچ‌وقت جدی به برگشتن پیش شریک قبلیم فکر نکردم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 691,
+      "original": "هیچ‌وقت تعداد لایک‌های شبکه‌های اجتماعی برام مهم نبوده",
+      "propuesta": "هیچ‌وقت تعداد پسندهای شبکه‌های اجتماعی برام مهم نبوده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 700,
+      "original": "هیچ‌وقت موقع سکس فرنولوم آلتم پاره نشده",
+      "propuesta": "هیچ‌وقت موقع سکس پوست زیر سر آلتم پاره نشده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 703,
+      "original": "هیچ‌وقت جذب دوست پارتنرم نشدم",
+      "propuesta": "هیچ‌وقت جذب دوست شریک عاطفیم نشدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "yoNuncaFrases",
+      "indice": 707,
+      "original": "هیچ‌وقت با اکسم نخوابیدم",
+      "propuesta": "هیچ‌وقت با شریک قبلیم نخوابیدم"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "اپلیکیشن",
+      "propuesta": "برنامهٔ گوشی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "خلیج",
+      "propuesta": "خلیج کوچک"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "درامز",
+      "propuesta": "طبل"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "کتاب مصور",
+      "propuesta": "داستان مصور"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "قفسه",
+      "propuesta": "قفسهٔ کتاب"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "صدف خوراکی",
+      "propuesta": "صدف سیاه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "فلش مموری",
+      "propuesta": "حافظهٔ فلش"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "مه",
+      "propuesta": "مه غلیظ"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "خرس",
+      "propuesta": "خرس سیاه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "نمایشگر",
+      "propuesta": "پردهٔ نمایش"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "موس رایانه",
+      "propuesta": "ماوس رایانه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "ماژیک",
+      "propuesta": "ماژیک رنگ‌آمیزی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "تونیک",
+      "propuesta": "نوشابهٔ تلخ"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "کفش",
+      "propuesta": "کفش رسمی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "لیر",
+      "propuesta": "چنگ رومی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "آبگیر ساحلی",
+      "propuesta": "خلیج بزرگ"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "باتری قلمی",
+      "propuesta": "باتری یک‌بارمصرف"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "بیشه",
+      "propuesta": "جنگل انبوه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "جوراب‌شلواری",
+      "propuesta": "جوراب بلند"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "فایل کشویی",
+      "propuesta": "میز کنار تخت"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "غار سنگی",
+      "propuesta": "غار کوچک طبیعی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "ساوانا",
+      "propuesta": "دشت گرمسیری"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "اسنوبرد",
+      "propuesta": "تخته‌برفی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "کلوچه",
+      "propuesta": "کیک فنجانی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "میگوی صورتی",
+      "propuesta": "خرچنگ آب شیرین"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "یخک",
+      "propuesta": "شبنم یخ‌زده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "دستکش یک‌انگشتی",
+      "propuesta": "دستکش دو‌انگشتی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "لیمو عمانی",
+      "propuesta": "لیمو سبز"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "غبار",
+      "propuesta": "مه رقیق"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "کیبورد",
+      "propuesta": "کیبورد موسیقی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "پد موس",
+      "propuesta": "زیرماوسی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "بلوط همیشه‌سبز",
+      "propuesta": "درخت گردو"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "هایلایتر",
+      "propuesta": "ماژیک علامت‌زن"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "مبل راحتی",
+      "propuesta": "مبل تک‌نفره"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "نوشابه زنجبیلی",
+      "propuesta": "نوشابهٔ زنجبیلی"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "نیمرو",
+      "propuesta": "تخم‌مرغ هم‌زده"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "کاتاماران",
+      "propuesta": "قایق دو بدنه"
+    },
+    {
+      "ruta": "non_ios/game_data_fa_IR.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "کتانی",
+      "propuesta": "کفش ورزشی"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "equipos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
