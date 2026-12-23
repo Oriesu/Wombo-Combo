@@ -71,14 +71,175 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_en_world.json": "35ac90ff82b0203beaaf5e403ca6b6bba2249d2b"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          39
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "frikiQuestions",
+      "indice": 1,
+      "original": "ޓާން ބަދަލުކޮށް ޔޫރަޕުގެ ރާއްޖެތަކުގެ ކެޕިޓަލްތަކުގެ ނަން ބުނޭ",
+      "propuesta": "ޓާން ބަދަލުކޮށް އޭޝިއާގެ ޤައުމުތަކުގެ ރައިސްތަންތަނުގެ ނަން ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "ޓާން ބަދަލުކޮށް މަސްތުވުމާއި ހެންޑޯވަރުގެ ނުބައި އަސަރުތައް ބުނޭ",
+      "propuesta": "ޓާން ބަދަލުކޮށް މަސްތުވުމާއި ހެންގޯވަރުގެ ނުބައި އަސަރުތައް ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "ޓާން ބަދަލުކޮށް މިއުޒިކް އިންސްޓްރުމެންޓްތަކުގެ ނަން ބުނޭ",
+      "propuesta": "ޓާން ބަދަލުކޮށް މިއުޒިކް ކުޅޭ ސާޒުތަކުގެ ނަން ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "ޓާން ބަދަލުކޮށް The Simpsons ގެ ކެރެކްޓަރުތަކުގެ ނަން ބުނޭ",
+      "propuesta": "ޓާން ބަދަލުކޮށް The Simpsons ގައިވާ މީހުންގެ ނަން ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "ޓާން ބަދަލުކޮށް «ބުއިން» ބުނާނެ އެހެން ބަސްތައް ބުނޭ",
+      "propuesta": "ޓާން ބަދަލުކޮށް «ބުއިން» ގެ މާނަ ދޭ އެހެން ބަހާއި އިބާރާތްތައް ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "ޓާން ބަދަލުކޮށް ފިލްމުގެ ނުބައި ކެރެކްޓަރުތަކުގެ ނަން ބުނޭ",
+      "propuesta": "ޓާން ބަދަލުކޮށް ފިލްމުގެ ނުބައި މީހުންގެ ނަން ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 0,
+      "original": "ފަހުގެ 3 ޓާންގެ ސުވާލު، ޖުމްލަ ނުވަތަ ޗެލެންޖް ތައް ހަނދާންކުރޭ",
+      "propuesta": "ފަހުގެ 3 ޓާންގެ ސުވާލުތަކާއި ޖުމްލާތަކާއި ޗެލެންޖުތައް ހަނދާންކުރޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 4,
+      "original": "މޫޑު ގަދަކުރުމަށް ބޭނުންކުރާ ކެއުން 3 ބުނޭ",
+      "propuesta": "ލޯބީގެ މާހައުލު ހޫނުކުރަން ބޭނުންކުރާނެ ކެއުން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 7,
+      "original": "އެނދުގައި ކޮޕީކުރުން ކުރެވޭ ޖަނަވާރު 3 ބުނޭ. މިހާރު ކޮޕީކުރުން ކުރޭ",
+      "propuesta": "އެނދުގައި ނަކަލު ހަދާލެވޭ ޖަނަވާރު 3 ބުނޭ. ދެން އެ ޖަނަވާރުތަކުގެ ނަކަލު ހަދާ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "ބޮޑު... އަކުން މަޝްހޫރު 3 ސެލެބްރިޓީންގެ ނަން ބުނޭ...",
+      "propuesta": "ވަރަށް ބޮޑު ... އެއް ހުރުމުން މަޝްހޫރު މީހުން 3 ގެ ނަން ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 14,
+      "original": "ތިބާގެ އަށްމަތީ ހުރި ނުރަނގަޅު ތަކެތި 3 ބުނޭ",
+      "propuesta": "ތިބާގެ ވަށާލައި ހުރި ރީތިނޫން ތަކެތި 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 19,
+      "original": "ސިންގަލް ކަމަށް ތިބުމުގެ ރަނގަޅު ސަބަބު 3 ބުނޭ",
+      "propuesta": "ލޯބީގެ ގުޅުމަކާނުލާ އުޅުން ރަނގަޅުވާ ސަބަބު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 20,
+      "original": "ތިބާ ދެއްކެއް ނުދޭނެ ތަކެތި 3 ބުނޭ",
+      "propuesta": "ތިބާ ފައިސާ ނުދޭނެ ތަކެތި 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 21,
+      "original": "69 ރިޖެކްޓް ކުރުމުގެ ސަބަބު 3 ބުނޭ",
+      "propuesta": "69 ނުކުރަން ދެވޭ ސަބަބު 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 27,
+      "original": "ބޮޑު ހެންޑޯވަރު އަކާއި އެކު ހެނދުނު ތެދުވީމާ ބުނާނެ ކަން 3 ބުނޭ",
+      "propuesta": "ރޯ ބުއިމުގެ ނުބައި އަސަރާއިއެކު ފަހުދުވަހު ހެނދުނު ތެދުވީމާ ބުނާނެ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "ފުރަތަމަ މަސައްކަތް ގައި ވަރަށް ދަތިން ވަންނަ ތަކެތި 3 ބުނޭ",
+      "propuesta": "ފުރަތަމަ ކޮށްލާ އިރު ދަތިން ވަންނަ ތަކެތި 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 30,
+      "original": "ކައިރީގައި ބޭއްވުމަށްވުރެ ފޮހެލުން ރަނގަޅު ތަކެތި 3 ބުނޭ",
+      "propuesta": "ގޮއްޖުމަށްވުރެ ކުޅުޖަހާލުން ރަނގަޅު ތަކެތި 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Viagra ގިނައިން ކެއިފައި ޑޭޓް ކެންސަލް ވީމާ ކުރާނެ ކަން 3 ބުނޭ",
+      "propuesta": "Viagra ގިނައިން ކެއިފައި ލޯބީގެ ބައްދަލުވުން ބާތިލުވީމާ ކުރާނެ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 33,
+      "original": "ޗާޗްއެއްގައި ދުޢާ ކުރުމާ ނުލާ ކުރެވޭ 3 ކަމެއް ބުނޭ",
+      "propuesta": "މިސްކިތެއްގައި ނަމާދު ކުރުމާ ނުލާ ކުރެވޭ ކަން 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "ތިބާ ފްލާޓް ކުރާ މީހަކަށް ދޭނެ ހަދިޔާ 3 ބުނޭ",
+      "propuesta": "ތިބާ ލޯބި ދައްކާ މީހަކަށް ދޭނެ ހަދިޔާ 3 ބުނޭ"
+    },
+    {
+      "ruta": "ios/game_data_dv.json",
+      "lista": "challenges123",
+      "indice": 39,
+      "original": "ތްރީސަމް ކުރާއިރު ނުބުނާނެ ކަން 3 ބުނޭ",
+      "propuesta": "ތިން މީހަކު ޖިންސީ ގުޅުން ހިންގާއިރު ނުބުނާނެ ކަން 3 ބުނޭ"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    40
   ]
 }
 <!-- AUDIT-END -->
