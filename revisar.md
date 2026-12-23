@@ -135,7 +135,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          299
+          399
         ]
       ]
     },
@@ -2549,12 +2549,159 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "מעולם לא נתתי למישהו ביד עם הרגליים",
       "propuesta": "מעולם לא אוננתי למישהו עם הרגליים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "מעולם לא שיקרתי לגבי מספר האנשים שהיה לי איתם הוקאפ",
+      "propuesta": "מעולם לא שיקרתי לגבי מספר האנשים שהתמזמזתי איתם"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "מעולם לא שיקרתי שהיה לי הוקאפ עם מישהו",
+      "propuesta": "מעולם לא שיקרתי לגבי זה שהתמזמזתי עם מישהו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 316,
+      "original": "מעולם לא הסתכלתי על הזמן ושנייה לאחר מכן נאלצתי להסתכל על זה שוב.",
+      "propuesta": "מעולם לא הסתכלתי על השעה ונאלצתי לבדוק אותה שוב כעבור שנייה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 317,
+      "original": "מעולם לא הסתכלתי על חשבון הבנק שלי והחלטתי שעדיף לסגור את הבקשה.",
+      "propuesta": "מעולם לא בדקתי את חשבון הבנק שלי והחלטתי שעדיף לסגור את האפליקציה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "מעולם לא הייתי צריך/ה שמישהו יזכיר לי עם מי היה לי הוקאפ כי שכחתי",
+      "propuesta": "מעולם לא הייתי צריך/ה שמישהו יזכיר לי עם מי התמזמזתי כי לא זכרתי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 320,
+      "original": "מעולם לא הרחתי אוכל כדי להחליט אם זה עדיין חוקי לאכול אותו.",
+      "propuesta": "מעולם לא הרחתי אוכל כדי להחליט אם הוא עדיין ראוי למאכל"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 323,
+      "original": "מעולם לא שכחתי את שמו של מישהו שניות לאחר שהציגו את עצמם.",
+      "propuesta": "מעולם לא שכחתי שם של מישהו שניות אחרי שהציג את עצמו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "מעולם לא שילמתי משהו ואמרתי \"אתה תעביר אותי עכשיו\" בידיעה שאצטרך לרדוף אחרי מישהו במשך שבועות.",
+      "propuesta": "מעולם לא שילמתי ואמרתי שיחזירו לי בביט אחר כך, בידיעה שאצטרך לרדוף אחרי אנשים במשך שבועות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "מעולם לא שילמתי על Pornhub Premium ואפילו לא לקחתי ניסיון",
+      "propuesta": "מעולם לא שילמתי על פורנהאב פרימיום ולא ניסיתי אותו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 328,
+      "original": "מעולם לא שילמתי על מנוי OnlyFans",
+      "propuesta": "מעולם לא שילמתי על מנוי באונליפאנס"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 338,
+      "original": "מעולם לא ביקשתי שיר מה-DJ",
+      "propuesta": "מעולם לא ביקשתי שיר מהדי-ג'יי"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "מעולם לא חשבתי ששמע של יותר משתי דקות צריך להיות לא חוקי.",
+      "propuesta": "מעולם לא חשבתי שצריך להוציא מחוץ לחוק הודעות קוליות באורך של יותר משתי דקות"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 351,
+      "original": "מעולם לא חשבתי \"איזה חבורת מטומטמים\" מסתכלת על קבוצת החברים שלי.",
+      "propuesta": "מעולם לא הסתכלתי על החברים שלי וחשבתי לעצמי: איזו חבורת מטומטמים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 353,
+      "original": "מעולם לא הפסדתי יותר מ-400 ₪ בקזינו",
+      "propuesta": "מעולם לא הפסדתי יותר מ-330 ₪ בקזינו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 354,
+      "original": "מעולם לא הסתבכתי עם רישיון הנהיגה בגלל עבירת תנועה",
+      "propuesta": "מעולם לא קיבלתי נקודות חובה ברישיון הנהיגה"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "אף פעם לא צפרתי למכונית אחרת כשהייתי זה שפישל.",
+      "propuesta": "מעולם לא צפרתי לנהג אחר כשאני הייתי זה שפישל"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 366,
+      "original": "מעולם לא עשיתי סקס עם מישהו שגדול ממני ביותר מ-10 שנים",
+      "propuesta": "מעולם לא עשיתי סקס עם מישהו שגדול ממני ב-10 שנים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 367,
+      "original": "מעולם לא עשיתי סקס עם מישהו שצעיר ממני ביותר מ-10 שנים",
+      "propuesta": "מעולם לא עשיתי סקס עם מישהו שצעיר ממני ב-10 שנים"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 383,
+      "original": "מעולם לא הבטחתי לשמור סוד וסיפרתי אותו למישהו ש\"סמוך עליו\".",
+      "propuesta": "מעולם לא הבטחתי לשמור סוד ואז סיפרתי אותו למישהו שאני סומך/ת עליו"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 384,
+      "original": "מעולם לא הצתתי אש במטבח",
+      "propuesta": "מעולם לא גרמתי לשריפה במטבח"
+    },
+    {
+      "ruta": "ios/game_data_he.json",
+      "lista": "yoNuncaFrases",
+      "indice": 394,
+      "original": "מעולם לא הסרתי חלק עובש ואכלתי את השאר.",
+      "propuesta": "מעולם לא הסרתי את החלק העובש מהאוכל ואכלתי את השאר"
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    300
+    400
   ]
 }
 <!-- AUDIT-END -->
