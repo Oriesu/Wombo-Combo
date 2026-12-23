@@ -131,6 +131,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          99
+        ]
       ]
     },
     "non_ios": {}
@@ -1010,12 +1016,124 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 102,
       "original": "Emelje fel a kezét, aki már játszott Wombo Combót ma este előtt. A több kézzel rendelkező csapat nyer.",
       "propuesta": "Emelje fel a kezét, aki már ma este előtt is játszott Wombo Combót! Az a csapat nyer, amelyikből többen jelentkeznek."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 6,
+      "original": "Én még soha nem csókolnék meg valakit innen.",
+      "propuesta": "Soha nem csókolnék meg senkit az itt lévők közül."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 7,
+      "original": "Én még soha nem csókolnám meg a jobb oldali játékost.",
+      "propuesta": "Soha nem csókolnám meg a jobb oldali játékost."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Még soha nem reggeliztem olyan kora reggel, amikor mások már kezdték a napot.",
+      "propuesta": "Soha nem fejeztem be egy bulis éjszakát reggelizéssel, épp amikor mások elkezdték a napjukat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 18,
+      "original": "Soha nem tettem hozzá \"szó szerint\" olyasmit, ami nem volt szó szerint igaz.",
+      "propuesta": "Soha nem mondtam valamire, hogy „szó szerint”, pedig nem volt szó szerint igaz."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Én még soha nem ittam meg 5-nél több erős italt egy este alatt.",
+      "propuesta": "Én még soha nem ittam 5-nél több koktélt egy este alatt."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 44,
+      "original": "Soha nem számoltam ki, hogy milyen minimum osztályzatot kell teljesítenem ahelyett, hogy jó jegyet akarnék szerezni.",
+      "propuesta": "Soha nem számoltam ki, milyen jeggyel mehetek át éppen, ahelyett, hogy jobb jegyre törekedtem volna."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 49,
+      "original": "Soha nem változtattam meg a profilképemet, és arra számítottam, hogy valaki látja.",
+      "propuesta": "Soha nem változtattam meg a profilképemet abban a reményben, hogy egy bizonyos ember meglátja."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 55,
+      "original": "Soha nem vacsoráztam valami nagyon nyomorultat, mert lusta voltam főzni.",
+      "propuesta": "Soha nem ettem valami igazán nyomorúságosat vacsorára, mert lusta voltam főzni."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 59,
+      "original": "Soha nem ettem olyat, ami az öt másodperces szabály szerint a földre esett.",
+      "propuesta": "Soha nem ettem fel a földről valamit az öt másodperces szabályra hivatkozva."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Én még soha nem számoltam össze, hány emberrel kavartam.",
+      "propuesta": "Én még soha nem számoltam össze, hány emberrel csókolóztam."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 74,
+      "original": "Soha nem meséltem el, és félúton rájöttem, hogy már elmondtam annak a személynek.",
+      "propuesta": "Soha nem jöttem rá egy történet közepén, hogy már elmeséltem annak, akinek éppen mesélem."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 83,
+      "original": "Soha nem kritizáltam a pletykát, és utána nem kérdeztem meg minden részletet.",
+      "propuesta": "Soha nem szidtam a pletykálkodást, hogy aztán minden részletre rákérdezzek."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Én még soha nem lájkoltam be valaki régi fotóját stalkolás közben.",
+      "propuesta": "Én még soha nem lájkoltam véletlenül valaki régi fotóját, miközben titokban böngésztem a profilját."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 89,
+      "original": "Én még soha nem csináltam anilingust.",
+      "propuesta": "Én még soha nem nyaltam ki senki fenekét."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 91,
+      "original": "Soha nem köröztem parkolóhelyet keresve csak azért, hogy ne kelljen 800 forintot fizetnem.",
+      "propuesta": "Soha nem köröztem ingyenes parkolóhelyet keresve csak azért, hogy ne kelljen 680 forintot fizetnem."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 92,
+      "original": "Soha nem tartoztam 800 forintnál kevesebbel úgy, hogy titokban reméltem, a másik elfelejti.",
+      "propuesta": "Soha nem tartoztam 680 forintnál kevesebbel úgy, hogy titokban reméltem, a másik elfelejti."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    0
+    100
   ]
 }
 <!-- AUDIT-END -->
