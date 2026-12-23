@@ -262,6 +262,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           87
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -5081,11 +5087,67 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 64,
       "original": "Dzer visi, kuri ir bijuši attiecībās no attāluma.",
       "propuesta": "Dzer visi, kuriem bijušas attāluma attiecības."
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "Līcis",
+      "propuesta": "Jūras līcis"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "Pils",
+      "propuesta": "Cietoksnis"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "Gliemene",
+      "propuesta": "Mīdija"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "Mokas kanna",
+      "propuesta": "Mokas kafija"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "Pelēkie zirņi",
+      "propuesta": "Plovs"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "Purvs",
+      "propuesta": "Ūdenskrātuve"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "Trošu vagoniņš",
+      "propuesta": "Trošu ceļš"
+    },
+    {
+      "ruta": "non_ios/game_data_lv.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "Veļas žāvētājs",
+      "propuesta": "Veļas žāvēšanas statīvs"
     }
   ],
   "siguiente": [
     "non_ios",
-    "impostorComunes",
+    "impostorSimilares",
     0
   ]
 }
