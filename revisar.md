@@ -138,6 +138,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          79
+        ]
       ]
     },
     "non_ios": {
@@ -1318,12 +1324,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "ಕುದಿಯುತ್ತಿರುವ ಚಹಾ/ನೀರು ಮಗ್ ಬೀಳುತ್ತಿದೆ: ಹೊಸ ಲ್ಯಾಪ್‌ಟಾಪ್ ಮೇಲೆ ಬೀಳಲು ಬಿಡುವುದಾ ಅಥವಾ ನಿನ್ನ ಜನನಾಂಗಗಳು ಮೇಲೆ?",
       "propuesta": "ಕುದಿಯುವ ಚಹಾದ ಕಪ್ ಬೀಳುತ್ತಿದೆ: ಹೊಸ ಲ್ಯಾಪ್‌ಟಾಪ್ ಮೇಲೆ ಬೀಳಲು ಬಿಡುವುದಾ ಅಥವಾ ನಿನ್ನ ಜನನಾಂಗದ ಮೇಲಾ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "ಯಾವಾಗಾದರೂ ನ್ಯೂಡ್ ಫೋಟೋಗಳು ಕಳುಹಿಸಿದ್ದೀಯಾ?",
+      "propuesta": "ಯಾವಾಗಾದರೂ ನ್ಯೂಡ್ ಫೋಟೋಗಳನ್ನು ಕಳುಹಿಸಿದ್ದೀಯಾ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "ಯಾವಾಗಾದರೂ ಕಾಮಪ್ರಚೋದಕ ಕನಸು ಬಂದಿದೆಯಾ? ಹೇಳು",
+      "propuesta": "ಯಾವಾಗಾದರೂ ಕಾಮೋದ್ರೇಕದಿಂದ ನಿದ್ದೆಯಲ್ಲೇ ಸ್ಖಲನ ಆಗಿದೆಯಾ? ಹೇಳು"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "ನಿನ್ನ ಜನನಾಂಗಗಳುಗೆ ಯಾವ ಅಡ್ಡಹೆಸರು ಕೊಡುತ್ತೀಯ?",
+      "propuesta": "ನಿನ್ನ ಜನನಾಂಗಗಳಿಗೆ ಯಾವ ಅಡ್ಡಹೆಸರು ಕೊಡುತ್ತೀಯ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "ಎಷ್ಟು ಜನರ ಜೊತೆ ಹುಕ್‌ಅಪ್ ಮಾಡಿದ್ದೀಯ?",
+      "propuesta": "ಎಷ್ಟು ಜನರ ಜೊತೆ ಕಿಸ್ ಅಥವಾ ಮೇಕ್‌ಔಟ್ ಮಾಡಿದ್ದೀಯ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "ನೀವೆಲ್ಲ ಮ್ಯಾರಥಾನ್ ಓಡುತ್ತಿದ್ದೀರಿ: ಯಾರು ಮೊದಲು ಬರ್ತಾರೆ, ಯಾರು ಶ್ವಾಸಕೋಶಗಳು ಹೊರಗೆ ಬರುವ ಹಾಗೆ ಆಗುತ್ತಾರೆ, ಯಾರು ಚೀಟಿಂಗ್ ಮಾಡುತ್ತಾರೆ?",
+      "propuesta": "ನೀವೆಲ್ಲ ಮ್ಯಾರಥಾನ್ ಓಡುತ್ತಿದ್ದೀರಿ: ಯಾರು ಮೊದಲು ಬರ್ತಾರೆ, ಯಾರು ಏದುಸಿರು ಬಿಡ್ತಾರೆ, ಯಾರು ಚೀಟಿಂಗ್ ಮಾಡ್ತಾರೆ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "ದೆವ್ವಗಳು ಮೇಲೆ ನಂಬಿಕೆ ಇದೆಯಾ?",
+      "propuesta": "ಆತ್ಮಗಳ ಮೇಲೆ ನಂಬಿಕೆ ಇದೆಯಾ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "ಒಂದು ದಿನದಲ್ಲಿ ನೀವು ಹೆಚ್ಚು ಬಾರಿ ಹಸ್ತಮೈಥುನ ಮಾಡಿಕೊಂಡಿರುವುದು ಯಾವುದು?",
+      "propuesta": "ಒಂದು ದಿನದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಎಷ್ಟು ಬಾರಿ ಹಸ್ತಮೈಥುನ ಮಾಡಿದ್ದೀಯ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "ನಿನ್ನ ಫೇವರಿಟ್ ಡ್ರಿಂಕ್ ಯಾವುದು?",
+      "propuesta": "ನಿನ್ನ ಫೇವರಿಟ್ ಆಲ್ಕೊಹಾಲಿಕ್ ಮಿಕ್ಸ್‌ಡ್ ಡ್ರಿಂಕ್ ಯಾವುದು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "ನಿನ್ನ ಬೆಸ್ಟ್ ಗುಣಮಟ್ಟ ಏನು?",
+      "propuesta": "ನಿನ್ನಲ್ಲಿರುವ ಅತ್ಯುತ್ತಮ ಗುಣ ಯಾವುದು?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "ನೀವು ಕೊನೆಯ ಬಾರಿಗೆ ಯಾವಾಗ ಹಸ್ತಮೈಥುನ ಮಾಡಿಕೊಂಡಿದ್ದೀರಿ?",
+      "propuesta": "ಕೊನೆಯ ಸಲ ಯಾವಾಗ ಹಸ್ತಮೈಥುನ ಮಾಡಿದ್ದೀಯ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "ನಿನ್ನ ಜೊತೆ ನಡೆದಿರಬಹುದು... ಅಥವಾ ನಡೆದಿರಲೂಬಹುದು ಎಂಬ ಕಥೆ ಹೇಳು. ಉಳಿದವರು ಸತ್ಯವಾ ಸುಳ್ಳಾ ಊಹಿಸುತ್ತಾರೆ.",
+      "propuesta": "ನಿನ್ನ ಜೀವನದಲ್ಲಿ ನಡೆದ ಒಂದು ಕಥೆ ಹೇಳು, ಅಥವಾ ನಡೆಯದ ಕಥೆಯನ್ನೇ ಕಟ್ಟಿ ಹೇಳು. ಉಳಿದವರು ಸತ್ಯವೋ ಸುಳ್ಳೋ ಎಂದು ಊಹಿಸಬೇಕು."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "ಯಾವ ಹಾಡಿನ ಫುಲ್ ಹಾಡಿನ ಸಾಹಿತ್ಯ ನಿನಗೆ ನೆನಪಿವೆ?",
+      "propuesta": "ಯಾವ ಹಾಡಿನ ಸಾಹಿತ್ಯ ಪೂರ್ತಿ ಬಾಯಿಪಾಠವಾಗಿದೆ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "1ರಿಂದ 10ರವರೆಗೆ ಹಾಸಿಗೆಯಲ್ಲಿ ನಿನಗೆ ಎಷ್ಟು ಗುರುತುಗಳು ಕೊಡುತ್ತೀಯ?",
+      "propuesta": "1ರಿಂದ 10ರವರೆಗೆ ಹಾಸಿಗೆಯಲ್ಲಿ ನಿನಗೆ ಎಷ್ಟು ಮಾರ್ಕ್ಸ್ ಕೊಡುತ್ತೀಯ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "ಸೈಸ್ ನಿಜವಾಗಿಯೂ ವಿಷಯ ಆಗುತ್ತದೆಯಾ? ಏಕೆ?",
+      "propuesta": "ಸೈಸ್ ನಿಜವಾಗಿಯೂ ಮುಖ್ಯನಾ? ಏಕೆ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "ಇಲ್ಲಿಯವರೆಗೆ ಟ್ರೈ ಮಾಡಿದ ಎಲ್ಲಾ ಮಾದಕವಸ್ತುಗಳು ಹೇಳು.",
+      "propuesta": "ಇಲ್ಲಿಯವರೆಗೆ ಟ್ರೈ ಮಾಡಿದ ಎಲ್ಲ ಡ್ರಗ್ಸ್‌ಗಳನ್ನು ಹೇಳು."
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "ನೀನು ಅಪಾಯದಲ್ಲಿದ್ದೀಯ ಮತ್ತು ಇಬ್ಬರು ಆಟಗಾರರುಗೆ ಮಾತ್ರ ಕಾಲ್ ಮಾಡಬಹುದು: ಯಾರು ತಕ್ಷಣ ಕರೆ ಸ್ವೀಕರಿಸುತ್ತಾರೆ, ಯಾರು ಒಂದು ವಾರದ ನಂತರ?",
+      "propuesta": "ನೀನು ಅಪಾಯದಲ್ಲಿದ್ದೀಯ ಮತ್ತು ಇಬ್ಬರು ಆಟಗಾರರಿಗೆ ಕರೆ ಮಾಡುತ್ತೀಯ: ಯಾರು ತಕ್ಷಣ ಕರೆ ಸ್ವೀಕರಿಸುತ್ತಾರೆ, ಯಾರು ಒಂದು ವಾರದ ನಂತರ?"
+    },
+    {
+      "ruta": "ios/game_data_kn.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "ಯಾರಾದರೂ ಗುದದ್ವಾರ ಲಿಕ್ ಮಾಡಿದ್ದೀಯಾ ಅಥವಾ ಯಾರಾದರೂ ನಿನ್ನದು ಮಾಡಿದ್ದಾರಾ?",
+      "propuesta": "ಯಾರದ್ದಾದರೂ ಗುದವನ್ನು ನೆಕ್ಕಿದ್ದೀಯಾ ಅಥವಾ ಯಾರಾದರೂ ನಿನ್ನದನ್ನು ನೆಕ್ಕಿದ್ದಾರಾ?"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    80
   ]
 }
 <!-- AUDIT-END -->
