@@ -246,6 +246,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -13297,11 +13303,186 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 125,
       "original": "Banwe yonso toma gorgée 1 ne bosala câlin ya groupe mwanda wa kulakisa ete uno esalemi na jeu etikali na jeu",
       "propuesta": "Bonso tomai gorgée umo ne miyambanai! Myanda ilongeka mu mukando ikale mu mukando."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Banwe yonso bokanga mpema. Bantu bonso batoma talula muntu ya mfulo kuzongela kupema",
+      "propuesta": "Bonso kwatai mpema. Bonso batome, muntu wa mfulo kujokela kupema ke."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "Toma ba gorgées ####; mushani ya mutamba nobe ya mwana-mulume atoma umo kityetye kutabuka, uno ya kuboko na aye ya mwana-mulume umo kityetye monka, kino 0",
+      "propuesta": "Toma ba gorgées ####; mushani udi ku lumu lwa balume atome umo mukese, ulonda ku lumu lwandi lwa balume atome umo mukese kabidi, bongo kufika 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "Toma ba gorgées 6; mushani ya mutamba nobe ya mwana-mukaji atoma 5, uno ya kuboko na aye ya mwana-mukaji 4, bongo bongo kino 0",
+      "propuesta": "Toma ba gorgées 6; mushani udi ku lumu lwa monde atome 5, ulonda ku lumu lwandi lwa monde atome 4, bongo kufika 0."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Muntu ya mokuse kutabuka atoma mwanda akóma parfum",
+      "propuesta": "Muntu wa būla bukese kutabuka atome mwanda wa kufika parfum."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Muntu uno alobaka kitatyi yonso 'nakomi na miniti 5' atoma",
+      "propuesta": "Muntu unena kitatyi kyonso «Ndi kufika mu minutes 5» atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Muntu ya mfulo uno apesaki kiss na muntu uno wadi partenaire na aye ke atoma",
+      "propuesta": "Muntu wa mfulo kupopela muntu wakadi partenaire wandi ke atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Muntu ya mfulo uno wālongele kiss ya bantu misato atoma",
+      "propuesta": "Muntu wa mfulo kulonga kiss ya bantu basatu atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Muntu uno ayoki nyama bibi kutabuka atoma",
+      "propuesta": "Muntu ununka bibi kutabuka atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Muntu uno a drague bininge kutabuka atoma",
+      "propuesta": "Muntu udi kulonga drague kutabuka bonso atome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Bantu babendanga fwanka batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "Bantu ba signe zodiacal Poissons batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "Bantu uno badi kutabuka 1,75 m batoma",
+      "propuesta": "Bantu badi na būla bupita 1,75 m batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "Bantu uno badi na se ya 1,75 m batoma",
+      "propuesta": "Bantu badi na būla bwa nshi ya 1,75 m batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "Bantu badi na écran ya téléphone ibebile nansha irayé batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Bantu célibataires batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Muntu uno asila kwikala na relation à distance atoma",
+      "propuesta": "Bantu bālongele kala bulunda bwa bolingo bwa kulampe batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "Bantu uno dijina nabo idi na A batoma",
+      "propuesta": "Bantu badi na A mu dijina dyabo batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "Bantu uno dijina nabo idi na E batoma",
+      "propuesta": "Bantu badi na E mu dijina dyabo batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "Bantu uno dijina nabo idi na I batoma",
+      "propuesta": "Bantu badi na I mu dijina dyabo batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "Bantu uno dijina nabo idi na O batoma",
+      "propuesta": "Bantu badi na O mu dijina dyabo batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "Bantu uno dijina nabo idi na U batoma",
+      "propuesta": "Bantu badi na U mu dijina dyabo batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Panshi i lava: muntu wa mfulo kukwela pa kintu kya mulu umanije verre yandi yonso",
+      "propuesta": "Ntanda i lava: muntu wa mfulo kumata pa kintu kya mulu amanije gilasi wandi."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Bantu uno badi kutabuka 80 kg basilisa boisson nabo",
+      "propuesta": "Bantu badi na kilo kupita 80 bamanije boisson yabo."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "Bantu uno badi na se ya 70 kg batoma",
+      "propuesta": "Bantu badi na kilo ya nshi ya 70 batome."
+    },
+    {
+      "ruta": "non_ios/game_data_lu.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Nena noms de kisaka ya Bashani bonso. Toma mwanda wa faute yonso",
+      "propuesta": "Tela majina a kisaka a bashani bonso. Toma pa faute yonso."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
