@@ -125,6 +125,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          59
+        ]
       ]
     },
     "non_ios": {}
@@ -7444,12 +7450,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 251,
       "original": "Ị banyela na nsogbu: mee #### burpees",
       "propuesta": "Ị banyela na nsogbu: mee #### ugboro nke ịgbada n’ikpere, ịdina n’aka na ụkwụ, ịkwanye ahụ gị elu, ma bilie wụlịa"
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Otu ọ bụla họrọ onye apata ụkwụ ya kacha mma ka ọ nọchie anya ha. Ndị nnọchi anya ahụ ga-asọ mpi skwọt. Onye mere skwọt kacha ọtụtụ n’ime sekọnd iri abụọ emerie.",
+      "propuesta": "Otu ọ bụla họrọ onye apata ụkwụ ya kacha mma ka ọ nọchie anya ha. Ndị nnọchi anya ahụ ga-asọ mpi ịgbada n’ikpere ma bilie. Onye mere ya ugboro kacha ọtụtụ n’ime sekọnd iri abụọ emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Otu ọ bụla họrọ onye nnọchi anya ka ọ sọọ mpi push-up. Onye mere push-up kacha ole na ole na-eme ka otu ya daa n’agba a.",
+      "propuesta": "Otu ọ bụla họrọ onye nnọchi anya ka ọ sọọ mpi ịkwanye ahụ elu ma wedata ya site n’aka mgbe onye ahụ dina n’afọ. Onye mere ya ugboro kacha ole na ole na-eme ka otu ya daa n’agba a."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 51,
+      "original": "Otu ọ bụla họrọ onye nnọchi anya ma debe iko plastik gba ọtọ n’ọnụ tebụl. Onye mbụ ji otu aka kụọ iko ahụ ka ọ tụgharịa n’ikuku ma daa kpodoro ihu emerie.",
+      "propuesta": "Otu ọ bụla họrọ onye nnọchi anya ma debe iko plastik efu n’ọnụ tebụl. Onye mbụ ji mkpịsị aka kụọ iko ahụ ka ọ tụgharịa n’ikuku ma daa kpodoro ihu emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Onye ọ bụla kwuo akara zodiac ya. Otu nwere ụdị akara zodiac kacha dị iche iche emerie.",
+      "propuesta": "Onye ọ bụla kwuo akara kpakpando ọmụmụ ya. Otu nwere ụdị akara kacha dị iche iche emerie."
+    },
+    {
+      "ruta": "ios/game_data_ig.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Team nwere player birthday ya kacha nso merie.",
+      "propuesta": "Otu onye ụbọchị ọmụmụ ya kacha nso nọ na ya emerie."
     }
   ],
   "siguiente": [
     "ios",
     "equipos",
-    0
+    60
   ]
 }
 <!-- AUDIT-END -->
