@@ -99,7 +99,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          249
+          329
         ]
       ]
     },
@@ -364,12 +364,47 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 230,
       "original": "Mondj 3 appot, ami nélkülözhetetlen egy szinglinek.",
       "propuesta": "Mondj 3 alkalmazást, ami nélkülözhetetlen egy szinglinek."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "Mondj 3 tipikus proli becenevet.",
+      "propuesta": "Mondj 3 tipikus bulikirály- vagy bulikirálynőnevet."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 276,
+      "original": "Mondj 3 problémát, ami egy nimfomániás partnerrel járhat.",
+      "propuesta": "Mondj 3 problémát, ami egy szexfüggő partnerrel járhat."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 293,
+      "original": "Mondj vagy mutass be 3 pózt, amit ki szeretnél próbálni.",
+      "propuesta": "Mondj vagy mutass be 3 szexpózt, amit ki szeretnél próbálni."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 299,
+      "original": "Találj ki 3 magyarázatot arra, ha a farkaddal egy befőttesüvegben kapnak rajta.",
+      "propuesta": "Találj ki 3 magyarázatot arra, ha rajtakapnak, hogy a farkad egy lekvárosüvegben van."
+    },
+    {
+      "ruta": "ios/game_data_hu.json",
+      "lista": "challenges123",
+      "indice": 327,
+      "original": "Nevezz meg 3 barátot, aki biztosan nem bírná reggel 7-ig.",
+      "propuesta": "Nevezz meg 3 barátot, aki biztosan nem bírna reggel 7-ig bulizni."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    250
+    330
   ]
 }
 <!-- AUDIT-END -->
