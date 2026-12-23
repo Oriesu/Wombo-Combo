@@ -236,6 +236,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -18096,12 +18108,253 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "ចង្កៀងកខ្វក់",
       "propuesta": "ទឹកក្រឡុក"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "ចាប់ពីពេលនេះ អ្នកគឺជាអ្នកញ៉ែផ្លូវការរបស់ក្រុម។ ញាក់ភ្នែកដាក់អ្នកលេងណាក៏បាន ហើយគេត្រូវតបវិញដោយពាក្យញ៉ែមួយ។ បើមិនតប ត្រូវផឹក 1 អឹក។",
+      "propuesta": "ចាប់ពីពេលនេះ អ្នកគឺជាអ្នកពូកែញ៉ែរបស់ក្រុម។ ញាក់ភ្នែកដាក់អ្នកលេងណាក៏បានពេលអ្នកចង់ ហើយគេត្រូវតបវិញដោយពាក្យសរសើរមួយ។ បើមិនតប គេត្រូវផឹក 1 អឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "ឱ្យអ្នកលេងផ្សេងទៀតស្លៀកពាក់ឱ្យអ្នកអស់ស្ទះ និងគួរឱ្យសើចតាមដែលអាចធ្វើបាន។ ស្លៀកបែបនោះរហូតដល់ចប់ហ្គេម។",
+      "propuesta": "ឱ្យអ្នកលេងផ្សេងទៀតស្លៀកពាក់ឱ្យអ្នកមិនស្រួលខ្លួន និងរំខានបំផុតតាមដែលអាចធ្វើបាន។ ស្លៀកបែបនោះរហូតដល់ចប់ហ្គេម។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "អ្នកគឺ Cupid ។ ជ្រើសរើសអ្នកលេង 2 នាក់ធ្វើជាគូស្នេហ៍។ ពេលម្នាក់ផឹក ម្នាក់ទៀតក៏ត្រូវផឹកដែរ។",
+      "propuesta": "អ្នកគឺ Cupid។ ជ្រើសអ្នកលេង 2 នាក់ធ្វើជាគូស្នេហ៍។ ពេលម្នាក់ផឹក ម្នាក់ទៀតក៏ត្រូវផឹកដែរ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "ហាមប៉ះទូរស័ព្ទ លើកលែងតែលេង Wombo Combo ឬធ្វើ បេសកកម្ម ។ អ្នកដំបូងដែលប៉ះ ត្រូវផឹក 3 អឹក។",
+      "propuesta": "ហាមប៉ះទូរស័ព្ទ លើកលែងតែលេង Wombo Combo ឬធ្វើបេសកកម្ម។ អ្នកដំបូងដែលប៉ះ ត្រូវផឹក 3 អឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "បើយប់នេះមានកញ្ឆា ក្នុង 2 ជុំបន្ទាប់ អឹកមួយៗប្ដូរទៅជាដកមួយដង។ បើគ្មាន ឬអ្នកណាមិនជក់ ចំនួនអឹករបស់គេក្លាយជាទ្វេដង ☺️",
+      "propuesta": "បើយប់នេះមានកញ្ឆា ក្នុង 2 ជុំបន្ទាប់ អឹកមួយៗប្ដូរទៅជាជក់មួយដង។ បើគ្មានកញ្ឆា ឬអ្នកណាមិនជក់ ចំនួនអឹករបស់គេក្លាយជាទ្វេដង ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "ចាក់ទឹកផឹកមួយ ហើយដាក់អ្វីក៏បានចូលក្នុងកែវ។ រហូតដល់វាអស់ គ្រប់គ្នាត្រូវផឹកពីកែវនោះ។",
+      "propuesta": "ចាក់ភេសជ្ជៈមួយកែវ ហើយដាក់អ្វីក៏បានចូលក្នុងកែវ។ រហូតដល់វាអស់ គ្រប់គ្នាត្រូវផឹកពីកែវនោះ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "គ្រប់គ្នាត្រូវនិយាយពាក្យចុងក្រោយនៃប្រយោគម្តងទៀត។ ម្តងទៀត។ ខុសម្តង ផឹក 1 អឹក។ 1 អឹក។ ឈប់ពេលមានម្នាក់ផឹកកែវមួយឱ្យអស់តែម្តង។ តែម្តង។",
+      "propuesta": "គ្រប់គ្នាត្រូវនិយាយពាក្យចុងក្រោយនៃប្រយោគម្តងទៀត។ ទៀត។ ខុសម្តង ផឹក 1 អឹក។ អឹក។ ឈប់ពេលមានម្នាក់ផឹកកែវពេញឱ្យអស់តែម្តង។ ម្តង។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "អ្នក និងអ្នកលេងដែលអង្គុយទល់មុខអ្នក ត្រូវធ្វើ បេសកកម្ម ជំនួសគ្នា។",
+      "propuesta": "អ្នក និងអ្នកលេងដែលអង្គុយទល់មុខអ្នកត្រូវធ្វើបេសកកម្មរបស់អ្នកទាំងពីរជាមួយគ្នា។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "អ្នក និង ---- ប្រកួត ប្រកួតបង្វិលដប ។ អ្នកដែលធ្វើបានមុន ឱ្យម្នាក់ទៀតផឹក។",
+      "propuesta": "អ្នក និង ---- ប្រកួតបោះដបឱ្យវាវិលហើយធ្លាក់ឈរត្រង់ (bottle flip)។ អ្នកដែលធ្វើបានមុន ឱ្យម្នាក់ទៀតផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "ផឹក #### អឹក។ អ្នកខាងស្តាំផឹកតិចជាង 1 អឹក អ្នកបន្ទាប់តិចជាងមួយទៀត បន្តរហូតដល់ 0 ។",
+      "propuesta": "ផឹក #### អឹក។ អ្នកខាងស្តាំផឹកតិចជាងអ្នកមួយអឹក អ្នកខាងស្តាំរបស់គេផឹកតិចជាងមួយអឹកទៀត បន្តរហូតដល់ 0។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "ផឹក 6 អឹក។ អ្នកខាងឆ្វេងផឹកតិចជាង 1 អឹក អ្នកបន្ទាប់តិចជាងមួយទៀត បន្តរហូតដល់ 0 ។",
+      "propuesta": "ផឹក 6 អឹក។ អ្នកខាងឆ្វេងផឹក 5 អឹក អ្នកខាងឆ្វេងរបស់គេផឹក 4 អឹក បន្តបន្ថយមួយអឹកម្តងរហូតដល់ 0។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 17,
+      "original": "អ្នកមានរសជាតិតន្ត្រីអាក្រក់ជាងគេ ផឹក។",
+      "propuesta": "អ្នកមានចំណង់ចំណូលចិត្តតន្ត្រីអាក្រក់ជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 21,
+      "original": "អ្នកមានរសជាតិតន្ត្រីល្អជាងគេ ផឹក។",
+      "propuesta": "អ្នកមានចំណង់ចំណូលចិត្តតន្ត្រីល្អជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 27,
+      "original": "អ្នកចុងក្រោយដែលមើល អាសអាភាស ផឹក។",
+      "propuesta": "អ្នកចុងក្រោយដែលមើលរឿងអាសអាភាស ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "ផឹក 1 អឹកសម្រាប់ ការជូនដំណឹង ដែលមិនទាន់មើលនីមួយៗក្នុងទូរស័ព្ទ។",
+      "propuesta": "ផឹក 1 អឹកសម្រាប់ការជូនដំណឹងនីមួយៗដែលមិនទាន់អានក្នុងទូរស័ព្ទ។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "អ្នកដែលបាន ការណាត់ជួប ច្រើនជាងគេ ផឹក។",
+      "propuesta": "អ្នកដែលពូកែញ៉ែគេជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "អ្នកពាក់ ឈុតសម្លៀកបំពាក់ ថ្លៃជាងគេ ផឹក។",
+      "propuesta": "អ្នកពាក់សម្លៀកបំពាក់ថ្លៃជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "អ្នកពាក់ខោអាវក្នុង សិចស៊ី ជាងគេ ផឹក។",
+      "propuesta": "អ្នកពាក់ខោអាវក្នុងសិចស៊ីជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "អ្នករមាស់ងាយជាងគេ ផឹក។",
+      "propuesta": "អ្នកដែលងាយសើចពេលគេចាក់ក្រឡុកជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "អ្នកមានមាត់ សិចស៊ី ជាងគេ ផឹក។",
+      "propuesta": "អ្នកមានមាត់សិចស៊ីជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "អ្នកមាន អតីតសង្សារ អាក្រក់ជាងគេ ផឹក។",
+      "propuesta": "អ្នកមានអតីតសង្សារមើលមិនសូវស្អាតជាងគេ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "អ្នកជក់បារីផឹកស្រា។",
+      "propuesta": "អ្នកជក់បារីទាំងអស់ត្រូវផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "មនុស្សនៃ Pisces ចុះហត្ថលេខាលើភេសជ្ជៈ។",
+      "propuesta": "អ្នកណាដែលមានរាសីមីន (Pisces) ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "អ្នកណាមានពុកមាត់ ឬពុកចង្កាប្រភេទណាក៏ដោយ ផឹក។",
+      "propuesta": "អ្នកណាមានពុកចង្កាប្រភេទណាក៏ដោយ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "អ្នក​ដែល​ខូច ឬ​កោស​អេក្រង់​ទូរស័ព្ទ​ផឹក។",
+      "propuesta": "អ្នកណាមានអេក្រង់ទូរស័ព្ទបែក ឬមានស្នាមឆ្កូត ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "អ្នកណាមាន ការចោះរាងកាយ ផឹក។",
+      "propuesta": "អ្នកណាមានការចោះរាងកាយដើម្បីពាក់គ្រឿងអលង្ការ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "អ្នកណាមាន សាក់ ផឹក។",
+      "propuesta": "អ្នកណាមានស្នាមសាក់ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "អ្នកណាមាន សាក់ ច្រើនជាង 3 ផឹក។",
+      "propuesta": "អ្នកណាមានស្នាមសាក់ច្រើនជាង 3 ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "អ្នកណាមានអក្សរ A ក្នុងឈ្មោះ ផឹក។",
+      "propuesta": "អ្នកណាមានស្រៈ «ា» ក្នុងឈ្មោះ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "អ្នកណាមានអក្សរ E ក្នុងឈ្មោះ ផឹក។",
+      "propuesta": "អ្នកណាមានស្រៈ «េ» ក្នុងឈ្មោះ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "អ្នកណាមានអក្សរ I ក្នុងឈ្មោះ ផឹក។",
+      "propuesta": "អ្នកណាមានស្រៈ «ី» ក្នុងឈ្មោះ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "អ្នកណាមានអក្សរ O ក្នុងឈ្មោះ ផឹក។",
+      "propuesta": "អ្នកណាមានស្រៈ «ោ» ក្នុងឈ្មោះ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "អ្នកណាមានអក្សរ U ក្នុងឈ្មោះ ផឹក។",
+      "propuesta": "អ្នកណាមានស្រៈ «ុ» ក្នុងឈ្មោះ ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "អ្នកណាកំពុងមានស្នេហា ផឹក។",
+      "propuesta": "អ្នកណាមានដៃគូស្នេហា ផឹក។"
+    },
+    {
+      "ruta": "non_ios/game_data_km.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "អ្នកណាស្បែកសជាងគេ ផឹក។",
+      "propuesta": "អ្នកណាមានស្បែកពណ៌ស្រាល ផឹក។"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "rules",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
