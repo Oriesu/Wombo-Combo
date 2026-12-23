@@ -112,6 +112,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           133
         ]
+      ],
+      "preferencias": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -914,12 +920,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 133,
       "original": "Kim exine qaytıwı múmkin?",
       "propuesta": "Kim burınǵı súyiklisine qaytıwı múmkin?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Hár túskírgenińde jınısıń ózgerip qalıwı ma, ya náriste menen kekse adamdı ajırata almaw ma?",
+      "propuesta": "Hár túshkirgenińde jınısıń ózgerip qalıwı ma, ya náriste menen kishkene keksti ajırata almaw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 9,
+      "original": "Birew «Qay jaqqa bara atırsań?» dese dárhal bosanıw ma, ya qálegen toy hiti shalınǵanda ústińe qusıw ma?",
+      "propuesta": "Birew «Qay jaqqa bara atırsań?» dep sorasa dárhal bosanıw ma, ya Shakira qosıǵı shalınǵanda ústińe qusıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 11,
+      "original": "Exińniń eski súwretine tosattan layk basıw ma, ya jumıstaǵı Telegram toparına jalańash súwretińdi qáte jiberiw me?",
+      "propuesta": "Burınǵı súyiklińniń eski súwretin tosattan unatıw ma, ya jumıstaǵı Telegram toparına jalańash súwretińdi qáte jiberiw me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 16,
+      "original": "Jaqsı aylıqlı tanıs arqalı kirgen jumısta hámme seni jek kóriw me, ya balalardı qutqarıp az pulǵa tinbay isleseń de hesh kim qádirlemewi me?",
+      "propuesta": "Tek tanıslarıń arqalı jaqsı aylıqlı jumısqa kirip, sol sebepli hámmeniń seni jek kóriwi me, ya balalardı qutqarıw ushın derlik pulsız tınbay islew hám hesh kimniń miynetińdi qádirlemewi me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Dúnya kubogi finalında sheshiwshi penaltídi ótkerip jiberiw me, ya kishkene balalarǵa hár kúni «Qorbobo — ata-anań» dep aytatuǵın jumısta islew me?",
+      "propuesta": "Dúnya kubogi finalında sheshiwshi penaltini kirgize almaw ma, ya kishkene balalarǵa «Qorbobo joq» dep aytatuǵın jumısta islew me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 34,
+      "original": "Júzim dánesindey nárseni siyip shıǵarıw ma, ya ananastay nárseni ulı hájet penen shıǵarıw ma?",
+      "propuesta": "Bir júzim dánesin siyip shıǵarıw ma, ya bir ananastı ulı hájet penen shıǵarıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 37,
+      "original": "Bokira halda óliw me, ya ólimnen bir kún aldın birinshi seks qılıp, pútkil ómirińdi bosqa ótkerip qoyǵanıńdı túsiniw me?",
+      "propuesta": "Hesh qashan seks qılmastan óliw me, ya ólimnen bir kún aldın birinshi seks qılıp, pútkil ómirińdi bosqa ótkerip qoyǵanıńdı túsiniw me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 48,
+      "original": "Endi hesh qashan alkogol ishpew me, ya ómir boyı hár jumıs intervyusına más barıw ma?",
+      "propuesta": "Endi hesh qashan alkogol ishpew me, ya ómir boyı jumısqa kiriw ushın hár sáwbetlesiwge más barıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 53,
+      "original": "Would you rather sleep eight hours in just ten minutes but wake up screaming 'I'm a toaster!' for another thirty minutes, or never need to sleep but have to stand motionless like a mannequin for two hours every day?",
+      "propuesta": "On minutta segiz saat uyıqlap alıw, biraq oyǵanǵannan keyin otız minut «Men toster men!» dep baqırıw ma, ya hesh qashan uyqı kerek bolmay, biraq hár kúni eki saat manekendey qıymıldamay turıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 54,
+      "original": "Would you rather turn invisible whenever you want but your clothes remain visible, or walk through walls but trigger an alarm every time?",
+      "propuesta": "Qálegen waqıtta kórinbey qalıw, biraq kiyimleriń kórinip turıwı ma, ya diywallardan óte alıw, biraq hár saparı signalizatsiya iske túsiwi me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 55,
+      "original": "Would you rather rewind time five minutes once a day but be chased by a hen for the next 24 hours, or stop time for five minutes a day but lose all your body hair when you do?",
+      "propuesta": "Kúnine bir ret waqıttı bes minutqa keyinge burıw, biraq keyingi 24 saat tawıq seni quwıp júriwi me, ya kúnine bes minutqa waqıttı toqtatıw, biraq sol waqıtta deneńdegi barlıq túkti joǵaltıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Would you rather be able to fly, but only at walking speed, or teleport anywhere but always arrive dressed as a chicken?",
+      "propuesta": "Usha alıw, biraq tek piyada adamnıń tezliginde ushıw ma, ya qálegen jerge birden jetip barıw, biraq hár saparı tawıq kiyiminde bolıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Would you rather have circus music play every time you enter a room, or have everyone applaud with relief every time you leave?",
+      "propuesta": "Hár bólmege kirgenińde sirk muzıkası shalınıwı ma, ya hár shıqqanıńda hámme jeńil dem alıp, qol shappatlawı ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Would you rather have your pants fall down whenever you sneeze, or scream like a goat whenever you yawn?",
+      "propuesta": "Hár túshkirgenińde shımıń túsip ketiwi me, ya hár esinegenińde eshki sıyaqlı baqırıw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Súyikli milliy futbol quramań hár gol urǵanda janıńdaǵı adam seni qattı urıwı ma, ya quramań hesh qashan Dúnya kubogına shıǵa almaytuǵın dúnyada jasaw ma?",
+      "propuesta": "Milliy futbol quramań hár gol urǵanda janıńdaǵı adam seni qattı urıwı ma, ya Messi Franciyada tuwılıp, Franciya 2022-jılǵı Dúnya kubogın utqan dúnyada jasaw ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Bir jıl dawamında kelgen hár dawıslı xabarıń 10 minuttan uzın bolıwı ma, ya hár hápte exińdi jańa jupı menen súwrette kóriw me?",
+      "propuesta": "Bir jıl dawamında kelgen hár dawıslı xabarıń 10 minuttan uzın bolıwı ma, ya hár hápte burınǵı súyiklińdi jańa jupı menen súwrette kóriw me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 74,
+      "original": "Would you rather have every small child point at you and cry, or have every elderly person mistake you for someone who owes them money?",
+      "propuesta": "Hár kishkene bala seni kórsetip jılawı ma, ya hár qart adam seni ózine qarız adam dep oylawı ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 77,
+      "original": "Anań bas qaharmanı sen bolǵan erotik hikayalar jazıwı ma, ya qayın ata-anańnıń qonaq bólmesinde seniń jalańash portretiń turıwı ma?",
+      "propuesta": "Anań bas qaharmanı sen bolǵan erotik gúrrińler jazıwı ma, ya qayın ata-anańnıń awqatlanıw bólmesinde seniń jalańash portretiń turıwı ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 79,
+      "original": "Jańa baslıǵıń seni jek kóretuǵın exiń bolıwı ma, ya mektepte seni mazaxlaǵan, házir de jek kóretuǵın adam bolıwı ma?",
+      "propuesta": "Jańa baslıǵıń seni jek kóretuǵın burınǵı súyikliń bolıwı ma, ya mektepte sen mazaxlaǵan, seni jek kóretuǵın adam bolıwı ma?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 83,
+      "original": "Jupıń seni hámmeniń aldında hár dayım «janıwarshaǵım» dep atawı ma, ya seniń vudu quwırshaǵıńdı saqlap, janjalda isletiwı me?",
+      "propuesta": "Jupıń seni hámmeniń aldında hár dayım «janım» dep atawı ma, ya seniń vudu quwırshaǵıńdı saqlap, janjalda isletiwi me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 85,
+      "original": "Jupıń exiniń atın tatu qıldırıp, óshiriwdi qálemeýi me, ya seni de óz atın tatu qıldırıwǵa obsesiv túrde májbúrlewi me?",
+      "propuesta": "Jupıń burınǵı súyiklisiniń atın tatu qıldırıp, óshiriwdi qálemewi me, ya seni de óz atın tatu qıldırıwǵa tınbay májbúrlewi me?"
+    },
+    {
+      "ruta": "ios/game_data_kaa.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "Would you rather have your shadow try to murder you three times a day, or suffer testicular torsion?",
+      "propuesta": "Óz sayań kúnine úsh ret seni óltiriwge urınıwı ma, ya mayshiq beziniń buralıp qalıwı ma?"
     }
   ],
   "siguiente": [
     "ios",
     "preferencias",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
