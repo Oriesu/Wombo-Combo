@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          319
+          413
         ]
       ]
     },
@@ -639,12 +639,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 314,
       "original": "दैनिक धारावाहिक के अंत से भी जादे पहिले से बूझाए वाला 3 चीज बतावऽ",
       "propuesta": "टीवी सीरियल के अंत से भी जादे पहिले से बूझाए वाला 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 324,
+      "original": "3 लोग बतावऽ जेकर फोन सेक्स करत घड़ी भी उठा सकऽ हउ",
+      "propuesta": "3 लोग बतावऽ जेकर फोन तू सेक्स करत घड़ी भी उठा सकऽ हउ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 335,
+      "original": "3 बिना सोचल खरीदारी बतावऽ",
+      "propuesta": "बिना सोचे-समझे खरीदल 3 चीज बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 338,
+      "original": "3 चीज बतावऽ जे पैसा बदल नइ कर सके हइ",
+      "propuesta": "3 चीज बतावऽ जेकर जगह पैसा नइ ले सके हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 343,
+      "original": "धोखा के पता चले त करे वाला 3 काम बतावऽ",
+      "propuesta": "पार्टनर के बेवफाई पता चले त 3 काम का करबऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "3 सेक्सी पोशाक बतावऽ",
+      "propuesta": "सेक्सी फैंसी ड्रेस के 3 रूप बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 359,
+      "original": "खोलनी बिना बियर खोले के 3 तरीका बतावऽ",
+      "propuesta": "बोतल खोले वाला ओपनर बिना बियर खोले के 3 तरीका बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 371,
+      "original": "Covid-19 पकड़ लेवे के 3 कारण बतावऽ",
+      "propuesta": "कोविड-19 हो जाए के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "3 भारतीय टीवी शो बतावऽ जे पूरा कचरा नइ हइ",
+      "propuesta": "कलर्स टीवी के 3 शो बतावऽ जे पूरा कचरा नइ हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "अपन सदस्य पर सीज़र सॉस लगावे के 3 कारण बतावऽ",
+      "propuesta": "अपन लिंग पर सीज़र सॉस लगावे के 3 कारण बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 392,
+      "original": "3 संकेत बतावऽ जेसे बुझाए कि ओकर छोट हइ",
+      "propuesta": "3 संकेत बतावऽ जेसे बुझाए कि ओकर लिंग छोट हइ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 399,
+      "original": "डंडा के 3 इस्तेमाल बतावऽ",
+      "propuesta": "पुलिस के डंडा के 3 इस्तेमाल बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 403,
+      "original": "पोर्न के 3 सबसे अजीब श्रेणी बतावऽ",
+      "propuesta": "पोर्न के 3 सबसे अजीब किसिम बतावऽ"
+    },
+    {
+      "ruta": "ios/game_data_mag.json",
+      "lista": "challenges123",
+      "indice": 411,
+      "original": "A से शुरू होवे वाला एक शहर, एक फल आउर एक जानवर बतावऽ",
+      "propuesta": "अ से शुरू होवे वाला एक शहर, एक फल आउ एक जानवर बतावऽ"
     }
   ],
   "siguiente": [
     "ios",
-    "challenges123",
-    320
+    "quienMasProbableFrases",
+    0
   ]
 }
 <!-- AUDIT-END -->
