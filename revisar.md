@@ -150,7 +150,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          59
+          119
         ]
       ]
     },
@@ -254,12 +254,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 57,
       "original": "Nosauc 3 lietas, kas ir tīrs izrādīšanās šovs.",
       "propuesta": "Nosauc 3 lietas, ko dara tikai tāpēc, lai izrādītos."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Nosauc 3 veidus, kā izvairīties no cilvēka, kurš tev uzmācas.",
+      "propuesta": "Nosauc 3 veidus, kā vilcināties un turēt kādu neziņā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 77,
+      "original": "Nosauc 3 veidus, kā pateikt kādam, ka rāvējslēdzējs ir vaļā.",
+      "propuesta": "Nosauc 3 veidus, kā pateikt kādam, ka bikšu rāvējslēdzējs ir vaļā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 78,
+      "original": "Nosauc 3 veidus, kā atstāt pēdas uz bijušā.",
+      "propuesta": "Nosauc 3 veidus, kā bijušajam atstāt kādu nospiedumu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 84,
+      "original": "Nosauc 3 veidus, kā panākt, lai vakardienas vienas nakts sakars beidzot aiziet no tavas mājas.",
+      "propuesta": "Nosauc 3 veidus, kā panākt, lai vakardienas simpātija aiziet no tavām mājām."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Nosauc 3 veidus, kā ballītē atpazīt nevainīgu cilvēku.",
+      "propuesta": "Nosauc 3 veidus, kā ballītē atpazīt kādu, kam vēl nav bijis seksa."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nosauc 3 pazīmes, pēc kurām atpazīt sērijveida pavedinātāju.",
+      "propuesta": "Nosauc 3 pazīmes, pēc kurām atpazīt fuckboy jeb brunču mednieku."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Nosauc 3 veidus, kā saprast, ka viņam tas ir dziļi.",
+      "propuesta": "Nosauc 3 veidus, kā saprast, ka viņš ir ticis līdz pašam galam."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 96,
+      "original": "Nosauc 3 veidus, kā uz laiku aizlāpīt caurumu vējstiklā.",
+      "propuesta": "Nosauc 3 veidus, kā aizlāpīt caurumu vējstiklā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Nosauc 3 frāzes, kas iepriecina tikpat ļoti kā “šovakar es uzsaucu”.",
+      "propuesta": "Nosauc 3 frāzes, kas iepriecina tikpat ļoti kā “viss jau samaksāts”."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "challenges123",
+      "indice": 116,
+      "original": "Nosauc 3 brīžus, kad pateikt nepareizu vārdu būtu īpaši neveikli.",
+      "propuesta": "Nosauc 3 brīžus, kad sajaukt cilvēku vārdus būtu īpaši neveikli."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    60
+    120
   ]
 }
 <!-- AUDIT-END -->
