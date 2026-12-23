@@ -1399,13 +1399,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_id.json",
       "lista": "verdades",
-      "indice": 124,
-      "original": "Kalau baru sadar pernah tidur dengan sepupu jauh tanpa tahu hubungan kalian, apa yang kamu lakukan?",
-      "propuesta": "Kalau baru sadar pernah tidur dengan sepupu dua kali tanpa tahu hubungan kalian, apa yang kamu lakukan?"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "verdades",
       "indice": 126,
       "original": "Kalau ditawari Rp100 juta untuk striptease di depan 100 orang, kamu mau? Kalau nggak, berapa?",
       "propuesta": "Kalau ditawari Rp92 juta untuk menari sambil melepas pakaian di depan 100 orang, apa yang kamu lakukan?"
@@ -1721,20 +1714,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_id.json",
       "lista": "retos",
-      "indice": 138,
-      "original": "Lakukan 5 push-up",
-      "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "retos",
-      "indice": 139,
-      "original": "Lakukan 5 push-up dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun",
-      "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup, dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "retos",
       "indice": 145,
       "original": "Twerk!",
       "propuesta": "Joget sambil menggoyangkan bokong!"
@@ -1833,13 +1812,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_id.json",
       "lista": "retos",
-      "indice": 207,
-      "original": "Berbaring di bawah pemain mana pun yang berani melakukan 5 push-up di atasmu",
-      "propuesta": "Berbaring di bawah pemain mana pun yang berani melakukan 5 kali gerakan naik turun dengan tangan dalam posisi telungkup di atasmu"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "retos",
       "indice": 210,
       "original": "Ciptakan resep milkshake dan perkenalkan kepada grup seperti seorang pelayan restoran",
       "propuesta": "Ciptakan resep jus buah kental dan perkenalkan kepada grup seperti seorang pelayan restoran"
@@ -1878,13 +1850,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 228,
       "original": "Upload video TikTok sambil menyanyikan 'Macarena'. Biarkan sampai ronde berikutnya",
       "propuesta": "Unggah video di TikTok sambil menyanyikan 'Macarena'. Biarkan sampai ronde berikutnya"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "retos",
-      "indice": 237,
-      "original": "Selama satu ronde, akhiri semua kalimat dengan 'kontol'",
-      "propuesta": "Selama satu ronde, akhiri semua kalimat dengan 'bro'"
     },
     {
       "ruta": "ios/game_data_id.json",
@@ -3352,13 +3317,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_id.json",
       "lista": "impostorComunes",
-      "indice": 22,
-      "original": "Headset",
-      "propuesta": "Penyuara telinga"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "impostorComunes",
       "indice": 38,
       "original": "Hutan",
       "propuesta": "Hutan bakau"
@@ -3387,13 +3345,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_id.json",
       "lista": "impostorComunes",
-      "indice": 179,
-      "original": "Flashdisk",
-      "propuesta": "Diska lepas"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "impostorComunes",
       "indice": 202,
       "original": "Beruang",
       "propuesta": "Beruang hitam"
@@ -3411,13 +3362,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 209,
       "original": "Layar",
       "propuesta": "Layar proyeksi"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "impostorComunes",
-      "indice": 252,
-      "original": "Router",
-      "propuesta": "Perute"
     },
     {
       "ruta": "ios/game_data_id.json",
@@ -3537,13 +3481,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 241,
       "original": "Waktu rehat",
       "propuesta": "Jeda kerja"
-    },
-    {
-      "ruta": "ios/game_data_id.json",
-      "lista": "impostorSimilares",
-      "indice": 243,
-      "original": "Stopwatch",
-      "propuesta": "Jam sukat"
     },
     {
       "ruta": "ios/game_data_id.json",
@@ -4829,13 +4766,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_id.json",
       "lista": "verdades",
-      "indice": 126,
-      "original": "Kalau baru sadar pernah tidur dengan sepupu jauh tanpa tahu hubungan kalian, apa yang kamu lakukan?",
-      "propuesta": "Kalau baru sadar pernah tidur dengan sepupu dua kali tanpa tahu hubungan kalian, apa yang kamu lakukan?"
-    },
-    {
-      "ruta": "non_ios/game_data_id.json",
-      "lista": "verdades",
       "indice": 128,
       "original": "Kalau ditawari Rp100 juta untuk striptease di depan 100 orang, kamu mau? Kalau nggak, berapa?",
       "propuesta": "Kalau ditawari Rp92 juta untuk menari sambil melepas pakaian di depan 100 orang, apa yang kamu lakukan?"
@@ -5263,13 +5193,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_id.json",
       "lista": "retos",
-      "indice": 155,
-      "original": "Lakukan 5 push-up atau minum 3 teguk",
-      "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup atau minum 3 teguk"
-    },
-    {
-      "ruta": "non_ios/game_data_id.json",
-      "lista": "retos",
       "indice": 156,
       "original": "Lakukan 5 push-up dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun",
       "propuesta": "Lakukan 5 kali gerakan menekan tubuh naik turun dengan tangan dalam posisi telungkup, dengan pemain lain berbaring di bawahmu. Cium dia setiap kali turun"
@@ -5455,13 +5378,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 258,
       "original": "Upload video TikTok sambil menyanyikan 'Macarena'. Biarkan sampai ronde berikutnya",
       "propuesta": "Unggah video di TikTok sambil menyanyikan 'Macarena'. Biarkan sampai ronde berikutnya"
-    },
-    {
-      "ruta": "non_ios/game_data_id.json",
-      "lista": "retos",
-      "indice": 267,
-      "original": "Selama satu ronde, akhiri semua kalimat dengan 'kontol'. Kalau lupa, minum!",
-      "propuesta": "Selama satu ronde, akhiri semua kalimat dengan 'bro'. Kalau lupa, minum!"
     },
     {
       "ruta": "non_ios/game_data_id.json",
@@ -7090,13 +7006,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_id.json",
       "lista": "impostorComunes",
-      "indice": 22,
-      "original": "Headset",
-      "propuesta": "Penyuara telinga"
-    },
-    {
-      "ruta": "non_ios/game_data_id.json",
-      "lista": "impostorComunes",
       "indice": 38,
       "original": "Hutan",
       "propuesta": "Hutan bakau"
@@ -7125,13 +7034,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_id.json",
       "lista": "impostorComunes",
-      "indice": 179,
-      "original": "Flashdisk",
-      "propuesta": "Diska lepas"
-    },
-    {
-      "ruta": "non_ios/game_data_id.json",
-      "lista": "impostorComunes",
       "indice": 202,
       "original": "Beruang",
       "propuesta": "Beruang hitam"
@@ -7149,13 +7051,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 209,
       "original": "Layar",
       "propuesta": "Layar proyeksi"
-    },
-    {
-      "ruta": "non_ios/game_data_id.json",
-      "lista": "impostorComunes",
-      "indice": 252,
-      "original": "Router",
-      "propuesta": "Perute"
     },
     {
       "ruta": "non_ios/game_data_id.json",
@@ -7279,13 +7174,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_id.json",
       "lista": "impostorSimilares",
-      "indice": 243,
-      "original": "Stopwatch",
-      "propuesta": "Jam sukat"
-    },
-    {
-      "ruta": "non_ios/game_data_id.json",
-      "lista": "impostorSimilares",
       "indice": 251,
       "original": "Stabilo",
       "propuesta": "Spidol penyorot"
@@ -7310,6 +7198,69 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Susu kocok"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Kalau baru sadar pernah tidur dengan sepupu jauh tanpa tahu hubungan kalian, apa yang kamu lakukan?",
+      "propuesta": "Kalau baru sadar pernah tidur dengan sepupu tingkat dua tanpa tahu hubungan kalian, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 233,
+      "original": "Tutup mata selama satu ronde",
+      "propuesta": "Tutupi matamu selama satu ronde"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Selama satu ronde, akhiri semua kalimat dengan 'kontol'",
+      "propuesta": "Selama satu ronde, akhiri semua kalimat dengan 'sob'"
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Tim dengan pemain yang memakai jeans paling banyak kalah ronde ini.",
+      "propuesta": "Tim dengan pemain yang memakai celana jin paling banyak kalah ronde ini."
+    },
+    {
+      "ruta": "ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Headset",
+      "propuesta": "Headphone"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Kalau baru sadar pernah tidur dengan sepupu jauh tanpa tahu hubungan kalian, apa yang kamu lakukan?",
+      "propuesta": "Kalau baru sadar pernah tidur dengan sepupu tingkat dua tanpa tahu hubungan kalian, apa yang kamu lakukan?"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "Selama satu ronde, akhiri semua kalimat dengan 'kontol'. Kalau lupa, minum!",
+      "propuesta": "Selama satu ronde, akhiri semua kalimat dengan 'sob'. Kalau lupa, minum!"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Tim dengan orang pakai jeans paling banyak membuka kancing celana dan bersulang demi kenyamanan",
+      "propuesta": "Tim dengan anggota yang memakai celana jin paling banyak membuka kancing celana dan bersulang demi kenyamanan"
+    },
+    {
+      "ruta": "non_ios/game_data_id.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Headset",
+      "propuesta": "Headphone"
     }
   ],
   "siguiente": null
