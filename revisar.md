@@ -140,7 +140,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "preferencias": [
         [
           0,
-          79
+          145
         ]
       ]
     },
@@ -608,12 +608,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 76,
       "original": "네가 제일 많이 쓰는 메신저의 모든 연락처에 네가 똥 쌀 때마다 알림이 갈래, 아니면 섹스할 때마다 알림이 갈래?",
       "propuesta": "모든 카톡 연락처에 네가 똥 쌀 때마다 알림이 가게 할래, 아니면 섹스할 때마다 알림이 가게 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 86,
+      "original": "애인에게 진짜 사랑하는 단 한 명의 정부가 있을래, 아니면 사랑은 전혀 안 하지만 수많은 정부가 있을래?",
+      "propuesta": "애인에게 진심으로 사랑하는 내연 상대가 한 명 있을래, 아니면 사랑은 전혀 안 하지만 내연 상대가 엄청 많을래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 87,
+      "original": "하루에 세 번씩 자신의 그림자가 당신을 죽이려고 하거나 고환 염전을 겪게 하시겠습니까?",
+      "propuesta": "네 그림자가 하루에 세 번씩 널 죽이려고 할래, 아니면 고환이 꼬일래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 89,
+      "original": "시댁이나 처가 식구 중 한 명이 널 뼛속까지 싫어할래, 아니면 널 대놓고 성적으로 엄청 좋아할래?",
+      "propuesta": "장인이나 장모, 시부모 중 한 명이 널 뼛속까지 싫어할래, 아니면 널 대놓고 성적으로 엄청 좋아할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 92,
+      "original": "네가 죽는 정확한 날짜를 알래, 아니면 죽는 방법을 알래?",
+      "propuesta": "네가 죽는 정확한 날짜를 알래, 아니면 죽는 원인을 알래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 98,
+      "original": "착한 백만장자의 하인으로 살래, 아니면 최악의 인간과 연애할래?",
+      "propuesta": "착한 백만장자의 노예로 살래, 아니면 최악의 인간과 연애할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "인종차별주의자가 될래, 아니면 성소수자 혐오자가 될래?",
+      "propuesta": "인종차별주의자가 될래, 아니면 동성애 혐오자가 될래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 114,
+      "original": "오줌을 누울 때마다 누워서 쌀래, 아니면 섹스하고 싶을 때마다 신청서를 쓰고 관공서에서 1시간 대기할래?",
+      "propuesta": "누워서만 오줌을 쌀 수 있을래, 아니면 섹스하려고 할 때마다 신청서를 쓰고 공증 사무소에서 1시간 대기할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 117,
+      "original": "성기에 문신할래, 아니면 전 애인 이름을 문신할래?",
+      "propuesta": "성기 그림을 문신할래, 아니면 전 애인 이름을 문신할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 123,
+      "original": "꾸며낸 속담으로만 소통해야 하나요, 아니면 모든 대화가 터무니없는 교훈으로 끝나야 하나요?",
+      "propuesta": "지어낸 속담으로만 대화할래, 아니면 모든 대화를 터무니없는 교훈으로 끝낼래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 125,
+      "original": "항상 따뜻한 베개를 베고 자야 하거나 비누칠을 하는 동안 모욕을 주는 샤워 헤드로 샤워해야 합니까?",
+      "propuesta": "항상 따뜻한 베개를 베고 잘래, 아니면 비누칠할 때마다 샤워기가 널 모욕하게 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 128,
+      "original": "면접 때마다 공룡 의상을 입어야 하거나 광대 복장을 하고 결혼식에 참석해야 합니까?",
+      "propuesta": "모든 면접에 공룡 복장으로 갈래, 아니면 모든 결혼식에 광대 복장으로 갈래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 129,
+      "original": "거대한 딱정벌레가 달처럼 평생 네 주위를 돌래, 아니면 집을 나설 때마다 말의 항문에서 집 열쇠를 꺼내야 할래?",
+      "propuesta": "큰 호박벌이 달처럼 평생 네 주위를 돌게 할래, 아니면 집을 나설 때마다 말의 항문에서 집 열쇠를 꺼내야 할래?"
+    },
+    {
+      "ruta": "ios/game_data_ko_KR.json",
+      "lista": "preferencias",
+      "indice": 145,
+      "original": "끓는 차 한 잔을 떨어뜨려야 해. 새 컴퓨터 위에 쏟을래, 아니면 중요 부위에 쏟을래?",
+      "propuesta": "끓는 차 한 잔을 떨어뜨려야 해. 새 컴퓨터 위에 쏟을래, 아니면 성기에 쏟을래?"
     }
   ],
   "siguiente": [
     "ios",
-    "preferencias",
-    80
+    "verdades",
+    0
   ]
 }
 <!-- AUDIT-END -->
