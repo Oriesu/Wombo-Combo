@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     },
     "non_ios": {}
@@ -938,11 +944,214 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 408,
       "original": "Faɗi zodiac signs 3 mafi muni",
       "propuesta": "Faɗi alamomin taurarin haihuwa 3 mafi muni"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Wa ya fi yiwuwa ya zama ɗan rikice-rikice?",
+      "propuesta": "Wa ya fi yiwuwa ya zama wanda ba ya saurin fahimtar abin da ke faruwa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Wa ya fi yiwuwa ya bayyana a shirin talabijin na zahiri?",
+      "propuesta": "Wa ya fi yiwuwa ya bayyana a shirin talabijin na rayuwar zahiri irin Big Brother?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 10,
+      "original": "Wa ya fi yiwuwa har yanzu yana kwana da teddy bear?",
+      "propuesta": "Wa ya fi yiwuwa har yanzu yana kwana da abin wasa na dabba da aka cika da auduga?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 15,
+      "original": "Wa ya fi yiwuwa ya samu aiki a circus?",
+      "propuesta": "Wa ya fi yiwuwa ya samu aikin nuna dabarun ban mamaki a wurin nishaɗi?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Wa ya fi yiwuwa ya ɗauka ya fi kyau fiye da yadda yake a gaske?",
+      "propuesta": "Wa ya fi yiwuwa ya ɗauka ya fi tayar da sha'awa fiye da yadda yake a gaske?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 24,
+      "original": "Wa ya fi yiwuwa ya damu da alamomin so na kafafen sada zumunta fiye da kima?",
+      "propuesta": "Wa ya fi yiwuwa ya damu fiye da kima da yawan masu danna alamar so a kafafen sada zumunta?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Wa ya fi yiwuwa ya ci lottery sannan ya rasa tikitin?",
+      "propuesta": "Wa ya fi yiwuwa ya ci caca ta tikiti sannan ya rasa tikitin?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 32,
+      "original": "Wa ya fi yiwuwa ya lashe lambar Olympic?",
+      "propuesta": "Wa ya fi yiwuwa ya lashe lambar yabo a wasannin Olympics?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 33,
+      "original": "Wa ya fi yiwuwa ya lashe lambar Paralympic?",
+      "propuesta": "Wa ya fi yiwuwa ya lashe lambar yabo a wasannin Paralympics?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Wa ya fi yiwuwa ya kwanta kamar starfish yayin jima'i?",
+      "propuesta": "Wa ya fi yiwuwa ya kwanta shiru da hannuwansa da ƙafafunsa a baje kamar tauraron teku yayin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 41,
+      "original": "Wa ya fi yiwuwa tun farkon wasan yake kwaikwayon cewa yana sha?",
+      "propuesta": "Wa ya fi yiwuwa tun farkon wasan yake yi kamar yana sha kawai?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Wa ya fi yiwuwa ya tabargaza komai yayin kwarkwasa? Idan ya dace da wani yau, a ba shi damar sake gwadawa",
+      "propuesta": "Wa ya fi yiwuwa ya rikita komai yayin jan hankalin wanda yake so? Idan ya yi nasara yau da dare, ya samu damar sake gwadawa"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 49,
+      "original": "Wa ya fi yiwuwa ya ɗauko jacket 'don gudun ko-ta-kwana' ko da zafin waje 30°C ne?",
+      "propuesta": "Wa ya fi yiwuwa ya ɗauko rigar sanyi don gudun ko-ta-kwana ko da zafin waje ya kai 30°C?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 59,
+      "original": "Wa ya fi yiwuwa baya amsa saƙonni?",
+      "propuesta": "Wa ya fi yiwuwa ba ya amsa saƙonni?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Wa ya fi yiwuwa baya barin kowa ya yi magana a hira?",
+      "propuesta": "Wa ya fi yiwuwa ba ya barin wani ya yi magana a hira?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Wa ya fi yiwuwa bai tuna komai bayan fitan dare?",
+      "propuesta": "Wa ya fi yiwuwa ba zai tuna komai ba bayan fita da dare?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 66,
+      "original": "Wa ya fi yiwuwa ya rasa passport a tafiya?",
+      "propuesta": "Wa ya fi yiwuwa ya rasa fasfon tafiyarsa a lokacin hutu?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Wa ya fi yiwuwa ya rasa budurci a mafi ƙarshen lokaci?",
+      "propuesta": "Wa ya fi yiwuwa ya zama na ƙarshe wajen yin jima'i a karon farko?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Wa ya fi yiwuwa ya ƙona calories da yawa yayin jima'i?",
+      "propuesta": "Wa ya fi yiwuwa ya fi kowa ƙona kuzarin abinci yayin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Wa ya fi yiwuwa ya yi piercing a al'aura?",
+      "propuesta": "Wa ya fi yiwuwa a huda fatar al'aurarsa don saka kayan ado?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 88,
+      "original": "Wa ya fi yiwuwa ya yi al'aura a bainar jama'a?",
+      "propuesta": "Wa ya fi yiwuwa ya yi wasa da al'aurarsa a bainar jama'a?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 95,
+      "original": "Wa ya fi yiwuwa ya yi tattoo na sunan wanda ya haɗu da shi mako guda da ya wuce?",
+      "propuesta": "Wa ya fi yiwuwa ya yi zanen dindindin na sunan mutumin da ya haɗu da shi mako guda da ya wuce a jikinsa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 99,
+      "original": "Wa ya fi yiwuwa ya zama VIP a gidan karuwai?",
+      "propuesta": "Wa ya fi yiwuwa ya zama babban kwastoma mai gata a gidan karuwai?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Wa ya fi yiwuwa ya zama sugar baby?",
+      "propuesta": "Wa ya fi yiwuwa ya shiga soyayya da mai kuɗi domin a ɗauki nauyin rayuwarsa?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Wa ya fi yiwuwa a ɓoye ya kasance mai tsananin sha'awar batsa?",
+      "propuesta": "Wa ya fi yiwuwa a ɓoye yake da tsananin damuwa da komai ya kasance yadda yake so?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 110,
+      "original": "Wa ya fi yiwuwa ya tsira daga Squid wasa?",
+      "propuesta": "Wa ya fi yiwuwa ya tsira daga wasan Squid Game?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 115,
+      "original": "Wa ya fi yiwuwa ya mallaki dildo mafi girma?",
+      "propuesta": "Wa ya fi yiwuwa ya mallaki kayan jima'i mafi girma mai kama da azzakari?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 122,
+      "original": "Wa ya fi yiwuwa yana da matsalar yin jima'i?",
+      "propuesta": "Wa ya fi yiwuwa ya fuskanci matsalolin iya yin jima'i?"
+    },
+    {
+      "ruta": "ios/game_data_ha.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 126,
+      "original": "Wa ya fi yiwuwa ya samu nasa shirin talabijin na zahiri?",
+      "propuesta": "Wa ya fi yiwuwa ya samu nasa shirin talabijin na rayuwar zahiri?"
     }
   ],
   "siguiente": [
     "ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
