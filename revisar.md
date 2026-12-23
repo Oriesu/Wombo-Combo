@@ -120,6 +120,24 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           113
         ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -726,11 +744,494 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de mimo tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres.",
       "propuesta": "¡Relevo final de mímica! Cada equipo escribe tres animales distintos para el otro. Por turnos, cada equipo tiene un minuto para adivinarlos. Cambien de representante tras cada acierto. Gana la partida quien más animales adivine. Si empatan, repitan con otros tres."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Yo nunca me he tomado un shot en llamas",
+      "propuesta": "Yo nunca me he tomado un trago corto en llamas"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Yo nunca he celebrado un gol que no ha sido",
+      "propuesta": "Yo nunca he celebrado un gol que luego anularon"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Yo nunca he conocido a un/a stripper",
+      "propuesta": "Yo nunca he conocido personalmente a alguien que hace striptease"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Yo nunca he criticado el gusto musical de alguien teniendo auténtica basura en mis playlists.",
+      "propuesta": "Yo nunca he criticado el gusto musical de alguien teniendo pura basura en mis listas de reproducción."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Yo nunca he dado like a una foto antigua de alguien mientras le stalkeaba",
+      "propuesta": "Yo nunca le he dado 'me gusta' por accidente a una foto antigua mientras espiaba el perfil de alguien"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Yo nunca he defendido la pizza con o sin piña como si fuera una cuestión de Estado.",
+      "propuesta": "Yo nunca he defendido cómo se debe preparar el arroz como si fuera una cuestión de Estado."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Yo nunca he dejado una avería o desperfecto sin arreglar durante meses porque «todavía funciona».",
+      "propuesta": "Yo nunca he dejado algo dañado sin arreglar durante meses porque «todavía funciona»."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Yo nunca he desvirgado a alguien",
+      "propuesta": "Yo nunca he sido la primera pareja sexual de alguien"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 145,
+      "original": "Yo nunca he enviado una transferencia móvil con un concepto que podría utilizarse como prueba judicial.",
+      "propuesta": "Yo nunca he enviado dinero por Kash con un mensaje que podría usarse como prueba judicial."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Yo nunca he enviado un mensaje hot a la persona equivocada",
+      "propuesta": "Yo nunca he enviado un mensaje subido de tono a la persona equivocada"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Yo nunca he estado en la friendzone",
+      "propuesta": "Yo nunca me he quedado en la zona de amigos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Yo nunca he fumado hookah",
+      "propuesta": "Yo nunca he fumado en una pipa de agua"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Yo nunca he tenido sexo entre los pechos ni me lo han practicado",
+      "propuesta": "Yo nunca he practicado sexo entre los pechos ni me lo han practicado"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Yo nunca he hecho sexting",
+      "propuesta": "Yo nunca he intercambiado mensajes o fotos sexuales"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Yo nunca he hecho stream en Twitch",
+      "propuesta": "Yo nunca he hecho una transmisión en vivo en Twitch"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Yo nunca he hecho una foto a la comida y cuando he terminado de hacerla ya estaba fría.",
+      "propuesta": "Yo nunca me he demorado tanto en tomarle una foto a la comida que ya estaba fría cuando terminé."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Yo nunca he hecho una foto después de entrenar porque durante diez minutos parecía que estaba fuerte.",
+      "propuesta": "Yo nunca me he tomado una foto después de entrenar porque durante diez minutos me veía musculoso/a."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Yo nunca he influenciado a una persona para que corte con su pareja",
+      "propuesta": "Yo nunca he influido en alguien para que terminara con su pareja"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Yo nunca he jugado al strip poker",
+      "propuesta": "Yo nunca he jugado al póquer de prendas"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 282,
+      "original": "Yo nunca he ligado con un mesero/a",
+      "propuesta": "Yo nunca he coqueteado con un mesero/a"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Yo nunca he mentido en este yo nunca",
+      "propuesta": "Yo nunca he mentido en este juego del Yo nunca"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 326,
+      "original": "Yo nunca he pagado algo y he dicho «después me hacen la transferencia» sabiendo que tendría que perseguir a alguien durante semanas.",
+      "propuesta": "Yo nunca he pagado algo y he dicho «después me mandan el dinero por Kash» sabiendo que tendría que perseguir a alguien durante semanas."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 327,
+      "original": "Yo nunca he pagado o probado PornHub Premium",
+      "propuesta": "Yo nunca he pagado o probado Pornhub Premium"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Yo nunca he pensado cómo sería probar la regla",
+      "propuesta": "Yo nunca he pensado en probar la sangre menstrual"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Yo nunca he pensado que un audio de más de dos minutos debería ser ilegal.",
+      "propuesta": "Yo nunca he pensado que un mensaje de voz de más de dos minutos debería ser ilegal."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Yo nunca he practicado fisting",
+      "propuesta": "Yo nunca he practicado la penetración con el puño (fisting)"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Yo nunca he recibido el contenido de un vaso en la cara",
+      "propuesta": "Yo nunca he recibido una bebida en la cara"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 413,
+      "original": "Yo nunca he revisado tres veces el nombre antes de mandar una transferencia móvil por miedo a financiar a un desconocido.",
+      "propuesta": "Yo nunca he revisado tres veces el nombre antes de enviar dinero por Kash por miedo a enviárselo a un desconocido."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Yo nunca he sido infiel ni me han sido infiel",
+      "propuesta": "Yo nunca he sido infiel ni me han sido infieles"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Yo nunca he stalkeado a alguien aquí presente",
+      "propuesta": "Yo nunca he espiado el perfil de alguien aquí presente en redes sociales"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Yo nunca he subido algo a las redes sociales para que me respondiera mi crush",
+      "propuesta": "Yo nunca he subido algo a las redes sociales para que me respondiera la persona que me gusta"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Yo nunca he sufrido un bajón fuerte después de fumar marihuana",
+      "propuesta": "Yo nunca me he sentido muy mal después de fumar marihuana"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Yo nunca he tenido un amigo o amiga con derecho",
+      "propuesta": "Yo nunca he tenido un amigo o amiga con derechos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Yo nunca he tenido una playlist cuyo nombre me daría vergüenza enseñar.",
+      "propuesta": "Yo nunca he tenido una lista de reproducción cuyo nombre me daría vergüenza mostrar."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "Yo nunca he usado un condón caducado",
+      "propuesta": "Yo nunca he usado un condón vencido"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Yo nunca he usado un test de embarazo",
+      "propuesta": "Yo nunca he usado una prueba de embarazo"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Yo nunca le he conseguido un lío a un amigo",
+      "propuesta": "Yo nunca le he conseguido una cita a un amigo"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Yo nunca me he apuntado al gimnasio para coquetear",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio para coquetear"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Yo nunca me he apuntado al gimnasio y he ido menos de cinco veces.",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio y he ido menos de cinco veces."
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Yo nunca me he corrido sin avisar",
+      "propuesta": "Yo nunca me he venido sin avisar"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Yo nunca me he enfadado jugando a un videojuego",
+      "propuesta": "Yo nunca me he enojado jugando a un videojuego"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Yo nunca me he limpiado semen en las sábanas",
+      "propuesta": "Yo nunca he limpiado semen de las sábanas"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Auriculares",
+      "propuesta": "Audífonos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "Calcetín",
+      "propuesta": "Calcetín corto"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "Chubasquero",
+      "propuesta": "Impermeable"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "Donut",
+      "propuesta": "Dona"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "Furgoneta",
+      "propuesta": "Furgón"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Monopatín",
+      "propuesta": "Patineta"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "Pendientes",
+      "propuesta": "Aretes"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Pradera",
+      "propuesta": "Pastizal"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Moqueta",
+      "propuesta": "Tapiz"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "Altavoz",
+      "propuesta": "Parlante"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "Media",
+      "propuesta": "Calcetín largo"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "Prismáticos",
+      "propuesta": "Binoculares"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "Camarero",
+      "propuesta": "Mesero"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Mando",
+      "propuesta": "Control de videojuegos"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Empanadilla",
+      "propuesta": "Empanada"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "Deberes",
+      "propuesta": "Tarea"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Mercadillo",
+      "propuesta": "Mercado ambulante"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "Magdalena",
+      "propuesta": "Muffin"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Manopla",
+      "propuesta": "Mitón"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "Perrito caliente",
+      "propuesta": "Pan con salchicha"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "Bolígrafo",
+      "propuesta": "Lapicero"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "Café solo",
+      "propuesta": "Café negro"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "Jeans",
+      "propuesta": "Pantalón de mezclilla"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "Mousepad",
+      "propuesta": "Base para mouse"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "VTC",
+      "propuesta": "Carro por aplicación"
+    },
+    {
+      "ruta": "ios/game_data_es_CENTROAMERICA.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ginger ale",
+      "propuesta": "Gaseosa de jengibre"
     }
   ],
   "siguiente": [
-    "ios",
-    "yoNuncaFrases",
+    "non_ios",
+    "rules",
     0
   ]
 }
