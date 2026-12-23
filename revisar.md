@@ -94,14 +94,147 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          99
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "frikiQuestions",
+      "indice": 4,
+      "original": "Skiptist á að nefna afleiðingar fyllerís eða timburmanna",
+      "propuesta": "Skiptist á að nefna afleiðingar ölvunar eða timburmanna"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 9,
+      "original": "Nefndu 3 fræga einstaklinga sem eru þekktir fyrir sitt stóra…",
+      "propuesta": "Nefndu 3 fræga einstaklinga sem eru þekktir fyrir hvað þeir eru með stórt…"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nefndu 3 hluti sem eru falskari en gjafaleikir á Instagram sem enginn vinnur.",
+      "propuesta": "Nefndu 3 hluti sem eru falskari en loforð um ókeypis síma í gjafaleik á Instagram."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 24,
+      "original": "Nefndu 3 hluti sem þér fannst ógeðslegir sem barn en finnst góðir núna.",
+      "propuesta": "Nefndu 3 hluti sem þér fannst ógeðslegir sem barn en elskar núna."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "Nefndu 3 hluti sem þú segir þegar þú ferð niður og finnur fiskilykt.",
+      "propuesta": "Nefndu 3 hluti sem þú segir þegar þú ætlar að veita munnmök og finnur fiskilykt."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 29,
+      "original": "Nefndu 3 hluti sem erfitt er að koma inn í í fyrstu tilraun.",
+      "propuesta": "Nefndu 3 hluti sem erfitt er að koma inn í fyrstu tilraun."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "Nefndu 3 hluti sem þú myndir gefa manneskju sem þú fílar.",
+      "propuesta": "Nefndu 3 hluti sem þú myndir gefa manneskju sem þú hefur verið að hitta."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nefndu 3 hluti sem geta gerst í dimmu herbergi á skemmtistað.",
+      "propuesta": "Nefndu 3 hluti sem geta gerst í myrkraherbergi á skemmtistað."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "Nefndu 3 hluti sem geta farið úrskeiðis ef einhver fær það yfir andlitið á einhverjum öðrum.",
+      "propuesta": "Nefndu 3 hluti sem geta farið úrskeiðis þegar sáðlát lendir á andliti einhvers."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Nefndu 3 hluti sem geta farið úrskeiðis í erótísku live-i.",
+      "propuesta": "Nefndu 3 hluti sem geta farið úrskeiðis í beinni útsendingu um kynferðislegar fantasíur."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "Nefndu 3 hluti sem hægt er að nota til að bæta upp fyrir örtyppi.",
+      "propuesta": "Nefndu 3 hluti sem þú getur gert til að bæta upp fyrir örtyppi."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 74,
+      "original": "Nefndu 3 leiðir til að búa til 100 km umferðarteppu á Miklubraut.",
+      "propuesta": "Nefndu 3 leiðir til að valda 100 km langri umferðarteppu á fjölförnum þjóðvegi."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 75,
+      "original": "Nefndu 3 leiðir til að losna við manneskju sem er að reyna við þig.",
+      "propuesta": "Nefndu 3 leiðir til að halda einhverjum áfram á biðstöðu."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 87,
+      "original": "Nefndu 3 leiðir til að finna þann sem er enn óreyndur í partýinu.",
+      "propuesta": "Nefndu 3 leiðir til að finna þann sem hefur aldrei stundað kynlíf í partýinu."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 93,
+      "original": "Nefndu 3 merki um að einhver sé óforbetranlegur daðrari.",
+      "propuesta": "Nefndu 3 merki um að einhver sé kvennabósi eða óforbetranlegur daðrari."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 95,
+      "original": "Nefndu 3 leiðir til að vita að hann sé kominn djúpt inn.",
+      "propuesta": "Nefndu 3 leiðir til að vita að það sé komið djúpt inn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "challenges123",
+      "indice": 98,
+      "original": "Nefndu 3 setningar sem gleðja þig jafn mikið og „ég borga í kvöld“.",
+      "propuesta": "Nefndu 3 setningar sem gleðja þig jafn mikið og „þetta er á kostnað hússins“."
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    100
   ]
 }
 <!-- AUDIT-END -->
