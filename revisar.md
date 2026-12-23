@@ -228,6 +228,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           128
         ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -19943,11 +19949,256 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 128,
       "original": "Valar Drinkghulis : ka split team 2 ɓe dí face díkîe-ni da relay race kɛ nɔ drinks gbɛli. Team first ɓe a finish win game.",
       "propuesta": "Valar Drinkghulis: ka split team 2 ɓe dí neyen kie ma da relay race kɛ nɔ drinks gbɛli. Team ɓe a kpɛɛ file wins pèle."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- da e bottle-flip kɛ. Nuu first ɓe a succeed other person kpele.",
+      "propuesta": "---- da e bottle-flip kɛ. Nuu ɓe a succeed file kɛ nuu gbɛtɛ é kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Nuu kele breath kolo. Nuu kele kpele except last person ɓe a breath pulu.",
+      "propuesta": "Nuu kɛlee breath kolo. Nuu kɛlee kpele except nuu ɓe a breath pulu last."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Kpele 2 glass ɓe fe e wɔ su.",
+      "propuesta": "Kpele 2 kɔpu ɓe fe e wɔ su."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Kpele 3 siŋ e lìn gɛɛ nuu tɔnɔ ɓɛ wɔ name horrible.",
+      "propuesta": "Kpele 3 siŋ e lìn gɛɛ nuu tɔnɔ ɓɛ wɔ laa nyɔ kpɔ."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 13,
+      "original": "Nuu song nyɔ kɛtɛ kpele.",
+      "propuesta": "Nuu ɓe a wúle too nyɔ ɓuri kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "Nuu ɓe a eat tamaa ɓuri kpele.",
+      "propuesta": "Nuu ɓe a mii tamaa ɓuri kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Nuu ɓe a laugh easy kɛtɛ kpele.",
+      "propuesta": "Nuu ɓe a yɛle easy kɛtɛ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Nuu ɓe a yes bɔ plan kele ma kpele.",
+      "propuesta": "Nuu ɓe a owéi bɔ plan kele ma kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Last nuu ɓe a condom buy kpele.",
+      "propuesta": "Last nuu ɓe a condom yã kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Last nuu ɓe a message send kpele.",
+      "propuesta": "Last nuu ɓe a wèlêê tɛɛ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Last nuu ɓe a sex kɛ car su kpele.",
+      "propuesta": "Last nuu ɓe a sex kɛ kélen su kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Last nuu ɓe a three-way kiss kɛ kpele.",
+      "propuesta": "Last nuu ɓe a three-peré kiss kɛ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Nuu kele ɓe white socks maa-gba kpele.",
+      "propuesta": "Nuu kele ɓe kòle socks maa-gba kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Nuu ɓe clothes expensive kɛtɛ maa-gba kpele.",
+      "propuesta": "Nuu ɓe seye price kɛtɛ ɓuri maa-gba kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Nuu ɓe sex fe a ya time long kɛtɛ kpele.",
+      "propuesta": "Nuu ɓe sex fe a ya tãi long kɛtɛ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Nuu ɓe mouth sexy kɛtɛ ya kpele.",
+      "propuesta": "Nuu ɓe a la sexy kɛtɛ ya kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "Nuu ɓe ear kɛtɛ kpele.",
+      "propuesta": "Nuu ɓe a wóli kɛtɛ ɓuri kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "Nuu ɓe a dress nyɔ kɛtɛ kpele.",
+      "propuesta": "Nuu ɓe a seye maa-gba nyɔ kɛtɛ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 49,
+      "original": "Smokers drink",
+      "propuesta": "Nuu ɓe a smoke kɛ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Pisces drink",
+      "propuesta": "Nuu ɓe Pisces zodiac sign ya kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 55,
+      "original": "Nuu ɓe beard ya, small loo big, kpele.",
+      "propuesta": "Nuu kele ɓe dí beard ya kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Anyone with a cracked or scratched phone screen drinks",
+      "propuesta": "Nuu ɓe phone screen yale loo scratch ya kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Single people drink",
+      "propuesta": "Nuu ɓe partner fe a ya kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "Nuu ɓe name su A nɔ kpele.",
+      "propuesta": "Nuu ɓe a laa su A nɔ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "Nuu ɓe name su E nɔ kpele.",
+      "propuesta": "Nuu ɓe a laa su E nɔ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "Nuu ɓe name su I nɔ kpele.",
+      "propuesta": "Nuu ɓe a laa su I nɔ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "Nuu ɓe name su O nɔ kpele.",
+      "propuesta": "Nuu ɓe a laa su O nɔ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "Nuu ɓe name su U nɔ kpele.",
+      "propuesta": "Nuu ɓe a laa su U nɔ kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Next turn su, nuu ɓe dí laugh da nuu ɓe dí kɛ nuu gbɛtɛ laugh kele kpele.",
+      "propuesta": "Next turn su, nuu ɓe dí yɛle da nuu ɓe dí kɛ nuu gbɛtɛ yɛle kele kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Floor kaa lava: last nuu ɓe a mɛni tɔnɔ ŋu gbo e glass gbɛli.",
+      "propuesta": "Lɔii kaa lava: last nuu ɓe a mɛni tɔnɔ ŋu gbo a kɔpu gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Nuu ɓe dark hair ya kpele.",
+      "propuesta": "Nuu ɓe hair tei ya kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "Nuu ɓe weight 80 kg ɓuri e glass gbɛli.",
+      "propuesta": "Nuu ɓe weight 80 kg ɓuri e kɔpu gbɛli."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 79,
+      "original": "Nuu ɓe severe sunburn gɛ xoxo kpele.",
+      "propuesta": "Nuu ɓe a skin kole ya kpele."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Player kele wɔ family-name bɔ. Error kele = kpele 1.",
+      "propuesta": "Player kele wɔ surname bɔ. Cɛɛ kele = kpele 1."
+    },
+    {
+      "ruta": "non_ios/game_data_kpe.json",
+      "lista": "beber",
+      "indice": 85,
+      "original": "E ring maa-gba kɛɛ, kpele.",
+      "propuesta": "E gbôno maa-gba kɛɛ, kpele."
     }
   ],
   "siguiente": [
     "non_ios",
-    "beber",
+    "yoNuncaFrases",
     0
   ]
 }
