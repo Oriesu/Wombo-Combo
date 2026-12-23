@@ -191,7 +191,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          91
+          194
         ]
       ]
     }
@@ -2807,12 +2807,117 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 89,
       "original": "Hagyj kitépni néhány szőrszálat a karodból, vagy igyál 3 kortyot.",
       "propuesta": "Hagyd, hogy kitépjenek néhány szőrszálat a karodból, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 105,
+      "original": "A következő két körben mozogj és beszélj lassított felvételben, vagy igyál 3 kortyot.",
+      "propuesta": "A következő két körben mozogj és beszélj úgy, mintha lassított felvételen lennél, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 106,
+      "original": "Egy körön át ---- és te ölelkezzetek folyamatosan, vagy mindketten igyatok 3 kortyot.",
+      "propuesta": "Egy körön át ---- és te maradjatok egymás karjaiban, vagy mindketten igyatok 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 107,
+      "original": "Egy körön át tartsd a kezed a jobb oldali szomszéd vállán, a lábad pedig a bal oldali szomszédon. Ha leveszed bármelyiket, igyál 4 kortyot.",
+      "propuesta": "Egy körön át tartsd a kezed a jobb oldali szomszéd vállán, a lábad pedig a bal oldali szomszédon. Ha nem csinálod vagy bármelyiket leveszed, igyál 4 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 123,
+      "original": "A jobb oldali játékos mondjon egy számot, a bal oldali egy betűt. A kontaktjaidban keresd meg a betűt, lépj le annyi találatot, amennyi a szám, és írd neki: „Egyedül vagyok otthon. Átjössz?”",
+      "propuesta": "A jobb oldali játékos mondjon egy számot, a bal oldali egy betűt. Keresd meg a névjegyzékedben az adott betűt, számolj le annyi nevet, ahányat mondtak, és írj annak az embernek: „Egyedül vagyok otthon. Átjössz?”"
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "A többiek válasszanak 2 és #### közötti számú egymásra rakható tárgyat. Építs belőlük tornyot csak a száddal; ha ledől, iszol.",
+      "propuesta": "A többiek válasszanak 2 és #### közötti számú egymásra rakható tárgyat. Építs belőlük tornyot csak a száddal; ha nem sikerül, iszol."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Írj a WhatsAppod harmadik emberének, hogy szexelnétek-e, vagy igyál 3 kortyot.",
+      "propuesta": "Írj a WhatsApp beszélgetéslistáján szereplő harmadik embernek, hogy szexelnétek-e, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 139,
+      "original": "Válassz egy tárgyat, és adj vele érzéki táncot, vagy igyál 3 kortyot.",
+      "propuesta": "Válassz egy tárgyat, és lejts vele érzéki táncot, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 143,
+      "original": "Írd meg az exednek: „Chlamydiám van”, vagy igyál 3 kortyot.",
+      "propuesta": "Írd meg az exednek: „Klamídiám van”, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "Pörgess meg egy üveget vagy hasonló tárgyat. Igyál annyi kortyot, amennyit az mutatott játékos mond.",
+      "propuesta": "Pörgess meg egy üveget vagy hasonló tárgyat. Igyál annyi kortyot, amennyit az a játékos mond, akire mutat."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Csinálj #### burpee-t, vagy igyál feleannyi kortyot, felfelé kerekítve.",
+      "propuesta": "Csinálj #### négyütemű fekvőtámaszt, vagy igyál feleannyi kortyot, felfelé kerekítve."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 164,
+      "original": "Birkózz karban ---- játékossal. A vesztes 3 kortyot iszik.",
+      "propuesta": "Szkanderezz ---- játékossal. A vesztes 3 kortyot iszik."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 167,
+      "original": "10 másodpercig imitálj kézimunkát az első tárggyal, amit megtalálsz.",
+      "propuesta": "10 másodpercig imitáld a maszturbálást az első tárggyal, amit megtalálsz."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Csinálj egy guggolást úgy, hogy egy tárgy egyensúlyoz a fejeden. Ha leesik, igyál 2 kortyot.",
+      "propuesta": "Csinálj egy guggolást úgy, hogy egy tárgyat egyensúlyozol a fejeden. Ha leesik, igyál 2 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Készíts magadról szándékosan tokás fotót, és küldd el a crushodnak, vagy igyál 3 kortyot.",
+      "propuesta": "Készíts magadról szándékosan tokás fotót, és küldd el annak, aki tetszik neked, vagy igyál 3 kortyot."
+    },
+    {
+      "ruta": "non_ios/game_data_hu.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "Utánozz egy német orgazmust.",
+      "propuesta": "Utánozz egy orgazmust németül."
     }
   ],
   "siguiente": [
     "non_ios",
     "retos",
-    92
+    195
   ]
 }
 <!-- AUDIT-END -->
