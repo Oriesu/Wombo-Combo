@@ -146,7 +146,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          309
+          359
         ]
       ]
     },
@@ -950,12 +950,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 302,
       "original": "ຄິດ 3 ສະຖານະການຂາຍໜ້າສຸດໆໃນ ນັດພົບ.",
       "propuesta": "ຄິດ 3 ເລື່ອງທີ່ຂາຍໜ້າສຸດໆໃນເວລາໄປເດດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 315,
+      "original": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເວົ້າກັບຕົນເອງຫຼັງເບິ່ງ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ເຈົ້າເວົ້າກັບຕົນເອງຫຼັງເບິ່ງໜັງໂປ້ຈົບ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 323,
+      "original": "ບອກ 3 ໜັງທີ່ຢາກໃຫ້ມີ ສະບັບ ສື່ລາມົກ.",
+      "propuesta": "ບອກ 3 ເລື່ອງໜັງທີ່ເຈົ້າຢາກໃຫ້ມີສະບັບໜັງໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 330,
+      "original": "ບອກຊື່ ນັກສະແດງໜັງໂປ້ ປັດຈຸບັນ 3 ຄົນ.",
+      "propuesta": "ບອກຊື່ນັກສະແດງໜັງໂປ້ໃນປັດຈຸບັນ 3 ຄົນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 332,
+      "original": "ບອກ 3 ແອັບ ທີ່ເປີດອັດຕະໂນມັດຕອນຕື່ນ.",
+      "propuesta": "ບອກ 3 ແອັບທີ່ເຈົ້າເປີດເອງຈົນຕິດນິໄສທຸກຄັ້ງທີ່ຕື່ນນອນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 333,
+      "original": "ບອກ 3 ຊື່ຫຼິ້ນທີ່ຈະຕັ້ງໃຫ້ໜ້າເອິກຂອງເຈົ້າ.",
+      "propuesta": "ບອກ 3 ຊື່ຫຼິ້ນທີ່ເຈົ້າຈະຕັ້ງໃຫ້ນົມຂອງເຈົ້າ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "ບອກ 3 ຂໍ້ດີຂອງໂກລເດັນຊາວເວີ",
+      "propuesta": "ບອກ 3 ຂໍ້ດີຂອງໂກລເດັນຊາວເວີ (ການຍ່ຽວໃສ່ກັນເພື່ອຄວາມສຸກທາງເພດ)."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 337,
+      "original": "ບອກ 3 ຢ່າງທີ່ຮຽນໄດ້ຈາກ ຣີອາລິຕີ ໂທລະພາບ.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ຮຽນຮູ້ໄດ້ຈາກການເບິ່ງລາຍການຣີອາລິຕີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 349,
+      "original": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນ ໄວເບຣເຕີ ໄດ້.",
+      "propuesta": "ບອກ 3 ຢ່າງທີ່ໃຊ້ແທນໄວເບຣເຕີໄດ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 355,
+      "original": "ບອກ 3 ຂໍ້ເສຍຂອງການເປັນ ນັກສະແດງໜັງໂປ້.",
+      "propuesta": "ບອກ 3 ຂໍ້ເສຍຂອງການເປັນນັກສະແດງໜັງໂປ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 356,
+      "original": "ບອກ 3 ຊຸດ ເຊັກຊີ.",
+      "propuesta": "ບອກ 3 ຊຸດແຟນຊີແບບເຊັກຊີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "challenges123",
+      "indice": 357,
+      "original": "ບອກ 3 ອີໂມຈິ ທີ່ມີຄວາມໝາຍທາງເພດ.",
+      "propuesta": "ບອກ 3 ອີໂມຈິທີ່ສື່ຄວາມໝາຍທາງເພດ."
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    310
+    360
   ]
 }
 <!-- AUDIT-END -->
