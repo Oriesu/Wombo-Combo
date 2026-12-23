@@ -182,6 +182,42 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           182
         ]
+      ],
+      "retos": [
+        [
+          0,
+          283
+        ]
+      ],
+      "equipos": [
+        [
+          0,
+          128
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
+      ],
+      "yoNuncaFrases": [
+        [
+          0,
+          720
+        ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -2040,12 +2076,1142 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 181,
       "original": "Van a una rumba: ¿quién se duerme primero, a quién le da una intoxicación alcohólica y quién se acuesta con quien organiza la rumba?",
       "propuesta": "Van a una rumba: ¿quién se duerme primero, a quién le da un coma etílico y quién se acuesta con quien organiza la rumba?"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 0,
+      "original": "---- debe hacerte un chupetón en la parte del cuerpo que elija o toma 3 tragos",
+      "propuesta": "---- debe hacerte un chupón en la parte del cuerpo que elija. Si no lo hace, tú tomas 3 tragos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 27,
+      "original": "Toma un shot del ombligo de ---- o toma 3 tragos",
+      "propuesta": "Toma un trago corto del ombligo de ---- o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 28,
+      "original": "Tómate un shot de vinagre",
+      "propuesta": "Tómate un trago corto de vinagre"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "Besa la espalda de ---- dibujando lo que quieras. Si no lo haces o no adivina qué es, toma 3 tragos",
+      "propuesta": "Besa la espalda de ---- dibujando lo que quieras. Si no lo haces o no adivina qué es, tú tomas 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 36,
+      "original": "Cada jugador debe darte un mordisco donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)",
+      "propuesta": "Cada uno de los demás jugadores debe darte un mordisco donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o toma un trago por jugador",
+      "propuesta": "Cada uno de los demás jugadores debe darte una cachetada en la parte del cuerpo que elija o tú tomas un trago por cada uno de ellos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Cada jugador debe lamerte donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)",
+      "propuesta": "Cada uno de los demás jugadores debe lamerte donde quiera. Quien se niegue toma 3 tragos (sin pasarse de la raya)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 48,
+      "original": "Comenta 'Uff qué HOT' en la primera foto que te aparezca al abrir Instagram",
+      "propuesta": "Comenta 'Uff, ¡qué sexy!' en la primera foto que te aparezca al abrir Instagram"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 68,
+      "original": "Da un beso a todas las personas de tu mismo género o toma 3 tragos",
+      "propuesta": "Da un beso rápido en los labios a todas las personas de tu mismo género o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 69,
+      "original": "Da un beso a todas las personas del género contrario o toma 3 tragos",
+      "propuesta": "Da un beso rápido en los labios a todas las personas del género contrario o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 71,
+      "original": "Dale 5 likes a la primera persona no famosa que te aparezca en Instagram o toma 3 tragos",
+      "propuesta": "Dale 'me gusta' a 5 fotos de la primera persona no famosa que te aparezca en Instagram o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 73,
+      "original": "Dale un beso a la persona de más edad",
+      "propuesta": "Dale un beso rápido en los labios a la persona de más edad"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 77,
+      "original": "Declárale tu amor al primer chat de WhatsApp que tengas abierto (no cuentan familiares ni grupos) o toma 4 tragos",
+      "propuesta": "Declárale tu amor a la primera persona de tu lista de chats de WhatsApp (no cuentan familiares ni grupos) o toma 4 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 81,
+      "original": "Deja que ---- te manosee el culo durante 7 segundos, si uno se opone, toma 3 tragos",
+      "propuesta": "Deja que ---- te manosee el culo durante 7 segundos. Si alguno de los dos se opone, tú tomas 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 83,
+      "original": "Deja que el grupo pellizque y haga cosquillas durante 20 segundos o deja que lo hagan durante 30. No hay escapatoria",
+      "propuesta": "Deja que el grupo te pellizque y te haga cosquillas durante 20 segundos o durante 30. No hay escapatoria"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 98,
+      "original": "Di un país con cada letra del abecedario. Toma un trago por cada letra que falles",
+      "propuesta": "Di un país que empiece por cada letra del abecedario. Toma un trago por cada letra que falles"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 99,
+      "original": "¡Dibuja al jugador que quieras! Si nadie lo reconoce, tomas. Si alguien lo reconoce, toma el jugador dibujado",
+      "propuesta": "¡Dibuja al jugador que quieras! Si nadie lo reconoce, ¡tomas! Si lo reconocen, toma el jugador dibujado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 102,
+      "original": "Durante 2 rondas, tú y el jugador de enfrente harán los retos de ambos",
+      "propuesta": "Durante 2 rondas, tú y el jugador de enfrente deberán hacer ambos los retos de los dos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 108,
+      "original": "Durante una ronda eres el narrador de la partida, debes narrar todo lo que sucede o beber 2 tragos",
+      "propuesta": "Durante una ronda eres el comentarista de la partida. Debes narrar todo lo que sucede o tomar 2 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "El grupo te prepara un shot sorpresa. Véndate los ojos y adivina qué es o acábate el vaso",
+      "propuesta": "El grupo te prepara un trago corto sorpresa. Véndate los ojos y adivina qué es o acábate el vaso"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 125,
+      "original": "Los demás jugadores eligen entre 2 y #### objetos que se puedan apilar. Haz una torre usando solo la boca; si se cae, toma 3 tragos",
+      "propuesta": "Los demás jugadores eligen entre 2 y #### objetos que se puedan apilar. Haz una torre usando solo la boca; si fallas, tomas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 131,
+      "original": "Empieza cantando una canción. ---- tiene que seguirla. Si no se la sabe, toma 3 tragos",
+      "propuesta": "Empieza cantando una canción. ---- tiene que seguirla. Si no se la sabe, esa persona toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 135,
+      "original": "Envía un mensaje proponiendo tener sexo a la tercera persona de tu WhatsApp o toma 3 tragos",
+      "propuesta": "Manda un mensaje proponiéndole tener sexo a la tercera persona de tu lista de chats de WhatsApp o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 136,
+      "original": "Envía una solicitud a una cuenta privada de Instagram que el resto de jugadores elija. Si te acepta antes de que termine la partida, repartes 3 tragos",
+      "propuesta": "Envía una solicitud de seguimiento a una cuenta privada de Instagram que elijan los demás jugadores. Si te acepta antes de que termine el juego, reparte 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Mándale un selfie a tu ex o toma 3 tragos",
+      "propuesta": "Mándale una foto tuya a tu ex o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Haz #### burpees o toma la mitad de tragos (redondeando hacia arriba)",
+      "propuesta": "Haz #### burpees o toma la mitad de esa cantidad en tragos, redondeando hacia arriba"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "Haz twerk!",
+      "propuesta": "¡Perrea!"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Haz una batalla de freestyle con ----",
+      "propuesta": "Haz una batalla de rap improvisado con ----"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Haz una sentadilla con un objeto en equilibrio sobre tu cabeza. Si se cae, toma 2 tragos",
+      "propuesta": "Haz una sentadilla con un objeto en equilibrio sobre tu cabeza. Si fallas, toma 2 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "Tómate una selfie con tu trago y mándasela a tu mamá o toma 3 tragos",
+      "propuesta": "Tómate una foto con tu trago y mándasela a tu mamá o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 171,
+      "original": "Hazte una foto sacando papada y mándasela a tu crush o toma 3 tragos",
+      "propuesta": "Tómate una foto sacando papada y mándasela a la persona que te gusta o toma 3 tragos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 200,
+      "original": "Levántate e imita a Cupido lanzando flechas a dos jugadores que elijas. Los dos tienen que besarse o tomar 3 tragos",
+      "propuesta": "Levántate e imita a Cupido lanzando flechas a dos jugadores que elijas. Deben besarse o tomar 3 tragos cada uno"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 228,
+      "original": "Pide un deseo realista. Hasta el final del juego, los demás tienen que intentar que se cumpla",
+      "propuesta": "Pide un deseo realista. Hasta el final del juego, los demás jugadores deberán hacer que se cumpla"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 230,
+      "original": "Pon el culo en pompa durante 30 segundos para que el grupo vote si tienes un culazo. Si no lo tienes, tomas 2 tragos; si lo tienes, toma 3",
+      "propuesta": "Saca el trasero durante 30 segundos para que el grupo vote si tienes un buen trasero. Si no lo tienes, toma 2 tragos; si lo tienes, toma 3"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 236,
+      "original": "Prepara una bebida para quien tenga el vaso más vacío como si fueras bartender",
+      "propuesta": "Prepara una bebida para quien tenga el vaso más vacío como si fueras un barman"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Recibes #### golpes en la nuca de los demás jugadores; cada trago que bebas te libra de uno",
+      "propuesta": "Recibes #### coscorrones de los demás jugadores; cada trago que tomes te libra de uno"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "Si dejas que los demás jugadores suban cualquier foto a tus redes sociales, puedes repartir 10 tragos. Si no tomas 2",
+      "propuesta": "Si dejas que los demás jugadores suban cualquier foto a tus redes sociales, puedes repartir 10 tragos. Si no, toma 2"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "Simula que tienes un micro en la mano y retransmite lo que pase en esta ronda",
+      "propuesta": "Simula que tienes un micrófono en la mano y narra lo que pase en esta ronda"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "retos",
+      "indice": 281,
+      "original": "Vete 5 minutos a solas con quien tú quieras (o lo que consideres necesario)",
+      "propuesta": "Vete 5 minutos a solas con quien tú quieras (o el tiempo que consideres necesario)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, dependes de tu equipo: toma un trago por cada pantalla de celular rota o rayada",
+      "propuesta": "----, dependes de tu equipo: toma un trago por cada pantalla de celular rota o rayada que haya en tu equipo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, elige a un jugador de tu equipo para que se tome un shot. Si no lo hace, tu equipo pierde la ronda.",
+      "propuesta": "----, elige a un jugador de tu equipo para que se tome un trago corto. Si no lo hace, tu equipo pierde la ronda."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 8,
+      "original": "----, tu equipo decide: o te acabas el vaso o todos toman 1 trago. Aquí se ve quiénes son amigos de verdad",
+      "propuesta": "----, tu equipo decide: o te acabas el vaso o cada uno de tus compañeros toma 1 trago. Aquí se ve quiénes son amigos de verdad"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 17,
+      "original": "Cada equipo elige a un jugador para tomarse un shot. Al terminarlo, pondrá el vaso boca abajo, colocará un dedo encima y dará 5 vueltas alrededor. Quien termine más rápido gana.",
+      "propuesta": "Cada equipo elige a un jugador para tomarse un trago corto. Al terminarlo, pondrá el vaso boca abajo, colocará un dedo encima y dará 5 vueltas a su alrededor. Quien termine más rápido gana."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Cada equipo elige a un representante para que salga del cuarto. Cuando se hayan ido, cada equipo esconde 3 objetos entre la ropa o el cuerpo de algunos integrantes. Con los ojos vendados, los representantes tienen 2 minutos para encontrar los del otro equipo. Gana quien encuentre más.",
+      "propuesta": "Cada equipo elige a un representante para que salga del cuarto. Cuando se hayan ido, cada equipo esconde 3 objetos entre la ropa o en el cuerpo de algunos integrantes. Con los ojos vendados, los representantes tienen 2 minutos para encontrar los objetos del otro equipo. Gana el equipo que encuentre más."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentarán a un duelo de sentadillas. Gana el que sea capaz de hacer más sentadillas en 20 segundos.",
+      "propuesta": "Cada equipo elige como representante al jugador con los mejores muslos. Ambos representantes se enfrentan en un duelo de sentadillas. Gana quien haga más en 20 segundos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Cada equipo escoge un representante. Los representantes deben llenar sus vasos antes de enfrentarse en duelo. Gana el jugador que termine su vaso primero y logre un flip cup.",
+      "propuesta": "Cada equipo escoge un representante. Ambos llenan sus vasos antes de competir. Gana quien termine primero su vaso y logre voltearlo de un toque para que quede boca abajo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "El equipo con más jugadores que tengan una app de citas en el celular brinda y toma en honor al amor",
+      "propuesta": "El equipo con más jugadores que tengan una aplicación de citas en el celular brinda y toma en honor al amor"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "El equipo contrario escribe 5 canciones. ----, escoge a un jugador de tu equipo para que tararee las canciones diciendo 'guau' como un perrito. Tienes 2 minutos para adivinarlas todas. Si las adivinas todas, pierde el otro equipo. Si no, pierde el tuyo.",
+      "propuesta": "El equipo contrario escribe en secreto 5 canciones. ----, escoge a un jugador de tu equipo para que las tararee haciendo 'guau' como un perro. Tienes 2 minutos para adivinarlas todas. Si lo consigues, pierde el otro equipo. Si no, pierde el tuyo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "El primer equipo en sacarse un selfie grupal donde salgan todos haciendo el mismo gesto gana.",
+      "propuesta": "El primer equipo en tomarse una foto grupal donde todos hagan el mismo gesto gana."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "El primer jugador en mostrar una foto de su adorable niñez hace ganar a su equipo.",
+      "propuesta": "El primer jugador en mostrar una foto tierna de su infancia hace ganar a su equipo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Gana el equipo que pueda escribir más canciones de reggaetón en 30 segundos.",
+      "propuesta": "Gana el equipo que pueda escribir más canciones de Karol G en 30 segundos."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Gana el equipo que tenga al integrante con el outfit más caro.",
+      "propuesta": "Gana el equipo que tenga al integrante con la ropa más cara."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- y tú hacen un bottle flip. El primero que lo consiga hace beber al otro",
+      "propuesta": "---- y tú compiten para lanzar una botella y dejarla de pie. El primero que lo consiga hace tomar al otro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Toma quien lleve el outfit más caro",
+      "propuesta": "Toma quien lleve la ropa más cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Toman los gymbros",
+      "propuesta": "Toman los fanáticos del gimnasio"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "beber",
+      "indice": 59,
+      "original": "Beben los que tengan la pantalla del móvil rota o rayada",
+      "propuesta": "Toman los que tengan la pantalla del celular rota o rayada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Toma el que haya tenido una relación a distancia",
+      "propuesta": "Toman quienes hayan tenido una relación a distancia"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Durante el próximo turno, toman quien se ría y quien lo haga reír",
+      "propuesta": "Durante el próximo turno, toman quienes se rían y quienes los hagan reír"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Los morenos toman",
+      "propuesta": "Toman los que tengan el pelo oscuro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 1,
+      "original": "Yo nunca he escuchado que la tengo pequeña",
+      "propuesta": "Nunca me han dicho que la tengo pequeña"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 2,
+      "original": "Yo nunca he escuchado que ronco",
+      "propuesta": "Nunca me han dicho que ronco"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 11,
+      "original": "Yo nunca he acabado desayunando comida de madrugada a una hora en la que otra gente ya estaba empezando el día.",
+      "propuesta": "Yo nunca he terminado desayunando empanadas a una hora en la que otra gente ya estaba empezando el día."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 30,
+      "original": "Yo nunca he tomado más de 5 tragos en una noche",
+      "propuesta": "Yo nunca he tomado más de 5 cócteles en una noche"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 31,
+      "original": "Yo nunca me he tomado un shot en llamas",
+      "propuesta": "Yo nunca me he tomado un trago corto en llamas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 54,
+      "original": "Yo nunca he celebrado un gol que no ha sido",
+      "propuesta": "Yo nunca he celebrado un gol que luego anularon"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 61,
+      "original": "Yo nunca he comido directamente de la sartén para no tener que fregar un plato.",
+      "propuesta": "Yo nunca he comido directamente de la sartén para no tener que lavar un plato."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 70,
+      "original": "Yo nunca he conducido siguiendo a otro coche porque no tenía ni idea de cómo llegar y he entrado en pánico al perderlo.",
+      "propuesta": "Yo nunca he manejado siguiendo a otro carro porque no tenía ni idea de cómo llegar y he entrado en pánico al perderlo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 71,
+      "original": "Yo nunca he conocido a un/a stripper",
+      "propuesta": "Yo nunca he conocido personalmente a alguien que hace striptease"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 72,
+      "original": "Yo nunca he contado las personas con las que he tenido algo",
+      "propuesta": "Yo nunca he contado con cuántas personas me he besuqueado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 82,
+      "original": "Yo nunca he criticado el gusto musical de alguien teniendo auténtica basura en mis playlists.",
+      "propuesta": "Yo nunca he criticado el gusto musical de alguien teniendo pura basura en mis listas de reproducción."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 86,
+      "original": "Yo nunca he dado like a una foto antigua de alguien mientras le stalkeaba",
+      "propuesta": "Yo nunca le he dado 'me gusta' por accidente a una foto antigua mientras espiaba el perfil de alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 88,
+      "original": "Yo nunca he dejado plantada a una cita",
+      "propuesta": "Yo nunca he dejado plantada a una persona en una cita"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 93,
+      "original": "Yo nunca he defendido una marca de cacao en polvo frente a otra con una intensidad difícil de justificar.",
+      "propuesta": "Yo nunca he defendido Nesquik frente a otra marca de chocolate en polvo con una intensidad difícil de justificar."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 94,
+      "original": "Yo nunca he defendido una forma concreta de preparar un plato tradicional como si fuera una cuestión de Estado.",
+      "propuesta": "Yo nunca he defendido una forma de preparar las arepas como si fuera una cuestión de Estado."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 99,
+      "original": "Yo nunca he dejado un táper en la nevera tanto tiempo que ya daba miedo abrirlo.",
+      "propuesta": "Yo nunca he dejado un recipiente con comida en la nevera tanto tiempo que ya daba miedo abrirlo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 100,
+      "original": "Yo nunca he dejado una avería o desperfecto sin arreglar durante meses porque «todavía funciona».",
+      "propuesta": "Yo nunca he dejado algo dañado sin arreglar durante meses porque «todavía funciona»."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 103,
+      "original": "Yo nunca he desvirgado a alguien",
+      "propuesta": "Yo nunca he sido la primera pareja sexual de alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 146,
+      "original": "Yo nunca he enviado un mensaje hot a la persona equivocada",
+      "propuesta": "Yo nunca he enviado un mensaje subido de tono a la persona equivocada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 159,
+      "original": "Yo nunca he estado en la friendzone",
+      "propuesta": "Yo nunca me he quedado en la zona de amigos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 205,
+      "original": "Yo nunca he fumado hookah",
+      "propuesta": "Yo nunca he fumado en una pipa de agua"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Yo nunca he tenido sexo entre los pechos ni me lo han practicado",
+      "propuesta": "Yo nunca he practicado sexo entre los pechos ni me lo han practicado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 228,
+      "original": "Yo nunca he hecho sexting",
+      "propuesta": "Yo nunca he intercambiado mensajes o fotos sexuales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 231,
+      "original": "Yo nunca he hecho topless",
+      "propuesta": "Yo nunca he estado en público con los pechos al descubierto"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 234,
+      "original": "Yo nunca he hecho stream en Twitch",
+      "propuesta": "Yo nunca he hecho una transmisión en vivo en Twitch"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Yo nunca he hecho una foto a la comida y cuando he terminado de hacerla ya estaba fría.",
+      "propuesta": "Yo nunca me he demorado tanto en tomarle una foto a la comida que ya estaba fría cuando terminé."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 240,
+      "original": "Yo nunca he hecho una foto después de entrenar porque durante diez minutos parecía que estaba fuerte.",
+      "propuesta": "Yo nunca me he tomado una foto después de entrenar porque durante diez minutos me veía musculoso/a."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 241,
+      "original": "Yo nunca he hecho una lista de personas con las que he tenido algo",
+      "propuesta": "Yo nunca he hecho una lista de personas con las que me he besuqueado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 258,
+      "original": "Yo nunca he influenciado a una persona para que corte con su pareja",
+      "propuesta": "Yo nunca he influido en alguien para que terminara con su pareja"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 273,
+      "original": "Yo nunca he jugado al strip poker",
+      "propuesta": "Yo nunca he jugado al póquer de prendas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 305,
+      "original": "Yo nunca he mentido en este yo nunca",
+      "propuesta": "Yo nunca he mentido en este juego del Yo nunca"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 308,
+      "original": "Yo nunca he mentido sobre con cuántas personas he tenido algo",
+      "propuesta": "Yo nunca he mentido sobre con cuántas personas me he besuqueado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 310,
+      "original": "Yo nunca he mentido sobre haber tenido algo con alguien",
+      "propuesta": "Yo nunca he mentido sobre haberme besuqueado con alguien"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 319,
+      "original": "Yo nunca he necesitado que me recuerden con quién había tenido algo porque no me acordaba",
+      "propuesta": "Yo nunca he necesitado que me recuerden con quién me había besuqueado porque no me acordaba"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 334,
+      "original": "Yo nunca he perdido el sueño por ver una película de terror",
+      "propuesta": "Yo nunca he pasado una noche entera sin dormir por culpa de una película de terror"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 340,
+      "original": "Yo nunca he pensado cómo sería probar la regla",
+      "propuesta": "Yo nunca he pensado en probar la sangre menstrual"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 348,
+      "original": "Yo nunca he pensado que un audio de más de dos minutos debería ser ilegal.",
+      "propuesta": "Yo nunca he pensado que un mensaje de voz de más de dos minutos debería ser ilegal."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 360,
+      "original": "Yo nunca he pitado a otro coche cuando el que la estaba cagando era yo.",
+      "propuesta": "Yo nunca le he tocado la bocina a otro carro cuando el que la estaba cagando era yo."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 362,
+      "original": "Yo nunca he practicado fisting",
+      "propuesta": "Yo nunca he practicado la penetración con el puño (fisting)"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 398,
+      "original": "Yo nunca he recibido el contenido de un vaso en la cara",
+      "propuesta": "Yo nunca he recibido una bebida en la cara"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 418,
+      "original": "Yo nunca he robado un trago en un club",
+      "propuesta": "Yo nunca me he robado un vaso de una discoteca"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 441,
+      "original": "Yo nunca he sido infiel ni me han sido infiel",
+      "propuesta": "Yo nunca he sido infiel ni me han sido infieles"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 459,
+      "original": "Yo nunca he stalkeado a alguien aquí presente",
+      "propuesta": "Yo nunca he espiado el perfil de alguien aquí presente en redes sociales"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 461,
+      "original": "Yo nunca he subido algo a las redes sociales para que me respondiera mi crush",
+      "propuesta": "Yo nunca he subido algo a las redes sociales para que me respondiera la persona que me gusta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 480,
+      "original": "Yo nunca he tenido una resaca horrible",
+      "propuesta": "Yo nunca he tenido resaca"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 495,
+      "original": "Yo nunca me he puesto tan high que me he sentido realmente mal",
+      "propuesta": "Yo nunca he sufrido un bajón fuerte después de fumar marihuana"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 501,
+      "original": "Yo nunca he tenido un amigo o amiga con derecho",
+      "propuesta": "Yo nunca he tenido un amigo o amiga con derechos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 502,
+      "original": "Yo nunca he tenido un problema de erección",
+      "propuesta": "Yo nunca he perdido la erección justo cuando iba a tener sexo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 510,
+      "original": "Yo nunca he tenido una playlist cuyo nombre me daría vergüenza enseñar.",
+      "propuesta": "Yo nunca he tenido una lista de reproducción cuyo nombre me daría vergüenza mostrar."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 514,
+      "original": "Yo nunca he tenido una resaca de no acordarme de nada",
+      "propuesta": "Yo nunca he gastado un borrador de tanto usarlo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 529,
+      "original": "Yo nunca he usado lentes de sol para mirar a otra persona",
+      "propuesta": "Yo nunca he usado lentes de sol para mirar disimuladamente a otra persona"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 535,
+      "original": "Yo nunca he usado un condón caducado",
+      "propuesta": "Yo nunca he usado un condón vencido"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 540,
+      "original": "Yo nunca he usado un test de embarazo",
+      "propuesta": "Yo nunca he usado una prueba de embarazo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Yo nunca he visto llamar por el nombre de un plato tradicional a algo que no se le parecía y he pensado que aquello debería ser delito.",
+      "propuesta": "Yo nunca he visto llamar «arepa» a algo que no se le parecía en nada y he pensado que aquello debería ser delito."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 567,
+      "original": "Yo nunca le he conseguido un lío a un amigo",
+      "propuesta": "Yo nunca le he conseguido una cita a un amigo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 575,
+      "original": "Yo nunca he respondido 'igualmente' cuando me han dicho que disfrute la comida",
+      "propuesta": "Yo nunca he respondido 'igualmente' cuando alguien que me atendía me ha dicho que disfrute la comida"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 594,
+      "original": "Yo nunca me he apuntado al gimnasio para coquetear",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio para coquetear"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 595,
+      "original": "Yo nunca me he apuntado al gimnasio y he ido menos de cinco veces.",
+      "propuesta": "Yo nunca me he inscrito en un gimnasio y he ido menos de cinco veces."
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Yo nunca me he corrido sin avisar",
+      "propuesta": "Yo nunca me he venido sin avisar"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 629,
+      "original": "Yo nunca me he enfadado jugando a un videojuego",
+      "propuesta": "Yo nunca me he enojado jugando a un videojuego"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Yo nunca he tenido algo con alguien con más de 10 años de diferencia conmigo",
+      "propuesta": "Yo nunca me he besuqueado con alguien con más de 10 años de diferencia conmigo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Yo nunca he tenido algo con alguien con más de 5 años de diferencia conmigo",
+      "propuesta": "Yo nunca me he besuqueado con alguien con más de 5 años de diferencia conmigo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Yo nunca he tenido algo con alguien para fastidiar a otra persona",
+      "propuesta": "Yo nunca me he besuqueado con alguien para fastidiar a otra persona"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Yo nunca he tenido algo con alguien por desesperación",
+      "propuesta": "Yo nunca me he besuqueado con alguien por desesperación"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Yo nunca he tenido algo con alguien por pena",
+      "propuesta": "Yo nunca me he besuqueado con alguien por pena"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Yo nunca he tenido algo con alguien de aquí",
+      "propuesta": "Yo nunca me he besuqueado con alguien de aquí"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Yo nunca he tenido algo con alguien que acababa de vomitar",
+      "propuesta": "Yo nunca me he besuqueado con alguien que acababa de vomitar"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Yo nunca he tenido algo con alguien que no me gustaba",
+      "propuesta": "Yo nunca me he besuqueado con alguien que no me gustaba"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Yo nunca he tenido algo con alguien que tenía pareja",
+      "propuesta": "Yo nunca me he besuqueado con alguien que tenía pareja"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Yo nunca he tenido algo con alguien y me he arrepentido inmediatamente después",
+      "propuesta": "Yo nunca me he besuqueado con alguien y me he arrepentido inmediatamente después"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Yo nunca he tenido algo con dos o más personas de distinto sexo en una noche",
+      "propuesta": "Yo nunca me he besuqueado con dos o más personas de distinto sexo en una noche"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Yo nunca he tenido algo con dos o más personas en una noche",
+      "propuesta": "Yo nunca me he besuqueado con dos o más personas en una noche"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Yo nunca he tenido algo con dos personas a la vez",
+      "propuesta": "Yo nunca me he besuqueado con dos personas a la vez"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Yo nunca he tenido algo con la misma persona que un amigo",
+      "propuesta": "Yo nunca me he besuqueado con la misma persona que un amigo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Yo nunca he tenido algo con mi mejor amigo o amiga",
+      "propuesta": "Yo nunca me he besuqueado con mi mejor amigo o amiga"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Yo nunca he tenido algo con quien está leyendo",
+      "propuesta": "Yo nunca me he besuqueado con quien está leyendo"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Yo nunca he tenido algo o me he acostado con un/a extranjero/a",
+      "propuesta": "Yo nunca me he besuqueado ni me he acostado con un/a extranjero/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Yo nunca he tenido algo o me he acostado con el ex de un amigo/a",
+      "propuesta": "Yo nunca me he besuqueado ni me he acostado con el ex de un amigo/a"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 660,
+      "original": "Yo nunca me he limpiado semen en las sábanas",
+      "propuesta": "Yo nunca he limpiado semen de las sábanas"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 684,
+      "original": "Yo nunca me he olvidado de alguien con quien haya tenido algo",
+      "propuesta": "Yo nunca me he olvidado de alguien con quien me haya besuqueado"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 697,
+      "original": "Yo nunca he querido tener algo con alguien de aquí",
+      "propuesta": "Yo nunca he querido besuquearme con alguien de aquí"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "yoNuncaFrases",
+      "indice": 716,
+      "original": "Yo nunca tendría algo con alguien de aquí",
+      "propuesta": "Yo nunca me besuquearía con alguien de aquí"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "Auriculares",
+      "propuesta": "Audífonos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "Chubasquero",
+      "propuesta": "Impermeable"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "Donut",
+      "propuesta": "Dona"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "Monopatín",
+      "propuesta": "Patineta"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "Pradera",
+      "propuesta": "Pastizal"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "Moqueta",
+      "propuesta": "Tapiz"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "Altavoz",
+      "propuesta": "Parlante"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "Prismáticos",
+      "propuesta": "Binoculares"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "Camarero",
+      "propuesta": "Mesero"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "Mando",
+      "propuesta": "Control de videojuegos"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "Empanadilla",
+      "propuesta": "Empanada"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "Deberes",
+      "propuesta": "Tarea"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "Mercadillo",
+      "propuesta": "Mercado ambulante"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "Magdalena",
+      "propuesta": "Ponquecito"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "Manopla",
+      "propuesta": "Mitón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "Perrito caliente",
+      "propuesta": "Pan con salchicha"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "Bolígrafo",
+      "propuesta": "Lapicero"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "Café solo",
+      "propuesta": "Café negro"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "Jeans",
+      "propuesta": "Pantalón de mezclilla"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "Mousepad",
+      "propuesta": "Alfombrilla para ratón"
+    },
+    {
+      "ruta": "non_ios/game_data_es_NORANDINO.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "Ginger ale",
+      "propuesta": "Gaseosa de jengibre"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "retos",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
