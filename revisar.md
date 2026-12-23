@@ -72,3 +72,31 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 - Impostor [13,24,47,63,98,121,154,176,177,218,220,236,251,276]: distinguir especies, instrumentos y conceptos poco habituales; varios préstamos franceses carecen de equivalencia fongbe documentada. [Diccionario fongbe-francés](https://fongbebenin.com/). 
 - `challenges123[37,69,106,117]`, `yoNuncaFrases` y equivalentes: la locución descriptiva de masturbación (`nɛ̆ kaka kpóɖó alɔ̀`) no permite asegurar el registro coloquial local. En `retos` quedan términos técnicos como burpee, breakdance y GPS; no sustituirlos por una acción distinta.
+
+## Bloque activo de auditoría
+
+<!-- AUDIT-START -->
+{
+  "vuelta": 1,
+  "archivo": "game_data_hi.json",
+  "base": "3a3510d6e1973cc9383505965c5a0257f5934954",
+  "blobs": {
+    "ios/game_data_en_world.json": "bb566390b17bfa36ef9209cd6749656d570ad802",
+    "non_ios/game_data_en_world.json": "e32758b303fea166cd403c6f2ef7ce9f354e5e2b",
+    "ios/game_data_hi.json": "febdb708ca85ed9d8553cdb00557baa6bb29d81b",
+    "non_ios/game_data_es_ES.json": "6af8abfc2b418c6e98224d2965d9332f891def49",
+    "ios/game_data_es_ES.json": "6eb32c076d894fddc44855ee4b3498508049ae0e",
+    "non_ios/game_data_hi.json": "eb84e169942b968f3245f028453ff9cf2150ac68"
+  },
+  "revisado": {
+    "ios": {},
+    "non_ios": {}
+  },
+  "cambios": [],
+  "siguiente": [
+    "ios",
+    "frikiQuestions",
+    0
+  ]
+}
+<!-- AUDIT-END -->
