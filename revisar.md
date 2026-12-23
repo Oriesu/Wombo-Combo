@@ -234,6 +234,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "beber": [
+        [
+          0,
+          87
+        ]
       ]
     }
   },
@@ -32836,12 +32848,666 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "радио",
       "propuesta": "Сүт коктейлі"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Ойын бойы екі рет басқа ойыншыны сенің орнйңа ішуге мәжбүрлей аласаң. Бір рет болса сен басқа ойыншының орнына ішуің сәрт. Ойын біткенше мұны істемасаң, бокалйңдй бірден таусйң",
+      "propuesta": "Ойын барысында екі рет басқа ойыншыға өз орныңа ішкізе аласың. Бір рет басқа ойыншының орнына ішуің керек. Ойын біткенше мұны істемесең, стақаныңды бір демде іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 4,
+      "original": "3 раунд бойы біреу атыңды айтқанда бурйлып қарауға болмайды. Бурйлсаң, 1 жұтым іш",
+      "propuesta": "3 раунд бойы біреу атыңды атағанда бұрылып қарама. Бұрылсаң, 1 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Екі айналымда тіліңіздегі қиын дыбыстардың бірін әдейі қате айтып, сөйлеу керек.",
+      "propuesta": "Екі раунд бойы тіліңдегі қиын дыбыстардың бірін әдейі қате айтып сөйле."
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 6,
+      "original": "Ойын соңына дейін ішкен әр ретіңде әдеттегіден 1 жұтым артық іш. Ішімлік тарқатсаң, екі есе тарқат",
+      "propuesta": "Ойын соңына дейін ішкен сайын 1 жұтым артық іш. Жұтым таратсаң, екі есе тарат"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 7,
+      "original": "Бұл ойында күшлі ішімліктен қашып тек піво ішкенлер екі есе ішеді",
+      "propuesta": "Бұл ойында күшті ішімдіктен қашып, тек сыра ішетін сужүректер екі есе ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 8,
+      "original": "Қалған ойыншылар сені мүмкін қадар қолайсыз етіп кійіндіріп-қоәлдеды. Ойын соңына дейін солай қал",
+      "propuesta": "Қалған ойыншылар сені барынша ыңғайсыз киіндіреді. Ойын соңына дейін солай қал"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 9,
+      "original": "Тірсек немесе дізені таңла. Ойын соңына дейін таңлаған бууыныңды бүге алмайсаң",
+      "propuesta": "Шынтағыңды немесе тізеңді таңда. Ойын соңына дейін оларды бүге алмайсың"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 10,
+      "original": "Бір бұйым таңла — ол сенің бәхт талісманың. Ойын соңына дейін қолыңнан қойма",
+      "propuesta": "Бір зат таңда: ол сенің сәттілік тұмарың болады. Ойын соңына дейін қолыңнан шығарма"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 12,
+      "original": "Сен Купідонсан: екі ойыншыны жуп етіп белгіле. Біреуі ішсе, екіншісі де ішеді",
+      "propuesta": "Сен Купидонсың: екі ойыншыны жұп қыл. Біреуі ішсе, екіншісі де ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 13,
+      "original": "Сен топтйң рәсмій ішкішісен: кезек саған келгенде 1 жұтым іш және және 1 жұтымды қалаған ойыншыға бер",
+      "propuesta": "Сен топтың ресми ішкішісің: кезегің келген сайын 1 жұтым іш және 1 жұтым тарат"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 14,
+      "original": "Әр 3 мінутта уақытты дауыслап айтып тур. Топ мұны ұмытқанша немесе ойын біткенше жалғастыр. Ұмытқан әр ретіңде 1 жұтым іш",
+      "propuesta": "Әр 3 минут сайын сағат неше болғанын дауыстап айт. Топ бұл міндетіңді ұмытқанша не ойын біткенше жалғастыр. Ұмытқан сайын 1 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 15,
+      "original": "«Салық» көтерілді: әр бір ойыншы ойын соңына дейін үстіндегі бір кійімін шешеді",
+      "propuesta": "Салық қызметі қосымша алым талап етеді: әр ойыншы бір киімін шешеді де, ойын соңына дейін кимейді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 16,
+      "original": "Ойын соңына дейін ешкім бокалындағы сусынын таусамай турып дәретханаға бара алмайды",
+      "propuesta": "Ойын соңына дейін ешкім стақанындағыны тауыспай дәретханаға бара алмайды"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 17,
+      "original": "Көзәйнек тағатуғын ойыншылар «Іш» клеткаларынан іммунітет алады. Өзлеріне түскен жұтымларды басқаларға бөліп бере алады 😎",
+      "propuesta": "Көзілдірік тағатын ойыншылар «Іш» ұяшықтарына иммунитет алады. Өздеріне түскен жұтымдарды басқаларға тарата алады 😎"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 21,
+      "original": "Жаманларға тынышлық жоқ: бәрісі 3 жұтымдан ішеді",
+      "propuesta": "Жаман адамдарға тыныштық жоқ: бәрі 3 жұтымнан ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Дененің бір жақін қолдана алмайсаң: бір көзіңді жұм және сол жақтегі қол-аяғыңды ойын соңына дейін қолданба",
+      "propuesta": "Денеңнің бір жағын қолдана алмайсың: бір көзіңді жауып, сол жақтағы қол-аяғыңды ойын соңына дейін қолданба"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 23,
+      "original": "Кезекпен қалаған ойыншыға 1 жұтымды «жіберіңлер»",
+      "propuesta": "Кезекпен өздерің таңдаған ойыншыға 1 жұтым «жіберіңдер»"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 24,
+      "original": "Егер бұл отырыста маріхуана болса, 2 раунд бойы жұтымлар тартыуға алмастырылады. Болмаса немесе ойыншы шекпесе, жұтымлар әпіуайы екі есе болады ☺️",
+      "propuesta": "Кеште марихуана болса, 2 раунд бойы жұтымның орнына бір тартым шегесіңдер. Марихуана болмаса не ойыншы шекпесе, жұтымдар жай ғана екі еселенеді ☺️"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 25,
+      "original": "Егер жуп санлы айда тууылған болсаң, ойын соңына дейін бір қолыңды қолдана алмайсаң. Болмаса екі қолың да тыйымда",
+      "propuesta": "Жұп санды айда туған болсаң, ойын соңына дейін бір қолыңды қолданба. Тақ айда тусаң, екі қолыңды да қолданба"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 26,
+      "original": "Бір бокал таәлдерлап, ішіне қалаған нәрсені салыңлар. Ол босамағанша бәрісі сол бокалдан ішеді",
+      "propuesta": "Бір стақан ішімдік дайындап, ішіне қалағандарыңды салыңдар. Ол босағанша бәрі сол стақаннан ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 28,
+      "original": "Біреу атыңды айтқанда бурйлып қарауға болмайды. Бурйлсаң, 1 жұтым іш",
+      "propuesta": "Біреу атыңды атағанда бұрылып қарама. Бұрылсаң, 1 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 29,
+      "original": "Біреу «Кезек кімде?» немесе «Менбе?» десе, әр сапары ішуің керек",
+      "propuesta": "Біреу «Кезек кімде?» немесе «Мен бе?» деген сайын іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Бәрі әр сөзтің соңғы сөзін қайталайды. Қайталайды. Қәте үшін 1 жұтым. Жұтым. Кім толық бокалды бірден таусаса, қағида бекер болады. Болады",
+      "propuesta": "Бәрі әр сөйлемнің соңғы сөзін қайталасын. Қайталасын. Әр қате үшін 1 жұтым. Жұтым. Біреу толы стақанын бір демде ішсе, ереже тоқтайды. Тоқтайды"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "rules",
+      "indice": 31,
+      "original": "Сен және қарама-қарсыңдағы ойыншы бір-біріңе түскен барлық тапсырмаларды бірге орынлайсыз",
+      "propuesta": "Қарсы алдыңдағы ойыншымен екеуіңе түскен тапсырмалардың бәрін бірге орындайсыңдар"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 0,
+      "original": "---- және боттле фліп істеың. Бірінші істеген екіншісін ішеді",
+      "propuesta": "---- деген ойыншымен бөтелке лақтыру сайысын өткізіңдер. Бөтелкені бірінші тік түсірген адам екіншісіне ішкізеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 1,
+      "original": "Бәрі демыңізді услап турың. Ең соң дем алған адамнан басқа бәрі ішеді",
+      "propuesta": "Бәрің демдеріңді ұстап тұрыңдар. Ең соңғы дем алған адамнан басқа бәрі ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 2,
+      "original": "#### жұтым іш. Оңыңдағы біреуге кем, оннан кейінгіге және біреуге кем және 0-ге дейін",
+      "propuesta": "#### жұтым іш. Оң жағыңдағы ойыншы бір жұтымға кем ішеді, оның оң жағындағы ойыншы тағы бір жұтымға кем ішеді. Осылай 0-ге дейін"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 3,
+      "original": "Өзіңнікі емес стаканнан 2 жұтым іш",
+      "propuesta": "Өзіңдікі емес стақаннан 2 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 4,
+      "original": "Бұл жерде біреудің аты өте жаман деп ойласаң, 3 жұтым іш",
+      "propuesta": "Мұндағы біреудің аты тым нашар деп ойласаң, 3 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 5,
+      "original": "6 жұтым іш. Шап жағыңдағы 5, оннан кейінгісі 4 және солай 0-ге дейін",
+      "propuesta": "6 жұтым іш. Сол жағыңдағы ойыншы 5, оның сол жағындағы 4 жұтым ішеді. Осылай 0-ге дейін"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 6,
+      "original": "Телефонға ең қарам адам ішеді",
+      "propuesta": "Телефонға ең тәуелді адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 7,
+      "original": "Ең бойы узын адам ішеді",
+      "propuesta": "Бойы ең ұзын адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 8,
+      "original": "Ең бойы пәсең адам ішеді — «атырға айналсын»",
+      "propuesta": "Бойы ең аласа адам ішеді — аз болса да, саз болсын"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 11,
+      "original": "Ең сулыу адам ішеді",
+      "propuesta": "Ең сұлу адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 14,
+      "original": "Ең көп тамақ жейтуғын адам ішеді",
+      "propuesta": "Ең көп тамақ жейтін адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 15,
+      "original": "Секске ең мүқтәж адам ішеді",
+      "propuesta": "Секс жасағысы ең қатты келген адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 16,
+      "original": "Ең жақында айрылған адам ішеді",
+      "propuesta": "Сүйіктісімен ең жақында айырылысқан адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 18,
+      "original": "Ең тез күлетуғын адам ішеді",
+      "propuesta": "Ең оңай күлетін адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 19,
+      "original": "Әр үнемі «5 мінутта бараман» дейтуғын адам ішеді",
+      "propuesta": "Үнемі «5 минутта барамын» дейтін адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 20,
+      "original": "Қандай режа болса да әр үнемі қосылатуғын адам ішеді",
+      "propuesta": "Қандай жоспар болса да, үнемі қосылатын адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 22,
+      "original": "Тууылған күні ең жақын адам ішеді",
+      "propuesta": "Туған күні ең жақын адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 23,
+      "original": "Жубы жоқ адамды ең соң сүйген адам ішеді",
+      "propuesta": "Өз сүйіктісінен басқа адаммен ең соңғы сүйіскен ойыншы ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 24,
+      "original": "Презерватівті ең соң сатып алған адам ішеді",
+      "propuesta": "Презервативті ең соңғы сатып алған адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 25,
+      "original": "Ең соң хабар жіберген адам ішеді",
+      "propuesta": "Ең соңғы хабарлама жіберген адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 26,
+      "original": "Машінада ең жақында секс істеген адам ішеді",
+      "propuesta": "Көлікте ең жақында секс жасаған адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 28,
+      "original": "Үш адамлы сүйісіуді ең соң істеген адам ішеді",
+      "propuesta": "Ең соңғы рет үшеулеп сүйіскен адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 31,
+      "original": "Телефоныңдағы әр бір оістемеген білдіріу үшін 1 жұтым іш",
+      "propuesta": "Телефоныңдағы әр оқылмаған хабарлама үшін 1 жұтым іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 32,
+      "original": "Ең жаман ійіслі адам ішеді",
+      "propuesta": "Ең жағымсыз иіс шығатын адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 33,
+      "original": "Ең көп адам іліндіретуғын адам ішеді",
+      "propuesta": "Ең көп адаммен флирт жасайтын адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 34,
+      "original": "Ақ пайпақ кійгенлер ішеді",
+      "propuesta": "Ақ шұлық кигендер ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 35,
+      "original": "Шлепка кійгенлер ішеді",
+      "propuesta": "Шлепанцы кигендер ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 36,
+      "original": "Оутфіті ең қымбат адам ішеді",
+      "propuesta": "Киімі ең қымбат адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 37,
+      "original": "Ішкі кійімі ең жаман адам ішеді",
+      "propuesta": "Ішкиімі ең нашар адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 38,
+      "original": "Ішкі кійімі ең сексуал адам ішеді",
+      "propuesta": "Ішкиімі ең сексуалды адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 39,
+      "original": "Ең узақ уақыттан бері секс істемеген адам ішеді",
+      "propuesta": "Ең ұзақ уақыт секс жасамаған адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 41,
+      "original": "Ең қытықланыушы адам ішеді",
+      "propuesta": "Ең қытықшыл адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 42,
+      "original": "Шашы ең узын адам ішеді",
+      "propuesta": "Шашы ең ұзын адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 43,
+      "original": "Аузы ең сексуал адам ішеді",
+      "propuesta": "Ерні ең сексуалды адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 44,
+      "original": "Маңлайы ең үлкен адам ішеді",
+      "propuesta": "Маңдайы ең үлкен адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 45,
+      "original": "Қулақлары ең үлкен адам ішеді",
+      "propuesta": "Құлағы ең үлкен адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 46,
+      "original": "Екслері ең көріксіз адам ішеді",
+      "propuesta": "Бұрынғы сүйіктілері ең көріксіз адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 47,
+      "original": "Ең жаман кійінетуғын адам ішеді",
+      "propuesta": "Ең нашар киінетін адам ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 48,
+      "original": "Футбол фанатлары ішеді",
+      "propuesta": "Футбол жанкүйерлері ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 50,
+      "original": "Гймбро'лар ішеді",
+      "propuesta": "Спортзалдан шықпайтындар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 51,
+      "original": "Бүгін секс істеғысы келгенлер ішеді; болады деп ісенсе 2 жұтым",
+      "propuesta": "Бүгін секс жасағысы келгендер ішеді; қолдарынан келеді деп ойласа, 2 жұтым ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 52,
+      "original": "Балықтар белгісінің адамдары сусын",
+      "propuesta": "Жұлдыз жорамалы бойынша Балықтар белгісіндегілер ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 53,
+      "original": "Бойы 1,75 м-ден узынлар ішеді",
+      "propuesta": "Бойы 1,75 м-ден ұзындар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 54,
+      "original": "Бойы 1,75 м-ден пәсеңлер ішеді",
+      "propuesta": "Бойы 1,75 м-ден аласалар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 56,
+      "original": "Хайдаушылық гууалығы барлар ішеді",
+      "propuesta": "Жүргізуші куәлігі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 57,
+      "original": "Шашы буйра адамлар ішеді",
+      "propuesta": "Шашы бұйралар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 58,
+      "original": "Аға-інісі немесе апа-сіңлісі барлар ішеді",
+      "propuesta": "Аға-інісі не әпке-сіңлісі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 60,
+      "original": "Үй хайуаны барлар ішеді",
+      "propuesta": "Үй жануары барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 61,
+      "original": "Пірсінгі барлар ішеді",
+      "propuesta": "Пирсингі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 62,
+      "original": "Татуыровкасы барлар ішеді",
+      "propuesta": "Татуировкасы барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 63,
+      "original": "Жалғыз адамдар ішеді",
+      "propuesta": "Бойдақтар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 64,
+      "original": "Узақ аралықтан қатнасы бар адам ішеді",
+      "propuesta": "Алыстан қарым-қатынас құрып көргендер ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 65,
+      "original": "3-тен көп татуыровкасы барлар ішеді",
+      "propuesta": "3-тен көп татуировкасы барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 66,
+      "original": "Атында А әріпі барлар ішеді",
+      "propuesta": "Атында А әрпі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 67,
+      "original": "Атында Е әріпі барлар ішеді",
+      "propuesta": "Атында Е әрпі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 68,
+      "original": "Атында І әріпі барлар ішеді",
+      "propuesta": "Атында І әрпі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 69,
+      "original": "Атында О әріпі барлар ішеді",
+      "propuesta": "Атында О әрпі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 70,
+      "original": "Атында У әріпі барлар ішеді",
+      "propuesta": "Атында У әрпі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 72,
+      "original": "Бұл жақсы отырысты белгілеп, бәрі тост істеамыз",
+      "propuesta": "Осы керемет отырыс үшін бәріміз тост айтайық"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 73,
+      "original": "Кейінгі кезек бойы кüлген де, күлдірген де ішеді",
+      "propuesta": "Келесі жүріс бойы күлгендер де, күлдіргендер де ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 74,
+      "original": "Пол — лава: ең соң бійігірек жерге шыққан адам стақанын таусатады",
+      "propuesta": "Еден — лава: ең соңғы биікке шыққан адам стақанын тауысып ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 75,
+      "original": "Қара шашлылар ішеді",
+      "propuesta": "Қара шаштылар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 76,
+      "original": "80 кг-дан ауырлар сусынын таусатады",
+      "propuesta": "80 кг-нан ауырлар сусындарын тауысып ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 77,
+      "original": "70 кг-дан жеңіллер ішеді",
+      "propuesta": "70 кг-нан жеңілдер ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 78,
+      "original": "Жубы барлар ішеді",
+      "propuesta": "Сүйіктісі барлар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 80,
+      "original": "Сарғыш шашлылар ішеді",
+      "propuesta": "Сары шаштылар ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 81,
+      "original": "Барлық ойыншының фаміліәлдесын айт. Әр қате үшін іш",
+      "propuesta": "Барлық ойыншының тегін ата. Әр қате үшін іш"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 82,
+      "original": "Бір філм атын айт. Көрмегенлер ішеді",
+      "propuesta": "Бір фильмді ата. Оны көрмегендер ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 83,
+      "original": "Бійік өкшелі аәлдеқ кійім кійгенлер ішеді",
+      "propuesta": "Биік өкшелі аяқкиім кигендер ішеді"
+    },
+    {
+      "ruta": "non_ios/game_data_kk_KZ.json",
+      "lista": "beber",
+      "indice": 86,
+      "original": "Телефоның көрініп турған болса, іш",
+      "propuesta": "Телефоның көрініп тұрса, іш"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "rules",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
