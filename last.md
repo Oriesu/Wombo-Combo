@@ -1,1 +1,1 @@
-game_data_es_CARIBE.json
+game_data_es_CENTROAMERICA.json
