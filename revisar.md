@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          179
+          239
         ]
       ]
     },
@@ -4311,12 +4311,96 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 176,
       "original": "Tshivua muanji kudimona ne: ndi mumanye manaya a mupiki wa makasa mu muyuki to.",
       "propuesta": "Nkyalongelepo nansha dimo: kumilombola bu nyukile myanda ya football mu masolo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 188,
+      "original": "Nkyalongelepo nansha dimo: kulonga sexe na muntu ya kisaka ke",
+      "propuesta": "Nkyalongelepo nansha dimo: kulala na muntu wa mu dîku dyami."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 209,
+      "original": "Tshivua muanji kufila makuta bua kukepesha mudimu mukole to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kubebija makuta mwanda wa kwifisha ku mwingilo mutyetye wa pamba."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 210,
+      "original": "Nkyalongelepo nansha dimo: nabebisa kutabuka 400 dollars na bivwalwa na difuku umo",
+      "propuesta": "Nkyalongelepo nansha dimo: kubebija kupita 800 000 francs congolais pa bivwalwa mu difuku dimo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 213,
+      "original": "Tshivua muanji kuela tshintu tshimue mu tshikoso mu tshitekemena tshia ne: tshipetuke kuenzeka kabidi to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kututa kintu patyetye ne kulindila ete kikatampe kulonga kabidi."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 216,
+      "original": "Tshivua muanji kulama tshibuta tshia mu tshimputulu mu tshibuta tshikuabu tshia mu tshimputulu to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kubomba sac imo ya supermarché mu sac mukwabo wa supermarché umo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 217,
+      "original": "Tshivua mufile kasete katshimue katshî kamue munkatshi mua ngondo to, bualu ndi mutuishibue ne: kadi ne mushinga wa bungi.",
+      "propuesta": "Nkyalongelepo nansha dimo: kubomba boîte ibulwa kintu myeji mivule mwanda «ngikidi na mushinga»."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 218,
+      "original": "Tshivua muanji kuyukila ne nyama wa kusomba bu ne: uvua umvua bimpe ntatu yanyi yonso to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kusolola na nyama yami ya compagnie bu uyuka mikakatano yami yonso."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 219,
+      "original": "Tshivua muanji kuangata bimfuanyi 30 bia muomumue bua meme kukanda tshia kumpala to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kukwata ba photos 30 dikokani enka ne kutula photo ya kumpala."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 225,
+      "original": "Nkyalongelepo nansha dimo: kulonga to bengidija ami branlette entre panshi",
+      "propuesta": "Nkyalongelepo nansha dimo: kulonga nansha bakulongele branlette entre les seins."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 227,
+      "original": "Tshivua muanji kuenza mudimu wa kuibaka mitshipu to",
+      "propuesta": "Nkyalongelepo nansha dimo: kulonga saut à l'élastique ku pont."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 238,
+      "original": "Tshivua muanji kuenza tshijadiki tshia malu a pa buloba tshiyi mubale diapiadipa divua dienza mudimu kundi to.",
+      "propuesta": "Nkyalongelepo nansha dimo: kulonga présentation pampikwa kutanga diapositive dyanadi mupashibwe."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 239,
+      "original": "Tshivua muanji kuangata foto wa biakudia to, ne pakapua meme kuenzabi bivua bipepele.",
+      "propuesta": "Nkyalongelepo nansha dimo: kukwata photo ya byakudya kitatyi byatala kala pa kumana kwami kukwata photo."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    180
+    240
   ]
 }
 <!-- AUDIT-END -->
