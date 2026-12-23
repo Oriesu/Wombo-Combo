@@ -133,6 +133,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           251
         ]
+      ],
+      "equipos": [
+        [
+          0,
+          113
+        ]
       ]
     },
     "non_ios": {}
@@ -5674,11 +5680,543 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 250,
       "original": "Qqim 5 minutes weḥdek d win i tfernen wiyaḍ",
       "propuesta": "Qqim 5 n ddqayeq weḥdek akked win i tfernen wiyaḍ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 0,
+      "original": "----, ḥseb s 4 ar 100. Ma d akken i tefkiḍ bla tuccḍa, équipe-nniḍen ad texser; ma tuccḍeḍ, équipe-ik ad texser",
+      "propuesta": "----, ḥseb ukkuẓ ukkuẓ ar 100. Ma tewḍeḍ war tuccḍa, tarbaɛt-nniḍen ad texser; ma teɣleḍeḍ, tarbaɛt-ik ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 1,
+      "original": "----, deg 10 secondes ini-d 5 n tmura ibeddun s yiwet n lettre. Ma tzemreḍ, équipe-nniḍen ad texser; ma ulac, tin-ik.",
+      "propuesta": "----, deg 10 n tasinin ini-d 5 n tmura ibeddun s yiwen n usekkil. Ma tzemreḍ, tarbaɛt-nniḍen ad texser; ma ulac, tin-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 2,
+      "original": "----, ɛreḍ ad terreḍ pièce seg lɛali n uqerru-ik deg verre. 3 essais. Ma tzemreḍ, équipe-nniḍen ad texser; ma ulac, tin-ik.",
+      "propuesta": "----, ɛreḍ ad tesɣliḍ tadrimt seg lɛali n uqerru-ik deg lkas. Ɣur-k 3 n tirmitin. Ma tkeččem, tarbaɛt-nniḍen ad texser; ma teɣleḍeḍ akk, tin-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 4,
+      "original": "----, muqel 1 minute ɣer leḥwayej n équipe-nniḍen. Sakin effɣ; nitni ad ssewjed 6 iseqsiyen ɣef outfits. Ma d-tufiḍ 3, équipe-ik terbeḥ.",
+      "propuesta": "----, muqel yiwet n ddqiqa ɣer leḥwayej n terbaɛt-nniḍen. Sakin effɣ; nitni ad d-ssewjden 6 n yisteqsiyen ɣef leḥwayej-nsen. Ma terriḍ s tidet ɣef 3, tarbaɛt-ik ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 5,
+      "original": "----, équipe-ik ilaq ad tini alphabet deffir ɣer zdat bla tuccḍa, yal amurar yiwet lettre. Ma yiwen yuccḍ, tarbaɛt-ik ad texser. Ma tfukkem akk bla tuccḍa, tarbaɛt-nniḍen ad texser.",
+      "propuesta": "----, tarbaɛt-ik ilaq ad d-tini isekkilen n ugemmay deffir ɣer zdat war tuccḍa, yal amurar yiwen n usekkil. Ma yiwen yeɣleḍ, tarbaɛt-ik ad texser. Ma tewḍem ar usekkil amezwaru war tuccḍa, tarbaɛt-nniḍen ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 6,
+      "original": "----, équipe-ik ilaq ad teqqim 1 minute silent kamel. Ma yiwen yemmeslay, ad texser terbaɛt-ik. Ma ulac, équipe-nniḍen ad texser.",
+      "propuesta": "----, tarbaɛt-ik ilaq ad teqqim yiwet n ddqiqa s tsusmi. Ma yiwen yemmeslay, ad texser terbaɛt-ik. Ma ulac, tarbaɛt-nniḍen ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 7,
+      "original": "----, qqen allen n yiwen amurar seg équipe-nniḍen. Ilaq ad d-iɛqel 3 n tɣawsiwin i as-tefkiḍ. Ma yuccḍ ad texser terbaɛt-is. Ma iɛqel-itent i tlata ad texser terbaɛt-ik.",
+      "propuesta": "----, fren yiwen n umurar seg terbaɛt-nniḍen u meddel allen-is. Ilaq ad d-iɛqel kraḍ n tɣawsiwin i as-tefkiḍ s uḥulfu kan. Ma ur d-yufi ara yiwet, ad texser terbaɛt-is. Ma iɛqel-itent i tlata, ad texser terbaɛt-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 9,
+      "original": "Équipes ad ssefkent iseqsiyen ur nelli d personnels. Tamezwarut ur d-nufi ara tiririt ad texser.",
+      "propuesta": "Tirbaɛin s nnuba ad ssefkent i wayeḍ isteqsiyen ur nelli ara ɣef yiman-nsen. Tamezwarut ur d-yettarran ara ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 10,
+      "original": "Équipes ad ssefkent iseqsiyen personnels. Tamezwarut i d-yefkan sual le plus gênant ad terbeḥ; ilaq ad terren ɣef iseqsiyen.",
+      "propuesta": "Tirbaɛin s nnuba ad ssefkent i wayeḍ isteqsiyen n tudert-nsen yerna ilaq ad d-rren. Tarbaɛt i d-yefkan asteqsi n lḥecma ugar akk ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 11,
+      "original": "Équipe n umurar i yeɣran récemment en ligne ad texser",
+      "propuesta": "Tarbaɛt n umurar i yuɣen kra d aneggaru deg Internet ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 12,
+      "original": "Équipe n umurar ameẓyan deg teɣzi ad texser.",
+      "propuesta": "Tarbaɛt n umurar ameẓẓyan akk deg teɣzi ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 47,
+      "original": "Yal équipe ad tferneḍ représentant n défilé. Win style-is d amessxaṛ ugar, tarbaɛt-is ad texser.",
+      "propuesta": "Yal tarbaɛt ad tefren yiwen n umurar ara d-yesknen leḥwayej-is. Win yeddan diri akk deg umesken-nni, tarbaɛt-is ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 48,
+      "original": "Yal tarbaɛt ad tefren yiwen n umurar ara yeffɣen seg texxamt. Sakin yal tarbaɛt ad teffer kraḍ n tɣawsiwin ɣef tfekka n kra n yimuraren-is. Imuraren i d-yuɣalen ad qqnen allen-nsen. Ɣur-sen snat n tesdidin ad d-afen tiɣawsiwin n terbaɛt-nniḍen. Tarbaɛt i d-yufan tiɣawsiwin ugar ad terbeḥ.",
+      "propuesta": "Yal tarbaɛt ad tefren yiwen n umurar ara yeffɣen seg texxamt. Sakin yal tarbaɛt ad teffer kraḍ n tɣawsiwin ɣef tfekkiwin n yimuraren-is. Imuraren i d-yuɣalen ad medlen allen-nsen. Ɣur-sen snat n ddqayeq ad d-afen tiɣawsiwin n terbaɛt-nniḍen. Tarbaɛt i d-yufan tiɣawsiwin ugar ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 49,
+      "original": "Yal équipe ad tferneḍ win yesɛan cuisses le plus fortes. Deg 20 secondes, win ixedmen squats ugar yerbeḥ.",
+      "propuesta": "Yal tarbaɛt ad tefren win yesɛan iɣallen n yiḍarren igerrzen akk. Deg 20 n tasinin, win ara teḥseb ad yeqqim u ad yekker ugar yerbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 50,
+      "original": "Yal équipe ad tferneḍ représentant n pompes. Win ixedmen drus, tarbaɛt-is ad texser.",
+      "propuesta": "Yal tarbaɛt ad tefren yiwen n umurar i umizwer n pompes. Win ixedmen drus, tarbaɛt-is ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 52,
+      "original": "Yal équipe ad tferneḍ win yesɛan histoire le plus dramatique d ex-is. Ḥkut-d détails. Taḥkayt le plus triste terbeḥ",
+      "propuesta": "Yal tarbaɛt ad tefren win yesɛan taḥkayt iḥuzan ul akk ɣef win yid-s yellan zik. Sin ad d-ḥkun taḥkayt-nsen s telqayt. Taḥkayt iḥuzan ul ugar ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 53,
+      "original": "Yal équipe 30 secondes: arut deg notes autant de chansons que possible yesɛan awal «cḍeḥ». Équipe s drus n chansons ad texser.",
+      "propuesta": "Yal tarbaɛt tesɛa 30 n tasinin ad taru ugar akk n ccna yesɛan awal «cḍeḥ». Tarbaɛt s drus n ccna ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 54,
+      "original": "Yal amurar ad yini signe astrologique-is. Équipe s signes le plus variés terbeḥ",
+      "propuesta": "Yal amurar ad yini-d tasakuṭ n tlalit-is. Tarbaɛt yesɛan tasakuṭ yemgaraden ugar ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 55,
+      "original": "Équipe yesɛan amurar s messages ur yettwaɣran ara ugar ad texser",
+      "propuesta": "Tarbaɛt yesɛan amurar s yiznan ur yettwaɣran ara ugar ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 56,
+      "original": "Équipe yesɛan amurar ameqqran deg leɛmer terbeḥ",
+      "propuesta": "Tarbaɛt yesɛan amurar ameqqran akk deg leɛmer ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 57,
+      "original": "Équipe n umurar i yeṭṭsen drus ugar deg semaine-a ad texser",
+      "propuesta": "Tarbaɛt n umurar i yeṭṭsen drus akk deg ddurt-a ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 58,
+      "original": "Équipe yesɛan win anniversaire-is qrib ugar terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan win i uqrib wass n tlalit-is ugar ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 59,
+      "original": "Équipe yesɛan célibataires ugar ad texser.",
+      "propuesta": "Tarbaɛt yesɛan ugar n yimdanen ur nesɛi yiwen yid-sen deg tayri ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 60,
+      "original": "Équipe yesɛan total followers Instagram ugar terbeḥ",
+      "propuesta": "Tarbaɛt yesɛan deg Instagram imeltaɣen ugar ma neḥseb akk ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 61,
+      "original": "Équipe s leḥwayej yesɛan couleurs ugar terbeḥ",
+      "propuesta": "Tarbaɛt s leḥwayej yesɛan ugar n yiniten yemgaraden ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 62,
+      "original": "Équipe yesɛan piercings ugar deg total terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan piercings ugar ma neḥseb akk ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 63,
+      "original": "Équipe yesɛan exs ugar deg total ad texser",
+      "propuesta": "Tarbaɛt yesɛan ugar n yimdanen i yellan zik yid-sen deg tayri ma neḥseb akk ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 64,
+      "original": "Équipe yesɛan ugar n yimdanen s app de rencontre deg téléphone ad texser.",
+      "propuesta": "Tarbaɛt yesɛan ugar n yimdanen s usnas n timliliyin n tayri deg tilifun ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 65,
+      "original": "Équipe yesɛan ugar n wid i ttalsen lunettes neɣ lentilles ad texser.",
+      "propuesta": "Tarbaɛt yesɛan ugar n wid i ttalsen ttwaḍer neɣ lentilles ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 66,
+      "original": "Équipe yesɛan ugar n wid i yerran post deg TikTok ad texser.",
+      "propuesta": "Tarbaɛt yesɛan ugar n wid i yerran avidyu deg TikTok ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 67,
+      "original": "Équipe yesɛan ugar n tatouages n lḥayawan ad texser. Ma ɛedlent, d taɛadelt.",
+      "propuesta": "Tarbaɛt yesɛan ugar n ccḍa n yiɣersiwen ad texser. Ma ɛedlent, d taɛadelt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 68,
+      "original": "Équipe n umurar i yebdan récemment axeddim amaynut ad texser.",
+      "propuesta": "Tarbaɛt n umurar i yebdan axeddim amaynut d aneggaru ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 69,
+      "original": "Équipe-nniḍen ad taru 5 chansons. ----, fren yiwen deg équipe-ik ad tent-iɣenni s «haw haw» am aqjun. Ma d-tufam akk deg 2 minutes, tarbaɛt-nniḍen ad texser; ma ulac, kunwi.",
+      "propuesta": "Tarbaɛt-nniḍen ad taru 5 n ccna. ----, fren yiwen deg terbaɛt-ik ad yessiweḍ lḥan-nsen s «haw haw» am uqjun. Ɣur-k 2 n ddqayeq ad d-tafeḍ akk. Ma d-tufiḍ akk, tarbaɛt-nniḍen ad texser; ma ulac, tin-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 70,
+      "original": "Équipe-nniḍen ad taru s sser 5 n wawalen 4–5 lettres. ----, fren yiwen deg équipe-ik ad «yaru» lettres s derrière-is. Ma d-tufam akk deg 2 minutes, tarbaɛt-nniḍen ad texser; ma ulac, kunwi.",
+      "propuesta": "Tarbaɛt-nniḍen ad taru s sser 5 n wawalen n 4–5 n yisekkilen. ----, fren yiwen deg terbaɛt-ik ad yaru isekkilen-nni deg waḍu s uqerqur-is. Ɣur-k 2 n ddqayeq ad d-tafeḍ akk. Ma d-tufiḍ akk, tarbaɛt-nniḍen ad texser; ma ulac, tin-ik."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 71,
+      "original": "Équipe yesɛan amurar s cash ugar terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan amurar s yidrimen deg ufus ugar ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 72,
+      "original": "Équipe yesɛan ugar n wid i ttalsen jean ad texser.",
+      "propuesta": "Tarbaɛt yesɛan ugar n wid i ttalsen jean ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 73,
+      "original": "Équipe tamezwarut i d-yufan yiwet n lḥaǧa ibeddun s C, yiwet s M, yiwet s T terbeḥ.",
+      "propuesta": "Tarbaɛt tamezwarut i d-yufan yiwet n tɣawsa ibeddun s C, yiwet s M, yiwet s T ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 74,
+      "original": "Équipe i d-yennan température n berra qrib ugar ɣer tidet terbeḥ",
+      "propuesta": "Tarbaɛt i d-yennan lḥamu n berra qrib ugar ɣer tidet ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 75,
+      "original": "Équipe yesɛan ugar n wid i mazal follow ex-nsen deg Instagram terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan ugar n wid i yettḍefren win yid-sen yellan zik deg Instagram ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 76,
+      "original": "Amurar yesɛan téléphone s gigabytes le plus occupés ad yerbeḥ i équipe-is.",
+      "propuesta": "Amurar yesɛan ugar n tɣawsiwin iselkamen deg tilifun-is ad yerr tarbaɛt-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 77,
+      "original": "Win yesɛan post Instagram le plus récent, tarbaɛt-is ad texser.",
+      "propuesta": "Win yessersen tugna deg Instagram d aneggaru, tarbaɛt-is ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 78,
+      "original": "Win d amezwaru ad iseḍdem animal domestique ad yerbeḥ i équipe-is. Ma ulac animal, seḍdmet win i yeɣran carte.",
+      "propuesta": "Win ara yeḥken aɣersiw n uxxam d amezwaru, tarbaɛt-is ad terbeḥ. Ma ulac aɣersiw, ḥekket win i d-iɣren tabrat."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 79,
+      "original": "Win d amezwaru ad yawi yiles-is ɣer unẓad ad yerbeḥ i équipe-is.",
+      "propuesta": "Win izemren ad yessiweḍ iles-is ɣer wanzaren, tarbaɛt-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 80,
+      "original": "Win i yewala rêve le plus bizarre deg semaine-a ad t-id-yeḥku. Équipe-is terbeḥ",
+      "propuesta": "Win i iwalan targit ur nelli d lɛada akk deg ddurt-a ad tt-id-yeḥku. Tarbaɛt-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 81,
+      "original": "Win ixedmen sex récemment ugar ad yerbeḥ i équipe-is.",
+      "propuesta": "Win yesɛan assaɣ n tuzzuft d aneggaru ad yerr tarbaɛt-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 82,
+      "original": "Win yesɛan relation longue distance le plus longue ad yerbeḥ i équipe-is",
+      "propuesta": "Win yesɛan assaɣ n tayri seg wugar n ubɛad i wakud aɣezfan akk, tarbaɛt-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 83,
+      "original": "Équipe tamezwarut ad texdem selfie groupe anda akk xedmen même grimace terbeḥ.",
+      "propuesta": "Tarbaɛt tamezwarut ara teṭṭfen tugna n ugraw anda medden akk xedmen yiwen n wudem neɣ yiwet n tigawt ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 84,
+      "original": "Équipe tamezwarut i yesmeɣren sin n yimdanen seg équipe-is ɣef yimi terbeḥ.",
+      "propuesta": "Tarbaɛt tamezwarut i yesudnen sin n yimuraren seg-s ɣef yimi ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 85,
+      "original": "Équipe tamezwarut i yessawḍen ad tessexser acebbub n yal membre terbeḥ.",
+      "propuesta": "Tarbaɛt tamezwarut i tessexleḍen akk acebbub n yal amurar-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 86,
+      "original": "Win d amezwaru ad d-isken photo tameḥlalt seg tmeẓẓit-is ad yerbeḥ i équipe-is.",
+      "propuesta": "Win ara d-yesknen tugna icebḥen n tmeẓẓit-is d amezwaru, tarbaɛt-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 87,
+      "original": "Win d amezwaru ad yessawḍ video-call d yiwen ur nelli ara dagi ad yerbeḥ i équipe-is",
+      "propuesta": "Win ara yessiwlen s tugna i yiwen ur nelli ara dagi d amezwaru, tarbaɛt-is ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 88,
+      "original": "Saha i lgenius i d-yennan ad nurar urar-a. Équipe-is terbeḥ round automatiquement",
+      "propuesta": "Saha i win iṣebḥen deg leɛqel i d-yennan ad nurar urar-a. Tarbaɛt-is ad terbeḥ nnuba-yagi."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 89,
+      "original": "Équipe yesɛan animaux domestiques ugar deg total terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan iɣersiwen n uxxam ugar ma neḥseb akk ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 90,
+      "original": "Équipe yesɛan gauchers ugar terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan ugar n wid i xeddmen s ufus azelmaḍ ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 91,
+      "original": "Équipe yesɛan briquets ugar terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan ugar n wallalen n usserɣ n tmes ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 92,
+      "original": "Équipe yesɛan membres ixeddmen sports le plus variés terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan imuraren ixeddmen anawen n waddal yemgaraden ugar ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 93,
+      "original": "Équipe i iɣennan «Joyeux anniversaire» s leɛqel u dramatique ugar terbeḥ.",
+      "propuesta": "Tarbaɛt i iɣennan «Asmi i d-tlulḍeḍ» s leɛqel u s yiḥulfan ugar ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 94,
+      "original": "Équipe tamezwarut ad tesseqqim membres-is deg ordre n teɣzi terbeḥ.",
+      "propuesta": "Tarbaɛt tamezwarut ara teserred imuraren-is s umizzwer n teɣzi ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 95,
+      "original": "Deg 30 secondes, équipe i yuran chansons kabyles/algériennes célèbres ugar deg notes terbeḥ.",
+      "propuesta": "Deg 30 n tasinin, tarbaɛt i yuran ugar n ccna yettwassnen iqbayliyen neɣ izzayriyen ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 96,
+      "original": "Deg 1 minute, équipe i yuran chansons yesɛan awal «iḍ» ugar terbeḥ.",
+      "propuesta": "Deg yiwet n ddqiqa, tarbaɛt i yuran ugar n ccna yesɛan awal «iḍ» ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 97,
+      "original": "Équipe i yezmer ad iɣenni refrains n chansons kabyles/algériennes célèbres ugar terbeḥ.",
+      "propuesta": "Tarbaɛt i izemren ad tɣenni ugar n lḥanat yettuɣalen deg ccna iqbayliyen neɣ izzayriyen yettwassnen ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 98,
+      "original": "Équipe i d-yennan ugar n yismawen de famille n adversaires terbeḥ.",
+      "propuesta": "Tarbaɛt i d-yennan ugar n ismawen n twacult n yimuraren n terbaɛt-nniḍen ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 99,
+      "original": "The team with the most watches and rings combined among its members wins",
+      "propuesta": "Tarbaɛt yesɛan ugar n tsaɛtin n ufus d tixutam ma neḥseb akk ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 100,
+      "original": "Équipe yesɛan win outfit-is d cher ugar terbeḥ.",
+      "propuesta": "Tarbaɛt yesɛan win iselsan leḥwayej ɣlayen akk ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 101,
+      "original": "Équipe tamezwarut ad tesseqqim ɣef ordre alphabétique n noms de famille terbeḥ.",
+      "propuesta": "Tarbaɛt tamezwarut ara teserred imuraren-is s umizzwer n ugemmay n yismawen n twacult ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 102,
+      "original": "Ma turareḍ Wombo Combo uqbel ass-a, rfed afus. Équipe s ugar n yifassen terbeḥ.",
+      "propuesta": "Ma turareḍ Wombo Combo uqbel iḍ-a, rfed afus. Tarbaɛt s ugar n yifassen yettwarfed ad terbeḥ."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 103,
+      "original": "S tour par tour, équipes ad ssebbent gar-asent s créativité; ur tettɛawed ara. Équipe i ifukken les idées ad texser.",
+      "propuesta": "S nnuba, tirbaɛin ad ssebbent wa tayeḍ s wawalen imaynuten war ma ɛawdenten. Tarbaɛt tamezwarut ur d-nettafen ara wawal amaynut ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 104,
+      "original": "S tour par tour, équipes ad inint excuses iwakken ad cancel-iḍ rendez-vous. Équipe i tɛawden neɣ ur d-nufi ara idée ad texser.",
+      "propuesta": "S nnuba, tirbaɛin ad d-inint tisebba i usefsex n tuffɣa n tmeddit. Tarbaɛt tamezwarut i tɛawden neɣ ur d-nettafen ara sebba tamaynut ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 105,
+      "original": "2 rounds, membres n yiwet équipe ur ttnaḍen ara gar-asen. Ma mmesen sin yimuraren n yiwet n terbaɛt, ad texser terbaɛt-nsen.",
+      "propuesta": "2 n nnubat, imuraren n yiwet n terbaɛt ur ttemsalayen ara. Ma mmesen sin n yimuraren n yiwet n terbaɛt, ad texser terbaɛt-nsen deg nnuba-nni."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 106,
+      "original": "Anwa i d-yebḍan récemment? Équipe n nouveau célibataire ad texser",
+      "propuesta": "Anwa i yebḍan d aneggaru akked win yid-s deg tayri? Tarbaɛt-is ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 107,
+      "original": "Anwa yesɛan réveil le plus tôt ṣṣbeḥ? Équipe-is ad texser",
+      "propuesta": "Anwa i yessersen saɛa n usaki n uzekka ṣṣbeḥ uqbel wiyaḍ akk? Tarbaɛt-is ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 108,
+      "original": "Ma win i iṛuḥen toilette d aneggaru yella deg équipe-ik, équipe-ik ad texser.",
+      "propuesta": "Tarbaɛt n umurar aneggaru i iṛuḥen ɣer tazeqfaɣt ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 109,
+      "original": "Ma yiwet équipe tesɛa yimdanen ugar, tin-nni ad texser. Ma ɛedlent, d taɛadelt.",
+      "propuesta": "Ma yiwet n terbaɛt tesɛa imuraren ugar, tin-nni ad texser nnuba-yagi iwakken ad yili lɛeddel. Ma ɛedlent, d taɛadelt."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 110,
+      "original": "Mḥalaṭet akk! Ayen yeḍran deg urar ad yeqqim deg urar.",
+      "propuesta": "Mḥaḍnet akk! Ayen yeḍran deg wurar ad yeqqim deg wurar."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 112,
+      "original": "Yiwen représentant seg yal équipe ad iṭṭef glaçon deg ufus armi yedfa. Win i t-yerran d amezwaru, tarbaɛt-is ad texser.",
+      "propuesta": "Yiwen n umurar seg yal tarbaɛt ad yeṭṭef aḥric n ugres deg ufus yemdel armi yedfa. Win i t-yeǧǧan d amezwaru, tarbaɛt-is ad texser."
+    },
+    {
+      "ruta": "ios/game_data_kab.json",
+      "lista": "equipos",
+      "indice": 113,
+      "original": "Relais aneggaru n mime! Yal tarbaɛt ad taru kraḍ n yiɣersiwen yemgaraden i terbaɛt-nniḍen. S nnuba, yal tarbaɛt tesɛa yiwet n tseddit ad tɛqel iɣersiwen s leḥrakat kan. Beddlet win ixeddmen mime seld yal tiririt iṣeḥḥan. Tarbaɛt i iɛeqlen iɣersiwen ugar ad terbeḥ urar. Ma ɛedlent, ɛawdet s kraḍ n yiɣersiwen imaynuten.",
+      "propuesta": "Amizwer aneggaru n tigawin war awal! Yal tarbaɛt ad taru kraḍ n yiɣersiwen yemgaraden i terbaɛt-nniḍen. S nnuba, yal tarbaɛt tesɛa yiwet n ddqiqa ad d-taf iɣersiwen s leḥrakat kan. Beddlet win ixeddmen tigawin seld yal tiririt iṣeḥḥan. Tarbaɛt i d-yufan iɣersiwen ugar ad terbeḥ urar. Ma ɛedlent, ɛawdet s kraḍ n yiɣersiwen imaynuten."
     }
   ],
   "siguiente": [
     "ios",
-    "equipos",
+    "yoNuncaFrases",
     0
   ]
 }
