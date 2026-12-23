@@ -3398,3 +3398,5 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### Maithili (`mai`)
 
 - Detectar sufijos latinos pegados a devanagari (`संकेतs`, `पोज़िशनs`, `पुश-अपs`, `मेसेजs`) y fragmentos de frases mezcladas (`कहियो नहि I`, `घुमाउ the बोतल`). Corregir el plural y el orden sintáctico según el contexto. Detectar asimismo la duplicación de `कर करैत` y `कर नहि केलहुँ` tras nombres verbales, sin aplicar sustituciones fuera de contexto.
+
+- `makhuwa`: cadenas completas en inglés (`I have never…`, `Would you rather…`, `Each player…`, `Smokers drink`, `Single people drink`), verbos ingleses con prefijos locales (`obeija` no es inglés pero se prefiere `ophootana`, `ohookup`, `opiss`, `ofart`, `oburp`, `Mthrow`, `Muchallenge`), y palabras como `underwear`, `phone sex`, `relationship`, `friend`, `player`, `drink` cuando sustituyen vocabulario local. No eliminar automáticamente préstamos de uso juvenil o términos técnicos reconocibles; revisar contexto y confirmar formas centrales.

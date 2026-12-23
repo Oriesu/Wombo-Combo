@@ -1,1 +1,1 @@
-game_data_mai.json
+game_data_makhuwa.json
