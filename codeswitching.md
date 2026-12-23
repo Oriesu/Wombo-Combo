@@ -3406,3 +3406,7 @@ Además de anglicismos flexionados (`crushıńa`, `red flagti`, `app-tı`, `part
 ### N’Ko (`man_Nkoo`)
 
 - En escritura N’Ko, la transliteración mecánica puede ocultar codeswitching o vocabulario extranjero incluso sin letras latinas. Revisar `ߢ߭` usado como nasal final de palabras mandinka, `ߡߊߢ߭` como negación calcada, frases literales inglesas (`literally`, `what a shitty mobile phone`, `no offense`, `what a bunch of assholes`) y fragmentos mixtos como `œߎߝߛ`. No aplicar sustituciones ciegas: conservar préstamos asentados, marcas, siglas y grafemas utilizados como referencia del juego.
+
+### Malgache (`mg`)
+
+- `partner-nao`, `partenaire-ko`, `genre`, `virginité`, `sperme`, `préservatif`, `défi`, `tour`, `célibataire`, `drogue`, `secret`, `célébrité` y frases francesas completas son señales para revisión contextual, no sustituciones globales. En malgache, el *variaminana* (alternancia malgache-francés entre jóvenes) existe: distinguir préstamos juveniles funcionales de mezcla que elimina el sentido o puede formularse con naturalidad en malgache. No marcar automáticamente `topless`, `strip-poker`, `selfie`, `story`, `crush`, `gym`, siglas o marcas.

@@ -1,1 +1,1 @@
-game_data_man_Nkoo.json
+game_data_mg.json
