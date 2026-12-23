@@ -140,26 +140,5 @@ No quedan dudas específicas documentadas que requieran una entrada independient
 
 ## Bloque activo de auditoría
 <!-- AUDIT-START -->
-{
-  "archivo": "game_data_ml.json",
-  "base": "68fe8735e0c6f121385a06891f761bfc4ed78fa0",
-  "blobs": {
-    "ios/game_data_ml.json": "81f984382c94051229abf1d99078178d5144a4de",
-    "ios/game_data_es_ES.json": "59b6522e478f749c901a185f8d4273f6ec9a7d83",
-    "ios/game_data_en_world.json": "a9780386ab3008332f2f17dcdad957b80a311204",
-    "non_ios/game_data_ml.json": "c9d467afdb453b5c6eb403145875e7bb7bc37695",
-    "non_ios/game_data_es_ES.json": "753fb3522df5815761c127a0180a432e18a55575",
-    "non_ios/game_data_en_world.json": "442c4bc6e33d4b8663bbd7d4340e2fd42db11428"
-  },
-  "revisado": {
-    "ios": {},
-    "non_ios": {}
-  },
-  "cambios": [],
-  "siguiente": [
-    "ios",
-    "frikiQuestions",
-    0
-  ]
-}
+{"archivo":"game_data_ml.json","base":"68fe8735e0c6f121385a06891f761bfc4ed78fa0","blobs":{"ios/game_data_ml.json":"81f984382c94051229abf1d99078178d5144a4de","ios/game_data_es_ES.json":"59b6522e478f749c901a185f8d4273f6ec9a7d83","ios/game_data_en_world.json":"a9780386ab3008332f2f17dcdad957b80a311204","non_ios/game_data_ml.json":"c9d467afdb453b5c6eb403145875e7bb7bc37695","non_ios/game_data_es_ES.json":"753fb3522df5815761c127a0180a432e18a55575","non_ios/game_data_en_world.json":"442c4bc6e33d4b8663bbd7d4340e2fd42db11428"},"revisado":{"ios":{"frikiQuestions":[[0,21]]},"non_ios":{}},"cambios":[{"ruta":"ios/game_data_ml.json","lista":"frikiQuestions","indice":7,"original":"ഓരോരുത്തരും മാറിമാറി പുറത്തുപോകാനുള്ള പ്ലാൻ ക്യാൻസൽ ചെയ്യാനുള്ള കാരണങ്ങൾ പറയൂ","propuesta":"ഓരോരുത്തരും മാറിമാറി പുറത്തുപോകാനുള്ള പ്ലാൻ ക്യാൻസൽ ചെയ്യാൻ പറയുന്ന ഒഴികഴിവുകൾ പറയൂ"},{"ruta":"ios/game_data_ml.json","lista":"frikiQuestions","indice":13,"original":"ഓരോരുത്തരും മാറിമാറി കിടക്കയിൽ ഉപയോഗിക്കാവുന്ന വസ്തുക്കൾ പറയൂ","propuesta":"ഓരോരുത്തരും മാറിമാറി കിടപ്പറയിൽ ഉപയോഗിക്കാവുന്ന വസ്തുക്കളുടെ പേരുകൾ പറയൂ"},{"ruta":"ios/game_data_ml.json","lista":"frikiQuestions","indice":15,"original":"ഓരോരുത്തരും അക്ഷരമാലാക്രമത്തിൽ രാജ്യങ്ങളുടെ പേരുകൾ പറയൂ","propuesta":"ഓരോരുത്തരും മാറിമാറി അക്ഷരമാലാക്രമത്തിൽ രാജ്യങ്ങളുടെ പേരുകൾ പറയൂ"}],"siguiente":["ios","challenges123",0]}
 <!-- AUDIT-END -->
