@@ -1565,13 +1565,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ka.json",
       "lista": "retos",
-      "indice": 186,
-      "original": "დაურეკე მ ასოზე დაწყებულ პირველ კონტაქტს (დედა არ ითვლება) და უმღერე „გილოცავ დაბადების დღეს“. თუ იზამ, აირჩიე მოთამაშე, რომელიც სხვა სიმღერას იმღერებს",
-      "propuesta": "დაურეკე მ ასოზე დაწყებულ პირველ კონტაქტს (მამა არ ითვლება) და უმღერე „გილოცავ დაბადების დღეს“. შემდეგ აირჩიე მოთამაშე, რომელიც სხვა სიმღერას იმღერებს"
-    },
-    {
-      "ruta": "ios/game_data_ka.json",
-      "lista": "retos",
       "indice": 191,
       "original": "ჩახედე ----ს თვალებში და რიგრიგობით თქვით თქვენი საუკეთესო რეგეტონის სტილის ფრაზები. ვინც პირველი გაიცინებს ან გაიჭედება, წააგებს",
       "propuesta": "ჩახედე -----ს თვალებში და რიგრიგობით თქვით რეგეტონის ნამდვილი სიმღერების ტექსტის ფრაზები. ვინც პირველი გაიცინებს ან გაიჭედება, წააგებს"
@@ -2216,13 +2209,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "ios/game_data_ka.json",
       "lista": "yoNuncaFrases",
-      "indice": 446,
-      "original": "მე არასოდეს გამიკეთებია ოპერაცია",
-      "propuesta": "მე არასოდეს გავუკეთებივარ ქირურგიულ ოპერაციას"
-    },
-    {
-      "ruta": "ios/game_data_ka.json",
-      "lista": "yoNuncaFrases",
       "indice": 461,
       "original": "მე არასოდეს ამიტვირთავს რამე სოციალურ ქსელში, რომ ჩემს ქრაშს ეპასუხა",
       "propuesta": "მე არასოდეს ამიტვირთავს რამე სოციალურ ქსელში მხოლოდ იმისთვის, რომ იმ ადამიანს ეპასუხა, რომელიც მომწონს"
@@ -2555,13 +2541,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 294,
       "original": "მასპინძელი",
       "propuesta": "დამქირავებელი"
-    },
-    {
-      "ruta": "non_ios/game_data_ka.json",
-      "lista": "rules",
-      "indice": 1,
-      "original": "ახლა შენ ხარ მაცდური. როცა მოგესურვება, ჩაუკარი თვალი ნებისმიერ მოთამაშეს და მან კომპლიმენტი უნდა გითხრას. თუ არ იზამს, სვამს 1 ყლუპს.",
-      "propuesta": "ახლა შენ ჯგუფის ოფიციალური მექალთანე ხარ. როცა მოგესურვება, ჩაუკარი თვალი ნებისმიერ მოთამაშეს და მან კომპლიმენტი უნდა გითხრას. თუ არ იზამს, სვამს 1 ყლუპს."
     },
     {
       "ruta": "non_ios/game_data_ka.json",
@@ -5233,13 +5212,6 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     {
       "ruta": "non_ios/game_data_ka.json",
       "lista": "yoNuncaFrases",
-      "indice": 446,
-      "original": "მე არასოდეს გამიკეთებია ოპერაცია",
-      "propuesta": "მე არასოდეს გავუკეთებივარ ქირურგიულ ოპერაციას"
-    },
-    {
-      "ruta": "non_ios/game_data_ka.json",
-      "lista": "yoNuncaFrases",
       "indice": 461,
       "original": "მე არასოდეს ამიტვირთავს რამე სოციალურ ქსელში, რომ ჩემს ქრაშს ეპასუხა",
       "propuesta": "მე არასოდეს ამიტვირთავს რამე სოციალურ ქსელში მხოლოდ იმისთვის, რომ იმ ადამიანს ეპასუხა, რომელიც მომწონს"
@@ -5572,6 +5544,34 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 294,
       "original": "მასპინძელი",
       "propuesta": "დამქირავებელი"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "დაურეკე მ ასოზე დაწყებულ პირველ კონტაქტს (დედა არ ითვლება) და უმღერე „გილოცავ დაბადების დღეს“. თუ იზამ, აირჩიე მოთამაშე, რომელიც სხვა სიმღერას იმღერებს",
+      "propuesta": "დაურეკე დ ასოზე დაწყებულ პირველ კონტაქტს (დედა არ ითვლება) და უმღერე „გილოცავ დაბადების დღეს“. შემდეგ აირჩიე მოთამაშე, რომელიც სხვა სიმღერას იმღერებს"
+    },
+    {
+      "ruta": "ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "მე არასოდეს გამიკეთებია ოპერაცია",
+      "propuesta": "ჩემთვის არასოდეს გაუკეთებიათ ქირურგიული ოპერაცია"
+    },
+    {
+      "ruta": "non_ios/game_data_ka.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "ახლა შენ ხარ მაცდური. როცა მოგესურვება, ჩაუკარი თვალი ნებისმიერ მოთამაშეს და მან კომპლიმენტი უნდა გითხრას. თუ არ იზამს, სვამს 1 ყლუპს.",
+      "propuesta": "ახლა შენ ჯგუფის ფლირტის ოფიციალური ოსტატი ხარ. როცა მოგესურვება, ჩაუკარი თვალი ნებისმიერ მოთამაშეს და მან კომპლიმენტი უნდა გითხრას. თუ არ იზამს, სვამს 1 ყლუპს."
+    },
+    {
+      "ruta": "non_ios/game_data_ka.json",
+      "lista": "yoNuncaFrases",
+      "indice": 446,
+      "original": "მე არასოდეს გამიკეთებია ოპერაცია",
+      "propuesta": "ჩემთვის არასოდეს გაუკეთებიათ ქირურგიული ოპერაცია"
     }
   ],
   "siguiente": null
