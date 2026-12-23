@@ -170,7 +170,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          159
+          199
         ]
       ]
     },
@@ -2598,12 +2598,89 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "ຖ່າຍຮູບໃຫ້ເຫັນຄາງສອງຊັ້ນ ແລ້ວສົ່ງໃຫ້ ຄົນທີ່ແອບມັກ.",
       "propuesta": "ຖ່າຍຮູບໃຫ້ເຫັນຄາງສອງຊັ້ນ ແລ້ວສົ່ງໃຫ້ຄົນທີ່ເຈົ້າແອບມັກ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 162,
+      "original": "ເຮັດຄື ຊອມບີ.",
+      "propuesta": "ເຮັດທ່າເປັນຊອມບີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "ຮຽນສຽງ ຈຸດສຸດຍອດ ເປັນພາສາເຢຍລະມັນ.",
+      "propuesta": "ຮຽນສຽງຄົນເຖິງຈຸດສຸດຍອດແບບພາສາເຢຍລະມັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 169,
+      "original": "ແຕ່ງສົດ ແຣັບ 10 ວິນາທີ.",
+      "propuesta": "ແຕ່ງແຣັບສົດໆ 10 ວິນາທີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 174,
+      "original": "ເລຍສອກຂອງ ----.",
+      "propuesta": "ເລຍສອກຂອງ ----"
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 180,
+      "original": "ຢືນຂຶ້ນເຮັດເປັນ Cupid ຍິງລູກສອນໃສ່ຜູ້ຫຼິ້ນ 2 ຄົນທີ່ເລືອກ. ພວກເຂົາຕ້ອງຈູບກັນ.",
+      "propuesta": "ລຸກຂຶ້ນຮຽນແບບເທບແຫ່ງຄວາມຮັກ ຍິງລູກສອນໃສ່ຜູ້ຫຼິ້ນ 2 ຄົນທີ່ເຈົ້າເລືອກ. ທັງສອງຄົນຕ້ອງຈູບກັນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 181,
+      "original": "ໂທຫາຄົນສຸ່ມ 1 ຄົນ ແລ້ວຮຽນສຽງຄົນແກ່ກຳລັງ ຈຸດສຸດຍອດ.",
+      "propuesta": "ໂທຫາຄົນແບບສຸ່ມ 1 ຄົນ ແລ້ວຮຽນສຽງຄົນເຖົ້າກຳລັງເຖິງຈຸດສຸດຍອດ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 185,
+      "original": "ໂທຫາເບີສຸ່ມແລ້ວສັ່ງ ພິຊຊ່າ. ຍັງຕ້ອງຢືນຢັນຕໍ່ ເຖິງເຂົາຈະບອກວ່າໂທຜິດເບີ.",
+      "propuesta": "ໂທຫາເບີແບບສຸ່ມແລ້ວສັ່ງພິຊຊ່າ. ຍັງຕ້ອງຢືນຢັນຕໍ່ ເຖິງລາວຈະບອກວ່າໂທຜິດເບີ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 186,
+      "original": "ໂທຫາຄົນທຳອິດໃນລາຍຊື່ຕິດຕໍ່ທີ່ຊື່ເລີ່ມດ້ວຍ M (ບໍ່ນັບ Mom) ແລ້ວຮ້ອງ «ສຸກສັນວັນເກີດ». ຖ້າເຮັດໄດ້ ເລືອກຄົນໜຶ່ງໃຫ້ຮ້ອງເພງອື່ນ.",
+      "propuesta": "ໂທຫາຄົນທຳອິດໃນລາຍຊື່ຕິດຕໍ່ທີ່ຊື່ເລີ່ມດ້ວຍ ມ (ບໍ່ນັບແມ່) ແລ້ວຮ້ອງເພງ «ສຸກສັນວັນເກີດ» ໃຫ້ລາວຟັງ. ຖ້າເຮັດໄດ້ ເລືອກຄົນໜຶ່ງໃຫ້ຮ້ອງເພງອື່ນ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 188,
+      "original": "ສົ່ງ WhatsApp ຂໍ້ຄວາມສຽງ ໃຫ້ໃຜສັກຄົນ ໂດຍຮຽນສຽງ ຈຸດສຸດຍອດ ທີ່ດີທີ່ສຸດຂອງເຈົ້າ.",
+      "propuesta": "ສົ່ງຂໍ້ຄວາມສຽງຜ່ານ WhatsApp ໃຫ້ໃຜສັກຄົນ ໂດຍແກ້ງຮ້ອງຄາງຄືເຈົ້າເຖິງຈຸດສຸດຍອດແບບສຸດໆ."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "ຈ້ອງຕາ ---- ແລ້ວຜັດກັນເວົ້າເນື້ອເພງແຣັບເປີທີ່ເຈັງທີ່ສຸດ. ຄົນຫົວ ຫຼືຄິດບໍ່ອອກກ່ອນແພ້.",
+      "propuesta": "ຈ້ອງຕາ ---- ແລ້ວຜັດກັນເວົ້າທ່ອນເພງແຣັບທີ່ເຈັງທີ່ສຸດ. ຄົນທີ່ຫົວຂວັນຫຼືຄິດບໍ່ອອກກ່ອນແພ້."
+    },
+    {
+      "ruta": "ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 193,
+      "original": "ສະແດງ 3 ຮູບຫຼ້າສຸດໃນ ແກລເລີຣີ.",
+      "propuesta": "ໃຫ້ຄົນອື່ນເບິ່ງ 3 ຮູບຫຼ້າສຸດໃນແກລເລີຣີຂອງເຈົ້າ."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    160
+    200
   ]
 }
 <!-- AUDIT-END -->
