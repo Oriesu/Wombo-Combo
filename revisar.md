@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          124
+          251
         ]
       ]
     },
@@ -1303,12 +1303,166 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 121,
       "original": "Sendu þriðju manneskjunni á WhatsApp-listanum: „Myndum við sofa saman?“.",
       "propuesta": "Sendu þriðju manneskjunni á WhatsApp-spjalllistanum skilaboð þar sem þú stingur upp á kynlífi."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 126,
+      "original": "Skrifaðu í fjölskyldugrúppuna: „Þið verðið amma og afi.“",
+      "propuesta": "Skrifaðu í fjölskylduhópinn: „Þið verðið amma og afi.“"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 137,
+      "original": "Gerðu #### burpees.",
+      "propuesta": "Gerðu #### burpee-æfingar."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 144,
+      "original": "Spilaðu steinn–skæri–blað við leikmanninn vinstra megin. Taparinn hermir eftir einhverju að vali sigurvegarans.",
+      "propuesta": "Spilaðu steinn–skæri–blað við leikmanninn vinstra megin. Sá sem tapar hermir eftir einhverju að vali sigurvegarans."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "---- keppir við þig í spunarappbardaga.",
+      "propuesta": "Skoraðu á ---- í spunarappkeppni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 154,
+      "original": "Taktu viljandi eins ljóta sjálfu og mögulegt er með tvöfaldri höku og sendu manneskjunni sem þú fílar.",
+      "propuesta": "Taktu sjálfu þar sem tvöfalda hakan sést og sendu manneskjunni sem þú fílar."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 166,
+      "original": "Hermdu eftir þýskri fullnægingu.",
+      "propuesta": "Hermdu eftir fullnægingu á þýsku."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 168,
+      "original": "Hermdu eftir frægri kvikmynd. Sá fyrsti sem giskar rétt velur næstu kvikmynd.",
+      "propuesta": "Leiktu fræga kvikmynd. Sá fyrsti sem giskar rétt velur næstu kvikmynd."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 177,
+      "original": "Kastaðu pening 3 sinnum. Fyrir hvern skjaldarmerkjamegin sem kemur upp tekurðu af þér eina flík.",
+      "propuesta": "Kastaðu peningi 3 sinnum. Í hvert skipti sem skjaldarmerkishliðin kemur upp tekurðu af þér eina flík."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 178,
+      "original": "Kastaðu pening. Skjaldarmerki: taktu af þér eina flík. Töluhlið: láttu leikmann að eigin vali taka eina af sér.",
+      "propuesta": "Kastaðu peningi. Skjaldarmerki: taktu af þér eina flík. Töluhlið: taktu eina flík af leikmanni að eigin vali."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "Horfðu í augun á ---- og skiptist á að segja bestu reggaeton-línurnar ykkar. Sá sem hlær fyrst eða festist tapar.",
+      "propuesta": "Horfðu í augun á ---- og skiptist á að fara með bestu rapplínurnar ykkar. Sá sem hlær fyrst eða festist tapar."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 199,
+      "original": "Settu handlegginn undir hnéð og snertu nefið. Haltu í 10 sekúndur á meðan hinir gera grín að þér.",
+      "propuesta": "Settu höndina undir hnéð og snertu nefið með henni. Haltu stöðunni í 10 sekúndur á meðan allir hlæja að þér."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 201,
+      "original": "Dansaðu perreo með leikmanninum hægra megin.",
+      "propuesta": "Dansaðu þétt upp við leikmanninn hægra megin og nuddið mjöðmunum hvort við annað."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "Óskaðu þér einnar raunhæfrar óskar. Fram að leikslokum verða hinir leikmennirnir að láta hana rætast.",
+      "propuesta": "Berðu fram eina raunhæfa ósk. Fram að leikslokum verða hinir leikmennirnir að reyna að láta hana rætast."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "Finndu upp mjólkurhristing og kynntu hann fyrir hópnum eins og þjónn.",
+      "propuesta": "Finndu upp ávaxtaþeyting og kynntu hann fyrir hópnum eins og þjónn."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 222,
+      "original": "Veldu handahófskennt Instagram-story og settu í þitt story útgáfu sem hermir eins nákvæmlega eftir því og hægt er. Mun manneskjan fatta það?",
+      "propuesta": "Veldu Instagram-sögu af handahófi og birtu þína eigin sögu þar sem þú hermir eftir henni eins nákvæmlega og hægt er. Mun manneskjan fatta það?"
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 227,
+      "original": "Þykistu halda á hljóðnema og lýstu öllu sem gerist í eina umferð.",
+      "propuesta": "Þykstu halda á hljóðnema og lýstu öllu sem gerist í þessari umferð."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 231,
+      "original": "Hvíslaðu vikudögunum með sexí rödd í eyrað á leikmanninum vinstra megin við þig",
+      "propuesta": "Hvíslaðu vikudögunum með kynþokkafullri rödd í eyrað á leikmanninum vinstra megin við þig."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 232,
+      "original": "Hvíslaðu mánuðum ársins með sexí rödd í eyrað á leikmanninum hægra megin við þig",
+      "propuesta": "Hvíslaðu mánuðum ársins með kynþokkafullri rödd í eyrað á leikmanninum hægra megin við þig."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "Í eina umferð skaltu enda hverja setningu á „djöfull“.",
+      "propuesta": "Í eina umferð skaltu enda hverja setningu á „maður“."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 241,
+      "original": "Kastaðu pening. Skjaldarmerki: kysstu leikmanninn á móti.",
+      "propuesta": "Kastaðu peningi. Skjaldarmerki: kysstu leikmanninn á móti."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "Þú og ---- gerið magaæfingar í 30 sekúndur. Sigurvegarinn gefur taparanum verkefni.",
+      "propuesta": "Þú og ---- gerið uppsetur í 30 sekúndur. Sigurvegarinn gefur þeim sem tapar verkefni."
+    },
+    {
+      "ruta": "ios/game_data_is.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "Þú ert óheppin/n: gerðu #### burpees",
+      "propuesta": "Hertu upp hugann: gerðu #### burpee-æfingar."
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    125
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
