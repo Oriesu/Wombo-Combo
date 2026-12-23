@@ -101,6 +101,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           179
         ]
+      ],
+      "retos": [
+        [
+          0,
+          39
+        ]
       ]
     },
     "non_ios": {}
@@ -4837,12 +4843,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 179,
       "original": "ཁྱོད་རའི་དངུལ་སྐོར་གྱི་གསང་བ ག་ཅི་ཨིན?",
       "propuesta": "འཁྲིག་པའི་པར་བརྙན་བལྟཝ་ཨིན་ན?"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 5,
+      "original": "----, ---- དང་ཁྱོད་གསུམ་གྱིས་ལགཔ་བཟུང་སྟེ squat 5 གཅིག་ཁར་འབད། མར་བབས་རེ་བབས་ཚེ་ ‘oh, yes’ ཟེར་སླབ།",
+      "propuesta": "----, ---- དང་རང་གསུམ་གྱིས་ལགཔ་བཟུང་སྟེ་པུས་མོ་བཀུག་སྟེ་མར་སྡོད་ཞིནམ་ལས་ཡར་ལོང་ནི་ཚར་5 གཅིག་ཁར་འབད། མར་བབས་རེ་རེ་ «ཨོ་ ཨིན་» ཟེར་སླབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 14,
+      "original": "breakdance ཨ་ཙི་འབད།",
+      "propuesta": "ས་གུ་ལགཔ་བཙུགས་ཏེ་འཁོར་བའི་ཞབས་ཁྲ་རྐྱབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 17,
+      "original": "---- དང tango གར་རྐྱབ།",
+      "propuesta": "---- དང་གཅིག་ཁར་ཊེང་གོ་ཞབས་ཁྲ་རྐྱབ།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 21,
+      "original": "སྐྱུར་ཁུ་གི shot གཅིག་འཐུང་།",
+      "propuesta": "སྐྱུར་ཁུ་ཕོརཔ་ཆུང་ཀུ་གང་འཐུང་།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 30,
+      "original": "རྩེད་མི་གཞན་ག་ར་གིས་ཁྱོད་ཀྱི་གཟུགས་ཆ་ཤས་གང་རུང་ལུ་ལགཔ་གིས་ལན་རེ་བརྡུང་། ཡང་ན་རྩེད་མི་རེ་གིས་ squat རེ་འབད།",
+      "propuesta": "རྩེད་མི་གཞན་ག་ར་གིས་རང་གི་གཟུགས་ཀྱི་ག་ཏེ་བརྡུང་ནི་གདམ་སྟེ་ལགཔ་གིས་ལན་རེ་བརྡུང་། ཡང་ན་རྩེད་མི་གཞན་རེ་རེའི་ཚབ་ལུ་རང་གིས་པུས་མོ་བཀུག་སྟེ་མར་སྡོད་ཞིནམ་ལས་ཡར་ལོང་ནི་ཚར་རེ་འབད།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 32,
+      "original": "མཚན་མོ་གང་ར་ཁྱོད་ཀྱི WhatsApp profile photo གཞན་ཚུ་གིས་གདམ་པའི་པར་ལུ་བསྒྱུར།",
+      "propuesta": "མཚན་མོ་གང་ར་རང་གི་WhatsApp གྱི་ངོ་སྤྲོད་པར་གཞན་ཚུ་གིས་གདམ་པའི་པར་ལུ་བསྒྱུར།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 33,
+      "original": "གླུ་གཞས་ཅིག་གི chorus འཐེན། གཞན་ཚུ་གིས་ངོ་མ་ཤེས་པ་ཅིན་སྐོར་ཐེངས་ 2 ཡར་ལོང་སྟེ་སྡོད།",
+      "propuesta": "གླུ་གཞས་ཅིག་གི་ལན་རེ་ལོག་སྟེ་འཐེན་མི་ཆ་ཤས་འཐེན། གཞན་ཚུ་གིས་ངོ་མ་ཤེས་པ་ཅིན་སྐོར་ཐེངས་2 ཡར་ལོང་སྟེ་སྡོད།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 34,
+      "original": "opera འཐེན།",
+      "propuesta": "ཨོ་པེ་ར་གི་གླུ་གཞས་འཐེན།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 37,
+      "original": "Instagram ཕྱེ་སྟེ་མཐོང་པའི་པར་དང་པ་གུ་ ‘Damn, HOT’ ཟེར comment བཀོད།",
+      "propuesta": "Instagram ཕྱེ་སྟེ་མཐོང་མི་པར་དང་པ་གུ་ «ཨ་ཙི་ ག་དེམ་ཅིག་སྒེག་ཆེ་དྲགས་སྨོ་!» ཟེར་བསམ་འཆར་བཀོད།"
+    },
+    {
+      "ruta": "ios/game_data_dz.json",
+      "lista": "retos",
+      "indice": 38,
+      "original": "Wildcard! སྡེ་ཚན་ནང་ག་ཅིག་ལུ་ཡང་ཁྱོད་རང་གདམ་པའི་གདོང་ལེན་བྱིན།",
+      "propuesta": "རང་གི་གོ་སྐབས་དམིགས་བསལ! སྡེ་ཚན་ནང་རང་གིས་གདམ་པའི་མི་ལུ་རང་དགའ་བའི་གདོང་ལེན་བྱིན།"
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    0
+    40
   ]
 }
 <!-- AUDIT-END -->
