@@ -124,7 +124,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "challenges123": [
         [
           0,
-          199
+          299
         ]
       ]
     },
@@ -711,12 +711,222 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 199,
       "original": "ឱ្យហេតុផល 3 សម្រាប់មិនបង្ហោះរូបជាមួយដៃគូលើ បណ្ដាញសង្គម ។",
       "propuesta": "ឱ្យហេតុផល 3 សម្រាប់មិនបង្ហោះរូបជាមួយដៃគូលើបណ្ដាញសង្គម។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 201,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ដើរអាក្រាតក្នុងផ្ទះចាស់ជរា។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ដើរអាក្រាតក្នុងមណ្ឌលថែទាំមនុស្សចាស់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 204,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ប្រើ ការរុករកឯកជន លើទូរស័ព្ទ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ប្រើមុខងាររុករកឯកជនលើទូរស័ព្ទ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 208,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ជួប អតីតសង្សារ របស់មិត្ត។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ជួបអតីតសង្សាររបស់មិត្ត។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់លាក់ខ្លួនក្នុងបង្គន់លើរថភ្លើង ឬ រថភ្លើងក្រោមដី ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់លាក់ខ្លួនក្នុងបង្គន់លើរថភ្លើង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់នៅអាក្រាតនៅទីសាធារណៈ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ចូលចិត្តអាក្រាតកាយ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 216,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់នាំ អ្នកលាយស្រា ទៅផ្ទះ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់នាំអ្នកបម្រើភេសជ្ជៈទៅផ្ទះ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 218,
+      "original": "ឱ្យហេតុផល 3 ដែលមិនគួរធ្វើវានៅឆ្នេរ។",
+      "propuesta": "ឱ្យហេតុផល 3 ដែលមិនគួររួមភេទនៅឆ្នេរ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 221,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ចូល រៀលីធី កម្មវិធី ជាមួយដៃគូ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ចូលរួមកម្មវិធី reality show ជាមួយដៃគូ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 222,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ចូល រៀលីធី កម្មវិធី ដោយធ្វើជាអ្នក នៅលីវ ។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ចូលរួមកម្មវិធី reality show ដោយធ្វើជាអ្នកនៅលីវ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់ដេកជាមួយព្រះបិតា និងព្រះបុត្រា (តែមិនមែនព្រះវិញ្ញាណបរិសុទ្ធ)។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់ដេកជាមួយឪពុក និងកូនប្រុស។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 226,
+      "original": "ឱ្យហេតុផល 3 សម្រាប់និយាយជាមួយ អតីតសង្សារ ម្តងទៀត។",
+      "propuesta": "ឱ្យហេតុផល 3 សម្រាប់និយាយជាមួយអតីតសង្សារម្តងទៀត។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "ឱ្យប្រតិកម្ម 3 បើដៃគូឱ្យ ខ្សែពាក់ដីលដូ មួយ។",
+      "propuesta": "ឱ្យប្រតិកម្ម 3 បើដៃគូឱ្យដីលដូប្រភេទមានខ្សែចងជាប់នឹងខ្លួនមួយ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 228,
+      "original": "ឱ្យហេតុផលពិតៗ 3 សម្រាប់ទៅ កន្លែងហាត់ប្រាណ ។",
+      "propuesta": "ឱ្យហេតុផលពិតៗ 3 សម្រាប់ទៅកន្លែងហាត់ប្រាណ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 230,
+      "original": "រាប់ កម្មវិធី 3 ដែលសំខាន់សម្រាប់អ្នក នៅលីវ ។",
+      "propuesta": "រាប់កម្មវិធី 3 ដែលសំខាន់សម្រាប់អ្នកនៅលីវ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 231,
+      "original": "រាប់ មតិយោបល់ 3 ដែលអ្នកនឹងសរសេរក្រោមវីដេអូ អាសអាភាស ។",
+      "propuesta": "រាប់មតិយោបល់ 3 ដែលអ្នកនឹងសរសេរក្រោមវីដេអូអាសអាភាស។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលពិតជាង រៀលីធី ទូរទស្សន៍ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលពិតជាងដើមទ្រូងដែលអ្នកឃើញក្នុងកម្មវិធី reality show។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 235,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកញ៉ាំក្រោយ ជប់លៀង ល្អមួយ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកញ៉ាំក្រោយជប់លៀងសប្បាយមួយយប់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 238,
+      "original": "រាប់អ្វី 3 យ៉ាងដែលអ្នកធ្វើពេល មានអារម្មណ៍ចង់រួមភេទ ។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលអ្នកធ្វើពេលមានអារម្មណ៍ចង់រួមភេទ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 246,
+      "original": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេល ការរួមភេទតាមរន្ធគូថ ។",
+      "propuesta": "រាប់រឿង 3 យ៉ាងដែលអាចកើតឡើងពេលរួមភេទតាមរន្ធគូថ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 253,
+      "original": "រាប់អ្វី 3 យ៉ាងដែល រ៉ូបូត អាចធ្វើបានល្អជាងដៃគូរបស់អ្នក។",
+      "propuesta": "រាប់អ្វី 3 យ៉ាងដែលរ៉ូបូតអាចធ្វើបានល្អជាងដៃគូរបស់អ្នក។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 264,
+      "original": "រាប់កន្លែងល្អឥតខ្ចោះ 3 សម្រាប់ ការណាត់ជួប ។",
+      "propuesta": "រាប់កន្លែងល្អឥតខ្ចោះ 3 សម្រាប់ណាត់ជួប។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 270,
+      "original": "រាប់ពេល 3 ដែលអ្នកក្តាប់គូថ។",
+      "propuesta": "រាប់ពេល 3 ដែលអ្នកប្រឹងខ្ជឹបគូថ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 271,
+      "original": "រាប់ឈ្មោះ ទូទៅតាមស្ទីរ៉េអូទីប 3 របស់ ជប់លៀង នារី ឬ ជប់លៀង បុរស ។",
+      "propuesta": "រាប់ឈ្មោះមនុស្ស 3 ដែលអ្នកគិតថាស័ក្តិសមនឹងក្មេងស្ទាវចូលចិត្តដើរលេងយប់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 272,
+      "original": "រាប់របស់ប្រើរាល់ថ្ងៃ 3 យ៉ាងដែលធ្វើឱ្យអ្នក មានអារម្មណ៍ចង់រួមភេទ ។",
+      "propuesta": "រាប់របស់ប្រើរាល់ថ្ងៃ 3 យ៉ាងដែលធ្វើឱ្យអ្នកមានអារម្មណ៍ចង់រួមភេទ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 280,
+      "original": "រាប់ហេតុផល 3 សម្រាប់មិនដាក់រូបដៃគូ និងកូនធ្វើ ផ្ទាំងរូបភាព ទូរស័ព្ទ។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់មិនដាក់រូបដៃគូ និងកូនធ្វើផ្ទាំងរូបភាពទូរស័ព្ទ។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 282,
+      "original": "រាប់ហេតុផល 3 សម្រាប់មាន ការរួមភេទ តុក្កតា បំប៉ោងខ្យល់។",
+      "propuesta": "រាប់ហេតុផល 3 សម្រាប់មានតុក្កតាសិចបំប៉ោងខ្យល់។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 284,
+      "original": "រាប់លក្ខខណ្ឌ 3 សម្រាប់ក្លាយជា អាសអាភាស តារាសម្ដែង ។",
+      "propuesta": "រាប់លក្ខខណ្ឌ 3 សម្រាប់ក្លាយជាតារាសម្ដែងរឿងអាសអាភាស។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 287,
+      "original": "រាប់ ការជាវ ប្រចាំខែ 3 ដែលអ្នកមិនអាចរស់ដោយគ្មានវា។",
+      "propuesta": "រាប់សេវាកម្មជាវប្រចាំខែ 3 ដែលអ្នកមិនអាចរស់ដោយគ្មានបាន។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 288,
+      "original": "រាប់វិធី 3 លាក់ស្រាចូល ជប់លៀង ។",
+      "propuesta": "រាប់វិធី 3 លាក់ស្រាចូលពិធីជប់លៀង។"
+    },
+    {
+      "ruta": "ios/game_data_km.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "រាយរបស់ធំបំផុត 3 ដែលអ្នកធ្លាប់ដាក់ក្នុងមាត់។",
+      "propuesta": "រាយអ្វីធំបំផុត 3 ដែលអ្នកធ្លាប់ញ៉ាំ។"
     }
   ],
   "siguiente": [
     "ios",
     "challenges123",
-    200
+    300
   ]
 }
 <!-- AUDIT-END -->
