@@ -148,7 +148,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          79
+          159
         ]
       ]
     },
@@ -1456,12 +1456,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 78,
       "original": "----과/와 '안녀어어어엉!'을 누가 더 오래 말하나 대결해. 먼저 멈춘 사람이 져",
       "propuesta": "----에게 ‘안녀어어어엉!’을 누가 더 오래 말하나 대결을 신청해. 먼저 멈춘 사람이 져"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 85,
+      "original": "영어 알파벳 A부터 Z까지 각 글자로 시작하는 나라를 하나씩 말해. 몇 개나 할 수 있어?",
+      "propuesta": "한글 자음 ㄱ부터 ㅎ까지 각각으로 시작하는 나라를 하나씩 말해. 몇 개나 할 수 있어?"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 87,
+      "original": "최대한 사실적인 성기를 그려.",
+      "propuesta": "최대한 사실적인 자지를 그려."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 89,
+      "original": "앞으로 2라운드 동안 너와 맞은편 플레이어는 서로의 미션을 대신해.",
+      "propuesta": "앞으로 2라운드 동안 너와 맞은편 플레이어는 두 사람에게 나오는 미션을 모두 해."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 93,
+      "original": "이번 라운드 내내 너와 ----은/는 계속 껴안고 있어",
+      "propuesta": "이번 라운드 내내 ----에게 꼭 붙어서 서로 껴안고 있어"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 117,
+      "original": "노래 하나를 시작해. ----이/가 이어서 불러야 해",
+      "propuesta": "노래 하나를 시작해. ----에게 이어서 부르게 해"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 120,
+      "original": "----가 고른 사람에게 ‘오늘 쓰리섬 할지도’ 보내고 바로 ‘아 잘못 보냈다’라고 보내",
+      "propuesta": "----에게 사람 한 명을 고르게 해. 그 사람에게 ‘오늘 쓰리섬 할 것 같아’라고 보내고 바로 ‘앗, 잘못 보냈다’라고 보내"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 122,
+      "original": "그룹이 고른 비공개 더우인/샤오홍슈 계정을 팔로우해. 게임 끝나기 전에 받아주면 흉내 낼 사람을 골라",
+      "propuesta": "그룹이 고른 비공개 더우인 계정에 팔로우 신청을 해. 게임이 끝나기 전에 받아 주면 흉내 낼 사람을 골라"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 124,
+      "original": "트림하는 것처럼 네 이름을 말해",
+      "propuesta": "트림하면서 네 이름을 말해"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 133,
+      "original": "다음 네 차례 전 아무 때나 ‘GRENADE!’라고 외쳐. 제일 늦게 머리 가리는 사람이 져",
+      "propuesta": "다음 네 차례 전 아무 때나 ‘수류탄!’이라고 외쳐. 제일 늦게 머리를 가리는 사람이 져"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 147,
+      "original": "----과/와 팔씨름해. 이긴 사람이 고른 노래를 진 사람이 흥얼거려",
+      "propuesta": "----에게 팔씨름 대결을 신청해. 이긴 사람이 고른 노래를 진 사람이 흥얼거려"
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 149,
+      "original": "----와 프리스타일 랩 배틀.",
+      "propuesta": "----에게 프리스타일 랩 배틀을 신청해."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "처음 보이는 물건으로 10초 동안 자위하는 척해.",
+      "propuesta": "처음 보이는 물건을 10초 동안 손으로 자위시켜 주는 척해."
+    },
+    {
+      "ruta": "ios/game_data_ko_CN.json",
+      "lista": "retos",
+      "indice": 159,
+      "original": "고양이처럼 행동하고 네가 고른 사람이 쓰다듬게 해.",
+      "propuesta": "고양이처럼 행동하고 네가 고른 주인에게 쓰다듬어 달라고 해."
     }
   ],
   "siguiente": [
     "ios",
     "retos",
-    80
+    160
   ]
 }
 <!-- AUDIT-END -->
