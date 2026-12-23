@@ -102,7 +102,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "verdades": [
         [
           0,
-          119
+          179
         ]
       ]
     },
@@ -4602,12 +4602,362 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 119,
       "original": "Nu kae nàwɔ ne nàtrɔ zu opposite gender le ŋkeke ɖeka?",
       "propuesta": "Nu kae nàwɔ ne nàtrɔ zu nyɔnu ne nènye ŋutsu, alo ŋutsu ne nènye nyɔnu le ŋkeke ɖeka me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Nu kae nàwɔ ne wò nɔvi ƒe partner dze flirting kple wò?",
+      "propuesta": "Nu kae nàwɔ ne wò nɔvi ƒe lɔlɔ̃tɔ dze ŋuwò be yealɔ̃ wò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "Nu kae nàwɔ ne nèle wò dzilawo dometɔ ɖeka cheating le evelia ŋu kpɔ?",
+      "propuesta": "Nu kae nàwɔ ne nèle wò dzilawo dometɔ ɖeka nuteƒemawɔmawɔ dzi ɖe evelia ŋu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "Nu kae nàwɔ ne ame aɖe gblɔ be yeafia wò secret gãtɔ negbe nèxe 10,000 euro?",
+      "propuesta": "Nu kae nàwɔ ne ame aɖe gblɔ be yeafia wò nya ɣaɣla gãtɔ la, negbe nèxe dola 10,000?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "Nu kae nàwɔ ne wogblɔ na wò be nàdzi triplets?",
+      "propuesta": "Nu kae nàwɔ ne wogblɔ na wò be nàdzi vi etɔ̃ ɖekae?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "Nu kae nàwɔ ne nènya be nèdɔ alɔ̃ kple wò second cousin menye nènya o?",
+      "propuesta": "Nu kae nàwɔ ne nènya be nèdɔ alɔ̃ kple ame si kple wò tɔgbuiwo nye nɔviwo esi mènyae o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "Nu kae nàwɔ ne nèxɔ wò dream job le teƒe didi eye ele be nàgblẽ nu sia nu ɖe megbe?",
+      "propuesta": "Nu kae nàwɔ ne wotsɔ dɔ si nèdi tso blema ke la na wò le teƒe didi eye ele be nàgblẽ nu sia nu ɖe megbe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "Nu kae nàwɔ ne ame aɖe gblɔ be yeana wò 5,000 euro be nàwɔ striptease le ame 100 ŋgɔ?",
+      "propuesta": "Nu kae nàwɔ ne ame aɖe gblɔ be yeana wò dola 5,000 be nàɖe wò awuwo le ame 100 ƒe ŋkume esime nèle ɣe ɖum?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "Nu kae nàwɔ ne wò partner bia be nàwɔ eƒe ŋkɔ ƒe tattoo?",
+      "propuesta": "Nu kae nàwɔ ne wò lɔlɔ̃tɔ bia wò be nàŋlɔ eƒe ŋkɔ ɖe ŋutilãwò dzi tegbee?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "Nu kae nàwɔ ne nèyi wò in-laws gbɔ zi gbãtɔ eye nàblock toilet?",
+      "propuesta": "Nu kae nàwɔ ne èyi wò srɔ̃ dzilawo gbɔ zi gbãtɔ eye nètu woƒe afɔkpɔƒe ƒe tsi ƒe mɔ nu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "Player kae nàdi be wòanɔ ɣeɖeɖi vie?",
+      "propuesta": "Fefewɔla kae nàdi be wòanɔ ɣeɖeɖi vie?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "Player kae wòle be woade zoo me?",
+      "propuesta": "Fefewɔla kae wòle be woade lãwo dzraɖoƒe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Ŋutilã ƒe akpa kae nana sexual desire lé wò wu?",
+      "propuesta": "Ŋutilã ƒe akpa kae nana gbɔdɔdɔ ƒe didi nɔa asiwò wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "Nu kae nèbu tso threesome ŋu?",
+      "propuesta": "Nu kae nèbu tso ame etɔ̃ ƒe gbɔdɔdɔ ŋu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "Nu kae ---- atia: sentence sia sentence nawɔ busunya ƒe nuwuwu alo belch nawɔ le sentence sia sentence me?",
+      "propuesta": "Nu kae ---- atia: be yeawɔ nya gblɔgblɔ sia nya gblɔgblɔ ƒe nuwuwu kple busunya alo be yeaɖe ya tso nu me le nya gblɔgblɔ sia nya gblɔgblɔ me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Biabia kae nèvɔ̃ be ava le game sia me?",
+      "propuesta": "Biabia kae nèvɔ̃ be ava le fefe sia me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "Superpower kae nàtia?",
+      "propuesta": "Ŋusẽ wɔnuku kae nàtia be wòanɔ asiwò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "Porn ƒomevi kae nèlɔ̃?",
+      "propuesta": "Gbɔdɔdɔ ƒe sinitata ƒomevi kae nèlɔ̃?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "Playerwo dome la, ame kae nèbu be eƒe tɔ lolo wu, sue wu, eye vɔ̃ wu?",
+      "propuesta": "Fefewɔlaawo dome la, ame kae nèbu be eƒe gbɔdɔdɔnu lolo wu, sue wu, eye medze ŋu o wu?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "Ame kae nye nunyalatɔ, hot tɔ kple nukokoetɔ le group la me?",
+      "propuesta": "Ame kae nye nunyalatɔ, ame dzedzetɔ kple nukokowɔla le ƒuƒoƒo la me?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "Nàgblẽ wò partner le 1,000,000 euro ta?",
+      "propuesta": "Nàgblẽ wò lɔlɔ̃tɔ ɖi le dola 1,000,000 ta?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 145,
+      "original": "Fia player si nèbu be eƒe ŋutilã nyo wu",
+      "propuesta": "Fia fefewɔla si nèbu be eƒe ŋutilã nyo wu."
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Ne nàte ŋu aƒle car ɖe sia ɖe la, esi kae nàtia?",
+      "propuesta": "Ne nàte ŋu aƒle ʋu ɖe sia ɖe la, esi kae nàtia?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "Ne nàte ŋu agblɔ nu ɖe sia ɖe na wò boss consequence manɔmee la, nu kae nàgblɔ?",
+      "propuesta": "Ne nàte ŋu agblɔ nu ɖe sia ɖe na wò dɔmegã eye nu vɔ̃ aɖeke madzɔ le eme o la, nu kae nàgblɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "Ne nàte ŋu atrɔ zu player bubu dometɔ ɖeka le ŋkeke ɖeka me la, ame kae nànye?",
+      "propuesta": "Ne nàte ŋu atrɔ zu fefewɔla bubuawo dometɔ ɖeka le ŋkeke ɖeka me la, ame kae nànye?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "Ne nàte ŋu anɔ lã ɖe sia ɖe ŋutɔ abe pet ene la, esi kae nàtia eye nuka ta?",
+      "propuesta": "Ne nàte ŋu alé lã ɖe sia ɖe abe aƒelã ene la, lã kae nàtia, eye nu ka ta?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "Ne nàte ŋu awɔ sex kple celebrity ɖe sia ɖe la, ame kae?",
+      "propuesta": "Ne nàte ŋu awɔ gbɔdɔdɔ kple ame ŋkɔxɔɖitɔ ɖe sia ɖe la, ame kae?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "Ne nàla ɖe island dzi le ŋkeke 3 me la, player kae nàkplɔ?",
+      "propuesta": "Ne nàla ɖe tɔtitina anyigba dzi le ŋkeke etɔ̃ me la, fefewɔla kae nàkplɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "Ne wò ex wɔ porn la, nàkpɔe?",
+      "propuesta": "Ne wò lɔlɔ̃tɔ tsã wɔ gbɔdɔdɔ ƒe sinitata la, nàkpɔe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "Ne mɔ le asiwò be nàyi date kple player ɖeka la, ame kae?",
+      "propuesta": "Ne mɔ le asiwò be nàyi lɔlɔ̃me ƒe dogogo kple fefewɔla ɖeka la, ame kae?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "Ne ele be nàʋu shop la, nu kae nàdzra?",
+      "propuesta": "Ne ele be nàʋu fe aɖe la, nu kae nàdzra?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "Ne ele be nànɔ sense atɔ̃awo dometɔ ɖeka manɔmee la, esi kae nàtia?",
+      "propuesta": "Ne ele be nànɔ agbe ŋutete atɔ̃ siwo dzi míetoa se nu la wo dometɔ ɖeka manɔmee la, esi kae nàtia?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "Ne ele be nàle player ɖeka ƒe nipple la, ame kae tɔ?",
+      "propuesta": "Ne ele be nàle fefewɔla ɖeka ƒe no ƒe nu la, ame kae tɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "Ne ele be nàdɔ alɔ̃ kple player ɖeka la, ame kae nàtia eye nuka ta?",
+      "propuesta": "Ne ele be nàdɔ alɔ̃ kple fefewɔla ɖeka la, ame kae nàtia, eye nu ka ta?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "Ne nàxɔ euro ɖeka le ame sia ame si kple nèhook up ta la, nu kae nàte ŋu aƒle fifia?",
+      "propuesta": "Ne nàxɔ dola ɖeka ɖe ame sia ame si nètu nu na kpɔ la ta la, nu kae nàte ŋu aƒle fifia?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Nàɖu cockroach le 300 euro ta? Ga sue nenie nàxɔ?",
+      "propuesta": "Nàɖu akpãtɔ le dola 300 ta? Ga nenie nàxɔ hafi nàɖui?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 164,
+      "original": "Èlɔ̃ be woawɔ anal sex na wò?",
+      "propuesta": "Èlɔ̃ be woawɔ gbɔdɔdɔ kple wò le agɔme?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "Ame aɖe tu ɖe ŋuwò alo nètu ɖe ame aɖe ŋu le sex me kpɔ?",
+      "propuesta": "Ame aɖe tu ɖe ŋuwò alo nètu ɖe ame aɖe ŋu le gbɔdɔdɔ me kpɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "Wole wò porn kpɔkpɔ dzi kpɔ?",
+      "propuesta": "Wole wò gbɔdɔdɔ ƒe sinitata kpɔkpɔ dzi kpɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "Ètsɔ nu aɖe de wò butt me kpɔ?",
+      "propuesta": "Ètsɔ nu aɖe de wò agɔme kpɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "Èwɔ masturbation kple wò ex ƒe photo kpɔ?",
+      "propuesta": "Èwɔ ɖokuiwò ƒe gbɔdɔdɔ esi nèle wò lɔlɔ̃tɔ tsã ƒe foto kpɔm kpɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "Aɖe fu na wò ne wò partner nye porn actor?",
+      "propuesta": "Aɖe fu na wò ne wò lɔlɔ̃tɔ nye gbɔdɔdɔ ƒe sinitata me fefewɔla?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "Èklɔa wò asi ɣesiaɣi hafi nàdzo le toilet?",
+      "propuesta": "Èklɔa asiwò ɣesiaɣi hafi nàdo go tso afɔkpɔƒe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "Èɖɔa adudɔ le shower me?",
+      "propuesta": "Èɖɔa adudɔ le tsileƒe?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "Sex le public nana sexual desire lé wò?",
+      "propuesta": "Gbɔdɔdɔ wɔwɔ le amewo ƒe ŋkume nana gbɔdɔdɔ ƒe didi nɔa asiwò?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "Nàwɔ ---- ƒe ŋkume ƒe tattoo le 50,000 euro ta?",
+      "propuesta": "Nàŋlɔ ---- ƒe ŋkume ƒe tata ɖe ŋutilãwò dzi tegbee le dola 50,000 ta?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "Nàwɔ sex kple wò xɔ̃wo dometɔ ɖeka ƒe partner?",
+      "propuesta": "Nàwɔ gbɔdɔdɔ kple wò xɔ̃wo dometɔ ɖeka ƒe lɔlɔ̃tɔ?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "Nàwɔ sex kple ame si nye sex ɖeka kple wò?",
+      "propuesta": "Nàwɔ gbɔdɔdɔ kple ame si nye ŋutsu alo nyɔnu abe wò ke ene?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "Secret aɖe le asiwò si ame aɖeke menya o le?",
+      "propuesta": "Nya ɣaɣla aɖe le asiwò si ame aɖeke menya o?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "Mi katã mieyi party: ame kae adɔ alɔ̃ gbã, ame kae axɔ alcohol poisoning, eye ame kae adɔ alɔ̃ kple host?",
+      "propuesta": "Miyi dzidzɔɖuɣi katã: ame kae adɔ alɔ̃ gbã, ame kae ƒe ŋku agblẽ le ahamumu ta, eye ame kae adɔ alɔ̃ kple ame si dzra ɖo?"
+    },
+    {
+      "ruta": "ios/game_data_ee.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "Èkpɔa porn?",
+      "propuesta": "Èkpɔa gbɔdɔdɔ ƒe sinitatawo?"
     }
   ],
   "siguiente": [
     "ios",
-    "verdades",
-    120
+    "retos",
+    0
   ]
 }
 <!-- AUDIT-END -->
