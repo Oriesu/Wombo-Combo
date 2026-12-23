@@ -182,7 +182,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          599
+          659
         ]
       ]
     },
@@ -5088,12 +5088,187 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 598,
       "original": "Nkyalongelepo nansha dimo: kwikala na regret mwanda wa message uno natindaki dyalelo ke. Leka téléphone ne leka buzoba",
       "propuesta": "Nkyalongelepo nansha dimo: kuyukila bulanda message yanatumine lelo. Leka téléphone yobe ne leka buzoba!"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 602,
+      "original": "Nkyalongelepo nansha dimo: napesana kiss na muntu umo pano",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu umo wa pano."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 603,
+      "original": "Nkyalongelepo nansha dimo: napesana kiss na meilleur ami nami",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na mulunda wami mutambe bonso."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 604,
+      "original": "Nkyalongelepo nansha dimo: namisala besoin na bivwalwa",
+      "propuesta": "Nkyalongelepo nansha dimo: kumikunya mu bivwalwa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 615,
+      "original": "Nkyalongelepo nansha dimo: kumanija pampikwa kulondolola partenaire kumeso",
+      "propuesta": "Nkyalongelepo nansha dimo: kukwata orgasme pampikwa kunena kumeso."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Nkyalongelepo nansha dimo: nayuka ete bantu badi kutala ami kitatyi nadi kulonga kyo ke; paka ne atangami",
+      "propuesta": "Nkyalongelepo nansha dimo: kuyuka ete bantu badi kuntala kitatyi nadi kulala na muntu (paka nayo itangwe)."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 627,
+      "original": "Nkyalongelepo nansha dimo: kukwata érection na kalasa",
+      "propuesta": "Nkyalongelepo nansha dimo: kwimana goro mu kalasa."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 635,
+      "original": "Nkyalongelepo nansha dimo: kulonga 'masturbation ne kulala musunsa umo'",
+      "propuesta": "Nkyalongelepo nansha dimo: kumimasturber ne kulala palapala."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 641,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu uno tudi na différence ya myaka kutabuka 10",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu uno tudi na différence ya myaka kutabuka 10"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 642,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu uno tudi na différence ya myaka kutabuka 5",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu uno tudi na différence ya myaka kutabuka 5"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 643,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu enka mwanda wa kulonga muntu ya misato pasi",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu enka mwanda wa kulonga muntu ya misato pasi"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 644,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu mwanda nadi désespéré",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu mwanda nadi désespéré"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 645,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu mwanda nayokelaki aye mawa",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu mwanda nayokelaki aye mawa"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 646,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu umo pano",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu umo pano"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 647,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu uno asanzaki enka sikoyo",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu uno asanzaki enka sikoyo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 648,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu uno abendaki ami nansha kityetye",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu uno nadi nsakanga ke"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 649,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu uno wadi na partenaire",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu uno wadi na partenaire"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 650,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu ne naivwana regret musunsa umo kunyuma",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu ne naivwana regret musunsa umo kunyuma"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 651,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na bantu ibidi to kutabuka ya genres muswelo mu muswelo na bufuku umo",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na bantu ibidi to kutabuka ya genres muswelo mu muswelo na bufuku umo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 652,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na bantu ibidi to kutabuka na bufuku umo",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na bantu ibidi to kutabuka na bufuku umo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 653,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na bantu ibidi na musunsa umo",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na bantu ibidi na musunsa umo"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 654,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu umo uno mulunda nami ne asanganaki na aye",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu umo uno mulunda nami ne apopelaki"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 655,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na meilleur ami nami",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na meilleur ami nami"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 656,
+      "original": "Nkyalongelepo nansha dimo: kwinangila na muntu uno udi kutanga",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopelana na muntu uno udi kutanga"
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 657,
+      "original": "Nkyalongelepo nansha dimo: kulonga sexe to nasambakena na muntu ya ntanda mukwabo",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopela nansha kulala na muntu wa ntanda mukwabo."
+    },
+    {
+      "ruta": "ios/game_data_lu.json",
+      "lista": "yoNuncaFrases",
+      "indice": 658,
+      "original": "Nkyalongelepo nansha dimo: kulonga sexe to nasambakena na ex ya mulunda",
+      "propuesta": "Nkyalongelepo nansha dimo: kupopela nansha kulala na ex wa mulunda."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    600
+    660
   ]
 }
 <!-- AUDIT-END -->
