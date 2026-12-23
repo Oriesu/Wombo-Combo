@@ -226,6 +226,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           413
         ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
       ]
     }
   },
@@ -16126,11 +16132,438 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 413,
       "original": "I welelena party doo la, i ka kan ka feŋ saba ta minnu too be damine i too foloo la. I be mun ta?",
       "propuesta": "I welelena feeto doo la, i ka kan ka feŋ saba ta minnu too be damine i too la letra foloo la. I be mun ta?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 1,
+      "original": "Jumaa de ka teli ka kidnappera?",
+      "propuesta": "Jumaa de ka teli ka mine ka taa ni a ye fanka la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Jumaa de ka teli ka frime ke social media kan?",
+      "propuesta": "Jumaa de ka teli ka a yere jira ka bon Internet kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 6,
+      "original": "Jumaa de ka teli ka ban saouler kosebe bi su?",
+      "propuesta": "Jumaa de ka teli ka ban caakiriŋ baake bi su?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 9,
+      "original": "Jumaa de ka teli ka taa reality TV émission la?",
+      "propuesta": "Jumaa de ka teli ka taa Big Brother reality TV tuloŋ la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 11,
+      "original": "Jumaa de ka teli ka sigi a baalu fe hali san 40 la?",
+      "propuesta": "Jumaa de ka teli ka sigi a baa ni a faa fe hali san 40 la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 16,
+      "original": "Jumaa de ka teli ka hakili ko a ka joli ka teme a tiñeya kan?",
+      "propuesta": "Jumaa de ka teli ka hakili ko a ñaŋdiyata ka teme a tiñeya kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 17,
+      "original": "Jumaa de ka teli ka negesiran fo min be moo si lafele?",
+      "propuesta": "Jumaa de ka teli ka jelendimaa kuma fo nka moo si ma jele?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 18,
+      "original": "Jumaa de ka teli ka tunun party cema?",
+      "propuesta": "Jumaa de ka teli ka tunun feeto cema suwo?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 19,
+      "original": "Jumaa de ka teli ka fo « bi su n te min » ka ban saouler?",
+      "propuesta": "Jumaa de ka teli ka fo « bi su n te min » ka ban caakiriŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 22,
+      "original": "Jumaa de ka teli ka a partner yoro janya toro kosebe?",
+      "propuesta": "Jumaa de ka teli ka a kanuntee yoro janya toro kosebe?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 25,
+      "original": "Jumaa de ka teli ka sex ke bi su?",
+      "propuesta": "Jumaa de ka teli ka same bi su?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 26,
+      "original": "Jumaa de ka teli ka ñi kosebe sinoo yoro la?",
+      "propuesta": "Jumaa de ka teli ka same ka ñi ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 27,
+      "original": "Jumaa de ka teli ka ke catastrophe ye sinoo yoro la?",
+      "propuesta": "Jumaa de ka teli ka same ka jugu ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 30,
+      "original": "Jumaa de ka teli ka loto gagner ka ticket tunun?",
+      "propuesta": "Jumaa de ka teli ka loteriwo se ka tiketi tunun?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 31,
+      "original": "Jumaa de ka teli ka Hunger Games gagner?",
+      "propuesta": "Jumaa de ka teli ka Hunger Games tuloŋo se?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 34,
+      "original": "Jumaa de ka teli ka to kolonkolon i ko étoile de mer sex tuma?",
+      "propuesta": "Jumaa de ka teli ka laa i ko étoile de mer, a ma maga, same tuma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 35,
+      "original": "Jumaa de ka teli ka mankan caman bo sinoo yoro la?",
+      "propuesta": "Jumaa de ka teli ka mankan caman bo laaraŋo kaŋ?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 39,
+      "original": "Jumaa de ka teli ka vagina caman yalayala a ñenamaya kono?",
+      "propuesta": "Jumaa de ka teli ka butoolu siyaama new a ñenamaya kono?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 40,
+      "original": "Jumaa de ka teli ka pénis caman sucer a ñenamaya kono?",
+      "propuesta": "Jumaa de ka teli ka jakaroolu siyaama boosi a ñenamaya kono?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 42,
+      "original": "Jumaa de ka teli ka sex ke ka ca ka teme bee kan nin dogokun kono?",
+      "propuesta": "Jumaa de ka teli ka same ka ca ka teme bee kan nin dogokun kono?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Jumaa de ka teli ka a ka drague tiñe bee la? Ni a ye plan soto bi su, a be revanche soto",
+      "propuesta": "Jumaa de ka teli ka fili kosebe ni a be kanuntee ñiniroo la? Ni a ye moo soto bi su, a be revanche soto."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Jumaa de ka teli ka bonya belebele soto?",
+      "propuesta": "Jumaa de ka teli ka jakaraa belebele soto ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 47,
+      "original": "Jumaa de ka teli ka trompera?",
+      "propuesta": "Jumaa de ka teli ka janfaa soto a kanuntee la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 48,
+      "original": "Jumaa de ka teli ka i teri partner ta?",
+      "propuesta": "Jumaa de ka teli ka a teri kanuntee ta?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 50,
+      "original": "Jumaa de ka teli ka condom soto a fe?",
+      "propuesta": "Jumaa de ka teli ka kondomoo soto a fe?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 56,
+      "original": "Jumaa de ka teli ka sa virgin ye?",
+      "propuesta": "Jumaa de ka teli ka sa ni a ma deli ka same?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 60,
+      "original": "Jumaa de ka teli ka moo si bila kuma la conversation kono?",
+      "propuesta": "Jumaa de ka teli ka moolu bali kuma la kumakeli cema?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 61,
+      "original": "Jumaa de ka teli ka waati surun kosebe ke sinoo yoro la?",
+      "propuesta": "Jumaa de ka teli ka waati surun kosebe ke same la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 62,
+      "original": "Jumaa de ka teli ka to underwear te a la sisan?",
+      "propuesta": "Jumaa de ka teli ka to fanoo te a la sisan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 63,
+      "original": "Jumaa de ka teli ka feŋ si hakili te party koola?",
+      "propuesta": "Jumaa de ka teli ka feŋ si hakili te feeto koola?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 67,
+      "original": "Jumaa de ka teli ka ke moo labaŋ ye min virginity be bo?",
+      "propuesta": "Jumaa de ka teli ka same foloo ke ka ban koo ka janya ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 68,
+      "original": "Jumaa de ka teli ka a partner tromper?",
+      "propuesta": "Jumaa de ka teli ka a kanuntee janfaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 69,
+      "original": "Jumaa de ka teli ka série, film walima video game personnage too di a den ma?",
+      "propuesta": "Jumaa de ka teli ka série, fiimoo walima videojogo kono moo too di a diŋo ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 71,
+      "original": "Jumaa de ka teli ka calorie caman jeni sex keli la?",
+      "propuesta": "Jumaa de ka teli ka calorie caman jeni sameroo la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 72,
+      "original": "Jumaa de ka teli ka condom kiliŋ baara ke kokura?",
+      "propuesta": "Jumaa de ka teli ka kondomoo kiliŋ baara ke kokura?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 73,
+      "original": "Jumaa de ka teli ka sex ke moo doo fa walima ba fe yan?",
+      "propuesta": "Jumaa de ka teli ka same moo doo fa walima ba fe yan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 77,
+      "original": "Jumaa de ka teli ka feŋ bee bila ka taa diñe-bato ñenamaya la?",
+      "propuesta": "Jumaa de ka teli ka ke monja ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 81,
+      "original": "Jumaa de ka teli ka ke teri ye ni moo min a ma loŋ foloo party kono?",
+      "propuesta": "Jumaa de ka teli ka ke teri ye ni moo min a ma loŋ foloo feeto kono?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 84,
+      "original": "Jumaa de ka teli ka piercing ke a private parts la?",
+      "propuesta": "Jumaa de ka teli ka piercing ke a fari gundo yoro la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 85,
+      "original": "Jumaa de ka teli ka a condomlu bila u date teme?",
+      "propuesta": "Jumaa de ka teli ka a kondomolu bila u waati teme?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 92,
+      "original": "Jumaa de ka teli ka a partner bangetile ñine?",
+      "propuesta": "Jumaa de ka teli ka a kanuntee bangetile ñine?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 96,
+      "original": "Jumaa de ka teli ka fart bo ka o bali fo sa?",
+      "propuesta": "Jumaa de ka teli ka fuusoo bo ka o bali fo sa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Jumaa de ka teli ka kontrol ke bee kan kosebe?",
+      "propuesta": "Jumaa de ka teli ka a kanuntee mara kosebe?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 103,
+      "original": "Jumaa de ka teli ka infidèle ke?",
+      "propuesta": "Jumaa de ka teli ka a kanuntee janfaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 104,
+      "original": "Jumaa de ka teli ka a partner to a be a sara bee?",
+      "propuesta": "Jumaa de ka teli ka a kanuntee to a be a sara bee?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 106,
+      "original": "Jumaa de ka teli ka sumbu doo ka ñi kosebe?",
+      "propuesta": "Jumaa de ka teli ka a kuŋo yelema ka sumbu bali ni moo lafita a sumbu la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 108,
+      "original": "Jumaa de ka teli ka soumis ke sex tuma?",
+      "propuesta": "Jumaa de ka teli ka soumis ke same tuma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Jumaa de ka teli ka sex hakili ta gundo la kosebe?",
+      "propuesta": "Jumaa de ka teli ka aadoo kabakoma soto gundo la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Jumaa de ka teli ka photo bila social media kan ni a ma hakili ke moo toolu be nyagami a kono?",
+      "propuesta": "Jumaa de ka teli ka foto bila Internet kaŋ ni a ma hakili ke moo toolu ñaa be a kono cogo min?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 112,
+      "original": "Jumaa de ka teli ka a baalu ka a dimi barisa a be yan bi su?",
+      "propuesta": "Jumaa de ka teli ka a baa ni a faa toñoli soto barisa a be yan bi su?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Jumaa de ka teli ka i deme ni i be foono toilet kan? Nin ange be se ka a ka minni di moo were ma ni a b'a fe",
+      "propuesta": "Jumaa de ka teli ka i deme ni i be foono kabinee to? O moo be se ka a ka minni di moo were ma ni a b'a fe."
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 116,
+      "original": "Jumaa de ka teli ka club donni dafa a ma?",
+      "propuesta": "Jumaa de ka teli ka disco donni dafa a ma?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 117,
+      "original": "Jumaa de ka teli ka sex ke siñaa caman ka teme bee kan tile kiliŋ kono?",
+      "propuesta": "Jumaa de ka teli ka same siñaa caman ka teme bee kan tile kiliŋ kono?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 119,
+      "original": "Jumaa de ka teli ka joli koo belebele soto?",
+      "propuesta": "Jumaa de ka teli ka ju ñuma soto ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Jumaa de ka teli ka bama minnu ye balimake ni balimamuso ye soto?",
+      "propuesta": "Jumaa de ka teli ka baa ni faa minnu ye balimake ni balimamuso ye soto?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 121,
+      "original": "Jumaa de ka teli ka musique goût jugu soto ka teme bee kan?",
+      "propuesta": "Jumaa de ka teli ka donkili jaw kanu ka teme bee kan?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 123,
+      "original": "Jumaa de ka teli ka sex ke ni moo min a b'a laje nyagami ye?",
+      "propuesta": "Jumaa de ka teli ka same ni moo min a b'a laje nyagami ye?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 124,
+      "original": "Jumaa de ka teli ka sex ke teacher fe walasa note ñuma soto?",
+      "propuesta": "Jumaa de ka teli ka same a karamoo la walasa note ñuma soto?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 127,
+      "original": "Jumaa de ka teli ka a partner bila foloo?",
+      "propuesta": "Jumaa de ka teli ka a kanuntee bila foloo?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 128,
+      "original": "Jumaa de ka teli ka party ban foonoli la?",
+      "propuesta": "Jumaa de ka teli ka feeto ban foonoli la?"
+    },
+    {
+      "ruta": "non_ios/game_data_man_GN_GM.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Jumaa de ka teli ka taa club la ka danse ke siñaa si?",
+      "propuesta": "Jumaa de ka teli ka taa disco la ka doŋ siñaa si?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "quienMasProbableFrases",
+    "preferencias",
     0
   ]
 }
