@@ -146,7 +146,44 @@ No quedan dudas específicas documentadas que requieran una entrada independient
         ]
       ]
     },
-    "non_ios": {}
+    "non_ios": {
+      "rules": [
+        [
+          0,
+          32
+        ]
+      ],
+      "frikiQuestions": [
+        [
+          0,
+          22
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          413
+        ]
+      ],
+      "quienMasProbableFrases": [
+        [
+          0,
+          133
+        ]
+      ],
+      "preferencias": [
+        [
+          0,
+          154
+        ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
+      ]
+    }
   },
   "cambios": [
     {
@@ -2486,11 +2523,879 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "Smoothie",
       "propuesta": "Pirtelö"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "rules",
+      "indice": 1,
+      "original": "Nyt flirttaillaan. Iske silmää valitsemallesi pelaajalle, jonka pitää vastata flirttailevalla repliikillä. Jos hän ei tee niin, hän ottaa 1 hörpyn",
+      "propuesta": "Olet nyt porukan virallinen flirttailija. Iske silmää kenelle tahansa pelaajalle milloin vain haluat. Hänen pitää kehua sinua. Jos hän ei tee niin, hän ottaa 1 hörpyn"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "rules",
+      "indice": 3,
+      "original": "Kaksi kertaa pelin aikana voit laittaa toisen pelaajan juomaan puolestasi. Kerran sinun täytyy juoda jonkun toisen puolesta. Jos peli loppuu ennen kuin olet tehnyt sen, tyhjennät lasisi",
+      "propuesta": "Kaksi kertaa pelin aikana voit laittaa toisen pelaajan juomaan puolestasi. Kerran sinun täytyy juoda jonkun toisen puolesta. Jos peli loppuu etkä ole tehnyt sitä, tyhjennä lasisi yhdellä kertaa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "rules",
+      "indice": 5,
+      "original": "Kahden kierroksen ajan sinun on puhuttava tarkoituksella väärin lausuen yksi kielesi vaikeista äänistä.",
+      "propuesta": "Kahden kierroksen ajan sinun pitää lausua kaikki r-kirjaimet l-äänteinä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "rules",
+      "indice": 19,
+      "original": "Kukaan ei saa koskea puhelimeensa muuten kuin Wombo Combon pelaamista tai haastetta varten. Ensimmäinen joka koskee, ottaa 3 hörppyä",
+      "propuesta": "Kukaan ei saa koskea puhelimeensa muuten kuin Wombo Combon pelaamista tai haasteen tekemistä varten. Ensimmäinen, joka rikkoo sääntöä, ottaa 3 hörppyä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "rules",
+      "indice": 22,
+      "original": "Saat käyttää vain toista puolta kehostasi: peitä toinen silmä äläkä käytä saman puolen kättä tai jalkaa pelin loppuun asti",
+      "propuesta": "Saat käyttää vain toista puolta kehostasi: peitä toinen silmä äläkä käytä tämän puolen kättä tai jalkaa pelin loppuun asti"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "rules",
+      "indice": 30,
+      "original": "Kaikkien pitää toistaa jokaisen lauseen viimeinen sana. Sana. 1 hörppy jokaisesta virheestä. Virheestä. Sääntö loppuu, kun joku tyhjentää kokonaisen lasin. Lasin",
+      "propuesta": "Kaikkien pitää toistaa jokaisen lauseen viimeinen sana. Sana. Jokaisesta virheestä 1 hörppy. Hörppy. Sääntö loppuu, kun joku juo koko lasillisensa yhdellä kertaa. Kertaa."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "frikiQuestions",
+      "indice": 8,
+      "original": "Luetelkaa vuorotellen suomalaisia räppäreitä tai rap-ryhmiä",
+      "propuesta": "Luetelkaa vuorotellen tunnettuja lausahduksia Simpsoneista"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "frikiQuestions",
+      "indice": 20,
+      "original": "Sanokaa vuorotellen eri sanoja ”juomiselle”",
+      "propuesta": "Keksikää vuorotellen synonyymeja juomiselle. Slangisanatkin käyvät."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "Nimeä 3 fyysistä asiaa, joita voit tehdä omassa huoneessasi",
+      "propuesta": "Nimeä 3 liikunnallista asiaa, joita voit tehdä omassa huoneessasi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Nimeä 3 asiaa, jotka ovat feikimpiä kuin Instagramin iPhone-arvonta",
+      "propuesta": "Nimeä 3 asiaa, jotka ovat epäaidompia kuin somessa järjestetty ilmaisen puhelimen arvonta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "Nimeä 3 asiaa, jotka tekisit otettuasi liikaa Viagraa ja deitin peruttua",
+      "propuesta": "Nimeä 3 asiaa, jotka tekisit otettuasi liikaa Viagraa ja treffikumppanisi peruttua treffit"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 46,
+      "original": "Nimeä 3 asiaa, joita voi tapahtua yökerhon darkroomissa",
+      "propuesta": "Nimeä 3 asiaa, joita voi tapahtua yökerhon pimeässä seksihuoneessa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "Nimeä 3 asiaa, jotka voivat mennä pieleen seksifantasioita käsittelevässä livelähetyksessä",
+      "propuesta": "Nimeä 3 asiaa, jotka voivat mennä pieleen seksifantasioita käsittelevässä suorassa lähetyksessä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "Nimeä 3 asiaa, jotka voi sanoa sekä Uberissa että sängyssä",
+      "propuesta": "Nimeä 3 asiaa, jotka voi sanoa sekä taksissa että sängyssä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "Nimeä 3 asiaa, joita ihmiset postaavat someen vain näyttääkseen muille",
+      "propuesta": "Nimeä 3 asiaa, jotka ovat pelkkää leuhkimista"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "Nimeä 3 tekosyytä sille, ettet vastannut viimeisimpään WhatsApp-viestiin",
+      "propuesta": "Nimeä 3 tekosyytä sille, ettet vastannut viimeisimpään viestisovelluksessa saamaasi viestiin"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 92,
+      "original": "Nimeä 3 tapaa tunnistaa taantumuksellinen tyyppi",
+      "propuesta": "Nimeä 3 tapaa tunnistaa äärioikeistolainen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 97,
+      "original": "Nimeä 3 tyypillistä asiaa, joita oluthanaa käyttävä baarimikko voisi sanoa",
+      "propuesta": "Nimeä 3 iskurepliikkiä, joita kova flirttailija voisi käyttää"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 114,
+      "original": "Nimeä 3 hetkeä, jolloin huutaisit ”Torille!”",
+      "propuesta": "Nimeä 3 hetkeä, jolloin huutaisit ”Torille!” tai muun isänmaallisen huudahduksen"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 144,
+      "original": "Nimeä 3 syytä ottaa voita mukaan seuraaville Tinder-treffeille",
+      "propuesta": "Nimeä 3 syytä ottaa voita mukaan seuraaville treffisovelluksen kautta sovituille treffeille"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 146,
+      "original": "Nimeä 3 syytä poistaa kuvat eksäsi kanssa",
+      "propuesta": "Nimeä 3 syytä olla poistamatta yhteisiä kuvianne eksäsi kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 148,
+      "original": "Nimeä 3 syytä piilottaa Instagram-stoorisi joltain ihmiseltä",
+      "propuesta": "Nimeä 3 syytä piilottaa someen julkaisemasi tarinat joltain ihmiseltä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 154,
+      "original": "Nimeä 3 syytä, joiden vuoksi vaihtaisit seksuaalista suuntautumistasi",
+      "propuesta": "Nimeä 3 syytä, joiden vuoksi lähtisit treffeille samaa sukupuolta olevan kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 158,
+      "original": "Nimeä 3 punaista lippua, kun tutustut johonkuhun",
+      "propuesta": "Nimeä 3 varoitusmerkkiä, joihin kiinnität huomiota tutustuessasi johonkuhun"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 194,
+      "original": "Anna 3 syytä kirjoittaa Telegramissa",
+      "propuesta": "Anna 3 syytä käyttää pikaviestisovellusta tavallisten tekstiviestien sijaan"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 199,
+      "original": "Anna 3 syytä olla julkaisematta kuvia kumppanistasi somessa",
+      "propuesta": "Anna 3 syytä olla julkaisematta somessa kuvia, joissa olette yhdessä kumppanisi kanssa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 202,
+      "original": "Anna 3 syytä selitellä erektio-ongelmia",
+      "propuesta": "Anna 3 syytä hyväksyä tai selittää erektio-ongelmat"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 213,
+      "original": "Anna 3 syytä piiloutua junan tai bussin vessaan",
+      "propuesta": "Anna 3 syytä piiloutua junan tai metron vessaan"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 215,
+      "original": "Anna 3 syytä olla nudisti",
+      "propuesta": "Anna 3 syytä kulkea alasti julkisella paikalla"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 225,
+      "original": "Anna 3 syytä panna sekä isää että poikaa, mutta ei Pyhää Henkeä",
+      "propuesta": "Anna 3 syytä panna sekä isää että poikaa (mutta ei Pyhää Henkeä)"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 227,
+      "original": "Nimeä 3 reaktiota siihen, että kumppanisi antaa sinulle strap-onin",
+      "propuesta": "Nimeä 3 reaktiota siihen, että kumppanisi antaa sinulle valjasdildon"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 234,
+      "original": "Nimeä 3 asiaa, jotka ovat aidompia kuin rinnat Temptation Island Suomessa",
+      "propuesta": "Nimeä 3 asiaa, jotka ovat aidompia kuin Temptation Islandin osallistujien tekorinnat"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 254,
+      "original": "Nimeä 3 Erasmus-kohdetta, joissa tiedät saavasi enemmän seksiä",
+      "propuesta": "Nimeä 3 opiskelijavaihtokohdetta, joissa tiedät saavasi enemmän seksiä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 255,
+      "original": "Nimeä 3 päivää vuodessa, jolloin tiedät ettet käy suihkussa",
+      "propuesta": "Nimeä 3 päivää vuodessa, jolloin tiedät, ettet käy suihkussa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 263,
+      "original": "Nimeä 3 paikkaa, joista meidät todennäköisimmin löytäisi sinut neljältä aamuyöllä",
+      "propuesta": "Nimeä 3 paikkaa, joista sinut todennäköisimmin löytäisi neljältä aamuyöllä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 295,
+      "original": "Nimeä 3 suurinta asiaa, jotka sinulla on koskaan ollut suussasi",
+      "propuesta": "Nimeä 3 suurinta asiaa, jotka olet koskaan syönyt"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 319,
+      "original": "Nimeä 3 paikkaa, joissa voit kastella sen",
+      "propuesta": "Nimeä 3 paikkaa, joissa voisit kastella kullisi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 334,
+      "original": "Nimeä 3 hyötyä golden showerista",
+      "propuesta": "Nimeä 3 hyötyä kultaisesta suihkusta eli pisuleikistä"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 354,
+      "original": "Nimeä 3 merkkiä siitä, että olet toksisessa suhteessa",
+      "propuesta": "Nimeä 3 merkkiä siitä, että olet vahingollisessa parisuhteessa"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 374,
+      "original": "Nimeä 3 kehonosaa, joita et ikinä sheivaa",
+      "propuesta": "Nimeä 3 kehonosaa, joista et koskaan aja karvoja"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 378,
+      "original": "Nimeä 3 Nelosen ohjelmaa, jotka eivät ole roska-TV:tä",
+      "propuesta": "Nimeä 3 tosi-tv-ohjelmaa, joita puolustaisit väittämällä, etteivät ne ole roskatelevisiota"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 386,
+      "original": "Nimeä 3 syytä levittää Caesar-kastiketta intiimialueelle",
+      "propuesta": "Nimeä 3 syytä levittää Caesar-kastiketta kullillesi"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 390,
+      "original": "Nimeä 3 reaktiota siihen, että toinen kertoo saaneensa klamydian vasta sen jälkeen kun olette harrastaneet seksiä",
+      "propuesta": "Nimeä 3 reaktiota siihen, että toinen kertoo vasta seksin jälkeen, että hänellä on klamydia"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "challenges123",
+      "indice": 391,
+      "original": "Nimeä 3 Suomen presidenttiä",
+      "propuesta": "Nimeä 3 eri maiden kuningasta tai kuningatarta"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 0,
+      "original": "Kuka on todennäköisimmin vähän tyhmä?",
+      "propuesta": "Kuka on todennäköisimmin vähän pihalla kaikesta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 5,
+      "original": "Kuka leikkii somessa eniten influensseria?",
+      "propuesta": "Kuka leuhkii eniten somessa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 23,
+      "original": "Kuka todennäköisimmin on vielä 70-vuotiaana kuuma?",
+      "propuesta": "Kuka on todennäköisimmin porukan kuumin vielä 70-vuotiaana?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 29,
+      "original": "Kuka todennäköisimmin olisi sopinut paremmin 80-luvulle?",
+      "propuesta": "Kuka olisi todennäköisimmin ollut onnellisempi 1980-luvulla?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 44,
+      "original": "Kuka todennäköisimmin nolaa itsensä yrittäessään iskeä jotakuta? Jos hän saa tänään seuraa, saa revanssin",
+      "propuesta": "Kuka todennäköisimmin nolaa itsensä yrittäessään iskeä jotakuta? Jos hänellä käy tänään flaksi, hän saa uuden tilaisuuden."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 45,
+      "original": "Kenellä todennäköisimmin on suurin?",
+      "propuesta": "Kenellä on todennäköisimmin suurin vehje?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 57,
+      "original": "Kuka tarvitsee eniten vielä yhden drinkin?",
+      "propuesta": "Kuka on todennäköisimmin vielä yhden juoman tarpeessa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 86,
+      "original": "Kuka todennäköisimmin paljastaa salaisuuden?",
+      "propuesta": "Kuka todennäköisimmin lipsauttaa salaisuuden vahingossa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 100,
+      "original": "Kuka rakastaa eniten kontrollissa olemista?",
+      "propuesta": "Kuka todennäköisimmin yrittää määräillä muita?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 107,
+      "original": "Kuka todennäköisimmin on sugar baby?",
+      "propuesta": "Kuka todennäköisimmin ryhtyisi varakkaan kumppanin elätettäväksi vastineeksi seurasta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 109,
+      "original": "Kuka todennäköisimmin on salainen pervo?",
+      "propuesta": "Kuka todennäköisimmin on salaa pakkomielteinen ihan kaikesta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 111,
+      "original": "Kuka todennäköisimmin julkaisee kuvan huomaamatta, että kaikki muut näyttävät siinä aivan hirveiltä?",
+      "propuesta": "Kuka todennäköisimmin julkaisee somessa kuvan piittaamatta siitä, miltä muut siinä näyttävät?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 113,
+      "original": "Kuka todennäköisimmin käyttää kaksi viikkoa yhden viestin vastaamiseen?",
+      "propuesta": "Kuka todennäköisimmin vastaa viestiin vasta kahden viikon päästä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 114,
+      "original": "Kuka todennäköisimmin auttaa sinua, kun roikut vessanpöntön yllä? Tämä enkeli saa antaa oman hörppynsä eteenpäin jollekulle toiselle",
+      "propuesta": "Kuka todennäköisimmin auttaa sinua, kun halaat vessanpönttöä? Tämä enkeli saa halutessaan antaa oman hörppynsä jollekulle toiselle"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 120,
+      "original": "Kenellä todennäköisimmin vanhemmat ovat sisaruksia keskenään?",
+      "propuesta": "Kenen vanhemmat ovat todennäköisimmin sisaruksia keskenään?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 125,
+      "original": "Kuka todennäköisimmin päätyy suunnittelemattomaan raskauteen?",
+      "propuesta": "Kuka todennäköisimmin tulee vahingossa raskaaksi tai saattaa jonkun toisen vahingossa raskaaksi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "quienMasProbableFrases",
+      "indice": 131,
+      "original": "Kuka todennäköisimmin menee yökerhoon tanssimatta?",
+      "propuesta": "Kuka todennäköisimmin menee yökerhoon mutta ei tanssi lainkaan?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 3,
+      "original": "Joisisitko shotin jonkun karvaisesta navasta vai pussailisitko hampaattoman kanssa?",
+      "propuesta": "Joisisitko shotin jonkun karvaisesta navasta vai kielisuutelisitko hampaattoman kanssa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 4,
+      "original": "Vaihtaisitko sukupuolta joka kerta kun aivastat vai menettäisitkö kyvyn erottaa vauvaa cupcakesta?",
+      "propuesta": "Vaihtaisitko sukupuolta joka kerta, kun aivastat, vai menettäisitkö kyvyn erottaa vauvaa muffinssista?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 10,
+      "original": "Saisitko orgasmin aina kun joku kysyy ”Minne sä meet?”, vai oksentaisitko päällesi aina kun Käärijän biisi lähtee soimaan?",
+      "propuesta": "Saisitko orgasmin aina, kun joku kysyy ”Minne sä meet?”, vai oksentaisitko päällesi aina, kun Shakiran biisi soi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 12,
+      "original": "Tykkäisitkö vahingossa eksäsi vanhasta kuvasta vai lähettäisitkö vahingossa alastonkuvan työpaikan WhatsApp-ryhmään?",
+      "propuesta": "Tykkäisitkö vahingossa eksäsi vanhasta kuvasta vai lähettäisitkö vahingossa alastonkuvan työpaikan ryhmäkeskusteluun?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 14,
+      "original": "Sheivaisitko kodittoman hampaillasi vai antaisitko kokaiinia vetäneen gorillan runkata sinua niin kovaa kuin se pystyy?",
+      "propuesta": "Poistaisitko kodittoman ihokarvat hampaillasi vai antaisitko kokaiinia vetäneen gorillan masturboida sinua niin kovaa kuin se pystyy?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 18,
+      "original": "Saisitko tietää, että vanhempasi osallistuvat joka viikonloppu yli kymmenen hengen orgioihin, vai että he harrastavat sadomasokismia?",
+      "propuesta": "Saisitko tietää, että vanhempasi osallistuvat joka viikonloppu yli kymmenen hengen orgioihin, vai että he harrastavat BDSM-seksiä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 19,
+      "original": "Saisitko huippuduunin suhteilla, rikastuisit törkeästi ja kaikki vihaisivat sinua, vai tekisitkö itsesi hengiltä pelastaessasi lapsia Afrikassa lähes ilman palkkaa tai tunnustusta?",
+      "propuesta": "Saisitko hyväpalkkaisen työn pelkästään suhteilla ja kaikki vihaisivat sinua, vai tekisitkö itsesi hengiltä pelastaessasi lapsia lähes ilman palkkaa tai tunnustusta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 22,
+      "original": "Missaisitko ratkaisevan rankkarin MM-finaalissa vai tekisitkö työksesi sitä, että kerrot lapsille ettei joulupukkia ole olemassa?",
+      "propuesta": "Epäonnistuisitko ratkaisevassa rangaistuspotkussa jalkapallon MM-finaalissa vai kertoisitko työksesi lapsille, ettei joulupukkia ole olemassa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 24,
+      "original": "Saisitko 50 000 euroa vai antaisitko parhaalle kaverillesi miljoona euroa?",
+      "propuesta": "Voittaisitko 50 000 euroa vai antaisitko parhaan kaverisi voittaa miljoona euroa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 41,
+      "original": "Kuolisitko neitsyenä vai harrastaisitko ensimmäistä kertaa seksiä kuolemaa edeltävänä päivänä ja tajuaisit missanneesi sen koko elämäsi?",
+      "propuesta": "Kuolisitko neitsyenä vai harrastaisitko seksiä ensimmäistä kertaa kuolemaasi edeltävänä päivänä ja tajuaisit tuhlanneesi koko elämäsi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 44,
+      "original": "Tarvitsisitko elääksesi akun, jossa on neljän tunnin akunkesto, vai rajattoman akun mutta eläisit vain 50-vuotiaaksi?",
+      "propuesta": "Tarvitset elääksesi akun. Ottaisitko akun, joka kestää kerrallaan neljä tuntia, vai loputtoman akunkeston, mutta eläisit vain 50-vuotiaaksi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 56,
+      "original": "Astuisitko neulan päälle crack-kasan päällä vai viettäisitkö viikon hylätyssä rakennuksessa täynnä tuntemattomia?",
+      "propuesta": "Astuisitko crack-kasan päällä olevaan käytettyyn ruiskuun vai viettäisitkö viikon vallatussa, hylätyssä rakennuksessa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 57,
+      "original": "Haluaisitko mieluummin nukkua kahdeksan tuntia kymmenessä minuutissa, mutta herätä huutamaan \"Olen leivänpaahdin!\" taukoamatta seuraavat 30 minuuttia vai sinun ei tarvitse koskaan nukkua, mutta joudut makaamaan paikallaan kuin mallinuken kaksi tuntia joka päivä?",
+      "propuesta": "Nukkuisitko kahdeksan tuntia kymmenessä minuutissa, mutta heräisit huutamaan ”Olen leivänpaahdin!” puoleksi tunniksi, vai etkö tarvitsisi koskaan unta, mutta joutuisit seisomaan joka päivä kaksi tuntia liikkumatta kuin mallinukke?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 58,
+      "original": "Pystytkö muuttumaan näkymättömäksi milloin haluat, mutta vaatteesi ovat silti näkyvissä, tai pystytkö kävelemään seinien läpi, mutta soitatko sen tehdessään?",
+      "propuesta": "Voisitko muuttua näkymättömäksi milloin vain, mutta vaatteesi jäisivät näkyviin, vai kulkisitko seinien läpi niin, että joka kerta laukeaisi hälytys?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 59,
+      "original": "Pystytkö palaamaan ajassa viisi minuuttia taaksepäin kerran päivässä, mutta kanat jahtaavat sinua seuraavat 24 tuntia tai pystytkö pysäyttämään ajan viideksi minuutiksi päivässä, mutta jäät täysin paljaiksi?",
+      "propuesta": "Voisitko kelata aikaa viisi minuuttia taaksepäin kerran päivässä, mutta kana jahtaisi sinua seuraavat 24 tuntia, vai pysäyttäisitkö ajan viideksi minuutiksi päivässä, mutta menettäisit joka kerta kaikki ihokarvasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 60,
+      "original": "Pystyykö lentämään, mutta vain kävelevän ihmisen nopeudella, vai pystytkö teleportaamaan, mutta näyttävät aina kanan pukeutuneena?",
+      "propuesta": "Osaisitko lentää, mutta vain kävelyvauhtia, vai siirtyä silmänräpäyksessä minne tahansa, mutta saapuisit aina kanaksi pukeutuneena?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 61,
+      "original": "Joka kerta kun astut huoneeseen, soi sirkusmusiikki tai että joka kerta kun poistut, kaikki läsnä olevat taputtavat helpotuksesta?",
+      "propuesta": "Soisiko sirkusmusiikki aina astuessasi huoneeseen vai taputtaisivatko kaikki helpotuksesta aina, kun poistut?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 62,
+      "original": "Että joka kerta kun aivastat, housusi putoavat alas tai että joka kerta kun haukot, huudat kuin vuohi?",
+      "propuesta": "Putoaisivatko housusi aina aivastaessasi vai huutaisitko kuin vuohi aina haukotellessasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 63,
+      "original": "Saisitko lähimmältä henkilöltä läimäytyksen aina kun Leijonat tekee maalin, vai eläisitkö maailmassa, jossa Messi syntyi ranskalaiseksi ja Ranska voitti vuoden 2022 MM-kisat?",
+      "propuesta": "Saisitko lähimmältä ihmiseltä läimäytyksen aina, kun kotimaasi jalkapallomaajoukkue tekee maalin, vai eläisitkö maailmassa, jossa Messi syntyi ranskalaiseksi ja Ranska voitti vuoden 2022 MM-kisat?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 64,
+      "original": "Saisiko kumppanisi kopion jokaisesta lähettämästäsi WhatsApp-viestistä vai päättäisikö hamsteri joka aamu, tuleeko päivästä hyvä vai paska?",
+      "propuesta": "Saisiko kumppanisi kopion jokaisesta lähettämästäsi viestisovelluksen viestistä vai päättäisikö hamsteri joka aamu, tuleeko päivästä hyvä vai paska?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 65,
+      "original": "Joutuisitko joka kerta ulos mennessäsi tuntemattomien conga-letkaan vai heräisitkö joka aamu ”YMCA”:han?",
+      "propuesta": "Joutuisitko ulos lähtiessäsi joka kerta tuntemattomien tanssiletkaan vai heräisitkö joka aamu ”YMCA”:han?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 66,
+      "original": "Seuraisitko pomoasi vessaan joka ikinen kerta vai vaihtaisitko pomosi vaipan sumopainin jälkeen?",
+      "propuesta": "Joutuisitko juttelemaan pomosi kanssa aina, kun hän käy vessassa, vai olisiko työsi vaihtaa hänen vaippansa sumopainiottelujen jälkeen?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 68,
+      "original": "Olisiko seuraava presidentti uskonnollinen ääriajattelija vai eikö Suomen jalkapallomaajoukkue enää koskaan pääsisi MM-kisoihin?",
+      "propuesta": "Olisiko maasi seuraava johtaja uskonnollinen ääriajattelija vai eikö maasi jalkapallomaajoukkue enää koskaan pääsisi MM-kisoihin?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 69,
+      "original": "Saisitko kotona viihteeksi vain ostos-TV:tä vai joutuisitko kuuntelemaan heavy metalia täysillä kaikilla julkisilla paikoilla?",
+      "propuesta": "Olisivatko ostos-tv-kanavat maailman ainoa viihde vai joutuisitko kuuntelemaan raskasta metallimusiikkia täysillä joka paikassa, jossa on muita ihmisiä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 72,
+      "original": "Ripustettaisiinko koko rakkauselämäsi näytteille Kiasmaan vai joutuisitko nukkumaan roska-autossa kuukauden?",
+      "propuesta": "Järjestäisikö jokin maasi suuri taidemuseo näyttelyn koko rakkauselämästäsi vai joutuisitko nukkumaan kuukauden roska-autossa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 75,
+      "original": "Hyökkäisikö kimppuusi hai ja saisit puolustautua vain vaahtomuovisella kylpylelulla, vai karhu ja saisit käyttää vain vesi-ilmapalloja?",
+      "propuesta": "Hyökkäisikö kimppuusi hai ja saisit puolustautua vain vaahtomuovisella uimapatukalla, vai hyökkäisikö karhu ja saisit käyttää vain vesipalloja?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 78,
+      "original": "Että kaikki pienet lapset osoittavat sinua ja alkavat itkeä tai että kaikki vanhemmat ihmiset erehtyvät sinuun joku, joka on heille velkaa?",
+      "propuesta": "Osoittaisivatko kaikki pikkulapset sinua ja alkaisivat itkeä, vai luulisivatko kaikki vanhukset sinua ihmiseksi, joka on heille velkaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 80,
+      "original": "Saisivatko kaikki WhatsApp-yhteystietosi ilmoituksen aina kun paskot vai aina kun harrastat seksiä?",
+      "propuesta": "Saisivatko kaikki viestisovelluksesi yhteystiedot ilmoituksen aina, kun paskot, vai aina, kun harrastat seksiä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 93,
+      "original": "Haluaisitko mieluummin, että oma varjosi yrittää tappaa sinut kolme kertaa päivässä, vai kärsitkö itse kivesten vääntymisestä?",
+      "propuesta": "Yrittäisikö oma varjosi tappaa sinut kolme kertaa päivässä, vai kärsisitkö kiveskiertymästä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 104,
+      "original": "Joutuisitko vahingossa julkisesti cancelatuksi vai etkö saisi enää koskaan suuseksiä?",
+      "propuesta": "Joutuisitko erehdyksen vuoksi julkisen boikotin kohteeksi vai etkö saisi enää koskaan suuseksiä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 115,
+      "original": "Olisitko onnellinen koditon demokraattisessa osavaltiossa Yhdysvaltain Keskilännessä vai Hitler kaksi vuotta ennen itsemurhaansa?",
+      "propuesta": "Olisitko onnellinen koditon suurkaupungissa vai Hitler kaksi vuotta ennen itsemurhaansa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 121,
+      "original": "Pystyisitkö pissaamaan vain makuulla vai joutuisitko täyttämään lomakkeita ja viettämään tunnin notaarilla aina ennen seksiä?",
+      "propuesta": "Pystyisitkö pissaamaan vain makuulla vai joutuisitko täyttämään lomakkeen ja viettämään tunnin virastossa aina, kun haluat seksiä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 130,
+      "original": "Joudutko kommunikoimaan yksinomaan keksittyjen sananlaskujen avulla vai saatko kaikki keskustelusi päättyä absurdiin moraaliin?",
+      "propuesta": "Pystyisitkö viestimään vain keksittyjen sananlaskujen avulla vai joutuisitko päättämään jokaisen keskustelun järjettömään opetukseen?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 131,
+      "original": "Taittelisitko joka päivä 10 muotoonommeltua lakanaa vai söisitkö aamupalaksi 10 korvapuustia saamatta juoda mitään?",
+      "propuesta": "Taittelisitko joka päivä kymmenen muotoonommeltua lakanaa vai söisitkö aamupalaksi kymmenen kuivaa näkkileipää saamatta juoda mitään?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 132,
+      "original": "Joudutko nukkumaan tyynyn kanssa, joka on aina lämmin, tai suihkussa suihkupäällä, joka loukkaa sinua saippuatessasi?",
+      "propuesta": "Nukkuisitko tyynyllä, joka on aina kuuma, vai kävisitkö suihkussa, jonka suihkupää haukkuu sinua peseytyessäsi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 135,
+      "original": "Joudutko pukeutumaan dinosaurusasuun jokaisessa työhaastattelussa tai ilmestymään jokaiseen häihin pelleksi pukeutuneena?",
+      "propuesta": "Pukeutuisitko jokaiseen työhaastatteluun dinosaurukseksi vai jokaiseen hääjuhlaan pelleksi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 138,
+      "original": "Kasvaisiko nenästäsi kuuden sentin paksu, tuhoutumaton karva vai saisitko syödä vain Nutella-pizzaa?",
+      "propuesta": "Kasvaisiko nenästäsi paksu, katkeamaton ja kuuden sentin pituinen karva, vai saisitko syödä vain Nutella-pizzaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 144,
+      "original": "Olisiko sinulla lapsen ääni koko elämäsi vai vanhan miehen ääni koko elämäsi?",
+      "propuesta": "Olisiko sinulla vauvan ääni koko elämäsi vai vanhuksen ääni koko elämäsi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "preferencias",
+      "indice": 147,
+      "original": "Kumppanisi ja toinen vanhemmistasi vaihtavat kehoa, ja ainoa tapa vaihtaa takaisin on harrastaa seksiä toisen kanssa: valitsetko kumppanisi vanhempasi kehossa vai vanhempasi kumppanisi kehossa?",
+      "propuesta": "Kumppanisi ja toinen vanhemmistasi vaihtavat kehoja, ja ainoa tapa vaihtaa takaisin on harrastaa seksiä toisen kanssa: valitsetko kumppanisi vanhempasi kehossa vai vanhempasi kumppanisi kehossa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "Ketä stalkkaat yleensä?",
+      "propuesta": "Kenen someprofiileja yleensä vakoilet?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "Oletko koskaan nähnyt eroottista unta? Kerro",
+      "propuesta": "Oletko koskaan nähnyt märkää unta? Kerro siitä."
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "Oletko koskaan säätänyt useamman ihmisen kanssa saman illan aikana?",
+      "propuesta": "Oletko koskaan pussaillut useamman ihmisen kanssa saman illan aikana?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "Millainen luulet ---- olevan sängyssä?",
+      "propuesta": "Millainen ---- on mielestäsi sängyssä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "Kuinka monen ihmisen kanssa olet säätänyt?",
+      "propuesta": "Kuinka monen ihmisen kanssa olet pussaillut?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "Kuinka monta kertaa olet masturboinut eniten päivässä?",
+      "propuesta": "Kuinka monta kertaa olet enimmillään masturboinut yhden päivän aikana?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "Mikä on oudoin pornofilmisi, jonka olet nähnyt?",
+      "propuesta": "Mikä on oudoin pornovideo, jonka olet nähnyt?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 31,
+      "original": "Mikä on tyhmin asia, jonka teit lapsena? Jos se ei ole kovin vaikuttava, ota 1 hörppy!",
+      "propuesta": "Mikä on pahin tuhmuus, jonka teit lapsena? Jos se ei ole kovin paha, ota 1 hörppy!"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "Minkä huonon tavan myöntäisit kaikkein vähiten mielelläsi?",
+      "propuesta": "Mikä on salainen paheesi, josta nautit, vaikka vähän häpeät sitä?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "Kuinka monta drinkkiä tarvitaan, ennen kuin pussailisit ---- kanssa?",
+      "propuesta": "Kuinka monta drinkkiä tarvitsisit, ennen kuin kielisuutelisit ---- kanssa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "Kerro tarina, joka on tapahtunut sinulle... tai ehkä ei. Muiden pitää arvata, onko se totta vai feikki. Jos he arvaavat oikein, juot!",
+      "propuesta": "Kerro tarina, joka on tapahtunut sinulle... tai ehkä ei. Muiden pitää arvata, onko se totta vai tarua. Jos he arvaavat oikein, juot!"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "Kenet pelaajista voisit kuvitella pornofilmiin?",
+      "propuesta": "Ketä pelaajista katsoisit pornovideolla?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "Luettele kaikki päihteet, joita olet kokeillut. Jos et nimeä yhtäkään, juo!",
+      "propuesta": "Luettele kaikki huumeet, joita olet kokeillut. Jos et nimeä yhtäkään, juo!"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "Oletko koskaan deittaillut netissä tapaamaasi ihmistä?",
+      "propuesta": "Oletko koskaan käynyt treffeillä netissä tapaamasi ihmisen kanssa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "Oletko koskaan nähnyt eroottista unta jostakusta täällä olevasta?",
+      "propuesta": "Oletko koskaan nähnyt märkää unta jostakusta täällä olevasta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "Oletko koskaan imenyt jonkun varpaita?",
+      "propuesta": "Oletko koskaan imenyt jonkun jalkoja?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "Mitä seksuaalista et usko koskaan tekeväsi?",
+      "propuesta": "Mitä seksuaalista tekoa et usko koskaan kokeilevasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "Mitä tekisit, jos löytäisit vibraattorin äitisi yöpöydältä?",
+      "propuesta": "Mitä tekisit, jos löytäisit vibraattorin äitisi yöpöydän laatikosta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "Mitä tekisit, jos makaisit yöllä sängyssä ja kuulisit jonkun murtautuvan kotiisi?",
+      "propuesta": "Mitä tekisit, jos makaisit yöllä sängyssä ja kuulisit jonkun varastavan tavaroita kodissasi?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "Kenet pelaajista laittaisit mieluiten hetkeksi mutelle?",
+      "propuesta": "Kenen pelaajista haluaisit olevan hetken hiljaa?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "Kumman luulet ---- valitsevan: lopettaa jokainen lause haukkumasanaan vai röyhtäistä jokaisen lauseen jälkeen? Jos arvaat väärin, juo",
+      "propuesta": "Kumman luulet ---- valitsevan: lopettaa jokaisen lauseensa haukkumasanaan vai röyhtäistä jokaisen lauseensa aikana? Jos arvaat väärin, juo"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "Kenellä pelaajista luulet olevan suurin, pienin ja rumin?",
+      "propuesta": "Kenellä pelaajista luulet olevan suurin, pienin ja rumin vehje?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "Jättäisitkö kumppanisi miljoonasta dollarista?",
+      "propuesta": "Jättäisitkö kumppanisi miljoonasta eurosta?"
+    },
+    {
+      "ruta": "non_ios/game_data_fi.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "Jos saisit 1 € jokaisesta ihmisestä, jonka kanssa olet säätänyt, mihin sinulla olisi juuri nyt varaa?",
+      "propuesta": "Jos saisit euron jokaisesta ihmisestä, jonka kanssa olet pussaillut, mihin sinulla olisi juuri nyt varaa?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "rules",
+    "retos",
     0
   ]
 }
