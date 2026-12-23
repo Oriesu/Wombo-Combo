@@ -89,14 +89,266 @@ No quedan dudas específicas documentadas que requieran una entrada independient
     "non_ios/game_data_hi.json": "eb84e169942b968f3245f028453ff9cf2150ac68"
   },
   "revisado": {
-    "ios": {},
+    "ios": {
+      "frikiQuestions": [
+        [
+          0,
+          21
+        ]
+      ],
+      "challenges123": [
+        [
+          0,
+          69
+        ]
+      ]
+    },
     "non_ios": {}
   },
-  "cambios": [],
+  "cambios": [
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 2,
+      "original": "बारी-बारी भारतीय खाने के नाम बोलो",
+      "propuesta": "बारी-बारी अलग-अलग देशों के मशहूर पकवानों के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 5,
+      "original": "बारी-बारी मशहूर ऐडवर्टाइजिंग स्लोगन्स बोलो",
+      "propuesta": "बारी-बारी मशहूर विज्ञापनों के नारे बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 7,
+      "original": "बारी-बारी बाहर जाने का प्लान कैंसल करने के बहाने बताओ",
+      "propuesta": "बारी-बारी रात को बाहर जाने का कार्यक्रम रद्द करने के बहाने बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 9,
+      "original": "बारी-बारी भारतीय फुटबॉल खिलाड़ियों के नाम बोलो।",
+      "propuesta": "बारी-बारी दुनिया के मशहूर फुटबॉल खिलाड़ियों के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 10,
+      "original": "बारी-बारी म्यूज़िकल इंस्ट्रूमेंट्स के नाम बोलो",
+      "propuesta": "बारी-बारी संगीत वाद्ययंत्रों के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 12,
+      "original": "बारी-बारी शराब के ब्रांड्स के नाम बोलो",
+      "propuesta": "बारी-बारी शराब के ब्रांड के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 16,
+      "original": "बारी-बारी «The Simpsons» के किरदार के नाम बोलो",
+      "propuesta": "बारी-बारी «द सिम्पसन्स» के किरदारों के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 17,
+      "original": "बारी-बारी एशिया के ट्रेडिशनल डिशेज़ के नाम बोलो",
+      "propuesta": "बारी-बारी एशिया के पारंपरिक पकवानों के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 18,
+      "original": "बारी-बारी कामसूत्र की पोज़िशन्स के नाम बोलो",
+      "propuesta": "बारी-बारी कामसूत्र की मुद्राओं के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 19,
+      "original": "बारी-बारी «पीना» कहने के अलग-अलग तरीके या स्लैंग बोलो",
+      "propuesta": "बारी-बारी «पीना» कहने के अलग-अलग बोलचाल के तरीके बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "frikiQuestions",
+      "indice": 21,
+      "original": "बारी-बारी फिल्मों के विलन्स के नाम बोलो",
+      "propuesta": "बारी-बारी फिल्मों के खलनायकों के नाम बोलो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 1,
+      "original": "ऐसी 3 चीज़ें बताओ जिनके लिए हाथों की ज़रूरत नहीं पड़ती",
+      "propuesta": "3 ऐसे काम बताओ जिनके लिए हाथों की ज़रूरत नहीं पड़ती"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 2,
+      "original": "3 फिजिकल एक्टिविटीज़ बताओ जो अपने कमरे में कर सकते हो",
+      "propuesta": "3 शारीरिक गतिविधियाँ बताओ जो अपने कमरे में कर सकते हो"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 5,
+      "original": "Viagra के 3 ऑल्टरनेटिव्स बताओ",
+      "propuesta": "वियाग्रा के 3 विकल्प बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 8,
+      "original": "3 घटिया गाने बताओ जिनके लिरिक्स सबको आते हैं",
+      "propuesta": "3 घटिया गाने बताओ जिनके बोल सबको आते हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 13,
+      "original": "3 बहुत बड़ी चीज़ें बताओ जो तुम्हारे मुंह में जा चुकी हैं",
+      "propuesta": "3 बहुत बड़ी चीज़ें बताओ जो तुम्हारे छोटे से मुँह में जा चुकी हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 16,
+      "original": "3 शर्मनाक चीज़ें बताओ जो पब्लिक में तुम्हारे साथ हो सकती हैं",
+      "propuesta": "3 शर्मनाक चीज़ें बताओ जो सबके सामने तुम्हारे साथ हो सकती हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 17,
+      "original": "Instagram पर मोबाइल के फर्जी इनामी ड्रॉ से भी ज़्यादा नकली 3 चीज़ें बताओ",
+      "propuesta": "इंस्टाग्राम पर मुफ्त मोबाइल की फर्जी प्रतियोगिता से भी ज़्यादा नकली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 22,
+      "original": "3 चीज़ें बताओ जिनके लिए तुम्हें रिस्क लेना चाहिए था",
+      "propuesta": "3 चीज़ें बताओ जिनके लिए तुम्हें जोखिम उठाना चाहिए था"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 25,
+      "original": "3 बातें बताओ जो नीचे जाते समय मछली जैसी बदबू आए तो कहोगे",
+      "propuesta": "ओरल सेक्स करते वक्त मछली जैसी बदबू आए तो कहने वाली 3 बातें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 28,
+      "original": "अगर पार्टनर गलत होल में चला जाए तो तुम क्या 3 बातें कहोगे",
+      "propuesta": "अगर पार्टनर गलत छेद में चला जाए तो तुम क्या 3 बातें कहोगे"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 32,
+      "original": "अगर बहुत ज्यादा Viagra ले ली और डेट कैंसल हो गई तो करने वाली 3 चीज़ें बताओ",
+      "propuesta": "अगर बहुत ज़्यादा वियाग्रा ले ली और डेट रद्द हो गई तो करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 37,
+      "original": "अगर बिल्ली तुम्हें मास्टर्बेट करते पकड़ ले तो उसे कहने वाली 3 बातें बताओ",
+      "propuesta": "अगर बिल्ली तुम्हें हस्तमैथुन करते पकड़ ले तो उसे कहने वाली 3 बातें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 38,
+      "original": "जिससे बस कैज़ुअल सीन चल रहा हो, उसे देने वाले 3 गिफ्ट्स बताओ",
+      "propuesta": "जिससे तुम्हारी मुलाकातें चल रही हों, उसे देने वाले 3 तोहफ़े बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 50,
+      "original": "फेशियल के दौरान गलत हो सकने वाली 3 चीज़ें बताओ",
+      "propuesta": "चेहरे पर वीर्यपात के दौरान गलत हो सकने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 51,
+      "original": "सेक्सुअल फैंटेसीज़ पर लाइव स्ट्रीम करते समय गलत हो सकने वाली 3 चीज़ें बताओ",
+      "propuesta": "यौन कल्पनाओं पर लाइव प्रसारण करते समय गलत हो सकने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 53,
+      "original": "माइक्रोपेनिस की भरपाई करने वाली 3 चीज़ें बताओ",
+      "propuesta": "बेहद छोटे लिंग की भरपाई करने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 56,
+      "original": "3 बातें बताओ जो Uber में भी और बिस्तर में भी कही जा सकती हैं",
+      "propuesta": "3 बातें बताओ जो ऊबर की गाड़ी में भी और बिस्तर में भी कही जा सकती हैं"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 57,
+      "original": "सोशल मीडिया पर सिर्फ शो-ऑफ वाली 3 चीज़ें बताओ",
+      "propuesta": "सिर्फ दिखावे के लिए की जाने वाली 3 चीज़ें बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 58,
+      "original": "अगर तुम्हारी मां तुम्हारे सबसे अच्छा दोस्त के साथ सो जाए तो महसूस होने वाली 3 फीलिंग्स बताओ",
+      "propuesta": "अगर तुम्हारी माँ तुम्हारे सबसे अच्छे दोस्त के साथ सो जाए तो महसूस होने वाली 3 भावनाएँ बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 60,
+      "original": "3 चीज़ें बताओ जो तुम्हें अपनी सेक्सुअलिटी पर डाउट करा दें",
+      "propuesta": "3 चीज़ें बताओ जिनसे तुम्हें अपने यौन रुझान पर शक हो जाए"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 67,
+      "original": "आखिरी WhatsApp का जवाब न देने के 3 बहाने बताओ",
+      "propuesta": "वॉट्सऐप पर आखिरी संदेश का जवाब न देने के 3 बहाने बताओ"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 68,
+      "original": "3 कन्विन्सिंग रीज़न्स बताओ कि ओरल सेक्स चीटिंग क्यों नहीं माना जाना चाहिए",
+      "propuesta": "3 वाजिब वजहें बताओ कि ओरल सेक्स को बेवफ़ाई क्यों नहीं माना जाना चाहिए"
+    },
+    {
+      "ruta": "ios/game_data_hi.json",
+      "lista": "challenges123",
+      "indice": 69,
+      "original": "अगर मास्टर्बेट करते पकड़े जाओ तो देने वाली 3 सफाइयां बताओ",
+      "propuesta": "अगर हस्तमैथुन करते पकड़े जाओ तो देने वाली 3 सफाइयाँ बताओ"
+    }
+  ],
   "siguiente": [
     "ios",
-    "frikiQuestions",
-    0
+    "challenges123",
+    70
   ]
 }
 <!-- AUDIT-END -->
