@@ -242,7 +242,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          242
+          283
         ]
       ]
     }
@@ -6645,12 +6645,82 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 231,
       "original": "चार गोड़ पर बैठऽ आउर कोनो खिलाड़ी के हाथ से पानी पीऽ, नइ त 5 घूँट",
       "propuesta": "दुनू हाथ आउ गोड़ पर बैठऽ आउ कोनो खिलाड़ी के हाथ से पानी पीऽ, नइ त 5 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 245,
+      "original": "बाकी खिलाड़ी से #### हल्का चपत खइबऽ; हर घूँट पीके एक चपत रद्द कर सकऽ हउ",
+      "propuesta": "बाकी खिलाड़ी से गर्दन के पीछे #### हल्का चपत खइबऽ; हर घूँट पीके एगो चपत रद्द कर सकऽ हउ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 249,
+      "original": "साथ: अगिला दू खिलाड़ी जेतना पीतइ, तू भी ओतना पीऽ",
+      "propuesta": "एकता देखावऽ: अगिला दू खिलाड़ी जेतना पीतइ, तू भी ओतना पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "सॉरी, सॉरी नइ: अपन पूरा पेय एके साँस में खतम करऽ",
+      "propuesta": "सॉरी, बाकिर कवनो अफसोस नइ: अपन पूरा गिलास एके साँस में खतम करऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "Instagram Reels पर «Macarena» गाते वीडियो पोस्ट करऽ। अगिला दौर तक मत हटावऽ",
+      "propuesta": "इंस्टाग्राम रील्स पर «मकारेना» गाते वीडियो पोस्ट करऽ। अगिला दौर तक मत हटावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 259,
+      "original": "कुर्सी पर चढ़ऽ, छाती पीटऽ आउर Tarzan जइसन चिल्लावऽ",
+      "propuesta": "कुर्सी पर चढ़ऽ, छाती पीटऽ आउ टारजन जइसन चिल्लावऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "दहिना वाला पड़ोसी के सामने खाली «का» आवाज से कोनो गाना गुनगुनावऽ करऽ। अंदाज कइलक त 3 घूँट बाँटऽ; नइ त तू 3 पीऽ",
+      "propuesta": "दहिना वाला पड़ोसी के सामने खाली «का» आवाज से कोनो गाना गुनगुनावऽ। ऊ अंदाज कइलक त 3 घूँट बाँटऽ; नइ त तू 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 270,
+      "original": "एक दौर में कोनो खिलाड़ी के बिना ओकरा पता चले फोटो खींचऽ। कर लेलऽ त ऊ 2 घूँट; पकड़लक त तू 2",
+      "propuesta": "एक दौर में कोनो खिलाड़ी के बिना ओकरा पता चले फोटो खींचऽ। कर लेलऽ त ऊ 2 घूँट पीतइ; पकड़लक त तू 2 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 271,
+      "original": "सिक्का उछालऽ। सिर त सामने वाला खिलाड़ी के चुम्मा करऽ, नइ त 3 घूँट",
+      "propuesta": "सिक्का उछालऽ। चित आवे त सामने वाला खिलाड़ी के चुम्मा देऽ, नइ त 3 घूँट पीऽ"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 275,
+      "original": "एक घूँट मुँह में रखके गाना गावऽ। केहू नइ पहिचानलक त वापस गिलास में थूकऽ। अगिला बेर याद रही",
+      "propuesta": "एक घूँट मुँह में रखके गाना गावऽ। केहू नइ पहिचानलक त वापस गिलास में थूकऽ। अगिला बेर खातिर"
+    },
+    {
+      "ruta": "non_ios/game_data_mag.json",
+      "lista": "retos",
+      "indice": 278,
+      "original": "फर्श पर लेटऽ; ---- ####0 cm ऊँचाई से तोर मुँह में पेय डाले",
+      "propuesta": "फर्श पर लेटऽ; ---- के ####0 सेंटीमीटर ऊँचाई से तोर मुँह में पेय डाले के हइ"
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    243
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
