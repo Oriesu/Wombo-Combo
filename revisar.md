@@ -186,7 +186,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "yoNuncaFrases": [
         [
           0,
-          519
+          619
         ]
       ]
     },
@@ -2215,12 +2215,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 510,
       "original": "Man nekad nav bijis atskaņošanas saraksta, kura vārdu man būtu neērti rādīt.",
       "propuesta": "Man nekad nav bijusi playliste, kuras nosaukumu man būtu kauns parādīt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 532,
+      "original": "Man nekad nav gadījies kaut ko piebāzt, lai tas izskatītos lielāks.",
+      "propuesta": "Man nekad nav gadījies izmantot polsterējumu, lai kāda ķermeņa daļa izskatītos lielāka."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 537,
+      "original": "Man nekad nav gadījies paņemt prezervatīvu no saviem vecākiem.",
+      "propuesta": "Man nekad nav gadījies izmantot kādu no savu vecāku prezervatīviem."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 538,
+      "original": "Man nekad nav sanācis izmantot seksa rotaļlietu, kas paredzēta klitoram.",
+      "propuesta": "Man nekad nav gadījies izmantot klitora sūkšanas stimulatoru."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 552,
+      "original": "Nekad nav sanācis redzēt vienu no saviem vecākiem apreibumā no zāles.",
+      "propuesta": "Nekad nav sanācis redzēt vienu no saviem vecākiem narkotiku reibumā."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 554,
+      "original": "Es nekad neesmu redzējis kaut ko nosauktu par «paelju» un nodomājis, ka tam vajadzētu būt noziegumam.",
+      "propuesta": "Es nekad neesmu redzējis, kā kaut ko nosauc par «auksto zupu», un nodomājis, ka par to būtu jāsoda."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 562,
+      "original": "Nekad nav sanācis uzvemt vai uzčurājis draugam.",
+      "propuesta": "Man nekad nav gadījies kādam uzvemt vai uzčurāt."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 580,
+      "original": "Man nekad nav sanācis nodarboties ar seksu ar nevainīgu cilvēku.",
+      "propuesta": "Man nekad nav gadījies nodarboties ar seksu ar cilvēku, kuram tā bija pirmā reize."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 592,
+      "original": "Nekad nav sanācis turēt pirdienu, saņemot orālo seksu.",
+      "propuesta": "Man nekad nav gadījies aizturēt pirdienu, saņemot orālo seksu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 598,
+      "original": "Nekad nav sanācis nožēlot ziņu, ko nosūtīju šodien. Noliec telefonu un nedari muļķības.",
+      "propuesta": "Nekad nav sanācis nožēlot ziņu, ko nosūtīju šodien. Noliec telefonu un beidz uzvesties kā idiots."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 608,
+      "original": "Nekad nav sanācis vienā vakarā taisīt orālo seksu vairāk nekā diviem dzimumlocekļiem.",
+      "propuesta": "Man nekad nav gadījies vienā vakarā ņemt mutē vairāk nekā divus krānus."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 609,
+      "original": "Man nekad nav gadījies vienā vakarā laizīt vairāk par vienu maksti.",
+      "propuesta": "Man nekad nav gadījies vienā vakarā laizīt vairāk nekā vienu vāverīti."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 610,
+      "original": "Nekad nav gadījies vienlaikus ņemt mutē vairāk par vienu dzimumlocekli.",
+      "propuesta": "Man nekad nav gadījies vienlaikus ņemt mutē vairāk nekā vienu krānu."
+    },
+    {
+      "ruta": "ios/game_data_lv.json",
+      "lista": "yoNuncaFrases",
+      "indice": 619,
+      "original": "Es nekad neesmu pamanījis/pamanījusi, ka kāds uz mani skatās seksa laikā. Kaķis arī skaitās.",
+      "propuesta": "Man nekad nav gadījies seksa laikā pamanīt, ka kāds uz mani skatās. Kaķis arī skaitās."
     }
   ],
   "siguiente": [
     "ios",
     "yoNuncaFrases",
-    520
+    620
   ]
 }
 <!-- AUDIT-END -->
