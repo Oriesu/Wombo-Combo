@@ -108,6 +108,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           145
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          89
+        ]
       ]
     },
     "non_ios": {}
@@ -3612,12 +3618,495 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 145,
       "original": "𞤕𞤵𞤨 𞤼𞤫𞤢 𞤱𞤵𞤯𞥆𞤢𞤥 𞤴𞤢𞤲𞤭: 𞤳𞤮 𞤸𞤮𞤲𞤯𞤵𞤲 𞤢 𞤩𞤵𞤪-𞤯𞤢 𞤴𞤭𞤯𞤵𞤣𞤫, 𞤯𞤢𞤥 𞤴𞤢𞤲𞤢 𞤣𞤮𞤱 𞤷𞤮𞤥𞤨𞤵𞤼𞤫𞤪 𞤳𞤫𞤧𞤮 𞤥𞤢𞥄 𞤱𞤢𞤤𞥆𞤢 𞤣𞤮𞤱 𞤺𞤫𞤲𞤭𞤼𞤢𞤤𞤧 𞤥𞤢𞥄؟",
       "propuesta": "𞤑𞤵𞤣𞥆𞤵 𞤢𞤼𞤢𞥄𞤴𞤢 𞤱𞤵𞤯𞥆𞤢𞤥 𞤴𞤢𞤲𞤭: 𞤳𞤮 𞤸𞤮𞤲𞤯𞤵𞤲 𞤢 𞤩𞤵𞤪-𞤯𞤢 𞤴𞤭𞤯𞤵𞤣𞤫, 𞤯𞤢𞤥 𞤴𞤢𞤲𞤢 𞤣𞤮𞤱 𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞤪 𞤳𞤫𞤧𞤮 𞤥𞤢𞥄 𞤱𞤢𞤤𞥆𞤢 𞤣𞤮𞤱 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤪𞤶𞤭 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "𞤕𞤸𞤢𞤪𞤢𞤷𞤼𞤫𞤪 𞤷𞤢𞤪𞤼𞤮𞥅𞤲 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤧𞤫𞤿 𞤫 𞤥𞤵𞤥؟",
+      "propuesta": "𞤑𞤮 𞤲𞤫𞤯𞥆𞤮 𞤫 𞤬𞤭𞤤𞤥 𞤲𞤢𞤼𞤢𞥄𞤤𞤭 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "𞤀 𞤱𞤮𞥅𞤣𞤲𞤮𞥅 𞤣𞤵𞥅𞤩𞤭 𞤶𞤫𞤤𞤵 𞤲𞤣𞤫 𞤢 𞤥𞤢𞤶𞥆𞤭𞤲𞤭 𞤾𞤭𞤪𞤺𞤭𞤲𞤭𞤼𞤴, 𞤳𞤢𞤣𞤭 𞤫 𞤥𞤮𞤴؟",
+      "propuesta": "𞤀 𞤱𞤮𞥅𞤣𞤲𞤮𞥅 𞤣𞤵𞥅𞤩𞤭 𞤶𞤫𞤤𞤵 𞤲𞤣𞤫 𞤢 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤤𞤢𞥄𞤱𞤮𞤤 𞤢𞤪𞤢𞤲𞤮𞤤, 𞤳𞤢𞤣𞤭 𞤫 𞤥𞤮𞤴؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "𞤑𞤮 𞤨𞤢𞤪𞤼𞤴 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤾𞤮𞤼𞤫𞥅 𞤲𞤣𞤫𞤪 𞤫𞤤𞤫𞤷𞤼𞤭𞤮𞤲 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤫؟",
+      "propuesta": "𞤑𞤮 𞤬𞤫𞤣𞥆𞤫 𞤨𞤮𞤤𞤭𞤼𞤭𞤳 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤧𞤵𞤩𞤭𞥅 𞤫 𞤷𞤵𞤩𞤫 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "𞤑𞤮 𞤥𞤮𞤴 𞤢𞤯𞤢 𞤧𞤼𞤢𞤤𞤳 𞤫 𞤭𞤲𞤼𞤫𞤪𞤲𞤫𞤼 𞤧𞤢𞤸𞤢𞥄 𞤯𞤵𞥅𞤯𞥆𞤮؟",
+      "propuesta": "𞤑𞤮 𞤥𞤮𞤴 𞤢𞤯𞤢 𞤲𞤣𞤢𞥄𞤪𞤢 𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤫 𞤧𞤵𞥅𞤯𞤫 𞤧𞤢𞤸𞤢𞥄 𞤯𞤵𞥅𞤯𞥆𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤧𞤭𞤳𞥆𞤵𞤣𞤫 𞤧𞤫𞤿𞤵𞤢𞤤𞤭𞤼𞤴 𞤥𞤢𞥄؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤧𞤭𞤳𞥆𞤵𞤣𞤫 𞤩𞤫 𞤢 𞤴𞤭𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤣𞤫 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤲𞤫𞤤𞤣𞤵 𞤬𞤮𞤼𞤮 𞤥𞤢𞥄 𞤲𞤢𞤳𞤫𞤣؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤲𞤫𞤤𞤣𞤵 𞤬𞤮𞤼𞤮 𞤥𞤢𞥄 𞤼𞤢𞤱𞤢 𞤢 𞤩𞤮𞤪𞤲𞤢𞥄𞤳𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤼𞤸𞤪𞤫𞥅𞤧𞤮𞤥𞤫؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤼𞤢𞤼𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤸𞤫𞤩𞤵𞤣𞤫 𞤳𞤮𞤴𞤯𞤮𞤤 𞤧𞤫𞤿𞤵𞤢𞤤𞥆𞤴؟ 𞤊𞤭𞤤𞥆𞤵 𞤯𞤵𞤥",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤸𞤫𞤩𞤵𞤣𞤫 𞤳𞤮𞤴𞤯𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤸𞤢𞥄 𞤲𞤣𞤭𞤴𞤢𞤥 𞤴𞤢𞤤𞤼𞤢 𞤫 𞤥𞤢؟ 𞤊𞤭𞤤𞥆𞤵 𞤯𞤵𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤯𞤵𞥅𞤯𞤩𞤫 𞤲𞤣𞤫𞤪 𞤶𞤫𞤥𞥆𞤢 𞤺𞤮𞥅𞤼𞤮؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤥𞤵𞥅𞤧𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤴𞤭𞤥𞤩𞤫 𞤯𞤵𞥅𞤯𞤩𞤫 𞤲𞤣𞤫𞤪 𞤶𞤫𞤥𞥆𞤢 𞤺𞤮𞥅𞤼𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤼𞤢𞤱𞤢 𞤢 𞤴𞤮𞤩𞤢𞥄𞤴 𞤦𞤭𞤤𞥆؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤴𞤢𞤤𞤼𞤵𞤣𞤫 𞤼𞤢𞤱𞤢 𞤢 𞤴𞤮𞤩𞤢𞥄𞤴 𞤷𞤫𞥅𞤣𞤫 𞤲𞤴𞤢𞥄𞤥𞤣𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "𞤀𞤯𞤢 𞤴𞤭𞤥𞤦𞤢 𞤲𞤣𞤫𞤪 𞥃𞤮𞤱𞤫𞤪؟",
+      "propuesta": "𞤀𞤯𞤢 𞤴𞤭𞤥𞤦𞤢 𞤲𞤣𞤫 𞤢𞤯𞤢 𞤤𞤮𞥅𞤼𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "𞤑𞤮 𞤲𞤭𞤷𞤳𞤲𞤢𞤥𞤫 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤸𞤮𞤳𞥆𞤢𞤼𞤢 𞤺𞤫𞤲𞤭𞤼𞤢𞤤𞤧 𞤥𞤢𞥄؟",
+      "propuesta": "𞤑𞤮 𞤭𞤲𞥆𞤣𞤫 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤸𞤮𞤳𞥆𞤢𞤼𞤢 𞥁𞤢𞤳𞤢𞤪𞤭 𞤱𞤢𞤤𞥆𞤢 𞤬𞤢𞤪𞤶𞤭 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "𞤐𞤮 𞤧𞤫𞤿𞤵𞤢𞤤 𞤫𞤿𞤨𞤫𞤪𞤭𞤫𞤲𞤷𞤫𞤧 𞤥𞤢𞥄 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤫 𞤤𞤢𞥄𞤼𞤭𞤲𞤮𞥅؟",
+      "propuesta": "𞤐𞤮 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤥𞤢𞥄 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤮 𞤤𞤢𞥄𞤼𞤭𞤲𞤮𞥅؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤶𞤫𞤤𞤵؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤶𞤫𞤤𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤸𞤮𞥅𞤳𞤵𞤨 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤶𞤫𞤤𞤵؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤥𞤵𞥅𞤧𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤴𞤭𞤥𞤩𞤫 𞤶𞤫𞤤𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "𞤀 𞤱𞤮𞥅𞤣𞤲𞤮𞥅 𞤣𞤵𞥅𞤩𞤭 𞤶𞤫𞤤𞤵 𞤲𞤣𞤫 𞤢 𞤱𞤢𞤯𞤭 𞤧𞤫𞤿 𞤢𞤪𞤢𞤲𞤮؟",
+      "propuesta": "𞤀 𞤱𞤮𞥅𞤣𞤲𞤮𞥅 𞤣𞤵𞥅𞤩𞤭 𞤶𞤫𞤤𞤵 𞤲𞤣𞤫 𞤢 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤢𞤪𞤢𞤲𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "𞤀𞤪𞤼𞤭𞤧𞤼 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤴𞤭𞤯𞤭 𞤩𞤫𞤲𞥆𞤵𞤣𞤫 𞤶𞤫𞤥𞥆𞤢 𞤳𞤢𞥄𞤴𞤲𞤭𞥅𞤯𞤮 𞤫 𞤥𞤵𞤥؟",
+      "propuesta": "𞤑𞤮 𞤺𞤮𞤤𞥆𞤮𞤱𞤮 𞤺𞤭𞤥𞤫 𞤱𞤢𞤤𞥆𞤢 𞤲𞤢𞤼𞤢𞥄𞤤𞤭 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤴𞤭𞤯𞤭 𞤩𞤫𞤲𞥆𞤵𞤣𞤫 𞤶𞤫𞤥𞥆𞤢 𞤳𞤢𞥄𞤴𞤲𞤭𞥅𞤯𞤮 𞤫 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "𞤀 𞤱𞤮𞥅𞤣𞤲𞤮𞥅 𞤣𞤵𞥅𞤩𞤭 𞤶𞤫𞤤𞤵 𞤲𞤣𞤫 𞤢 𞤳𞤭𞤧𞥆𞤭𞥅 𞤢𞤪𞤢𞤲𞤮؟",
+      "propuesta": "𞤀 𞤱𞤮𞥅𞤣𞤲𞤮𞥅 𞤣𞤵𞥅𞤩𞤭 𞤶𞤫𞤤𞤵 𞤲𞤣𞤫 𞤢 𞤥𞤵𞥅𞤧𞤭 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤺𞤮𞤯𞥆𞤮 𞤤𞤢𞥄𞤱𞤮𞤤 𞤢𞤪𞤢𞤲𞤮𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "𞤊𞤢𞤥𞤮𞤵𞤧 𞤨𞤫𞤪𞤧𞤮𞤲 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤧𞤫𞤿 𞤫 𞤥𞤵𞤥؟",
+      "propuesta": "𞤑𞤮 𞤲𞤫𞤯𞥆𞤮 𞤢𞤲𞥆𞤣𞤢𞥄𞤯𞤮 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤥𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "𞤑𞤮 𞤥𞤮𞤴 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤸𞤫𞤩𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫𞤿𞤨𞤫𞤪𞤭𞤫𞤲𞤷𞤫 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤫 𞤥𞤵𞤥؟ 𞤊𞤭𞤤𞥆𞤵 𞤯𞤵𞤥!",
+      "propuesta": "𞤑𞤮 𞤥𞤮𞤴 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤸𞤫𞤩𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤫 𞤥𞤵𞤥؟ 𞤊𞤭𞤤𞥆𞤵 𞤯𞤵𞤥!"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "𞤊𞤮𞤬 𞤣𞤮𞤺𞤢𞤼𞤢 𞤥𞤢𞤪𞤢𞤼𞤸𞤮𞤲: 𞤸𞤮𞤤 𞤥𞤮 𞤢𞤪𞤢𞤼𞤢 𞤢𞤪𞤢𞤲𞤮, 𞤸𞤮𞤤 𞤥𞤮 𞤦𞤵𞤤𞤧𞤵𞤯𞤫 𞤥𞤵𞤥 𞤥𞤦𞤢𞥄𞤱𞤭 𞤴𞤢𞤤𞤼𞤵𞤣𞤫, 𞤳𞤢𞤣𞤭 𞤸𞤮𞤤 𞤥𞤮 𞤷𞤸𞤫𞤢𞤼𞤢𞤼𞤢؟",
+      "propuesta": "𞤊𞤮𞤬 𞤣𞤮𞤺𞤢𞤼𞤢 𞤣𞤮𞤺𞥆𞤮𞤤 𞤶𞤵𞥅𞤼𞤲𞤺𞤮𞤤: 𞤸𞤮𞤤 𞤥𞤮 𞤢𞤪𞤢𞤼𞤢 𞤢𞤪𞤢𞤲𞤮, 𞤸𞤮𞤤 𞤥𞤮 𞤦𞤵𞤤𞤧𞤵𞤯𞤫 𞤥𞤵𞤥 𞤥𞤦𞤢𞥄𞤱𞤭 𞤴𞤢𞤤𞤼𞤵𞤣𞤫, 𞤳𞤢𞤣𞤭 𞤸𞤮𞤤 𞤥𞤮 𞤱𞤢𞤯𞤢𞤼𞤢 𞤬𞤫𞤲𞤢𞥄𞤲𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "𞤀𞤯𞤢 𞤸𞤮𞥅𞤤𞤢 𞤧𞤨𞤭𞤪𞤭𞤼𞤧؟",
+      "propuesta": "𞤀𞤯𞤢 𞤸𞤮𞥅𞤤𞤢 𞤺𞤭𞤲𞥆𞤢𞤶𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "𞤑𞤮 𞤲𞤮𞤳𞥆𞤵 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤸𞤢𞥄𞤴𞤲𞤵𞤣𞤫 𞤯𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿؟",
+      "propuesta": "𞤑𞤮 𞤲𞤮𞤳𞥆𞤵 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤸𞤢𞥄𞤴𞤲𞤵𞤣𞤫 𞤯𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 27,
+      "original": "𞤑𞤮 𞤪𞤫𞤷𞤮𞤪𞤣 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞥁𞤢𞤳𞤢𞤪𞤭 / 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞤬𞤢𞤪𞤶𞤭 𞤥𞤢𞥄 𞤲𞤣𞤫𞤪 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮 𞤸𞤮𞤥𞤦𞤮؟",
+      "propuesta": "𞤑𞤮 𞤤𞤢𞥄𞤦𞤭 𞤶𞤫𞤤𞤵 𞤩𞤵𞤪𞤯𞤭 𞤯𞤵𞥅𞤯𞤵𞤣𞤫 𞤯𞤭 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞥁𞤢𞤳𞤢𞤪𞤭 / 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞤬𞤢𞤪𞤶𞤭 𞤲𞤣𞤫𞤪 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "𞤑𞤮 𞤨𞤮𞤧𞤭𞤼𞤭𞤮𞤲 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤸𞤢𞥄𞤴𞤲𞤵𞤣𞤫 𞤥𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤫𞤼𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤧𞤫𞤿؟",
+      "propuesta": "𞤑𞤮 𞤤𞤢𞥄𞤱𞤮𞤤 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤸𞤢𞥄𞤴𞤲𞤵𞤣𞤫 𞤥𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤫𞤼𞤢𞥄𞤣𞤫 𞤲𞤣𞤫𞤪 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "𞤑𞤮 𞤥𞤭𞤿𞤫𞤣 𞤣𞤪𞤭𞤲𞤳 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤩𞤵𞤪𞤭 𞤴𞤭𞤯𞤵𞤣𞤫؟",
+      "propuesta": "𞤑𞤮 𞤲𞤶𞤢𞤪𞤢𞤥 𞤣𞤭𞤤𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤥 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤩𞤵𞤪𞤭 𞤴𞤭𞤯𞤵𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "𞤑𞤮 𞤧𞤫𞤿𞤵𞤢𞤤 𞤬𞤢𞤲𞤼𞤢𞤧𞤴 𞤥𞤢𞥄 𞤸𞤮𞤥𞤦𞤮؟",
+      "propuesta": "𞤑𞤮 𞤥𞤭𞥅𞤶𞤮 𞤥𞤢𞥄 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤩𞤵𞤪𞤯𞤮 𞤱𞤫𞤤𞤣𞤫 𞤥𞤢 𞤸𞤮𞤥𞤦𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 35,
+      "original": "𞤑𞤮 𞤸𞤮𞤵𞤪𞤧 𞤶𞤫𞤤𞤵 𞤩𞤵𞤪𞤯𞤫 𞤯𞤵𞥅𞤯𞤵𞤣𞤫 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤶𞤮𞥅𞤯𞤢𞥄𞤣𞤫 𞤼𞤢𞤱𞤢 𞤢 𞤯𞤢𞥄𞤲𞤢𞥄𞤴؟",
+      "propuesta": "𞤑𞤮 𞤱𞤢𞤳𞤼𞤵𞥅𞤶𞤭 𞤶𞤫𞤤𞤵 𞤩𞤵𞤪𞤯𞤭 𞤯𞤵𞥅𞤯𞤵𞤣𞤫 𞤯𞤭 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤶𞤮𞥅𞤯𞤢𞥄𞤣𞤫 𞤼𞤢𞤱𞤢 𞤢 𞤯𞤢𞥄𞤲𞤢𞥄𞤴؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "𞤑𞤮 𞤹𞤵𞤢𞤤𞤭𞤼𞤴 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤸𞤮𞤥𞤦𞤮؟",
+      "propuesta": "𞤑𞤮 𞤧𞤭𞤬𞤢 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤸𞤮𞤥𞤦𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 38,
+      "original": "𞤑𞤮 𞤣𞤫𞤬𞤫𞤷𞤼 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤦𞤮𞤲𞤵𞤣𞤫 𞤸𞤮𞤥𞤦𞤮؟",
+      "propuesta": "𞤑𞤮 𞤧𞤭𞤬𞤢 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤦𞤮𞤲𞤵𞤣𞤫 𞤸𞤮𞤥𞤦𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "𞤑𞤮 𞤪𞤫𞤷𞤮𞤪𞤣 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞥁𞤢𞤳𞤢𞤪𞤭 / 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞤬𞤢𞤪𞤶𞤭 𞤥𞤢𞥄 𞤲𞤣𞤫𞤪 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮 𞤸𞤮𞤥𞤦𞤮؟",
+      "propuesta": "𞤑𞤮 𞤤𞤭𞤥𞤮𞥅𞤪𞤫 𞤤𞤢𞥄𞤦𞤭 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞥁𞤢𞤳𞤢𞤪𞤭 / 𞤬𞤭𞤶𞤭𞤪𞤺𞤮 𞤬𞤢𞤪𞤶𞤭 𞤥𞤢𞥄 𞤩𞤵𞤪𞤲𞤣𞤫 𞤥𞤢𞤱𞤯𞤵𞤣𞤫 𞤲𞤣𞤫𞤪 𞤲𞤴𞤢𞤤𞤢𞤱𞤥𞤢 𞤺𞤮𞥅𞤼𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "𞤑𞤮 𞤾𞤭𞤷𞤫 𞤥𞤢𞥄 𞤧𞤵𞥅𞤯𞤭𞥅𞤯𞤮 𞤸𞤮𞤥𞤦𞤮؟",
+      "propuesta": "𞤑𞤮 𞤸𞤵𞥅𞤲𞤣𞤫 𞤦𞤫𞤤𞤲𞤣𞤫 𞤧𞤵𞥅𞤯𞤭𞥅𞤲𞤣𞤫 𞤲𞤣𞤫 𞤢 𞤧𞤫𞤥𞤼𞤢𞤼𞤢 𞤱𞤭𞤴𞤣𞤫 𞤸𞤮𞤥𞤦𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "𞤑𞤮 𞤲𞤮𞤳𞥆𞤵 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤥𞤫𞤼𞥆𞤭𞤲𞤵𞤣𞤫 𞤯𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿؟",
+      "propuesta": "𞤑𞤮 𞤲𞤮𞤳𞥆𞤵 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤥𞤫𞤼𞥆𞤭𞤲𞤵𞤣𞤫 𞤯𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "𞤑𞤮 𞤸𞤵𞥅𞤲𞤣𞤫 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤲𞤣𞤵 𞤣𞤭𞤪𞤼𞤴 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤫 𞤤𞤫𞥅𞤧𞤮؟",
+      "propuesta": "𞤑𞤮 𞤸𞤵𞥅𞤲𞤣𞤫 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤲𞤣𞤵 𞤧𞤮𞤩𞤣𞤫 𞤲𞤣𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤱𞤢𞤯𞤵𞤣𞤫 𞤫 𞤤𞤫𞥅𞤧𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "𞤑𞤮 𞤣𞤢𞤼𞤫 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮 𞤦𞤮𞤲𞤵𞤣𞤫 𞤸𞤮𞤥𞤦𞤮؟ 𞤐𞤺𞤢𞤥 𞤯𞤵𞤥𞤫؟",
+      "propuesta": "𞤑𞤮 𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤴𞤭𞤯𞤣𞤫 𞤥𞤢𞥄 𞤩𞤵𞤪𞤯𞤮𞤤 𞤦𞤮𞤲𞤵𞤣𞤫 𞤸𞤮𞤥𞤦𞤮؟ 𞤐𞤺𞤢𞤥 𞤯𞤵𞤥𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 47,
+      "original": "𞤑𞤮 𞤰𞤢𞤥𞤪𞤫 𞤥𞤢𞥄 𞤢𞤪𞤢𞤲𞤭𞥅𞤪𞤫 𞤸𞤮𞤥𞤦𞤮 𞤧𞤮 𞤢 𞤬𞤭𞤲𞤭 𞤩𞤢𞥄𞤱𞤮 𞤬𞤪𞤮𞥁𞤫𞤲 𞤣𞤵𞥅𞤩𞤭 𞥑𞥐𞥐؟",
+      "propuesta": "𞤑𞤮 𞤰𞤢𞤥𞤪𞤫 𞤥𞤢𞥄 𞤢𞤪𞤢𞤲𞤭𞥅𞤪𞤫 𞤸𞤮𞤥𞤦𞤮 𞤧𞤮 𞤢 𞤬𞤭𞤲𞤭 𞤩𞤢𞥄𞤱𞤮 𞤩𞤵𞥅𞤩𞤲𞤭𞤪𞤫𞥅𞤣𞤫 𞤣𞤵𞥅𞤩𞤭 𞥑𞥐𞥐؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "𞤑𞤮 𞤢𞤨𞥆𞤧 𞤼𞤢𞤼𞤭 𞤩𞤵𞤪𞤯𞤭 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤥𞤢𞥄؟",
+      "propuesta": "𞤑𞤮 𞤶𞤢𞥄𞤩𞤲𞤭𞤪𞤯𞤫 𞤼𞤢𞤼𞤭 𞤩𞤵𞤪𞤯𞤫 𞤥𞤮𞤰𞥆𞤵𞤣𞤫 𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 50,
+      "original": "𞤑𞤮 𞤲𞤣𞤫 𞤧𞤢𞤳𞥆𞤭𞤼𞤭 𞤢 𞤱𞤢𞤯𞤭 𞤧𞤫𞤿؟",
+      "propuesta": "𞤑𞤮 𞤲𞤣𞤫 𞤧𞤢𞤳𞥆𞤭𞤼𞤭 𞤢 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "𞤑𞤮 𞤴𞤢𞤪𞥆𞤫 𞤶𞤫𞤤𞤵 𞤢 𞤧𞤮𞤳𞤤𞤭 𞤼𞤢𞤱𞤮 𞤢 𞤳𞤭𞤧𞥆𞤭𞥅 ---- 𞤫 𞤯𞤫𞤥𞤲𞤺𞤢𞤤؟",
+      "propuesta": "𞤑𞤮 𞤴𞤢𞤪𞥆𞤫 𞤶𞤫𞤤𞤵 𞤢 𞤧𞤮𞤳𞤤𞤭 𞤼𞤢𞤱𞤮 𞤢 𞤥𞤵𞥅𞤧𞤭 ---- 𞤫 𞤯𞤫𞤥𞤲𞤺𞤢𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 53,
+      "original": "𞤑𞤮 𞤧𞤢𞤸𞤢𞥄 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤶𞤵𞥅𞤼𞤵𞤣𞤫 𞤥𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤶𞤮𞥅𞤯𞤢𞥄𞤣𞤫 𞤼𞤢𞤱𞤢 𞤱𞤢𞤤𞤢𞥄 𞤧𞤫𞤿 𞤷𞤢𞤺𞥆𞤢𞤤 𞤥𞤢𞤶𞥆𞤵𞤣𞤫 𞤾𞤭𞤪𞤺𞤭𞤲𞤭𞤼𞤴؟",
+      "propuesta": "𞤑𞤮 𞤧𞤢𞤸𞤢𞥄 𞤸𞤮𞤥𞤦𞤮 𞤩𞤵𞤪𞤯𞤮 𞤶𞤵𞥅𞤼𞤵𞤣𞤫 𞤥𞤮 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤶𞤮𞥅𞤯𞤢𞥄𞤣𞤫 𞤼𞤢𞤱𞤢 𞤱𞤢𞤤𞤢𞥄 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤷𞤢𞤺𞥆𞤢𞤤 𞤱𞤢𞤯𞤵𞤣𞤫 𞤯𞤵𞤥 𞤤𞤢𞥄𞤱𞤮𞤤 𞤢𞤪𞤢𞤲𞤮𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "𞤑𞤮 𞤧𞤢𞤸𞤢𞥄 𞤸𞤮𞤥𞤦𞤮 𞤺𞤭𞤤𞤢 𞤢 𞤲𞤣𞤢𞥄𞤪𞤢 𞤧𞤮𞤷𞤭𞤢𞤤 𞤥𞤫𞤣𞤭𞤢 𞤫𞤿 𞤥𞤢𞥄؟",
+      "propuesta": "𞤑𞤮 𞤧𞤢𞤸𞤢𞥄 𞤸𞤮𞤥𞤦𞤮 𞤺𞤭𞤤𞤢 𞤢 𞤲𞤣𞤢𞥄𞤪𞤢 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄 𞤩𞤫𞤲𞥆𞤵𞤯𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 56,
+      "original": "𞤊𞤭𞤤𞥆𞤵 𞤸𞤭𞤧𞤼𞤮𞤪𞤴 𞤱𞤢𞥄𞤱𞤲𞤣𞤫 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤺𞤮𞥅𞤲𞤺𞤢 𞤱𞤢𞤤𞥆𞤢 𞤬𞤫𞤲𞤢𞥄𞤲𞤣𞤫. 𞤏𞤮𞤩𞥆𞤫 𞤬𞤮𞤼𞤭 𞤢𞤲𞥆𞤣𞤵𞤣𞤫 𞤳𞤮 𞤺𞤮𞥅𞤲𞤺𞤢.",
+      "propuesta": "𞤊𞤭𞤤𞥆𞤵 𞤬𞤭𞤤𞥆𞤢𞤴𞤫𞥅 𞤱𞤢𞥄𞤱𞤲𞤣𞤫𞥅𞤯𞤮 𞤤𞤢𞥄𞤼𞤵𞤣𞤫 𞤺𞤮𞥅𞤲𞤺𞤢 𞤱𞤢𞤤𞥆𞤢 𞤬𞤫𞤲𞤢𞥄𞤲𞤣𞤫. 𞤏𞤮𞤩𞥆𞤫 𞤬𞤮𞤼𞤭 𞤢𞤲𞥆𞤣𞤵𞤣𞤫 𞤳𞤮 𞤺𞤮𞥅𞤲𞤺𞤢."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "𞤊𞤭𞤤𞥆𞤵 𞤥𞤭𞤲 𞤲𞤮 𞤧𞤫𞤿 𞤥𞤢𞥄 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤮 𞤱𞤢𞤯𞤭",
+      "propuesta": "𞤊𞤭𞤤𞥆𞤵 𞤥𞤭𞤲 𞤲𞤮 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤥𞤢𞥄 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤯𞤮 𞤱𞤢𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "𞤁𞤭𞤺𞤢 𞥑 𞤸𞤢𞥄 𞥑𞥐, 𞤲𞤮𞤼𞤫 𞤶𞤫𞤤𞤵 𞤢 𞤸𞤮𞤳𞥆𞤢𞤼𞤢 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄 𞤫 𞤤𞤫𞥅𞤧𞤮؟",
+      "propuesta": "𞤁𞤭𞤺𞤢 𞥑 𞤸𞤢𞥄 𞥑𞥐, 𞤤𞤭𞤥𞤺𞤢𞤤 𞤶𞤫𞤤𞤵 𞤢 𞤸𞤮𞤳𞥆𞤢𞤼𞤢 𞤸𞤮𞥅𞤪𞤫 𞤥𞤢𞥄 𞤫 𞤤𞤫𞥅𞤧𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "𞤖𞤢𞥄𞤤 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤧𞤫𞤿 𞤫 𞤥𞤵𞤥, 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤳𞤢𞤱𞤼𞤢𞤼𞤢 𞤫 𞤥𞤵𞤥, 𞤳𞤢𞤣𞤭 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤪𞤢𞤼𞤢",
+      "propuesta": "𞤖𞤢𞥄𞤤 𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤥𞤵𞤥, 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤪𞤫𞤧𞤢𞤼𞤢, 𞤳𞤢𞤣𞤭 𞤸𞤮𞤥𞤦𞤮 𞤢 𞤱𞤢𞤪𞤢𞤼𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "𞤚𞤮 𞤢 𞤱𞤢𞤯𞤭 𞤧𞤫𞤿 𞤢𞤪𞤢𞤲𞤮؟",
+      "propuesta": "𞤚𞤮 𞤢 𞤱𞤢𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤤𞤢𞥄𞤱𞤮𞤤 𞤢𞤪𞤢𞤲𞤮𞤤؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "𞤇𞤢𞤥𞤼𞤢𞥄𞤪𞤫 𞤢𞤲𞤢 𞤱𞤢𞤯𞤢 𞤣𞤭𞤬𞥆𞤫𞤪𞤫𞤲𞤷𞤫 𞤲𞤣𞤫𞤪 𞤧𞤫𞤿؟ 𞤐𞤺𞤢𞤥 𞤯𞤵𞤥𞤫؟",
+      "propuesta": "𞤇𞤢𞤥𞤼𞤢𞥄𞤪𞤫 𞤢𞤲𞤢 𞤱𞤢𞤯𞤢 𞤧𞤫𞥅𞤪𞤼𞤵𞤺𞤮𞤤 𞤲𞤣𞤫𞤪 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟ 𞤐𞤺𞤢𞤥 𞤯𞤵𞤥𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "𞤂𞤭𞤥 𞤣𞤪𞤵𞤺𞤧 𞤯𞤭 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤫𞤼𞤢𞥄𞤣𞤫 𞤬𞤮𞤬.",
+      "propuesta": "𞤂𞤭𞤥 𞤳𞤵𞥅𞤶𞤫 𞤲𞤶𞤢𞤥𞤲𞤣𞤭 𞤯𞤫 𞤢 𞤥𞤫𞥅𞤯𞤭 𞤫𞤼𞤢𞥄𞤣𞤫 𞤬𞤮𞤬."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "𞤖𞤭𞤼𞤢𞥄𞤲𞤣𞤫 𞥒𞥐𞥔𞥐: 𞤸𞤮𞤤 𞤥𞤮 𞤪𞤭𞤷𞤸, 𞤸𞤮𞤤 𞤥𞤮 𞤣𞤪𞤭𞤾𞤫 𞤥𞤮𞤼𞤮 𞤺𞤭𞤪𞤣𞤮, 𞤳𞤢𞤣𞤭 𞤸𞤮𞤤 𞤥𞤮 𞤸𞤮𞤯𞤢 𞤤𞤫𞤧 𞤦𞤪𞤭𞤣𞤺𞤫؟",
+      "propuesta": "𞤖𞤭𞤼𞤢𞥄𞤲𞤣𞤫 𞥒𞥐𞥔𞥐: 𞤸𞤮𞤤 𞤥𞤮 𞤢𞤤𞤯𞤭, 𞤸𞤮𞤤 𞤥𞤮 𞤣𞤮𞤺𞤭𞤲𞤢 𞤮𞤼𞤮 𞤲𞤣𞤭𞤱𞤢𞤼𞤢, 𞤳𞤢𞤣𞤭 𞤸𞤮𞤤 𞤥𞤮 𞤸𞤮𞤯𞤢 𞤤𞤫𞤧 𞤷𞤫𞥅𞤪𞤼𞤵 𞤥𞤢𞥄𞤴𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "𞤀 𞤱𞤮𞤲𞤭 𞤫 𞤣𞤢𞤲𞤺𞤫𞤪 𞤳𞤢𞤣𞤭 𞤢 𞤲𞤮𞤣𞥆𞤭 𞤬𞤭𞤶𞤮𞥅𞤩𞤫 𞤯𞤭𞤯𞤮: 𞤸𞤮𞤤 𞤥𞤮 𞤶𞤢𞥄𞤦𞤮𞤼𞤮 𞤤𞤢𞤱, 𞤸𞤮𞤤 𞤥𞤮 𞤶𞤢𞥄𞤦𞤮𞤼𞤮 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤩𞤢𞥄𞤱𞤮؟",
+      "propuesta": "𞤀 𞤱𞤮𞤲𞤭 𞤫 𞤷𞤢𞤯𞤫𞥅𞤤𞤫 𞤳𞤢𞤣𞤭 𞤢 𞤲𞤮𞤣𞥆𞤭 𞤬𞤭𞤶𞤮𞥅𞤩𞤫 𞤯𞤭𞤯𞤮: 𞤸𞤮𞤤 𞤥𞤮 𞤶𞤢𞥄𞤦𞤮𞤼𞤮 𞤤𞤢𞤱, 𞤸𞤮𞤤 𞤥𞤮 𞤶𞤢𞥄𞤦𞤮𞤼𞤮 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤩𞤢𞥄𞤱𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 69,
+      "original": "𞤀 𞤱𞤢𞤯𞤢𞤼𞤢 𞤼𞤸𞤪𞤫𞥅𞤧𞤮𞤥𞤫 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤯𞤭𞤯𞤮 𞤺𞤮𞤲𞤩𞤫 𞤯𞤮𞥅؟",
+      "propuesta": "𞤀 𞤱𞤢𞤯𞤢𞤼𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤯𞤭𞤯𞤮 𞤺𞤮𞤲𞤩𞤫 𞤯𞤮𞥅؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤳𞤭𞤧𞥆 𞤲𞤫𞤯𞥆𞤮 𞤧𞤫𞤿 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤥𞤢𞥄؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤥𞤵𞥅𞤧𞤣𞤫 𞤸𞤵𞤲𞥆𞤣𞤵𞤳𞤮 𞤲𞤫𞤯𞥆𞤮 𞤶𞤭𞤲𞤧𞤭 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤷𞤢𞤷𞥆𞤵𞤣𞤫 𞤫 𞤲𞤮𞤳𞥆𞤵 𞤥𞤮 𞤱𞤮𞤲𞤢𞥄 𞤼𞤮𞤭𞤤𞤫𞤼؟ 𞤚𞤮؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤷𞤢𞤷𞥆𞤵𞤣𞤫 𞤫 𞤲𞤮𞤳𞥆𞤵 𞤥𞤮 𞤱𞤮𞤲𞤢𞥄 𞤧𞤵𞥅𞤣𞤵 𞤷𞤢𞤷𞥆𞤭𞤪𞤣𞤵؟ 𞤚𞤮؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤮𞤪𞤢𞤤-𞤢𞤲𞤢𞤤 𞤧𞤫𞤿 𞤱𞤢𞤤𞥆𞤢 𞤩𞤫 𞤱𞤢𞤯𞤭 𞤫 𞤥𞤢𞥄؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤯𞤫𞤥𞤵𞤣𞤫 𞤬𞤵𞥅𞤣𞤮 𞤲𞤫𞤯𞥆𞤮 𞤱𞤢𞤤𞥆𞤢 𞤩𞤫 𞤯𞤫𞤥𞤭 𞤬𞤵𞥅𞤣𞤮 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤧𞤮𞥅𞤣𞤵𞤣𞤫 𞤧𞤫𞤿 𞤼𞤮𞤴؟ 𞤖𞤮𞤥𞤦𞤵؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤧𞤮𞥅𞤣𞤵𞤣𞤫 𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤢𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟ 𞤖𞤮𞤥𞤦𞤵؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤷𞤸𞤫𞤢𞤼 𞤫 𞤫𞤿𞤢𞤥؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤬𞤫𞤲𞤢𞥄𞤣𞤫 𞤫 𞤰𞤫𞥅𞤱𞤲𞤣𞤮𞤪𞤣𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤲𞤢𞤲𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤴𞤭'𞤵𞤣𞤫 𞤨𞤢𞤪𞤫𞤲𞤼𞤧 𞤥𞤢𞥄 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤧𞤫𞤿؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤲𞤢𞤲𞤵𞤣𞤫 𞤱𞤢𞤤𞥆𞤢 𞤴𞤭'𞤵𞤣𞤫 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤢𞥄 𞤲𞤺𞤮𞤲𞤭 𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤲𞤣𞤫 𞤢 𞤣𞤪𞤵𞤲𞤳 𞤳𞤢𞤣𞤭 𞤢 𞤪𞤫𞤺𞤪𞤫𞤼𞤭𞥅؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤸𞤵𞥅𞤲𞤣𞤫 𞤲𞤣𞤫 𞤢 𞤥𞤢𞤲𞥆𞤺𞤭 𞤢𞤤𞤳𞤮𞥅𞤤 𞤳𞤢𞤣𞤭 𞤢 𞤲𞤭𞤥𞤧𞤭؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤲𞤢𞥄𞤼𞤣𞤫 𞤮𞤪𞤺𞤴؟ 𞤀 𞤱𞤢𞤯𞤢𞤼𞤢 𞤯𞤵𞤥؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤲𞤢𞥄𞤼𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤯𞤵𞥅𞤯𞤩𞤫؟ 𞤀 𞤱𞤢𞤯𞤢𞤼𞤢 𞤯𞤵𞤥؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 80,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤭𞤲𞤬𞤭𞤣𞤫𞤤𞤭𞤼𞤴 𞤫 𞤨𞤢𞤪𞤼𞤲𞤫𞤪؟ 𞤉 𞤥𞤮𞤴؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤶𞤢𞤲𞤬𞤢𞤣𞤫 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄؟ 𞤉 𞤥𞤮𞤴؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤨𞤸𞤮𞤲𞤫 𞤧𞤫𞤿؟ 𞤅𞤮 𞤫𞥅𞤴, 𞤬𞤭𞤤𞥆𞤵.",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲؟ 𞤅𞤮 𞤫𞥅𞤴, 𞤬𞤭𞤤𞥆𞤵."
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤧𞤫𞤿 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤥𞤢𞥄؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤲𞤫𞤯𞥆𞤮 𞤶𞤭𞤲𞤧𞤭 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤺𞤮𞤲𞤩𞤫 𞤯𞤮𞥅؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤴𞤭𞤥𞤩𞤫 𞤺𞤮𞤲𞤩𞤫 𞤯𞤮𞥅؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤤𞤫𞥅𞤧𞤮 𞤨𞤢𞤪𞤫𞤲𞤼𞤧 𞤥𞤢𞥄؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤤𞤫𞥅𞤧𞤮 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤫 𞤤𞤫𞥅𞤧𞤮 𞤭𞤲-𞤤𞤢𞤱𞤧 𞤥𞤢𞥄؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤤𞤫𞥅𞤧𞤮 𞤴𞤵𞤥𞥆𞤢 𞤫 𞤦𞤢𞥄𞤦𞤢 𞤺𞤭𞤯𞤮 𞤥𞤢𞥄؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤤𞤢𞥄𞤦𞤭 𞤩𞤵𞤪𞤯𞤭 𞤯𞤭𞤯𞤭 𞤲𞤣𞤫𞤪 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤲𞤣𞤫؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤤𞤢𞥄𞤦𞤭 𞤩𞤵𞤪𞤯𞤭 𞤯𞤭𞤯𞤭 𞤲𞤣𞤫𞤪 𞤴𞤮𞤲𞤼𞤫𞤪𞤫 𞤧𞤢𞤳𞥆𞤭𞤼𞤭𞥅𞤲𞤣𞤫؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤧𞤫𞤿 𞤲𞤣𞤫𞤪 𞤲𞤮𞤳𞥆𞤵 𞤨𞤵𞤦𞤤𞤭𞤷؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤱𞤢𞤯𞤵𞤣𞤫 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤲𞤣𞤫𞤪 𞤲𞤮𞤳𞥆𞤵 𞤴𞤭𞤥𞤩𞤫 𞤬𞤮𞤬؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤸𞤫𞤩𞤵𞤣𞤫 𞤳𞤮𞤴𞤯𞤮𞤤 𞤧𞤫𞤿𞤵𞤢𞤤𞥆𞤴 𞤫 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤯𞤮𞥅؟",
+      "propuesta": "𞤀 𞤥𞤫𞥅𞤯𞤭𞥅 𞤸𞤫𞤩𞤵𞤣𞤫 𞤳𞤮𞤴𞤯𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤣𞤮𞤱 𞤺𞤮𞥅𞤼𞤮 𞤫 𞤯𞤮𞥅 𞤸𞤢𞥄 𞤲𞤣𞤭𞤴𞤢𞤥 𞤴𞤢𞤤𞤼𞤢 𞤫 𞤥𞤢؟"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "𞤏𞤮𞥅𞤣𞤭 𞤺𞤮𞤯𞥆𞤮 𞤯𞤮𞥅 𞤥𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤧𞤫𞤿 𞤫 𞤥𞤵𞤥؟",
+      "propuesta": "𞤏𞤮𞥅𞤣𞤭 𞤺𞤮𞤯𞥆𞤮 𞤯𞤮𞥅 𞤥𞤮 𞤢 𞤱𞤢𞤯𞤢𞤼𞤢 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤩𞤢𞤤𞥆𞤭 𞤫 𞤥𞤵𞤥؟"
     }
   ],
   "siguiente": [
     "ios",
     "verdades",
-    0
+    90
   ]
 }
 <!-- AUDIT-END -->
