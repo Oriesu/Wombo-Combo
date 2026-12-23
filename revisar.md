@@ -238,7 +238,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          242
+          283
         ]
       ]
     }
@@ -7495,12 +7495,131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 238,
       "original": "ຢູ່ແຕ່ຊຸດຊັ້ນໃນແລ້ວແລ່ນ! ຫຼືດື່ມ 3 ຈິບ.",
       "propuesta": "ຖອດເສື້ອຜ້າໃຫ້ເຫຼືອແຕ່ຊຸດຊັ້ນໃນ ແລ້ວແລ່ນ! ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 243,
+      "original": "ຖອດເສື້ອຜ້າ 1 ຊິ້ນແບບ ເຊັກຊີ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ຖອດເສື້ອຜ້າ 1 ຊິ້ນແບບເຊັກຊີ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 250,
+      "original": "ຊ່ວຍກັນ: ເຮັດ ຄຳທ້າທາຍ ແທນຄົນຂ້າງຊ້າຍແລະຂ້າງຂວາ ຫຼືດື່ມ 4 ຈິບ.",
+      "propuesta": "ມີນ້ຳໃຈແດ່: ເຮັດຄຳທ້າທາຍແທນຄົນຂ້າງຊ້າຍແລະຂ້າງຂວາ ຫຼືດື່ມ 4 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 251,
+      "original": "ເລືອກ Instagram ສະຕໍຣີ ແບບສຸ່ມ ແລ້ວໂພສ ສະຕໍຣີ ຂອງເຈົ້າໃຫ້ຄ້າຍທີ່ສຸດ. ເຂົາຈະຮູ້ບໍ?",
+      "propuesta": "ເລືອກສະຕໍຣີໃນ Instagram ແບບສຸ່ມ ແລ້ວລົງສະຕໍຣີຂອງເຈົ້າຮຽນແບບໃຫ້ຄ້າຍທີ່ສຸດ. ລາວຈະຮູ້ໂຕບໍ?"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 252,
+      "original": "ຖ້າຍອມໃຫ້ຄົນອື່ນໂພສຮູບໃດກໍໄດ້ໃນ ໂຊຊຽວມີເດຍ ຂອງເຈົ້າ ໃຫ້ 10 ຈິບແກ່ຄົນອື່ນ. ຖ້າບໍ່ຍອມ ດື່ມ 2.",
+      "propuesta": "ຖ້າຍອມໃຫ້ຄົນອື່ນໂພສຮູບໃດກໍໄດ້ໃນໂຊຊຽວຂອງເຈົ້າ ເຈົ້າແຈກ 10 ຈິບໄດ້. ຖ້າບໍ່ຍອມ ດື່ມ 2 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 256,
+      "original": "ເຮັດຄືຖື ໄມໂຄຣໂຟນ ແລ້ວລາຍງານທຸກຢ່າງທີ່ເກີດໃນຮອບນີ້.",
+      "propuesta": "ເຮັດທ່າຖືໄມໂຄຣໂຟນ ແລ້ວລາຍງານສົດທຸກຢ່າງທີ່ເກີດໃນຮອບນີ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 257,
+      "original": "ໃນເມື່ອຖອກໃສ່ແກ້ວແລ້ວ ກໍດື່ມໃຫ້ໝົດແກ້ວໃນເທື່ອດຽວ.",
+      "propuesta": "ໂທດເດີ ແຕ່ບໍ່ເສຍໃຈ: ດື່ມໃຫ້ໝົດແກ້ວໃນເທື່ອດຽວ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 258,
+      "original": "ໂພສ TikTok ຮ້ອງ «Macarena». ປະໄວ້ຈົນຮອບຕໍ່ໄປ.",
+      "propuesta": "ລົງຄລິບຮ້ອງເພງ «Macarena» ໃນ TikTok. ປະຄລິບໄວ້ຈົນຮອດຮອບຕໍ່ໄປ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 261,
+      "original": "ກະຊິບຊື່ມື້ທັງ 7 ໃສ່ຫູຄົນຂ້າງຊ້າຍດ້ວຍສຽງ ເຊັກຊີ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ກະຊິບຊື່ມື້ທັງ 7 ໃສ່ຫູຄົນຂ້າງຊ້າຍດ້ວຍສຽງເຊັກຊີ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 262,
+      "original": "ກະຊິບຊື່ເດືອນທັງ 12 ໃສ່ຫູຄົນຂ້າງຂວາດ້ວຍສຽງ ເຊັກຊີ ຫຼືດື່ມ 3 ຈິບ.",
+      "propuesta": "ກະຊິບຊື່ເດືອນທັງ 12 ໃສ່ຫູຄົນຂ້າງຂວາດ້ວຍສຽງເຊັກຊີ ຫຼືດື່ມ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 266,
+      "original": "ຮຳເພງໃດກໍໄດ້ໂດຍໃຊ້ພຽງສຽງ «ka» ໃຫ້ຄົນຂ້າງຂວາທາຍ. ຖ້າທາຍຖືກ ໃຫ້ 3 ຈິບ; ຖ້າບໍ່ ເຈົ້າດື່ມ 3.",
+      "propuesta": "ຮຳເພງໃດກໍໄດ້ໂດຍໃຊ້ພຽງສຽງ «ກາ» ໃຫ້ຄົນຂ້າງຂວາທາຍ. ຖ້າທາຍຖືກ ເຈົ້າແຈກ 3 ຈິບ; ຖ້າບໍ່ ເຈົ້າດື່ມເອງທັງ 3 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 267,
+      "original": "ຈົບທຸກປະໂຫຍກດ້ວຍ «bro» ຕະຫຼອດ 1 ຮອບ. ລືມ ດື່ມ!",
+      "propuesta": "ຈົບທຸກປະໂຫຍກດ້ວຍ «ອ້າຍເອີ້ຍ» ຕະຫຼອດ 1 ຮອບ. ຖ້າລືມ ໃຫ້ດື່ມ!"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 273,
+      "original": "ເອີ້ກ ໃຫ້ດັງ ຫຼືດື່ມ 2 ຈິບ.",
+      "propuesta": "ເອີ້ກໃຫ້ດັງໆ ຫຼືດື່ມ 2 ຈິບ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 276,
+      "original": "ເຈົ້າກັບ ---- ເຮັດ ຊິດອັບ 30 ວິນາທີ. ຜູ້ຊະນະໃຫ້ ຄຳທ້າທາຍ ຄົນແພ້.",
+      "propuesta": "ເຈົ້າກັບ ---- ເຮັດຊິດອັບ 30 ວິນາທີ. ຜູ້ຊະນະເລືອກຄຳທ້າທາຍໃຫ້ຄົນແພ້."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 277,
+      "original": "ເຈົ້າກັບ ---- ເຮັດ ແຟຊັນໂຊ. ຄົນທີ່ເຮັດໄດ້ຫ່ວຍກວ່າ ເຮັດ ຄຳທ້າທາຍ ທີ່ກຸ່ມເລືອກ.",
+      "propuesta": "ເຈົ້າກັບ ---- ຍ່າງໂຊແຟຊັນ. ຄົນທີ່ເຮັດໄດ້ຫ່ວຍກວ່າຕ້ອງເຮັດຄຳທ້າທາຍທີ່ກຸ່ມເລືອກ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 278,
+      "original": "ນອນລົງພື້ນ. ---- ຕ້ອງຖອກເຄື່ອງດື່ມເຂົ້າປາກເຈົ້າຈາກຄວາມສູງ ####0 cm.",
+      "propuesta": "ນອນລົງພື້ນ. ---- ຕ້ອງຖອກເຄື່ອງດື່ມເຂົ້າປາກເຈົ້າຈາກຄວາມສູງ ####0 ຊັງຕີແມັດ."
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 280,
+      "original": "ໄປຫ້ອງນ້ຳ ຖ່າຍຮູບວາບຫວິວ ແລ້ວສົ່ງໃຫ້ ----",
+      "propuesta": "ໄປຫ້ອງນ້ຳ ຖ່າຍຮູບເຊັກຊີຂອງຕົນເອງ ແລ້ວສົ່ງໃຫ້ ----"
+    },
+    {
+      "ruta": "non_ios/game_data_lo.json",
+      "lista": "retos",
+      "indice": 283,
+      "original": "ຊວຍແລ້ວ: ເຮັດ burpee #### ເທື່ອ.",
+      "propuesta": "ຊວຍແລ້ວ: ເຮັດບາພີ #### ເທື່ອ."
     }
   ],
   "siguiente": [
     "non_ios",
-    "retos",
-    243
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
