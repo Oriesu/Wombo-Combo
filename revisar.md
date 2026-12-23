@@ -128,7 +128,7 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "retos": [
         [
           0,
-          125
+          251
         ]
       ]
     },
@@ -1114,12 +1114,103 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 113,
       "original": "2人選んで3人キスをして",
       "propuesta": "2人選んで、自分も含めた3人で同時にキスして"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 132,
+      "original": "瓶か似た物を回し、止まった相手にキスする",
+      "propuesta": "瓶か似た物を回し、先端が向いた相手にキスする"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 145,
+      "original": "トゥワークして！",
+      "propuesta": "お尻を激しく振って踊って！"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 150,
+      "original": "最初に目に入った物を10秒手コキして",
+      "propuesta": "最初に目に入った物を10秒間手コキするふりをして"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 173,
+      "original": "右隣の人が、自分から脱がせる服を1枚選ぶ",
+      "propuesta": "右隣の人に、自分が脱ぐ服を1枚選んでもらう"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 175,
+      "original": "一番ヒゲが濃い人のヒゲを舐める",
+      "propuesta": "一番立派なヒゲの人のヒゲを舐める"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 182,
+      "original": "直近で電話した相手にもう一度電話する",
+      "propuesta": "最後に通話した相手にもう一度電話する"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 183,
+      "original": "知らない番号へ電話して真顔で「もう始末しました。死体どうします？」と言う",
+      "propuesta": "知らない人へ電話して真顔で「彼を殺した。死体はどうする？」と言う"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 190,
+      "original": "服の中に氷を1個入れて、溶けるまでそのまま",
+      "propuesta": "シャツの中に氷を1個入れて、溶けるまでそのまま"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 191,
+      "original": "----と見つめ合い、レゲトンの歌詞にありそうなセリフを交互に言う。先に笑うか詰まった方が負け",
+      "propuesta": "----と見つめ合い、好きなレゲトンの歌詞を交互に言う。先に笑うか詰まった方が負け"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 202,
+      "original": "現実的な願いを1つ言う。ゲーム終了までに、みんなはそれをかなえること",
+      "propuesta": "現実的な願いを1つ言って。ゲーム終了まで、みんなはそれをかなえようと努力すること"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 207,
+      "original": "腕立て5回できる勇者の下に寝転んで",
+      "propuesta": "腕立て5回に挑戦する勇者の下に寝転んで"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 210,
+      "original": "オリジナルのミルクセーキを考えて、ウェイターになりきってみんなに紹介して",
+      "propuesta": "オリジナルのスムージーを考えて、ウェイターになりきってみんなに紹介して"
+    },
+    {
+      "ruta": "ios/game_data_ja.json",
+      "lista": "retos",
+      "indice": 237,
+      "original": "1ラウンド、全部の文末に「チンコ」を付けて",
+      "propuesta": "1ラウンド、全部の文末に「な、相棒」を付けて"
     }
   ],
   "siguiente": [
     "ios",
-    "retos",
-    126
+    "equipos",
+    0
   ]
 }
 <!-- AUDIT-END -->
