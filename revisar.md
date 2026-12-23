@@ -210,6 +210,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           154
         ]
+      ],
+      "verdades": [
+        [
+          0,
+          182
+        ]
       ]
     }
   },
@@ -15137,11 +15143,1131 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 154,
       "original": "उकळत्या च्या/उदकाचो mug पडता: नव्या laptopाचेर पडूंक दिवचो की स्वताच्या genitalsाचेर?",
       "propuesta": "उकळत्या च्याचो कप पडटा: नव्या लॅपटॉपाचेर पडूंक दिवचो की स्वताच्या गुप्तांगांचेर?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 1,
+      "original": "खंयच्या cartoon characterाबरोबर sex करपाक आवडटलें?",
+      "propuesta": "खंयच्या कार्टून पात्राबरोबर सेक्स करपाक आवडटलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 2,
+      "original": "कितल्या वर्सा virginity वगडयली आनी कोणाबरोबर?",
+      "propuesta": "कितल्या वर्सांनी पयलीं फावट सेक्स केलो आनी कोणाबरोबर?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 3,
+      "original": "फाटल्या electionांत खंयच्या partyाक vote दिल्लें?",
+      "propuesta": "फाटल्या वेंचणुकेंत खंयच्या पक्षाक मत दिल्लें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 4,
+      "original": "कोणाची profile सगळ्यांत चड stalk करता?",
+      "propuesta": "कोणाची प्रोफाइल चोरून सगळ्यांत चड पळयता?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 5,
+      "original": "केन्ना स्वताच्या sexuality विशीं doubt आयलो आसा?",
+      "propuesta": "केन्ना स्वताच्या लैंगिकते विशीं दुबाव आयलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 6,
+      "original": "केन्ना तुजे nude photos धाडले आसात?",
+      "propuesta": "केन्ना तुजे नागडे फोटो धाडले आसात?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 8,
+      "original": "केन्ना threesome केलो आसा? ना जाल्यार पिय; कदाचित धाडस येतलें",
+      "propuesta": "केन्ना थ्रीसम केलो आसा? ना जाल्यार पिय; कदाचित धाडस येतलें"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 9,
+      "original": "केन्ना erotic dream पडलां? सांग",
+      "propuesta": "केन्ना लैंगिक सपन पडलां? सांग"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 10,
+      "original": "केन्ना तुका bedाक बांदून दवरलां?",
+      "propuesta": "केन्ना तुका खाटीक बांदून दवरलां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 11,
+      "original": "केन्ना एकाच रातीं जायत्या लोकांबरोबर hookup केलो आसा?",
+      "propuesta": "केन्ना एकाच रातीं जायत्या लोकांक किस केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 12,
+      "original": "केन्ना restaurant/barांतल्यान pay न करता भायर सरलो/सरली आसा?",
+      "propuesta": "केन्ना बिल न फारीक करता उपाहारगृहा वा बारांतल्यान भायर सरलो/सरली आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 13,
+      "original": "showerांत गाता काय?",
+      "propuesta": "न्हातना गाता काय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 14,
+      "original": "तुज्या genitalsाक किदें nickname दितलो?",
+      "propuesta": "तुज्या गुप्तांगांक किदें टोपणनांव दितलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 15,
+      "original": "तुज्या मतान ---- bedांत कसो/कशी आसतलो?",
+      "propuesta": "तुज्या मतान ---- खाटेर कसो/कशी आसतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 16,
+      "original": "तुजो फाटलो sex कसो आशिल्लो?",
+      "propuesta": "तुजो निमाणो सेक्स कसो आशिल्लो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 17,
+      "original": "कितल्या लोकांबरोबर sex केलो आसा?",
+      "propuesta": "कितल्या लोकांबरोबर सेक्स केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 18,
+      "original": "कितल्या लोकांबरोबर hookup केलो आसा?",
+      "propuesta": "कितल्या लोकांक किस केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 19,
+      "original": "पयलीं फावट sex करतना तुजें वय कितलें आशिल्लें?",
+      "propuesta": "पयलीं फावट सेक्स करतना तुजें वय कितलें आशिल्लें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 20,
+      "original": "खंयच्या artistाबरोबर एक wild night घालोवपाक आवडटलें?",
+      "propuesta": "खंयच्या कलाकाराबरोबर एक धुंद रात घालोवपाक आवडटलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 21,
+      "original": "पयलें kiss कितल्या वर्सा जालें?",
+      "propuesta": "पयलो किस कितल्या वर्सांनी केलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 22,
+      "original": "खंयच्या celebrityाबरोबर sex करपाक आवडटलें?",
+      "propuesta": "खंयच्या प्रसिद्ध व्यक्तीबरोबर सेक्स करपाक आवडटलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 23,
+      "original": "जिणेंतलो best sex कोणाबरोबर आशिल्लो? सांग!",
+      "propuesta": "जिणेंतलो सगळ्यांत मस्त सेक्स कोणाबरोबर आशिल्लो? सांग!"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 24,
+      "original": "तुमी सगळे marathon धांवतात: first कोण येतलो, कोणाची फुफ्फुसां भायर पडतलीं आनी कोण cheating करतलो?",
+      "propuesta": "तुमी सगळे मॅरॅथॉन धांवतात: पयलीं कोण येतलो, कोणाची फुफ्फुसां भायर पडतलीं आनी कोण फटयतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 25,
+      "original": "ghostsाचेर विस्वास दवरता काय?",
+      "propuesta": "भुतांचेर विस्वास दवरता काय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 26,
+      "original": "sex केल्ली सगळ्यांत विचित्र जागो खंयची?",
+      "propuesta": "सेक्स केल्ली सगळ्यांत विचित्र सुवात खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 29,
+      "original": "masturbate केल्ली सगळ्यांत वायट जागो खंयची?",
+      "propuesta": "हस्तमैथुन केल्ली सगळ्यांत वायट सुवात खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 30,
+      "original": "सगळ्यांत विचित्र porn किदें पळयलां?",
+      "propuesta": "सगळ्यांत विचित्र पॉर्न व्हिडिओ कोणचो पळयला?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 32,
+      "original": "sexांत try केल्ली सगळ्यांत विचित्र position खंयची?",
+      "propuesta": "सेक्सांत करून पळयल्ली सगळ्यांत विचित्र पोजिशन खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 33,
+      "original": "तुजें favourite drink किदें?",
+      "propuesta": "तुका सगळ्यांत चड खंयची कॉकटेल आवडटा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 34,
+      "original": "तुजी sexual fantasy किदें?",
+      "propuesta": "तुजी लैंगिक कल्पना किदें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 37,
+      "original": "तुजी सगळ्यांत बरी quality किदें?",
+      "propuesta": "तुजो सगळ्यांत बरो गुण खंयचो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 39,
+      "original": "favourite sex position खंयची? करून दाखय!",
+      "propuesta": "तुका सगळ्यांत आवडपी सेक्स पोजिशन खंयची? करून दाखय!"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 40,
+      "original": "एका दिसांत सगळ्यांत चड कितले फावट masturbate केलां?",
+      "propuesta": "एका दिसांत सगळ्यांत चड कितले फावटीं हस्तमैथुन केलां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 41,
+      "original": "तुजी secret bad habit किदें?",
+      "propuesta": "तुजी गुपीत वायट संवय किदें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 42,
+      "original": "शी करची पडिल्ली सगळ्यांत inconvenient जागो खंयची?",
+      "propuesta": "शी करची पडिल्ली सगळ्यांत त्रासाची सुवात खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 43,
+      "original": "sex केल्ली सगळ्यांत inconvenient जागो खंयची?",
+      "propuesta": "सेक्स केल्ली सगळ्यांत त्रासाची सुवात खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 44,
+      "original": "bedांत केल्ली सगळ्यांत gross गजाल किदें?",
+      "propuesta": "खाटेर केल्ली सगळ्यांत घाण गजाल किदें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 45,
+      "original": "तुजी सगळ्यांत वायट date खंयची आशिल्ली? कित्याक?",
+      "propuesta": "तुजी सगळ्यांत वायट डेट खंयची आशिल्ली? कित्याक?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 46,
+      "original": "जिणेंतलो सगळ्यांत embarrassing moment कोणचो?",
+      "propuesta": "जिणेंतलो सगळ्यांत लज दिसपी क्षण कोणचो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 48,
+      "original": "100 वर्सां frozen रावून उठल्यार पयलो प्रस्न किदें विचारतलो?",
+      "propuesta": "100 वर्सां गोठून रावन उठल्यार पयलो प्रस्न किदें विचारतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 49,
+      "original": "तुज्या फोनांतलीं 3 best apps खंयचीं?",
+      "propuesta": "तुज्या फोनांतलीं 3 सगळ्यांत बरीं अॅपां खंयचीं?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 51,
+      "original": "निमाणो sex केन्ना केलो?",
+      "propuesta": "निमाणो सेक्स केन्ना केलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 52,
+      "original": "---- क tongue kiss करपाखातीर तुका कितलें पिवचें पडटलें?",
+      "propuesta": "---- क जिबेन किस दिवपाक तुका कितले पेग पिवचे पडटले?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 54,
+      "original": "virginity वगडयल्या उपरांत सगळ्यांत चड कितलो काळ sex शिवाय रावलो/रावली आसा?",
+      "propuesta": "पयल्या सेक्सा उपरांत सगळ्यांत चड कितलो काळ सेक्स न करता रावलो/रावली आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 55,
+      "original": "exाची social media profile check करून कितलो वेळ जालो?",
+      "propuesta": "एक्साचे सोशल मिडिया प्रोफाइल पळोवन कितलो वेळ जालो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 57,
+      "original": "तुज्याबरोबर घडिल्ली एक गजाल सांग... वा कदाचित ना. हेर लोक guess करतले ती खरी की फटी. धरलो गेल्यार तूं पियतलो!",
+      "propuesta": "तुज्याबरोबर घडिल्ली एक गजाल सांग... वा कदाचित ना. हेर खेळपी वळखतले ती खरी की फटी. बरोबर वळखल्यार तूं पियतलो!"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 58,
+      "original": "तुज्या फाटल्या sexाची गजाल सांग",
+      "propuesta": "तुज्या निमाण्या सेक्साची गजाल सांग"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 59,
+      "original": "खंयच्या गाण्याचे पुरे lyrics तुका पाठ आसात?",
+      "propuesta": "खंयच्या गाण्याचे पुरे उतरां तुका पाठ आसात?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 60,
+      "original": "हांगाच्या खंयच्या खेळप्याचो XXX video पळोवपाक आवडटलें?",
+      "propuesta": "हांगाच्या खंयच्या खेळप्याचो XXX व्हिडिओ पळोवपाक आवडटलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 61,
+      "original": "1 ते 10 मदें bedांत स्वताक कितले marks दितलो?",
+      "propuesta": "1 ते 10 मदें सेक्स करतना स्वताक कितले गुण दितलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 62,
+      "original": "हांगाच्या कोणाबरोबर sex, कोणाबरोबर लग्न आनी कोणाक मारतलो? सांग, ना जाल्यार 3 घोट",
+      "propuesta": "हांगाच्या कोणाबरोबर सेक्स करतलो, कोणाबरोबर लग्न आनी कोणाक मारतलो? सांग, ना जाल्यार 3 घोट पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 63,
+      "original": "पयलीं फावट sex खंय केलो आशिल्लो?",
+      "propuesta": "पयलीं फावट सेक्स खंय केलो आशिल्लो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 64,
+      "original": "ग्रुप तुका एक प्रस्न विचारतलो. पुर्‍या honestyन उत्तर दिय वा 2 घोट पिय",
+      "propuesta": "ग्रुप तुका एक प्रस्न विचारतलो. पुर्‍या प्रामाणिकपणान जाप दिय वा 2 घोट पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 65,
+      "original": "size खरेंच matter करता काय? कित्याक?",
+      "propuesta": "आकार खरेंच म्हत्वाचो आसा काय? कित्याक?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 66,
+      "original": "आतां मेरेन try केल्ले सगळे drugs सांग. एकूय ना जाल्यार पिय!",
+      "propuesta": "आतां मेरेन घेतिल्ले सगळे ड्रग्स सांग. एकूय ना जाल्यार पिय!"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 67,
+      "original": "वर्स 2040 आसा: कोण गिरेस्त आसा, कोण flying car चलयता आनी कोण पुलाखाली रावता?",
+      "propuesta": "वर्स 2040 आसा: कोण गिरेस्त आसा, कोण उडपी गाडी चलयता आनी कोण पुलाखाला रावता?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 68,
+      "original": "तूं धोक्यांत आसा आनी फकत दोन playersांक call करूं शकता: कोण लगेच उखलतलो आनी कोण आठवड्या उपरांत?",
+      "propuesta": "तूं धोक्यांत आसा आनी फकत दोन खेळप्यांक फोन करूं शकता: कोण लगेच फोन उखलतलो आनी कोण आठवड्या उपरांत?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 70,
+      "original": "हांगा आशिल्ल्या दोन लोकांबरोबर threesome करतलो काय?",
+      "propuesta": "हांगा आशिल्ल्या दोन लोकांबरोबर थ्रीसम करतलो काय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 71,
+      "original": "केन्ना same genderाच्या मनशाक kiss केलां?",
+      "propuesta": "केन्ना तुज्याच लिंगाच्या मनशाक किस केलां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 72,
+      "original": "केन्ना toilet सोडून दुसरीकडेन शी केल्या? खंय?",
+      "propuesta": "केन्ना संडास सोडून दुसरीकडेन शी केल्या? खंय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 73,
+      "original": "केन्ना कोणाचो anus lick केलो आसा वा कोणें तुजो?",
+      "propuesta": "केन्ना कोणाची गांड चाटल्या वा कोणें तुजी चाटल्या?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 74,
+      "original": "केन्ना sex toy विकत घेतलां? खंयचें?",
+      "propuesta": "केन्ना सेक्स टॉय विकत घेतला? खंयचो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 75,
+      "original": "केन्ना test वा examांत cheating केल्या?",
+      "propuesta": "केन्ना परीक्षेंत कॉपी केल्या?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 76,
+      "original": "केन्ना parentsाक sex करतना आयकलां वा पळयलां?",
+      "propuesta": "केन्ना आवय-बापूयक सेक्स करतना आयकलां वा पळयलां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 77,
+      "original": "drunk आसतना उपरांत regret जालें अशें कितें केलां?",
+      "propuesta": "पिवन आसतना उपरांत पश्चात्ताप जालो अशें कितें केलां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 78,
+      "original": "केन्ना orgyंत गेलो/गेली आसा? वचपाक आवडटलें?",
+      "propuesta": "केन्ना ऑर्जींत भाग घेतला? घेवपाक आवडटलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 79,
+      "original": "केन्ना internetार मेळिल्ल्या मनशाबरोबर date वयल्यान गेलो/गेली आसा?",
+      "propuesta": "केन्ना इंटरनेटाचेर मेळिल्ल्या मनशाक प्रत्यक्ष मेळ्ळो/मेळ्ळी आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 81,
+      "original": "केन्ना cheat केलां? कोणाबरोबर?",
+      "propuesta": "केन्ना पार्टनाराक फटयला? कोणाबरोबर?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 82,
+      "original": "केन्ना phone sex केलो आसा? हय जाल्यार सांग; ना जाल्यार पिय!",
+      "propuesta": "केन्ना फोनाचेर सेक्स केलो आसा? हय जाल्यार सांग; ना जाल्यार पिय!"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 83,
+      "original": "केन्ना same genderाच्या मनशाबरोबर sex केलो आसा?",
+      "propuesta": "केन्ना तुज्याच लिंगाच्या मनशाबरोबर सेक्स केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 84,
+      "original": "केन्ना हांगा आशिल्ल्या कोणाबरोबर sex केलो आसा?",
+      "propuesta": "केन्ना हांगा आशिल्ल्या कोणाबरोबर सेक्स केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 85,
+      "original": "केन्ना parentsाच्या bedार sex केलो आसा?",
+      "propuesta": "केन्ना आवय-बापूयच्या खाटेर सेक्स केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 86,
+      "original": "केन्ना partnerाच्या parentsाच्या bedार sex केलो आसा?",
+      "propuesta": "केन्ना पार्टनाराच्या आवय-बापूयच्या खाटेर सेक्स केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 87,
+      "original": "फाटल्या आठवड्यांत दोन परस चड फावट sex केलो आसा?",
+      "propuesta": "फाटल्या आठवड्यांत दोन परस चड फावटीं सेक्स केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 88,
+      "original": "केन्ना public placeांत sex केलो आसा?",
+      "propuesta": "केन्ना सार्वजनिक जाग्यार सेक्स केलो आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 89,
+      "original": "हांगाच्या कोणाविशीं erotic dream पडलां?",
+      "propuesta": "हांगाच्या कोणाविशीं लैंगिक सपन पडलां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 90,
+      "original": "हांगा कोण आसा काय ज्याच्याबरोबर sex करपाक आवडटलें?",
+      "propuesta": "हांगा कोण आसा काय ज्याच्याबरोबर सेक्स करपाक आवडटलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 92,
+      "original": "केन्ना कोणाचे toes चोखल्यात?",
+      "propuesta": "केन्ना कोणाचे पांय चोखल्यात?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 93,
+      "original": "zombie apocalypse सुरू जाला: खंयच्या playerाकडेन bunker आसतलो, first कोण मरतलो आनी zombieाबरोबर sex कोण करतलो?",
+      "propuesta": "झॉम्बींचो हल्लो जाला: खंयच्या खेळप्याकडेन बंकर आसतलो, पयलीं कोण मरतलो आनी झॉम्बीबरोबर सेक्स कोण करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 94,
+      "original": "हांगाच्या कोणाबरोबर sex करपाखातीर पैसे दितलो काय? कितले? कोणाक?",
+      "propuesta": "हांगाच्या कोणाबरोबर सेक्स करपाखातीर पैसे दितलो काय? कितले? कोणाक?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 95,
+      "original": "भूतकाळांतल्या एका momentांत परत वचपाखातीर पैसे दितलो काय? कितले, केन्ना आनी कित्याक?",
+      "propuesta": "भूतकाळांतल्या एका क्षणांत परत वचपाखातीर पैसे दितलो काय? कितले, खंयच्या क्षणांत आनी कित्याक?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 96,
+      "original": "partnerान तुज्या best friendाबरोबर cheat केलें तर माफ करतलो?",
+      "propuesta": "पार्टनारान तुज्या सगळ्यांत लागींच्या इश्टाबरोबर तुका फटयल्यार माफ करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 97,
+      "original": "कितल्या पैशांखातीर पुर्‍या strangerाक मारतलो?",
+      "propuesta": "कितल्या पैशांखातीर अनवळखी मनशाक मारतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 98,
+      "original": "कितल्या पैशांखातीर eyebrows shave करतलो?",
+      "propuesta": "कितल्या पैशांखातीर भुवयो काडून उडयतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 99,
+      "original": "खंयची sexual practice तूं केन्नाच try करचो ना?",
+      "propuesta": "खंयची लैंगिक गजाल तूं केन्नाच करचो ना?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 100,
+      "original": "porn star जाल्यार stage name किदें दवरतलो?",
+      "propuesta": "पॉर्न स्टार जाल्यार किदें टोपणनांव दवरतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 103,
+      "original": "पयलें kiss कितल्या वर्सा जालें? त्या वयाच्या अर्दे इतले घोट पिय",
+      "propuesta": "पयलो किस कितल्या वर्सांनी केलो? त्या वयाच्या अर्दे इतले घोट पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 104,
+      "original": "partyंत केल्ली सगळ्यांत bold गजाल खंयची?",
+      "propuesta": "पार्टींत केल्ली सगळ्यांत धाडसाची गजाल खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 105,
+      "original": "publicांत केल्ली सगळ्यांत gross गजाल खंयची?",
+      "propuesta": "लोकां मुखार केल्ली सगळ्यांत घाण गजाल खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 106,
+      "original": "drunk आसतना केल्ली सगळ्यांत embarrassing गजाल खंयची?",
+      "propuesta": "पिवन आसतना केल्ली सगळ्यांत लजेची गजाल खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 107,
+      "original": "bedांत करपाक तुका सांगिल्ली सगळ्यांत विचित्र गजाल खंयची?",
+      "propuesta": "खाटेर करपाक तुका सांगिल्ली सगळ्यांत विचित्र गजाल खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 108,
+      "original": "browser historyंत मेळतली अशी सगळ्यांत embarrassing गजाल किदें?",
+      "propuesta": "तुज्या ब्राउझराच्या हिस्ट्रींत मेळटली अशी सगळ्यांत लजेची गजाल किदें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 109,
+      "original": "sex करतना तुज्याबरोबर घडिल्ली सगळ्यांत embarrassing गजाल खंयची?",
+      "propuesta": "सेक्स करतना तुज्याबरोबर घडिल्ली सगळ्यांत लजेची गजाल खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 110,
+      "original": "lottery जिंकल्यार सगळ्यांत पयलीं किदें करतलो?",
+      "propuesta": "लॉटरी जिंकल्यार सगळ्यांत पयलीं किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 111,
+      "original": "तुका सगळ्यांत चड किदें turn on करता?",
+      "propuesta": "तुका सगळ्यांत चड लैंगिक उत्तेजना कित्यान येता?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 113,
+      "original": "फोनांत निमाणें किदें search केलें?",
+      "propuesta": "फोनांत निमाणें किदें सोदलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 115,
+      "original": "bossाक तूं आवडता हें कळल्यार किदें करतलो?",
+      "propuesta": "बॉसाक तूं आवडटा हें कळल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 117,
+      "original": "आवयच्या bedside tableार vibrator मेळल्यार किदें करतलो?",
+      "propuesta": "आवयच्या खाटी लागींच्या मेजार व्हायब्रेटर मेळल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 118,
+      "original": "clubांत आवय मेळली तर किदें करतलो?",
+      "propuesta": "क्लबांत आवय मेळली तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 119,
+      "original": "चुकून nude photo class वा work groupांत धाडलो आनी delete करूं येना जाल्यार किदें करतलो?",
+      "propuesta": "चुकून नागडो फोटो वर्गाच्या वा कामाच्या ग्रुपांत धाडलो आनी काडूंक येवचो ना जाल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 120,
+      "original": "रातच्या घरांत चोर भितर आयिल्ल्याचो आवाज आयकल्यार किदें करतलो?",
+      "propuesta": "रातच्या खाटेर आसतना घरांत कोण तरी चोरी करता ताचो आवाज आयकल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 121,
+      "original": "एक दीस दुसऱ्या genderाचो/ची जाल्यार किदें करतलो?",
+      "propuesta": "एक दीस विरुद्ध लिंगाचो/ची जाल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 122,
+      "original": "भाव वा भयणीचो partner तुज्याचेर line मारूंक लागलो तर किदें करतलो?",
+      "propuesta": "भाव वा भयणीचो पार्टनार तुज्याबरोबर फ्लर्ट करपाक लागलो तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 123,
+      "original": "एका parentाक दुसऱ्याक cheat करतना धरल्यार किदें करतलो?",
+      "propuesta": "आवय वा बापूय दुसऱ्याक फटयतना धरल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 124,
+      "original": "कोणें तुजें सगळ्यांत व्हड secret उगड करपाची धमकी दिवन ₹10 लाख मागले तर किदें करतलो?",
+      "propuesta": "कोणें तुजें सगळ्यांत व्हड गुपीत उगड करपाची धमकी दिवन ₹10 लाख मागले तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 125,
+      "original": "तुका triplets जावपी आसात हें कळल्यार किदें करतलो?",
+      "propuesta": "तुका एकाच फावटीं तीन भुरगीं जावपी आसात हें कळल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 126,
+      "original": "न कळतां तूं तुज्या distant cousinाबरोबर निजलो/निजली हें कळल्यार किदें करतलो?",
+      "propuesta": "न कळतां तूं तुज्या पयसुल्ल्या भावंडाबरोबर सेक्स केलो हें कळल्यार किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 127,
+      "original": "खूब पयस dream job मेळली आनी तेखातीर सगळें सोडचें पडलें तर किदें करतलो?",
+      "propuesta": "खूब पयस सपनांतली नोकरी मेळली आनी तेखातीर सगळें सोडचें पडलें तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 128,
+      "original": "100 लोकां सामकार strip करपाखातीर ₹5 लाख मेळले तर किदें करतलो?",
+      "propuesta": "100 लोकां मुखार स्ट्रिपटीझ करपाखातीर ₹5 लाख मेळले तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 129,
+      "original": "best friendान सांगलें की तो/ती तुज्याचेर मोग करता तर किदें करतलो?",
+      "propuesta": "सगळ्यांत लागींच्या इश्टान सांगलें की तो/ती तुज्याचेर मोग करता तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 130,
+      "original": "partnerान ताचें/तिचें नांव tattoo करून घेवपाक सांगलें तर किदें करतलो?",
+      "propuesta": "पार्टनारान ताचें/तिचें नांव टॅटू करून घेवपाक सांगलें तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 131,
+      "original": "partnerाच्या parentsाच्या घरा पयलीं फावट गेलो/गेली आनी toilet clog केलें तर किदें करतलो?",
+      "propuesta": "पार्टनाराच्या आवय-बापूयच्या घरा पयलीं फावट गेलो/गेली आनी संडास बंद पडलो तर किदें करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 132,
+      "original": "खंयच्या playerाक थोडो वेळ गप्प बसोवपाक आवडटलें?",
+      "propuesta": "खंयच्या खेळप्याक थोडो वेळ गप्प बसोवपाक आवडटलें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 133,
+      "original": "खंयच्या playerाक zooांत बंद करपाक जाय?",
+      "propuesta": "खंयच्या खेळप्याक प्राणीसंग्रहालयांत बंद करपाक जाय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 134,
+      "original": "शरिराचो खंयचो भाग तुका सगळ्यांत चड turn on करता?",
+      "propuesta": "शरिराचो खंयचो भाग तुका सगळ्यांत चड उत्तेजित करता?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 135,
+      "original": "हेर सगळ्यांक वाचोवपाखातीर हांगाच्या कोणाक sacrifice करतलो?",
+      "propuesta": "हेर सगळ्यांक वाचोवपाखातीर हांगाच्या कोणाचो बळी दितलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 136,
+      "original": "threesome विशीं तुजें opinion किदें?",
+      "propuesta": "थ्रीसम विशीं तुजें मत किदें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 137,
+      "original": "तुज्या मतान ---- किदें निवडतलो: दर sentence शिवीन सोंपोवप की दर sentence उपरांत ढेकर दिवप? guess चुकलो तर पिय",
+      "propuesta": "तुज्या मतान ---- किदें निवडतलो: दर वाक्य शिवीन सोंपोवप की दर वाक्यांत ढेकर दिवप? चुकल्यार पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 138,
+      "original": "तुवें न केल्ल्या कामाखातीर arrest जावचें की तुवें केल्ल्या कामाखातीर इश्टाक jailांत वचूंक दिवचें?",
+      "propuesta": "तुवें न केल्ल्या कामाखातीर बंदखणींत वचचें की तुवें केल्ल्या कामाखातीर इश्टाक बंदखणींत वचूंक दिवचें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 139,
+      "original": "ह्या gameांत खंयचो प्रस्न येवपाची सगळ्यांत चड भिरांत दिसता?",
+      "propuesta": "ह्या खेळांत खंयचो प्रस्न येवपाची सगळ्यांत चड भिरांत दिसता?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 140,
+      "original": "खंयची superpower निवडतलो?",
+      "propuesta": "खंयची अद्भुत शक्ती निवडतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 141,
+      "original": "bedांत किदें आयकपाक आवडता?",
+      "propuesta": "खाटेर किदें आयकपाक आवडटा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 142,
+      "original": "कसलो porn आवडता?",
+      "propuesta": "कसलो पॉर्न आवडटा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 143,
+      "original": "तुज्या मतान हांगा कोणाचो penis सगळ्यांत व्हड, सगळ्यांत ल्हान आनी सगळ्यांत कुरूप आसा?",
+      "propuesta": "तुज्या मतान हांगा कोणाचें लिंग सगळ्यांत व्हड, सगळ्यांत ल्हान आनी सगळ्यांत कुरूप आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 144,
+      "original": "ग्रुपांत सगळ्यांत smart, सगळ्यांत sexy आनी सगळ्यांत funny कोण आसा?",
+      "propuesta": "ग्रुपांत सगळ्यांत हुशार, सगळ्यांत सोबीत आनी सगळ्यांत हांसोवपी कोण आसा?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 146,
+      "original": "₹10 कोटींखातीर partnerाबरोबर breakup करतलो?",
+      "propuesta": "₹10 कोटींखातीर पार्टनाराबरोबर नातें मोडटलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 147,
+      "original": "सगळ्यांत बरें body खंयच्या playerाचें आसा तें दाखय, ना जाल्यार 3 घोट पिय",
+      "propuesta": "सगळ्यांत मस्त शरीर खंयच्या खेळप्याचें आसा तें दाखय, ना जाल्यार 3 घोट पिय"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 148,
+      "original": "खंयचीय car घेवूं येतली जाल्यार खंयची निवडतलो?",
+      "propuesta": "खंयचीय गाडी विकत घेवूं येतली जाल्यार खंयची निवडतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 149,
+      "original": "bossाक consequence शिवाय कितेंय म्हणूंक मेळलें तर किदें म्हणतलो?",
+      "propuesta": "बॉसाक परिणामाची भिरांत नासतना कितेंय म्हणूंक मेळलें तर किदें म्हणतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 150,
+      "original": "एक दीस दुसरो player जावूं येतलो तर कोणाक निवडतलो?",
+      "propuesta": "एक दीस दुसरो खेळपी जावूं येतलो तर कोणाक निवडतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 151,
+      "original": "खंयचेंय animal pet म्हणून दवरूंक मेळलें तर खंयचें आनी कित्याक?",
+      "propuesta": "खंयचेंय जनावर पाळूंक मेळलें तर खंयचें आनी कित्याक?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 152,
+      "original": "खंयच्याय celebrityाबरोबर sex करूं येतलो तर कोणाक निवडतलो?",
+      "propuesta": "खंयच्याय प्रसिद्ध मनशाबरोबर सेक्स करूं येतलो तर कोणाक निवडतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 153,
+      "original": "जिणभर फकत एक dish खावची आसल्यार खंयची?",
+      "propuesta": "जिणभर फकत एक पदार्थ खावचो आसल्यार खंयचो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 154,
+      "original": "3 दीस islandार अडकलो/अडकली तर खंयच्या playerाक बरोबर व्हरतलो?",
+      "propuesta": "3 दीस जुंव्यार अडकलो/अडकली तर खंयच्या खेळप्याक बरोबर व्हरतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 155,
+      "original": "ex pornांत काम करता आसल्यार ताचो/तिचो video पळयतलो?",
+      "propuesta": "एक्स पॉर्नांत काम करता आसल्यार ताचो/तिचो व्हिडिओ पळयतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 156,
+      "original": "हांगाच्या एका playerाबरोबर dateार वचचें आसल्यार कोणाक निवडतलो?",
+      "propuesta": "हांगाच्या एका खेळप्याबरोबर डेटार वचचें आसल्यार कोणाक निवडतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 158,
+      "original": "पांच sensesांतली एक सोडची पडली तर खंयची?",
+      "propuesta": "पांच ज्ञानेंद्रियांतली एक संवेदना सोडची पडली तर खंयची?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 159,
+      "original": "illegal तऱ्हेन पैसे कमोवचे पडले तर कशे कमयतलो?",
+      "propuesta": "बेकायदेशीर तऱ्हेन पैसे कमोवचे पडले तर कशे कमयतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 160,
+      "original": "हांगाच्या एका playerाचें nipple lick करचें पडलें तर कोणाचें?",
+      "propuesta": "हांगाच्या एका खेळप्याचें स्तनाग्र चाटचें पडलें तर कोणाचें?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 161,
+      "original": "भुरग्याक खंयचेंय नांव दिवूं येतलें तर किदें दवरतलो?",
+      "propuesta": "जगांतल्या एका सुवातेचें नांव आपल्या भुरग्याक दिवचें पडलें तर किदें दवरतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 162,
+      "original": "हांगाच्या एका playerाबरोबर sex करचें पडलें तर कोणाक निवडतलो आनी कित्याक?",
+      "propuesta": "हांगाच्या एका खेळप्याबरोबर सेक्स करचें पडलें तर कोणाक निवडतलो आनी कित्याक?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 163,
+      "original": "दर hookupाखातीर ₹100 मेळले तर आतां त्या पैशांनी किदें विकत घेवूं शकतलो?",
+      "propuesta": "किस केल्ल्या दर व्यक्ती खातीर ₹100 मेळले तर आतां त्या पैशांनी किदें विकत घेवूं शकतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 165,
+      "original": "₹30,000 खातीर cockroach खायतलो? सगळ्यांत कमी कितले जाय?",
+      "propuesta": "₹30,000 खातीर झुरळ खायतलो? सगळ्यांत कमी कितले जाय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 166,
+      "original": "receiving sideांत anal sex आवडता काय?",
+      "propuesta": "गांडीन सेक्स करून घेवपाक आवडटा काय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 167,
+      "original": "sex करतना कोणें तुज्याचेर spit केलां वा तुवें कोणाचेर?",
+      "propuesta": "सेक्स करतना कोणें तुज्याचेर थुंकलां वा तुवें कोणाचेर?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 168,
+      "original": "केन्ना school/collegeांतल्यान काडून उडयला?",
+      "propuesta": "केन्ना शाळेंतल्यान काडून उडयला?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 169,
+      "original": "केन्ना porn पळयताना धरलो/धरली गेलो?",
+      "propuesta": "केन्ना पॉर्न पळयताना धरलो/धरली गेलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 170,
+      "original": "केन्ना स्वताच्या anusांत कितें घाल्लां?",
+      "propuesta": "केन्ना स्वताच्या गांडींत कितें घाल्लां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 171,
+      "original": "केन्ना exाचो photo पळोवन masturbate केलां?",
+      "propuesta": "केन्ना एक्साचो फोटो पळोवन हस्तमैथुन केलां?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 172,
+      "original": "partner porn actor आसल्यार problem जातली?",
+      "propuesta": "पार्टनार पॉर्न कलाकार आसल्यार अडचण जातली?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 173,
+      "original": "toiletांतल्यान भायर सरच्या आदीं सदांच हात धुता?",
+      "propuesta": "संडासांतल्यान भायर सरच्या आदीं सदांच हात धुता?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 174,
+      "original": "showerांत लघवी करता काय?",
+      "propuesta": "न्हातना लघवी करता काय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 175,
+      "original": "public sexाची idea तुका turn on करता काय?",
+      "propuesta": "लोकां मुखार सेक्स करपाची कल्पना तुका उत्तेजित करता काय?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 176,
+      "original": "₹50 लाखांखातीर ---- चो चेहरो tattoo करून घेतलो?",
+      "propuesta": "₹50 लाखांखातीर ---- चो चेहरो टॅटू करून घेतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 177,
+      "original": "₹50,000 खातीर strangerाचें semen गिळतलो? सगळ्यांत कमी कितले?",
+      "propuesta": "₹50,000 खातीर अनवळखी मनशाचें वीर्य गिळटलो? सगळ्यांत कमी कितले?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 178,
+      "original": "इश्टाच्या partnerाबरोबर sex करतलो?",
+      "propuesta": "इश्टाच्या पार्टनाराबरोबर सेक्स करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 179,
+      "original": "same genderाच्या मनशाबरोबर sex करतलो?",
+      "propuesta": "तुज्याच लिंगाच्या मनशाबरोबर सेक्स करतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 180,
+      "original": "अशें secret आसा काय जें कोणाकच खबर ना?",
+      "propuesta": "अशें गुपीत आसा काय जें कोणाकच खबर ना?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 181,
+      "original": "तुमी सगळे partyक वतात: first कोण न्हिदतलो, कोणाक alcohol poisoning जातली आनी hostाबरोबर कोण निजतलो?",
+      "propuesta": "तुमी सगळे पार्टीक वतात: पयलीं कोण न्हिदतलो, कोण सोऱ्यान बेशुद्ध जातलो आनी पार्टी करपी मनशाबरोबर कोण निजतलो?"
+    },
+    {
+      "ruta": "non_ios/game_data_kok.json",
+      "lista": "verdades",
+      "indice": 182,
+      "original": "porn पळयता काय?",
+      "propuesta": "पॉर्न पळयता काय?"
     }
   ],
   "siguiente": [
     "non_ios",
-    "verdades",
+    "retos",
     0
   ]
 }
