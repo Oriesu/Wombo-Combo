@@ -132,6 +132,18 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           720
         ]
+      ],
+      "impostorComunes": [
+        [
+          0,
+          299
+        ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     },
     "non_ios": {}
@@ -10552,11 +10564,4211 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 720,
       "original": "𞤃𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞤼𞤢𞥄𞤳𞤮 𞤧𞤮𞤷𞤭𞤢𞤤 𞤥𞤫𞤣𞤭𞤢 𞤲𞤺𞤢𞤥 𞤥𞤢𞤱𞤲𞤭𞤲𞤣𞤫 𞤼𞤪𞤢𞤾𞤫𞤤 𞤨𞤸𞤮𞤼𞤮𞤧 𞤢𞤥",
       "propuesta": "𞤃𞤭 𞤸𞤵𞥅𞤼𞤮𞤪𞤢𞤼𞤢𞥄𞤳𞤮 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤲𞤺𞤢𞤥 𞤥𞤢𞤱𞤲𞤭𞤼𞤮𞤪𞤣𞤫 𞤸𞤮𞥅𞤪𞤫 𞤢𞤥 𞤣𞤮𞤱 𞤴𞤢𞤸𞤣𞤵 𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 0,
+      "original": "𞤧𞤵𞥅𞤣𞤵",
+      "propuesta": "𞤦𞤫𞤲𞤺𞥆𞤢𞥄𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 1,
+      "original": "𞤼𞤢𞥄𞤦𞤢𞤤",
+      "propuesta": "𞤥𞤢𞤲𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 2,
+      "original": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫",
+      "propuesta": "𞤸𞤢𞤴𞤪𞤫 𞤼𞤮𞥅𞤱𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 3,
+      "original": "𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤",
+      "propuesta": "𞤢𞤳𞤮𞤪𞤣𞤫𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 4,
+      "original": "𞤤𞤫𞤳𞥆𞤮𞤤",
+      "propuesta": "𞤬𞤭𞤶𞤮𞥅𞤯𞤮 𞤬𞤭𞤤𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 5,
+      "original": "𞤺𞤢𞤼𞤢𞤤",
+      "propuesta": "𞤨𞤫𞤲𞤼𞤢 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 6,
+      "original": "𞤣𞤮𞤤𞤮𞤳𞥆𞤫",
+      "propuesta": "𞤀𞤁𞤐"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 7,
+      "original": "𞤧𞤢𞥄𞤳𞤵",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 8,
+      "original": "𞤤𞤢𞤩𞤭",
+      "propuesta": "𞤬𞤮𞥅𞤤𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 9,
+      "original": "𞤨𞤭𞤤𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤢𞤤𞤦𞤢𞤷𞥆𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 10,
+      "original": "𞤳𞤵𞤴𞤫𞤪",
+      "propuesta": "𞤼𞤢𞥄𞤨𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 11,
+      "original": "𞤳𞤵𞤪𞤭",
+      "propuesta": "𞤶𞤢𞥄𞤩𞤲𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 12,
+      "original": "𞤼𞤢𞤲𞥋𞤣𞤫",
+      "propuesta": "𞤺𞤭𞥅𞤧𞤮𞥅𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 13,
+      "original": "𞤲𞤢𞤺𞥆𞤫",
+      "propuesta": "𞤢𞤪𞤨"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 14,
+      "original": "𞤦𞤢𞥄𞤤𞤭𞥅",
+      "propuesta": "𞤥𞤢𞤸𞤮𞥅𞤱𞤮 𞤧𞤵𞥅𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 15,
+      "original": "𞤲𞥋𞤦𞤮𞤣𞥆𞤭",
+      "propuesta": "𞤸𞤢𞤴𞤪𞤫 𞤦𞤢𞤸𞤢𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 16,
+      "original": "𞤤𞤫𞤺𞥆𞤢𞤤",
+      "propuesta": "𞤥𞤢𞥄𞤪𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 17,
+      "original": "𞤦𞤢𞤲𞤼𞤢𞤪𞤢",
+      "propuesta": "𞤥𞤢𞤧𞤭𞤽 𞤥𞤵𞥅𞤧𞤭𞤪𞤺𞤢𞤤 𞤥𞤦𞤵𞤩𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 18,
+      "original": "𞤦𞤢𞤧𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤯𞤭𞤱𞤮𞤼𞤮𞥅𞤯𞤮 𞤢𞤧𞤢𞤥𞤢𞥄𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 19,
+      "original": "𞤳𞤢𞥄𞤦𞤢",
+      "propuesta": "𞤺𞤢𞤲𞥆𞤣𞤮 𞤳𞤮𞥅𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 20,
+      "original": "𞤥𞤢𞥄𞤪𞤮",
+      "propuesta": "𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤣𞤮𞤺𞥆𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 21,
+      "original": "𞤳𞤮𞤧𞤢𞤲",
+      "propuesta": "𞤢𞤼𞤮𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 22,
+      "original": "𞤦𞤭𞤪𞤫𞥅𞤣𞤭",
+      "propuesta": "𞤳𞤵𞥅𞤼𞤮𞤪𞤯𞤫 𞤲𞤢𞤲𞤭𞤪𞤣𞤫 𞤲𞤮𞤨𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 23,
+      "original": "𞤳𞤢𞤷𞥆𞤵",
+      "propuesta": "𞤦𞤭𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 24,
+      "original": "𞤶𞤢𞤳𞤢𞤼𞤵",
+      "propuesta": "𞤲𞤣𞤢𞤱"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 25,
+      "original": "𞤧𞤢𞤤𞤢𞥄𞤣𞤭",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤲𞤣𞤭𞤱𞤮𞥅𞤱𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 26,
+      "original": "𞤤𞤢𞤲𞤯𞤢𞤲",
+      "propuesta": "𞤦𞤢𞤳𞤼𞤫𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 27,
+      "original": "𞤥𞤢𞥄𞤬𞤫",
+      "propuesta": "𞤷𞤭𞤳𞥆𞤭𞤼𞤢𞥄𞤪𞤫 𞤦𞤢𞤸𞤢𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 28,
+      "original": "𞤲𞥋𞤣𞤭𞤴𞤢𞤲",
+      "propuesta": "𞤣𞤭𞤤𞥆𞤭𞤲𞤮𞤱𞤮 𞤩𞤢𞤲𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 29,
+      "original": "𞤨𞤭𞤴𞤢",
+      "propuesta": "𞤦𞤢𞤤𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 30,
+      "original": "𞤨𞤮𞤱𞤢𞤦𞤢𞤪",
+      "propuesta": "𞤦𞤢𞤤𞥆𞤢𞤤 𞤶𞤵𞥅𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 31,
+      "original": "𞤼𞤢𞤳𞤵",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤼𞤮𞤳𞤮𞥅𞤧𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 32,
+      "original": "𞤤𞤭𞤰𞥆𞤭",
+      "propuesta": "𞤼𞤵𞤥𞥆𞤦𞤵𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 33,
+      "original": "𞤥𞤢𞥄𞤬𞤫 𞤧𞤵𞤨𞥆𞤵",
+      "propuesta": "𞤦𞤢𞤼𞤭𞤪𞤭 𞤪𞤵𞤼𞥆𞤭𞤲𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 34,
+      "original": "𞤧𞤢𞥄𞤪𞤫",
+      "propuesta": "𞤦𞤫𞥅𞤧𞤦𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 35,
+      "original": "𞤮𞤲𞥋𞤦𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤣𞤫𞤬𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 36,
+      "original": "𞤴𞤢𞤸𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤱𞤫𞤤𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 37,
+      "original": "𞤻𞤢𞥄𞤥𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤲𞤴𞤭𞤬𞤲𞤮𞥅𞤱𞤮 𞤴𞤭𞥅𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 38,
+      "original": "𞤢𞤣𞥆𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤤𞤢𞤣𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 39,
+      "original": "𞤶𞤢𞤲𞥋𞤺𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤦𞤮𞤼𞥆𞤫 𞤼𞤮𞥅𞤱𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 40,
+      "original": "𞤧𞤵𞥅𞤣𞤵 𞤢𞤥",
+      "propuesta": "𞤦𞤮𞤳𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 41,
+      "original": "𞤧𞤵𞥅𞤣𞤵 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤼𞤢𞥄𞤤𞤢𞤤 𞤣𞤢𞥄𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 42,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤧𞤵𞥅𞤣𞤵",
+      "propuesta": "𞤨𞤵𞤷𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 43,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤧𞤵𞥅𞤣𞤵",
+      "propuesta": "𞤳𞤢𞤳𞤼𞤵𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 44,
+      "original": "𞤦𞤢𞥄𞤬𞤢𞤤 𞤢𞤥",
+      "propuesta": "𞤳𞤢𞤬𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 45,
+      "original": "𞤦𞤢𞥄𞤬𞤢𞤤 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤷𞤮𞤥𞤷𞤭 𞤳𞤮𞤴𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 46,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤢𞥄𞤬𞤢𞤤",
+      "propuesta": "𞤤𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 47,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤢𞥄𞤬𞤢𞤤",
+      "propuesta": "𞤣𞤮𞥅𞤲𞤴𞤮𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 48,
+      "original": "𞤼𞤢𞥄𞤦𞤢𞤤 𞤢𞤥",
+      "propuesta": "𞤥𞤢𞤧𞤭𞤽 𞤲𞤢𞤼𞤢𞥄𞤲𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 49,
+      "original": "𞤼𞤢𞥄𞤦𞤢𞤤 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤮𞤼𞤮 𞤪𞤮𞥅𞤲𞤣𞤭𞤪𞤯𞤮 𞤶𞤢𞤱𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 50,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤢𞥄𞤦𞤢𞤤",
+      "propuesta": "𞤼𞤭𞥃𞤭𞤪𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 51,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤢𞥄𞤦𞤢𞤤",
+      "propuesta": "𞤳𞤢𞥄𞤪𞤢𞤩"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 52,
+      "original": "𞤶𞤵𞤤𞥆𞤫𞤪𞤫 𞤢𞤥",
+      "propuesta": "𞤳𞤢𞤲𞤺𞤵𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 53,
+      "original": "𞤶𞤵𞤤𞥆𞤫𞤪𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤶𞤮𞥅𞤬𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 54,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤶𞤵𞤤𞥆𞤫𞤪𞤫",
+      "propuesta": "𞤳𞤢𞤨𞤵𞤧𞤭𞤲𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 55,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤶𞤵𞤤𞥆𞤫𞤪𞤫",
+      "propuesta": "𞤶𞤢𞤥𞤸𞤮𞥅𞤲𞤴𞤮𞤤𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 56,
+      "original": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤢𞤥",
+      "propuesta": "𞤦𞤢𞥄𞤴𞤤𞤮 𞤤𞤫𞤯𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 57,
+      "original": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤴𞤢𞤲𞤯𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 58,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤣𞤫𞤬𞤼𞤫𞤪𞤫",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤸𞤢𞤩𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 59,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤣𞤫𞤬𞤼𞤫𞤪𞤫",
+      "propuesta": "𞤧𞤮𞤳𞤮𞤤𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 60,
+      "original": "𞤳𞤢𞤴𞤫𞥅 𞤢𞤥",
+      "propuesta": "𞤧𞤮𞤳𞤮𞤤𞤢 𞤱𞤵𞤤𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 61,
+      "original": "𞤳𞤢𞤴𞤫𞥅 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤥𞤢𞤲𞤼𞤮 𞤼𞤮𞤩𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 62,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤢𞤴𞤫𞥅",
+      "propuesta": "𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤱𞤫𞤤𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 63,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤢𞤴𞤫𞥅",
+      "propuesta": "𞤤𞤫𞤱𞤤𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 64,
+      "original": "𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤 𞤢𞤥",
+      "propuesta": "𞤧𞤭𞤲𞤫𞤥𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 65,
+      "original": "𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤩𞤮𞤺𞥆𞤮𞤤 𞤼𞤢𞤰𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 66,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤",
+      "propuesta": "𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 67,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤",
+      "propuesta": "𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 68,
+      "original": "𞤤𞤢𞤳𞤪𞤫 𞤢𞤥",
+      "propuesta": "𞤣𞤫𞤬𞤮𞤼𞤮𞥅𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 69,
+      "original": "𞤤𞤢𞤳𞤪𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤳𞤮𞤳𞤮𞤲𞤢𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 70,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤢𞤳𞤪𞤫",
+      "propuesta": "𞤬𞤵𞤧𞤫𞥅 𞤢𞤧𞤢𞤥𞤢𞥄𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 71,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤢𞤳𞤪𞤫",
+      "propuesta": "𞤳𞤵𞤧𞤫𞤽"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 72,
+      "original": "𞤤𞤫𞤳𞥆𞤮𞤤 𞤢𞤥",
+      "propuesta": "𞤳𞤮𞤤𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 73,
+      "original": "𞤤𞤫𞤳𞥆𞤮𞤤 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤤𞤫𞤳𞥆𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 74,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤫𞤳𞥆𞤮𞤤",
+      "propuesta": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤲𞤢𞤼𞤢𞥄𞤤𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 75,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤫𞤳𞥆𞤮𞤤",
+      "propuesta": "𞤳𞤮𞤥𞤮𞤣"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 76,
+      "original": "𞤼𞤢𞤦𞤤𞤮 𞤢𞤥",
+      "propuesta": "𞤳𞤮𞤥𞤨𞤢 𞤲𞤢𞤼𞤢𞥄𞤲𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 77,
+      "original": "𞤼𞤢𞤦𞤤𞤮 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤺𞤭𞤥𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 78,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤢𞤦𞤤𞤮",
+      "propuesta": "𞤥𞤢𞤧𞤭𞤽 𞤬𞤭𞤶𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 79,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤢𞤦𞤤𞤮",
+      "propuesta": "𞤸𞤫𞤤𞤥𞤫𞤪𞤫 𞤧𞤭𞤪𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 80,
+      "original": "𞤺𞤢𞤼𞤢𞤤 𞤢𞤥",
+      "propuesta": "𞤩𞤢𞤼𞤢𞤳𞤵𞤪𞤵 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 81,
+      "original": "𞤺𞤢𞤼𞤢𞤤 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤪𞤭𞤣𞤫𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 82,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤺𞤢𞤼𞤢𞤤",
+      "propuesta": "𞤳𞤪𞤮𞤳𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 83,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤺𞤢𞤼𞤢𞤤",
+      "propuesta": "𞤳𞤢𞤴𞤫𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 84,
+      "original": "𞤱𞤵𞤣𞤫𞤪𞤫 𞤢𞤥",
+      "propuesta": "𞤳𞤵𞤣𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 85,
+      "original": "𞤱𞤵𞤣𞤫𞤪𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤱𞤢𞥄𞤱𞤪𞤫 𞤳𞤢𞥄𞤰𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 86,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤱𞤵𞤣𞤫𞤪𞤫",
+      "propuesta": "𞤻𞤢𞤤𞤢𞤱𞤥𞤢 𞤶𞤭𞤦𞤭𞤲𞤢𞤲𞥆𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 87,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤱𞤵𞤣𞤫𞤪𞤫",
+      "propuesta": "𞤣𞤮𞤤𞤬𞤫𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 88,
+      "original": "𞤣𞤮𞤤𞤮𞤳𞥆𞤫 𞤢𞤥",
+      "propuesta": "𞤣𞤮𞤳𞤼𞤮𞥅𞤪 𞤻𞤭𞥅𞤰𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 89,
+      "original": "𞤣𞤮𞤤𞤮𞤳𞥆𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤶𞤫𞥅𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 90,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤣𞤮𞤤𞤮𞤳𞥆𞤫",
+      "propuesta": "𞤧𞤢𞤤𞤥𞤭𞤲𞤣𞤫 𞤴𞤢𞤤𞤼𞤵𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 91,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤣𞤮𞤤𞤮𞤳𞥆𞤫",
+      "propuesta": "𞤣𞤭𞤳𞤧𞤭𞤴𞤮𞤲𞤫𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 92,
+      "original": "𞤨𞤢𞤯𞤢𞤤 𞤢𞤥",
+      "propuesta": "𞤣𞤭𞤨𞤤𞤮𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 93,
+      "original": "𞤨𞤢𞤯𞤢𞤤 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤨𞤵𞤬𞥆-𞤨𞤵𞤬𞥆"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 94,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤨𞤢𞤯𞤢𞤤",
+      "propuesta": "𞤣𞤢𞤪𞤢𞥄𞤺𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 95,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤨𞤢𞤯𞤢𞤤",
+      "propuesta": "𞤣𞤪𞤮𞥅𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 96,
+      "original": "𞤧𞤢𞥄𞤳𞤵 𞤢𞤥",
+      "propuesta": "𞤤𞤮𞥅𞤼𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 97,
+      "original": "𞤧𞤢𞥄𞤳𞤵 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤼𞤵𞤣𞥆𞤵 𞤲𞤶𞤢𞥄𞤪𞤫𞥅𞤲𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 98,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤧𞤢𞥄𞤳𞤵",
+      "propuesta": "𞤲𞤢𞥄𞤲𞤺𞤫 𞤲𞤭𞤩𞥆𞤫𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 99,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤧𞤢𞥄𞤳𞤵",
+      "propuesta": "𞤲𞤴𞤭𞥅𞤱𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 100,
+      "original": "𞤶𞤭𞥅𞤬𞤢 𞤢𞤥",
+      "propuesta": "𞤧𞤢𞤤𞤢𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 101,
+      "original": "𞤶𞤭𞥅𞤬𞤢 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤰𞤢𞤱𞤵𞤺𞤮𞤤 𞤳𞤢𞥄𞤰𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 102,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤶𞤭𞥅𞤬𞤢",
+      "propuesta": "𞤴𞤢𞥄𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 103,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤶𞤭𞥅𞤬𞤢",
+      "propuesta": "𞤼𞤢𞥄𞤦𞤢𞤤 𞤱𞤭𞤲𞥆𞤣𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 104,
+      "original": "𞤤𞤢𞤩𞤭 𞤢𞤥",
+      "propuesta": "𞤸𞤢𞤩𞤪𞤫 𞤳𞤢𞥄𞤬𞤢𞤸𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 105,
+      "original": "𞤤𞤢𞤩𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤧𞤨𞤢𞤺𞤫𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 106,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤢𞤩𞤭",
+      "propuesta": "𞤲𞤣𞤢𞥄𞤪𞤮𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 107,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤢𞤩𞤭",
+      "propuesta": "𞤧𞤳𞤭𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 108,
+      "original": "𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭 𞤢𞤥",
+      "propuesta": "𞤣𞤢𞤪𞤼𞤮𞤪𞤣𞤫 𞤤𞤢𞥄𞤲𞤢 𞤲𞤶𞤮𞥅𞤪𞤲𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 109,
+      "original": "𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤧𞤼𞤢𞤣𞤭𞤴𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 110,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤣𞤫𞤬𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 111,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤰𞤫𞥅𞤱𞤲𞤣𞤮𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 112,
+      "original": "𞤨𞤭𞤤𞤫𞥅𞤼𞤭 𞤢𞤥",
+      "propuesta": "𞤺𞤭𞤲𞥆𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 113,
+      "original": "𞤨𞤭𞤤𞤫𞥅𞤼𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤤𞤫𞤳𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 114,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤨𞤭𞤤𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 115,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤨𞤭𞤤𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤬𞤤𞤢𞤥𞤭𞤲𞤺𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 116,
+      "original": "𞤼𞤢𞥄𞤧𞤭 𞤢𞤥",
+      "propuesta": "𞤬𞤤𞤢𞥄𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 117,
+      "original": "𞤼𞤢𞥄𞤧𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤬𞤵𞤤𞤵𞥅𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 118,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤢𞥄𞤧𞤭",
+      "propuesta": "𞤲𞤢𞤼𞤢𞤤 𞤬𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 119,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤢𞥄𞤧𞤭",
+      "propuesta": "𞤲𞤢𞤼𞥆𞤮𞥅𞤱𞤮 𞤬𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 120,
+      "original": "𞤳𞤵𞤴𞤫𞤪 𞤢𞤥",
+      "propuesta": "𞤤𞤮𞥅𞤼𞤭𞤪𞤺𞤢𞤤 𞤣𞤫𞤬𞤭𞤪𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 121,
+      "original": "𞤳𞤵𞤴𞤫𞤪 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤬𞤫𞤪𞤫𞥅𞥁"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 122,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤵𞤴𞤫𞤪",
+      "propuesta": "𞤶𞤢𞤲𞤢𞥄𞥁𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 123,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤵𞤴𞤫𞤪",
+      "propuesta": "𞤱𞤢𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 124,
+      "original": "𞤧𞤭𞤴𞤮𞤲 𞤢𞤥",
+      "propuesta": "𞤦𞤢𞤤𞥆𞤢𞤤 𞤳𞤮𞤴𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 125,
+      "original": "𞤧𞤭𞤴𞤮𞤲 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤦𞤭𞤧𞤳𞤭𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 126,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤧𞤭𞤴𞤮𞤲",
+      "propuesta": "𞤺𞤫𞤪𞤼𞤮𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 127,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤧𞤭𞤴𞤮𞤲",
+      "propuesta": "𞥃𞤭𞤪𞤭𞤥𞤨"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 128,
+      "original": "𞤳𞤵𞤪𞤭 𞤢𞤥",
+      "propuesta": "𞤥𞤵𞥅𞤧𞤵𞥅𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 129,
+      "original": "𞤳𞤵𞤪𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤥𞤢𞥄𞤬𞤫 𞤼𞤢𞤥𞤢𞥄𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 130,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤵𞤪𞤭",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤩𞤢𞤲𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 131,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤵𞤪𞤭",
+      "propuesta": "𞤩𞤵𞥅𞤩𞤪𞤭 𞤲𞤣𞤭𞤴𞤢𞤥 𞤣𞤭𞤤𞥆𞤮𞤼𞤮𞥅𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 132,
+      "original": "𞤸𞤵𞤪𞤺𞤮 𞤢𞤥",
+      "propuesta": "𞤼𞤭𞤥𞥆𞤢𞤤 𞤶𞤢𞤲𞥆𞤺𞤵𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 133,
+      "original": "𞤸𞤵𞤪𞤺𞤮 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤧𞤵𞤳𞤵𞤪𞤵 𞤳𞤢𞤲𞤳𞤢𞤥𞤩𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 134,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤸𞤵𞤪𞤺𞤮",
+      "propuesta": "𞤼𞤮𞤩𞤮 𞤳𞤢𞤲𞤳𞤢𞤥𞤩𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 135,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤸𞤵𞤪𞤺𞤮",
+      "propuesta": "𞤪𞤮𞤦𞤭𞤲𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 136,
+      "original": "𞤼𞤢𞤲𞥋𞤣𞤫 𞤢𞤥",
+      "propuesta": "𞤷𞤮𞤥𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 137,
+      "original": "𞤼𞤢𞤲𞥋𞤣𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤷𞤮𞤥𞤷𞤭 𞤶𞤵𞥅𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 138,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤢𞤲𞥋𞤣𞤫",
+      "propuesta": "𞤺𞤭𞤼𞤢𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 139,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤢𞤲𞥋𞤣𞤫",
+      "propuesta": "𞤢𞤥𞤦𞤵𞤪𞤺𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 140,
+      "original": "𞤺𞤢𞤤𞥆𞤫 𞤢𞤥",
+      "propuesta": "𞤳𞤪𞤫𞤥 𞤩𞤵𞥅𞤩𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 141,
+      "original": "𞤺𞤢𞤤𞥆𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤥𞤦𞤢𞥄𞤥 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 142,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤺𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤮𞤳𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 143,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤺𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤳𞤮𞤪𞤮𞤲𞤣𞤮𞤤𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 144,
+      "original": "𞤲𞤢𞤺𞥆𞤫 𞤢𞤥",
+      "propuesta": "𞤬𞤮𞥅𞤪𞤲𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 145,
+      "original": "𞤲𞤢𞤺𞥆𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤤𞤮𞤨𞤭𞤼𞤢𞥄𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 146,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤲𞤢𞤺𞥆𞤫",
+      "propuesta": "𞤮𞤼𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 147,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤲𞤢𞤺𞥆𞤫",
+      "propuesta": "𞤢𞤴𞤥𞤢𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 148,
+      "original": "𞤲𞥋𞤦𞤫𞥅𞤱𞤢 𞤢𞤥",
+      "propuesta": "𞤫𞤲𞤨𞤪𞤭𞤥𞤢𞤲𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 149,
+      "original": "𞤲𞥋𞤦𞤫𞥅𞤱𞤢 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤢𞤼𞤢𞥄𞤴𞤢 𞤸𞤢𞥄𞤳𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 150,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤲𞥋𞤦𞤫𞥅𞤱𞤢",
+      "propuesta": "𞤤𞤫𞤴𞤣𞤭 𞤸𞤢𞤳𞥆𞤵𞤲𞤣𞤫 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 151,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤲𞥋𞤦𞤫𞥅𞤱𞤢",
+      "propuesta": "𞤦𞤢𞥄𞤦𞤭𞤪𞤯𞤮 𞤤𞤢𞤣𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 152,
+      "original": "𞤦𞤢𞥄𞤤𞤭𞥅 𞤢𞤥",
+      "propuesta": "𞤼𞤫𞥅𞤱 𞤲𞤢𞤺𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 153,
+      "original": "𞤦𞤢𞥄𞤤𞤭𞥅 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤪𞤫𞤥𞤮𞥅𞤯𞤮 𞤨𞤵𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 154,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤢𞥄𞤤𞤭𞥅",
+      "propuesta": "𞤶𞤭𞤪𞤢𞤬"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 155,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤢𞥄𞤤𞤭𞥅",
+      "propuesta": "𞤶𞤵𞤣𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 156,
+      "original": "𞤺𞤫𞤪𞤼𞤮 𞤢𞤥",
+      "propuesta": "𞤻𞤢𞥄𞤱𞤮𞥅𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 157,
+      "original": "𞤺𞤫𞤪𞤼𞤮 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤳𞤭𞤱𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 158,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤺𞤫𞤪𞤼𞤮",
+      "propuesta": "𞤤𞤢𞤦𞤮𞤪𞤢𞤼𞤮𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 159,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤺𞤫𞤪𞤼𞤮",
+      "propuesta": "𞤬𞤭𞤼𞤭𞤤𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 160,
+      "original": "𞤲𞥋𞤦𞤮𞤣𞥆𞤭 𞤢𞤥",
+      "propuesta": "𞤳𞤪𞤢𞤴𞤮𞤽"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 161,
+      "original": "𞤲𞥋𞤦𞤮𞤣𞥆𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤥𞤢𞤧𞤭𞤽 𞤤𞤮𞥅𞤼𞤭𞤪𞤣𞤫 𞤷𞤮𞤲𞤷𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 162,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤲𞥋𞤦𞤮𞤣𞥆𞤭",
+      "propuesta": "𞤳𞤮𞤧𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 163,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤲𞥋𞤦𞤮𞤣𞥆𞤭",
+      "propuesta": "𞤤𞤢𞤣𞥆𞤫𞥅𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 164,
+      "original": "𞤦𞤢𞤪𞤫𞥅𞤪𞤵 𞤢𞤥",
+      "propuesta": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 165,
+      "original": "𞤦𞤢𞤪𞤫𞥅𞤪𞤵 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤱𞤮𞤶𞤫𞤪𞤫 𞤤𞤢𞤣𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 166,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤢𞤪𞤫𞥅𞤪𞤵",
+      "propuesta": "𞤤𞤫𞥅𞤥𞤦𞤵𞤪𞤵 𞤸𞤢𞥄𞤯𞥆𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 167,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤢𞤪𞤫𞥅𞤪𞤵",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤤𞤫𞥅𞤥𞤦𞤵𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 168,
+      "original": "𞤤𞤫𞤺𞥆𞤢𞤤 𞤢𞤥",
+      "propuesta": "𞤼𞤮𞤩𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 169,
+      "original": "𞤤𞤫𞤺𞥆𞤢𞤤 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤷𞤫𞥅𞤺𞤢𞥄𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 170,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤫𞤺𞥆𞤢𞤤",
+      "propuesta": "𞤷𞤮𞥅𞤼𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 171,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤫𞤺𞥆𞤢𞤤",
+      "propuesta": "𞤤𞤫𞤱𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 172,
+      "original": "𞤦𞤵𞤪𞤵𞥅𞤪𞤫 𞤢𞤥",
+      "propuesta": "𞤨𞤮𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 173,
+      "original": "𞤦𞤵𞤪𞤵𞥅𞤪𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤳𞤢𞥄𞤪𞤼 𞤤𞤫𞤴𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 174,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤵𞤪𞤵𞥅𞤪𞤫",
+      "propuesta": "𞤣𞤢𞤦𞤭𞤣𞤢𞤦𞤭𞤱𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 175,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤵𞤪𞤵𞥅𞤪𞤫",
+      "propuesta": "𞤣𞤮𞤳𞤼𞤮𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 176,
+      "original": "𞤦𞤢𞤲𞤼𞤢𞤪𞤢 𞤢𞤥",
+      "propuesta": "𞤥𞤫𞤣𞤵𞥅𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 177,
+      "original": "𞤦𞤢𞤲𞤼𞤢𞤪𞤢 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤥𞤵𞤧𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 178,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤢𞤲𞤼𞤢𞤪𞤢",
+      "propuesta": "𞤥𞤫𞤤𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 179,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤢𞤲𞤼𞤢𞤪𞤢",
+      "propuesta": "𞤳𞤫𞥅𞤤𞤫 𞤓𞤅𞤄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 180,
+      "original": "𞤨𞤵𞤼𞤫𞥅 𞤢𞤥",
+      "propuesta": "𞤤𞤵𞥅𞤥𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 181,
+      "original": "𞤨𞤵𞤼𞤫𞥅 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤢𞤤 𞤲𞤢𞤲𞥆𞤣𞤭𞤪𞤺𞤢𞤤 𞤣𞤢𞥄𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 182,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤨𞤵𞤼𞤫𞥅",
+      "propuesta": "𞤥𞤭𞤳𞤪𞤮𞤧𞤳𞤮𞤨"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 183,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤨𞤵𞤼𞤫𞥅",
+      "propuesta": "𞤤𞤭𞤯𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 184,
+      "original": "𞤦𞤢𞤧𞤢𞤤𞥆𞤫 𞤢𞤥",
+      "propuesta": "𞤧𞤢𞥄𞤳 𞤩𞤢𞥄𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 185,
+      "original": "𞤦𞤢𞤧𞤢𞤤𞥆𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤥𞤮𞤳𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 186,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤢𞤧𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤧𞤳𞤫𞤼𞤦𞤮𞤪𞤣"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 187,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤢𞤧𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤬𞤫𞤤𞥆𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 188,
+      "original": "𞤼𞤢𞤥𞤢𞥄𞤼𞤭 𞤢𞤥",
+      "propuesta": "𞤩𞤮𞤱𞤲𞤺𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 189,
+      "original": "𞤼𞤢𞤥𞤢𞥄𞤼𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤼𞤫𞤤𞤫𞤬𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 190,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤢𞤥𞤢𞥄𞤼𞤭",
+      "propuesta": "𞤱𞤭𞤤𞤱𞤭𞤤𞤲𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 191,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤢𞤥𞤢𞥄𞤼𞤭",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤶𞤭𞤴𞤫𞤴𞤢𞥄𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 192,
+      "original": "𞤳𞤢𞥄𞤦𞤢 𞤢𞤥",
+      "propuesta": "𞤤𞤫𞥅𞤥𞤵𞤲𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 193,
+      "original": "𞤳𞤢𞥄𞤦𞤢 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤤𞤮𞥅𞤼𞤵𞤺𞤮𞤤 𞤫 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 194,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤢𞥄𞤦𞤢",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤢𞤧𞤢𞤥𞤢𞥄𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 195,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤢𞥄𞤦𞤢",
+      "propuesta": "𞤑𞤭𞤪𞤭𞤧𞤥𞤢𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 196,
+      "original": "𞤤𞤢𞤷𞥆𞤭𞤪𞤭 𞤢𞤥",
+      "propuesta": "𞤬𞤪𞤭𞤶𞤭𞤣𞤫𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 197,
+      "original": "𞤤𞤢𞤷𞥆𞤭𞤪𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤲𞤭𞤩𞥆𞤫𞤪𞤫 𞤸𞤫𞤲𞥆𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 198,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤢𞤷𞥆𞤭𞤪𞤭",
+      "propuesta": "𞤲𞤫𞥅𞤶"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 199,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤢𞤷𞥆𞤭𞤪𞤭",
+      "propuesta": "𞤮𞤧𞤫𞤴𞤢𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 200,
+      "original": "𞤥𞤢𞥄𞤪𞤮 𞤢𞤥",
+      "propuesta": "𞤮𞤨𞤫𞤪𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 201,
+      "original": "𞤥𞤢𞥄𞤪𞤮 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 202,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤥𞤢𞥄𞤪𞤮",
+      "propuesta": "𞤵𞤪𞤧 𞤦𞤢𞤤𞤫𞥅𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 203,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤥𞤢𞥄𞤪𞤮",
+      "propuesta": "𞤥𞤢𞥄𞤪𞤮 𞤫 𞤲𞤫𞤦𞥆𞤢𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 204,
+      "original": "𞤻𞤭𞥅𞤪𞤭 𞤢𞤥",
+      "propuesta": "𞤣𞤢𞤼𞤫𞥅𞤸𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 205,
+      "original": "𞤻𞤭𞥅𞤪𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤦𞤵𞤪𞤮𞥅𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 206,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤻𞤭𞥅𞤪𞤭",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤣𞤫𞤬𞤭𞤪𞤣𞤵 𞤦𞤵𞤪𞤮𞥅𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 207,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤻𞤭𞥅𞤪𞤭",
+      "propuesta": "𞤣𞤫𞤬𞤮𞤼𞤮𞥅𞤯𞤮 𞤦𞤵𞤪𞤮𞥅𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 208,
+      "original": "𞤳𞤮𞤧𞤢𞤲 𞤢𞤥",
+      "propuesta": "𞤨𞤢𞤲𞤣𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 209,
+      "original": "𞤳𞤮𞤧𞤢𞤲 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤨𞤢𞤪𞤣𞤢 𞤸𞤮𞤤𞥆𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 210,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤮𞤧𞤢𞤲",
+      "propuesta": "𞤨𞤢𞤲𞤼𞤮𞤽"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 211,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤮𞤧𞤢𞤲",
+      "propuesta": "𞤤𞤮𞤱𞤪𞤫 𞤲𞤣𞤭𞤴𞤢𞤥 𞤫 𞤨𞤵𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 212,
+      "original": "𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲 𞤢𞤥",
+      "propuesta": "𞤨𞤢𞤪𞤳𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 213,
+      "original": "𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤨𞤮𞤥𞤨𞤭𞤼𞤫𞥅𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 214,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲",
+      "propuesta": "𞤷𞤵𞤯𞤭 𞤲𞤮𞤨𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 215,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲",
+      "propuesta": "𞤳𞤮𞤲𞤳𞤮𞤥𞤦𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 216,
+      "original": "𞤦𞤭𞤪𞤫𞥅𞤣𞤭 𞤢𞤥",
+      "propuesta": "𞤳𞤢𞤦𞤢𞤪𞤵𞤲𞤮𞥅𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 217,
+      "original": "𞤦𞤭𞤪𞤫𞥅𞤣𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤪𞤢𞤱𞤢𞥄𞤲𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 218,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤭𞤪𞤫𞥅𞤣𞤭",
+      "propuesta": "𞤤𞤭𞥅𞤲𞤺𞤵 𞤳𞤤𞤮𞤱𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 219,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤭𞤪𞤫𞥅𞤣𞤭",
+      "propuesta": "𞤨𞤭𞤴𞤢𞤲𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 220,
+      "original": "𞤧𞤵𞤳𞥆𞤢𞤪 𞤢𞤥",
+      "propuesta": "𞤨𞤭𞤲𞤺𞤵𞤽"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 221,
+      "original": "𞤧𞤵𞤳𞥆𞤢𞤪 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤨𞤭𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 222,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤧𞤵𞤳𞥆𞤢𞤪",
+      "propuesta": "𞤨𞤫𞤲𞤼𞤮𞤼𞤮𞥅𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 223,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤧𞤵𞤳𞥆𞤢𞤪",
+      "propuesta": "𞤺𞤵𞤶𞥆𞤮 𞤦𞤢𞤸𞤢𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 224,
+      "original": "𞤳𞤢𞤷𞥆𞤵 𞤢𞤥",
+      "propuesta": "𞤼𞤢𞤦𞤤𞤮 𞤦𞤢𞤤𞤫𞥅𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 225,
+      "original": "𞤳𞤢𞤷𞥆𞤵 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤨𞤭𞥁𞥆𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 226,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤢𞤷𞥆𞤵",
+      "propuesta": "𞤨𞤤𞤢𞤲𞤫𞤼𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 227,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤢𞤷𞥆𞤵",
+      "propuesta": "𞤦𞤢𞤲𞤢𞥄𞤲𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 228,
+      "original": "𞤤𞤫𞥅𞤥𞤵𞤲𞤫 𞤢𞤥",
+      "propuesta": "𞤧𞤫𞤪𞤢 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 229,
+      "original": "𞤤𞤫𞥅𞤥𞤵𞤲𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤶𞤢𞥄𞤴𞤲𞤣𞤫 𞤱𞤵𞤪𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 230,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤫𞥅𞤥𞤵𞤲𞤫",
+      "propuesta": "𞤨𞤮𞤤𞤭𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 231,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤫𞥅𞤥𞤵𞤲𞤫",
+      "propuesta": "𞤤𞤫𞤴𞤣𞤭 𞤸𞤵𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 232,
+      "original": "𞤶𞤢𞤳𞤢𞤼𞤵 𞤢𞤥",
+      "propuesta": "𞤫𞤳𞥆𞤭𞤼𞤭𞤲𞤮𞥅𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 233,
+      "original": "𞤶𞤢𞤳𞤢𞤼𞤵 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤣𞤢𞤥𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 234,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤶𞤢𞤳𞤢𞤼𞤵",
+      "propuesta": "𞤨𞤮𞤪𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 235,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤶𞤢𞤳𞤢𞤼𞤵",
+      "propuesta": "𞤳𞤭𞤦𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 236,
+      "original": "𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮 𞤢𞤥",
+      "propuesta": "𞤮𞤳𞤼𞤮𞤨𞤵𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 237,
+      "original": "𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤶𞤵𞤲𞤺𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 238,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮",
+      "propuesta": "𞤬𞤪𞤮𞤥𞤢𞥄𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 239,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮",
+      "propuesta": "𞤯𞤢𞤯𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 240,
+      "original": "𞤧𞤢𞤤𞤢𞥄𞤣𞤭 𞤢𞤥",
+      "propuesta": "𞤧𞤵𞤪𞤭 𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 241,
+      "original": "𞤧𞤢𞤤𞤢𞥄𞤣𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤬𞤮𞤱𞤼𞤵𞤺𞤮𞤤 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 242,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤧𞤢𞤤𞤢𞥄𞤣𞤭",
+      "propuesta": "𞤪𞤫𞤺𞤭𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 243,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤧𞤢𞤤𞤢𞥄𞤣𞤭",
+      "propuesta": "𞤥𞤮𞤲𞤼𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 244,
+      "original": "𞤧𞤵𞥅 𞤢𞤥",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤲𞤴𞤢𞥄𞤥𞤭𞤪𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 245,
+      "original": "𞤧𞤵𞥅 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤲𞤢𞤼𞤢𞤤 𞤴𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 246,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤧𞤵𞥅",
+      "propuesta": "𞤤𞤢𞥄𞤥𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 247,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤧𞤵𞥅",
+      "propuesta": "𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 248,
+      "original": "𞤤𞤢𞤲𞤯𞤢𞤲 𞤢𞤥",
+      "propuesta": "𞥃𞤫𞥅𞤲𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 249,
+      "original": "𞤤𞤢𞤲𞤯𞤢𞤲 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤪𞤮𞤦𞤮𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 250,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤢𞤲𞤯𞤢𞤲",
+      "propuesta": "𞤪𞤮𞥅𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 251,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤢𞤲𞤯𞤢𞤲",
+      "propuesta": "𞤧𞤼𞤭𞤤𞤮 𞤬𞤫𞤤𞤼𞤭𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 252,
+      "original": "𞤻𞤢𞤥𞤢𞤳𞤵 𞤢𞤥",
+      "propuesta": "𞤪𞤮𞤵𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 253,
+      "original": "𞤻𞤢𞤥𞤢𞤳𞤵 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤪𞤢𞤺𞤦𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 254,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤻𞤢𞤥𞤢𞤳𞤵",
+      "propuesta": "𞤣𞤢𞤪𞤢 𞤤𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 255,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤻𞤢𞤥𞤢𞤳𞤵",
+      "propuesta": "𞤧𞤮𞤧𞤭𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 256,
+      "original": "𞤥𞤢𞥄𞤬𞤫 𞤢𞤥",
+      "propuesta": "𞤧𞤢𞤤𞤥𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 257,
+      "original": "𞤥𞤢𞥄𞤬𞤫 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤧𞤢𞤪𞤣𞤭𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 258,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤥𞤢𞥄𞤬𞤫",
+      "propuesta": "𞤨𞤢𞥄𞤲𞤫𞤤 𞤣𞤫𞤬𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 259,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤥𞤢𞥄𞤬𞤫",
+      "propuesta": "𞤢𞥄𞤱𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 260,
+      "original": "𞤼𞤫𞥅𞤱 𞤢𞤥",
+      "propuesta": "𞤧𞤮𞤬𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 261,
+      "original": "𞤼𞤫𞥅𞤱 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤸𞤢𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 262,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤫𞥅𞤱",
+      "propuesta": "𞤧𞤵𞤨𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 263,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤫𞥅𞤱",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤤𞤫𞤧 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 264,
+      "original": "𞤲𞥋𞤣𞤭𞤴𞤢𞤲 𞤢𞤥",
+      "propuesta": "𞤶𞤮𞤺𞤭𞥅𞤯𞤮 𞤣𞤮𞥅𞤤𞤫 𞤳𞤫𞥅𞤪𞤭𞥅𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 265,
+      "original": "𞤲𞥋𞤣𞤭𞤴𞤢𞤲 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤧𞤵𞤪𞤬"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 266,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤲𞥋𞤣𞤭𞤴𞤢𞤲",
+      "propuesta": "𞤧𞤵𞥃𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 267,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤲𞥋𞤣𞤭𞤴𞤢𞤲",
+      "propuesta": "𞤶𞤵𞤤𞥆𞤫𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 268,
+      "original": "𞤲𞤫𞤩𞥆𞤢𞤲 𞤢𞤥",
+      "propuesta": "𞤼𞤢𞤳𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 269,
+      "original": "𞤲𞤫𞤩𞥆𞤢𞤲 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤳𞤫𞥅𞤳𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 270,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤲𞤫𞤩𞥆𞤢𞤲",
+      "propuesta": "𞤼𞤢𞤳𞤧𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 271,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤲𞤫𞤩𞥆𞤢𞤲",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤩𞤮𞤺𞥆𞤮𞤤 𞤣𞤮𞤱"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 272,
+      "original": "𞤨𞤭𞤴𞤢 𞤢𞤥",
+      "propuesta": "𞤩𞤮𞤺𞥆𞤮𞤤 𞤷𞤮𞤥𞤷𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 273,
+      "original": "𞤨𞤭𞤴𞤢 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤼𞤫𞤲𞤭𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 274,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤨𞤭𞤴𞤢",
+      "propuesta": "𞤩𞤫𞤼𞤭𞤪𞤺𞤢𞤤 𞤲𞤺𞤵𞤤𞤫𞥅𞤳𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 275,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤨𞤭𞤴𞤢",
+      "propuesta": "𞤶𞤢𞤱𞤣𞤭 𞤧𞤵𞥅𞤣𞤭𞥅𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 276,
+      "original": "𞤦𞤵𞥅𞤣𞤭 𞤢𞤥",
+      "propuesta": "𞥃𞤢𞤪𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 277,
+      "original": "𞤦𞤵𞥅𞤣𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤼𞤢𞤥𞤢𞥄𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 278,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤵𞥅𞤣𞤭",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤼𞤮𞤲𞤭𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 279,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤵𞥅𞤣𞤭",
+      "propuesta": "𞤮𞤥𞤤𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 280,
+      "original": "𞤨𞤮𞤱𞤢𞤦𞤢𞤪 𞤢𞤥",
+      "propuesta": "𞤳𞤵𞤲𞤳𞤭𞤪𞤭𞥅𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 281,
+      "original": "𞤨𞤮𞤱𞤢𞤦𞤢𞤪 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤼𞤪𞤢𞤳𞤼𞤫𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 282,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤨𞤮𞤱𞤢𞤦𞤢𞤪",
+      "propuesta": "𞤼𞤪𞤫𞤬𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 283,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤨𞤮𞤱𞤢𞤦𞤢𞤪",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤲𞤶𞤮𞥅𞤪𞤲𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 284,
+      "original": "𞤼𞤭𞤺𞤢 𞤢𞤥",
+      "propuesta": "𞤼𞤪𞤮𞤥𞤨𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 285,
+      "original": "𞤼𞤭𞤺𞤢 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤭𞤲𞤢𞤦𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 286,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤭𞤺𞤢",
+      "propuesta": "𞤲𞤢𞤺𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 287,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤭𞤺𞤢",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤤𞤫𞤨𞥆𞤭 𞤸𞤫𞤲𞥆𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 288,
+      "original": "𞤼𞤢𞤳𞤵 𞤢𞤥",
+      "propuesta": "𞤸𞤫𞤲𞤮𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 289,
+      "original": "𞤼𞤢𞤳𞤵 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤣𞤮𞤤𞤮𞤳𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 290,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤼𞤢𞤳𞤵",
+      "propuesta": "𞤣𞤮𞤳𞤼𞤮𞥅𞤪 𞤳𞤵𞤤𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 291,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤼𞤢𞤳𞤵",
+      "propuesta": "𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 292,
+      "original": "𞤦𞤮𞥅𞤬𞤮 𞤢𞤥",
+      "propuesta": "𞤱𞤭𞤴𞤮𞤤𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 293,
+      "original": "𞤦𞤮𞥅𞤬𞤮 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤬𞤫𞤤𞥆𞤮 𞤴𞤭𞥅𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 294,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤦𞤮𞥅𞤬𞤮",
+      "propuesta": "𞤳𞤢𞤪𞤮𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 295,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤦𞤮𞥅𞤬𞤮",
+      "propuesta": "𞤨𞤢𞤯𞤫 𞤼𞤫𞤣𞥆𞤵𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 296,
+      "original": "𞤤𞤭𞤰𞥆𞤭 𞤢𞤥",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤳𞤵𞤤𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 297,
+      "original": "𞤤𞤭𞤰𞥆𞤭 𞤢𞤥𞤫𞤲",
+      "propuesta": "𞤶𞤵𞤲𞤳𞤵𞥅𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 298,
+      "original": "𞤃𞤭𞤯𞤮 𞤴𞤭𞤯𞤭 𞤤𞤭𞤰𞥆𞤭",
+      "propuesta": "𞤨𞤢𞤯𞤫 𞤤𞤫𞤯𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorComunes",
+      "indice": 299,
+      "original": "𞤃𞤭𞤯𞤮 𞤶𞤮𞤺𞤭𞥅 𞤤𞤭𞤰𞥆𞤭",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤩𞤭𞤯𞥆𞤭 𞤤𞤫𞤳𞥆𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "𞤦𞤢𞥄𞤬𞤢𞤤",
+      "propuesta": "𞤲𞤶𞤢𞤦𞥆𞤢𞤼𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "𞤶𞤵𞤤𞥆𞤫𞤪𞤫",
+      "propuesta": "𞤱𞤫𞤧𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "𞤳𞤢𞤴𞤫𞥅",
+      "propuesta": "𞤤𞤮𞤱𞤪𞤫 𞤤𞤵𞤺𞥆𞤵𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "𞤤𞤢𞤳𞤪𞤫",
+      "propuesta": "𞤢𞤪𞤥𞤮𞥅𞤲𞤭𞤳𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "𞤼𞤢𞤦𞤤𞤮",
+      "propuesta": "𞤴𞤭𞤥𞥆𞤮𞥅𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "𞤱𞤵𞤣𞤫𞤪𞤫",
+      "propuesta": "𞤨𞤫𞤲𞤼𞤢 𞤲𞤫𞤦𞥆𞤢𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "𞤨𞤢𞤯𞤢𞤤",
+      "propuesta": "𞤳𞤪𞤮𞤥𞤮𞤧𞤮𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "𞤶𞤭𞥅𞤬𞤢",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤺𞤢𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤬𞤮𞥅𞤲𞤣𞤵 𞤲𞤣𞤭𞤱𞤼𞤮𞤼𞤮𞥅𞤲𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "𞤼𞤢𞥄𞤧𞤭",
+      "propuesta": "𞤢𞤤𞤦𞤢𞤧𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "𞤧𞤭𞤴𞤮𞤲",
+      "propuesta": "𞤣𞤢𞥄𞤺𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "𞤸𞤵𞤪𞤺𞤮",
+      "propuesta": "𞤤𞤮𞤱𞤪𞤫 𞤤𞤢𞤴𞤤𞤢𞤴𞤼𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "𞤺𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤢𞤥𞤧𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "𞤲𞥋𞤦𞤫𞥅𞤱𞤢",
+      "propuesta": "𞤤𞤭𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "𞤺𞤫𞤪𞤼𞤮",
+      "propuesta": "𞤭𞤲𞤶𞤫𞤲𞤭𞤴𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "𞤦𞤢𞤪𞤫𞥅𞤪𞤵",
+      "propuesta": "𞤳𞤮𞤪𞤢𞤴"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "𞤦𞤵𞤪𞤵𞥅𞤪𞤫",
+      "propuesta": "𞤥𞤢𞤳𞥆𞤢𞤪𞤮𞤲𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "𞤨𞤵𞤼𞤫𞥅",
+      "propuesta": "𞤧𞤵𞥅𞤪𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "𞤼𞤢𞤥𞤢𞥄𞤼𞤭",
+      "propuesta": "𞤣𞤮𞤺𞤭𞤲𞤮𞥅𞤱𞤮 𞤤𞤢𞥄𞤲𞤢 𞤲𞤣𞤭𞤱𞤮𞥅𞤱𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "𞤤𞤢𞤷𞥆𞤭𞤪𞤭",
+      "propuesta": "𞤺𞤢𞤲𞥆𞤣𞤮 𞤸𞤫𞤲𞥆𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "𞤻𞤭𞥅𞤪𞤭",
+      "propuesta": "𞤥𞤢𞤪𞤢𞤼𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲",
+      "propuesta": "𞤥𞤮𞤤𞤫𞤳𞤵𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "𞤧𞤵𞤳𞥆𞤢𞤪",
+      "propuesta": "𞤥𞤦𞤮𞤱𞤼𞤮𞤪𞤣𞤫 𞤣𞤢𞥄𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "𞤤𞤫𞥅𞤥𞤵𞤲𞤫",
+      "propuesta": "𞤼𞤪𞤢𞤥𞤱𞤢𞤴"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮",
+      "propuesta": "𞤫𞤥𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "𞤧𞤵𞥅",
+      "propuesta": "𞤫𞤤𞤭𞤳𞤮𞤨𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "𞤻𞤢𞤥𞤢𞤳𞤵",
+      "propuesta": "𞤱𞤭𞤪𞤵𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "𞤼𞤫𞥅𞤱",
+      "propuesta": "𞤺𞤮𞤤𞤬𞤵 𞤦𞤢𞤸𞤢𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "𞤲𞤫𞤩𞥆𞤢𞤲",
+      "propuesta": "𞤶𞤭𞤥𞤲𞤢𞤧𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "𞤦𞤵𞥅𞤣𞤭",
+      "propuesta": "𞤣𞤭𞤤𞥆𞤵𞤺𞤮𞤤 𞤩𞤢𞤲𞤣𞤵 𞤶𞤮𞥅𞤲𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "𞤼𞤭𞤺𞤢",
+      "propuesta": "𞤾𞤮𞤤𞥆𞤫𞤴"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "𞤦𞤮𞥅𞤬𞤮",
+      "propuesta": "𞤴𞤮𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "𞤥𞤢𞥄𞤬𞤫 𞤸𞤢𞥄𞤳𞤮",
+      "propuesta": "𞤳𞤵𞥅𞤼𞤮𞤪𞤯𞤫 𞤬𞤭𞤴𞤭𞤪𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "𞤥𞤢𞥄𞤬𞤫 𞤼𞤭𞤺𞤢",
+      "propuesta": "𞤦𞤢𞤼𞤭𞤪𞤭 𞤤𞤢𞥄𞤱𞤮𞤤 𞤺𞤮𞥅𞤼𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "𞤱𞤵𞤪𞤮",
+      "propuesta": "𞤳𞤪𞤭𞤳𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "𞤵𞤣𞥆𞤭𞤼𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤴𞤫𞥅𞤴𞤭𞤪𞤣𞤵 𞤣𞤫𞤬𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "𞤢𞤪𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤧𞤳𞤵𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "𞤴𞤢𞤪𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤳𞤭𞤧𞤲𞤮𞥅𞤱𞤮 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "𞤶𞤮𞤲𞥆𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤤𞤢𞤣𞥆𞤫 𞤳𞤫𞥅𞤱𞤯𞤫 𞤤𞤫𞤯𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "𞤶𞤢𞤲𞥆𞤵𞤺𞤮𞤤",
+      "propuesta": "𞤦𞤮𞤼𞥆𞤫 𞤨𞤢𞤥𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "𞤧𞤵𞥅𞤣𞤵 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤢𞤪𞤢𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "𞤧𞤵𞥅𞤣𞤵 𞤥𞤮𞤲",
+      "propuesta": "𞤳𞤢𞤪𞤢𞤱𞤢𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤧𞤵𞥅𞤣𞤵",
+      "propuesta": "𞤢𞤪𞤢𞥄𞤱𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤧𞤵𞥅𞤣𞤵",
+      "propuesta": "𞤢𞤤𞤮𞤱𞤫 𞤱𞤫𞤪𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "𞤦𞤢𞥄𞤬𞤢𞤤 𞤥𞤢𞥄",
+      "propuesta": "𞤢𞤼𞤢𞥄𞤴𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "𞤦𞤢𞥄𞤬𞤢𞤤 𞤥𞤮𞤲",
+      "propuesta": "𞤷𞤮𞤥𞤷𞤭 𞤶𞤵𞥅𞤼𞤯𞤭 𞤳𞤮𞤴𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤢𞥄𞤬𞤢𞤤",
+      "propuesta": "𞤧𞤢𞥄𞤳𞤢 𞤯𞤢𞥄𞤲𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤢𞥄𞤬𞤢𞤤",
+      "propuesta": "𞤸𞤵𞥅𞤼𞤮𞥅𞤪𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "𞤼𞤢𞥄𞤦𞤢𞤤 𞤥𞤢𞥄",
+      "propuesta": "𞤤𞤭𞤲𞤫𞤼𞥆𞤭 𞤱𞤮𞤯𞥆𞤭𞤼𞤭𞤪𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "𞤼𞤢𞥄𞤦𞤢𞤤 𞤥𞤮𞤲",
+      "propuesta": "𞤮𞤼𞤮 𞤪𞤮𞥅𞤲𞤣𞤭𞤪𞤯𞤮 𞤶𞤮𞤺𞤭𞤼𞤮𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤢𞥄𞤦𞤢𞤤",
+      "propuesta": "𞤨𞤮𞤤𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤢𞥄𞤦𞤢𞤤",
+      "propuesta": "𞤤𞤮𞤦𞤮𞥅𞤧𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "𞤶𞤵𞤤𞥆𞤫𞤪𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤮𞤢𞤤𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "𞤶𞤵𞤤𞥆𞤫𞤪𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤳𞤢𞤴𞤢𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤶𞤵𞤤𞥆𞤫𞤪𞤫",
+      "propuesta": "𞤳𞤢𞤬𞤫 𞤫 𞤳𞤮𞤧𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤶𞤵𞤤𞥆𞤫𞤪𞤫",
+      "propuesta": "𞤵𞤤𞤫𞤤 𞤢𞤤𞤢𞥄 𞤧𞤵𞥅𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤥𞤢𞤸𞤮𞥅𞤱𞤮 𞤳𞤢𞤩𞤭𞤪𞤯𞤫 𞤤𞤫𞤯𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤩𞤵𞤤𞤲𞤭𞤪𞤢𞥄𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤣𞤫𞤬𞤼𞤫𞤪𞤫",
+      "propuesta": "𞤧𞤢𞥄𞤪𞤫 𞤤𞤢𞥄𞤥𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤣𞤫𞤬𞤼𞤫𞤪𞤫",
+      "propuesta": "𞤦𞤮𞤲𞤦𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "𞤳𞤢𞤴𞤫𞥅 𞤥𞤢𞥄",
+      "propuesta": "𞤤𞤫𞤴𞤣𞤭𞥅𞤪𞤫 𞤳𞤢𞤳𞤢𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "𞤳𞤢𞤴𞤫𞥅 𞤥𞤮𞤲",
+      "propuesta": "𞤨𞤢𞤪𞤢𞤧𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤢𞤴𞤫𞥅",
+      "propuesta": "𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤼𞤢𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤢𞤴𞤫𞥅",
+      "propuesta": "𞤳𞤮𞥅𞤦𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤 𞤥𞤢𞥄",
+      "propuesta": "𞤼𞤫𞤢𞥄𞤼𞤭𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤 𞤥𞤮𞤲",
+      "propuesta": "𞤩𞤮𞤺𞥆𞤭 𞤣𞤮𞤱 𞤳𞤢𞤷𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤",
+      "propuesta": "𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤶𞤢𞤲𞥆𞤺𞤵𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤢𞤪𞤢𞤲𞥋𞤦𞤮𞤤",
+      "propuesta": "𞤥𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "𞤤𞤢𞤳𞤪𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤸𞤮𞤳𞥆𞤮𞥅𞤱𞤮 𞤲𞤴𞤢𞥄𞤥𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "𞤤𞤢𞤳𞤪𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤢𞤱𞤮𞤳𞤢𞤣𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤢𞤳𞤪𞤫",
+      "propuesta": "𞤧𞤮𞤲𞤣𞤭 𞤢𞤧𞤢𞤥𞤢𞥄𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤢𞤳𞤪𞤫",
+      "propuesta": "𞤸𞤮𞥅𞤪𞤫𞥅𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "𞤤𞤫𞤳𞥆𞤮𞤤 𞤥𞤢𞥄",
+      "propuesta": "𞤤𞤭𞤥𞤮𞤲𞤢𞤣𞤢 𞤺𞤢𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "𞤤𞤫𞤳𞥆𞤮𞤤 𞤥𞤮𞤲",
+      "propuesta": "𞤶𞤢𞥄𞤥𞤭'𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤫𞤳𞥆𞤮𞤤",
+      "propuesta": "𞤬𞤭𞤤𞥆𞤢𞤴𞤫𞥅 𞤲𞤢𞤼𞤢𞥄𞤤𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤫𞤳𞥆𞤮𞤤",
+      "propuesta": "𞤼𞤢𞥄𞤦𞤢𞤤 𞤧𞤢𞤪𞤢 𞤤𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "𞤼𞤢𞤦𞤤𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤫𞤳𞤫𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "𞤼𞤢𞤦𞤤𞤮 𞤥𞤮𞤲",
+      "propuesta": "𞤶𞤵𞥅𞤤𞤣𞤫 𞤥𞤢𞤱𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤢𞤦𞤤𞤮",
+      "propuesta": "𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤢𞤤 𞤯𞤮𞤱𞤭𞤪𞤺𞤢𞤤 𞤬𞤭𞤶𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤢𞤦𞤤𞤮",
+      "propuesta": "𞤤𞤭𞤥𞤺𞤢𞤤 𞤆𞤋𞤐"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "𞤺𞤢𞤼𞤢𞤤 𞤥𞤢𞥄",
+      "propuesta": "𞤩𞤢𞤼𞤢𞤳𞤵𞤪𞤵 𞤼𞤫𞤤𞤫𞤬𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "𞤺𞤢𞤼𞤢𞤤 𞤥𞤮𞤲",
+      "propuesta": "𞤧𞤼𞤮𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤺𞤢𞤼𞤢𞤤",
+      "propuesta": "𞤬𞤢𞤼𞤢𞤴𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤺𞤢𞤼𞤢𞤤",
+      "propuesta": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤧𞤢𞤸𞤢𞥄"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "𞤱𞤵𞤣𞤫𞤪𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "𞤱𞤵𞤣𞤫𞤪𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤳𞤢𞥄𞤰𞤫 𞤼𞤮𞤳𞤮𞥅𞤧𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤱𞤵𞤣𞤫𞤪𞤫",
+      "propuesta": "𞤣𞤫𞤱𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤱𞤵𞤣𞤫𞤪𞤫",
+      "propuesta": "𞤦𞤢𞤤𞤫𞥅𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "𞤣𞤮𞤤𞤮𞤳𞥆𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤬𞤫𞥅𞤱𞤲𞤭𞤼𞤮𞥅𞤱𞤮 𞤻𞤭𞥅𞤰𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "𞤣𞤮𞤤𞤮𞤳𞥆𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤤𞤢𞤣𞥆𞤫 𞤸𞤵𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤣𞤮𞤤𞤮𞤳𞥆𞤫",
+      "propuesta": "𞤶𞤢𞤩𞥆𞤵𞤺𞤮𞤤 𞤻𞤢𞥄𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤣𞤮𞤤𞤮𞤳𞥆𞤫",
+      "propuesta": "𞤣𞤫𞤬𞤼𞤫𞤪𞤫 𞤺𞤢𞤲𞥆𞤣𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "𞤨𞤢𞤯𞤢𞤤 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤫𞥅𞤣𞤢𞤥𞤬𞤢𞥄𞤺𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "𞤨𞤢𞤯𞤢𞤤 𞤥𞤮𞤲",
+      "propuesta": "𞥃𞤵𞤪𞤮𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤨𞤢𞤯𞤢𞤤",
+      "propuesta": "𞤣𞤭𞤲𞤮𞤧𞤢𞤵𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤨𞤢𞤯𞤢𞤤",
+      "propuesta": "𞤪𞤮𞤦𞤮𞤼 𞤤𞤢𞥄𞤩𞤲𞤭𞤪𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "𞤧𞤢𞥄𞤳𞤵 𞤥𞤢𞥄",
+      "propuesta": "𞤦𞤢𞤻𞤱𞤢𞥄𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "𞤧𞤢𞥄𞤳𞤵 𞤥𞤮𞤲",
+      "propuesta": "𞤮𞤢𞤧𞤭𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤧𞤢𞥄𞤳𞤵",
+      "propuesta": "𞤶𞤢𞤴𞤲𞤺𞤮𞤤 𞤢𞤧𞤢𞤥𞤢𞥄𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤧𞤢𞥄𞤳𞤵",
+      "propuesta": "𞤪𞤭𞤲𞤮𞤧𞤫𞤪𞤮𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "𞤶𞤭𞥅𞤬𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤸𞤢𞥄𞤳𞤮 𞤱𞤵𞤯𞥆𞤭𞤲𞤢𞥄𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "𞤶𞤭𞥅𞤬𞤢 𞤥𞤮𞤲",
+      "propuesta": "𞤴𞤢𞤸𞤣𞤵 𞤫 𞤬𞤫𞤤𞥆𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤶𞤭𞥅𞤬𞤢",
+      "propuesta": "𞤷𞤢𞤴𞤷𞤢𞤴𞤣𞤮𞤱𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤶𞤭𞥅𞤬𞤢",
+      "propuesta": "𞤼𞤢𞥄𞤦𞤢𞤤 𞤲𞤴𞤢𞥄𞤥𞤭𞤪𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "𞤤𞤢𞤩𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤬𞤫𞤪𞤣𞤫 𞤨𞤢𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "𞤤𞤢𞤩𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤨𞤢𞥄𞤧𞤼𞤢 𞤼𞤮𞤳𞤮𞥅𞤧𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤢𞤩𞤭",
+      "propuesta": "𞤺𞤢𞤤𞤢𞥄𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤢𞤩𞤭",
+      "propuesta": "𞤢𞤤𞥆𞤵𞤱𞤢𞤤 𞤩𞤵𞥅𞤩𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤣𞤢𞤪𞤼𞤮𞤪𞤣𞤫 𞤤𞤢𞥄𞤲𞤢 𞤲𞤣𞤭𞤱𞤮𞥅𞤱𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤬𞤭𞤶𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤷𞤮𞤲𞤷𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤬𞤵𞤪𞤧𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤺𞤮𞤤𞥆𞤫 𞤶𞤢𞤲𞥆𞤺𞤭𞤪𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "𞤨𞤭𞤤𞤫𞥅𞤼𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤥𞤢𞤴𞤯𞤮 𞤵𞤥𞥆𞤭𞥅𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "𞤨𞤭𞤤𞤫𞥅𞤼𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤴𞤫𞥅𞤴𞤭𞤪𞤣𞤵 𞤤𞤫𞤳𞥆𞤭 𞤢𞥄𞤣𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤨𞤭𞤤𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤤𞤵𞥅𞤥𞤮 𞤤𞤢𞥄𞤱𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤨𞤭𞤤𞤫𞥅𞤼𞤭",
+      "propuesta": "𞤷𞤮𞥅𞤣𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "𞤼𞤢𞥄𞤧𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤪𞤫𞤥 𞤻𞤢𞥄𞤥𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "𞤼𞤢𞥄𞤧𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤳𞤤𞤢𞤪𞤭𞤲𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤢𞥄𞤧𞤭",
+      "propuesta": "𞤲𞤢𞤼𞤢𞤤 𞤶𞤵𞥅𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤢𞥄𞤧𞤭",
+      "propuesta": "𞤲𞤢𞤼𞥆𞤮𞥅𞤱𞤮 𞤬𞤭𞤤𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "𞤳𞤵𞤴𞤫𞤪 𞤥𞤢𞥄",
+      "propuesta": "𞤤𞤮𞥅𞤼𞤭𞤪𞤺𞤢𞤤 𞤴𞤫𞥅𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "𞤳𞤵𞤴𞤫𞤪 𞤥𞤮𞤲",
+      "propuesta": "𞤬𞤪𞤢𞤥𞤦𞤮𞥅𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤵𞤴𞤫𞤪",
+      "propuesta": "𞤸𞤢𞤱𞤪𞤮𞤲𞤣𞤭𞤪𞤢𞤤 𞤧𞤭𞤬𞤼𞤮𞤪𞤺𞤮𞤤 𞤥𞤢𞤴𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤵𞤴𞤫𞤪",
+      "propuesta": "𞤨𞤭𞤳𞤵𞤨"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "𞤧𞤭𞤴𞤮𞤲 𞤥𞤢𞥄",
+      "propuesta": "𞤦𞤢𞤧𞤳𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "𞤧𞤭𞤴𞤮𞤲 𞤥𞤮𞤲",
+      "propuesta": "𞤥𞤵𞤬𞤭𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤧𞤭𞤴𞤮𞤲",
+      "propuesta": "𞤦𞤢𞥄𞤼𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤧𞤭𞤴𞤮𞤲",
+      "propuesta": "𞤳𞤢𞥄𞤪𞤢𞤩 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "𞤳𞤵𞤪𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤼𞤭𞤺𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "𞤳𞤵𞤪𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤥𞤢𞥄𞤬𞤫 𞤳𞤢𞤷𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤵𞤪𞤭",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤬𞤭𞤶𞤵𞥅𞤶𞤭 𞤧𞤫𞤥𞥆𞤦𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤵𞤪𞤭",
+      "propuesta": "𞤬𞤫𞤤𞥆𞤮 𞤲𞤣𞤭𞤴𞤢𞤥 𞤳𞤢𞤲𞤳𞤢𞤥𞤩𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "𞤸𞤵𞤪𞤺𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤸𞤮𞤳𞥆𞤵𞤺𞤮𞤤 𞤣𞤮𞤳𞥆𞤫 𞤼𞤫𞤣𞥆𞤵𞤲𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "𞤸𞤵𞤪𞤺𞤮 𞤥𞤮𞤲",
+      "propuesta": "𞤢𞤼𞤢𞥄𞤴𞤢 𞤩𞤵𞥅𞤩𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤸𞤵𞤪𞤺𞤮",
+      "propuesta": "𞤩𞤵𞥅𞤩𞤪𞤭 𞤣𞤮𞤱 𞤤𞤫𞤴𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤸𞤵𞤪𞤺𞤮",
+      "propuesta": "𞤼𞤵𞥅𞤴𞤮𞥅 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "𞤼𞤢𞤲𞥋𞤣𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤬𞤢𞤪𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "𞤼𞤢𞤲𞥋𞤣𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤷𞤮𞤤𞤼𞤢𞤤 𞤶𞤵𞤲𞤺𞤮 𞤸𞤢𞥄 𞤸𞤮𞤲𞤯𞤫 𞤺𞤮𞥅𞤼𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤢𞤲𞥋𞤣𞤫",
+      "propuesta": "𞤵𞤳𞤵𞤤𞤫𞤤𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤢𞤲𞥋𞤣𞤫",
+      "propuesta": "𞤸𞤮𞤼𞤣𞤮𞤺"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "𞤺𞤢𞤤𞥆𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤮𞤪𞤦𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "𞤺𞤢𞤤𞥆𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤫𞤣𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤺𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤤𞤢𞤳𞤪𞤮𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤺𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤲𞤺𞤢𞤲𞤺𞤢𞥄𞤱𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "𞤲𞤢𞤺𞥆𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤥𞤭𞤳𞤪𞤮𞤱𞤢𞥄𞤱"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "𞤲𞤢𞤺𞥆𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤷𞤫𞤤𞥆𞤢𞤤 𞤨𞤢𞤥𞤢𞤪𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤲𞤢𞤺𞥆𞤫",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤸𞤮𞤯𞤮𞤪𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤲𞤢𞤺𞥆𞤫",
+      "propuesta": "𞤢𞤴𞤥𞤢𞤲 𞤫𞤤𞤫𞤳𞤼𞤪𞤭𞤳𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "𞤲𞥋𞤦𞤫𞥅𞤱𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤳𞤢𞤲𞤫𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "𞤲𞥋𞤦𞤫𞥅𞤱𞤢 𞤥𞤮𞤲",
+      "propuesta": "𞤢𞤼𞤢𞥄𞤴𞤢 𞤳𞤢𞤥𞤮𞤥𞤭𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤲𞥋𞤦𞤫𞥅𞤱𞤢",
+      "propuesta": "𞤤𞤫𞤴𞤣𞤭 𞤲𞤢𞥄𞤼𞤲𞤣𞤭 𞤫 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤲𞥋𞤦𞤫𞥅𞤱𞤢",
+      "propuesta": "𞤦𞤢𞥄𞤦𞤭𞤪𞤯𞤮 𞤧𞤢𞥄𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "𞤦𞤢𞥄𞤤𞤭𞥅 𞤥𞤢𞥄",
+      "propuesta": "𞤼𞤫𞥅𞤱 𞤳𞤮𞤤𞤮𞤳𞤮𞤤𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "𞤦𞤢𞥄𞤤𞤭𞥅 𞤥𞤮𞤲",
+      "propuesta": "𞤣𞤫𞤥𞤮𞥅𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤢𞥄𞤤𞤭𞥅",
+      "propuesta": "𞤢𞤤𞥆𞤵𞤥𞤦𞤢𞥄𞤲𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤢𞥄𞤤𞤭𞥅",
+      "propuesta": "𞤼𞤢𞤫𞤳𞤱𞤮𞤲𞤣𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "𞤺𞤫𞤪𞤼𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤢𞤱𞤮𞤳𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "𞤺𞤫𞤪𞤼𞤮 𞤥𞤮𞤲",
+      "propuesta": "𞤥𞤢𞤲𞤺𞤮𞤪𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤺𞤫𞤪𞤼𞤮",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤲𞤣𞤢𞥄𞤪𞤭𞤪𞤣𞤫 𞤳𞤮𞥅𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤺𞤫𞤪𞤼𞤮",
+      "propuesta": "𞤤𞤢𞤲𞤼𞤫𞤪𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "𞤲𞥋𞤦𞤮𞤣𞥆𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤼𞤭𞤤𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "𞤲𞥋𞤦𞤮𞤣𞥆𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤥𞤢𞤧𞤭𞤽 𞤤𞤮𞥅𞤼𞤭𞤪𞤣𞤫 𞤤𞤫𞤰𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤲𞥋𞤦𞤮𞤣𞥆𞤭",
+      "propuesta": "𞤴𞤢𞥄𞤱𞤵𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤲𞥋𞤦𞤮𞤣𞥆𞤭",
+      "propuesta": "𞤷𞤭𞤪𞤺𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "𞤦𞤢𞤪𞤫𞥅𞤪𞤵 𞤥𞤢𞥄",
+      "propuesta": "𞤶𞤢𞤽𞤲𞤺𞤭𞤪𞤣𞤫 𞤳𞤢𞤦𞤢𞤪𞤵𞥅𞤶𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "𞤦𞤢𞤪𞤫𞥅𞤪𞤵 𞤥𞤮𞤲",
+      "propuesta": "𞤱𞤮𞤶𞤫𞤪𞤫 𞤷𞤵𞥅𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤢𞤪𞤫𞥅𞤪𞤵",
+      "propuesta": "𞤤𞤭𞤥𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤢𞤪𞤫𞥅𞤪𞤵",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤤𞤫𞥅𞤥𞤵 𞤺𞤢𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "𞤤𞤫𞤺𞥆𞤢𞤤 𞤥𞤢𞥄",
+      "propuesta": "𞤸𞤫𞤲𞥆𞤣𞤵 𞤼𞤮𞤩𞤮 𞤥𞤢𞤱𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "𞤤𞤫𞤺𞥆𞤢𞤤 𞤥𞤮𞤲",
+      "propuesta": "𞤨𞤫𞤪𞤵𞥃"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤫𞤺𞥆𞤢𞤤",
+      "propuesta": "𞤦𞤮𞤪𞤦𞤮𞤪𞤲𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤫𞤺𞥆𞤢𞤤",
+      "propuesta": "𞤲𞤢𞥄𞤲𞤺𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "𞤦𞤵𞤪𞤵𞥅𞤪𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤨𞤮𞤢𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "𞤦𞤵𞤪𞤵𞥅𞤪𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤳𞤮𞤥𞤨𞤢 𞤤𞤢𞥄𞤱𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤵𞤪𞤵𞥅𞤪𞤫",
+      "propuesta": "𞤦𞤢𞤼𞥆𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤵𞤪𞤵𞥅𞤪𞤫",
+      "propuesta": "𞤱𞤢𞤤𞥆𞤭𞤼𞤮𞥅𞤱𞤮 𞤣𞤮𞤳𞤼𞤮𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "𞤦𞤢𞤲𞤼𞤢𞤪𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤢𞤲𞤫𞤥𞤮𞤲 𞤦𞤢𞤸𞤢𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "𞤦𞤢𞤲𞤼𞤢𞤪𞤢 𞤥𞤮𞤲",
+      "propuesta": "𞤢𞤤𞤸𞤢𞥄𞤤𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤢𞤲𞤼𞤢𞤪𞤢",
+      "propuesta": "𞤳𞤢𞤲𞤳𞤢𞤥𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤢𞤲𞤼𞤢𞤪𞤢",
+      "propuesta": "𞤣𞤭𞤧𞤳 𞤣𞤵𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "𞤨𞤵𞤼𞤫𞥅 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤵𞥅𞤨𞤫𞤪𞤥𞤢𞤪𞥃𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "𞤨𞤵𞤼𞤫𞥅 𞤥𞤮𞤲",
+      "propuesta": "𞤳𞤵𞥅𞤼𞤮𞤪𞤺𞤢𞤤 𞤥𞤮𞥅𞤬𞤼𞤭𞤪𞤺𞤢𞤤 𞤣𞤢𞥄𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤨𞤵𞤼𞤫𞥅",
+      "propuesta": "𞤼𞤫𞤤𞤫𞤧𞤳𞤮𞤨"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤨𞤵𞤼𞤫𞥅",
+      "propuesta": "𞤳𞤮𞤲𞤬𞤭𞤼𞤭𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "𞤦𞤢𞤧𞤢𞤤𞥆𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤱𞤢𞤤𞤭𞥅𞤧𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "𞤦𞤢𞤧𞤢𞤤𞥆𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤫𞤧𞤨𞤪𞤫𞤧𞥆𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤢𞤧𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤨𞤢𞤯𞤫 𞤪𞤮𞥅𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤢𞤧𞤢𞤤𞥆𞤫",
+      "propuesta": "𞤼𞤵𞤣𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "𞤼𞤢𞤥𞤢𞥄𞤼𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤦𞤵𞥅𞤦𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "𞤼𞤢𞤥𞤢𞥄𞤼𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤥𞤮𞤲𞤼𞤪𞤫 𞤧𞤥𞤢𞤪𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤢𞤥𞤢𞥄𞤼𞤭",
+      "propuesta": "𞤶𞤵𞥅𞤪𞤭𞥅𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤢𞤥𞤢𞥄𞤼𞤭",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤲𞤢𞤼𞤢𞥄𞤤𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "𞤳𞤢𞥄𞤦𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤥𞤢𞤲𞤣𞤢𞤪𞤭𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "𞤳𞤢𞥄𞤦𞤢 𞤥𞤮𞤲",
+      "propuesta": "𞤲𞤶𞤭𞤨𞥆𞤵𞤺𞤮𞤤 𞤤𞤫𞤧 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤢𞥄𞤦𞤢",
+      "propuesta": "𞤧𞤢𞤼𞤫𞤤𞤭𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤢𞥄𞤦𞤢",
+      "propuesta": "𞤸𞤭𞤼𞤢𞥄𞤲𞤣𞤫 𞤸𞤫𞤧𞤫𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "𞤤𞤢𞤷𞥆𞤭𞤪𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤮𞤲𞤶𞤫𞤤𞤢𞤼𞤮𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "𞤤𞤢𞤷𞥆𞤭𞤪𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤩𞤵𞥅𞤩𞤪𞤭 𞤸𞤫𞤲𞥆𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤢𞤷𞥆𞤭𞤪𞤭",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤳𞤢𞤲𞤳𞤢𞤥𞤩𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤢𞤷𞥆𞤭𞤪𞤭",
+      "propuesta": "𞤦𞤢𞤸𞤢𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "𞤥𞤢𞥄𞤪𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤥𞤵𞥁𞤭𞤳𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "𞤥𞤢𞥄𞤪𞤮 𞤥𞤮𞤲",
+      "propuesta": "𞤼𞤢𞤦𞤤𞤫𞤼"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤥𞤢𞥄𞤪𞤮",
+      "propuesta": "𞤵𞤪𞤧 𞤦𞤮𞤯𞤫𞥅𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤥𞤢𞥄𞤪𞤮",
+      "propuesta": "𞤪𞤭𞤧𞤮𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "𞤻𞤭𞥅𞤪𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤮𞤳𞤮𞤲𞤢𞤼𞤸𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "𞤻𞤭𞥅𞤪𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤦𞤵𞤪𞤮𞥅𞤣𞤵 𞤱𞤵𞤯𞥆𞤭𞤲𞤢𞥄𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤻𞤭𞥅𞤪𞤭",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤴𞤫𞥅𞤴𞤭𞤪𞤣𞤵 𞤳𞤫𞥅𞤳𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤻𞤭𞥅𞤪𞤭",
+      "propuesta": "𞤣𞤫𞤬𞤮𞤼𞤮𞥅𞤯𞤮 𞤳𞤫𞥅𞤳𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "𞤳𞤮𞤧𞤢𞤲 𞤥𞤢𞥄",
+      "propuesta": "𞤵𞤪𞤧 𞤣𞤢𞤲𞤫𞥅𞤶𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "𞤳𞤮𞤧𞤢𞤲 𞤥𞤮𞤲",
+      "propuesta": "𞤴𞤫𞥅𞤧𞤮 𞤮𞤪𞤣𞤭𞤲𞤢𞤼𞤫𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤮𞤧𞤢𞤲",
+      "propuesta": "𞤶𞤭𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤮𞤧𞤢𞤲",
+      "propuesta": "𞤤𞤫𞤴𞤣𞤭 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤢𞤪𞤣𞤭𞤽"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲 𞤥𞤮𞤲",
+      "propuesta": "𞤦𞤢𞤲𞤼𞤢𞤪𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲",
+      "propuesta": "𞤸𞤮𞤪𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤩𞤭𞤪𞤢𞥄𞤣𞤢𞤲",
+      "propuesta": "𞥁𞤵𞤳𞤭𞤲𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "𞤦𞤭𞤪𞤫𞥅𞤣𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤦𞤭𞤲𞥆𞤣𞤮𞥅𞤱𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "𞤦𞤭𞤪𞤫𞥅𞤣𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤤𞤵𞤱𞤵𞥅"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤭𞤪𞤫𞥅𞤣𞤭",
+      "propuesta": "𞤤𞤭𞥅𞤲𞤺𞤵 𞤨𞤵𞥅𞤬𞤮𞤼𞤮𞥅𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤭𞤪𞤫𞥅𞤣𞤭",
+      "propuesta": "𞤳𞤤𞤢𞤾𞤭𞤪 𞤺𞤭𞤥𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "𞤧𞤵𞤳𞥆𞤢𞤪 𞤥𞤢𞥄",
+      "propuesta": "𞤨𞤢𞤬𞤭𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "𞤧𞤵𞤳𞥆𞤢𞤪 𞤥𞤮𞤲",
+      "propuesta": "𞤧𞤢𞤨𞤭𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤧𞤵𞤳𞥆𞤢𞤪",
+      "propuesta": "𞤲𞤢𞤼𞥆𞤮𞤼𞤮𞥅𞤯𞤮 𞤸𞤢𞤴𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤧𞤵𞤳𞥆𞤢𞤪",
+      "propuesta": "𞤴𞤭𞤤𞥆𞤮𞥅𞤱𞤮 𞤢𞤣𞤵𞤲𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "𞤳𞤢𞤷𞥆𞤵 𞤥𞤢𞥄",
+      "propuesta": "𞤨𞤪𞤮𞤶𞤫𞤳𞤼𞤮𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "𞤳𞤢𞤷𞥆𞤵 𞤥𞤮𞤲",
+      "propuesta": "𞤳𞤢𞤤𞥁𞤮𞤲𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤢𞤷𞥆𞤵",
+      "propuesta": "𞤸𞤮𞥅𞤣𞤫𞤪𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤢𞤷𞥆𞤵",
+      "propuesta": "𞤢𞤲𞤢𞥄𞤲𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "𞤤𞤫𞥅𞤥𞤵𞤲𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤤𞤮𞥅𞤼𞤭𞤪𞤣𞤫 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "𞤤𞤫𞥅𞤥𞤵𞤲𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤤𞤢𞥄𞤱𞤮𞤤 𞤥𞤢𞤱𞤲𞤺𞤮𞤤 𞤱𞤵𞤪𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤫𞥅𞤥𞤵𞤲𞤫",
+      "propuesta": "𞤴𞤭𞤴𞤤𞤮𞥅𞤱𞤮 𞤺𞤮𞥅𞤲𞤺𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤫𞥅𞤥𞤵𞤲𞤫",
+      "propuesta": "𞤲𞤺𞤫𞤧𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "𞤶𞤢𞤳𞤢𞤼𞤵 𞤥𞤢𞥄",
+      "propuesta": "𞤶𞤢𞤲𞥆𞤺𞤮𞥅𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "𞤶𞤢𞤳𞤢𞤼𞤵 𞤥𞤮𞤲",
+      "propuesta": "𞤣𞤢𞤥𞤢𞤤 𞤥𞤢𞤱𞤲𞤺𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤶𞤢𞤳𞤢𞤼𞤵",
+      "propuesta": "𞤣𞤢𞤪𞤼𞤮𞤪𞤣𞤫 𞤤𞤢𞥄𞤲𞤢 𞤫 𞤧𞤫𞤪𞤢 𞤥𞤢𞥄𞤴𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤶𞤢𞤳𞤢𞤼𞤵",
+      "propuesta": "𞤩𞤫𞤤𞥆𞤫𞤤𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤢𞤤𞤥𞤢𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮 𞤥𞤮𞤲",
+      "propuesta": "𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤣𞤢𞥄𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮",
+      "propuesta": "𞤲𞤫𞤦𞥆𞤢𞤲 𞤳𞤮𞤧𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤳𞤮𞤦𞤮𞤳𞤮𞤦𞤮",
+      "propuesta": "𞤷𞤢𞤤𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "𞤧𞤢𞤤𞤢𞥄𞤣𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤼𞤢𞥄𞤨𞤢𞤤 𞤧𞤵𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "𞤧𞤢𞤤𞤢𞥄𞤣𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤬𞤮𞤱𞤼𞤵𞤺𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤧𞤢𞤤𞤢𞥄𞤣𞤭",
+      "propuesta": "𞤪𞤢𞤨𞤮𞤪𞤼𞤮𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤧𞤢𞤤𞤢𞥄𞤣𞤭",
+      "propuesta": "𞤳𞤪𞤮𞤲𞤮𞤥𞤫𞤼𞤭𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "𞤧𞤵𞥅 𞤥𞤢𞥄",
+      "propuesta": "𞤲𞤮𞤳𞥆𞤵 𞤴𞤢𞤪𞤭𞤪𞤣𞤫 𞤳𞤢𞤬𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "𞤧𞤵𞥅 𞤥𞤮𞤲",
+      "propuesta": "𞤲𞤢𞤼𞤢𞤤 𞤸𞤮𞥅𞤪𞤫 𞤥𞤵𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤧𞤵𞥅",
+      "propuesta": "𞤤𞤢𞤥𞤯𞤮 𞤤𞤢𞥄𞤥𞤩𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤧𞤵𞥅",
+      "propuesta": "𞤱𞤫𞥅𞤲𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "𞤤𞤢𞤲𞤯𞤢𞤲 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤢𞥄𞤴𞤢𞤧𞤫𞤣𞤪𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "𞤤𞤢𞤲𞤯𞤢𞤲 𞤥𞤮𞤲",
+      "propuesta": "𞤲𞤫𞤯𞥆𞤮 𞤭𞤱𞤯𞤮 𞤫 𞤢𞤧𞤢𞤥𞤢𞥄𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤢𞤲𞤯𞤢𞤲",
+      "propuesta": "𞤼𞤭𞤤𞤭𞤨"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤢𞤲𞤯𞤢𞤲",
+      "propuesta": "𞤥𞤢𞤪𞤳𞤫𞤪 𞤥𞤢𞤱𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "𞤻𞤢𞤥𞤢𞤳𞤵 𞤥𞤢𞥄",
+      "propuesta": "𞤥𞤮𞤣𞤫𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "𞤻𞤢𞤥𞤢𞤳𞤵 𞤥𞤮𞤲",
+      "propuesta": "𞤦𞤢𞤤𞥆𞤢𞤤 𞤀𞤥𞤫𞤪𞤭𞤳"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤻𞤢𞤥𞤢𞤳𞤵",
+      "propuesta": "𞤦𞤫𞤪𞤲𞤣𞤫 𞤧𞤵𞤣𞥆𞤭𞤼𞤭𞤪𞤲𞤣𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤻𞤢𞤥𞤢𞤳𞤵",
+      "propuesta": "𞥃𞤮𞤪𞤭𞤧𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "𞤥𞤢𞥄𞤬𞤫 𞤥𞤢𞥄",
+      "propuesta": "𞤼𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "𞤥𞤢𞥄𞤬𞤫 𞤥𞤮𞤲",
+      "propuesta": "𞤢𞤲𞥃𞤮𞤱𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤥𞤢𞥄𞤬𞤫",
+      "propuesta": "𞤬𞤢𞥄𞤲𞤣𞤵 𞤣𞤫𞤬𞤭𞤪𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤥𞤢𞥄𞤬𞤫",
+      "propuesta": "𞤬𞤵𞤯𞤲𞤺𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "𞤼𞤫𞥅𞤱 𞤥𞤢𞥄",
+      "propuesta": "𞤬𞤢𞥄𞤼𞤫𞤴"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "𞤼𞤫𞥅𞤱 𞤥𞤮𞤲",
+      "propuesta": "𞤥𞤫𞥅𞤼𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤫𞥅𞤱",
+      "propuesta": "𞤧𞤵𞤨𞥆𞤵 𞤳𞤪𞤫𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤫𞥅𞤱",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤥𞤢𞤱𞤯𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "𞤲𞥋𞤣𞤭𞤴𞤢𞤲 𞤥𞤢𞥄",
+      "propuesta": "𞤦𞤮𞤲𞤯𞤮 𞤬𞤭𞤤𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "𞤲𞥋𞤣𞤭𞤴𞤢𞤲 𞤥𞤮𞤲",
+      "propuesta": "𞤧𞤵𞤪𞤬 𞤸𞤫𞤲𞥆𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤲𞥋𞤣𞤭𞤴𞤢𞤲",
+      "propuesta": "𞤧𞤢𞥃𞤭𞤥𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤲𞥋𞤣𞤭𞤴𞤢𞤲",
+      "propuesta": "𞤧𞤭𞤴𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "𞤲𞤫𞤩𞥆𞤢𞤲 𞤥𞤢𞥄",
+      "propuesta": "𞤦𞤵𞤪𞤭𞤼𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "𞤲𞤫𞤩𞥆𞤢𞤲 𞤥𞤮𞤲",
+      "propuesta": "𞤨𞤢𞤼𞤭𞤧𞤫𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤲𞤫𞤩𞥆𞤢𞤲",
+      "propuesta": "𞤮𞤼𞤮 𞤲𞤮𞤣𞥆𞤭𞤪𞤼𞤫𞥅𞤯𞤮 𞤫 𞤼𞤫𞤤𞤫𞤬𞤮𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤲𞤫𞤩𞥆𞤢𞤲",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤩𞤮𞤺𞥆𞤮𞤤 𞤤𞤫𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "𞤨𞤭𞤴𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤷𞤮𞤥𞤷𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "𞤨𞤭𞤴𞤢 𞤥𞤮𞤲",
+      "propuesta": "𞤨𞤢𞤣𞤫𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤨𞤭𞤴𞤢",
+      "propuesta": "𞤩𞤫𞤼𞤭𞤪𞤺𞤢𞤤 𞤧𞤫𞤥𞥆𞤦𞤫 𞤸𞤫𞤲𞥆𞤣𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤨𞤭𞤴𞤢",
+      "propuesta": "𞤳𞤢𞤩𞤭𞤪𞤺𞤢𞤤 𞤳𞤢𞤽𞥆𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "𞤦𞤵𞥅𞤣𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤪𞤢𞤴"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "𞤦𞤵𞥅𞤣𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤼𞤢𞤼𞥆𞤢𞤧𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤵𞥅𞤣𞤭",
+      "propuesta": "𞤲𞤶𞤢𞤪𞤢𞤽 𞤻𞤢𞤥𞤢𞤳𞤵 𞤺𞤢𞤧"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤵𞥅𞤣𞤭",
+      "propuesta": "𞤦𞤮𞥅𞤬𞤮𞥅𞤶𞤫 𞤣𞤭𞤤𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞥄𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "𞤨𞤮𞤱𞤢𞤦𞤢𞤪 𞤥𞤢𞥄",
+      "propuesta": "𞤲𞤮𞥅𞤪𞤢"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "𞤨𞤮𞤱𞤢𞤦𞤢𞤪 𞤥𞤮𞤲",
+      "propuesta": "𞤥𞤢𞤧𞤭𞤽 𞤺𞤢𞤧𞤭𞤪𞤺𞤢𞤤 𞤤𞤫𞤴𞤣𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤨𞤮𞤱𞤢𞤦𞤢𞤪",
+      "propuesta": "𞤬𞤵𞤶𞤫𞥅𞤪"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤨𞤮𞤱𞤢𞤦𞤢𞤪",
+      "propuesta": "𞤥𞤫𞤼𞤪𞤮"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "𞤼𞤭𞤺𞤢 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤢𞤳𞤧𞤮𞤬𞤮𞥅𞤲"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "𞤼𞤭𞤺𞤢 𞤥𞤮𞤲",
+      "propuesta": "𞥃𞤫𞥅𞤪𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤭𞤺𞤢",
+      "propuesta": "𞤥𞤦𞤢𞥄𞤤𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤭𞤺𞤢",
+      "propuesta": "𞤤𞤢𞥄𞤲𞤢 𞤯𞤭𞤯𞤭 𞤶𞤮𞤳𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞥄𞤯𞤭"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "𞤼𞤢𞤳𞤵 𞤥𞤢𞥄",
+      "propuesta": "𞤦𞤢𞤤𞤳𞤮𞤽"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "𞤼𞤢𞤳𞤵 𞤥𞤮𞤲",
+      "propuesta": "𞤶𞤵𞤨"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤼𞤢𞤳𞤵",
+      "propuesta": "𞤺𞤢𞤲𞥆𞤣𞤮 𞤲𞤺𞤵𞥅𞤪𞤲𞤣𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤼𞤢𞤳𞤵",
+      "propuesta": "𞤬𞤭𞤶𞤭𞤪𞤣𞤫 𞤼𞤢𞥄𞤦𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "𞤦𞤮𞥅𞤬𞤮 𞤥𞤢𞥄",
+      "propuesta": "𞤱𞤭𞤴𞤮𞤤𞤮𞤲𞤧𞤫𞥅𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "𞤦𞤮𞥅𞤬𞤮 𞤥𞤮𞤲",
+      "propuesta": "𞤲𞤣𞤭𞤴𞤢𞤥 𞤱𞤵𞤤𞤯𞤢𞤥 𞤨𞤵𞥅𞤬𞤮𞤼𞤮𞥅𞤯𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤦𞤮𞥅𞤬𞤮",
+      "propuesta": "𞤳𞤢𞤷𞥆𞤵"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤦𞤮𞥅𞤬𞤮",
+      "propuesta": "𞤨𞤢𞤯𞤫 𞤣𞤮𞤺𞥆𞤮𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "𞤤𞤭𞤰𞥆𞤭 𞤥𞤢𞥄",
+      "propuesta": "𞤧𞤵𞥅𞤣𞤵 𞤤𞤭𞤯𞥆𞤭 𞤲𞤣𞤭𞤴𞤢𞤥"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "𞤤𞤭𞤰𞥆𞤭 𞤥𞤮𞤲",
+      "propuesta": "𞤺𞤢𞤴𞤣𞤮𞥅𞤥𞤦𞤢𞤤"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "𞤃𞤭𞤯𞤮 𞤬𞤢𞥄𞤤𞤢 𞤤𞤭𞤰𞥆𞤭",
+      "propuesta": "𞤨𞤢𞤯𞤫 𞤵𞤣𞥆𞤭𞤼𞤭𞥅𞤯𞤫"
+    },
+    {
+      "ruta": "ios/game_data_ff_EAST.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "𞤃𞤭 𞤴𞤭ʼ𞤭𞥅 𞤤𞤭𞤰𞥆𞤭",
+      "propuesta": "𞤳𞤮𞤧𞤢𞤥 𞤣𞤭𞤤𞥆𞤮𞤲𞤣𞤭𞤪𞤢𞤥"
     }
   ],
   "siguiente": [
-    "ios",
-    "impostorComunes",
+    "non_ios",
+    "rules",
     0
   ]
 }
