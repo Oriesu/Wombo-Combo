@@ -248,6 +248,12 @@ No quedan dudas específicas documentadas que requieran una entrada independient
           0,
           299
         ]
+      ],
+      "impostorSimilares": [
+        [
+          0,
+          299
+        ]
       ]
     }
   },
@@ -19221,12 +19227,2108 @@ No quedan dudas específicas documentadas que requieran una entrada independient
       "indice": 299,
       "original": "دیتن",
       "propuesta": "ئاڤێ فێکیان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 0,
+      "original": "باڤ",
+      "propuesta": "مۆزا کەڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 1,
+      "original": "خوشک",
+      "propuesta": "ژاکەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 2,
+      "original": "کەچک",
+      "propuesta": "نەوال"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 3,
+      "original": "باپیر",
+      "propuesta": "هارمۆنیکا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 4,
+      "original": "ژن",
+      "propuesta": "سترانبێژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 5,
+      "original": "پتک",
+      "propuesta": "وێنەیا ب روونێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 6,
+      "original": "خوەندەکار",
+      "propuesta": "کرۆمۆزۆم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 7,
+      "original": "نەخوەش",
+      "propuesta": "ئاڤا گازی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 8,
+      "original": "جیران",
+      "propuesta": "باز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 9,
+      "original": "شاهبانوو",
+      "propuesta": "پیڤاز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 10,
+      "original": "خزم",
+      "propuesta": "مۆکەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 11,
+      "original": "مێڤان",
+      "propuesta": "مالپەڕ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 12,
+      "original": "مەت",
+      "propuesta": "هامستەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 13,
+      "original": "خالتی",
+      "propuesta": "لیرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 14,
+      "original": "کەچ",
+      "propuesta": "ئەندەزیار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 15,
+      "original": "هۆستە",
+      "propuesta": "مەرجان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 16,
+      "original": "سەرکار",
+      "propuesta": "ماکارۆنا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 17,
+      "original": "پسیک",
+      "propuesta": "جارۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 18,
+      "original": "گا",
+      "propuesta": "فڕۆکەڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 19,
+      "original": "بزن",
+      "propuesta": "زانایێ هەوایێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 20,
+      "original": "کەر",
+      "propuesta": "ماراتۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 21,
+      "original": "دیک",
+      "propuesta": "مۆلەکول"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 22,
+      "original": "قاز",
+      "propuesta": "بلندگۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 23,
+      "original": "رۆڤی",
+      "propuesta": "ترامڤای"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 24,
+      "original": "پلنگ",
+      "propuesta": "ئیموو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 25,
+      "original": "چووچک",
+      "propuesta": "هەلیکۆپتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 26,
+      "original": "کێڤریشک",
+      "propuesta": "ڤایروس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 27,
+      "original": "بەران",
+      "propuesta": "کەنداڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 28,
+      "original": "فیل",
+      "propuesta": "جیمناست"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 29,
+      "original": "زرافە",
+      "propuesta": "رەقسا نوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 30,
+      "original": "دەلفین",
+      "propuesta": "ڤۆلەیبۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 31,
+      "original": "کووسی",
+      "propuesta": "یات"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 32,
+      "original": "پەرپەرۆک",
+      "propuesta": "ئاموورێن لێدانێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 33,
+      "original": "هێک",
+      "propuesta": "پیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 34,
+      "original": "هەیڤ",
+      "propuesta": "کریکت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 35,
+      "original": "ئەزمان",
+      "propuesta": "پرتووکفرۆش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 36,
+      "original": "ئاڤ",
+      "propuesta": "سکوتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 37,
+      "original": "دوو",
+      "propuesta": "رزگارکەرێ ئاڤێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 38,
+      "original": "هەوا",
+      "propuesta": "دارستانا تژی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 39,
+      "original": "بەرف",
+      "propuesta": "بوتێ کورت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 40,
+      "original": "گر",
+      "propuesta": "کاراتە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 41,
+      "original": "گۆل",
+      "propuesta": "کراڤات"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 42,
+      "original": "ئۆکیانووس",
+      "propuesta": "کەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 43,
+      "original": "دارستان",
+      "propuesta": "ئالۆ ڤێرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 44,
+      "original": "مژ",
+      "propuesta": "چای"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 45,
+      "original": "ڤۆلکان",
+      "propuesta": "گۆرەیا درێژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 46,
+      "original": "ئاخ",
+      "propuesta": "هێجە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 47,
+      "original": "زنار",
+      "propuesta": "ئیگوانا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 48,
+      "original": "نیڤگراڤ",
+      "propuesta": "دووربین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 49,
+      "original": "نەوال",
+      "propuesta": "تریلەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 50,
+      "original": "پەل",
+      "propuesta": "پۆلۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 51,
+      "original": "رەه",
+      "propuesta": "لۆبستەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 52,
+      "original": "تۆڤ",
+      "propuesta": "کۆالا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 53,
+      "original": "شاخ",
+      "propuesta": "کایاک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 54,
+      "original": "سی",
+      "propuesta": "لاتێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 55,
+      "original": "زڤستان",
+      "propuesta": "گوهشەیتانا بێ قاپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 56,
+      "original": "پاییز",
+      "propuesta": "مۆبیلیاساز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 57,
+      "original": "ئێڤار",
+      "propuesta": "کانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 58,
+      "original": "سبە",
+      "propuesta": "قەسر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 59,
+      "original": "دوشەم",
+      "propuesta": "شوکرۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 60,
+      "original": "چارشەم",
+      "propuesta": "کاکاۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 61,
+      "original": "ئین",
+      "propuesta": "سێبان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 62,
+      "original": "هەفتە",
+      "propuesta": "تریاتلۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 63,
+      "original": "نیسان",
+      "propuesta": "رەنە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 64,
+      "original": "پووشپەر",
+      "propuesta": "شانۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 65,
+      "original": "گەلاوێژ",
+      "propuesta": "بەندێن شلوارێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 66,
+      "original": "کەوچێر",
+      "propuesta": "سەمینار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 67,
+      "original": "بەرفانبار",
+      "propuesta": "مۆتۆسیکلەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 68,
+      "original": "دەقیقە",
+      "propuesta": "گارسۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 69,
+      "original": "دەم",
+      "propuesta": "ئاڤۆکادۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 70,
+      "original": "سەدسال",
+      "propuesta": "کاوشگەرا ئاسمانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 71,
+      "original": "پشتی",
+      "propuesta": "بالیف"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 72,
+      "original": "داوی",
+      "propuesta": "لیمۆناتا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 73,
+      "original": "باخچە",
+      "propuesta": "زانینگەه"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 74,
+      "original": "پەنجەرە",
+      "propuesta": "رۆمانا وێنەیی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 75,
+      "original": "مەتبەخ",
+      "propuesta": "درازەخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 76,
+      "original": "کورسی",
+      "propuesta": "گونیا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 77,
+      "original": "سەرین",
+      "propuesta": "فێستیڤال"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 78,
+      "original": "چرا",
+      "propuesta": "دەستەیا لیستکێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 79,
+      "original": "بانی",
+      "propuesta": "کۆدا پین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 80,
+      "original": "بەربان",
+      "propuesta": "پەیاما نڤیسینی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 81,
+      "original": "ئاسانسۆر",
+      "propuesta": "پەردەیا تلی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 82,
+      "original": "گاراژ",
+      "propuesta": "سامبوسە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 83,
+      "original": "مفتە",
+      "propuesta": "ئاجەندا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 84,
+      "original": "شانە",
+      "propuesta": "چەنگال"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 85,
+      "original": "شامپۆ",
+      "propuesta": "ئەشکەفتەکا بچووک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 86,
+      "original": "هەمام",
+      "propuesta": "داوەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 87,
+      "original": "تاو",
+      "propuesta": "نەهنگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 88,
+      "original": "چەتەل",
+      "propuesta": "ڕاستکەرێ درانان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 89,
+      "original": "تەپسی",
+      "propuesta": "ساڤانا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 90,
+      "original": "شووشە",
+      "propuesta": "بخێرهاتن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 91,
+      "original": "سۆبە",
+      "propuesta": "ئەنسیكلۆپەدیا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 92,
+      "original": "چانتێ",
+      "propuesta": "بڕوانامە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 93,
+      "original": "بەتانی",
+      "propuesta": "چورۆس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 94,
+      "original": "توالەت",
+      "propuesta": "داینۆزۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 95,
+      "original": "گەزک",
+      "propuesta": "رۆبۆتێ جارووکرنێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 96,
+      "original": "جلشۆک",
+      "propuesta": "وان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 97,
+      "original": "سارکەر",
+      "propuesta": "ئاڤادانا چۆلێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 98,
+      "original": "دەفتەر",
+      "propuesta": "شەفاڤا قوتبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 99,
+      "original": "پێنووس",
+      "propuesta": "کرکەدەن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 100,
+      "original": "مەقاس",
+      "propuesta": "سەوزەیێن برژاندی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 101,
+      "original": "زانینگەه",
+      "propuesta": "ڕێڤەچوونا سروشتێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 102,
+      "original": "ئەزموون",
+      "propuesta": "تەڤنپۆش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 103,
+      "original": "پەیڤ",
+      "propuesta": "ماسەیا خوارنێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 104,
+      "original": "بەرسڤ",
+      "propuesta": "تیرهاڤێتن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 105,
+      "original": "فێرکرن",
+      "propuesta": "ماکەرۆنی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 106,
+      "original": "واتە",
+      "propuesta": "جام"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 107,
+      "original": "نڤیساندن",
+      "propuesta": "سنۆوبۆرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 108,
+      "original": "هەلبەست",
+      "propuesta": "بالافرگەه"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 109,
+      "original": "کۆڤار",
+      "propuesta": "سالۆنا وەرزشێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 110,
+      "original": "تەکنۆلۆژی",
+      "propuesta": "دۆلابا جلان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 111,
+      "original": "فیزیک",
+      "propuesta": "ئەرکێ مالێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 112,
+      "original": "بیۆلۆژی",
+      "propuesta": "زۆمبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 113,
+      "original": "جۆگرافیا",
+      "propuesta": "دوکانا دەرمانێن نەریتی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 114,
+      "original": "شانۆ",
+      "propuesta": "بازارا هەفتانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 115,
+      "original": "پرتووکخانە",
+      "propuesta": "لەکلەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 116,
+      "original": "نرخاندن",
+      "propuesta": "کاستەرد"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 117,
+      "original": "فۆتۆگراف",
+      "propuesta": "کلارینێت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 118,
+      "original": "موزیک",
+      "propuesta": "وێنەیا خێزکری"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 119,
+      "original": "گۆڤەند",
+      "propuesta": "کامەراڤان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 120,
+      "original": "زرنە",
+      "propuesta": "دەستشۆیا هەمامێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 121,
+      "original": "تەمبوور",
+      "propuesta": "تۆڤرەش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 122,
+      "original": "لیستکڤان",
+      "propuesta": "شینا مرنێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 123,
+      "original": "فیلم",
+      "propuesta": "پیکاپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 124,
+      "original": "نڤیسکار",
+      "propuesta": "باسکەتبۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 125,
+      "original": "پەنیر",
+      "propuesta": "مافین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 126,
+      "original": "ماست",
+      "propuesta": "وەردەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 127,
+      "original": "هنگڤ",
+      "propuesta": "میگویێ مەزن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 128,
+      "original": "خوێ",
+      "propuesta": "پلنگێ هێلدار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 129,
+      "original": "بهارات",
+      "propuesta": "شۆربا پامیدۆرێ یا سار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 130,
+      "original": "هرمی",
+      "propuesta": "ناڤەندا وەرزشێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 131,
+      "original": "پۆرتەقال",
+      "propuesta": "چیاێ جەمەدێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 132,
+      "original": "ماندالین",
+      "propuesta": "دانا خەلاتان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 133,
+      "original": "تووفرەنگی",
+      "propuesta": "هۆرچاتا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 134,
+      "original": "قەیسی",
+      "propuesta": "قەشایا سبەهێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 135,
+      "original": "گێلاز",
+      "propuesta": "لوولا ئاڤێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 136,
+      "original": "قاووون",
+      "propuesta": "کولی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 137,
+      "original": "پامیدۆر",
+      "propuesta": "دەستکا یەکتیلی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 138,
+      "original": "گزێر",
+      "propuesta": "ئوکولەلە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 139,
+      "original": "سیر",
+      "propuesta": "هات دۆگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 140,
+      "original": "کارناباهار",
+      "propuesta": "سۆربەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 141,
+      "original": "ماکارۆنا",
+      "propuesta": "گاڤمێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 142,
+      "original": "سالاتە",
+      "propuesta": "لاکڕۆس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 143,
+      "original": "سۆسیس",
+      "propuesta": "موریانا سپی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 144,
+      "original": "گۆشتێ گا",
+      "propuesta": "میکرۆوەیڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 145,
+      "original": "چای",
+      "propuesta": "کلینیک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 146,
+      "original": "لیمۆناتا",
+      "propuesta": "مێڤانخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 147,
+      "original": "بیرا",
+      "propuesta": "ئاسنڕاکێشا کارەبایی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 148,
+      "original": "بیسکۆڤیت",
+      "propuesta": "سکانەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 149,
+      "original": "هامبورگەر",
+      "propuesta": "چایا بابونە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 150,
+      "original": "فندق",
+      "propuesta": "نیڤگراڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 151,
+      "original": "خورما",
+      "propuesta": "خەزیرێ مالی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 152,
+      "original": "جەه",
+      "propuesta": "گۆشتێ قەلەمروو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 153,
+      "original": "نۆخود",
+      "propuesta": "جۆتکار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 154,
+      "original": "شیڤا ئێڤارێ",
+      "propuesta": "زەبرا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 155,
+      "original": "فراڤین",
+      "propuesta": "تاێکوۆندۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 156,
+      "original": "گۆشتێ قەلاندی",
+      "propuesta": "پارێزەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 157,
+      "original": "شیرین",
+      "propuesta": "مانگۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 158,
+      "original": "نەرم",
+      "propuesta": "چاودێرگەها ئەستێران"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 159,
+      "original": "سار",
+      "propuesta": "فانووس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 160,
+      "original": "پانتۆلۆن",
+      "propuesta": "قەلەمێ حەبرێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 161,
+      "original": "گۆرە",
+      "propuesta": "فراقشۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 162,
+      "original": "ئەتەک",
+      "propuesta": "ماست"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 163,
+      "original": "شال",
+      "propuesta": "پڵنگێ لکەدار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 164,
+      "original": "پالتۆ",
+      "propuesta": "کۆڤار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 165,
+      "original": "ڤالیز",
+      "propuesta": "کێڤریشکا مالی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 166,
+      "original": "کراڤات",
+      "propuesta": "لەیموونا کەسک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 167,
+      "original": "گوستیلک",
+      "propuesta": "ئاڤا پۆرتەقالێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 168,
+      "original": "پارفووم",
+      "propuesta": "باژەڕەش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 169,
+      "original": "بەرچاڤکا تاڤێ",
+      "propuesta": "تۆتیا بچووک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 170,
+      "original": "هری",
+      "propuesta": "قورقورە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 171,
+      "original": "چەرم",
+      "propuesta": "رۆژ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 172,
+      "original": "زیپ",
+      "propuesta": "هرمی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 173,
+      "original": "کیسک",
+      "propuesta": "قوتبنەما"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 174,
+      "original": "فستان",
+      "propuesta": "قوونتەشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 175,
+      "original": "جلێن هاڤینێ",
+      "propuesta": "پەرستار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 176,
+      "original": "سۆلک",
+      "propuesta": "گوڵا دەریایێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 177,
+      "original": "ئۆتۆبووس",
+      "propuesta": "سەدەفا دەریایێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 178,
+      "original": "ترامڤای",
+      "propuesta": "زەبەش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 179,
+      "original": "هەلیکۆپتەر",
+      "propuesta": "هارد دیسک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 180,
+      "original": "قەیک",
+      "propuesta": "سوپەرمارکەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 181,
+      "original": "مۆتۆسیکلەت",
+      "propuesta": "تۆمارکەرێ دەنگان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 182,
+      "original": "کۆلان",
+      "propuesta": "تەلەسکۆپ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 183,
+      "original": "گوند",
+      "propuesta": "رەچەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 184,
+      "original": "بازار",
+      "propuesta": "ڤالیز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 185,
+      "original": "پەرە",
+      "propuesta": "قەهوەیا رەش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 186,
+      "original": "ئۆفیس",
+      "propuesta": "پێلاڤێن چەرخان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 187,
+      "original": "دەرمانخانە",
+      "propuesta": "گر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 188,
+      "original": "بالافرگەه",
+      "propuesta": "مێش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 189,
+      "original": "تونەل",
+      "propuesta": "دەمژمێرا زیرەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 190,
+      "original": "مەیدان",
+      "propuesta": "کووند"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 191,
+      "original": "پەراڤ",
+      "propuesta": "گالەریا هونەرێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 192,
+      "original": "رەستۆران",
+      "propuesta": "ماندالینا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 193,
+      "original": "فرن",
+      "propuesta": "ژێرئاڤچوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 194,
+      "original": "زندان",
+      "propuesta": "ساتەلایت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 195,
+      "original": "لەشکەر",
+      "propuesta": "سالا نوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 196,
+      "original": "رزگارکەر",
+      "propuesta": "فریزەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 197,
+      "original": "پارێزەر",
+      "propuesta": "مژا سووک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 198,
+      "original": "پەیکەرچێکەر",
+      "propuesta": "جەمەد"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 199,
+      "original": "لیستکڤانێ شانۆیێ",
+      "propuesta": "دەریا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 200,
+      "original": "شڤانێ پەز",
+      "propuesta": "شانۆیا موزیکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 201,
+      "original": "فرۆکەدار",
+      "propuesta": "تابلەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 202,
+      "original": "دەرمانفرۆش",
+      "propuesta": "هرچا قەهوەیی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 203,
+      "original": "ئەندەزیار",
+      "propuesta": "برنجا سۆسدار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 204,
+      "original": "گارسۆن",
+      "propuesta": "دارا گوزێ هندێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 205,
+      "original": "گەرۆک",
+      "propuesta": "نانێ برژاندی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 206,
+      "original": "رۆژاڤا",
+      "propuesta": "شیرینیفرۆش"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 207,
+      "original": "باشوور",
+      "propuesta": "شیرینیچێکەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 208,
+      "original": "گوندێ بچووک",
+      "propuesta": "هرچا قوتبی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 209,
+      "original": "جاددە",
+      "propuesta": "مۆنیتۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 210,
+      "original": "باسکەتبۆل",
+      "propuesta": "جینز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 211,
+      "original": "تەنیس",
+      "propuesta": "ئەردێ شل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 212,
+      "original": "بەزین",
+      "propuesta": "باخچە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 213,
+      "original": "تۆر",
+      "propuesta": "کارتۆلا شیرین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 214,
+      "original": "شکەست",
+      "propuesta": "گوستیلک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 215,
+      "original": "لیستک",
+      "propuesta": "کولمە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 216,
+      "original": "سالۆنا وەرزیشێ",
+      "propuesta": "نڤیسەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 217,
+      "original": "خەلات",
+      "propuesta": "گور"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 218,
+      "original": "گولاش",
+      "propuesta": "ماسیا پفکەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 219,
+      "original": "داما",
+      "propuesta": "کلاڤیە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 220,
+      "original": "سپرنت",
+      "propuesta": "پافین"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 221,
+      "original": "تاەکوۆندۆ",
+      "propuesta": "دارێ قەترانێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 222,
+      "original": "پنگپۆنگ",
+      "propuesta": "پەیکەرچێکەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 223,
+      "original": "لنگ",
+      "propuesta": "گەڕۆک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 224,
+      "original": "بەدەن",
+      "propuesta": "پرۆژەکتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 225,
+      "original": "گوه",
+      "propuesta": "کالزۆنە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 226,
+      "original": "دەڤ",
+      "propuesta": "ستێرک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 227,
+      "original": "دران",
+      "propuesta": "ئاناناس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 228,
+      "original": "نەینۆک",
+      "propuesta": "هەوز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 229,
+      "original": "ریه",
+      "propuesta": "جاددە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 230,
+      "original": "مەژی",
+      "propuesta": "جاسووس"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 231,
+      "original": "هەستی",
+      "propuesta": "زەڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 232,
+      "original": "زک",
+      "propuesta": "خوەندەکار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 233,
+      "original": "شان",
+      "propuesta": "دەرییا مەزن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 234,
+      "original": "ئەنی",
+      "propuesta": "دۆکا کەشتیان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 235,
+      "original": "رەوان",
+      "propuesta": "کەنە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 236,
+      "original": "نەخوەشی",
+      "propuesta": "قالامار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 237,
+      "original": "دەرمان",
+      "propuesta": "گەردانک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 238,
+      "original": "رەش",
+      "propuesta": "روون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 239,
+      "original": "شین",
+      "propuesta": "شاخ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 240,
+      "original": "زەر",
+      "propuesta": "پادێ مشکێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 241,
+      "original": "زیڤ",
+      "propuesta": "ڤەحەسیان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 242,
+      "original": "پۆلاد",
+      "propuesta": "گۆشەپێڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 243,
+      "original": "ئالوومینیووم",
+      "propuesta": "کرۆنۆمەتر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 244,
+      "original": "باش",
+      "propuesta": "قەهوەخانە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 245,
+      "original": "بچووک",
+      "propuesta": "وێنەیا خوە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 246,
+      "original": "کورت",
+      "propuesta": "ئەمپراتۆر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 247,
+      "original": "نزم",
+      "propuesta": "گۆل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 248,
+      "original": "هێدی",
+      "propuesta": "دارا بەلۆتێ یا هەرکەسک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 249,
+      "original": "کەڤن",
+      "propuesta": "کەسێ ژ هەسارەکا دن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 250,
+      "original": "زەهمەت",
+      "propuesta": "لالە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 251,
+      "original": "گرتی",
+      "propuesta": "هایلایتەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 252,
+      "original": "دوور",
+      "propuesta": "مۆدەم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 253,
+      "original": "چەپ",
+      "propuesta": "فوتبۆلا ئەمریکی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 254,
+      "original": "پاش",
+      "propuesta": "بەتانی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 255,
+      "original": "ژێر",
+      "propuesta": "سۆسیسا بیبەردار"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 256,
+      "original": "داوین",
+      "propuesta": "ماسیا تونا"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 257,
+      "original": "لاواز",
+      "propuesta": "ماسیا ئەنچۆڤی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 258,
+      "original": "ئەهمەق",
+      "propuesta": "مەنجەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 259,
+      "original": "فەقیر",
+      "propuesta": "شینبوون"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 260,
+      "original": "کال",
+      "propuesta": "کورسییا رەحەت"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 261,
+      "original": "قەلەبالخ",
+      "propuesta": "شاپک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 262,
+      "original": "کێم",
+      "propuesta": "شۆربا کرێمێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 263,
+      "original": "نا",
+      "propuesta": "کەشتییا بارێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 264,
+      "original": "دو",
+      "propuesta": "خەرابکارێ فیلمێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 265,
+      "original": "چار",
+      "propuesta": "ویندسورف"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 266,
+      "original": "شەش",
+      "propuesta": "ساشیمی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 267,
+      "original": "هەشت",
+      "propuesta": "کورسی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 268,
+      "original": "دەه",
+      "propuesta": "فلافەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 269,
+      "original": "هەزار",
+      "propuesta": "پاستە"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 270,
+      "original": "دەرکەتن",
+      "propuesta": "ئەرەبەیا کرێ ب شۆفەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 271,
+      "original": "ئەنجام",
+      "propuesta": "ترەنا چیایێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 272,
+      "original": "ئەرک",
+      "propuesta": "هەڵواسینا جلان"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 273,
+      "original": "رێزک",
+      "propuesta": "پادەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 274,
+      "original": "پارلەمان",
+      "propuesta": "بارۆمەتر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 275,
+      "original": "وەزیر",
+      "propuesta": "جەوهەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 276,
+      "original": "دەنگدان",
+      "propuesta": "ماسیا را"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 277,
+      "original": "نەتەوە",
+      "propuesta": "بیبەر"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 278,
+      "original": "پارێزگەه",
+      "propuesta": "جینجەر ئەیل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 279,
+      "original": "پەنابەر",
+      "propuesta": "هێکا تەڤلهەڤ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 280,
+      "original": "پاشەرۆژ",
+      "propuesta": "تیمساح"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 281,
+      "original": "بەرێ",
+      "propuesta": "ئاموورێ کۆلاندنێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 282,
+      "original": "فکر",
+      "propuesta": "فێرن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 283,
+      "original": "بریار",
+      "propuesta": "مەترۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 284,
+      "original": "وێرەکی",
+      "propuesta": "ساکسۆفۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 285,
+      "original": "شەر",
+      "propuesta": "گێلاز"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 286,
+      "original": "دەرەو",
+      "propuesta": "می"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 287,
+      "original": "خەون",
+      "propuesta": "کاتاماران"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 288,
+      "original": "نەفرەت",
+      "propuesta": "بالکۆن"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 289,
+      "original": "گری",
+      "propuesta": "ئەتەک"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 290,
+      "original": "خەرابی",
+      "propuesta": "بیۆلۆگ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 291,
+      "original": "گومان",
+      "propuesta": "لیستکا ماسەیێ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 292,
+      "original": "رەدکرن",
+      "propuesta": "چەلۆ"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 293,
+      "original": "هاتن",
+      "propuesta": "کانیا ئاڤا گەرم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 294,
+      "original": "کرین",
+      "propuesta": "کەدوو"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 295,
+      "original": "ستاندن",
+      "propuesta": "پێلاڤێن وەرزشی"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 296,
+      "original": "گرتن",
+      "propuesta": "ئاڤاریۆم"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 297,
+      "original": "بداویکرن",
+      "propuesta": "چەقەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 298,
+      "original": "مرن",
+      "propuesta": "سەندەل"
+    },
+    {
+      "ruta": "non_ios/game_data_ku_Arab_LEVANT.json",
+      "lista": "impostorSimilares",
+      "indice": 299,
+      "original": "بهیستن",
+      "propuesta": "شیرێ ب فێکیان"
     }
   ],
-  "siguiente": [
-    "non_ios",
-    "impostorSimilares",
-    0
-  ]
+  "siguiente": null
 }
 <!-- AUDIT-END -->
